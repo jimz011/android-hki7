@@ -137,13 +137,18 @@ object NfcTagManager {
 
     private const val EXTRA_CONSUMED = "com.jimz011apps.hki7.extra.NFC_CONSUMED"
 
+    /** The catch-all dispatch for tags no NDEF or tech filter matched. Deprecated in the SDK, but
+     * foreground dispatch still delivers it for such tags, so it has to keep being recognised. */
+    @Suppress("DEPRECATION")
+    private val ACTION_TAG_DISCOVERED_FALLBACK = NfcAdapter.ACTION_TAG_DISCOVERED
+
     /** Claims a dispatched intent exactly once. Android can recreate an activity with its original
      * intent, so clearing an in-memory queue alone is not enough to prevent the same tag scan from
      * being submitted again after a configuration change. */
     fun claim(intent: Intent): Boolean {
         if (intent.getBooleanExtra(EXTRA_CONSUMED, false)) return false
         val isNfcDispatch = intent.action == NfcAdapter.ACTION_NDEF_DISCOVERED ||
-            intent.action == NfcAdapter.ACTION_TAG_DISCOVERED ||
+            intent.action == ACTION_TAG_DISCOVERED_FALLBACK ||
             intent.action == NfcAdapter.ACTION_TECH_DISCOVERED
         if (!isNfcDispatch) return false
         intent.putExtra(EXTRA_CONSUMED, true)

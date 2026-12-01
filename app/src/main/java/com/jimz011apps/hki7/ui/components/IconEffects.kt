@@ -138,7 +138,7 @@ fun IconEffect.forIconSlug(iconSlug: String?): IconEffect =
 private fun spinPeriodMillis(entity: HAEntity?): Int {
     return when (entity?.entity_id?.substringBefore('.')) {
         "fan" -> {
-            val pct = entity?.attributes?.get("percentage")?.jsonPrimitive?.intOrNull?.coerceIn(0, 100)
+            val pct = entity.attributes?.get("percentage")?.jsonPrimitive?.intOrNull?.coerceIn(0, 100)
             if (pct != null) (2400 - (pct / 100f) * 1700).toInt() else 1400
         }
         "vacuum" -> 1600

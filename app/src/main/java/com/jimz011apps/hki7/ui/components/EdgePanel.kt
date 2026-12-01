@@ -122,7 +122,7 @@ suspend fun PointerInputScope.awaitEdgePanelDrags(
             down.position.y in rightStrip
         if (!fromLeft && !fromRight) return@awaitEachGesture
 
-        val panel = if (fromLeft) leftPanel!! else rightPanel!!
+        val panel = if (fromLeft) leftPanel else rightPanel!!
         // Dragging the panel open moves it inward: rightwards from the left edge, leftwards from
         // the right one. One sign flip keeps the rest of this symmetric.
         val direction = if (fromLeft) 1f else -1f

@@ -9,6 +9,7 @@ import androidx.car.app.model.Action
 import androidx.car.app.model.CarIcon
 import androidx.car.app.model.GridItem
 import androidx.car.app.model.GridTemplate
+import androidx.car.app.model.Header
 import androidx.car.app.model.ItemList
 import androidx.car.app.model.MessageTemplate
 import androidx.car.app.model.Template
@@ -235,8 +236,7 @@ class QuickActionsCarScreen(carContext: CarContext) : Screen(carContext) {
 
     override fun onGetTemplate(): Template = when (val current = state) {
         State.Loading -> GridTemplate.Builder()
-            .setTitle(carContext.getString(R.string.car_quick_actions_title))
-            .setHeaderAction(Action.APP_ICON)
+            .setHeader(header())
             .setLoading(true)
             .build()
 
@@ -255,16 +255,19 @@ class QuickActionsCarScreen(carContext: CarContext) : Screen(carContext) {
                 list.addItem(grid.build())
             }
             GridTemplate.Builder()
-                .setTitle(carContext.getString(R.string.car_quick_actions_title))
-                .setHeaderAction(Action.APP_ICON)
+                .setHeader(header())
                 .setSingleList(list.build())
                 .build()
         }
     }
 
     private fun message(text: String): Template = MessageTemplate.Builder(text)
+        .setHeader(header())
+        .build()
+
+    private fun header(): Header = Header.Builder()
         .setTitle(carContext.getString(R.string.car_quick_actions_title))
-        .setHeaderAction(Action.APP_ICON)
+        .setStartHeaderAction(Action.APP_ICON)
         .build()
 
     /** How many items the host will actually show. Falls back to the API's own documented default

@@ -11,6 +11,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.VolumeOff
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -39,7 +40,7 @@ private fun namedHumidifierModeIcon(mode: String): androidx.compose.ui.graphics.
     "sleep", "night" -> Icons.Default.Bedtime
     "auto", "smart" -> Icons.Default.AutoMode
     "baby" -> Icons.Default.ChildCare
-    "quiet", "silent", "low" -> Icons.Default.VolumeOff
+    "quiet", "silent", "low" -> Icons.AutoMirrored.Filled.VolumeOff
     "continuous", "cont", "continuously" -> Icons.Default.AllInclusive
     "manual" -> Icons.Default.PanTool
     "dry", "dryer", "drying" -> Icons.Default.DryCleaning

@@ -1099,7 +1099,7 @@ fun HAHomeScreen(
                     }
                     if (showDone) {
                         GradientActionButton(
-                            onClick = { onEditDone?.invoke() },
+                            onClick = { onEditDone() },
                             modifier = Modifier
                                 .weight(1f)
                                 .height(52.dp)

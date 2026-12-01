@@ -5,24 +5,28 @@ import java.net.InetAddress
 import java.net.ServerSocket
 import java.net.Socket
 import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicInteger
 import java.util.concurrent.atomic.AtomicReference
+import java.util.concurrent.locks.ReentrantLock
+import kotlin.concurrent.withLock
 
 internal object MjpegFrameHub {
     private val latest = AtomicReference<ByteArray?>(null)
-    private val lock = Object()
+    private val lock = ReentrantLock()
+    private val newFrame = lock.newCondition()
 
     fun publish(jpeg: ByteArray) {
         latest.set(jpeg)
-        synchronized(lock) { lock.notifyAll() }
+        lock.withLock { newFrame.signalAll() }
     }
 
     fun awaitFrame(timeoutMs: Long): ByteArray? {
         val current = latest.get()
         if (current != null && timeoutMs <= 0L) return current
-        synchronized(lock) {
+        lock.withLock {
             if (latest.get() === current) {
-                runCatching { lock.wait(timeoutMs.coerceAtLeast(1L)) }
+                runCatching { newFrame.await(timeoutMs.coerceAtLeast(1L), TimeUnit.MILLISECONDS) }
             }
         }
         return latest.get() ?: current

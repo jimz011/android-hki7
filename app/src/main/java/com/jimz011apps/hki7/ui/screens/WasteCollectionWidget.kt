@@ -386,7 +386,7 @@ private fun WasteCollectionCard(
 @Composable
 private fun WasteFractionBadge(category: WasteCategory, usePicture: Boolean, currentUrl: String, size: Int) {
     val color = wasteCategoryColor(category.matchName)
-    val picture = if (usePicture) category.entity?.let { wasteEntityPicture(it, currentUrl) } else null
+    val picture = if (usePicture) wasteEntityPicture(category.entity, currentUrl) else null
     Surface(
         shape = RoundedCornerShape((size / 4).dp),
         color = if (picture != null) Color.White else color.copy(alpha = 0.18f),

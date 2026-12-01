@@ -3815,7 +3815,7 @@ fun ButtonConfigDialog(
                                 stateAsTimer = it
                                 // Try to auto-pick a machine/operation-state sibling the first time it's enabled.
                                 if (it && timerStateEntityId == null) {
-                                    timerStateEntityId = com.jimz011apps.hki7.ui.components.guessMachineStateEntityId(entity?.entity_id, allEntities, entityRegistry)
+                                    timerStateEntityId = com.jimz011apps.hki7.ui.components.guessMachineStateEntityId(entity.entity_id, allEntities, entityRegistry)
                                 }
                             })
                         }
@@ -3850,7 +3850,7 @@ fun ButtonConfigDialog(
                                 }
                             }
                         }
-                        if (entity != null && !entity.entity_id.startsWith("sensor.")) {
+                        if (!entity.entity_id.startsWith("sensor.")) {
                             val powerName = powerEntityId?.takeIf { it.isNotBlank() }
                                 ?.let { id -> allEntities.find { it.entity_id == id }?.friendlyName ?: id }
                             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {

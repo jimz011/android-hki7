@@ -814,7 +814,7 @@ private fun BadgeItem(
                         if (badge.showIcon) Spacer(Modifier.width(4.dp))
                         Column(verticalArrangement = Arrangement.Center, modifier = Modifier.height(34.dp)) {
                             Text(
-                                badgeName!!,
+                                badgeName,
                                 color = colors.content,
                                 style = MaterialTheme.typography.labelSmall,
                                 fontSize = 10.sp,

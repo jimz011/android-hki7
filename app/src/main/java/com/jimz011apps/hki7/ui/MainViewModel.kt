@@ -17,6 +17,7 @@ import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.cancelAndJoin
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.channels.Channel
@@ -2506,9 +2507,18 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     }
                     subscription.join()
                     watcher.cancel()
-                    subscription.getCompletionExceptionOrNull()
-                        ?.takeUnless { it is CancellationException }
-                        ?.let { throw it }
+                    val failure = try {
+                        subscription.await()
+                        null
+                    } catch (e: CancellationException) {
+                        // The watcher's hand-off cancels the subscription on purpose. Only this
+                        // coroutine's own cancellation should end the loop.
+                        currentCoroutineContext().ensureActive()
+                        null
+                    } catch (e: Exception) {
+                        e
+                    }
+                    failure?.let { throw it }
                 } catch (e: CancellationException) {
                     throw e
                 } catch (e: Exception) {

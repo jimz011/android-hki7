@@ -380,7 +380,7 @@ fun EntityCard(
         ?.let { appendUnit(it, stateUnit) }
     val statusText = when {
         // Timer mode: countdown while running, plain stringResource(R.string.ui_off_e3de5ab) once it reaches zero.
-        timerRunning -> timerText!!
+        timerRunning -> timerText
         stateAsTimer -> stringResource(R.string.ui_off_e3de5ab)
         else -> attributeText
     } ?: run {

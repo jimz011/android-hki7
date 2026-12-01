@@ -231,7 +231,7 @@ fun VacuumEntityCard(
                             interactive = false
                         )
                     } else {
-                        StaticVacuumGraphic(modifier = Modifier.fillMaxSize(), state = entity.state, entity = entity, iconAnimation = config?.iconAnimation ?: "auto")
+                        StaticVacuumGraphic(modifier = Modifier.fillMaxSize(), state = entity.state, entity = entity, iconAnimation = config.iconAnimation)
                     }
                 } else StaticVacuumGraphic(modifier = Modifier.fillMaxSize(), state = entity.state, entity = entity, iconAnimation = config?.iconAnimation ?: "auto")
                 "camera" -> if (mapImageUrl != null)

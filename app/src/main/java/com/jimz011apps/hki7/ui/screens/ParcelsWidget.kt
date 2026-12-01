@@ -1497,7 +1497,7 @@ private fun ParcelHero(carrier: ParcelCarrier, parcel: JsonObject?, history: Jso
     val plannedWindow = formatParcelWindow(parcel?.attr("planned_from"), parcel?.attr("planned_to"))
     val singleEta = listOf("expected_delivery", "delivery_date", "eta", "expected", "delivery", "planned_date")
         .firstNotNullOfOrNull { parcel?.attr(it) }?.let { formatParcelTime(it) }
-    val deliveredMoment = if (delivered) (parcel?.get("history") as? JsonArray)?.mapNotNull { (it as? JsonObject)?.get("timestamp")?.jsonPrimitive?.contentOrNull }?.lastOrNull()?.let { formatParcelTime(it) } else null
+    val deliveredMoment = if (delivered) (parcel.get("history") as? JsonArray)?.mapNotNull { (it as? JsonObject)?.get("timestamp")?.jsonPrimitive?.contentOrNull }?.lastOrNull()?.let { formatParcelTime(it) } else null
     val moment = history?.attr("timestamp")?.let { formatParcelTime(it) }
         ?: plannedWindow.ifBlank { null }
         ?: singleEta

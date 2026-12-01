@@ -2,6 +2,8 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import android.content.ClipData
+
 import android.Manifest
 import android.app.Activity
 import android.content.Intent
@@ -82,7 +84,6 @@ import androidx.compose.material.icons.filled.Nfc
 import androidx.compose.material.icons.filled.ManageAccounts
 import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.MusicNote
-import androidx.compose.material.icons.filled.OpenInNew
 import androidx.compose.material.icons.filled.MyLocation
 import androidx.compose.material.icons.filled.AccessTime
 import androidx.compose.material.icons.filled.Notifications
@@ -138,8 +139,8 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalClipboardManager
-import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.platform.ClipEntry
+import androidx.compose.ui.platform.LocalClipboard
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.res.painterResource
@@ -420,7 +421,7 @@ private fun sectionIcon(section: SettingsSection): ImageVector = when (section) 
     SettingsSection.FONTS -> Icons.Default.TextFields
     SettingsSection.NAV_BAR -> Icons.Default.Menu
     SettingsSection.MEDIA_PLAYERS -> Icons.Default.MusicNote
-    SettingsSection.POPUPS -> Icons.Default.OpenInNew
+    SettingsSection.POPUPS -> Icons.AutoMirrored.Filled.OpenInNew
     SettingsSection.LANGUAGE -> Icons.Default.Language
     SettingsSection.NOTIFICATIONS -> Icons.Default.Notifications
     SettingsSection.SCREENSAVER -> Icons.Default.AccessTime
@@ -2224,7 +2225,7 @@ fun SettingsDialog(
                             SettingsSubcategory(stringResource(R.string.ui_everyday_navigation_e2f1711), stringResource(R.string.ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff))
                             SettingsChoice(Icons.Default.Menu, stringResource(R.string.ui_navigation_bar_e90e3de), stringResource(R.string.ui_reorder_and_hide_tabs_39de701)) { section = SettingsSection.NAV_BAR }
                             SettingsChoice(Icons.Default.MusicNote, stringResource(R.string.ui_media_players_ec25525), stringResource(R.string.ui_rename_players_and_mini_player_visibility_8d0e1f7)) { section = SettingsSection.MEDIA_PLAYERS }
-                            SettingsChoice(Icons.Default.OpenInNew, stringResource(R.string.popup_settings_title), stringResource(R.string.popup_settings_subtitle_section)) { section = SettingsSection.POPUPS }
+                            SettingsChoice(Icons.AutoMirrored.Filled.OpenInNew, stringResource(R.string.popup_settings_title), stringResource(R.string.popup_settings_subtitle_section)) { section = SettingsSection.POPUPS }
                         }
                         SettingsSection.QUICK_ACTIONS -> {
                             val quickActions by prefs.quickActions.collectAsState(initial = emptyList())
@@ -5326,7 +5327,8 @@ private fun SettingsPanel(content: @Composable ColumnScope.() -> Unit) {
 @Composable
 private fun ConnectionLogPanel(viewModel: MainViewModel) {
     val appColors = LocalHKIAppColors.current
-    val clipboard = LocalClipboardManager.current
+    val clipboard = LocalClipboard.current
+    val scope = rememberCoroutineScope()
     val logs by viewModel.logs.collectAsState()
     var expanded by rememberSaveable { mutableStateOf(false) }
 
@@ -5340,7 +5342,10 @@ private fun ConnectionLogPanel(viewModel: MainViewModel) {
                 modifier = Modifier.weight(1f)
             )
             if (logs.isNotEmpty()) {
-                IconButton(onClick = { clipboard.setText(AnnotatedString(logs.joinToString("\n"))) }) {
+                IconButton(onClick = {
+                    val text = logs.joinToString("\n")
+                    scope.launch { clipboard.setClipEntry(ClipEntry(ClipData.newPlainText("HKI 7 logs", text))) }
+                }) {
                     Icon(
                         Icons.Default.ContentCopy,
                         stringResource(R.string.logs_copy),
