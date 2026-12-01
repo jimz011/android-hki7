@@ -23,6 +23,17 @@ Every permission HKI 7 declares, why it is there, and what stops working without
 | `POST_NOTIFICATIONS` | Showing notifications at all. Denying it means Home Assistant's notifications never appear; the rest of the app is unaffected. |
 | `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_DATA_SYNC` | The persistent connection behind **Background notifications** — delivery while the app is closed. |
 
+## Tablet camera — optional
+
+| Permission | Why |
+|---|---|
+| `CAMERA` | Asked for only when you switch on **Live camera stream** under Settings › Device. Without it the stream cannot start; nothing else uses the camera. |
+| `FOREGROUND_SERVICE_CAMERA` | Keeps the camera stream running while another app or the screensaver is on top. It runs only while the setting is on, with an ongoing notification. |
+
+The camera is declared as optional hardware, so devices without one can still install the app.
+
+[:octicons-arrow-right-24: Wall tablets](../guide/wall-tablets.md#live-camera-stream)
+
 ## Location — all optional
 
 | Permission | Why |
@@ -75,7 +86,7 @@ the heart rate, step or workout data on your wrist is reachable by it.
 
 ## What HKI 7 does not ask for
 
-No contacts, no camera, no microphone, no storage-wide access, no phone state, no advertising id,
+No contacts, no microphone, no storage-wide access, no phone state, no advertising id,
 no accounts beyond the Google sign-in you explicitly initiate for Drive backups.
 
 [:octicons-arrow-right-24: Privacy policy](privacy.md)

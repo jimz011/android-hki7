@@ -16,6 +16,9 @@ A backup is a single JSON file holding the way you have arranged the app:
 - Header configuration: weather, sun, moon, AQI, season and rain entities, clock format, alarm
   entities.
 - Media player names and which are hidden from the media bar.
+- Wall-tablet settings: the screensaver (including its calendars), camera popups, and the device
+  sensors and camera stream. Restoring a backup made before 1.3.2 leaves these as they are on the
+  device.
 
 **A backup does not contain credentials.** No tokens, no server URLs, no passwords. Restoring one
 onto a fresh install gives you your dashboard back, and you sign in separately.

@@ -148,7 +148,8 @@ file and fix what reads wrong, without touching any Android code.
 
 The docs site is [MkDocs](https://www.mkdocs.org/) with
 [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/); sources live in `docs/` and
-`mkdocs.yml`. Pushing to `main` publishes it to GitHub Pages. To work on it locally:
+`mkdocs.yml`. Pushing to `main` or a release tag publishes it to GitHub Pages, with a version
+selector for each release. To work on it locally:
 
 ```
 pip install -r docs/requirements.txt

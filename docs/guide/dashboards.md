@@ -65,6 +65,11 @@ By default the second line shows the entity's state. It can instead show:
   future timestamp while the appliance is off, you can gate the countdown on a separate
   operation-state entity so it only runs when the machine actually is.
 
+**Power usage** can be added at the end of the state line, opposite the on and brightness text.
+Choose the sensor in the button's state settings; a PowerCalc sensor made for the entity, or a power
+sensor on the same device such as a smart plug's, is suggested automatically. Values keep at most
+one decimal (`300W`, `12.5W`).
+
 ### Actions
 
 Each button has a **tap**, **double-tap** and **hold** action, and each can be set to:

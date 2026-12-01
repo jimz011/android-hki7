@@ -142,6 +142,21 @@ single source of truth. Edit the root files, not the wrappers.
 Pushing to `main` deploys the site to GitHub Pages automatically — see
 `.github/workflows/docs.yml`.
 
+### Versions
+
+The published site is versioned, because Google Play often ships a release or two after GitHub
+does. Every release tag (`1.3.0`, `1.2.0`, …) gets its own copy of the docs as they were at that
+tag, and `main` appears as *in development* while it is ahead of the newest release. A selector in
+the header switches between them, and the old unversioned URLs redirect to the newest release.
+
+Pushing a release tag publishes its version. To build every version locally into `site/`:
+
+```bash
+python tools/docs/build_versioned_docs.py
+```
+
+The newest four releases are kept; change `MAX_RELEASES` in that script to keep more.
+
 ## Licensing your contribution
 
 Community source code in this repository is [MPL-2.0](https://www.mozilla.org/MPL/2.0/).

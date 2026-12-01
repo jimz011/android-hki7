@@ -199,6 +199,11 @@ grouped into the same Critical / Low / Watch / Good / Unknown bands the Battery 
 search field and the battery type where Battery Notes supplies it. **Open battery page** switches to
 the Battery view itself.
 
+With **Battery+ / Battery Notes only** on, the card lists only the **Battery+** sensors that Battery
+Notes creates. Battery Notes adds its sensor to the same device as the integration's own battery
+sensor, so that original sensor is left out — before 1.3.2 both were listed and every battery
+appeared twice.
+
 ## Energy and climate cards
 
 Individual cards lifted out of the [Energy](controls.md#energy) and

@@ -72,6 +72,12 @@ Open a room's settings to set:
 : One or more sensors each. Multiple sources are **averaged**, so a room with three thermometers
   reports one sensible number rather than whichever the importer happened to pick.
 
+**Power usage**
+
+: Under **Room status › Energy**, one or more power sensors. They are **added up** and shown after
+  temperature and humidity on the room card and in the room header, for example
+  `21°C / 45.5% / 440W`. The Rooms page header adds up every room.
+
 **Status summary**
 
 : Which entities feed the "what is on in here" line on the room card and header, keyed by role.

@@ -57,7 +57,8 @@ The subtitle shows whether the dashboard is in **Automatic** or **Manual** mode.
 - **Navigation bar** — order and visibility, and **Create custom page**. Home and Rooms are always
   shown
 - **Media players** — rename players and choose which may appear in the media bar
-- **Popups** — create and edit shared custom popups
+- **Popups** — create and edit shared custom popups, and set up
+  [camera popups](../guide/wall-tablets.md#camera-popups)
 
 [:octicons-arrow-right-24: Dashboards](../guide/dashboards.md)
 [:octicons-arrow-right-24: Custom pages](../guide/custom-pages.md)
@@ -77,6 +78,27 @@ The subtitle shows whether the dashboard is in **Automatic** or **Manual** mode.
 - **Force high refresh rate**
 
 [:octicons-arrow-right-24: Appearance](../guide/appearance.md)
+
+### Screensaver
+
+*Idle clock, weather, and calendar for wall tablets.*
+
+- **Enable screensaver** and the idle timeout
+- **Layout** — clock and info bar, or clock only
+- **Background** — dark or photo
+- **Weather**, **indoor climate** and **calendar** panels
+- **Shortcuts** — up to four buttons
+
+[:octicons-arrow-right-24: Screensaver](../guide/wall-tablets.md#screensaver)
+
+### Device
+
+*Sensors and tablet camera for Home Assistant.*
+
+- **Extra device sensors** — screen on/off, brightness, Wi-Fi name and local IP
+- **Live camera stream** — front or back camera, stream port, and the stream URL to copy
+
+[:octicons-arrow-right-24: Wall tablets](../guide/wall-tablets.md#extra-device-sensors)
 
 ## Services & Data
 

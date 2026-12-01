@@ -12,7 +12,10 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 **Climate**
 
 : Target temperature as a **slider** or a **dial**, HVAC and preset modes, fan and swing, and an
-  Activity tab graphing the room's temperature and humidity sensors.
+  Activity tab graphing the room's temperature and humidity sensors. **+** and **−** buttons beside
+  the slider nudge the target; a burst of taps is sent as one call. Their step follows the
+  thermostat's own `target_temp_step`, or can be set to 0.1, 0.5 or 1 degree in the popup settings
+  of the button or badge.
 
 **Covers**
 
@@ -179,4 +182,6 @@ robots.
 Every battery-powered entity, sorted by level, with a configurable low threshold. Supports
 [Battery Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) for battery types and
 replacement dates, and lets you add devices the discovery missed, hide ones you do not care about,
-rename them, and set the order.
+rename them, and set the order. **Battery+ / Battery Notes only** limits the page to the Battery+
+sensors Battery Notes creates, leaving out the device's original battery sensor so nothing is listed
+twice.

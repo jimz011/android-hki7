@@ -2,17 +2,25 @@ name: Documentation
 
 # Builds the MkDocs site and publishes it to GitHub Pages.
 #
+# The site is versioned: every release tag gets its own copy, plus the current main while it is
+# ahead of the newest release, with a version selector in the header (see
+# tools/docs/build_versioned_docs.py). Pushing a release tag publishes that version's docs.
+#
 # One-time setup in the repository: Settings → Pages → Build and deployment →
 # Source: "GitHub Actions". No gh-pages branch is involved.
 
 on:
   push:
     branches: [main]
+    # Path filters do not apply to tag pushes, so every release tag rebuilds the site.
+    tags: ["[0-9]+.[0-9]+.[0-9]+", "v[0-9]+.[0-9]+.[0-9]+"]
     paths:
       - docs/**
       - mkdocs.yml
       - CHANGELOG.md
       - PRIVACY_POLICY.md
+      - app/build.gradle.kts
+      - tools/docs/**
       - .github/workflows/docs.yml
   pull_request:
     paths:
@@ -20,6 +28,8 @@ on:
       - mkdocs.yml
       - CHANGELOG.md
       - PRIVACY_POLICY.md
+      - app/build.gradle.kts
+      - tools/docs/**
       - .github/workflows/docs.yml
   workflow_dispatch:
 
@@ -27,7 +37,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: docs-${{ github.ref }}
+  # One deploy at a time for the whole site, since every build publishes all versions.
+  group: docs-${{ github.event_name == 'pull_request' && github.ref || 'pages' }}
   cancel-in-progress: true
 
 jobs:
@@ -36,6 +47,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The release tags are needed to build the older versions.
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -46,10 +60,15 @@ jobs:
       - name: Install dependencies
         run: pip install -r docs/requirements.txt
 
-      # --strict fails the build on a broken internal link or a missing file,
-      # so a typo never ships as a 404.
-      - name: Build site
-        run: mkdocs build --strict
+      # The current docs are built with --strict, which fails on a broken internal link or a
+      # missing file, so a typo never ships as a 404. Pull requests build only those.
+      - name: Build site (current only)
+        if: github.event_name == 'pull_request'
+        run: python tools/docs/build_versioned_docs.py --current
+
+      - name: Build site (all versions)
+        if: github.event_name != 'pull_request'
+        run: python tools/docs/build_versioned_docs.py
 
       - uses: actions/configure-pages@v5
         if: github.event_name != 'pull_request'

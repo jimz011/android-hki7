@@ -61,4 +61,8 @@ your question is.
 
     Quick actions in the car and on your wrist, watch tiles, and the thermostat tile.
 
+-   :material-tablet: **[Wall tablets](wall-tablets.md)**
+
+    Camera popups, the screensaver, extra device sensors and a live stream from the tablet's camera.
+
 </div>

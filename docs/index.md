@@ -97,6 +97,15 @@ access at all.
 
 [:octicons-arrow-right-24: Presence and location](guide/presence.md)
 
+### Made for the wall
+
+On a wall-mounted tablet, a motion or doorbell sensor can open its camera live, a screensaver shows
+the clock, weather and calendar while nobody is touching it, and the tablet can report its screen,
+brightness and network to Home Assistant — or share its own camera as a stream on your local
+network.
+
+[:octicons-arrow-right-24: Wall tablets](guide/wall-tablets.md)
+
 ## Requirements
 
 | | |

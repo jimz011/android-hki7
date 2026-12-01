@@ -50,6 +50,7 @@ HKI 7 mirrors the official app's behaviour for the common fields:
 | `data.clickAction` | Where tapping the notification body goes |
 | `data.sticky` | Keeps the notification from being dismissed by a tap |
 | `data.actions` | Buttons on the notification — see below |
+| `data.image` | A picture shown with the notification. A full URL, or a Home Assistant path such as `/media/local/…` or `/api/image_proxy/…`, which is fetched from the server that sent the notification |
 
 ## Action buttons
 
@@ -103,6 +104,12 @@ Any `action_data` you attach is echoed back inside the fired event, so an automa
   [Event timeline](events.md).
 
 Per-entry actions are mark unread, archive and delete, plus mark-all-read.
+
+A notification sent with `data.image` shows its picture in the panel and in the pop-up banner too,
+not only in Android's notification shade. The picture is downloaded once when the notification
+arrives and kept with the entry, so it still shows offline, and is deleted together with the entry.
+Action buttons appear in the panel and banner as well, because while HKI 7 is open no Android
+notification is posted.
 
 ### Retention
 

@@ -1,6 +1,6 @@
 # HKI 7 Privacy Policy
 
-**Last updated: October 5, 2026**
+**Last updated: December 2, 2026**
 
 HKI 7 ("the app") is an Android client for [Home Assistant](https://www.home-assistant.io/), a home automation platform that you host yourself. This policy explains what data the app handles and where it goes.
 
@@ -24,6 +24,17 @@ If you enable presence detection, the app collects your device's location — in
 ### Device sensors and telemetry
 
 If you enable sensor reporting, the app reads device state such as battery level, charging state, network/Wi-Fi state, and similar device sensors, and reports them **only to your own Home Assistant server** (mirroring what the official Home Assistant companion app does). This is optional and configurable in settings.
+
+On wall tablets you can also switch on **Extra device sensors** under **Settings › Device**: screen on/off, screen brightness, the Wi-Fi network name and the device's local IP address. They are added to this device's existing registration and reported **only to your own Home Assistant server**. Reading the Wi-Fi name needs the location permission while the app is open; without it that one sensor reports unavailable.
+
+### Device camera (optional local stream)
+
+The app only uses this device's camera if you switch on **Live camera stream** under **Settings › Device**. It then serves the front or back camera as an MJPEG video stream on your **local network**, so your own Home Assistant can show it as a camera:
+
+- The stream is bound to the device's local network address, not to a VPN or the internet.
+- Every request must carry a secret token that is part of the stream URL; requests without it are rejected. Anyone on your local network who has that URL can view the camera.
+- Video is sent only to whoever opens that URL, normally your own Home Assistant. Nothing is recorded or stored by the app, and nothing is sent to the developer or any third party.
+- While the stream runs, Android shows an ongoing notification. Switching the setting off stops the stream and releases the camera.
 
 ### Paired Wear OS watch
 
@@ -64,7 +75,7 @@ Optionally, you can enable **cloud backup to Google Drive**. If you do, the app 
 - No data is sent to the developer — there are no developer-operated servers.
 - No analytics, crash-reporting, advertising, or tracking SDKs.
 - No sale or sharing of personal data with third parties.
-- No collection of contacts, messages, photos, or files.
+- No collection of contacts, messages, photos, or files. The device camera is used only for the optional local stream described above, and nothing from it is stored.
 
 ## Third-party services
 
