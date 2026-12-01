@@ -5,17 +5,9 @@ file in sync with `app/src/main/java/com/jimz011apps/hki7/ui/components/WhatsNew
 
 Items marked with \* require the HKI 7 Cloud Component integration.
 
-## 1.3.3
-
-Pictures in the in-app notification list, a cleaner Battery+ view, and the current app icon on notifications.
-
-- Notifications sent with `data.image` now show their picture in the in-app notification panel and the pop-up banner, not only in Android's notification shade. The picture is downloaded once when it arrives and kept with the entry until it is deleted or expires. Actionable buttons were already shown in both places. With several homes connected, a relative `/media` or `/api/image_proxy` image is now fetched from the home that sent it instead of the active one.
-- "Battery+ only" lists only the Battery+ sensors Battery Notes creates. The device's own battery sensor used to qualify as well because Battery Notes adds its entities to the same device, so every battery appeared twice.
-- Notifications use the current app icon: a new status-bar silhouette and the launcher icon as the large icon, replacing the old artwork.
-
 ## 1.3.2
 
-Wall-tablet extras, contributed by pissten: native camera popups, a screensaver, and optional device sensors plus a local MJPEG camera stream.
+Wall-tablet extras, contributed by pissten: native camera popups, a screensaver, and optional device sensors plus a local MJPEG camera stream. Also pictures in the in-app notification list, a Battery+ fix, and the current app icon on notifications.
 
 - Camera popups live in the app. When a motion, person or doorbell entity fires, HKI 7 shows that camera live and closes the window after a timeout. Rules are per Home Assistant instance under Settings › Dashboard › Popups — optional time window, helper that must be on, and a fullscreen fitted stream that closes on tap. No browser_mod automation is needed.
 - After an idle timeout, a full-screen screensaver can show the clock, weather, indoor climate, upcoming calendar events and up to four shortcuts (Settings › Screensaver). A camera popup always dismisses it first so the live video is visible. System bars are hidden so the clock covers the three-button bar. Photo still comes from Picsum, with a dark fill underneath and an Unsplash fallback if Picsum does not answer.
@@ -26,6 +18,9 @@ Wall-tablet extras, contributed by pissten: native camera popups, a screensaver,
 - Enabling the tablet camera stream no longer dies on the first start: the service used to read the still-unpersisted "off" value from disk and stop itself. Turning it off still goes through the explicit stop path.
 - Restoring a backup after reinstalling keeps the screensaver (including calendars), camera popups and tablet-camera settings. They used to stay attached to the previous sign-in and look empty on the new one.
 - The screensaver clock scales with the tablet, the same proportion as the Casora wall clock (`min(26vw, 34vh)`), instead of a fixed 92sp.
+- Notifications sent with `data.image` now show their picture in the in-app notification panel and the pop-up banner, not only in Android's notification shade. The picture is downloaded once when it arrives and kept with the entry until it is deleted or expires. Actionable buttons were already shown in both places. With several homes connected, a relative `/media` or `/api/image_proxy` image is now fetched from the home that sent it instead of the active one.
+- "Battery+ only" lists only the Battery+ sensors Battery Notes creates. The device's own battery sensor used to qualify as well because Battery Notes adds its entities to the same device, so every battery appeared twice.
+- Notifications use the current app icon: a new status-bar silhouette and the launcher icon as the large icon, replacing the old artwork.
 
 ## 1.3.1
 

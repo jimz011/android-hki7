@@ -646,14 +646,14 @@ parcel_optional_field,,%1$s (optional),%1$s (선택 사항),app fills in %1$s �
 parcel_field_postal_code,,Postal code,우편번호,
 parcel_field_direction,,Direction,방향,
 parcel_field_country,,Country,국가,
-cr_whats_new_1_3_3,1,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,이제 알림과 함께 전송된 사진이 앱 내 알림 패널과 팝업 배너에도 표시됩니다.,
-cr_whats_new_1_3_3,2,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","이제 ""배터리+ 전용""에는 배터리 메모의 배터리+ 센서만 나열되므로 배터리가 더 이상 두 번 표시되지 않습니다.",
-cr_whats_new_1_3_3,3,Notifications now show the current app icon.,이제 알림에 현재 앱 아이콘이 표시됩니다.,
 cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.","카메라 팝업: 모션, 사람 또는 초인종 센서가 실행되면 HKI 7은(는) 해당 카메라를 실시간으로 표시하고 시간 초과 후 닫힙니다. 설정 > 대시보드 > 팝업에서 설정하세요.",don't translate HKI 7
 cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).","벽면 태블릿을 위한 새로운 화면 보호기: 유휴 시간 초과 후 선택적인 날씨, 실내 기후, 달력 및 바로가기가 포함된 전체 화면 시계(설정 › 화면 보호기).",
 cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.","설정 › 장치는 Home Assistant에서 이 장치에 화면 켜기/끄기, 밝기, Wi-Fi 및 로컬 IP 센서를 추가할 수 있습니다.",don't translate Home Assistant
 cr_whats_new_1_3_2,4,"Optionally share this tablet's camera as a token-protected stream on your local network, for a Generic Camera in Home Assistant.",선택적으로 Home Assistant의 일반 카메라에 대해 로컬 네트워크에서 토큰으로 보호되는 스트림으로 이 태블릿의 카메라를 공유합니다.,don't translate Home Assistant
 cr_whats_new_1_3_2,5,"Backups now include screensaver, camera popup and device camera settings.","이제 백업에는 화면 보호기, 카메라 팝업 및 장치 카메라 설정이 포함됩니다.",
+cr_whats_new_1_3_2,6,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,이제 알림과 함께 전송된 사진이 앱 내 알림 패널과 팝업 배너에도 표시됩니다.,
+cr_whats_new_1_3_2,7,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","이제 ""배터리+ 전용""에는 배터리 메모의 배터리+ 센서만 나열되므로 배터리가 더 이상 두 번 표시되지 않습니다.",
+cr_whats_new_1_3_2,8,Notifications now show the current app icon.,이제 알림에 현재 앱 아이콘이 표시됩니다.,
 cr_whats_new_1_3_1,1,Fixed the thermostat slider in the climate popup freezing after the first change until the popup was reopened.,수정됨: 기후 팝업의 온도 조절 슬라이더가 첫 변경 후 팝업을 다시 열 때까지 멈추던 문제.,
 cr_whats_new_1_3_1,2,"New + and − buttons beside the thermostat slider. Choose their step (0.1, 0.5 or 1 degree) in the popup settings.","온도 조절 슬라이더 옆에 새로운 + 및 − 버튼이 추가되었습니다. 단위(0.1, 0.5 또는 1도)는 팝업 설정에서 선택하세요.",
 cr_whats_new_1_3_1,3,Rooms can show their power usage: pick power sensors under Room status › Energy and the header reads 21°C / 45% / 440W.,방에 전력 사용량을 표시할 수 있습니다. 방 설정의 에너지에서 전력 센서를 선택하면 헤더에 21°C / 45% / 440W처럼 표시됩니다.,

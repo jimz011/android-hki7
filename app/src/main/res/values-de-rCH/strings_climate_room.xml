@@ -579,18 +579,15 @@
         <item>Temperatur- und Energiemesswerte auf Tschechisch, Slowakisch, Griechisch, Norwegisch, Schwedisch und Dänisch wurden behoben, bei denen Zahlen falsch angezeigt wurden oder der Bildschirm abstürzen konnte.</item>
         <item>Etwas in Ihrer Sprache schlecht formuliert? Jede Sprache ist jetzt eine einzelne Datei, die Sie auf GitHub korrigieren können, ohne dass Code erforderlich ist.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
-        <item>Mit einer Benachrichtigung gesendete Bilder werden jetzt auch im In-App-Benachrichtigungsfeld und im Popup-Banner angezeigt.</item>
-        <item>„Nur Batterie+“ listet jetzt nur die Batterie+-Sensoren aus Batterienotizen auf, sodass Batterien nicht mehr doppelt angezeigt werden.</item>
-        <item>Benachrichtigungen zeigen jetzt das aktuelle App-Symbol an.</item>
-    </string-array>
-
     <string-array name="cr_whats_new_1_3_2">
         <item>Kamera-Popups: Wenn ein Bewegungs-, Personen- oder Türklingelsensor ausgelöst wird, zeigt HKI 7 diese Kamera live an und schliesst sie nach einer Zeitüberschreitung. Richten Sie sie unter Einstellungen › Dashboard › Popups ein.</item>
         <item>Neuer Bildschirmschoner für Wand-Tablets: nach einer Leerlaufzeit eine Vollbilduhr mit optionalem Wetter, Raumklima, Kalender und Verknüpfungen (Einstellungen › Bildschirmschoner).</item>
         <item>Einstellungen › Das Gerät kann diesem Gerät in Home Assistant Bildschirm ein/aus, Helligkeit, WLAN und lokale IP-Sensoren hinzufügen.</item>
         <item>Geben Sie optional die Kamera dieses Tablets als tokengeschützten Stream in Ihrem lokalen Netzwerk für eine generische Kamera in Home Assistant frei.</item>
         <item>Backups umfassen jetzt Bildschirmschoner, Kamera-Popup und Gerätekameraeinstellungen.</item>
+        <item>Mit einer Benachrichtigung gesendete Bilder werden jetzt auch im In-App-Benachrichtigungsfeld und im Popup-Banner angezeigt.</item>
+        <item>„Nur Batterie+“ listet jetzt nur die Batterie+-Sensoren aus Batterienotizen auf, sodass Batterien nicht mehr doppelt angezeigt werden.</item>
+        <item>Benachrichtigungen zeigen jetzt das aktuelle App-Symbol an.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

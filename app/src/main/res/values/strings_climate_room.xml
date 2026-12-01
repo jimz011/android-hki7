@@ -366,18 +366,15 @@
     <string name="parcel_field_country">Country</string>
 
     <!-- Current release -->
-    <string-array name="cr_whats_new_1_3_3">
-        <item>Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.</item>
-        <item>"Battery+ only" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.</item>
-        <item>Notifications now show the current app icon.</item>
-    </string-array>
-
     <string-array name="cr_whats_new_1_3_2">
         <item>Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.</item>
         <item>New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).</item>
         <item>Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.</item>
         <item>Optionally share this tablet\'s camera as a token-protected stream on your local network, for a Generic Camera in Home Assistant.</item>
         <item>Backups now include screensaver, camera popup and device camera settings.</item>
+        <item>Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.</item>
+        <item>"Battery+ only" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.</item>
+        <item>Notifications now show the current app icon.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">
