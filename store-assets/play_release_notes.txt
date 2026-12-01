@@ -4,3 +4,5 @@ NEW
 • Extra device sensors: screen on/off, brightness, Wi-Fi and local IP
 • Optional local camera stream from this tablet for Home Assistant
 • Backups include screensaver, camera popup and device camera settings
+• Notification pictures now show in the in-app notification list
+• Battery+ only no longer lists batteries twice
