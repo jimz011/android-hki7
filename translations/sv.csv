@@ -646,6 +646,9 @@ parcel_optional_field,,%1$s (optional),%1$s (valfritt),app fills in %1$s — kee
 parcel_field_postal_code,,Postal code,Postnummer,
 parcel_field_direction,,Direction,Riktning,
 parcel_field_country,,Country,Land,
+cr_whats_new_1_3_3,1,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,Bilder som skickas med en avisering visas nu också i meddelandepanelen i appen och popup-bannern.,
+cr_whats_new_1_3_3,2,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","""Battery+ only"" listar nu bara Battery+-sensorerna från Battery Notes, så batterier visas inte längre två gånger.",
+cr_whats_new_1_3_3,3,Notifications now show the current app icon.,Aviseringar visar nu den aktuella appikonen.,
 cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.","Kamerapopups: när en rörelse-, person- eller dörrklocksensor avfyras visar HKI 7 den kameran live och stänger den efter en timeout. Ställ in dem under Inställningar › Dashboard › Popups.",don't translate HKI 7
 cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).","Ny skärmsläckare för surfplattor: efter en inaktiv timeout en helskärmsklocka med valfritt väder, inomhusklimat, kalender och genvägar (Inställningar › Skärmsläckare).",
 cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.","Inställningar › Enheten kan lägga till skärm på/av, ljusstyrka, Wi-Fi och lokala IP-sensorer till den här enheten i Home Assistant.",don't translate Home Assistant

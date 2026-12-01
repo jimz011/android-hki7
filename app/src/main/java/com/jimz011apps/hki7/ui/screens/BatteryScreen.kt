@@ -219,37 +219,27 @@ private fun batteryColor(level: Int?): Color {
     }
 }
 
-private fun isBatteryPlusEntity(
-    entity: HAEntity,
-    entry: HAEntityRegistryEntry?,
-    siblingEntities: List<HAEntity>,
-    batteryType: String?,
-    quantity: String?
-): Boolean {
-    val platform = entry?.platform?.lowercase(Locale.getDefault())
-    if (platform == "battery_notes" || platform == "battery_plus") return true
-    val ownAttributeKeys = entity.attributes?.keys.orEmpty().map { it.lowercase(Locale.getDefault()) }
-    if (ownAttributeKeys.any {
-            it == "battery_type" ||
-                it == "battery_type_and_quantity" ||
-                it == "battery_quantity" ||
-                it == "battery_count" ||
-                it == "battery_last_replaced" ||
-                it.contains("battery_notes") ||
-                it.contains("battery_plus")
-        }
-    ) return true
-    if (!batteryType.isNullOrBlank() || !quantity.isNullOrBlank()) return true
-    return siblingEntities.any { sibling ->
-        val haystack = "${sibling.entity_id} ${sibling.friendlyName.orEmpty()} ${sibling.attr("attribution").orEmpty()}"
-            .lowercase(Locale.getDefault())
-        haystack.contains("battery_notes") ||
-            haystack.contains("battery plus") ||
-            haystack.contains("battery+") ||
-            haystack.contains("battery type") ||
-            haystack.contains("battery_type") ||
-            haystack.contains("battery quantity") ||
-            haystack.contains("battery_quantity")
+/**
+ * Whether [entity] is one Battery Notes (Battery+) created itself.
+ *
+ * Battery Notes attaches its Battery+ sensor to the *same device* as the integration's own battery
+ * sensor, so anything judged by its siblings matched both and listed every battery twice. Only the
+ * entity's own origin counts: its registry platform when the registry knows it, and otherwise the
+ * Battery Notes attributes the Battery+ sensor carries on itself.
+ */
+private fun isBatteryPlusEntity(entity: HAEntity, entry: HAEntityRegistryEntry?): Boolean {
+    if (entry != null) {
+        val platform = entry.platform?.lowercase(Locale.ROOT)
+        return platform == "battery_notes" || platform == "battery_plus"
+    }
+    val ownAttributeKeys = entity.attributes?.keys.orEmpty().map { it.lowercase(Locale.ROOT) }
+    return ownAttributeKeys.any {
+        it == "battery_type" ||
+            it == "battery_type_and_quantity" ||
+            it == "battery_quantity" ||
+            it == "battery_last_replaced" ||
+            it.contains("battery_notes") ||
+            it.contains("battery_plus")
     }
 }
 
@@ -297,7 +287,7 @@ private fun batteryEntities(
                     .take(4)
                     .map { s -> (s.friendlyName ?: s.entity_id.substringAfter(".")) to s.state }
             } else emptyList()
-            val fromBatteryPlus = isBatteryPlusEntity(entity, entry, siblingEntities, batteryType, quantity)
+            val fromBatteryPlus = isBatteryPlusEntity(entity, entry)
             BatteryInfo(
                 entity = entity,
                 level = entity.batteryLevel(),

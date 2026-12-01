@@ -646,6 +646,9 @@ parcel_optional_field,,%1$s (optional),%1$s (ไม่บังคับ),app fi
 parcel_field_postal_code,,Postal code,รหัสไปรษณีย์,
 parcel_field_direction,,Direction,ทิศทาง,
 parcel_field_country,,Country,ประเทศ,
+cr_whats_new_1_3_3,1,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,รูปภาพที่ส่งพร้อมการแจ้งเตือนจะแสดงในแผงการแจ้งเตือนในแอปและแบนเนอร์ป๊อปอัปด้วย,
+cr_whats_new_1_3_3,2,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","ตอนนี้ ""แบตเตอรี่+ เท่านั้น"" จะแสดงเฉพาะเซ็นเซอร์แบตเตอรี่+ จากหมายเหตุแบตเตอรี่ ดังนั้นแบตเตอรี่จะไม่ปรากฏสองครั้งอีกต่อไป",
+cr_whats_new_1_3_3,3,Notifications now show the current app icon.,การแจ้งเตือนจะแสดงไอคอนแอปปัจจุบัน,
 cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.",ป๊อปอัปของกล้อง: เมื่อมีเซ็นเซอร์ตรวจจับการเคลื่อนไหว บุคคล หรือกริ่งประตู HKI 7 แสดงว่ากล้องนั้นทำงานอยู่และปิดลงหลังจากหมดเวลา ตั้งค่าได้ในการตั้งค่า > แดชบอร์ด > ป๊อปอัป,don't translate HKI 7
 cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).",สกรีนเซฟเวอร์ใหม่สำหรับแท็บเล็ตติดผนัง: หลังจากหมดเวลาที่ไม่ได้ใช้งาน นาฬิกาแบบเต็มหน้าจอพร้อมตัวเลือกสภาพอากาศ สภาพอากาศภายในอาคาร ปฏิทิน และทางลัด (การตั้งค่า › สกรีนเซฟเวอร์),
 cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.",การตั้งค่า > อุปกรณ์สามารถเพิ่มการเปิด/ปิดหน้าจอ ความสว่าง Wi-Fi และเซ็นเซอร์ IP ในเครื่องให้กับอุปกรณ์นี้ใน Home Assistant,don't translate Home Assistant

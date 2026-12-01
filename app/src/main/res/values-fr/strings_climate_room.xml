@@ -586,6 +586,12 @@
         <item>Correction des relevés de température et d\'énergie en tchèque, slovaque, grec, norvégien, suédois et danois, où les chiffres s\'affichaient mal ou pouvaient faire planter l\'écran.</item>
         <item>Quelque chose de mal formulé dans votre langue ? Chaque langue est désormais un fichier unique que vous pouvez corriger sur GitHub, aucun code n\'est nécessaire.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Les images envoyées avec une notification s\'affichent désormais également dans le panneau de notification de l\'application et dans la bannière contextuelle.</item>
+        <item>"Batterie+ uniquement" répertorie désormais uniquement les capteurs Batterie+ de Battery Notes, de sorte que les batteries n\'apparaissent plus deux fois.</item>
+        <item>Les notifications affichent désormais l\'icône de l\'application actuelle.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Fenêtres contextuelles de la caméra : lorsqu\'un capteur de mouvement, de personne ou de sonnette se déclenche, HKI 7 affiche cette caméra en direct et la ferme après un délai d\'attente. Configurez-les sous Paramètres › Tableau de bord › Popups.</item>
         <item>Nouvel économiseur d\'écran pour tablettes murales : après un délai d\'inactivité, une horloge plein écran avec météo, climat intérieur, calendrier et raccourcis en option (Paramètres &gt; Économiseur d\'écran).</item>

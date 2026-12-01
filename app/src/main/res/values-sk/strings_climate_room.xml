@@ -27,6 +27,12 @@
         <item>Opravené údaje o teplote a energii v češtine, slovenčine, gréčtine, nórčine, švédčine a dánčine, kde sa čísla zobrazovali nesprávne alebo mohli zrútiť obrazovku.</item>
         <item>Niečo napísané zle vo vašom jazyku? Každý jazyk je teraz jeden súbor, ktorý môžete opraviť na GitHub, nie je potrebný žiadny kód.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Obrázky odoslané s upozornením sa teraz zobrazujú aj na paneli upozornení v aplikácii a na kontextovom banneri.</item>
+        <item>„Len batéria+“ teraz uvádza iba snímače batérie+ z Battery Notes, takže batérie sa už nezobrazujú dvakrát.</item>
+        <item>V upozorneniach sa teraz zobrazuje ikona aktuálnej aplikácie.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Vyskakovacie okná kamery: keď sa spustí senzor pohybu, osoby alebo zvončeka, HKI 7 ukáže kameru naživo a po určitom čase ju zatvorí. Nastavte ich v časti Nastavenia › Ovládací panel › Kontextové okná.</item>
         <item>Nový šetrič obrazovky pre nástenné tablety: po nečinnosti hodiny na celú obrazovku s voliteľným počasím, vnútornou klímou, kalendárom a skratkami (Nastavenia › Šetrič obrazovky).</item>

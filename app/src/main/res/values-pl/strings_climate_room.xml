@@ -27,6 +27,12 @@
         <item>Naprawiono odczyty temperatury i energii w języku czeskim, słowackim, greckim, norweskim, szwedzkim i duńskim, gdzie liczby były wyświetlane błędnie lub mogły powodować awarię ekranu.</item>
         <item>Coś źle sformułowanego w Twoim języku? Każdy język to teraz pojedynczy plik, który możesz poprawić w GitHubie, bez potrzeby stosowania kodu.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Zdjęcia wysłane z powiadomieniem wyświetlają się teraz także w panelu powiadomień w aplikacji i na wyskakującym banerze.</item>
+        <item>Opcja „Tylko bateria+” wyświetla teraz tylko czujniki baterii+ z Notatek dotyczących baterii, więc baterie nie pojawiają się już dwukrotnie.</item>
+        <item>Powiadomienia pokazują teraz bieżącą ikonę aplikacji.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Wyskakujące okienka kamery: gdy zadziała czujnik ruchu, osoby lub dzwonka do drzwi, HKI 7 pokazuje, że kamera jest na żywo i zamyka ją po upływie limitu czasu. Skonfiguruj je w Ustawieniach › Pulpit nawigacyjny › Wyskakujące okienka.</item>
         <item>Nowy wygaszacz ekranu dla tabletów ściennych: po upływie limitu czasu bezczynności zegar pełnoekranowy z opcjonalną pogodą, klimatem wewnętrznym, kalendarzem i skrótami (Ustawienia › Wygaszacz ekranu).</item>

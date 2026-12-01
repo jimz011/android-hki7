@@ -27,6 +27,12 @@
         <item>Rögzített hőmérséklet- és energiaértékek cseh, szlovák, görög, norvég, svéd és dán nyelven, ahol a számok rosszul mutattak, vagy összeomolhatják a képernyőt.</item>
         <item>Valami rosszul van megfogalmazva a nyelveden? Mostantól minden nyelv egyetlen fájl, amelyet kijavíthat a GitHubon, nincs szükség kódra.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Az értesítéssel küldött képek mostantól az alkalmazáson belüli értesítési panelen és a felugró szalaghirdetésen is megjelennek.</item>
+        <item>A „Csak akkumulátor+” felirat mostantól csak a Battery+ érzékelőket jeleníti meg a Battery Notes-ból, így az elemek már nem jelennek meg kétszer.</item>
+        <item>Az értesítések most az aktuális alkalmazás ikonját mutatják.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kamera előugró ablakok: ha egy mozgás-, személy- vagy ajtócsengő-érzékelő beindul, a HKI 7 élőben mutatja a kamerát, és egy időkorlát után bezárja. Állítsa be őket a Beállítások › Irányítópult › Előugró ablakok alatt.</item>
         <item>Új képernyővédő fali táblagépekhez: egy üresjárati időtúllépés után teljes képernyős óra opcionális időjárással, beltéri klímával, naptárral és parancsikonokkal (Beállítások › Képernyővédő).</item>

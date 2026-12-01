@@ -44,6 +44,12 @@
         <item>Faste temperatur- og energiavlesninger på tsjekkisk, slovakisk, gresk, norsk, svensk og dansk, der tallene viste feil eller kunne krasje skjermen.</item>
         <item>Noe dårlig formulert på språket ditt? Hvert språk er nå en enkelt fil du kan korrigere på GitHub, ingen kode nødvendig.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Bilder som sendes med et varsel, vises nå også i varslingspanelet i appen og popup-banneret.</item>
+        <item>"Battery+ only" viser nå bare Battery+-sensorene fra Battery Notes, så batteriene vises ikke lenger to ganger.</item>
+        <item>Varsler viser nå gjeldende appikon.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Popup-vinduer for kamera: når en bevegelses-, person- eller ringeklokkesensor utløses, viser HKI 7 at kameraet er i live og lukker det etter en tidsavbrudd. Sett dem opp under Innstillinger › Dashboard › Popups.</item>
         <item>Ny skjermsparer for nettbrett: etter en inaktiv tidsavbrudd en fullskjermklokke med valgfritt vær, inneklima, kalender og snarveier (Innstillinger › Skjermsparer).</item>

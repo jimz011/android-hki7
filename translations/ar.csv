@@ -678,6 +678,9 @@ parcel_optional_field,,%1$s (optional),%1$s (اختياري),app fills in %1$s �
 parcel_field_postal_code,,Postal code,الرمز البريدي,
 parcel_field_direction,,Direction,الاتجاه,
 parcel_field_country,,Country,الدولة,
+cr_whats_new_1_3_3,1,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,تظهر الآن أيضًا الصور المرسلة مع الإشعارات في لوحة الإشعارات داخل التطبيق والشعار المنبثق.,
+cr_whats_new_1_3_3,2,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","""البطارية + فقط"" تسرد الآن فقط مستشعرات البطارية + من Battery Notes، لذلك لن تظهر البطاريات مرتين بعد الآن.",
+cr_whats_new_1_3_3,3,Notifications now show the current app icon.,تعرض الإشعارات الآن رمز التطبيق الحالي.,
 cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.",النوافذ المنبثقة للكاميرا: عند تشغيل مستشعر حركة أو شخص أو جرس الباب، يُظهر HKI 7 تلك الكاميرا مباشرة ويغلقها بعد انتهاء المهلة. قم بإعدادها ضمن الإعدادات > لوحة المعلومات > النوافذ المنبثقة.,don't translate HKI 7
 cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).",شاشة توقف جديدة لأجهزة الكمبيوتر اللوحية الجدارية: بعد انتهاء مهلة الخمول، تتوفر ساعة بملء الشاشة مع الطقس الاختياري والمناخ الداخلي والتقويم والاختصارات (الإعدادات › شاشة التوقف).,
 cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.",الإعدادات › يمكن للجهاز إضافة تشغيل/إيقاف الشاشة والسطوع وWi-Fi وأجهزة استشعار IP المحلية إلى هذا الجهاز في Home Assistant.,don't translate Home Assistant

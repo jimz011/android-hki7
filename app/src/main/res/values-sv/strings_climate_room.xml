@@ -44,6 +44,12 @@
         <item>Fixade temperatur- och energiavläsningar på tjeckiska, slovakiska, grekiska, norska, svenska och danska, där siffror visade fel eller kunde krascha skärmen.</item>
         <item>Något dåligt formulerat på ditt språk? Varje språk är nu en enda fil som du kan korrigera på GitHub, ingen kod behövs.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Bilder som skickas med en avisering visas nu också i meddelandepanelen i appen och popup-bannern.</item>
+        <item>"Battery+ only" listar nu bara Battery+-sensorerna från Battery Notes, så batterier visas inte längre två gånger.</item>
+        <item>Aviseringar visar nu den aktuella appikonen.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kamerapopups: när en rörelse-, person- eller dörrklocksensor avfyras visar HKI 7 den kameran live och stänger den efter en timeout. Ställ in dem under Inställningar › Dashboard › Popups.</item>
         <item>Ny skärmsläckare för surfplattor: efter en inaktiv timeout en helskärmsklocka med valfritt väder, inomhusklimat, kalender och genvägar (Inställningar › Skärmsläckare).</item>

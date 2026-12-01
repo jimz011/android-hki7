@@ -27,6 +27,12 @@
         <item>Faste temperatur- og energiaflæsninger på tjekkisk, slovakisk, græsk, norsk, svensk og dansk, hvor tallene viste forkert eller kunne crashe skærmen.</item>
         <item>Noget dårligt formuleret på dit sprog? Hvert sprog er nu en enkelt fil, du kan rette på GitHub, ingen kode nødvendig.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Billeder sendt med en notifikation vises nu også i meddelelsespanelet i appen og pop op-banneret.</item>
+        <item>"Battery+ only" viser nu kun Battery+ sensorerne fra Battery Notes, så batterierne vises ikke længere to gange.</item>
+        <item>Meddelelser viser nu det aktuelle app-ikon.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kamera-popups: Når en bevægelses-, person- eller dørklokkesensor udløses, viser HKI 7 det kamera live og lukker det efter en timeout. Indstil dem under Indstillinger › Dashboard › Popups.</item>
         <item>Ny pauseskærm til vægtablets: efter en inaktiv timeout et fuldskærmsur med valgfrit vejr, indeklima, kalender og genveje (Indstillinger › Pauseskærm).</item>

@@ -654,6 +654,9 @@ parcel_optional_field,,%1$s (optional),%1$s (neobavezno),app fills in %1$s — k
 parcel_field_postal_code,,Postal code,Poštanski broj,
 parcel_field_direction,,Direction,Smjer,
 parcel_field_country,,Country,Država,
+cr_whats_new_1_3_3,1,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,Slike poslane s obavijesti sada se također prikazuju na ploči s obavijestima u aplikaciji i skočnom banneru.,
+cr_whats_new_1_3_3,2,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","""Battery+ only"" sada navodi samo Battery+ senzore iz Battery Notes, tako da se baterije više ne pojavljuju dvaput.",
+cr_whats_new_1_3_3,3,Notifications now show the current app icon.,Obavijesti sada prikazuju trenutnu ikonu aplikacije.,
 cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.","Skočni prozori kamere: kada se aktivira senzor pokreta, osobe ili zvona, HKI 7 prikazuje tu kameru uživo i zatvara je nakon isteka vremena. Postavite ih pod Postavke › Nadzorna ploča › Skočni prozori.",don't translate HKI 7
 cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).","Novi čuvar zaslona za zidne tablete: nakon isteka vremena mirovanja sat na cijelom zaslonu s opcijskim vremenom, unutarnjom klimom, kalendarom i prečacima (Postavke › Čuvar zaslona).",
 cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.","Postavke › Uređaj može dodati uključivanje/isključivanje zaslona, svjetlinu, Wi-Fi i lokalne IP senzore ovom uređaju u Home Assistant.",don't translate Home Assistant

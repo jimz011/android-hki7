@@ -654,6 +654,9 @@ parcel_optional_field,,%1$s (optional),%1$s (opțional),app fills in %1$s — ke
 parcel_field_postal_code,,Postal code,Cod poștal,
 parcel_field_direction,,Direction,Direcție,
 parcel_field_country,,Country,Țară,
+cr_whats_new_1_3_3,1,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,Imaginile trimise cu o notificare apar acum și în panoul de notificări din aplicație și în bannerul pop-up.,
+cr_whats_new_1_3_3,2,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","„Numai baterie+” listează acum numai senzorii Battery+ din Battery Notes, astfel încât bateriile nu mai apar de două ori.",
+cr_whats_new_1_3_3,3,Notifications now show the current app icon.,Notificările arată acum pictograma aplicației curente.,
 cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.","Ferestre de tip pop-up pentru cameră: când se declanșează un senzor de mișcare, de persoană sau de sonerie, HKI 7 arată acea cameră în direct și o închide după un timeout. Configurați-le în Setări › Tabloul de bord › Ferestre pop-up.",don't translate HKI 7
 cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).","Nou screensaver pentru tablete de perete: după o perioadă de inactivitate, un ceas pe ecran complet cu vreme opțională, climă interioară, calendar și comenzi rapide (Setări › Screensaver).",
 cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.","Setări › Dispozitivul poate adăuga ecran pornit/oprit, luminozitate, Wi-Fi și senzori IP locali la acest dispozitiv în Home Assistant.",don't translate Home Assistant

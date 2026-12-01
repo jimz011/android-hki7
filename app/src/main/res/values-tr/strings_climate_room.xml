@@ -578,6 +578,12 @@
         <item>Çekçe, Slovakça, Yunanca, Norveççe, İsveççe ve Danca dillerinde sayıların yanlış gösterildiği veya ekranın çökmesine neden olabileceği sabit sıcaklık ve enerji okumaları.</item>
         <item>Dilinizde kötü ifade edilen bir şey mi var? Artık her dil GitHub\'da düzeltebileceğiniz tek bir dosyadır; kod gerekmez.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Bildirimle gönderilen resimler artık uygulama içi bildirim panelinde ve açılır banner\'da da gösteriliyor.</item>
+        <item>"Yalnızca Pil+" artık yalnızca Pil Notlarındaki Pil+ sensörlerini listeliyor, böylece piller artık iki kez görünmüyor.</item>
+        <item>Bildirimler artık geçerli uygulama simgesini gösteriyor.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kamera açılır pencereleri: Bir hareket, kişi veya kapı zili sensörü tetiklendiğinde, HKI 7 kameranın canlı olduğunu gösterir ve bir zaman aşımından sonra kamerayı kapatır. Bunları Ayarlar › Kontrol Paneli › Açılır Pencereler altında ayarlayın.</item>
         <item>Duvar tabletleri için yeni ekran koruyucu: Boşta kalma zaman aşımından sonra isteğe bağlı hava durumu, iç mekan iklimi, takvim ve kısayollar içeren tam ekran saat (Ayarlar › Ekran Koruyucu).</item>

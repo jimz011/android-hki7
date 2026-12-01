@@ -646,6 +646,9 @@ parcel_optional_field,,%1$s (optional),%1$s (opcional),app fills in %1$s — kee
 parcel_field_postal_code,,Postal code,CEP,
 parcel_field_direction,,Direction,Direção,
 parcel_field_country,,Country,País,
+cr_whats_new_1_3_3,1,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,As fotos enviadas com uma notificação agora também aparecem no painel de notificação do aplicativo e no banner pop-up.,
+cr_whats_new_1_3_3,2,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","""Battery+ only"" agora lista apenas os sensores Battery+ das Battery Notes, para que as baterias não apareçam mais duas vezes.",
+cr_whats_new_1_3_3,3,Notifications now show the current app icon.,As notificações agora mostram o ícone do aplicativo atual.,
 cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.","Pop-ups da câmera: quando um sensor de movimento, pessoa ou campainha é acionado, HKI 7 mostra a câmera ao vivo e a fecha após um tempo limite. Configure-os em Configurações › Painel › Pop-ups.",don't translate HKI 7
 cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).","Novo protetor de tela para tablets de parede: após um tempo limite de inatividade, um relógio em tela cheia com clima opcional, clima interno, calendário e atalhos (Configurações › Protetor de tela).",
 cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.","Configurações › O dispositivo pode adicionar tela ligada/desligada, brilho, Wi-Fi e sensores IP locais a este dispositivo em Home Assistant.",don't translate Home Assistant

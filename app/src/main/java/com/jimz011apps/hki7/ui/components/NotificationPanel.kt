@@ -197,6 +197,11 @@ fun NotificationBannerHost(
                             Icon(Icons.Default.Close, stringResource(R.string.notification_delete), tint = bannerForeground)
                         }
                     }
+                    NotificationImage(
+                        notification,
+                        Modifier.padding(start = 34.dp, top = 8.dp, end = 8.dp),
+                        maxHeight = 160.dp
+                    )
                     // A reply needs a text field, which the banner has no room for — those hand off to
                     // the drawer instead of answering inline.
                     NotificationActionButtons(
@@ -264,6 +269,29 @@ fun NfcScanResultBanner(
             }
         }
     }
+}
+
+/**
+ * The picture attached through HA's `data.image`, from the copy stored when it arrived. Nothing is
+ * drawn when there is none or the file has since been pruned.
+ */
+@Composable
+private fun NotificationImage(
+    notification: HKINotification,
+    modifier: Modifier = Modifier,
+    maxHeight: androidx.compose.ui.unit.Dp = 240.dp
+) {
+    val path = notification.imagePath ?: return
+    val file = remember(path) { java.io.File(path).takeIf { it.exists() } } ?: return
+    coil3.compose.AsyncImage(
+        model = file,
+        contentDescription = notification.title ?: notification.message,
+        contentScale = androidx.compose.ui.layout.ContentScale.FillWidth,
+        modifier = modifier
+            .fillMaxWidth()
+            .heightIn(max = maxHeight)
+            .clip(RoundedCornerShape(12.dp))
+    )
 }
 
 /**
@@ -964,6 +992,7 @@ private fun NotificationRow(
                         style = MaterialTheme.typography.bodySmall,
                         color = appColors.onSurface.copy(alpha = 0.85f)
                     )
+                    NotificationImage(notification, Modifier.padding(top = 8.dp))
                     Spacer(Modifier.height(4.dp))
                     Text(
                         listOfNotNull(

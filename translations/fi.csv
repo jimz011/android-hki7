@@ -646,6 +646,9 @@ parcel_optional_field,,%1$s (optional),%1$s (valinnainen),app fills in %1$s — 
 parcel_field_postal_code,,Postal code,Postinumero,
 parcel_field_direction,,Direction,Suunta,
 parcel_field_country,,Country,Maa,
+cr_whats_new_1_3_3,1,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,Ilmoituksen mukana lähetetyt kuvat näkyvät nyt myös sovelluksen sisäisessä ilmoituspaneelissa ja ponnahdusbannerissa.,
+cr_whats_new_1_3_3,2,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","""Vain akku+"" näyttää nyt vain Battery+-anturit Battery Notesista, joten paristot eivät enää näy kahdesti.",
+cr_whats_new_1_3_3,3,Notifications now show the current app icon.,Ilmoitukset näyttävät nyt nykyisen sovelluksen kuvakkeen.,
 cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.","Kameran ponnahdusikkunat: kun liike-, henkilö- tai ovikellotunnistin laukeaa, HKI 7 näyttää kameran livenä ja sulkee sen aikakatkaisun jälkeen. Määritä ne kohdassa Asetukset › Kojelauta › Ponnahdusikkunat.",don't translate HKI 7
 cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).","Uusi näytönsäästäjä seinätabletille: tyhjäkäynnin jälkeen koko näytön kello valinnaisella säällä, sisäilmastolla, kalenterilla ja pikakuvakkeilla (Asetukset › Näytönsäästäjä).",
 cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.","Asetukset › Laite voi lisätä näytön päälle/pois, kirkkauden, Wi-Fi- ja paikalliset IP-anturit tähän laitteeseen kohteessa Home Assistant.",don't translate Home Assistant

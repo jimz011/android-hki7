@@ -27,6 +27,12 @@
         <item>Fiksēti temperatūras un enerģijas rādījumi čehu, slovāku, grieķu, norvēģu, zviedru un dāņu valodās, kur skaitļi tika rādīti nepareizi vai var izraisīt ekrāna avāriju.</item>
         <item>Vai jūsu valodā ir kaut kas slikti formulēts? Katra valoda tagad ir viens fails, kuru varat labot GitHub — kods nav nepieciešams.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Attēli, kas nosūtīti kopā ar paziņojumu, tagad tiek rādīti arī lietotnes paziņojumu panelī un uznirstošajā reklāmkarogā.</item>
+        <item>Sadaļā Battery+ tagad ir norādīti tikai Battery+ sensori no Battery Notes, tāpēc baterijas vairs netiek rādītas divas reizes.</item>
+        <item>Paziņojumos tagad tiek rādīta pašreizējās lietotnes ikona.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kameras uznirstošie logi: kad tiek aktivizēts kustības, personas vai durvju zvana sensors, HKI 7 parāda šo kameru tiešraidē un aizver to pēc taimauta. Iestatiet tos sadaļā Iestatījumi › Informācijas panelis › Uznirstošie logi.</item>
         <item>Jauns ekrānsaudzētājs sienas planšetdatoriem: pēc dīkstāves taimauta pilnekrāna pulkstenis ar papildu laikapstākļiem, iekštelpu klimatu, kalendāru un īsceļiem (Iestatījumi › Ekrānsaudzētājs).</item>

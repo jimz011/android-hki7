@@ -1574,7 +1574,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
 
     private fun updateNotifications(transform: (List<HKINotification>) -> List<HKINotification>) {
         viewModelScope.launch {
-            prefs.saveNotificationHistory(transform(prefs.notificationHistory.first()))
+            val updated = transform(prefs.notificationHistory.first())
+            prefs.saveNotificationHistory(updated)
+            // Drop the stored pictures of entries that were just deleted or cleared.
+            appContext?.let { pruneNotificationImages(it, updated) }
         }
     }
 

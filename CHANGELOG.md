@@ -5,6 +5,14 @@ file in sync with `app/src/main/java/com/jimz011apps/hki7/ui/components/WhatsNew
 
 Items marked with \* require the HKI 7 Cloud Component integration.
 
+## 1.3.3
+
+Pictures in the in-app notification list, a cleaner Battery+ view, and the current app icon on notifications.
+
+- Notifications sent with `data.image` now show their picture in the in-app notification panel and the pop-up banner, not only in Android's notification shade. The picture is downloaded once when it arrives and kept with the entry until it is deleted or expires. Actionable buttons were already shown in both places. With several homes connected, a relative `/media` or `/api/image_proxy` image is now fetched from the home that sent it instead of the active one.
+- "Battery+ only" lists only the Battery+ sensors Battery Notes creates. The device's own battery sensor used to qualify as well because Battery Notes adds its entities to the same device, so every battery appeared twice.
+- Notifications use the current app icon: a new status-bar silhouette and the launcher icon as the large icon, replacing the old artwork.
+
 ## 1.3.2
 
 Wall-tablet extras, contributed by pissten: native camera popups, a screensaver, and optional device sensors plus a local MJPEG camera stream.

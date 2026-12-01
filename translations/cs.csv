@@ -662,6 +662,9 @@ parcel_optional_field,,%1$s (optional),%1$s (volitelné),app fills in %1$s — k
 parcel_field_postal_code,,Postal code,PSČ,
 parcel_field_direction,,Direction,Směr,
 parcel_field_country,,Country,Země,
+cr_whats_new_1_3_3,1,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,Obrázky odeslané s upozorněním se nyní zobrazují také na panelu upozornění v aplikaci a ve vyskakovacím banneru.,
+cr_whats_new_1_3_3,2,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","„Pouze baterie+“ nyní uvádí pouze snímače baterie+ z Battery Notes, takže se baterie již nezobrazují dvakrát.",
+cr_whats_new_1_3_3,3,Notifications now show the current app icon.,Oznámení nyní zobrazují ikonu aktuální aplikace.,
 cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.","Vyskakovací okna kamery: když se spustí senzor pohybu, osoby nebo zvonku, HKI 7 ukáže kameru živě a po uplynutí časového limitu ji zavře. Nastavte je v části Nastavení › Ovládací panel › Vyskakovací okna.",don't translate HKI 7
 cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).","Nový spořič obrazovky pro nástěnné tablety: po nečinnosti hodiny přes celou obrazovku s volitelným počasím, vnitřním klimatem, kalendářem a zkratkami (Nastavení › Spořič obrazovky).",
 cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.","Nastavení › Zařízení může k tomuto zařízení v Home Assistant přidat zapínání/vypínání obrazovky, jas, Wi-Fi a místní IP senzory.",don't translate Home Assistant

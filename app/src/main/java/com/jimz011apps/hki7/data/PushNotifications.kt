@@ -20,6 +20,7 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.app.RemoteInput
 import androidx.core.content.ContextCompat
+import androidx.core.graphics.drawable.toBitmap
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -96,11 +97,14 @@ class PushNotificationHandler(
         val actions = parseNotificationActions(data)
         val clickAction = data?.get("clickAction")?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
         val historyId = UUID.randomUUID().toString()
+        // Downloaded once for both destinations: the system notification and the in-app history.
+        val picture = downloadNotificationImage(data?.get("image")?.jsonPrimitive?.contentOrNull, instanceId)
+        val imagePath = picture?.let { saveNotificationImage(context, historyId, it) }
 
         // The in-app banner and panel carry the actions while HKI is visible. Keep Android
         // notifications for the background, where neither can be seen.
         if (!AppVisibilityTracker.isVisible) {
-            postSystemNotification(title, message, data, tag, instanceId, instanceName, actions, clickAction, historyId)
+            postSystemNotification(title, message, data, tag, instanceId, instanceName, actions, clickAction, historyId, picture)
         }
         appendHistory(
             HKINotification(
@@ -112,7 +116,8 @@ class PushNotificationHandler(
                 instanceId = instanceId,
                 instanceName = instanceName,
                 actions = actions,
-                clickAction = clickAction
+                clickAction = clickAction,
+                imagePath = imagePath
             )
         )
     }
@@ -126,7 +131,8 @@ class PushNotificationHandler(
         instanceName: String?,
         actions: List<HKINotificationAction>,
         clickAction: String?,
-        historyId: String
+        historyId: String,
+        picture: android.graphics.Bitmap?
     ) {
         if (!notificationsAllowed(context)) return
 
@@ -151,10 +157,9 @@ class PushNotificationHandler(
         val systemId = tag?.let { notificationId(instanceId, it) }
             ?: (System.currentTimeMillis() % Int.MAX_VALUE).toInt()
         val sticky = data?.get("sticky")?.jsonPrimitive?.contentOrNull == "true"
-        val picture = downloadNotificationImage(data?.get("image")?.jsonPrimitive?.contentOrNull)
         val builder = NotificationCompat.Builder(context, channelId)
             .setSmallIcon(R.drawable.ic_stat_hki)
-            .setLargeIcon(picture ?: BitmapFactory.decodeResource(context.resources, R.drawable.hki_logo_round))
+            .setLargeIcon(picture ?: appIconBitmap(context))
             .setContentTitle(title ?: instanceName ?: "Home Assistant")
             .setContentText(message)
             .setSubText(instanceName)
@@ -177,11 +182,14 @@ class PushNotificationHandler(
 
     /** Downloads HA's `data.image` attachment. Relative `/media` and `/api/image_proxy` URLs are
      * resolved against the sending server and authenticated, matching the official companion app. */
-    private suspend fun downloadNotificationImage(image: String?): android.graphics.Bitmap? {
+    private suspend fun downloadNotificationImage(image: String?, instanceId: String?): android.graphics.Bitmap? {
         val path = image?.trim()?.takeIf(String::isNotEmpty) ?: return null
-        val serverUrl = prefs.serverUrl.first()
+        // The sending server's URL and token, not the active one: with several homes connected the
+        // persistent service delivers for all of them, and a relative /media path belongs to the sender.
+        val source = instanceId?.let { prefs.forInstance(it) } ?: prefs
+        val serverUrl = source.serverUrl.first()
         val resolved = notificationImageUrl(path, serverUrl) ?: return null
-        val token = prefs.accessToken.first()
+        val token = source.accessToken.first()
         return withContext(Dispatchers.IO) {
             runCatching {
                 val connection = (URL(resolved).openConnection() as HttpURLConnection).apply {
@@ -290,7 +298,9 @@ class PushNotificationHandler(
         val cutoff = System.currentTimeMillis() - RETENTION_MS
         val current = prefs.notificationHistory.first()
             .filter { it.survivesHistoryPurge(cutoff) }
-        prefs.saveNotificationHistory((listOf(entry) + current).take(HISTORY_CAP))
+        val kept = (listOf(entry) + current).take(HISTORY_CAP)
+        prefs.saveNotificationHistory(kept)
+        pruneNotificationImages(context, kept)
     }
 
     private fun notificationManager(): NotificationManager =
@@ -303,6 +313,50 @@ class PushNotificationHandler(
         const val RETENTION_MS = 48L * 60 * 60 * 1000
     }
 }
+
+/**
+ * The current app icon (the adaptive launcher icon, masked to the device's shape) as a bitmap, for
+ * a notification's large icon. Drawn from the launcher resource itself so it can never drift from
+ * the icon on the home screen again.
+ */
+internal fun appIconBitmap(context: Context): android.graphics.Bitmap? = runCatching {
+    val size = context.resources.getDimensionPixelSize(android.R.dimen.notification_large_icon_width)
+        .takeIf { it > 0 } ?: 192
+    ContextCompat.getDrawable(context, R.mipmap.ic_launcher)?.toBitmap(size, size)
+}.getOrNull()
+
+private fun notificationImageDir(context: Context): java.io.File =
+    java.io.File(context.filesDir, "notification_images")
+
+/** Stores a notification's picture for the in-app history, returning its path. */
+private suspend fun saveNotificationImage(
+    context: Context,
+    historyId: String,
+    bitmap: android.graphics.Bitmap
+): String? = withContext(Dispatchers.IO) {
+    runCatching {
+        val dir = notificationImageDir(context).apply { mkdirs() }
+        val file = java.io.File(dir, "$historyId.jpg")
+        file.outputStream().use { bitmap.compress(android.graphics.Bitmap.CompressFormat.JPEG, 85, it) }
+        file.absolutePath
+    }.getOrNull()
+}
+
+/**
+ * Deletes stored pictures whose history entry is gone (purged, deleted or cleared). Files younger
+ * than a minute are spared: a picture is written just before its entry is appended, so a prune
+ * racing that append would otherwise take the image of a notification that is still arriving.
+ */
+internal suspend fun pruneNotificationImages(context: Context, history: List<HKINotification>) =
+    withContext(Dispatchers.IO) {
+        val referenced = history.mapNotNullTo(mutableSetOf()) { it.imagePath }
+        val graceCutoff = System.currentTimeMillis() - 60_000
+        notificationImageDir(context).listFiles()?.forEach { file ->
+            if (file.absolutePath !in referenced && file.lastModified() < graceCutoff) {
+                runCatching { file.delete() }
+            }
+        }
+    }
 
 internal fun notificationImageUrl(image: String, serverUrl: String?): String? = when {
     image.startsWith("https://", ignoreCase = true) || image.startsWith("http://", ignoreCase = true) -> image
