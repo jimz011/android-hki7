@@ -586,6 +586,17 @@
         <item>Die Paketunterstützung entspricht allen 95 aktuellen Carrier-Integrationen, einschliesslich Express One und Overseas Express, mit manueller Sendungsverfolgung für DPD.</item>
         <item>Sofern verfügbar, werden Paketinhalte als Titel angezeigt. Bearbeiten Sie sie über die Paketdetails, wenn die Integration update_contents verfügbar macht. Löschen Sie das Feld, um den normalen Titel wiederherzustellen.</item>
         <item>Paketdetails aktualisieren sich, ohne sie erneut zu öffnen, und behalten Absender- und Zustelldaten. Pakete verschiedener Anbieter mit derselben Sendungsnummer werden nicht mehr verwechselt.</item>
+        <item>Das Hinzufügen eines Widgets lässt die App bei Installationen mit vielen Sensoren nicht mehr einfrieren.</item>
+        <item>Die Seite „Sicherheit“ zeigt Gerätetüren, die Erkennung geöffneter Fenster und Kindersicherungen unter eigenen Überschriften, sodass Türen, Fenster und Schlösser nur noch die echten auflisten. Importieren Sie die Seite „Sicherheit“ erneut, um vorhandene Entitäten einzusortieren.</item>
+        <item>Die Seite „Klima“ importiert nur Messwerte aus Räumen und von draussen, ohne Temperaturen von Computern, Telefonen und Geräten.</item>
+        <item>Einstellungen › Design hat eine eigene Farbe für eingeschaltete Schaltflächen. Wählen Sie „Weich“ oder eine beliebige Farbe, wenn die Designfarbe zu kräftig ist.</item>
+        <item>Administratoren können die Sensoren von der Seite „Sicherheit“ mit einem Fingertipp zur Ereigniszeitleiste hinzufügen und die Liste anschliessend noch bearbeiten.</item>
+        <item>Wischen Sie über die Navigationsleiste, um zur nächsten oder vorherigen Registerkarte zu gelangen.</item>
+        <item>Das Benachrichtigungsfeld bewegt sich nicht mehr nach oben, wenn Sie alle Benachrichtigungen löschen.</item>
+        <item>Unter Einstellungen › Benachrichtigungen können Sie auswählen, wie lange Benachrichtigungen im Panel verbleiben, von 12 Stunden bis 30 Tagen oder bis Sie sie löschen.</item>
+        <item>Die Benachrichtigungsschaltflächen im Bedienfeld sind zentriert, und wenn Sie eine solche Schaltfläche verwenden, wird diese Benachrichtigung auch aus der Android-Benachrichtigungsleiste gelöscht.</item>
+        <item>Ereignisse lassen sich nach Neuestem zuerst oder nach Typ gruppiert anzeigen, mit dem aktuellsten Typ oben.</item>
+        <item>„Top-Verbraucher“ auf der Seite „Energie“ blendet Geräte unter 5 W aus.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

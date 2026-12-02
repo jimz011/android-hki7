@@ -3106,7 +3106,12 @@ fun AddRoomWidgetDialog(
     // when it is absent, with the reason shown — adding one otherwise produces an empty card and no
     // explanation. Detection is deliberately generous: leaving a usable widget greyed out is a worse
     // failure than offering one that turns out to have nothing to show.
-    val sensorLikeEntities = remember(allEntities) {
+    // Keyed on ids and names only: allEntities changes on every state update, and the checks below
+    // scan every sensor, so they must not rerun while the picker is open just because a value moved.
+    val sensorNames = allEntities
+        .filter { it.entity_id.startsWith("sensor.") || it.entity_id.startsWith("calendar.") }
+        .map { it.entity_id to it.friendlyName }
+    val sensorLikeEntities = remember(sensorNames) {
         allEntities.filter { it.entity_id.startsWith("sensor.") || it.entity_id.startsWith("calendar.") }
     }
     val f1UnavailableReason = remember(sensorLikeEntities) {

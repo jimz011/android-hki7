@@ -34,6 +34,17 @@
         <item>Podpora balíkov zodpovedá všetkým 95 súčasným integráciám dopravcov, vrátane Express One a Overseas Express, s manuálnym sledovaním pre DPD.</item>
         <item>Obsah balíka sa zobrazí ako názov, keď je dostupný. Upravte ich z podrobností parcely, keď integrácia odhalí update_contents; vymažte pole, aby ste obnovili normálny názov.</item>
         <item>Podrobnosti balíka sa aktualizujú bez ich opätovného otvorenia a ponechajú sa údaje o odosielateľovi a doručení. Balíky od rôznych prepravcov s rovnakým sledovacím číslom sa už nemiešajú.</item>
+        <item>Pridanie miniaplikácie už nezamŕza v domácnostiach s mnohými senzormi.</item>
+        <item>Stránka Zabezpečenie zobrazuje dvierka spotrebiča, detekciu otvorených okien a detské zámky pod ich vlastnými nadpismi, takže Dvere, okná a zámky uvádzajú iba tie skutočné. Opätovne naimportujte stránku Zabezpečenie a zoraďte existujúce entity.</item>
+        <item>Stránka Klíma importuje iba údaje o miestnosti a exteriéri a vynecháva teploty počítača, telefónu a spotrebiča.</item>
+        <item>Nastavenia › Téma má samostatnú farbu pre tlačidlá, ktoré sú zapnuté. Ak je farba motívu príliš silná, vyberte Soft alebo akúkoľvek farbu.</item>
+        <item>Správcovia môžu jedným klepnutím pridať senzory zo stránky Zabezpečenie na časovú os Udalosti a zoznam aj potom upravovať.</item>
+        <item>Potiahnutím navigačného panela prejdete na nasledujúcu alebo predchádzajúcu kartu.</item>
+        <item>Keď vymažete všetky upozornenia, panel oznámení sa už neposunie nahor.</item>
+        <item>Nastavenia › Upozornenia vám umožňujú zvoliť, ako dlho zostanú upozornenia na paneli, od 12 hodín do 30 dní alebo kým ich neodstránite.</item>
+        <item>Tlačidlá upozornení na paneli sú vycentrované a ich použitím sa toto upozornenie vymaže aj z panela upozornení systému Android.</item>
+        <item>Udalosti môžu byť zobrazené ako prvé alebo zoskupené podľa typu, pričom najnovší typ je navrchu.</item>
+        <item>Najlepší spotrebitelia na stránke Energia vynechávajú zariadenia s príkonom nižším ako 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

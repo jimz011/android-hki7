@@ -586,6 +586,17 @@
         <item>Pakketondersteuning matcht alle 95 huidige vervoerderintegraties, inclusief Express One en Overseas Express, met handmatige tracking voor DPD.</item>
         <item>De inhoud van het pakket verschijnt als de titel, indien beschikbaar. Bewerk ze vanuit de pakketgegevens wanneer de integratie update_contents blootlegt; maak het veld leeg om de normale titel te herstellen.</item>
         <item>Pakketgegevens worden bijgewerkt zonder ze opnieuw te openen en behouden de afzender- en bezorggegevens. Pakketten van verschillende vervoerders met hetzelfde trackingnummer worden niet meer door elkaar gehaald.</item>
+        <item>Een widget toevoegen laat de app niet meer vastlopen in huizen met veel sensoren.</item>
+        <item>De pagina Beveiliging toont apparaatdeuren, open-raamdetectie en kindersloten onder eigen kopjes, zodat Deuren, Ramen en Sloten alleen de echte tonen. Importeer de pagina Beveiliging opnieuw om bestaande entiteiten te sorteren.</item>
+        <item>De pagina Klimaat importeert alleen metingen in huis en buiten, zonder temperaturen van computers, telefoons en apparaten.</item>
+        <item>Instellingen › Thema heeft een aparte kleur voor knoppen die aan staan. Kies Zacht of een andere kleur als de themakleur te fel is.</item>
+        <item>Beheerders kunnen de sensoren van de pagina Beveiliging met één tik aan de tijdlijn Gebeurtenissen toevoegen en de lijst daarna nog bewerken.</item>
+        <item>Veeg over de navigatiebalk om naar het volgende of vorige tabblad te gaan.</item>
+        <item>Het meldingenpaneel beweegt niet meer omhoog als je alle meldingen wist.</item>
+        <item>Bij Instellingen › Meldingen kies je hoe lang meldingen in het paneel blijven, van 12 uur tot 30 dagen of tot je ze verwijdert.</item>
+        <item>Meldingsknoppen in het paneel zijn gecentreerd en als je er één gebruikt, wordt die melding ook uit het Android-meldingenpaneel gewist.</item>
+        <item>Gebeurtenissen kunnen als laatste eerst worden weergegeven of worden gegroepeerd op type, met het meest recente type bovenaan.</item>
+        <item>Grootste verbruikers op de pagina Energie laat apparaten onder 5 W weg.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

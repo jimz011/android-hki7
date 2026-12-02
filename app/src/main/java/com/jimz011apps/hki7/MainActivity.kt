@@ -209,6 +209,7 @@ class MainActivity : ComponentActivity() {
             val themeMode by prefs.themeMode.collectAsState(initial = "system")
             val systemLightThemeColor by prefs.systemLightThemeColor.collectAsState(initial = "auto")
             val systemDarkThemeColor by prefs.systemDarkThemeColor.collectAsState(initial = "auto")
+            val activeButtonColor by prefs.activeButtonColor.collectAsState(initial = "theme")
             val fontScale by prefs.fontScale.collectAsState(initial = 1f)
             val fontWeightAdjust by prefs.fontWeightAdjust.collectAsState(initial = 0)
             val fontFamily by prefs.fontFamily.collectAsState(initial = "default")
@@ -239,6 +240,7 @@ class MainActivity : ComponentActivity() {
                 themeMode = themeMode,
                 systemLightThemeColor = systemLightThemeColor,
                 systemDarkThemeColor = systemDarkThemeColor,
+                activeButtonColor = activeButtonColor,
                 fontScale = fontScale,
                 fontWeightAdjust = fontWeightAdjust,
                 fontFamily = fontFamily,
@@ -1471,6 +1473,17 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
             // Keeps the active tab centred once the bar overflows, so paging to the last tab no
             // longer leaves the indicator off-screen. Edit mode shows undo/redo/done, not tabs.
             selectedIndex = if (isEditMode) null else currentTopLevelIndex.takeIf { it >= 0 },
+            // A swipe on the bar steps to the neighbouring tab, never to the next room: on a room
+            // (or the battery widget) it moves from the tab that screen belongs to.
+            onSwipe = if (isEditMode) null else { forward ->
+                val from = when {
+                    currentTopLevelIndex >= 0 -> currentTopLevelIndex
+                    currentRoute == Screen.RoomDetail.route -> roomsIndex
+                    currentRoute == Screen.Battery.WIDGET_ROUTE -> screens.indexOfFirst { it == Screen.Battery }
+                    else -> -1
+                }
+                if (from >= 0) screens.getOrNull(if (forward) from + 1 else from - 1)?.let(navigateToTopLevel)
+            },
             // While the media bar is tucked away, a swipe up on the nav bar brings it back.
             modifier = if (canRestoreMediaBar) Modifier.pointerInput(Unit) {
                 var drag = 0f

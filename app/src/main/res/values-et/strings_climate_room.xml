@@ -34,6 +34,17 @@
         <item>Pakitugi ühildub kõigi 95 praeguse vedaja integratsiooniga, sealhulgas Express One ja Overseas Express, DPD käsitsi jälgimisega.</item>
         <item>Paki sisu kuvatakse pealkirjana, kui see on saadaval. Redigeerige neid paki üksikasjades, kui integreerimine avaldab update_contents; tavalise pealkirja taastamiseks tühjendage väli.</item>
         <item>Paki üksikasju uuendatakse neid uuesti avamata ning säilitatakse saatja ja kohaletoimetamise andmed. Sama jälgimisnumbriga erinevate vedajate pakke enam segamini ei aja.</item>
+        <item>Vidina lisamine ei külmuta rakendust enam paljude anduritega kodudes.</item>
+        <item>Lehel Turvalisus kuvatakse kodumasinate uksed, avatud akende tuvastamine ja lapselukud oma pealkirjade all, nii et uksed, aknad ja lukud loetlevad ainult tegelikud. Olemasolevate üksuste sortimiseks importige uuesti leht Turvalisus.</item>
+        <item>Kliima leht impordib ainult ruumi- ja välisnäidud ning jätab välja arvuti, telefoni ja seadme temperatuurid.</item>
+        <item>Seaded › Teemal on sisselülitatud nuppude jaoks eraldi värv. Valige Pehme või mis tahes värv, kui teemavärv on liiga tugev.</item>
+        <item>Administraatorid saavad andurid lehelt Turvalisus lisada sündmuste ajaskaalale ühe puudutusega ja pärast seda loendit siiski muuta.</item>
+        <item>Järgmisele või eelmisele vahekaardile liikumiseks pühkige navigeerimisriba.</item>
+        <item>Teavituste paneel ei liigu enam üles, kui kustutate kõik märguanded.</item>
+        <item>Seaded › Märguanded võimaldavad teil valida, kui kaua märguanded paneelil püsivad, 12 tunnist 30 päevani või kuni nende kustutamiseni.</item>
+        <item>Paneelil olevad teavitusnupud on keskel ja nende kasutamine kustutab selle teate ka Androidi teavitusalalt.</item>
+        <item>Sündmusi saab kuvada esimesena või rühmitada tüübi järgi, kusjuures kõige uuem tüüp on ülaosas.</item>
+        <item>Energia lehe suurimad tarbijad jätavad välja seadmed, mis kasutavad alla 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

@@ -34,6 +34,17 @@
         <item>Pakkesupport matcher alle 95 nuværende operatørintegrationer, inklusive Express One og Overseas Express, med manuel sporing til DPD.</item>
         <item>Pakkens indhold vises som titlen, når den er tilgængelig. Rediger dem fra pakkedetaljerne, når integrationen afslører update_contents; Ryd feltet for at gendanne den normale titel.</item>
         <item>Pakkeoplysninger opdateres uden at genåbne dem, og behold afsender- og leveringsoplysninger. Pakker fra forskellige transportører med samme sporingsnummer blandes ikke længere sammen.</item>
+        <item>Tilføjelse af en widget fryser ikke længere appen i hjem med mange sensorer.</item>
+        <item>Sikkerhedssiden viser apparatdøre, registrering af åbne vinduer og børnelåse under deres egne overskrifter, så Døre, Vinduer og Låse viser kun de rigtige. Genimporter siden Sikkerhed for at sortere eksisterende enheder.</item>
+        <item>Klimasiden importerer kun rum- og udendørsaflæsninger og udelader computer-, telefon- og apparattemperaturer.</item>
+        <item>Indstillinger › Tema har en separat farve til knapper, der er tændt. Vælg Blød eller en hvilken som helst farve, hvis temafarven er for stærk.</item>
+        <item>Administratorer kan tilføje sensorerne fra sikkerhedssiden til begivenhedstidslinjen med et enkelt tryk og stadig redigere listen bagefter.</item>
+        <item>Stryg navigationslinjen for at gå til næste eller forrige fane.</item>
+        <item>Notifikationspanelet rykker ikke længere op, når du rydder alle notifikationer.</item>
+        <item>Indstillinger › Meddelelser lader dig vælge, hvor længe underretninger skal forblive i panelet, fra 12 timer til 30 dage, eller indtil du sletter dem.</item>
+        <item>Notifikationsknapper i panelet er centreret, og ved at bruge én rydder man også denne notifikation fra Android-meddelelsesskærmen.</item>
+        <item>Begivenheder kan vises senest først eller grupperet efter type, med den seneste type øverst.</item>
+        <item>Topforbrugere på Energisiden udelader enheder, der bruger mindre end 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

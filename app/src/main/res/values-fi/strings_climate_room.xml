@@ -51,6 +51,17 @@
         <item>Pakettituki yhdistää kaikki 95 nykyistä operaattoriintegraatiota, mukaan lukien Express One ja Overseas Express, ja DPD:n manuaalinen seuranta.</item>
         <item>Paketin sisältö näkyy otsikona, kun se on saatavilla. Muokkaa niitä pakettitiedoista, kun integrointi paljastaa update_contents; tyhjennä kenttä palauttaaksesi normaalin otsikon.</item>
         <item>Paketin tiedot päivittyvät avaamatta niitä uudelleen ja säilytät lähettäjän ja toimitustiedot. Paketit eri kuljetusyhtiöiltä, joilla on sama seurantanumero, eivät enää mene sekaisin.</item>
+        <item>Widgetin lisääminen ei enää jäähdytä sovellusta kodeissa, joissa on monia antureita.</item>
+        <item>Turvallisuus-sivulla näkyy kodinkoneiden ovet, avoimien ikkunoiden tunnistus ja lapsilukot omien otsikoidensa alla, joten Ovet, Ikkunat ja Lukot listaavat vain oikeat. Tuo Suojaus-sivu uudelleen lajitellaksesi olemassa olevia kokonaisuuksia.</item>
+        <item>Ilmasto-sivulla tuodaan vain huone- ja ulkolukemat ja jätetään pois tietokoneen, puhelimen ja laitteiden lämpötilat.</item>
+        <item>Asetukset › Teemalla on erillinen väri päällä oleville painikkeille. Valitse Pehmeä tai mikä tahansa väri, jos teemaväri on liian voimakas.</item>
+        <item>Järjestelmänvalvojat voivat lisätä anturit Tietoturva-sivulta Tapahtumat-aikajanalle yhdellä napautuksella ja muokata luetteloa myöhemmin.</item>
+        <item>Siirry seuraavaan tai edelliseen välilehteen pyyhkäisemällä navigointipalkkia.</item>
+        <item>Ilmoituspaneeli ei enää liiku ylöspäin, kun tyhjennät kaikki ilmoitukset.</item>
+        <item>Asetukset › Ilmoitukset antaa sinun valita, kuinka kauan ilmoitukset pysyvät paneelissa, 12 tunnista 30 päivään tai kunnes poistat ne.</item>
+        <item>Paneelin ilmoituspainikkeet ovat keskellä, ja niiden käyttäminen myös poistaa ilmoituksen Android-ilmoitusalueelta.</item>
+        <item>Tapahtumat voidaan näyttää viimeisimmät ensin tai ryhmitellä tyypin mukaan siten, että uusin tyyppi on yläreunassa.</item>
+        <item>Energia-sivun suosituimmat kuluttajat jättävät pois alle 5 W:n laitteet.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

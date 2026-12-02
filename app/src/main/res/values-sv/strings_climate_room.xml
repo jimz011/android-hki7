@@ -51,6 +51,17 @@
         <item>Paketstöd matchar alla 95 nuvarande transportörintegrationer, inklusive Express One och Overseas Express, med manuell spårning för DPD.</item>
         <item>Paketets innehåll visas som titel när det är tillgängligt. Redigera dem från paketdetaljerna när integrationen avslöjar update_contents; rensa fältet för att återställa den normala titeln.</item>
         <item>Paketdetaljer uppdateras utan att öppna dem igen och behåll avsändar- och leveransinformation. Paket från olika transportörer med samma spårningsnummer blandas inte längre ihop.</item>
+        <item>Att lägga till en widget fryser inte längre appen i hem med många sensorer.</item>
+        <item>Säkerhetssidan visar apparatens dörrar, detektering av öppna fönster och barnlås under sina egna rubriker, så Dörrar, fönster och lås listar bara de riktiga. Importera om säkerhetssidan för att sortera befintliga enheter.</item>
+        <item>Klimatsidan importerar endast rums- och utomhusavläsningar och utelämnar dator-, telefon- och apparattemperaturer.</item>
+        <item>Inställningar › Tema har en separat färg för knappar som är på. Välj Mjuk eller vilken färg som helst om temafärgen är för stark.</item>
+        <item>Administratörer kan lägga till sensorerna från säkerhetssidan till händelsens tidslinje med ett tryck och fortfarande redigera listan efteråt.</item>
+        <item>Svep på navigeringsfältet för att gå till nästa eller föregående flik.</item>
+        <item>Aviseringspanelen flyttas inte längre upp när du rensar alla aviseringar.</item>
+        <item>Inställningar › Meddelanden låter dig välja hur länge aviseringar ska finnas i panelen, från 12 timmar till 30 dagar eller tills du tar bort dem.</item>
+        <item>Aviseringsknapparna i panelen är centrerade, och genom att använda en sådan rensas även meddelandet från Android-aviseringspanelen.</item>
+        <item>Händelser kan visas senast först eller grupperas efter typ, med den senaste typen överst.</item>
+        <item>Toppkonsumenter på energisidan utelämnar enheter som använder mindre än 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

@@ -34,6 +34,17 @@
         <item>Asistența pentru colete se potrivește cu toate cele 95 de integrări curente de transport, inclusiv Express One și Overseas Express, cu urmărire manuală pentru DPD.</item>
         <item>Conținutul pachetului apare ca titlu atunci când este disponibil. Editați-le din detaliile coletului atunci când integrarea expune update_contents; goliți câmpul pentru a restabili titlul normal.</item>
         <item>Detaliile coletului se actualizează fără a le redeschide și păstrează detaliile expeditorului și de livrare. Coletele de la diferiți transportatori cu același număr de urmărire nu mai sunt amestecate.</item>
+        <item>Adăugarea unui widget nu mai îngheață aplicația pe casele cu mulți senzori.</item>
+        <item>Pagina Securitate afișează ușile aparatului, detectarea ferestrelor deschise și încuietori pentru copii sub propriile titluri, astfel încât Uși, ferestre și încuietori le afișează doar pe cele reale. Reimportați pagina Securitate pentru a sorta entitățile existente.</item>
+        <item>Pagina Climă importă doar citirile din cameră și din exterior și omite temperaturile computerului, telefonului și aparatelor.</item>
+        <item>Setări › Tema are o culoare separată pentru butoanele care sunt activate. Alegeți Soft sau orice culoare dacă culoarea temei este prea puternică.</item>
+        <item>Administratorii pot adăuga senzorii din pagina Securitate la cronologia Evenimentelor printr-o singură atingere și pot edita lista ulterior.</item>
+        <item>Glisați bara de navigare pentru a merge la fila următoare sau anterioară.</item>
+        <item>Panoul de notificări nu se mai mișcă în sus când ștergeți toate notificările.</item>
+        <item>Setări › Notificări vă permite să alegeți cât timp rămân notificările în panou, de la 12 ore la 30 de zile sau până când le ștergeți.</item>
+        <item>Butoanele de notificare din panou sunt centrate, iar utilizarea unuia șterge și acea notificare din umbra de notificare Android.</item>
+        <item>Evenimentele pot fi afișate mai întâi cele mai recente sau grupate după tip, cu cel mai recent tip în partea de sus.</item>
+        <item>Consumatorii de top de pe pagina Energie omit dispozitivele care folosesc mai puțin de 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

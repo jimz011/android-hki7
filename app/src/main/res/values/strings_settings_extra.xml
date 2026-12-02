@@ -231,6 +231,9 @@
     <string name="settings_extra_events_empty">No entities are being tracked yet.</string>
     <string name="settings_extra_events_choose">Choose entities</string>
     <string name="settings_extra_events_edit">Edit entities</string>
+    <string name="settings_events_add_security">Add sensors from the Security page</string>
+    <string name="settings_events_add_security_description">Adds the doors, windows, motion and other sensors shown on the Security page, without cameras. You can still edit the list afterwards.</string>
+    <string name="settings_events_security_nothing_new">Everything on the Security page is already on the list.</string>
     <string name="settings_extra_events_pick_title">Entities to show events for</string>
     <string name="settings_extra_events_save_failed">Could not save the event roster.</string>
     <string name="settings_extra_events_capped">Saved %1$d entities and %2$d domains. The timeline roster is capped.</string>
@@ -361,6 +364,15 @@
     <string name="settings_extra_theme_auto">Auto</string>
     <string name="settings_extra_theme_blue">Blue</string>
     <string name="settings_extra_theme_custom">Custom</string>
+    <string name="settings_active_buttons">Active buttons</string>
+    <string name="settings_active_buttons_subtitle">Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.</string>
+    <string name="settings_active_buttons_theme">Theme colour</string>
+    <string name="settings_active_buttons_soft">Soft</string>
+    <string name="settings_notification_retention">Keep notifications for</string>
+    <string name="settings_notification_retention_subtitle">Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.</string>
+    <string name="settings_notification_retention_hours">%1$d hours</string>
+    <string name="settings_notification_retention_days">%1$d days</string>
+    <string name="settings_notification_retention_forever">Until I delete them</string>
     <string name="settings_extra_theme_dark">Dark</string>
     <string name="settings_extra_theme_green">Green</string>
     <string name="settings_extra_theme_light">Light</string>

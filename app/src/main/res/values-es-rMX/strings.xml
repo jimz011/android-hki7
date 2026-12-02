@@ -3972,6 +3972,17 @@
         <item>La compatibilidad con paquetes coincide con las 95 integraciones de transportistas actuales, incluidas Express One y Overseas Express, con seguimiento manual para DPD.</item>
         <item>El contenido del paquete aparece como título cuando está disponible. Edítelos desde los detalles del paquete cuando la integración exponga update_contents; borre el campo para restaurar el título normal.</item>
         <item>Los detalles del paquete se actualizan sin volver a abrirlos y conservan los detalles del remitente y de la entrega. Los paquetes de diferentes transportistas con el mismo número de seguimiento ya no se mezclan.</item>
+        <item>Agregar un widget ya no congela la aplicación en hogares con muchos sensores.</item>
+        <item>La página Seguridad muestra puertas de electrodomésticos, detección de ventanas abiertas y cerraduras para niños bajo sus propios títulos, por lo que Puertas, Ventanas y Cerraduras solo enumeran las reales. Vuelva a importar la página Seguridad para ordenar las entidades existentes.</item>
+        <item>La página Clima solo importa lecturas de habitaciones y exteriores, y omite las temperaturas de computadoras, teléfonos y electrodomésticos.</item>
+        <item>Configuración › El tema tiene un color separado para los botones que están activados. Elija Suave o cualquier color si el color del tema es demasiado fuerte.</item>
+        <item>Los administradores pueden agregar los sensores desde la página Seguridad a la línea de tiempo de Eventos con un solo toque y aún así editar la lista después.</item>
+        <item>Desliza la barra de navegación para ir a la pestaña anterior o siguiente.</item>
+        <item>El panel de notificaciones ya no sube cuando borras todas las notificaciones.</item>
+        <item>Configuración › Notificaciones te permite elegir cuánto tiempo permanecen las notificaciones en el panel, desde 12 horas hasta 30 días o hasta que las elimines.</item>
+        <item>Los botones de notificación en el panel están centrados y el uso de uno también borra esa notificación del tono de notificaciones de Android.</item>
+        <item>Los eventos se pueden mostrar primero o agrupados por tipo, con el tipo más reciente en la parte superior.</item>
+        <item>Los principales consumidores en la página de Energía omiten los dispositivos que utilizan menos de 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">
@@ -4298,4 +4309,25 @@
     <string name="parcel_edit_contents">Editar el contenido del paquete</string>
     <string name="parcel_status_problem">problema de entrega</string>
     <string name="parcel_status_returning">Volviendo al remitente</string>
+    <string name="security_group_appliance_doors">Puertas de electrodomésticos</string>
+    <string name="security_group_appliance_doors_subtitle">Puertas de lavavajillas, lavadora y otros electrodomésticos.</string>
+    <string name="security_group_child_locks">Seguros para niños</string>
+    <string name="security_group_child_locks_subtitle">Seguros para niños en electrodomésticos y dispositivos</string>
+    <string name="security_group_window_detection">Detección de ventana abierta</string>
+    <string name="security_group_window_detection_subtitle">Termostatos que detectan una ventana abierta</string>
+    <string name="settings_active_buttons">Botones activos</string>
+    <string name="settings_active_buttons_soft">Suave</string>
+    <string name="settings_active_buttons_subtitle">Color de los botones que están encendidos. Elija Suave u otro color si el color del tema es demasiado fuerte.</string>
+    <string name="settings_active_buttons_theme">Color del tema</string>
+    <string name="settings_events_add_security">Agregar sensores desde la página de Seguridad</string>
+    <string name="settings_events_add_security_description">Agrega las puertas, ventanas, movimiento y otros sensores que se muestran en la página de Seguridad, sin cámaras. Aún puedes editar la lista después.</string>
+    <string name="settings_events_security_nothing_new">Todo lo que aparece en la página Seguridad ya está en la lista.</string>
+    <string name="events_sort">Ordenar eventos</string>
+    <string name="events_sort_latest">Lo último primero</string>
+    <string name="events_sort_type">Por tipo</string>
+    <string name="settings_notification_retention">Mantener notificaciones para</string>
+    <string name="settings_notification_retention_days">%1$d días</string>
+    <string name="settings_notification_retention_forever">Hasta que los borre</string>
+    <string name="settings_notification_retention_hours">%1$d horas</string>
+    <string name="settings_notification_retention_subtitle">Las notificaciones más antiguas se eliminan automáticamente del panel de notificaciones y tiene capacidad para 200 como máximo. Las notificaciones archivadas no se eliminan por antigüedad.</string>
 </resources>

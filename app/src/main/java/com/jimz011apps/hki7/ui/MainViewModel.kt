@@ -1564,13 +1564,13 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     fun clearNfcScanResult() { _nfcScanResult.value = null }
 
     // Notification history (persisted; written by the push channel and the foreground service).
-    // Non-archived entries expire after 48h (purged on read here and on every append).
+    // Non-archived entries expire after the chosen retention (purged on read here and on every
+    // append). Changing the setting re-filters straight away.
     val notifications: StateFlow<List<HKINotification>> =
-        prefs.notificationHistory
-            .map { list ->
-                val cutoff = System.currentTimeMillis() - PushNotificationHandler.RETENTION_MS
-                list.filter { it.archived || it.timestamp >= cutoff }
-            }
+        combine(prefs.notificationHistory, prefs.notificationRetentionHours) { list, hours ->
+            val cutoff = notificationRetentionCutoff(hours)
+            list.filter { it.survivesHistoryPurge(cutoff) }
+        }
             .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
 
     private fun updateNotifications(transform: (List<HKINotification>) -> List<HKINotification>) {
@@ -1735,6 +1735,19 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     ) {
         val context = appContext ?: return
         val requestedAtMillis = System.currentTimeMillis()
+        // A message that arrived while HKI was in the background also sits in the notification
+        // shade with the same buttons. Answering it here clears that copy, as answering it from
+        // the shade does. A tagged one is only cleared while it is still the newest with its tag,
+        // since a later message with the same tag replaced it there.
+        val newestWithTag = notification.tag == null || notifications.value
+            .filter { it.tag == notification.tag && it.instanceId == notification.instanceId }
+            .maxByOrNull { it.timestamp }?.id == notification.id
+        if (newestWithTag) {
+            runCatching {
+                (context.getSystemService(android.content.Context.NOTIFICATION_SERVICE) as android.app.NotificationManager)
+                    .cancel(systemNotificationId(notification.instanceId, notification.tag, notification.id))
+            }
+        }
         updateNotifications { list ->
             list.map {
                 if (it.id == notification.id) it.copy(firedAction = action.action, read = true) else it
@@ -5046,9 +5059,19 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         val old = if (fromScratch) HKISecurityConfig() else current.securityConfig ?: HKISecurityConfig()
         val keys = AUTO_SECURITY_GROUP_KEYS
         val imported = keys.associateWith { key -> _entities.value.filter { it.isAutoSecurityEntityFor(key) }.map { it.entity_id } }
+        // Appliance doors, open-window detection and child locks used to be imported as Doors,
+        // Windows and Locks. A re-import moves them to their own groups instead of leaving a copy
+        // behind, since nobody picked a dishwasher door as a front door on purpose.
+        val movedOut = mapOf(
+            "doors" to "appliance_doors", "openings" to "appliance_doors",
+            "windows" to "window_detection", "locks" to "child_locks"
+        )
         val config = old.copy(
             manualOnly = true,
-            extraEntityIds = keys.associateWith { key -> (old.extraEntityIds[key].orEmpty() + imported[key].orEmpty()).distinct() }
+            extraEntityIds = keys.associateWith { key ->
+                val moved = movedOut[key]?.let { imported[it].orEmpty().toSet() }.orEmpty()
+                (old.extraEntityIds[key].orEmpty().filterNot { it in moved } + imported[key].orEmpty()).distinct()
+            }
         )
         updatePageConfig("security", current.copy(securityConfig = config))
     }

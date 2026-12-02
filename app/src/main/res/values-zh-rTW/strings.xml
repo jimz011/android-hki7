@@ -3972,6 +3972,17 @@
         <item>包裹支援與所有 95 個當前承運商整合相匹配，包括 Express One 和 Overseas Express，並具有 DPD 手動追蹤功能。</item>
         <item>地塊內容在可用時顯示為標題。當整合公開 update_contents 時，從地塊詳細資料中編輯它們；清除該欄位以恢復正常標題。</item>
         <item>包裹詳細資料無需重新開啟即可更新，並保留寄件者和投遞詳細資料。來自不同承運商且具有相同追蹤號碼的包裹不再混淆。</item>
+        <item>添加小部件不再會凍結具有許多感測器的家庭中的應用程式。</item>
+        <item>「安全」頁面在各自的標題下顯示設備門、開窗偵測和兒童鎖，因此「門、窗和鎖」僅列出真實的內容。重新匯入安全頁面以對現有實體進行排序。</item>
+        <item>「氣候」頁面僅匯入室內和室外讀數，而忽略了電腦、電話和電器溫度。</item>
+        <item>設定 › 主題對於開啟的按鈕有單獨的顏色。如果主題顏色太濃，請選擇「柔和」或任何顏色。</item>
+        <item>管理員可以一鍵將感測器從安全頁面新增到事件時間線，然後仍然可以編輯清單。</item>
+        <item>滑動導覽列即可轉到下一個或上一個標籤。</item>
+        <item>當您清除所有通知時，通知面板不再向上移動。</item>
+        <item>設定 › 通知可讓您選擇通知在面板中保留的時間（從 12 小時到 30 天）或直到您將其刪除為止。</item>
+        <item>面板中的通知按鈕居中，使用該按鈕也會從 Android 通知列清除該通知。</item>
+        <item>事件可以先顯示最新的事件，也可以按類型分組，最新的類型位於頂部。</item>
+        <item>能源頁面上的頂級消費者忽略了功耗低於 5 W 的裝置。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">
@@ -4298,4 +4309,25 @@
     <string name="parcel_edit_contents">編輯包裹內容</string>
     <string name="parcel_status_problem">出貨問題</string>
     <string name="parcel_status_returning">傳件人</string>
+    <string name="security_group_appliance_doors">電器門</string>
+    <string name="security_group_appliance_doors_subtitle">洗碗機、洗衣機和其他電器門</string>
+    <string name="security_group_child_locks">兒童鎖</string>
+    <string name="security_group_child_locks_subtitle">電器和設備上的兒童鎖</string>
+    <string name="security_group_window_detection">開窗檢測</string>
+    <string name="security_group_window_detection_subtitle">偵測窗戶打開的恆溫器</string>
+    <string name="settings_active_buttons">活動按鈕</string>
+    <string name="settings_active_buttons_soft">柔軟的</string>
+    <string name="settings_active_buttons_subtitle">已開啟按鈕的顏色。如果主題顏色太濃，請選擇「柔和」或其他顏色。</string>
+    <string name="settings_active_buttons_theme">主題色</string>
+    <string name="settings_events_add_security">從安全頁面添加感測器</string>
+    <string name="settings_events_add_security_description">在「安全」頁面上顯示的門、窗、運動和其他感應器，無需攝影機。之後您仍然可以編輯該清單。</string>
+    <string name="settings_events_security_nothing_new">安全頁面上的所有內容都已在清單中。</string>
+    <string name="events_sort">對事件進行排序</string>
+    <string name="events_sort_latest">最新優先</string>
+    <string name="events_sort_type">按類型</string>
+    <string name="settings_notification_retention">保留通知</string>
+    <string name="settings_notification_retention_days">%1$d 天</string>
+    <string name="settings_notification_retention_forever">直到我刪除它們</string>
+    <string name="settings_notification_retention_hours">%1$d 小時</string>
+    <string name="settings_notification_retention_subtitle">較舊的通知會自動從通知面板中刪除，最多保留 200 個。存檔的通知不會按時間刪除。</string>
 </resources>

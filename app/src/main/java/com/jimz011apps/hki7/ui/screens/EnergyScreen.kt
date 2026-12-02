@@ -94,6 +94,11 @@ private val WindowWarm  = Color(0xFFFFDF9E)
 /** Chart time ranges, HA-style: hourly buckets for a day, daily for week/month, monthly for year. */
 private enum class EnergyRange { DAY, WEEK, MONTH, YEAR }
 
+
+/** Top consumers leaves out anything drawing less than this: standby loads and idle plugs would
+ *  otherwise fill the list with rows that read 0 W or close to it. */
+private const val TOP_CONSUMER_MIN_WATTS = 5f
+
 @Composable
 private fun energyRangeLabel(range: EnergyRange): String = when (range) {
     EnergyRange.DAY -> stringResource(R.string.widgets_energy_day)
@@ -709,7 +714,9 @@ fun EnergyScreen(
             }
             .map { e -> e to (wattsOf(e) ?: 0f) }
             .toList()
-        (manual + auto).distinctBy { it.first.entity_id }.sortedByDescending { it.second }
+        (manual + auto).distinctBy { it.first.entity_id }
+            .filter { it.second >= TOP_CONSUMER_MIN_WATTS }
+            .sortedByDescending { it.second }
     }
     val primaryEnergyIds = remember(energyConfig) {
         setOfNotNull(
@@ -3841,7 +3848,9 @@ fun EnergyCardWidgetView(
             }
             .map { e -> e to (wattsOfE(e) ?: 0f) }
             .toList()
-        (manual + auto).distinctBy { it.first.entity_id }.sortedByDescending { it.second }
+        (manual + auto).distinctBy { it.first.entity_id }
+            .filter { it.second >= TOP_CONSUMER_MIN_WATTS }
+            .sortedByDescending { it.second }
     }
     val primaryEnergyIds = remember(cfg) {
         setOfNotNull(

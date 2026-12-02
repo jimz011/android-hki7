@@ -30,6 +30,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -58,6 +59,7 @@ import androidx.compose.material.icons.filled.CloudUpload
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Security
 import androidx.compose.material.icons.filled.Download
 import androidx.compose.material.icons.filled.ExpandLess
 import androidx.compose.material.icons.filled.ExpandMore
@@ -1323,6 +1325,22 @@ fun SettingsDialog(
                                     color = appColors.onMuted,
                                     style = MaterialTheme.typography.bodySmall
                                 )
+                                val retentionHours by prefs.notificationRetentionHours
+                                    .collectAsState(initial = com.jimz011apps.hki7.data.DEFAULT_NOTIFICATION_RETENTION_HOURS)
+                                Text(stringResource(R.string.settings_notification_retention), color = appColors.onSurface, style = MaterialTheme.typography.titleSmall)
+                                Text(stringResource(R.string.settings_notification_retention_subtitle), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                                SettingsChipRow(
+                                    options = listOf(
+                                        "12" to stringResource(R.string.settings_notification_retention_hours, 12),
+                                        "24" to stringResource(R.string.settings_notification_retention_hours, 24),
+                                        "48" to stringResource(R.string.settings_notification_retention_hours, 48),
+                                        "168" to stringResource(R.string.settings_notification_retention_days, 7),
+                                        "720" to stringResource(R.string.settings_notification_retention_days, 30),
+                                        "0" to stringResource(R.string.settings_notification_retention_forever)
+                                    ),
+                                    selected = retentionHours.toString(),
+                                    onSelect = { scope.launch { prefs.saveNotificationRetentionHours(it.toInt()) } }
+                                )
                                 SettingsToggle(
                                     title = stringResource(R.string.ui_background_notifications_563a463),
                                     subtitle = if (multiInstancePush) {
@@ -1948,6 +1966,38 @@ fun SettingsDialog(
                                             modifier = Modifier.align(Alignment.CenterHorizontally)
                                         )
                                     }
+                                }
+                                val activeButtonColor by prefs.activeButtonColor.collectAsState(initial = "theme")
+                                val activeRgb = remember(activeButtonColor) { themeColorToRgb(activeButtonColor) }
+                                var localActiveRgb by remember(activeButtonColor) { mutableStateOf(activeRgb ?: listOf(155, 83, 83)) }
+                                var activeCustomOpen by remember(activeButtonColor) { mutableStateOf(activeButtonColor.startsWith("custom:")) }
+                                Text(stringResource(R.string.settings_active_buttons), color = appColors.onMuted, style = MaterialTheme.typography.labelLarge)
+                                Text(stringResource(R.string.settings_active_buttons_subtitle), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                                SettingsChipRow(
+                                    options = listOf(
+                                        "theme" to stringResource(R.string.settings_active_buttons_theme),
+                                        "soft" to stringResource(R.string.settings_active_buttons_soft),
+                                        "rose" to stringResource(R.string.settings_extra_theme_rose),
+                                        "green" to stringResource(R.string.settings_extra_theme_green),
+                                        "blue" to stringResource(R.string.settings_extra_theme_blue),
+                                        "amber" to stringResource(R.string.settings_extra_theme_amber),
+                                        "custom" to stringResource(R.string.settings_extra_theme_custom)
+                                    ),
+                                    selected = if (activeButtonColor.startsWith("custom:")) "custom" else activeButtonColor,
+                                    onSelect = {
+                                        activeCustomOpen = it == "custom"
+                                        scope.launch { prefs.saveActiveButtonColor(if (it == "custom") rgbToThemeColor(localActiveRgb) else it) }
+                                    }
+                                )
+                                if (activeCustomOpen || activeButtonColor.startsWith("custom:")) {
+                                    ColorWheel(
+                                        selectedRgb = localActiveRgb,
+                                        onColorSelected = { rgb -> localActiveRgb = rgb },
+                                        onValueChangeFinished = {
+                                            scope.launch { prefs.saveActiveButtonColor(rgbToThemeColor(localActiveRgb)) }
+                                        },
+                                        modifier = Modifier.align(Alignment.CenterHorizontally)
+                                    )
                                 }
                             }
                         }
@@ -2588,6 +2638,32 @@ fun SettingsDialog(
                             // The household roster: which entities the whole family sees a
                             // timeline for. Uses the full list, not the filtered one, so an admin
                             // who has hidden something from themselves still edits the real roster.
+                            fun saveEventsRoster(ids: List<String>, domains: List<String>) {
+                                eventsRosterBusy = true
+                                scope.launch {
+                                    val stored = runCatching {
+                                        HaParentalControls.setEventsRoster(context, ids, domains)
+                                    }.getOrNull()
+                                    if (stored == null) {
+                                        setupChangedMessage =
+                                            context.getString(R.string.settings_extra_events_save_failed)
+                                    } else {
+                                        eventsRoster = stored
+                                        // The component caps entities and domains, so say
+                                        // so rather than letting entries quietly vanish.
+                                        if (stored.visible.size < ids.size ||
+                                            stored.visibleDomains.size < domains.size
+                                        ) {
+                                            setupChangedMessage = context.getString(
+                                                R.string.settings_extra_events_capped,
+                                                stored.visible.size,
+                                                stored.visibleDomains.size,
+                                            )
+                                        }
+                                    }
+                                    eventsRosterBusy = false
+                                }
+                            }
                             if (showEventsRosterPicker) {
                                 SearchAccessSelectionDialog(
                                     allEntities = pcEntities,
@@ -2599,32 +2675,7 @@ fun SettingsDialog(
                                     onDismiss = { showEventsRosterPicker = false },
                                     onSave = { selection ->
                                         showEventsRosterPicker = false
-                                        eventsRosterBusy = true
-                                        val ids = selection.entityIds.sorted()
-                                        val domains = selection.domains.sorted()
-                                        scope.launch {
-                                            val stored = runCatching {
-                                                HaParentalControls.setEventsRoster(context, ids, domains)
-                                            }.getOrNull()
-                                            if (stored == null) {
-                                                setupChangedMessage =
-                                                    context.getString(R.string.settings_extra_events_save_failed)
-                                            } else {
-                                                eventsRoster = stored
-                                                // The component caps entities and domains, so say
-                                                // so rather than letting entries quietly vanish.
-                                                if (stored.visible.size < ids.size ||
-                                                    stored.visibleDomains.size < domains.size
-                                                ) {
-                                                    setupChangedMessage = context.getString(
-                                                        R.string.settings_extra_events_capped,
-                                                        stored.visible.size,
-                                                        stored.visibleDomains.size,
-                                                    )
-                                                }
-                                            }
-                                            eventsRosterBusy = false
-                                        }
+                                        saveEventsRoster(selection.entityIds.sorted(), selection.domains.sorted())
                                     },
                                 )
                             }
@@ -3198,6 +3249,25 @@ fun SettingsDialog(
                                             policies = parentalPolicies,
                                             onEdit = { showEventsRosterPicker = true },
                                             onEditHidden = { eventsHiddenPicker = it },
+                                            onAddSecurity = {
+                                                // Adds what the Security page shows (its doors,
+                                                // windows, motion and so on, cameras aside) to the
+                                                // roster. It is a one-off merge, so the list stays
+                                                // editable with Edit afterwards.
+                                                val securityConfig = viewModel.pageConfigsMapping.value["security"]?.securityConfig
+                                                    ?: com.jimz011apps.hki7.data.HKISecurityConfig()
+                                                val securityIds = groupSecurityEntities(pcEntities, securityConfig)
+                                                    .filterKeys { it != "cameras" }
+                                                    .values.flatten().map { it.entity_id }
+                                                val current = (eventsRoster?.all ?: eventsRoster?.visible).orEmpty()
+                                                val domains = (eventsRoster?.allDomains ?: eventsRoster?.visibleDomains).orEmpty()
+                                                val merged = (current + securityIds).distinct().sorted()
+                                                if (merged.size == current.size) {
+                                                    setupChangedMessage = context.getString(R.string.settings_events_security_nothing_new)
+                                                } else {
+                                                    saveEventsRoster(merged, domains.sorted())
+                                                }
+                                            },
                                         )
                                     }
                                 }
@@ -5424,6 +5494,7 @@ private fun EventsRosterPanel(
     policies: Map<String, Hki7Policy>,
     onEdit: () -> Unit,
     onEditHidden: (String) -> Unit,
+    onAddSecurity: () -> Unit,
 ) {
     val appColors = LocalHKIAppColors.current
     val rosterIds = (roster?.all ?: roster?.visible).orEmpty()
@@ -5505,6 +5576,21 @@ private fun EventsRosterPanel(
                 )
             )
         }
+        OutlinedButton(
+            onClick = onAddSecurity,
+            enabled = !busy && roster != null,
+            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
+            shape = itemCornerShape()
+        ) {
+            Icon(Icons.Default.Security, contentDescription = null)
+            Spacer(Modifier.width(8.dp))
+            Text(stringResource(R.string.settings_events_add_security))
+        }
+        Text(
+            stringResource(R.string.settings_events_add_security_description),
+            color = appColors.onMuted,
+            style = MaterialTheme.typography.bodySmall
+        )
 
         // Per-person exceptions only make sense once there is a roster to take things out of.
         if (!isEmpty && users.isNotEmpty()) {

@@ -90,7 +90,7 @@ class PushNotificationHandler(
         val instanceName = sourceInstanceName ?: activeSource?.name
 
         if (message.trim().equals("clear_notification", ignoreCase = true)) {
-            if (tag != null) notificationManager().cancel(notificationId(instanceId, tag))
+            if (tag != null) notificationManager().cancel(systemNotificationId(instanceId, tag, ""))
             return
         }
 
@@ -154,8 +154,7 @@ class PushNotificationHandler(
             }
         )
 
-        val systemId = tag?.let { notificationId(instanceId, it) }
-            ?: (System.currentTimeMillis() % Int.MAX_VALUE).toInt()
+        val systemId = systemNotificationId(instanceId, tag, historyId)
         val sticky = data?.get("sticky")?.jsonPrimitive?.contentOrNull == "true"
         val builder = NotificationCompat.Builder(context, channelId)
             .setSmallIcon(R.drawable.ic_stat_hki)
@@ -291,11 +290,9 @@ class PushNotificationHandler(
         return Intent(Intent.ACTION_VIEW, Uri.parse(target)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     }
 
-    private fun notificationId(instanceId: String?, tag: String): Int =
-        "${instanceId.orEmpty()}:$tag".hashCode()
 
     private suspend fun appendHistory(entry: HKINotification) = notificationHistoryMutex.withLock {
-        val cutoff = System.currentTimeMillis() - RETENTION_MS
+        val cutoff = notificationRetentionCutoff(prefs.notificationRetentionHours.first())
         val current = prefs.notificationHistory.first()
             .filter { it.survivesHistoryPurge(cutoff) }
         val kept = (listOf(entry) + current).take(HISTORY_CAP)
@@ -309,8 +306,6 @@ class PushNotificationHandler(
     companion object {
         internal const val HISTORY_CAP = 200
         private const val MAX_NOTIFICATION_IMAGE_BYTES = 10L * 1024 * 1024
-        /** Non-archived notifications are dropped after 48 hours. */
-        const val RETENTION_MS = 48L * 60 * 60 * 1000
     }
 }
 
@@ -402,9 +397,26 @@ internal fun parseNotificationActions(data: JsonObject?): List<HKINotificationAc
 const val UPDATE_NOTIFICATION_TAG = "hki7_update"
 
 /**
+ * The Android notification id for a pushed message. The same tag replaces the previous
+ * notification, like the official app; an untagged one is keyed by its history entry, so the
+ * in-app panel can find and clear it after a button there was used.
+ */
+internal fun systemNotificationId(instanceId: String?, tag: String?, historyId: String): Int =
+    tag?.let { "${instanceId.orEmpty()}:$it".hashCode() } ?: historyId.hashCode()
+
+/**
+ * The oldest timestamp a non-archived notification may have under the user's retention setting
+ * (Settings › Notifications › Keep notifications for). 0 hours means keep them, so nothing is
+ * old enough to go; the history cap still applies.
+ */
+internal fun notificationRetentionCutoff(hours: Int, now: Long = System.currentTimeMillis()): Long =
+    if (hours <= 0) Long.MIN_VALUE else now - hours * 60L * 60 * 1000
+
+/**
  * Whether an entry survives the history purge.
  *
- * Ordinary notices report something that already happened, so they age out after 48 hours. An
+ * Ordinary notices report something that already happened, so they age out after the retention
+ * the user chose. An
  * update notice reports something still outstanding, and stays until the update is no longer
  * available — otherwise the one durable record of a pending update would quietly expire.
  */
@@ -432,7 +444,7 @@ suspend fun recordUpdateNotification(
     resurface: Boolean = false
 ) = notificationHistoryMutex.withLock {
     val prefs = PreferencesManager(context.applicationContext)
-    val cutoff = System.currentTimeMillis() - PushNotificationHandler.RETENTION_MS
+    val cutoff = notificationRetentionCutoff(prefs.notificationRetentionHours.first())
     val current = prefs.notificationHistory.first().filter { it.survivesHistoryPurge(cutoff) }
     val alreadyListed = current.any { it.id == entry.id }
     val others = current.filter { it.tag != UPDATE_NOTIFICATION_TAG }

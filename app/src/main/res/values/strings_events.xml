@@ -26,6 +26,9 @@
 
     <!-- Category filters. Only the ones actually present in the timeline are offered. -->
     <string name="events_filter_all">All</string>
+    <string name="events_sort">Sort events</string>
+    <string name="events_sort_latest">Latest first</string>
+    <string name="events_sort_type">By type</string>
     <string name="event_category_door">Doors</string>
     <string name="event_category_window">Windows</string>
     <string name="event_category_motion">Motion</string>

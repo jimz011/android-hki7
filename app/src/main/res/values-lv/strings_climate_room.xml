@@ -34,6 +34,17 @@
         <item>Sūtījumu atbalsts atbilst visām 95 pašreizējām pārvadātāju integrācijām, tostarp Express One un Overseas Express, ar manuālu DPD izsekošanu.</item>
         <item>Pakas saturs tiek parādīts kā nosaukums, ja tas ir pieejams. Rediģējiet tos no pakas detaļām, kad integrācija atklāj update_contents; notīriet lauku, lai atjaunotu parasto nosaukumu.</item>
         <item>Sūtījuma dati tiek atjaunināti, tos atkārtoti neatverot, un saglabājiet sūtītāja un piegādes informāciju. Pakas no dažādiem pārvadātājiem ar vienu un to pašu izsekošanas numuru vairs netiek sajauktas.</item>
+        <item>Logrīka pievienošana vairs nesasaldē lietotni mājās ar daudziem sensoriem.</item>
+        <item>Lapā Drošība zem saviem virsrakstiem tiek rādītas ierīču durvis, atvērtu logu noteikšana un bērnu slēdzenes, tāpēc sadaļā Durvis, logi un slēdzenes ir norādītas tikai īstās. Atkārtoti importējiet lapu Drošība, lai kārtotu esošās entītijas.</item>
+        <item>Lapā Klimats tiek importēti tikai telpas un āra rādījumi, un tajā nav iekļautas datora, tālruņa un ierīču temperatūras.</item>
+        <item>Iestatījumi › Motīvam ir atsevišķa krāsa ieslēgtām pogām. Izvēlieties Soft vai jebkuru krāsu, ja motīva krāsa ir pārāk spēcīga.</item>
+        <item>Administratori var pievienot sensorus no drošības lapas notikumu laika skalai ar vienu pieskārienu un pēc tam joprojām rediģēt sarakstu.</item>
+        <item>Velciet navigācijas joslu, lai pārietu uz nākamo vai iepriekšējo cilni.</item>
+        <item>Paziņojumu panelis vairs nepārvietojas uz augšu, kad tiek notīrīti visi paziņojumi.</item>
+        <item>Iestatījumi › Paziņojumi ļauj izvēlēties, cik ilgi paziņojumi paliek panelī, no 12 stundām līdz 30 dienām vai līdz brīdim, kad tos izdzēsīsit.</item>
+        <item>Paziņojumu pogas panelī ir centrētas, un, izmantojot vienu, šis paziņojums tiek notīrīts arī no Android paziņojumu paneļa.</item>
+        <item>Notikumi var tikt parādīti kā jaunākie vispirms vai grupēti pēc veida, augšpusē ievietojot jaunāko veidu.</item>
+        <item>Populārākie patērētāji lapā Enerģija atstāj ierīces, kas patērē mazāk nekā 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

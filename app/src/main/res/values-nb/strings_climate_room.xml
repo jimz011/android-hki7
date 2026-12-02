@@ -51,6 +51,17 @@
         <item>Pakkestøtte matcher alle 95 gjeldende operatørintegrasjoner, inkludert Express One og Overseas Express, med manuell sporing for DPD.</item>
         <item>Pakkeinnhold vises som tittel når tilgjengelig. Rediger dem fra pakkedetaljene når integrasjonen avslører update_contents; tøm feltet for å gjenopprette den normale tittelen.</item>
         <item>Pakkedetaljene oppdateres uten å åpne dem igjen, og behold avsender- og leveringsdetaljer. Pakker fra forskjellige transportører med samme sporingsnummer blandes ikke lenger.</item>
+        <item>Å legge til en widget fryser ikke lenger appen på hjem med mange sensorer.</item>
+        <item>Sikkerhetssiden viser apparatdører, gjenkjenning av åpne vinduer og barnelåser under sine egne overskrifter, så dører, vinduer og låser viser bare de ekte. Importer sikkerhetssiden på nytt for å sortere eksisterende enheter.</item>
+        <item>Klimasiden importerer kun rom- og utendørsavlesninger, og utelater temperaturer på datamaskiner, telefoner og apparater.</item>
+        <item>Innstillinger › Tema har en egen farge for knapper som er på. Velg Myk eller en hvilken som helst farge hvis temafargen er for sterk.</item>
+        <item>Administratorer kan legge til sensorene fra sikkerhetssiden til tidslinjen for hendelser med ett trykk, og fortsatt redigere listen etterpå.</item>
+        <item>Sveip navigasjonslinjen for å gå til neste eller forrige fane.</item>
+        <item>Varslingspanelet flyttes ikke lenger opp når du sletter alle varsler.</item>
+        <item>Innstillinger › Varsler lar deg velge hvor lenge varslinger skal være i panelet, fra 12 timer til 30 dager eller til du sletter dem.</item>
+        <item>Varslingsknapper i panelet er sentrert, og bruk av en fjerner også varselet fra Android-varslingsskjermen.</item>
+        <item>Hendelser kan vises sist først eller grupperes etter type, med den nyeste typen øverst.</item>
+        <item>Toppforbrukere på energisiden utelater enheter som bruker mindre enn 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

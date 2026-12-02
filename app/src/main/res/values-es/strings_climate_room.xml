@@ -586,6 +586,17 @@
         <item>La compatibilidad con paquetes coincide con las 95 integraciones de transportistas actuales, incluidas Express One y Overseas Express, con seguimiento manual para DPD.</item>
         <item>El contenido del paquete aparece como título cuando está disponible. Edítelos desde los detalles del paquete cuando la integración exponga update_contents; borre el campo para restaurar el título normal.</item>
         <item>Los detalles del paquete se actualizan sin volver a abrirlos y conservan los detalles del remitente y de la entrega. Los paquetes de diferentes transportistas con el mismo número de seguimiento ya no se mezclan.</item>
+        <item>Agregar un widget ya no congela la aplicación en hogares con muchos sensores.</item>
+        <item>La página Seguridad muestra puertas de electrodomésticos, detección de ventanas abiertas y cerraduras para niños bajo sus propios títulos, por lo que Puertas, Ventanas y Cerraduras solo enumeran las reales. Vuelva a importar la página Seguridad para ordenar las entidades existentes.</item>
+        <item>La página Clima solo importa lecturas de habitaciones y exteriores, y omite las temperaturas de computadoras, teléfonos y electrodomésticos.</item>
+        <item>Configuración › El tema tiene un color separado para los botones que están activados. Elija Suave o cualquier color si el color del tema es demasiado fuerte.</item>
+        <item>Los administradores pueden agregar los sensores desde la página Seguridad a la línea de tiempo de Eventos con un solo toque y aún así editar la lista después.</item>
+        <item>Desliza la barra de navegación para ir a la pestaña anterior o siguiente.</item>
+        <item>El panel de notificaciones ya no sube cuando borras todas las notificaciones.</item>
+        <item>Configuración › Notificaciones te permite elegir cuánto tiempo permanecen las notificaciones en el panel, desde 12 horas hasta 30 días o hasta que las elimines.</item>
+        <item>Los botones de notificación en el panel están centrados y el uso de uno también borra esa notificación del tono de notificaciones de Android.</item>
+        <item>Los eventos se pueden mostrar primero o agrupados por tipo, con el tipo más reciente en la parte superior.</item>
+        <item>Los principales consumidores en la página de Energía omiten los dispositivos que utilizan menos de 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

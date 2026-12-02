@@ -34,6 +34,17 @@
         <item>Podrška za pakete odgovara svih 95 trenutnih integracija prijevoznika, uključujući Express One i Overseas Express, s ručnim praćenjem za DPD.</item>
         <item>Sadržaj paketa pojavljuje se kao naslov kada je dostupan. Uredite ih iz detalja parcele kada integracija izloži update_contents; očistite polje za vraćanje normalnog naslova.</item>
         <item>Ažuriranje podataka o paketu bez ponovnog otvaranja i zadržavanje podataka o pošiljatelju i dostavi. Paketi različitih prijevoznika s istim brojem za praćenje više se ne miješaju.</item>
+        <item>Dodavanje widgeta više ne zamrzava aplikaciju u domovima s mnogo senzora.</item>
+        <item>Stranica Sigurnost prikazuje vrata uređaja, detekciju otvorenog prozora i dječje brave pod vlastitim naslovima, tako da Vrata, Prozori i Brave navode samo one prave. Ponovno uvezite stranicu Sigurnost za sortiranje postojećih entiteta.</item>
+        <item>Stranica Klima uvozi samo sobna i vanjska očitanja, a izostavlja temperaturu računala, telefona i uređaja.</item>
+        <item>Postavke › Tema ima zasebnu boju za gumbe koji su uključeni. Odaberite Nježno ili bilo koju boju ako je boja teme prejaka.</item>
+        <item>Administratori mogu dodati senzore sa stranice Sigurnost na vremensku traku događaja jednim dodirom i naknadno urediti popis.</item>
+        <item>Prijeđite prstom po navigacijskoj traci za prijelaz na sljedeću ili prethodnu karticu.</item>
+        <item>Ploča s obavijestima više se ne pomiče prema gore kada izbrišete sve obavijesti.</item>
+        <item>Postavke › Obavijesti vam omogućuju da odaberete koliko dugo će obavijesti ostati na ploči, od 12 sati do 30 dana ili dok ih ne izbrišete.</item>
+        <item>Gumbi za obavijesti na ploči su centrirani, a njihovo korištenje također briše tu obavijest iz zaslona obavijesti za Android.</item>
+        <item>Događaji se mogu prvo prikazati najnoviji ili grupirati prema vrsti, s najnovijom vrstom na vrhu.</item>
+        <item>Najveći potrošači na stranici Energy izostavljaju uređaje koji troše manje od 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

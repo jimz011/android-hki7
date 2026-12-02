@@ -84,7 +84,13 @@ private data class SecurityGroup(
 // appear when at least one matching entity exists.
 private val securityGroups = listOf(
     SecurityGroup("doors", R.string.security_group_doors, R.string.security_group_doors_subtitle, Icons.Default.DoorFront, SecurityBlue, deviceClasses = setOf("door")),
+    // Dishwashers, washing machines and fridges report their door as device_class=door too. They
+    // are not entry points, so they get their own heading instead of counting as an open door.
+    SecurityGroup("appliance_doors", R.string.security_group_appliance_doors, R.string.security_group_appliance_doors_subtitle, Icons.Default.LocalLaundryService, SecurityBlue, deviceClasses = setOf("door", "opening")),
     SecurityGroup("windows", R.string.security_group_windows, R.string.security_group_windows_subtitle, Icons.Default.Window, SecurityBlue, deviceClasses = setOf("window")),
+    // Thermostats (tado, Netatmo and others) guess an open window from a temperature drop and report
+    // it as device_class=window. Useful, but not a contact on a window.
+    SecurityGroup("window_detection", R.string.security_group_window_detection, R.string.security_group_window_detection_subtitle, Icons.Default.SensorWindow, SecurityBlue, deviceClasses = setOf("window")),
     SecurityGroup("openings", R.string.security_group_openings, R.string.security_group_openings_subtitle, Icons.Default.Garage, SecurityBlue,
         deviceClasses = setOf("garage_door", "opening")),
     // Before "covers", so garage covers land here instead of the generic covers group.
@@ -94,6 +100,9 @@ private val securityGroups = listOf(
         domains = setOf("cover")),
     SecurityGroup("locks", R.string.security_group_locks, R.string.security_group_locks_subtitle, Icons.Default.Lock, PresencePurple,
         domains = setOf("lock")),
+    // Child locks on heaters, thermostats and appliances, exposed as a lock or a switch.
+    SecurityGroup("child_locks", R.string.security_group_child_locks, R.string.security_group_child_locks_subtitle, Icons.Default.ChildCare, PresencePurple,
+        domains = setOf("lock", "switch")),
     SecurityGroup("motion", R.string.security_group_motion, R.string.security_group_motion_subtitle, Icons.AutoMirrored.Filled.DirectionsWalk, WarningOrange,
         deviceClasses = setOf("motion")),
     SecurityGroup("presence", R.string.security_group_presence, R.string.security_group_presence_subtitle, Icons.Default.SensorOccupied, PresencePurple,
@@ -159,7 +168,65 @@ private fun SecurityGroup.autoMatches(entity: HAEntity): Boolean {
             (domain == "sensor" && entity.deviceClass == "carbon_dioxide")
     }
     if (domain !in domains) return false
-    return deviceClasses.isEmpty() || entity.deviceClass in deviceClasses
+    if (deviceClasses.isNotEmpty() && entity.deviceClass !in deviceClasses) return false
+    return when (key) {
+        "doors", "openings" -> !entity.isApplianceDoor()
+        "appliance_doors" -> entity.isApplianceDoor()
+        "windows" -> !entity.isOpenWindowDetection()
+        "window_detection" -> entity.isOpenWindowDetection()
+        "locks" -> !entity.isChildLock()
+        "child_locks" -> entity.isChildLock()
+        else -> true
+    }
+}
+
+/** entity_id and friendly name, lowercased, with `_`, `.` and `-` turned into spaces and padded
+ *  with spaces, so callers can match whole words (" oven ") as well as substrings. */
+private fun HAEntity.securityNameText(): String =
+    " " + "${entity_id} ${friendlyName.orEmpty()}".lowercase(Locale.ROOT).replace(SECURITY_NAME_SEPARATORS, " ") + " "
+
+private val SECURITY_NAME_SEPARATORS = Regex("[_.\\-]+")
+
+// Distinctive enough to match anywhere, including inside compounds such as "vaatwasserdeur".
+private val APPLIANCE_SUBSTRINGS = listOf(
+    "dishwasher", "dish washer", "washing machine", "washingmachine", "tumble dryer", "refrigerator",
+    "freezer", "microwave", "appliance",
+    "vaatwasser", "wasmachine", "wasdroger", "koelkast", "vriezer", "magnetron",
+    "geschirrspüler", "geschirrspuler", "spülmaschine", "spulmaschine", "waschmaschine", "trockner",
+    "kühlschrank", "kuhlschrank", "gefrierschrank", "backofen",
+    "lave vaisselle", "lave linge", "sèche linge", "seche linge", "congélateur", "congelateur",
+    "lavastoviglie", "lavatrice", "lavavajillas", "lavadora", "secadora"
+)
+
+// Short words that also occur inside unrelated words ("oven" in Dutch "boven", upstairs), so they
+// only count as whole words.
+private val APPLIANCE_WORDS = listOf("oven", "washer", "dryer", "fridge", "droger", "frigo")
+
+internal fun HAEntity.isApplianceDoor(): Boolean {
+    val text = securityNameText()
+    return APPLIANCE_SUBSTRINGS.any { it in text } || APPLIANCE_WORDS.any { " $it " in text }
+}
+
+private val OPEN_WINDOW_DETECTION_PHRASES = listOf(
+    "open window", "openwindow", "window detection", "window open detection", "window open detected",
+    "open raam", "raam open detectie", "fenster offen erkennung", "fensteroffenerkennung", "offenes fenster",
+    "fenêtre ouverte", "fenetre ouverte", "finestra aperta", "ventana abierta"
+)
+
+internal fun HAEntity.isOpenWindowDetection(): Boolean {
+    val text = securityNameText()
+    return OPEN_WINDOW_DETECTION_PHRASES.any { it in text }
+}
+
+private val CHILD_LOCK_PHRASES = listOf(
+    "child lock", "childlock", "child safety", "child protection", "kinderslot", "kinderbeveiliging",
+    "kindersicherung", "kindersperre", "sécurité enfant", "securite enfant", "verrouillage enfant",
+    "blocco bambini", "bloqueo infantil"
+)
+
+internal fun HAEntity.isChildLock(): Boolean {
+    val text = securityNameText()
+    return CHILD_LOCK_PHRASES.any { it in text }
 }
 
 internal fun HAEntity.isAutoSecurityEntityFor(groupKey: String): Boolean =

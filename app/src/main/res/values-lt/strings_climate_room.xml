@@ -34,6 +34,17 @@
         <item>Siuntų palaikymas atitinka visas 95 dabartines operatoriaus integracijas, įskaitant „Express One“ ir „Overseas Express“, su rankiniu DPD stebėjimu.</item>
         <item>Jei įmanoma, siuntinio turinys rodomas kaip pavadinimas. Redaguokite juos iš išsamios siuntinio informacijos, kai integracija atskleidžia update_contents; išvalykite lauką, kad atkurtumėte įprastą pavadinimą.</item>
         <item>Siuntų duomenys atnaujinami jų neatidarant iš naujo ir išsaugomi siuntėjo bei pristatymo duomenys. Skirtingų vežėjų siuntos su tuo pačiu sekimo numeriu nebepainiojamos.</item>
+        <item>Pridėjus valdiklį, programa namuose, kuriuose yra daug jutiklių, nebeužšaldoma.</item>
+        <item>Puslapyje Sauga rodomos prietaisų durys, atidarytų langų aptikimas ir užraktai nuo vaikų po savo antraštėmis, todėl skiltyse Durys, Langai ir Spynos pateikiamos tik tikrosios. Iš naujo importuokite saugos puslapį, kad surūšiuotumėte esamus objektus.</item>
+        <item>Puslapyje Klimatas importuojami tik kambario ir lauko rodmenys, o kompiuterio, telefono ir prietaisų temperatūros nėra.</item>
+        <item>Nustatymai › Tema turi atskirą įjungtų mygtukų spalvą. Pasirinkite „Soft“ arba bet kokią spalvą, jei temos spalva per stipri.</item>
+        <item>Administratoriai gali vienu bakstelėjimu įtraukti jutiklius iš saugos puslapio į įvykių laiko juostą ir po to vis tiek redaguoti sąrašą.</item>
+        <item>Braukite naršymo juosta, kad pereitumėte į kitą arba ankstesnį skirtuką.</item>
+        <item>Pranešimų skydelis nebejuda aukštyn, kai išvalysite visus pranešimus.</item>
+        <item>Nustatymai › Pranešimai leidžia pasirinkti, kiek laiko pranešimai bus rodomi skydelyje – nuo 12 valandų iki 30 dienų arba tol, kol juos ištrinsite.</item>
+        <item>Pranešimų mygtukai skydelyje yra centre, o juos naudojant taip pat išvalomas pranešimas iš „Android“ pranešimų skydelio.</item>
+        <item>Įvykiai gali būti rodomi pirmiausia arba sugrupuoti pagal tipą, o naujausias tipas yra viršuje.</item>
+        <item>Populiariausi vartotojai energijos puslapyje nepalieka įrenginių, naudojančių mažiau nei 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

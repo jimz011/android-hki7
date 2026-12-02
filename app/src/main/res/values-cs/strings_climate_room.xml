@@ -34,6 +34,17 @@
         <item>Podpora balíků odpovídá všem 95 aktuálním integracím přepravců, včetně Express One a Overseas Express, s ručním sledováním pro DPD.</item>
         <item>Obsah balíku se zobrazí jako název, pokud je k dispozici. Upravte je z podrobností parcely, když integrace odhalí update_contents; vymazáním pole obnovíte normální název.</item>
         <item>Údaje o balíku se aktualizují, aniž by je znovu otevíraly, a ponechte si údaje o odesílateli a doručení. Zásilky od různých dopravců se stejným sledovacím číslem se již nesměšují.</item>
+        <item>Přidání widgetu již nezamrzá aplikace v domácnostech s mnoha senzory.</item>
+        <item>Stránka Zabezpečení zobrazuje dveře spotřebiče, detekci otevřených oken a dětské pojistky pod vlastními nadpisy, takže Dveře, okna a zámky uvádí pouze ty skutečné. Znovu naimportujte stránku Zabezpečení, abyste seřadili existující entity.</item>
+        <item>Stránka Klima importuje pouze údaje z místnosti a venkovní hodnoty a vynechává teploty počítače, telefonu a spotřebiče.</item>
+        <item>Nastavení › Motiv má samostatnou barvu pro tlačítka, která jsou zapnutá. Pokud je barva motivu příliš silná, zvolte Měkká nebo libovolnou barvu.</item>
+        <item>Správci mohou jedním klepnutím přidat senzory ze stránky Zabezpečení na časovou osu událostí a poté seznam stále upravovat.</item>
+        <item>Přejetím navigační lišty přejděte na další nebo předchozí kartu.</item>
+        <item>Když vymažete všechna oznámení, panel oznámení se již neposune nahoru.</item>
+        <item>Nastavení › Oznámení vám umožňuje zvolit, jak dlouho zůstanou oznámení na panelu, od 12 hodin do 30 dnů nebo dokud je nesmažete.</item>
+        <item>Tlačítka oznámení na panelu jsou vystředěná a jejich použití také vymaže toto oznámení z panelu oznámení systému Android.</item>
+        <item>Události lze zobrazit jako první nebo seskupit podle typu, přičemž nejnovější typ je nahoře.</item>
+        <item>Nejlepší spotřebitelé na stránce Energie vynechávají zařízení spotřebovávající méně než 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

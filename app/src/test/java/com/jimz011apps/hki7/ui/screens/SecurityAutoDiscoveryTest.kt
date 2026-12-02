@@ -12,7 +12,8 @@ class SecurityAutoDiscoveryTest {
     @Test
     fun `auto import includes every security group`() {
         val expected = setOf(
-            "doors", "windows", "openings", "garage_doors", "covers", "locks",
+            "doors", "appliance_doors", "windows", "window_detection", "openings", "garage_doors",
+            "covers", "locks", "child_locks",
             "motion", "presence", "fire", "smoke", "gas", "co2", "moisture",
             "sound", "light", "alarms", "cameras"
         )

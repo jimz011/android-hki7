@@ -662,13 +662,34 @@ internal fun carrierKey(text: String): String = when {
 
 /** Last-resort match on any known carrier's display name or domain as whole words, longest first so
  *  "Amazon Shipping" wins over "Amazon". Whole words keep "UPS" out of "groups". */
-private fun carrierByWholeName(text: String): String? = PARCEL_CARRIERS.entries
-    .filter { it.key != "parcel_aggregator" }
-    .flatMap { (domain, name) -> listOf(name to domain, domain.replace('_', ' ') to domain) }
-    .sortedByDescending { it.first.length }
-    .firstOrNull { (needle, _) ->
-        Regex("(?<![\\p{L}\\p{N}])${Regex.escape(needle)}(?![\\p{L}\\p{N}])", RegexOption.IGNORE_CASE).containsMatchIn(text)
-    }?.second
+private fun carrierByWholeName(text: String): String? {
+    // Most texts name no carrier at all (the widget picker runs this over every sensor), so one
+    // combined pattern rejects them in a single pass before the ordered per-carrier check.
+    if (!CARRIER_ANY_NAME.containsMatchIn(text)) return null
+    return CARRIER_NAME_MATCHERS.firstOrNull { (pattern, _) -> pattern.containsMatchIn(text) }?.second
+}
+
+private fun wholeWordPattern(alternatives: String) =
+    "(?<![\\p{L}\\p{N}])(?:$alternatives)(?![\\p{L}\\p{N}])"
+
+/** Every carrier's display name and domain, longest first, compiled once. Built per call this was
+ *  ~190 regex compilations per text, which froze the widget picker on a home with many sensors. */
+private val CARRIER_NAME_MATCHERS: List<Pair<Regex, String>> by lazy {
+    PARCEL_CARRIERS.entries
+        .filter { it.key != "parcel_aggregator" }
+        .flatMap { (domain, name) -> listOf(name to domain, domain.replace('_', ' ') to domain) }
+        .sortedByDescending { it.first.length }
+        .map { (needle, domain) -> Regex(wholeWordPattern(Regex.escape(needle)), RegexOption.IGNORE_CASE) to domain }
+}
+
+private val CARRIER_ANY_NAME: Regex by lazy {
+    val needles = PARCEL_CARRIERS.entries
+        .filter { it.key != "parcel_aggregator" }
+        .flatMap { (domain, name) -> listOf(name, domain.replace('_', ' ')) }
+        .distinct()
+        .sortedByDescending { it.length }
+    Regex(wholeWordPattern(needles.joinToString("|") { Regex.escape(it) }), RegexOption.IGNORE_CASE)
+}
 
 private fun carrierName(domain: String) = PARCEL_CARRIERS[domain] ?: "Carrier"
 

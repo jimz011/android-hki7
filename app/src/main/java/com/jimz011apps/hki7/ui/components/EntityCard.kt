@@ -338,7 +338,8 @@ fun EntityCard(
     )
     val isClimateNotOff = domain == "climate" && entity.state.lowercase() != "off"
     val lightColor = lightStateColor(entity)
-    val primary = MaterialTheme.colorScheme.primary
+    // Fill of a button that is on: the theme colour, or the separate Active buttons colour.
+    val primary = appColors.activeButton
     val activeContent = primary.maxContrastForeground()
     val primaryContent = primary.maxContrastForeground()
     val unavailableStateColor = if (primary.isRedShade()) primary else Color(0xFFEF5350)

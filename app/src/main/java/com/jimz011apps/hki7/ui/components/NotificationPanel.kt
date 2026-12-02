@@ -23,6 +23,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Send
+import androidx.compose.material.icons.automirrored.filled.Sort
 import androidx.compose.material.icons.filled.Archive
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Delete
@@ -318,8 +319,12 @@ private fun NotificationActionButtons(
     var replyText by remember(notification.id) { mutableStateOf("") }
     val spent = notification.firedAction != null
 
-    Column(modifier) {
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+    Column(modifier.fillMaxWidth()) {
+        // Centred, like the buttons under an Android notification.
+        FlowRow(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(4.dp, Alignment.CenterHorizontally)
+        ) {
             notification.actions.forEach { action ->
                 val fired = notification.firedAction == action.action
                 TextButton(
@@ -496,7 +501,13 @@ fun NotificationPanel(viewModel: MainViewModel, isVisible: Boolean = true) {
     ) {
         // ── header ──────────────────────────────────────────────────────────
         Row(
-            modifier = Modifier.fillMaxWidth().padding(top = 12.dp, bottom = 6.dp),
+            // The action buttons come and go (nothing to clear, nothing unread), and they are
+            // taller than the title. Reserving their height keeps the search field and list from
+            // jumping up when the last notification is cleared.
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(top = 12.dp, bottom = 6.dp)
+                .heightIn(min = 48.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
@@ -706,6 +717,27 @@ private fun EventsTab(
         modifier = Modifier.fillMaxWidth().padding(vertical = 6.dp)
     )
 
+    val sortMode by viewModel.prefs.eventsSort.collectAsState(initial = "latest")
+    val sortScope = rememberCoroutineScope()
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(bottom = 6.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Icon(Icons.AutoMirrored.Filled.Sort, contentDescription = stringResource(R.string.events_sort), tint = appColors.onMuted, modifier = Modifier.size(18.dp))
+        listOf(
+            "latest" to stringResource(R.string.events_sort_latest),
+            "type" to stringResource(R.string.events_sort_type)
+        ).forEach { (mode, label) ->
+            FilterChip(
+                selected = sortMode == mode,
+                onClick = { sortScope.launch { viewModel.prefs.saveEventsSort(mode) } },
+                label = { Text(label) },
+                shape = RoundedCornerShape(12.dp)
+            )
+        }
+    }
+
     if (categories.size > 1) {
         Row(
             modifier = Modifier
@@ -804,6 +836,31 @@ private fun EventsTab(
     // day label can't call stringResource from inside it.
     val todayLabel = stringResource(R.string.events_today)
     val yesterdayLabel = stringResource(R.string.events_yesterday)
+
+    if (sortMode == "type") {
+        // One heading per kind of event, the kind with the most recent event first. The timeline
+        // is already newest first, so each group keeps that order without re-sorting.
+        val groups = visible
+            .groupBy { eventCategoryKey(it, entitiesById[it.entityId]) }
+            .entries
+            .sortedByDescending { group -> group.value.maxOf { it.timestamp } }
+        val groupLabels = groups.associate { it.key to eventCategoryLabel(it.key) }
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(top = 4.dp, bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            groups.forEach { (key, groupEvents) ->
+                item(key = "type_$key") { SectionLabel(groupLabels[key] ?: key) }
+                groupEvents.forEachIndexed { index, event ->
+                    item(key = "type_${key}_${event.entityId}_${event.timestamp}_$index") {
+                        EventRow(event = event, name = nameFor(event), entity = entitiesById[event.entityId])
+                    }
+                }
+            }
+        }
+        return
+    }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
@@ -1007,7 +1064,7 @@ private fun NotificationRow(
                         viewModel = viewModel,
                         accentColor = MaterialTheme.colorScheme.primary,
                         inlineReply = true,
-                        modifier = Modifier.padding(top = 2.dp).offset(x = (-10).dp)
+                        modifier = Modifier.padding(top = 2.dp)
                     )
                 }
                 if (!notification.read) {

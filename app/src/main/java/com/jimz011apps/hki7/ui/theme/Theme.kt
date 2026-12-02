@@ -24,6 +24,7 @@ import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
@@ -99,7 +100,11 @@ data class HKIAppColors(
     val subtleSurface: Color,
     val headerFallbackStart: Color,
     val headerFallbackEnd: Color,
-    val accent: Color
+    val accent: Color,
+    /** Fill of dashboard buttons that are on. The theme colour unless the user picked another one
+     *  under Settings › Theme › Active buttons, because a strong theme colour can be harsh on a
+     *  screen full of lit buttons. */
+    val activeButton: Color = accent
 )
 
 val LocalHKIAppColors = staticCompositionLocalOf {
@@ -123,6 +128,7 @@ fun HKI7Theme(
     themeMode: String = "system",
     systemLightThemeColor: String = "auto",
     systemDarkThemeColor: String = "auto",
+    activeButtonColor: String = "theme",
     fontScale: Float = 1f,
     fontWeightAdjust: Int = 0,
     fontFamily: String = "default",
@@ -148,7 +154,9 @@ fun HKI7Theme(
         effectiveDarkTheme -> DarkColorScheme
         else -> LightColorScheme
     }
-    val appColors = appColors(colorScheme, effectiveDarkTheme)
+    val appColors = appColors(colorScheme, effectiveDarkTheme).let {
+        it.copy(activeButton = activeButtonColor(activeButtonColor, it.accent, it.elevated, effectiveDarkTheme))
+    }
     val systemBarColor = appColors.background
     val useDarkSystemBarIcons = systemBarColor.luminance() > 0.5f
     val view = LocalView.current
@@ -271,6 +279,18 @@ private fun appScheme(primary: Color, darkTheme: Boolean) = if (darkTheme) {
         onBackground = Color(0xFF1C1B1F),
         secondaryContainer = primary.copy(alpha = 0.16f)
     )
+}
+
+/** Resolves the Active buttons setting. "soft" mixes the theme colour with the card surface, so
+ *  lit buttons keep the theme's hue without its full strength. */
+private fun activeButtonColor(setting: String, themeColor: Color, surface: Color, darkTheme: Boolean): Color = when {
+    setting == "soft" -> lerp(themeColor, surface, if (darkTheme) 0.45f else 0.35f)
+    setting.startsWith("custom:", ignoreCase = true) -> parseThemeColor(setting.substringAfter("custom:")) ?: themeColor
+    setting == "rose" -> Color(0xFF9B5353)
+    setting == "green" -> Color(0xFF4CAF50)
+    setting == "blue" -> Color(0xFF1E90FF)
+    setting == "amber" -> Color(0xFFFFB300)
+    else -> themeColor
 }
 
 private fun readableOn(color: Color): Color = if (color.luminance() < 0.45f) Color.White else Color(0xFF111111)

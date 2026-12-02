@@ -15,6 +15,17 @@ Camera refresh, cover and light-slider reliability, and current parcel integrati
 - Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.
 - Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.
 - Parcel details refresh without reopening. Canonical sender and delivery information is preserved, and equal tracking numbers from different carriers remain separate.
+- Opening the widget picker no longer freezes on large installs. The parcel-integration check compiled about 190 regexes per sensor on every state update; the carrier patterns are now compiled once and the check only reruns when sensor names change.
+- Security import splits three new groups out of existing ones: Appliance doors (dishwasher, washing machine, fridge and other appliance door sensors) out of Doors and Openings, Open window detection (tado and other thermostats) out of Windows, and Child locks (locks and switches) out of Locks. Re-importing moves previously imported entities into their new group.
+- Climate import skips sensors from device-only integrations (mobile_app, system monitors, NAS, routers, cars, chargers, appliances) and readings whose name marks them as a machine (CPU, ESP board, fridge, boiler flow, battery and similar), for every climate group rather than temperature only.
+- Settings › Theme › Active buttons sets the fill of dashboard buttons that are on separately from the theme colour: theme colour, Soft (the theme colour mixed with the card surface), a preset or a custom colour.
+- Settings › Family Sharing › Events can add every non-camera sensor shown on the Security page to the household event roster in one tap. The roster stays editable.
+- A horizontal swipe on the navigation bar moves one tab forward or back among the visible tabs. On a room it moves from Rooms, never to the next room.
+- The notification panel header keeps its height when its action buttons disappear, so clearing all notifications no longer shifts the panel up.
+- Settings › Notifications › Keep notifications for replaces the fixed 48-hour retention: 12 hours, 24 hours, 48 hours (default), 7 days, 30 days, or until deleted. The 200-entry cap still applies, and archived notifications are not removed by age.
+- Notification action buttons are centred in the panel and the banner. Firing one from the panel cancels the matching system notification; untagged notifications now use an id derived from their history entry so it can be found again, and a tagged one is only cancelled while it is the newest with that tag.
+- The Events tab can sort latest first (one list) or by type (a heading per category, ordered by its most recent event). The choice is remembered.
+- Energy › Top consumers hides devices drawing less than 5 W.
 
 ## 1.3.2
 

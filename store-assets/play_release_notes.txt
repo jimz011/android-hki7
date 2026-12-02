@@ -1,10 +1,12 @@
 NEW
 • Parcels show their contents as the title, and you can edit them
-• Support for all 95 parcel carriers, including Express One and Overseas Express
-• Manual parcel tracking for DPD
+• All 95 parcel carriers, plus manual DPD tracking
+• Security: own headings for appliance doors, open window detection and child locks
+• Separate colour for active buttons
+• Swipe the navigation bar to switch tabs
 
 FIXED
-• Camera snapshots and robot vacuum maps no longer stop loading after a while
-• Sliders for blinds, shutters and other covers keep responding after each change
-• The light colour wheel and sliders no longer jump while you drag them
-• Parcel details update without reopening them
+• Adding a widget no longer freezes the app
+• Camera snapshots and vacuum maps keep loading
+• Cover and light sliders no longer jump
+• Climate skips CPU, phone and appliance temperatures

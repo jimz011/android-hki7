@@ -3927,6 +3927,17 @@
         <item>包裹支持与所有 95 个当前承运商集成相匹配，包括 Express One 和 Overseas Express，并具有 DPD 手动跟踪功能。</item>
         <item>地块内容在可用时显示为标题。当集成公开 update_contents 时，从地块详细信息中编辑它们；清除该字段以恢复正常标题。</item>
         <item>包裹详细信息无需重新打开即可更新，并保留发件人和投递详细信息。来自不同承运商且具有相同追踪号码的包裹不再混淆。</item>
+        <item>添加小部件不再会冻结具有许多传感器的家庭中的应用程序。</item>
+        <item>“安全”页面在各自的标题下显示设备门、开窗检测和儿童锁，因此“门、窗和锁”仅列出真实的内容。重新导入安全页面以对现有实体进行排序。</item>
+        <item>“气候”页面仅导入室内和室外读数，而忽略了计算机、电话和电器温度。</item>
+        <item>设置 › 主题对于打开的按钮有单独的颜色。如果主题颜色太浓，请选择“柔和”或任何颜色。</item>
+        <item>管理员可以一键将传感器从安全页面添加到事件时间线，然后仍然可以编辑列表。</item>
+        <item>滑动导航栏即可转到下一个或上一个选项卡。</item>
+        <item>当您清除所有通知时，通知面板不再向上移动。</item>
+        <item>设置 › 通知可让您选择通知在面板中保留的时间（从 12 小时到 30 天）或直到您将其删除为止。</item>
+        <item>面板中的通知按钮居中，使用该按钮还会从 Android 通知栏清除该通知。</item>
+        <item>事件可以先显示最新的事件，也可以按类型分组，最新的类型位于顶部。</item>
+        <item>能源页面上的顶级消费者忽略了功耗低于 5 W 的设备。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">
@@ -4253,4 +4264,25 @@
     <string name="parcel_edit_contents">编辑包裹内容</string>
     <string name="parcel_status_problem">发货问题</string>
     <string name="parcel_status_returning">返回发件人</string>
+    <string name="security_group_appliance_doors">电器门</string>
+    <string name="security_group_appliance_doors_subtitle">洗碗机、洗衣机和其他电器门</string>
+    <string name="security_group_child_locks">儿童锁</string>
+    <string name="security_group_child_locks_subtitle">电器和设备上的儿童锁</string>
+    <string name="security_group_window_detection">开窗检测</string>
+    <string name="security_group_window_detection_subtitle">检测窗户打开的恒温器</string>
+    <string name="settings_active_buttons">活动按钮</string>
+    <string name="settings_active_buttons_soft">柔软的</string>
+    <string name="settings_active_buttons_subtitle">已打开按钮的颜色。如果主题颜色太浓，请选择“柔和”或其他颜色。</string>
+    <string name="settings_active_buttons_theme">主题色</string>
+    <string name="settings_events_add_security">从安全页面添加传感器</string>
+    <string name="settings_events_add_security_description">添加“安全”页面上显示的门、窗、运动和其他传感器，无需摄像头。之后您仍然可以编辑该列表。</string>
+    <string name="settings_events_security_nothing_new">安全页面上的所有内容都已在列表中。</string>
+    <string name="events_sort">对事件进行排序</string>
+    <string name="events_sort_latest">最新优先</string>
+    <string name="events_sort_type">按类型</string>
+    <string name="settings_notification_retention">保留通知</string>
+    <string name="settings_notification_retention_days">%1$d 天</string>
+    <string name="settings_notification_retention_forever">直到我删除它们</string>
+    <string name="settings_notification_retention_hours">%1$d 小时</string>
+    <string name="settings_notification_retention_subtitle">较旧的通知会自动从通知面板中删除，最多保留 200 条。存档的通知不会按时间删除。</string>
 </resources>

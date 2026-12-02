@@ -17,6 +17,17 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.PointerInputScope
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.util.VelocityTracker
+import androidx.compose.ui.input.pointer.util.addPointerInputChange
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
+import kotlin.math.abs
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -51,6 +62,11 @@ fun HKIBottomBar(
      *  never sits off-screen — and its neighbours stay visible as a hint that there is more to reach.
      *  Null (or non-scrollable mode) leaves the scroll position alone. */
     selectedIndex: Int? = null,
+    /** Called with forward = true for a swipe to the next tab (leftwards, or rightwards in a
+     *  right-to-left layout) and false for the previous one. When set, a horizontal drag on the bar
+     *  always moves one tab instead of scrolling the bar, which keeps the selected tab centred by
+     *  itself. Null keeps the bar's own scrolling. */
+    onSwipe: ((forward: Boolean) -> Unit)? = null,
     content: @Composable RowScope.() -> Unit
 ) {
     val appColors = LocalHKIAppColors.current
@@ -59,6 +75,8 @@ fun HKIBottomBar(
     val scrollState = rememberScrollState()
     val density = LocalDensity.current
     var viewportWidthPx by remember { mutableIntStateOf(0) }
+    val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val currentOnSwipe by rememberUpdatedState(onSwipe)
 
     // Tabs are fixed-width in scrollable mode, so the target offset is arithmetic — no per-item
     // onGloballyPositioned bookkeeping needed. maxValue is a key because the row is measured after
@@ -90,6 +108,11 @@ fun HKIBottomBar(
                         .border(1.dp, appColors.onMuted.copy(alpha = 0.10f), barShape)
                 } else Modifier
             )
+            .then(
+                if (onSwipe != null) {
+                    Modifier.pointerInput(rtl) { detectBarSwipes(rtl) { forward -> currentOnSwipe?.invoke(forward) } }
+                } else Modifier
+            )
     ) {
         // weight()-based equal-width tabs can't live in a scrollable Row (unbounded width),
         // so scrollable mode uses fixed-width tabs with spacing instead of SpaceEvenly.
@@ -98,7 +121,9 @@ fun HKIBottomBar(
                 Modifier
                     .fillMaxHeight()
                     .onSizeChanged { viewportWidthPx = it.width }
-                    .horizontalScroll(scrollState)
+                    // With swipe navigation the bar follows the selected tab on its own; letting
+                    // the finger scroll it as well would make one drag do two things.
+                    .horizontalScroll(scrollState, enabled = onSwipe == null)
                     .padding(horizontal = TabRowPadding)
             } else {
                 Modifier.fillMaxSize()
@@ -127,3 +152,52 @@ fun HKIBottomBar(
     }
 }
 
+
+/**
+ * Turns a horizontal drag anywhere on the bar into one step to the neighbouring tab.
+ *
+ * Runs on the Initial pass so it sees the drag before the tabs do, and consumes it once it is
+ * clearly horizontal: otherwise the tab under the finger would still take the lift as a tap and
+ * jump there instead. Vertical drags are left alone for the media-bar reveal gesture above.
+ */
+private suspend fun PointerInputScope.detectBarSwipes(rtl: Boolean, onSwipe: (forward: Boolean) -> Unit) {
+    val slop = viewConfiguration.touchSlop
+    val commitPx = 40.dp.toPx()
+    val flingDistancePx = 12.dp.toPx()
+    val flingVelocityPx = 500.dp.toPx()
+    awaitEachGesture {
+        val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+        val tracker = VelocityTracker()
+        tracker.addPointerInputChange(down)
+        var totalX = 0f
+        var totalY = 0f
+        var dragging = false
+        while (true) {
+            val event = awaitPointerEvent(PointerEventPass.Initial)
+            val change = event.changes.firstOrNull { it.id == down.id } ?: break
+            if (!change.pressed) {
+                if (dragging) {
+                    change.consume()
+                    val velocityX = tracker.calculateVelocity().x
+                    val leftwards = totalX < 0f
+                    val flung = abs(totalX) >= flingDistancePx && abs(velocityX) >= flingVelocityPx &&
+                        (velocityX < 0f) == leftwards
+                    if (abs(totalX) >= commitPx || flung) onSwipe(leftwards != rtl)
+                }
+                break
+            }
+            val delta = change.position - change.previousPosition
+            totalX += delta.x
+            totalY += delta.y
+            tracker.addPointerInputChange(change)
+            if (!dragging) {
+                if (abs(totalX) > slop && abs(totalX) > abs(totalY)) {
+                    dragging = true
+                } else if (abs(totalY) > slop) {
+                    break
+                }
+            }
+            if (dragging) change.consume()
+        }
+    }
+}

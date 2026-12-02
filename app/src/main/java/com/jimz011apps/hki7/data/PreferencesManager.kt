@@ -145,6 +145,7 @@ private data class HKIUiBackup(
     val themeMode: String = "system",
     val systemLightThemeColor: String = "auto",
     val systemDarkThemeColor: String = "auto",
+    val activeButtonColor: String = "theme",
     val fontScale: Float = 1f,
     val fontWeightAdjust: Int = 0,
     val fontFamily: String = "default",
@@ -178,6 +179,9 @@ private data class HKIUiBackup(
     val screensaverSettings: ScreensaverStore? = null,
     val devicePanelSettings: DevicePanelStore? = null,
 )
+
+/** The notification panel's retention before 1.3.3 made it a setting. */
+const val DEFAULT_NOTIFICATION_RETENTION_HOURS = 48
 
 class PreferencesManager(
     private val context: Context,
@@ -223,6 +227,7 @@ class PreferencesManager(
     private val themeModeKey = stringPreferencesKey("theme_mode")
     private val systemLightThemeColorKey = stringPreferencesKey("system_light_theme_color")
     private val systemDarkThemeColorKey = stringPreferencesKey("system_dark_theme_color")
+    private val activeButtonColorKey = stringPreferencesKey("active_button_color")
     private val forceHighRefreshRateKey = booleanPreferencesKey("force_high_refresh_rate")
     private val fontScaleKey = floatPreferencesKey("font_scale")
     private val fontWeightAdjustKey = intPreferencesKey("font_weight_adjust")
@@ -239,6 +244,8 @@ class PreferencesManager(
     private val weatherAnimateWidgetKey = booleanPreferencesKey("weather_animate_widget")
     private val iconEffectDefaultsKey = stringPreferencesKey("icon_effect_defaults")
     private val itemCornerRadiusKey = intPreferencesKey("item_corner_radius")
+    private val notificationRetentionHoursKey = intPreferencesKey("notification_retention_hours")
+    private val eventsSortKey = stringPreferencesKey("events_sort")
     private val mobileAppWebhookIdKey = stringPreferencesKey("mobile_app_webhook_id")
     private val mobileAppCloudhookUrlKey = stringPreferencesKey("mobile_app_cloudhook_url")
     private val mobileAppRegisteredUrlKey = stringPreferencesKey("mobile_app_registered_url")
@@ -613,6 +620,8 @@ class PreferencesManager(
     val themeMode: Flow<String> = context.dataStore.data.map { it[themeModeKey] ?: "system" }
     val systemLightThemeColor: Flow<String> = context.dataStore.data.map { it[systemLightThemeColorKey] ?: "auto" }
     val systemDarkThemeColor: Flow<String> = context.dataStore.data.map { it[systemDarkThemeColorKey] ?: "auto" }
+    /** Fill of buttons that are on: "theme" follows the theme colour, "soft" tones it down, or a preset / custom:#hex. */
+    val activeButtonColor: Flow<String> = context.dataStore.data.map { it[activeButtonColorKey] ?: "theme" }
     // When true, lock the window to the panel's highest mode regardless of the system peak-rate setting.
     val forceHighRefreshRate: Flow<Boolean> = context.dataStore.data.map { it[forceHighRefreshRateKey] ?: false }
 
@@ -643,6 +652,11 @@ class PreferencesManager(
         decodeBackup(it[iconEffectDefaultsKey], emptyMap())
     }
     val itemCornerRadius: Flow<Int> = context.dataStore.data.map { it[itemCornerRadiusKey] ?: 20 }
+    /** How long notifications stay in the in-app panel before they are pruned, in hours. 0 keeps
+     *  them until the history cap pushes them out. Archived notifications are never pruned. */
+    val notificationRetentionHours: Flow<Int> = context.dataStore.data.map {
+        it[notificationRetentionHoursKey] ?: DEFAULT_NOTIFICATION_RETENTION_HOURS
+    }
 
     // mobile_app integration registration (persistent device_tracker + sensors via webhook).
     val mobileAppWebhookId: Flow<String?> = scopedFlow(mobileAppWebhookIdKey) { it.mobileAppWebhookId }
@@ -1178,6 +1192,7 @@ class PreferencesManager(
             themeMode = p[themeModeKey] ?: "system",
             systemLightThemeColor = p[systemLightThemeColorKey] ?: "auto",
             systemDarkThemeColor = p[systemDarkThemeColorKey] ?: "auto",
+            activeButtonColor = p[activeButtonColorKey] ?: "theme",
             fontScale = p[fontScaleKey] ?: 1f,
             fontWeightAdjust = p[fontWeightAdjustKey] ?: 0,
             fontFamily = p[fontFamilyKey] ?: "default",
@@ -1231,6 +1246,7 @@ class PreferencesManager(
             p[themeModeKey] = backup.themeMode
             p[systemLightThemeColorKey] = backup.systemLightThemeColor
             p[systemDarkThemeColorKey] = backup.systemDarkThemeColor
+            p[activeButtonColorKey] = backup.activeButtonColor
             p[fontScaleKey] = backup.fontScale
             p[fontWeightAdjustKey] = backup.fontWeightAdjust
             p[fontFamilyKey] = backup.fontFamily
@@ -1786,7 +1802,7 @@ class PreferencesManager(
             areaOrderKey, savedAreasKey, savedFloorsKey, areaStacksKey, areaConfigsKey, pageConfigsKey,
             customPagesKey, customPopupsKey, navBarOrderKey, navBarHiddenKey,
             mediaPlayerNamesKey, mediaPlayerBarHiddenKey,
-            themeColorKey, themeModeKey, systemLightThemeColorKey, systemDarkThemeColorKey,
+            themeColorKey, themeModeKey, systemLightThemeColorKey, systemDarkThemeColorKey, activeButtonColorKey,
             fontScaleKey, fontWeightAdjustKey, fontFamilyKey, iconPackKey, iconEffectDefaultsKey,
             itemCornerRadiusKey, weatherEntityIdKey, weatherDisplayKey, headerLeftDisplayKey,
             headerVisibleKey, weatherCardWidthsKey, alarmEntityKey, headerLeftAlarmEntityKey,
@@ -1859,6 +1875,12 @@ class PreferencesManager(
             current[group] = effectId
             p[iconEffectDefaultsKey] = appJson.encodeToString(current)
         }
+    }
+    /** Events tab order: "latest" (one list, newest first) or "type" (a heading per kind). */
+    val eventsSort: Flow<String> = context.dataStore.data.map { it[eventsSortKey] ?: "latest" }
+    suspend fun saveEventsSort(mode: String) { context.dataStore.edit { it[eventsSortKey] = mode } }
+    suspend fun saveNotificationRetentionHours(hours: Int) {
+        context.dataStore.edit { it[notificationRetentionHoursKey] = hours.coerceAtLeast(0) }
     }
     suspend fun saveItemCornerRadius(radius: Int) { context.dataStore.edit { it[itemCornerRadiusKey] = radius.coerceIn(0, 48) } }
 
@@ -2086,6 +2108,7 @@ class PreferencesManager(
     suspend fun saveThemeMode(mode: String) { context.dataStore.edit { it[themeModeKey] = mode } }
     suspend fun saveSystemLightThemeColor(theme: String) { context.dataStore.edit { it[systemLightThemeColorKey] = theme } }
     suspend fun saveSystemDarkThemeColor(theme: String) { context.dataStore.edit { it[systemDarkThemeColorKey] = theme } }
+    suspend fun saveActiveButtonColor(color: String) { context.dataStore.edit { it[activeButtonColorKey] = color } }
 
     suspend fun clearDashboardConfig(keepMode: Boolean = true) {
         context.dataStore.edit { preferences ->

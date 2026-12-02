@@ -583,8 +583,19 @@
         <item>Panjurlar, panjurlar ve diğer kapaklar için kaydırıcılar her değişiklikten sonra yanıt vermeye devam eder ve onları sürüklerken artık geri atlamaz.</item>
         <item>Işıkların renk tekerleği güvenilir bir şekilde yanıt verir ve parlaklık, renk sıcaklığı ve renk kaydırıcıları artık sürüklerken atlama yapmaz.</item>
         <item>Paket desteği, DPD için manuel izlemeyle Express One ve Overseas Express dahil olmak üzere mevcut 95 taşıyıcı entegrasyonunun tamamıyla eşleşir.</item>
-        <item>Paket içeriği mevcut olduğunda başlık olarak görünür. Entegrasyon update_contents\'i ortaya çıkardığında bunları paket ayrıntılarından düzenleyin; Normal başlığı geri yüklemek için alanı temizleyin.</item>
+        <item>Paket içeriği mevcut olduğunda başlık olarak görünür. Entegrasyon update_contents\\\\\\\'i ortaya çıkardığında bunları paket ayrıntılarından düzenleyin; Normal başlığı geri yüklemek için alanı temizleyin.</item>
         <item>Paket ayrıntıları, yeniden açılmadan güncellenir ve gönderen ve teslimat ayrıntıları korunur. Aynı takip numarasına sahip farklı taşıyıcılardan gelen paketler artık karıştırılmıyor.</item>
+        <item>Widget eklemek artık çok sayıda sensörün bulunduğu evlerde uygulamayı dondurmuyor.</item>
+        <item>Güvenlik sayfası cihaz kapılarını, açık pencere algılamayı ve çocuk kilitlerini kendi başlıkları altında gösterir; dolayısıyla Kapılar, Pencereler ve Kilitler yalnızca gerçek olanları listeler. Mevcut varlıkları sıralamak için Güvenlik sayfasını yeniden içe aktarın.</item>
+        <item>İklim sayfası yalnızca oda ve dış mekan okumalarını içe aktarır ve bilgisayar, telefon ve cihaz sıcaklıklarını dışarıda bırakır.</item>
+        <item>Ayarlar › Temanın açık düğmeler için ayrı bir rengi vardır. Tema rengi çok güçlüyse Yumuşak veya herhangi bir rengi seçin.</item>
+        <item>Yöneticiler, sensörleri Güvenlik sayfasından Etkinlikler zaman çizelgesine tek dokunuşla ekleyebilir ve daha sonra listeyi düzenleyebilir.</item>
+        <item>Sonraki veya önceki sekmeye gitmek için gezinme çubuğunu kaydırın.</item>
+        <item>Tüm bildirimleri temizlediğinizde bildirim paneli artık yukarı hareket etmiyor.</item>
+        <item>Ayarlar › Bildirimler, bildirimlerin panelde ne kadar süre kalacağını (12 saatten 30 güne kadar veya siz silene kadar) seçmenize olanak tanır.</item>
+        <item>Paneldeki bildirim düğmeleri ortalanmıştır ve bunlardan birinin kullanılması da bu bildirimi Android bildirim gölgesinden temizler.</item>
+        <item>Etkinlikler en son önce gösterilebilir veya en yeni tür en üstte olacak şekilde türe göre gruplandırılabilir.</item>
+        <item>Enerji sayfasındaki en çok tüketilen tüketiciler, 5 W\'tan daha az enerji kullanan cihazları hariç tutuyor.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

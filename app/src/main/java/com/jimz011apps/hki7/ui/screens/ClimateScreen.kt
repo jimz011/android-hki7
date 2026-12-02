@@ -146,9 +146,33 @@ private val weatherSensorPlatforms = setOf(
     "weatherflow", "weatherkit", "yr"
 )
 
-private val hardwareTemperatureTokens = setOf(
-    "cpu", "disk", "drive", "gpu", "hdd", "memory", "motherboard", "nvme",
-    "processor", "ram", "ssd", "storage"
+// Integrations that only report on machines: computers, NAS units, routers, phones, cars, chargers.
+private val deviceOnlySensorPlatforms = setOf(
+    "mobile_app", "systemmonitor", "glances", "synology_dsm", "qnap", "truenas", "unraid",
+    "proxmoxve", "hassio", "fritz", "unifi", "netgear", "asuswrt", "openwrt", "pi_hole",
+    "octoprint", "moonraker", "bambu_lab", "nut", "apcupsd", "tesla_fleet", "teslemetry",
+    "tessie", "bmw_connected_drive", "volvo", "renault", "kia_uvo", "hyundai", "myskoda",
+    "volkswagen_we_connect_id", "easee", "wallbox", "zaptec", "ohme", "solaredge", "enphase_envoy",
+    "growatt_server", "huawei_solar", "solax", "goodwe", "fronius", "sma", "victron",
+    "home_connect", "miele", "lg_thinq", "smartthings_appliances", "nvidia", "libre_hardware_monitor",
+    "hass_agent", "iotawatt", "esphome_internal"
+)
+
+// Words in an entity id or name that mean the reading is of a machine, not a room or outdoors.
+private val deviceSensorTokens = setOf(
+    // computers and network gear
+    "cpu", "gpu", "soc", "chip", "chipset", "disk", "drive", "hdd", "ssd",
+    "nvme", "memory", "ram", "storage", "motherboard", "mainboard", "board", "processor", "system",
+    "nas", "server", "router", "switch", "modem", "nuc", "raspberry", "rpi",
+    "esp", "esp32", "esp8266", "wifi", "zigbee", "coordinator", "ups", "printer", "nozzle",
+    "hotend", "extruder",
+    // phones, cars and batteries
+    "phone", "tablet", "watch", "battery", "accu", "car", "vehicle", "ev", "charger", "inverter",
+    // appliances and heating hardware
+    "fridge", "refrigerator", "freezer", "oven", "dishwasher", "washer", "dryer", "boiler",
+    "dhw", "flow", "return", "supply", "water", "tank", "pool", "spa", "aquarium", "heatpump",
+    "compressor", "coolant", "exhaust", "pipe", "device", "internal",
+    "koelkast", "vriezer", "wasmachine", "vaatwasser", "droger", "kühlschrank", "waschmaschine"
 )
 
 /** Automatic Climate discovery is intentionally about room conditions, not machine health or
@@ -162,17 +186,19 @@ internal fun HAEntity.isAutoClimateSensorFor(
     if (registryEntry?.entity_category == "diagnostic") return false
 
     val platform = registryEntry?.platform?.lowercase(Locale.ROOT)
-    if (platform in weatherSensorPlatforms) return false
+    if (platform in weatherSensorPlatforms || platform in deviceOnlySensorPlatforms) return false
     val normalizedId = entity_id.substringAfter('.').lowercase(Locale.ROOT)
     if (weatherSensorPlatforms.any { normalizedId == it || normalizedId.startsWith("${it}_") }) return false
 
-    if (groupKey == "temperature") {
-        val searchable = "$normalizedId ${friendlyName.orEmpty().lowercase(Locale.ROOT)}"
-        val tokens = searchable.split(Regex("[^a-z0-9]+"))
-        if (tokens.any { it in hardwareTemperatureTokens }) return false
-    }
+    // Applies to every group: a NAS reports humidity, a phone reports pressure, an ESP board reports
+    // its own temperature. Manual additions stay unrestricted.
+    val searchable = "$normalizedId ${friendlyName.orEmpty().lowercase(Locale.ROOT)}"
+    val tokens = searchable.split(CLIMATE_TOKEN_SEPARATORS)
+    if (tokens.any { it in deviceSensorTokens }) return false
     return true
 }
+
+private val CLIMATE_TOKEN_SEPARATORS = Regex("[^\\p{L}\\p{N}]+")
 
 private fun HAEntity.numericState(): Float? =
     if (state == "unavailable" || state == "unknown") null else state.toFloatOrNull()

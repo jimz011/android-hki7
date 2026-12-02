@@ -123,8 +123,14 @@
     <string name="security_reimport">Re-import</string>
     <string name="security_group_doors">Doors</string>
     <string name="security_group_doors_subtitle">Door contacts</string>
+    <string name="security_group_appliance_doors">Appliance doors</string>
+    <string name="security_group_appliance_doors_subtitle">Dishwasher, washing machine and other appliance doors</string>
     <string name="security_group_windows">Windows</string>
     <string name="security_group_windows_subtitle">Window contacts</string>
+    <string name="security_group_window_detection">Open window detection</string>
+    <string name="security_group_window_detection_subtitle">Thermostats that detect an open window</string>
+    <string name="security_group_child_locks">Child locks</string>
+    <string name="security_group_child_locks_subtitle">Child locks on appliances and devices</string>
     <string name="security_group_openings">Openings</string>
     <string name="security_group_openings_subtitle">Garage doors and other openings</string>
     <string name="security_group_garage_doors">Garage doors</string>

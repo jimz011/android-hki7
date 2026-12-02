@@ -34,6 +34,17 @@
         <item>Obsługa przesyłek pasuje do wszystkich 95 aktualnych integracji przewoźników, w tym Express One i Overseas Express, z ręcznym śledzeniem dla DPD.</item>
         <item>Zawartość przesyłki pojawia się jako tytuł, jeśli jest dostępna. Edytuj je ze szczegółów paczki, gdy integracja ujawni update_contents; wyczyść pole, aby przywrócić normalny tytuł.</item>
         <item>Dane przesyłki aktualizują się bez ponownego otwierania, zachowując dane nadawcy i dostawy. Przesyłki od różnych przewoźników z tym samym numerem przesyłki nie są już mylone.</item>
+        <item>Dodanie widżetu nie powoduje już zawieszania aplikacji w domach z wieloma czujnikami.</item>
+        <item>Strona Bezpieczeństwo pokazuje drzwi urządzeń, wykrywanie otwartego okna i zabezpieczenia przed dziećmi pod własnymi nagłówkami, więc w obszarze Drzwi, Okna i Zamki wyświetlane są tylko te prawdziwe. Zaimportuj ponownie stronę Zabezpieczenia, aby posortować istniejące elementy.</item>
+        <item>Strona Klimat importuje tylko odczyty z pomieszczenia i na zewnątrz, pomijając temperatury komputera, telefonu i innych urządzeń.</item>
+        <item>Ustawienia › Motyw ma osobny kolor dla włączonych przycisków. Wybierz opcję Miękki lub dowolny kolor, jeśli kolor motywu jest zbyt mocny.</item>
+        <item>Administratorzy mogą jednym dotknięciem dodać czujniki ze strony Zabezpieczenia do osi czasu zdarzeń, a następnie edytować listę.</item>
+        <item>Przesuń pasek nawigacyjny, aby przejść do następnej lub poprzedniej karty.</item>
+        <item>Panel powiadomień nie przesuwa się już w górę po wyczyszczeniu wszystkich powiadomień.</item>
+        <item>Ustawienia › Powiadomienia pozwalają wybrać, jak długo powiadomienia mają pozostać w panelu, od 12 godzin do 30 dni lub do momentu ich usunięcia.</item>
+        <item>Przyciski powiadomień na panelu są wyśrodkowane, a użycie jednego z nich powoduje również usunięcie tego powiadomienia z obszaru powiadomień Androida.</item>
+        <item>Zdarzenia mogą być wyświetlane jako najnowsze lub pogrupowane według typu, przy czym najnowszy typ znajduje się na górze.</item>
+        <item>Najlepsi konsumenci na stronie Energia pomijają urządzenia zużywające mniej niż 5 W.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

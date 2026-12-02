@@ -14,5 +14,16 @@
         <item>Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.</item>
         <item>Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.</item>
         <item>Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.</item>
+        <item>Adding a widget no longer freezes the app on homes with many sensors.</item>
+        <item>The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.</item>
+        <item>The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.</item>
+        <item>Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.</item>
+        <item>Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.</item>
+        <item>Swipe the navigation bar to go to the next or previous tab.</item>
+        <item>The notification panel no longer moves up when you clear all notifications.</item>
+        <item>Settings › Notifications lets you choose how long notifications stay in the panel, from 12 hours to 30 days or until you delete them.</item>
+        <item>Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.</item>
+        <item>Events can be shown latest first or grouped by type, with the most recent type at the top.</item>
+        <item>Top consumers on the Energy page leaves out devices using less than 5 W.</item>
     </string-array>
 </resources>

@@ -36,6 +36,35 @@ class ClimateEntityFilterTest {
             .isAutoClimateSensorFor("temperature"))
     }
 
+    @Test
+    fun `device and machine readings stay out of every climate group`() {
+        listOf(
+            temperature("sensor.nuc_cpu_temperature", "NUC CPU temperature"),
+            temperature("sensor.esp32_internal_temperature", "ESP32 internal temperature"),
+            temperature("sensor.fridge_temperature", "Fridge temperature"),
+            temperature("sensor.boiler_flow_temperature", "Boiler flow temperature"),
+            temperature("sensor.pixel_battery_temperature", "Pixel battery temperature"),
+        ).forEach { assertFalse(it.entity_id, it.isAutoClimateSensorFor("temperature")) }
+
+        val phonePressure = HAEntity(
+            entity_id = "sensor.pixel_pressure",
+            state = "1012",
+            attributes = buildJsonObject { put("friendly_name", "Pixel pressure"); put("device_class", "pressure") }
+        )
+        assertFalse(phonePressure.isAutoClimateSensorFor(
+            "pressure", HAEntityRegistryEntry(phonePressure.entity_id, platform = "mobile_app")
+        ))
+    }
+
+    @Test
+    fun `room and outdoor temperatures are still imported`() {
+        listOf(
+            temperature("sensor.bedroom_temperature", "Bedroom temperature"),
+            temperature("sensor.garden_temperature", "Garden temperature"),
+            temperature("sensor.woonkamer_temperatuur", "Woonkamer temperatuur"),
+        ).forEach { assertTrue(it.entity_id, it.isAutoClimateSensorFor("temperature")) }
+    }
+
     private fun temperature(entityId: String, name: String) = HAEntity(
         entity_id = entityId,
         state = "21.5",

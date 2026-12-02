@@ -34,6 +34,17 @@
         <item>A csomagtámogatás megfelel mind a 95 jelenlegi szolgáltatói integrációnak, beleértve az Express One-t és az Overseas Express-t, a DPD kézi nyomon követésével.</item>
         <item>A csomag tartalma címként jelenik meg, ha elérhető. Szerkessze őket a telek részleteiből, amikor az integráció közzéteszi az update_contents értéket; törölje a mezőt a normál cím visszaállításához.</item>
         <item>A csomagadatok újranyitás nélkül frissülnek, és megőrzik a feladó és a kézbesítés adatait. A különböző fuvarozóktól származó, azonos nyomon követési számmal rendelkező csomagok többé nem keverednek össze.</item>
+        <item>A widget hozzáadása többé nem fagyasztja le az alkalmazást a sok érzékelővel rendelkező otthonokban.</item>
+        <item>A Biztonság oldalon a készülékajtók, a nyitott ablakok észlelése és a gyerekzárak a saját címük alatt láthatók, így az Ajtók, ablakok és zárak csak a valódiakat listázzák. A meglévő entitások rendezéséhez importálja újra a Biztonság oldalt.</item>
+        <item>A Klíma oldal csak a helyiségek és a kültéri értékeket importálja, és kihagyja a számítógép, telefon és készülék hőmérsékletét.</item>
+        <item>Beállítások › A témának külön színe van a bekapcsolt gomboknak. Válassza a Lágy vagy bármilyen színt, ha a téma színe túl erős.</item>
+        <item>Az adminisztrátorok egyetlen érintéssel hozzáadhatják az érzékelőket a Biztonság oldalról az Események idővonalához, és ezután is szerkeszthetik a listát.</item>
+        <item>Csúsztassa el a navigációs sávot a következő vagy előző lapra lépéshez.</item>
+        <item>Az értesítési panel többé nem mozdul felfelé, ha töröl minden értesítést.</item>
+        <item>Beállítások › Az értesítések segítségével kiválaszthatja, hogy az értesítések mennyi ideig maradjanak a panelen, 12 órától 30 napig, vagy amíg törli őket.</item>
+        <item>Az értesítési gombok a panelen középen helyezkednek el, és ezek használata az Android értesítési felületéről is törli az értesítést.</item>
+        <item>Az események a legfrissebb elsőként jeleníthetők meg, vagy típus szerint csoportosítva, a legfrissebb típussal felül.</item>
+        <item>Az Energia oldalon a legnépszerűbb fogyasztók figyelmen kívül hagyják az 5 W-nál kisebb teljesítményű eszközöket.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">
