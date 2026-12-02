@@ -5,12 +5,38 @@ package com.jimz011apps.hki7.ui.components
 import android.webkit.WebView
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import com.jimz011apps.hki7.data.HAEntity
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.jsonPrimitive
+import kotlinx.coroutines.delay
+
+/** Image polling pauses with the screen and resumes with a fresh, uncached frame. */
+@Composable
+fun rememberCameraRefreshTick(sourceKey: String?, intervalSeconds: Int, enabled: Boolean = true): Int {
+    val owner = LocalLifecycleOwner.current
+    var tick by remember(sourceKey, intervalSeconds) { mutableIntStateOf(0) }
+    LaunchedEffect(owner, sourceKey, intervalSeconds, enabled) {
+        if (enabled && intervalSeconds > 0) {
+            owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                tick++
+                while (true) {
+                    delay(intervalSeconds * 1_000L)
+                    tick++
+                }
+            }
+        }
+    }
+    return tick
+}
 
 /**
  * Fully stops a streaming camera WebView so it no longer decodes video or holds the network once it

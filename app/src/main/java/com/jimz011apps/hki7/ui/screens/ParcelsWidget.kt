@@ -163,7 +163,7 @@ private enum class ParcelTab(@param:StringRes val titleRes: Int, @param:StringRe
     Letters(R.string.parcel_letters, null)
 }
 
-private fun JsonObject.parcelValue(name: String): String? = this[name]?.jsonPrimitive?.contentOrNull
+private fun JsonObject.parcelValue(name: String): String? = (this[name] as? JsonPrimitive)?.contentOrNull?.takeIf(String::isNotBlank)
 
 @Composable
 private fun localizedParcelStatus(status: String): String =
@@ -174,6 +174,8 @@ private fun localizedParcelStatus(status: String): String =
         "at_pickup_point", "ready_for_pickup" ->
             stringResource(R.string.parcel_status_at_pickup_point)
         "ready_to_send" -> stringResource(R.string.parcel_status_ready_to_send)
+        "returning" -> stringResource(R.string.parcel_status_returning)
+        "problem" -> stringResource(R.string.parcel_status_problem)
         "delivered" -> stringResource(R.string.parcel_delivered)
         "unknown", "unavailable" -> stringResource(R.string.parcel_unknown_status)
         else -> status.replace('_', ' ').replaceFirstChar(Char::uppercase)
@@ -195,18 +197,37 @@ private fun normalizeRawStatus(text: String): String {
 }
 
 private fun JsonObject.isDeliveredParcel(): Boolean {
-    val explicitlyDelivered = this["delivered"]?.jsonPrimitive?.let { value ->
-        value.booleanOrNull ?: (value.contentOrNull?.let { it == "1" || it.equals("true", ignoreCase = true) })
-    } == true
-    val status = listOfNotNull(parcelValue("status"), parcelValue("raw_status")).joinToString(" ")
-    return explicitlyDelivered ||
-        status.contains("delivered", true) ||
-        status.contains("bezorgd", true) ||
-        status.contains("afgeleverd", true)
+    val flag = this["delivered"] as? JsonPrimitive
+    val explicit = flag?.booleanOrNull ?: flag?.contentOrNull?.let {
+        when (it.lowercase(Locale.ROOT)) { "1", "true" -> true; "0", "false" -> false; else -> null }
+    }
+    if (explicit != null) return explicit
+    val status = parcelValue("status")?.lowercase(Locale.ROOT)
+    if (status in setOf("registered", "in_transit", "out_for_delivery", "at_pickup_point", "returning", "problem", "unknown")) return false
+    if (status == "delivered") return true
+    val raw = parcelValue("raw_status").orEmpty().lowercase(Locale.ROOT)
+    return !Regex("not[ _-]+delivered|niet[ _-]+bezorgd|niet[ _-]+afgeleverd").containsMatchIn(raw) &&
+        Regex("delivered|bezorgd|afgeleverd").containsMatchIn(status.orEmpty() + " " + raw)
 }
 
 private fun JsonObject.isOutgoingParcel(): Boolean =
     parcelValue("_direction")?.contains("outgoing", true) == true
+
+internal fun JsonObject.parcelTitle(): String? = parcelValue("contents")
+    ?: (if (isOutgoingParcel()) parcelValue("receiver") ?: parcelValue("sender") else parcelValue("sender") ?: parcelValue("receiver"))
+    ?: parcelValue("barcode")
+
+internal fun parcelContentsPayload(parcel: JsonObject, definition: HAActionDefinition, contents: String): JsonObject {
+    val identifier = definition.fields.firstOrNull { it.key in setOf("barcode", "tracking_code", "tracking_number") }?.key
+        ?: error("The carrier does not expose a supported parcel identifier")
+    return buildJsonObject {
+        put(identifier, requireNotNull(parcel.trackingCode()))
+        put("contents", contents.trim())
+        definition.fields.filter { it.key !in setOf(identifier, "contents", "config_entry_id", "entry_id") }.forEach { field ->
+            parcel[field.key]?.let { put(field.key, it) }
+        }
+    }
+}
 
 private val PARCEL_EXPECTED_DELIVERY_KEYS = listOf(
     "planned_from", "expected_delivery", "delivery_date", "eta", "expected", "delivery", "planned_date"
@@ -383,7 +404,7 @@ private fun HAEntity.summaryParcels(translationKey: String?): List<JsonObject> {
                     if (!parcel.containsKey("delivered_at")) {
                         parcel.parcelValue("delivery_date")?.let { put("delivered_at", it) }
                     }
-                    if (sourceKey == "delivered" && !parcel.containsKey("delivered")) {
+                    if ((sourceKey == "delivered" || translationKey in setOf("delivered", "delivered_parcels", "outgoing_delivered", "outgoing_delivered_parcels")) && !parcel.containsKey("delivered")) {
                         put("delivered", true)
                     }
                 }.withParcelDirection(parcelDirection(translationKey))
@@ -392,9 +413,11 @@ private fun HAEntity.summaryParcels(translationKey: String?): List<JsonObject> {
 }
 
 private fun JsonObject.parcelIdentity(): String {
+    val carrier = parcelValue("carrier") ?: parcelValue("platform") ?: parcelValue("source")
+    val scope = carrier?.let(::parcelSourceDomain).orEmpty()
     val identifier = listOf("barcode", "tracking_number", "tracking_code", "trackingcode", "id", "key")
         .firstNotNullOfOrNull { key -> parcelValue(key)?.takeIf(String::isNotBlank) }
-    if (identifier != null) return "id:${identifier.lowercase(Locale.ROOT)}"
+    if (identifier != null) return "id:$scope:${identifier.lowercase(Locale.ROOT)}"
     return "fallback:" + listOf("sender", "receiver", "planned_from", "planned_to", "status")
         .joinToString("|") { key -> parcelValue(key).orEmpty().lowercase(Locale.ROOT) }
 }
@@ -427,7 +450,7 @@ private fun mergeParcelCandidates(candidates: List<ParcelCandidate>): JsonObject
         .fold(buildJsonObject {}) { accumulated, candidate ->
         buildJsonObject {
             accumulated.forEach { (key, value) -> put(key, value) }
-            candidate.forEach { (key, value) -> put(key, value) }
+            candidate.forEach { (key, value) -> if (value.hasMeaningfulParcelValue() || key !in accumulated) put(key, value) }
         }
     }
     val summaryDirection = candidates
@@ -443,7 +466,9 @@ private fun mergeParcelCandidates(candidates: List<ParcelCandidate>): JsonObject
 }
 
 private fun JsonObject.withCarrierCompatibility(domain: String?): JsonObject {
-    if (domain != "postnl") return this
+    // Current PostNL publishes the canonical sender and contents itself. The raw-name
+    // workaround is only for older payloads, before the contents contract existed.
+    if (domain != "postnl" || containsKey("contents")) return this
     val rawName = (this["raw"] as? JsonObject)
         ?.get("name")
         ?.jsonPrimitive
@@ -487,10 +512,11 @@ internal val PARCEL_CARRIERS = linkedMapOf(
     "cargus" to "Cargus", "cdl_last_mile" to "CDL Last Mile Solutions", "ceska_posta" to "Ceska Posta & Balikovna",
     "colis_prive" to "Colis Privé", "colisweb" to "Colisweb", "correos" to "Correos",
     "ctt" to "CTT (Express)", "danske_fragtmaend" to "Danske Fragtmænd", "dao" to "DAO",
-    "delhivery" to "Delhivery", "dhl" to "DHL", "dhl_nl" to "DHL NL",
+    "delhivery" to "Delhivery", "dhl" to "DHL (DE)", "dhl_nl" to "DHL NL",
     "dpd" to "DPD", "dragonfly" to "Dragonfly", "dynalogic" to "Dynalogic",
     "early_bird" to "Early Bird", "econt" to "Econt", "ecoscooting" to "Ecoscooting",
     "elta_courier" to "ELTA Courier", "emile" to "eMile", "evri" to "Evri",
+    "express_one" to "Express One", "overseas_express" to "Overseas Express",
     "fan_courier" to "FAN Courier", "fedex" to "FedEx", "fourpx" to "4PX",
     "geniki_taxydromiki" to "Geniki Taxydromiki", "gls" to "GLS", "gobolt" to "GoBolt",
     "gofo" to "GOFO Express", "helthjem" to "Helthjem", "hermes" to "Hermes",
@@ -522,7 +548,7 @@ internal val TRACK_PARCEL_DOMAINS = setOf(
     "better_trucks", "boxnow", "bpost", "budbee", "cainiao", "canada_post",
     "canpar", "cargus", "cdl_last_mile", "ceska_posta", "colis_prive", "colisweb",
     "correos", "ctt", "danske_fragtmaend", "dao", "delhivery", "dhl",
-    "dragonfly", "dynalogic", "early_bird", "econt", "ecoscooting", "elta_courier",
+    "dpd", "dragonfly", "dynalogic", "early_bird", "econt", "ecoscooting", "elta_courier", "express_one", "overseas_express",
     "emile", "evri", "fan_courier", "fedex", "fourpx", "geniki_taxydromiki",
     "gls", "gobolt", "gofo", "helthjem", "hermes", "hrvatska_posta",
     "ics_courier", "inpost", "laposte", "magyar_posta", "matkahuolto", "meest",
@@ -539,7 +565,8 @@ internal val TRACK_PARCEL_DOMAINS = setOf(
 internal data class ParcelServices(
     val track: Map<String, HAActionDefinition?>,
     val untrack: Map<String, HAActionDefinition?>,
-    val live: Boolean
+    val live: Boolean,
+    val contents: Map<String, HAActionDefinition?> = emptyMap()
 )
 
 private val FALLBACK_PARCEL_SERVICES = ParcelServices(
@@ -561,7 +588,7 @@ internal fun rememberParcelServices(viewModel: MainViewModel): ParcelServices {
         if (actions.isNotEmpty()) {
             fun of(service: String) = actions.filterKeys { it.endsWith(".$service") }
                 .mapKeys { it.key.substringBefore('.') }
-            services = ParcelServices(of("track_parcel"), of("untrack_parcel"), live = true)
+            services = ParcelServices(of("track_parcel"), of("untrack_parcel"), live = true, contents = of("update_contents"))
         }
     }
     return services
@@ -571,14 +598,20 @@ internal fun rememberParcelServices(viewModel: MainViewModel): ParcelServices {
 private val HIDDEN_PARCEL_FIELDS = setOf("tracking_code", "config_entry_id", "entry_id")
 
 /** The integration a parcel belongs to: its own carrier, or for the aggregator the parcel's source. */
+internal fun parcelSourceDomain(source: String): String {
+    // The aggregator uses DHL for dhl_nl and DHL (DE) for the German/global integration.
+    if (source.trim() == "DHL") return "dhl_nl"
+    val normalized = source.trim().lowercase(Locale.ROOT).replace(' ', '_').replace('-', '_')
+    return normalized.takeIf { it in PARCEL_CARRIERS }
+        ?: PARCEL_CARRIERS.entries.firstOrNull { it.value.equals(source.trim(), ignoreCase = true) }?.key
+        ?: carrierKey(source).takeIf { it != "parcel" }
+        ?: normalized
+}
+
 private fun JsonObject.parcelDomain(carrier: ParcelCarrier): String {
     if (carrier.domain != "parcel_aggregator") return carrier.domain
-    val source = parcelValue("carrier") ?: parcelValue("platform") ?: parcelValue("source") ?: return carrier.domain
-    val normalized = source.lowercase(Locale.ROOT).replace(' ', '_').replace('-', '_')
-    return normalized.takeIf { it in PARCEL_CARRIERS }
-        ?: PARCEL_CARRIERS.entries.firstOrNull { it.value.equals(source, ignoreCase = true) }?.key
-        ?: carrierKey(source).takeIf { it != "parcel" }
-        ?: carrier.domain
+    val source = parcelValue("platform") ?: parcelValue("source") ?: parcelValue("carrier") ?: return carrier.domain
+    return parcelSourceDomain(source)
 }
 
 private fun JsonObject.trackingCode(): String? =
@@ -679,6 +712,8 @@ private fun carrierLogoRes(domain: String): Int? = when (domain) {
     "ecoscooting" -> R.drawable.parcel_ecoscooting
     "elta_courier" -> R.drawable.parcel_elta_courier
     "emile" -> R.drawable.parcel_emile
+    "express_one" -> R.drawable.parcel_express_one
+    "overseas_express" -> R.drawable.parcel_overseas_express
     "evri" -> R.drawable.parcel_evri
     "fan_courier" -> R.drawable.parcel_fan_courier
     "fedex" -> R.drawable.parcel_fedex
@@ -1021,7 +1056,8 @@ private fun ParcelDialog(carriers: List<ParcelCarrier>, viewModel: MainViewModel
     val parcelServices = rememberParcelServices(viewModel)
     val canAddParcel = parcelServices.track.isNotEmpty()
     var confirmRemove by remember { mutableStateOf<JsonObject?>(null) }
-    var selectedCarrierId by remember(carriers) { mutableStateOf(if (carriers.size == 1) carriers.firstOrNull()?.deviceId else null) }
+    var editingContents by remember { mutableStateOf<JsonObject?>(null) }
+    var selectedCarrierId by remember(carriers.map { it.deviceId }) { mutableStateOf(if (carriers.size == 1) carriers.firstOrNull()?.deviceId else null) }
     val carrier = carriers.firstOrNull { it.deviceId == selectedCarrierId }
     var tab by remember(selectedCarrierId) { mutableStateOf(ParcelTab.Incoming) }
     var selectedParcel by remember(selectedCarrierId) { mutableStateOf<JsonObject?>(null) }
@@ -1033,7 +1069,7 @@ private fun ParcelDialog(carriers: List<ParcelCarrier>, viewModel: MainViewModel
     } else {
         ParcelTab.entries.filterNot { it == ParcelTab.Letters }
     }
-    LaunchedEffect(carrier?.deviceId, carrier?.parcels?.size, tab) {
+    LaunchedEffect(carrier?.deviceId, carrier?.parcels, tab, parcelDetail) {
         val parcelsForTab = carrier?.parcels.orEmpty().filter { parcel ->
             when (tab) {
                 ParcelTab.Incoming -> !parcel.isDeliveredParcel() && !parcel.isOutgoingParcel()
@@ -1042,7 +1078,9 @@ private fun ParcelDialog(carriers: List<ParcelCarrier>, viewModel: MainViewModel
                 ParcelTab.Letters -> false
             }
         }
-        if (selectedParcel !in parcelsForTab) selectedParcel = parcelsForTab.firstOrNull()
+        val latest = (if (parcelDetail) carrier?.parcels.orEmpty() else parcelsForTab)
+            .firstOrNull { it.parcelIdentity() == selectedParcel?.parcelIdentity() }
+        selectedParcel = latest ?: parcelsForTab.firstOrNull()
     }
 
     com.jimz011apps.hki7.ui.components.ModernSettingsDialogFrame(
@@ -1215,6 +1253,11 @@ private fun ParcelDialog(carriers: List<ParcelCarrier>, viewModel: MainViewModel
             }
         },
         footer = {
+            selectedParcel?.takeIf { parcel ->
+                parcelDetail && carrier != null && parcel.trackingCode() != null && parcel.parcelDomain(carrier) in parcelServices.contents
+            }?.let { editable ->
+                IconButton(onClick = { editingContents = editable }) { Icon(Icons.Default.Edit, stringResource(R.string.parcel_edit_contents)) }
+            }
             val removable = selectedParcel?.takeIf { parcel ->
                 parcelDetail && carrier != null && parcel.trackingCode() != null &&
                     parcel.parcelDomain(carrier) in parcelServices.untrack
@@ -1243,6 +1286,16 @@ private fun ParcelDialog(carriers: List<ParcelCarrier>, viewModel: MainViewModel
         initialDomain = carrier?.domain?.takeIf { it in parcelServices.track },
         viewModel = viewModel
     ) { showAddParcel = false }
+    editingContents?.let { parcel ->
+        val owner = carrier ?: return@let
+        EditParcelContentsDialog(parcel, owner, parcelServices.contents[parcel.parcelDomain(owner)] ?: return@let, viewModel, onDismiss = { editingContents = null }) { updated ->
+            selectedParcel = buildJsonObject {
+                parcel.forEach { (key, value) -> put(key, value) }
+                put("contents", updated.takeIf(String::isNotBlank)?.let(::JsonPrimitive) ?: JsonNull)
+            }
+            editingContents = null
+        }
+    }
     confirmRemove?.let { parcel ->
         val owner = carrier ?: return@let
         RemoveParcelDialog(parcel, owner, parcelServices, viewModel, onDismiss = { confirmRemove = null }) {
@@ -1251,6 +1304,44 @@ private fun ParcelDialog(carriers: List<ParcelCarrier>, viewModel: MainViewModel
             selectedHistory = null
         }
     }
+}
+
+@Composable
+private fun EditParcelContentsDialog(
+    parcel: JsonObject,
+    carrier: ParcelCarrier,
+    definition: HAActionDefinition,
+    viewModel: MainViewModel,
+    onDismiss: () -> Unit,
+    onSaved: (String) -> Unit
+) {
+    val scope = rememberCoroutineScope()
+    var contents by remember(parcel) { mutableStateOf(parcel.parcelValue("contents").orEmpty()) }
+    var busy by remember { mutableStateOf(false) }
+    var failed by remember { mutableStateOf(false) }
+    AlertDialog(
+        onDismissRequest = { if (!busy) onDismiss() },
+        title = { Text(stringResource(R.string.parcel_edit_contents)) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedTextField(value = contents, onValueChange = { contents = it }, enabled = !busy,
+                    label = { Text(stringResource(R.string.parcel_contents)) }, supportingText = { Text(stringResource(R.string.parcel_contents_hint)) })
+                if (failed) Text(stringResource(R.string.parcel_contents_failed), color = MaterialTheme.colorScheme.error)
+            }
+        },
+        confirmButton = {
+            TextButton(enabled = !busy, onClick = {
+                busy = true
+                scope.launch {
+                    val payload = parcelContentsPayload(parcel, definition, contents)
+                    val result = runCatching { viewModel.callServiceRawAwait(parcel.parcelDomain(carrier), "update_contents", payload) }
+                    busy = false
+                    if (result.isSuccess) onSaved(contents.trim()) else failed = true
+                }
+            }) { Text(stringResource(R.string.parcel_contents_save)) }
+        },
+        dismissButton = { TextButton(enabled = !busy, onClick = onDismiss) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
+    )
 }
 
 @Composable
@@ -1486,7 +1577,7 @@ private fun ParcelHistoryList(parcel: JsonObject, selected: JsonObject?, onSelec
 
 @Composable
 private fun ParcelHero(carrier: ParcelCarrier, parcel: JsonObject?, history: JsonObject?) {
-    fun JsonObject.attr(name: String) = this[name]?.jsonPrimitive?.contentOrNull
+    fun JsonObject.attr(name: String) = parcelValue(name)
     val status = history?.attr("status") ?: parcel?.attr("status") ?: "unknown"
     val rawStatus = (history?.attr("raw_status") ?: parcel?.attr("raw_status"))?.let(::normalizeRawStatus)
         ?: parcel?.attr("status")?.let { localizedParcelStatus(it) }
@@ -1510,7 +1601,7 @@ private fun ParcelHero(carrier: ParcelCarrier, parcel: JsonObject?, history: Jso
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 CarrierLogo(carrier, 58)
                 Column(Modifier.weight(1f)) {
-                    Text(parcel?.attr("sender") ?: parcel?.attr("receiver") ?: parcel?.attr("barcode") ?: stringResource(R.string.ui_no_parcel_selected_922a402), fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(parcel?.parcelTitle() ?: stringResource(R.string.ui_no_parcel_selected_922a402), fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     Text(rawStatus.replaceFirstChar(Char::uppercase), color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodySmall, maxLines = 2)
                 }
                 if (moment.isNotBlank()) Column(horizontalAlignment = Alignment.End) {
@@ -1540,8 +1631,8 @@ private fun ParcelHero(carrier: ParcelCarrier, parcel: JsonObject?, history: Jso
 
 @Composable
 private fun InteractiveParcelRow(parcel: JsonObject, selected: Boolean, onClick: () -> Unit) {
-    fun attr(name: String) = parcel[name]?.jsonPrimitive?.contentOrNull
-    val title = attr("sender") ?: attr("receiver") ?: attr("barcode") ?: stringResource(R.string.ui_parcel_9ddaaee)
+    fun attr(name: String) = parcel.parcelValue(name)
+    val title = parcel.parcelTitle() ?: stringResource(R.string.ui_parcel_9ddaaee)
     val status = attr("raw_status")?.let(::normalizeRawStatus)
         ?: attr("status")?.let { localizedParcelStatus(it) }
         ?: stringResource(R.string.parcel_unknown_status)
@@ -1638,8 +1729,8 @@ private fun ParcelDialogLegacy(carriers: List<ParcelCarrier>, onDismiss: () -> U
 }
 
 @Composable private fun ParcelRow(parcel: JsonObject) {
-    fun attr(name: String) = parcel[name]?.jsonPrimitive?.contentOrNull
-    val title = attr("sender") ?: attr("receiver") ?: attr("barcode") ?: stringResource(R.string.ui_parcel_9ddaaee)
+    fun attr(name: String) = parcel.parcelValue(name)
+    val title = parcel.parcelTitle() ?: stringResource(R.string.ui_parcel_9ddaaee)
     val status = attr("raw_status")?.let(::normalizeRawStatus)
         ?: attr("status")?.let { localizedParcelStatus(it) }
         ?: stringResource(R.string.parcel_unknown_status)

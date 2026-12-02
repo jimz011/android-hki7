@@ -41,7 +41,8 @@ fun VerticalSlider(
     gradient: Brush? = null,
     activeColor: Color = MaterialTheme.colorScheme.primary,
     trackColor: Color? = null,
-    height: androidx.compose.ui.unit.Dp = VerticalControlHeight
+    height: androidx.compose.ui.unit.Dp = VerticalControlHeight,
+    onDraggingChanged: (Boolean) -> Unit = {}
 ) {
     val appColors = LocalHKIAppColors.current
     val resolvedTrackColor = trackColor ?: appColors.surface
@@ -49,6 +50,7 @@ fun VerticalSlider(
     // lambdas change (e.g. after Home Assistant confirms a new value) gets stuck on the first ones.
     val currentOnValueChange by rememberUpdatedState(onValueChange)
     val currentOnValueChangeFinished by rememberUpdatedState(onValueChangeFinished)
+    val currentOnDraggingChanged by rememberUpdatedState(onDraggingChanged)
     BoxWithConstraints(
         modifier = modifier
             .height(height)
@@ -57,7 +59,9 @@ fun VerticalSlider(
             .background(resolvedTrackColor)
             .pointerInput(Unit) {
                 detectDragGestures(
-                    onDragEnd = { currentOnValueChangeFinished() }
+                    onDragStart = { currentOnDraggingChanged(true) },
+                    onDragEnd = { currentOnValueChangeFinished(); currentOnDraggingChanged(false) },
+                    onDragCancel = { currentOnDraggingChanged(false) }
                 ) { change, _ ->
                     val newValue = 1f - (change.position.y / size.height).coerceIn(0f, 1f)
                     currentOnValueChange(newValue)
@@ -100,6 +104,8 @@ fun ColorWheel(
     onValueChangeFinished: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val currentOnColorSelected by rememberUpdatedState(onColorSelected)
+    val currentOnFinished by rememberUpdatedState(onValueChangeFinished)
     var center by remember { mutableStateOf(Offset.Zero) }
     var radius by remember { mutableFloatStateOf(0f) }
     var isDraggingWheel by remember { mutableStateOf(false) }
@@ -130,7 +136,7 @@ fun ColorWheel(
                         isDraggingWheel = colorAt(offset) != null
                     },
                     onDragEnd = {
-                        if (isDraggingWheel) onValueChangeFinished()
+                        if (isDraggingWheel) currentOnFinished()
                         isDraggingWheel = false
                     },
                     onDragCancel = { isDraggingWheel = false }
@@ -138,7 +144,7 @@ fun ColorWheel(
                     if (isDraggingWheel) {
                         colorAt(change.position)?.let {
                             change.consume()
-                            onColorSelected(it)
+                            currentOnColorSelected(it)
                         }
                     }
                 }
@@ -146,8 +152,8 @@ fun ColorWheel(
             .pointerInput(Unit) {
                 detectTapGestures { offset ->
                     colorAt(offset)?.let {
-                        onColorSelected(it)
-                        onValueChangeFinished()
+                        currentOnColorSelected(it)
+                        currentOnFinished()
                     }
                 }
             }
@@ -216,8 +222,10 @@ fun HorizontalLightBar(
     val isOn = entity.state == "on"
     val brightness = if (isOn) (entity.brightness ?: 0) / 255f else 0f
 
+    var dragging by remember(entity.entity_id) { mutableStateOf(false) }
     var localBrightness by remember(entity.entity_id) { mutableFloatStateOf(brightness) }
-    LaunchedEffect(entity.brightness, entity.state) {
+    LaunchedEffect(entity.brightness, entity.state, dragging) {
+        if (dragging) return@LaunchedEffect
         localBrightness = if (isOn) (entity.brightness ?: 0) / 255f else 0f
     }
 
@@ -231,7 +239,9 @@ fun HorizontalLightBar(
             .background(appColors.elevated)
             .pointerInput(entity.entity_id + "_drag") {
                 detectHorizontalDragGestures(
-                    onDragEnd = { viewModel.setBrightness(entity.entity_id, localBrightness.coerceAtLeast(0.04f)) },
+                    onDragStart = { dragging = true },
+                    onDragCancel = { dragging = false },
+                    onDragEnd = { viewModel.setBrightness(entity.entity_id, localBrightness.coerceAtLeast(0.04f)); dragging = false },
                     onHorizontalDrag = { change, amount ->
                         change.consume()
                         val newVal = (localBrightness + amount / size.width).coerceIn(0.04f, 1f)
@@ -292,8 +302,10 @@ fun HorizontalColorTempBar(
     val maxK = (entity.maxKelvin ?: 6500).toFloat()
     val currentK = entity.colorTempKelvin?.toFloat() ?: ((minK + maxK) / 2f)
 
+    var dragging by remember(entity.entity_id) { mutableStateOf(false) }
     var localKelvin by remember(entity.entity_id) { mutableFloatStateOf(currentK) }
-    LaunchedEffect(entity.colorTempKelvin) {
+    LaunchedEffect(entity.colorTempKelvin, dragging) {
+        if (dragging) return@LaunchedEffect
         localKelvin = entity.colorTempKelvin?.toFloat() ?: ((minK + maxK) / 2f)
     }
 
@@ -305,16 +317,18 @@ fun HorizontalColorTempBar(
         modifier = modifier
             .clip(itemCornerShape())
             .background(ctGradient)
-            .pointerInput(entity.entity_id + "_drag") {
+            .pointerInput(entity.entity_id, minK, maxK) {
                 detectHorizontalDragGestures(
-                    onDragEnd = { viewModel.setColorTemp(entity.entity_id, localKelvin.toInt()) },
+                    onDragStart = { dragging = true },
+                    onDragCancel = { dragging = false },
+                    onDragEnd = { viewModel.setColorTemp(entity.entity_id, localKelvin.toInt()); dragging = false },
                     onHorizontalDrag = { change, amount ->
                         change.consume()
                         localKelvin = (localKelvin + amount / size.width * (maxK - minK)).coerceIn(minK, maxK)
                     }
                 )
             }
-            .pointerInput(entity.entity_id + "_tap") {
+            .pointerInput(entity.entity_id, minK, maxK) {
                 detectTapGestures { offset ->
                     val newK = minK + (offset.x / size.width) * (maxK - minK)
                     localKelvin = newK.coerceIn(minK, maxK)
@@ -359,8 +373,10 @@ fun HorizontalHueBar(
     }
 
     val currentHue = remember(entity.rgbColor) { rgbToHue(entity.rgbColor) }
+    var dragging by remember(entity.entity_id) { mutableStateOf(false) }
     var localHue by remember(entity.entity_id) { mutableFloatStateOf(currentHue) }
-    LaunchedEffect(entity.rgbColor) { localHue = rgbToHue(entity.rgbColor) }
+    LaunchedEffect(entity.rgbColor, dragging) {
+        if (dragging) return@LaunchedEffect localHue = rgbToHue(entity.rgbColor) }
 
     val hueGradient = Brush.horizontalGradient(List(13) { Color.hsv(it * 30f, 1f, 1f) })
 
@@ -370,6 +386,8 @@ fun HorizontalHueBar(
             .background(hueGradient)
             .pointerInput(entity.entity_id + "_drag") {
                 detectHorizontalDragGestures(
+                    onDragStart = { dragging = true },
+                    onDragCancel = { dragging = false },
                     onDragEnd = {
                         val c = Color.hsv(localHue, 1f, 1f)
                         viewModel.setRgbColor(entity.entity_id, listOf((c.red*255).toInt(), (c.green*255).toInt(), (c.blue*255).toInt()))

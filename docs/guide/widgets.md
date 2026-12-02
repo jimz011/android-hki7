@@ -139,7 +139,7 @@ Reads the [ha-parcel-integrations](https://github.com/search?q=ha-parcel-integra
 integrations and shows incoming and outgoing parcels with brand logos, delivery windows and
 status. Carrier logos are bundled in the app, so they work offline.
 
-Every carrier the organisation publishes is supported, 94 of them as of November 2026, from
+Every carrier the organisation publishes is supported, 95 of them as of 2 December 2026, from
 **4PX** to **XLCourier**: **DHL**, **DHL NL**, **UPS**, **FedEx**, **USPS**, **PostNL**, **DPD**,
 **GLS**, **bpost**, **La Poste**, **PostNord**, **InPost** and many more, plus the generic
 **Parcels** aggregator.
@@ -149,7 +149,16 @@ tracking number from inside the widget, choosing the carrier yourself, and remov
 with **Remove parcel**. HKI 7 asks Home Assistant which ones do rather than carrying a fixed list,
 so a carrier that gains the service — or one published after your app version — works without an
 update. Account-based carriers only ever track what is already in the account, so they have no
-manual add.
+manual add unless their running integration supplies it. DPD now supports manual tracking.
+
+From 1.3.3, parcel **contents** are used as the title when supplied, with sender/recipient and tracking
+number as fallbacks. Open parcel details and tap the edit icon to change the contents through the
+carrier integration's `update_contents` action. Clearing the field removes your override. The edit
+button is shown only when your installed integration exposes that action. This also works through
+Parcel Aggregator, where HKI 7 routes the edit to the source carrier.
+
+Details stay up to date while open. A carrier's canonical sender and delivered flag take precedence
+over older raw fields. Parcels with the same barcode on different carriers remain separate.
 
 You can override a carrier's display name and artwork, and merge several accounts of the same
 carrier into one tab.
@@ -189,6 +198,11 @@ When your rooms are imported, a Valetudo robot has its map camera bound automati
 ## Camera
 
 A live camera stream, from a `camera.*` entity or a custom URL, at a chosen aspect ratio.
+
+From 1.3.3, camera snapshots and vacuum map images authenticate with the current HA session, so
+expired signed image URLs do not interrupt refreshes. Polling pauses while the app is in the
+background and resumes immediately when you return. Custom image hosts do not receive HA
+credentials. A rejected login is not retried indefinitely.
 
 ## Battery card
 

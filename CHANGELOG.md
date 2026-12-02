@@ -5,6 +5,17 @@ file in sync with `app/src/main/java/com/jimz011apps/hki7/ui/components/WhatsNew
 
 Items marked with \* require the HKI 7 Cloud Component integration.
 
+## 1.3.3
+
+Camera refresh, cover and light-slider reliability, and current parcel integration support.
+
+- Camera snapshots and vacuum maps use the current Home Assistant session instead of expired image tokens. Image polling pauses in the background and refreshes when you return.
+- Cover position and tilt controls keep responding after Home Assistant confirms a command. Dragging no longer competes with incoming position updates.
+- Light colour-wheel callbacks stay current, and horizontal brightness, colour-temperature and hue controls ignore remote echoes during a drag.
+- Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.
+- Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.
+- Parcel details refresh without reopening. Canonical sender and delivery information is preserved, and equal tracking numbers from different carriers remain separate.
+
 ## 1.3.2
 
 Wall-tablet extras, contributed by pissten: native camera popups, a screensaver, and optional device sensors plus a local MJPEG camera stream. Also pictures in the in-app notification list, a Battery+ fix, and the current app icon on notifications.

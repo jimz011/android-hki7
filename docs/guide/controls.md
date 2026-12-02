@@ -185,3 +185,12 @@ replacement dates, and lets you add devices the discovery missed, hide ones you 
 rename them, and set the order. **Battery+ / Battery Notes only** limits the page to the Battery+
 sensors Battery Notes creates, leaving out the device's original battery sensor so nothing is listed
 twice.
+
+## Slider reliability in 1.3.3
+
+Cover position and tilt sliders keep the current callbacks and retain your drag while Home
+Assistant reports position changes. A second command can be sent without reopening the popup,
+including in grouped-cover controls. The colour wheel also keeps its latest callbacks, and
+horizontal brightness, colour-temperature and hue bars ignore incoming updates during a drag.
+Climate dials, fan/humidifier controls, media volume and settings sliders were reviewed as part of
+this update; the shared vertical slider retains the earlier climate fix.

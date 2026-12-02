@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="parcel_edit_contents">Edit parcel contents</string>
+    <string name="parcel_contents">Contents</string>
+    <string name="parcel_contents_hint">Leave empty to remove your override and use the integration\'s normal description.</string>
+    <string name="parcel_contents_failed">Could not save parcel contents. Check the carrier integration and try again.</string>
+    <string name="parcel_contents_save">Save</string>
+    <string name="parcel_status_returning">Returning to sender</string>
+    <string name="parcel_status_problem">Delivery problem</string>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Camera snapshots and vacuum maps use the current Home Assistant session instead of expired image tokens. Image polling pauses in the background and refreshes when you return.</item>
+        <item>Cover position and tilt controls keep responding after Home Assistant confirms a command. Dragging no longer competes with incoming position updates.</item>
+        <item>Light colour-wheel callbacks stay current, and horizontal brightness, colour-temperature and hue controls ignore remote echoes during a drag.</item>
+        <item>Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.</item>
+        <item>Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.</item>
+        <item>Parcel details refresh without reopening. Canonical sender and delivery information is preserved, and equal tracking numbers from different carriers remain separate.</item>
+    </string-array>
+</resources>

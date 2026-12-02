@@ -212,11 +212,8 @@ fun VacuumEntityCard(
                     // Read-only preview: the tile is too small to aim a tap at a room, so cleaning
                     // stays in the dialog. Refreshes only while cleaning — a parked robot's map
                     // does not change, and each refresh is a full PNG fetch plus a re-raster.
-                    var tick by remember(mapCameraEntity.entity_id) { mutableIntStateOf(0) }
                     val cardCleaning = entity.state == "cleaning"
-                    LaunchedEffect(cardCleaning) {
-                        while (cardCleaning) { delay(10.seconds); tick++ }
-                    }
+                    val tick = rememberCameraRefreshTick(mapCameraEntity.entity_id, 10, cardCleaning)
                     val cardState = rememberValetudoMapState(
                         cameraEntityId = mapCameraEntity.entity_id,
                         vacuumEntityId = entity.entity_id,
@@ -370,7 +367,6 @@ fun VacuumStackDialog(
 ) {
     var page         by remember(entities) { mutableIntStateOf(startIndex.coerceIn(0, (entities.size - 1).coerceAtLeast(0))) }
     var dragAmount   by remember { mutableFloatStateOf(0f) }
-    var refreshTick  by remember { mutableIntStateOf(0) }
 
     val entity = entities.getOrElse(page) { entities.first() }
     val config = buttonConfigs[entity.entity_id]
@@ -380,13 +376,7 @@ fun VacuumStackDialog(
     val mapCameraEntity = resolved.map
     val isCleaning = entity.state == "cleaning"
 
-    // Refresh map periodically
-    LaunchedEffect(isCleaning) {
-        while (true) {
-            delay(if (isCleaning) 3.seconds else 10.seconds)
-            refreshTick++
-        }
-    }
+    val refreshTick = rememberCameraRefreshTick(mapCameraEntity?.entity_id, if (isCleaning) 3 else 10)
 
     val rawMapUrl = mapCameraEntity?.let { resolveEntityCameraUrl(it, currentUrl, preferLive = false) }
     val mapUrl    = rawMapUrl?.let { buildCameraRefreshModel(it, 5, refreshTick) }

@@ -4128,7 +4128,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
      */
     suspend fun parcelServiceDefinitions(): Map<String, HAActionDefinition> = runCatching {
         getAutomationActions()
-            .filter { it.key.endsWith(".track_parcel") || it.key.endsWith(".untrack_parcel") }
+            .filter { it.key.endsWith(".track_parcel") || it.key.endsWith(".untrack_parcel") || it.key.endsWith(".update_contents") }
             .associateBy { it.key }
     }.getOrDefault(emptyMap())
 

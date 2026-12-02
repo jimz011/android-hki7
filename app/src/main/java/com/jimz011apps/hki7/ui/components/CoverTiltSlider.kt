@@ -13,6 +13,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -35,8 +37,12 @@ fun CoverTiltSlider(
     onValueChange: (Float) -> Unit,
     onValueChangeFinished: () -> Unit,
     modifier: Modifier = Modifier,
-    activeColor: Color = MaterialTheme.colorScheme.primary
+    activeColor: Color = MaterialTheme.colorScheme.primary,
+    onDraggingChanged: (Boolean) -> Unit = {}
 ) {
+    val currentOnValueChange by rememberUpdatedState(onValueChange)
+    val currentOnValueChangeFinished by rememberUpdatedState(onValueChangeFinished)
+    val currentOnDraggingChanged by rememberUpdatedState(onDraggingChanged)
     BoxWithConstraints(
         modifier = modifier
             .height(VerticalControlHeight)
@@ -44,16 +50,20 @@ fun CoverTiltSlider(
             .clip(itemCornerShape())
             .background(Color.DarkGray.copy(alpha = 0.5f))
             .pointerInput(Unit) {
-                detectDragGestures(onDragEnd = { onValueChangeFinished() }) { change, _ ->
+                detectDragGestures(
+                    onDragStart = { currentOnDraggingChanged(true) },
+                    onDragEnd = { currentOnValueChangeFinished(); currentOnDraggingChanged(false) },
+                    onDragCancel = { currentOnDraggingChanged(false) }
+                ) { change, _ ->
                     val newValue = 1f - (change.position.y / size.height).coerceIn(0f, 1f)
-                    onValueChange(newValue)
+                    currentOnValueChange(newValue)
                 }
             }
             .pointerInput(Unit) {
                 detectTapGestures { offset ->
                     val newValue = 1f - (offset.y / size.height).coerceIn(0f, 1f)
-                    onValueChange(newValue)
-                    onValueChangeFinished()
+                    currentOnValueChange(newValue)
+                    currentOnValueChangeFinished()
                 }
             }
     ) {

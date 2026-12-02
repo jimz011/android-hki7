@@ -114,6 +114,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import com.jimz011apps.hki7.ui.components.toVisibilitySpec
+import com.jimz011apps.hki7.ui.components.rememberCameraRefreshTick
 import com.jimz011apps.hki7.ui.isPowerSensor
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 import androidx.compose.material3.Button
@@ -6850,16 +6851,11 @@ private fun CameraStackCard(
         delay(((if (isEditMode) 120L else 250L) + stagger).milliseconds)
         mediaReady = true
     }
-    var refreshTick by remember(source.id, source.refreshIntervalSeconds, source.imageUrl) { mutableIntStateOf(0) }
-    LaunchedEffect(source.id, source.refreshIntervalSeconds, source.imageUrl, source.liveWebUrl) {
-        refreshTick = 0
-        if (!isEditMode && source.refreshIntervalSeconds > 0 && source.liveWebUrl.isNullOrBlank()) {
-            while (true) {
-                delay(source.refreshIntervalSeconds.seconds)
-                refreshTick += 1
-            }
-        }
-    }
+    val refreshTick = rememberCameraRefreshTick(
+        sourceKey = source.imageUrl,
+        intervalSeconds = source.refreshIntervalSeconds,
+        enabled = !isEditMode && source.liveWebUrl.isNullOrBlank()
+    )
 
     val model = remember(source.imageUrl, refreshTick, source.refreshIntervalSeconds) {
         buildCameraRefreshModel(source.imageUrl, source.refreshIntervalSeconds, refreshTick)
@@ -7247,9 +7243,13 @@ private fun LockControlContent(
 internal fun BlindControlContent(entity: HAEntity, viewModel: MainViewModel, activeColor: Color = coverAccentColor(entity)) {
     val appColors = LocalHKIAppColors.current
     val currentPosition = entity.attributes?.get("current_position")?.jsonPrimitive?.intOrNull ?: 0
-    var localPosition by remember(currentPosition) { mutableFloatStateOf(currentPosition / 100f) }
+    var localPosition by remember(entity.entity_id) { mutableFloatStateOf(currentPosition / 100f) }
+    var draggingPosition by remember(entity.entity_id) { mutableStateOf(false) }
+    var draggingTilt by remember(entity.entity_id) { mutableStateOf(false) }
     val hasTilt = entity.supportsTilt
-    var localTilt by remember(entity.tiltPosition) { mutableFloatStateOf((entity.tiltPosition ?: 0) / 100f) }
+    var localTilt by remember(entity.entity_id) { mutableFloatStateOf((entity.tiltPosition ?: 0) / 100f) }
+    LaunchedEffect(entity.entity_id, currentPosition, draggingPosition) { if (!draggingPosition) localPosition = currentPosition / 100f }
+    LaunchedEffect(entity.entity_id, entity.tiltPosition, draggingTilt) { if (!draggingTilt) localTilt = (entity.tiltPosition ?: 0) / 100f }
     val trackColor = activeColor.copy(alpha = 0.18f)
     Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
         Text(
@@ -7265,7 +7265,8 @@ internal fun BlindControlContent(entity: HAEntity, viewModel: MainViewModel, act
                     onValueChange = { localPosition = it },
                     onValueChangeFinished = { viewModel.setCoverPosition(entity.entity_id, (localPosition * 100).toInt()) },
                     activeColor = activeColor,
-                    trackColor = trackColor
+                    trackColor = trackColor,
+                    onDraggingChanged = { draggingPosition = it }
                 )
                 if (hasTilt) {
                     CoverTiltSlider(
@@ -7275,7 +7276,8 @@ internal fun BlindControlContent(entity: HAEntity, viewModel: MainViewModel, act
                             viewModel.setOptimisticCoverTilt(entity.entity_id, (it * 100).toInt())
                         },
                         onValueChangeFinished = { viewModel.setCoverTiltPosition(entity.entity_id, (localTilt * 100).toInt()) },
-                        activeColor = activeColor
+                        activeColor = activeColor,
+                        onDraggingChanged = { draggingTilt = it }
                     )
                 }
             }

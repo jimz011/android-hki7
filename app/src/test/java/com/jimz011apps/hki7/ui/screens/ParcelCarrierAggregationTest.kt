@@ -282,7 +282,7 @@ class ParcelCarrierAggregationTest {
     @Test
     fun `manual tracking services match current integration contracts`() {
         // Account-based carriers have no manual add; the rest all do (services.yaml, Nov 2026).
-        listOf("postnl", "dhl_nl", "dpd", "vinted_go", "amazon_orders", "parcel_aggregator").forEach {
+        listOf("postnl", "dhl_nl", "vinted_go", "amazon_orders", "parcel_aggregator").forEach {
             assertFalse(it, it in TRACK_PARCEL_DOMAINS)
         }
         listOf("gls", "dhl", "ups", "fedex", "usps", "dragonfly", "trunkrs", "fourpx").forEach {

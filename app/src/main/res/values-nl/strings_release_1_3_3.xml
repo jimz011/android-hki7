@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="parcel_edit_contents">Pakketinhoud bewerken</string>
+    <string name="parcel_contents">Inhoud</string>
+    <string name="parcel_contents_hint">Laat leeg om je eigen beschrijving te verwijderen en de beschrijving van de integratie te gebruiken.</string>
+    <string name="parcel_contents_failed">Pakketinhoud opslaan mislukt. Controleer de vervoerderintegratie en probeer opnieuw.</string>
+    <string name="parcel_contents_save">Opslaan</string>
+    <string name="parcel_status_returning">Retour naar afzender</string>
+    <string name="parcel_status_problem">Bezorgprobleem</string>
+</resources>

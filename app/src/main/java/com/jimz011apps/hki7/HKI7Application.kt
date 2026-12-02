@@ -4,9 +4,28 @@ import android.app.Application
 import android.content.Context
 import android.os.Looper
 import android.util.Log
+import coil3.ImageLoader
+import coil3.SingletonImageLoader
+import coil3.network.okhttp.OkHttpNetworkFetcherFactory
+import com.jimz011apps.hki7.data.HomeAssistantCameraImageInterceptor
+import com.jimz011apps.hki7.data.PreferencesManager
+import com.jimz011apps.hki7.data.loadCameraImageCredentials
 import com.jimz011apps.hki7.data.withStoredAppLocale
+import okhttp3.OkHttpClient
 
-class HKI7Application : Application() {
+class HKI7Application : Application(), SingletonImageLoader.Factory {
+    override fun newImageLoader(context: Context): ImageLoader {
+        val prefs = PreferencesManager(context.applicationContext)
+        val client = OkHttpClient.Builder()
+            .addInterceptor(HomeAssistantCameraImageInterceptor { url ->
+                loadCameraImageCredentials(prefs, url)
+            })
+            .build()
+        return ImageLoader.Builder(context)
+            .components { add(OkHttpNetworkFetcherFactory(callFactory = { client })) }
+            .build()
+    }
+
     // Below API 33 the platform has no per-app locale, so the stored choice has to be applied to
     // the application context too — otherwise anything built outside an Activity (notifications,
     // foreground-service text) would come out in the device language. A no-op on API 33+.

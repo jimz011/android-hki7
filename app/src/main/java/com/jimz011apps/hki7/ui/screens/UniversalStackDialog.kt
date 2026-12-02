@@ -363,9 +363,12 @@ private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
     val appColors = LocalHKIAppColors.current
     val pos = entity.attributes?.get("current_position")?.jsonPrimitive?.intOrNull ?: 0
     var local by remember(entity.entity_id) { mutableFloatStateOf(pos / 100f) }
-    LaunchedEffect(pos) { local = pos / 100f }
+    var draggingPosition by remember(entity.entity_id) { mutableStateOf(false) }
+    var draggingTilt by remember(entity.entity_id) { mutableStateOf(false) }
     val hasTilt = entity.supportsTilt
-    var localTilt by remember(entity.tiltPosition) { mutableFloatStateOf((entity.tiltPosition ?: 0) / 100f) }
+    var localTilt by remember(entity.entity_id) { mutableFloatStateOf((entity.tiltPosition ?: 0) / 100f) }
+    LaunchedEffect(entity.entity_id, pos, draggingPosition) { if (!draggingPosition) local = pos / 100f }
+    LaunchedEffect(entity.entity_id, entity.tiltPosition, draggingTilt) { if (!draggingTilt) localTilt = (entity.tiltPosition ?: 0) / 100f }
     val accent = coverAccentColor(entity)
     Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
         Text(stringResource(R.string.ui_text_fc9db15, (local * 100).toInt()), color = appColors.onSurface, style = MaterialTheme.typography.displayMedium)
@@ -377,14 +380,16 @@ private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
                     { local = it; viewModel.setOptimisticCoverPosition(entity.entity_id, (it * 100).toInt()) },
                     { viewModel.setCoverPosition(entity.entity_id, (local * 100).toInt()) },
                     activeColor = accent,
-                    trackColor = accent.copy(alpha = 0.18f)
+                    trackColor = accent.copy(alpha = 0.18f),
+                    onDraggingChanged = { draggingPosition = it }
                 )
                 if (hasTilt) {
                     CoverTiltSlider(
                         value = localTilt,
                         onValueChange = { localTilt = it; viewModel.setOptimisticCoverTilt(entity.entity_id, (it * 100).toInt()) },
                         onValueChangeFinished = { viewModel.setCoverTiltPosition(entity.entity_id, (localTilt * 100).toInt()) },
-                        activeColor = accent
+                        activeColor = accent,
+                        onDraggingChanged = { draggingTilt = it }
                     )
                 }
             }
