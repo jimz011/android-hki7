@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Objektai,
 core_icon_category_commerce,,Commerce,Komercija,
 core_icon_category_games,,Games,Žaidimai,
 core_icon_category_finance,,Finance,Finansai,
+page_settings_visibility,,Visibility,Matomumas,
+page_settings_visibility_description,,Show or hide elements on this view,Rodyti arba slėpti elementus šiame rodinyje,
 background_notification_channel_general,,General,Generolas,
 background_location_channel_name,,Location sharing,Vietos bendrinimas,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Atnaujina įrenginio vietą Home Assistant,don't translate Home Assistant
@@ -914,6 +916,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,Pagal kategoriją,
+widget_picker_by_name,,By name,Pagal vardą,
 global_search_browse_entities,one,Browse %1$d entity on this device,Šiame įrenginyje naršykite %1$d objektą,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Šiame įrenginyje naršykite %1$d objektus,app fills in %1$d — keep them
 global_search_browse_entities,few,,Šiame įrenginyje naršykite %1$d objektus,
@@ -1596,6 +1600,7 @@ energy_extra_card_and_data,,Card and data,Kortelė ir duomenys,
 energy_extra_energy_stack,,Energy stack,Energijos kaminas,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Kortelės, duomenų šaltiniai ir išdėstymas",
 energy_extra_cards_and_data,,Cards and data,Kortelės ir duomenys,
+energy_visibility_live_tiles,,Live readings,Dabartiniai rodmenys,
 events_tab,,Events,Renginiai,
 events_empty,,No events yet,Dar nėra įvykių,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,"Čia rodoma naujausia subjektų veikla, kurią jūsų šeimos administratorius įtraukė į laiko juostą.",
@@ -1613,6 +1618,38 @@ events_filter_all,,All,Visi,
 events_sort,,Sort events,Rūšiuoti įvykius,
 events_sort_latest,,Latest first,Pirmas naujausias,
 events_sort_type,,By type,Pagal tipą,
+events_filters,,Event filters,Įvykių filtrai,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Pagal tipą pasirinkite, kurie pakeitimai bus rodomi laiko juostoje, pavyzdžiui, tik tada, kai aptinkamas judesys, o ne tada, kai jis sustoja. Taikoma šiam įrenginiui.",
+events_filters_empty,,Types appear here once the timeline has events.,"Tipai rodomi čia, kai laiko juostoje yra įvykių.",
+events_filters_show_all,,Show all,Rodyti viską,
+events_state_opened,,Opened,Atidaryta,
+events_state_closed,,Closed,Uždaryta,
+events_state_motion,,Motion,Judėjimas,
+events_state_no_motion,,No motion,Jokio judesio,
+events_state_wet,,Wet,Šlapias,
+events_state_dry,,Dry,Sausas,
+events_state_alarm,,Alarm,Signalizacija,
+events_state_clear,,Clear,Aišku,
+events_state_problem,,Problem,Problema,
+events_state_ok,,OK,Gerai,
+events_state_low,,Low battery,Senka baterija,
+events_state_normal,,Battery OK,Baterija gerai,
+events_state_online,,Online,Prisijungę,
+events_state_offline,,Offline,Neprisijungus,
+events_state_unlocked,,Unlocked,Atrakinta,
+events_state_locked,,Locked,Užrakinta,
+events_state_arrived,,Arrived,Atvyko,
+events_state_left,,Went away,Išvažiavo,
+events_state_armed,,Alarm on or triggered,Signalas įjungtas arba suaktyvintas,
+events_state_disarmed,,Alarm off,Signalizacija išjungta,
+events_state_playing,,Playing,Žaidžia,
+events_state_not_playing,,Paused or stopped,Pristabdyta arba sustabdyta,
+events_state_cleaning,,Cleaning,Valymas,
+events_state_not_cleaning,,Docked or paused,Prijungtas arba pristabdytas,
+events_state_changes,,Changes,Pakeitimai,
+events_state_on,,On,Įjungta,
+events_state_off,,Off,Išjungta,
+events_state_unavailable,,Unavailable or unknown,Nepasiekiamas arba nežinomas,
 event_category_door,,Doors,Durys,
 event_category_window,,Windows,Windows,
 event_category_motion,,Motion,Judėjimas,
@@ -3149,7 +3186,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,"Pridėjus valdiklį, programa namuose, kuriuose yra daug jutiklių, nebeužšaldoma.",
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","Puslapyje Sauga rodomos prietaisų durys, atidarytų langų aptikimas ir užraktai nuo vaikų po savo antraštėmis, todėl skiltyse Durys, Langai ir Spynos pateikiamos tik tikrosios. Iš naujo importuokite saugos puslapį, kad surūšiuotumėte esamus objektus.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","Puslapyje Klimatas importuojami tik kambario ir lauko rodmenys, o kompiuterio, telefono ir prietaisų temperatūros nėra.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,"Nustatymai › Tema turi atskirą įjungtų mygtukų spalvą. Pasirinkite „Soft“ arba bet kokią spalvą, jei temos spalva per stipri.",
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Nustatymai › Tema turi atskirą įjungtų mygtukų, plytelių ir ženklelių spalvą: temos spalvą arba savo, su intensyvumo slankikliu, kad tonas būtų švelnesnis.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",Administratoriai gali vienu bakstelėjimu įtraukti jutiklius iš saugos puslapio į įvykių laiko juostą ir po to vis tiek redaguoti sąrašą.,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,"Braukite naršymo juosta, kad pereitumėte į kitą arba ankstesnį skirtuką.",
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,"Pranešimų skydelis nebejuda aukštyn, kai išvalysite visus pranešimus.",
@@ -3157,6 +3194,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.","Pranešimų mygtukai skydelyje yra centre, o juos naudojant taip pat išvalomas pranešimas iš „Android“ pranešimų skydelio.",
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Įvykiai gali būti rodomi pirmiausia arba sugrupuoti pagal tipą, o naujausias tipas yra viršuje.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,"Populiariausi vartotojai energijos puslapyje nepalieka įrenginių, naudojančių mažiau nei 5 W.",
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Įvykių filtrai leidžia pasirinkti pagal tipą, kuris keičia skirtuką Įvykiai, pvz., durų atidarymas ir uždarymas, bet aptinkamas tik judėjimas, ir tai, ar rodyti nepasiekiamas, ar nežinomas.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,"Atviro lango aptikimas iš tado dabar atpažįstamas, kai importuojamas saugos puslapis.",
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,"Perbraukimas tarp naršymo skirtukų ir toliau veikia, kai viename iš antrinių puslapių yra rodinys, pvz., Energija arba saugumas.",
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,Valdiklių rinkiklis gali pateikti valdiklius pagal kategorijas arba abėcėlės tvarka pagal pavadinimą tinklelyje.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.","Klimato puslapyje niekada neimportuojami Formulės 1 lenktynių orai, o jutikliai, pavadinti lauke arba lauke, pateikiami lauke, o ne temperatūra.",
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,"Oro kokybei naudojamas JAV arba Kinijos oro kokybės indeksas, atsižvelgiant į šalį, nustatytą Home Assistant.",don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","Saugos, klimato ir energijos nustatymuose yra matomumo skiltis, skirta rodyti arba paslėpti visas grupes, pvz., langus, užraktus nuo vaikų ar nesandarumus.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Kiekvienas Home Assistant ryšys turi savo temą, šriftus, piktogramas ir kampus, todėl jūsų namai ir darbas gali atrodyti savaip.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Pašalinus objektą iš saugos, klimato ar akumuliatoriaus puslapio, jis tikrai pašalinamas, todėl vėliau vėl įtraukus jį vėl bus rodoma.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS dabar vadinamas Home Assistant Marketplace ir atidaromas nauju adresu.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,
@@ -3215,7 +3262,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,„Buy Me a Coffee“ logotipas,
 settings_extra_cloud_backup_created,,Cloud backup created.,Sukurta debesies atsarginė kopija.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Nepavyko sukurti atsarginės kopijos debesyje: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.","HKI 7 Cloud komponentas nerastas jūsų Home Assistant. Įdiekite jį per HACS, tada bandykite dar kartą.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.","HKI 7 Cloud komponentas nerastas jūsų Home Assistant. Įdiekite jį per Home Assistant Marketplace, tada bandykite dar kartą.","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Kopijuoti %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Modernus,
 settings_extra_corner_round,,Round,Apvalus,
@@ -3276,8 +3323,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Nepavyko įkelti Home Assistant atsarginių kopijų: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Slėpti skirtuką,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Eikite į Nustatymai → Įrenginiai ir paslaugos → Pridėti integraciją, pasirinkite „HKI 7 Cloud“ ir patvirtinkite.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Tai veikia su nedideliu, nemokamu Home Assistant priedu (HKI 7 Cloud komponentu), kurį galima įsigyti HACS parduotuvėje. Įdiekite jį vieną kartą, o visa kita tvarkys programa.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",Home Assistant atidarykite HACS ir ieškokite „HKI 7 Cloud“.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Tai veikia su nedideliu nemokamu Home Assistant priedu (HKI 7 Cloud komponentu), kurį galima rasti Home Assistant prekyvietėje. Įdiekite jį vieną kartą, o visa kita tvarkys programa.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",Home Assistant atidarykite Home Assistant prekyvietę ir ieškokite „HKI 7 Cloud“.,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.","Įdiekite jį, tada iš naujo paleiskite Home Assistant.",don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Iš naujo atidarykite šį ekraną. Funkcijos bus rodomos automatiškai.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s įdiegta,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3291,7 +3338,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,"Matyti, kuri HKI versija veikia kiekviename šeimos įrenginyje",
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,"Reikalauti, kad šeima atnaujintų į nurodytą HKI versiją",
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",Įvykio laiko juosta ir jos dalių slėpimas nuo atskirų žmonių,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.","Reikia HKI 7 Cloud v%1$s arba naujesnės versijos. Atnaujinkite komponentą HACS – iki tol tai, ką čia nustatėte, neįsigalios.",app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.","Reikia HKI 7 Cloud v%1$s arba naujesnės versijos. Atnaujinkite komponentą Home Assistant prekyvietėje – iki tol tai, ką čia nustatėte, neįsigalios.","app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Leidžiama visą laiką,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Leidžiama tik naudojant programą,
 settings_extra_location_not_allowed,,Not allowed,Neleidžiama,
@@ -3459,9 +3506,9 @@ settings_extra_theme_auto,,Auto,Auto,
 settings_extra_theme_blue,,Blue,Mėlyna,
 settings_extra_theme_custom,,Custom,Pasirinktinis,
 settings_active_buttons,,Active buttons,Aktyvūs mygtukai,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,"Įjungtų mygtukų spalva. Jei temos spalva per stipri, pasirinkite „Soft“ arba kitą spalvą.",
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Mygtukų, plytelių ir ženkliukų spalva. Sumažinkite intensyvumą, kad gautumėte švelnesnį tos pačios spalvos toną.",
+settings_active_buttons_intensity,,Intensity,Intensyvumas,
 settings_active_buttons_theme,,Theme colour,Temos spalva,
-settings_active_buttons_soft,,Soft,Minkštas,
 settings_notification_retention,,Keep notifications for,Išsaugoti pranešimus,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Senesni pranešimai automatiškai pašalinami iš pranešimų skydelio ir jame gali būti daugiausia 200. Archyvuoti pranešimai nepašalinami pagal amžių.,
 settings_notification_retention_hours,,%1$d hours,%1$d valandos,app fills in %1$d — keep them
@@ -3517,7 +3564,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant nustatymus,don't transl
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Integracijos, įrenginiai, sritys ir automatika",
 ha_page_dev_tools,,Developer tools,Kūrėjo įrankiai,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Būsenos, paslaugos, šablonai ir įvykiai",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Bendruomenės integracijos ir sąsajos priedai,
 ha_page_no_server,,Connect to a Home Assistant server first.,Pirmiausia prisijunkite prie Home Assistant serverio.,don't translate Home Assistant
 ha_page_reload,,Reload,Įkelti iš naujo,
@@ -3561,6 +3608,7 @@ camera_stream_channel_name,,Tablet camera,Planšetinio kompiuterio kamera,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,"Rodoma, kai HKI 7 bendrina šio planšetinio kompiuterio kamerą vietiniame tinkle",don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Kameros srautas,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,Šio planšetinio kompiuterio fotoaparatą gali pasiekti Home Assistant vietiniame tinkle,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Tema, šriftai, piktogramos ir kampai išsaugomi naudojant Home Assistant ryšį, todėl perjungiant į kitą ryšį taip pat pakeičiama išvaizda.",don't translate Home Assistant
 uif_a_state,,a state,valstybė,
 uif_a_time,,a time,laikas,
 uif_actions,,Actions,Veiksmai,
@@ -3990,7 +4038,7 @@ widgets_f1_no_standings,,No standings available yet,Kol kas turnyrinės lentelė
 widgets_f1_no_results,,No race results available yet,Varžybų rezultatų dar nėra,
 widgets_f1_no_race_control,,No race control messages,Jokių lenktynių valdymo pranešimų,
 widgets_f1_not_found,,F1 Sensor not found,F1 jutiklis nerastas,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,F1 jutiklio integracija nerasta. Įdiekite jį į Home Assistant (HACS: Nicxe/f1_sensor) ir jo jutikliai paimami automatiškai.,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,F1 jutiklio integracija nerasta. Įdiekite jį Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) ir jo jutikliai paimami automatiškai.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,Rasta %1$d F1 jutiklių.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Atidaromas skirtukas,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Be fono paveikslėlio kortelė rodo artėjančias lenktynes, o trasos kontūras yra silpnas vandens ženklas už jo.",

@@ -895,8 +895,9 @@ private fun badgeStateColors(badge: HKIBadge, entities: List<HAEntity>, allEntit
     val appColors = LocalHKIAppColors.current
     val offBg = appColors.elevated
     val offFg = appColors.onMuted
-    val activeBg = MaterialTheme.colorScheme.primary
-    val activeFg = MaterialTheme.colorScheme.onPrimary
+    // Badges that are on use the same Active buttons colour as dashboard buttons.
+    val activeBg = appColors.activeButton
+    val activeFg = activeBg.maxContrastForeground()
     val defaultActive = BadgeColors(activeBg, activeFg, activeFg)
     if (entities.isEmpty()) return BadgeColors(offBg, offFg, offFg)
 

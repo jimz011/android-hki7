@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Oggetti,
 core_icon_category_commerce,,Commerce,Commercio,
 core_icon_category_games,,Games,Giochi,
 core_icon_category_finance,,Finance,Finanza,
+page_settings_visibility,,Visibility,Visibilità,
+page_settings_visibility_description,,Show or hide elements on this view,Mostra o nascondi gli elementi in questa vista,
 background_notification_channel_general,,General,Generale,
 background_location_channel_name,,Location sharing,Condivisione della posizione,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Mantiene aggiornata in Home Assistant la posizione del tuo dispositivo,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,Le barre di navigazione indicano ora quando sono disponibili altri elementi fuori schermo.,
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,Corrette le telecamere che ignoravano il blocco dell’orientamento dello schermo.,
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,Corretto lo zoom nelle finestre delle telecamere e nelle telecamere a schermo intero.,
+widget_picker_by_category,,By category,Per categoria,
+widget_picker_by_name,,By name,Per nome,
 global_search_browse_entities,one,Browse %1$d entity on this device,Sfoglia %1$d entità su questo dispositivo,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Sfoglia %1$d entità su questo dispositivo,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,%1$d entità,app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,Scheda e dati,
 energy_extra_energy_stack,,Energy stack,Raccolta energia,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Schede, sorgenti dati e disposizione",
 energy_extra_cards_and_data,,Cards and data,Schede e dati,
+energy_visibility_live_tiles,,Live readings,Letture in tempo reale,
 events_tab,,Events,Eventi,
 events_empty,,No events yet,Nessun evento ancora,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,L'attività recente per le entità aggiunte dall'amministratore della famiglia alla sequenza temporale viene visualizzata qui.,
@@ -1573,6 +1578,38 @@ events_filter_all,,All,Tutto,
 events_sort,,Sort events,Ordina gli eventi,
 events_sort_latest,,Latest first,Prima l'ultima,
 events_sort_type,,By type,Per tipo,
+events_filters,,Event filters,Filtri eventi,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Scegli per tipo quali modifiche verranno visualizzate nella timeline, ad esempio solo quando viene rilevato un movimento e non quando si ferma. Si applica a questo dispositivo.",
+events_filters_empty,,Types appear here once the timeline has events.,I tipi vengono visualizzati qui quando la sequenza temporale contiene eventi.,
+events_filters_show_all,,Show all,Mostra tutto,
+events_state_opened,,Opened,Aperto,
+events_state_closed,,Closed,Chiuso,
+events_state_motion,,Motion,Movimento,
+events_state_no_motion,,No motion,Nessun movimento,
+events_state_wet,,Wet,Bagnato,
+events_state_dry,,Dry,Asciutto,
+events_state_alarm,,Alarm,Allarme,
+events_state_clear,,Clear,Nessun problema,
+events_state_problem,,Problem,Problema,
+events_state_ok,,OK,OK,
+events_state_low,,Low battery,Batteria scarica,
+events_state_normal,,Battery OK,Batteria OK,
+events_state_online,,Online,In linea,
+events_state_offline,,Offline,Non in linea,
+events_state_unlocked,,Unlocked,Sbloccato,
+events_state_locked,,Locked,Bloccate,
+events_state_arrived,,Arrived,Arrivato,
+events_state_left,,Went away,Andato via,
+events_state_armed,,Alarm on or triggered,Allarme inserito o scattato,
+events_state_disarmed,,Alarm off,Allarme disattivato,
+events_state_playing,,Playing,Riproduzione,
+events_state_not_playing,,Paused or stopped,In pausa o interrotto,
+events_state_cleaning,,Cleaning,Pulizia,
+events_state_not_cleaning,,Docked or paused,Ancorato o in pausa,
+events_state_changes,,Changes,Cambiamenti,
+events_state_on,,On,Acceso,
+events_state_off,,Off,Spento,
+events_state_unavailable,,Unavailable or unknown,Non disponibile o sconosciuta,
 event_category_door,,Doors,Porte,
 event_category_window,,Windows,Finestre,
 event_category_motion,,Motion,Movimento,
@@ -3098,23 +3135,33 @@ parcel_contents_failed,,Could not save parcel contents. Check the carrier integr
 parcel_contents_save,,Save,Salva,
 parcel_status_returning,,Returning to sender,Restituzione al mittente,
 parcel_status_problem,,Delivery problem,Problema di consegna,
-cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,Le istantanee della fotocamera e le mappe del vuoto del robot non interrompono più il caricamento dopo un po\\\\\\'. Vengono messi in pausa anche mentre HKI 7 è in background e si aggiornano quando torni.,don't translate HKI 7
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,Le istantanee della fotocamera e le mappe del vuoto del robot non interrompono più il caricamento dopo un po\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'. Vengono messi in pausa anche mentre HKI 7 è in background e si aggiornano quando torni.,don't translate HKI 7
 cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","I cursori per persiane, persiane e altre coperture continuano a rispondere dopo ogni modifica e non tornano più indietro mentre li trascini.",
 cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","La ruota dei colori per le luci risponde in modo affidabile e la luminosità, la temperatura del colore e i cursori del colore non saltano più mentre li trascini.",
 cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","Il supporto per i pacchi è compatibile con tutte le 95 attuali integrazioni dei corrieri, inclusi Express One e Overseas Express, con monitoraggio manuale per DPD.",
-cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,Il contenuto del pacco viene visualizzato come titolo quando disponibile. Modificali dai dettagli del pacco quando l\\\\\\'integrazione espone update_contents; svuotare il campo per ripristinare il titolo normale.,
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,Il contenuto del pacco viene visualizzato come titolo quando disponibile. Modificali dai dettagli del pacco quando l\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'integrazione espone update_contents; svuotare il campo per ripristinare il titolo normale.,
 cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,I dettagli del pacco si aggiornano senza riaprirli e mantengono i dettagli del mittente e della consegna. I pacchi di corrieri diversi con lo stesso numero di tracciabilità non verranno più confusi.,
-cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,L\\'aggiunta di un widget non blocca più l\\'app nelle case con molti sensori.,
+cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,L\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'aggiunta di un widget non blocca più l\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'app nelle case con molti sensori.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","La pagina Sicurezza mostra le porte degli elettrodomestici, il rilevamento delle finestre aperte e le serrature per bambini sotto le rispettive intestazioni, quindi Porte, Finestre e Serrature elencano solo quelle reali. Reimportare la pagina Sicurezza per ordinare le entità esistenti.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","La pagina Clima importa solo le letture ambientali e esterne e tralascia le temperature di computer, telefono e elettrodomestici.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,Impostazioni › Il tema ha un colore separato per i pulsanti attivi. Scegli Morbido o qualsiasi colore se il colore del tema è troppo forte.,
-cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",Gli amministratori possono aggiungere i sensori dalla pagina Sicurezza alla sequenza temporale degli eventi con un solo tocco e successivamente modificare l\\'elenco.,
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Impostazioni › Il tema ha un colore separato per pulsanti, riquadri e badge attivi: il colore del tema o il tuo, con un cursore dell'intensità per un tono più morbido.",
+cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",Gli amministratori possono aggiungere i sensori dalla pagina Sicurezza alla sequenza temporale degli eventi con un solo tocco e successivamente modificare l\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'elenco.,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,Scorri la barra di navigazione per passare alla scheda successiva o precedente.,
-cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,Il pannello delle notifiche non si sposta più verso l\\'alto quando si cancellano tutte le notifiche.,
+cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,Il pannello delle notifiche non si sposta più verso l\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'alto quando si cancellano tutte le notifiche.,
 cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notifications stay in the panel, from 12 hours to 30 days or until you delete them.","Impostazioni › Notifiche ti consente di scegliere per quanto tempo le notifiche rimangono nel pannello, da 12 ore a 30 giorni o finché non le elimini.",
-cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",I pulsanti di notifica nel pannello sono centrati e l'utilizzo di uno cancella anche la notifica dall'area notifiche di Android.,
+cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",I pulsanti di notifica nel pannello sono centrati e l\\\\\\\\\\\\\\\\\\\\\\\\\\\\'utilizzo di uno cancella anche la notifica dall\\\\\\\\\\\\\\\\\\\\\\\\\\\\'area notifiche di Android.,
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Gli eventi possono essere visualizzati per primi o raggruppati per tipo, con il tipo più recente in alto.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,I principali consumatori nella pagina Energia tralasciano i dispositivi che utilizzano meno di 5 W.,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","I filtri eventi ti consentono di scegliere per tipo quali modifiche mostrare nella scheda Eventi, ad esempio aperture e chiusure di porte ma solo il movimento rilevato e se mostrare non disponibile o sconosciuto.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,Il rilevamento delle finestre aperte da tado ora viene riconosciuto quando viene importata la pagina Sicurezza.,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,Lo scorrimento tra le schede di navigazione continua a funzionare mentre una vista come Energia o Sicurezza si trova su una delle sue pagine secondarie.,
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,Il selettore widget può elencare i widget per categoria o in ordine alfabetico per nome in una griglia.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",La pagina Clima non importa mai il meteo delle gare di Formula 1 e inserisce i sensori denominati Esterno o Esterno in Esterno anziché Temperatura.,
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,La qualità dell\\\\'aria utilizza l\\\\'indice di qualità dell\\\\'aria statunitense o cinese a seconda del Paese impostato in Home Assistant.,don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","Le impostazioni di Sicurezza, Clima ed Energia hanno una sezione Visibilità per mostrare o nascondere interi gruppi, come finestre, blocchi per bambini o perdite.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Ogni connessione Home Assistant mantiene il proprio tema, caratteri, icone e angoli, così la tua casa e il tuo lavoro possono apparire ciascuno a modo suo.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","La rimozione di un'entità dalla pagina Sicurezza, Clima o Batteria la rimuove effettivamente, quindi aggiungerla di nuovo in un secondo momento la mostra nuovamente.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS ora si chiama Home Assistant Marketplace e si apre al suo nuovo indirizzo.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entità,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entità,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Consenti cambio dashboard,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Logo di Buy Me a Coffee,
 settings_extra_cloud_backup_created,,Cloud backup created.,Backup nel cloud creato.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Backup nel cloud non riuscito: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",Il componente HKI 7 Cloud non è stato trovato in Home Assistant. Installalo tramite HACS e riprova.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.","Il componente HKI 7 Cloud non è stato trovato sul tuo Home Assistant. Installalo tramite Home Assistant Marketplace, quindi riprova.","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Copia %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Moderno,
 settings_extra_corner_round,,Round,Arrotondato,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Impossibile caricare i backup di Home Assistant: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Nascondi scheda,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Vai a Impostazioni → Dispositivi e servizi → Aggiungi integrazione, scegli “HKI 7 Cloud” e conferma.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Funziona su un piccolo componente aggiuntivo Home Assistant gratuito (il componente HKI 7 Cloud), disponibile nello store HACS. Installalo una volta e l'app gestirà tutto il resto.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”","In Home Assistant, apri HACS e cerca ""HKI 7 Cloud"".","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Funziona su un piccolo componente aggiuntivo Home Assistant gratuito (il componente HKI 7 Cloud), disponibile nel Marketplace Home Assistant. Installalo una volta e l'app gestirà tutto il resto.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”","In Home Assistant, apri il Marketplace Home Assistant e cerca ""HKI 7 Cloud"".","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.","Installalo, quindi riavvia Home Assistant.",don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Riapri questa schermata. Le funzioni appariranno automaticamente.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s installato,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,Vedere quale versione HKI viene eseguita su ciascun dispositivo della famiglia,
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Richiedere alla famiglia di aggiornare a una determinata versione HKI,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",La sequenza temporale dell'evento e il nasconderne parti a singole persone,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.","Richiede HKI 7 Cloud v%1$s o versione successiva. Aggiorna il componente in HACS: fino ad allora, ciò che imposti qui non avrà effetto.",app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.","Richiede HKI 7 Cloud v%1$s o successivo. Aggiorna il componente nel Marketplace Home Assistant: fino ad allora, ciò che imposti qui non avrà effetto.","app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Consentito sempre,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Consentito solo mentre usi l’app,
 settings_extra_location_not_allowed,,Not allowed,Non consentito,
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,Automatico,
 settings_extra_theme_blue,,Blue,Blu,
 settings_extra_theme_custom,,Custom,Personalizzato,
 settings_active_buttons,,Active buttons,Pulsanti attivi,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,Colore dei pulsanti attivi. Scegli Morbido o un altro colore se il colore del tema è troppo forte.,
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Colore dei pulsanti, dei riquadri e dei badge attivi. Abbassare l'intensità per un tono più morbido dello stesso colore.",
+settings_active_buttons_intensity,,Intensity,Intensità,
 settings_active_buttons_theme,,Theme colour,Colore del tema,
-settings_active_buttons_soft,,Soft,Morbido,
 settings_notification_retention,,Keep notifications for,Conserva le notifiche per,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Le notifiche più vecchie vengono rimosse automaticamente dal pannello delle notifiche e ne contiene al massimo 200. Le notifiche archiviate non vengono rimosse in base all'età.,
 settings_notification_retention_hours,,%1$d hours,%1$d ore,app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant impostazioni,don't tran
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Integrazioni, dispositivi, aree e automazioni",
 ha_page_dev_tools,,Developer tools,Strumenti per sviluppatori,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Stati, servizi, modelli ed eventi",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Integrazioni della community e componenti aggiuntivi frontend,
 ha_page_no_server,,Connect to a Home Assistant server first.,Connettiti prima a un server Home Assistant.,don't translate Home Assistant
 ha_page_reload,,Reload,Ricaricare,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,Fotocamera del tablet,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,Visualizzato mentre HKI 7 condivide la fotocamera di questo tablet sulla rete locale,don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Flusso della telecamera,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,La fotocamera di questo tablet è disponibile per Home Assistant sulla rete locale,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Tema, caratteri, icone e angoli vengono salvati per connessione Home Assistant, quindi il passaggio a un'altra connessione cambia anche l'aspetto.",don't translate Home Assistant
 uif_a_state,,a state,uno stato,
 uif_a_time,,a time,un orario,
 uif_actions,,Actions,Azioni,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,Nessuna classifica ancora di
 widgets_f1_no_results,,No race results available yet,Nessun risultato di gara ancora disponibile,
 widgets_f1_no_race_control,,No race control messages,Nessun messaggio di controllo della gara,
 widgets_f1_not_found,,F1 Sensor not found,Sensore F1 non trovato,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,Impossibile trovare l'integrazione del sensore F1. Installalo in Home Assistant (HACS: Nicxe/f1_sensor) e i suoi sensori verranno rilevati automaticamente.,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,Impossibile trovare l'integrazione del sensore F1. Installalo in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) e i suoi sensori verranno rilevati automaticamente.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,Trovato %1$d Sensori F1.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Scheda di apertura,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Senza immagine di sfondo, la carta mostra la gara imminente, con il contorno del circuito come una debole filigrana dietro di essa.",

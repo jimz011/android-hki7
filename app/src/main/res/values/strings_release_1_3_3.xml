@@ -17,7 +17,7 @@
         <item>Adding a widget no longer freezes the app on homes with many sensors.</item>
         <item>The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.</item>
         <item>The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.</item>
-        <item>Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.</item>
+        <item>Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.</item>
         <item>Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.</item>
         <item>Swipe the navigation bar to go to the next or previous tab.</item>
         <item>The notification panel no longer moves up when you clear all notifications.</item>
@@ -25,5 +25,15 @@
         <item>Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.</item>
         <item>Events can be shown latest first or grouped by type, with the most recent type at the top.</item>
         <item>Top consumers on the Energy page leaves out devices using less than 5 W.</item>
+        <item>Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.</item>
+        <item>Open window detection from tado is now recognised when the Security page is imported.</item>
+        <item>Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.</item>
+        <item>The widget picker can list widgets by category or alphabetically by name in a grid.</item>
+        <item>The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.</item>
+        <item>Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.</item>
+        <item>Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.</item>
+        <item>Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.</item>
+        <item>Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.</item>
+        <item>HACS is now called the Home Assistant Marketplace, and opens at its new address.</item>
     </string-array>
 </resources>

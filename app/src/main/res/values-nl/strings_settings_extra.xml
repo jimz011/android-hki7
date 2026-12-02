@@ -9,7 +9,6 @@
     <string name="settings_extra_buy_me_a_coffee_logo">Logo van Buy Me a Coffee</string>
     <string name="settings_extra_cloud_backup_created">Cloudback-up gemaakt.</string>
     <string name="settings_extra_cloud_backup_failed">Cloudback-up mislukt: %1$s</string>
-    <string name="settings_extra_cloud_component_missing">Het HKI 7 Cloud-onderdeel is niet gevonden in je Home Assistant. Installeer het via HACS en probeer het opnieuw.</string>
     <string name="settings_extra_copy_dashboard">%1$s kopiëren</string>
     <string name="settings_extra_corner_modern">Modern</string>
     <string name="settings_extra_corner_round">Rond</string>

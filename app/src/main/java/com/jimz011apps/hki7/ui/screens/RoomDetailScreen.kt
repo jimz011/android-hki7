@@ -2965,6 +2965,58 @@ fun RoomDetailScreen(
 }
 
 /** One entry in the Add-Widget picker; [keywords] add extra terms that the search field matches on. */
+/** The widget picker's last view ("category" or "name"), so it opens the way it was left. */
+private var lastWidgetPickerView = "category"
+
+/**
+ * Every widget alphabetically in a three-column grid. Every cell is the same size whatever the
+ * title's length, so the grid reads as a grid; long titles wrap to two lines and then ellipsize.
+ */
+@Composable
+private fun WidgetNameGrid(widgets: List<PickerWidget>) {
+    val appColors = LocalHKIAppColors.current
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        widgets.chunked(3).forEach { row ->
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                row.forEach { widget ->
+                    val enabled = widget.unavailableReason == null
+                    Surface(
+                        onClick = widget.onSelect,
+                        enabled = enabled,
+                        shape = itemCornerShape(),
+                        color = appColors.subtleSurface,
+                        modifier = Modifier.weight(1f).height(96.dp)
+                    ) {
+                        Column(
+                            modifier = Modifier.fillMaxSize().padding(8.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.Center
+                        ) {
+                            Icon(
+                                widget.icon,
+                                contentDescription = null,
+                                tint = if (enabled) MaterialTheme.colorScheme.primary else appColors.onMuted.copy(alpha = 0.5f),
+                                modifier = Modifier.size(26.dp)
+                            )
+                            Spacer(Modifier.height(6.dp))
+                            Text(
+                                stringResource(widget.titleRes),
+                                color = if (enabled) appColors.onSurface else appColors.onMuted.copy(alpha = 0.6f),
+                                style = MaterialTheme.typography.labelMedium,
+                                textAlign = TextAlign.Center,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
+                    }
+                }
+                // Keep the last row's cells the same width as the rest.
+                repeat(3 - row.size) { Spacer(Modifier.weight(1f)) }
+            }
+        }
+    }
+}
+
 private data class PickerWidget(
     val icon: ImageVector,
     @param:StringRes val titleRes: Int,
@@ -3098,6 +3150,7 @@ fun AddRoomWidgetDialog(
     var widgetGroup by remember { mutableStateOf<String?>(null) }
     var showIconPicker by remember { mutableStateOf(false) }
     var search by remember { mutableStateOf("") }
+    var pickerView by remember { mutableStateOf(lastWidgetPickerView) }
 
     // Single source of truth for the picker: the default view groups these, the search field
     // flattens them. Keywords add synonyms that aren't in the visible title/description.
@@ -3311,7 +3364,27 @@ fun AddRoomWidgetDialog(
                     val query = search.trim()
                     if (query.isEmpty()) {
                         val availableWidgets = topWidgets + stackWidgets
-                        WidgetPickerCategory.entries.forEach { category ->
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
+                        ) {
+                            listOf(
+                                "category" to stringResource(R.string.widget_picker_by_category),
+                                "name" to stringResource(R.string.widget_picker_by_name)
+                            ).forEach { (mode, label) ->
+                                FilterChip(
+                                    selected = pickerView == mode,
+                                    onClick = { pickerView = mode; lastWidgetPickerView = mode },
+                                    label = { Text(label) },
+                                    shape = RoundedCornerShape(12.dp)
+                                )
+                            }
+                        }
+                        if (pickerView == "name") {
+                            WidgetNameGrid(
+                                widgets = availableWidgets.sortedBy { context.getString(it.titleRes).lowercase(locale) }
+                            )
+                        } else WidgetPickerCategory.entries.forEach { category ->
                             val count = availableWidgets.count { it.category == category }
                             if (count > 0) {
                             WidgetChoice(
@@ -7444,7 +7517,7 @@ fun GroupMembersContent(
     @Composable
     fun tintFor(entity: HAEntity): Color {
         val isOn = entity.state == "on"
-        return if (isOn) lightStateColor(entity) ?: MaterialTheme.colorScheme.primary else appColors.onMuted
+        return if (isOn) lightStateColor(entity) ?: appColors.activeButton else appColors.onMuted
     }
 
     Box(
@@ -7685,7 +7758,7 @@ fun GroupEntityDialog(
     @Composable
     fun tintFor(entity: HAEntity): Color {
         val isOn = entity.state == "on"
-        return if (isOn) lightStateColor(entity) ?: MaterialTheme.colorScheme.primary else appColors.onMuted
+        return if (isOn) lightStateColor(entity) ?: appColors.activeButton else appColors.onMuted
     }
 
     Dialog(
@@ -7828,13 +7901,13 @@ fun GroupEntityDialog(
                                 }
                                 val itemIcon = config?.icon ?: defaultEntityIconSlug(entity)
                                 val itemIconColor = when (dom) {
-                                    "light" -> if (isItemActive) lightStateColor(entity) ?: MaterialTheme.colorScheme.primary else appColors.onMuted
+                                    "light" -> if (isItemActive) lightStateColor(entity) ?: appColors.activeButton else appColors.onMuted
                                     "climate" -> hvacColor(
                                         entity.attributes?.get("hvac_action")?.jsonPrimitive?.contentOrNull
                                             ?: entity.attributes?.get("hvac_mode")?.jsonPrimitive?.contentOrNull
                                             ?: entity.state
                                     )
-                                    else -> if (isItemActive) MaterialTheme.colorScheme.primary else appColors.onMuted
+                                    else -> if (isItemActive) appColors.activeButton else appColors.onMuted
                                 }
                                 val stateLabel = when (dom) {
                                     "light" -> if (isItemActive) {

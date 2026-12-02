@@ -54,7 +54,7 @@
         <item>Att lägga till en widget fryser inte längre appen i hem med många sensorer.</item>
         <item>Säkerhetssidan visar apparatens dörrar, detektering av öppna fönster och barnlås under sina egna rubriker, så Dörrar, fönster och lås listar bara de riktiga. Importera om säkerhetssidan för att sortera befintliga enheter.</item>
         <item>Klimatsidan importerar endast rums- och utomhusavläsningar och utelämnar dator-, telefon- och apparattemperaturer.</item>
-        <item>Inställningar › Tema har en separat färg för knappar som är på. Välj Mjuk eller vilken färg som helst om temafärgen är för stark.</item>
+        <item>Inställningar › Tema har en separat färg för knappar, brickor och märken som är på: temafärgen eller din egen, med en intensitetsreglage för en mjukare ton.</item>
         <item>Administratörer kan lägga till sensorerna från säkerhetssidan till händelsens tidslinje med ett tryck och fortfarande redigera listan efteråt.</item>
         <item>Svep på navigeringsfältet för att gå till nästa eller föregående flik.</item>
         <item>Aviseringspanelen flyttas inte längre upp när du rensar alla aviseringar.</item>
@@ -62,6 +62,16 @@
         <item>Aviseringsknapparna i panelen är centrerade, och genom att använda en sådan rensas även meddelandet från Android-aviseringspanelen.</item>
         <item>Händelser kan visas senast först eller grupperas efter typ, med den senaste typen överst.</item>
         <item>Toppkonsumenter på energisidan utelämnar enheter som använder mindre än 5 W.</item>
+        <item>Händelsefilter låter dig välja per typ vilka ändringar som ska visas på fliken Händelser, till exempel dörröppningar och stängningar men endast rörelse som upptäcks, och om den ska visa otillgänglig eller okänd.</item>
+        <item>Detektering av öppna fönster från tado känns nu igen när säkerhetssidan importeras.</item>
+        <item>Svepning mellan navigeringsflikarna fortsätter att fungera medan en vy som Energi eller Säkerhet finns på en av undersidorna.</item>
+        <item>Widgetväljaren kan lista widgets efter kategori eller alfabetiskt efter namn i ett rutnät.</item>
+        <item>Klimatsidan importerar aldrig Formel 1-tävlingsväder och placerar sensorer som heter utomhus eller utomhus under Ute i stället för Temperatur.</item>
+        <item>Luftkvaliteten använder det amerikanska eller kinesiska luftkvalitetsindexet beroende på vilket land som anges i Home Assistant.</item>
+        <item>Säkerhets-, klimat- och energiinställningar har en synlighetssektion för att visa eller dölja hela grupper, såsom fönster, barnlås eller läckor.</item>
+        <item>Varje Home Assistant-anslutning behåller sitt eget tema, typsnitt, ikoner och hörn, så att ditt hem och ditt arbete kan se ut på sitt eget sätt.</item>
+        <item>Om du tar bort en enhet från sidan Säkerhet, Klimat eller Batteri tas den verkligen bort, så om du lägger till den igen senare visas den igen.</item>
+        <item>HACS kallas nu Home Assistant Marketplace och öppnar på sin nya adress.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

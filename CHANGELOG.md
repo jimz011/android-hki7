@@ -18,7 +18,7 @@ Camera refresh, cover and light-slider reliability, and current parcel integrati
 - Opening the widget picker no longer freezes on large installs. The parcel-integration check compiled about 190 regexes per sensor on every state update; the carrier patterns are now compiled once and the check only reruns when sensor names change.
 - Security import splits three new groups out of existing ones: Appliance doors (dishwasher, washing machine, fridge and other appliance door sensors) out of Doors and Openings, Open window detection (tado and other thermostats) out of Windows, and Child locks (locks and switches) out of Locks. Re-importing moves previously imported entities into their new group.
 - Climate import skips sensors from device-only integrations (mobile_app, system monitors, NAS, routers, cars, chargers, appliances) and readings whose name marks them as a machine (CPU, ESP board, fridge, boiler flow, battery and similar), for every climate group rather than temperature only.
-- Settings › Theme › Active buttons sets the fill of dashboard buttons that are on separately from the theme colour: theme colour, Soft (the theme colour mixed with the card surface), a preset or a custom colour.
+- Settings › Theme › Active buttons sets the fill of buttons, room tiles and badges that are on: the theme colour or a custom colour, plus an Intensity slider (30–100 %) that mixes it with the card surface for a softer tone. Earlier Soft and preset choices keep working.
 - Settings › Family Sharing › Events can add every non-camera sensor shown on the Security page to the household event roster in one tap. The roster stays editable.
 - A horizontal swipe on the navigation bar moves one tab forward or back among the visible tabs. On a room it moves from Rooms, never to the next room.
 - The notification panel header keeps its height when its action buttons disappear, so clearing all notifications no longer shifts the panel up.
@@ -26,6 +26,16 @@ Camera refresh, cover and light-slider reliability, and current parcel integrati
 - Notification action buttons are centred in the panel and the banner. Firing one from the panel cancels the matching system notification; untagged notifications now use an id derived from their history entry so it can be found again, and a tagged one is only cancelled while it is the newest with that tag.
 - The Events tab can sort latest first (one list) or by type (a heading per category, ordered by its most recent event). The choice is remembered.
 - Energy › Top consumers hides devices drawing less than 5 W.
+- Events tab › Event filters: per event type, show or hide its active changes (opened, motion, on), its resting changes (closed, no motion, off) and unavailable/unknown. Saved on the device; types come from the current timeline plus any already filtered.
+- Security import recognises open window detection from the entity registry: any tado entity, and any entity whose translation key or unique id names an open window, goes to Open window detection instead of Windows.
+- Swiping between navigation tabs keeps working while Energy, Security or another view is on one of its sub-pages. Only edit mode locks paging.
+- The widget picker has By category / By name. By name lists every widget alphabetically in a three-column grid of equal-size tiles; the choice is remembered while the app runs.
+- Climate import never takes Formula 1 or other race-track weather (F1 integrations, or names with F1, Formula, Grand Prix, race, circuit or track). Temperature, humidity and pressure sensors named outside, outdoor, buiten, außen, extérieur, garden, balcony and similar go to Outside instead of the indoor tabs, also when importing or re-importing.
+- Air quality picks one AQI scale when an integration (AirVisual and similar) reports both: the Chinese scale when Home Assistant's country is China, the US scale everywhere else. The country is read from Home Assistant's general settings.
+- Security, Climate and Energy page settings have a Visibility section that shows or hides whole groups (for example Windows, Child locks, Leaks, Thermostats, Outside or Top consumers). Hidden groups keep their entities; they just leave the view.
+- Appearance is per Home Assistant connection: theme and its colours, active-button colour and intensity, fonts, icon pack and icon effects, and corner radius are saved into the home you switch away from and the home you switch to gets its own back. A home that has never been switched away from takes over the current look. Device settings (refresh rate, clock, icon animations) stay shared.
+- Removing an entity from Security, Climate or Battery now takes it off the view's list instead of hiding it, so adding it again later shows it again. A view still on live discovery is turned into an explicit list on the first removal, and hidden entries saved by earlier versions are folded in the next time the view's entities are edited. Energy device lists take a re-added device off their hidden list.
+- HACS is now called the Home Assistant Marketplace throughout the app, and Settings › Home Assistant opens it at /marketplace instead of /hacs/dashboard.
 
 ## 1.3.2
 

@@ -147,6 +147,8 @@ fun HKIPage(
     onCustomPageSave: (HKICustomPage) -> Unit = {},
     extraPageSettingsSection: Pair<String, @Composable ColumnScope.(setBack: ((() -> Unit)?) -> Unit) -> Unit>? = null,
     additionalPageSettingsSections: List<Pair<String, @Composable ColumnScope.(setBack: ((() -> Unit)?) -> Unit) -> Unit>> = emptyList(),
+    /** Groups (key to label) the page settings' Visibility section can hide or show. */
+    visibilityGroups: List<Pair<String, String>> = emptyList(),
     onBack: (() -> Unit)? = null,
     showBadgeBar: Boolean = true,
     /** Whether the header summary and unread edge marker are shown on this page. */
@@ -1127,6 +1129,7 @@ fun HKIPage(
                 customPage = customPage,
                 onCustomPageSave = onCustomPageSave,
                 extraSections = listOfNotNull(extraPageSettingsSection) + additionalPageSettingsSections,
+                visibilityGroups = visibilityGroups,
                 aestheticsOnly = aestheticsOnly,
                 onHeaderColorPreview = { previewHeaderColor = it },
                 onBadgeBarPreview = { previewBadgeBarConfig = it },
@@ -1306,6 +1309,7 @@ fun PageSettingsDialog(
     customPage: HKICustomPage? = null,
     onCustomPageSave: (HKICustomPage) -> Unit = {},
     extraSections: List<Pair<String, @Composable ColumnScope.(setBack: ((() -> Unit)?) -> Unit) -> Unit>> = emptyList(),
+    visibilityGroups: List<Pair<String, String>> = emptyList(),
     aestheticsOnly: Boolean = false,
     onHeaderColorPreview: (String?) -> Unit = {},
     onBadgeBarPreview: (HKIBadgeBarConfig?) -> Unit = {},
@@ -1323,6 +1327,7 @@ fun PageSettingsDialog(
     var showPeople by remember(config) { mutableStateOf(config.showPeople) }
     var peopleSort by remember(config) { mutableStateOf(config.peopleSort) }
     var hiddenPeople by remember(config) { mutableStateOf(config.hiddenPeople) }
+    var hiddenSections by remember(config) { mutableStateOf(config.hiddenSections) }
     var badgeBarEnabled by remember(config) { mutableStateOf(config.badgeBar?.visible ?: true) }
     var badgeAlignment by remember(config) { mutableStateOf(config.badgeBar?.alignment ?: "split") }
     var badgeSpanIcons by remember(config) { mutableStateOf(config.badgeBar?.spanIcons ?: false) }
@@ -1365,6 +1370,7 @@ fun PageSettingsDialog(
         "header" -> stringResource(R.string.ui_header_31341c6)
         "badgebar" -> stringResource(R.string.page_settings_badge_bar)
         "persons" -> stringResource(R.string.page_settings_persons)
+        "visibility" -> stringResource(R.string.page_settings_visibility)
         else -> extraIndex?.let { extraSections.getOrNull(it)?.first } ?: section.replaceFirstChar { it.uppercase() }
     }
     ModernSettingsDialogFrame(
@@ -1435,12 +1441,39 @@ fun PageSettingsDialog(
                             stringResource(R.string.page_settings_persons_description)
                         ) { section = "persons" }
                     }
+                    if (visibilityGroups.isNotEmpty() && !aestheticsOnly) {
+                        SettingsMenuChoice(
+                            Icons.Default.Visibility,
+                            stringResource(R.string.page_settings_visibility),
+                            stringResource(R.string.page_settings_visibility_description)
+                        ) { section = "visibility" }
+                    }
                     extraSections.forEachIndexed { index, extra ->
                         SettingsMenuChoice(
                             Icons.Default.Tune,
                             extra.first,
                             stringResource(R.string.page_settings_configure)
                         ) { section = "extra:$index" }
+                    }
+                }
+                if (section == "visibility" && !aestheticsOnly) {
+                    SettingsSubcategory(
+                        stringResource(R.string.page_settings_visibility),
+                        stringResource(R.string.page_settings_visibility_description)
+                    )
+                    visibilityGroups.forEach { (key, label) ->
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(label, color = appColors.onSurface, modifier = Modifier.weight(1f))
+                            Switch(
+                                checked = key !in hiddenSections,
+                                onCheckedChange = { show ->
+                                    hiddenSections = if (show) hiddenSections - key else (hiddenSections + key).distinct()
+                                }
+                            )
+                        }
                     }
                 }
                 if (section == "page" && customPage != null) {
@@ -1697,6 +1730,7 @@ fun PageSettingsDialog(
                         peopleSort = if (aestheticsOnly) config.peopleSort else peopleSort,
                         customPeopleOrder = if (aestheticsOnly) config.customPeopleOrder else customOrder,
                         hiddenPeople = if (aestheticsOnly) config.hiddenPeople else hiddenPeople,
+                        hiddenSections = if (aestheticsOnly) config.hiddenSections else hiddenSections,
                         badgeBar = if (aestheticsOnly) {
                             config.badgeBar
                         } else if (showBadgeBarSettings) {

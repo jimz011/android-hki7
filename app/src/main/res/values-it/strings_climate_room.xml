@@ -580,23 +580,33 @@
         <item>Qualcosa espresso male nella tua lingua? Ogni lingua ora è un singolo file che puoi correggere su GitHub, senza bisogno di codice.</item>
     </string-array>
     <string-array name="cr_whats_new_1_3_3">
-        <item>Le istantanee della fotocamera e le mappe del vuoto del robot non interrompono più il caricamento dopo un po\\\\\\\'. Vengono messi in pausa anche mentre HKI 7 è in background e si aggiornano quando torni.</item>
+        <item>Le istantanee della fotocamera e le mappe del vuoto del robot non interrompono più il caricamento dopo un po\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'. Vengono messi in pausa anche mentre HKI 7 è in background e si aggiornano quando torni.</item>
         <item>I cursori per persiane, persiane e altre coperture continuano a rispondere dopo ogni modifica e non tornano più indietro mentre li trascini.</item>
         <item>La ruota dei colori per le luci risponde in modo affidabile e la luminosità, la temperatura del colore e i cursori del colore non saltano più mentre li trascini.</item>
         <item>Il supporto per i pacchi è compatibile con tutte le 95 attuali integrazioni dei corrieri, inclusi Express One e Overseas Express, con monitoraggio manuale per DPD.</item>
-        <item>Il contenuto del pacco viene visualizzato come titolo quando disponibile. Modificali dai dettagli del pacco quando l\\\\\\\'integrazione espone update_contents; svuotare il campo per ripristinare il titolo normale.</item>
+        <item>Il contenuto del pacco viene visualizzato come titolo quando disponibile. Modificali dai dettagli del pacco quando l\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'integrazione espone update_contents; svuotare il campo per ripristinare il titolo normale.</item>
         <item>I dettagli del pacco si aggiornano senza riaprirli e mantengono i dettagli del mittente e della consegna. I pacchi di corrieri diversi con lo stesso numero di tracciabilità non verranno più confusi.</item>
-        <item>L\\\'aggiunta di un widget non blocca più l\\\'app nelle case con molti sensori.</item>
+        <item>L\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'aggiunta di un widget non blocca più l\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'app nelle case con molti sensori.</item>
         <item>La pagina Sicurezza mostra le porte degli elettrodomestici, il rilevamento delle finestre aperte e le serrature per bambini sotto le rispettive intestazioni, quindi Porte, Finestre e Serrature elencano solo quelle reali. Reimportare la pagina Sicurezza per ordinare le entità esistenti.</item>
         <item>La pagina Clima importa solo le letture ambientali e esterne e tralascia le temperature di computer, telefono e elettrodomestici.</item>
-        <item>Impostazioni › Il tema ha un colore separato per i pulsanti attivi. Scegli Morbido o qualsiasi colore se il colore del tema è troppo forte.</item>
-        <item>Gli amministratori possono aggiungere i sensori dalla pagina Sicurezza alla sequenza temporale degli eventi con un solo tocco e successivamente modificare l\\\'elenco.</item>
+        <item>Impostazioni › Il tema ha un colore separato per pulsanti, riquadri e badge attivi: il colore del tema o il tuo, con un cursore dell\'intensità per un tono più morbido.</item>
+        <item>Gli amministratori possono aggiungere i sensori dalla pagina Sicurezza alla sequenza temporale degli eventi con un solo tocco e successivamente modificare l\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'elenco.</item>
         <item>Scorri la barra di navigazione per passare alla scheda successiva o precedente.</item>
-        <item>Il pannello delle notifiche non si sposta più verso l\\\'alto quando si cancellano tutte le notifiche.</item>
+        <item>Il pannello delle notifiche non si sposta più verso l\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'alto quando si cancellano tutte le notifiche.</item>
         <item>Impostazioni › Notifiche ti consente di scegliere per quanto tempo le notifiche rimangono nel pannello, da 12 ore a 30 giorni o finché non le elimini.</item>
-        <item>I pulsanti di notifica nel pannello sono centrati e l\'utilizzo di uno cancella anche la notifica dall\'area notifiche di Android.</item>
+        <item>I pulsanti di notifica nel pannello sono centrati e l\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'utilizzo di uno cancella anche la notifica dall\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'area notifiche di Android.</item>
         <item>Gli eventi possono essere visualizzati per primi o raggruppati per tipo, con il tipo più recente in alto.</item>
         <item>I principali consumatori nella pagina Energia tralasciano i dispositivi che utilizzano meno di 5 W.</item>
+        <item>I filtri eventi ti consentono di scegliere per tipo quali modifiche mostrare nella scheda Eventi, ad esempio aperture e chiusure di porte ma solo il movimento rilevato e se mostrare non disponibile o sconosciuto.</item>
+        <item>Il rilevamento delle finestre aperte da tado ora viene riconosciuto quando viene importata la pagina Sicurezza.</item>
+        <item>Lo scorrimento tra le schede di navigazione continua a funzionare mentre una vista come Energia o Sicurezza si trova su una delle sue pagine secondarie.</item>
+        <item>Il selettore widget può elencare i widget per categoria o in ordine alfabetico per nome in una griglia.</item>
+        <item>La pagina Clima non importa mai il meteo delle gare di Formula 1 e inserisce i sensori denominati Esterno o Esterno in Esterno anziché Temperatura.</item>
+        <item>La qualità dell\\\\\'aria utilizza l\\\\\'indice di qualità dell\\\\\'aria statunitense o cinese a seconda del Paese impostato in Home Assistant.</item>
+        <item>Le impostazioni di Sicurezza, Clima ed Energia hanno una sezione Visibilità per mostrare o nascondere interi gruppi, come finestre, blocchi per bambini o perdite.</item>
+        <item>Ogni connessione Home Assistant mantiene il proprio tema, caratteri, icone e angoli, così la tua casa e il tuo lavoro possono apparire ciascuno a modo suo.</item>
+        <item>La rimozione di un\'entità dalla pagina Sicurezza, Clima o Batteria la rimuove effettivamente, quindi aggiungerla di nuovo in un secondo momento la mostra nuovamente.</item>
+        <item>HACS ora si chiama Home Assistant Marketplace e si apre al suo nuovo indirizzo.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

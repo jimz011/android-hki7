@@ -902,7 +902,10 @@ data class HKIPageConfig(
     val vacuumEntityId: String? = null,
     val vacuumMapEntityId: String? = null,
     /** Per-person custom nav-bar buttons for the person dialog, keyed by person entity id. */
-    val personButtons: Map<String, List<HKIActionButton>> = emptyMap()
+    val personButtons: Map<String, List<HKIActionButton>> = emptyMap(),
+    /** Whole groups hidden from this view through page settings > Visibility (Security group keys,
+     *  Climate tiles/sections, Energy cards). The entities stay configured; only the group is hidden. */
+    val hiddenSections: List<String> = emptyList()
 )
 
 @Serializable

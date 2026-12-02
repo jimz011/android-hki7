@@ -210,6 +210,7 @@ class MainActivity : ComponentActivity() {
             val systemLightThemeColor by prefs.systemLightThemeColor.collectAsState(initial = "auto")
             val systemDarkThemeColor by prefs.systemDarkThemeColor.collectAsState(initial = "auto")
             val activeButtonColor by prefs.activeButtonColor.collectAsState(initial = "theme")
+            val activeButtonIntensity by prefs.activeButtonIntensity.collectAsState(initial = 1f)
             val fontScale by prefs.fontScale.collectAsState(initial = 1f)
             val fontWeightAdjust by prefs.fontWeightAdjust.collectAsState(initial = 0)
             val fontFamily by prefs.fontFamily.collectAsState(initial = "default")
@@ -241,6 +242,7 @@ class MainActivity : ComponentActivity() {
                 systemLightThemeColor = systemLightThemeColor,
                 systemDarkThemeColor = systemDarkThemeColor,
                 activeButtonColor = activeButtonColor,
+                activeButtonIntensity = activeButtonIntensity,
                 fontScale = fontScale,
                 fontWeightAdjust = fontWeightAdjust,
                 fontFamily = fontFamily,
@@ -1259,10 +1261,10 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                         // only because Energy used to start fetching as soon as it was composed —
                         // its root effects now wait for `isActive` below, so the cost is gone.
                         beyondViewportPageCount = 1,
-                        // Only the page on screen decides: a neighbour parked in a sub-page must
-                        // not lock the one being looked at.
-                        userScrollEnabled = !isEditMode &&
-                            openSubPages[screens.getOrNull(pagerState.currentPage)?.route] != true,
+                        // Paging works from a view's sub-page too (Energy › Solar and friends):
+                        // locking it there left people stuck after swiping back onto a view that
+                        // was still showing a sub-page. Back still leaves the sub-page itself.
+                        userScrollEnabled = !isEditMode,
                         modifier = Modifier.fillMaxSize()
                     ) { page ->
                         // settledPage, not currentPage: currentPage flips at the halfway point of a

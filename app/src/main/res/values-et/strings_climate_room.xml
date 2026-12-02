@@ -37,7 +37,7 @@
         <item>Vidina lisamine ei külmuta rakendust enam paljude anduritega kodudes.</item>
         <item>Lehel Turvalisus kuvatakse kodumasinate uksed, avatud akende tuvastamine ja lapselukud oma pealkirjade all, nii et uksed, aknad ja lukud loetlevad ainult tegelikud. Olemasolevate üksuste sortimiseks importige uuesti leht Turvalisus.</item>
         <item>Kliima leht impordib ainult ruumi- ja välisnäidud ning jätab välja arvuti, telefoni ja seadme temperatuurid.</item>
-        <item>Seaded › Teemal on sisselülitatud nuppude jaoks eraldi värv. Valige Pehme või mis tahes värv, kui teemavärv on liiga tugev.</item>
+        <item>Seaded › Teemal on sisselülitatud nuppude, paanide ja märkide jaoks eraldi värv: teema värv või teie enda värv koos intensiivsuse liuguriga pehmema tooni saamiseks.</item>
         <item>Administraatorid saavad andurid lehelt Turvalisus lisada sündmuste ajaskaalale ühe puudutusega ja pärast seda loendit siiski muuta.</item>
         <item>Järgmisele või eelmisele vahekaardile liikumiseks pühkige navigeerimisriba.</item>
         <item>Teavituste paneel ei liigu enam üles, kui kustutate kõik märguanded.</item>
@@ -45,6 +45,16 @@
         <item>Paneelil olevad teavitusnupud on keskel ja nende kasutamine kustutab selle teate ka Androidi teavitusalalt.</item>
         <item>Sündmusi saab kuvada esimesena või rühmitada tüübi järgi, kusjuures kõige uuem tüüp on ülaosas.</item>
         <item>Energia lehe suurimad tarbijad jätavad välja seadmed, mis kasutavad alla 5 W.</item>
+        <item>Sündmuste filtrid võimaldavad teil valida tüübi järgi, milliseid muudatusi vahekaardil Sündmused kuvatakse, näiteks uste avanemist ja sulgemist, kuid tuvastatakse ainult liikumine, ja seda, kas kuvada pole saadaval või teadmata.</item>
+        <item>Avatud akna tuvastamine tadost tuvastatakse nüüd turvalehe importimisel.</item>
+        <item>Navigeerimisvahekaartide vahel pühkimine töötab edasi, kui vaade (nt Energia või Turvalisus) on ühel alamlehel.</item>
+        <item>Vidinate valija saab vidinaid ruudustikus kategooriate või nimede järgi tähestikulises järjekorras loetleda.</item>
+        <item>Kliima leht ei impordi kunagi vormel 1 võistluste ilmateadet ja asetab väljas või väljas nimega andurid temperatuuri asemel Väljas.</item>
+        <item>Õhukvaliteedi puhul kasutatakse USA või Hiina õhukvaliteedi indeksit olenevalt riigist, mis on määratud dokumendis Home Assistant.</item>
+        <item>Turvalisuse, kliima ja energia seadetes on jaotis Nähtavus, et kuvada või peita terveid rühmi, nagu aknad, lapselukud või lekked.</item>
+        <item>Igal Home Assistant ühendusel on oma teema, fondid, ikoonid ja nurgad, nii et teie kodu ja töö saaksid kumbki omamoodi välja näha.</item>
+        <item>Olemi eemaldamine lehelt Turvalisus, kliima või aku eemaldab selle tõesti, nii et hiljem uuesti lisades kuvatakse see uuesti.</item>
+        <item>HACS-i nimetatakse nüüd turuplatsiks Home Assistant ja see avaneb uuel aadressil.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

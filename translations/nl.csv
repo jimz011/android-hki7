@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Voorwerpen,
 core_icon_category_commerce,,Commerce,Handel,
 core_icon_category_games,,Games,Spellen,
 core_icon_category_finance,,Finance,Financiën,
+page_settings_visibility,,Visibility,Zichtbaarheid,
+page_settings_visibility_description,,Show or hide elements on this view,Toon of verberg elementen in deze weergave,
 background_notification_channel_general,,General,Algemeen,
 background_location_channel_name,,Location sharing,Locatie delen,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Houdt de locatie van je apparaat actueel in Home Assistant,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,Navigatiebalken geven nu aan wanneer buiten beeld meer onderdelen beschikbaar zijn.,
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,Camera’s respecteren de vergrendelde schermstand weer.,
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,Zoomen in cameravensters en camera’s op volledig scherm werkt weer.,
+widget_picker_by_category,,By category,Per categorie,
+widget_picker_by_name,,By name,Op naam,
 global_search_browse_entities,one,Browse %1$d entity on this device,Bekijk %1$d entiteit op dit apparaat,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Bekijk %1$d entiteiten op dit apparaat,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,Kaart en gegevens,
 energy_extra_energy_stack,,Energy stack,Energiestapel,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Kaarten, gegevensbronnen en indeling",
 energy_extra_cards_and_data,,Cards and data,Kaarten en gegevens,
+energy_visibility_live_tiles,,Live readings,Live metingen,
 events_tab,,Events,Evenementen,
 events_empty,,No events yet,Nog geen evenementen,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,"Recente activiteit voor de entiteiten die uw gezinsbeheerder aan de tijdlijn heeft toegevoegd, wordt hier weergegeven.",
@@ -1570,9 +1575,41 @@ events_today,,Today,Vandaag,
 events_yesterday,,Yesterday,Gisteren,
 events_by,,by %1$s,door %1$s,app fills in %1$s — keep them
 events_filter_all,,All,Alle,
-events_sort,,Sort events,Gebeurtenissen sorteren,
+events_sort,,Sort events,Sorteer evenementen,
 events_sort_latest,,Latest first,Laatste eerst,
 events_sort_type,,By type,Op soort,
+events_filters,,Event filters,Gebeurtenisfilters,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Kies per type welke veranderingen in de tijdlijn verschijnen, bijvoorbeeld alleen wanneer er beweging wordt gedetecteerd en niet wanneer deze stopt. Geldt voor dit apparaat.",
+events_filters_empty,,Types appear here once the timeline has events.,Typen verschijnen hier zodra de tijdlijn gebeurtenissen bevat.,
+events_filters_show_all,,Show all,Alles tonen,
+events_state_opened,,Opened,Geopend,
+events_state_closed,,Closed,Gesloten,
+events_state_motion,,Motion,Beweging,
+events_state_no_motion,,No motion,Geen beweging,
+events_state_wet,,Wet,Nat,
+events_state_dry,,Dry,Droog,
+events_state_alarm,,Alarm,Alarm,
+events_state_clear,,Clear,In orde,
+events_state_problem,,Problem,Probleem,
+events_state_ok,,OK,In orde,
+events_state_low,,Low battery,Lage batterij,
+events_state_normal,,Battery OK,Batterij oké,
+events_state_online,,Online,Online,
+events_state_offline,,Offline,Offline,
+events_state_unlocked,,Unlocked,Ontgrendeld,
+events_state_locked,,Locked,Vergrendeld,
+events_state_arrived,,Arrived,Aangekomen,
+events_state_left,,Went away,Vertrokken,
+events_state_armed,,Alarm on or triggered,Alarm aan of afgegaan,
+events_state_disarmed,,Alarm off,Alarm uit,
+events_state_playing,,Playing,Speelt af,
+events_state_not_playing,,Paused or stopped,Gepauzeerd of gestopt,
+events_state_cleaning,,Cleaning,Aan het schoonmaken,
+events_state_not_cleaning,,Docked or paused,Gedockt of gepauzeerd,
+events_state_changes,,Changes,Veranderingen,
+events_state_on,,On,Aan,
+events_state_off,,Off,Uit,
+events_state_unavailable,,Unavailable or unknown,Niet beschikbaar of onbekend,
 event_category_door,,Doors,Deuren,
 event_category_window,,Windows,Ramen,
 event_category_motion,,Motion,Beweging,
@@ -3107,7 +3144,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,Een widget toevoegen laat de app niet meer vastlopen in huizen met veel sensoren.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","De pagina Beveiliging toont apparaatdeuren, open-raamdetectie en kindersloten onder eigen kopjes, zodat Deuren, Ramen en Sloten alleen de echte tonen. Importeer de pagina Beveiliging opnieuw om bestaande entiteiten te sorteren.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","De pagina Klimaat importeert alleen metingen in huis en buiten, zonder temperaturen van computers, telefoons en apparaten.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,Instellingen › Thema heeft een aparte kleur voor knoppen die aan staan. Kies Zacht of een andere kleur als de themakleur te fel is.,
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Instellingen › Thema heeft een aparte kleur voor knoppen, tegels en badges die aan staan: de themakleur of je eigen kleur, met een schuifregelaar voor de intensiteit voor een zachtere tint.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",Beheerders kunnen de sensoren van de pagina Beveiliging met één tik aan de tijdlijn Gebeurtenissen toevoegen en de lijst daarna nog bewerken.,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,Veeg over de navigatiebalk om naar het volgende of vorige tabblad te gaan.,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,Het meldingenpaneel beweegt niet meer omhoog als je alle meldingen wist.,
@@ -3115,6 +3152,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.","Meldingsknoppen in het paneel zijn gecentreerd en als je er één gebruikt, wordt die melding ook uit het Android-meldingenpaneel gewist.",
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Gebeurtenissen kunnen als laatste eerst worden weergegeven of worden gegroepeerd op type, met het meest recente type bovenaan.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,Grootste verbruikers op de pagina Energie laat apparaten onder 5 W weg.,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Met gebeurtenisfilters kies je per type welke wijzigingen het tabblad Gebeurtenissen toont, bijvoorbeeld deuren open en dicht maar alleen gedetecteerde beweging, en of je niet beschikbaar of onbekend wilt zien.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,Open-raamdetectie van tado wordt nu herkend bij het importeren van de pagina Beveiliging.,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,Vegen tussen navigatietabbladen blijft werken terwijl een weergave zoals Energie of Beveiliging zich op een van de subpagina\\\\'s bevindt.,
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,De widgetkiezer kan widgets per categorie of alfabetisch op naam in een raster weergeven.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.","De pagina Klimaat importeert nooit meer het weer van Formule 1-races, en sensoren met “buiten” of “outdoor” in de naam komen onder Buiten in plaats van Temperatuur.",
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,"Luchtkwaliteit gebruikt de Amerikaanse of Chinese luchtkwaliteitsindex, afhankelijk van het land dat in Home Assistant is ingesteld.",don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","De instellingen van Beveiliging, Klimaat en Energie hebben een onderdeel Zichtbaarheid om hele groepen, zoals ramen, kindersloten of lekken, te tonen of te verbergen.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Elke Home Assistant-verbinding houdt zijn eigen thema, lettertypen, iconen en hoeken, zodat je thuis en je werk er elk anders uit kunnen zien.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Een entiteit verwijderen van de pagina Beveiliging, Klimaat of Batterij haalt hem echt weg, dus als je hem later opnieuw toevoegt, verschijnt hij weer.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS heet nu Home Assistant Marketplace en opent op het nieuwe adres.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Logo van Buy Me a Coffee,
 settings_extra_cloud_backup_created,,Cloud backup created.,Cloudback-up gemaakt.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Cloudback-up mislukt: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",Het HKI 7 Cloud-onderdeel is niet gevonden in je Home Assistant. Installeer het via HACS en probeer het opnieuw.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.",Het onderdeel HKI 7 Cloud is niet gevonden op uw Home Assistant. Installeer het via de Home Assistant Marktplaats en probeer het opnieuw.,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,%1$s kopiëren,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Modern,
 settings_extra_corner_round,,Round,Rond,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Home Assistant-back-ups konden niet worden geladen: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Tabblad verbergen,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Ga naar Instellingen → Apparaten & diensten → Integratie toevoegen, kies ‘HKI 7 Cloud’ en bevestig.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Dit draait op een kleine, gratis Home Assistant add-on (de HKI 7 Cloud component), verkrijgbaar in de HACS-winkel. Installeer het één keer en de app regelt al het andere.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",Open HACS in Home Assistant en zoek naar “HKI 7 Cloud.”,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Dit draait op een kleine, gratis Home Assistant add-on (de HKI 7 Cloud component), beschikbaar in de Home Assistant Marketplace. Installeer het één keer en de app regelt al het andere.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",Open in Home Assistant de marktplaats Home Assistant en zoek naar 'HKI 7 Cloud'.,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.",Installeer het en start Home Assistant opnieuw op.,don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Open dit scherm opnieuw. De functies verschijnen dan automatisch.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s geïnstalleerd,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,Zien welke HKI-versie elk gezinsapparaat gebruikt,
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Vereisen dat de familie updatet naar een bepaalde HKI-versie,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",De tijdlijn van de gebeurtenis en het verbergen van delen ervan voor individuele mensen,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.",Vereist HKI 7 Cloud v%1$s of nieuwer. Update de component in HACS. Tot die tijd heeft wat u hier instelt geen effect.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.",Vereist HKI 7 Cloud v%1$s of nieuwer. Update de component in de Home Assistant Marktplaats. Tot die tijd heeft wat u hier instelt geen effect.,"app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Altijd toegestaan,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Alleen toegestaan tijdens gebruik van de app,
 settings_extra_location_not_allowed,,Not allowed,Niet toegestaan,
@@ -3415,11 +3462,11 @@ settings_extra_theme_auto,,Auto,Automatisch,
 settings_extra_theme_blue,,Blue,Blauw,
 settings_extra_theme_custom,,Custom,Aangepast,
 settings_active_buttons,,Active buttons,Actieve knoppen,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,Kleur van de knoppen die zijn ingeschakeld. Kies Zacht of een andere kleur als de themakleur te sterk is.,
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Kleur van knoppen, tegels en badges die aanstaan. Verlaag de intensiteit voor een zachtere toon van dezelfde kleur.",
+settings_active_buttons_intensity,,Intensity,Intensiteit,
 settings_active_buttons_theme,,Theme colour,Thema kleur,
-settings_active_buttons_soft,,Soft,Zacht,
-settings_notification_retention,,Keep notifications for,Meldingen bewaren,
-settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","Oudere meldingen verdwijnen automatisch uit het meldingenpaneel, dat er hooguit 200 bewaart. Gearchiveerde meldingen worden niet op leeftijd verwijderd.",
+settings_notification_retention,,Keep notifications for,Houd meldingen bij,
+settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Oudere meldingen worden automatisch uit het meldingenpaneel verwijderd en kunnen maximaal 200 meldingen bevatten. Gearchiveerde meldingen worden niet op leeftijd verwijderd.,
 settings_notification_retention_hours,,%1$d hours,%1$d uur,app fills in %1$d — keep them
 settings_notification_retention_days,,%1$d days,%1$d dagen,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Totdat ik ze verwijder,
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant instellingen,don't tran
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Integraties, apparaten, gebieden en automatiseringen",
 ha_page_dev_tools,,Developer tools,Ontwikkelaarstools,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Staten, diensten, sjablonen en evenementen",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Community-integraties en frontend-add-ons,
 ha_page_no_server,,Connect to a Home Assistant server first.,Maak eerst verbinding met een Home Assistant-server.,don't translate Home Assistant
 ha_page_reload,,Reload,Herladen,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,Tabletcamera,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,Wordt weergegeven terwijl HKI 7 de camera van deze tablet deelt op het lokale netwerk,don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Camerastream,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,De camera van deze tablet is beschikbaar voor Home Assistant op het lokale netwerk,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Thema, lettertypen, iconen en hoeken worden per Home Assistant-verbinding opgeslagen. Wissel je van verbinding, dan wisselt het uiterlijk mee.",don't translate Home Assistant
 uif_a_state,,a state,een status,
 uif_a_time,,a time,een tijdstip,
 uif_actions,,Actions,Acties,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,Er zijn nog geen klassemente
 widgets_f1_no_results,,No race results available yet,Er zijn nog geen raceresultaten beschikbaar,
 widgets_f1_no_race_control,,No race control messages,Geen racecontrol-berichten,
 widgets_f1_not_found,,F1 Sensor not found,F1-sensor niet gevonden,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,De F1-sensorintegratie is niet gevonden. Installeer het in Home Assistant (HACS: Nicxe/f1_sensor) en de sensoren worden automatisch opgepikt.,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,De F1-sensorintegratie is niet gevonden. Installeer het in Home Assistant (Home Assistant Marktplaats: Nicxe/f1_sensor) en de sensoren worden automatisch opgepakt.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,%1$d F1-sensoren gevonden.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Tabblad openen,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Zonder achtergrondafbeelding toont de kaart de komende race, met de omtrek van het circuit als een vaag watermerk erachter.",
@@ -3985,7 +4033,7 @@ widgets_find_filter_all,,All,Alle,
 widgets_find_filter_devices,,Devices,Apparaten,
 widgets_find_filter_persons,,People,Personen,
 widgets_find_showing_selected,,Showing %1$d selected,Toont %1$d geselecteerd,app fills in %1$d — keep them
-widgets_find_show_all,,Show all,Toon alles,
+widgets_find_show_all,,Show all,Alles tonen,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Niets van dit soort in deze widget,
 widgets_find_refresh,,Refresh,Vernieuwen,
 widgets_find_summary,,%1$d of %2$d home,%1$d van %2$d thuis,app fills in %1$d %2$d — keep them

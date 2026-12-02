@@ -12,11 +12,9 @@ import androidx.compose.runtime.staticCompositionLocalOf
  * Lets a top-level view tell the host that it has opened a page of its own — Energy's Solar tab,
  * Climate's Gas group, a Security category.
  *
- * While one is open the pager stops accepting horizontal drags: the same gesture meant two things
- * depending on how deep you were, and sliding sideways out of a detail page into an unrelated tab
- * is not something anyone asks for. Back (or the header's arrow) still leaves the sub-page, and
- * paging resumes once it does. Reported per route, because the pager composes its neighbours: a
- * page sitting off-screen in a sub-page must not lock the page you are actually looking at.
+ * Paging between top-level views keeps working while one is open (since 1.3.3): locking it left
+ * people stuck after swiping back onto a view still showing a sub-page. Back (or the header's
+ * arrow) leaves the sub-page. Reported per route, because the pager composes its neighbours.
  */
 val LocalSubPageReporter = staticCompositionLocalOf<((route: String, open: Boolean) -> Unit)?> { null }
 

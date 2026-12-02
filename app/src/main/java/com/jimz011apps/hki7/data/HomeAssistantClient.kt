@@ -1021,6 +1021,12 @@ open class HomeAssistantClient(
         return json.decodeFromString(ListSerializer(HALogbookEntry.serializer()), responseText)
     }
 
+    /** The two-letter country set in Home Assistant's general settings, or null when unset. */
+    open suspend fun getConfigCountry(): String? = withWebSocket {
+        val result = sendCommand("get_config")["result"]?.jsonObject ?: return@withWebSocket null
+        result["country"]?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
+    }
+
     open suspend fun getCurrentUserName(): String? {
         return getCurrentUser()?.displayName
     }

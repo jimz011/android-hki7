@@ -54,7 +54,7 @@
         <item>Widgetin lisääminen ei enää jäähdytä sovellusta kodeissa, joissa on monia antureita.</item>
         <item>Turvallisuus-sivulla näkyy kodinkoneiden ovet, avoimien ikkunoiden tunnistus ja lapsilukot omien otsikoidensa alla, joten Ovet, Ikkunat ja Lukot listaavat vain oikeat. Tuo Suojaus-sivu uudelleen lajitellaksesi olemassa olevia kokonaisuuksia.</item>
         <item>Ilmasto-sivulla tuodaan vain huone- ja ulkolukemat ja jätetään pois tietokoneen, puhelimen ja laitteiden lämpötilat.</item>
-        <item>Asetukset › Teemalla on erillinen väri päällä oleville painikkeille. Valitse Pehmeä tai mikä tahansa väri, jos teemaväri on liian voimakas.</item>
+        <item>Asetukset › Teemalla on erillinen väri päällä oleville painikkeille, laatoille ja merkeille: teemaväri tai omasi, intensiteetin liukusäätimellä pehmeämpään sävyyn.</item>
         <item>Järjestelmänvalvojat voivat lisätä anturit Tietoturva-sivulta Tapahtumat-aikajanalle yhdellä napautuksella ja muokata luetteloa myöhemmin.</item>
         <item>Siirry seuraavaan tai edelliseen välilehteen pyyhkäisemällä navigointipalkkia.</item>
         <item>Ilmoituspaneeli ei enää liiku ylöspäin, kun tyhjennät kaikki ilmoitukset.</item>
@@ -62,6 +62,16 @@
         <item>Paneelin ilmoituspainikkeet ovat keskellä, ja niiden käyttäminen myös poistaa ilmoituksen Android-ilmoitusalueelta.</item>
         <item>Tapahtumat voidaan näyttää viimeisimmät ensin tai ryhmitellä tyypin mukaan siten, että uusin tyyppi on yläreunassa.</item>
         <item>Energia-sivun suosituimmat kuluttajat jättävät pois alle 5 W:n laitteet.</item>
+        <item>Tapahtumasuodattimilla voit valita tyypin mukaan, mitkä muutokset Tapahtumat-välilehdellä näkyvät, esimerkiksi ovien avaaminen ja sulkeminen, mutta vain liikettä havaitaan, sekä se, näytetäänkö ei saatavilla vai tuntematon.</item>
+        <item>Tadon avoimen ikkunan tunnistus tunnistetaan nyt, kun suojaussivu tuodaan.</item>
+        <item>Pyyhkäiseminen siirtymisvälilehtien välillä toimii edelleen, kun näkymä, kuten Energia tai Turvallisuus, on jollakin sen alisivuista.</item>
+        <item>Widget-valitsin voi luetella widgetit luokittain tai aakkosjärjestyksessä nimen mukaan ruudukossa.</item>
+        <item>Ilmasto-sivulla ei koskaan tuoda Formula 1 -kisasäätä, ja ulkona tai ulkona nimetyt anturit asetetaan Ulko-kohtaan lämpötilan sijaan.</item>
+        <item>Ilmanlaatu käyttää Yhdysvaltain tai Kiinan ilmanlaatuindeksiä Home Assistant:ssa määritetyn maan mukaan.</item>
+        <item>Turvallisuus-, ilmasto- ja energia-asetuksissa on Näkyvyys-osio, jossa voit näyttää tai piilottaa kokonaisia ryhmiä, kuten ikkunoita, lapsilukkoja tai vuotoja.</item>
+        <item>Jokaisella Home Assistant-yhteydellä on oma teemansa, fontit, kuvakkeet ja kulmat, joten kotisi ja työsi voivat näyttää kukin omalta tyyliltään.</item>
+        <item>Kokonaisuuden poistaminen Turvallisuus, ilmasto tai akku -sivulta poistaa sen todella, joten sen lisääminen myöhemmin uudelleen näyttää sen uudelleen.</item>
+        <item>HACS on nyt nimeltään Home Assistant Marketplace, ja se avautuu uudessa osoitteessa.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

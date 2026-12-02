@@ -15,6 +15,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -36,6 +37,7 @@ import androidx.compose.material.icons.filled.Nfc
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.NotificationsNone
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.Unarchive
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -701,7 +703,11 @@ private fun EventsTab(
         if (category != null && category !in categories) category = null
     }
 
+    val hiddenStates by viewModel.prefs.eventsHiddenStates.collectAsState(initial = emptyMap())
     val visible = events.filter { event ->
+        val kindShown = hiddenStates[eventCategoryKey(event, entitiesById[event.entityId])]
+            ?.contains(eventStateKind(event)) != true
+        if (!kindShown) return@filter false
         val matchesQuery = query.isBlank() ||
             nameFor(event).contains(query, ignoreCase = true) ||
             event.state?.contains(query, ignoreCase = true) == true ||
@@ -719,6 +725,16 @@ private fun EventsTab(
 
     val sortMode by viewModel.prefs.eventsSort.collectAsState(initial = "latest")
     val sortScope = rememberCoroutineScope()
+    var showStateFilters by remember { mutableStateOf(false) }
+    if (showStateFilters) {
+        EventStateFiltersDialog(
+            // Types in the timeline now, plus any already filtered that have scrolled out of it.
+            categories = (categories + hiddenStates.keys).distinct(),
+            hidden = hiddenStates,
+            onChange = { updated -> sortScope.launch { viewModel.prefs.saveEventsHiddenStates(updated) } },
+            onDismiss = { showStateFilters = false }
+        )
+    }
     Row(
         modifier = Modifier.fillMaxWidth().padding(bottom = 6.dp),
         horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
@@ -735,6 +751,11 @@ private fun EventsTab(
                 label = { Text(label) },
                 shape = RoundedCornerShape(12.dp)
             )
+        }
+        IconButton(onClick = { showStateFilters = true }) {
+            BadgedBox(badge = { if (hiddenStates.isNotEmpty()) Badge() }) {
+                Icon(Icons.Default.Tune, contentDescription = stringResource(R.string.events_filters), tint = appColors.onMuted, modifier = Modifier.size(20.dp))
+            }
         }
     }
 
@@ -882,6 +903,65 @@ private fun EventsTab(
             }
         }
     }
+}
+
+/**
+ * Per type, which changes the Events tab shows: for example door openings and closings, but only
+ * motion being detected and never it clearing. Saved on this device only; the household roster
+ * still decides which entities are on the timeline at all.
+ */
+@Composable
+private fun EventStateFiltersDialog(
+    categories: List<String>,
+    hidden: Map<String, Set<String>>,
+    onChange: (Map<String, Set<String>>) -> Unit,
+    onDismiss: () -> Unit
+) {
+    val appColors = LocalHKIAppColors.current
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        containerColor = appColors.elevated,
+        title = { Text(stringResource(R.string.events_filters)) },
+        text = {
+            Column(
+                Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Text(stringResource(R.string.events_filters_description), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                if (categories.isEmpty()) {
+                    Text(stringResource(R.string.events_filters_empty), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                }
+                categories.forEach { key ->
+                    val (activeLabel, inactiveLabel) = eventKindLabels(key)
+                    val hiddenKinds = hidden[key].orEmpty()
+                    Column {
+                        Text(eventCategoryLabel(key), color = appColors.onSurface, style = MaterialTheme.typography.titleSmall)
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            listOfNotNull(
+                                EVENT_KIND_ACTIVE to activeLabel,
+                                inactiveLabel?.let { EVENT_KIND_INACTIVE to it },
+                                EVENT_KIND_UNAVAILABLE to stringResource(R.string.events_state_unavailable)
+                            ).forEach { (kind, label) ->
+                                FilterChip(
+                                    selected = kind !in hiddenKinds,
+                                    onClick = {
+                                        val kinds = if (kind in hiddenKinds) hiddenKinds - kind else hiddenKinds + kind
+                                        onChange(hidden + (key to kinds))
+                                    },
+                                    label = { Text(label) },
+                                    shape = RoundedCornerShape(12.dp)
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_done_e9b450d)) } },
+        dismissButton = if (hidden.isNotEmpty()) {
+            { TextButton(onClick = { onChange(emptyMap()) }) { Text(stringResource(R.string.events_filters_show_all)) } }
+        } else null
+    )
 }
 
 /** "Today" / "Yesterday" / the date — the same grouping the rest of the app uses for history.

@@ -681,4 +681,6 @@
         <item>Fixed cameras ignoring the screen-orientation lock.</item>
         <item>Fixed zoom in camera dialogs and fullscreen cameras.</item>
     </string-array>
+    <string name="widget_picker_by_category">By category</string>
+    <string name="widget_picker_by_name">By name</string>
 </resources>

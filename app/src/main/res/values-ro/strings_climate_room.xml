@@ -37,7 +37,7 @@
         <item>Adăugarea unui widget nu mai îngheață aplicația pe casele cu mulți senzori.</item>
         <item>Pagina Securitate afișează ușile aparatului, detectarea ferestrelor deschise și încuietori pentru copii sub propriile titluri, astfel încât Uși, ferestre și încuietori le afișează doar pe cele reale. Reimportați pagina Securitate pentru a sorta entitățile existente.</item>
         <item>Pagina Climă importă doar citirile din cameră și din exterior și omite temperaturile computerului, telefonului și aparatelor.</item>
-        <item>Setări › Tema are o culoare separată pentru butoanele care sunt activate. Alegeți Soft sau orice culoare dacă culoarea temei este prea puternică.</item>
+        <item>Setări › Tema are o culoare separată pentru butoanele, plăcile și insignele care sunt activate: culoarea temei sau a ta, cu un glisor de intensitate pentru un ton mai blând.</item>
         <item>Administratorii pot adăuga senzorii din pagina Securitate la cronologia Evenimentelor printr-o singură atingere și pot edita lista ulterior.</item>
         <item>Glisați bara de navigare pentru a merge la fila următoare sau anterioară.</item>
         <item>Panoul de notificări nu se mai mișcă în sus când ștergeți toate notificările.</item>
@@ -45,6 +45,16 @@
         <item>Butoanele de notificare din panou sunt centrate, iar utilizarea unuia șterge și acea notificare din umbra de notificare Android.</item>
         <item>Evenimentele pot fi afișate mai întâi cele mai recente sau grupate după tip, cu cel mai recent tip în partea de sus.</item>
         <item>Consumatorii de top de pe pagina Energie omit dispozitivele care folosesc mai puțin de 5 W.</item>
+        <item>Filtrele de evenimente vă permit să alegeți în funcție de tipul care modifică afișarea filei Evenimente, de exemplu, deschiderile și închiderile ușilor, dar numai mișcarea este detectată și dacă să afișați indisponibil sau necunoscut.</item>
+        <item>Detectarea ferestrei deschise de la tado este acum recunoscută atunci când pagina de securitate este importată.</item>
+        <item>Glisarea între filele de navigare continuă să funcționeze în timp ce o vizualizare precum Energie sau Securitate se află pe una dintre subpaginile sale.</item>
+        <item>Selectorul de widgeturi poate lista widget-urile după categorie sau alfabetic după nume într-o grilă.</item>
+        <item>Pagina Climă nu importă niciodată vremea curselor de Formula 1 și pune senzori denumiți în exterior sau în exterior sub Exterior în loc de Temperatură.</item>
+        <item>Calitatea aerului utilizează indicele de calitate a aerului din SUA sau China, în funcție de țara stabilită în Home Assistant.</item>
+        <item>Setările de securitate, climă și energie au o secțiune de vizibilitate pentru a afișa sau ascunde grupuri întregi, cum ar fi ferestre, încuietori pentru copii sau scurgeri.</item>
+        <item>Fiecare conexiune Home Assistant își păstrează propria temă, fonturi, pictograme și colțuri, astfel încât casa și munca ta să arate fiecare în felul lor.</item>
+        <item>Eliminarea unei entități din pagina Securitate, Climă sau Baterie o elimină cu adevărat, așa că adăugarea acesteia din nou mai târziu o afișează din nou.</item>
+        <item>HACS se numește acum Piața Home Assistant și se deschide la noua sa adresă.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Predmeti,
 core_icon_category_commerce,,Commerce,trgovina,
 core_icon_category_games,,Games,Igre,
 core_icon_category_finance,,Finance,Financije,
+page_settings_visibility,,Visibility,Vidljivost,
+page_settings_visibility_description,,Show or hide elements on this view,Prikaži ili sakrij elemente na ovom prikazu,
 background_notification_channel_general,,General,General,
 background_location_channel_name,,Location sharing,Dijeljenje lokacije,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Održava lokaciju vašeg uređaja ažurnom u Home Assistant,don't translate Home Assistant
@@ -906,6 +908,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,Po kategoriji,
+widget_picker_by_name,,By name,Po imenu,
 global_search_browse_entities,one,Browse %1$d entity on this device,Pregledajte %1$d entitet na ovom uređaju,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Pregledajte %1$d entiteta na ovom uređaju,app fills in %1$d — keep them
 global_search_browse_entities,few,,Pregledajte %1$d entiteta na ovom uređaju,
@@ -1576,6 +1580,7 @@ energy_extra_card_and_data,,Card and data,Kartica i podaci,
 energy_extra_energy_stack,,Energy stack,Energetski stog,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Kartice, izvori podataka i izgled",
 energy_extra_cards_and_data,,Cards and data,Kartice i podaci,
+energy_visibility_live_tiles,,Live readings,Trenutna očitanja,
 events_tab,,Events,Događaji,
 events_empty,,No events yet,Još nema događaja,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,Ovdje se pojavljuju nedavne aktivnosti za entitete koje je vaš obiteljski administrator dodao na vremensku traku.,
@@ -1593,6 +1598,38 @@ events_filter_all,,All,Sve,
 events_sort,,Sort events,Poredaj događaje,
 events_sort_latest,,Latest first,Prvo najnovije,
 events_sort_type,,By type,Po vrsti,
+events_filters,,Event filters,Filtri događaja,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Po vrsti odaberite koje će se promjene pojaviti na vremenskoj traci, na primjer samo kada se otkrije kretanje, a ne kada se zaustavi. Odnosi se na ovaj uređaj.",
+events_filters_empty,,Types appear here once the timeline has events.,Vrste se pojavljuju ovdje kada vremenska traka sadrži događaje.,
+events_filters_show_all,,Show all,Prikaži sve,
+events_state_opened,,Opened,Otvoreno,
+events_state_closed,,Closed,Zatvoreno,
+events_state_motion,,Motion,Prijedlog,
+events_state_no_motion,,No motion,Nema pokreta,
+events_state_wet,,Wet,Mokro,
+events_state_dry,,Dry,Suha,
+events_state_alarm,,Alarm,Alarm,
+events_state_clear,,Clear,Jasan,
+events_state_problem,,Problem,Problem,
+events_state_ok,,OK,U REDU,
+events_state_low,,Low battery,Prazna baterija,
+events_state_normal,,Battery OK,Baterija OK,
+events_state_online,,Online,Online,
+events_state_offline,,Offline,Izvan mreže,
+events_state_unlocked,,Unlocked,Otključan,
+events_state_locked,,Locked,Zaključan,
+events_state_arrived,,Arrived,stigao,
+events_state_left,,Went away,otišao,
+events_state_armed,,Alarm on or triggered,Alarm uključen ili aktiviran,
+events_state_disarmed,,Alarm off,Alarm isključen,
+events_state_playing,,Playing,Igranje,
+events_state_not_playing,,Paused or stopped,Pauzirano ili zaustavljeno,
+events_state_cleaning,,Cleaning,Čišćenje,
+events_state_not_cleaning,,Docked or paused,Usidren ili pauziran,
+events_state_changes,,Changes,Promjene,
+events_state_on,,On,Na,
+events_state_off,,Off,Isključeno,
+events_state_unavailable,,Unavailable or unknown,Nedostupan ili nepoznat,
 event_category_door,,Doors,Vrata,
 event_category_window,,Windows,Windows,
 event_category_motion,,Motion,Prijedlog,
@@ -3128,7 +3165,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,Dodavanje widgeta više ne zamrzava aplikaciju u domovima s mnogo senzora.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","Stranica Sigurnost prikazuje vrata uređaja, detekciju otvorenog prozora i dječje brave pod vlastitim naslovima, tako da Vrata, Prozori i Brave navode samo one prave. Ponovno uvezite stranicu Sigurnost za sortiranje postojećih entiteta.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","Stranica Klima uvozi samo sobna i vanjska očitanja, a izostavlja temperaturu računala, telefona i uređaja.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,Postavke › Tema ima zasebnu boju za gumbe koji su uključeni. Odaberite Nježno ili bilo koju boju ako je boja teme prejaka.,
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Postavke › Tema ima zasebnu boju za gumbe, pločice i bedževe koji su uključeni: boju teme ili vlastitu, s klizačem intenziteta za mekši ton.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",Administratori mogu dodati senzore sa stranice Sigurnost na vremensku traku događaja jednim dodirom i naknadno urediti popis.,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,Prijeđite prstom po navigacijskoj traci za prijelaz na sljedeću ili prethodnu karticu.,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,Ploča s obavijestima više se ne pomiče prema gore kada izbrišete sve obavijesti.,
@@ -3136,6 +3173,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.","Gumbi za obavijesti na ploči su centrirani, a njihovo korištenje također briše tu obavijest iz zaslona obavijesti za Android.",
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Događaji se mogu prvo prikazati najnoviji ili grupirati prema vrsti, s najnovijom vrstom na vrhu.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,Najveći potrošači na stranici Energy izostavljaju uređaje koji troše manje od 5 W.,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Filtri događaja omogućuju vam da odaberete vrstu promjene koja se prikazuje na kartici Događaji, na primjer otvaranje i zatvaranje vrata, ali samo detektirano kretanje i želite li prikazati nedostupno ili nepoznato.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,Otkrivanje otvorenog prozora iz tadoa sada se prepoznaje kada se uvozi stranica Sigurnost.,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,Klizanje između navigacijskih kartica nastavlja raditi dok je prikaz poput Energy ili Security na jednoj od njegovih podstranica.,
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,Alat za odabir widgeta može izlistati widgete po kategoriji ili abecednim redom po nazivu u mreži.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",Klimatska stranica nikada ne uvozi vrijeme utrke Formule 1 i stavlja senzore s nazivom outdoor ili outdoor ispod Outside umjesto Temperature.,
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,Kvaliteta zraka koristi američki ili kineski indeks kvalitete zraka ovisno o zemlji postavljenoj u Home Assistant.,don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","Postavke sigurnosti, klime i energije imaju odjeljak Vidljivost za prikaz ili skrivanje cijelih grupa, kao što su prozori, dječje brave ili curenja.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Svaka Home Assistant veza zadržava vlastitu temu, fontove, ikone i kutove, tako da vaš dom i vaš posao mogu svaki izgledati na svoj način.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Uklanjanje entiteta sa stranice Sigurnost, Klima ili Baterija stvarno ga uklanja, tako da ga ponovno dodavanje kasnije ponovno prikazuje.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS se sada zove Home Assistant Marketplace i otvara se na novoj adresi.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,
@@ -3193,7 +3240,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Logotip Buy Me a Coffee,
 settings_extra_cloud_backup_created,,Cloud backup created.,Izrađena je sigurnosna kopija u oblaku.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Sigurnosno kopiranje u oblaku nije uspjelo: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.","Komponenta HKI 7 Cloud nije pronađena na vašem Home Assistant. Instalirajte ga putem HACS-a, a zatim pokušajte ponovno.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.","Komponenta HKI 7 Cloud nije pronađena na vašem Home Assistant. Instalirajte ga putem Home Assistant Marketplacea, zatim pokušajte ponovno.","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Kopiraj %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Moderno,
 settings_extra_corner_round,,Round,Krug,
@@ -3254,8 +3301,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Nije moguće učitati sigurnosne kopije Home Assistant: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Sakrij karticu,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Idite na Postavke → Uređaji i usluge → Dodaj integraciju, odaberite “HKI 7 Cloud” i potvrdite.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Ovo radi na malom, besplatnom dodatku Home Assistant (komponenta HKI 7 Cloud), dostupnom u trgovini HACS. Instalirajte ga jednom i aplikacija će se pobrinuti za sve ostalo.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",U Home Assistant otvorite HACS i potražite “HKI 7 Cloud.”,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Ovo radi na malom, besplatnom dodatku Home Assistant (komponenta HKI 7 Cloud), dostupnom na tržištu Home Assistant. Instalirajte ga jednom i aplikacija će se pobrinuti za sve ostalo.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",U Home Assistant otvorite Home Assistant Marketplace i potražite “HKI 7 Cloud.”,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.","Instalirajte ga, zatim ponovno pokrenite Home Assistant.",don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Ponovno otvori ovaj zaslon. Značajke će se pojaviti automatski.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s instaliran,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3269,7 +3316,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,Vidjeti koju HKI verziju pokreće svaki obiteljski uređaj,
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Zahtijevanje da se obitelj ažurira na danu HKI verziju,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",Vremenska traka događaja i skrivanje njezinih dijelova od pojedinih ljudi,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.",Potreban je HKI 7 Cloud v%1$s ili noviji. Ažurirajte komponentu u HACS-u — do tada ono što ovdje postavite neće stupiti na snagu.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.",Potreban je HKI 7 Cloud v%1$s ili noviji. Ažurirajte komponentu na Home Assistant Marketplaceu — do tada ono što ovdje postavite neće stupiti na snagu.,"app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Dopušteno cijelo vrijeme,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Dopušteno samo tijekom korištenja aplikacije,
 settings_extra_location_not_allowed,,Not allowed,Nije dopušteno,
@@ -3437,9 +3484,9 @@ settings_extra_theme_auto,,Auto,Auto,
 settings_extra_theme_blue,,Blue,Plava,
 settings_extra_theme_custom,,Custom,Običaj,
 settings_active_buttons,,Active buttons,Aktivni gumbi,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,Boja gumba koji su uključeni. Odaberite Nježno ili drugu boju ako je boja teme prejaka.,
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Boja gumba, pločica i bedževa koji su uključeni. Smanjite intenzitet za mekši ton iste boje.",
+settings_active_buttons_intensity,,Intensity,Intenzitet,
 settings_active_buttons_theme,,Theme colour,Boja teme,
-settings_active_buttons_soft,,Soft,Meko,
 settings_notification_retention,,Keep notifications for,Čuvajte obavijesti za,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","Starije obavijesti automatski se uklanjaju s ploče s obavijestima, a može ih imati najviše 200. Arhivirane obavijesti ne uklanjaju se prema dobi.",
 settings_notification_retention_hours,,%1$d hours,%1$d sati,app fills in %1$d — keep them
@@ -3491,7 +3538,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant postavke,don't translat
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Integracije, uređaji, područja i automatizacija",
 ha_page_dev_tools,,Developer tools,Alati za programere,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Stanja, usluge, predlošci i događaji",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Integracije zajednice i sučelja dodaci,
 ha_page_no_server,,Connect to a Home Assistant server first.,Prvo se povežite s poslužiteljem Home Assistant.,don't translate Home Assistant
 ha_page_reload,,Reload,Ponovno učitaj,
@@ -3535,6 +3582,7 @@ camera_stream_channel_name,,Tablet camera,Kamera za tablet,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,Prikazuje se dok HKI 7 dijeli kameru ovog tableta na lokalnoj mreži,don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Stream kamere,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,Kamera ovog tableta dostupna je Home Assistant na lokalnoj mreži,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Tema, fontovi, ikone i kutovi spremaju se po Home Assistant vezi, tako da se prebacivanjem na drugu vezu mijenja i izgled.",don't translate Home Assistant
 uif_a_state,,a state,država,
 uif_a_time,,a time,vrijeme,
 uif_actions,,Actions,Radnje,
@@ -3947,7 +3995,7 @@ widgets_f1_no_standings,,No standings available yet,Još nema dostupnih poretka,
 widgets_f1_no_results,,No race results available yet,Još nema dostupnih rezultata utrke,
 widgets_f1_no_race_control,,No race control messages,Nema poruka kontrole utrke,
 widgets_f1_not_found,,F1 Sensor not found,F1 senzor nije pronađen,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,Integracija F1 senzora nije pronađena. Instalirajte ga u Home Assistant (HACS: Nicxe/f1_sensor) i njegovi se senzori automatski preuzimaju.,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,Integracija F1 senzora nije pronađena. Instalirajte ga u Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) i njegovi senzori će se preuzeti automatski.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,Pronađeni %1$d F1 senzori.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Otvaranje kartice,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Bez pozadinske slike, kartica prikazuje nadolazeću utrku, s obrisom staze kao slabim vodenim žigom iza nje.",

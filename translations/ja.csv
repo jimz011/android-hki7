@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,オブジェクト,
 core_icon_category_commerce,,Commerce,商業,
 core_icon_category_games,,Games,ゲーム,
 core_icon_category_finance,,Finance,金融,
+page_settings_visibility,,Visibility,表示設定,
+page_settings_visibility_description,,Show or hide elements on this view,このビュー上の要素を表示または非表示にする,
 background_notification_channel_general,,General,一般,
 background_location_channel_name,,Location sharing,位置情報の共有,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Home Assistant内で端末の位置情報を最新の状態に保ちます,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,ナビゲーションバーに、画面外に他の項目がある場合の表示が追加されました。,
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,カメラが画面の向きロックを無視していた問題を修正しました。,
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,カメラダイアログとフルスクリーンカメラのズームを修正しました。,
+widget_picker_by_category,,By category,カテゴリ別,
+widget_picker_by_name,,By name,名前で,
 global_search_browse_entities,one,Browse %1$d entity on this device,,needs translation; app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,このデバイス上の %1$d エンティティを参照します,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,カードとデータ,
 energy_extra_energy_stack,,Energy stack,エネルギースタック,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout",カード、データソース、レイアウト,
 energy_extra_cards_and_data,,Cards and data,カードとデータ,
+energy_visibility_live_tiles,,Live readings,リアルタイムの測定値,
 events_tab,,Events,イベント,
 events_empty,,No events yet,まだイベントはありません,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,ファミリー管理者がタイムラインに追加したエンティティの最近のアクティビティがここに表示されます。,
@@ -1573,6 +1578,38 @@ events_filter_all,,All,すべて,
 events_sort,,Sort events,イベントの並べ替え,
 events_sort_latest,,Latest first,最新順,
 events_sort_type,,By type,種類別,
+events_filters,,Event filters,イベントフィルター,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.",タイムラインに表示される変更をタイプごとに選択します。たとえば、動きが検出されたときのみ、停止時は表示されません。このデバイスに適用されます。,
+events_filters_empty,,Types appear here once the timeline has events.,タイムラインにイベントが発生すると、タイプがここに表示されます。,
+events_filters_show_all,,Show all,すべて表示,
+events_state_opened,,Opened,開いた,
+events_state_closed,,Closed,閉,
+events_state_motion,,Motion,動体検知,
+events_state_no_motion,,No motion,動きなし,
+events_state_wet,,Wet,湿潤,
+events_state_dry,,Dry,乾燥,
+events_state_alarm,,Alarm,警報,
+events_state_clear,,Clear,正常,
+events_state_problem,,Problem,問題あり,
+events_state_ok,,OK,OK,
+events_state_low,,Low battery,バッテリー残量低下,
+events_state_normal,,Battery OK,バッテリーOK,
+events_state_online,,Online,オンライン,
+events_state_offline,,Offline,オフライン,
+events_state_unlocked,,Unlocked,解錠,
+events_state_locked,,Locked,施錠済み,
+events_state_arrived,,Arrived,到着した,
+events_state_left,,Went away,去って行った,
+events_state_armed,,Alarm on or triggered,警備中または発報,
+events_state_disarmed,,Alarm off,警備解除,
+events_state_playing,,Playing,再生中,
+events_state_not_playing,,Paused or stopped,一時停止または停止,
+events_state_cleaning,,Cleaning,清掃中,
+events_state_not_cleaning,,Docked or paused,ドッキングまたは一時停止,
+events_state_changes,,Changes,変更点,
+events_state_on,,On,オン,
+events_state_off,,Off,オフ,
+events_state_unavailable,,Unavailable or unknown,利用できないか不明です,
 event_category_door,,Doors,ドア,
 event_category_window,,Windows,窓,
 event_category_motion,,Motion,動体検知,
@@ -3107,7 +3144,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,多くのセンサーを備えた家でウィジェットを追加してもアプリがフリーズすることがなくなりました。,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.",[セキュリティ] ページには、アプライアンスのドア、開いた窓の検出、およびチャイルド ロックがそれぞれの見出しの下に表示されるため、ドア、窓、ロックには実際のもののみがリストされます。 「セキュリティ」ページを再インポートして、既存のエンティティを並べ替えます。,
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.",[気候] ページには室内と屋外の測定値のみがインポートされ、コンピューター、電話、電化製品の温度は除外されます。,
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,設定 › テーマでは、オンになっているボタンに別の色が付けられます。テーマの色が強すぎる場合は、ソフトまたは任意の色を選択します。,
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.",設定 › テーマには、オンになっているボタン、タイル、バッジに個別の色があります。テーマの色または独自の色で、柔らかなトーンの強度スライダーが付いています。,
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",管理者は、ワンタップで [セキュリティ] ページからイベント タイムラインにセンサーを追加し、その後でもリストを編集できます。,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,ナビゲーション バーをスワイプして、次または前のタブに移動します。,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,すべての通知をクリアしても、通知パネルが上に移動しなくなります。,
@@ -3115,6 +3152,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",パネルの通知ボタンは中央に配置されており、これを使用すると、その通知が Android 通知シェードから消去されます。,
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.",イベントは、最新のものから順に表示することも、最新のタイプを先頭にしてタイプごとにグループ化することもできます。,
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,「エネルギー」ページの上位消費者は、消費電力が 5 W 未満のデバイスを除外しています。,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.",イベント フィルターを使用すると、[イベント] タブの表示を変更するタイプごとに選択できます。たとえば、ドアの開閉でモーションのみが検出された場合や、利用不可または不明を表示するかどうかなどです。,
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,セキュリティ ページがインポートされるときに、tado からの開いているウィンドウの検出が認識されるようになりました。,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,エネルギーやセキュリティなどのビューがサブページの 1 つにある間、ナビゲーション タブ間のスワイプは機能し続けます。,
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,ウィジェット ピッカーは、グリッド内のカテゴリ別または名前のアルファベット順にウィジェットをリストできます。,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",「気候」ページでは、F1 レースの天気は決してインポートされず、「屋外」または「屋外」という名前のセンサーが「温度」ではなく「屋外」の下に配置されます。,
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,大気質には、Home Assistant で設定された国に応じて、米国または中国の大気質指数が使用されます。,don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.",セキュリティ、気候、エネルギーの設定には、窓、チャイルドロック、漏れなどのグループ全体を表示または非表示にする「可視性」セクションがあります。,
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.",各 Home Assistant 接続は独自のテーマ、フォント、アイコン、コーナーを維持するため、自宅と職場をそれぞれ独自の外観にすることができます。,don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.",[セキュリティ]、[気候]、または [バッテリー] ページからエンティティを削除すると、そのエンティティは実際に削除されるため、後で再度追加すると再び表示されます。,
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS は現在 Home Assistant マーケットプレイスと呼ばれ、新しいアドレスでオープンします。,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Buy Me a Coffeeのロゴ,
 settings_extra_cloud_backup_created,,Cloud backup created.,クラウドバックアップを作成しました。,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,クラウドバックアップに失敗しました: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",お使いのHome AssistantにHKI 7 Cloudコンポーネントが見つかりませんでした。HACS経由でインストールしてから再試行してください。,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.",HKI 7 Cloud コンポーネントが Home Assistant で見つかりませんでした。 Home Assistant マーケットプレイスからインストールして、もう一度試してください。,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,%1$sを複製,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,モダン,
 settings_extra_corner_round,,Round,丸型,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Home Assistantのバックアップを読み込めませんでした: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,タブを非表示,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.",設定 → デバイスとサービス → 統合を追加 に移動し、「HKI 7 Cloud」を選んで確定してください。,don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.",これは、HACS ストアで入手可能な、小規模な無料の Home Assistant アドオン (HKI 7 Cloud コンポーネント) 上で実行されます。一度インストールすれば、あとはすべてアプリが処理します。,"don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",Home Assistant で HACS を開き、「HKI 7 Cloud」を検索します。,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.",これは、Home Assistant マーケットプレイスで入手可能な、小規模な無料の Home Assistant アドオン (HKI 7 Cloud コンポーネント) 上で実行されます。一度インストールすれば、あとはすべてアプリが処理します。,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",Home Assistant で、Home Assistant マーケットプレイスを開き、「HKI 7 Cloud」を検索します。,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.",インストールしてから、Home Assistant を再起動します。,don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,この画面を再度開いてください。機能は自動的に表示されます。,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 クラウド v%1$s がインストールされています,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,各ファミリー デバイスが実行する HKI バージョンの確認,
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,特定の HKI バージョンに更新するようファミリーに要求する,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",イベントのタイムラインとその一部を個人に隠す,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.",HKI 7 Cloud v%1$s 以降が必要です。 HACS でコンポーネントを更新します。それまでは、ここで設定した内容は有効になりません。,app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.",HKI 7 Cloud v%1$s 以降が必要です。 Home Assistant マーケットプレイスでコンポーネントを更新します。それまでは、ここで設定した内容は有効になりません。,"app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,常に許可,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,アプリ使用中のみ許可,
 settings_extra_location_not_allowed,,Not allowed,許可しない,
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,自動,
 settings_extra_theme_blue,,Blue,ブルー,
 settings_extra_theme_custom,,Custom,カスタム,
 settings_active_buttons,,Active buttons,アクティブなボタン,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,オンになっているボタンの色。テーマの色が強すぎる場合は、ソフトまたは別の色を選択します。,
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.",オンになっているボタン、タイル、バッジの色。強度を下げると、同じ色の柔らかいトーンになります。,
+settings_active_buttons_intensity,,Intensity,強度,
 settings_active_buttons_theme,,Theme colour,テーマカラー,
-settings_active_buttons_soft,,Soft,柔らかい,
 settings_notification_retention,,Keep notifications for,通知を保持する,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",古い通知は通知パネルから自動的に削除され、最大 200 件が保持されます。アーカイブされた通知は経過時間によって削除されません。,
 settings_notification_retention_hours,,%1$d hours,%1$d 時間,app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant 設定,don't translate 
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations",統合、デバイス、エリア、自動化,
 ha_page_dev_tools,,Developer tools,開発者ツール,
 ha_page_dev_tools_subtitle,,"States, services, templates and events",状態、サービス、テンプレート、イベント,
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,コミュニティの統合とフロントエンドのアドオン,
 ha_page_no_server,,Connect to a Home Assistant server first.,まず Home Assistant サーバーに接続します。,don't translate Home Assistant
 ha_page_reload,,Reload,リロード,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,タブレットカメラ,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,HKI 7 がローカル ネットワーク上でこのタブレットのカメラを共有しているときに表示されます,don't translate HKI 7
 camera_stream_notification_title,,Camera stream,カメラストリーム,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,このタブレットのカメラはローカル ネットワーク上の Home Assistant で利用できます,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.",テーマ、フォント、アイコン、コーナーは Home Assistant 接続ごとに保存されるため、別の接続に切り替えると外観も切り替わります。,don't translate Home Assistant
 uif_a_state,,a state,状態,
 uif_a_time,,a time,時間,
 uif_actions,,Actions,アクション,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,まだ順位表はありま�
 widgets_f1_no_results,,No race results available yet,レース結果はまだありません,
 widgets_f1_no_race_control,,No race control messages,レース制御メッセージはありません,
 widgets_f1_not_found,,F1 Sensor not found,F1センサーが見つかりません,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,F1 センサー統合が見つかりませんでした。 Home Assistant (HACS: Nixe/f1_sensor) にインストールすると、センサーが自動的に検出されます。,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,F1 センサー統合が見つかりませんでした。 Home Assistant (Home Assistant マーケットプレイス: Nixe/f1_sensor) にインストールすると、センサーが自動的に取得されます。,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,%1$d F1 センサーが見つかりました。,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,タブを開く,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.",背景画像はなく、カードには今後のレースが示され、その後ろにサーキットの輪郭がかすかな透かしとして表示されます。,

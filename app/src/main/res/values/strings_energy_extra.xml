@@ -176,4 +176,5 @@
     <string name="energy_extra_energy_stack">Energy stack</string>
     <string name="energy_extra_energy_stack_subtitle">Cards, data sources, and layout</string>
     <string name="energy_extra_cards_and_data">Cards and data</string>
+    <string name="energy_visibility_live_tiles">Live readings</string>
 </resources>

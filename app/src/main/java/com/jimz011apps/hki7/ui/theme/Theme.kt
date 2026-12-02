@@ -129,6 +129,7 @@ fun HKI7Theme(
     systemLightThemeColor: String = "auto",
     systemDarkThemeColor: String = "auto",
     activeButtonColor: String = "theme",
+    activeButtonIntensity: Float = 1f,
     fontScale: Float = 1f,
     fontWeightAdjust: Int = 0,
     fontFamily: String = "default",
@@ -155,7 +156,7 @@ fun HKI7Theme(
         else -> LightColorScheme
     }
     val appColors = appColors(colorScheme, effectiveDarkTheme).let {
-        it.copy(activeButton = activeButtonColor(activeButtonColor, it.accent, it.elevated, effectiveDarkTheme))
+        it.copy(activeButton = activeButtonColor(activeButtonColor, activeButtonIntensity, it.accent, it.elevated))
     }
     val systemBarColor = appColors.background
     val useDarkSystemBarIcons = systemBarColor.luminance() > 0.5f
@@ -281,17 +282,26 @@ private fun appScheme(primary: Color, darkTheme: Boolean) = if (darkTheme) {
     )
 }
 
-/** Resolves the Active buttons setting. "soft" mixes the theme colour with the card surface, so
- *  lit buttons keep the theme's hue without its full strength. */
-private fun activeButtonColor(setting: String, themeColor: Color, surface: Color, darkTheme: Boolean): Color = when {
-    setting == "soft" -> lerp(themeColor, surface, if (darkTheme) 0.45f else 0.35f)
-    setting.startsWith("custom:", ignoreCase = true) -> parseThemeColor(setting.substringAfter("custom:")) ?: themeColor
-    setting == "rose" -> Color(0xFF9B5353)
-    setting == "green" -> Color(0xFF4CAF50)
-    setting == "blue" -> Color(0xFF1E90FF)
-    setting == "amber" -> Color(0xFFFFB300)
-    else -> themeColor
+/**
+ * Resolves the Active buttons setting: the theme colour or a custom one, mixed toward the card
+ * surface by [intensity] (1 = the full colour, lower = a softer tone of the same hue). The preset
+ * names and "soft" are from the first version of this setting and still read the way they did.
+ */
+internal fun activeButtonColor(setting: String, intensity: Float, themeColor: Color, surface: Color): Color {
+    val base = when {
+        setting.startsWith("custom:", ignoreCase = true) -> parseThemeColor(setting.substringAfter("custom:")) ?: themeColor
+        setting == "rose" -> Color(0xFF9B5353)
+        setting == "green" -> Color(0xFF4CAF50)
+        setting == "blue" -> Color(0xFF1E90FF)
+        setting == "amber" -> Color(0xFFFFB300)
+        else -> themeColor
+    }
+    val strength = if (setting == "soft") minOf(intensity, 0.6f) else intensity
+    return lerp(surface, base, strength.coerceIn(ACTIVE_BUTTON_MIN_INTENSITY, 1f))
 }
+
+/** Below this an active button would be hard to tell from an inactive one. */
+const val ACTIVE_BUTTON_MIN_INTENSITY = 0.3f
 
 private fun readableOn(color: Color): Color = if (color.luminance() < 0.45f) Color.White else Color(0xFF111111)
 

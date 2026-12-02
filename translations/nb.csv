@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Objekter,
 core_icon_category_commerce,,Commerce,Handel,
 core_icon_category_games,,Games,Spill,
 core_icon_category_finance,,Finance,Finansiere,
+page_settings_visibility,,Visibility,Synlighet,
+page_settings_visibility_description,,Show or hide elements on this view,Vis eller skjul elementer i denne visningen,
 background_notification_channel_general,,General,General,
 background_location_channel_name,,Location sharing,Posisjonsdeling,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Holder enhetens posisjon oppdatert i Home Assistant,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,Etter kategori,
+widget_picker_by_name,,By name,Ved navn,
 global_search_browse_entities,one,Browse %1$d entity on this device,Bla gjennom %1$d-enheten på denne enheten,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Bla gjennom %1$d-enheter på denne enheten,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,Kort og data,
 energy_extra_energy_stack,,Energy stack,Energistabel,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Kort, datakilder og layout",
 energy_extra_cards_and_data,,Cards and data,Kort og data,
+energy_visibility_live_tiles,,Live readings,Levende fliser,
 events_tab,,Events,Hendelser,
 events_empty,,No events yet,Ingen arrangementer ennå,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,"Nylig aktivitet for enhetene familieadministratoren din la til på tidslinjen, vises her.",
@@ -1573,6 +1578,38 @@ events_filter_all,,All,Alle,
 events_sort,,Sort events,Sorter hendelser,
 events_sort_latest,,Latest first,Siste først,
 events_sort_type,,By type,Etter type,
+events_filters,,Event filters,Hendelsesfiltre,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Velg per type hvilke endringer som skal vises i tidslinjen, for eksempel bare når bevegelse oppdages og ikke når den stopper. Gjelder denne enheten.",
+events_filters_empty,,Types appear here once the timeline has events.,Typer vises her når tidslinjen har hendelser.,
+events_filters_show_all,,Show all,Vis alle,
+events_state_opened,,Opened,Åpnet,
+events_state_closed,,Closed,Lukket,
+events_state_motion,,Motion,Bevegelse,
+events_state_no_motion,,No motion,Ingen bevegelse,
+events_state_wet,,Wet,Våt,
+events_state_dry,,Dry,Tørke,
+events_state_alarm,,Alarm,Alarm,
+events_state_clear,,Clear,Klar,
+events_state_problem,,Problem,Problem,
+events_state_ok,,OK,OK,
+events_state_low,,Low battery,Lite batteri,
+events_state_normal,,Battery OK,Batteri OK,
+events_state_online,,Online,Online,
+events_state_offline,,Offline,Frakoblet,
+events_state_unlocked,,Unlocked,Ulåst,
+events_state_locked,,Locked,Låst,
+events_state_arrived,,Arrived,Ankom,
+events_state_left,,Went away,Gikk bort,
+events_state_armed,,Alarm on or triggered,Alarm på eller utløst,
+events_state_disarmed,,Alarm off,Alarm av,
+events_state_playing,,Playing,Spiller,
+events_state_not_playing,,Paused or stopped,Pause eller stoppet,
+events_state_cleaning,,Cleaning,Rengjøring,
+events_state_not_cleaning,,Docked or paused,Tilkoblet eller satt på pause,
+events_state_changes,,Changes,Endringer,
+events_state_on,,On,På,
+events_state_off,,Off,Av,
+events_state_unavailable,,Unavailable or unknown,Utilgjengelig eller ukjent,
 event_category_door,,Doors,Dører,
 event_category_window,,Windows,Windows,
 event_category_motion,,Motion,Bevegelse,
@@ -3107,7 +3144,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,Å legge til en widget fryser ikke lenger appen på hjem med mange sensorer.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","Sikkerhetssiden viser apparatdører, gjenkjenning av åpne vinduer og barnelåser under sine egne overskrifter, så dører, vinduer og låser viser bare de ekte. Importer sikkerhetssiden på nytt for å sortere eksisterende enheter.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","Klimasiden importerer kun rom- og utendørsavlesninger, og utelater temperaturer på datamaskiner, telefoner og apparater.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,Innstillinger › Tema har en egen farge for knapper som er på. Velg Myk eller en hvilken som helst farge hvis temafargen er for sterk.,
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Innstillinger › Tema har en egen farge for knapper, fliser og merker som er på: temafargen eller din egen, med en intensitetsglidebryter for en mykere tone.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.","Administratorer kan legge til sensorene fra sikkerhetssiden til tidslinjen for hendelser med ett trykk, og fortsatt redigere listen etterpå.",
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,Sveip navigasjonslinjen for å gå til neste eller forrige fane.,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,Varslingspanelet flyttes ikke lenger opp når du sletter alle varsler.,
@@ -3115,6 +3152,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.","Varslingsknapper i panelet er sentrert, og bruk av en fjerner også varselet fra Android-varslingsskjermen.",
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Hendelser kan vises sist først eller grupperes etter type, med den nyeste typen øverst.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,Toppforbrukere på energisiden utelater enheter som bruker mindre enn 5 W.,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Hendelsesfiltre lar deg velge per type hvilke endringer hendelser-fanen viser, for eksempel døråpninger og -lukkinger, men bare bevegelse som oppdages, og om den skal vise utilgjengelig eller ukjent.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,Deteksjon av åpne vindu fra tado gjenkjennes nå når sikkerhetssiden importeres.,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,Sveiping mellom navigasjonsfaner fortsetter å fungere mens en visning som Energi eller Sikkerhet er på en av undersidene.,
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,Widgetvelgeren kan liste widgets etter kategori eller alfabetisk etter navn i et rutenett.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.","Klima-siden importerer aldri Formel 1-løpsvær, og setter sensorer kalt ute eller utendørs under Ute i stedet for Temperatur.",
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,Luftkvalitet bruker den amerikanske eller kinesiske luftkvalitetsindeksen avhengig av landet som er angitt i Home Assistant.,don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","Innstillinger for sikkerhet, klima og energi har en synlighetsdel for å vise eller skjule hele grupper, for eksempel vinduer, barnesikringer eller lekkasjer.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Hver Home Assistant-tilkobling beholder sitt eget tema, fonter, ikoner og hjørner, slik at hjemmet ditt og arbeidet ditt kan se ut på sin egen måte.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Fjerning av en enhet fra sikkerhets-, klima- eller batterisiden fjerner den virkelig, så hvis du legger den til igjen senere, vises den igjen.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.","HACS kalles nå Home Assistant Marketplace, og åpner på sin nye adresse.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillat å bytte dashbord,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Kjøp meg en kaffe-logo,
 settings_extra_cloud_backup_created,,Cloud backup created.,Cloud backup opprettet.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Skysikkerhetskopiering mislyktes: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.","HKI 7 Cloud-komponenten ble ikke funnet på Home Assistant. Installer den gjennom HACS, og prøv på nytt.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.","HKI 7 Cloud-komponenten ble ikke funnet på Home Assistant. Installer den gjennom Home Assistant Marketplace, og prøv på nytt.","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Kopier %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Moderne,
 settings_extra_corner_round,,Round,Rund,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Kunne ikke laste Home Assistant-sikkerhetskopier: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Skjul fanen,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Gå til Innstillinger → Enheter og tjenester → Legg til integrasjon, velg ""HKI 7 Cloud"", og bekreft.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Dette kjører på et lite gratis Home Assistant-tillegg (HKI 7 Cloud-komponenten), tilgjengelig i HACS-butikken. Installer den én gang, og appen håndterer alt annet.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”","I Home Assistant åpner du HACS og søker etter ""HKI 7 Cloud.""","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Dette kjører på et lite, gratis Home Assistant-tillegg (HKI 7 Cloud-komponenten), tilgjengelig på Home Assistant Marketplace. Installer den én gang, og appen håndterer alt annet.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”","I Home Assistant åpner du markedsplassen Home Assistant og søker etter ""HKI 7 Cloud.""","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.","Installer den, og start deretter Home Assistant på nytt.",don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Åpne denne skjermen på nytt. Funksjonene vises automatisk.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s installert,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,Se hvilken HKI-versjon hver familieenhet kjører,
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Krever at familien oppdaterer til en gitt HKI-versjon,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people","Begivenhetens tidslinje, og skjule deler av den for enkeltpersoner",
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.",Trenger HKI 7 Cloud v%1$s eller nyere. Oppdater komponenten i HACS – inntil da vil det du angir her ikke tre i kraft.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.",Trenger HKI 7 Cloud v%1$s eller nyere. Oppdater komponenten i Home Assistant Marketplace - inntil da vil det du angir her ikke tre i kraft.,"app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Tillatt hele tiden,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Kun tillatt mens du bruker appen,
 settings_extra_location_not_allowed,,Not allowed,Ikke tillatt,
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,Auto,
 settings_extra_theme_blue,,Blue,Blå,
 settings_extra_theme_custom,,Custom,Skikk,
 settings_active_buttons,,Active buttons,Aktive knapper,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,Farge på knapper som er på. Velg Soft eller en annen farge hvis temafargen er for sterk.,
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Farge på knapper, fliser og merker som er på. Senk intensiteten for en mykere tone i samme farge.",
+settings_active_buttons_intensity,,Intensity,Intensitet,
 settings_active_buttons_theme,,Theme colour,Tema farge,
-settings_active_buttons_soft,,Soft,Myk,
 settings_notification_retention,,Keep notifications for,Hold varsler for,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","Eldre varsler fjernes automatisk fra varslingspanelet, og det rommer maksimalt 200. Arkiverte varsler fjernes ikke etter alder.",
 settings_notification_retention_hours,,%1$d hours,%1$d timer,app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant innstillinger,don't tra
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Integrasjoner, enheter, områder og automatiseringer",
 ha_page_dev_tools,,Developer tools,Utviklerverktøy,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Stater, tjenester, maler og arrangementer",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Markedsplass,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Fellesskapsintegrasjoner og frontend-tillegg,
 ha_page_no_server,,Connect to a Home Assistant server first.,Koble til en Home Assistant-server først.,don't translate Home Assistant
 ha_page_reload,,Reload,Last inn på nytt,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,Nettbrettkamera,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,Vises mens HKI 7 deler dette nettbrettets kamera på det lokale nettverket,don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Kamerastrøm,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,Dette nettbrettets kamera er tilgjengelig for Home Assistant på det lokale nettverket,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Tema, fonter, ikoner og hjørner lagres per Home Assistant-tilkobling, så å bytte til en annen tilkobling endrer også utseendet.",don't translate Home Assistant
 uif_a_state,,a state,en stat,
 uif_a_time,,a time,en gang,
 uif_actions,,Actions,Handlinger,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,Ingen plassering tilgjengeli
 widgets_f1_no_results,,No race results available yet,Ingen løpsresultater tilgjengelig ennå,
 widgets_f1_no_race_control,,No race control messages,Ingen meldinger om løpskontroll,
 widgets_f1_not_found,,F1 Sensor not found,F1 Sensor ikke funnet,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,F1-sensorintegrasjonen ble ikke funnet. Installer den i Home Assistant (HACS: Nicxe/f1_sensor) og sensorene plukkes opp automatisk.,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,F1-sensorintegrasjonen ble ikke funnet. Installer den i Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) og sensorene plukkes opp automatisk.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,Fant %1$d F1-sensorer.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Åpningsfane,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Uten bakgrunnsbilde viser kortet det kommende løpet, med kretskonturen som et svakt vannmerke bak.",

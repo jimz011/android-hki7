@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Αντικείμενα,
 core_icon_category_commerce,,Commerce,Εμπόριο,
 core_icon_category_games,,Games,Παιχνίδια,
 core_icon_category_finance,,Finance,Οικονομικά,
+page_settings_visibility,,Visibility,Ορατότητα,
+page_settings_visibility_description,,Show or hide elements on this view,Εμφάνιση ή απόκρυψη στοιχείων σε αυτήν την προβολή,
 background_notification_channel_general,,General,Γενικός,
 background_location_channel_name,,Location sharing,Κοινή χρήση τοποθεσίας,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Διατηρεί την τοποθεσία της συσκευής σας ενημερωμένη στο Home Assistant,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,Ανά κατηγορία,
+widget_picker_by_name,,By name,Με το όνομα,
 global_search_browse_entities,one,Browse %1$d entity on this device,Περιηγηθείτε στην οντότητα %1$d σε αυτήν τη συσκευή,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Περιηγηθείτε σε %1$d οντότητες σε αυτήν τη συσκευή,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,Κάρτα και δεδομένα,
 energy_extra_energy_stack,,Energy stack,Στοίβα ενέργειας,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Κάρτες, πηγές δεδομένων και διάταξη",
 energy_extra_cards_and_data,,Cards and data,Κάρτες και δεδομένα,
+energy_visibility_live_tiles,,Live readings,Τρέχουσες μετρήσεις,
 events_tab,,Events,Εκδηλώσεις,
 events_empty,,No events yet,Δεν υπάρχουν ακόμη εκδηλώσεις,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,Η πρόσφατη δραστηριότητα για τις οντότητες που πρόσθεσε ο διαχειριστής της οικογένειάς σας στη γραμμή χρόνου εμφανίζεται εδώ.,
@@ -1573,6 +1578,38 @@ events_filter_all,,All,Ολοι,
 events_sort,,Sort events,Ταξινόμηση συμβάντων,
 events_sort_latest,,Latest first,Πρώτα τελευταία,
 events_sort_type,,By type,Ανά τύπο,
+events_filters,,Event filters,Φίλτρα συμβάντων,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Επιλέξτε ανά τύπο ποιες αλλαγές εμφανίζονται στη γραμμή χρόνου, για παράδειγμα μόνο όταν ανιχνεύεται κίνηση και όχι όταν σταματά. Ισχύει για αυτήν τη συσκευή.",
+events_filters_empty,,Types appear here once the timeline has events.,Οι τύποι εμφανίζονται εδώ μόλις το χρονοδιάγραμμα έχει συμβάντα.,
+events_filters_show_all,,Show all,Εμφάνιση όλων,
+events_state_opened,,Opened,Άνοιξε,
+events_state_closed,,Closed,Κλειστό,
+events_state_motion,,Motion,Κίνηση,
+events_state_no_motion,,No motion,Καμία κίνηση,
+events_state_wet,,Wet,Υγρός,
+events_state_dry,,Dry,Ξηρός,
+events_state_alarm,,Alarm,Τρομάζω,
+events_state_clear,,Clear,Σαφής,
+events_state_problem,,Problem,Πρόβλημα,
+events_state_ok,,OK,ΕΝΤΑΞΕΙ,
+events_state_low,,Low battery,Χαμηλή μπαταρία,
+events_state_normal,,Battery OK,Μπαταρία ΟΚ,
+events_state_online,,Online,Διαδικτυακά,
+events_state_offline,,Offline,Εκτός σύνδεσης,
+events_state_unlocked,,Unlocked,Ακλείδωτος,
+events_state_locked,,Locked,Κλειδωμένο,
+events_state_arrived,,Arrived,Έφτασε,
+events_state_left,,Went away,Έφυγε μακριά,
+events_state_armed,,Alarm on or triggered,Ο συναγερμός ενεργοποιήθηκε ή ενεργοποιήθηκε,
+events_state_disarmed,,Alarm off,Σβηστός συναγερμός,
+events_state_playing,,Playing,Παιχνίδι,
+events_state_not_playing,,Paused or stopped,Σε παύση ή διακοπή,
+events_state_cleaning,,Cleaning,Καθάρισμα,
+events_state_not_cleaning,,Docked or paused,Βάση σύνδεσης ή παύση,
+events_state_changes,,Changes,Αλλαγές,
+events_state_on,,On,Επί,
+events_state_off,,Off,Μακριά από,
+events_state_unavailable,,Unavailable or unknown,Μη διαθέσιμο ή άγνωστο,
 event_category_door,,Doors,Πόρτες,
 event_category_window,,Windows,Windows,
 event_category_motion,,Motion,Κίνηση,
@@ -3107,7 +3144,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,Η προσθήκη ενός γραφικού στοιχείου δεν παγώνει πλέον την εφαρμογή σε σπίτια με πολλούς αισθητήρες.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","Η σελίδα Ασφάλεια εμφανίζει πόρτες συσκευών, ανίχνευση ανοιχτών παραθύρων και κλειδαριές για παιδιά κάτω από τις δικές τους επικεφαλίδες, επομένως οι πόρτες, τα παράθυρα και οι κλειδαριές αναφέρουν μόνο τις πραγματικές. Εισαγάγετε ξανά τη σελίδα Ασφάλεια για να ταξινομήσετε υπάρχουσες οντότητες.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","Η σελίδα Κλίμα εισάγει μόνο ενδείξεις δωματίου και εξωτερικού χώρου και δεν περιλαμβάνει τις θερμοκρασίες του υπολογιστή, του τηλεφώνου και της συσκευής.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,Ρυθμίσεις › Το θέμα έχει ξεχωριστό χρώμα για τα κουμπιά που είναι ενεργοποιημένα. Επιλέξτε Απαλό ή οποιοδήποτε χρώμα εάν το χρώμα του θέματος είναι πολύ έντονο.,
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Ρυθμίσεις › Το θέμα έχει ξεχωριστό χρώμα για κουμπιά, πλακίδια και σήματα που είναι ενεργοποιημένα: το χρώμα του θέματος ή το δικό σας, με ένα ρυθμιστικό έντασης για πιο απαλό τόνο.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",Οι διαχειριστές μπορούν να προσθέσουν τους αισθητήρες από τη σελίδα Ασφάλεια στη λωρίδα χρόνου συμβάντων με ένα πάτημα και να συνεχίσουν να επεξεργάζονται τη λίστα στη συνέχεια.,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,Σύρετε τη γραμμή πλοήγησης για να μεταβείτε στην επόμενη ή την προηγούμενη καρτέλα.,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,Ο πίνακας ειδοποιήσεων δεν μετακινείται πλέον προς τα επάνω όταν διαγράφετε όλες τις ειδοποιήσεις.,
@@ -3115,6 +3152,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",Τα κουμπιά ειδοποιήσεων στον πίνακα είναι κεντραρισμένα και η χρήση ενός διαγράφει επίσης αυτήν την ειδοποίηση από τη σκίαση ειδοποιήσεων Android.,
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Τα συμβάντα μπορούν να εμφανίζονται πρώτα τα τελευταία ή να ομαδοποιούνται κατά τύπο, με τον πιο πρόσφατο τύπο στην κορυφή.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,Οι κορυφαίοι καταναλωτές στη σελίδα Energy παραλείπουν συσκευές που χρησιμοποιούν λιγότερο από 5 W.,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Τα φίλτρα συμβάντων σάς επιτρέπουν να επιλέξετε ανά τύπο που αλλάζει τις εμφανίσεις της καρτέλας Συμβάντα, για παράδειγμα ανοίγματα και κλεισίματα θυρών, αλλά ανιχνεύεται μόνο κίνηση και εάν θα εμφανίζεται μη διαθέσιμη ή άγνωστη.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,Η ανίχνευση ανοιχτού παραθύρου από το tado αναγνωρίζεται πλέον όταν εισάγεται η σελίδα Ασφάλεια.,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,Η σάρωση μεταξύ των καρτελών πλοήγησης συνεχίζει να λειτουργεί ενώ μια προβολή όπως Ενέργεια ή Ασφάλεια βρίσκεται σε μία από τις υποσελίδες της.,
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,Ο επιλογέας γραφικών στοιχείων μπορεί να παραθέσει τα γραφικά στοιχεία ανά κατηγορία ή αλφαβητικά με το όνομα σε ένα πλέγμα.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",Η σελίδα Κλίμα δεν εισάγει ποτέ τον καιρό των αγώνων της Formula 1 και τοποθετεί τους αισθητήρες που ονομάζονται έξω ή έξω στην περιοχή Outside αντί για Θερμοκρασία.,
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,Η ποιότητα του αέρα χρησιμοποιεί τον δείκτη ποιότητας αέρα των ΗΠΑ ή της Κίνας ανάλογα με τη χώρα που ορίζεται στο Home Assistant.,don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","Οι ρυθμίσεις Ασφάλειας, Κλίματος και Ενέργειας διαθέτουν μια ενότητα Ορατότητα για εμφάνιση ή απόκρυψη ολόκληρων ομάδων, όπως παράθυρα, παιδικές κλειδαριές ή διαρροές.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Κάθε σύνδεση Home Assistant διατηρεί το δικό της θέμα, γραμματοσειρές, εικονίδια και γωνίες, ώστε το σπίτι και η εργασία σας να μπορούν να φαίνονται το καθένα με τον δικό του τρόπο.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Η κατάργηση μιας οντότητας από τη σελίδα Ασφάλεια, Κλίμα ή Μπαταρία την καταργεί πραγματικά, επομένως η προσθήκη της ξανά αργότερα την εμφανίζει ξανά.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",Το HACS ονομάζεται πλέον Home Assistant Marketplace και ανοίγει στη νέα του διεύθυνση.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Λογότυπο Buy Me a Coffee,
 settings_extra_cloud_backup_created,,Cloud backup created.,Δημιουργήθηκε αντίγραφο ασφαλείας στο cloud.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Η δημιουργία αντιγράφων ασφαλείας στο cloud απέτυχε: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",Το στοιχείο HKI 7 Cloud δεν βρέθηκε στο Home Assistant σας. Εγκαταστήστε το μέσω HACS και δοκιμάστε ξανά.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.","Το στοιχείο HKI 7 Cloud δεν βρέθηκε στο Home Assistant σας. Εγκαταστήστε το μέσω του Home Assistant Marketplace και, στη συνέχεια, δοκιμάστε ξανά.","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Αντιγραφή %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Σύγχρονος,
 settings_extra_corner_round,,Round,Γύρω,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Δεν ήταν δυνατή η φόρτωση των αντιγράφων ασφαλείας Home Assistant: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Απόκρυψη καρτέλας,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Μεταβείτε στις Ρυθμίσεις → Συσκευές και υπηρεσίες → Προσθήκη ενοποίησης, επιλέξτε «HKI 7 Cloud» και επιβεβαιώστε.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Αυτό εκτελείται με ένα μικρό, δωρεάν πρόσθετο Home Assistant (το στοιχείο HKI 7 Cloud), διαθέσιμο στο κατάστημα HACS. Εγκαταστήστε το μία φορά και η εφαρμογή χειρίζεται όλα τα άλλα.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”","Στο Home Assistant, ανοίξτε το HACS και αναζητήστε ""HKI 7 Cloud.""","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Αυτό εκτελείται σε ένα μικρό, δωρεάν πρόσθετο Home Assistant (το στοιχείο HKI 7 Cloud), διαθέσιμο στο Home Assistant Marketplace. Εγκαταστήστε το μία φορά και η εφαρμογή χειρίζεται όλα τα άλλα.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”","Στο Home Assistant, ανοίξτε το Home Assistant Marketplace και αναζητήστε ""HKI 7 Cloud.""","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.","Εγκαταστήστε το και, στη συνέχεια, επανεκκινήστε το Home Assistant.",don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Ανοίξτε ξανά αυτήν την οθόνη. Τα χαρακτηριστικά θα εμφανιστούν αυτόματα.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,Εγκαταστάθηκε HKI 7 Cloud v%1$s,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,Βλέποντας ποια έκδοση HKI τρέχει κάθε οικογενειακή συσκευή,
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Απαιτείται η ενημέρωση της οικογένειας σε μια δεδομένη έκδοση HKI,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",Το χρονοδιάγραμμα του συμβάντος και η απόκρυψη τμημάτων του από μεμονωμένα άτομα,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.","Απαιτείται HKI 7 Cloud v%1$s ή νεότερη έκδοση. Ενημερώστε το στοιχείο στο HACS — μέχρι τότε, αυτό που ορίζετε εδώ δεν θα τεθεί σε ισχύ.",app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.","Απαιτείται HKI 7 Cloud v%1$s ή νεότερη έκδοση. Ενημερώστε το στοιχείο στο Home Assistant Marketplace — μέχρι τότε, αυτό που ορίζετε εδώ δεν θα ισχύσει.","app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Επιτρέπεται όλη την ώρα,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Επιτρέπεται μόνο κατά τη χρήση της εφαρμογής,
 settings_extra_location_not_allowed,,Not allowed,Δεν επιτρέπεται,
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,Αυτο,
 settings_extra_theme_blue,,Blue,Μπλε,
 settings_extra_theme_custom,,Custom,Εθιμο,
 settings_active_buttons,,Active buttons,Ενεργά κουμπιά,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,Χρώμα των κουμπιών που είναι ενεργοποιημένα. Επιλέξτε Μαλακό ή άλλο χρώμα εάν το χρώμα του θέματος είναι πολύ έντονο.,
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Χρώμα κουμπιών, πλακιδίων και σημάτων που είναι ενεργοποιημένα. Χαμηλώστε την ένταση για πιο απαλό τόνο του ίδιου χρώματος.",
+settings_active_buttons_intensity,,Intensity,Ενταση,
 settings_active_buttons_theme,,Theme colour,Χρώμα θέματος,
-settings_active_buttons_soft,,Soft,Μαλακός,
 settings_notification_retention,,Keep notifications for,Κρατήστε ειδοποιήσεις για,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Οι παλαιότερες ειδοποιήσεις καταργούνται αυτόματα από τον πίνακα ειδοποιήσεων και χωράει το πολύ 200. Οι αρχειοθετημένες ειδοποιήσεις δεν καταργούνται ανάλογα με την ηλικία.,
 settings_notification_retention_hours,,%1$d hours,%1$d ώρες,app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,ρυθμίσεις Home Assistant,don'
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Ενσωματώσεις, συσκευές, περιοχές και αυτοματισμοί",
 ha_page_dev_tools,,Developer tools,Εργαλεία προγραμματιστών,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Πολιτεία, υπηρεσίες, πρότυπα και εκδηλώσεις",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Ενσωματώσεις κοινότητας και πρόσθετα frontend,
 ha_page_no_server,,Connect to a Home Assistant server first.,Συνδεθείτε πρώτα σε έναν διακομιστή Home Assistant.,don't translate Home Assistant
 ha_page_reload,,Reload,Γεμίζω πάλι,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,Κάμερα tablet,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,Εμφανίζεται ενώ ο HKI 7 μοιράζεται την κάμερα αυτού του tablet στο τοπικό δίκτυο,don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Ροή κάμερας,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,Η κάμερα αυτού του tablet είναι διαθέσιμη στο Home Assistant στο τοπικό δίκτυο,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Το θέμα, οι γραμματοσειρές, τα εικονίδια και οι γωνίες αποθηκεύονται ανά σύνδεση Home Assistant, επομένως η εναλλαγή σε άλλη σύνδεση αλλάζει και την εμφάνιση.",don't translate Home Assistant
 uif_a_state,,a state,ένα κράτος,
 uif_a_time,,a time,μια φορά,
 uif_actions,,Actions,Δράσεις,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,Δεν υπάρχει δια
 widgets_f1_no_results,,No race results available yet,Δεν υπάρχουν ακόμη διαθέσιμα αποτελέσματα αγώνα,
 widgets_f1_no_race_control,,No race control messages,Δεν υπάρχουν μηνύματα ελέγχου αγώνα,
 widgets_f1_not_found,,F1 Sensor not found,Ο αισθητήρας F1 δεν βρέθηκε,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,Η ενσωμάτωση του αισθητήρα F1 δεν βρέθηκε. Εγκαταστήστε το στο Home Assistant (HACS: Nicxe/f1_sensor) και οι αισθητήρες του συλλέγονται αυτόματα.,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,Η ενσωμάτωση του αισθητήρα F1 δεν βρέθηκε. Εγκαταστήστε το στο Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) και οι αισθητήρες του παραλαμβάνονται αυτόματα.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,Βρέθηκαν %1$d αισθητήρες F1.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Άνοιγμα καρτέλας,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Χωρίς εικόνα φόντου, η κάρτα δείχνει τον επερχόμενο αγώνα, με το περίγραμμα της πίστας ως ένα αμυδρό υδατογράφημα πίσω από αυτό.",

@@ -37,7 +37,7 @@
         <item>Dodavanje widgeta više ne zamrzava aplikaciju u domovima s mnogo senzora.</item>
         <item>Stranica Sigurnost prikazuje vrata uređaja, detekciju otvorenog prozora i dječje brave pod vlastitim naslovima, tako da Vrata, Prozori i Brave navode samo one prave. Ponovno uvezite stranicu Sigurnost za sortiranje postojećih entiteta.</item>
         <item>Stranica Klima uvozi samo sobna i vanjska očitanja, a izostavlja temperaturu računala, telefona i uređaja.</item>
-        <item>Postavke › Tema ima zasebnu boju za gumbe koji su uključeni. Odaberite Nježno ili bilo koju boju ako je boja teme prejaka.</item>
+        <item>Postavke › Tema ima zasebnu boju za gumbe, pločice i bedževe koji su uključeni: boju teme ili vlastitu, s klizačem intenziteta za mekši ton.</item>
         <item>Administratori mogu dodati senzore sa stranice Sigurnost na vremensku traku događaja jednim dodirom i naknadno urediti popis.</item>
         <item>Prijeđite prstom po navigacijskoj traci za prijelaz na sljedeću ili prethodnu karticu.</item>
         <item>Ploča s obavijestima više se ne pomiče prema gore kada izbrišete sve obavijesti.</item>
@@ -45,6 +45,16 @@
         <item>Gumbi za obavijesti na ploči su centrirani, a njihovo korištenje također briše tu obavijest iz zaslona obavijesti za Android.</item>
         <item>Događaji se mogu prvo prikazati najnoviji ili grupirati prema vrsti, s najnovijom vrstom na vrhu.</item>
         <item>Najveći potrošači na stranici Energy izostavljaju uređaje koji troše manje od 5 W.</item>
+        <item>Filtri događaja omogućuju vam da odaberete vrstu promjene koja se prikazuje na kartici Događaji, na primjer otvaranje i zatvaranje vrata, ali samo detektirano kretanje i želite li prikazati nedostupno ili nepoznato.</item>
+        <item>Otkrivanje otvorenog prozora iz tadoa sada se prepoznaje kada se uvozi stranica Sigurnost.</item>
+        <item>Klizanje između navigacijskih kartica nastavlja raditi dok je prikaz poput Energy ili Security na jednoj od njegovih podstranica.</item>
+        <item>Alat za odabir widgeta može izlistati widgete po kategoriji ili abecednim redom po nazivu u mreži.</item>
+        <item>Klimatska stranica nikada ne uvozi vrijeme utrke Formule 1 i stavlja senzore s nazivom outdoor ili outdoor ispod Outside umjesto Temperature.</item>
+        <item>Kvaliteta zraka koristi američki ili kineski indeks kvalitete zraka ovisno o zemlji postavljenoj u Home Assistant.</item>
+        <item>Postavke sigurnosti, klime i energije imaju odjeljak Vidljivost za prikaz ili skrivanje cijelih grupa, kao što su prozori, dječje brave ili curenja.</item>
+        <item>Svaka Home Assistant veza zadržava vlastitu temu, fontove, ikone i kutove, tako da vaš dom i vaš posao mogu svaki izgledati na svoj način.</item>
+        <item>Uklanjanje entiteta sa stranice Sigurnost, Klima ili Baterija stvarno ga uklanja, tako da ga ponovno dodavanje kasnije ponovno prikazuje.</item>
+        <item>HACS se sada zove Home Assistant Marketplace i otvara se na novoj adresi.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

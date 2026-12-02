@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Объекты,
 core_icon_category_commerce,,Commerce,Коммерция,
 core_icon_category_games,,Games,Игры,
 core_icon_category_finance,,Finance,Финансы,
+page_settings_visibility,,Visibility,Видимость,
+page_settings_visibility_description,,Show or hide elements on this view,Показать или скрыть элементы в этом представлении,
 background_notification_channel_general,,General,Общий,
 background_location_channel_name,,Location sharing,Передача местоположения,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Сохраняет актуальность местоположения вашего устройства в Home Assistant.,don't translate Home Assistant
@@ -914,6 +916,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,По категориям,
+widget_picker_by_name,,By name,По имени,
 global_search_browse_entities,one,Browse %1$d entity on this device,Просмотр объекта %1$d на этом устройстве,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Просмотр объектов %1$d на этом устройстве,app fills in %1$d — keep them
 global_search_browse_entities,few,,Просмотр объектов %1$d на этом устройстве,
@@ -1596,6 +1600,7 @@ energy_extra_card_and_data,,Card and data,Карта и данные,
 energy_extra_energy_stack,,Energy stack,Энергетический стек,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Карты, источники данных и макет",
 energy_extra_cards_and_data,,Cards and data,Карты и данные,
+energy_visibility_live_tiles,,Live readings,Текущие показания,
 events_tab,,Events,События,
 events_empty,,No events yet,Мероприятий пока нет,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,"Здесь отображаются недавние действия объектов, которые администратор вашей семейной группы добавил в хронологию.",
@@ -1613,6 +1618,38 @@ events_filter_all,,All,Все,
 events_sort,,Sort events,Сортировать события,
 events_sort_latest,,Latest first,Последние сначала,
 events_sort_type,,By type,По типу,
+events_filters,,Event filters,Фильтры событий,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Выберите для каждого типа изменения, которые будут отображаться на временной шкале, например, только при обнаружении движения, а не при его остановке. Применимо к этому устройству.",
+events_filters_empty,,Types appear here once the timeline has events.,"Типы появляются здесь, когда на временной шкале появляются события.",
+events_filters_show_all,,Show all,Показать все,
+events_state_opened,,Opened,Открыто,
+events_state_closed,,Closed,Закрыто,
+events_state_motion,,Motion,Движение,
+events_state_no_motion,,No motion,Нет движения,
+events_state_wet,,Wet,Влажный,
+events_state_dry,,Dry,Сухой,
+events_state_alarm,,Alarm,Тревога,
+events_state_clear,,Clear,Прозрачный,
+events_state_problem,,Problem,Проблема,
+events_state_ok,,OK,ХОРОШО,
+events_state_low,,Low battery,Низкий заряд батареи,
+events_state_normal,,Battery OK,Аккумулятор в порядке,
+events_state_online,,Online,Онлайн,
+events_state_offline,,Offline,Оффлайн,
+events_state_unlocked,,Unlocked,Разблокировано,
+events_state_locked,,Locked,Заблокировано,
+events_state_arrived,,Arrived,Приехал,
+events_state_left,,Went away,Ушел,
+events_state_armed,,Alarm on or triggered,Сигнализация включена или сработала,
+events_state_disarmed,,Alarm off,Сигнализация выключена,
+events_state_playing,,Playing,Играя,
+events_state_not_playing,,Paused or stopped,Приостановлено или остановлено,
+events_state_cleaning,,Cleaning,Очистка,
+events_state_not_cleaning,,Docked or paused,Закреплено или приостановлено,
+events_state_changes,,Changes,Изменения,
+events_state_on,,On,На,
+events_state_off,,Off,Выключенный,
+events_state_unavailable,,Unavailable or unknown,Недоступно или неизвестно,
 event_category_door,,Doors,Двери,
 event_category_window,,Windows,Окна,
 event_category_motion,,Motion,Движение,
@@ -3149,7 +3186,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,Добавление виджета больше не зависает в домах с множеством датчиков.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","На странице «Безопасность» дверцы устройства, обнаружение открытых окон и замки от детей отображаются под отдельными заголовками, поэтому в разделе «Двери», «Окна» и «Замки» перечислены только настоящие. Повторно импортируйте страницу «Безопасность», чтобы отсортировать существующие объекты.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","Страница «Климат» импортирует только показания комнатной и наружной температуры и не учитывает температуру компьютера, телефона и бытовой техники.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,"Настройки › Тема имеет отдельный цвет для включенных кнопок. Выберите «Мягкий» или любой другой цвет, если цвет темы слишком яркий.",
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Настройки › Тема имеет отдельный цвет для включенных кнопок, плиток и значков: цвет темы или ваш собственный, с ползунком интенсивности для более мягкого тона.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.","Администраторы могут одним касанием добавлять датчики со страницы «Безопасность» на временную шкалу «События», а затем редактировать список.",
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,"Проведите по панели навигации, чтобы перейти к следующей или предыдущей вкладке.",
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,Панель уведомлений больше не перемещается вверх при очистке всех уведомлений.,
@@ -3157,6 +3194,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.","Кнопки уведомлений на панели расположены по центру, и их использование также удаляет это уведомление из тени уведомлений Android.",
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","События могут отображаться первыми или сгруппироваться по типу, причем самый последний тип находится вверху.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,"На странице «Энергия» ведущие потребители не учитывают устройства, потребляющие менее 5 Вт.",
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Фильтры событий позволяют выбирать тип изменений, отображаемых на вкладке «События», например открытие и закрытие дверей, но только обнаружение движения, а также отображать ли недоступные или неизвестные.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,Обнаружение открытого окна из tado теперь распознается при импорте страницы безопасности.,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,"Перелистывание между вкладками навигации продолжает работать, пока на одной из подстраниц находится такой вид, как «Энергетика» или «Безопасность».",
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,Средство выбора виджетов может отображать виджеты по категориям или в алфавитном порядке по имени в сетке.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",Страница «Климат» никогда не импортирует погоду гонок Формулы 1 и размещает датчики с названиями «Снаружи» или «На улице» в разделе «Снаружи» вместо «Температуры».,
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,"Для качества воздуха используется индекс качества воздуха США или Китая в зависимости от страны, указанной в Home Assistant.",don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","В настройках «Безопасность», «Климат» и «Энергетика» есть раздел «Видимость», позволяющий отображать или скрывать целые группы, такие как окна, блокировки от детей или утечки.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Каждое соединение Home Assistant сохраняет свою собственную тему, шрифты, значки и углы, поэтому ваш дом и ваша работа могут выглядеть по-своему.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Удаление объекта со страниц «Безопасность», «Климат» или «Аккумулятор» действительно удаляет его, поэтому добавление его снова позже показывает его снова.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS теперь называется Home Assistant Marketplace и открывается по новому адресу.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d объект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d объектов,app fills in %1$d — keep them
 security_entity_count,few,,%1$d объектов,
@@ -3215,7 +3262,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Купи мне кофе логотип,
 settings_extra_cloud_backup_created,,Cloud backup created.,Резервная копия в облаке создана.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Не удалось выполнить резервное копирование в облако: %1$s.,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",Компонент HKI 7 Cloud не найден на вашем Home Assistant. Установите его через HACS и повторите попытку.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.",Компонент HKI 7 Cloud не найден на вашем Home Assistant. Установите его через Home Assistant Marketplace и повторите попытку.,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Копировать %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Современный,
 settings_extra_corner_round,,Round,Круглый,
@@ -3276,8 +3323,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Не удалось загрузить резервные копии Home Assistant: %1$s.,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Скрыть вкладку,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Перейдите в «Настройки» → «Устройства и службы» → «Добавить интеграцию», выберите «HKI 7 Cloud» и подтвердите.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Он работает на небольшой бесплатной надстройке Home Assistant (компонент HKI 7 Cloud), доступной в магазине HACS. Установите его один раз, и приложение сделает все остальное.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",В Home Assistant откройте HACS и найдите «HKI 7 Cloud».,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Он работает на небольшой бесплатной надстройке Home Assistant (компонент HKI 7 Cloud), доступной в Home Assistant Marketplace. Установите его один раз, и приложение сделает все остальное.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",В Home Assistant откройте Home Assistant Marketplace и найдите «HKI 7 Cloud».,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.","Установите его, затем перезапустите Home Assistant.",don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Откройте этот экран снова. Функции появятся автоматически.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s установлен,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3291,7 +3338,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,"Просмотр версии HKI, на которой работает каждое семейное устройство.",
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Требование к семейству обновиться до заданной версии HKI.,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",Хронология событий и скрытие ее частей от отдельных людей,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.","Требуется HKI 7 Cloud v%1$s или новее. Обновите компонент в HACS — до этого момента то, что вы здесь установите, не вступит в силу.",app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.","Требуется HKI 7 Cloud v%1$s или новее. Обновите компонент в Home Assistant Marketplace — до тех пор то, что вы здесь установите, не вступит в силу.","app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Разрешено все время,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Разрешено только при использовании приложения,
 settings_extra_location_not_allowed,,Not allowed,Не разрешено,
@@ -3459,9 +3506,9 @@ settings_extra_theme_auto,,Auto,Авто,
 settings_extra_theme_blue,,Blue,Синий,
 settings_extra_theme_custom,,Custom,Обычай,
 settings_active_buttons,,Active buttons,Активные кнопки,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,"Цвет включенных кнопок. Выберите «Мягкий» или другой цвет, если цвет темы слишком яркий.",
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Цвет включенных кнопок, плиток и значков. Уменьшите интенсивность, чтобы получить более мягкий тон того же цвета.",
+settings_active_buttons_intensity,,Intensity,Интенсивность,
 settings_active_buttons_theme,,Theme colour,Цвет темы,
-settings_active_buttons_soft,,Soft,Мягкий,
 settings_notification_retention,,Keep notifications for,Сохраняйте уведомления для,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","Более старые уведомления удаляются с панели уведомлений автоматически, и их может быть не более 200. Архивированные уведомления не удаляются по возрасту.",
 settings_notification_retention_hours,,%1$d hours,%1$d часов,app fills in %1$d — keep them
@@ -3517,7 +3564,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant настройки,don'
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Интеграции, устройства, области и автоматизация",
 ha_page_dev_tools,,Developer tools,Инструменты разработчика,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Состояния, сервисы, шаблоны и события",
-ha_page_hacs,,HACS,ХАКС,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Интеграция сообщества и надстройки внешнего интерфейса,
 ha_page_no_server,,Connect to a Home Assistant server first.,Сначала подключитесь к серверу Home Assistant.,don't translate Home Assistant
 ha_page_reload,,Reload,Перезагрузить,
@@ -3561,6 +3608,7 @@ camera_stream_channel_name,,Tablet camera,Камера планшета,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,"Отображается, когда HKI 7 использует камеру этого планшета в локальной сети.",don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Трансляция с камеры,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,Камера этого планшета доступна пользователю Home Assistant в локальной сети.,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Тема, шрифты, значки и углы сохраняются для каждого соединения Home Assistant, поэтому переключение на другое соединение также меняет внешний вид.",don't translate Home Assistant
 uif_a_state,,a state,государство,
 uif_a_time,,a time,время,
 uif_actions,,Actions,Действия,
@@ -3990,7 +4038,7 @@ widgets_f1_no_standings,,No standings available yet,Турниров пока н
 widgets_f1_no_results,,No race results available yet,Результаты гонки пока недоступны,
 widgets_f1_no_race_control,,No race control messages,Нет сообщений об управлении гонкой,
 widgets_f1_not_found,,F1 Sensor not found,Датчик F1 не найден,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,"Интеграция датчика F1 не найдена. Установите его в Home Assistant (HACS: Nicxe/f1_sensor), и его датчики подхватятся автоматически.",don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,"Интеграция датчика F1 не найдена. Установите его в Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor), и его датчики подхватятся автоматически.",don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,Обнаружены датчики %1$d F1.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Открытие вкладки,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","На карточке без фонового изображения изображена предстоящая гонка, а позади нее — контур трассы в виде слабого водяного знака.",

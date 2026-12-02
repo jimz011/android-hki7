@@ -37,7 +37,7 @@
         <item>Logrīka pievienošana vairs nesasaldē lietotni mājās ar daudziem sensoriem.</item>
         <item>Lapā Drošība zem saviem virsrakstiem tiek rādītas ierīču durvis, atvērtu logu noteikšana un bērnu slēdzenes, tāpēc sadaļā Durvis, logi un slēdzenes ir norādītas tikai īstās. Atkārtoti importējiet lapu Drošība, lai kārtotu esošās entītijas.</item>
         <item>Lapā Klimats tiek importēti tikai telpas un āra rādījumi, un tajā nav iekļautas datora, tālruņa un ierīču temperatūras.</item>
-        <item>Iestatījumi › Motīvam ir atsevišķa krāsa ieslēgtām pogām. Izvēlieties Soft vai jebkuru krāsu, ja motīva krāsa ir pārāk spēcīga.</item>
+        <item>Iestatījumi › Motīvam ir atsevišķa krāsa ieslēgtām pogām, flīzēm un nozīmītēm: motīva krāsa vai jūsu krāsa ar intensitātes slīdni, lai iegūtu maigāku toni.</item>
         <item>Administratori var pievienot sensorus no drošības lapas notikumu laika skalai ar vienu pieskārienu un pēc tam joprojām rediģēt sarakstu.</item>
         <item>Velciet navigācijas joslu, lai pārietu uz nākamo vai iepriekšējo cilni.</item>
         <item>Paziņojumu panelis vairs nepārvietojas uz augšu, kad tiek notīrīti visi paziņojumi.</item>
@@ -45,6 +45,16 @@
         <item>Paziņojumu pogas panelī ir centrētas, un, izmantojot vienu, šis paziņojums tiek notīrīts arī no Android paziņojumu paneļa.</item>
         <item>Notikumi var tikt parādīti kā jaunākie vispirms vai grupēti pēc veida, augšpusē ievietojot jaunāko veidu.</item>
         <item>Populārākie patērētāji lapā Enerģija atstāj ierīces, kas patērē mazāk nekā 5 W.</item>
+        <item>Notikumu filtri ļauj izvēlēties katram veidam, kuras izmaiņas tiek rādītas cilnē Notikumi, piemēram, durvju atvēršanas un aizvēršanas, bet tiek konstatēta tikai kustība, un to, vai rādīt nepieejamu vai nezināmu.</item>
+        <item>Atvērtā loga noteikšana no tado tagad tiek atpazīta, kad tiek importēta drošības lapa.</item>
+        <item>Vilkšana starp navigācijas cilnēm turpina darboties, kamēr vienā no tā apakšlapām ir skats, piemēram, Enerģija vai Drošība.</item>
+        <item>Logrīku atlasītājs var uzskaitīt logrīkus pēc kategorijas vai alfabētiskā secībā pēc nosaukuma režģī.</item>
+        <item>Lapā Klimats nekad netiek importēti Formula 1 sacensību laikapstākļi, un sensori, kas nosaukti ārpusē vai ārpusē, tiek ievietoti sadaļā Ārpuse, nevis temperatūra.</item>
+        <item>Gaisa kvalitāte izmanto ASV vai Ķīnas gaisa kvalitātes indeksu atkarībā no valsts, kas iestatīta Home Assistant.</item>
+        <item>Drošības, klimata un enerģijas iestatījumiem ir sadaļa Redzamība, lai parādītu vai paslēptu veselas grupas, piemēram, logus, bērnu slēdzenes vai noplūdes.</item>
+        <item>Katram Home Assistant savienojumam ir savs motīvs, fonti, ikonas un stūri, lai jūsu mājas un darbs varētu izskatīties savā veidā.</item>
+        <item>Noņemot entītiju no lapas Drošība, klimats vai akumulators, tā patiešām tiek noņemta, tāpēc, pievienojot to vēlreiz, vēlāk tā tiek parādīta vēlreiz.</item>
+        <item>HACS tagad tiek saukts par Home Assistant Marketplace, un tas tiek atvērts savā jaunajā adresē.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

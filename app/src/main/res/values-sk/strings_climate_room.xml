@@ -37,7 +37,7 @@
         <item>Pridanie miniaplikácie už nezamŕza v domácnostiach s mnohými senzormi.</item>
         <item>Stránka Zabezpečenie zobrazuje dvierka spotrebiča, detekciu otvorených okien a detské zámky pod ich vlastnými nadpismi, takže Dvere, okná a zámky uvádzajú iba tie skutočné. Opätovne naimportujte stránku Zabezpečenie a zoraďte existujúce entity.</item>
         <item>Stránka Klíma importuje iba údaje o miestnosti a exteriéri a vynecháva teploty počítača, telefónu a spotrebiča.</item>
-        <item>Nastavenia › Téma má samostatnú farbu pre tlačidlá, ktoré sú zapnuté. Ak je farba motívu príliš silná, vyberte Soft alebo akúkoľvek farbu.</item>
+        <item>Nastavenia › Téma má samostatnú farbu pre tlačidlá, dlaždice a odznaky, ktoré sú zapnuté: farba témy alebo vaša vlastná, s posúvačom intenzity pre jemnejší tón.</item>
         <item>Správcovia môžu jedným klepnutím pridať senzory zo stránky Zabezpečenie na časovú os Udalosti a zoznam aj potom upravovať.</item>
         <item>Potiahnutím navigačného panela prejdete na nasledujúcu alebo predchádzajúcu kartu.</item>
         <item>Keď vymažete všetky upozornenia, panel oznámení sa už neposunie nahor.</item>
@@ -45,6 +45,16 @@
         <item>Tlačidlá upozornení na paneli sú vycentrované a ich použitím sa toto upozornenie vymaže aj z panela upozornení systému Android.</item>
         <item>Udalosti môžu byť zobrazené ako prvé alebo zoskupené podľa typu, pričom najnovší typ je navrchu.</item>
         <item>Najlepší spotrebitelia na stránke Energia vynechávajú zariadenia s príkonom nižším ako 5 W.</item>
+        <item>Filtre udalostí vám umožňujú vybrať si podľa typu, ktorý zmení zobrazenie na karte Udalosti, napríklad otvorenie a zatvorenie dverí, ale iba detekovaný pohyb a či sa má zobraziť nedostupné alebo neznáme.</item>
+        <item>Detekcia otvoreného okna z tado sa teraz rozpozná pri importe stránky Zabezpečenie.</item>
+        <item>Prechádzanie medzi navigačnými kartami pokračuje v činnosti, kým je na jednej z jeho podstránok zobrazenie ako Energia alebo Bezpečnosť.</item>
+        <item>Nástroj na výber miniaplikácií môže zobraziť miniaplikácie podľa kategórie alebo abecedne podľa názvu v mriežke.</item>
+        <item>Stránka Klíma nikdy neimportuje počasie na preteky Formuly 1 a senzory s názvom vonku alebo vonku umiestni do položky Vonku namiesto teploty.</item>
+        <item>Kvalita ovzdušia používa americký alebo čínsky index kvality ovzdušia v závislosti od krajiny nastavenej v Home Assistant.</item>
+        <item>Nastavenia zabezpečenia, klímy a energie majú sekciu Viditeľnosť na zobrazenie alebo skrytie celých skupín, ako sú okná, detské zámky alebo netesnosti.</item>
+        <item>Každé pripojenie Home Assistant si zachováva svoju vlastnú tému, písma, ikony a rohy, takže váš domov a vaša práca môžu vyzerať po svojom.</item>
+        <item>Odstránením entity zo stránky Zabezpečenie, Klíma alebo Batéria ju skutočne odstránite, takže jej pridanie neskôr ju znova zobrazí.</item>
+        <item>HACS sa teraz nazýva Home Assistant Marketplace a otvára sa na svojej novej adrese.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

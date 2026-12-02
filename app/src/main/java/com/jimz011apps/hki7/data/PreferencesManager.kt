@@ -109,13 +109,24 @@ data class HomeAssistantInstance(
     val dashboards: List<HKIDashboard> = emptyList(),
     val activeDashboardId: String? = null,
     val defaultDashboardId: String? = null,
-    val autoGenerationPending: Boolean = false
+    val autoGenerationPending: Boolean = false,
+    /** This home's theme, fonts, icons and corners, saved when switching away from it. Null until
+     *  the first switch, in which case the home keeps whatever appearance is current. */
+    val appearance: HKIAppearanceSnapshot? = null
 ) {
     val primaryUrl: String? get() = externalUrl?.takeIf(String::isNotBlank)
         ?: internalUrl?.takeIf(String::isNotBlank)
     val isAuthenticated: Boolean get() = !primaryUrl.isNullOrBlank() &&
         (!accessToken.isNullOrBlank() || !refreshToken.isNullOrBlank())
 }
+
+/** The appearance preferences one Home Assistant connection keeps for itself, by preference name. */
+@Serializable
+data class HKIAppearanceSnapshot(
+    val strings: Map<String, String> = emptyMap(),
+    val floats: Map<String, Float> = emptyMap(),
+    val ints: Map<String, Int> = emptyMap()
+)
 
 /** One read or write shown in Settings › NFC tags' recent-activity list. Phone-local only — not
  *  shared with the watch or car, so it lives here rather than in `:core`. */
@@ -146,6 +157,7 @@ private data class HKIUiBackup(
     val systemLightThemeColor: String = "auto",
     val systemDarkThemeColor: String = "auto",
     val activeButtonColor: String = "theme",
+    val activeButtonIntensity: Float = 1f,
     val fontScale: Float = 1f,
     val fontWeightAdjust: Int = 0,
     val fontFamily: String = "default",
@@ -228,6 +240,7 @@ class PreferencesManager(
     private val systemLightThemeColorKey = stringPreferencesKey("system_light_theme_color")
     private val systemDarkThemeColorKey = stringPreferencesKey("system_dark_theme_color")
     private val activeButtonColorKey = stringPreferencesKey("active_button_color")
+    private val activeButtonIntensityKey = floatPreferencesKey("active_button_intensity")
     private val forceHighRefreshRateKey = booleanPreferencesKey("force_high_refresh_rate")
     private val fontScaleKey = floatPreferencesKey("font_scale")
     private val fontWeightAdjustKey = intPreferencesKey("font_weight_adjust")
@@ -246,6 +259,7 @@ class PreferencesManager(
     private val itemCornerRadiusKey = intPreferencesKey("item_corner_radius")
     private val notificationRetentionHoursKey = intPreferencesKey("notification_retention_hours")
     private val eventsSortKey = stringPreferencesKey("events_sort")
+    private val eventsHiddenStatesKey = stringPreferencesKey("events_hidden_states")
     private val mobileAppWebhookIdKey = stringPreferencesKey("mobile_app_webhook_id")
     private val mobileAppCloudhookUrlKey = stringPreferencesKey("mobile_app_cloudhook_url")
     private val mobileAppRegisteredUrlKey = stringPreferencesKey("mobile_app_registered_url")
@@ -622,6 +636,8 @@ class PreferencesManager(
     val systemDarkThemeColor: Flow<String> = context.dataStore.data.map { it[systemDarkThemeColorKey] ?: "auto" }
     /** Fill of buttons that are on: "theme" follows the theme colour, "soft" tones it down, or a preset / custom:#hex. */
     val activeButtonColor: Flow<String> = context.dataStore.data.map { it[activeButtonColorKey] ?: "theme" }
+    /** How strong the active button colour is, 0.3 (soft) to 1 (full). */
+    val activeButtonIntensity: Flow<Float> = context.dataStore.data.map { it[activeButtonIntensityKey] ?: 1f }
     // When true, lock the window to the panel's highest mode regardless of the system peak-rate setting.
     val forceHighRefreshRate: Flow<Boolean> = context.dataStore.data.map { it[forceHighRefreshRateKey] ?: false }
 
@@ -884,8 +900,41 @@ class PreferencesManager(
             dashboards = dashboards,
             activeDashboardId = activeDashboard,
             defaultDashboardId = preferences[defaultDashboardIdKey] ?: base.defaultDashboardId,
-            autoGenerationPending = preferences[pendingAutoTakeoverKey] ?: false
+            autoGenerationPending = preferences[pendingAutoTakeoverKey] ?: false,
+            appearance = appearanceFrom(preferences)
         )
+    }
+
+    // Appearance is per Home Assistant connection: theme, fonts, icon pack and corners are saved
+    // into the outgoing connection on a switch and the incoming one's are applied. Device-level
+    // settings (refresh rate, clock format, icon animations) stay shared.
+    private val appearanceStringKeys
+        get() = listOf(
+            themeColorKey, themeModeKey, systemLightThemeColorKey, systemDarkThemeColorKey,
+            activeButtonColorKey, fontFamilyKey, iconPackKey, iconEffectDefaultsKey
+        )
+    private val appearanceFloatKeys get() = listOf(activeButtonIntensityKey, fontScaleKey)
+    private val appearanceIntKeys get() = listOf(fontWeightAdjustKey, itemCornerRadiusKey)
+
+    private fun appearanceFrom(preferences: Preferences) = HKIAppearanceSnapshot(
+        strings = appearanceStringKeys.mapNotNull { key -> preferences[key]?.let { key.name to it } }.toMap(),
+        floats = appearanceFloatKeys.mapNotNull { key -> preferences[key]?.let { key.name to it } }.toMap(),
+        ints = appearanceIntKeys.mapNotNull { key -> preferences[key]?.let { key.name to it } }.toMap()
+    )
+
+    private fun applyAppearance(preferences: MutablePreferences, snapshot: HKIAppearanceSnapshot) {
+        appearanceStringKeys.forEach { key ->
+            val value = snapshot.strings[key.name]
+            if (value != null) preferences[key] = value else preferences.remove(key)
+        }
+        appearanceFloatKeys.forEach { key ->
+            val value = snapshot.floats[key.name]
+            if (value != null) preferences[key] = value else preferences.remove(key)
+        }
+        appearanceIntKeys.forEach { key ->
+            val value = snapshot.ints[key.name]
+            if (value != null) preferences[key] = value else preferences.remove(key)
+        }
     }
 
     private fun saveInstances(preferences: MutablePreferences, instances: List<HomeAssistantInstance>) {
@@ -948,6 +997,9 @@ class PreferencesManager(
         instance: HomeAssistantInstance
     ) {
         loadInstanceConnectionIntoPreferences(preferences, instance)
+        // A home that has never been switched away from has no saved appearance yet and simply
+        // takes over the current one.
+        instance.appearance?.let { applyAppearance(preferences, it) }
 
         val dashboards = instance.dashboards.ifEmpty {
             val id = UUID.randomUUID().toString()
@@ -1193,6 +1245,7 @@ class PreferencesManager(
             systemLightThemeColor = p[systemLightThemeColorKey] ?: "auto",
             systemDarkThemeColor = p[systemDarkThemeColorKey] ?: "auto",
             activeButtonColor = p[activeButtonColorKey] ?: "theme",
+            activeButtonIntensity = p[activeButtonIntensityKey] ?: 1f,
             fontScale = p[fontScaleKey] ?: 1f,
             fontWeightAdjust = p[fontWeightAdjustKey] ?: 0,
             fontFamily = p[fontFamilyKey] ?: "default",
@@ -1247,6 +1300,7 @@ class PreferencesManager(
             p[systemLightThemeColorKey] = backup.systemLightThemeColor
             p[systemDarkThemeColorKey] = backup.systemDarkThemeColor
             p[activeButtonColorKey] = backup.activeButtonColor
+            p[activeButtonIntensityKey] = backup.activeButtonIntensity
             p[fontScaleKey] = backup.fontScale
             p[fontWeightAdjustKey] = backup.fontWeightAdjust
             p[fontFamilyKey] = backup.fontFamily
@@ -1802,7 +1856,7 @@ class PreferencesManager(
             areaOrderKey, savedAreasKey, savedFloorsKey, areaStacksKey, areaConfigsKey, pageConfigsKey,
             customPagesKey, customPopupsKey, navBarOrderKey, navBarHiddenKey,
             mediaPlayerNamesKey, mediaPlayerBarHiddenKey,
-            themeColorKey, themeModeKey, systemLightThemeColorKey, systemDarkThemeColorKey, activeButtonColorKey,
+            themeColorKey, themeModeKey, systemLightThemeColorKey, systemDarkThemeColorKey, activeButtonColorKey, activeButtonIntensityKey,
             fontScaleKey, fontWeightAdjustKey, fontFamilyKey, iconPackKey, iconEffectDefaultsKey,
             itemCornerRadiusKey, weatherEntityIdKey, weatherDisplayKey, headerLeftDisplayKey,
             headerVisibleKey, weatherCardWidthsKey, alarmEntityKey, headerLeftAlarmEntityKey,
@@ -1879,6 +1933,16 @@ class PreferencesManager(
     /** Events tab order: "latest" (one list, newest first) or "type" (a heading per kind). */
     val eventsSort: Flow<String> = context.dataStore.data.map { it[eventsSortKey] ?: "latest" }
     suspend fun saveEventsSort(mode: String) { context.dataStore.edit { it[eventsSortKey] = mode } }
+    /** Per event type (eventCategoryKey), the state kinds the Events tab leaves out:
+     *  "active", "inactive" and/or "unavailable". Empty shows everything. */
+    val eventsHiddenStates: Flow<Map<String, Set<String>>> = context.dataStore.data.map {
+        decodeBackup<Map<String, Set<String>>>(it[eventsHiddenStatesKey], emptyMap())
+    }
+    suspend fun saveEventsHiddenStates(hidden: Map<String, Set<String>>) {
+        context.dataStore.edit {
+            it[eventsHiddenStatesKey] = appJson.encodeToString(hidden.filterValues { kinds -> kinds.isNotEmpty() })
+        }
+    }
     suspend fun saveNotificationRetentionHours(hours: Int) {
         context.dataStore.edit { it[notificationRetentionHoursKey] = hours.coerceAtLeast(0) }
     }
@@ -2109,6 +2173,7 @@ class PreferencesManager(
     suspend fun saveSystemLightThemeColor(theme: String) { context.dataStore.edit { it[systemLightThemeColorKey] = theme } }
     suspend fun saveSystemDarkThemeColor(theme: String) { context.dataStore.edit { it[systemDarkThemeColorKey] = theme } }
     suspend fun saveActiveButtonColor(color: String) { context.dataStore.edit { it[activeButtonColorKey] = color } }
+    suspend fun saveActiveButtonIntensity(intensity: Float) { context.dataStore.edit { it[activeButtonIntensityKey] = intensity.coerceIn(0.3f, 1f) } }
 
     suspend fun clearDashboardConfig(keepMode: Boolean = true) {
         context.dataStore.edit { preferences ->

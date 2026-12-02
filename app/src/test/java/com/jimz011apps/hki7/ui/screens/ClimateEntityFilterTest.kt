@@ -57,13 +57,60 @@ class ClimateEntityFilterTest {
     }
 
     @Test
-    fun `room and outdoor temperatures are still imported`() {
+    fun `room temperatures are still imported`() {
         listOf(
             temperature("sensor.bedroom_temperature", "Bedroom temperature"),
-            temperature("sensor.garden_temperature", "Garden temperature"),
             temperature("sensor.woonkamer_temperatuur", "Woonkamer temperatuur"),
         ).forEach { assertTrue(it.entity_id, it.isAutoClimateSensorFor("temperature")) }
     }
+
+    @Test
+    fun `outdoor readings go to Outside instead of Temperature`() {
+        listOf(
+            temperature("sensor.garden_temperature", "Garden temperature"),
+            temperature("sensor.outside_temperature", "Outside temperature"),
+            temperature("sensor.buitentemperatuur", "Buitentemperatuur"),
+            temperature("sensor.aussentemperatur", "Außentemperatur"),
+        ).forEach {
+            assertFalse(it.entity_id, it.isAutoClimateSensorFor("temperature"))
+            assertTrue(it.entity_id, it.isAutoClimateSensorFor("outside"))
+        }
+        assertFalse(temperature("sensor.bedroom_temperature", "Bedroom temperature").isAutoClimateSensorFor("outside"))
+    }
+
+    @Test
+    fun `formula 1 race weather is never imported`() {
+        assertFalse(temperature("sensor.f1_track_temperature", "F1 Track temperature").isAutoClimateSensorFor("temperature"))
+        assertFalse(temperature("sensor.air_temperature", "Air temperature").isAutoClimateSensorFor(
+            "temperature", HAEntityRegistryEntry("sensor.air_temperature", platform = "f1_sensor")
+        ))
+        assertFalse(temperature("sensor.race_weather_outside", "Race weather").isAutoClimateSensorFor("outside"))
+    }
+
+    @Test
+    fun `air quality keeps the AQI scale of Home Assistant's country`() {
+        val us = aqi("sensor.home_u_s_air_quality_index", "Home U.S. air quality index")
+        val cn = aqi("sensor.home_chinese_air_quality_index", "Home Chinese air quality index")
+        assertTrue(us.isAutoClimateSensorFor("air"))
+        assertFalse(cn.isAutoClimateSensorFor("air"))
+        HaLocationHints.country = "CN"
+        try {
+            assertFalse(us.isAutoClimateSensorFor("air"))
+            assertTrue(cn.isAutoClimateSensorFor("air"))
+        } finally {
+            HaLocationHints.country = null
+        }
+        assertTrue(aqi("sensor.living_room_aqi", "Living room AQI").isAutoClimateSensorFor("air"))
+    }
+
+    private fun aqi(entityId: String, name: String) = HAEntity(
+        entity_id = entityId,
+        state = "42",
+        attributes = buildJsonObject {
+            put("friendly_name", name)
+            put("device_class", "aqi")
+        }
+    )
 
     private fun temperature(entityId: String, name: String) = HAEntity(
         entity_id = entityId,

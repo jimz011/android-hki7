@@ -48,6 +48,53 @@ fun eventCategoryKey(event: HALogbookEvent, entity: HAEntity?): String {
     }
 }
 
+/** The three kinds of state change the Events filters work with, as stored in preferences. */
+const val EVENT_KIND_ACTIVE = "active"
+const val EVENT_KIND_INACTIVE = "inactive"
+const val EVENT_KIND_UNAVAILABLE = "unavailable"
+
+// States that mean "back to rest" across domains: a closed door, cleared motion, a locked lock,
+// someone away, a docked vacuum. Everything else that is not unavailable counts as active, which
+// includes events with only a message (automations, scripts) and numeric sensor changes.
+private val INACTIVE_EVENT_STATES = setOf(
+    "off", "closed", "locked", "not_home", "idle", "standby", "paused", "stopped",
+    "disarmed", "docked", "clear", "none"
+)
+
+/** Which kind of change [event] is, for the per-type filters in the Events tab. */
+fun eventStateKind(event: HALogbookEvent): String {
+    val state = event.state?.trim()?.lowercase() ?: return EVENT_KIND_ACTIVE
+    return when (state) {
+        "unavailable", "unknown" -> EVENT_KIND_UNAVAILABLE
+        in INACTIVE_EVENT_STATES -> EVENT_KIND_INACTIVE
+        else -> EVENT_KIND_ACTIVE
+    }
+}
+
+/**
+ * Names for a type's active and inactive kinds, in that type's own words: a door is opened or
+ * closed, motion is detected or not. Numeric sensors have no resting state and return null for
+ * inactive, so the filter only offers what can happen.
+ */
+@Composable
+fun eventKindLabels(categoryKey: String): Pair<String, String?> = when (categoryKey) {
+    "door", "window", "cover" -> stringResource(R.string.events_state_opened) to stringResource(R.string.events_state_closed)
+    "motion" -> stringResource(R.string.events_state_motion) to stringResource(R.string.events_state_no_motion)
+    "moisture" -> stringResource(R.string.events_state_wet) to stringResource(R.string.events_state_dry)
+    "safety" -> stringResource(R.string.events_state_alarm) to stringResource(R.string.events_state_clear)
+    "problem" -> stringResource(R.string.events_state_problem) to stringResource(R.string.events_state_ok)
+    "battery" -> stringResource(R.string.events_state_low) to stringResource(R.string.events_state_normal)
+    "connectivity" -> stringResource(R.string.events_state_online) to stringResource(R.string.events_state_offline)
+    "lock" -> stringResource(R.string.events_state_unlocked) to stringResource(R.string.events_state_locked)
+    "person", "device_tracker" -> stringResource(R.string.events_state_arrived) to stringResource(R.string.events_state_left)
+    "alarm_control_panel" -> stringResource(R.string.events_state_armed) to stringResource(R.string.events_state_disarmed)
+    "media_player" -> stringResource(R.string.events_state_playing) to stringResource(R.string.events_state_not_playing)
+    "vacuum" -> stringResource(R.string.events_state_cleaning) to stringResource(R.string.events_state_not_cleaning)
+    "climate" -> stringResource(R.string.events_state_changes) to stringResource(R.string.events_state_off)
+    "sensor" -> stringResource(R.string.events_state_changes) to null
+    else -> stringResource(R.string.events_state_on) to stringResource(R.string.events_state_off)
+}
+
 /** Display label for a key from [eventCategoryKey]. Unknown domains are titled from the id
  *  itself rather than dropped, so a timeline never has an unnamed filter chip. */
 @Composable

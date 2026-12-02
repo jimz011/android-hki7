@@ -214,8 +214,26 @@ private val OPEN_WINDOW_DETECTION_PHRASES = listOf(
 )
 
 internal fun HAEntity.isOpenWindowDetection(): Boolean {
+    // The integration is the reliable signal: tado (and tado X / community forks) create these
+    // as device_class=window with translation_key open_window, whatever the user renamed them to.
+    EntityRegistryHints.byId[entity_id]?.let { entry ->
+        val platform = entry.platform?.lowercase(Locale.ROOT).orEmpty()
+        val key = "${entry.translation_key.orEmpty()} ${entry.unique_id.orEmpty()}".lowercase(Locale.ROOT)
+        if (platform.startsWith("tado")) return true
+        if ("open_window" in key || "window_open" in key || "openwindow" in key) return true
+    }
     val text = securityNameText()
     return OPEN_WINDOW_DETECTION_PHRASES.any { it in text }
+}
+
+/**
+ * The entity registry, by entity id, for classifications that need more than an entity's state:
+ * which integration made it, and its stable translation key. Kept by [MainViewModel] whenever the
+ * registry loads; empty before that, when the name-based checks still apply.
+ */
+object EntityRegistryHints {
+    @Volatile
+    var byId: Map<String, com.jimz011apps.hki7.data.HAEntityRegistryEntry> = emptyMap()
 }
 
 private val CHILD_LOCK_PHRASES = listOf(
@@ -406,7 +424,13 @@ fun SecurityScreen(viewModel: MainViewModel) {
     val entities = remember(rawEntities, config.customNames) {
         rawEntities.map { it.withDisplayName(config.customNames[it.entity_id]) }
     }
-    val grouped = remember(entities, config) { groupSecurityEntities(entities, config) }
+    val allGrouped = remember(entities, config) { groupSecurityEntities(entities, config) }
+    val hiddenSections = pageConfigs[SECURITY_PAGE_KEY]?.hiddenSections.orEmpty().toSet()
+    // Groups hidden in page settings > Visibility drop out of the tiles, hero counts and cameras.
+    val grouped = remember(allGrouped, hiddenSections) { allGrouped.filterKeys { it !in hiddenSections } }
+    val visibilityGroups = securityGroups
+        .filter { allGrouped[it.key].orEmpty().isNotEmpty() || it.key in hiddenSections }
+        .map { it.key to stringResource(it.titleRes) }
     var page by rememberSaveable { mutableStateOf("security") }
     var entitySearch by rememberSaveable { mutableStateOf("") }
     var entitySort by rememberSaveable { mutableStateOf("custom") }
@@ -532,6 +556,7 @@ fun SecurityScreen(viewModel: MainViewModel) {
         pageSettingsTitle = stringResource(R.string.security_settings),
         extraPageSettingsSection = settings.takeIf { !aestheticsOnly },
         additionalPageSettingsSections = listOfNotNull(importSettings.takeIf { !aestheticsOnly && allowReimport }),
+        visibilityGroups = visibilityGroups,
         showBadgeBar = false,
         headerBar = if (activeGroup != null) ({
             SecurityEntitySearchBar(entitySearch, { entitySearch = it }, entitySort, { entitySort = it })
@@ -1693,7 +1718,9 @@ private fun SecurityEntitySettings(config: HKISecurityConfig, allEntities: List<
         securityGroups.forEach { g ->
             Surface(Modifier.fillMaxWidth().clickable { category = g.key }, itemCornerShape(), color = c.subtleSurface) { Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) { Icon(g.icon, null, tint = g.color); Spacer(Modifier.width(12.dp)); Column(Modifier.weight(1f)) { Text(stringResource(g.titleRes), color = c.onSurface, fontWeight = FontWeight.SemiBold); Text(if (cfg.extraEntityIds[g.key].orEmpty().isEmpty()) stringResource(R.string.ui_auto_discovered_e0643da) else stringResource(R.string.ui_auto_manual_342b68e, cfg.extraEntityIds[g.key].orEmpty().size), color = c.onMuted, style = MaterialTheme.typography.bodySmall) }; Icon(Icons.Default.ChevronRight, null, tint = c.onMuted) } }
         }
-        Surface(Modifier.fillMaxWidth().clickable { category = "hidden" }, itemCornerShape(), color = c.subtleSurface) { Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) { Icon(Icons.Default.VisibilityOff, null, tint = c.onMuted); Spacer(Modifier.width(12.dp)); Text(stringResource(R.string.ui_removed_entities_559c584, cfg.hiddenEntityIds.size), color = c.onSurface, modifier = Modifier.weight(1f)); Icon(Icons.Default.ChevronRight, null, tint = c.onMuted) } }
+        // Removed entities only exist while the view still discovers entities live; once it has an
+        // explicit list, removing deletes from that list.
+        if (!cfg.manualOnly || cfg.hiddenEntityIds.isNotEmpty()) Surface(Modifier.fillMaxWidth().clickable { category = "hidden" }, itemCornerShape(), color = c.subtleSurface) { Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) { Icon(Icons.Default.VisibilityOff, null, tint = c.onMuted); Spacer(Modifier.width(12.dp)); Text(stringResource(R.string.ui_removed_entities_559c584, cfg.hiddenEntityIds.size), color = c.onSurface, modifier = Modifier.weight(1f)); Icon(Icons.Default.ChevronRight, null, tint = c.onMuted) } }
         return
     }
     if (category == "hidden") {

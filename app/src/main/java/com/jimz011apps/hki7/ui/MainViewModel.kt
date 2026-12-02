@@ -9,6 +9,11 @@ import com.jimz011apps.hki7.data.*
 import com.jimz011apps.hki7.ui.screens.AUTO_SECURITY_GROUP_KEYS
 import com.jimz011apps.hki7.ui.screens.isAutoSecurityEntityFor
 import com.jimz011apps.hki7.ui.screens.isAutoClimateSensorFor
+import com.jimz011apps.hki7.ui.screens.isOutsideClimateSensor
+import com.jimz011apps.hki7.ui.screens.isRaceWeatherSensor
+import com.jimz011apps.hki7.ui.screens.OUTSIDE_CLIMATE_CLASSES
+import com.jimz011apps.hki7.ui.screens.aqiScale
+import com.jimz011apps.hki7.ui.screens.preferredAqiScale
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
@@ -2024,6 +2029,11 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     private data class PendingCoverPosition(val position: Int, val expiresAt: Long, val requestedAt: Long)
 
     init {
+        viewModelScope.launch {
+            _entityRegistry.collect { entries ->
+                com.jimz011apps.hki7.ui.screens.EntityRegistryHints.byId = entries.associateBy { it.entity_id }
+            }
+        }
         // Connected apps are independent of the Home Assistant connection — a TidyShop widget must
         // keep working while HA is unreachable — so this is wired up here rather than in the
         // connect path, and follows the app's own foreground transitions from setAppVisible.
@@ -2975,6 +2985,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     _entityRegistry.value = entityRegistry
                     prefetchAdaptiveLightingOptions(entityRegistry)
                     prefetchWeatherRoleEntities(currentClient, entityRegistry)
+                    viewModelScope.launch {
+                        runCatching { currentClient.getConfigCountry() }.getOrNull()
+                            ?.let { com.jimz011apps.hki7.ui.screens.HaLocationHints.country = it }
+                    }
                     _deviceRegistry.value = deviceRegistry
                     registriesLoaded = true
                     _areas.value = if (savedOrder.isNotEmpty()) {
@@ -3505,7 +3519,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
 
     fun updateEnergyConfig(pageKey: String, config: HKIEnergyConfig) {
         val current = _pageConfigsMapping.value[pageKey] ?: HKIPageConfig()
-        updatePageConfig(pageKey, current.copy(energyConfig = config))
+        updatePageConfig(pageKey, current.copy(energyConfig = config.normalizedRemovals(current.energyConfig)))
     }
 
     /** Imports the read-only Energy dashboard preferences maintained by Home Assistant. */
@@ -3693,43 +3707,37 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
 
     fun updateClimateConfig(pageKey: String, config: HKIClimateConfig) {
         val current = _pageConfigsMapping.value[pageKey] ?: HKIPageConfig()
-        updatePageConfig(pageKey, current.copy(climateConfig = config))
+        updatePageConfig(pageKey, current.copy(climateConfig = config.normalizedRemovals()))
     }
 
+    /**
+     * Removes the entity from the Climate view. A view still on live discovery first turns what it
+     * shows into an explicit list, so the removal is a real removal and picking the entity again
+     * later shows it again.
+     */
     fun hideClimateEntity(pageKey: String, entityId: String) {
         val current = _pageConfigsMapping.value[pageKey] ?: HKIPageConfig()
         val climateConfig = current.climateConfig ?: HKIClimateConfig()
-        updatePageConfig(
-            pageKey,
-            current.copy(
-                climateConfig = climateConfig.copy(
-                    hiddenEntityIds = (climateConfig.hiddenEntityIds + entityId).distinct()
-                )
-            )
-        )
+        val listed = if (climateConfig.manualOnly) climateConfig else importedClimateConfig(climateConfig)
+        updatePageConfig(pageKey, current.copy(climateConfig = listed.normalizedRemovals().withoutEntity(entityId)))
     }
 
     fun updateSecurityConfig(pageKey: String, config: HKISecurityConfig) {
         val current = _pageConfigsMapping.value[pageKey] ?: HKIPageConfig()
-        updatePageConfig(pageKey, current.copy(securityConfig = config))
+        updatePageConfig(pageKey, current.copy(securityConfig = config.normalizedRemovals()))
     }
 
+    /** Removes the entity from every Security group; see [hideClimateEntity]. */
     fun hideSecurityEntity(pageKey: String, entityId: String) {
         val current = _pageConfigsMapping.value[pageKey] ?: HKIPageConfig()
         val securityConfig = current.securityConfig ?: HKISecurityConfig()
-        updatePageConfig(
-            pageKey,
-            current.copy(
-                securityConfig = securityConfig.copy(
-                    hiddenEntityIds = (securityConfig.hiddenEntityIds + entityId).distinct()
-                )
-            )
-        )
+        val listed = if (securityConfig.manualOnly) securityConfig else importedSecurityConfig(securityConfig)
+        updatePageConfig(pageKey, current.copy(securityConfig = listed.normalizedRemovals().withoutEntity(entityId)))
     }
 
     fun updateBatteryConfig(pageKey: String, config: HKIBatteryConfig) {
         val current = _pageConfigsMapping.value[pageKey] ?: HKIPageConfig()
-        updatePageConfig(pageKey, current.copy(batteryConfig = config))
+        updatePageConfig(pageKey, current.copy(batteryConfig = config.normalizedRemovals(current.batteryConfig)))
     }
 
     fun updateCustomPage(page: HKICustomPage) {
@@ -3781,9 +3789,14 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         updatePageConfig(
             pageKey,
             current.copy(
-                batteryConfig = batteryConfig.copy(
-                    hiddenEntityIds = (batteryConfig.hiddenEntityIds + entityId).distinct()
-                )
+                // A listed entity is simply taken off the list. One that comes from a listed device
+                // (or from live discovery) can only be left out, so it goes on the hidden list;
+                // picking it again later takes it off that list.
+                batteryConfig = if (entityId in batteryConfig.extraEntityIds) {
+                    batteryConfig.copy(extraEntityIds = batteryConfig.extraEntityIds - entityId)
+                } else {
+                    batteryConfig.copy(hiddenEntityIds = (batteryConfig.hiddenEntityIds + entityId).distinct())
+                }
             )
         )
     }
@@ -5026,6 +5039,11 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         if (_aestheticsOnlyEditing.value || !allowReimport.value) return
         val current = _pageConfigsMapping.value["climate"] ?: HKIPageConfig()
         val old = if (fromScratch) HKIClimateConfig() else current.climateConfig ?: HKIClimateConfig()
+        updatePageConfig("climate", current.copy(climateConfig = importedClimateConfig(old)))
+    }
+
+    /** [old] plus everything Climate discovers right now, as an explicit (manualOnly) list. */
+    private fun importedClimateConfig(old: HKIClimateConfig): HKIClimateConfig {
         val all = _entities.value
         val registryById = _entityRegistry.value.associateBy { it.entity_id }
         val sensorClasses = mapOf(
@@ -5033,18 +5051,49 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
             "pressure" to setOf("pressure", "atmospheric_pressure"), "co2" to setOf("carbon_dioxide", "co2"),
             "air" to setOf("aqi", "pm1", "pm10", "pm25", "volatile_organic_compounds")
         )
-        val config = old.copy(
+        // Earlier imports put outdoor sensors under Temperature/Humidity/Pressure and F1 race weather
+        // anywhere; a re-import takes them out again (outdoor ones move to Outside below).
+        val byId = all.associateBy { it.entity_id }
+        fun misplaced(id: String): Boolean {
+            val e = byId[id] ?: return false
+            return e.isRaceWeatherSensor(registryById[id]) ||
+                (e.deviceClass in OUTSIDE_CLIMATE_CLASSES && e.isOutsideClimateSensor()) ||
+                (e.deviceClass == "aqi" && e.aqiScale().let { it != null && it != preferredAqiScale() })
+        }
+        val outside = outsideClimateImport(all, registryById)
+        return old.copy(
             manualOnly = true,
             extraClimateIds = (old.extraClimateIds + all.filter { it.entity_id.startsWith("climate.") }.map { it.entity_id }).distinct(),
             extraHumidifierIds = (old.extraHumidifierIds + all.filter { it.entity_id.startsWith("humidifier.") }.map { it.entity_id }).distinct(),
             extraFanIds = (old.extraFanIds + all.filter { it.entity_id.startsWith("fan.") }.map { it.entity_id }).distinct(),
             extraSensorIds = sensorClasses.mapValues { (key, classes) ->
-                (old.extraSensorIds[key].orEmpty() + all.filter {
+                (old.extraSensorIds[key].orEmpty().filterNot(::misplaced) + all.filter {
                     it.deviceClass in classes && it.isAutoClimateSensorFor(key, registryById[it.entity_id])
                 }.map { it.entity_id }).distinct()
-            }
+            },
+            outsideTemperatureIds = (old.outsideTemperatureIds + outside.temperature).distinct(),
+            outsideHumidityIds = (old.outsideHumidityIds + outside.humidity).distinct(),
+            outsidePressureIds = (old.outsidePressureIds + outside.pressure).distinct()
         )
-        updatePageConfig("climate", current.copy(climateConfig = config))
+    }
+
+    private data class OutsideClimateImport(
+        val temperature: List<String>,
+        val humidity: List<String>,
+        val pressure: List<String>
+    )
+
+    /** Outdoor sensors found by name, split into the Outside group's three lists. */
+    private fun outsideClimateImport(
+        all: List<HAEntity>,
+        registryById: Map<String, HAEntityRegistryEntry>
+    ): OutsideClimateImport {
+        val outside = all.filter { it.isAutoClimateSensorFor("outside", registryById[it.entity_id]) }
+        return OutsideClimateImport(
+            temperature = outside.filter { it.deviceClass == "temperature" }.map { it.entity_id },
+            humidity = outside.filter { it.deviceClass == "humidity" }.map { it.entity_id },
+            pressure = outside.filter { it.deviceClass == "pressure" || it.deviceClass == "atmospheric_pressure" }.map { it.entity_id }
+        )
     }
 
     fun clearClimateImports() {
@@ -5057,6 +5106,11 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         if (_aestheticsOnlyEditing.value || !allowReimport.value) return
         val current = _pageConfigsMapping.value["security"] ?: HKIPageConfig()
         val old = if (fromScratch) HKISecurityConfig() else current.securityConfig ?: HKISecurityConfig()
+        updatePageConfig("security", current.copy(securityConfig = importedSecurityConfig(old)))
+    }
+
+    /** [old] plus everything Security discovers right now, as an explicit (manualOnly) list. */
+    private fun importedSecurityConfig(old: HKISecurityConfig): HKISecurityConfig {
         val keys = AUTO_SECURITY_GROUP_KEYS
         val imported = keys.associateWith { key -> _entities.value.filter { it.isAutoSecurityEntityFor(key) }.map { it.entity_id } }
         // Appliance doors, open-window detection and child locks used to be imported as Doors,
@@ -5066,14 +5120,13 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
             "doors" to "appliance_doors", "openings" to "appliance_doors",
             "windows" to "window_detection", "locks" to "child_locks"
         )
-        val config = old.copy(
+        return old.copy(
             manualOnly = true,
             extraEntityIds = keys.associateWith { key ->
                 val moved = movedOut[key]?.let { imported[it].orEmpty().toSet() }.orEmpty()
                 (old.extraEntityIds[key].orEmpty().filterNot { it in moved } + imported[key].orEmpty()).distinct()
             }
         )
-        updatePageConfig("security", current.copy(securityConfig = config))
     }
 
     fun clearSecurityImports() {
@@ -5122,6 +5175,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
 
     private suspend fun freezeAutoGeneratedEntityViews(allEntities: List<HAEntity>) {
         val registryById = _entityRegistry.value.associateBy { it.entity_id }
+        val frozenOutside = outsideClimateImport(allEntities, registryById)
         val climateGroups = listOf(
             "temperature" to setOf("temperature"),
             "humidity" to setOf("humidity"),
@@ -5138,7 +5192,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                 key to allEntities.filter {
                     it.deviceClass in classes && it.isAutoClimateSensorFor(key, registryById[it.entity_id])
                 }.map { it.entity_id }
-            }
+            },
+            outsideTemperatureIds = frozenOutside.temperature,
+            outsideHumidityIds = frozenOutside.humidity,
+            outsidePressureIds = frozenOutside.pressure
         )
         val securityKeys = AUTO_SECURITY_GROUP_KEYS
         val security = HKISecurityConfig(

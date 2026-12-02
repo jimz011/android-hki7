@@ -54,7 +54,7 @@
     <string name="settings_extra_buy_me_a_coffee_logo">Buy Me a Coffee logo</string>
     <string name="settings_extra_cloud_backup_created">Cloud backup created.</string>
     <string name="settings_extra_cloud_backup_failed">Cloud backup failed: %1$s</string>
-    <string name="settings_extra_cloud_component_missing">The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.</string>
+    <string name="settings_extra_cloud_component_missing">The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.</string>
     <string name="settings_extra_copy_dashboard">Copy %1$s</string>
     <string name="settings_extra_corner_modern">Modern</string>
     <string name="settings_extra_corner_round">Round</string>
@@ -115,8 +115,8 @@
     <string name="settings_extra_ha_backups_load_failed">Could not load Home Assistant backups: %1$s</string>
     <string name="settings_extra_hide_tab">Hide tab</string>
     <string name="settings_extra_hki_cloud_step_add_integration">Go to Settings → Devices &amp; Services → Add Integration, choose “HKI 7 Cloud,” and confirm.</string>
-    <string name="settings_extra_hki_cloud_intro">This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.</string>
-    <string name="settings_extra_hki_cloud_step_search_hacs">In Home Assistant, open HACS and search for “HKI 7 Cloud.”</string>
+    <string name="settings_extra_hki_cloud_intro">This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.</string>
+    <string name="settings_extra_hki_cloud_step_search_hacs">In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”</string>
     <string name="settings_extra_hki_cloud_step_install_and_restart">Install it, then restart Home Assistant.</string>
     <string name="settings_extra_hki_cloud_step_reopen">Reopen this screen. The features will appear automatically.</string>
     <string name="settings_extra_hki_cloud_version">HKI 7 Cloud v%1$s installed</string>
@@ -130,7 +130,7 @@
     <string name="settings_extra_hki_cloud_feature_devices">Seeing which HKI version each family device runs</string>
     <string name="settings_extra_hki_cloud_feature_required_version">Requiring the family to update to a given HKI version</string>
     <string name="settings_extra_hki_cloud_feature_events">The event timeline, and hiding parts of it from individual people</string>
-    <string name="settings_extra_hki_cloud_tab_requires">Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won\'t take effect.</string>
+    <string name="settings_extra_hki_cloud_tab_requires">Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won\'t take effect.</string>
     <string name="settings_extra_location_allowed_always">Allowed all the time</string>
     <string name="settings_extra_location_allowed_foreground">Allowed only while using the app</string>
     <string name="settings_extra_location_not_allowed">Not allowed</string>
@@ -365,9 +365,9 @@
     <string name="settings_extra_theme_blue">Blue</string>
     <string name="settings_extra_theme_custom">Custom</string>
     <string name="settings_active_buttons">Active buttons</string>
-    <string name="settings_active_buttons_subtitle">Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.</string>
+    <string name="settings_active_buttons_subtitle">Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.</string>
+    <string name="settings_active_buttons_intensity">Intensity</string>
     <string name="settings_active_buttons_theme">Theme colour</string>
-    <string name="settings_active_buttons_soft">Soft</string>
     <string name="settings_notification_retention">Keep notifications for</string>
     <string name="settings_notification_retention_subtitle">Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.</string>
     <string name="settings_notification_retention_hours">%1$d hours</string>
@@ -425,7 +425,7 @@
     <string name="ha_page_settings_subtitle">Integrations, devices, areas and automations</string>
     <string name="ha_page_dev_tools">Developer tools</string>
     <string name="ha_page_dev_tools_subtitle">States, services, templates and events</string>
-    <string name="ha_page_hacs">HACS</string>
+    <string name="ha_page_hacs">Home Assistant Marketplace</string>
     <string name="ha_page_hacs_subtitle">Community integrations and frontend add-ons</string>
     <string name="ha_page_no_server">Connect to a Home Assistant server first.</string>
     <string name="ha_page_reload">Reload</string>
@@ -472,4 +472,5 @@
     <string name="camera_stream_channel_description">Shown while HKI 7 is sharing this tablet\'s camera on the local network</string>
     <string name="camera_stream_notification_title">Camera stream</string>
     <string name="camera_stream_notification_text">This tablet\'s camera is available to Home Assistant on the local network</string>
+    <string name="settings_appearance_per_connection">Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.</string>
 </resources>

@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Nesneler,
 core_icon_category_commerce,,Commerce,Ticaret,
 core_icon_category_games,,Games,Oyunlar,
 core_icon_category_finance,,Finance,Finans,
+page_settings_visibility,,Visibility,Görünürlük,
+page_settings_visibility_description,,Show or hide elements on this view,Bu görünümdeki öğeleri göster veya gizle,
 background_notification_channel_general,,General,Genel,
 background_location_channel_name,,Location sharing,Konum paylaşımı,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Cihazınızın konumunu Home Assistant’ta güncel tutar,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,Gezinme çubukları artık ekran dışında daha fazla öğe bulunduğunu gösterir.,
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,Kameraların ekran yönü kilidini yok sayması düzeltildi.,
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,Kamera pencerelerinde ve tam ekran kameralarda yakınlaştırma düzeltildi.,
+widget_picker_by_category,,By category,Kategoriye göre,
+widget_picker_by_name,,By name,İsme göre,
 global_search_browse_entities,one,Browse %1$d entity on this device,Bu cihazdaki %1$d varlığa göz at,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Bu cihazdaki %1$d varlığa göz at,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,Kart ve veriler,
 energy_extra_energy_stack,,Energy stack,Enerji kart grubu,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Kartlar, veri kaynakları ve düzen",
 energy_extra_cards_and_data,,Cards and data,Kartlar ve veriler,
+energy_visibility_live_tiles,,Live readings,Anlık ölçümler,
 events_tab,,Events,Olaylar,
 events_empty,,No events yet,Henüz etkinlik yok,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,Aile yöneticinizin zaman çizelgesine eklediği varlıklara ilişkin son etkinlikler burada görünür.,
@@ -1573,6 +1578,38 @@ events_filter_all,,All,Tüm,
 events_sort,,Sort events,Etkinlikleri sırala,
 events_sort_latest,,Latest first,Önce en yeni,
 events_sort_type,,By type,Türe göre,
+events_filters,,Event filters,Etkinlik filtreleri,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Zaman çizelgesinde hangi değişikliklerin görüneceğini türe göre seçin; örneğin yalnızca hareket algılandığında, durduğunda değil. Bu cihaz için geçerlidir.",
+events_filters_empty,,Types appear here once the timeline has events.,Zaman çizelgesinde olaylar olduğunda türler burada görünür.,
+events_filters_show_all,,Show all,Tümünü göster,
+events_state_opened,,Opened,Açıldı,
+events_state_closed,,Closed,Kapalı,
+events_state_motion,,Motion,Hareket,
+events_state_no_motion,,No motion,Hareket yok,
+events_state_wet,,Wet,Islak,
+events_state_dry,,Dry,Kuru,
+events_state_alarm,,Alarm,Alarm,
+events_state_clear,,Clear,Temiz,
+events_state_problem,,Problem,Sorun,
+events_state_ok,,OK,Tamam,
+events_state_low,,Low battery,Düşük pil,
+events_state_normal,,Battery OK,Pil TAMAM,
+events_state_online,,Online,Çevrimiçi,
+events_state_offline,,Offline,Çevrimdışı,
+events_state_unlocked,,Unlocked,Kilidi açık,
+events_state_locked,,Locked,Kilitli,
+events_state_arrived,,Arrived,Ulaşmış,
+events_state_left,,Went away,Uzaklara gitti,
+events_state_armed,,Alarm on or triggered,Alarm açık veya tetiklendi,
+events_state_disarmed,,Alarm off,Alarm kapalı,
+events_state_playing,,Playing,Oynatılıyor,
+events_state_not_playing,,Paused or stopped,Duraklatıldı veya durduruldu,
+events_state_cleaning,,Cleaning,Temizliyor,
+events_state_not_cleaning,,Docked or paused,Yerleştirildi veya duraklatıldı,
+events_state_changes,,Changes,Değişiklikler,
+events_state_on,,On,Açık,
+events_state_off,,Off,Kapalı,
+events_state_unavailable,,Unavailable or unknown,Kullanılamıyor veya bilinmiyor,
 event_category_door,,Doors,Kapılar,
 event_category_window,,Windows,Pencereler,
 event_category_motion,,Motion,Hareket,
@@ -3102,19 +3139,29 @@ cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loadi
 cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","Panjurlar, panjurlar ve diğer kapaklar için kaydırıcılar her değişiklikten sonra yanıt vermeye devam eder ve onları sürüklerken artık geri atlamaz.",
 cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","Işıkların renk tekerleği güvenilir bir şekilde yanıt verir ve parlaklık, renk sıcaklığı ve renk kaydırıcıları artık sürüklerken atlama yapmaz.",
 cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","Paket desteği, DPD için manuel izlemeyle Express One ve Overseas Express dahil olmak üzere mevcut 95 taşıyıcı entegrasyonunun tamamıyla eşleşir.",
-cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,Paket içeriği mevcut olduğunda başlık olarak görünür. Entegrasyon update_contents\\\\\\'i ortaya çıkardığında bunları paket ayrıntılarından düzenleyin; Normal başlığı geri yüklemek için alanı temizleyin.,
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,Paket içeriği mevcut olduğunda başlık olarak görünür. Entegrasyon update_contents\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'i ortaya çıkardığında bunları paket ayrıntılarından düzenleyin; Normal başlığı geri yüklemek için alanı temizleyin.,
 cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,"Paket ayrıntıları, yeniden açılmadan güncellenir ve gönderen ve teslimat ayrıntıları korunur. Aynı takip numarasına sahip farklı taşıyıcılardan gelen paketler artık karıştırılmıyor.",
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,Widget eklemek artık çok sayıda sensörün bulunduğu evlerde uygulamayı dondurmuyor.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","Güvenlik sayfası cihaz kapılarını, açık pencere algılamayı ve çocuk kilitlerini kendi başlıkları altında gösterir; dolayısıyla Kapılar, Pencereler ve Kilitler yalnızca gerçek olanları listeler. Mevcut varlıkları sıralamak için Güvenlik sayfasını yeniden içe aktarın.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","İklim sayfası yalnızca oda ve dış mekan okumalarını içe aktarır ve bilgisayar, telefon ve cihaz sıcaklıklarını dışarıda bırakır.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,Ayarlar › Temanın açık düğmeler için ayrı bir rengi vardır. Tema rengi çok güçlüyse Yumuşak veya herhangi bir rengi seçin.,
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Ayarlar › Temanın açık düğmeler, döşemeler ve rozetler için ayrı bir rengi vardır: tema renginiz veya kendi renginiz, daha yumuşak bir ton için yoğunluk kaydırıcısı.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.","Yöneticiler, sensörleri Güvenlik sayfasından Etkinlikler zaman çizelgesine tek dokunuşla ekleyebilir ve daha sonra listeyi düzenleyebilir.",
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,Sonraki veya önceki sekmeye gitmek için gezinme çubuğunu kaydırın.,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,Tüm bildirimleri temizlediğinizde bildirim paneli artık yukarı hareket etmiyor.,
 cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notifications stay in the panel, from 12 hours to 30 days or until you delete them.","Ayarlar › Bildirimler, bildirimlerin panelde ne kadar süre kalacağını (12 saatten 30 güne kadar veya siz silene kadar) seçmenize olanak tanır.",
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",Paneldeki bildirim düğmeleri ortalanmıştır ve bunlardan birinin kullanılması da bu bildirimi Android bildirim gölgesinden temizler.,
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.",Etkinlikler en son önce gösterilebilir veya en yeni tür en üstte olacak şekilde türe göre gruplandırılabilir.,
-cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,"Enerji sayfasındaki en çok tüketilen tüketiciler, 5 W'tan daha az enerji kullanan cihazları hariç tutuyor.",
+cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,"Enerji sayfasındaki en çok tüketilen tüketiciler, 5 W\\\\\\\\\\\\\\\\\\\\\\\\\\\\'tan daha az enerji kullanan cihazları hariç tutuyor.",
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Olay filtreleri, Olaylar sekmesinin gösterdiği değişiklikleri belirleyen türe göre seçim yapmanızı sağlar; örneğin kapı açılmaları ve kapanmaları, ancak yalnızca hareket algılanması ve mevcut değil veya bilinmeyen olarak gösterilip gösterilmeyeceği.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,Tado\\\\'dan açık pencere tespiti artık Güvenlik sayfası içe aktarıldığında tanınıyor.,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,"Gezinme sekmeleri arasında kaydırma yapmak, alt sayfalardan birinde Enerji veya Güvenlik gibi bir görünüm varken çalışmaya devam eder.",
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,"Widget seçici, widget\\\\'ları kategoriye göre veya ada göre alfabetik olarak bir kılavuzda listeleyebilir.",
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",İklim sayfası hiçbir zaman Formula 1 yarış hava durumunu içe aktarmaz ve Sıcaklık yerine Dış mekan veya dış mekan olarak adlandırılan sensörleri koyar.,
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,"Hava kalitesi, Home Assistant\\\\'de belirlenen ülkeye bağlı olarak ABD veya Çin hava kalitesi endeksini kullanır.",don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","Güvenlik, İklim ve Enerji ayarlarında pencereler, çocuk kilitleri veya sızıntılar gibi tüm grupları göstermek veya gizlemek için bir Görünürlük bölümü bulunur.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Her Home Assistant bağlantısı kendi temasını, yazı tiplerini, simgelerini ve köşelerini korur; böylece eviniz ve iş yeriniz kendine göre görünebilir.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Bir varlığı Güvenlik, İklim veya Pil sayfasından kaldırmak onu gerçekten de kaldırır, dolayısıyla daha sonra tekrar eklemek onu tekrar gösterir.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS artık Home Assistant Pazaryeri olarak adlandırılıyor ve yeni adresinde açılıyor.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Buy Me a Coffee logosu,
 settings_extra_cloud_backup_created,,Cloud backup created.,Bulut yedeği oluşturuldu.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Bulut yedeklemesi başarısız: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",Home Assistant sisteminizde HKI 7 Cloud bileşeni bulunamadı. Bileşeni HACS üzerinden yükleyip tekrar deneyin.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.",HKI 7 Cloud bileşeni Home Assistant cihazınızda bulunamadı. Home Assistant Marketplace aracılığıyla yükleyin ve tekrar deneyin.,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,%1$s panosunu kopyala,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Modern,
 settings_extra_corner_round,,Round,Yuvarlak,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Home Assistant yedekleri yüklenemedi: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Sekmeyi gizle,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Ayarlar → Cihazlar ve hizmetler → Entegrasyon ekle bölümüne gidin, “HKI 7 Cloud” seçeneğini seçip onaylayın.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Bu, HACS deposunda bulunan küçük, ücretsiz bir Home Assistant eklentisi (HKI 7 Cloud bileşeni) üzerinde çalışır. Bir kez yüklediğinizde uygulama geri kalan her şeyi halleder.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",Home Assistant'de HACS'yi açın ve “HKI 7 Cloud” ifadesini arayın.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Bu, Home Assistant Marketplace'te bulunan küçük, ücretsiz bir Home Assistant eklentisinde (HKI 7 Cloud bileşeni) çalışır. Bir kez yüklediğinizde uygulama geri kalan her şeyi halleder.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",Home Assistant'de Home Assistant Pazaryerini açın ve “HKI 7 Cloud” ifadesini arayın.,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.",Kurun ve ardından Home Assistant'yi yeniden başlatın.,don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Bu ekranı yeniden açın. Özellikler otomatik olarak görünecektir.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s yüklü,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,Her aile cihazının hangi HKI sürümünü çalıştırdığını görme,
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Ailenin belirli bir HKI sürümüne güncelleme yapmasını zorunlu kılma,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",Etkinlik zaman çizelgesi ve bazı bölümlerinin bireysel kişilerden gizlenmesi,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.",HKI 7 Cloud v%1$s veya daha yenisine ihtiyaç var. Bileşeni HACS'ta güncelleyin; o zamana kadar burada ayarladığınız ayarlar geçerli olmayacaktır.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.",HKI 7 Cloud v%1$s veya daha yenisine ihtiyaç var. Bileşeni Home Assistant Pazaryerinde güncelleyin; o zamana kadar burada ayarladığınız ayarlar geçerli olmayacaktır.,"app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Her zaman izin verildi,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Yalnızca uygulama kullanılırken izin verildi,
 settings_extra_location_not_allowed,,Not allowed,İzin verilmedi,
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,Otomatik,
 settings_extra_theme_blue,,Blue,Mavi,
 settings_extra_theme_custom,,Custom,Özel,
 settings_active_buttons,,Active buttons,Aktif düğmeler,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,Açık olan düğmelerin rengi. Tema rengi çok güçlüyse Yumuşak veya başka bir renk seçin.,
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Açık olan düğmelerin, döşemelerin ve rozetlerin rengi. Aynı rengin daha yumuşak bir tonu için yoğunluğu azaltın.",
+settings_active_buttons_intensity,,Intensity,Yoğunluk,
 settings_active_buttons_theme,,Theme colour,Tema rengi,
-settings_active_buttons_soft,,Soft,Yumuşak,
 settings_notification_retention,,Keep notifications for,Şunun için bildirimleri sakla:,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Daha eski bildirimler bildirim panelinden otomatik olarak kaldırılır ve en fazla 200 bildirim tutar. Arşivlenen bildirimler yaşa göre kaldırılmaz.,
 settings_notification_retention_hours,,%1$d hours,%1$d saat,app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant ayarlar,don't translate
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Entegrasyonlar, cihazlar, alanlar ve otomasyonlar",
 ha_page_dev_tools,,Developer tools,Geliştirici araçları,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Durumlar, hizmetler, şablonlar ve olaylar",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Topluluk entegrasyonları ve ön uç eklentileri,
 ha_page_no_server,,Connect to a Home Assistant server first.,Önce bir Home Assistant sunucusuna bağlanın.,don't translate Home Assistant
 ha_page_reload,,Reload,Yeniden yükle,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,Tablet kamerası,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,HKI 7 bu tabletin kamerasını yerel ağda paylaşırken gösteriliyor,don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Kamera akışı,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,Bu tabletin kamerası yerel ağda Home Assistant tarafından kullanılabilir,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Tema, yazı tipleri, simgeler ve köşeler Home Assistant bağlantısı başına kaydedilir, dolayısıyla başka bir bağlantıya geçmek de görünümü değiştirir.",don't translate Home Assistant
 uif_a_state,,a state,bir durum,
 uif_a_time,,a time,bir saat,
 uif_actions,,Actions,Eylemler,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,Henüz sıralama mevcut değ
 widgets_f1_no_results,,No race results available yet,Henüz yarış sonucu yok,
 widgets_f1_no_race_control,,No race control messages,Yarış kontrol mesajı yok,
 widgets_f1_not_found,,F1 Sensor not found,F1 Sensörü bulunamadı,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,F1 Sensör entegrasyonu bulunamadı. Home Assistant'a (HACS: Nicxe/f1_sensor) yükleyin; sensörleri otomatik olarak algılanır.,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,F1 Sensör entegrasyonu bulunamadı. Home Assistant (Home Assistant Pazar Yeri: Nicxe/f1_sensor) içine yükleyin; sensörleri otomatik olarak alınır.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,%1$d F1 sensörü bulundu.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Açılış sekmesi,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Arka plan resmi olmayan kart, arkasında soluk bir filigran gibi devre taslağıyla yaklaşan yarışı gösteriyor.",

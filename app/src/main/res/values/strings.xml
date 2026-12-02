@@ -301,4 +301,6 @@
     <string name="core_icon_category_commerce">Commerce</string>
     <string name="core_icon_category_games">Games</string>
     <string name="core_icon_category_finance">Finance</string>
+    <string name="page_settings_visibility">Visibility</string>
+    <string name="page_settings_visibility_description">Show or hide elements on this view</string>
 </resources>

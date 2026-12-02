@@ -746,7 +746,7 @@ private fun Color.isRedShade(): Boolean =
     red > green * 1.25f && red > blue * 1.25f
 
 /** Pick the WCAG-higher-contrast opaque foreground for an arbitrary theme color. */
-private fun Color.maxContrastForeground(): Color {
+internal fun Color.maxContrastForeground(): Color {
     val relativeLuminance = luminance()
     val whiteContrast = 1.05f / (relativeLuminance + 0.05f)
     val blackContrast = (relativeLuminance + 0.05f) / 0.05f
@@ -811,7 +811,7 @@ fun coverAccentColor(entity: HAEntity): Color =
 @Composable
 fun entityStateIconColor(entity: HAEntity, inactive: Color = LocalHKIAppColors.current.onMuted): Color {
     val state = entity.state.lowercase()
-    val primary = MaterialTheme.colorScheme.primary
+    val primary = LocalHKIAppColors.current.activeButton
     return when (entity.entity_id.substringBefore('.')) {
         "light" -> if (state == "on") lightStateColor(entity) ?: Color(0xFFB58E31) else inactive
         "climate" -> if (state == "off") inactive else hvacColor(

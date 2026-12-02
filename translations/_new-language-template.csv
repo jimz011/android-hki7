@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,,needs translation
 core_icon_category_commerce,,Commerce,,needs translation
 core_icon_category_games,,Games,,needs translation
 core_icon_category_finance,,Finance,,needs translation
+page_settings_visibility,,Visibility,,needs translation
+page_settings_visibility_description,,Show or hide elements on this view,,needs translation
 background_notification_channel_general,,General,,needs translation
 background_location_channel_name,,Location sharing,,needs translation
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,,needs translation; don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,,needs translation
+widget_picker_by_name,,By name,,needs translation
 global_search_browse_entities,one,Browse %1$d entity on this device,,needs translation; app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,,needs translation; app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,,needs translation
 energy_extra_energy_stack,,Energy stack,,needs translation
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout",,needs translation
 energy_extra_cards_and_data,,Cards and data,,needs translation
+energy_visibility_live_tiles,,Live readings,,needs translation
 events_tab,,Events,,needs translation
 events_empty,,No events yet,,needs translation
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,,needs translation
@@ -1573,6 +1578,38 @@ events_filter_all,,All,,needs translation
 events_sort,,Sort events,,needs translation
 events_sort_latest,,Latest first,,needs translation
 events_sort_type,,By type,,needs translation
+events_filters,,Event filters,,needs translation
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.",,needs translation
+events_filters_empty,,Types appear here once the timeline has events.,,needs translation
+events_filters_show_all,,Show all,,needs translation
+events_state_opened,,Opened,,needs translation
+events_state_closed,,Closed,,needs translation
+events_state_motion,,Motion,,needs translation
+events_state_no_motion,,No motion,,needs translation
+events_state_wet,,Wet,,needs translation
+events_state_dry,,Dry,,needs translation
+events_state_alarm,,Alarm,,needs translation
+events_state_clear,,Clear,,needs translation
+events_state_problem,,Problem,,needs translation
+events_state_ok,,OK,,needs translation
+events_state_low,,Low battery,,needs translation
+events_state_normal,,Battery OK,,needs translation
+events_state_online,,Online,,needs translation
+events_state_offline,,Offline,,needs translation
+events_state_unlocked,,Unlocked,,needs translation
+events_state_locked,,Locked,,needs translation
+events_state_arrived,,Arrived,,needs translation
+events_state_left,,Went away,,needs translation
+events_state_armed,,Alarm on or triggered,,needs translation
+events_state_disarmed,,Alarm off,,needs translation
+events_state_playing,,Playing,,needs translation
+events_state_not_playing,,Paused or stopped,,needs translation
+events_state_cleaning,,Cleaning,,needs translation
+events_state_not_cleaning,,Docked or paused,,needs translation
+events_state_changes,,Changes,,needs translation
+events_state_on,,On,,needs translation
+events_state_off,,Off,,needs translation
+events_state_unavailable,,Unavailable or unknown,,needs translation
 event_category_door,,Doors,,needs translation
 event_category_window,,Windows,,needs translation
 event_category_motion,,Motion,,needs translation
@@ -3107,7 +3144,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,,needs translation
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.",,needs translation
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.",,needs translation
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,,needs translation
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.",,needs translation
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",,needs translation
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,,needs translation
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,,needs translation
@@ -3115,6 +3152,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",,needs translation
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.",,needs translation
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,,needs translation
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.",,needs translation
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,,needs translation
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,,needs translation
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,,needs translation
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",,needs translation
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,,needs translation; don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.",,needs translation
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.",,needs translation
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",,needs translation; don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,,needs translation; app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,,needs translation
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,,needs translation
 settings_extra_cloud_backup_created,,Cloud backup created.,,needs translation
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,,needs translation; app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",,"needs translation; don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.",,"needs translation; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,,needs translation; app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,,needs translation
 settings_extra_corner_round,,Round,,needs translation
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,,needs translation; app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,,needs translation
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.",,needs translation; don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.",,"needs translation; don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",,"needs translation; don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.",,"needs translation; don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",,"needs translation; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.",,needs translation; don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,,needs translation
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,,needs translation; app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,,needs translation
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,,needs translation
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",,needs translation
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.",,needs translation; app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.",,"needs translation; app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,,needs translation
 settings_extra_location_allowed_foreground,,Allowed only while using the app,,needs translation
 settings_extra_location_not_allowed,,Not allowed,,needs translation
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,,needs translation
 settings_extra_theme_blue,,Blue,,needs translation
 settings_extra_theme_custom,,Custom,,needs translation
 settings_active_buttons,,Active buttons,,needs translation
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,,needs translation
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.",,needs translation
+settings_active_buttons_intensity,,Intensity,,needs translation
 settings_active_buttons_theme,,Theme colour,,needs translation
-settings_active_buttons_soft,,Soft,,needs translation
 settings_notification_retention,,Keep notifications for,,needs translation
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",,needs translation
 settings_notification_retention_hours,,%1$d hours,,needs translation; app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,,needs translation; don't translate Ho
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations",,needs translation
 ha_page_dev_tools,,Developer tools,,needs translation
 ha_page_dev_tools_subtitle,,"States, services, templates and events",,needs translation
-ha_page_hacs,,HACS,,needs translation
+ha_page_hacs,,Home Assistant Marketplace,,needs translation; don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,,needs translation
 ha_page_no_server,,Connect to a Home Assistant server first.,,needs translation; don't translate Home Assistant
 ha_page_reload,,Reload,,needs translation
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,,needs translation
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,,needs translation; don't translate HKI 7
 camera_stream_notification_title,,Camera stream,,needs translation
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,,needs translation; don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.",,needs translation; don't translate Home Assistant
 uif_a_state,,a state,,needs translation
 uif_a_time,,a time,,needs translation
 uif_actions,,Actions,,needs translation
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,,needs translation
 widgets_f1_no_results,,No race results available yet,,needs translation
 widgets_f1_no_race_control,,No race control messages,,needs translation
 widgets_f1_not_found,,F1 Sensor not found,,needs translation
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,,needs translation; don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,,needs translation; don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,,needs translation; app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,,needs translation
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.",,needs translation

@@ -9,7 +9,6 @@
     <string name="settings_extra_buy_me_a_coffee_logo">Logo Buy Me a Coffee</string>
     <string name="settings_extra_cloud_backup_created">Sauvegarde cloud créée.</string>
     <string name="settings_extra_cloud_backup_failed">Échec de la sauvegarde cloud : %1$s</string>
-    <string name="settings_extra_cloud_component_missing">Le composant HKI 7 Cloud est introuvable dans votre Home Assistant. Installez-le avec HACS, puis réessayez.</string>
     <string name="settings_extra_copy_dashboard">Copier %1$s</string>
     <string name="settings_extra_corner_modern">Moderne</string>
     <string name="settings_extra_corner_round">Arrondi</string>

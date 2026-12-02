@@ -37,7 +37,7 @@
         <item>Pridėjus valdiklį, programa namuose, kuriuose yra daug jutiklių, nebeužšaldoma.</item>
         <item>Puslapyje Sauga rodomos prietaisų durys, atidarytų langų aptikimas ir užraktai nuo vaikų po savo antraštėmis, todėl skiltyse Durys, Langai ir Spynos pateikiamos tik tikrosios. Iš naujo importuokite saugos puslapį, kad surūšiuotumėte esamus objektus.</item>
         <item>Puslapyje Klimatas importuojami tik kambario ir lauko rodmenys, o kompiuterio, telefono ir prietaisų temperatūros nėra.</item>
-        <item>Nustatymai › Tema turi atskirą įjungtų mygtukų spalvą. Pasirinkite „Soft“ arba bet kokią spalvą, jei temos spalva per stipri.</item>
+        <item>Nustatymai › Tema turi atskirą įjungtų mygtukų, plytelių ir ženklelių spalvą: temos spalvą arba savo, su intensyvumo slankikliu, kad tonas būtų švelnesnis.</item>
         <item>Administratoriai gali vienu bakstelėjimu įtraukti jutiklius iš saugos puslapio į įvykių laiko juostą ir po to vis tiek redaguoti sąrašą.</item>
         <item>Braukite naršymo juosta, kad pereitumėte į kitą arba ankstesnį skirtuką.</item>
         <item>Pranešimų skydelis nebejuda aukštyn, kai išvalysite visus pranešimus.</item>
@@ -45,6 +45,16 @@
         <item>Pranešimų mygtukai skydelyje yra centre, o juos naudojant taip pat išvalomas pranešimas iš „Android“ pranešimų skydelio.</item>
         <item>Įvykiai gali būti rodomi pirmiausia arba sugrupuoti pagal tipą, o naujausias tipas yra viršuje.</item>
         <item>Populiariausi vartotojai energijos puslapyje nepalieka įrenginių, naudojančių mažiau nei 5 W.</item>
+        <item>Įvykių filtrai leidžia pasirinkti pagal tipą, kuris keičia skirtuką Įvykiai, pvz., durų atidarymas ir uždarymas, bet aptinkamas tik judėjimas, ir tai, ar rodyti nepasiekiamas, ar nežinomas.</item>
+        <item>Atviro lango aptikimas iš tado dabar atpažįstamas, kai importuojamas saugos puslapis.</item>
+        <item>Perbraukimas tarp naršymo skirtukų ir toliau veikia, kai viename iš antrinių puslapių yra rodinys, pvz., Energija arba saugumas.</item>
+        <item>Valdiklių rinkiklis gali pateikti valdiklius pagal kategorijas arba abėcėlės tvarka pagal pavadinimą tinklelyje.</item>
+        <item>Klimato puslapyje niekada neimportuojami Formulės 1 lenktynių orai, o jutikliai, pavadinti lauke arba lauke, pateikiami lauke, o ne temperatūra.</item>
+        <item>Oro kokybei naudojamas JAV arba Kinijos oro kokybės indeksas, atsižvelgiant į šalį, nustatytą Home Assistant.</item>
+        <item>Saugos, klimato ir energijos nustatymuose yra matomumo skiltis, skirta rodyti arba paslėpti visas grupes, pvz., langus, užraktus nuo vaikų ar nesandarumus.</item>
+        <item>Kiekvienas Home Assistant ryšys turi savo temą, šriftus, piktogramas ir kampus, todėl jūsų namai ir darbas gali atrodyti savaip.</item>
+        <item>Pašalinus objektą iš saugos, klimato ar akumuliatoriaus puslapio, jis tikrai pašalinamas, todėl vėliau vėl įtraukus jį vėl bus rodoma.</item>
+        <item>HACS dabar vadinamas Home Assistant Marketplace ir atidaromas nauju adresu.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

@@ -274,9 +274,9 @@ private enum class SettingsSection {
 /** The Home Assistant frontend paths reachable from the Home Assistant category. */
 private const val HA_PATH_SETTINGS = "config/dashboard"
 private const val HA_PATH_DEV_TOOLS = "developer-tools/state"
-// HACS registers its actual frontend panel at /hacs/dashboard. /hacs is not a
-// built-in HA redirect and can therefore leave the embedded panel resolver empty.
-private const val HA_PATH_HACS = "hacs/dashboard"
+// HACS is becoming the Home Assistant Marketplace, served at /marketplace. That path already
+// works today, and the old /hacs/dashboard is expected to go away.
+private const val HA_PATH_HACS = "marketplace"
 
 /** Human-friendly "5 minutes ago" / "yesterday" label for the last-backup subtitle. */
 @Composable
@@ -1423,6 +1423,13 @@ fun SettingsDialog(
                         }
                         SettingsSection.APPEARANCE -> {
                             SettingsSubcategory(stringResource(R.string.ui_visual_style_bc567f3), stringResource(R.string.ui_color_typography_and_component_shape_b82e582))
+                            if (homeAssistantInstances.size > 1) {
+                                Text(
+                                    stringResource(R.string.settings_appearance_per_connection),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = LocalHKIAppColors.current.onMuted
+                                )
+                            }
                             SettingsChoice(Icons.Default.Palette, stringResource(R.string.ui_theme_a797e30), stringResource(R.string.ui_colors_and_light_dark_mode_37de9d5)) { section = SettingsSection.THEME }
                             SettingsChoice(Icons.Default.TextFields, stringResource(R.string.ui_fonts_ffe688a), stringResource(R.string.ui_text_size_boldness_and_font_family_365f489)) { section = SettingsSection.FONTS }
                             SettingsChoice(Icons.Default.Language, stringResource(R.string.language_title), stringResource(R.string.language_display_subtitle)) { section = SettingsSection.LANGUAGE }
@@ -1968,28 +1975,28 @@ fun SettingsDialog(
                                     }
                                 }
                                 val activeButtonColor by prefs.activeButtonColor.collectAsState(initial = "theme")
+                                val activeButtonIntensity by prefs.activeButtonIntensity.collectAsState(initial = 1f)
+                                // Older versions offered presets and "Soft"; anything other than the
+                                // theme colour now shows as Custom, picked on the wheel.
+                                val activeIsTheme = activeButtonColor == "theme" || activeButtonColor == "soft"
                                 val activeRgb = remember(activeButtonColor) { themeColorToRgb(activeButtonColor) }
                                 var localActiveRgb by remember(activeButtonColor) { mutableStateOf(activeRgb ?: listOf(155, 83, 83)) }
-                                var activeCustomOpen by remember(activeButtonColor) { mutableStateOf(activeButtonColor.startsWith("custom:")) }
+                                var activeCustomOpen by remember(activeButtonColor) { mutableStateOf(!activeIsTheme) }
+                                var localIntensity by remember(activeButtonIntensity) { mutableFloatStateOf(activeButtonIntensity) }
                                 Text(stringResource(R.string.settings_active_buttons), color = appColors.onMuted, style = MaterialTheme.typography.labelLarge)
                                 Text(stringResource(R.string.settings_active_buttons_subtitle), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
                                 SettingsChipRow(
                                     options = listOf(
                                         "theme" to stringResource(R.string.settings_active_buttons_theme),
-                                        "soft" to stringResource(R.string.settings_active_buttons_soft),
-                                        "rose" to stringResource(R.string.settings_extra_theme_rose),
-                                        "green" to stringResource(R.string.settings_extra_theme_green),
-                                        "blue" to stringResource(R.string.settings_extra_theme_blue),
-                                        "amber" to stringResource(R.string.settings_extra_theme_amber),
                                         "custom" to stringResource(R.string.settings_extra_theme_custom)
                                     ),
-                                    selected = if (activeButtonColor.startsWith("custom:")) "custom" else activeButtonColor,
+                                    selected = if (activeIsTheme && !activeCustomOpen) "theme" else "custom",
                                     onSelect = {
                                         activeCustomOpen = it == "custom"
-                                        scope.launch { prefs.saveActiveButtonColor(if (it == "custom") rgbToThemeColor(localActiveRgb) else it) }
+                                        scope.launch { prefs.saveActiveButtonColor(if (it == "custom") rgbToThemeColor(localActiveRgb) else "theme") }
                                     }
                                 )
-                                if (activeCustomOpen || activeButtonColor.startsWith("custom:")) {
+                                if (activeCustomOpen) {
                                     ColorWheel(
                                         selectedRgb = localActiveRgb,
                                         onColorSelected = { rgb -> localActiveRgb = rgb },
@@ -1999,6 +2006,25 @@ fun SettingsDialog(
                                         modifier = Modifier.align(Alignment.CenterHorizontally)
                                     )
                                 }
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    Text(
+                                        stringResource(R.string.settings_active_buttons_intensity),
+                                        color = appColors.onSurface,
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        modifier = Modifier.weight(1f)
+                                    )
+                                    Text(
+                                        "${(localIntensity * 100).roundToInt()}%",
+                                        color = appColors.onMuted,
+                                        style = MaterialTheme.typography.bodySmall
+                                    )
+                                }
+                                Slider(
+                                    value = localIntensity,
+                                    onValueChange = { localIntensity = it },
+                                    onValueChangeFinished = { scope.launch { prefs.saveActiveButtonIntensity(localIntensity) } },
+                                    valueRange = com.jimz011apps.hki7.ui.theme.ACTIVE_BUTTON_MIN_INTENSITY..1f
+                                )
                             }
                         }
                         SettingsSection.CORNERS -> {

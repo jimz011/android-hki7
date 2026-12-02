@@ -37,7 +37,7 @@
         <item>Přidání widgetu již nezamrzá aplikace v domácnostech s mnoha senzory.</item>
         <item>Stránka Zabezpečení zobrazuje dveře spotřebiče, detekci otevřených oken a dětské pojistky pod vlastními nadpisy, takže Dveře, okna a zámky uvádí pouze ty skutečné. Znovu naimportujte stránku Zabezpečení, abyste seřadili existující entity.</item>
         <item>Stránka Klima importuje pouze údaje z místnosti a venkovní hodnoty a vynechává teploty počítače, telefonu a spotřebiče.</item>
-        <item>Nastavení › Motiv má samostatnou barvu pro tlačítka, která jsou zapnutá. Pokud je barva motivu příliš silná, zvolte Měkká nebo libovolnou barvu.</item>
+        <item>Nastavení › Motiv má samostatnou barvu pro tlačítka, dlaždice a odznaky, které jsou zapnuté: barvu motivu nebo vlastní, s posuvníkem intenzity pro jemnější tón.</item>
         <item>Správci mohou jedním klepnutím přidat senzory ze stránky Zabezpečení na časovou osu událostí a poté seznam stále upravovat.</item>
         <item>Přejetím navigační lišty přejděte na další nebo předchozí kartu.</item>
         <item>Když vymažete všechna oznámení, panel oznámení se již neposune nahoru.</item>
@@ -45,6 +45,16 @@
         <item>Tlačítka oznámení na panelu jsou vystředěná a jejich použití také vymaže toto oznámení z panelu oznámení systému Android.</item>
         <item>Události lze zobrazit jako první nebo seskupit podle typu, přičemž nejnovější typ je nahoře.</item>
         <item>Nejlepší spotřebitelé na stránce Energie vynechávají zařízení spotřebovávající méně než 5 W.</item>
+        <item>Filtry událostí vám umožňují vybrat podle typu, který změní zobrazení na kartě Události, například otevření a zavření dveří, ale pouze detekovaný pohyb, a zda se má zobrazit nedostupné nebo neznámé.</item>
+        <item>Detekce otevřeného okna z tado je nyní rozpoznána při importu stránky Zabezpečení.</item>
+        <item>Posouvání mezi navigačními kartami pokračuje v práci, zatímco je na jedné z jejích podstránek zobrazení jako Energie nebo Zabezpečení.</item>
+        <item>Nástroj pro výběr widgetů může zobrazit widgety podle kategorie nebo abecedně podle názvu v mřížce.</item>
+        <item>Stránka Climate nikdy neimportuje počasí ze závodu Formule 1 a umístí senzory pojmenované venku nebo venku pod Outside namísto teploty.</item>
+        <item>Kvalita ovzduší používá americký nebo čínský index kvality ovzduší v závislosti na zemi nastavené v Home Assistant.</item>
+        <item>Nastavení zabezpečení, klimatu a energie mají sekci Viditelnost, která zobrazuje nebo skrývá celé skupiny, jako jsou okna, dětské pojistky nebo netěsnosti.</item>
+        <item>Každé připojení Home Assistant si zachovává svůj vlastní motiv, písma, ikony a rohy, takže váš domov a vaše práce mohou vypadat každý po svém.</item>
+        <item>Odebráním entity ze stránky Zabezpečení, Klima nebo Baterie ji skutečně odstraníte, takže ji později znovu přidáte.</item>
+        <item>HACS se nyní nazývá Home Assistant Marketplace a otevírá se na své nové adrese.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

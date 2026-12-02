@@ -120,13 +120,17 @@ private data class ClimateSensorGroup(
     val deviceClasses: Set<String>
 )
 
+/** Device classes that the Outside group takes over from Temperature, Humidity and Pressure. */
+internal val OUTSIDE_CLIMATE_CLASSES = setOf("temperature", "humidity", "pressure", "atmospheric_pressure")
+
 private val climateSensorGroups = listOf(
     ClimateSensorGroup("temperature", R.string.cr_climate_temperature, R.string.cr_climate_all_temperature_sensors,
         Icons.Default.Thermostat, TempWarm, setOf("temperature")),
-    // Outside sits right next to Temperature. Never auto-discovered — its sensors are set manually
-    // (temperature/humidity/pressure) in Climate settings.
+    // Outside sits right next to Temperature. It auto-discovers only temperature/humidity/pressure
+    // sensors whose id or name says they are outdoors (see isOutsideClimateSensor); the rest is set
+    // in Climate settings.
     ClimateSensorGroup("outside", R.string.cr_climate_outside, R.string.cr_climate_outside_summary,
-        Icons.Default.WbSunny, TempWarm, emptySet()),
+        Icons.Default.WbSunny, TempWarm, OUTSIDE_CLIMATE_CLASSES),
     ClimateSensorGroup("humidity", R.string.cr_climate_humidity, R.string.cr_climate_all_humidity_sensors,
         Icons.Default.WaterDrop, HumidBlue, setOf("humidity")),
     ClimateSensorGroup("pressure", R.string.cr_climate_air_pressure, R.string.cr_climate_all_pressure_sensors,
@@ -175,6 +179,55 @@ private val deviceSensorTokens = setOf(
     "koelkast", "vriezer", "wasmachine", "vaatwasser", "droger", "kühlschrank", "waschmaschine"
 )
 
+// Stems that mark an outdoor reading. Matched as substrings so compounds such as
+// "buitentemperatuur" or "Außentemperatur" count too.
+private val outsideSensorStems = listOf(
+    "outside", "outdoor", "exterior", "external", "buiten", "aussen", "außen", "exterieur",
+    "extérieur", "esterno", "esterna", "utomhus", "udendørs", "utendørs", "ulkolämpö", "zewn"
+)
+// Whole words (too short or too common to match inside other words).
+private val outsideSensorTokens = setOf("ute", "ulko", "garden", "tuin", "garten", "balcony", "balkon", "terrace", "terras", "patio", "yard")
+
+/** True when the id or name says the sensor reads outdoor conditions. */
+internal fun HAEntity.isOutsideClimateSensor(): Boolean {
+    val searchable = "${entity_id.substringAfter('.')} ${friendlyName.orEmpty()}".lowercase(Locale.ROOT)
+    if (outsideSensorStems.any { it in searchable }) return true
+    return searchable.split(CLIMATE_TOKEN_SEPARATORS).any { it in outsideSensorTokens }
+}
+
+// Formula 1 integrations report the race track's weather; it is not about the house.
+private val raceSensorTokens = setOf("f1", "formula1", "formula", "prix", "race", "racetrack", "circuit", "track")
+
+/** True for motorsport feeds (F1 race weather and the like), which never belong on Climate. */
+internal fun HAEntity.isRaceWeatherSensor(registryEntry: HAEntityRegistryEntry? = null): Boolean {
+    val platform = registryEntry?.platform?.lowercase(Locale.ROOT).orEmpty()
+    if (platform.startsWith("f1") || "formula" in platform) return true
+    val searchable = "${entity_id.substringAfter('.')} ${friendlyName.orEmpty()}".lowercase(Locale.ROOT)
+    if ("formula 1" in searchable || "formula one" in searchable) return true
+    return searchable.split(CLIMATE_TOKEN_SEPARATORS).any { it in raceSensorTokens }
+}
+
+/** Home Assistant's own location settings, read once per connection. */
+object HaLocationHints {
+    /** Two-letter country from HA's general settings; null until known. */
+    @Volatile var country: String? = null
+}
+
+/** Which AQI scale an air-quality sensor reports: "us", "cn" or null when it names neither. */
+internal fun HAEntity.aqiScale(): String? {
+    val searchable = "${entity_id.substringAfter('.')} ${friendlyName.orEmpty()}".lowercase(Locale.ROOT)
+    val tokens = searchable.split(CLIMATE_TOKEN_SEPARATORS).toSet()
+    return when {
+        "u.s." in searchable || tokens.any { it in setOf("us", "usa", "epa", "aqius") } -> "us"
+        tokens.any { it in setOf("cn", "china", "chinese", "mep", "aqicn") } -> "cn"
+        else -> null
+    }
+}
+
+/** The AQI scale to show: China's for a home in mainland China, the US scale everywhere else. */
+internal fun preferredAqiScale(country: String? = HaLocationHints.country): String =
+    if (country.equals("CN", ignoreCase = true)) "cn" else "us"
+
 /** Automatic Climate discovery is intentionally about room conditions, not machine health or
  * internet weather feeds. Manual additions remain unrestricted. */
 internal fun HAEntity.isAutoClimateSensorFor(
@@ -195,7 +248,12 @@ internal fun HAEntity.isAutoClimateSensorFor(
     val searchable = "$normalizedId ${friendlyName.orEmpty().lowercase(Locale.ROOT)}"
     val tokens = searchable.split(CLIMATE_TOKEN_SEPARATORS)
     if (tokens.any { it in deviceSensorTokens }) return false
-    return true
+    if (isRaceWeatherSensor(registryEntry)) return false
+    // Integrations such as AirVisual report the same air twice, on the US and the Chinese scale.
+    if (groupKey == "air") aqiScale()?.let { if (it != preferredAqiScale()) return false }
+    // Outdoor readings go to Outside only, never to the indoor Temperature/Humidity/Pressure tabs.
+    val outside = deviceClass in OUTSIDE_CLIMATE_CLASSES && isOutsideClimateSensor()
+    return if (groupKey == "outside") outside else !outside
 }
 
 private val CLIMATE_TOKEN_SEPARATORS = Regex("[^\\p{L}\\p{N}]+")
@@ -342,6 +400,8 @@ fun ClimateScreen(viewModel: MainViewModel) {
     val appColors = LocalHKIAppColors.current
     val climateConfig: HKIClimateConfig =
         (pageConfigsMap[CLIMATE_PAGE_KEY] ?: HKIPageConfig()).climateConfig ?: HKIClimateConfig()
+    // Tiles and sections hidden in page settings > Visibility.
+    val hiddenSections = pageConfigsMap[CLIMATE_PAGE_KEY]?.hiddenSections.orEmpty().toSet()
     val openingState = rememberClimateOpeningState(viewModel)
     val climateDependencyIds = remember(climateConfig) {
         buildSet {
@@ -633,6 +693,19 @@ fun ClimateScreen(viewModel: MainViewModel) {
             if (!aestheticsOnly) add(climateSettingsSection)
             if (!aestheticsOnly && allowReimport) add(climateImportSection)
         },
+        visibilityGroups = buildList {
+            fun offer(key: String, label: String, present: Boolean) {
+                if (present || key in hiddenSections) add(key to label)
+            }
+            offer("thermostats", stringResource(R.string.ui_thermostats_601da0c), true)
+            climateSensorGroups.forEach { group ->
+                offer(group.key, stringResource(group.titleRes), groupSensors[group.key].orEmpty().isNotEmpty() ||
+                    (group.key == "outside" && effectiveOutsideWeatherId != null))
+            }
+            offer("fans", stringResource(R.string.cr_climate_fans), fanEntities.isNotEmpty())
+            offer("purifiers", stringResource(R.string.cr_climate_air_purifiers), purifierEntities.isNotEmpty())
+            offer("humidifiers", stringResource(R.string.cr_climate_humidifiers), humidifierEntities.isNotEmpty())
+        },
         showBadgeBar = false,
         headerBar = if (page != "climate") ({
             ClimateEntitySearchBar(
@@ -784,7 +857,7 @@ fun ClimateScreen(viewModel: MainViewModel) {
                     BoxWithConstraints(modifier = Modifier.padding(horizontal = 16.dp)) {
                         val tileColumns = responsiveDashboardTileCount(maxWidth)
                         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                            tiles.chunked(tileColumns).forEach { rowTiles ->
+                            tiles.filterNot { it.pageKey in hiddenSections }.chunked(tileColumns).forEach { rowTiles ->
                                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                                     rowTiles.forEach { t ->
                                         ClimateLiveTile(
@@ -801,7 +874,9 @@ fun ClimateScreen(viewModel: MainViewModel) {
                 }
 
                 // ── thermostats & air conditioners (imported automatically) ───
-                if (climateEntities.isEmpty()) {
+                if ("thermostats" in hiddenSections) {
+                    // Hidden in page settings > Visibility.
+                } else if (climateEntities.isEmpty()) {
                     item {
                         ClimateSectionHeader(null)
                         Surface(
@@ -3119,7 +3194,7 @@ private fun ClimateSensorSection(
                 pluralStringResource(R.plurals.cr_auto_plus_manual, cfg.extraHumidifierIds.size, cfg.extraHumidifierIds.size)
             },
             Icons.Default.WaterDrop, MistCyan)
-        categoryButton("hidden", stringResource(R.string.cr_removed_entities),
+        if (!cfg.manualOnly || cfg.hiddenEntityIds.isNotEmpty()) categoryButton("hidden", stringResource(R.string.cr_removed_entities),
             if (cfg.hiddenEntityIds.isEmpty()) {
                 stringResource(R.string.cr_entities_removed_edit_mode)
             } else {
@@ -3383,7 +3458,8 @@ private fun rememberClimateWidgetOverrideData(viewModel: MainViewModel, override
             humidifierEntities = entities.filter { it.entity_id.startsWith("humidifier.") },
             groupSensors = climateSensorGroups.associate { group ->
                 group.key to entities.filter { e ->
-                    e.entity_id.startsWith("sensor.") && e.deviceClass in group.deviceClasses
+                    e.entity_id.startsWith("sensor.") && e.deviceClass in group.deviceClasses &&
+                        (group.key != "outside" || e.isOutsideClimateSensor())
                 }
             },
             overrideSensors = entities.filter { it.entity_id.startsWith("sensor.") && it.numericState() != null }

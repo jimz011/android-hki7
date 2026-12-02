@@ -37,7 +37,7 @@
         <item>Dodanie widżetu nie powoduje już zawieszania aplikacji w domach z wieloma czujnikami.</item>
         <item>Strona Bezpieczeństwo pokazuje drzwi urządzeń, wykrywanie otwartego okna i zabezpieczenia przed dziećmi pod własnymi nagłówkami, więc w obszarze Drzwi, Okna i Zamki wyświetlane są tylko te prawdziwe. Zaimportuj ponownie stronę Zabezpieczenia, aby posortować istniejące elementy.</item>
         <item>Strona Klimat importuje tylko odczyty z pomieszczenia i na zewnątrz, pomijając temperatury komputera, telefonu i innych urządzeń.</item>
-        <item>Ustawienia › Motyw ma osobny kolor dla włączonych przycisków. Wybierz opcję Miękki lub dowolny kolor, jeśli kolor motywu jest zbyt mocny.</item>
+        <item>Ustawienia › Motyw ma osobny kolor dla włączonych przycisków, kafelków i plakietek: kolor motywu lub własny, z suwakiem intensywności zapewniającym delikatniejszy ton.</item>
         <item>Administratorzy mogą jednym dotknięciem dodać czujniki ze strony Zabezpieczenia do osi czasu zdarzeń, a następnie edytować listę.</item>
         <item>Przesuń pasek nawigacyjny, aby przejść do następnej lub poprzedniej karty.</item>
         <item>Panel powiadomień nie przesuwa się już w górę po wyczyszczeniu wszystkich powiadomień.</item>
@@ -45,6 +45,16 @@
         <item>Przyciski powiadomień na panelu są wyśrodkowane, a użycie jednego z nich powoduje również usunięcie tego powiadomienia z obszaru powiadomień Androida.</item>
         <item>Zdarzenia mogą być wyświetlane jako najnowsze lub pogrupowane według typu, przy czym najnowszy typ znajduje się na górze.</item>
         <item>Najlepsi konsumenci na stronie Energia pomijają urządzenia zużywające mniej niż 5 W.</item>
+        <item>Filtry zdarzeń pozwalają wybrać typ zmian wyświetlanych na karcie Zdarzenia, na przykład otwieranie i zamykanie drzwi, ale tylko wykrycie ruchu, oraz to, czy mają być wyświetlane niedostępne czy nieznane.</item>
+        <item>Wykrywanie otwartego okna z Tado jest teraz rozpoznawane po zaimportowaniu strony Zabezpieczenia.</item>
+        <item>Przesuwanie pomiędzy zakładkami nawigacyjnymi działa, gdy widok taki jak Energia lub Bezpieczeństwo znajduje się na jednej z podstron.</item>
+        <item>Selektor widżetów może wyświetlać widżety według kategorii lub alfabetycznie według nazwy w siatce.</item>
+        <item>Strona Klimat nigdy nie importuje pogody wyścigowej Formuły 1 i umieszcza czujniki nazwane na zewnątrz lub na zewnątrz w obszarze Zewnętrzne zamiast Temperatura.</item>
+        <item>Jakość powietrza wykorzystuje amerykański lub chiński wskaźnik jakości powietrza, w zależności od kraju ustawionego w Home Assistant.</item>
+        <item>Ustawienia Bezpieczeństwa, Klimatu i Energii mają sekcję Widoczność, która pozwala pokazać lub ukryć całe grupy, takie jak okna, zabezpieczenia przed dziećmi lub wycieki.</item>
+        <item>Każde połączenie Home Assistant ma swój własny motyw, czcionki, ikony i narożniki, dzięki czemu Twój dom i Twoja praca mogą wyglądać na swój własny sposób.</item>
+        <item>Usunięcie elementu ze strony Bezpieczeństwo, Klimat lub Bateria tak naprawdę go usuwa, więc ponowne dodanie go później spowoduje wyświetlenie go ponownie.</item>
+        <item>HACS nazywa się teraz Home Assistant Marketplace i otwiera się pod nowym adresem.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

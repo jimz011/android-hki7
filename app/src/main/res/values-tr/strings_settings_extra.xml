@@ -9,7 +9,6 @@
     <string name="settings_extra_buy_me_a_coffee_logo">Buy Me a Coffee logosu</string>
     <string name="settings_extra_cloud_backup_created">Bulut yedeği oluşturuldu.</string>
     <string name="settings_extra_cloud_backup_failed">Bulut yedeklemesi başarısız: %1$s</string>
-    <string name="settings_extra_cloud_component_missing">Home Assistant sisteminizde HKI 7 Cloud bileşeni bulunamadı. Bileşeni HACS üzerinden yükleyip tekrar deneyin.</string>
     <string name="settings_extra_copy_dashboard">%1$s panosunu kopyala</string>
     <string name="settings_extra_corner_modern">Modern</string>
     <string name="settings_extra_corner_round">Yuvarlak</string>

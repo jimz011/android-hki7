@@ -37,7 +37,7 @@
         <item>A widget hozzáadása többé nem fagyasztja le az alkalmazást a sok érzékelővel rendelkező otthonokban.</item>
         <item>A Biztonság oldalon a készülékajtók, a nyitott ablakok észlelése és a gyerekzárak a saját címük alatt láthatók, így az Ajtók, ablakok és zárak csak a valódiakat listázzák. A meglévő entitások rendezéséhez importálja újra a Biztonság oldalt.</item>
         <item>A Klíma oldal csak a helyiségek és a kültéri értékeket importálja, és kihagyja a számítógép, telefon és készülék hőmérsékletét.</item>
-        <item>Beállítások › A témának külön színe van a bekapcsolt gomboknak. Válassza a Lágy vagy bármilyen színt, ha a téma színe túl erős.</item>
+        <item>Beállítások › A témának külön színe van a bekapcsolt gomboknak, csempéknek és jelvényeknek: a téma színe vagy a saját színe, egy intenzitáscsúszkával a lágyabb tónus érdekében.</item>
         <item>Az adminisztrátorok egyetlen érintéssel hozzáadhatják az érzékelőket a Biztonság oldalról az Események idővonalához, és ezután is szerkeszthetik a listát.</item>
         <item>Csúsztassa el a navigációs sávot a következő vagy előző lapra lépéshez.</item>
         <item>Az értesítési panel többé nem mozdul felfelé, ha töröl minden értesítést.</item>
@@ -45,6 +45,16 @@
         <item>Az értesítési gombok a panelen középen helyezkednek el, és ezek használata az Android értesítési felületéről is törli az értesítést.</item>
         <item>Az események a legfrissebb elsőként jeleníthetők meg, vagy típus szerint csoportosítva, a legfrissebb típussal felül.</item>
         <item>Az Energia oldalon a legnépszerűbb fogyasztók figyelmen kívül hagyják az 5 W-nál kisebb teljesítményű eszközöket.</item>
+        <item>Az eseményszűrők lehetővé teszik, hogy típusonként válassza ki, hogy az Események lapon mely változások jelenjenek meg, például ajtónyitások és -zárások, de csak mozgást észlel, és hogy a nem elérhető vagy az ismeretlen állapotot jelenítse-e meg.</item>
+        <item>A Tado megnyitott ablak-észlelése a Biztonság oldal importálásakor felismerhető.</item>
+        <item>A navigációs lapok közötti húzás továbbra is működik, miközben az egyik aloldalon egy nézet, például az Energia vagy a Biztonság van.</item>
+        <item>A widgetválasztó kategória vagy ábécé sorrendben név szerint listázhatja a widgeteket egy rácsban.</item>
+        <item>A Klíma oldal soha nem importálja a Forma-1-es versenyidőjárást, és a külső vagy kültéri elnevezésű érzékelőket a Külső alatt helyezi el a hőmérséklet helyett.</item>
+        <item>A levegőminőség a Home Assistant-ban beállított országtól függően az Egyesült Államok vagy Kína levegőminőségi indexét használja.</item>
+        <item>A Biztonsági, Klíma- és Energiabeállításoknál van egy Láthatóság szakasz, ahol teljes csoportokat, például ablakokat, gyermekzárakat vagy szivárgásokat jeleníthet meg vagy rejthet el.</item>
+        <item>Minden Home Assistant kapcsolat megtartja a saját témáját, betűtípusait, ikonjait és sarkait, így otthona és munkahelye is a maga módján nézhet ki.</item>
+        <item>Ha eltávolít egy entitást a Biztonság, klíma vagy akkumulátor oldalról, akkor valóban eltávolítja azt, így a későbbi újbóli hozzáadásával újra megjelenik.</item>
+        <item>A HACS neve mostantól Home Assistant Marketplace, és az új címén nyílik meg.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

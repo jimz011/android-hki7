@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,วัตถุ,
 core_icon_category_commerce,,Commerce,พาณิชย์,
 core_icon_category_games,,Games,เกมส์,
 core_icon_category_finance,,Finance,การเงิน,
+page_settings_visibility,,Visibility,การมองเห็น,
+page_settings_visibility_description,,Show or hide elements on this view,แสดงหรือซ่อนองค์ประกอบในมุมมองนี้,
 background_notification_channel_general,,General,ทั่วไป,
 background_location_channel_name,,Location sharing,การแชร์ตำแหน่ง,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,ทำให้ตำแหน่งอุปกรณ์ของคุณเป็นปัจจุบันอยู่เสมอใน Home Assistant,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,ตามหมวดหมู่,
+widget_picker_by_name,,By name,ตามชื่อ,
 global_search_browse_entities,one,Browse %1$d entity on this device,,needs translation; app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,เรียกดูเอนทิตี %1$d บนอุปกรณ์นี้,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,การ์ดและข้อม�
 energy_extra_energy_stack,,Energy stack,กองพลังงาน,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout",การ์ด แหล่งข้อมูล และโครงร่าง,
 energy_extra_cards_and_data,,Cards and data,การ์ดและข้อมูล,
+energy_visibility_live_tiles,,Live readings,ค่าที่วัดได้แบบเรียลไทม์,
 events_tab,,Events,กิจกรรม,
 events_empty,,No events yet,ยังไม่มีกิจกรรม,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,กิจกรรมล่าสุดสำหรับเอนทิตีที่ผู้ดูแลครอบครัวของคุณเพิ่มลงในไทม์ไลน์จะปรากฏที่นี่,
@@ -1573,6 +1578,38 @@ events_filter_all,,All,ทั้งหมด,
 events_sort,,Sort events,จัดเรียงเหตุการณ์,
 events_sort_latest,,Latest first,ล่าสุดก่อน,
 events_sort_type,,By type,ตามประเภท,
+events_filters,,Event filters,ตัวกรองเหตุการณ์,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.",เลือกตามประเภทการเปลี่ยนแปลงที่จะปรากฏในไทม์ไลน์ เช่น เมื่อตรวจพบการเคลื่อนไหวเท่านั้น ไม่ใช่เมื่อหยุด ใช้กับอุปกรณ์นี้,
+events_filters_empty,,Types appear here once the timeline has events.,ประเภทจะปรากฏที่นี่เมื่อไทม์ไลน์มีเหตุการณ์,
+events_filters_show_all,,Show all,แสดงทั้งหมด,
+events_state_opened,,Opened,เปิดแล้ว,
+events_state_closed,,Closed,ปิด,
+events_state_motion,,Motion,การเคลื่อนไหว,
+events_state_no_motion,,No motion,ไม่มีการเคลื่อนไหว,
+events_state_wet,,Wet,เปียก,
+events_state_dry,,Dry,แห้ง,
+events_state_alarm,,Alarm,เตือน,
+events_state_clear,,Clear,ชัดเจน,
+events_state_problem,,Problem,ปัญหา,
+events_state_ok,,OK,ตกลง,
+events_state_low,,Low battery,แบตเตอรี่เหลือน้อย,
+events_state_normal,,Battery OK,แบตเตอรี่ตกลง,
+events_state_online,,Online,ออนไลน์,
+events_state_offline,,Offline,ออฟไลน์,
+events_state_unlocked,,Unlocked,ปลดล็อคแล้ว,
+events_state_locked,,Locked,ล็อคแล้ว,
+events_state_arrived,,Arrived,มาถึงแล้ว,
+events_state_left,,Went away,ไปแล้ว,
+events_state_armed,,Alarm on or triggered,เปิดสัญญาณเตือนภัยหรือถูกกระตุ้น,
+events_state_disarmed,,Alarm off,ปิดสัญญาณเตือนภัย,
+events_state_playing,,Playing,กำลังเล่น,
+events_state_not_playing,,Paused or stopped,หยุดชั่วคราวหรือหยุด,
+events_state_cleaning,,Cleaning,การทำความสะอาด,
+events_state_not_cleaning,,Docked or paused,เทียบท่าหรือหยุดชั่วคราว,
+events_state_changes,,Changes,การเปลี่ยนแปลง,
+events_state_on,,On,บน,
+events_state_off,,Off,ปิด,
+events_state_unavailable,,Unavailable or unknown,ไม่พร้อมใช้งานหรือไม่ทราบ,
 event_category_door,,Doors,ประตู,
 event_category_window,,Windows,หน้าต่าง,
 event_category_motion,,Motion,การเคลื่อนไหว,
@@ -3107,7 +3144,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,การเพิ่มวิดเจ็ตจะไม่ทำให้แอปค้างในบ้านที่มีเซ็นเซอร์จำนวนมากอีกต่อไป,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.",หน้าความปลอดภัยจะแสดงประตูอุปกรณ์ การตรวจจับหน้าต่างที่เปิดอยู่ และระบบล็อคป้องกันเด็กภายใต้หัวข้อของตัวเอง ดังนั้นประตู หน้าต่าง และล็อคจึงแสดงรายการเฉพาะของจริงเท่านั้น นำเข้าหน้าความปลอดภัยอีกครั้งเพื่อเรียงลำดับเอนทิตีที่มีอยู่,
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.",หน้าสภาพภูมิอากาศจะนำเข้าเฉพาะการอ่านค่าในห้องและนอกอาคารเท่านั้น โดยไม่รวมอุณหภูมิของคอมพิวเตอร์ โทรศัพท์ และเครื่องใช้ไฟฟ้า,
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,การตั้งค่า > ธีมมีสีแยกต่างหากสำหรับปุ่มที่เปิดอยู่ เลือกสีอ่อนหรือสีใดๆ หากสีของธีมเข้มเกินไป,
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.",การตั้งค่า › ธีมมีสีแยกต่างหากสำหรับปุ่ม ไทล์ และป้ายสถานะที่อยู่: สีของธีมหรือสีของคุณเอง พร้อมแถบเลื่อนความเข้มสำหรับโทนสีที่นุ่มนวล,
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",ผู้ดูแลระบบสามารถเพิ่มเซ็นเซอร์จากหน้าความปลอดภัยไปยังไทม์ไลน์ของเหตุการณ์ได้ด้วยการแตะเพียงครั้งเดียว และยังคงแก้ไขรายการได้ในภายหลัง,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,ปัดแถบนำทางเพื่อไปยังแท็บถัดไปหรือก่อนหน้า,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,แผงการแจ้งเตือนจะไม่เลื่อนขึ้นอีกต่อไปเมื่อคุณล้างการแจ้งเตือนทั้งหมด,
@@ -3115,6 +3152,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",ปุ่มการแจ้งเตือนในแผงจะอยู่ตรงกลาง และการใช้ปุ่มดังกล่าวจะล้างการแจ้งเตือนนั้นจากหน้าต่างการแจ้งเตือนของ Android,
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.",กิจกรรมสามารถแสดงล่าสุดก่อนหรือจัดกลุ่มตามประเภท โดยประเภทล่าสุดจะอยู่ด้านบน,
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,ผู้บริโภคชั้นนำในหน้าพลังงานเลิกใช้อุปกรณ์ที่ใช้ไฟน้อยกว่า 5 วัตต์,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.",ตัวกรองเหตุการณ์ให้คุณเลือกตามประเภทการเปลี่ยนแปลงที่แท็บเหตุการณ์จะแสดง เช่น การเปิดประตูและการปิดแต่ตรวจพบเฉพาะการเคลื่อนไหวเท่านั้น และระบุว่าจะแสดงไม่พร้อมใช้งานหรือไม่ทราบ,
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,ขณะนี้การตรวจจับการเปิดหน้าต่างจาก tado ได้รับการยอมรับเมื่อมีการนำเข้าหน้าความปลอดภัย,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,การปัดระหว่างแท็บการนำทางจะยังคงทำงานต่อไปในขณะที่มุมมอง เช่น พลังงานหรือความปลอดภัย อยู่ในหน้าย่อยหน้าใดหน้าหนึ่ง,
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,ตัวเลือกวิดเจ็ตสามารถแสดงรายการวิดเจ็ตตามหมวดหมู่หรือตามตัวอักษรตามชื่อในตาราง,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",หน้าสภาพภูมิอากาศไม่เคยนำเข้าสภาพอากาศการแข่งขัน Formula 1 และตั้งชื่อเซ็นเซอร์ว่าภายนอกหรือกลางแจ้งภายใต้ภายนอกแทนที่จะเป็นอุณหภูมิ,
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,คุณภาพอากาศใช้ดัชนีคุณภาพอากาศของสหรัฐอเมริกาหรือจีน ขึ้นอยู่กับประเทศที่ตั้งค่าไว้ใน Home Assistant,don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.",การตั้งค่าความปลอดภัย สภาพอากาศ และพลังงานมีส่วนการมองเห็นเพื่อแสดงหรือซ่อนทั้งกลุ่ม เช่น หน้าต่าง ล็อคป้องกันเด็ก หรือรอยรั่ว,
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.",การเชื่อมต่อ Home Assistant แต่ละรายการจะรักษาธีม แบบอักษร ไอคอน และมุมของตัวเอง เพื่อให้บ้านและที่ทำงานของคุณมีรูปลักษณ์เป็นของตัวเอง,don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.",การลบเอนทิตีออกจากหน้าความปลอดภัย สภาพอากาศ หรือแบตเตอรี่จะเป็นการลบเอนทิตีนั้นจริงๆ ดังนั้นการเพิ่มอีกครั้งในภายหลังจะแสดงอีกครั้ง,
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",ขณะนี้ HACS เรียกว่า Home Assistant Marketplace และเปิดตามที่อยู่ใหม่,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,โลโก้ซื้อกาแฟให้ฉัน,
 settings_extra_cloud_backup_created,,Cloud backup created.,สร้างการสำรองข้อมูลบนคลาวด์แล้ว,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,การสำรองข้อมูลบนคลาวด์ล้มเหลว: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",ไม่พบองค์ประกอบ HKI 7 Cloud บน Home Assistant ของคุณ ติดตั้งผ่าน HACS แล้วลองอีกครั้ง,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.",ไม่พบองค์ประกอบ HKI 7 Cloud บน Home Assistant ของคุณ ติดตั้งผ่าน Home Assistant Marketplace แล้วลองอีกครั้ง,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,คัดลอก %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,ทันสมัย,
 settings_extra_corner_round,,Round,กลม,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,ไม่สามารถโหลดข้อมูลสำรอง Home Assistant: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,ซ่อนแท็บ,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.",ไปที่การตั้งค่า → อุปกรณ์และบริการ → เพิ่มการรวมระบบ เลือก “HKI 7 Cloud” และยืนยัน,don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.",สิ่งนี้ทำงานบนโปรแกรมเสริม Home Assistant ขนาดเล็กฟรี (ส่วนประกอบ HKI 7 Cloud) ซึ่งมีอยู่ในร้านค้า HACS ติดตั้งเพียงครั้งเดียวและแอปจะจัดการทุกอย่าง,"don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",ใน Home Assistant ให้เปิด HACS และค้นหา “HKI 7 Cloud”,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.",สิ่งนี้ทำงานบนส่วนเสริม Home Assistant ฟรีขนาดเล็ก (ส่วนประกอบ HKI 7 Cloud) ซึ่งมีอยู่ใน Home Assistant Marketplace ติดตั้งเพียงครั้งเดียวและแอปจะจัดการทุกอย่าง,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",ใน Home Assistant ให้เปิด Home Assistant Marketplace และค้นหา “HKI 7 Cloud”,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.",ติดตั้งแล้วรีสตาร์ท Home Assistant,don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,เปิดหน้าจอนี้อีกครั้ง คุณสมบัติจะปรากฏขึ้นโดยอัตโนมัติ,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s ติดตั้งแล้ว,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,ดูว่าอุปกรณ์ตระกูล HKI แต่ละรุ่นทำงานเวอร์ชันใด,
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,กำหนดให้ครอบครัวอัปเดตเป็นเวอร์ชัน HKI ที่กำหนด,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",ไทม์ไลน์ของกิจกรรม และซ่อนบางส่วนจากบุคคล,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.",ต้องการ HKI 7 Cloud v%1$s หรือใหม่กว่า อัปเดตส่วนประกอบใน HACS — จนกว่าจะถึงเวลานั้น สิ่งที่คุณตั้งค่าไว้ที่นี่จะไม่มีผล,app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.",ต้องการ HKI 7 Cloud v%1$s หรือใหม่กว่า อัปเดตส่วนประกอบใน Home Assistant Marketplace — จนกว่าจะถึงเวลานั้น สิ่งที่คุณตั้งไว้ที่นี่จะไม่มีผล,"app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,อนุญาตตลอด,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,อนุญาตเฉพาะในขณะที่ใช้แอพเท่านั้น,
 settings_extra_location_not_allowed,,Not allowed,ไม่อนุญาต,
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,อัตโนมัติ,
 settings_extra_theme_blue,,Blue,สีฟ้า,
 settings_extra_theme_custom,,Custom,กำหนดเอง,
 settings_active_buttons,,Active buttons,ปุ่มที่ใช้งานอยู่,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,สีของปุ่มที่เปิดอยู่ เลือกสีอ่อนหรือสีอื่นหากสีของธีมเข้มเกินไป,
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.",สีของปุ่ม แผ่นกระเบื้อง และป้ายสถานะที่เปิดอยู่ ลดความเข้มลงเพื่อให้ได้โทนสีที่นุ่มนวลขึ้นในสีเดียวกัน,
+settings_active_buttons_intensity,,Intensity,ความเข้ม,
 settings_active_buttons_theme,,Theme colour,สีของธีม,
-settings_active_buttons_soft,,Soft,อ่อนนุ่ม,
 settings_notification_retention,,Keep notifications for,เก็บการแจ้งเตือนสำหรับ,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",การแจ้งเตือนเก่าจะถูกลบออกจากแผงการแจ้งเตือนโดยอัตโนมัติ และเก็บไว้ได้สูงสุด 200 รายการ การแจ้งเตือนที่เก็บไว้จะไม่ถูกลบตามอายุ,
 settings_notification_retention_hours,,%1$d hours,%1$d ชั่วโมง,app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant การตั้ง�
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations",การบูรณาการ อุปกรณ์ พื้นที่ และระบบอัตโนมัติ,
 ha_page_dev_tools,,Developer tools,เครื่องมือสำหรับนักพัฒนา,
 ha_page_dev_tools_subtitle,,"States, services, templates and events",สถานะ บริการ เทมเพลต และเหตุการณ์ต่างๆ,
-ha_page_hacs,,HACS,แฮคส์,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,การบูรณาการชุมชนและส่วนเสริมส่วนหน้า,
 ha_page_no_server,,Connect to a Home Assistant server first.,เชื่อมต่อกับเซิร์ฟเวอร์ Home Assistant ก่อน,don't translate Home Assistant
 ha_page_reload,,Reload,โหลดซ้ำ,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,กล้องแท็บเล็�
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,แสดงในขณะที่ HKI 7 กำลังแชร์กล้องของแท็บเล็ตนี้บนเครือข่ายท้องถิ่น,don't translate HKI 7
 camera_stream_notification_title,,Camera stream,สตรีมกล้อง,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,กล้องของแท็บเล็ตนี้ใช้งานได้สำหรับ Home Assistant บนเครือข่ายท้องถิ่น,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.",ธีม แบบอักษร ไอคอน และมุมจะถูกบันทึกต่อการเชื่อมต่อ Home Assistant ดังนั้นการเปลี่ยนไปใช้การเชื่อมต่ออื่นจะเปลี่ยนรูปลักษณ์ด้วยเช่นกัน,don't translate Home Assistant
 uif_a_state,,a state,รัฐ,
 uif_a_time,,a time,เวลา,
 uif_actions,,Actions,การดำเนินการ,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,ยังไม่มีอ�
 widgets_f1_no_results,,No race results available yet,ยังไม่มีผลการแข่งขัน,
 widgets_f1_no_race_control,,No race control messages,ไม่มีข้อความควบคุมการแข่งขัน,
 widgets_f1_not_found,,F1 Sensor not found,ไม่พบเซ็นเซอร์ F1,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,ไม่พบการรวมเซ็นเซอร์ F1 ติดตั้งใน Home Assistant (HACS: Nicxe/f1_sensor) และเซ็นเซอร์จะถูกหยิบขึ้นมาโดยอัตโนมัติ,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,ไม่พบการรวมเซ็นเซอร์ F1 ติดตั้งใน Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) และเซ็นเซอร์จะถูกหยิบขึ้นมาโดยอัตโนมัติ,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,พบเซ็นเซอร์ %1$d F1,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,กำลังเปิดแท็บ,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.",เมื่อไม่มีภาพพื้นหลัง การ์ดจะแสดงการแข่งขันที่กำลังจะมาถึง โดยมีโครงร่างของสนามแข่งเป็นลายน้ำจางๆ ด้านหลัง,

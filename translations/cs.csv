@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Objekty,
 core_icon_category_commerce,,Commerce,Obchod,
 core_icon_category_games,,Games,Hry,
 core_icon_category_finance,,Finance,Finance,
+page_settings_visibility,,Visibility,Viditelnost,
+page_settings_visibility_description,,Show or hide elements on this view,Zobrazit nebo skrýt prvky v tomto pohledu,
 background_notification_channel_general,,General,Generál,
 background_location_channel_name,,Location sharing,Sdílení polohy,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Udržuje polohu vašeho zařízení aktuální v Home Assistant,don't translate Home Assistant
@@ -914,6 +916,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,Podle kategorie,
+widget_picker_by_name,,By name,Podle jména,
 global_search_browse_entities,one,Browse %1$d entity on this device,Procházet entitu %1$d na tomto zařízení,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Procházet %1$d entity na tomto zařízení,app fills in %1$d — keep them
 global_search_browse_entities,few,,Procházet %1$d entity na tomto zařízení,
@@ -1596,6 +1600,7 @@ energy_extra_card_and_data,,Card and data,Karta a data,
 energy_extra_energy_stack,,Energy stack,Energetický zásobník,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Karty, zdroje dat a rozložení",
 energy_extra_cards_and_data,,Cards and data,Karty a data,
+energy_visibility_live_tiles,,Live readings,Aktuální hodnoty,
 events_tab,,Events,Události,
 events_empty,,No events yet,Zatím žádné události,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,"Zde se zobrazí nedávná aktivita pro entity, které váš správce rodiny přidal na časovou osu.",
@@ -1613,6 +1618,38 @@ events_filter_all,,All,Vše,
 events_sort,,Sort events,Seřadit události,
 events_sort_latest,,Latest first,Nejdříve nejnovější,
 events_sort_type,,By type,Podle typu,
+events_filters,,Event filters,Filtry událostí,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Vyberte podle typu, které změny se objeví na časové ose, například pouze když je detekován pohyb, nikoli když se zastaví. Platí pro toto zařízení.",
+events_filters_empty,,Types appear here once the timeline has events.,"Typy se zde objeví, jakmile bude mít časová osa události.",
+events_filters_show_all,,Show all,Zobrazit vše,
+events_state_opened,,Opened,Otevřeno,
+events_state_closed,,Closed,ZAVŘENO,
+events_state_motion,,Motion,Pohyb,
+events_state_no_motion,,No motion,Žádný pohyb,
+events_state_wet,,Wet,Mokrý,
+events_state_dry,,Dry,Schnout,
+events_state_alarm,,Alarm,Poplach,
+events_state_clear,,Clear,Jasný,
+events_state_problem,,Problem,Problém,
+events_state_ok,,OK,OK,
+events_state_low,,Low battery,Slabá baterie,
+events_state_normal,,Battery OK,Baterie v pořádku,
+events_state_online,,Online,Online,
+events_state_offline,,Offline,Offline,
+events_state_unlocked,,Unlocked,Odemčený,
+events_state_locked,,Locked,Zamčeno,
+events_state_arrived,,Arrived,Přišel,
+events_state_left,,Went away,Odešel pryč,
+events_state_armed,,Alarm on or triggered,Alarm zapnutý nebo spuštěný,
+events_state_disarmed,,Alarm off,Alarm vypnutý,
+events_state_playing,,Playing,Hraní,
+events_state_not_playing,,Paused or stopped,Pozastaveno nebo zastaveno,
+events_state_cleaning,,Cleaning,Čištění,
+events_state_not_cleaning,,Docked or paused,Ukotveno nebo pozastaveno,
+events_state_changes,,Changes,Změny,
+events_state_on,,On,Na,
+events_state_off,,Off,Vypnuto,
+events_state_unavailable,,Unavailable or unknown,Nedostupné nebo neznámé,
 event_category_door,,Doors,Dveře,
 event_category_window,,Windows,Windows,
 event_category_motion,,Motion,Pohyb,
@@ -3149,7 +3186,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,Přidání widgetu již nezamrzá aplikace v domácnostech s mnoha senzory.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","Stránka Zabezpečení zobrazuje dveře spotřebiče, detekci otevřených oken a dětské pojistky pod vlastními nadpisy, takže Dveře, okna a zámky uvádí pouze ty skutečné. Znovu naimportujte stránku Zabezpečení, abyste seřadili existující entity.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","Stránka Klima importuje pouze údaje z místnosti a venkovní hodnoty a vynechává teploty počítače, telefonu a spotřebiče.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,"Nastavení › Motiv má samostatnou barvu pro tlačítka, která jsou zapnutá. Pokud je barva motivu příliš silná, zvolte Měkká nebo libovolnou barvu.",
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Nastavení › Motiv má samostatnou barvu pro tlačítka, dlaždice a odznaky, které jsou zapnuté: barvu motivu nebo vlastní, s posuvníkem intenzity pro jemnější tón.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",Správci mohou jedním klepnutím přidat senzory ze stránky Zabezpečení na časovou osu událostí a poté seznam stále upravovat.,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,Přejetím navigační lišty přejděte na další nebo předchozí kartu.,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,"Když vymažete všechna oznámení, panel oznámení se již neposune nahoru.",
@@ -3157,6 +3194,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",Tlačítka oznámení na panelu jsou vystředěná a jejich použití také vymaže toto oznámení z panelu oznámení systému Android.,
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Události lze zobrazit jako první nebo seskupit podle typu, přičemž nejnovější typ je nahoře.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,Nejlepší spotřebitelé na stránce Energie vynechávají zařízení spotřebovávající méně než 5 W.,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Filtry událostí vám umožňují vybrat podle typu, který změní zobrazení na kartě Události, například otevření a zavření dveří, ale pouze detekovaný pohyb, a zda se má zobrazit nedostupné nebo neznámé.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,Detekce otevřeného okna z tado je nyní rozpoznána při importu stránky Zabezpečení.,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,"Posouvání mezi navigačními kartami pokračuje v práci, zatímco je na jedné z jejích podstránek zobrazení jako Energie nebo Zabezpečení.",
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,Nástroj pro výběr widgetů může zobrazit widgety podle kategorie nebo abecedně podle názvu v mřížce.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",Stránka Climate nikdy neimportuje počasí ze závodu Formule 1 a umístí senzory pojmenované venku nebo venku pod Outside namísto teploty.,
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,Kvalita ovzduší používá americký nebo čínský index kvality ovzduší v závislosti na zemi nastavené v Home Assistant.,don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","Nastavení zabezpečení, klimatu a energie mají sekci Viditelnost, která zobrazuje nebo skrývá celé skupiny, jako jsou okna, dětské pojistky nebo netěsnosti.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Každé připojení Home Assistant si zachovává svůj vlastní motiv, písma, ikony a rohy, takže váš domov a vaše práce mohou vypadat každý po svém.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Odebráním entity ze stránky Zabezpečení, Klima nebo Baterie ji skutečně odstraníte, takže ji později znovu přidáte.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS se nyní nazývá Home Assistant Marketplace a otevírá se na své nové adrese.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,
@@ -3215,7 +3262,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Logo Kup mi kávu,
 settings_extra_cloud_backup_created,,Cloud backup created.,Cloudová záloha byla vytvořena.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Zálohování do cloudu se nezdařilo: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",Komponenta HKI 7 Cloud nebyla ve vašem Home Assistant nalezena. Nainstalujte jej přes HACS a zkuste to znovu.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.",Komponenta HKI 7 Cloud nebyla ve vašem Home Assistant nalezena. Nainstalujte jej prostřednictvím Home Assistant Marketplace a zkuste to znovu.,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Kopírovat %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Moderní,
 settings_extra_corner_round,,Round,Kolo,
@@ -3276,8 +3323,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Nelze načíst zálohy Home Assistant: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Skrýt kartu,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Přejděte do Nastavení → Zařízení a služby → Přidat integraci, vyberte „HKI 7 Cloud“ a potvrďte.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Toto běží na malém bezplatném doplňku Home Assistant (komponenta HKI 7 Cloud), který je k dispozici v obchodě HACS. Nainstalujte jej jednou a aplikace se postará o vše ostatní.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",V Home Assistant otevřete HACS a vyhledejte „HKI 7 Cloud“.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Toto běží na malém bezplatném doplňku Home Assistant (komponenta HKI 7 Cloud), který je k dispozici na Home Assistant Marketplace. Nainstalujte jej jednou a aplikace se postará o vše ostatní.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",V Home Assistant otevřete Home Assistant Marketplace a vyhledejte „HKI 7 Cloud“.,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.",Nainstalujte jej a poté restartujte Home Assistant.,don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Znovu otevřete tuto obrazovku. Funkce se objeví automaticky.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s nainstalováno,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3291,7 +3338,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,"Podívejte se, která verze HKI běží na jednotlivých zařízeních rodiny",
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Vyžadování aktualizace rodiny na danou verzi HKI,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",Časová osa události a skrytí jejích částí před jednotlivými lidmi,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.","Vyžaduje HKI 7 Cloud v%1$s nebo novější. Aktualizujte komponentu v HACS — do té doby se to, co zde nastavíte, neprojeví.",app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.","Vyžaduje HKI 7 Cloud v%1$s nebo novější. Aktualizujte komponentu na Home Assistant Marketplace – do té doby se to, co zde nastavíte, neprojeví.","app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Po celou dobu povoleno,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Povoleno pouze při používání aplikace,
 settings_extra_location_not_allowed,,Not allowed,Není povoleno,
@@ -3459,9 +3506,9 @@ settings_extra_theme_auto,,Auto,Auto,
 settings_extra_theme_blue,,Blue,Modrý,
 settings_extra_theme_custom,,Custom,Zvyk,
 settings_active_buttons,,Active buttons,Aktivní tlačítka,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,"Barva tlačítek, která jsou zapnutá. Pokud je barva motivu příliš silná, vyberte Měkkou nebo jinou barvu.",
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Barva tlačítek, dlaždic a odznaků, které jsou na. Snižte intenzitu pro jemnější tón stejné barvy.",
+settings_active_buttons_intensity,,Intensity,Intenzita,
 settings_active_buttons_theme,,Theme colour,Barva motivu,
-settings_active_buttons_soft,,Soft,Měkký,
 settings_notification_retention,,Keep notifications for,Uchovávejte oznámení pro,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Starší oznámení se z panelu oznámení automaticky odstraní a pojme maximálně 200. Archivovaná oznámení se neodstraňují podle věku.,
 settings_notification_retention_hours,,%1$d hours,%1$d hodin,app fills in %1$d — keep them
@@ -3517,7 +3564,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant nastavení,don't transl
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Integrace, zařízení, oblasti a automatizace",
 ha_page_dev_tools,,Developer tools,Vývojářské nástroje,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Stavy, služby, šablony a události",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Komunitní integrace a frontendové doplňky,
 ha_page_no_server,,Connect to a Home Assistant server first.,Nejprve se připojte k serveru Home Assistant.,don't translate Home Assistant
 ha_page_reload,,Reload,Znovu načíst,
@@ -3561,6 +3608,7 @@ camera_stream_channel_name,,Tablet camera,Fotoaparát tabletu,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,"Zobrazeno, když HKI 7 sdílí kameru tohoto tabletu v místní síti",don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Stream z kamery,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,Kamera tohoto tabletu je dostupná pro Home Assistant v místní síti,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Motiv, písma, ikony a rohy se ukládají pro připojení Home Assistant, takže přepnutím na jiné připojení se změní i vzhled.",don't translate Home Assistant
 uif_a_state,,a state,stát,
 uif_a_time,,a time,čas,
 uif_actions,,Actions,Akce,
@@ -3990,7 +4038,7 @@ widgets_f1_no_standings,,No standings available yet,Zatím nejsou k dispozici ž
 widgets_f1_no_results,,No race results available yet,Výsledky závodu zatím nejsou k dispozici,
 widgets_f1_no_race_control,,No race control messages,Žádné zprávy o kontrole závodu,
 widgets_f1_not_found,,F1 Sensor not found,F1 Snímač nenalezen,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,Integrace senzoru F1 nebyla nalezena. Nainstalujte jej do Home Assistant (HACS: Nicxe/f1_sensor) a jeho senzory se automaticky zachytí.,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,Integrace senzoru F1 nebyla nalezena. Nainstalujte si jej do Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) a jeho senzory se automaticky vyzvednou.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,Nalezeno %1$d F1 senzorů.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Otevírací karta,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.",Karta bez obrázku na pozadí ukazuje nadcházející závod a za ním je obrys okruhu jako slabý vodoznak.,

@@ -589,7 +589,7 @@
         <item>Agregar un widget ya no congela la aplicación en hogares con muchos sensores.</item>
         <item>La página Seguridad muestra puertas de electrodomésticos, detección de ventanas abiertas y cerraduras para niños bajo sus propios títulos, por lo que Puertas, Ventanas y Cerraduras solo enumeran las reales. Vuelva a importar la página Seguridad para ordenar las entidades existentes.</item>
         <item>La página Clima solo importa lecturas de habitaciones y exteriores, y omite las temperaturas de computadoras, teléfonos y electrodomésticos.</item>
-        <item>Configuración › El tema tiene un color separado para los botones que están activados. Elija Suave o cualquier color si el color del tema es demasiado fuerte.</item>
+        <item>Configuración › El tema tiene un color separado para los botones, mosaicos e insignias que están activados: el color del tema o el suyo propio, con un control deslizante de intensidad para un tono más suave.</item>
         <item>Los administradores pueden agregar los sensores desde la página Seguridad a la línea de tiempo de Eventos con un solo toque y aún así editar la lista después.</item>
         <item>Desliza la barra de navegación para ir a la pestaña anterior o siguiente.</item>
         <item>El panel de notificaciones ya no sube cuando borras todas las notificaciones.</item>
@@ -597,6 +597,16 @@
         <item>Los botones de notificación en el panel están centrados y el uso de uno también borra esa notificación del tono de notificaciones de Android.</item>
         <item>Los eventos se pueden mostrar primero o agrupados por tipo, con el tipo más reciente en la parte superior.</item>
         <item>Los principales consumidores en la página de Energía omiten los dispositivos que utilizan menos de 5 W.</item>
+        <item>Los filtros de eventos le permiten elegir por tipo qué cambios muestra la pestaña Eventos, por ejemplo, aperturas y cierres de puertas pero solo se detecta movimiento, y si se muestra no disponible o desconocido.</item>
+        <item>La detección de ventanas abiertas de tado ahora se reconoce cuando se importa la página de Seguridad.</item>
+        <item>Deslizarse entre las pestañas de navegación sigue funcionando mientras una vista como Energía o Seguridad se encuentra en una de sus subpáginas.</item>
+        <item>El selector de widgets puede enumerar los widgets por categoría o alfabéticamente por nombre en una cuadrícula.</item>
+        <item>La página Clima nunca importa el clima de las carreras de Fórmula 1 y coloca sensores con el nombre exterior o outdoor en Exterior en lugar de Temperatura.</item>
+        <item>La calidad del aire utiliza el índice de calidad del aire de EE. UU. o China según el país establecido en Home Assistant.</item>
+        <item>Las configuraciones de Seguridad, Clima y Energía tienen una sección de Visibilidad para mostrar u ocultar grupos completos, como ventanas, seguros para niños o goteras.</item>
+        <item>Cada conexión Home Assistant mantiene su propio tema, fuentes, íconos y esquinas, para que su hogar y su trabajo puedan lucir cada uno a su manera.</item>
+        <item>Eliminar una entidad de la página Seguridad, Clima o Batería realmente la elimina, por lo que agregarla nuevamente más tarde la muestra nuevamente.</item>
+        <item>HACS ahora se llama Home Assistant Marketplace y se abre en su nueva dirección.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

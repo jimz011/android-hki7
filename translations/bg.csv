@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Обекти,
 core_icon_category_commerce,,Commerce,Търговия,
 core_icon_category_games,,Games,игри,
 core_icon_category_finance,,Finance,Финанси,
+page_settings_visibility,,Visibility,Видимост,
+page_settings_visibility_description,,Show or hide elements on this view,Показване или скриване на елементи в този изглед,
 background_notification_channel_general,,General,генерал,
 background_location_channel_name,,Location sharing,Споделяне на местоположение,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Поддържа местоположението на вашето устройство актуално в Home Assistant,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,По категория,
+widget_picker_by_name,,By name,По име,
 global_search_browse_entities,one,Browse %1$d entity on this device,Прегледайте %1$d обект на това устройство,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Прегледайте %1$d обекти на това устройство,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,Карта и данни,
 energy_extra_energy_stack,,Energy stack,Енергиен стек,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Карти, източници на данни и оформление",
 energy_extra_cards_and_data,,Cards and data,Карти и данни,
+energy_visibility_live_tiles,,Live readings,Текущи показания,
 events_tab,,Events,събития,
 events_empty,,No events yet,Все още няма събития,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,"Скорошната активност за обектите, които вашият семеен администратор е добавил към хронологията, се показва тук.",
@@ -1573,6 +1578,38 @@ events_filter_all,,All,Всички,
 events_sort,,Sort events,Сортиране на събития,
 events_sort_latest,,Latest first,Първо най-новите,
 events_sort_type,,By type,По вид,
+events_filters,,Event filters,Филтри за събития,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Изберете за тип кои промени да се появяват във времевата линия, например само когато се открие движение, а не когато то спре. Отнася се за това устройство.",
+events_filters_empty,,Types appear here once the timeline has events.,"Типовете се появяват тук, след като времевата линия има събития.",
+events_filters_show_all,,Show all,Покажи всички,
+events_state_opened,,Opened,Отворено,
+events_state_closed,,Closed,Затворено,
+events_state_motion,,Motion,Движение,
+events_state_no_motion,,No motion,Без движение,
+events_state_wet,,Wet,Мокър,
+events_state_dry,,Dry,Суха,
+events_state_alarm,,Alarm,Аларма,
+events_state_clear,,Clear,ясно,
+events_state_problem,,Problem,проблем,
+events_state_ok,,OK,добре,
+events_state_low,,Low battery,Ниска батерия,
+events_state_normal,,Battery OK,Батерията е ОК,
+events_state_online,,Online,Онлайн,
+events_state_offline,,Offline,Офлайн,
+events_state_unlocked,,Unlocked,Отключена,
+events_state_locked,,Locked,Заключено,
+events_state_arrived,,Arrived,пристигна,
+events_state_left,,Went away,Отиде си,
+events_state_armed,,Alarm on or triggered,Алармата е включена или задействана,
+events_state_disarmed,,Alarm off,Изключена аларма,
+events_state_playing,,Playing,Играя,
+events_state_not_playing,,Paused or stopped,На пауза или спряно,
+events_state_cleaning,,Cleaning,Почистване,
+events_state_not_cleaning,,Docked or paused,Закачен или на пауза,
+events_state_changes,,Changes,Промени,
+events_state_on,,On,включено,
+events_state_off,,Off,Изкл,
+events_state_unavailable,,Unavailable or unknown,Недостъпен или неизвестен,
 event_category_door,,Doors,Врати,
 event_category_window,,Windows,Windows,
 event_category_motion,,Motion,Движение,
@@ -3107,7 +3144,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,Добавянето на джаджа вече не замразява приложението в домове с много сензори.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","Страницата за сигурност показва вратите на уреда, разпознаването на отворени прозорци и детските ключалки под техните собствени заглавия, така че вратите, прозорците и ключалките изброяват само истинските. Повторно импортирайте страницата за сигурност, за да сортирате съществуващите обекти.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","Страницата за климата импортира само стайни и външни показания и пропуска температурите на компютъра, телефона и уреда.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,"Настройки › Темата има отделен цвят за бутоните, които са включени. Изберете Мек или произволен цвят, ако цветът на темата е твърде силен.",
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Настройки › Темата има отделен цвят за бутони, плочки и значки, които са включени: цвят на темата или ваш собствен, с плъзгач за интензитет за по-мек тон.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",Администраторите могат да добавят сензорите от страницата Сигурност към времевата линия на събитията с едно докосване и пак да редактират списъка след това.,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,"Плъзнете лентата за навигация, за да отидете на следващия или предишния раздел.",
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,"Панелът за известия вече не се движи нагоре, когато изчистите всички известия.",
@@ -3115,6 +3152,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",Бутоните за известия в панела са центрирани и използването на един също изчиства това известие от панела за известия на Android.,
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Събитията могат да бъдат показани първо най-новите или групирани по тип, като най-новият тип е в горната част.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,"Най-големите потребители на страницата Енергия не включват устройства, използващи по-малко от 5 W.",
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Филтрите за събития ви позволяват да избирате по тип, който променя показването на раздела Събития, например отваряне и затваряне на врати, но само засичано движение, и дали да се показва недостъпно или неизвестно.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,"Откриването на отворен прозорец от tado вече се разпознава, когато се импортира страницата за сигурност.",
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,"Плъзгането между разделите за навигация продължава да работи, докато изглед като Енергия или Сигурност е на една от неговите подстраници.",
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,Инструментът за избор на джаджи може да изброява джаджи по категория или по азбучен ред по име в мрежа.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",Страницата Climate никога не импортира времето за състезание във Формула 1 и поставя сензори с име outdoor или outdoor под Outside вместо Temperature.,
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,"Качеството на въздуха използва американския или китайския индекс за качество на въздуха в зависимост от страната, зададена в Home Assistant.",don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","Настройките за сигурност, климат и енергия имат секция за видимост, за да покажат или скрият цели групи, като прозорци, защити за деца или течове.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Всяка Home Assistant връзка запазва своя собствена тема, шрифтове, икони и ъгли, така че вашият дом и вашата работа могат да изглеждат всеки по свой начин.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Премахването на обект от страницата Сигурност, Климат или Батерия наистина го премахва, така че добавянето му отново по-късно го показва отново.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS вече се нарича Home Assistant Marketplace и се отваря на новия си адрес.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Лого на Купи ми кафе,
 settings_extra_cloud_backup_created,,Cloud backup created.,Облачно архивиране е създадено.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Неуспешно архивиране в облака: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.","Компонентът HKI 7 Cloud не е намерен на вашия Home Assistant. Инсталирайте го чрез HACS, след което опитайте отново.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.","Компонентът HKI 7 Cloud не е намерен на вашия Home Assistant. Инсталирайте го през Home Assistant Marketplace, след което опитайте отново.","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Копиране %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Модерен,
 settings_extra_corner_round,,Round,Кръгъл,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Неуспешно зареждане на Home Assistant резервни копия: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Скриване на раздела,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Отидете в Настройки → Устройства и услуги → Добавяне на интеграция, изберете „HKI 7 Cloud“ и потвърдете.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Това работи на малка, безплатна добавка Home Assistant (компонентът HKI 7 Cloud), налична в магазина на HACS. Инсталирайте го веднъж и приложението ще се справи с всичко останало.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”",В Home Assistant отворете HACS и потърсете „HKI 7 Cloud.“,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Това работи на малка, безплатна Home Assistant добавка (компонентът HKI 7 Cloud), достъпна в Home Assistant Marketplace. Инсталирайте го веднъж и приложението ще се справи с всичко останало.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”",В Home Assistant отворете Home Assistant Marketplace и потърсете „HKI 7 Cloud.“,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.","Инсталирайте го, след което рестартирайте Home Assistant.",don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Отворете отново този екран. Функциите ще се появят автоматично.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s инсталиран,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,Вижте коя версия на HKI работи всяко семейно устройство,
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Изискване семейството да се актуализира до дадена HKI версия,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",Графикът на събитието и скриването на части от него от отделни хора,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.","Нуждае се от HKI 7 Cloud v%1$s или по-нова. Актуализирайте компонента в HACS — дотогава това, което сте задали тук, няма да влезе в сила.",app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.","Нуждае се от HKI 7 Cloud v%1$s или по-нова. Актуализирайте компонента в Home Assistant Marketplace — дотогава това, което сте задали тук, няма да влезе в сила.","app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Позволено през цялото време,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Разрешено само докато използвате приложението,
 settings_extra_location_not_allowed,,Not allowed,Не е разрешено,
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,Авто,
 settings_extra_theme_blue,,Blue,Синьо,
 settings_extra_theme_custom,,Custom,По поръчка,
 settings_active_buttons,,Active buttons,Активни бутони,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,"Цвят на бутоните, които са включени. Изберете Мек или друг цвят, ако цветът на темата е твърде силен.",
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Цвят на бутоните, плочките и значките, които са включени. Намалете интензитета за по-мек тон на същия цвят.",
+settings_active_buttons_intensity,,Intensity,Интензивност,
 settings_active_buttons_theme,,Theme colour,Цвят на темата,
-settings_active_buttons_soft,,Soft,Мека,
 settings_notification_retention,,Keep notifications for,Съхранявайте известия за,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",По-старите известия се премахват автоматично от панела за известия и той съдържа най-много 200. Архивираните известия не се премахват по възраст.,
 settings_notification_retention_hours,,%1$d hours,%1$d часа,app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant настройки,don'
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Интеграции, устройства, области и автоматизация",
 ha_page_dev_tools,,Developer tools,Инструменти за разработчици,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Състояния, услуги, шаблони и събития",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Интеграции на общността и добавки за интерфейс,
 ha_page_no_server,,Connect to a Home Assistant server first.,Първо се свържете със сървър Home Assistant.,don't translate Home Assistant
 ha_page_reload,,Reload,Презареди,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,Камера за таблет,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,"Показва се, докато HKI 7 споделя камерата на този таблет в локалната мрежа",don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Поток от камера,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,Камерата на този таблет е достъпна за Home Assistant в локалната мрежа,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Темата, шрифтовете, иконите и ъглите се запазват за Home Assistant връзка, така че превключването към друга връзка превключва и външния вид.",don't translate Home Assistant
 uif_a_state,,a state,състояние,
 uif_a_time,,a time,време,
 uif_actions,,Actions,Действия,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,Все още няма на�
 widgets_f1_no_results,,No race results available yet,Все още няма налични резултати от състезанието,
 widgets_f1_no_race_control,,No race control messages,Няма съобщения за контрол на състезанието,
 widgets_f1_not_found,,F1 Sensor not found,Сензорът F1 не е намерен,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,Интегрирането на сензор F1 не беше намерено. Инсталирайте го в Home Assistant (HACS: Nicxe/f1_sensor) и неговите сензори се засичат автоматично.,don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,Интегрирането на сензор F1 не беше намерено. Инсталирайте го в Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) и неговите сензори се захващат автоматично.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,Намерени %1$d F1 сензори.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Отваряне на раздела,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Без фоново изображение картата показва предстоящото състезание, с очертанията на пистата като слаб воден знак зад него.",

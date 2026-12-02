@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Objektit,
 core_icon_category_commerce,,Commerce,Kauppa,
 core_icon_category_games,,Games,Pelit,
 core_icon_category_finance,,Finance,Rahoitus,
+page_settings_visibility,,Visibility,Näkyvyys,
+page_settings_visibility_description,,Show or hide elements on this view,Näytä tai piilota elementtejä tässä näkymässä,
 background_notification_channel_general,,General,Kenraali,
 background_location_channel_name,,Location sharing,Sijainnin jakaminen,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Pitää laitteesi sijainnin ajan tasalla Home Assistantissa,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,Luokan mukaan,
+widget_picker_by_name,,By name,Nimen mukaan,
 global_search_browse_entities,one,Browse %1$d entity on this device,Selaa %1$d entiteettiä tällä laitteella,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Selaa %1$d entiteettiä tällä laitteella,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,%1$d entiteetti,app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,Kortti ja tiedot,
 energy_extra_energy_stack,,Energy stack,Energiapino,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Kortit, tietolähteet ja asettelu",
 energy_extra_cards_and_data,,Cards and data,Kortit ja tiedot,
+energy_visibility_live_tiles,,Live readings,Reaaliaikaiset lukemat,
 events_tab,,Events,Tapahtumat,
 events_empty,,No events yet,Ei tapahtumia vielä,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,Perheen järjestelmänvalvojasi aikajanalle lisäämien entiteettien viimeaikainen toiminta näkyy tässä.,
@@ -1573,6 +1578,38 @@ events_filter_all,,All,Kaikki,
 events_sort,,Sort events,Lajittele tapahtumat,
 events_sort_latest,,Latest first,Viimeisin ensin,
 events_sort_type,,By type,Tyypin mukaan,
+events_filters,,Event filters,Tapahtumasuodattimet,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Valitse tyypin mukaan, mitkä muutokset näkyvät aikajanalla, esimerkiksi vain kun liike havaitaan, ei silloin, kun se pysähtyy. Koskee tätä laitetta.",
+events_filters_empty,,Types appear here once the timeline has events.,"Tyypit näkyvät täällä, kun aikajanalla on tapahtumia.",
+events_filters_show_all,,Show all,Näytä kaikki,
+events_state_opened,,Opened,Avattu,
+events_state_closed,,Closed,Suljettu,
+events_state_motion,,Motion,Liike,
+events_state_no_motion,,No motion,Ei liikettä,
+events_state_wet,,Wet,Märkä,
+events_state_dry,,Dry,Kuiva,
+events_state_alarm,,Alarm,Hälytys,
+events_state_clear,,Clear,Selkeä,
+events_state_problem,,Problem,Ongelma,
+events_state_ok,,OK,OK,
+events_state_low,,Low battery,Akku vähissä,
+events_state_normal,,Battery OK,Akku OK,
+events_state_online,,Online,verkossa,
+events_state_offline,,Offline,Offline-tilassa,
+events_state_unlocked,,Unlocked,Avattu,
+events_state_locked,,Locked,Lukittu,
+events_state_arrived,,Arrived,saapui,
+events_state_left,,Went away,Lähti pois,
+events_state_armed,,Alarm on or triggered,Hälytys päällä tai lauennut,
+events_state_disarmed,,Alarm off,Hälytys pois päältä,
+events_state_playing,,Playing,Pelaaminen,
+events_state_not_playing,,Paused or stopped,Keskeytetty tai pysäytetty,
+events_state_cleaning,,Cleaning,Puhdistus,
+events_state_not_cleaning,,Docked or paused,Telakoitu tai keskeytetty,
+events_state_changes,,Changes,Muutokset,
+events_state_on,,On,Päällä,
+events_state_off,,Off,Pois,
+events_state_unavailable,,Unavailable or unknown,Ei saatavilla tai tuntematon,
 event_category_door,,Doors,Ovet,
 event_category_window,,Windows,Windows,
 event_category_motion,,Motion,Liike,
@@ -3107,7 +3144,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,"Widgetin lisääminen ei enää jäähdytä sovellusta kodeissa, joissa on monia antureita.",
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","Turvallisuus-sivulla näkyy kodinkoneiden ovet, avoimien ikkunoiden tunnistus ja lapsilukot omien otsikoidensa alla, joten Ovet, Ikkunat ja Lukot listaavat vain oikeat. Tuo Suojaus-sivu uudelleen lajitellaksesi olemassa olevia kokonaisuuksia.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","Ilmasto-sivulla tuodaan vain huone- ja ulkolukemat ja jätetään pois tietokoneen, puhelimen ja laitteiden lämpötilat.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,"Asetukset › Teemalla on erillinen väri päällä oleville painikkeille. Valitse Pehmeä tai mikä tahansa väri, jos teemaväri on liian voimakas.",
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Asetukset › Teemalla on erillinen väri päällä oleville painikkeille, laatoille ja merkeille: teemaväri tai omasi, intensiteetin liukusäätimellä pehmeämpään sävyyn.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",Järjestelmänvalvojat voivat lisätä anturit Tietoturva-sivulta Tapahtumat-aikajanalle yhdellä napautuksella ja muokata luetteloa myöhemmin.,
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,Siirry seuraavaan tai edelliseen välilehteen pyyhkäisemällä navigointipalkkia.,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,"Ilmoituspaneeli ei enää liiku ylöspäin, kun tyhjennät kaikki ilmoitukset.",
@@ -3115,6 +3152,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.","Paneelin ilmoituspainikkeet ovat keskellä, ja niiden käyttäminen myös poistaa ilmoituksen Android-ilmoitusalueelta.",
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Tapahtumat voidaan näyttää viimeisimmät ensin tai ryhmitellä tyypin mukaan siten, että uusin tyyppi on yläreunassa.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,Energia-sivun suosituimmat kuluttajat jättävät pois alle 5 W:n laitteet.,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Tapahtumasuodattimilla voit valita tyypin mukaan, mitkä muutokset Tapahtumat-välilehdellä näkyvät, esimerkiksi ovien avaaminen ja sulkeminen, mutta vain liikettä havaitaan, sekä se, näytetäänkö ei saatavilla vai tuntematon.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,"Tadon avoimen ikkunan tunnistus tunnistetaan nyt, kun suojaussivu tuodaan.",
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,"Pyyhkäiseminen siirtymisvälilehtien välillä toimii edelleen, kun näkymä, kuten Energia tai Turvallisuus, on jollakin sen alisivuista.",
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,Widget-valitsin voi luetella widgetit luokittain tai aakkosjärjestyksessä nimen mukaan ruudukossa.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.","Ilmasto-sivulla ei koskaan tuoda Formula 1 -kisasäätä, ja ulkona tai ulkona nimetyt anturit asetetaan Ulko-kohtaan lämpötilan sijaan.",
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,Ilmanlaatu käyttää Yhdysvaltain tai Kiinan ilmanlaatuindeksiä Home Assistant:ssa määritetyn maan mukaan.,don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","Turvallisuus-, ilmasto- ja energia-asetuksissa on Näkyvyys-osio, jossa voit näyttää tai piilottaa kokonaisia ryhmiä, kuten ikkunoita, lapsilukkoja tai vuotoja.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Jokaisella Home Assistant-yhteydellä on oma teemansa, fontit, kuvakkeet ja kulmat, joten kotisi ja työsi voivat näyttää kukin omalta tyyliltään.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Kokonaisuuden poistaminen Turvallisuus, ilmasto tai akku -sivulta poistaa sen todella, joten sen lisääminen myöhemmin uudelleen näyttää sen uudelleen.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.","HACS on nyt nimeltään Home Assistant Marketplace, ja se avautuu uudessa osoitteessa.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entiteetti,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteetit,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Salli kojelaudan vaihtaminen,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Osta minulle kahvi -logo,
 settings_extra_cloud_backup_created,,Cloud backup created.,Pilvivarmuuskopio luotu.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,Pilvivarmuuskopiointi epäonnistui: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.",HKI 7 Cloud -komponenttia ei löytynyt Home Assistantista. Asenna se HACS:n kautta ja yritä sitten uudelleen.,"don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.",HKI 7 Cloud-komponenttia ei löytynyt laitteestasi Home Assistant. Asenna se Home Assistant Marketplacen kautta ja yritä sitten uudelleen.,"don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Kopioi %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Moderni,
 settings_extra_corner_round,,Round,Pyöristää,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Home Assistantin varmuuskopioita ei voitu ladata: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Piilota välilehti,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Siirry kohtaan Asetukset → Laitteet ja palvelut → Lisää integrointi, valitse ""HKI 7 Cloud"" ja vahvista.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Tämä toimii pienellä, ilmaisella Home Assistant-lisäosalla (komponentti HKI 7 Cloud), joka on saatavilla HACS-kaupasta. Asenna se kerran ja sovellus hoitaa kaiken muun.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”","Avaa HACS:ssa Home Assistant ja hae ""HKI 7 Cloud"".","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Tämä toimii pienellä, ilmaisella Home Assistant-lisäosalla (komponentti HKI 7 Cloud), joka on saatavilla Home Assistant Marketplacesta. Asenna se kerran ja sovellus hoitaa kaiken muun.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”","Avaa Home Assistant-kauppapaikka Home Assistant ja hae ""HKI 7 Cloud"".","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.",Asenna se ja käynnistä sitten uudelleen Home Assistant.,don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Avaa tämä näyttö uudelleen. Ominaisuudet tulevat näkyviin automaattisesti.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s asennettu,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,"Nähdään, mikä HKI-versio kussakin perheen laitteessa on käytössä",
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,Vaatii perheen päivittämään tiettyyn HKI-versioon,
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people",Tapahtuman aikajana ja sen osien piilottaminen yksittäisiltä ihmisiltä,
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.",Tarvitsee HKI 7 Cloudin v%1$s tai uudemman. Päivitä komponentti HACSissa – siihen asti asettamasi asetukset eivät tule voimaan.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.",Vaatii HKI 7 Cloud v%1$s tai uudemman. Päivitä komponentti Home Assistant Marketplacessa – siihen asti tässä asettamasi asetukset eivät tule voimaan.,"app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Sallittu koko ajan,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Sallittu vain sovellusta käytettäessä,
 settings_extra_location_not_allowed,,Not allowed,Ei sallittu,
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,Auto,
 settings_extra_theme_blue,,Blue,Sininen,
 settings_extra_theme_custom,,Custom,Mukautettu,
 settings_active_buttons,,Active buttons,Aktiiviset painikkeet,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,"Käytössä olevien painikkeiden väri. Valitse Pehmeä tai jokin muu väri, jos teemaväri on liian voimakas.",
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","Käytössä olevien painikkeiden, laattojen ja merkkien väri. Vähennä intensiteettiä saadaksesi pehmeämmän samanvärisen sävyn.",
+settings_active_buttons_intensity,,Intensity,Intensiteetti,
 settings_active_buttons_theme,,Theme colour,Teeman väri,
-settings_active_buttons_soft,,Soft,Pehmeä,
 settings_notification_retention,,Keep notifications for,Säilytä ilmoitukset,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","Vanhemmat ilmoitukset poistetaan automaattisesti ilmoituspaneelista, ja se sisältää enintään 200. Arkistoituja ilmoituksia ei poisteta iän mukaan.",
 settings_notification_retention_hours,,%1$d hours,%1$d tuntia,app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant asetukset,don't transla
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Integraatiot, laitteet, alueet ja automaatio",
 ha_page_dev_tools,,Developer tools,Kehittäjän työkalut,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Osavaltiot, palvelut, mallit ja tapahtumat",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Yhteisöintegraatiot ja käyttöliittymän lisäosat,
 ha_page_no_server,,Connect to a Home Assistant server first.,Yhdistä ensin Home Assistant-palvelimeen.,don't translate Home Assistant
 ha_page_reload,,Reload,Lataa uudelleen,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,Tabletin kamera,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,"Näytetään, kun HKI 7 jakaa tämän tabletin kameran paikallisessa verkossa",don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Kameran stream,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,Tämän tablet-laitteen kamera on Home Assistant:n käytettävissä paikallisverkossa,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","Teema, kirjasimet, kuvakkeet ja kulmat tallennetaan Home Assistant-yhteyttä kohden, joten vaihtaminen toiseen yhteyteen muuttaa myös ulkoasua.",don't translate Home Assistant
 uif_a_state,,a state,valtio,
 uif_a_time,,a time,aika,
 uif_actions,,Actions,Toiminnot,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,Tilannetta ei ole vielä saa
 widgets_f1_no_results,,No race results available yet,Kilpailun tuloksia ei ole vielä saatavilla,
 widgets_f1_no_race_control,,No race control messages,Ei kilpailun ohjausviestejä,
 widgets_f1_not_found,,F1 Sensor not found,F1-anturia ei löydy,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,"F1-anturin integraatiota ei löytynyt. Asenna se Home Assistantiin (HACS: Nicxe/f1_sensor), ja sen anturit poimitaan automaattisesti.",don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,F1-anturin integraatiota ei löytynyt. Asenna se paikkaan Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) ja sen anturit poimitaan automaattisesti.,don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,Löytyi %1$d F1-anturia.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Avautuva välilehti,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Ilman taustakuvaa kortti näyttää tulevan kilpailun, ja sen takana on ääriviivat himmeänä vesileimana.",

@@ -297,6 +297,8 @@ core_icon_category_objects,,Objects,Objektumok,
 core_icon_category_commerce,,Commerce,Kereskedelem,
 core_icon_category_games,,Games,Játékok,
 core_icon_category_finance,,Finance,Pénzügy,
+page_settings_visibility,,Visibility,Láthatóság,
+page_settings_visibility_description,,Show or hide elements on this view,Elemek megjelenítése vagy elrejtése ebben a nézetben,
 background_notification_channel_general,,General,Általános,
 background_location_channel_name,,Location sharing,Helymegosztás,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Naprakészen tartja az eszköz helyét itt: Home Assistant,don't translate Home Assistant
@@ -898,6 +900,8 @@ cr_whats_new_beta_2,3,Fixed Adaptive Lighting sliders overlapping other elements
 cr_whats_new_beta_2,4,Navigation bars now indicate when more items are available off-screen.,,needs translation
 cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,,needs translation
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,,needs translation
+widget_picker_by_category,,By category,Kategóriánként,
+widget_picker_by_name,,By name,Név szerint,
 global_search_browse_entities,one,Browse %1$d entity on this device,Böngésszen %1$d entitást ezen az eszközön,app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,Böngésszen %1$d entitást ezen az eszközön,app fills in %1$d — keep them
 global_search_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
@@ -1556,6 +1560,7 @@ energy_extra_card_and_data,,Card and data,Kártya és adatok,
 energy_extra_energy_stack,,Energy stack,Energia verem,
 energy_extra_energy_stack_subtitle,,"Cards, data sources, and layout","Kártyák, adatforrások és elrendezés",
 energy_extra_cards_and_data,,Cards and data,Kártyák és adatok,
+energy_visibility_live_tiles,,Live readings,Élő mérések,
 events_tab,,Events,Események,
 events_empty,,No events yet,Még nincsenek események,
 events_empty_hint,,Recent activity for the entities your family admin added to the timeline appears here.,Itt jelennek meg a családi rendszergazdája által az idővonalhoz hozzáadott entitások legutóbbi tevékenységei.,
@@ -1573,6 +1578,38 @@ events_filter_all,,All,Minden,
 events_sort,,Sort events,Események rendezése,
 events_sort_latest,,Latest first,Először a legújabb,
 events_sort_type,,By type,Típus szerint,
+events_filters,,Event filters,Eseményszűrők,
+events_filters_description,,"Choose per type which changes appear in the timeline, for example only when motion is detected and not when it stops. Applies to this device.","Válassza ki típusonként, hogy mely változások jelenjenek meg az idővonalon, például csak akkor, amikor a rendszer mozgást észlel, és nem akkor, amikor az megáll. Erre a készülékre vonatkozik.",
+events_filters_empty,,Types appear here once the timeline has events.,"A típusok itt jelennek meg, ha az idővonalon események vannak.",
+events_filters_show_all,,Show all,Összes megjelenítése,
+events_state_opened,,Opened,Megnyílt,
+events_state_closed,,Closed,Zárt,
+events_state_motion,,Motion,Mozgás,
+events_state_no_motion,,No motion,Nincs mozgás,
+events_state_wet,,Wet,Nedves,
+events_state_dry,,Dry,Száraz,
+events_state_alarm,,Alarm,Riasztás,
+events_state_clear,,Clear,Világos,
+events_state_problem,,Problem,Probléma,
+events_state_ok,,OK,RENDBEN,
+events_state_low,,Low battery,Alacsony akkumulátor,
+events_state_normal,,Battery OK,Akkumulátor rendben,
+events_state_online,,Online,Online,
+events_state_offline,,Offline,Offline,
+events_state_unlocked,,Unlocked,Feloldva,
+events_state_locked,,Locked,Bezárt,
+events_state_arrived,,Arrived,Megérkezett,
+events_state_left,,Went away,Elment,
+events_state_armed,,Alarm on or triggered,Riasztás bekapcsolva vagy aktiválva,
+events_state_disarmed,,Alarm off,Riasztás kikapcsolva,
+events_state_playing,,Playing,Játék,
+events_state_not_playing,,Paused or stopped,Szüneteltetve vagy leállítva,
+events_state_cleaning,,Cleaning,Tisztítás,
+events_state_not_cleaning,,Docked or paused,Dokkolt vagy szünetel,
+events_state_changes,,Changes,Változások,
+events_state_on,,On,On,
+events_state_off,,Off,Le,
+events_state_unavailable,,Unavailable or unknown,Nem elérhető vagy ismeretlen,
 event_category_door,,Doors,Ajtók,
 event_category_window,,Windows,Windows,
 event_category_motion,,Motion,Mozgás,
@@ -3107,7 +3144,7 @@ cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the s
 cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,A widget hozzáadása többé nem fagyasztja le az alkalmazást a sok érzékelővel rendelkező otthonokban.,
 cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.","A Biztonság oldalon a készülékajtók, a nyitott ablakok észlelése és a gyerekzárak a saját címük alatt láthatók, így az Ajtók, ablakok és zárak csak a valódiakat listázzák. A meglévő entitások rendezéséhez importálja újra a Biztonság oldalt.",
 cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.","A Klíma oldal csak a helyiségek és a kültéri értékeket importálja, és kihagyja a számítógép, telefon és készülék hőmérsékletét.",
-cr_whats_new_1_3_3,10,Settings › Theme has a separate colour for buttons that are on. Choose Soft or any colour if the theme colour is too strong.,"Beállítások › A témának külön színe van a bekapcsolt gomboknak. Válassza a Lágy vagy bármilyen színt, ha a téma színe túl erős.",
+cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.","Beállítások › A témának külön színe van a bekapcsolt gomboknak, csempéknek és jelvényeknek: a téma színe vagy a saját színe, egy intenzitáscsúszkával a lágyabb tónus érdekében.",
 cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.","Az adminisztrátorok egyetlen érintéssel hozzáadhatják az érzékelőket a Biztonság oldalról az Események idővonalához, és ezután is szerkeszthetik a listát.",
 cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,Csúsztassa el a navigációs sávot a következő vagy előző lapra lépéshez.,
 cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,"Az értesítési panel többé nem mozdul felfelé, ha töröl minden értesítést.",
@@ -3115,6 +3152,16 @@ cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notif
 cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.","Az értesítési gombok a panelen középen helyezkednek el, és ezek használata az Android értesítési felületéről is törli az értesítést.",
 cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.","Az események a legfrissebb elsőként jeleníthetők meg, vagy típus szerint csoportosítva, a legfrissebb típussal felül.",
 cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,Az Energia oldalon a legnépszerűbb fogyasztók figyelmen kívül hagyják az 5 W-nál kisebb teljesítményű eszközöket.,
+cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.","Az eseményszűrők lehetővé teszik, hogy típusonként válassza ki, hogy az Események lapon mely változások jelenjenek meg, például ajtónyitások és -zárások, de csak mozgást észlel, és hogy a nem elérhető vagy az ismeretlen állapotot jelenítse-e meg.",
+cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,A Tado megnyitott ablak-észlelése a Biztonság oldal importálásakor felismerhető.,
+cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,"A navigációs lapok közötti húzás továbbra is működik, miközben az egyik aloldalon egy nézet, például az Energia vagy a Biztonság van.",
+cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,A widgetválasztó kategória vagy ábécé sorrendben név szerint listázhatja a widgeteket egy rácsban.,
+cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.","A Klíma oldal soha nem importálja a Forma-1-es versenyidőjárást, és a külső vagy kültéri elnevezésű érzékelőket a Külső alatt helyezi el a hőmérséklet helyett.",
+cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,A levegőminőség a Home Assistant-ban beállított országtól függően az Egyesült Államok vagy Kína levegőminőségi indexét használja.,don't translate Home Assistant
+cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.","A Biztonsági, Klíma- és Energiabeállításoknál van egy Láthatóság szakasz, ahol teljes csoportokat, például ablakokat, gyermekzárakat vagy szivárgásokat jeleníthet meg vagy rejthet el.",
+cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.","Minden Home Assistant kapcsolat megtartja a saját témáját, betűtípusait, ikonjait és sarkait, így otthona és munkahelye is a maga módján nézhet ki.",don't translate Home Assistant
+cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.","Ha eltávolít egy entitást a Biztonság, klíma vagy akkumulátor oldalról, akkor valóban eltávolítja azt, így a későbbi újbóli hozzáadásával újra megjelenik.",
+cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.","A HACS neve mostantól Home Assistant Marketplace, és az új címén nyílik meg.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,
@@ -3171,7 +3218,7 @@ settings_extra_battery_optimized_warning,,Optimized — may interrupt background
 settings_extra_buy_me_a_coffee_logo,,Buy Me a Coffee logo,Buy Me a Coffee logó,
 settings_extra_cloud_backup_created,,Cloud backup created.,Felhőbeli biztonsági mentés létrehozva.,
 settings_extra_cloud_backup_failed,,Cloud backup failed: %1$s,A felhőalapú biztonsági mentés nem sikerült: %1$s,app fills in %1$s — keep them
-settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through HACS, then try again.","A HKI 7 Cloud összetevő nem található a Home Assistant eszközön. Telepítse a HACS-en keresztül, majd próbálja újra.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_cloud_component_missing,,"The HKI 7 Cloud component was not found on your Home Assistant. Install it through the Home Assistant Marketplace, then try again.","A HKI 7 Cloud összetevő nem található a Home Assistant eszközön. Telepítse a Home Assistant piactéren keresztül, majd próbálja újra.","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_copy_dashboard,,Copy %1$s,Másolás %1$s,app fills in %1$s — keep them
 settings_extra_corner_modern,,Modern,Modern,
 settings_extra_corner_round,,Round,Kerek,
@@ -3232,8 +3279,8 @@ settings_extra_ha_backup_failed,,Home Assistant backup failed. Is the HKI 7 Clou
 settings_extra_ha_backups_load_failed,,Could not load Home Assistant backups: %1$s,Nem sikerült betölteni a Home Assistant biztonsági másolatot: %1$s,app fills in %1$s — keep them; don't translate Home Assistant
 settings_extra_hide_tab,,Hide tab,Lap elrejtése,
 settings_extra_hki_cloud_step_add_integration,,"Go to Settings → Devices & Services → Add Integration, choose “HKI 7 Cloud,” and confirm.","Válassza a Beállítások → Eszközök és szolgáltatások → Integráció hozzáadása menüpontot, válassza a „HKI 7 Cloud” lehetőséget, és erősítse meg.",don't translate HKI 7 Cloud
-settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the HACS store. Install it once and the app handles everything else.","Ez egy kicsi, ingyenes Home Assistant kiegészítőn (a HKI 7 Cloud komponensen) fut, amely a HACS áruházban érhető el. Telepítse egyszer, és az alkalmazás kezel minden mást.","don't translate HKI 7 Cloud, Home Assistant"
-settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open HACS and search for “HKI 7 Cloud.”","A Home Assistant-ban nyissa meg a HACS-t, és keressen rá a „HKI 7 Cloud” kifejezésre.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_intro,,"This runs on a small, free Home Assistant add-on (the HKI 7 Cloud component), available in the Home Assistant Marketplace. Install it once and the app handles everything else.","Ez egy kicsi, ingyenes Home Assistant bővítményen (a HKI 7 Cloud komponensen) fut, amely a Home Assistant Piactéren érhető el. Telepítse egyszer, és az alkalmazás kezel minden mást.","don't translate HKI 7 Cloud, Home Assistant"
+settings_extra_hki_cloud_step_search_hacs,,"In Home Assistant, open the Home Assistant Marketplace and search for “HKI 7 Cloud.”","A Home Assistant-ban nyissa meg a Home Assistant piacteret, és keressen rá a „HKI 7 Cloud” kifejezésre.","don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_hki_cloud_step_install_and_restart,,"Install it, then restart Home Assistant.","Telepítse, majd indítsa újra a Home Assistant.",don't translate Home Assistant
 settings_extra_hki_cloud_step_reopen,,Reopen this screen. The features will appear automatically.,Nyissa meg újra ezt a képernyőt. A funkciók automatikusan megjelennek.,
 settings_extra_hki_cloud_version,,HKI 7 Cloud v%1$s installed,HKI 7 Cloud v%1$s telepítve,app fills in %1$s — keep them; don't translate HKI 7 Cloud
@@ -3247,7 +3294,7 @@ settings_extra_hki_cloud_feature_room_follow_launch_only,,"Room following: only 
 settings_extra_hki_cloud_feature_devices,,Seeing which HKI version each family device runs,"Megnézheti, hogy melyik HKI-verzió fut az egyes családi eszközökön",
 settings_extra_hki_cloud_feature_required_version,,Requiring the family to update to a given HKI version,"Megköveteli, hogy a család frissítsen egy adott HKI-verzióra",
 settings_extra_hki_cloud_feature_events,,"The event timeline, and hiding parts of it from individual people","Az esemény idővonala, és annak egyes részei elrejtése az egyes emberek elől",
-settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in HACS — until then, what you set here won't take effect.",HKI 7 Cloud v%1$s vagy újabb verzió szükséges. Frissítse az összetevőt a HACS-ban – addig az itt beállítottak nem lépnek érvénybe.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
+settings_extra_hki_cloud_tab_requires,,"Needs HKI 7 Cloud v%1$s or newer. Update the component in the Home Assistant Marketplace — until then, what you set here won't take effect.",HKI 7 Cloud v%1$s vagy újabb verzió szükséges. Frissítse az összetevőt a Home Assistant piactéren – addig az itt beállítottak nem lépnek életbe.,"app fills in %1$s — keep them; don't translate HKI 7 Cloud, Home Assistant"
 settings_extra_location_allowed_always,,Allowed all the time,Mindig engedélyezett,
 settings_extra_location_allowed_foreground,,Allowed only while using the app,Csak az alkalmazás használata közben engedélyezett,
 settings_extra_location_not_allowed,,Not allowed,Nem engedélyezett,
@@ -3415,9 +3462,9 @@ settings_extra_theme_auto,,Auto,Auto,
 settings_extra_theme_blue,,Blue,Kék,
 settings_extra_theme_custom,,Custom,Szokás,
 settings_active_buttons,,Active buttons,Aktív gombok,
-settings_active_buttons_subtitle,,Colour of buttons that are on. Pick Soft or another colour if the theme colour is too strong.,"A bekapcsolt gombok színe. Ha a témaszín túl erős, válassza a Lágy vagy más színt.",
+settings_active_buttons_subtitle,,"Colour of buttons, tiles and badges that are on. Lower the intensity for a softer tone of the same colour.","A bekapcsolt gombok, csempék és jelvények színe. Csökkentse az intenzitást az azonos színű lágyabb tónusért.",
+settings_active_buttons_intensity,,Intensity,Intenzitás,
 settings_active_buttons_theme,,Theme colour,Téma színe,
-settings_active_buttons_soft,,Soft,Puha,
 settings_notification_retention,,Keep notifications for,Tartsa meg az értesítéseket,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","A régebbi értesítések automatikusan eltávolításra kerülnek az értesítési panelről, és legfeljebb 200 fér el benne. Az archivált értesítéseket a rendszer nem távolítja el életkor szerint.",
 settings_notification_retention_hours,,%1$d hours,%1$d óra,app fills in %1$d — keep them
@@ -3465,7 +3512,7 @@ ha_page_settings,,Home Assistant settings,Home Assistant beállításokat,don't 
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations","Integrációk, eszközök, területek és automatizálások",
 ha_page_dev_tools,,Developer tools,Fejlesztői eszközök,
 ha_page_dev_tools_subtitle,,"States, services, templates and events","Állapotok, szolgáltatások, sablonok és események",
-ha_page_hacs,,HACS,HACS,
+ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,Közösségi integrációk és frontend-bővítmények,
 ha_page_no_server,,Connect to a Home Assistant server first.,Először csatlakozzon egy Home Assistant szerverhez.,don't translate Home Assistant
 ha_page_reload,,Reload,Újratöltés,
@@ -3509,6 +3556,7 @@ camera_stream_channel_name,,Tablet camera,Tablet kamera,
 camera_stream_channel_description,,Shown while HKI 7 is sharing this tablet's camera on the local network,"Akkor látható, amikor HKI 7 megosztja a táblagép kameráját a helyi hálózaton",don't translate HKI 7
 camera_stream_notification_title,,Camera stream,Kamera adatfolyam,
 camera_stream_notification_text,,This tablet's camera is available to Home Assistant on the local network,A táblagép kamerája Home Assistant számára elérhető a helyi hálózaton,don't translate Home Assistant
+settings_appearance_per_connection,,"Theme, fonts, icons and corners are saved per Home Assistant connection, so switching to another connection switches the look too.","A témát, a betűtípusokat, az ikonokat és a sarkokat a rendszer Home Assistant kapcsolatonként menti, így egy másik kapcsolatra váltva a megjelenés is megváltozik.",don't translate Home Assistant
 uif_a_state,,a state,egy állam,
 uif_a_time,,a time,egy idő,
 uif_actions,,Actions,Akciók,
@@ -3904,7 +3952,7 @@ widgets_f1_no_standings,,No standings available yet,Még nem áll rendelkezésre
 widgets_f1_no_results,,No race results available yet,Még nincsenek versenyeredmények,
 widgets_f1_no_race_control,,No race control messages,Nincsenek versenyvezérlő üzenetek,
 widgets_f1_not_found,,F1 Sensor not found,F1 érzékelő nem található,
-widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (HACS: Nicxe/f1_sensor) and its sensors are picked up automatically.,"Az F1 érzékelő integrációja nem található. Telepítse a Home Assistant-ba (HACS: Nicxe/f1_sensor), és az érzékelőit a rendszer automatikusan felveszi.",don't translate Home Assistant
+widgets_f1_not_found_long,,The F1 Sensor integration was not found. Install it in Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) and its sensors are picked up automatically.,"Az F1 érzékelő integrációja nem található. Telepítse a Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) webhelyre, és az érzékelőit automatikusan felveszi a rendszer.",don't translate Home Assistant
 widgets_f1_found,,Found %1$d F1 sensors.,%1$d F1 érzékelőt találtunk.,app fills in %1$d — keep them
 widgets_f1_default_tab,,Opening tab,Nyitó fül,
 widgets_f1_background_help,,"With no background image the card shows the upcoming race, with the circuit outline as a faint watermark behind it.","Háttérkép nélkül a kártya a közelgő versenyt mutatja, mögötte a körvonalat halvány vízjelként.",

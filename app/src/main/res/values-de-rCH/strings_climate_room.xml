@@ -589,7 +589,7 @@
         <item>Das Hinzufügen eines Widgets lässt die App bei Installationen mit vielen Sensoren nicht mehr einfrieren.</item>
         <item>Die Seite „Sicherheit“ zeigt Gerätetüren, die Erkennung geöffneter Fenster und Kindersicherungen unter eigenen Überschriften, sodass Türen, Fenster und Schlösser nur noch die echten auflisten. Importieren Sie die Seite „Sicherheit“ erneut, um vorhandene Entitäten einzusortieren.</item>
         <item>Die Seite „Klima“ importiert nur Messwerte aus Räumen und von draussen, ohne Temperaturen von Computern, Telefonen und Geräten.</item>
-        <item>Einstellungen › Design hat eine eigene Farbe für eingeschaltete Schaltflächen. Wählen Sie „Weich“ oder eine beliebige Farbe, wenn die Designfarbe zu kräftig ist.</item>
+        <item>Einstellungen › Design hat eine eigene Farbe für eingeschaltete Schaltflächen, Kacheln und Badges: die Designfarbe oder eine eigene, mit einem Intensitätsregler für einen sanfteren Ton.</item>
         <item>Administratoren können die Sensoren von der Seite „Sicherheit“ mit einem Fingertipp zur Ereigniszeitleiste hinzufügen und die Liste anschliessend noch bearbeiten.</item>
         <item>Wischen Sie über die Navigationsleiste, um zur nächsten oder vorherigen Registerkarte zu gelangen.</item>
         <item>Das Benachrichtigungsfeld bewegt sich nicht mehr nach oben, wenn Sie alle Benachrichtigungen löschen.</item>
@@ -597,6 +597,16 @@
         <item>Die Benachrichtigungsschaltflächen im Bedienfeld sind zentriert, und wenn Sie eine solche Schaltfläche verwenden, wird diese Benachrichtigung auch aus der Android-Benachrichtigungsleiste gelöscht.</item>
         <item>Ereignisse lassen sich nach Neuestem zuerst oder nach Typ gruppiert anzeigen, mit dem aktuellsten Typ oben.</item>
         <item>„Top-Verbraucher“ auf der Seite „Energie“ blendet Geräte unter 5 W aus.</item>
+        <item>Mit Ereignisfiltern können Sie pro Typ auswählen, welche Änderungen auf der Registerkarte „Ereignisse“ angezeigt werden, z. B. das Öffnen und Schliessen von Türen, aber nur erkannte Bewegungen, und ob „nicht verfügbar“ oder „unbekannt“ angezeigt werden soll.</item>
+        <item>Die Fenster-offen-Erkennung von tado wird jetzt beim Import der Sicherheitsseite erkannt.</item>
+        <item>Das Wischen zwischen den Navigationsregisterkarten funktioniert weiterhin, während sich eine Ansicht wie „Energie“ oder „Sicherheit“ auf einer der Unterseiten befindet.</item>
+        <item>Die Widget-Auswahl kann Widgets nach Kategorie oder alphabetisch nach Namen in einem Raster auflisten.</item>
+        <item>Auf der Seite „Klima“ wird nie das Formel-1-Rennwetter importiert und Sensoren mit der Bezeichnung „aussen“ oder „im Freien“ werden unter „Aussen“ statt unter „Temperatur“ platziert.</item>
+        <item>Für die Luftqualität wird je nach dem in Home Assistant festgelegten Land der US-amerikanische oder chinesische Luftqualitätsindex verwendet.</item>
+        <item>Die Einstellungen für Sicherheit, Klima und Energie haben einen Bereich „Sichtbarkeit“, um ganze Gruppen wie Fenster, Kindersicherungen oder Lecks ein- oder auszublenden.</item>
+        <item>Jede Home Assistant-Verbindung behält ihr eigenes Design, ihre Schriftarten, Symbole und Ecken, sodass Zuhause und Arbeit jeweils anders aussehen können.</item>
+        <item>Wenn Sie eine Entität von der Seite „Sicherheit“, „Klima“ oder „Batterie“ entfernen, wird sie tatsächlich entfernt. Wenn Sie sie also später erneut hinzufügen, wird sie wieder angezeigt.</item>
+        <item>HACS heisst jetzt Home Assistant Marketplace und öffnet unter seiner neuen Adresse.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

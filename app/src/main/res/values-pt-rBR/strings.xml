@@ -2548,7 +2548,6 @@
     <string name="settings_extra_buy_me_a_coffee_logo">Logo do Buy Me a Coffee</string>
     <string name="settings_extra_cloud_backup_created">Backup na nuvem criado.</string>
     <string name="settings_extra_cloud_backup_failed">Falha no backup na nuvem: %1$s</string>
-    <string name="settings_extra_cloud_component_missing">O componente HKI 7 Cloud não foi encontrado no seu Home Assistant. Instale-o pelo HACS e tente novamente.</string>
     <string name="settings_extra_copy_dashboard">Copiar %1$s</string>
     <string name="settings_extra_corner_modern">Moderno</string>
     <string name="settings_extra_corner_round">Arredondado</string>
@@ -3574,7 +3573,6 @@
     <string name="widgets_f1_no_results">Nenhum resultado de corrida disponível ainda</string>
     <string name="widgets_f1_no_race_control">Nenhuma mensagem de controle de corrida</string>
     <string name="widgets_f1_not_found">Sensor F1 não encontrado</string>
-    <string name="widgets_f1_not_found_long">A integração do Sensor F1 não foi encontrada. Instale-o no Home Assistant (HACS: Nicxe/f1_sensor) e seus sensores serão captados automaticamente.</string>
     <string name="widgets_f1_found">Sensores %1$d F1 encontrados.</string>
     <string name="widgets_f1_default_tab">Guia de abertura</string>
     <string name="widgets_f1_background_help">Sem imagem de fundo, o cartão mostra a próxima corrida, com o contorno do circuito como uma marca d’água tênue atrás dele.</string>
@@ -3704,7 +3702,6 @@
     <string name="family_versions_forget">Esqueça este dispositivo</string>
     <string name="family_versions_forget_hint">Esquecer um dispositivo apenas o apaga desta lista. Um que ainda esteja em uso reaparecerá na próxima vez que seu aplicativo for aberto.</string>
     <string name="settings_extra_hki_cloud_feature_devices">Ver qual versão HKI cada dispositivo da família executa</string>
-    <string name="settings_extra_hki_cloud_tab_requires">Precisa do HKI 7 Cloud v%1$s ou mais recente. Atualize o componente no HACS — até então, o que você definir aqui não terá efeito.</string>
     <string name="settings_extra_family_device_forget_failed">Não poderia esquecer “%1$s.”</string>
     <string name="family_versions_nudge">Peça para atualizar para %1$s</string>
     <string name="family_versions_nudge_clear">Cancelar solicitação de atualização</string>
@@ -3923,7 +3920,6 @@
     <string name="ha_page_category_subtitle">Abra as próprias páginas do seu servidor sem sair de HKI 7</string>
     <string name="ha_page_dev_tools">Ferramentas de desenvolvedor</string>
     <string name="ha_page_dev_tools_subtitle">Estados, serviços, modelos e eventos</string>
-    <string name="ha_page_hacs">HACS</string>
     <string name="ha_page_hacs_subtitle">Integrações de comunidade e complementos de front-end</string>
     <string name="ha_page_no_server">Conecte-se primeiro a um servidor Home Assistant.</string>
     <string name="ha_page_settings">Home Assistant configurações</string>
@@ -3975,7 +3971,7 @@
         <item>Adicionar um widget não congela mais o aplicativo em residências com muitos sensores.</item>
         <item>A página Segurança mostra portas de eletrodomésticos, detecção de janelas abertas e travas para crianças sob seus próprios títulos, portanto, Portas, Janelas e Fechaduras listam apenas as reais. Importe novamente a página Segurança para classificar as entidades existentes.</item>
         <item>A página Clima importa apenas leituras internas e externas e deixa de fora as temperaturas do computador, telefone e eletrodomésticos.</item>
-        <item>Configurações › O tema tem uma cor separada para os botões ativados. Escolha Suave ou qualquer cor se a cor do tema for muito forte.</item>
+        <item>Configurações › O tema tem uma cor separada para botões, blocos e emblemas ativados: a cor do tema ou a sua própria, com um controle deslizante de intensidade para um tom mais suave.</item>
         <item>Os administradores podem adicionar os sensores da página Segurança à linha do tempo de Eventos com um toque e ainda editar a lista posteriormente.</item>
         <item>Deslize a barra de navegação para ir para a guia seguinte ou anterior.</item>
         <item>O painel de notificações não sobe mais quando você limpa todas as notificações.</item>
@@ -3983,6 +3979,16 @@
         <item>Os botões de notificação no painel são centralizados e o uso de um deles também limpa a notificação da aba de notificações do Android.</item>
         <item>Os eventos podem ser mostrados primeiro ou agrupados por tipo, com o tipo mais recente no topo.</item>
         <item>Os principais consumidores na página Energia deixam de fora dispositivos que usam menos de 5 W.</item>
+        <item>Os filtros de eventos permitem escolher por tipo quais alterações a guia Eventos mostra, por exemplo, aberturas e fechamentos de portas, mas apenas movimento sendo detectado, e se deseja mostrar indisponível ou desconhecido.</item>
+        <item>A detecção de janela aberta do tado agora é reconhecida quando a página Segurança é importada.</item>
+        <item>Deslizar entre as guias de navegação continua funcionando enquanto uma visualização como Energia ou Segurança está em uma de suas subpáginas.</item>
+        <item>O seletor de widgets pode listar widgets por categoria ou em ordem alfabética por nome em uma grade.</item>
+        <item>A página Clima nunca importa o clima da corrida de Fórmula 1 e coloca sensores denominados externos ou externos em Externo em vez de Temperatura.</item>
+        <item>A qualidade do ar utiliza o índice de qualidade do ar dos EUA ou da China, dependendo do país definido em Home Assistant.</item>
+        <item>As configurações de Segurança, Clima e Energia possuem uma seção Visibilidade para mostrar ou ocultar grupos inteiros, como janelas, travas para crianças ou vazamentos.</item>
+        <item>Cada conexão Home Assistant mantém seu próprio tema, fontes, ícones e cantos, para que sua casa e seu trabalho possam ter sua própria aparência.</item>
+        <item>Remover uma entidade da página Segurança, Clima ou Bateria realmente a remove, portanto, adicioná-la novamente mais tarde mostra-a novamente.</item>
+        <item>O HACS agora se chama Home Assistant Marketplace e abre em seu novo endereço.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">
@@ -4188,9 +4194,7 @@
     <string name="tidyshop_steps_title">Como conectar</string>
     <string name="car_no_quick_actions">Nenhuma ação rápida ainda</string>
     <string name="car_not_connected">Não conectado a Home Assistant</string>
-    <string name="settings_extra_hki_cloud_intro">Ele é executado em um pequeno complemento Home Assistant gratuito (o componente HKI 7 Cloud), disponível no armazenamento HACS. Instale-o uma vez e o aplicativo cuidará de todo o resto.</string>
     <string name="settings_extra_hki_cloud_step_install_and_restart">Instale-o e reinicie Home Assistant.</string>
-    <string name="settings_extra_hki_cloud_step_search_hacs">Em Home Assistant, abra o HACS e pesquise “HKI 7 Cloud.”</string>
     <string name="cr_button_power_usage">Consumo de energia</string>
     <string name="cr_button_power_usage_none">Nenhum. Escolha um sensor de potência para mostrar o consumo neste botão</string>
     <string name="cr_climate_step_auto">Termostato</string>
@@ -4316,8 +4320,6 @@
     <string name="security_group_window_detection">Detecção de janela aberta</string>
     <string name="security_group_window_detection_subtitle">Termostatos que detectam uma janela aberta</string>
     <string name="settings_active_buttons">Botões ativos</string>
-    <string name="settings_active_buttons_soft">Macio</string>
-    <string name="settings_active_buttons_subtitle">Cor dos botões que estão ativados. Escolha Suave ou outra cor se a cor do tema for muito forte.</string>
     <string name="settings_active_buttons_theme">Cor do tema</string>
     <string name="settings_events_add_security">Adicione sensores da página Segurança</string>
     <string name="settings_events_add_security_description">Adiciona portas, janelas, movimento e outros sensores mostrados na página Segurança, sem câmeras. Você ainda pode editar a lista posteriormente.</string>
@@ -4330,4 +4332,50 @@
     <string name="settings_notification_retention_forever">Até eu excluí-los</string>
     <string name="settings_notification_retention_hours">%1$d horas</string>
     <string name="settings_notification_retention_subtitle">As notificações mais antigas são removidas automaticamente do painel de notificações e ele contém no máximo 200. As notificações arquivadas não são removidas por idade.</string>
+    <string name="events_filters">Filtros de eventos</string>
+    <string name="events_filters_description">Escolha por tipo quais alterações aparecem na linha do tempo, por exemplo, apenas quando o movimento é detectado e não quando ele para. Aplica-se a este dispositivo.</string>
+    <string name="events_filters_empty">Os tipos aparecem aqui quando a linha do tempo contém eventos.</string>
+    <string name="events_filters_show_all">Mostrar tudo</string>
+    <string name="events_state_alarm">Alarme</string>
+    <string name="events_state_changes">Mudanças</string>
+    <string name="events_state_cleaning">Limpeza</string>
+    <string name="events_state_clear">Limpar</string>
+    <string name="events_state_closed">Fechado</string>
+    <string name="events_state_dry">Seco</string>
+    <string name="events_state_locked">Bloqueado</string>
+    <string name="events_state_low">Bateria fraca</string>
+    <string name="events_state_motion">Movimento</string>
+    <string name="events_state_no_motion">Sem movimento</string>
+    <string name="events_state_normal">Bateria OK</string>
+    <string name="events_state_not_cleaning">Ancorado ou pausado</string>
+    <string name="events_state_not_playing">Pausado ou parado</string>
+    <string name="events_state_off">Desligado</string>
+    <string name="events_state_offline">Off-line</string>
+    <string name="events_state_ok">OK</string>
+    <string name="events_state_on">Sobre</string>
+    <string name="events_state_online">On-line</string>
+    <string name="events_state_opened">Aberto</string>
+    <string name="events_state_playing">Jogando</string>
+    <string name="events_state_problem">Problema</string>
+    <string name="events_state_unavailable">Indisponível ou desconhecido</string>
+    <string name="events_state_unlocked">Desbloqueado</string>
+    <string name="events_state_wet">Molhado</string>
+    <string name="events_state_disarmed">Alarme desligado</string>
+    <string name="events_state_armed">Alarme ligado ou acionado</string>
+    <string name="events_state_arrived">Chegado</string>
+    <string name="events_state_left">Foi embora</string>
+    <string name="page_settings_visibility">Visibilidade</string>
+    <string name="page_settings_visibility_description">Mostrar ou ocultar elementos nesta visualização</string>
+    <string name="settings_active_buttons_intensity">Intensidade</string>
+    <string name="settings_active_buttons_subtitle">Cor dos botões, blocos e emblemas que estão ativados. Diminua a intensidade para obter um tom mais suave da mesma cor.</string>
+    <string name="widget_picker_by_category">Por categoria</string>
+    <string name="widget_picker_by_name">Por nome</string>
+    <string name="energy_visibility_live_tiles">Leituras em tempo real</string>
+    <string name="ha_page_hacs">Home Assistant Marketplace</string>
+    <string name="settings_extra_cloud_component_missing">O componente HKI 7 Cloud não foi encontrado em seu Home Assistant. Instale-o através do Marketplace Home Assistant e tente novamente.</string>
+    <string name="settings_extra_hki_cloud_intro">Ele é executado em um pequeno complemento Home Assistant gratuito (o componente HKI 7 Cloud), disponível no Marketplace Home Assistant. Instale-o uma vez e o aplicativo cuidará de todo o resto.</string>
+    <string name="settings_extra_hki_cloud_step_search_hacs">Em Home Assistant, abra o Marketplace Home Assistant e pesquise “HKI 7 Cloud”.</string>
+    <string name="settings_extra_hki_cloud_tab_requires">Precisa de HKI 7 Cloud v%1$s ou mais recente. Atualize o componente no Home Assistant Marketplace — até então, o que você definir aqui não terá efeito.</string>
+    <string name="widgets_f1_not_found_long">A integração do Sensor F1 não foi encontrada. Instale-o em Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) e seus sensores serão captados automaticamente.</string>
+    <string name="settings_appearance_per_connection">Tema, fontes, ícones e cantos são salvos por conexão Home Assistant, então mudar para outra conexão também muda a aparência.</string>
 </resources>

@@ -2971,7 +2971,6 @@
     <string name="settings_extra_buy_me_a_coffee_logo">Buy Me a Coffee 標誌</string>
     <string name="settings_extra_cloud_backup_created">已建立雲端備份。</string>
     <string name="settings_extra_cloud_backup_failed">雲端備份失敗：%1$s</string>
-    <string name="settings_extra_cloud_component_missing">在您的 Home Assistant 上找不到 HKI 7 Cloud 元件。請透過 HACS 安裝後再試一次。</string>
     <string name="settings_extra_copy_dashboard">複製 %1$s</string>
     <string name="settings_extra_corner_modern">現代</string>
     <string name="settings_extra_corner_round">圓角</string>
@@ -3574,7 +3573,6 @@
     <string name="widgets_f1_no_results">尚未公佈比賽結果</string>
     <string name="widgets_f1_no_race_control">沒有比賽控制消息</string>
     <string name="widgets_f1_not_found">未找到 F1 感測器</string>
-    <string name="widgets_f1_not_found_long">未找到 F1 感測器整合。將其安裝在 Home Assistant（HACS：Nicxe/f1_sensor）中，它的感測器會自動拾取。</string>
     <string name="widgets_f1_found">找到 %1$d F1 感測器。</string>
     <string name="widgets_f1_default_tab">打開選項卡</string>
     <string name="widgets_f1_background_help">由於沒有背景圖像，該卡片顯示了即將到來的比賽，賽道輪廓是其後面的微弱水印。</string>
@@ -3704,7 +3702,6 @@
     <string name="family_versions_forget">忘記這個設備</string>
     <string name="family_versions_forget_hint">忘記設備只會將其從此清單中清除。仍在使用的應用程式會在下次開啟其應用程式時重新出現。</string>
     <string name="settings_extra_hki_cloud_feature_devices">查看每個家庭設備運行哪個 HKI 版本</string>
-    <string name="settings_extra_hki_cloud_tab_requires">需要 HKI 7 Cloud v%1$s 或更高版本。更新 HACS 中的元件 — 在此之前，您在此處設定的內容不會生效。</string>
     <string name="settings_extra_family_device_forget_failed">無法忘記「%1$s」。</string>
     <string name="family_versions_nudge">要求更新至 %1$s</string>
     <string name="family_versions_nudge_clear">取消更新請求</string>
@@ -3923,7 +3920,6 @@
     <string name="ha_page_category_subtitle">打開伺服器自己的頁面而不離開 HKI 7</string>
     <string name="ha_page_dev_tools">開發者工具</string>
     <string name="ha_page_dev_tools_subtitle">狀態、服務、範本和事件</string>
-    <string name="ha_page_hacs">熱氣流控制系統</string>
     <string name="ha_page_hacs_subtitle">社區整合和前端附加元件</string>
     <string name="ha_page_no_server">首先連接到 Home Assistant 伺服器。</string>
     <string name="ha_page_settings">Home Assistant 設定</string>
@@ -3975,7 +3971,7 @@
         <item>添加小部件不再會凍結具有許多感測器的家庭中的應用程式。</item>
         <item>「安全」頁面在各自的標題下顯示設備門、開窗偵測和兒童鎖，因此「門、窗和鎖」僅列出真實的內容。重新匯入安全頁面以對現有實體進行排序。</item>
         <item>「氣候」頁面僅匯入室內和室外讀數，而忽略了電腦、電話和電器溫度。</item>
-        <item>設定 › 主題對於開啟的按鈕有單獨的顏色。如果主題顏色太濃，請選擇「柔和」或任何顏色。</item>
+        <item>設定 › 主題為開啟的按鈕、圖塊和徽章提供單獨的顏色：主題顏色或您自己的顏色，並帶有強度滑桿以實現柔和的色調。</item>
         <item>管理員可以一鍵將感測器從安全頁面新增到事件時間線，然後仍然可以編輯清單。</item>
         <item>滑動導覽列即可轉到下一個或上一個標籤。</item>
         <item>當您清除所有通知時，通知面板不再向上移動。</item>
@@ -3983,6 +3979,16 @@
         <item>面板中的通知按鈕居中，使用該按鈕也會從 Android 通知列清除該通知。</item>
         <item>事件可以先顯示最新的事件，也可以按類型分組，最新的類型位於頂部。</item>
         <item>能源頁面上的頂級消費者忽略了功耗低於 5 W 的裝置。</item>
+        <item>事件過濾器可讓您選擇變更「事件」標籤顯示的每種類型，例如門開啟和關閉但僅偵測到運動，以及是否顯示不可用或未知。</item>
+        <item>現在，在匯入安全頁面時，可以識別來自 tado 的開啟視窗偵測。</item>
+        <item>當「能源」或「安全性」等視圖位於其子頁面之一時，在導覽標籤之間滑動仍可繼續運作。</item>
+        <item>小部件選擇器可以按類別或按網格中名稱的字母順序列出小部件。</item>
+        <item>「氣候」頁面從未匯入一級方程式賽車天氣，並將名為「outside」或「outdoors」的感測器放在「Outside」（外部）而不是「Temperature」（溫度）下。</item>
+        <item>空氣品質使用美國或中國空氣品質指數，取決於 Home Assistant 中設定的國家。</item>
+        <item>安全、氣候和能源設置有一個可見性部分，用於顯示或隱藏整個群組，例如窗戶、兒童鎖或洩漏。</item>
+        <item>每個 Home Assistant 連接都保留自己的主題、字體、圖標和角落，因此您的家和工作可以各有千秋。</item>
+        <item>從「安全性」、「氣候」或「電池」頁面中刪除實體實際上會將其刪除，因此稍後再次添加它會再次顯示它。</item>
+        <item>HACS 現已更名為 Home Assistant 市場，並在新地址開業。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">
@@ -4188,9 +4194,7 @@
     <string name="tidyshop_steps_title">如何連接</string>
     <string name="car_no_quick_actions">尚無快速行動</string>
     <string name="car_not_connected">未連接到 Home Assistant</string>
-    <string name="settings_extra_hki_cloud_intro">它運行在一個小型的免費 Home Assistant 附加元件（HKI 7 Cloud 元件）上，可在 HACS 商店中找到。安裝一次，應用程式就會處理其他一切。</string>
     <string name="settings_extra_hki_cloud_step_install_and_restart">安裝它，然後重新啟動 Home Assistant。</string>
-    <string name="settings_extra_hki_cloud_step_search_hacs">在 Home Assistant 中，開啟 HACS 並蒐索「HKI 7 Cloud」。</string>
     <string name="cr_button_power_usage">用電功率</string>
     <string name="cr_button_power_usage_none">無。選擇一個功率感測器，在此按鈕上顯示其用電量</string>
     <string name="cr_climate_step_auto">恆溫器</string>
@@ -4316,8 +4320,6 @@
     <string name="security_group_window_detection">開窗檢測</string>
     <string name="security_group_window_detection_subtitle">偵測窗戶打開的恆溫器</string>
     <string name="settings_active_buttons">活動按鈕</string>
-    <string name="settings_active_buttons_soft">柔軟的</string>
-    <string name="settings_active_buttons_subtitle">已開啟按鈕的顏色。如果主題顏色太濃，請選擇「柔和」或其他顏色。</string>
     <string name="settings_active_buttons_theme">主題色</string>
     <string name="settings_events_add_security">從安全頁面添加感測器</string>
     <string name="settings_events_add_security_description">在「安全」頁面上顯示的門、窗、運動和其他感應器，無需攝影機。之後您仍然可以編輯該清單。</string>
@@ -4330,4 +4332,50 @@
     <string name="settings_notification_retention_forever">直到我刪除它們</string>
     <string name="settings_notification_retention_hours">%1$d 小時</string>
     <string name="settings_notification_retention_subtitle">較舊的通知會自動從通知面板中刪除，最多保留 200 個。存檔的通知不會按時間刪除。</string>
+    <string name="events_filters">事件過濾器</string>
+    <string name="events_filters_description">選擇時間軸中顯示的每種類型的更改，例如僅在檢測到運動時而不是在運動停止時顯示。適用於本設備。</string>
+    <string name="events_filters_empty">一旦時間線有事件，類型就會出現在此。</string>
+    <string name="events_filters_show_all">顯示全部</string>
+    <string name="events_state_alarm">警報</string>
+    <string name="events_state_changes">變化</string>
+    <string name="events_state_cleaning">打掃</string>
+    <string name="events_state_clear">清除</string>
+    <string name="events_state_closed">關閉</string>
+    <string name="events_state_dry">乾燥</string>
+    <string name="events_state_locked">鎖定</string>
+    <string name="events_state_low">電池電量低</string>
+    <string name="events_state_motion">運動</string>
+    <string name="events_state_no_motion">沒有動作</string>
+    <string name="events_state_normal">電池正常</string>
+    <string name="events_state_not_cleaning">停靠或暫停</string>
+    <string name="events_state_not_playing">暫停或停止</string>
+    <string name="events_state_off">離開</string>
+    <string name="events_state_offline">離線</string>
+    <string name="events_state_ok">好的</string>
+    <string name="events_state_on">在</string>
+    <string name="events_state_online">在線的</string>
+    <string name="events_state_opened">已開通</string>
+    <string name="events_state_playing">演奏</string>
+    <string name="events_state_problem">問題</string>
+    <string name="events_state_unavailable">不可用或未知</string>
+    <string name="events_state_unlocked">解鎖</string>
+    <string name="events_state_wet">濕的</string>
+    <string name="events_state_disarmed">警報已撤防</string>
+    <string name="events_state_armed">警報已布防或已觸發</string>
+    <string name="events_state_arrived">到達的</string>
+    <string name="events_state_left">走了</string>
+    <string name="page_settings_visibility">顯示設定</string>
+    <string name="page_settings_visibility_description">顯示或隱藏此視圖上的元素</string>
+    <string name="settings_active_buttons_intensity">強度</string>
+    <string name="settings_active_buttons_subtitle">按鈕、圖塊和徽章的顏色。降低強度以獲得更柔和的相同顏色色調。</string>
+    <string name="widget_picker_by_category">按類別</string>
+    <string name="widget_picker_by_name">按名字</string>
+    <string name="energy_visibility_live_tiles">即時讀數</string>
+    <string name="ha_page_hacs">Home Assistant Marketplace</string>
+    <string name="settings_extra_cloud_component_missing">在您的 Home Assistant 上找不到 HKI 7 Cloud 元件。透過 Home Assistant Marketplace 安裝它，然後再試一次。</string>
+    <string name="settings_extra_hki_cloud_intro">它運行在一個小型的免費 Home Assistant 附加元件（HKI 7 Cloud 元件）上，可在 Home Assistant Marketplace 中找到。安裝一次，應用程式就會處理其他所有事情。</string>
+    <string name="settings_extra_hki_cloud_step_search_hacs">在 Home Assistant 中，開啟 Home Assistant 市場並蒐索「HKI 7 Cloud」。</string>
+    <string name="settings_extra_hki_cloud_tab_requires">需要 HKI 7 Cloud v%1$s 或更新版本。更新 Home Assistant Marketplace 中的元件 — 在此之前，您在此處設定的內容不會生效。</string>
+    <string name="widgets_f1_not_found_long">未找到 F1 传感器集成。將其安裝在 Home Assistant (Home Assistant 市場：Nicxe/f1_sensor) 中，其感測器將自動拾取。</string>
+    <string name="settings_appearance_per_connection">主題、字體、圖示和角點均按 Home Assistant 連接儲存，因此切換到另一個連接也會切換外觀。</string>
 </resources>

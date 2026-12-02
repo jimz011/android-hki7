@@ -818,6 +818,17 @@ fun EnergyScreen(
         pageSettingsTitle = stringResource(R.string.energy_extra_settings),
         extraPageSettingsSection = energySettingsSection.takeIf { !aestheticsOnly },
         additionalPageSettingsSections = listOfNotNull(energyImportSection.takeIf { !aestheticsOnly && allowReimport }),
+        visibilityGroups = listOf(
+            "tiles" to stringResource(R.string.energy_visibility_live_tiles),
+            "electricity_total" to stringResource(R.string.ui_electricity_total_c81c63f),
+            "solar" to stringResource(R.string.ui_solar_0e26539),
+            "gas" to stringResource(R.string.ui_gas_ead9650),
+            "city_heating" to stringResource(R.string.energy_extra_city_heating),
+            "water" to stringResource(R.string.ui_water_de9b1be),
+            "top_consumers" to stringResource(R.string.ui_top_consumers_0199dbf),
+            "device_energy" to stringResource(R.string.ui_device_energy_79de3d8),
+            "water_devices" to stringResource(R.string.ui_individual_water_usage_21dd78c)
+        ),
         showBadgeBar = false,
         // Time filter lives in the pinned header slot so it never scrolls away.
         headerBar = if (isEmptyManualEnergyConfig) null else ({
@@ -1203,8 +1214,10 @@ fun EnergyScreen(
                 }
                 // The live source tiles stay pinned directly under the hero; only the data cards below
                 // them are reorderable.
-                movableCards.firstOrNull { it.first == "tiles" }?.let { item("tiles") { it.second() } }
-                val reorderableCards = movableCards.filter { it.first != "tiles" }
+                // Cards hidden in page settings > Visibility are left out entirely.
+                val hiddenSections = pageConfigsMap[ENERGY_PAGE_KEY]?.hiddenSections.orEmpty().toSet()
+                movableCards.firstOrNull { it.first == "tiles" && it.first !in hiddenSections }?.let { item("tiles") { it.second() } }
+                val reorderableCards = movableCards.filter { it.first != "tiles" && it.first !in hiddenSections }
                 val defaultCardOrder = reorderableCards.map { it.first }
                 val effectiveCardOrder = energyConfig.cardOrder.filter { it in defaultCardOrder } +
                     defaultCardOrder.filterNot { it in energyConfig.cardOrder }
