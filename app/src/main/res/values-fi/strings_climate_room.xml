@@ -44,6 +44,15 @@
         <item>Kiinteät lämpötila- ja energialukemat tšekin, slovakin, kreikan, norjan, ruotsin ja tanskan kielellä, joissa numerot näyttivät väärin tai voivat kaataa näytön.</item>
         <item>Onko kielelläsi jotain huonosti sanottu? Jokainen kieli on nyt yksi tiedosto, jonka voit korjata GitHubissa ilman koodia.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Kameran tilannekuvat ja robottityhjiökartat eivät enää lakkaa latautumasta hetken kuluttua. Ne myös pysähtyvät, kun HKI 7 on taustalla, ja päivittyvät, kun palaat.</item>
+        <item>Sälekaihtimien, ikkunaluukkujen ja muiden kansien liukusäätimet reagoivat jokaisen vaihdon jälkeen eivätkä enää hyppää taaksepäin, kun vedät niitä.</item>
+        <item>Valojen väripyörä reagoi luotettavasti, eivätkä kirkkaus, värilämpötila ja väriliukusäätimet enää hyppää, kun vedät niitä.</item>
+        <item>Pakettituki yhdistää kaikki 95 nykyistä operaattoriintegraatiota, mukaan lukien Express One ja Overseas Express, ja DPD:n manuaalinen seuranta.</item>
+        <item>Paketin sisältö näkyy otsikona, kun se on saatavilla. Muokkaa niitä pakettitiedoista, kun integrointi paljastaa update_contents; tyhjennä kenttä palauttaaksesi normaalin otsikon.</item>
+        <item>Paketin tiedot päivittyvät avaamatta niitä uudelleen ja säilytät lähettäjän ja toimitustiedot. Paketit eri kuljetusyhtiöiltä, joilla on sama seurantanumero, eivät enää mene sekaisin.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kameran ponnahdusikkunat: kun liike-, henkilö- tai ovikellotunnistin laukeaa, HKI 7 näyttää kameran livenä ja sulkee sen aikakatkaisun jälkeen. Määritä ne kohdassa Asetukset › Kojelauta › Ponnahdusikkunat.</item>
         <item>Uusi näytönsäästäjä seinätabletille: tyhjäkäynnin jälkeen koko näytön kello valinnaisella säällä, sisäilmastolla, kalenterilla ja pikakuvakkeilla (Asetukset › Näytönsäästäjä).</item>

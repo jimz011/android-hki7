@@ -2855,6 +2855,13 @@
     <string name="car_refresh">ينعش</string>
     <string name="car_not_connected">غير متصل بـ Home Assistant</string>
     <string name="car_no_quick_actions">لا توجد إجراءات سريعة حتى الآن</string>
+    <string name="parcel_edit_contents">تحرير محتويات الطرود</string>
+    <string name="parcel_contents">محتويات</string>
+    <string name="parcel_contents_hint">اتركه فارغًا لإزالة التجاوز واستخدام الوصف العادي للتكامل.</string>
+    <string name="parcel_contents_failed">لا يمكن حفظ محتويات الطرود. تحقق من تكامل الناقل وحاول مرة أخرى.</string>
+    <string name="parcel_contents_save">يحفظ</string>
+    <string name="parcel_status_returning">العودة إلى المرسل</string>
+    <string name="parcel_status_problem">مشكلة التسليم</string>
     <string name="family_permission_switch_dashboards">السماح بتبديل لوحات المعلومات</string>
     <string name="family_permission_switch_dashboards_subtitle">اسمح لهذا الشخص بتحميل لوحة معلومات أخرى موجودة</string>
     <string name="family_permission_create_dashboards">السماح بإنشاء لوحات المعلومات</string>

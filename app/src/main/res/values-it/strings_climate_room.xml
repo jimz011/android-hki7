@@ -579,6 +579,15 @@
         <item>Risolti i problemi relativi alle letture di temperatura ed energia in ceco, slovacco, greco, norvegese, svedese e danese, in cui i numeri venivano visualizzati in modo errato o potevano mandare in crash lo schermo.</item>
         <item>Qualcosa espresso male nella tua lingua? Ogni lingua ora è un singolo file che puoi correggere su GitHub, senza bisogno di codice.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Le istantanee della fotocamera e le mappe del vuoto del robot non interrompono più il caricamento dopo un po\'. Vengono messi in pausa anche mentre HKI 7 è in background e si aggiornano quando torni.</item>
+        <item>I cursori per persiane, persiane e altre coperture continuano a rispondere dopo ogni modifica e non tornano più indietro mentre li trascini.</item>
+        <item>La ruota dei colori per le luci risponde in modo affidabile e la luminosità, la temperatura del colore e i cursori del colore non saltano più mentre li trascini.</item>
+        <item>Il supporto per i pacchi è compatibile con tutte le 95 attuali integrazioni dei corrieri, inclusi Express One e Overseas Express, con monitoraggio manuale per DPD.</item>
+        <item>Il contenuto del pacco viene visualizzato come titolo quando disponibile. Modificali dai dettagli del pacco quando l\'integrazione espone update_contents; svuotare il campo per ripristinare il titolo normale.</item>
+        <item>I dettagli del pacco si aggiornano senza riaprirli e mantengono i dettagli del mittente e della consegna. I pacchi di corrieri diversi con lo stesso numero di tracciabilità non verranno più confusi.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Popup della telecamera: quando un sensore di movimento, persona o campanello si attiva, HKI 7 mostra la telecamera in diretta e la chiude dopo un timeout. Configurali in Impostazioni › Dashboard › Popup.</item>
         <item>Nuovo salvaschermo per tablet a muro: dopo un timeout di inattività un orologio a schermo intero con meteo opzionale, clima interno, calendario e scorciatoie (Impostazioni › Salvaschermo).</item>

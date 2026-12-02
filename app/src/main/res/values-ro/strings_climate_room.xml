@@ -27,6 +27,15 @@
         <item>S-au remediat citirile de temperatură și energie în cehă, slovacă, greacă, norvegiană, suedeză și daneză, unde numerele erau afișate greșit sau puteau bloca ecranul.</item>
         <item>Ceva scris prost în limba ta? Fiecare limbă este acum un singur fișier pe care îl puteți corecta pe GitHub, fără a fi nevoie de cod.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Instantaneele camerei și hărțile robotului cu vid nu se mai opresc din încărcare după un timp. De asemenea, fac pauză în timp ce HKI 7 este în fundal și se reîmprospătează când revii.</item>
+        <item>Glisoarele pentru jaluzele, jaluzele și alte huse continuă să răspundă după fiecare schimbare și nu mai sar înapoi în timp ce le trageți.</item>
+        <item>Roata de culoare pentru lumini răspunde în mod fiabil, iar luminozitatea, temperatura culorii și glisoarele de culoare nu mai sar în timp ce le trageți.</item>
+        <item>Asistența pentru colete se potrivește cu toate cele 95 de integrări curente de transport, inclusiv Express One și Overseas Express, cu urmărire manuală pentru DPD.</item>
+        <item>Conținutul pachetului apare ca titlu atunci când este disponibil. Editați-le din detaliile coletului atunci când integrarea expune update_contents; goliți câmpul pentru a restabili titlul normal.</item>
+        <item>Detaliile coletului se actualizează fără a le redeschide și păstrează detaliile expeditorului și de livrare. Coletele de la diferiți transportatori cu același număr de urmărire nu mai sunt amestecate.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Ferestre de tip pop-up pentru cameră: când se declanșează un senzor de mișcare, de persoană sau de sonerie, HKI 7 arată acea cameră în direct și o închide după un timeout. Configurați-le în Setări › Tabloul de bord › Ferestre pop-up.</item>
         <item>Nou screensaver pentru tablete de perete: după o perioadă de inactivitate, un ceas pe ecran complet cu vreme opțională, climă interioară, calendar și comenzi rapide (Setări › Screensaver).</item>

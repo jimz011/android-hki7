@@ -27,6 +27,15 @@
         <item>Fikseeritud temperatuuri- ja energianäidud tšehhi, slovaki, kreeka, norra, rootsi ja taani keeles, kus numbrid näitasid valesti või võivad ekraan kokku kukkuda.</item>
         <item>Kas teie keeles on midagi halvasti sõnastatud? Iga keel on nüüd üks fail, mida saate GitHubis parandada, koodi pole vaja.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Kaamera hetktõmmised ja roboti vaakumkaardid ei lakka mõne aja pärast enam laadimist. Samuti peatuvad need siis, kui HKI 7 on taustal, ja värskendavad, kui tagasi tulete.</item>
+        <item>Ruloode, aknaluukide ja muude katete liugurid reageerivad pärast iga vahetust ega hüppa enam lohistades tagasi.</item>
+        <item>Tulede värviratas reageerib usaldusväärselt ning heledus, värvitemperatuur ja värviliugurid ei hüppa enam nende lohistamisel.</item>
+        <item>Pakitugi ühildub kõigi 95 praeguse vedaja integratsiooniga, sealhulgas Express One ja Overseas Express, DPD käsitsi jälgimisega.</item>
+        <item>Paki sisu kuvatakse pealkirjana, kui see on saadaval. Redigeerige neid paki üksikasjades, kui integreerimine avaldab update_contents; tavalise pealkirja taastamiseks tühjendage väli.</item>
+        <item>Paki üksikasju uuendatakse neid uuesti avamata ning säilitatakse saatja ja kohaletoimetamise andmed. Sama jälgimisnumbriga erinevate vedajate pakke enam segamini ei aja.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kaamera hüpikaknad: kui liikumis-, inimese- või uksekellaandur käivitub, näitab HKI 7 seda kaamerat reaalajas ja sulgeb selle pärast ajalõpu. Seadistage need jaotises Seaded › Armatuurlaud › Hüpikaknad.</item>
         <item>Uus ekraanisäästja seinatahvelarvutitele: pärast jõudeoleku ajalõpu täisekraanil kuvatav kell koos valikulise ilma, sisekliima, kalendri ja otseteedega (Seaded › Ekraanisäästja).</item>

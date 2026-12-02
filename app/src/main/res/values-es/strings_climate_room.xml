@@ -579,6 +579,15 @@
         <item>Se corrigieron lecturas de temperatura y energía en checo, eslovaco, griego, noruego, sueco y danés, donde los números se mostraban incorrectamente o podían bloquear la pantalla.</item>
         <item>¿Algo mal redactado en tu idioma? Cada idioma ahora es un único archivo que puedes corregir en GitHub, sin necesidad de código.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Las instantáneas de la cámara y los mapas de vacío del robot ya no dejan de cargarse después de un tiempo. También se detienen mientras HKI 7 está en segundo plano y se actualizan cuando regresas.</item>
+        <item>Los controles deslizantes para persianas, contraventanas y otras cubiertas siguen respondiendo después de cada cambio y ya no retroceden mientras los arrastras.</item>
+        <item>La rueda de colores de las luces responde de manera confiable y los controles deslizantes de brillo, temperatura de color y color ya no saltan mientras los arrastra.</item>
+        <item>La compatibilidad con paquetes coincide con las 95 integraciones de transportistas actuales, incluidas Express One y Overseas Express, con seguimiento manual para DPD.</item>
+        <item>El contenido del paquete aparece como título cuando está disponible. Edítelos desde los detalles del paquete cuando la integración exponga update_contents; borre el campo para restaurar el título normal.</item>
+        <item>Los detalles del paquete se actualizan sin volver a abrirlos y conservan los detalles del remitente y de la entrega. Los paquetes de diferentes transportistas con el mismo número de seguimiento ya no se mezclan.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Ventanas emergentes de cámara: cuando se activa un sensor de movimiento, persona o timbre, HKI 7 muestra esa cámara en vivo y la cierra después de un tiempo de espera. Configúrelos en Configuración &gt; Panel de control &gt; Ventanas emergentes.</item>
         <item>Nuevo protector de pantalla para tabletas de pared: después de un tiempo de inactividad, un reloj de pantalla completa con tiempo, clima interior, calendario y accesos directos opcionales (Configuración › Salvapantallas).</item>

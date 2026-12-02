@@ -27,6 +27,15 @@
         <item>Faste temperatur- og energiaflæsninger på tjekkisk, slovakisk, græsk, norsk, svensk og dansk, hvor tallene viste forkert eller kunne crashe skærmen.</item>
         <item>Noget dårligt formuleret på dit sprog? Hvert sprog er nu en enkelt fil, du kan rette på GitHub, ingen kode nødvendig.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Kamerasnapshots og robotstøvsugerkort stopper ikke længere med at indlæse efter et stykke tid. De holder også pause, mens HKI 7 er i baggrunden og opdaterer, når du kommer tilbage.</item>
+        <item>Skydere til persienner, skodder og andre dæksler bliver ved med at reagere efter hver ændring og hopper ikke længere tilbage, mens du trækker dem.</item>
+        <item>Farvehjulet til lys reagerer pålideligt, og skyderne for lysstyrke, farvetemperatur og farve springer ikke længere, mens du trækker dem.</item>
+        <item>Pakkesupport matcher alle 95 nuværende operatørintegrationer, inklusive Express One og Overseas Express, med manuel sporing til DPD.</item>
+        <item>Pakkens indhold vises som titlen, når den er tilgængelig. Rediger dem fra pakkedetaljerne, når integrationen afslører update_contents; Ryd feltet for at gendanne den normale titel.</item>
+        <item>Pakkeoplysninger opdateres uden at genåbne dem, og behold afsender- og leveringsoplysninger. Pakker fra forskellige transportører med samme sporingsnummer blandes ikke længere sammen.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kamera-popups: Når en bevægelses-, person- eller dørklokkesensor udløses, viser HKI 7 det kamera live og lukker det efter en timeout. Indstil dem under Indstillinger › Dashboard › Popups.</item>
         <item>Ny pauseskærm til vægtablets: efter en inaktiv timeout et fuldskærmsur med valgfrit vejr, indeklima, kalender og genveje (Indstillinger › Pauseskærm).</item>

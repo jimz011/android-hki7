@@ -2823,6 +2823,13 @@
     <string name="car_refresh">更新</string>
     <string name="car_not_connected">Home Assistant に接続されていません</string>
     <string name="car_no_quick_actions">クイックアクションはまだありません</string>
+    <string name="parcel_edit_contents">区画の内容を編集する</string>
+    <string name="parcel_contents">コンテンツ</string>
+    <string name="parcel_contents_hint">オーバーライドを削除し、統合の通常の説明を使用するには、空のままにします。</string>
+    <string name="parcel_contents_failed">小包の内容を保存できませんでした。通信事業者の統合を確認して、再試行してください。</string>
+    <string name="parcel_contents_save">保存</string>
+    <string name="parcel_status_returning">差出人に返送中</string>
+    <string name="parcel_status_problem">配送の問題</string>
     <string name="family_permission_switch_dashboards">ダッシュボードの切り替えを許可</string>
     <string name="family_permission_switch_dashboards_subtitle">別の既存ダッシュボードを読み込めるようにします</string>
     <string name="family_permission_create_dashboards">ダッシュボードの作成を許可</string>

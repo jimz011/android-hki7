@@ -3082,6 +3082,19 @@ car_action_unavailable,,Not available,Niet beschikbaar,
 car_refresh,,Refresh,Vernieuwen,
 car_not_connected,,Not connected to Home Assistant,Niet verbonden met Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Nog geen snelle acties,
+parcel_edit_contents,,Edit parcel contents,Pakketinhoud bewerken,
+parcel_contents,,Contents,Inhoud,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,Laat leeg om je eigen beschrijving te verwijderen en de beschrijving van de integratie te gebruiken.,
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,Pakketinhoud opslaan mislukt. Controleer de vervoerderintegratie en probeer opnieuw.,
+parcel_contents_save,,Save,Opslaan,
+parcel_status_returning,,Returning to sender,Retour naar afzender,
+parcel_status_problem,,Delivery problem,Bezorgprobleem,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,Camerasnapshots en kaarten van robotstofzuigers stoppen niet meer na een tijdje met laden. Ze pauzeren ook terwijl HKI 7 op de achtergrond staat en vernieuwen zodra je terugkomt.,don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","Schuifregelaars voor rolluiken, zonwering en andere afdekkingen blijven na elke wijziging reageren en springen niet meer terug terwijl je sleept.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","Het kleurenwiel voor lampen reageert betrouwbaar, en de schuifregelaars voor helderheid, kleurtemperatuur en kleur springen niet meer terwijl je sleept.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","Pakketondersteuning matcht alle 95 huidige vervoerderintegraties, inclusief Express One en Overseas Express, met handmatige tracking voor DPD.",
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,"De inhoud van het pakket verschijnt als de titel, indien beschikbaar. Bewerk ze vanuit de pakketgegevens wanneer de integratie update_contents blootlegt; maak het veld leeg om de normale titel te herstellen.",
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,Pakketgegevens worden bijgewerkt zonder ze opnieuw te openen en behouden de afzender- en bezorggegevens. Pakketten van verschillende vervoerders met hetzelfde trackingnummer worden niet meer door elkaar gehaald.,
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,

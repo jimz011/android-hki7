@@ -27,6 +27,15 @@
         <item>Fiksuoti temperatūros ir energijos rodmenys čekų, slovakų, graikų, norvegų, švedų ir danų kalbomis, kur skaičiai rodomi neteisingai arba gali sugadinti ekraną.</item>
         <item>Kažkas blogai parašyta jūsų kalba? Dabar kiekviena kalba yra vienas failas, kurį galite taisyti naudodami „GitHub“, kodo nereikia.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Fotoaparato momentinės nuotraukos ir robotų vakuuminiai žemėlapiai po kurio laiko nustoja įkelti. Jie taip pat pristabdo, kol HKI 7 veikia fone, ir atnaujinami, kai grįžtate.</item>
+        <item>Žaliuzių, žaliuzių ir kitų dangčių slankikliai reaguoja po kiekvieno pakeitimo ir nebešokinėja atgal, kai juos tempiate.</item>
+        <item>Šviesų spalvų ratas reaguoja patikimai, o ryškumas, spalvų temperatūra ir spalvų slankikliai nebešokinėja, kai juos tempiate.</item>
+        <item>Siuntų palaikymas atitinka visas 95 dabartines operatoriaus integracijas, įskaitant „Express One“ ir „Overseas Express“, su rankiniu DPD stebėjimu.</item>
+        <item>Jei įmanoma, siuntinio turinys rodomas kaip pavadinimas. Redaguokite juos iš išsamios siuntinio informacijos, kai integracija atskleidžia update_contents; išvalykite lauką, kad atkurtumėte įprastą pavadinimą.</item>
+        <item>Siuntų duomenys atnaujinami jų neatidarant iš naujo ir išsaugomi siuntėjo bei pristatymo duomenys. Skirtingų vežėjų siuntos su tuo pačiu sekimo numeriu nebepainiojamos.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kameros iššokantys langai: kai suveikia judesio, asmens ar durų skambučio jutiklis, HKI 7 rodo tą kamerą tiesiogiai ir uždaro ją pasibaigus skirtajam laikui. Nustatykite juos skiltyje Nustatymai › Prietaisų skydelis › Iššokantys langai.</item>
         <item>Nauja sieninių planšetinių kompiuterių ekrano užsklanda: pasibaigus neveikimo laikui viso ekrano laikrodis su pasirenkamu oru, patalpų klimatu, kalendoriumi ir nuorodomis (Nustatymai › Ekrano užsklanda).</item>

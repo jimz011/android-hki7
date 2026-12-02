@@ -3082,6 +3082,19 @@ car_action_unavailable,,Not available,Nem elérhető,
 car_refresh,,Refresh,Frissítés,
 car_not_connected,,Not connected to Home Assistant,Nincs csatlakoztatva a következőhöz: Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Még nincs gyors intézkedés,
+parcel_edit_contents,,Edit parcel contents,A csomag tartalmának szerkesztése,
+parcel_contents,,Contents,Tartalom,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,"Hagyja üresen a felülírás eltávolításához, és használja az integráció normál leírását.",
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,"Nem sikerült menteni a csomag tartalmát. Ellenőrizze a szolgáltató integrációját, és próbálja újra.",
+parcel_contents_save,,Save,Megtakarítás,
+parcel_status_returning,,Returning to sender,Visszatérés a feladóhoz,
+parcel_status_problem,,Delivery problem,Szállítási probléma,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,"A fényképezőgép pillanatfelvételei és a robotvákuumtérképek betöltése egy idő után már nem áll le. Szünetet is tartanak, amíg HKI 7 a háttérben van, és frissítik, amikor visszatér.",don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","A redőnyök, redőnyök és egyéb burkolatok csúszkái minden csere után folyamatosan reagálnak, és már nem ugranak vissza, miközben húzza őket.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","A fények színköre megbízhatóan reagál, és a fényerő, a színhőmérséklet és a színcsúszkák már nem ugrálnak húzás közben.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","A csomagtámogatás megfelel mind a 95 jelenlegi szolgáltatói integrációnak, beleértve az Express One-t és az Overseas Express-t, a DPD kézi nyomon követésével.",
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,"A csomag tartalma címként jelenik meg, ha elérhető. Szerkessze őket a telek részleteiből, amikor az integráció közzéteszi az update_contents értéket; törölje a mezőt a normál cím visszaállításához.",
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,"A csomagadatok újranyitás nélkül frissülnek, és megőrzik a feladó és a kézbesítés adatait. A különböző fuvarozóktól származó, azonos nyomon követési számmal rendelkező csomagok többé nem keverednek össze.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

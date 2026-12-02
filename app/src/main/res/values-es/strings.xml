@@ -1734,6 +1734,13 @@
     <string name="car_refresh">Refrescar</string>
     <string name="car_not_connected">No conectado a Home Assistant</string>
     <string name="car_no_quick_actions">Aún no hay acciones rápidas</string>
+    <string name="parcel_edit_contents">Editar el contenido del paquete</string>
+    <string name="parcel_contents">Contenido</string>
+    <string name="parcel_contents_hint">Déjelo vacío para eliminar su anulación y use la descripción normal de la integración.</string>
+    <string name="parcel_contents_failed">No se pudo guardar el contenido del paquete. Verifique la integración del operador e inténtelo nuevamente.</string>
+    <string name="parcel_contents_save">Ahorrar</string>
+    <string name="parcel_status_returning">Volviendo al remitente</string>
+    <string name="parcel_status_problem">problema de entrega</string>
     <string name="family_access_manage">Administrar acceso</string>
     <string name="family_access_title">¿Quién puede ver %1$s?</string>
     <string name="family_access_description">Agregar o eliminar personas. Todas las personas que elimines perderán este panel la próxima vez que se sincronice su aplicación.</string>

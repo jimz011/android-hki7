@@ -376,7 +376,9 @@ fun HorizontalHueBar(
     var dragging by remember(entity.entity_id) { mutableStateOf(false) }
     var localHue by remember(entity.entity_id) { mutableFloatStateOf(currentHue) }
     LaunchedEffect(entity.rgbColor, dragging) {
-        if (dragging) return@LaunchedEffect localHue = rgbToHue(entity.rgbColor) }
+        if (dragging) return@LaunchedEffect
+        localHue = rgbToHue(entity.rgbColor)
+    }
 
     val hueGradient = Brush.horizontalGradient(List(13) { Color.hsv(it * 30f, 1f, 1f) })
 

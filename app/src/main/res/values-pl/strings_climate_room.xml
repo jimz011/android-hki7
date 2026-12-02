@@ -27,6 +27,15 @@
         <item>Naprawiono odczyty temperatury i energii w języku czeskim, słowackim, greckim, norweskim, szwedzkim i duńskim, gdzie liczby były wyświetlane błędnie lub mogły powodować awarię ekranu.</item>
         <item>Coś źle sformułowanego w Twoim języku? Każdy język to teraz pojedynczy plik, który możesz poprawić w GitHubie, bez potrzeby stosowania kodu.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Migawki z kamer i mapy próżniowe robota nie przestają się już ładować po pewnym czasie. Zatrzymują się także, gdy HKI 7 jest w tle i odświeżają, gdy wrócisz.</item>
+        <item>Suwaki do rolet, okiennic i innych osłon reagują po każdej zmianie i nie cofają się już podczas ich przeciągania.</item>
+        <item>Koło kolorów świateł reaguje niezawodnie, a suwaki jasności, temperatury barwowej i kolorów nie przeskakują już podczas ich przeciągania.</item>
+        <item>Obsługa przesyłek pasuje do wszystkich 95 aktualnych integracji przewoźników, w tym Express One i Overseas Express, z ręcznym śledzeniem dla DPD.</item>
+        <item>Zawartość przesyłki pojawia się jako tytuł, jeśli jest dostępna. Edytuj je ze szczegółów paczki, gdy integracja ujawni update_contents; wyczyść pole, aby przywrócić normalny tytuł.</item>
+        <item>Dane przesyłki aktualizują się bez ponownego otwierania, zachowując dane nadawcy i dostawy. Przesyłki od różnych przewoźników z tym samym numerem przesyłki nie są już mylone.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Wyskakujące okienka kamery: gdy zadziała czujnik ruchu, osoby lub dzwonka do drzwi, HKI 7 pokazuje, że kamera jest na żywo i zamyka ją po upływie limitu czasu. Skonfiguruj je w Ustawieniach › Pulpit nawigacyjny › Wyskakujące okienka.</item>
         <item>Nowy wygaszacz ekranu dla tabletów ściennych: po upływie limitu czasu bezczynności zegar pełnoekranowy z opcjonalną pogodą, klimatem wewnętrznym, kalendarzem i skrótami (Ustawienia › Wygaszacz ekranu).</item>

@@ -8,11 +8,11 @@
     <string name="parcel_status_returning">Returning to sender</string>
     <string name="parcel_status_problem">Delivery problem</string>
     <string-array name="cr_whats_new_1_3_3">
-        <item>Camera snapshots and vacuum maps use the current Home Assistant session instead of expired image tokens. Image polling pauses in the background and refreshes when you return.</item>
-        <item>Cover position and tilt controls keep responding after Home Assistant confirms a command. Dragging no longer competes with incoming position updates.</item>
-        <item>Light colour-wheel callbacks stay current, and horizontal brightness, colour-temperature and hue controls ignore remote echoes during a drag.</item>
+        <item>Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.</item>
+        <item>Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.</item>
+        <item>The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.</item>
         <item>Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.</item>
         <item>Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.</item>
-        <item>Parcel details refresh without reopening. Canonical sender and delivery information is preserved, and equal tracking numbers from different carriers remain separate.</item>
+        <item>Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.</item>
     </string-array>
 </resources>

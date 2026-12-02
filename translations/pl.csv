@@ -3124,6 +3124,19 @@ car_action_unavailable,,Not available,Niedostępne,
 car_refresh,,Refresh,Odświeżać,
 car_not_connected,,Not connected to Home Assistant,Brak połączenia z Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Nie ma jeszcze szybkich działań,
+parcel_edit_contents,,Edit parcel contents,Edytuj zawartość przesyłki,
+parcel_contents,,Contents,Zawartość,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,"Pozostaw puste, aby usunąć zastąpienie i użyć normalnego opisu integracji.",
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,Nie można zapisać zawartości przesyłki. Sprawdź integrację z operatorem i spróbuj ponownie.,
+parcel_contents_save,,Save,Ratować,
+parcel_status_returning,,Returning to sender,Wracając do nadawcy,
+parcel_status_problem,,Delivery problem,Problem z dostawą,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,"Migawki z kamer i mapy próżniowe robota nie przestają się już ładować po pewnym czasie. Zatrzymują się także, gdy HKI 7 jest w tle i odświeżają, gdy wrócisz.",don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","Suwaki do rolet, okiennic i innych osłon reagują po każdej zmianie i nie cofają się już podczas ich przeciągania.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","Koło kolorów świateł reaguje niezawodnie, a suwaki jasności, temperatury barwowej i kolorów nie przeskakują już podczas ich przeciągania.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","Obsługa przesyłek pasuje do wszystkich 95 aktualnych integracji przewoźników, w tym Express One i Overseas Express, z ręcznym śledzeniem dla DPD.",
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,"Zawartość przesyłki pojawia się jako tytuł, jeśli jest dostępna. Edytuj je ze szczegółów paczki, gdy integracja ujawni update_contents; wyczyść pole, aby przywrócić normalny tytuł.",
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,"Dane przesyłki aktualizują się bez ponownego otwierania, zachowując dane nadawcy i dostawy. Przesyłki od różnych przewoźników z tym samym numerem przesyłki nie są już mylone.",
 security_entity_count,one,%1$d entity,Podmiot %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d podmioty,app fills in %1$d — keep them
 security_entity_count,few,,%1$d podmioty,

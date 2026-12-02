@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Atsvaidzināt</string>
     <string name="car_not_connected">Nav savienots ar Home Assistant</string>
     <string name="car_no_quick_actions">Ātru darbību vēl nav</string>
+    <string name="parcel_edit_contents">Rediģēt pakas saturu</string>
+    <string name="parcel_contents">Saturs</string>
+    <string name="parcel_contents_hint">Atstājiet tukšu, lai noņemtu ignorēšanu un izmantotu integrācijas parasto aprakstu.</string>
+    <string name="parcel_contents_failed">Nevarēja saglabāt pakas saturu. Pārbaudiet mobilo sakaru operatora integrāciju un mēģiniet vēlreiz.</string>
+    <string name="parcel_contents_save">Saglabāt</string>
+    <string name="parcel_status_returning">Notiek atgriešanās pie sūtītāja</string>
+    <string name="parcel_status_problem">Piegādes problēma</string>
     <string name="family_permission_switch_dashboards">Atļaut pārslēgt informācijas paneļus</string>
     <string name="family_permission_switch_dashboards_subtitle">Ļaujiet šai personai ielādēt citu esošu informācijas paneli</string>
     <string name="family_permission_create_dashboards">Atļaut izveidot informācijas paneļus</string>

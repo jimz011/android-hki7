@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Опресняване</string>
     <string name="car_not_connected">Няма връзка с Home Assistant</string>
     <string name="car_no_quick_actions">Все още няма бързи действия</string>
+    <string name="parcel_edit_contents">Редактирайте съдържанието на колета</string>
+    <string name="parcel_contents">Съдържание</string>
+    <string name="parcel_contents_hint">Оставете празно, за да премахнете замяната си и да използвате нормалното описание на интеграцията.</string>
+    <string name="parcel_contents_failed">Съдържанието на колета не можа да бъде запазено. Проверете интеграцията на оператора и опитайте отново.</string>
+    <string name="parcel_contents_save">Запазване</string>
+    <string name="parcel_status_returning">Връщане към подателя</string>
+    <string name="parcel_status_problem">Проблем с доставката</string>
     <string name="family_permission_switch_dashboards">Разрешаване на превключване на таблата за управление</string>
     <string name="family_permission_switch_dashboards_subtitle">Нека този човек зареди друго съществуващо табло</string>
     <string name="family_permission_create_dashboards">Разрешете създаването на табла за управление</string>

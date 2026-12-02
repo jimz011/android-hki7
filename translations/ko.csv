@@ -3082,6 +3082,19 @@ car_action_unavailable,,Not available,사용할 수 없음,
 car_refresh,,Refresh,새로고침,
 car_not_connected,,Not connected to Home Assistant,Home Assistant에 연결되지 않음,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,아직 빠른 작업이 없습니다.,
+parcel_edit_contents,,Edit parcel contents,구획 내용 편집,
+parcel_contents,,Contents,내용물,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,재정의를 제거하고 통합의 일반 설명을 사용하려면 비워 두세요.,
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,소포 내용을 저장할 수 없습니다. 이동통신사 통합을 확인하고 다시 시도하세요.,
+parcel_contents_save,,Save,저장,
+parcel_status_returning,,Returning to sender,발신인에게 반송 중,
+parcel_status_problem,,Delivery problem,배송 문제,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,카메라 스냅샷과 로봇 진공 지도는 더 이상 잠시 후에 로드가 중지되지 않습니다. 또한 HKI 7이 백그라운드에 있는 동안 일시 중지되었다가 다시 돌아오면 새로 고쳐집니다.,don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","블라인드, 셔터 및 기타 커버용 슬라이더는 각 변경 후에도 계속 반응하며 드래그하는 동안 더 이상 뒤로 이동하지 않습니다.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","조명의 색상 휠은 안정적으로 반응하며, 드래그하는 동안 밝기, 색상 온도 및 색상 슬라이더가 더 이상 점프하지 않습니다.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.",소포 지원은 DPD에 대한 수동 추적을 통해 Express One 및 Overseas Express를 포함한 모든 95개의 현재 운송업체 통합과 일치합니다.,
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,소포 내용물이 있는 경우 제목으로 표시됩니다. 통합이 update_contents를 노출할 때 소포 세부정보에서 편집하세요. 일반 제목을 복원하려면 필드를 지우십시오.,
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,소포 세부정보는 다시 열지 않고도 업데이트되며 발송인 및 배송 세부정보가 유지됩니다. 동일한 추적 번호를 가진 다른 운송업체의 소포가 더 이상 혼동되지 않습니다.,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,

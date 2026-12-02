@@ -579,6 +579,15 @@
         <item>Temperatur- und Energiemesswerte auf Tschechisch, Slowakisch, Griechisch, Norwegisch, Schwedisch und Dänisch wurden behoben, bei denen Zahlen falsch angezeigt wurden oder der Bildschirm abstürzen konnte.</item>
         <item>Etwas in Ihrer Sprache schlecht formuliert? Jede Sprache ist jetzt eine einzelne Datei, die Sie auf GitHub korrigieren können, ohne dass Code erforderlich ist.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Kamera-Schnappschüsse und Karten von Saugrobotern hören nicht mehr nach einer Weile auf zu laden. Sie pausieren außerdem, während HKI 7 im Hintergrund ist, und aktualisieren sich, sobald Sie zurückkehren.</item>
+        <item>Regler für Rollläden, Markisen und andere Abdeckungen reagieren nach jeder Änderung weiter und springen beim Ziehen nicht mehr zurück.</item>
+        <item>Das Farbrad für Lampen reagiert zuverlässig, und die Regler für Helligkeit, Farbtemperatur und Farbe springen beim Ziehen nicht mehr.</item>
+        <item>Die Paketunterstützung entspricht allen 95 aktuellen Carrier-Integrationen, einschließlich Express One und Overseas Express, mit manueller Sendungsverfolgung für DPD.</item>
+        <item>Sofern verfügbar, werden Paketinhalte als Titel angezeigt. Bearbeiten Sie sie über die Paketdetails, wenn die Integration update_contents verfügbar macht. Löschen Sie das Feld, um den normalen Titel wiederherzustellen.</item>
+        <item>Paketdetails aktualisieren sich, ohne sie erneut zu öffnen, und behalten Absender- und Zustelldaten. Pakete verschiedener Anbieter mit derselben Sendungsnummer werden nicht mehr verwechselt.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kamera-Popups: Wenn ein Bewegungs-, Personen- oder Türklingelsensor ausgelöst wird, zeigt HKI 7 diese Kamera live an und schließt sie nach einer Zeitüberschreitung. Richten Sie sie unter Einstellungen › Dashboard › Popups ein.</item>
         <item>Neuer Bildschirmschoner für Wand-Tablets: nach einer Leerlaufzeit eine Vollbilduhr mit optionalem Wetter, Raumklima, Kalender und Verknüpfungen (Einstellungen › Bildschirmschoner).</item>

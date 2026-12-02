@@ -27,6 +27,15 @@
         <item>Opravené údaje o teplote a energii v češtine, slovenčine, gréčtine, nórčine, švédčine a dánčine, kde sa čísla zobrazovali nesprávne alebo mohli zrútiť obrazovku.</item>
         <item>Niečo napísané zle vo vašom jazyku? Každý jazyk je teraz jeden súbor, ktorý môžete opraviť na GitHub, nie je potrebný žiadny kód.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Snímky z fotoaparátu a mapy robotického vysávača sa už po chvíli neprestanú načítavať. Tiež sa pozastavia, keď je HKI 7 na pozadí, a obnovia sa, keď sa vrátite.</item>
+        <item>Posuvníky žalúzií, žalúzií a iných krytov reagujú po každej zmene a už neskočia späť, keď ich ťaháte.</item>
+        <item>Farebné koliesko pre svetlá reaguje spoľahlivo a posúvače jasu, farebnej teploty a farieb už pri ťahaní nepreskakujú.</item>
+        <item>Podpora balíkov zodpovedá všetkým 95 súčasným integráciám dopravcov, vrátane Express One a Overseas Express, s manuálnym sledovaním pre DPD.</item>
+        <item>Obsah balíka sa zobrazí ako názov, keď je dostupný. Upravte ich z podrobností parcely, keď integrácia odhalí update_contents; vymažte pole, aby ste obnovili normálny názov.</item>
+        <item>Podrobnosti balíka sa aktualizujú bez ich opätovného otvorenia a ponechajú sa údaje o odosielateľovi a doručení. Balíky od rôznych prepravcov s rovnakým sledovacím číslom sa už nemiešajú.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Vyskakovacie okná kamery: keď sa spustí senzor pohybu, osoby alebo zvončeka, HKI 7 ukáže kameru naživo a po určitom čase ju zatvorí. Nastavte ich v časti Nastavenia › Ovládací panel › Kontextové okná.</item>
         <item>Nový šetrič obrazovky pre nástenné tablety: po nečinnosti hodiny na celú obrazovku s voliteľným počasím, vnútornou klímou, kalendárom a skratkami (Nastavenia › Šetrič obrazovky).</item>

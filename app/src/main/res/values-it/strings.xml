@@ -1734,6 +1734,13 @@
     <string name="car_refresh">Aggiorna</string>
     <string name="car_not_connected">Non connesso a Home Assistant</string>
     <string name="car_no_quick_actions">Nessuna azione rapida ancora</string>
+    <string name="parcel_edit_contents">Modifica il contenuto del pacco</string>
+    <string name="parcel_contents">Contenuto</string>
+    <string name="parcel_contents_hint">Lascia vuoto per rimuovere la sostituzione e utilizzare la normale descrizione dell\'integrazione.</string>
+    <string name="parcel_contents_failed">Impossibile salvare il contenuto del pacco. Controlla l\'integrazione dell\'operatore e riprova.</string>
+    <string name="parcel_contents_save">Salva</string>
+    <string name="parcel_status_returning">Restituzione al mittente</string>
+    <string name="parcel_status_problem">Problema di consegna</string>
     <string name="family_access_manage">Gestisci l\'accesso</string>
     <string name="family_access_title">Chi può vedere %1$s</string>
     <string name="family_access_description">Aggiungi o rimuovi persone. Tutti gli utenti che rimuovi perderanno questa dashboard la prossima volta che la loro app verrà sincronizzata.</string>

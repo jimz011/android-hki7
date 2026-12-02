@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Reîmprospăta</string>
     <string name="car_not_connected">Nu este conectat la Home Assistant</string>
     <string name="car_no_quick_actions">Nu există încă acțiuni rapide</string>
+    <string name="parcel_edit_contents">Editați conținutul coletului</string>
+    <string name="parcel_contents">Cuprins</string>
+    <string name="parcel_contents_hint">Lăsați gol pentru a elimina anularea și utilizați descrierea normală a integrării.</string>
+    <string name="parcel_contents_failed">Nu s-a putut salva conținutul coletului. Verificați integrarea operatorului și încercați din nou.</string>
+    <string name="parcel_contents_save">Salva</string>
+    <string name="parcel_status_returning">Revenirea la expeditor</string>
+    <string name="parcel_status_problem">Problema de livrare</string>
     <string name="family_permission_switch_dashboards">Permite comutarea tablourilor de bord</string>
     <string name="family_permission_switch_dashboards_subtitle">Permiteți acestei persoane să încarce un alt tablou de bord existent</string>
     <string name="family_permission_create_dashboards">Permite crearea de tablouri de bord</string>

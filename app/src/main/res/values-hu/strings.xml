@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Frissítés</string>
     <string name="car_not_connected">Nincs csatlakoztatva a következőhöz: Home Assistant</string>
     <string name="car_no_quick_actions">Még nincs gyors intézkedés</string>
+    <string name="parcel_edit_contents">A csomag tartalmának szerkesztése</string>
+    <string name="parcel_contents">Tartalom</string>
+    <string name="parcel_contents_hint">Hagyja üresen a felülírás eltávolításához, és használja az integráció normál leírását.</string>
+    <string name="parcel_contents_failed">Nem sikerült menteni a csomag tartalmát. Ellenőrizze a szolgáltató integrációját, és próbálja újra.</string>
+    <string name="parcel_contents_save">Megtakarítás</string>
+    <string name="parcel_status_returning">Visszatérés a feladóhoz</string>
+    <string name="parcel_status_problem">Szállítási probléma</string>
     <string name="family_permission_switch_dashboards">Műszerfalváltás engedélyezése</string>
     <string name="family_permission_switch_dashboards_subtitle">Engedje meg, hogy ez a személy töltsön be egy másik meglévő irányítópultot</string>
     <string name="family_permission_create_dashboards">Irányítópultok létrehozásának engedélyezése</string>

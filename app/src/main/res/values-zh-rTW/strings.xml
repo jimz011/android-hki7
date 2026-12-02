@@ -3965,6 +3965,15 @@
     <string name="settings_local_network_allowed">允許</string>
     <string name="settings_local_network_not_allowed">不允許 — 無法透過您的 Wi-Fi 直接存取 Home Assistant</string>
     <string name="update_see_changes">看看發生了什麼變化</string>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>相機快照和機器人真空地圖在一段時間後不再停止加載。當 HKI 7 在背景時，它們也會暫停，並在您回來時刷新。</item>
+        <item>百葉窗、百葉窗和其他蓋子的滑塊在每次更改後都會保持響應，並且在拖動它們時不再跳回。</item>
+        <item>燈光色輪反應可靠，亮度、色溫和顏色滑桿在拖曳時不再跳躍。</item>
+        <item>包裹支援與所有 95 個當前承運商整合相匹配，包括 Express One 和 Overseas Express，並具有 DPD 手動追蹤功能。</item>
+        <item>地塊內容在可用時顯示為標題。當整合公開 update_contents 時，從地塊詳細資料中編輯它們；清除該欄位以恢復正常標題。</item>
+        <item>包裹詳細資料無需重新開啟即可更新，並保留寄件者和投遞詳細資料。來自不同承運商且具有相同追蹤號碼的包裹不再混淆。</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>相機彈出視窗：當運動、人或門鈴感應器觸發時，HKI 7 顯示攝影機處於活動狀態並在逾時後將其關閉。在設定 › 儀表板 › 彈出視窗下進行設定。</item>
         <item>適用於壁式平板電腦的新螢幕保護程式：閒置逾時後，全螢幕時鐘顯示可選天氣、室內氣候、日曆和快捷方式（設定 &gt; 螢幕保護程式）。</item>
@@ -4282,4 +4291,11 @@
     <string name="settings_screensaver_weather">天氣</string>
     <string name="settings_screensaver_weather_entity">天氣實體 / 位置</string>
     <string name="ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be">備份包含儀表板、外觀、螢幕保護、攝影機彈出視窗和裝置攝影機設定。不包括連線詳細資料、應用程式權限、位置狀態和通知記錄。</string>
+    <string name="parcel_contents">內容</string>
+    <string name="parcel_contents_failed">無法儲存包裹內容。檢查運營商整合並重試。</string>
+    <string name="parcel_contents_hint">留空以刪除您的覆蓋並使用整合的正常描述。</string>
+    <string name="parcel_contents_save">節省</string>
+    <string name="parcel_edit_contents">編輯包裹內容</string>
+    <string name="parcel_status_problem">出貨問題</string>
+    <string name="parcel_status_returning">傳件人</string>
 </resources>

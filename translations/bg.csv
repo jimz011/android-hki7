@@ -3082,6 +3082,19 @@ car_action_unavailable,,Not available,Не е наличен,
 car_refresh,,Refresh,Опресняване,
 car_not_connected,,Not connected to Home Assistant,Няма връзка с Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Все още няма бързи действия,
+parcel_edit_contents,,Edit parcel contents,Редактирайте съдържанието на колета,
+parcel_contents,,Contents,Съдържание,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,"Оставете празно, за да премахнете замяната си и да използвате нормалното описание на интеграцията.",
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,Съдържанието на колета не можа да бъде запазено. Проверете интеграцията на оператора и опитайте отново.,
+parcel_contents_save,,Save,Запазване,
+parcel_status_returning,,Returning to sender,Връщане към подателя,
+parcel_status_problem,,Delivery problem,Проблем с доставката,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,"Снимките от камерата и вакуумните карти на роботи вече не спират да се зареждат след известно време. Те също така правят пауза, докато HKI 7 е във фонов режим и се опресняват, когато се върнете.",don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","Плъзгачите за щори, щори и други капаци продължават да реагират след всяка промяна и вече не скачат назад, докато ги плъзгате.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","Цветното колело за светлини реагира надеждно и яркостта, цветната температура и цветните плъзгачи вече не скачат, докато ги плъзгате.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","Поддръжката на пратки съответства на всички 95 текущи интеграции на оператора, включително Express One и Overseas Express, с ръчно проследяване за DPD.",
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,"Съдържанието на колета се показва като заглавие, когато е налично. Редактирайте ги от подробностите за колета, когато интеграцията изложи update_contents; изчистете полето, за да възстановите нормалното заглавие.",
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,"Подробностите за колета се актуализират, без да се отварят отново, и се запазват данните за изпращача и доставката. Колети от различни превозвачи с един и същ номер за проследяване вече не се смесват.",
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,

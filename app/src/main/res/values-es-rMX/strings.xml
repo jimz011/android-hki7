@@ -3965,6 +3965,15 @@
     <string name="settings_local_network_allowed">Permitido</string>
     <string name="settings_local_network_not_allowed">No permitido: no se puede acceder a Home Assistant directamente desde tu Wi-Fi</string>
     <string name="update_see_changes">Mira lo que cambió</string>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Las instantáneas de la cámara y los mapas de vacío del robot ya no dejan de cargarse después de un tiempo. También se detienen mientras HKI 7 está en segundo plano y se actualizan cuando regresas.</item>
+        <item>Los controles deslizantes para persianas, contraventanas y otras cubiertas siguen respondiendo después de cada cambio y ya no retroceden mientras los arrastras.</item>
+        <item>La rueda de colores de las luces responde de manera confiable y los controles deslizantes de brillo, temperatura de color y color ya no saltan mientras los arrastra.</item>
+        <item>La compatibilidad con paquetes coincide con las 95 integraciones de transportistas actuales, incluidas Express One y Overseas Express, con seguimiento manual para DPD.</item>
+        <item>El contenido del paquete aparece como título cuando está disponible. Edítelos desde los detalles del paquete cuando la integración exponga update_contents; borre el campo para restaurar el título normal.</item>
+        <item>Los detalles del paquete se actualizan sin volver a abrirlos y conservan los detalles del remitente y de la entrega. Los paquetes de diferentes transportistas con el mismo número de seguimiento ya no se mezclan.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Ventanas emergentes de cámara: cuando se activa un sensor de movimiento, persona o timbre, HKI 7 muestra esa cámara en vivo y la cierra después de un tiempo de espera. Configúrelos en Configuración &gt; Panel de control &gt; Ventanas emergentes.</item>
         <item>Nuevo protector de pantalla para tabletas de pared: después de un tiempo de inactividad, un reloj de pantalla completa con tiempo, clima interior, calendario y accesos directos opcionales (Configuración › Salvapantallas).</item>
@@ -4282,4 +4291,11 @@
     <string name="settings_screensaver_weather">Tiempo</string>
     <string name="settings_screensaver_weather_entity">Entidad meteorológica/ubicación</string>
     <string name="ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be">Las copias de seguridad contienen el panel, la apariencia, el protector de pantalla, la ventana emergente de la cámara y la configuración de la cámara del dispositivo. Los detalles de conexión, los permisos de las aplicaciones, el estado de ubicación y el historial de notificaciones no están incluidos.</string>
+    <string name="parcel_contents">Contenido</string>
+    <string name="parcel_contents_failed">No se pudo guardar el contenido del paquete. Verifique la integración del operador e inténtelo nuevamente.</string>
+    <string name="parcel_contents_hint">Déjelo vacío para eliminar su anulación y use la descripción normal de la integración.</string>
+    <string name="parcel_contents_save">Ahorrar</string>
+    <string name="parcel_edit_contents">Editar el contenido del paquete</string>
+    <string name="parcel_status_problem">problema de entrega</string>
+    <string name="parcel_status_returning">Volviendo al remitente</string>
 </resources>

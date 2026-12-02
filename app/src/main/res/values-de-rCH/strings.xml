@@ -1734,6 +1734,13 @@
     <string name="car_refresh">Aktualisieren</string>
     <string name="car_not_connected">Nicht mit Home Assistant verbunden</string>
     <string name="car_no_quick_actions">Noch keine schnellen Massnahmen</string>
+    <string name="parcel_edit_contents">Paketinhalte bearbeiten</string>
+    <string name="parcel_contents">Inhalt</string>
+    <string name="parcel_contents_hint">Lassen Sie das Feld leer, um Ihre Überschreibung zu entfernen und die normale Beschreibung der Integration zu verwenden.</string>
+    <string name="parcel_contents_failed">Paketinhalt konnte nicht gespeichert werden. Überprüfen Sie die Mobilfunkanbieterintegration und versuchen Sie es erneut.</string>
+    <string name="parcel_contents_save">Speichern</string>
+    <string name="parcel_status_returning">Zurück zum Absender</string>
+    <string name="parcel_status_problem">Lieferproblem</string>
     <string name="family_access_manage">Zugriff verwalten</string>
     <string name="family_access_title">Wer kann %1$s sehen?</string>
     <string name="family_access_description">Personen hinzufügen oder entfernen. Jeder, den Sie entfernen, verliert dieses Dashboard, wenn seine App das nächste Mal synchronisiert wird.</string>

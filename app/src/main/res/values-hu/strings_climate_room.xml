@@ -27,6 +27,15 @@
         <item>Rögzített hőmérséklet- és energiaértékek cseh, szlovák, görög, norvég, svéd és dán nyelven, ahol a számok rosszul mutattak, vagy összeomolhatják a képernyőt.</item>
         <item>Valami rosszul van megfogalmazva a nyelveden? Mostantól minden nyelv egyetlen fájl, amelyet kijavíthat a GitHubon, nincs szükség kódra.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>A fényképezőgép pillanatfelvételei és a robotvákuumtérképek betöltése egy idő után már nem áll le. Szünetet is tartanak, amíg HKI 7 a háttérben van, és frissítik, amikor visszatér.</item>
+        <item>A redőnyök, redőnyök és egyéb burkolatok csúszkái minden csere után folyamatosan reagálnak, és már nem ugranak vissza, miközben húzza őket.</item>
+        <item>A fények színköre megbízhatóan reagál, és a fényerő, a színhőmérséklet és a színcsúszkák már nem ugrálnak húzás közben.</item>
+        <item>A csomagtámogatás megfelel mind a 95 jelenlegi szolgáltatói integrációnak, beleértve az Express One-t és az Overseas Express-t, a DPD kézi nyomon követésével.</item>
+        <item>A csomag tartalma címként jelenik meg, ha elérhető. Szerkessze őket a telek részleteiből, amikor az integráció közzéteszi az update_contents értéket; törölje a mezőt a normál cím visszaállításához.</item>
+        <item>A csomagadatok újranyitás nélkül frissülnek, és megőrzik a feladó és a kézbesítés adatait. A különböző fuvarozóktól származó, azonos nyomon követési számmal rendelkező csomagok többé nem keverednek össze.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kamera előugró ablakok: ha egy mozgás-, személy- vagy ajtócsengő-érzékelő beindul, a HKI 7 élőben mutatja a kamerát, és egy időkorlát után bezárja. Állítsa be őket a Beállítások › Irányítópult › Előugró ablakok alatt.</item>
         <item>Új képernyővédő fali táblagépekhez: egy üresjárati időtúllépés után teljes képernyős óra opcionális időjárással, beltéri klímával, naptárral és parancsikonokkal (Beállítások › Képernyővédő).</item>

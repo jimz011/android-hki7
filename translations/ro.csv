@@ -3103,6 +3103,19 @@ car_action_unavailable,,Not available,Nu este disponibil,
 car_refresh,,Refresh,Reîmprospăta,
 car_not_connected,,Not connected to Home Assistant,Nu este conectat la Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Nu există încă acțiuni rapide,
+parcel_edit_contents,,Edit parcel contents,Editați conținutul coletului,
+parcel_contents,,Contents,Cuprins,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,Lăsați gol pentru a elimina anularea și utilizați descrierea normală a integrării.,
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,Nu s-a putut salva conținutul coletului. Verificați integrarea operatorului și încercați din nou.,
+parcel_contents_save,,Save,Salva,
+parcel_status_returning,,Returning to sender,Revenirea la expeditor,
+parcel_status_problem,,Delivery problem,Problema de livrare,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,"Instantaneele camerei și hărțile robotului cu vid nu se mai opresc din încărcare după un timp. De asemenea, fac pauză în timp ce HKI 7 este în fundal și se reîmprospătează când revii.",don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","Glisoarele pentru jaluzele, jaluzele și alte huse continuă să răspundă după fiecare schimbare și nu mai sar înapoi în timp ce le trageți.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","Roata de culoare pentru lumini răspunde în mod fiabil, iar luminozitatea, temperatura culorii și glisoarele de culoare nu mai sar în timp ce le trageți.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","Asistența pentru colete se potrivește cu toate cele 95 de integrări curente de transport, inclusiv Express One și Overseas Express, cu urmărire manuală pentru DPD.",
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,Conținutul pachetului apare ca titlu atunci când este disponibil. Editați-le din detaliile coletului atunci când integrarea expune update_contents; goliți câmpul pentru a restabili titlul normal.,
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,Detaliile coletului se actualizează fără a le redeschide și păstrează detaliile expeditorului și de livrare. Coletele de la diferiți transportatori cu același număr de urmărire nu mai sunt amestecate.,
 security_entity_count,one,%1$d entity,%1$d entitate,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entități,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entități,

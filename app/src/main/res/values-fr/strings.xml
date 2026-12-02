@@ -1734,6 +1734,13 @@
     <string name="car_refresh">Rafraîchir</string>
     <string name="car_not_connected">Non connecté à Home Assistant</string>
     <string name="car_no_quick_actions">Aucune action rapide pour l\'instant</string>
+    <string name="parcel_edit_contents">Modifier le contenu de la parcelle</string>
+    <string name="parcel_contents">Contenu</string>
+    <string name="parcel_contents_hint">Laissez vide pour supprimer votre remplacement et utilisez la description normale de l\'intégration.</string>
+    <string name="parcel_contents_failed">Impossible d\'enregistrer le contenu du colis. Vérifiez l\'intégration de l\'opérateur et réessayez.</string>
+    <string name="parcel_contents_save">Sauvegarder</string>
+    <string name="parcel_status_returning">Retour à l\'expéditeur</string>
+    <string name="parcel_status_problem">Problème de livraison</string>
     <string name="family_access_manage">Gérer l\'accès</string>
     <string name="family_access_title">Qui peut voir %1$s</string>
     <string name="family_access_description">Ajoutez ou supprimez des personnes. Toutes les personnes que vous supprimez perdront ce tableau de bord lors de la prochaine synchronisation de leur application.</string>

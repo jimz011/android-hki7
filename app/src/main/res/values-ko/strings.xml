@@ -2823,6 +2823,13 @@
     <string name="car_refresh">새로고침</string>
     <string name="car_not_connected">Home Assistant에 연결되지 않음</string>
     <string name="car_no_quick_actions">아직 빠른 작업이 없습니다.</string>
+    <string name="parcel_edit_contents">구획 내용 편집</string>
+    <string name="parcel_contents">내용물</string>
+    <string name="parcel_contents_hint">재정의를 제거하고 통합의 일반 설명을 사용하려면 비워 두세요.</string>
+    <string name="parcel_contents_failed">소포 내용을 저장할 수 없습니다. 이동통신사 통합을 확인하고 다시 시도하세요.</string>
+    <string name="parcel_contents_save">저장</string>
+    <string name="parcel_status_returning">발신인에게 반송 중</string>
+    <string name="parcel_status_problem">배송 문제</string>
     <string name="family_permission_switch_dashboards">대시보드 전환 허용</string>
     <string name="family_permission_switch_dashboards_subtitle">이 사용자가 다른 기존 대시보드를 불러올 수 있도록 허용합니다</string>
     <string name="family_permission_create_dashboards">대시보드 생성 허용</string>

@@ -3124,6 +3124,19 @@ car_action_unavailable,,Not available,לא זמין,
 car_refresh,,Refresh,לְרַעֲנֵן,
 car_not_connected,,Not connected to Home Assistant,לא מחובר לHome Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,עדיין אין פעולות מהירות,
+parcel_edit_contents,,Edit parcel contents,ערוך את תוכן החבילה,
+parcel_contents,,Contents,תוֹכֶן,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,השאר ריק כדי להסיר את העקיפה שלך ולהשתמש בתיאור הרגיל של השילוב.,
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,לא ניתן לשמור את תכולת החבילה. בדוק את שילוב הספק ונסה שוב.,
+parcel_contents_save,,Save,לְהַצִיל,
+parcel_status_returning,,Returning to sender,חוזר לשולח,
+parcel_status_problem,,Delivery problem,בעיית משלוח,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,צילומי מצב של מצלמה ומפות שואב אבק של רובוט כבר לא מפסיקות לטעון לאחר זמן מה. הם גם משתהים כאשר HKI 7 ברקע ומתרעננים כאשר אתה חוזר.,don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","מחוונים לתריסים, תריסים וכיסויים אחרים ממשיכים להגיב לאחר כל שינוי, ואינם קופצים עוד אחורה בזמן שאתה גורר אותם.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","גלגל הצבעים עבור האורות מגיב בצורה אמינה, ומחווני הבהירות, טמפרטורת הצבע והצבע אינם קופצים עוד בזמן שאתה גורר אותם.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","תמיכת החבילות תואמת את כל 95 שילובי הספקים הנוכחיים, כולל Express One ו-Overseas Express, עם מעקב ידני עבור DPD.",
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,תכולת החבילה מופיעה ככותרת כאשר היא זמינה. ערוך אותם מפרטי החבילה כאשר האינטגרציה חושפת את update_contents; נקה את השדה כדי לשחזר את הכותרת הרגילה.,
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,פרטי החבילה מתעדכנים מבלי לפתוח אותם מחדש ושומרים את פרטי השולח והמשלוח. חבילות של ספקים שונים עם אותו מספר מעקב כבר לא מתערבבות.,
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

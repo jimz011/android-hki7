@@ -2855,6 +2855,13 @@
     <string name="car_refresh">לְרַעֲנֵן</string>
     <string name="car_not_connected">לא מחובר לHome Assistant</string>
     <string name="car_no_quick_actions">עדיין אין פעולות מהירות</string>
+    <string name="parcel_edit_contents">ערוך את תוכן החבילה</string>
+    <string name="parcel_contents">תוֹכֶן</string>
+    <string name="parcel_contents_hint">השאר ריק כדי להסיר את העקיפה שלך ולהשתמש בתיאור הרגיל של השילוב.</string>
+    <string name="parcel_contents_failed">לא ניתן לשמור את תכולת החבילה. בדוק את שילוב הספק ונסה שוב.</string>
+    <string name="parcel_contents_save">לְהַצִיל</string>
+    <string name="parcel_status_returning">חוזר לשולח</string>
+    <string name="parcel_status_problem">בעיית משלוח</string>
     <string name="family_permission_switch_dashboards">אפשר להחליף לוחות מחוונים</string>
     <string name="family_permission_switch_dashboards_subtitle">אפשר לאדם זה לטעון לוח מחוונים קיים אחר</string>
     <string name="family_permission_create_dashboards">אפשר יצירת לוחות מחוונים</string>

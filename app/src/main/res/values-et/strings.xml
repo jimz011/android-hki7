@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Värskenda</string>
     <string name="car_not_connected">Pole ühendatud võrguga Home Assistant</string>
     <string name="car_no_quick_actions">Kiireid toiminguid veel pole</string>
+    <string name="parcel_edit_contents">Muutke paki sisu</string>
+    <string name="parcel_contents">Sisu</string>
+    <string name="parcel_contents_hint">Alistamise eemaldamiseks ja integratsiooni tavakirjelduse kasutamiseks jätke tühjaks.</string>
+    <string name="parcel_contents_failed">Paki sisu ei saanud salvestada. Kontrollige operaatori integratsiooni ja proovige uuesti.</string>
+    <string name="parcel_contents_save">Salvesta</string>
+    <string name="parcel_status_returning">Saatja juurde tagasi</string>
+    <string name="parcel_status_problem">Tarneprobleem</string>
     <string name="family_permission_switch_dashboards">Lubage armatuurlaudu vahetada</string>
     <string name="family_permission_switch_dashboards_subtitle">Laske sellel inimesel laadida mõni muu olemasolev armatuurlaud</string>
     <string name="family_permission_create_dashboards">Lubage luua armatuurlaudu</string>

@@ -3965,6 +3965,15 @@
     <string name="settings_local_network_allowed">Permitido</string>
     <string name="settings_local_network_not_allowed">Não permitido — Home Assistant não pode ser acessado diretamente no seu Wi-Fi</string>
     <string name="update_see_changes">Veja o que mudou</string>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Os instantâneos da câmera e os mapas de vácuo do robô não param mais de carregar depois de um tempo. Eles também pausam enquanto HKI 7 está em segundo plano e são atualizados quando você volta.</item>
+        <item>Os controles deslizantes para persianas, venezianas e outras coberturas continuam respondendo após cada alteração e não voltam mais enquanto você os arrasta.</item>
+        <item>A roda de cores das luzes responde de forma confiável e o brilho, a temperatura da cor e os controles deslizantes de cores não saltam mais enquanto você os arrasta.</item>
+        <item>O suporte de encomendas corresponde a todas as 95 integrações de operadoras atuais, incluindo Express One e Overseas Express, com rastreamento manual para DPD.</item>
+        <item>O conteúdo do pacote aparece como título quando disponível. Edite-os nos detalhes do pacote quando a integração expor update_contents; limpe o campo para restaurar o título normal.</item>
+        <item>Os detalhes do pacote são atualizados sem reabri-los e mantêm os dados do remetente e da entrega. Encomendas de transportadoras diferentes com o mesmo número de rastreamento não serão mais confundidas.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Pop-ups da câmera: quando um sensor de movimento, pessoa ou campainha é acionado, HKI 7 mostra a câmera ao vivo e a fecha após um tempo limite. Configure-os em Configurações › Painel › Pop-ups.</item>
         <item>Novo protetor de tela para tablets de parede: após um tempo limite de inatividade, um relógio em tela cheia com clima opcional, clima interno, calendário e atalhos (Configurações › Protetor de tela).</item>
@@ -4282,4 +4291,11 @@
     <string name="settings_screensaver_weather">Clima</string>
     <string name="settings_screensaver_weather_entity">Entidade de clima / local</string>
     <string name="ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be">Os backups contêm a configuração do painel, aparência, protetor de tela, pop-ups de câmera e câmera do dispositivo. Detalhes de conexão, permissões do app, estado de localização e histórico de notificações não são incluídos.</string>
+    <string name="parcel_contents">Conteúdo</string>
+    <string name="parcel_contents_failed">Não foi possível salvar o conteúdo do pacote. Verifique a integração da operadora e tente novamente.</string>
+    <string name="parcel_contents_hint">Deixe em branco para remover sua substituição e usar a descrição normal da integração.</string>
+    <string name="parcel_contents_save">Salvar</string>
+    <string name="parcel_edit_contents">Editar conteúdo do pacote</string>
+    <string name="parcel_status_problem">Problema de entrega</string>
+    <string name="parcel_status_returning">Retornando ao remetente</string>
 </resources>

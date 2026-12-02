@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Обновить</string>
     <string name="car_not_connected">Не подключен к Home Assistant</string>
     <string name="car_no_quick_actions">Быстрых действий пока нет</string>
+    <string name="parcel_edit_contents">Редактировать содержимое посылки</string>
+    <string name="parcel_contents">Содержание</string>
+    <string name="parcel_contents_hint">Оставьте пустым, чтобы удалить переопределение и использовать обычное описание интеграции.</string>
+    <string name="parcel_contents_failed">Не удалось сохранить содержимое посылки. Проверьте интеграцию оператора связи и повторите попытку.</string>
+    <string name="parcel_contents_save">Сохранять</string>
+    <string name="parcel_status_returning">Возврат отправителю</string>
+    <string name="parcel_status_problem">Проблема с доставкой</string>
     <string name="family_permission_switch_dashboards">Разрешить переключение панелей мониторинга</string>
     <string name="family_permission_switch_dashboards_subtitle">Разрешить этому человеку загрузить другую существующую панель мониторинга</string>
     <string name="family_permission_create_dashboards">Разрешить создание дашбордов</string>

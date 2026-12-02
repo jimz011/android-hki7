@@ -1734,6 +1734,13 @@
     <string name="car_refresh">Yenile</string>
     <string name="car_not_connected">Home Assistant\'ye bağlı değil</string>
     <string name="car_no_quick_actions">Henüz hızlı işlem yok</string>
+    <string name="parcel_edit_contents">Parsel içeriğini düzenle</string>
+    <string name="parcel_contents">İçindekiler</string>
+    <string name="parcel_contents_hint">Geçersiz kılma işleminizi kaldırmak ve entegrasyonun normal açıklamasını kullanmak için boş bırakın.</string>
+    <string name="parcel_contents_failed">Paket içeriği kaydedilemedi. Operatör entegrasyonunu kontrol edip tekrar deneyin.</string>
+    <string name="parcel_contents_save">Kaydetmek</string>
+    <string name="parcel_status_returning">Gönderene geri dönüyoruz</string>
+    <string name="parcel_status_problem">Teslimat sorunu</string>
     <string name="family_access_manage">Erişimi yönet</string>
     <string name="family_access_title">%1$s kimler görebilir?</string>
     <string name="family_access_description">Kişileri ekleyin veya kaldırın. Kaldırdığınız herkes, uygulamalarının bir sonraki senkronizasyonunda bu kontrol panelini kaybeder.</string>

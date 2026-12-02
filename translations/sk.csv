@@ -3124,6 +3124,19 @@ car_action_unavailable,,Not available,Nie je k dispozícii,
 car_refresh,,Refresh,Obnoviť,
 car_not_connected,,Not connected to Home Assistant,Nie je pripojené k Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Zatiaľ žiadne rýchle akcie,
+parcel_edit_contents,,Edit parcel contents,Upravte obsah balíka,
+parcel_contents,,Contents,Obsah,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,"Ak chcete odstrániť prepísanie a použiť normálny popis integrácie, nechajte pole prázdne.",
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,Obsah balíka sa nepodarilo uložiť. Skontrolujte integráciu operátora a skúste to znova.,
+parcel_contents_save,,Save,Uložiť,
+parcel_status_returning,,Returning to sender,Návrat k odosielateľovi,
+parcel_status_problem,,Delivery problem,Problém s doručením,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,"Snímky z fotoaparátu a mapy robotického vysávača sa už po chvíli neprestanú načítavať. Tiež sa pozastavia, keď je HKI 7 na pozadí, a obnovia sa, keď sa vrátite.",don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","Posuvníky žalúzií, žalúzií a iných krytov reagujú po každej zmene a už neskočia späť, keď ich ťaháte.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","Farebné koliesko pre svetlá reaguje spoľahlivo a posúvače jasu, farebnej teploty a farieb už pri ťahaní nepreskakujú.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","Podpora balíkov zodpovedá všetkým 95 súčasným integráciám dopravcov, vrátane Express One a Overseas Express, s manuálnym sledovaním pre DPD.",
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,"Obsah balíka sa zobrazí ako názov, keď je dostupný. Upravte ich z podrobností parcely, keď integrácia odhalí update_contents; vymažte pole, aby ste obnovili normálny názov.",
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,Podrobnosti balíka sa aktualizujú bez ich opätovného otvorenia a ponechajú sa údaje o odosielateľovi a doručení. Balíky od rôznych prepravcov s rovnakým sledovacím číslom sa už nemiešajú.,
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

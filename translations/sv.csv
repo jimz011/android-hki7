@@ -3082,6 +3082,19 @@ car_action_unavailable,,Not available,Ej tillgängligt,
 car_refresh,,Refresh,Uppdatera,
 car_not_connected,,Not connected to Home Assistant,Ej ansluten till Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Inga snabba åtgärder än,
+parcel_edit_contents,,Edit parcel contents,Redigera paketets innehåll,
+parcel_contents,,Contents,Innehåll,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,Lämna tomt för att ta bort din åsidosättning och använda integrationens normala beskrivning.,
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,Det gick inte att spara paketets innehåll. Kontrollera operatörsintegrationen och försök igen.,
+parcel_contents_save,,Save,Spara,
+parcel_status_returning,,Returning to sender,Återgår till avsändaren,
+parcel_status_problem,,Delivery problem,Leveransproblem,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,Kameraögonblicksbilder och robotvakuumkartor slutar inte längre laddas efter ett tag. De pausar också medan HKI 7 är i bakgrunden och uppdateras när du kommer tillbaka.,don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","Reglage för persienner, jalusier och andra skydd fortsätter att svara efter varje byte och hoppar inte längre tillbaka medan du drar dem.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","Färghjulet för ljus reagerar på ett tillförlitligt sätt, och reglagen för ljusstyrka, färgtemperatur och färg hoppar inte längre medan du drar dem.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","Paketstöd matchar alla 95 nuvarande transportörintegrationer, inklusive Express One och Overseas Express, med manuell spårning för DPD.",
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,Paketets innehåll visas som titel när det är tillgängligt. Redigera dem från paketdetaljerna när integrationen avslöjar update_contents; rensa fältet för att återställa den normala titeln.,
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,Paketdetaljer uppdateras utan att öppna dem igen och behåll avsändar- och leveransinformation. Paket från olika transportörer med samma spårningsnummer blandas inte längre ihop.,
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillåt byte av instrumentpaneler,

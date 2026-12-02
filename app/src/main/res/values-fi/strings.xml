@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Päivitä</string>
     <string name="car_not_connected">Ei yhdistetty Home Assistant</string>
     <string name="car_no_quick_actions">Ei vielä nopeita toimia</string>
+    <string name="parcel_edit_contents">Muokkaa paketin sisältöä</string>
+    <string name="parcel_contents">Sisällys</string>
+    <string name="parcel_contents_hint">Jätä tyhjäksi poistaaksesi ohituksen ja käytä integroinnin normaalia kuvausta.</string>
+    <string name="parcel_contents_failed">Paketin sisältöä ei voitu tallentaa. Tarkista operaattorin integrointi ja yritä uudelleen.</string>
+    <string name="parcel_contents_save">Tallentaa</string>
+    <string name="parcel_status_returning">Palataan lähettäjälle</string>
+    <string name="parcel_status_problem">Toimitusongelma</string>
     <string name="family_permission_switch_dashboards">Salli kojelaudan vaihtaminen</string>
     <string name="family_permission_switch_dashboards_subtitle">Anna tämän henkilön ladata toinen olemassa oleva hallintapaneeli</string>
     <string name="family_permission_create_dashboards">Salli hallintapaneelien luominen</string>

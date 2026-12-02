@@ -27,6 +27,15 @@
         <item>Fiksna očitanja temperature i energije na češkom, slovačkom, grčkom, norveškom, švedskom i danskom, gdje su se brojke pokazivale pogrešno ili su mogle srušiti zaslon.</item>
         <item>Nešto loše napisano na vašem jeziku? Svaki je jezik sada jedna datoteka koju možete ispraviti na GitHubu, bez potrebe za kodom.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Snimke fotoaparata i karte robotskog usisavača više se ne prestaju učitavati nakon nekog vremena. Također se zaustavljaju dok je HKI 7 u pozadini i osvježavaju se kada se vratite.</item>
+        <item>Klizači za sjenila, kapke i druge poklopce nastavljaju reagirati nakon svake promjene i više ne skaču unatrag dok ih povlačite.</item>
+        <item>Kotačić boja za svjetla reagira pouzdano, a svjetlina, temperatura boje i klizači boja više ne skaču dok ih povlačite.</item>
+        <item>Podrška za pakete odgovara svih 95 trenutnih integracija prijevoznika, uključujući Express One i Overseas Express, s ručnim praćenjem za DPD.</item>
+        <item>Sadržaj paketa pojavljuje se kao naslov kada je dostupan. Uredite ih iz detalja parcele kada integracija izloži update_contents; očistite polje za vraćanje normalnog naslova.</item>
+        <item>Ažuriranje podataka o paketu bez ponovnog otvaranja i zadržavanje podataka o pošiljatelju i dostavi. Paketi različitih prijevoznika s istim brojem za praćenje više se ne miješaju.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Skočni prozori kamere: kada se aktivira senzor pokreta, osobe ili zvona, HKI 7 prikazuje tu kameru uživo i zatvara je nakon isteka vremena. Postavite ih pod Postavke › Nadzorna ploča › Skočni prozori.</item>
         <item>Novi čuvar zaslona za zidne tablete: nakon isteka vremena mirovanja sat na cijelom zaslonu s opcijskim vremenom, unutarnjom klimom, kalendarom i prečacima (Postavke › Čuvar zaslona).</item>

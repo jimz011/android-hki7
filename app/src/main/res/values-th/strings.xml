@@ -2855,6 +2855,13 @@
     <string name="car_refresh">รีเฟรช</string>
     <string name="car_not_connected">ไม่ได้เชื่อมต่อกับ Home Assistant</string>
     <string name="car_no_quick_actions">ยังไม่มีการดำเนินการด่วน</string>
+    <string name="parcel_edit_contents">แก้ไขเนื้อหาพัสดุ</string>
+    <string name="parcel_contents">สารบัญ</string>
+    <string name="parcel_contents_hint">เว้นว่างไว้เพื่อลบการลบล้าง และใช้คำอธิบายปกติของการผสานรวม</string>
+    <string name="parcel_contents_failed">ไม่สามารถบันทึกเนื้อหาพัสดุได้ ตรวจสอบการผสานรวมของผู้ให้บริการแล้วลองอีกครั้ง</string>
+    <string name="parcel_contents_save">บันทึก</string>
+    <string name="parcel_status_returning">กำลังกลับมาถึงผู้ส่ง</string>
+    <string name="parcel_status_problem">ปัญหาในการจัดส่ง</string>
     <string name="family_permission_switch_dashboards">อนุญาตให้สลับแดชบอร์ด</string>
     <string name="family_permission_switch_dashboards_subtitle">อนุญาตให้บุคคลนี้โหลดแดชบอร์ดอื่นที่มีอยู่</string>
     <string name="family_permission_create_dashboards">อนุญาตให้สร้างแดชบอร์ด</string>

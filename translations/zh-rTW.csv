@@ -3082,6 +3082,19 @@ car_action_unavailable,,Not available,無法使用,
 car_refresh,,Refresh,重新整理,
 car_not_connected,,Not connected to Home Assistant,未連接到 Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,尚無快速行動,
+parcel_edit_contents,,Edit parcel contents,編輯包裹內容,
+parcel_contents,,Contents,內容,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,留空以刪除您的覆蓋並使用整合的正常描述。,
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,無法儲存包裹內容。檢查運營商整合並重試。,
+parcel_contents_save,,Save,節省,
+parcel_status_returning,,Returning to sender,傳件人,
+parcel_status_problem,,Delivery problem,出貨問題,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,相機快照和機器人真空地圖在一段時間後不再停止加載。當 HKI 7 在背景時，它們也會暫停，並在您回來時刷新。,don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.",百葉窗、百葉窗和其他蓋子的滑塊在每次更改後都會保持響應，並且在拖動它們時不再跳回。,
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.",燈光色輪反應可靠，亮度、色溫和顏色滑桿在拖曳時不再跳躍。,
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.",包裹支援與所有 95 個當前承運商整合相匹配，包括 Express One 和 Overseas Express，並具有 DPD 手動追蹤功能。,
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,地塊內容在可用時顯示為標題。當整合公開 update_contents 時，從地塊詳細資料中編輯它們；清除該欄位以恢復正常標題。,
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,包裹詳細資料無需重新開啟即可更新，並保留寄件者和投遞詳細資料。來自不同承運商且具有相同追蹤號碼的包裹不再混淆。,
 security_entity_count,one,%1$d entity,%1$d 個實體,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

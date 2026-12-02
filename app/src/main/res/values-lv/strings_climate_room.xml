@@ -27,6 +27,15 @@
         <item>Fiksēti temperatūras un enerģijas rādījumi čehu, slovāku, grieķu, norvēģu, zviedru un dāņu valodās, kur skaitļi tika rādīti nepareizi vai var izraisīt ekrāna avāriju.</item>
         <item>Vai jūsu valodā ir kaut kas slikti formulēts? Katra valoda tagad ir viens fails, kuru varat labot GitHub — kods nav nepieciešams.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Kameras momentuzņēmumi un robotu vakuuma kartes pēc kāda laika vairs nepārtrauc ielādi. Tās arī aptur, kamēr HKI 7 darbojas fonā, un atsvaidzina, kad atgriezīsities.</item>
+        <item>Žalūziju, žalūziju un citu pārsegu slīdņi turpina reaģēt pēc katras maiņas un vairs nelec atpakaļ, kamēr tos velkat.</item>
+        <item>Gaismas krāsu ritenis reaģē uzticami, un spilgtums, krāsu temperatūra un krāsu slīdņi vairs nelec, kamēr tos velkat.</item>
+        <item>Sūtījumu atbalsts atbilst visām 95 pašreizējām pārvadātāju integrācijām, tostarp Express One un Overseas Express, ar manuālu DPD izsekošanu.</item>
+        <item>Pakas saturs tiek parādīts kā nosaukums, ja tas ir pieejams. Rediģējiet tos no pakas detaļām, kad integrācija atklāj update_contents; notīriet lauku, lai atjaunotu parasto nosaukumu.</item>
+        <item>Sūtījuma dati tiek atjaunināti, tos atkārtoti neatverot, un saglabājiet sūtītāja un piegādes informāciju. Pakas no dažādiem pārvadātājiem ar vienu un to pašu izsekošanas numuru vairs netiek sajauktas.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kameras uznirstošie logi: kad tiek aktivizēts kustības, personas vai durvju zvana sensors, HKI 7 parāda šo kameru tiešraidē un aizver to pēc taimauta. Iestatiet tos sadaļā Iestatījumi › Informācijas panelis › Uznirstošie logi.</item>
         <item>Jauns ekrānsaudzētājs sienas planšetdatoriem: pēc dīkstāves taimauta pilnekrāna pulkstenis ar papildu laikapstākļiem, iekštelpu klimatu, kalendāru un īsceļiem (Iestatījumi › Ekrānsaudzētājs).</item>

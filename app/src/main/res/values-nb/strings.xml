@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Forfriske</string>
     <string name="car_not_connected">Ikke koblet til Home Assistant</string>
     <string name="car_no_quick_actions">Ingen raske handlinger ennå</string>
+    <string name="parcel_edit_contents">Rediger pakkens innhold</string>
+    <string name="parcel_contents">Innhold</string>
+    <string name="parcel_contents_hint">La stå tomt for å fjerne overstyringen og bruke integreringens normale beskrivelse.</string>
+    <string name="parcel_contents_failed">Kunne ikke lagre pakkeinnholdet. Sjekk operatørintegrasjonen og prøv på nytt.</string>
+    <string name="parcel_contents_save">Spare</string>
+    <string name="parcel_status_returning">Går tilbake til avsender</string>
+    <string name="parcel_status_problem">Leveringsproblem</string>
     <string name="family_permission_switch_dashboards">Tillat å bytte dashbord</string>
     <string name="family_permission_switch_dashboards_subtitle">La denne personen laste inn et annet eksisterende dashbord</string>
     <string name="family_permission_create_dashboards">Tillat å lage dashbord</string>

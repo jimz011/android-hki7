@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Opfriske</string>
     <string name="car_not_connected">Ikke forbundet til Home Assistant</string>
     <string name="car_no_quick_actions">Ingen hurtige handlinger endnu</string>
+    <string name="parcel_edit_contents">Rediger pakkens indhold</string>
+    <string name="parcel_contents">Indhold</string>
+    <string name="parcel_contents_hint">Lad stå tomt for at fjerne din tilsidesættelse og bruge integrationens normale beskrivelse.</string>
+    <string name="parcel_contents_failed">Pakkens indhold kunne ikke gemmes. Tjek operatørintegrationen, og prøv igen.</string>
+    <string name="parcel_contents_save">Spare</string>
+    <string name="parcel_status_returning">Vender tilbage til afsender</string>
+    <string name="parcel_status_problem">Leveringsproblem</string>
     <string name="family_permission_switch_dashboards">Tillad skift af dashboards</string>
     <string name="family_permission_switch_dashboards_subtitle">Lad denne person indlæse et andet eksisterende dashboard</string>
     <string name="family_permission_create_dashboards">Tillad oprettelse af dashboards</string>

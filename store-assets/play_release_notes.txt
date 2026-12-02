@@ -1,8 +1,10 @@
 NEW
-• Camera popups: motion, person or doorbell sensors open that camera live
-• Screensaver for wall tablets with clock, weather, climate and calendar
-• Extra device sensors: screen on/off, brightness, Wi-Fi and local IP
-• Optional local camera stream from this tablet for Home Assistant
-• Backups include screensaver, camera popup and device camera settings
-• Notification pictures now show in the in-app notification list
-• Battery+ only no longer lists batteries twice
+• Parcels show their contents as the title, and you can edit them
+• Support for all 95 parcel carriers, including Express One and Overseas Express
+• Manual parcel tracking for DPD
+
+FIXED
+• Camera snapshots and vacuum maps no longer stop loading when an image token expires
+• Cover position and tilt sliders keep responding after a change
+• Light colour wheel and brightness, colour and hue sliders no longer jump while dragging
+• Parcel details update without reopening

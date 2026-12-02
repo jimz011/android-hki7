@@ -3124,6 +3124,19 @@ car_action_unavailable,,Not available,Nėra,
 car_refresh,,Refresh,Atnaujinti,
 car_not_connected,,Not connected to Home Assistant,Neprisijungta prie Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Greitų veiksmų dar nėra,
+parcel_edit_contents,,Edit parcel contents,Redaguoti siuntinio turinį,
+parcel_contents,,Contents,Turinys,
+parcel_contents_hint,,Leave empty to remove your override and use the integration's normal description.,"Palikite tuščią, kad pašalintumėte nepaisymą ir naudotumėte įprastą integravimo aprašą.",
+parcel_contents_failed,,Could not save parcel contents. Check the carrier integration and try again.,Nepavyko išsaugoti siuntinio turinio. Patikrinkite operatoriaus integraciją ir bandykite dar kartą.,
+parcel_contents_save,,Save,Išsaugoti,
+parcel_status_returning,,Returning to sender,Grąžinama siuntėjui,
+parcel_status_problem,,Delivery problem,Pristatymo problema,
+cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,"Fotoaparato momentinės nuotraukos ir robotų vakuuminiai žemėlapiai po kurio laiko nustoja įkelti. Jie taip pat pristabdo, kol HKI 7 veikia fone, ir atnaujinami, kai grįžtate.",don't translate HKI 7
+cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.","Žaliuzių, žaliuzių ir kitų dangčių slankikliai reaguoja po kiekvieno pakeitimo ir nebešokinėja atgal, kai juos tempiate.",
+cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.","Šviesų spalvų ratas reaguoja patikimai, o ryškumas, spalvų temperatūra ir spalvų slankikliai nebešokinėja, kai juos tempiate.",
+cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.","Siuntų palaikymas atitinka visas 95 dabartines operatoriaus integracijas, įskaitant „Express One“ ir „Overseas Express“, su rankiniu DPD stebėjimu.",
+cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,"Jei įmanoma, siuntinio turinys rodomas kaip pavadinimas. Redaguokite juos iš išsamios siuntinio informacijos, kai integracija atskleidžia update_contents; išvalykite lauką, kad atkurtumėte įprastą pavadinimą.",
+cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,Siuntų duomenys atnaujinami jų neatidarant iš naujo ir išsaugomi siuntėjo bei pristatymo duomenys. Skirtingų vežėjų siuntos su tuo pačiu sekimo numeriu nebepainiojamos.,
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

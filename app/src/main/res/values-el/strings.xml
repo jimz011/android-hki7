@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Φρεσκάρω</string>
     <string name="car_not_connected">Δεν είναι συνδεδεμένο στο Home Assistant</string>
     <string name="car_no_quick_actions">Δεν υπάρχουν ακόμη γρήγορες ενέργειες</string>
+    <string name="parcel_edit_contents">Επεξεργασία περιεχομένων δεμάτων</string>
+    <string name="parcel_contents">Περιεχόμενα</string>
+    <string name="parcel_contents_hint">Αφήστε το κενό για να καταργήσετε την παράκαμψή σας και χρησιμοποιήστε την κανονική περιγραφή της ενοποίησης.</string>
+    <string name="parcel_contents_failed">Δεν ήταν δυνατή η αποθήκευση των περιεχομένων του δέματος. Ελέγξτε την ενσωμάτωση της εταιρείας κινητής τηλεφωνίας και δοκιμάστε ξανά.</string>
+    <string name="parcel_contents_save">Εκτός</string>
+    <string name="parcel_status_returning">Επιστροφή στον αποστολέα</string>
+    <string name="parcel_status_problem">Πρόβλημα παράδοσης</string>
     <string name="family_permission_switch_dashboards">Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων</string>
     <string name="family_permission_switch_dashboards_subtitle">Αφήστε αυτό το άτομο να φορτώσει έναν άλλο υπάρχοντα πίνακα ελέγχου</string>
     <string name="family_permission_create_dashboards">Να επιτρέπεται η δημιουργία πινάκων εργαλείων</string>

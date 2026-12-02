@@ -44,6 +44,15 @@
         <item>Fixade temperatur- och energiavläsningar på tjeckiska, slovakiska, grekiska, norska, svenska och danska, där siffror visade fel eller kunde krascha skärmen.</item>
         <item>Något dåligt formulerat på ditt språk? Varje språk är nu en enda fil som du kan korrigera på GitHub, ingen kod behövs.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_3">
+        <item>Kameraögonblicksbilder och robotvakuumkartor slutar inte längre laddas efter ett tag. De pausar också medan HKI 7 är i bakgrunden och uppdateras när du kommer tillbaka.</item>
+        <item>Reglage för persienner, jalusier och andra skydd fortsätter att svara efter varje byte och hoppar inte längre tillbaka medan du drar dem.</item>
+        <item>Färghjulet för ljus reagerar på ett tillförlitligt sätt, och reglagen för ljusstyrka, färgtemperatur och färg hoppar inte längre medan du drar dem.</item>
+        <item>Paketstöd matchar alla 95 nuvarande transportörintegrationer, inklusive Express One och Overseas Express, med manuell spårning för DPD.</item>
+        <item>Paketets innehåll visas som titel när det är tillgängligt. Redigera dem från paketdetaljerna när integrationen avslöjar update_contents; rensa fältet för att återställa den normala titeln.</item>
+        <item>Paketdetaljer uppdateras utan att öppna dem igen och behåll avsändar- och leveransinformation. Paket från olika transportörer med samma spårningsnummer blandas inte längre ihop.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_3_2">
         <item>Kamerapopups: när en rörelse-, person- eller dörrklocksensor avfyras visar HKI 7 den kameran live och stänger den efter en timeout. Ställ in dem under Inställningar › Dashboard › Popups.</item>
         <item>Ny skärmsläckare för surfplattor: efter en inaktiv timeout en helskärmsklocka med valfritt väder, inomhusklimat, kalender och genvägar (Inställningar › Skärmsläckare).</item>

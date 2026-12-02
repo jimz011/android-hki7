@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Uppdatera</string>
     <string name="car_not_connected">Ej ansluten till Home Assistant</string>
     <string name="car_no_quick_actions">Inga snabba åtgärder än</string>
+    <string name="parcel_edit_contents">Redigera paketets innehåll</string>
+    <string name="parcel_contents">Innehåll</string>
+    <string name="parcel_contents_hint">Lämna tomt för att ta bort din åsidosättning och använda integrationens normala beskrivning.</string>
+    <string name="parcel_contents_failed">Det gick inte att spara paketets innehåll. Kontrollera operatörsintegrationen och försök igen.</string>
+    <string name="parcel_contents_save">Spara</string>
+    <string name="parcel_status_returning">Återgår till avsändaren</string>
+    <string name="parcel_status_problem">Leveransproblem</string>
     <string name="family_permission_switch_dashboards">Tillåt byte av instrumentpaneler</string>
     <string name="family_permission_switch_dashboards_subtitle">Låt den här personen ladda en annan befintlig instrumentpanel</string>
     <string name="family_permission_create_dashboards">Tillåt att skapa instrumentpaneler</string>

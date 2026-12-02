@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Odświeżać</string>
     <string name="car_not_connected">Brak połączenia z Home Assistant</string>
     <string name="car_no_quick_actions">Nie ma jeszcze szybkich działań</string>
+    <string name="parcel_edit_contents">Edytuj zawartość przesyłki</string>
+    <string name="parcel_contents">Zawartość</string>
+    <string name="parcel_contents_hint">Pozostaw puste, aby usunąć zastąpienie i użyć normalnego opisu integracji.</string>
+    <string name="parcel_contents_failed">Nie można zapisać zawartości przesyłki. Sprawdź integrację z operatorem i spróbuj ponownie.</string>
+    <string name="parcel_contents_save">Ratować</string>
+    <string name="parcel_status_returning">Wracając do nadawcy</string>
+    <string name="parcel_status_problem">Problem z dostawą</string>
     <string name="family_permission_switch_dashboards">Zezwalaj na przełączanie pulpitów nawigacyjnych</string>
     <string name="family_permission_switch_dashboards_subtitle">Pozwól tej osobie załadować inny istniejący pulpit nawigacyjny</string>
     <string name="family_permission_create_dashboards">Zezwalaj na tworzenie dashboardów</string>

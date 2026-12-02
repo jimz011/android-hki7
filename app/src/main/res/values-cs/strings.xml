@@ -2855,6 +2855,13 @@
     <string name="car_refresh">Obnovit</string>
     <string name="car_not_connected">Nejste připojeni k Home Assistant</string>
     <string name="car_no_quick_actions">Zatím žádné rychlé akce</string>
+    <string name="parcel_edit_contents">Upravit obsah balíku</string>
+    <string name="parcel_contents">Obsah</string>
+    <string name="parcel_contents_hint">Ponechte prázdné, chcete-li odstranit přepsání a použít běžný popis integrace.</string>
+    <string name="parcel_contents_failed">Obsah balíku se nepodařilo uložit. Zkontrolujte integraci operátora a zkuste to znovu.</string>
+    <string name="parcel_contents_save">Uložit</string>
+    <string name="parcel_status_returning">Návrat k odesílateli</string>
+    <string name="parcel_status_problem">Problém s doručením</string>
     <string name="family_permission_switch_dashboards">Povolit přepínání řídicích panelů</string>
     <string name="family_permission_switch_dashboards_subtitle">Umožněte této osobě načíst jiný existující řídicí panel</string>
     <string name="family_permission_create_dashboards">Povolit vytváření řídicích panelů</string>
