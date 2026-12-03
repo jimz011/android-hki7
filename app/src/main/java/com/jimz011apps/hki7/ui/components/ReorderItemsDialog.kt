@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.DragIndicator
+import androidx.compose.material.icons.filled.SwapVert
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
@@ -112,4 +113,37 @@ fun ReorderItemsDialog(
         confirmButton = { Button(onClick = { onSave(ordered.map { it.key }) }) { Text(stringResource(R.string.ui_save_efc007a)) } },
         dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
     )
+}
+
+/**
+ * Edit-mode button plus dialog that reorders a view's category tiles. Saves the new key order to
+ * the page's [com.jimz011apps.hki7.data.HKIPageConfig.sectionOrder].
+ */
+@Composable
+fun ReorderCategoriesButton(
+    viewModel: com.jimz011apps.hki7.ui.MainViewModel,
+    pageKey: String,
+    categories: List<ReorderItem>,
+    modifier: androidx.compose.ui.Modifier = androidx.compose.ui.Modifier
+) {
+    var show by remember { mutableStateOf(false) }
+    androidx.compose.material3.OutlinedButton(onClick = { show = true }, modifier = modifier.fillMaxWidth()) {
+        androidx.compose.material3.Icon(Icons.Default.SwapVert, null)
+        androidx.compose.foundation.layout.Spacer(androidx.compose.ui.Modifier.width(8.dp))
+        androidx.compose.material3.Text(androidx.compose.ui.res.stringResource(com.jimz011apps.hki7.R.string.reorder_categories))
+    }
+    if (show) {
+        ReorderItemsDialog(
+            title = androidx.compose.ui.res.stringResource(com.jimz011apps.hki7.R.string.reorder_categories),
+            subtitle = androidx.compose.ui.res.stringResource(com.jimz011apps.hki7.R.string.reorder_categories_subtitle),
+            items = categories,
+            onDismiss = { show = false },
+            onSave = { keys ->
+                val current = viewModel.pageConfigsMapping.value[pageKey] ?: com.jimz011apps.hki7.data.HKIPageConfig()
+                // Keep any keys not shown right now (an empty group) after the visible ones.
+                viewModel.updatePageConfig(pageKey, current.copy(sectionOrder = keys + current.sectionOrder.filterNot(keys::contains)))
+                show = false
+            }
+        )
+    }
 }

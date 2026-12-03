@@ -2,6 +2,8 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.orderedBy
+
 import com.jimz011apps.hki7.R
 
 import androidx.annotation.StringRes
@@ -312,6 +314,7 @@ fun EnergyScreen(
     var showReorderEnergyCards by remember { mutableStateOf(false) }
     if (showReorderEnergyCards) {
         val cardLabels = mapOf(
+            "sankey" to (stringResource(R.string.energy_sankey_title) to "chart-sankey"),
             "electricity_total" to (stringResource(R.string.ui_electricity_total_c81c63f) to "transmission-tower"),
             "solar" to (stringResource(R.string.ui_solar_0e26539) to "solar-power"),
             "gas" to (stringResource(R.string.ui_gas_ead9650) to "fire"),
@@ -321,7 +324,7 @@ fun EnergyScreen(
             "device_energy" to (stringResource(R.string.ui_device_energy_79de3d8) to "chart-bar"),
             "water_devices" to (stringResource(R.string.ui_individual_water_usage_21dd78c) to "water-pump")
         )
-        val defaults = listOf("electricity_total", "solar", "gas", "city_heating", "water", "top_consumers", "device_energy", "water_devices")
+        val defaults = listOf("sankey", "electricity_total", "solar", "gas", "city_heating", "water", "top_consumers", "device_energy", "water_devices")
         val current = energyConfig.cardOrder.filter { it in defaults } + defaults.filterNot { it in energyConfig.cardOrder }
         com.jimz011apps.hki7.ui.components.ReorderItemsDialog(
             title = stringResource(R.string.ui_reorder_cards_147ed64),
@@ -820,6 +823,7 @@ fun EnergyScreen(
         additionalPageSettingsSections = listOfNotNull(energyImportSection.takeIf { !aestheticsOnly && allowReimport }),
         visibilityGroups = listOf(
             "tiles" to stringResource(R.string.energy_visibility_live_tiles),
+            "sankey" to stringResource(R.string.energy_sankey_title),
             "electricity_total" to stringResource(R.string.ui_electricity_total_c81c63f),
             "solar" to stringResource(R.string.ui_solar_0e26539),
             "gas" to stringResource(R.string.ui_gas_ead9650),
@@ -936,7 +940,8 @@ fun EnergyScreen(
                     class TileSpec(
                         val icon: androidx.compose.ui.graphics.vector.ImageVector,
                         val color: Color, val title: String, val status: String,
-                        val onClick: (() -> Unit)?
+                        val onClick: (() -> Unit)?,
+                        val key: String = ""
                     )
                     val gridTile = gridTileText(gridFlow)
                     val batteryHasFlow = abs(batteryW) > 10f
@@ -951,20 +956,20 @@ fun EnergyScreen(
                     ).joinToString(" · ").ifEmpty { "—" } + stringResource(R.string.ui_text_be10035, battStatus)
                     val tiles = buildList {
                         add(TileSpec(gridFlowIcon(gridFlow), ElecBlue, stringResource(R.string.energy_extra_electricity),
-                            gridTile) { page = "electricity" })
+                            gridTile, { page = "electricity" }, "electricity"))
                         add(TileSpec(Icons.Default.WbSunny, SolarAmber, stringResource(R.string.energy_extra_solar),
                             "${formatW(solarW.coerceAtLeast(0f))} · ${if (solarW > 10f) stringResource(R.string.energy_extra_producing) else stringResource(R.string.energy_extra_idle)}",
-                            if (hasSolar) ({ page = "solar" }) else null))
+                            if (hasSolar) ({ page = "solar" }) else null, "solar"))
                         add(TileSpec(Icons.Default.Home, primaryColor, stringResource(R.string.energy_extra_home),
                             "${formatW(homeW)} · ${when {
                                 homeW > 10f -> stringResource(R.string.energy_extra_consuming)
                                 homeW < -10f -> stringResource(R.string.energy_extra_exporting)
                                 else -> stringResource(R.string.energy_extra_idle)
-                            }}", null))
+                            }}", null, "home"))
                         if (hasBattery) add(TileSpec(
                             if (batteryW > 10f) Icons.Default.BatteryChargingFull else Icons.Default.BatteryStd,
                             when { (batteryPct ?: 0) > 50 -> ExportGreen; (batteryPct ?: 0) > 20 -> SolarAmber; else -> ImportRed },
-                            stringResource(R.string.energy_extra_battery), battText) { page = "battery" })
+                            stringResource(R.string.energy_extra_battery), battText, { page = "battery" }, "battery"))
                         if (gasId != null) add(TileSpec(
                             Icons.Default.LocalFireDepartment,
                             GasPink,
@@ -972,8 +977,9 @@ fun EnergyScreen(
                             gasCurrentDisplay ?: stringResource(
                                 R.string.energy_extra_today_value,
                                 "%.1f %s".format(gasToday, gasUnit)
-                            )
-                        ) { page = "gas" })
+                            ),
+                            { page = "gas" }, "gas"
+                        ))
                         if (cityHeatingId != null) add(TileSpec(
                             Icons.Default.HeatPump,
                             HeatOrange,
@@ -981,8 +987,9 @@ fun EnergyScreen(
                             cityHeatingCurrentDisplay ?: stringResource(
                                 R.string.energy_extra_today_value,
                                 "%.3f GJ".format(cityHeatingTodayGJ)
-                            )
-                        ) { page = "city_heating" })
+                            ),
+                            { page = "city_heating" }, "city_heating"
+                        ))
                         if (waterId != null) add(TileSpec(
                             Icons.Default.WaterDrop,
                             WaterBlue,
@@ -991,8 +998,16 @@ fun EnergyScreen(
                                 R.string.energy_extra_today_value,
                                 (if (waterTodayL >= 100f) "%.0f %s" else "%.1f %s")
                                     .format(waterTodayL, waterDisplayUnit)
-                            )
-                        ) { page = "water" })
+                            ),
+                            { page = "water" }, "water"
+                        ))
+                    }.orderedBy(pageConfigsMap[ENERGY_PAGE_KEY]?.sectionOrder.orEmpty()) { it.key }
+                    if (isEditMode && tiles.size > 1) {
+                        com.jimz011apps.hki7.ui.components.ReorderCategoriesButton(
+                            viewModel, ENERGY_PAGE_KEY,
+                            tiles.map { com.jimz011apps.hki7.ui.components.ReorderItem(it.key, it.title) },
+                            Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
+                        )
                     }
                     BoxWithConstraints(modifier = Modifier.padding(horizontal = 16.dp)) {
                         val tileColumns = responsiveDashboardTileCount(maxWidth)
@@ -1007,6 +1022,17 @@ fun EnergyScreen(
                             }
                         }
                     }
+                    })
+
+                    add("sankey" to {
+                        SectionHeader(stringResource(R.string.energy_sankey_title), stringResource(R.string.energy_extra_now))
+                        Surface(
+                            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
+                            shape = itemCornerShape(),
+                            color = appColors.elevated
+                        ) {
+                            EnergySankeyCardContent(solarW, gridFlow, batteryW, homeW, topConsumers)
+                        }
                     })
 
                     add("electricity_total" to {
@@ -3748,6 +3774,7 @@ data class EnergyCardSpec(
 val energyCardCatalog = listOf(
     // "house" stays renderable for previously saved widgets but is no longer offered.
     EnergyCardSpec("tiles", R.string.energy_extra_card_live_source_tiles, R.string.energy_extra_category_overview, "view-grid"),
+    EnergyCardSpec("sankey", R.string.energy_sankey_title, R.string.energy_extra_category_overview, "chart-sankey"),
     EnergyCardSpec("usage", R.string.energy_extra_card_electricity_totals_usage, R.string.energy_extra_electricity, "transmission-tower"),
     EnergyCardSpec("phases", R.string.energy_extra_power_per_phase, R.string.energy_extra_electricity, "sine-wave"),
     EnergyCardSpec("tariffs", R.string.energy_extra_tariff_meter_readings, R.string.energy_extra_electricity, "counter"),
@@ -4194,6 +4221,7 @@ fun EnergyCardWidgetView(
                 rawUsage = { id -> changes(id).sum() },
                 modifier = Modifier.padding(16.dp)
             )
+            "sankey" -> EnergySankeyCardContent(solarW, gridFlow, batteryW, homeW, topConsumers)
             "top_consumers" -> Column(Modifier.padding(vertical = 6.dp)) {
                 if (topConsumers.isEmpty()) {
                     Text(stringResource(R.string.ui_no_power_sensors_found_caf2e07), style = MaterialTheme.typography.bodySmall,
@@ -4490,6 +4518,13 @@ private fun energyRolesFor(cardKey: String): List<EnergyRole> = when (cardKey) {
         EnergyRole("home_power", R.string.energy_extra_role_home_power)
     )
     "device_energy" -> listOf(EnergyRole("energy_devices", R.string.energy_extra_role_energy_devices, multi = true))
+    "sankey" -> listOf(
+        EnergyRole("solar_power", R.string.energy_extra_role_solar_power),
+        EnergyRole("grid_power", R.string.energy_extra_role_grid_power),
+        EnergyRole("home_power", R.string.energy_extra_role_home_power),
+        EnergyRole("battery_power", R.string.energy_extra_role_battery_power),
+        EnergyRole("power_devices", R.string.energy_extra_role_power_devices, multi = true)
+    )
     else -> emptyList()
 }
 
@@ -4895,5 +4930,41 @@ fun EnergyStackSettingsDialog(
             }) { Text(stringResource(R.string.ui_save_efc007a)) }
         },
         dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
+    )
+}
+
+/** The Sankey card body shared by the Energy page and the Energy card widget. */
+@Composable
+private fun EnergySankeyCardContent(
+    solarW: Float,
+    gridFlow: GridFlow,
+    batteryW: Float,
+    homeW: Float,
+    topConsumers: List<Pair<HAEntity, Float>>
+) {
+    val flows = remember(solarW, gridFlow, batteryW, homeW, topConsumers) {
+        energySankeyFlows(
+            solarW = solarW,
+            gridImportW = gridFlow.importW,
+            gridExportW = gridFlow.exportW,
+            batteryW = batteryW,
+            homeW = homeW,
+            devices = topConsumers.map { it.first.entity_id to it.second }
+        )
+    }
+    val names = topConsumers.associate { (e, _) -> e.entity_id to (e.friendlyName ?: e.entity_id) }
+    EnergySankeyChart(
+        flows = flows,
+        deviceNames = names,
+        colors = mapOf(
+            "solar" to SolarAmber,
+            "battery_out" to ExportGreen,
+            "battery_in" to ExportGreen,
+            "grid_in" to ElecBlue,
+            "grid_out" to ExportGreen,
+            "home" to MaterialTheme.colorScheme.primary,
+            "device" to ElecBlue.copy(alpha = 0.8f),
+            "other" to LocalHKIAppColors.current.onMuted
+        )
     )
 }

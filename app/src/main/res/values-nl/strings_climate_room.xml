@@ -599,7 +599,7 @@
         <item>Grootste verbruikers op de pagina Energie laat apparaten onder 5 W weg.</item>
         <item>Met gebeurtenisfilters kies je per type welke wijzigingen het tabblad Gebeurtenissen toont, bijvoorbeeld deuren open en dicht maar alleen gedetecteerde beweging, en of je niet beschikbaar of onbekend wilt zien.</item>
         <item>Open-raamdetectie van tado wordt nu herkend bij het importeren van de pagina Beveiliging.</item>
-        <item>Vegen tussen navigatietabbladen blijft werken terwijl een weergave zoals Energie of Beveiliging zich op een van de subpagina\\\\\'s bevindt.</item>
+        <item>Vegen tussen navigatietabbladen blijft werken terwijl een weergave zoals Energie of Beveiliging zich op een van de subpagina\\\\\\\\\'s bevindt.</item>
         <item>De widgetkiezer kan widgets per categorie of alfabetisch op naam in een raster weergeven.</item>
         <item>De pagina Klimaat importeert nooit meer het weer van Formule 1-races, en sensoren met “buiten” of “outdoor” in de naam komen onder Buiten in plaats van Temperatuur.</item>
         <item>Luchtkwaliteit gebruikt de Amerikaanse of Chinese luchtkwaliteitsindex, afhankelijk van het land dat in Home Assistant is ingesteld.</item>
@@ -607,6 +607,11 @@
         <item>Elke Home Assistant-verbinding houdt zijn eigen thema, lettertypen, iconen en hoeken, zodat je thuis en je werk er elk anders uit kunnen zien.</item>
         <item>Een entiteit verwijderen van de pagina Beveiliging, Klimaat of Batterij haalt hem echt weg, dus als je hem later opnieuw toevoegt, verschijnt hij weer.</item>
         <item>HACS heet nu Home Assistant Marketplace en opent op het nieuwe adres.</item>
+        <item>De pagina Beveiliging toont poorten, rolluiken, jaloezieën, rolgordijnen, gordijnen, zonneschermen en ventilatiekleppen in eigen groepen in plaats van één groep Afdekkingen.</item>
+        <item>Herschik in de bewerkmodus de categorietegels op de pagina’s Beveiliging, Klimaat en Energie.</item>
+        <item>Een nieuwe kaart Energiestroom laat zien waar je stroom vandaan komt en waar die naartoe gaat, op de pagina Energie en als widget.</item>
+        <item>Lijsten waarin je meerdere items kiest, hebben Alles selecteren en Alles deselecteren.</item>
+        <item>Een profiel uitvinken in de instellingen van de widget Adaptieve verlichting springt niet meer vanzelf terug.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

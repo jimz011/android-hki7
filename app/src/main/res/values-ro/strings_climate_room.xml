@@ -55,6 +55,11 @@
         <item>Fiecare conexiune Home Assistant își păstrează propria temă, fonturi, pictograme și colțuri, astfel încât casa și munca ta să arate fiecare în felul lor.</item>
         <item>Eliminarea unei entități din pagina Securitate, Climă sau Baterie o elimină cu adevărat, așa că adăugarea acesteia din nou mai târziu o afișează din nou.</item>
         <item>HACS se numește acum Piața Home Assistant și se deschide la noua sa adresă.</item>
+        <item>Pagina de securitate afișează porți, obloane, jaluzele, rulouri, perdele, copertine și clapete de aerisire în propriile grupuri în loc de un grup de Coperți.</item>
+        <item>Reordonați piesele de categorie din paginile Securitate, Climă și Energie în modul de editare.</item>
+        <item>Un nou card de flux de energie arată de unde vine puterea și unde se duce, pe pagina Energie și ca widget.</item>
+        <item>Listele în care alegeți mai multe elemente au Selectați tot și Deselectați tot.</item>
+        <item>Debifarea unui profil din setările widgetului de iluminare adaptivă nu se mai pornește de la sine.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

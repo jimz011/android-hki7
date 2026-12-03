@@ -55,6 +55,11 @@
         <item>Igal Home Assistant ühendusel on oma teema, fondid, ikoonid ja nurgad, nii et teie kodu ja töö saaksid kumbki omamoodi välja näha.</item>
         <item>Olemi eemaldamine lehelt Turvalisus, kliima või aku eemaldab selle tõesti, nii et hiljem uuesti lisades kuvatakse see uuesti.</item>
         <item>HACS-i nimetatakse nüüd turuplatsiks Home Assistant ja see avaneb uuel aadressil.</item>
+        <item>Turvalehel kuvatakse väravad, aknaluugid, rulood, rulood, kardinad, markiisid ja õhutussiibrid ühe Katte grupi asemel oma rühmas.</item>
+        <item>Muutke muutmisrežiimis kategooriate paanid lehtedel Turvalisus, Kliima ja Energia.</item>
+        <item>Uus Energiavoo kaart näitab energia lehel ja vidinana, kust teie jõud tuleb ja kuhu see läheb.</item>
+        <item>Loendites, kus valite mitu üksust, on Vali kõik ja Tühista kõik valik.</item>
+        <item>Profiili linnukese tühistamine adaptiivse valgustuse vidina seadetes ei lülitu enam iseenesest uuesti sisse.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

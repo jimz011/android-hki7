@@ -13,7 +13,7 @@ class SecurityAutoDiscoveryTest {
     fun `auto import includes every security group`() {
         val expected = setOf(
             "doors", "appliance_doors", "windows", "window_detection", "openings", "garage_doors",
-            "covers", "locks", "child_locks",
+            "gates", "shutters", "blinds", "shades", "curtains", "awnings", "dampers", "locks", "child_locks",
             "motion", "presence", "fire", "smoke", "gas", "co2", "moisture",
             "sound", "light", "alarms", "cameras"
         )
@@ -26,7 +26,15 @@ class SecurityAutoDiscoveryTest {
         val matches = listOf(
             Triple("openings", "binary_sensor.garage_contact", "garage_door"),
             Triple("garage_doors", "cover.garage", "garage_door"),
-            Triple("covers", "cover.shutter", "shutter"),
+            Triple("shutters", "cover.shutter", "shutter"),
+            Triple("gates", "cover.driveway", "gate"),
+            Triple("curtains", "cover.living", "curtain"),
+            Triple("awnings", "cover.terrace", "awning"),
+            Triple("dampers", "cover.vent", "damper"),
+            Triple("shades", "cover.study", "shade"),
+            Triple("blinds", "cover.kitchen", "blind"),
+            Triple("doors", "cover.front_door", "door"),
+            Triple("windows", "cover.roof_window", "window"),
             Triple("fire", "binary_sensor.high_temperature", "heat"),
             Triple("fire", "binary_sensor.low_temperature", "cold"),
             Triple("fire", "binary_sensor.safety", "safety"),
@@ -45,6 +53,15 @@ class SecurityAutoDiscoveryTest {
                 entity(entityId, deviceClass).isAutoSecurityEntityFor(group)
             )
         }
+    }
+
+    @Test
+    fun `covers without a device class are sorted by name`() {
+        assertTrue(entity("cover.woonkamer_gordijn", null).isAutoSecurityEntityFor("curtains"))
+        assertTrue(entity("cover.rolluik_slaapkamer", null).isAutoSecurityEntityFor("shutters"))
+        assertTrue(entity("cover.oprit_poort", null).isAutoSecurityEntityFor("gates"))
+        assertTrue(entity("cover.kitchen", null).isAutoSecurityEntityFor("blinds"))
+        assertFalse(entity("cover.kitchen", null).isAutoSecurityEntityFor("shutters"))
     }
 
     @Test
@@ -67,9 +84,9 @@ class SecurityAutoDiscoveryTest {
         assertTrue(contact in grouped.getValue("windows"))
     }
 
-    private fun entity(entityId: String, deviceClass: String) = HAEntity(
+    private fun entity(entityId: String, deviceClass: String?) = HAEntity(
         entity_id = entityId,
         state = "off",
-        attributes = buildJsonObject { put("device_class", deviceClass) }
+        attributes = buildJsonObject { if (deviceClass != null) put("device_class", deviceClass) }
     )
 }

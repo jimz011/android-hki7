@@ -35,5 +35,10 @@
         <item>Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.</item>
         <item>Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.</item>
         <item>HACS is now called the Home Assistant Marketplace, and opens at its new address.</item>
+        <item>The Security page shows gates, shutters, blinds, roller shades, curtains, awnings and vent dampers in their own groups instead of one Covers group.</item>
+        <item>Reorder the category tiles on the Security, Climate and Energy pages in edit mode.</item>
+        <item>A new Energy flow card shows where your power comes from and where it goes, on the Energy page and as a widget.</item>
+        <item>Lists where you pick several items have Select all and Deselect all.</item>
+        <item>Unticking a profile in the adaptive lighting widget settings no longer switches back on by itself.</item>
     </string-array>
 </resources>

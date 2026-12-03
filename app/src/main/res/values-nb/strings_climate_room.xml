@@ -72,6 +72,11 @@
         <item>Hver Home Assistant-tilkobling beholder sitt eget tema, fonter, ikoner og hjørner, slik at hjemmet ditt og arbeidet ditt kan se ut på sin egen måte.</item>
         <item>Fjerning av en enhet fra sikkerhets-, klima- eller batterisiden fjerner den virkelig, så hvis du legger den til igjen senere, vises den igjen.</item>
         <item>HACS kalles nå Home Assistant Marketplace, og åpner på sin nye adresse.</item>
+        <item>Sikkerhetssiden viser porter, persienner, persienner, rullegardiner, gardiner, markiser og ventilasjonsspjeld i sine egne grupper i stedet for én Covers-gruppe.</item>
+        <item>Omorganiser kategoribrikkene på sidene Sikkerhet, Klima og Energi i redigeringsmodus.</item>
+        <item>Et nytt energiflytkort viser hvor kraften din kommer fra og hvor den går, på energisiden og som en widget.</item>
+        <item>Lister der du velger flere elementer har Velg alle og Fjern markering av alle.</item>
+        <item>Hvis du fjerner merket for en profil i innstillingene for adaptiv belysningswidget, slås det ikke lenger på igjen av seg selv.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

@@ -72,6 +72,11 @@
         <item>Jokaisella Home Assistant-yhteydellä on oma teemansa, fontit, kuvakkeet ja kulmat, joten kotisi ja työsi voivat näyttää kukin omalta tyyliltään.</item>
         <item>Kokonaisuuden poistaminen Turvallisuus, ilmasto tai akku -sivulta poistaa sen todella, joten sen lisääminen myöhemmin uudelleen näyttää sen uudelleen.</item>
         <item>HACS on nyt nimeltään Home Assistant Marketplace, ja se avautuu uudessa osoitteessa.</item>
+        <item>Turvallisuus-sivulla näkyvät portit, ikkunaluukut, kaihtimet, rullaverhot, verhot, markiisit ja tuuletuspellit omissa ryhmissään yhden kansiryhmän sijaan.</item>
+        <item>Järjestä luokkaruudut uudelleen Turvallisuus-, Ilmasto- ja Energia-sivuilla muokkaustilassa.</item>
+        <item>Uusi Energiavirtakortti näyttää, mistä voimasi tulee ja minne se menee, Energia-sivulla ja widgetina.</item>
+        <item>Luetteloissa, joista valitset useita kohteita, on Valitse kaikki ja Poista kaikki.</item>
+        <item>Profiilin valinnan poistaminen mukautuvan valaistuksen widgetin asetuksista ei enää kytkeydy takaisin päälle itsestään.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

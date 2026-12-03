@@ -55,6 +55,11 @@
         <item>Katram Home Assistant savienojumam ir savs motīvs, fonti, ikonas un stūri, lai jūsu mājas un darbs varētu izskatīties savā veidā.</item>
         <item>Noņemot entītiju no lapas Drošība, klimats vai akumulators, tā patiešām tiek noņemta, tāpēc, pievienojot to vēlreiz, vēlāk tā tiek parādīta vēlreiz.</item>
         <item>HACS tagad tiek saukts par Home Assistant Marketplace, un tas tiek atvērts savā jaunajā adresē.</item>
+        <item>Lapā Drošība tiek rādīti vārti, slēģi, žalūzijas, rullo žalūzijas, aizkari, nojumes un ventilācijas aizbīdņi savās grupās, nevis vienas vāku grupas vietā.</item>
+        <item>Pārkārtojiet kategoriju elementus lapās Drošība, Klimats un Enerģija rediģēšanas režīmā.</item>
+        <item>Jaunā Enerģijas plūsmas karte parāda, no kurienes nāk jūsu jauda un kur tā tiek izmantota Enerģijas lapā un kā logrīks.</item>
+        <item>Sarakstos, kuros izvēlaties vairākus vienumus, ir Atlasīt visu un Atcelt visu.</item>
+        <item>Profila atzīmes noņemšana adaptīvā apgaismojuma logrīka iestatījumos vairs netiek automātiski ieslēgta.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

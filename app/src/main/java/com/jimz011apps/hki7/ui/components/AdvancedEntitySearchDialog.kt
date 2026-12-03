@@ -139,6 +139,20 @@ fun AdvancedEntitySearchDialog(
                     Spacer(Modifier.height(6.dp))
                 }
 
+                if (!singleSelect && filteredEntities.isNotEmpty()) {
+                    // Acts on what the search and domain filter currently show.
+                    SelectAllRow(
+                        selectedCount = filteredEntities.count { selectedIds.contains(it.entity_id) },
+                        totalCount = filteredEntities.size,
+                        onSelectAll = {
+                            filteredEntities.forEach { if (!selectedIds.contains(it.entity_id)) selectedIds.add(it.entity_id) }
+                        },
+                        onDeselectAll = {
+                            val shown = filteredEntities.map { it.entity_id }.toSet()
+                            selectedIds.removeAll { it in shown }
+                        }
+                    )
+                }
                 val listState = androidx.compose.foundation.lazy.rememberLazyListState()
                 LazyColumn(modifier = Modifier.weight(1f).fadingEdges(listState), state = listState) {
                     items(filteredEntities, key = { it.entity_id }) { entity ->

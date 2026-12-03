@@ -55,6 +55,11 @@
         <item>Každé pripojenie Home Assistant si zachováva svoju vlastnú tému, písma, ikony a rohy, takže váš domov a vaša práca môžu vyzerať po svojom.</item>
         <item>Odstránením entity zo stránky Zabezpečenie, Klíma alebo Batéria ju skutočne odstránite, takže jej pridanie neskôr ju znova zobrazí.</item>
         <item>HACS sa teraz nazýva Home Assistant Marketplace a otvára sa na svojej novej adrese.</item>
+        <item>Stránka Zabezpečenie zobrazuje brány, rolety, žalúzie, rolety, závesy, markízy a ventilačné klapky vo vlastných skupinách namiesto jednej skupiny krytov.</item>
+        <item>Zmeňte poradie dlaždíc kategórií na stránkach Bezpečnosť, Klíma a Energia v režime úprav.</item>
+        <item>Nová karta toku energie zobrazuje, odkiaľ a kam smeruje vaša sila, na stránke Energia a ako miniaplikácia.</item>
+        <item>Zoznamy, v ktorých vyberiete niekoľko položiek, majú možnosť Vybrať všetko a Zrušiť výber všetkých.</item>
+        <item>Zrušenie zaškrtnutia profilu v nastaveniach miniaplikácie adaptívneho osvetlenia sa už samo od seba nezapne.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

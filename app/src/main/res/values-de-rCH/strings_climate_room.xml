@@ -607,6 +607,11 @@
         <item>Jede Home Assistant-Verbindung behält ihr eigenes Design, ihre Schriftarten, Symbole und Ecken, sodass Zuhause und Arbeit jeweils anders aussehen können.</item>
         <item>Wenn Sie eine Entität von der Seite „Sicherheit“, „Klima“ oder „Batterie“ entfernen, wird sie tatsächlich entfernt. Wenn Sie sie also später erneut hinzufügen, wird sie wieder angezeigt.</item>
         <item>HACS heisst jetzt Home Assistant Marketplace und öffnet unter seiner neuen Adresse.</item>
+        <item>Die Seite „Sicherheit“ zeigt Tore, Rollläden, Jalousien, Rollos, Vorhänge, Markisen und Lüftungsklappen in eigenen Gruppen statt in einer Gruppe „Abdeckungen“.</item>
+        <item>Ordnen Sie die Kategoriekacheln auf den Seiten „Sicherheit“, „Klima“ und „Energie“ im Bearbeitungsmodus neu an.</item>
+        <item>Eine neue Energieflusskarte zeigt auf der Energieseite und als Widget, woher Ihr Strom kommt und wohin er fliesst.</item>
+        <item>Listen, in denen Sie mehrere Elemente auswählen, verfügen über „Alle auswählen“ und „Alle abwählen“.</item>
+        <item>Das Abwählen eines Profils in den Einstellungen des Widgets „Adaptive Beleuchtung“ wird nicht mehr nach einigen Sekunden zurückgesetzt.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

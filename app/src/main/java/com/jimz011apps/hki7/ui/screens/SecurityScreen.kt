@@ -1,5 +1,7 @@
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.orderedBy
+
 import androidx.annotation.StringRes
 import com.jimz011apps.hki7.R
 
@@ -83,20 +85,36 @@ private data class SecurityGroup(
 // HA's security/safety binary classes plus security-related controllable domains. Groups only
 // appear when at least one matching entity exists.
 private val securityGroups = listOf(
-    SecurityGroup("doors", R.string.security_group_doors, R.string.security_group_doors_subtitle, Icons.Default.DoorFront, SecurityBlue, deviceClasses = setOf("door")),
+    // Door and window covers (motorised doors, roof windows) count as doors and windows.
+    SecurityGroup("doors", R.string.security_group_doors, R.string.security_group_doors_subtitle, Icons.Default.DoorFront, SecurityBlue,
+        domains = setOf("binary_sensor", "cover"), deviceClasses = setOf("door")),
     // Dishwashers, washing machines and fridges report their door as device_class=door too. They
     // are not entry points, so they get their own heading instead of counting as an open door.
     SecurityGroup("appliance_doors", R.string.security_group_appliance_doors, R.string.security_group_appliance_doors_subtitle, Icons.Default.LocalLaundryService, SecurityBlue, deviceClasses = setOf("door", "opening")),
-    SecurityGroup("windows", R.string.security_group_windows, R.string.security_group_windows_subtitle, Icons.Default.Window, SecurityBlue, deviceClasses = setOf("window")),
+    SecurityGroup("windows", R.string.security_group_windows, R.string.security_group_windows_subtitle, Icons.Default.Window, SecurityBlue,
+        domains = setOf("binary_sensor", "cover"), deviceClasses = setOf("window")),
     // Thermostats (tado, Netatmo and others) guess an open window from a temperature drop and report
     // it as device_class=window. Useful, but not a contact on a window.
     SecurityGroup("window_detection", R.string.security_group_window_detection, R.string.security_group_window_detection_subtitle, Icons.Default.SensorWindow, SecurityBlue, deviceClasses = setOf("window")),
     SecurityGroup("openings", R.string.security_group_openings, R.string.security_group_openings_subtitle, Icons.Default.Garage, SecurityBlue,
         deviceClasses = setOf("garage_door", "opening")),
-    // Before "covers", so garage covers land here instead of the generic covers group.
+    // Covers get one group per Home Assistant "show as" type. A cover without a device class is
+    // sorted by its name (see coverSecurityType); the old catch-all Covers group is gone.
     SecurityGroup("garage_doors", R.string.security_group_garage_doors, R.string.security_group_garage_doors_subtitle, Icons.Default.Garage, PresencePurple,
-        domains = setOf("cover"), deviceClasses = setOf("garage", "garage_door")),
-    SecurityGroup("covers", R.string.security_group_covers, R.string.security_group_covers_subtitle, Icons.Default.Blinds, PresencePurple,
+        domains = setOf("cover")),
+    SecurityGroup("gates", R.string.security_group_gates, R.string.security_group_gates_subtitle, Icons.Default.Fence, PresencePurple,
+        domains = setOf("cover")),
+    SecurityGroup("shutters", R.string.security_group_shutters, R.string.security_group_shutters_subtitle, Icons.Default.RollerShadesClosed, PresencePurple,
+        domains = setOf("cover")),
+    SecurityGroup("blinds", R.string.security_group_blinds, R.string.security_group_blinds_subtitle, Icons.Default.Blinds, PresencePurple,
+        domains = setOf("cover")),
+    SecurityGroup("shades", R.string.security_group_shades, R.string.security_group_shades_subtitle, Icons.Default.RollerShades, PresencePurple,
+        domains = setOf("cover")),
+    SecurityGroup("curtains", R.string.security_group_curtains, R.string.security_group_curtains_subtitle, Icons.Default.Curtains, PresencePurple,
+        domains = setOf("cover")),
+    SecurityGroup("awnings", R.string.security_group_awnings, R.string.security_group_awnings_subtitle, Icons.Default.Deck, PresencePurple,
+        domains = setOf("cover")),
+    SecurityGroup("dampers", R.string.security_group_dampers, R.string.security_group_dampers_subtitle, Icons.Default.Air, PresencePurple,
         domains = setOf("cover")),
     SecurityGroup("locks", R.string.security_group_locks, R.string.security_group_locks_subtitle, Icons.Default.Lock, PresencePurple,
         domains = setOf("lock")),
@@ -145,10 +163,14 @@ internal fun groupSecurityEntities(
             .also { list -> automaticallyClaimed += list.map(HAEntity::entity_id) }
         // `occupancy` was a separate group in older configs. Fold those saved manual imports into
         // Presence now that Presence is defined exclusively as device_class=occupancy.
+        // The catch-all Covers group was split into one group per cover type; covers added to it
+        // by hand show up in the group of their type.
+        val legacyCovers = config.extraEntityIds["covers"].orEmpty()
+            .filter { id -> byId[id]?.coverSecurityType() == group.key }
         val manualIds = if (group.key == "presence") {
             config.extraEntityIds[group.key].orEmpty() + config.extraEntityIds["occupancy"].orEmpty()
         } else {
-            config.extraEntityIds[group.key].orEmpty()
+            config.extraEntityIds[group.key].orEmpty() + legacyCovers
         }
         val manual = manualIds.mapNotNull(byId::get)
         group.key to (automatic + manual)
@@ -168,6 +190,8 @@ private fun SecurityGroup.autoMatches(entity: HAEntity): Boolean {
             (domain == "sensor" && entity.deviceClass == "carbon_dioxide")
     }
     if (domain !in domains) return false
+    if (domain == "cover" && key in COVER_SECURITY_GROUP_KEYS) return entity.coverSecurityType() == key
+    if (domain == "cover" && key !in setOf("doors", "windows")) return false
     if (deviceClasses.isNotEmpty() && entity.deviceClass !in deviceClasses) return false
     return when (key) {
         "doors", "openings" -> !entity.isApplianceDoor()
@@ -177,6 +201,41 @@ private fun SecurityGroup.autoMatches(entity: HAEntity): Boolean {
         "locks" -> !entity.isChildLock()
         "child_locks" -> entity.isChildLock()
         else -> true
+    }
+}
+
+/** The cover groups, one per Home Assistant cover type (doors and windows have their own groups). */
+internal val COVER_SECURITY_GROUP_KEYS = setOf(
+    "garage_doors", "gates", "shutters", "blinds", "shades", "curtains", "awnings", "dampers"
+)
+
+/**
+ * The Security group a cover belongs to: its device class when it has a group of its own, else
+ * a guess from its name, else Blinds. Door and window covers return "doors" / "windows".
+ */
+internal fun HAEntity.coverSecurityType(): String {
+    when (deviceClass) {
+        "door" -> return "doors"
+        "window" -> return "windows"
+        "garage", "garage_door" -> return "garage_doors"
+        "gate" -> return "gates"
+        "shutter" -> return "shutters"
+        "blind" -> return "blinds"
+        "shade" -> return "shades"
+        "curtain" -> return "curtains"
+        "awning" -> return "awnings"
+        "damper" -> return "dampers"
+    }
+    val text = securityNameText()
+    return when {
+        listOf("garage").any { it in text } -> "garage_doors"
+        listOf(" gate ", "poort", " hek ", " tor ", "portail").any { it in text } -> "gates"
+        listOf("shutter", "rolluik", "rolladen", "rollladen", "volet").any { it in text } -> "shutters"
+        listOf("curtain", "gordijn", "vorhang", "rideau").any { it in text } -> "curtains"
+        listOf("awning", "zonnescherm", "markise", "store banne").any { it in text } -> "awnings"
+        listOf("damper", "klep ", "valve").any { it in text } -> "dampers"
+        listOf("shade", "screen", "plissé", "plisse", "rollo").any { it in text } -> "shades"
+        else -> "blinds"
     }
 }
 
@@ -336,7 +395,9 @@ internal fun Map<String, List<HAEntity>>.toSecuritySceneState(): SecuritySceneSt
     val garageDoorCovers = entities("garage_doors")
     // Blinds and ordinary shades are useful on the Security page but are not entry points. Only
     // door/gate covers participate in the hero's perimeter opening state.
-    val covers = entities("covers").filter { it.deviceClass in setOf("door", "gate") }
+    // "covers" is the pre-split group name, kept for configs saved before the split.
+    val covers = (entities("gates") + entities("covers").filter { it.deviceClass in setOf("door", "gate") })
+        .distinctBy { it.entity_id }
     val allLocks = entities("locks")
     val locks = allLocks.filter(HAEntity::isSecurityAvailable)
     val motion = entities("motion").count(HAEntity::isTriggeredSecurityEntity)
@@ -573,7 +634,8 @@ fun SecurityScreen(viewModel: MainViewModel) {
                 { if (it.entity_id.startsWith("camera.")) cameraSettingsEntity = it else renameEntity = it },
                 { from, to -> reorder(filteredEntities(grouped[activeGroup.key].orEmpty()), from, to) }, padding)
         } else {
-            SecurityOverview(grouped, viewModel, currentUrl, config.cameraConfigs, isEditMode, ::remove, { cameraSettingsEntity = it }, { page = it }, { showReorderCameras = true }, padding, securityListState)
+            SecurityOverview(grouped, viewModel, currentUrl, config.cameraConfigs, isEditMode, ::remove, { cameraSettingsEntity = it }, { page = it }, { showReorderCameras = true }, padding, securityListState,
+                sectionOrder = pageConfigs[SECURITY_PAGE_KEY]?.sectionOrder.orEmpty())
         }
         }
     } }
@@ -636,7 +698,8 @@ private fun SecurityOverview(
     grouped: Map<String, List<HAEntity>>, viewModel: MainViewModel, currentUrl: String,
     cameraConfigs: Map<String, HKIButtonConfig>, isEditMode: Boolean, onRemove: (String) -> Unit,
     onCameraSettings: (HAEntity) -> Unit, onOpen: (String) -> Unit, onReorderCameras: () -> Unit, padding: PaddingValues,
-    listState: androidx.compose.foundation.lazy.LazyListState
+    listState: androidx.compose.foundation.lazy.LazyListState,
+    sectionOrder: List<String> = emptyList()
 ) {
     val all = grouped.filterKeys { it != "cameras" }.values.flatten().distinctBy { it.entity_id }
     val cameras = grouped["cameras"].orEmpty()
@@ -652,6 +715,14 @@ private fun SecurityOverview(
         item {
             // Cameras get their own full-width section below instead of a tile.
             val present = securityGroups.filter { it.key != "cameras" && grouped[it.key].orEmpty().isNotEmpty() }
+                .orderedBy(sectionOrder) { it.key }
+            if (isEditMode && present.size > 1) {
+                com.jimz011apps.hki7.ui.components.ReorderCategoriesButton(
+                    viewModel, SECURITY_PAGE_KEY,
+                    present.map { ReorderItem(it.key, stringResource(it.titleRes)) },
+                    Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
+                )
+            }
             BoxWithConstraints(Modifier.padding(horizontal = 16.dp)) {
                 val tileColumns = responsiveDashboardTileCount(maxWidth)
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {

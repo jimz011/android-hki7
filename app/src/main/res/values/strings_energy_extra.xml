@@ -177,4 +177,8 @@
     <string name="energy_extra_energy_stack_subtitle">Cards, data sources, and layout</string>
     <string name="energy_extra_cards_and_data">Cards and data</string>
     <string name="energy_visibility_live_tiles">Live readings</string>
+    <string name="energy_sankey_title">Energy flow</string>
+    <string name="energy_sankey_grid">Power grid</string>
+    <string name="energy_sankey_other">Other devices</string>
+    <string name="energy_sankey_empty">No power is flowing right now, or no power sensors are set up for the Energy page.</string>
 </resources>

@@ -9,6 +9,7 @@ import com.jimz011apps.hki7.data.*
 import com.jimz011apps.hki7.ui.screens.AUTO_SECURITY_GROUP_KEYS
 import com.jimz011apps.hki7.ui.screens.isAutoSecurityEntityFor
 import com.jimz011apps.hki7.ui.screens.isAutoClimateSensorFor
+import com.jimz011apps.hki7.ui.screens.coverSecurityType
 import com.jimz011apps.hki7.ui.screens.isOutsideClimateSensor
 import com.jimz011apps.hki7.ui.screens.isRaceWeatherSensor
 import com.jimz011apps.hki7.ui.screens.OUTSIDE_CLIMATE_CLASSES
@@ -5122,9 +5123,12 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         )
         return old.copy(
             manualOnly = true,
+            // Covers from the old catch-all Covers group move to the group of their type.
             extraEntityIds = keys.associateWith { key ->
                 val moved = movedOut[key]?.let { imported[it].orEmpty().toSet() }.orEmpty()
-                (old.extraEntityIds[key].orEmpty().filterNot { it in moved } + imported[key].orEmpty()).distinct()
+                val legacyCovers = old.extraEntityIds["covers"].orEmpty()
+                    .filter { id -> _entities.value.firstOrNull { it.entity_id == id }?.coverSecurityType() == key }
+                (old.extraEntityIds[key].orEmpty().filterNot { it in moved } + legacyCovers + imported[key].orEmpty()).distinct()
             }
         )
     }

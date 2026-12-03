@@ -583,7 +583,7 @@
         <item>Panjurlar, panjurlar ve diğer kapaklar için kaydırıcılar her değişiklikten sonra yanıt vermeye devam eder ve onları sürüklerken artık geri atlamaz.</item>
         <item>Işıkların renk tekerleği güvenilir bir şekilde yanıt verir ve parlaklık, renk sıcaklığı ve renk kaydırıcıları artık sürüklerken atlama yapmaz.</item>
         <item>Paket desteği, DPD için manuel izlemeyle Express One ve Overseas Express dahil olmak üzere mevcut 95 taşıyıcı entegrasyonunun tamamıyla eşleşir.</item>
-        <item>Paket içeriği mevcut olduğunda başlık olarak görünür. Entegrasyon update_contents\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'i ortaya çıkardığında bunları paket ayrıntılarından düzenleyin; Normal başlığı geri yüklemek için alanı temizleyin.</item>
+        <item>Paket içeriği mevcut olduğunda başlık olarak görünür. Entegrasyon update_contents\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'i ortaya çıkardığında bunları paket ayrıntılarından düzenleyin; Normal başlığı geri yüklemek için alanı temizleyin.</item>
         <item>Paket ayrıntıları, yeniden açılmadan güncellenir ve gönderen ve teslimat ayrıntıları korunur. Aynı takip numarasına sahip farklı taşıyıcılardan gelen paketler artık karıştırılmıyor.</item>
         <item>Widget eklemek artık çok sayıda sensörün bulunduğu evlerde uygulamayı dondurmuyor.</item>
         <item>Güvenlik sayfası cihaz kapılarını, açık pencere algılamayı ve çocuk kilitlerini kendi başlıkları altında gösterir; dolayısıyla Kapılar, Pencereler ve Kilitler yalnızca gerçek olanları listeler. Mevcut varlıkları sıralamak için Güvenlik sayfasını yeniden içe aktarın.</item>
@@ -595,17 +595,22 @@
         <item>Ayarlar › Bildirimler, bildirimlerin panelde ne kadar süre kalacağını (12 saatten 30 güne kadar veya siz silene kadar) seçmenize olanak tanır.</item>
         <item>Paneldeki bildirim düğmeleri ortalanmıştır ve bunlardan birinin kullanılması da bu bildirimi Android bildirim gölgesinden temizler.</item>
         <item>Etkinlikler en son önce gösterilebilir veya en yeni tür en üstte olacak şekilde türe göre gruplandırılabilir.</item>
-        <item>Enerji sayfasındaki en çok tüketilen tüketiciler, 5 W\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'tan daha az enerji kullanan cihazları hariç tutuyor.</item>
+        <item>Enerji sayfasındaki en çok tüketilen tüketiciler, 5 W\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'tan daha az enerji kullanan cihazları hariç tutuyor.</item>
         <item>Olay filtreleri, Olaylar sekmesinin gösterdiği değişiklikleri belirleyen türe göre seçim yapmanızı sağlar; örneğin kapı açılmaları ve kapanmaları, ancak yalnızca hareket algılanması ve mevcut değil veya bilinmeyen olarak gösterilip gösterilmeyeceği.</item>
-        <item>Tado\\\\\'dan açık pencere tespiti artık Güvenlik sayfası içe aktarıldığında tanınıyor.</item>
+        <item>Tado\\\\\\\\\'dan açık pencere tespiti artık Güvenlik sayfası içe aktarıldığında tanınıyor.</item>
         <item>Gezinme sekmeleri arasında kaydırma yapmak, alt sayfalardan birinde Enerji veya Güvenlik gibi bir görünüm varken çalışmaya devam eder.</item>
-        <item>Widget seçici, widget\\\\\'ları kategoriye göre veya ada göre alfabetik olarak bir kılavuzda listeleyebilir.</item>
+        <item>Widget seçici, widget\\\\\\\\\'ları kategoriye göre veya ada göre alfabetik olarak bir kılavuzda listeleyebilir.</item>
         <item>İklim sayfası hiçbir zaman Formula 1 yarış hava durumunu içe aktarmaz ve Sıcaklık yerine Dış mekan veya dış mekan olarak adlandırılan sensörleri koyar.</item>
-        <item>Hava kalitesi, Home Assistant\\\\\'de belirlenen ülkeye bağlı olarak ABD veya Çin hava kalitesi endeksini kullanır.</item>
+        <item>Hava kalitesi, Home Assistant\\\\\\\\\'de belirlenen ülkeye bağlı olarak ABD veya Çin hava kalitesi endeksini kullanır.</item>
         <item>Güvenlik, İklim ve Enerji ayarlarında pencereler, çocuk kilitleri veya sızıntılar gibi tüm grupları göstermek veya gizlemek için bir Görünürlük bölümü bulunur.</item>
         <item>Her Home Assistant bağlantısı kendi temasını, yazı tiplerini, simgelerini ve köşelerini korur; böylece eviniz ve iş yeriniz kendine göre görünebilir.</item>
         <item>Bir varlığı Güvenlik, İklim veya Pil sayfasından kaldırmak onu gerçekten de kaldırır, dolayısıyla daha sonra tekrar eklemek onu tekrar gösterir.</item>
         <item>HACS artık Home Assistant Pazaryeri olarak adlandırılıyor ve yeni adresinde açılıyor.</item>
+        <item>Güvenlik sayfasında kapılar, panjurlar, panjurlar, storlar, perdeler, tenteler ve havalandırma damperleri tek Kapak grubu yerine kendi gruplarında gösterilir.</item>
+        <item>Düzenleme modunda Güvenlik, İklim ve Enerji sayfalarındaki kategori kutucuklarını yeniden sıralayın.</item>
+        <item>Yeni Enerji akış kartı, Enerji sayfasında ve bir widget olarak gücünüzün nereden geldiğini ve nereye gittiğini gösterir.</item>
+        <item>Birkaç öğe seçtiğiniz listelerde Tümünü seç ve Tümünün seçimini kaldır seçenekleri bulunur.</item>
+        <item>Uyarlanabilir aydınlatma widget ayarlarında bir profilin işareti kaldırıldığında artık kendiliğinden tekrar açılmaz.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

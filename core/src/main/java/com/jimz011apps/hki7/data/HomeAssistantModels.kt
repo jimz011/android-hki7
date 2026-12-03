@@ -905,7 +905,10 @@ data class HKIPageConfig(
     val personButtons: Map<String, List<HKIActionButton>> = emptyMap(),
     /** Whole groups hidden from this view through page settings > Visibility (Security group keys,
      *  Climate tiles/sections, Energy cards). The entities stay configured; only the group is hidden. */
-    val hiddenSections: List<String> = emptyList()
+    val hiddenSections: List<String> = emptyList(),
+    /** User order of this view's category tiles (Security groups, Climate tiles, Energy live
+     *  tiles). Keys not listed keep their default order after the listed ones. */
+    val sectionOrder: List<String> = emptyList()
 )
 
 @Serializable

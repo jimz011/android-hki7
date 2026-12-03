@@ -2,6 +2,8 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.orderedBy
+
 import com.jimz011apps.hki7.R
 
 import androidx.annotation.StringRes
@@ -854,10 +856,19 @@ fun ClimateScreen(viewModel: MainViewModel) {
                                 "humidifiers"))
                         }
                     }
+                    val shownTiles = tiles.filterNot { it.pageKey in hiddenSections }
+                        .orderedBy(pageConfigsMap[CLIMATE_PAGE_KEY]?.sectionOrder.orEmpty()) { it.pageKey }
+                    if (isEditMode && shownTiles.size > 1) {
+                        com.jimz011apps.hki7.ui.components.ReorderCategoriesButton(
+                            viewModel, CLIMATE_PAGE_KEY,
+                            shownTiles.map { com.jimz011apps.hki7.ui.components.ReorderItem(it.pageKey, it.title) },
+                            Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
+                        )
+                    }
                     BoxWithConstraints(modifier = Modifier.padding(horizontal = 16.dp)) {
                         val tileColumns = responsiveDashboardTileCount(maxWidth)
                         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                            tiles.filterNot { it.pageKey in hiddenSections }.chunked(tileColumns).forEach { rowTiles ->
+                            shownTiles.chunked(tileColumns).forEach { rowTiles ->
                                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                                     rowTiles.forEach { t ->
                                         ClimateLiveTile(

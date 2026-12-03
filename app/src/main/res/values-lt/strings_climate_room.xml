@@ -55,6 +55,11 @@
         <item>Kiekvienas Home Assistant ryšys turi savo temą, šriftus, piktogramas ir kampus, todėl jūsų namai ir darbas gali atrodyti savaip.</item>
         <item>Pašalinus objektą iš saugos, klimato ar akumuliatoriaus puslapio, jis tikrai pašalinamas, todėl vėliau vėl įtraukus jį vėl bus rodoma.</item>
         <item>HACS dabar vadinamas Home Assistant Marketplace ir atidaromas nauju adresu.</item>
+        <item>Puslapyje Apsauga rodomi vartai, langinės, žaliuzės, roletai, užuolaidos, markizės ir ventiliacijos sklendės atskirose grupėse, o ne vienoje dangčių grupėje.</item>
+        <item>Redagavimo režimu pertvarkykite kategorijų plyteles puslapiuose Sauga, Klimatas ir Energija.</item>
+        <item>Energijos puslapyje ir kaip valdiklyje nauja energijos srauto kortelė rodo, iš kur ir kur ji eina.</item>
+        <item>Sąrašai, kuriuose pasirenkate kelis elementus, turi Pasirinkti viską ir Atšaukti visų pasirinkimą.</item>
+        <item>Atšaukus profilio žymėjimą adaptyvaus apšvietimo valdiklio nustatymuose, jis nebeįsijungia savaime.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

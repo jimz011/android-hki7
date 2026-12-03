@@ -135,6 +135,20 @@
     <string name="security_group_openings_subtitle">Garage doors and other openings</string>
     <string name="security_group_garage_doors">Garage doors</string>
     <string name="security_group_garage_doors_subtitle">Garage door covers</string>
+    <string name="security_group_gates">Gates</string>
+    <string name="security_group_gates_subtitle">Driveway and garden gates</string>
+    <string name="security_group_shutters">Shutters</string>
+    <string name="security_group_shutters_subtitle">Roller and window shutters</string>
+    <string name="security_group_blinds">Blinds</string>
+    <string name="security_group_blinds_subtitle">Venetian and slatted blinds</string>
+    <string name="security_group_shades">Roller shades</string>
+    <string name="security_group_shades_subtitle">Roller shades and screens</string>
+    <string name="security_group_curtains">Curtains</string>
+    <string name="security_group_curtains_subtitle">Motorised curtains</string>
+    <string name="security_group_awnings">Awnings</string>
+    <string name="security_group_awnings_subtitle">Sun awnings over windows and terraces</string>
+    <string name="security_group_dampers">Vent dampers</string>
+    <string name="security_group_dampers_subtitle">Ventilation dampers and vents</string>
     <string name="security_group_covers">Covers</string>
     <string name="security_group_covers_subtitle">Blinds, shutters, and gates</string>
     <string name="security_group_locks">Locks</string>
@@ -303,4 +317,8 @@
     <string name="core_icon_category_finance">Finance</string>
     <string name="page_settings_visibility">Visibility</string>
     <string name="page_settings_visibility_description">Show or hide elements on this view</string>
+    <string name="reorder_categories">Reorder categories</string>
+    <string name="reorder_categories_subtitle">Drag to set the order the category tiles appear in.</string>
+    <string name="select_all">Select all</string>
+    <string name="deselect_all">Deselect all</string>
 </resources>

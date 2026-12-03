@@ -55,6 +55,11 @@
         <item>Minden Home Assistant kapcsolat megtartja a saját témáját, betűtípusait, ikonjait és sarkait, így otthona és munkahelye is a maga módján nézhet ki.</item>
         <item>Ha eltávolít egy entitást a Biztonság, klíma vagy akkumulátor oldalról, akkor valóban eltávolítja azt, így a későbbi újbóli hozzáadásával újra megjelenik.</item>
         <item>A HACS neve mostantól Home Assistant Marketplace, és az új címén nyílik meg.</item>
+        <item>A Biztonság oldalon a kapuk, redőnyök, redőnyök, redőnyök, függönyök, napellenzők és szellőző csappantyúk saját csoportjukban jelennek meg, nem egy burkolatok csoportban.</item>
+        <item>Szerkesztés módban rendezze át a kategórialapkákat a Biztonság, Klíma és Energia oldalakon.</item>
+        <item>Az Energia oldalon és widgetként egy új energiaáramlási kártya mutatja, honnan származik és hová megy az energiád.</item>
+        <item>A több elemet kiválasztó listákon az Összes kijelölése és az Összes kijelölésének törlése található.</item>
+        <item>Az adaptív világítási widget beállításainál a profil kijelölésének megszüntetése többé nem kapcsol vissza magától.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

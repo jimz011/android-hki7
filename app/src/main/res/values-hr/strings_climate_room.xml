@@ -55,6 +55,11 @@
         <item>Svaka Home Assistant veza zadržava vlastitu temu, fontove, ikone i kutove, tako da vaš dom i vaš posao mogu svaki izgledati na svoj način.</item>
         <item>Uklanjanje entiteta sa stranice Sigurnost, Klima ili Baterija stvarno ga uklanja, tako da ga ponovno dodavanje kasnije ponovno prikazuje.</item>
         <item>HACS se sada zove Home Assistant Marketplace i otvara se na novoj adresi.</item>
+        <item>Stranica Sigurnost prikazuje vrata, kapke, rolete, rolete, zavjese, tende i ventilacijske zaklopke u vlastitim grupama umjesto jedne grupe Poklopci.</item>
+        <item>Promijenite redoslijed pločica kategorija na stranicama Sigurnost, Klima i Energija u načinu uređivanja.</item>
+        <item>Nova kartica protoka energije pokazuje odakle vaša snaga dolazi i kamo ide, na stranici Energy i kao widget.</item>
+        <item>Popisi na kojima odaberete nekoliko stavki imaju Odaberi sve i Poništi odabir svih.</item>
+        <item>Isključivanje profila u postavkama widgeta za prilagodljivo osvjetljenje više se ne uključuje samo od sebe.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

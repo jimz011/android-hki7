@@ -3992,6 +3992,11 @@
         <item>Cada ligação Home Assistant mantém o seu próprio tema, tipos de letra, ícones e cantos, para que a sua casa e o seu trabalho possam ter o seu próprio aspeto.</item>
         <item>Remover uma entidade da página Segurança, Meteorologia ou Bateria remove-a realmente, pelo que adicioná-la novamente mais tarde mostra-a novamente.</item>
         <item>O HACS passa a chamar-se Home Assistant Marketplace e abre no seu novo endereço.</item>
+        <item>A página Segurança mostra portões, persianas, cortinas, persianas, cortinas, toldos e registos de ventilação nos seus próprios grupos, em vez de um grupo Coberturas.</item>
+        <item>Reordene os blocos de categorias nas páginas Segurança, Meteorologia e Energia no modo de edição.</item>
+        <item>Um novo cartão de fluxo de energia mostra de onde vem e para onde vai a sua energia, na página Energia e como widget.</item>
+        <item>As listas onde escolhe vários itens têm Selecionar tudo e Desmarcar tudo.</item>
+        <item>Desmarcar um perfil nas definições do widget de iluminação adaptável já não é ativado automaticamente.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">
@@ -4381,4 +4386,26 @@
     <string name="settings_extra_hki_cloud_tab_requires">Necessita de HKI 7 Cloud v%1$s ou mais recente. Atualize o componente no Home Assistant Marketplace — até lá, o que definir aqui não terá qualquer efeito.</string>
     <string name="widgets_f1_not_found_long">A integração do Sensor F1 não foi encontrada. Instale-o em Home Assistant (Home Assistant Marketplace: Nicxe/f1_sensor) e os seus sensores serão captados automaticamente.</string>
     <string name="settings_appearance_per_connection">O tema, tipos de letra, ícones e cantos são guardados por ligação Home Assistant, pelo que mudar para outra ligação também altera a aparência.</string>
+    <string name="deselect_all">Desmarcar tudo</string>
+    <string name="energy_sankey_empty">Nenhuma energia está a fluir no momento ou nenhum sensor de energia está configurado para a página Energia.</string>
+    <string name="energy_sankey_title">Fluxo de energia</string>
+    <string name="reorder_categories">Reordenar categorias</string>
+    <string name="reorder_categories_subtitle">Arraste para definir a ordem pela qual os blocos de categoria aparecem.</string>
+    <string name="security_group_awnings">Toldos</string>
+    <string name="security_group_awnings_subtitle">Toldos solares em janelas e terraços</string>
+    <string name="security_group_blinds">Persianas</string>
+    <string name="security_group_blinds_subtitle">Persianas venezianas e de ripas</string>
+    <string name="security_group_curtains">Cortinas</string>
+    <string name="security_group_curtains_subtitle">Cortinas motorizadas</string>
+    <string name="security_group_dampers_subtitle">Amortecedores e aberturas de ventilação</string>
+    <string name="security_group_gates">Portões</string>
+    <string name="security_group_gates_subtitle">Portões de entrada e jardim</string>
+    <string name="security_group_shades_subtitle">Cortinas e telas de rolo</string>
+    <string name="security_group_shutters">Persianas</string>
+    <string name="security_group_shutters_subtitle">Persianas e estores</string>
+    <string name="select_all">Selecionar tudo</string>
+    <string name="energy_sankey_grid">Rede elétrica</string>
+    <string name="energy_sankey_other">Outros dispositivos</string>
+    <string name="security_group_dampers">Amortecedores de ventilação</string>
+    <string name="security_group_shades">Cortinas de rolo</string>
 </resources>

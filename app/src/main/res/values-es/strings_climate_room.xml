@@ -607,6 +607,11 @@
         <item>Cada conexión Home Assistant mantiene su propio tema, fuentes, íconos y esquinas, para que su hogar y su trabajo puedan lucir cada uno a su manera.</item>
         <item>Eliminar una entidad de la página Seguridad, Clima o Batería realmente la elimina, por lo que agregarla nuevamente más tarde la muestra nuevamente.</item>
         <item>HACS ahora se llama Home Assistant Marketplace y se abre en su nueva dirección.</item>
+        <item>La página Seguridad muestra puertas, contraventanas, persianas, cortinas enrollables, cortinas, toldos y compuertas de ventilación en sus propios grupos en lugar de un grupo de Cubiertas.</item>
+        <item>Reordene los mosaicos de categorías en las páginas Seguridad, Clima y Energía en modo de edición.</item>
+        <item>Una nueva tarjeta de flujo de energía muestra de dónde viene tu energía y hacia dónde va, en la página de Energía y como un widget.</item>
+        <item>Las listas en las que elige varios elementos tienen Seleccionar todo y Deseleccionar todo.</item>
+        <item>Desmarcar un perfil en la configuración del widget de iluminación adaptativa ya no se vuelve a activar por sí solo.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">

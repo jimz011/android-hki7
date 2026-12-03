@@ -3944,6 +3944,11 @@
         <item>每个 Home Assistant 连接都保留自己的主题、字体、图标和角落，因此您的家和工作可以各有千秋。</item>
         <item>从“安全”、“气候”或“电池”页面中删除实体实际上会将其删除，因此稍后再次添加它会再次显示它。</item>
         <item>HACS 现已更名为 Home Assistant 市场，并在新地址开业。</item>
+        <item>“安全”页面在各自的组中显示门、百叶窗、百叶窗、卷帘、窗帘、遮阳篷和通风阻尼器，而不是一个盖组。</item>
+        <item>在编辑模式下重新排序安全、气候和能源页面上的类别图块。</item>
+        <item>新的能源流卡在能源页面上以小部件的形式显示您的电力来自何处以及去往何处。</item>
+        <item>您选择多个项目的列表具有“全选”和“取消全选”。</item>
+        <item>在自适应照明小部件设置中取消选中配置文件不再自行重新打开。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">
@@ -4333,4 +4338,26 @@
     <string name="settings_extra_hki_cloud_tab_requires">需要 HKI 7 Cloud v%1$s 或更新版本。更新 Home Assistant Marketplace 中的组件 — 在此之前，您在此处设置的内容不会生效。</string>
     <string name="widgets_f1_not_found_long">未找到 F1 传感器集成。将其安装在 Home Assistant (Home Assistant 市场：Nicxe/f1_sensor) 中，其传感器将被自动拾取。</string>
     <string name="settings_appearance_per_connection">主题、字体、图标和角点均按 Home Assistant 连接保存，因此切换到另一个连接也会切换外观。</string>
+    <string name="deselect_all">取消全选</string>
+    <string name="energy_sankey_empty">目前没有电源流动，或者没有为“能源”页面设置电源传感器。</string>
+    <string name="energy_sankey_title">能量流</string>
+    <string name="reorder_categories">重新排序类别</string>
+    <string name="reorder_categories_subtitle">拖动以设置类别图块的显示顺序。</string>
+    <string name="security_group_awnings">遮阳篷</string>
+    <string name="security_group_awnings_subtitle">窗户和露台上的遮阳篷</string>
+    <string name="security_group_blinds">百叶窗</string>
+    <string name="security_group_blinds_subtitle">百叶窗和板条百叶窗</string>
+    <string name="security_group_curtains">窗帘</string>
+    <string name="security_group_curtains_subtitle">电动窗帘</string>
+    <string name="security_group_dampers_subtitle">通风阻尼器和通风口</string>
+    <string name="security_group_gates">盖茨</string>
+    <string name="security_group_gates_subtitle">车道和花园大门</string>
+    <string name="security_group_shades_subtitle">卷帘和纱窗</string>
+    <string name="security_group_shutters">百叶窗</string>
+    <string name="security_group_shutters_subtitle">卷帘和百叶窗</string>
+    <string name="select_all">选择全部</string>
+    <string name="energy_sankey_grid">电网</string>
+    <string name="energy_sankey_other">其他设备</string>
+    <string name="security_group_dampers">通风阻尼器</string>
+    <string name="security_group_shades">卷帘</string>
 </resources>

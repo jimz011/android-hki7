@@ -234,6 +234,7 @@ import com.jimz011apps.hki7.ui.components.ModernSettingsHeader
 import com.jimz011apps.hki7.ui.components.ModernSettingsMenuItem
 import com.jimz011apps.hki7.ui.components.ModernSettingsDialogTitle
 import com.jimz011apps.hki7.ui.components.SettingsSubcategory
+import com.jimz011apps.hki7.ui.components.SelectAllRow
 import com.jimz011apps.hki7.ui.components.SettingsTabRow
 import com.jimz011apps.hki7.ui.components.fadingEdges
 import com.jimz011apps.hki7.ui.components.mediaPlayerStateIcon
@@ -4677,7 +4678,10 @@ fun StackSettingsDialog(
             adaptiveProfiles.filter { it.configEntryId in stack.adaptiveLightingProfileIds }
         } else adaptiveProfiles
     }
-    var adaptiveProfileIds by remember(stack, selectableAdaptiveProfiles) {
+    // Keyed on the profile ids, not the profile objects: those are rebuilt on every state update
+    // of their switches, which reset the checkboxes a few seconds after each change.
+    val selectableAdaptiveProfileIds = selectableAdaptiveProfiles.map { it.configEntryId }.toSet()
+    var adaptiveProfileIds by remember(stack.id, stack.adaptiveLightingProfileIds, selectableAdaptiveProfileIds) {
         mutableStateOf(
             if (stack.adaptiveLightingProfileIds.isEmpty()) {
                 selectableAdaptiveProfiles.map { it.configEntryId }.toSet()
@@ -4825,6 +4829,12 @@ fun StackSettingsDialog(
                     if (selectableAdaptiveProfiles.isEmpty()) {
                         Text(stringResource(R.string.ui_no_adaptive_lighting_profiles_are_currently_available_6d29642), color = LocalHKIAppColors.current.onMuted)
                     } else {
+                        SelectAllRow(
+                            selectedCount = selectableAdaptiveProfileIds.count { it in adaptiveProfileIds },
+                            totalCount = selectableAdaptiveProfileIds.size,
+                            onSelectAll = { adaptiveProfileIds = adaptiveProfileIds + selectableAdaptiveProfileIds },
+                            onDeselectAll = { adaptiveProfileIds = adaptiveProfileIds - selectableAdaptiveProfileIds }
+                        )
                         selectableAdaptiveProfiles.forEach { profile ->
                             Row(
                                 modifier = Modifier.fillMaxWidth(),

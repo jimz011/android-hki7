@@ -8,6 +8,14 @@ package com.jimz011apps.hki7.data
  * apply that rule, and clean up hidden lists saved before it.
  */
 
+/** [this] in the user's [order] (by [key]); items the order does not name follow in their
+ *  original order. */
+internal fun <T> List<T>.orderedBy(order: List<String>, key: (T) -> String): List<T> {
+    if (order.isEmpty()) return this
+    val rank = order.withIndex().associate { (i, k) -> k to i }
+    return withIndex().sortedWith(compareBy({ rank[key(it.value)] ?: Int.MAX_VALUE }, { it.index })).map { it.value }
+}
+
 /** Every entity id the Security config lists in any group. */
 internal fun HKISecurityConfig.listedEntityIds(): Set<String> =
     extraEntityIds.values.flatten().toSet()

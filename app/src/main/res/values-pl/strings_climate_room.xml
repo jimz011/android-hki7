@@ -55,6 +55,11 @@
         <item>Każde połączenie Home Assistant ma swój własny motyw, czcionki, ikony i narożniki, dzięki czemu Twój dom i Twoja praca mogą wyglądać na swój własny sposób.</item>
         <item>Usunięcie elementu ze strony Bezpieczeństwo, Klimat lub Bateria tak naprawdę go usuwa, więc ponowne dodanie go później spowoduje wyświetlenie go ponownie.</item>
         <item>HACS nazywa się teraz Home Assistant Marketplace i otwiera się pod nowym adresem.</item>
+        <item>Strona Bezpieczeństwo pokazuje bramy, żaluzje, żaluzje, rolety, zasłony, markizy i przepustnice wentylacyjne w osobnych grupach zamiast w jednej grupie Osłony.</item>
+        <item>Zmień kolejność kafelków kategorii na stronach Bezpieczeństwo, Klimat i Energia w trybie edycji.</item>
+        <item>Nowa karta przepływu energii pokazuje, skąd pochodzi i dokąd zmierza Twoja moc, na stronie Energia oraz jako widżet.</item>
+        <item>Listy, na których wybierasz kilka elementów, mają opcję Zaznacz wszystko i Odznacz wszystko.</item>
+        <item>Odznaczenie profilu w ustawieniach widżetu oświetlenia adaptacyjnego nie włącza się już samoczynnie.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_2">
