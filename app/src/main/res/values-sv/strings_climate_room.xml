@@ -44,7 +44,11 @@
         <item>Fixade temperatur- och energiavläsningar på tjeckiska, slovakiska, grekiska, norska, svenska och danska, där siffror visade fel eller kunde krascha skärmen.</item>
         <item>Något dåligt formulerat på ditt språk? Varje språk är nu en enda fil som du kan korrigera på GitHub, ingen kod behövs.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Popup-fönster för gardiner, persienner, jalusier och garageportar har snabblägesknappar (0, 25, 75 och 100 procent) under reglaget.</item>
+        <item>Aviseringsgriparen på den vänstra kanten stannar på plats medan du sveper mellan sidor istället för att glida längs med var och en.</item>
+        <item>Inställningar har en ny rubrik för Tablet Mode med skärmsläckare och enhet, så alternativen för vägg-surfplatta grupperas tillsammans.</item>
+        <item>Extra enhetssensorer är nu avstängda som standard vid nya installationer. Om du redan använder dem, stannar de kvar.</item>
         <item>Kameraögonblicksbilder och robotvakuumkartor slutar inte längre laddas efter ett tag. De pausar också medan HKI 7 är i bakgrunden och uppdateras när du kommer tillbaka.</item>
         <item>Reglage för persienner, jalusier och andra skydd fortsätter att svara efter varje byte och hoppar inte längre tillbaka medan du drar dem.</item>
         <item>Färghjulet för ljus reagerar på ett tillförlitligt sätt, och reglagen för ljusstyrka, färgtemperatur och färg hoppar inte längre medan du drar dem.</item>
@@ -77,9 +81,6 @@
         <item>Ett nytt energiflödeskort visar var din kraft kommer ifrån och var den går, på energisidan och som en widget.</item>
         <item>Listor där du väljer flera objekt har Markera alla och Avmarkera alla.</item>
         <item>Att avmarkera en profil i inställningarna för den adaptiva belysningswidgeten slås inte längre på igen av sig själv.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Kamerapopups: när en rörelse-, person- eller dörrklocksensor avfyras visar HKI 7 den kameran live och stänger den efter en timeout. Ställ in dem under Inställningar › Dashboard › Popups.</item>
         <item>Ny skärmsläckare för surfplattor: efter en inaktiv timeout en helskärmsklocka med valfritt väder, inomhusklimat, kalender och genvägar (Inställningar › Skärmsläckare).</item>
         <item>Inställningar › Enheten kan lägga till skärm på/av, ljusstyrka, Wi-Fi och lokala IP-sensorer till den här enheten i Home Assistant.</item>

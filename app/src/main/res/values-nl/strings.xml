@@ -2231,6 +2231,8 @@
     <string name="update_watch_releases">Vertel me over nieuwe releases</string>
     <string name="update_watch_releases_subtitle">Controleert GitHub één keer per dag en waarschuwt u wanneer er een nieuwere versie wordt gepubliceerd</string>
     <string name="update_watch_releases_subtitle_play">U ontvangt een melding zodra Google Play een nieuwere versie beschikbaar heeft voor dit apparaat</string>
+    <string name="settings_tablet_mode_title">Tabletmodus</string>
+    <string name="settings_tablet_mode_subtitle">Screensaver- en wandtabletfuncties voor dit apparaat</string>
     <string name="settings_device_title">Apparaat</string>
     <string name="settings_device_subtitle">Sensoren en tabletcamera voor Home Assistant</string>
     <string name="settings_device_hint">Extra sensoren verschijnen op het mobile_app-apparaat van deze tablet in Home Assistant. Live video is een MJPEG-stream op uw LAN. Voeg een algemene/MJPEG-camera toe in HA die naar de onderstaande URL verwijst.</string>

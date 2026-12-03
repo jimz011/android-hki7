@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Opowiedz mi o nowościach</string>
     <string name="update_watch_releases_subtitle">Raz dziennie sprawdza GitHuba i powiadamia Cię, gdy zostanie opublikowana nowsza wersja</string>
     <string name="update_watch_releases_subtitle_play">Powiadamia Cię, gdy Google Play przygotuje nowszą wersję dla tego urządzenia</string>
+    <string name="settings_tablet_mode_title">Tryb tabletu</string>
+    <string name="settings_tablet_mode_subtitle">Funkcje wygaszacza ekranu i tabletu ściennego dla tego urządzenia</string>
     <string name="settings_device_title">Urządzenie</string>
     <string name="settings_device_subtitle">Czujniki i kamera w tablecie dla Home Assistant</string>
     <string name="settings_device_hint">Dodatkowe czujniki pojawiają się na urządzeniu z aplikacją mobilną tego tabletu w Home Assistant. Wideo na żywo to strumień MJPEG w Twojej sieci LAN — dodaj kamerę Generic/MJPEG w HA, która wskazuje poniższy adres URL.</string>

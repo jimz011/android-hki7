@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Pričaj mi o novim izdanjima</string>
     <string name="update_watch_releases_subtitle">Provjerava GitHub jednom dnevno i obavještava vas kada se objavi novija verzija</string>
     <string name="update_watch_releases_subtitle_play">Obavještava vas kada Google Play ima noviju verziju spremnu za ovaj uređaj</string>
+    <string name="settings_tablet_mode_title">Način rada tableta</string>
+    <string name="settings_tablet_mode_subtitle">Čuvar zaslona i značajke zidnog tableta za ovaj uređaj</string>
     <string name="settings_device_title">Uređaj</string>
     <string name="settings_device_subtitle">Senzori i kamera tableta za Home Assistant</string>
     <string name="settings_device_hint">Dodatni senzori prikazuju se na uređaju mobile_app ovog tableta u Home Assistant. Video uživo je MJPEG stream na vašem LAN-u — dodajte generičku/MJPEG kameru u HA koja pokazuje na donji URL.</string>

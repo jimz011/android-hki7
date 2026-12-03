@@ -3964,7 +3964,11 @@
     <string name="settings_local_network_allowed">Permitido</string>
     <string name="settings_local_network_not_allowed">Não permitido — Home Assistant não pode ser acedido diretamente no seu Wi-Fi</string>
     <string name="update_see_changes">Veja o que mudou</string>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Os pop-ups para cortinas, estores, persianas e portas de garagem possuem botões de posicionamento rápido (0, 25, 75 e 100 por cento) sob o deslizador.</item>
+        <item>O coletor de notificações na margem esquerda permanece no lugar enquanto desliza entre as páginas em vez de deslizar em cada uma delas.</item>
+        <item>As definições têm um novo título Modo Tablet com Protetor de ecrã e Dispositivo, para que as opções do tablet de parede sejam agrupadas.</item>
+        <item>Os sensores extra de dispositivos estão agora desativados por defeito em novas instalações. Se já os usa, eles permanecem.</item>
         <item>Os instantâneos da câmara e os mapas de vácuo do robô já não param de carregar passado algum tempo. Também fazem pausa enquanto HKI 7 está em segundo plano e são actualizados quando regressa.</item>
         <item>Os controlos deslizantes para estores, persianas e outras coberturas continuam a responder após cada alteração e não voltam mais enquanto os arrasta.</item>
         <item>A roda de cores das luzes responde de forma fiável e o brilho, a temperatura da cor e os controlos deslizantes de cores já não saltam enquanto os arrasta.</item>
@@ -3997,9 +4001,6 @@
         <item>Um novo cartão de fluxo de energia mostra de onde vem e para onde vai a sua energia, na página Energia e como widget.</item>
         <item>As listas onde escolhe vários itens têm Selecionar tudo e Desmarcar tudo.</item>
         <item>Desmarcar um perfil nas definições do widget de iluminação adaptável já não é ativado automaticamente.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Pop-ups da câmara: quando um sensor de movimento, pessoa ou campainha é acionado, HKI 7 mostra a câmara em direto e fecha-a após um tempo limite. Configure-os em Definições › Painel › Pop-ups.</item>
         <item>Novo protetor de ecrã para tablets de parede: após um tempo limite de inatividade, um relógio de ecrã inteiro com meteorologia opcional, meteorologia interior, calendário e atalhos (Definições › Protetor de ecrã).</item>
         <item>Definições › O dispositivo pode adicionar ecrã ligado/desligado, brilho, Wi-Fi e sensores IP locais a este dispositivo em Home Assistant.</item>
@@ -4408,4 +4409,6 @@
     <string name="energy_sankey_other">Outros dispositivos</string>
     <string name="security_group_dampers">Amortecedores de ventilação</string>
     <string name="security_group_shades">Cortinas de rolo</string>
+    <string name="settings_tablet_mode_subtitle">Características de protetor de ecrã e tablet de parede para este dispositivo</string>
+    <string name="settings_tablet_mode_title">Modo tablet</string>
 </resources>

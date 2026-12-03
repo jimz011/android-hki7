@@ -70,4 +70,26 @@ class DevicePanelTest {
             sensorsRegistrationMarker("abc", extraSensorsEnabled = true, cameraStreamEnabled = true, revision = 4),
         )
     }
+
+    @Test
+    fun extraSensorsAreOffOnNewInstalls() {
+        assertFalse(DevicePanelSettings().extraSensorsEnabled)
+        val decoded = appJson.decodeFromString<DevicePanelStore>(migrateLegacyDevicePanelJson(null) ?: "{}")
+        assertTrue(decoded.byInstanceId.isEmpty())
+    }
+
+    @Test
+    fun legacyStoresKeepTheirSensorsOn() {
+        // Saved before 1.4.0: "on" was the default, so the key was never written.
+        val legacy = """{"byInstanceId":{"home":{"cameraStreamEnabled":true},"work":{"extraSensorsEnabled":false}}}"""
+        val store = appJson.decodeFromString<DevicePanelStore>(migrateLegacyDevicePanelJson(legacy)!!)
+        assertTrue(store.byInstanceId.getValue("home").extraSensorsEnabled)
+        assertFalse(store.byInstanceId.getValue("work").extraSensorsEnabled)
+    }
+
+    @Test
+    fun choiceIsAlwaysWrittenOut() {
+        val encoded = appJson.encodeToString(DevicePanelStore.serializer(), DevicePanelStore(mapOf("a" to DevicePanelSettings())))
+        assertTrue("extraSensorsEnabled" in encoded)
+    }
 }

@@ -27,7 +27,11 @@
         <item>Fikseeritud temperatuuri- ja energianäidud tšehhi, slovaki, kreeka, norra, rootsi ja taani keeles, kus numbrid näitasid valesti või võivad ekraan kokku kukkuda.</item>
         <item>Kas teie keeles on midagi halvasti sõnastatud? Iga keel on nüüd üks fail, mida saate GitHubis parandada, koodi pole vaja.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Kardinate, ruloode, aknaluukide ja garaažiuste hüpikakendel on liuguri all kiirasendi nupud (0, 25, 75 ja 100 protsenti).</item>
+        <item>Vasakpoolses servas olev märguannete haarats jääb paigale, kui libistate lehtede vahel, mitte ei libista lehte mööda.</item>
+        <item>Seadetes on uus pealkiri Tahvelarvutirežiim koos ekraanisäästja ja seadmega, nii et seina-tahvelarvuti valikud on rühmitatud.</item>
+        <item>Seadme lisaandurid on nüüd uute installimiste puhul vaikimisi välja lülitatud. Kui te neid juba kasutate, jäävad need tööle.</item>
         <item>Kaamera hetktõmmised ja roboti vaakumkaardid ei lakka mõne aja pärast enam laadimist. Samuti peatuvad need siis, kui HKI 7 on taustal, ja värskendavad, kui tagasi tulete.</item>
         <item>Ruloode, aknaluukide ja muude katete liugurid reageerivad pärast iga vahetust ega hüppa enam lohistades tagasi.</item>
         <item>Tulede värviratas reageerib usaldusväärselt ning heledus, värvitemperatuur ja värviliugurid ei hüppa enam nende lohistamisel.</item>
@@ -60,9 +64,6 @@
         <item>Uus Energiavoo kaart näitab energia lehel ja vidinana, kust teie jõud tuleb ja kuhu see läheb.</item>
         <item>Loendites, kus valite mitu üksust, on Vali kõik ja Tühista kõik valik.</item>
         <item>Profiili linnukese tühistamine adaptiivse valgustuse vidina seadetes ei lülitu enam iseenesest uuesti sisse.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Kaamera hüpikaknad: kui liikumis-, inimese- või uksekellaandur käivitub, näitab HKI 7 seda kaamerat reaalajas ja sulgeb selle pärast ajalõpu. Seadistage need jaotises Seaded › Armatuurlaud › Hüpikaknad.</item>
         <item>Uus ekraanisäästja seinatahvelarvutitele: pärast jõudeoleku ajalõpu täisekraanil kuvatav kell koos valikulise ilma, sisekliima, kalendri ja otseteedega (Seaded › Ekraanisäästja).</item>
         <item>Seaded › Seade saab rakenduses Home Assistant lisada sellele seadmele ekraani sisse/välja, heleduse, Wi-Fi ja kohaliku IP-andureid.</item>

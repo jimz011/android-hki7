@@ -578,7 +578,11 @@
         <item>Çekçe, Slovakça, Yunanca, Norveççe, İsveççe ve Danca dillerinde sayıların yanlış gösterildiği veya ekranın çökmesine neden olabileceği sabit sıcaklık ve enerji okumaları.</item>
         <item>Dilinizde kötü ifade edilen bir şey mi var? Artık her dil GitHub\'da düzeltebileceğiniz tek bir dosyadır; kod gerekmez.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Perdeler, panjurlar, panjurlar ve garaj kapıları için açılır pencerelerin kaydırıcının altında hızlı konum düğmeleri (yüzde 0, 25, 75 ve 100) bulunur.</item>
+        <item>Sol kenardaki bildirim yakalayıcı, sayfalar arasında kaydırma yapmak yerine her sayfa arasında geçiş yaptığınızda yerinde kalır.</item>
+        <item>Ayarlar\'da Ekran Koruyucu ve Cihaz\'ı içeren yeni bir Tablet Modu başlığı vardır, bu nedenle duvardaki tablet seçenekleri birlikte gruplandırılmıştır.</item>
+        <item>Yeni yüklemelerde ekstra cihaz sensörleri artık varsayılan olarak kapalıdır. Zaten kullanıyorsanız, açık kalırlar.</item>
         <item>Kamera anlık görüntüleri ve robot vakum haritalarının yüklenmesi artık bir süre sonra durmuyor. Ayrıca HKI 7 arka plandayken duraklatılır ve geri döndüğünüzde yenilenirler.</item>
         <item>Panjurlar, panjurlar ve diğer kapaklar için kaydırıcılar her değişiklikten sonra yanıt vermeye devam eder ve onları sürüklerken artık geri atlamaz.</item>
         <item>Işıkların renk tekerleği güvenilir bir şekilde yanıt verir ve parlaklık, renk sıcaklığı ve renk kaydırıcıları artık sürüklerken atlama yapmaz.</item>
@@ -611,9 +615,6 @@
         <item>Yeni Enerji akış kartı, Enerji sayfasında ve bir widget olarak gücünüzün nereden geldiğini ve nereye gittiğini gösterir.</item>
         <item>Birkaç öğe seçtiğiniz listelerde Tümünü seç ve Tümünün seçimini kaldır seçenekleri bulunur.</item>
         <item>Uyarlanabilir aydınlatma widget ayarlarında bir profilin işareti kaldırıldığında artık kendiliğinden tekrar açılmaz.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Kamera açılır pencereleri: Bir hareket, kişi veya kapı zili sensörü tetiklendiğinde, HKI 7 kameranın canlı olduğunu gösterir ve bir zaman aşımından sonra kamerayı kapatır. Bunları Ayarlar › Kontrol Paneli › Açılır Pencereler altında ayarlayın.</item>
         <item>Duvar tabletleri için yeni ekran koruyucu: Boşta kalma zaman aşımından sonra isteğe bağlı hava durumu, iç mekan iklimi, takvim ve kısayollar içeren tam ekran saat (Ayarlar › Ekran Koruyucu).</item>
         <item>Ayarlar › Cihaz, Home Assistant içinde bu cihaza ekran açma/kapama, parlaklık, Wi-Fi ve yerel IP sensörleri ekleyebilir.</item>

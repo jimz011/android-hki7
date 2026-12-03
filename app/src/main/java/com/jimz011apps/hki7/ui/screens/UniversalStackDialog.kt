@@ -39,6 +39,7 @@ import com.jimz011apps.hki7.data.HKIButtonConfig
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.localizedHvacModeLabel
 import com.jimz011apps.hki7.ui.localizedStateLabel
+import com.jimz011apps.hki7.ui.components.coverSupportsPosition
 import com.jimz011apps.hki7.ui.components.*
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import kotlinx.coroutines.delay
@@ -370,10 +371,14 @@ private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
     LaunchedEffect(entity.entity_id, pos, draggingPosition) { if (!draggingPosition) local = pos / 100f }
     LaunchedEffect(entity.entity_id, entity.tiltPosition, draggingTilt) { if (!draggingTilt) localTilt = (entity.tiltPosition ?: 0) / 100f }
     val accent = coverAccentColor(entity)
+    val showPresets = entity.coverSupportsPosition
+    androidx.compose.foundation.layout.BoxWithConstraints(Modifier.fillMaxSize()) {
+    // The sliders give up height before the preset buttons get pushed off the bottom.
+    val sliderHeight = if (showPresets) minOf(VerticalControlHeight, (maxHeight - 200.dp).coerceAtLeast(140.dp)) else VerticalControlHeight
     Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
         Text(stringResource(R.string.ui_text_fc9db15, (local * 100).toInt()), color = appColors.onSurface, style = MaterialTheme.typography.displayMedium)
         Spacer(Modifier.height(24.dp))
-        Box(Modifier.height(VerticalControlHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
+        Box(Modifier.height(sliderHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
             Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                 VerticalSlider(
                     local,
@@ -381,7 +386,8 @@ private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
                     { viewModel.setCoverPosition(entity.entity_id, (local * 100).toInt()) },
                     activeColor = accent,
                     trackColor = accent.copy(alpha = 0.18f),
-                    onDraggingChanged = { draggingPosition = it }
+                    onDraggingChanged = { draggingPosition = it },
+                    height = sliderHeight
                 )
                 if (hasTilt) {
                     CoverTiltSlider(
@@ -389,7 +395,8 @@ private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
                         onValueChange = { localTilt = it; viewModel.setOptimisticCoverTilt(entity.entity_id, (it * 100).toInt()) },
                         onValueChangeFinished = { viewModel.setCoverTiltPosition(entity.entity_id, (localTilt * 100).toInt()) },
                         activeColor = accent,
-                        onDraggingChanged = { draggingTilt = it }
+                        onDraggingChanged = { draggingTilt = it },
+                        height = sliderHeight
                     )
                 }
             }
@@ -399,6 +406,15 @@ private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
             Text(stringResource(R.string.ui_position_d0b0314), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
             if (hasTilt) Text(stringResource(R.string.ui_tilt_aceae6f), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
         }
+        if (showPresets) {
+            Spacer(Modifier.height(16.dp))
+            com.jimz011apps.hki7.ui.components.CoverPresetRow(current = (local * 100).toInt(), accent = accent) { preset ->
+                local = preset / 100f
+                viewModel.setOptimisticCoverPosition(entity.entity_id, preset)
+                viewModel.setCoverPosition(entity.entity_id, preset)
+            }
+        }
+    }
     }
 }
 

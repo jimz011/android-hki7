@@ -579,7 +579,11 @@
         <item>Temperatur- und Energiemesswerte auf Tschechisch, Slowakisch, Griechisch, Norwegisch, Schwedisch und Dänisch wurden behoben, bei denen Zahlen falsch angezeigt wurden oder der Bildschirm abstürzen konnte.</item>
         <item>Etwas in Ihrer Sprache schlecht formuliert? Jede Sprache ist jetzt eine einzelne Datei, die Sie auf GitHub korrigieren können, ohne dass Code erforderlich ist.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Popups für Vorhänge, Jalousien, Rollläden und Garagentore verfügen über Schnellpositionstasten (0, 25, 75 und 100 Prozent) unter dem Schieberegler.</item>
+        <item>Der Benachrichtigungsgreifer am linken Rand bleibt an Ort und Stelle, während Sie zwischen den Seiten wischen, anstatt mit jeder einzelnen Seite mitzugleiten.</item>
+        <item>Die Einstellungen verfügen über eine neue Überschrift „Tablet-Modus“ mit „Bildschirmschoner“ und „Gerät“, sodass die Optionen für Wand-Tablets zusammengefasst sind.</item>
+        <item>Zusätzliche Gerätesensoren sind bei Neuinstallationen jetzt standardmässig deaktiviert. Wenn Sie sie bereits verwenden, bleiben sie eingeschaltet.</item>
         <item>Kamera-Schnappschüsse und Karten von Saugrobotern hören nicht mehr nach einer Weile auf zu laden. Sie pausieren ausserdem, während HKI 7 im Hintergrund ist, und aktualisieren sich, sobald Sie zurückkehren.</item>
         <item>Regler für Rollläden, Markisen und andere Abdeckungen reagieren nach jeder Änderung weiter und springen beim Ziehen nicht mehr zurück.</item>
         <item>Das Farbrad für Lampen reagiert zuverlässig, und die Regler für Helligkeit, Farbtemperatur und Farbe springen beim Ziehen nicht mehr.</item>
@@ -612,9 +616,6 @@
         <item>Eine neue Energieflusskarte zeigt auf der Energieseite und als Widget, woher Ihr Strom kommt und wohin er fliesst.</item>
         <item>Listen, in denen Sie mehrere Elemente auswählen, verfügen über „Alle auswählen“ und „Alle abwählen“.</item>
         <item>Das Abwählen eines Profils in den Einstellungen des Widgets „Adaptive Beleuchtung“ wird nicht mehr nach einigen Sekunden zurückgesetzt.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Kamera-Popups: Wenn ein Bewegungs-, Personen- oder Türklingelsensor ausgelöst wird, zeigt HKI 7 diese Kamera live an und schliesst sie nach einer Zeitüberschreitung. Richten Sie sie unter Einstellungen › Dashboard › Popups ein.</item>
         <item>Neuer Bildschirmschoner für Wand-Tablets: nach einer Leerlaufzeit eine Vollbilduhr mit optionalem Wetter, Raumklima, Kalender und Verknüpfungen (Einstellungen › Bildschirmschoner).</item>
         <item>Einstellungen › Das Gerät kann diesem Gerät in Home Assistant Bildschirm ein/aus, Helligkeit, WLAN und lokale IP-Sensoren hinzufügen.</item>

@@ -9,7 +9,7 @@
 -->
 <resources>
     <!-- Category -->
-    <string name="settings_title_connected_apps">Connected apps</string>
+    <string name="settings_title_connected_apps">Connected Apps</string>
     <string name="settings_subtitle_connected_apps">Other apps this dashboard can show</string>
     <string name="connected_apps_summary_connected">%1$s is connected</string>
 

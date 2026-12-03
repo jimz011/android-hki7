@@ -672,14 +672,6 @@ parcel_optional_field,,%1$s (optional),%1$s（可选）,app fills in %1$s — ke
 parcel_field_postal_code,,Postal code,邮政编码,
 parcel_field_direction,,Direction,方向,
 parcel_field_country,,Country,国家/地区,
-cr_whats_new_1_3_2,1,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.",摄像头弹出窗口：当运动、人或门铃传感器触发时，HKI 7 显示摄像头处于活动状态并在超时后将其关闭。在设置 › 仪表板 › 弹出窗口下进行设置。,don't translate HKI 7
-cr_whats_new_1_3_2,2,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).",适用于壁式平板电脑的新屏幕保护程序：闲置超时后，全屏时钟显示可选天气、室内气候、日历和快捷方式（设置 > 屏幕保护程序）。,
-cr_whats_new_1_3_2,3,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.",设置 › 设备可以在 Home Assistant 中向该设备添加屏幕开/关、亮度、Wi-Fi 和本地 IP 传感器。,don't translate Home Assistant
-cr_whats_new_1_3_2,4,"Optionally share this tablet's camera as a token-protected stream on your local network, for a Generic Camera in Home Assistant.",（可选）将此平板电脑的摄像头共享为本地网络上受令牌保护的流，以获取 Home Assistant 中的通用摄像头。,don't translate Home Assistant
-cr_whats_new_1_3_2,5,"Backups now include screensaver, camera popup and device camera settings.",备份现在包括屏幕保护程序、相机弹出窗口和设备相机设置。,
-cr_whats_new_1_3_2,6,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,随通知发送的图片现在也会显示在应用内通知面板和弹出横幅中。,
-cr_whats_new_1_3_2,7,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.",“仅电池+”现在仅列出电池注释中的电池+传感器，因此电池不再出现两次。,
-cr_whats_new_1_3_2,8,Notifications now show the current app icon.,通知现在显示当前的应用程序图标。,
 cr_whats_new_1_3_1,1,Fixed the thermostat slider in the climate popup freezing after the first change until the popup was reopened.,已修复：气候弹窗中的恒温器滑块在第一次更改后卡住，直到重新打开弹窗。,
 cr_whats_new_1_3_1,2,"New + and − buttons beside the thermostat slider. Choose their step (0.1, 0.5 or 1 degree) in the popup settings.",恒温器滑块旁新增 + 和 − 按钮。可在弹窗设置中选择步长（0.1、0.5 或 1 度）。,
 cr_whats_new_1_3_1,3,Rooms can show their power usage: pick power sensors under Room status › Energy and the header reads 21°C / 45% / 440W.,房间可以显示用电功率：在房间设置的“能源”中选择功率传感器，标题会显示 21°C / 45% / 440W。,
@@ -926,7 +918,7 @@ global_search_entity_count,one,%1$d entity,,needs translation; app fills in %1$d
 global_search_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 rooms_count,one,%1$d room,,needs translation; app fills in %1$d — keep them
 rooms_count,other,%1$d rooms,%1$d 个房间,app fills in %1$d — keep them
-settings_title_connected_apps,,Connected apps,连接的应用程序,
+settings_title_connected_apps,,Connected Apps,连接的应用程序,
 settings_subtitle_connected_apps,,Other apps this dashboard can show,此仪表板可以显示的其他应用程序,
 connected_apps_summary_connected,,%1$s is connected,%1$s 已连接,app fills in %1$s — keep them
 connected_apps_tidyshop,,TidyShop,整洁店,
@@ -3050,7 +3042,7 @@ logs_copy,,Copy the log,复制日志,
 logs_clear,,Clear the log,清除日志,
 logs_show_all,,Show all %1$d,显示全部 %1$d,app fills in %1$d — keep them
 logs_show_less,,Show less,显示较少,
-settings_title_nfc_tags,,NFC tags,NFC标签,
+settings_title_nfc_tags,,NFC Tags,NFC标签,
 settings_subtitle_nfc_tags,,Read and write tags that trigger Home Assistant,读写触发 Home Assistant 的标签,don't translate Home Assistant
 nfc_no_hardware,,This device does not have NFC hardware.,该设备没有 NFC 硬件。,
 nfc_tab_scan,,Scan,扫描,
@@ -3157,38 +3149,50 @@ parcel_contents_failed,,Could not save parcel contents. Check the carrier integr
 parcel_contents_save,,Save,节省,
 parcel_status_returning,,Returning to sender,返回发件人,
 parcel_status_problem,,Delivery problem,发货问题,
-cr_whats_new_1_3_3,1,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,相机快照和机器人真空地图在一段时间后不再停止加载。当 HKI 7 在后台时，它们也会暂停，并在您回来时刷新。,don't translate HKI 7
-cr_whats_new_1_3_3,2,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.",百叶窗、百叶窗和其他盖子的滑块在每次更改后都会保持响应，并且在拖动它们时不再跳回。,
-cr_whats_new_1_3_3,3,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.",灯光色轮响应可靠，亮度、色温和颜色滑块在拖动时不再跳跃。,
-cr_whats_new_1_3_3,4,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.",包裹支持与所有 95 个当前承运商集成相匹配，包括 Express One 和 Overseas Express，并具有 DPD 手动跟踪功能。,
-cr_whats_new_1_3_3,5,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,地块内容在可用时显示为标题。当集成公开 update_contents 时，从地块详细信息中编辑它们；清除该字段以恢复正常标题。,
-cr_whats_new_1_3_3,6,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,包裹详细信息无需重新打开即可更新，并保留发件人和投递详细信息。来自不同承运商且具有相同追踪号码的包裹不再混淆。,
-cr_whats_new_1_3_3,7,Adding a widget no longer freezes the app on homes with many sensors.,添加小部件不再会冻结具有许多传感器的家庭中的应用程序。,
-cr_whats_new_1_3_3,8,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.",“安全”页面在各自的标题下显示设备门、开窗检测和儿童锁，因此“门、窗和锁”仅列出真实的内容。重新导入安全页面以对现有实体进行排序。,
-cr_whats_new_1_3_3,9,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.",“气候”页面仅导入室内和室外读数，而忽略了计算机、电话和电器温度。,
-cr_whats_new_1_3_3,10,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.",设置 › 主题为打开的按钮、图块和徽章提供单独的颜色：主题颜色或您自己的颜色，并带有强度滑块以实现柔和的色调。,
-cr_whats_new_1_3_3,11,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",管理员可以一键将传感器从安全页面添加到事件时间线，然后仍然可以编辑列表。,
-cr_whats_new_1_3_3,12,Swipe the navigation bar to go to the next or previous tab.,滑动导航栏即可转到下一个或上一个选项卡。,
-cr_whats_new_1_3_3,13,The notification panel no longer moves up when you clear all notifications.,当您清除所有通知时，通知面板不再向上移动。,
-cr_whats_new_1_3_3,14,"Settings › Notifications lets you choose how long notifications stay in the panel, from 12 hours to 30 days or until you delete them.",设置 › 通知可让您选择通知在面板中保留的时间（从 12 小时到 30 天）或直到您将其删除为止。,
-cr_whats_new_1_3_3,15,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",面板中的通知按钮居中，使用该按钮还会从 Android 通知栏清除该通知。,
-cr_whats_new_1_3_3,16,"Events can be shown latest first or grouped by type, with the most recent type at the top.",事件可以先显示最新的事件，也可以按类型分组，最新的类型位于顶部。,
-cr_whats_new_1_3_3,17,Top consumers on the Energy page leaves out devices using less than 5 W.,能源页面上的顶级消费者忽略了功耗低于 5 W 的设备。,
-cr_whats_new_1_3_3,18,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.",事件过滤器允许您选择更改“事件”选项卡显示的每种类型，例如门打开和关闭但仅检测到运动，以及是否显示不可用或未知。,
-cr_whats_new_1_3_3,19,Open window detection from tado is now recognised when the Security page is imported.,现在，导入安全页面时，可以识别来自 tado 的打开窗口检测。,
-cr_whats_new_1_3_3,20,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,当“能源”或“安全”等视图位于其子页面之一时，在导航选项卡之间滑动仍可继续工作。,
-cr_whats_new_1_3_3,21,The widget picker can list widgets by category or alphabetically by name in a grid.,小部件选择器可以按类别或按网格中名称的字母顺序列出小部件。,
-cr_whats_new_1_3_3,22,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",“气候”页面从不导入一级方程式赛车天气，并将名为“outside”或“outdoors”的传感器放在“Outside”（外部）而不是“Temperature”（温度）下。,
-cr_whats_new_1_3_3,23,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,空气质量使用美国或中国空气质量指数，具体取决于 Home Assistant 中设置的国家/地区。,don't translate Home Assistant
-cr_whats_new_1_3_3,24,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.",安全、气候和能源设置有一个可见性部分，用于显示或隐藏整个组，例如窗户、童锁或泄漏。,
-cr_whats_new_1_3_3,25,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.",每个 Home Assistant 连接都保留自己的主题、字体、图标和角落，因此您的家和工作可以各有千秋。,don't translate Home Assistant
-cr_whats_new_1_3_3,26,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.",从“安全”、“气候”或“电池”页面中删除实体实际上会将其删除，因此稍后再次添加它会再次显示它。,
-cr_whats_new_1_3_3,27,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS 现已更名为 Home Assistant 市场，并在新地址开业。,don't translate Home Assistant
-cr_whats_new_1_3_3,28,"The Security page shows gates, shutters, blinds, roller shades, curtains, awnings and vent dampers in their own groups instead of one Covers group.",“安全”页面在各自的组中显示门、百叶窗、百叶窗、卷帘、窗帘、遮阳篷和通风阻尼器，而不是一个盖组。,
-cr_whats_new_1_3_3,29,"Reorder the category tiles on the Security, Climate and Energy pages in edit mode.",在编辑模式下重新排序安全、气候和能源页面上的类别图块。,
-cr_whats_new_1_3_3,30,"A new Energy flow card shows where your power comes from and where it goes, on the Energy page and as a widget.",新的能源流卡在能源页面上以小部件的形式显示您的电力来自何处以及去往何处。,
-cr_whats_new_1_3_3,31,Lists where you pick several items have Select all and Deselect all.,您选择多个项目的列表具有“全选”和“取消全选”。,
-cr_whats_new_1_3_3,32,Unticking a profile in the adaptive lighting widget settings no longer switches back on by itself.,在自适应照明小部件设置中取消选中配置文件不再自行重新打开。,
+cr_whats_new_1_4_0,1,"Popups for curtains, blinds, shutters and garage doors have quick position buttons (0, 25, 75 and 100 percent) under the slider.",窗帘、百叶窗、百叶窗和车库门的弹出窗口在滑块下方有快速定位按钮（0%、25%、75% 和 100%）。,
+cr_whats_new_1_4_0,2,The notification grabber on the left edge stays in place while you swipe between pages instead of sliding along with each one.,当您在页面之间滑动而不是沿着每一页滑动时，左侧边缘的通知抓取器保持在原位。,
+cr_whats_new_1_4_0,3,"Settings has a new Tablet Mode heading with Screensaver and Device, so wall-tablet options are grouped together.",设置有一个新的平板电脑模式标题，其中包含屏幕保护程序和设备，因此壁式平板电脑选项被分组在一起。,
+cr_whats_new_1_4_0,4,"Extra device sensors are now off by default on new installs. If you already use them, they stay on.",现在，新安装时额外的设备传感器默认处于关闭状态。如果您已经使用它们，它们会继续存在。,
+cr_whats_new_1_4_0,5,Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.,相机快照和机器人真空地图在一段时间后不再停止加载。当 HKI 7 在后台时，它们也会暂停，并在您回来时刷新。,don't translate HKI 7
+cr_whats_new_1_4_0,6,"Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.",百叶窗、百叶窗和其他盖子的滑块在每次更改后都会保持响应，并且在拖动它们时不再跳回。,
+cr_whats_new_1_4_0,7,"The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.",灯光色轮响应可靠，亮度、色温和颜色滑块在拖动时不再跳跃。,
+cr_whats_new_1_4_0,8,"Parcel support matches all 95 current carrier integrations, including Express One and Overseas Express, with manual tracking for DPD.",包裹支持与所有 95 个当前承运商集成相匹配，包括 Express One 和 Overseas Express，并具有 DPD 手动跟踪功能。,
+cr_whats_new_1_4_0,9,Parcel contents appear as the title when available. Edit them from the parcel details when the integration exposes update_contents; clear the field to restore the normal title.,地块内容在可用时显示为标题。当集成公开 update_contents 时，从地块详细信息中编辑它们；清除该字段以恢复正常标题。,
+cr_whats_new_1_4_0,10,Parcel details update without reopening them and keep the sender and delivery details. Parcels from different carriers with the same tracking number are no longer mixed up.,包裹详细信息无需重新打开即可更新，并保留发件人和投递详细信息。来自不同承运商且具有相同追踪号码的包裹不再混淆。,
+cr_whats_new_1_4_0,11,Adding a widget no longer freezes the app on homes with many sensors.,添加小部件不再会冻结具有许多传感器的家庭中的应用程序。,
+cr_whats_new_1_4_0,12,"The Security page shows appliance doors, open window detection and child locks under their own headings, so Doors, Windows and Locks only list the real ones. Re-import the Security page to sort existing entities.",“安全”页面在各自的标题下显示设备门、开窗检测和儿童锁，因此“门、窗和锁”仅列出真实的内容。重新导入安全页面以对现有实体进行排序。,
+cr_whats_new_1_4_0,13,"The Climate page only imports room and outdoor readings, and leaves out computer, phone and appliance temperatures.",“气候”页面仅导入室内和室外读数，而忽略了计算机、电话和电器温度。,
+cr_whats_new_1_4_0,14,"Settings › Theme has a separate colour for buttons, tiles and badges that are on: the theme colour or your own, with an intensity slider for a softer tone.",设置 › 主题为打开的按钮、图块和徽章提供单独的颜色：主题颜色或您自己的颜色，并带有强度滑块以实现柔和的色调。,
+cr_whats_new_1_4_0,15,"Admins can add the sensors from the Security page to the Events timeline in one tap, and still edit the list afterwards.",管理员可以一键将传感器从安全页面添加到事件时间线，然后仍然可以编辑列表。,
+cr_whats_new_1_4_0,16,Swipe the navigation bar to go to the next or previous tab.,滑动导航栏即可转到下一个或上一个选项卡。,
+cr_whats_new_1_4_0,17,The notification panel no longer moves up when you clear all notifications.,当您清除所有通知时，通知面板不再向上移动。,
+cr_whats_new_1_4_0,18,"Settings › Notifications lets you choose how long notifications stay in the panel, from 12 hours to 30 days or until you delete them.",设置 › 通知可让您选择通知在面板中保留的时间（从 12 小时到 30 天）或直到您将其删除为止。,
+cr_whats_new_1_4_0,19,"Notification buttons in the panel are centred, and using one also clears that notification from the Android notification shade.",面板中的通知按钮居中，使用该按钮还会从 Android 通知栏清除该通知。,
+cr_whats_new_1_4_0,20,"Events can be shown latest first or grouped by type, with the most recent type at the top.",事件可以先显示最新的事件，也可以按类型分组，最新的类型位于顶部。,
+cr_whats_new_1_4_0,21,Top consumers on the Energy page leaves out devices using less than 5 W.,能源页面上的顶级消费者忽略了功耗低于 5 W 的设备。,
+cr_whats_new_1_4_0,22,"Event filters let you choose per type which changes the Events tab shows, for example door openings and closings but only motion being detected, and whether to show unavailable or unknown.",事件过滤器允许您选择更改“事件”选项卡显示的每种类型，例如门打开和关闭但仅检测到运动，以及是否显示不可用或未知。,
+cr_whats_new_1_4_0,23,Open window detection from tado is now recognised when the Security page is imported.,现在，导入安全页面时，可以识别来自 tado 的打开窗口检测。,
+cr_whats_new_1_4_0,24,Swiping between navigation tabs keeps working while a view such as Energy or Security is on one of its sub-pages.,当“能源”或“安全”等视图位于其子页面之一时，在导航选项卡之间滑动仍可继续工作。,
+cr_whats_new_1_4_0,25,The widget picker can list widgets by category or alphabetically by name in a grid.,小部件选择器可以按类别或按网格中名称的字母顺序列出小部件。,
+cr_whats_new_1_4_0,26,"The Climate page never imports Formula 1 race weather, and puts sensors named outside or outdoor under Outside instead of Temperature.",“气候”页面从不导入一级方程式赛车天气，并将名为“outside”或“outdoors”的传感器放在“Outside”（外部）而不是“Temperature”（温度）下。,
+cr_whats_new_1_4_0,27,Air quality uses the US or Chinese air quality index depending on the country set in Home Assistant.,空气质量使用美国或中国空气质量指数，具体取决于 Home Assistant 中设置的国家/地区。,don't translate Home Assistant
+cr_whats_new_1_4_0,28,"Security, Climate and Energy settings have a Visibility section to show or hide whole groups, such as windows, child locks or leaks.",安全、气候和能源设置有一个可见性部分，用于显示或隐藏整个组，例如窗户、童锁或泄漏。,
+cr_whats_new_1_4_0,29,"Each Home Assistant connection keeps its own theme, fonts, icons and corners, so your home and your work can each look their own way.",每个 Home Assistant 连接都保留自己的主题、字体、图标和角落，因此您的家和工作可以各有千秋。,don't translate Home Assistant
+cr_whats_new_1_4_0,30,"Removing an entity from the Security, Climate or Battery page really removes it, so adding it again later shows it again.",从“安全”、“气候”或“电池”页面中删除实体实际上会将其删除，因此稍后再次添加它会再次显示它。,
+cr_whats_new_1_4_0,31,"HACS is now called the Home Assistant Marketplace, and opens at its new address.",HACS 现已更名为 Home Assistant 市场，并在新地址开业。,don't translate Home Assistant
+cr_whats_new_1_4_0,32,"The Security page shows gates, shutters, blinds, roller shades, curtains, awnings and vent dampers in their own groups instead of one Covers group.",“安全”页面在各自的组中显示门、百叶窗、百叶窗、卷帘、窗帘、遮阳篷和通风阻尼器，而不是一个盖组。,
+cr_whats_new_1_4_0,33,"Reorder the category tiles on the Security, Climate and Energy pages in edit mode.",在编辑模式下重新排序安全、气候和能源页面上的类别图块。,
+cr_whats_new_1_4_0,34,"A new Energy flow card shows where your power comes from and where it goes, on the Energy page and as a widget.",新的能源流卡在能源页面上以小部件的形式显示您的电力来自何处以及去往何处。,
+cr_whats_new_1_4_0,35,Lists where you pick several items have Select all and Deselect all.,您选择多个项目的列表具有“全选”和“取消全选”。,
+cr_whats_new_1_4_0,36,Unticking a profile in the adaptive lighting widget settings no longer switches back on by itself.,在自适应照明小部件设置中取消选中配置文件不再自行重新打开。,
+cr_whats_new_1_4_0,37,"Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.",摄像头弹出窗口：当运动、人或门铃传感器触发时，HKI 7 显示摄像头处于活动状态并在超时后将其关闭。在设置 › 仪表板 › 弹出窗口下进行设置。,don't translate HKI 7
+cr_whats_new_1_4_0,38,"New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).",适用于壁式平板电脑的新屏幕保护程序：闲置超时后，全屏时钟显示可选天气、室内气候、日历和快捷方式（设置 > 屏幕保护程序）。,
+cr_whats_new_1_4_0,39,"Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.",设置 › 设备可以在 Home Assistant 中向该设备添加屏幕开/关、亮度、Wi-Fi 和本地 IP 传感器。,don't translate Home Assistant
+cr_whats_new_1_4_0,40,"Optionally share this tablet's camera as a token-protected stream on your local network, for a Generic Camera in Home Assistant.",（可选）将此平板电脑的摄像头共享为本地网络上受令牌保护的流，以获取 Home Assistant 中的通用摄像头。,don't translate Home Assistant
+cr_whats_new_1_4_0,41,"Backups now include screensaver, camera popup and device camera settings.",备份现在包括屏幕保护程序、相机弹出窗口和设备相机设置。,
+cr_whats_new_1_4_0,42,Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.,随通知发送的图片现在也会显示在应用内通知面板和弹出横幅中。,
+cr_whats_new_1_4_0,43,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.",“仅电池+”现在仅列出电池注释中的电池+传感器，因此电池不再出现两次。,
+cr_whats_new_1_4_0,44,Notifications now show the current app icon.,通知现在显示当前的应用程序图标。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,
@@ -3537,7 +3541,7 @@ ha_page_category,,Home Assistant,Home Assistant,don't translate Home Assistant
 ha_page_category_subtitle,,Open your server's own pages without leaving HKI 7,打开服务器自己的页面而不离开 HKI 7,don't translate HKI 7
 ha_page_settings,,Home Assistant settings,Home Assistant 设置,don't translate Home Assistant
 ha_page_settings_subtitle,,"Integrations, devices, areas and automations",集成、设备、领域和自动化,
-ha_page_dev_tools,,Developer tools,开发者工具,
+ha_page_dev_tools,,Developer Tools,开发者工具,
 ha_page_dev_tools_subtitle,,"States, services, templates and events",状态、服务、模板和事件,
 ha_page_hacs,,Home Assistant Marketplace,Home Assistant Marketplace,don't translate Home Assistant
 ha_page_hacs_subtitle,,Community integrations and frontend add-ons,社区集成和前端附加组件,
@@ -3559,6 +3563,8 @@ update_see_changes,,See what changed,看看发生了什么变化,
 update_watch_releases,,Tell me about new releases,告诉我有关新版本的信息,
 update_watch_releases_subtitle,,Checks GitHub once a day and notifies you when a newer version is published,每天检查 GitHub 一次，并在发布新版本时通知您,
 update_watch_releases_subtitle_play,,Notifies you once Google Play has a newer version ready for this device,一旦 Google Play 有适用于该设备的更新版本，就会通知您,
+settings_tablet_mode_title,,Tablet Mode,平板电脑模式,
+settings_tablet_mode_subtitle,,Screensaver and wall-tablet features for this device,该设备的屏幕保护程序和壁式平板电脑功能,
 settings_device_title,,Device,设备,
 settings_device_subtitle,,Sensors and tablet camera for Home Assistant,用于 Home Assistant 的传感器和平板摄像头,don't translate Home Assistant
 settings_device_hint,,Extra sensors show up on this tablet's mobile_app device in Home Assistant. Live video is an MJPEG stream on your LAN — add a Generic/MJPEG camera in HA that points at the URL below.,额外传感器会显示在 Home Assistant 中此平板的 mobile_app 设备上。实时视频是局域网内的 MJPEG 流——请在 HA 中添加指向下方 URL 的 Generic/MJPEG 摄像头。,don't translate Home Assistant
@@ -4223,7 +4229,7 @@ widgets_todo_sync_not_connected,,This device is not connected to a TidyShop fami
 widgets_todo_sync_not_connected_short,,Not connected,未连接,
 widgets_todo_sync_connected_as,,Connected as %1$s · %2$s,连接为 %1$s · %2$s,app fills in %1$s %2$s — keep them
 widgets_todo_sync_open_settings,,Set up TidyShop,设置 TidyShop,
-widgets_todo_sync_settings_path,,"Set this up in Settings, under Connected apps.",在“设置”中的“已连接的应用程序”下进行设置。,
+widgets_todo_sync_settings_path,,"Set this up in Settings, under Connected Apps.",在“设置”中的“已连接的应用程序”下进行设置。,
 widgets_todo_sync_lists,,Lists to show,要显示的列表,
 widgets_todo_sync_all_lists,,All lists,所有列表,
 widgets_todo_sync_all_lists_hint,,"With all lists chosen, a list added on another phone simply appears here.",选择所有列表后，在另一部手机上添加的列表就会出现在此处。,

@@ -27,7 +27,11 @@
         <item>Fiksna očitanja temperature i energije na češkom, slovačkom, grčkom, norveškom, švedskom i danskom, gdje su se brojke pokazivale pogrešno ili su mogle srušiti zaslon.</item>
         <item>Nešto loše napisano na vašem jeziku? Svaki je jezik sada jedna datoteka koju možete ispraviti na GitHubu, bez potrebe za kodom.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Skočni prozori za zavjese, rolete, grilje i garažna vrata imaju gumbe za brzi položaj (0, 25, 75 i 100 posto) ispod klizača.</item>
+        <item>Grabber obavijesti na lijevom rubu ostaje na mjestu dok prelazite između stranica umjesto da klizite uz svaku od njih.</item>
+        <item>Postavke imaju novi naslov Tablet Mode sa Screensaver i Device, tako da su opcije zidnog tableta grupirane zajedno.</item>
+        <item>Dodatni senzori uređaja sada su prema zadanim postavkama isključeni na novim instalacijama. Ako ih već koristite, ostaju.</item>
         <item>Snimke fotoaparata i karte robotskog usisavača više se ne prestaju učitavati nakon nekog vremena. Također se zaustavljaju dok je HKI 7 u pozadini i osvježavaju se kada se vratite.</item>
         <item>Klizači za sjenila, kapke i druge poklopce nastavljaju reagirati nakon svake promjene i više ne skaču unatrag dok ih povlačite.</item>
         <item>Kotačić boja za svjetla reagira pouzdano, a svjetlina, temperatura boje i klizači boja više ne skaču dok ih povlačite.</item>
@@ -60,9 +64,6 @@
         <item>Nova kartica protoka energije pokazuje odakle vaša snaga dolazi i kamo ide, na stranici Energy i kao widget.</item>
         <item>Popisi na kojima odaberete nekoliko stavki imaju Odaberi sve i Poništi odabir svih.</item>
         <item>Isključivanje profila u postavkama widgeta za prilagodljivo osvjetljenje više se ne uključuje samo od sebe.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Skočni prozori kamere: kada se aktivira senzor pokreta, osobe ili zvona, HKI 7 prikazuje tu kameru uživo i zatvara je nakon isteka vremena. Postavite ih pod Postavke › Nadzorna ploča › Skočni prozori.</item>
         <item>Novi čuvar zaslona za zidne tablete: nakon isteka vremena mirovanja sat na cijelom zaslonu s opcijskim vremenom, unutarnjom klimom, kalendarom i prečacima (Postavke › Čuvar zaslona).</item>
         <item>Postavke › Uređaj može dodati uključivanje/isključivanje zaslona, svjetlinu, Wi-Fi i lokalne IP senzore ovom uređaju u Home Assistant.</item>

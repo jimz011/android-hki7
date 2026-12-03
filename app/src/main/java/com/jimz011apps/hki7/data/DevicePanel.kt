@@ -1,5 +1,7 @@
 package com.jimz011apps.hki7.data
 
+import kotlinx.serialization.EncodeDefault
+import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.Serializable
 import java.util.UUID
 
@@ -9,9 +11,12 @@ const val DEFAULT_DEVICE_CAMERA_STREAM_PORT = 2971
 const val MIN_DEVICE_CAMERA_STREAM_PORT = 1024
 const val MAX_DEVICE_CAMERA_STREAM_PORT = 65535
 
+@OptIn(ExperimentalSerializationApi::class)
 @Serializable
 data class DevicePanelSettings(
-    val extraSensorsEnabled: Boolean = true,
+    /** Off on new installs since 1.4.0. Always written out, so a stored choice never depends on
+     *  whatever the default happens to be; older stores are fixed up by migrateLegacyDevicePanelJson. */
+    @EncodeDefault val extraSensorsEnabled: Boolean = false,
     val cameraStreamEnabled: Boolean = false,
     val cameraFacing: String = DEVICE_CAMERA_FRONT,
     val streamPort: Int = DEFAULT_DEVICE_CAMERA_STREAM_PORT,

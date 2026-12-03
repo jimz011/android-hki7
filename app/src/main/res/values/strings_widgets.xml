@@ -370,7 +370,7 @@
     <string name="widgets_todo_sync_not_connected_short">Not connected</string>
     <string name="widgets_todo_sync_connected_as">Connected as %1$s · %2$s</string>
     <string name="widgets_todo_sync_open_settings">Set up TidyShop</string>
-    <string name="widgets_todo_sync_settings_path">Set this up in Settings, under Connected apps.</string>
+    <string name="widgets_todo_sync_settings_path">Set this up in Settings, under Connected Apps.</string>
     <string name="widgets_todo_sync_lists">Lists to show</string>
     <string name="widgets_todo_sync_all_lists">All lists</string>
     <string name="widgets_todo_sync_all_lists_hint">With all lists chosen, a list added on another phone simply appears here.</string>

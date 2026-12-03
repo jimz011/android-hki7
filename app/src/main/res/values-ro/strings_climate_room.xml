@@ -27,7 +27,11 @@
         <item>S-au remediat citirile de temperatură și energie în cehă, slovacă, greacă, norvegiană, suedeză și daneză, unde numerele erau afișate greșit sau puteau bloca ecranul.</item>
         <item>Ceva scris prost în limba ta? Fiecare limbă este acum un singur fișier pe care îl puteți corecta pe GitHub, fără a fi nevoie de cod.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Popup-urile pentru perdele, jaluzele, obloane și uși de garaj au butoane de poziție rapidă (0, 25, 75 și 100 la sută) sub glisor.</item>
+        <item>Elementul de captare a notificărilor de pe marginea stângă rămâne în poziție în timp ce glisați între pagini în loc să glisați împreună cu fiecare.</item>
+        <item>Setări are un nou titlu Tablet Mode cu Screensaver și Device, astfel încât opțiunile pentru tablete de perete sunt grupate împreună.</item>
+        <item>Senzorii suplimentari ai dispozitivului sunt acum dezactivați în mod implicit la instalările noi. Dacă le folosești deja, ele rămân.</item>
         <item>Instantaneele camerei și hărțile robotului cu vid nu se mai opresc din încărcare după un timp. De asemenea, fac pauză în timp ce HKI 7 este în fundal și se reîmprospătează când revii.</item>
         <item>Glisoarele pentru jaluzele, jaluzele și alte huse continuă să răspundă după fiecare schimbare și nu mai sar înapoi în timp ce le trageți.</item>
         <item>Roata de culoare pentru lumini răspunde în mod fiabil, iar luminozitatea, temperatura culorii și glisoarele de culoare nu mai sar în timp ce le trageți.</item>
@@ -60,9 +64,6 @@
         <item>Un nou card de flux de energie arată de unde vine puterea și unde se duce, pe pagina Energie și ca widget.</item>
         <item>Listele în care alegeți mai multe elemente au Selectați tot și Deselectați tot.</item>
         <item>Debifarea unui profil din setările widgetului de iluminare adaptivă nu se mai pornește de la sine.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Ferestre de tip pop-up pentru cameră: când se declanșează un senzor de mișcare, de persoană sau de sonerie, HKI 7 arată acea cameră în direct și o închide după un timeout. Configurați-le în Setări › Tabloul de bord › Ferestre pop-up.</item>
         <item>Nou screensaver pentru tablete de perete: după o perioadă de inactivitate, un ceas pe ecran complet cu vreme opțională, climă interioară, calendar și comenzi rapide (Setări › Screensaver).</item>
         <item>Setări › Dispozitivul poate adăuga ecran pornit/oprit, luminozitate, Wi-Fi și senzori IP locali la acest dispozitiv în Home Assistant.</item>

@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Расскажите мне о новых выпусках</string>
     <string name="update_watch_releases_subtitle">Проверяет GitHub один раз в день и уведомляет вас о публикации новой версии.</string>
     <string name="update_watch_releases_subtitle_play">Уведомляет вас, когда в Google Play появится новая версия, готовая для этого устройства.</string>
+    <string name="settings_tablet_mode_title">Режим планшета</string>
+    <string name="settings_tablet_mode_subtitle">Функции заставки и настенного планшета для этого устройства</string>
     <string name="settings_device_title">Устройство</string>
     <string name="settings_device_subtitle">Датчики и камера планшета для Home Assistant</string>
     <string name="settings_device_hint">Дополнительные датчики отображаются на устройстве mobile_app этого планшета в Home Assistant. Живое видео — это поток MJPEG в вашей локальной сети — добавьте камеру Generic/MJPEG в HA, которая указывает на URL-адрес ниже.</string>

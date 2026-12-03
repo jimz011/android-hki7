@@ -27,7 +27,11 @@
         <item>Fiksēti temperatūras un enerģijas rādījumi čehu, slovāku, grieķu, norvēģu, zviedru un dāņu valodās, kur skaitļi tika rādīti nepareizi vai var izraisīt ekrāna avāriju.</item>
         <item>Vai jūsu valodā ir kaut kas slikti formulēts? Katra valoda tagad ir viens fails, kuru varat labot GitHub — kods nav nepieciešams.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Uznirstošajiem logiem aizkariem, žalūzijām, slēģiem un garāžas durvīm zem slīdņa ir ātrās pozīcijas pogas (0, 25, 75 un 100 procenti).</item>
+        <item>Paziņojumu satvērējs kreisajā malā paliek vietā, kamēr jūs velkat starp lapām, nevis slīdāt kopā ar katru.</item>
+        <item>Iestatījumos ir jauns virsraksts Planšetdatora režīms ar ekrānsaudzētāju un ierīci, tāpēc sienas planšetdatora opcijas ir grupētas kopā.</item>
+        <item>Papildu ierīču sensori tagad pēc noklusējuma ir izslēgti jaunām instalācijām. Ja jūs tos jau izmantojat, tie paliek ieslēgti.</item>
         <item>Kameras momentuzņēmumi un robotu vakuuma kartes pēc kāda laika vairs nepārtrauc ielādi. Tās arī aptur, kamēr HKI 7 darbojas fonā, un atsvaidzina, kad atgriezīsities.</item>
         <item>Žalūziju, žalūziju un citu pārsegu slīdņi turpina reaģēt pēc katras maiņas un vairs nelec atpakaļ, kamēr tos velkat.</item>
         <item>Gaismas krāsu ritenis reaģē uzticami, un spilgtums, krāsu temperatūra un krāsu slīdņi vairs nelec, kamēr tos velkat.</item>
@@ -60,9 +64,6 @@
         <item>Jaunā Enerģijas plūsmas karte parāda, no kurienes nāk jūsu jauda un kur tā tiek izmantota Enerģijas lapā un kā logrīks.</item>
         <item>Sarakstos, kuros izvēlaties vairākus vienumus, ir Atlasīt visu un Atcelt visu.</item>
         <item>Profila atzīmes noņemšana adaptīvā apgaismojuma logrīka iestatījumos vairs netiek automātiski ieslēgta.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Kameras uznirstošie logi: kad tiek aktivizēts kustības, personas vai durvju zvana sensors, HKI 7 parāda šo kameru tiešraidē un aizver to pēc taimauta. Iestatiet tos sadaļā Iestatījumi › Informācijas panelis › Uznirstošie logi.</item>
         <item>Jauns ekrānsaudzētājs sienas planšetdatoriem: pēc dīkstāves taimauta pilnekrāna pulkstenis ar papildu laikapstākļiem, iekštelpu klimatu, kalendāru un īsceļiem (Iestatījumi › Ekrānsaudzētājs).</item>
         <item>Iestatījumi › Ierīce var pievienot šai ierīcei ekrāna ieslēgšanas/izslēgšanas, spilgtuma, Wi-Fi un vietējo IP sensorus Home Assistant.</item>

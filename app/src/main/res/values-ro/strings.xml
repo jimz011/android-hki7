@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Povestește-mi despre noile lansări</string>
     <string name="update_watch_releases_subtitle">Verifică GitHub o dată pe zi și vă anunță când este publicată o versiune mai nouă</string>
     <string name="update_watch_releases_subtitle_play">Vă anunță când Google Play are pregătită o versiune mai nouă pentru acest dispozitiv</string>
+    <string name="settings_tablet_mode_title">Modul tabletă</string>
+    <string name="settings_tablet_mode_subtitle">Funcții de economizor de ecran și tablete de perete pentru acest dispozitiv</string>
     <string name="settings_device_title">Dispozitiv</string>
     <string name="settings_device_subtitle">Senzori și cameră pentru tabletă pentru Home Assistant</string>
     <string name="settings_device_hint">Senzorii suplimentari apar pe dispozitivul mobile_app al acestei tablete în Home Assistant. Videoclipul live este un flux MJPEG pe LAN-ul dvs. - adăugați o cameră generică/MJPEG în HA care indică adresa URL de mai jos.</string>

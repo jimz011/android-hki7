@@ -796,6 +796,9 @@ fun SettingsDialog(
                                 enabled = !dashboardSettingsLocked,
                             ) { section = SettingsSection.DASHBOARD }
                             SettingsChoice(Icons.Default.Palette, stringResource(R.string.ui_appearance_41def7a), stringResource(R.string.ui_theme_and_navigation_bar_474ee6b)) { section = SettingsSection.APPEARANCE }
+                            // Wall-tablet features get their own heading: most phones never need
+                            // them, and grouping them keeps Personalize about how the app looks.
+                            SettingsSubcategory(stringResource(R.string.settings_tablet_mode_title), stringResource(R.string.settings_tablet_mode_subtitle))
                             SettingsChoice(Icons.Default.AccessTime, stringResource(R.string.settings_screensaver_title), stringResource(R.string.settings_screensaver_subtitle)) { section = SettingsSection.SCREENSAVER }
                             SettingsChoice(Icons.Default.PhoneAndroid, stringResource(R.string.settings_device_title), stringResource(R.string.settings_device_subtitle)) { section = SettingsSection.DEVICE }
                             SettingsSubcategory(stringResource(R.string.ui_services_data_7864c0a), stringResource(R.string.ui_messages_safety_and_portability_ee58dfe))

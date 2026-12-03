@@ -3229,6 +3229,8 @@
     <string name="update_watch_releases">Fortell meg om nye utgivelser</string>
     <string name="update_watch_releases_subtitle">Sjekker GitHub en gang om dagen og gir deg beskjed når en nyere versjon publiseres</string>
     <string name="update_watch_releases_subtitle_play">Varsler deg når Google Play har en nyere versjon klar for denne enheten</string>
+    <string name="settings_tablet_mode_title">Nettbrettmodus</string>
+    <string name="settings_tablet_mode_subtitle">Skjermsparer og vegg-nettbrett-funksjoner for denne enheten</string>
     <string name="settings_appearance_per_connection">Tema, fonter, ikoner og hjørner lagres per Home Assistant-tilkobling, så å bytte til en annen tilkobling endrer også utseendet.</string>
     <string name="uif_a_state">en stat</string>
     <string name="uif_a_time">en gang</string>

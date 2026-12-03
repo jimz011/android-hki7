@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Kerro uusista julkaisuista</string>
     <string name="update_watch_releases_subtitle">Tarkistaa GitHubin kerran päivässä ja ilmoittaa sinulle, kun uudempi versio julkaistaan</string>
     <string name="update_watch_releases_subtitle_play">Ilmoittaa, kun Google Playlla on uudempi versio valmiina tälle laitteelle</string>
+    <string name="settings_tablet_mode_title">Tablettitila</string>
+    <string name="settings_tablet_mode_subtitle">Näytönsäästäjä ja seinätablettiominaisuudet tälle laitteelle</string>
     <string name="settings_device_title">Laite</string>
     <string name="settings_device_subtitle">Anturit ja tabletin kamera: Home Assistant</string>
     <string name="settings_device_hint">Ylimääräiset sensorit näkyvät tämän tabletin mobile_app laitteessa Home Assistant. Live-video on MJPEG-stream LAN-verkossasi – lisää yleinen/MJPEG-kamera HA:ssa, joka osoittaa alla olevaan URL-osoitteeseen.</string>

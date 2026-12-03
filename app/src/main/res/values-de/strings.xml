@@ -2005,6 +2005,8 @@
     <string name="update_watch_releases">Erzählen Sie mir von Neuerscheinungen</string>
     <string name="update_watch_releases_subtitle">Überprüft GitHub einmal täglich und benachrichtigt Sie, wenn eine neuere Version veröffentlicht wird</string>
     <string name="update_watch_releases_subtitle_play">Benachrichtigt Sie, sobald Google Play eine neuere Version für dieses Gerät bereithält</string>
+    <string name="settings_tablet_mode_title">Tablet-Modus</string>
+    <string name="settings_tablet_mode_subtitle">Bildschirmschoner- und Wall-Tablet-Funktionen für dieses Gerät</string>
     <string name="settings_device_title">Gerät</string>
     <string name="settings_device_subtitle">Sensoren und Tablet-Kamera für Home Assistant</string>
     <string name="settings_device_hint">Auf dem mobile_app-Gerät dieses Tablets werden in Home Assistant zusätzliche Sensoren angezeigt. Live-Video ist ein MJPEG-Stream in Ihrem LAN – fügen Sie in HA eine generische/MJPEG-Kamera hinzu, die auf die unten stehende URL verweist.</string>

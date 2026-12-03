@@ -44,7 +44,11 @@
         <item>Faste temperatur- og energiavlesninger på tsjekkisk, slovakisk, gresk, norsk, svensk og dansk, der tallene viste feil eller kunne krasje skjermen.</item>
         <item>Noe dårlig formulert på språket ditt? Hvert språk er nå en enkelt fil du kan korrigere på GitHub, ingen kode nødvendig.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Popups for gardiner, persienner, persienner og garasjeporter har hurtigposisjonsknapper (0, 25, 75 og 100 prosent) under glideren.</item>
+        <item>Varslingsgriperen på venstre kant forblir på plass mens du sveiper mellom sider i stedet for å skyve sammen med hver side.</item>
+        <item>Innstillinger har en ny overskrift for nettbrettmodus med skjermsparer og enhet, slik at alternativene for nettbrett er gruppert sammen.</item>
+        <item>Ekstra enhetssensorer er nå av som standard ved nye installasjoner. Hvis du allerede bruker dem, forblir de på.</item>
         <item>Kameraets øyeblikksbilder og robotstøvsugerkart slutter ikke lenger å lastes etter en stund. De pauser også mens HKI 7 er i bakgrunnen og oppdateres når du kommer tilbake.</item>
         <item>Skyveknapper for persienner, skodder og andre deksler fortsetter å reagere etter hvert skifte, og hopper ikke lenger tilbake mens du drar dem.</item>
         <item>Fargehjulet for lys reagerer pålitelig, og glidebryterne for lysstyrke, fargetemperatur og farge hopper ikke lenger mens du drar dem.</item>
@@ -77,9 +81,6 @@
         <item>Et nytt energiflytkort viser hvor kraften din kommer fra og hvor den går, på energisiden og som en widget.</item>
         <item>Lister der du velger flere elementer har Velg alle og Fjern markering av alle.</item>
         <item>Hvis du fjerner merket for en profil i innstillingene for adaptiv belysningswidget, slås det ikke lenger på igjen av seg selv.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Popup-vinduer for kamera: når en bevegelses-, person- eller ringeklokkesensor utløses, viser HKI 7 at kameraet er i live og lukker det etter en tidsavbrudd. Sett dem opp under Innstillinger › Dashboard › Popups.</item>
         <item>Ny skjermsparer for nettbrett: etter en inaktiv tidsavbrudd en fullskjermklokke med valgfritt vær, inneklima, kalender og snarveier (Innstillinger › Skjermsparer).</item>
         <item>Innstillinger › Enheten kan legge til skjerm på/av, lysstyrke, Wi-Fi og lokale IP-sensorer til denne enheten i Home Assistant.</item>

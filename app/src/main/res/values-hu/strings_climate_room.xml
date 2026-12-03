@@ -27,7 +27,11 @@
         <item>Rögzített hőmérséklet- és energiaértékek cseh, szlovák, görög, norvég, svéd és dán nyelven, ahol a számok rosszul mutattak, vagy összeomolhatják a képernyőt.</item>
         <item>Valami rosszul van megfogalmazva a nyelveden? Mostantól minden nyelv egyetlen fájl, amelyet kijavíthat a GitHubon, nincs szükség kódra.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>A függönyök, redőnyök, redőnyök és garázskapuk előugró ablakaiban a csúszka alatt gyorspozícionáló gombok (0, 25, 75 és 100 százalék) találhatók.</item>
+        <item>A bal szélen található értesítési megfogó a helyén marad, miközben az oldalak között csúsztat, ahelyett, hogy az egyes oldalakkal együtt csúsztatna.</item>
+        <item>A beállítások új Tablet Mode címsorral rendelkeznek a Képernyővédővel és az Eszközzel, így a fali táblagépek beállításai egy csoportba kerülnek.</item>
+        <item>A kiegészítő eszközérzékelők alapértelmezés szerint ki vannak kapcsolva az új telepítéseknél. Ha már használja őket, akkor maradnak.</item>
         <item>A fényképezőgép pillanatfelvételei és a robotvákuumtérképek betöltése egy idő után már nem áll le. Szünetet is tartanak, amíg HKI 7 a háttérben van, és frissítik, amikor visszatér.</item>
         <item>A redőnyök, redőnyök és egyéb burkolatok csúszkái minden csere után folyamatosan reagálnak, és már nem ugranak vissza, miközben húzza őket.</item>
         <item>A fények színköre megbízhatóan reagál, és a fényerő, a színhőmérséklet és a színcsúszkák már nem ugrálnak húzás közben.</item>
@@ -60,9 +64,6 @@
         <item>Az Energia oldalon és widgetként egy új energiaáramlási kártya mutatja, honnan származik és hová megy az energiád.</item>
         <item>A több elemet kiválasztó listákon az Összes kijelölése és az Összes kijelölésének törlése található.</item>
         <item>Az adaptív világítási widget beállításainál a profil kijelölésének megszüntetése többé nem kapcsol vissza magától.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Kamera előugró ablakok: ha egy mozgás-, személy- vagy ajtócsengő-érzékelő beindul, a HKI 7 élőben mutatja a kamerát, és egy időkorlát után bezárja. Állítsa be őket a Beállítások › Irányítópult › Előugró ablakok alatt.</item>
         <item>Új képernyővédő fali táblagépekhez: egy üresjárati időtúllépés után teljes képernyős óra opcionális időjárással, beltéri klímával, naptárral és parancsikonokkal (Beállítások › Képernyővédő).</item>
         <item>Beállítások › Az eszköz képernyő be/ki, fényerő, Wi-Fi és helyi IP-érzékelőket adhat hozzá ehhez az eszközhöz a Home Assistant alkalmazásban.</item>

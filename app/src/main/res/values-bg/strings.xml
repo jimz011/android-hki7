@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Разкажете ми за новите издания</string>
     <string name="update_watch_releases_subtitle">Проверява GitHub веднъж на ден и ви уведомява при публикуване на по-нова версия</string>
     <string name="update_watch_releases_subtitle_play">Уведомява ви, когато Google Play има готова по-нова версия за това устройство</string>
+    <string name="settings_tablet_mode_title">Режим на таблет</string>
+    <string name="settings_tablet_mode_subtitle">Скрийнсейвър и функции за стенен таблет за това устройство</string>
     <string name="settings_device_title">устройство</string>
     <string name="settings_device_subtitle">Сензори и таблетна камера за Home Assistant</string>
     <string name="settings_device_hint">Допълнителни сензори се показват на устройството за мобилно_приложение на този таблет в Home Assistant. Видеото на живо е MJPEG поток във вашата LAN — добавете Generic/MJPEG камера в HA, която сочи към URL адреса по-долу.</string>

@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">บอกฉันเกี่ยวกับการเปิดตัวใหม่</string>
     <string name="update_watch_releases_subtitle">ตรวจสอบ GitHub วันละครั้งและแจ้งให้คุณทราบเมื่อมีการเผยแพร่เวอร์ชันที่ใหม่กว่า</string>
     <string name="update_watch_releases_subtitle_play">แจ้งให้คุณทราบเมื่อ Google Play มีเวอร์ชันใหม่กว่าพร้อมสำหรับอุปกรณ์นี้</string>
+    <string name="settings_tablet_mode_title">โหมดแท็บเล็ต</string>
+    <string name="settings_tablet_mode_subtitle">คุณสมบัติสกรีนเซฟเวอร์และแท็บเล็ตติดผนังสำหรับอุปกรณ์นี้</string>
     <string name="settings_device_title">อุปกรณ์</string>
     <string name="settings_device_subtitle">เซ็นเซอร์และกล้องแท็บเล็ตสำหรับ Home Assistant</string>
     <string name="settings_device_hint">เซ็นเซอร์เพิ่มเติมจะแสดงบนอุปกรณ์เคลื่อนที่_แอปของแท็บเล็ตเครื่องนี้ใน Home Assistant วิดีโอสดเป็นการสตรีม MJPEG บน LAN ของคุณ - เพิ่มกล้อง Generic/MJPEG ใน HA ซึ่งชี้ไปที่ URL ด้านล่าง</string>

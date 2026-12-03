@@ -151,7 +151,7 @@ so a carrier that gains the service — or one published after your app version 
 update. Account-based carriers only ever track what is already in the account, so they have no
 manual add unless their running integration supplies it. DPD now supports manual tracking.
 
-From 1.3.3, parcel **contents** are used as the title when supplied, with sender/recipient and tracking
+From 1.4.0, parcel **contents** are used as the title when supplied, with sender/recipient and tracking
 number as fallbacks. Open parcel details and tap the edit icon to change the contents through the
 carrier integration's `update_contents` action. Clearing the field removes your override. The edit
 button is shown only when your installed integration exposes that action. This also works through
@@ -199,7 +199,7 @@ When your rooms are imported, a Valetudo robot has its map camera bound automati
 
 A live camera stream, from a `camera.*` entity or a custom URL, at a chosen aspect ratio.
 
-From 1.3.3, camera snapshots and vacuum map images authenticate with the current HA session, so
+From 1.4.0, camera snapshots and vacuum map images authenticate with the current HA session, so
 expired signed image URLs do not interrupt refreshes. Polling pauses while the app is in the
 background and resumes immediately when you return. Custom image hosts do not receive HA
 credentials. A rejected login is not retried indefinitely.

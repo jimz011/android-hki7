@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Mesélj az új kiadásokról</string>
     <string name="update_watch_releases_subtitle">Naponta egyszer ellenőrzi a GitHubot, és értesít, ha újabb verzió jelenik meg</string>
     <string name="update_watch_releases_subtitle_play">Értesítést küld, ha a Google Play újabb verzióval rendelkezik ehhez az eszközhöz</string>
+    <string name="settings_tablet_mode_title">Tablet mód</string>
+    <string name="settings_tablet_mode_subtitle">Képernyővédő és fali táblagép funkciók ehhez az eszközhöz</string>
     <string name="settings_device_title">Eszköz</string>
     <string name="settings_device_subtitle">Szenzorok és táblagép kamerája a Home Assistant számára</string>
     <string name="settings_device_hint">További érzékelők jelennek meg ennek a táblagépnek a mobile_app eszközén a következő helyen: Home Assistant. Az élő videó egy MJPEG adatfolyam a LAN-on – adjon hozzá egy általános/MJPEG kamerát a HA-ban, amely az alábbi URL-re mutat.</string>

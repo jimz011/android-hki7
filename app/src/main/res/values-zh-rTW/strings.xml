@@ -3961,7 +3961,11 @@
     <string name="settings_local_network_allowed">允許</string>
     <string name="settings_local_network_not_allowed">不允許 — 無法透過您的 Wi-Fi 直接存取 Home Assistant</string>
     <string name="update_see_changes">看看發生了什麼變化</string>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>窗簾、百葉窗、百葉窗和車庫門的彈出窗口在滑塊下方有快速定位按鈕（0%、25%、75% 和 100%）。</item>
+        <item>當您在頁面之間滑動而不是沿著每一頁滑動時，左側邊緣的通知抓取器保持在原位。</item>
+        <item>設定有一個新的平板電腦模式標題，其中包含螢幕保護程式和設備，因此壁式平板電腦選項被分組在一起。</item>
+        <item>現在，新安裝時額外的裝置感測器預設為關閉。如果您已經使用它們，它們會繼續存在。</item>
         <item>相機快照和機器人真空地圖在一段時間後不再停止加載。當 HKI 7 在背景時，它們也會暫停，並在您回來時刷新。</item>
         <item>百葉窗、百葉窗和其他蓋子的滑塊在每次更改後都會保持響應，並且在拖動它們時不再跳回。</item>
         <item>燈光色輪反應可靠，亮度、色溫和顏色滑桿在拖曳時不再跳躍。</item>
@@ -3994,9 +3998,6 @@
         <item>新的能源流卡在能源頁面上以小部件的形式顯示您的電力來自何處以及去往何處。</item>
         <item>您選擇多個項目的清單具有「全選」和「取消全選」。</item>
         <item>在自適應照明小工具設定中取消選取設定檔不再自行重新開啟。</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>相機彈出視窗：當運動、人或門鈴感應器觸發時，HKI 7 顯示攝影機處於活動狀態並在逾時後將其關閉。在設定 › 儀表板 › 彈出視窗下進行設定。</item>
         <item>適用於壁式平板電腦的新螢幕保護程式：閒置逾時後，全螢幕時鐘顯示可選天氣、室內氣候、日曆和快捷方式（設定 &gt; 螢幕保護程式）。</item>
         <item>設定 › 裝置可在 Home Assistant 中新增螢幕開/關、亮度、Wi-Fi 和本機 IP 感應器。</item>
@@ -4405,4 +4406,6 @@
     <string name="energy_sankey_other">其他設備</string>
     <string name="security_group_dampers">通風阻尼器</string>
     <string name="security_group_shades">卷簾</string>
+    <string name="settings_tablet_mode_subtitle">該裝置的螢幕保護程式和壁式平板電腦功能</string>
+    <string name="settings_tablet_mode_title">平板電腦模式</string>
 </resources>

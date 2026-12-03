@@ -1023,7 +1023,14 @@ fun HKIPage(
             }
         }
 
-        if (headerVisible && showNotificationStatus && unreadNotificationCount > 0 && onBack == null) {
+        val showGrabber = headerVisible && showNotificationStatus && unreadNotificationCount > 0 && onBack == null
+        val grabberReporter = LocalNotificationGrabberReporter.current
+        if (grabberReporter != null) {
+            // Hosted by the pager so it stays put while pages slide underneath it.
+            val grabberTop = if (showGrabber) headerHeight / 2 - 32.dp else null
+            LaunchedEffect(grabberReporter, grabberTop) { grabberReporter(grabberTop) }
+            DisposableEffect(grabberReporter) { onDispose { grabberReporter(null) } }
+        } else if (showGrabber) {
             val openNotifications = LocalOpenNotifications.current
             Box(
                 modifier = Modifier

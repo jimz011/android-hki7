@@ -586,7 +586,11 @@
         <item>Correction des relevés de température et d\'énergie en tchèque, slovaque, grec, norvégien, suédois et danois, où les chiffres s\'affichaient mal ou pouvaient faire planter l\'écran.</item>
         <item>Quelque chose de mal formulé dans votre langue ? Chaque langue est désormais un fichier unique que vous pouvez corriger sur GitHub, aucun code n\'est nécessaire.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Les fenêtres contextuelles pour rideaux, stores, volets et portes de garage sont dotées de boutons de position rapide (0, 25, 75 et 100 %) sous le curseur.</item>
+        <item>Le capteur de notification sur le bord gauche reste en place pendant que vous glissez entre les pages au lieu de glisser avec chacune d\'elles.</item>
+        <item>Paramètres a un nouveau titre Mode tablette avec Économiseur d\'écran et Appareil, de sorte que les options de tablette murale sont regroupées.</item>
+        <item>Les capteurs de périphériques supplémentaires sont désormais désactivés par défaut sur les nouvelles installations. Si vous les utilisez déjà, ils restent en place.</item>
         <item>Les instantanés de la caméra et les cartes d\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'aspiration des robots ne s\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'arrêtent plus de se charger après un certain temps. Ils s\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'arrêtent également pendant que HKI 7 est en arrière-plan et s\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'actualisent à votre retour.</item>
         <item>Les curseurs des stores, volets et autres couvertures continuent de réagir après chaque modification et ne reculent plus lorsque vous les faites glisser.</item>
         <item>La roue chromatique des lumières répond de manière fiable et les curseurs de luminosité, de température de couleur et de couleur ne sautent plus lorsque vous les faites glisser.</item>
@@ -619,9 +623,6 @@
         <item>Une nouvelle carte de flux d\'énergie montre d\'où vient votre énergie et où elle va, sur la page Énergie et sous forme de widget.</item>
         <item>Les listes dans lesquelles vous sélectionnez plusieurs éléments ont Sélectionner tout et Tout désélectionner.</item>
         <item>Décocher un profil dans les paramètres du widget d’éclairage adaptatif ne se réactive plus automatiquement.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Fenêtres contextuelles de la caméra : lorsqu\'un capteur de mouvement, de personne ou de sonnette se déclenche, HKI 7 affiche cette caméra en direct et la ferme après un délai d\'attente. Configurez-les sous Paramètres › Tableau de bord › Popups.</item>
         <item>Nouvel économiseur d\'écran pour tablettes murales : après un délai d\'inactivité, une horloge plein écran avec météo, climat intérieur, calendrier et raccourcis en option (Paramètres &gt; Économiseur d\'écran).</item>
         <item>Paramètres › L\'appareil peut ajouter des capteurs d\'activation/désactivation de l\'écran, de luminosité, de Wi-Fi et d\'IP local à cet appareil dans Home Assistant.</item>

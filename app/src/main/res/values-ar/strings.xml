@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">أخبرني عن الإصدارات الجديدة</string>
     <string name="update_watch_releases_subtitle">يتحقق من GitHub مرة واحدة يوميًا ويعلمك عند نشر إصدار أحدث</string>
     <string name="update_watch_releases_subtitle_play">لإعلامك عندما يتوفر لدى Google Play إصدار أحدث جاهز لهذا الجهاز</string>
+    <string name="settings_tablet_mode_title">وضع الكمبيوتر اللوحي</string>
+    <string name="settings_tablet_mode_subtitle">ميزات شاشة التوقف والكمبيوتر اللوحي على الحائط لهذا الجهاز</string>
     <string name="settings_device_title">جهاز</string>
     <string name="settings_device_subtitle">أجهزة الاستشعار والكاميرا اللوحية لـ Home Assistant</string>
     <string name="settings_device_hint">تظهر أجهزة الاستشعار الإضافية على جهاز mobile_app لهذا الجهاز اللوحي في Home Assistant. الفيديو المباشر عبارة عن تدفق MJPEG على شبكة LAN لديك — أضف كاميرا عامة/MJPEG في HA تشير إلى عنوان URL أدناه.</string>

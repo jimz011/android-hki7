@@ -579,7 +579,11 @@
         <item>Risolti i problemi relativi alle letture di temperatura ed energia in ceco, slovacco, greco, norvegese, svedese e danese, in cui i numeri venivano visualizzati in modo errato o potevano mandare in crash lo schermo.</item>
         <item>Qualcosa espresso male nella tua lingua? Ogni lingua ora è un singolo file che puoi correggere su GitHub, senza bisogno di codice.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>I popup per tende, persiane, persiane e porte da garage dispongono di pulsanti di posizione rapida (0, 25, 75 e 100%) sotto il cursore.</item>
+        <item>Il dispositivo di acquisizione delle notifiche sul bordo sinistro rimane in posizione mentre scorri tra le pagine invece di scorrere su ciascuna di esse.</item>
+        <item>Impostazioni ha una nuova intestazione Modalità tablet con salvaschermo e dispositivo, quindi le opzioni del tablet a muro sono raggruppate insieme.</item>
+        <item>I sensori aggiuntivi del dispositivo ora sono disattivati per impostazione predefinita nelle nuove installazioni. Se li usi già, rimangono accesi.</item>
         <item>Le istantanee della fotocamera e le mappe del vuoto del robot non interrompono più il caricamento dopo un po\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'. Vengono messi in pausa anche mentre HKI 7 è in background e si aggiornano quando torni.</item>
         <item>I cursori per persiane, persiane e altre coperture continuano a rispondere dopo ogni modifica e non tornano più indietro mentre li trascini.</item>
         <item>La ruota dei colori per le luci risponde in modo affidabile e la luminosità, la temperatura del colore e i cursori del colore non saltano più mentre li trascini.</item>
@@ -612,9 +616,6 @@
         <item>Una nuova scheda del flusso di energia mostra da dove proviene la tua energia e dove va, nella pagina Energia e come widget.</item>
         <item>Gli elenchi in cui scegli più elementi hanno Seleziona tutto e Deseleziona tutto.</item>
         <item>Deselezionando un profilo nelle impostazioni del widget di illuminazione adattiva non si riaccenderà più da solo.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Popup della telecamera: quando un sensore di movimento, persona o campanello si attiva, HKI 7 mostra la telecamera in diretta e la chiude dopo un timeout. Configurali in Impostazioni › Dashboard › Popup.</item>
         <item>Nuovo salvaschermo per tablet a muro: dopo un timeout di inattività un orologio a schermo intero con meteo opzionale, clima interno, calendario e scorciatoie (Impostazioni › Salvaschermo).</item>
         <item>Impostazioni › Il dispositivo può aggiungere sensori di accensione/spegnimento, luminosità, Wi-Fi e IP locale al dispositivo in Home Assistant.</item>

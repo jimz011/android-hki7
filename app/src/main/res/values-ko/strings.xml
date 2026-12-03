@@ -3250,6 +3250,8 @@
     <string name="update_watch_releases">새로운 릴리스에 대해 알려주세요.</string>
     <string name="update_watch_releases_subtitle">하루에 한 번 GitHub를 확인하고 최신 버전이 게시되면 알려줍니다.</string>
     <string name="update_watch_releases_subtitle_play">Google Play에서 이 기기에 대한 최신 버전이 준비되면 알려드립니다.</string>
+    <string name="settings_tablet_mode_title">태블릿 모드</string>
+    <string name="settings_tablet_mode_subtitle">이 장치의 화면 보호기 및 벽면 태블릿 기능</string>
     <string name="settings_device_title">기기</string>
     <string name="settings_device_subtitle">Home Assistant용 센서 및 태블릿 카메라</string>
     <string name="settings_device_hint">Home Assistant에 있는 이 태블릿의 mobile_app 기기에 추가 센서가 표시됩니다. 라이브 비디오는 LAN의 MJPEG 스트림입니다. HA에 아래 URL을 가리키는 일반/MJPEG 카메라를 추가하세요.</string>

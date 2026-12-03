@@ -579,7 +579,11 @@
         <item>Vaste temperatuur- en energiemetingen in het Tsjechisch, Slowaaks, Grieks, Noors, Zweeds en Deens, waarbij de cijfers verkeerd werden weergegeven of het scherm konden crashen.</item>
         <item>Iets slecht verwoord in uw taal? Elke taal is nu één enkel bestand dat je op GitHub kunt corrigeren, zonder dat er code nodig is.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Pop-ups voor gordijnen, zonwering, rolluiken en garagedeuren hebben snelpositieknoppen (0, 25, 75 en 100 procent) onder de slider.</item>
+        <item>De meldingsgrijper aan de linkerkant blijft op zijn plaats terwijl u tussen pagina\'s veegt in plaats van met elke pagina mee te schuiven.</item>
+        <item>Instellingen heeft een nieuwe kop Tabletmodus met Screensaver en Apparaat, dus de opties voor wandtablets zijn gegroepeerd.</item>
+        <item>Extra apparaatsensoren zijn nu standaard uitgeschakeld bij nieuwe installaties. Als je ze al gebruikt, blijven ze aan.</item>
         <item>Camerasnapshots en kaarten van robotstofzuigers stoppen niet meer na een tijdje met laden. Ze pauzeren ook terwijl HKI 7 op de achtergrond staat en vernieuwen zodra je terugkomt.</item>
         <item>Schuifregelaars voor rolluiken, zonwering en andere afdekkingen blijven na elke wijziging reageren en springen niet meer terug terwijl je sleept.</item>
         <item>Het kleurenwiel voor lampen reageert betrouwbaar, en de schuifregelaars voor helderheid, kleurtemperatuur en kleur springen niet meer terwijl je sleept.</item>
@@ -612,9 +616,6 @@
         <item>Een nieuwe kaart Energiestroom laat zien waar je stroom vandaan komt en waar die naartoe gaat, op de pagina Energie en als widget.</item>
         <item>Lijsten waarin je meerdere items kiest, hebben Alles selecteren en Alles deselecteren.</item>
         <item>Een profiel uitvinken in de instellingen van de widget Adaptieve verlichting springt niet meer vanzelf terug.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Camerapop-ups: wanneer een bewegings-, persoons- of deurbelsensor afgaat, laat HKI 7 die camera live zien en sluit deze na een time-out. Stel ze in onder Instellingen › Dashboard › Pop-ups.</item>
         <item>Nieuwe screensaver voor wandtablets: na een time-out van inactiviteit een klok op volledig scherm met optioneel weer, binnenklimaat, kalender en snelkoppelingen (Instellingen › Screensaver).</item>
         <item>Instellingen › Apparaat kan scherm aan/uit, helderheid, wifi en lokale IP-sensoren toevoegen aan dit apparaat in Home Assistant.</item>

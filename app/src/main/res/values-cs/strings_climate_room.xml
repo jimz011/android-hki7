@@ -27,7 +27,11 @@
         <item>Opraveny údaje o teplotě a energii v češtině, slovenštině, řečtině, norštině, švédštině a dánštině, kde se čísla zobrazovala špatně nebo mohla shazovat obrazovku.</item>
         <item>Něco špatně formulovaného ve vašem jazyce? Každý jazyk je nyní jeden soubor, který můžete opravit na GitHubu, není potřeba žádný kód.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Vyskakovací okna pro závěsy, žaluzie, rolety a garážová vrata mají tlačítka rychlé polohy (0, 25, 75 a 100 procent) pod jezdcem.</item>
+        <item>Držák oznámení na levém okraji zůstává na svém místě, zatímco přejíždíte mezi stránkami namísto posouvání po každé z nich.</item>
+        <item>Nastavení má nový nadpis Režim tabletu se spořičem obrazovky a zařízením, takže možnosti tabletu na zeď jsou seskupeny dohromady.</item>
+        <item>Další senzory zařízení jsou nyní u nových instalací ve výchozím nastavení vypnuty. Pokud je již používáte, zůstanou zapnuté.</item>
         <item>Snímky z fotoaparátu a mapy robotického vysavače se již po chvíli nepřestanou načítat. Také se pozastaví, když je HKI 7 na pozadí, a obnoví se, když se vrátíte.</item>
         <item>Posuvníky žaluzií, žaluzií a dalších krytů neustále reagují po každé změně a při přetahování již neskákají zpět.</item>
         <item>Barevné kolečko pro světla reaguje spolehlivě a posuvníky jasu, teploty barev a barev již při přetahování neskákají.</item>
@@ -60,9 +64,6 @@
         <item>Nová karta toku energie ukazuje, odkud vaše síla pochází a kam jde, na stránce Energie a jako widget.</item>
         <item>Seznamy, kde vyberete několik položek, mají Vybrat vše a Odznačit vše.</item>
         <item>Zrušení zaškrtnutí profilu v nastavení widgetu adaptivního osvětlení se již samo opět nezapne.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Vyskakovací okna kamery: když se spustí senzor pohybu, osoby nebo zvonku, HKI 7 ukáže kameru živě a po uplynutí časového limitu ji zavře. Nastavte je v části Nastavení › Ovládací panel › Vyskakovací okna.</item>
         <item>Nový spořič obrazovky pro nástěnné tablety: po nečinnosti hodiny přes celou obrazovku s volitelným počasím, vnitřním klimatem, kalendářem a zkratkami (Nastavení › Spořič obrazovky).</item>
         <item>Nastavení › Zařízení může k tomuto zařízení v Home Assistant přidat zapínání/vypínání obrazovky, jas, Wi-Fi a místní IP senzory.</item>

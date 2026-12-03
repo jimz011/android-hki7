@@ -7,7 +7,7 @@
 -->
 <resources>
     <!-- Category -->
-    <string name="settings_title_nfc_tags">NFC tags</string>
+    <string name="settings_title_nfc_tags">NFC Tags</string>
     <string name="settings_subtitle_nfc_tags">Read and write tags that trigger Home Assistant</string>
     <string name="nfc_no_hardware">This device does not have NFC hardware.</string>
     <string name="nfc_tab_scan">Scan</string>

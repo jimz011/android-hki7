@@ -44,7 +44,11 @@
         <item>Kiinteät lämpötila- ja energialukemat tšekin, slovakin, kreikan, norjan, ruotsin ja tanskan kielellä, joissa numerot näyttivät väärin tai voivat kaataa näytön.</item>
         <item>Onko kielelläsi jotain huonosti sanottu? Jokainen kieli on nyt yksi tiedosto, jonka voit korjata GitHubissa ilman koodia.</item>
     </string-array>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Verhojen, kaihtimien, ikkunaluukkujen ja autotallin ovien ponnahdusikkunoissa on pika-asentopainikkeet (0, 25, 75 ja 100 prosenttia) liukusäätimen alla.</item>
+        <item>Vasemmassa reunassa oleva ilmoitusten tartuntalaite pysyy paikallaan, kun pyyhkäiset sivujen välillä sen sijaan, että liukuisit jokaisen mukana.</item>
+        <item>Asetuksissa on uusi Tablet Mode -otsikko, jossa on näytönsäästäjä ja laite, joten seinätabletin vaihtoehdot on ryhmitelty yhteen.</item>
+        <item>Ylimääräiset laiteanturit ovat nyt oletuksena pois päältä uusissa asennuksissa. Jos käytät niitä jo, ne pysyvät päällä.</item>
         <item>Kameran tilannekuvat ja robottityhjiökartat eivät enää lakkaa latautumasta hetken kuluttua. Ne myös pysähtyvät, kun HKI 7 on taustalla, ja päivittyvät, kun palaat.</item>
         <item>Sälekaihtimien, ikkunaluukkujen ja muiden kansien liukusäätimet reagoivat jokaisen vaihdon jälkeen eivätkä enää hyppää taaksepäin, kun vedät niitä.</item>
         <item>Valojen väripyörä reagoi luotettavasti, eivätkä kirkkaus, värilämpötila ja väriliukusäätimet enää hyppää, kun vedät niitä.</item>
@@ -77,9 +81,6 @@
         <item>Uusi Energiavirtakortti näyttää, mistä voimasi tulee ja minne se menee, Energia-sivulla ja widgetina.</item>
         <item>Luetteloissa, joista valitset useita kohteita, on Valitse kaikki ja Poista kaikki.</item>
         <item>Profiilin valinnan poistaminen mukautuvan valaistuksen widgetin asetuksista ei enää kytkeydy takaisin päälle itsestään.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_2">
         <item>Kameran ponnahdusikkunat: kun liike-, henkilö- tai ovikellotunnistin laukeaa, HKI 7 näyttää kameran livenä ja sulkee sen aikakatkaisun jälkeen. Määritä ne kohdassa Asetukset › Kojelauta › Ponnahdusikkunat.</item>
         <item>Uusi näytönsäästäjä seinätabletille: tyhjäkäynnin jälkeen koko näytön kello valinnaisella säällä, sisäilmastolla, kalenterilla ja pikakuvakkeilla (Asetukset › Näytönsäästäjä).</item>
         <item>Asetukset › Laite voi lisätä näytön päälle/pois, kirkkauden, Wi-Fi- ja paikalliset IP-anturit tähän laitteeseen kohteessa Home Assistant.</item>

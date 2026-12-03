@@ -1250,6 +1250,10 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 // moves the pages under the finger and can be reversed mid-gesture — the previous
                 // detector committed at a fixed distance and then ignored the rest of the drag.
                 composable(TABS_ROUTE) {
+                    // One notification grabber for the whole pager, reported by whichever page is
+                    // current. Drawn by each page it travelled with every swipe.
+                    val grabberTops = remember { androidx.compose.runtime.mutableStateMapOf<Int, androidx.compose.ui.unit.Dp>() }
+                    Box(Modifier.fillMaxSize()) {
                     CompositionLocalProvider(
                         com.jimz011apps.hki7.ui.components.LocalSubPageReporter provides subPageReporter,
                         com.jimz011apps.hki7.ui.components.LocalScrollToTopSignals provides scrollToTopSignals
@@ -1270,6 +1274,12 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                         // settledPage, not currentPage: currentPage flips at the halfway point of a
                         // drag, which would start a page's loads for a swipe the user reverses.
                         val isSettled = pagerState.settledPage == page
+                        val reportGrabber: (androidx.compose.ui.unit.Dp?) -> Unit = remember(page) {
+                            { top -> if (top == null) grabberTops.remove(page) else grabberTops[page] = top }
+                        }
+                        CompositionLocalProvider(
+                            com.jimz011apps.hki7.ui.components.LocalNotificationGrabberReporter provides reportGrabber
+                        ) {
                         Box(Modifier.fillMaxSize().nestedScroll(pagerHandoffBlocker)) {
                             when (val screen = screens.getOrNull(page)) {
                                 Screen.Home -> HAHomeScreen(viewModel, navController)
@@ -1287,8 +1297,23 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                                 else -> Unit
                             }
                         }
+                        }
                     }
                 }
+                    grabberTops[pagerState.currentPage]?.let { top ->
+                        val openNotifications = com.jimz011apps.hki7.ui.components.LocalOpenNotifications.current
+                        Box(
+                            modifier = Modifier
+                                .align(Alignment.TopStart)
+                                .offset(y = top)
+                                .width(8.dp)
+                                .height(64.dp)
+                                .clip(androidx.compose.foundation.shape.RoundedCornerShape(topEnd = 8.dp, bottomEnd = 8.dp))
+                                .background(MaterialTheme.colorScheme.primary)
+                                .clickable { openNotifications?.invoke() }
+                        )
+                    }
+                    }
                 // The tab routes stay registered as redirects. Dashboard buttons, badges, and popups
                 // all navigate by route through handleActionOutcome/navRouteForTarget, and keeping
                 // them resolvable means none of those call sites had to learn about the pager.

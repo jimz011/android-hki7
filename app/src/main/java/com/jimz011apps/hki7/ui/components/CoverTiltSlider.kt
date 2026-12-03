@@ -38,14 +38,15 @@ fun CoverTiltSlider(
     onValueChangeFinished: () -> Unit,
     modifier: Modifier = Modifier,
     activeColor: Color = MaterialTheme.colorScheme.primary,
-    onDraggingChanged: (Boolean) -> Unit = {}
+    onDraggingChanged: (Boolean) -> Unit = {},
+    height: androidx.compose.ui.unit.Dp = VerticalControlHeight
 ) {
     val currentOnValueChange by rememberUpdatedState(onValueChange)
     val currentOnValueChangeFinished by rememberUpdatedState(onValueChangeFinished)
     val currentOnDraggingChanged by rememberUpdatedState(onDraggingChanged)
     BoxWithConstraints(
         modifier = modifier
-            .height(VerticalControlHeight)
+            .height(height)
             .width(100.dp)
             .clip(itemCornerShape())
             .background(Color.DarkGray.copy(alpha = 0.5f))

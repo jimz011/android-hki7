@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Papasakokite apie naujus leidimus</string>
     <string name="update_watch_releases_subtitle">Tikrina „GitHub“ kartą per dieną ir praneša, kai bus paskelbta naujesnė versija</string>
     <string name="update_watch_releases_subtitle_play">Praneša, kai „Google Play“ paruoš naujesnę šio įrenginio versiją</string>
+    <string name="settings_tablet_mode_title">Planšetinio kompiuterio režimas</string>
+    <string name="settings_tablet_mode_subtitle">Šio įrenginio ekrano užsklandos ir sieninio planšetinio kompiuterio funkcijos</string>
     <string name="settings_device_title">Įrenginys</string>
     <string name="settings_device_subtitle">Jutikliai ir planšetinio kompiuterio kamera, skirta Home Assistant</string>
     <string name="settings_device_hint">Papildomi jutikliai rodomi šio planšetinio kompiuterio įrenginyje mobile_app Home Assistant. Tiesioginis vaizdo įrašas yra MJPEG srautas jūsų LAN – pridėkite bendrąją / MJPEG kamerą HA, nukreiptą į toliau pateiktą URL.</string>

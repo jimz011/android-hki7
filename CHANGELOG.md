@@ -5,7 +5,16 @@ file in sync with `app/src/main/java/com/jimz011apps/hki7/ui/components/WhatsNew
 
 Items marked with \* require the HKI 7 Cloud Component integration.
 
-## 1.3.3
+## 1.4.0
+
+1.4.0 combines the unreleased 1.3.3 work with the 1.3.2 wall-tablet release (published on GitHub only), plus quicker cover controls and a few settings tidy-ups.
+
+- Cover popups get 0 %, 25 %, 75 % and 100 % buttons under the position slider. They only appear for covers that accept a position (`supported_features` bit 4, or a `current_position` attribute), and the sliders shrink on short dialogs so the buttons are never pushed off screen.
+- The notification grabber is drawn once by the tab pager instead of by every page, so it stays in place while swiping between views. Pages only report where it goes; it follows the current page.
+- Settings › Tablet Mode is a new heading that holds Screensaver and Device. NFC Tags, Connected Apps and Developer Tools are now title case.
+- Extra device sensors are off by default on new installs. The setting is now always written out; stores and JSON backups saved before 1.4.0, where "on" was the unwritten default, are read as on, so existing users keep their sensors.
+
+### From 1.3.3 (not released separately)
 
 Camera refresh, cover and light-slider reliability, and current parcel integration support.
 
@@ -41,7 +50,7 @@ Camera refresh, cover and light-slider reliability, and current parcel integrati
 - New Energy flow card on the Energy page and as an Energy card widget: a live Sankey chart from solar, battery and grid to the home, battery and grid export, with the home split over its biggest consumers and "Other". It can be hidden, reordered and given its own power sensors as a widget.
 - Multi-select lists get Select all / Deselect all (adaptive lighting widget profiles, and the entity picker, where they act on the filtered list). Unticking an adaptive lighting profile no longer reverts a few seconds later; the selection was reset whenever a profile switch changed state.
 
-## 1.3.2
+### From 1.3.2 (GitHub-only release)
 
 Wall-tablet extras, contributed by pissten: native camera popups, a screensaver, and optional device sensors plus a local MJPEG camera stream. Also pictures in the in-app notification list, a Battery+ fix, and the current app icon on notifications.
 

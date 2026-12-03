@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Berätta om nya släpp</string>
     <string name="update_watch_releases_subtitle">Kontrollerar GitHub en gång om dagen och meddelar dig när en nyare version publiceras</string>
     <string name="update_watch_releases_subtitle_play">Meddelar dig när Google Play har en nyare version redo för den här enheten</string>
+    <string name="settings_tablet_mode_title">Tablettläge</string>
+    <string name="settings_tablet_mode_subtitle">Skärmsläckare och vägg-surfplatta funktioner för denna enhet</string>
     <string name="settings_device_title">Anordning</string>
     <string name="settings_device_subtitle">Sensorer och surfplattakamera för Home Assistant</string>
     <string name="settings_device_hint">Extra sensorer dyker upp på surfplattans mobile_app-enhet i Home Assistant. Livevideo är en MJPEG-ström på ditt LAN — lägg till en generisk/MJPEG-kamera i HA som pekar på webbadressen nedan.</string>

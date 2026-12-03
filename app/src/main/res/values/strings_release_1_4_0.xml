@@ -7,7 +7,11 @@
     <string name="parcel_contents_save">Save</string>
     <string name="parcel_status_returning">Returning to sender</string>
     <string name="parcel_status_problem">Delivery problem</string>
-    <string-array name="cr_whats_new_1_3_3">
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Popups for curtains, blinds, shutters and garage doors have quick position buttons (0, 25, 75 and 100 percent) under the slider.</item>
+        <item>The notification grabber on the left edge stays in place while you swipe between pages instead of sliding along with each one.</item>
+        <item>Settings has a new Tablet Mode heading with Screensaver and Device, so wall-tablet options are grouped together.</item>
+        <item>Extra device sensors are now off by default on new installs. If you already use them, they stay on.</item>
         <item>Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.</item>
         <item>Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.</item>
         <item>The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.</item>
@@ -40,5 +44,14 @@
         <item>A new Energy flow card shows where your power comes from and where it goes, on the Energy page and as a widget.</item>
         <item>Lists where you pick several items have Select all and Deselect all.</item>
         <item>Unticking a profile in the adaptive lighting widget settings no longer switches back on by itself.</item>
+        <item>Camera popups: when a motion, person or doorbell sensor fires, HKI 7 shows that camera live and closes it after a timeout. Set them up under Settings › Dashboard › Popups.</item>
+        <item>New screensaver for wall tablets: after an idle timeout a full-screen clock with optional weather, indoor climate, calendar and shortcuts (Settings › Screensaver).</item>
+        <item>Settings › Device can add screen on/off, brightness, Wi-Fi and local IP sensors to this device in Home Assistant.</item>
+        <item>Optionally share this tablet\'s camera as a token-protected stream on your local network, for a Generic Camera in Home Assistant.</item>
+        <item>Backups now include screensaver, camera popup and device camera settings.</item>
+        <item>Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.</item>
+        <item>"Battery+ only" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.</item>
+        <item>Notifications now show the current app icon.</item>
     </string-array>
+
 </resources>

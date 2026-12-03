@@ -12,7 +12,7 @@ import androidx.compose.runtime.staticCompositionLocalOf
  * Lets a top-level view tell the host that it has opened a page of its own — Energy's Solar tab,
  * Climate's Gas group, a Security category.
  *
- * Paging between top-level views keeps working while one is open (since 1.3.3): locking it left
+ * Paging between top-level views keeps working while one is open (since 1.4.0): locking it left
  * people stuck after swiping back onto a view still showing a sub-page. Back (or the header's
  * arrow) leaves the sub-page. Reported per route, because the pager composes its neighbours.
  */
@@ -64,3 +64,13 @@ fun ScrollToTopOnTabReselect(route: String, onScrollToTop: suspend () -> Unit) {
  * callers keep whatever fallback they had.
  */
 val LocalOpenTopLevelRoute = staticCompositionLocalOf<((route: String) -> Boolean)?> { null }
+
+/**
+ * Where the current page wants the notification grabber: the top of the 64dp tab, measured from
+ * the top of the page, or null for none.
+ *
+ * The grabber belongs to the screen, not to a page. Drawn inside each page it slid away with every
+ * swipe and a second one slid in with the next view, so the pager host draws a single one instead
+ * and pages only report where it goes. Null when no host does that; the page then draws its own.
+ */
+val LocalNotificationGrabberReporter = staticCompositionLocalOf<((top: androidx.compose.ui.unit.Dp?) -> Unit)?> { null }

@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Řekněte mi o nových vydáních</string>
     <string name="update_watch_releases_subtitle">Kontroluje GitHub jednou denně a upozorní vás, když bude publikována novější verze</string>
     <string name="update_watch_releases_subtitle_play">Upozorní vás, až bude na Google Play pro toto zařízení připravena novější verze</string>
+    <string name="settings_tablet_mode_title">Režim tabletu</string>
+    <string name="settings_tablet_mode_subtitle">Funkce spořiče obrazovky a nástěnného tabletu pro toto zařízení</string>
     <string name="settings_device_title">Zařízení</string>
     <string name="settings_device_subtitle">Senzory a fotoaparát tabletu pro Home Assistant</string>
     <string name="settings_device_hint">Další senzory se zobrazí na zařízení mobile_app tohoto tabletu v Home Assistant. Živé video je stream MJPEG ve vaší síti LAN – přidejte obecnou/MJPEG kameru v HA, která ukazuje na níže uvedenou adresu URL.</string>

@@ -12,6 +12,7 @@ import kotlinx.coroutines.flow.map
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.modules.SerializersModule
 import kotlinx.serialization.modules.polymorphic
 import java.util.UUID
@@ -32,6 +33,40 @@ internal val appJson = Json {
         }
     }
 }
+/**
+ * Extra device sensors were on by default before 1.4.0, and kotlinx only writes non-default values,
+ * so a store saved by those versions has no `extraSensorsEnabled` key at all for "on". 1.4.0 turned
+ * the default off for new installs; reading such an entry as the new default would silently switch
+ * the sensors off for everyone who had them. Fill the old default back in before decoding.
+ */
+internal fun migrateLegacyDevicePanelStore(store: JsonObject): JsonObject? {
+    val byInstance = store["byInstanceId"] as? JsonObject ?: return null
+    var changed = false
+    val migrated = byInstance.mapValues { (_, value) ->
+        val entry = value as? JsonObject ?: return@mapValues value
+        if ("extraSensorsEnabled" in entry) entry
+        else {
+            changed = true
+            JsonObject(entry + ("extraSensorsEnabled" to JsonPrimitive(true)))
+        }
+    }
+    return if (changed) JsonObject(store + ("byInstanceId" to JsonObject(migrated))) else null
+}
+
+internal fun migrateLegacyDevicePanelJson(raw: String?): String? {
+    raw ?: return null
+    val root = runCatching { appJson.parseToJsonElement(raw) as? JsonObject }.getOrNull() ?: return raw
+    return migrateLegacyDevicePanelStore(root)?.toString() ?: raw
+}
+
+/** The same fill-in for a JSON backup written before 1.4.0. */
+internal fun migrateLegacyBackupDevicePanel(raw: String): String {
+    val root = runCatching { appJson.parseToJsonElement(raw) as? JsonObject }.getOrNull() ?: return raw
+    val panel = root["devicePanelSettings"] as? JsonObject ?: return raw
+    val migrated = migrateLegacyDevicePanelStore(panel) ?: return raw
+    return JsonObject(root + ("devicePanelSettings" to migrated)).toString()
+}
+
 private inline fun <reified T> decodeBackup(value: String?, fallback: T): T =
     value?.let { runCatching { appJson.decodeFromString<T>(it) }.getOrNull() } ?: fallback
 
@@ -192,7 +227,7 @@ private data class HKIUiBackup(
     val devicePanelSettings: DevicePanelStore? = null,
 )
 
-/** The notification panel's retention before 1.3.3 made it a setting. */
+/** The notification panel's retention before 1.4.0 made it a setting. */
 const val DEFAULT_NOTIFICATION_RETENTION_HOURS = 48
 
 class PreferencesManager(
@@ -728,7 +763,7 @@ class PreferencesManager(
     }
 
     val devicePanelSettings: Flow<DevicePanelSettings> = context.dataStore.data.map { preferences ->
-        val store = decodeBackup(preferences[devicePanelSettingsKey], DevicePanelStore())
+        val store = decodeBackup(migrateLegacyDevicePanelJson(preferences[devicePanelSettingsKey]), DevicePanelStore())
         val instanceId = instanceScopeId
             ?: preferences[activeHomeAssistantInstanceIdKey]
             ?: store.byInstanceId.keys.firstOrNull()
@@ -737,7 +772,7 @@ class PreferencesManager(
 
     suspend fun devicePanelSettingsFor(instanceId: String): DevicePanelSettings {
         val store = decodeBackup(
-            context.dataStore.data.first()[devicePanelSettingsKey],
+            migrateLegacyDevicePanelJson(context.dataStore.data.first()[devicePanelSettingsKey]),
             DevicePanelStore(),
         )
         return store.byInstanceId[instanceId] ?: DevicePanelSettings()
@@ -1275,13 +1310,13 @@ class PreferencesManager(
             quickActions = decodeBackup(p[quickActionsKey], emptyList()),
             cameraPopupSettings = decodeBackup(p[cameraPopupSettingsKey], CameraPopupStore()),
             screensaverSettings = decodeBackup(p[screensaverSettingsKey], ScreensaverStore()),
-            devicePanelSettings = decodeBackup(p[devicePanelSettingsKey], DevicePanelStore()),
+            devicePanelSettings = decodeBackup(migrateLegacyDevicePanelJson(p[devicePanelSettingsKey]), DevicePanelStore()),
         ))
     }
 
     suspend fun restoreUiBackup(raw: String) {
         check(familyDashboardSwitchAllowed()) { "Dashboard restore is disabled by family permissions" }
-        val backup = appJson.decodeFromString<HKIUiBackup>(raw)
+        val backup = appJson.decodeFromString<HKIUiBackup>(migrateLegacyBackupDevicePanel(raw))
         require(backup.version == 1) { "Unsupported backup version ${backup.version}" }
         context.dataStore.edit { p ->
             p[areaOrderKey] = backup.areaOrder.joinToString(",")
@@ -2060,7 +2095,7 @@ class PreferencesManager(
 
     suspend fun saveDevicePanelSettings(settings: DevicePanelSettings) {
         context.dataStore.edit { preferences ->
-            val store = decodeBackup(preferences[devicePanelSettingsKey], DevicePanelStore())
+            val store = decodeBackup(migrateLegacyDevicePanelJson(preferences[devicePanelSettingsKey]), DevicePanelStore())
             val instanceId = resolvePersistInstanceId(preferences, store.byInstanceId.keys) ?: return@edit
             val next = store.copy(byInstanceId = store.byInstanceId + (instanceId to settings))
             preferences[devicePanelSettingsKey] = appJson.encodeToString(next)
@@ -2083,7 +2118,7 @@ class PreferencesManager(
         if (screensaverNext !== screensaver.byInstanceId) {
             preferences[screensaverSettingsKey] = appJson.encodeToString(screensaver.copy(byInstanceId = screensaverNext))
         }
-        val device = decodeBackup(preferences[devicePanelSettingsKey], DevicePanelStore())
+        val device = decodeBackup(migrateLegacyDevicePanelJson(preferences[devicePanelSettingsKey]), DevicePanelStore())
         val deviceNext = adoptWallTabletSettings(device.byInstanceId, activeId, known)
         if (deviceNext !== device.byInstanceId) {
             preferences[devicePanelSettingsKey] = appJson.encodeToString(device.copy(byInstanceId = deviceNext))

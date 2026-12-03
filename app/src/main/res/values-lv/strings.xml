@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Pastāstiet man par jaunumiem</string>
     <string name="update_watch_releases_subtitle">Reizi dienā pārbauda GitHub un paziņo, kad tiek publicēta jaunāka versija</string>
     <string name="update_watch_releases_subtitle_play">Paziņo jums, tiklīdz pakalpojumam Google Play ir pieejama jaunāka versija šai ierīcei</string>
+    <string name="settings_tablet_mode_title">Planšetdatora režīms</string>
+    <string name="settings_tablet_mode_subtitle">Šīs ierīces ekrānsaudzētāja un sienas planšetdatora funkcijas</string>
     <string name="settings_device_title">Ierīce</string>
     <string name="settings_device_subtitle">Sensori un planšetdatora kamera Home Assistant</string>
     <string name="settings_device_hint">Papildu sensori tiek rādīti šī planšetdatora mobilās_lietotnes ierīcē Home Assistant. Tiešraides video ir MJPEG straume jūsu LAN — pievienojiet vispārīgo/MJPEG kameru HA, kas norāda uz tālāk norādīto URL.</string>

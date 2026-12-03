@@ -3292,6 +3292,8 @@
     <string name="update_watch_releases">Räägi mulle uutest väljaannetest</string>
     <string name="update_watch_releases_subtitle">Kontrollib GitHubi kord päevas ja teavitab teid uuema versiooni avaldamisest</string>
     <string name="update_watch_releases_subtitle_play">Annab teile teada, kui Google Play on selle seadme jaoks valmis uuema versiooni</string>
+    <string name="settings_tablet_mode_title">Tahvelarvuti režiim</string>
+    <string name="settings_tablet_mode_subtitle">Selle seadme ekraanisäästja ja seinatahvelarvuti funktsioonid</string>
     <string name="settings_device_title">Seade</string>
     <string name="settings_device_subtitle">Andurid ja tahvelarvuti kaamera Home Assistant jaoks</string>
     <string name="settings_device_hint">Täiendavad andurid kuvatakse selle tahvelarvuti mobile_app seadmes Home Assistant. Otsevideo on teie LAN-i MJPEG-voog – lisage HA-s üldine/MJPEG-kaamera, mis osutab allolevale URL-ile.</string>

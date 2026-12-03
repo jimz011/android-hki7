@@ -186,7 +186,7 @@ rename them, and set the order. **Battery+ / Battery Notes only** limits the pag
 sensors Battery Notes creates, leaving out the device's original battery sensor so nothing is listed
 twice.
 
-## Slider reliability in 1.3.3
+## Slider reliability in 1.4.0
 
 Cover position and tilt sliders keep the current callbacks and retain your drag while Home
 Assistant reports position changes. A second command can be sent without reopening the popup,

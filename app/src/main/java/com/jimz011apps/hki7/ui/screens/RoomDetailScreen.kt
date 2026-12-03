@@ -113,6 +113,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import com.jimz011apps.hki7.ui.components.coverSupportsPosition
 import com.jimz011apps.hki7.ui.components.toVisibilitySpec
 import com.jimz011apps.hki7.ui.components.rememberCameraRefreshTick
 import com.jimz011apps.hki7.ui.isPowerSensor
@@ -7339,6 +7340,10 @@ internal fun BlindControlContent(entity: HAEntity, viewModel: MainViewModel, act
     LaunchedEffect(entity.entity_id, currentPosition, draggingPosition) { if (!draggingPosition) localPosition = currentPosition / 100f }
     LaunchedEffect(entity.entity_id, entity.tiltPosition, draggingTilt) { if (!draggingTilt) localTilt = (entity.tiltPosition ?: 0) / 100f }
     val trackColor = activeColor.copy(alpha = 0.18f)
+    val showPresets = entity.coverSupportsPosition
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+    // The sliders give up height before the preset buttons get pushed off the bottom.
+    val sliderHeight = if (showPresets) minOf(VerticalControlHeight, (maxHeight - 200.dp).coerceAtLeast(140.dp)) else VerticalControlHeight
     Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
         Text(
             text = stringResource(R.string.ui_text_fc9db15, (localPosition * 100).toInt()),
@@ -7346,7 +7351,7 @@ internal fun BlindControlContent(entity: HAEntity, viewModel: MainViewModel, act
             style = MaterialTheme.typography.displayMedium
         )
         Spacer(Modifier.height(24.dp))
-        Box(Modifier.height(VerticalControlHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
+        Box(Modifier.height(sliderHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
             Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                 VerticalSlider(
                     value = localPosition,
@@ -7354,7 +7359,8 @@ internal fun BlindControlContent(entity: HAEntity, viewModel: MainViewModel, act
                     onValueChangeFinished = { viewModel.setCoverPosition(entity.entity_id, (localPosition * 100).toInt()) },
                     activeColor = activeColor,
                     trackColor = trackColor,
-                    onDraggingChanged = { draggingPosition = it }
+                    onDraggingChanged = { draggingPosition = it },
+                    height = sliderHeight
                 )
                 if (hasTilt) {
                     CoverTiltSlider(
@@ -7365,7 +7371,8 @@ internal fun BlindControlContent(entity: HAEntity, viewModel: MainViewModel, act
                         },
                         onValueChangeFinished = { viewModel.setCoverTiltPosition(entity.entity_id, (localTilt * 100).toInt()) },
                         activeColor = activeColor,
-                        onDraggingChanged = { draggingTilt = it }
+                        onDraggingChanged = { draggingTilt = it },
+                        height = sliderHeight
                     )
                 }
             }
@@ -7375,6 +7382,14 @@ internal fun BlindControlContent(entity: HAEntity, viewModel: MainViewModel, act
             Text(stringResource(R.string.ui_position_d0b0314), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
             if (hasTilt) Text(stringResource(R.string.ui_tilt_aceae6f), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
         }
+        if (showPresets) {
+            Spacer(Modifier.height(16.dp))
+            com.jimz011apps.hki7.ui.components.CoverPresetRow(current = (localPosition * 100).toInt(), accent = activeColor) { preset ->
+                localPosition = preset / 100f
+                viewModel.setCoverPosition(entity.entity_id, preset)
+            }
+        }
+    }
     }
 }
 
