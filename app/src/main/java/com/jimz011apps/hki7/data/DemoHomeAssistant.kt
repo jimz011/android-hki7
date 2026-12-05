@@ -976,8 +976,9 @@ private fun demoEntities(): List<HAEntity> {
                 put("unit_of_measurement", "kWh")
             }
         ),
-        entity("person.alex", "home", 180, buildJsonObject { put("friendly_name", "Alex"); put("user_id", DEMO_USER_ID) }),
-        entity("person.sam", "not_home", 60, buildJsonObject { put("friendly_name", "Sam") }),
+        // Sample coordinates (central Amsterdam) so the person popup shows its map in demo mode.
+        entity("person.alex", "home", 180, buildJsonObject { put("friendly_name", "Alex"); put("user_id", DEMO_USER_ID); put("latitude", 52.3731); put("longitude", 4.8922); put("gps_accuracy", 12) }),
+        entity("person.sam", "not_home", 60, buildJsonObject { put("friendly_name", "Sam"); put("latitude", 52.3580); put("longitude", 4.8686); put("gps_accuracy", 20) }),
         entity("calendar.family", "off", 300, buildJsonObject { put("friendly_name", "Family Calendar") }),
         entity("scene.movie_time", iso(2000), 2000, buildJsonObject { put("friendly_name", "Movie Time"); put("icon", "mdi:movie-open") }),
         entity("scene.good_morning", iso(600), 600, buildJsonObject { put("friendly_name", "Good Morning"); put("icon", "mdi:weather-sunset-up") }),

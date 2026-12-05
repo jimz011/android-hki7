@@ -34,6 +34,7 @@
         <item>Dodatni senzori uređaja sada su prema zadanim postavkama isključeni na novim instalacijama. Ako ih već koristite, ostaju.</item>
         <item>Android Auto prikazuje prečace svakog doma koji ste dodali. Svaki gumb radi bez obzira koji je dom otvoren na vašem telefonu, a kada je prikazano više od jednog doma, svaki gumb govori kojem domu pripada.</item>
         <item>HKI 7 ostaje brz tijekom dugih sesija umjesto da polako postaje trom što je duže otvoren.</item>
+        <item>Karte glatko slijede vaše prste kada ih skupite za zumiranje, a karta ostaje popunjena dok se učitavaju novi detalji.</item>
         <item>Snimke fotoaparata i karte robotskog usisavača više se ne prestaju učitavati nakon nekog vremena. Također se zaustavljaju dok je HKI 7 u pozadini i osvježavaju se kada se vratite.</item>
         <item>Klizači za sjenila, kapke i druge poklopce nastavljaju reagirati nakon svake promjene i više ne skaču unatrag dok ih povlačite.</item>
         <item>Kotačić boja za svjetla reagira pouzdano, a svjetlina, temperatura boje i klizači boja više ne skaču dok ih povlačite.</item>

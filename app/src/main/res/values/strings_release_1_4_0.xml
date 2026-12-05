@@ -14,6 +14,7 @@
         <item>Extra device sensors are now off by default on new installs. If you already use them, they stay on.</item>
         <item>Android Auto shows the shortcuts of every home you have added. Every button works no matter which home is open on your phone, and when more than one home is shown, each button says which home it belongs to.</item>
         <item>HKI 7 stays fast during long sessions instead of slowly getting sluggish the longer it is open.</item>
+        <item>Maps follow your fingers smoothly when you pinch to zoom, and the map stays filled in while new detail loads.</item>
         <item>Camera snapshots and robot vacuum maps no longer stop loading after a while. They also pause while HKI 7 is in the background and refresh when you come back.</item>
         <item>Sliders for blinds, shutters and other covers keep responding after each change, and no longer jump back while you drag them.</item>
         <item>The colour wheel for lights responds reliably, and the brightness, colour temperature and colour sliders no longer jump while you drag them.</item>

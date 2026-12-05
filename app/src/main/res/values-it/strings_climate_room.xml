@@ -586,6 +586,7 @@
         <item>I sensori aggiuntivi del dispositivo ora sono disattivati per impostazione predefinita nelle nuove installazioni. Se li usi già, rimangono accesi.</item>
         <item>Android Auto mostra le scorciatoie di ogni casa che hai aggiunto. Ogni pulsante funziona indipendentemente da quale casa è aperta sul telefono e quando viene visualizzata più di una casa, ciascun pulsante indica a quale casa appartiene.</item>
         <item>HKI 7 rimane veloce durante le sessioni lunghe invece di rallentare man mano che rimane aperto.</item>
+        <item>Le mappe seguono agevolmente le tue dita quando pizzichi per ingrandire e la mappa rimane riempita mentre vengono caricati nuovi dettagli.</item>
         <item>Le istantanee della fotocamera e le mappe del vuoto del robot non interrompono più il caricamento dopo un po\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\'. Vengono messi in pausa anche mentre HKI 7 è in background e si aggiornano quando torni.</item>
         <item>I cursori per persiane, persiane e altre coperture continuano a rispondere dopo ogni modifica e non tornano più indietro mentre li trascini.</item>
         <item>La ruota dei colori per le luci risponde in modo affidabile e la luminosità, la temperatura del colore e i cursori del colore non saltano più mentre li trascini.</item>

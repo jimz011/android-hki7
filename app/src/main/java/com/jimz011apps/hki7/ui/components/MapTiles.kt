@@ -75,15 +75,6 @@ internal fun latLonToWorld(lat: Double, lon: Double, zoom: Int, tileSizePx: Floa
     return WorldPoint(x * tileSizePx, y.coerceIn(0.0, tileCount - 1.0) * tileSizePx)
 }
 
-internal fun clampWorldPoint(point: WorldPoint, zoom: Int, tileSizePx: Float): WorldPoint {
-    val worldSize = (1 shl zoom) * tileSizePx
-    return WorldPoint(
-        // x wraps (the world repeats east-west), y clamps (there is nothing above the north pole).
-        x = ((point.x % worldSize) + worldSize) % worldSize,
-        y = point.y.coerceIn(0.0, worldSize.toDouble())
-    )
-}
-
 internal fun wrapTileX(x: Int, zoom: Int): Int {
     val tileCount = 1 shl zoom
     return ((x % tileCount) + tileCount) % tileCount

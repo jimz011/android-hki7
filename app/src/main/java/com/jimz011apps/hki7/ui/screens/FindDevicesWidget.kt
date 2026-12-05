@@ -92,14 +92,16 @@ import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 import com.jimz011apps.hki7.ui.components.WidgetBackground
 import com.jimz011apps.hki7.ui.components.WidgetBackgroundSelector
 import com.jimz011apps.hki7.ui.components.WidgetWidthSelector
-import com.jimz011apps.hki7.ui.components.WorldPoint
-import com.jimz011apps.hki7.ui.components.clampWorldPoint
+import com.jimz011apps.hki7.ui.components.OsmTileMap
+import com.jimz011apps.hki7.ui.components.mercatorLat
+import com.jimz011apps.hki7.ui.components.normalizedMercator
+import com.jimz011apps.hki7.ui.components.rememberMapCamera
+import kotlinx.coroutines.launch
 import com.jimz011apps.hki7.ui.components.fadingEdges
 import com.jimz011apps.hki7.ui.components.itemCornerShape
 import com.jimz011apps.hki7.ui.components.latLonToWorld
 import com.jimz011apps.hki7.ui.components.surfaceGradient
 import com.jimz011apps.hki7.ui.components.toVisibilitySpec
-import com.jimz011apps.hki7.ui.components.wrapTileX
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
 import kotlinx.serialization.json.doubleOrNull
@@ -523,151 +525,63 @@ private fun FindDevicesDialog(
  */
 @Composable
 private fun DeviceMap(devices: List<TrackedDevice>, refreshTick: Int) {
-    val context = LocalContext.current
     val density = LocalDensity.current
-    val darkTiles = MapTiles.useDarkTiles()
     val tileSizePx = with(density) { 256.dp.toPx() }
     var viewportSize by remember { mutableStateOf(IntSize.Zero) }
+    val camera = rememberMapCamera()
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
 
     // Framing key: recompute the fit when the set of pins or the viewport changes, but not on pan.
     val framingKey = remember(devices, viewportSize, refreshTick) {
         devices.joinToString(",") { "${it.entity.entity_id}:${it.lat},${it.lon}" } + "@$viewportSize"
     }
 
-    var zoom by remember { mutableIntStateOf(15) }
-    var center by remember { mutableStateOf(WorldPoint(0.0, 0.0)) }
-
     // Choose the deepest zoom at which every pin still fits, so one device is close-up and a
     // scattered set is pulled back far enough to see them all at once.
     androidx.compose.runtime.LaunchedEffect(framingKey) {
         if (devices.isEmpty() || viewportSize == IntSize.Zero) return@LaunchedEffect
         val padding = with(density) { 56.dp.toPx() }
+        val located = devices.mapNotNull { d -> if (d.lat != null && d.lon != null) d.lat to d.lon else null }
+        if (located.isEmpty()) return@LaunchedEffect
         val fitZoom = (3..18).lastOrNull { candidate ->
-            val points = devices.mapNotNull { d ->
-                if (d.lat != null && d.lon != null) latLonToWorld(d.lat, d.lon, candidate, tileSizePx) else null
-            }
-            if (points.isEmpty()) return@lastOrNull false
-            if (points.size == 1) return@lastOrNull candidate <= 16
+            if (located.size == 1) return@lastOrNull candidate <= 16
+            val points = located.map { (lat, lon) -> latLonToWorld(lat, lon, candidate, tileSizePx) }
             val spanX = points.maxOf { it.x } - points.minOf { it.x }
             val spanY = points.maxOf { it.y } - points.minOf { it.y }
             spanX + padding <= viewportSize.width && spanY + padding <= viewportSize.height
         } ?: 3
-        zoom = fitZoom
-        val points = devices.mapNotNull { d ->
-            if (d.lat != null && d.lon != null) latLonToWorld(d.lat, d.lon, fitZoom, tileSizePx) else null
-        }
-        if (points.isNotEmpty()) {
-            center = WorldPoint(
-                (points.minOf { it.x } + points.maxOf { it.x }) / 2.0,
-                (points.minOf { it.y } + points.maxOf { it.y }) / 2.0
-            )
-        }
+        val normalized = located.map { (lat, lon) -> normalizedMercator(lat, lon) }
+        val midX = (normalized.minOf { it.first } + normalized.maxOf { it.first }) / 2.0
+        val midY = (normalized.minOf { it.second } + normalized.maxOf { it.second }) / 2.0
+        camera.moveTo(mercatorLat(midY), midX * 360.0 - 180.0, fitZoom.toFloat())
     }
 
-    fun setZoom(next: Int, focal: Offset? = null) {
-        val clamped = next.coerceIn(3, 19)
-        if (clamped == zoom) return
-        val scale = 1 shl abs(clamped - zoom)
-        val factor = if (clamped > zoom) scale.toDouble() else 1.0 / scale
-        val viewportCenter = Offset(viewportSize.width / 2f, viewportSize.height / 2f)
-        val focalPoint = focal ?: viewportCenter
-        val focalOffset = focalPoint - viewportCenter
-        val focalWorld = WorldPoint(center.x + focalOffset.x, center.y + focalOffset.y)
-        center = clampWorldPoint(
-            WorldPoint(focalWorld.x * factor - focalOffset.x, focalWorld.y * factor - focalOffset.y),
-            clamped, tileSizePx
-        )
-        zoom = clamped
-    }
-
-    Box(
-        Modifier.fillMaxSize()
-            .onSizeChanged { viewportSize = it }
-            .pointerInput(zoom, tileSizePx) {
-                detectTransformGestures { centroid, pan, gestureZoom, _ ->
-                    if (gestureZoom > 1.15f) setZoom(zoom + 1, centroid)
-                    else if (gestureZoom < 0.87f) setZoom(zoom - 1, centroid)
-                    else center = clampWorldPoint(
-                        WorldPoint(center.x - pan.x, center.y - pan.y), zoom, tileSizePx
-                    )
-                }
-            }
-            .pointerInput(zoom) {
-                detectTapGestures(onDoubleTap = { setZoom(zoom + 1, it) })
-            }
-    ) {
-        if (viewportSize != IntSize.Zero) {
-            val leftWorld = center.x - viewportSize.width / 2.0
-            val topWorld = center.y - viewportSize.height / 2.0
-            val firstTileX = floor(leftWorld / tileSizePx).toInt() - 1
-            val lastTileX = floor((leftWorld + viewportSize.width) / tileSizePx).toInt() + 1
-            val firstTileY = floor(topWorld / tileSizePx).toInt() - 1
-            val lastTileY = floor((topWorld + viewportSize.height) / tileSizePx).toInt() + 1
-            val maxTile = (1 shl zoom) - 1
-
-            for (tileY in firstTileY..lastTileY) {
-                if (tileY !in 0..maxTile) continue
-                for (tileX in firstTileX..lastTileX) {
-                    val wrappedX = wrapTileX(tileX, zoom)
-                    AsyncImage(
-                        model = ImageRequest.Builder(context)
-                            .data(MapTiles.url(zoom, wrappedX, tileY, darkTiles))
-                            .httpHeaders(NetworkHeaders.Builder().add("User-Agent", "HKI7 Android").build())
-                            .crossfade(true)
-                            .build(),
-                        contentDescription = null,
-                        contentScale = ContentScale.FillBounds,
-                        colorFilter = MapTiles.colorFilter(darkTiles),
-                        modifier = Modifier
-                            .size(with(density) { tileSizePx.toDp() })
-                            .offset {
-                                IntOffset(
-                                    x = (tileX * tileSizePx - leftWorld).roundToInt(),
-                                    y = (tileY * tileSizePx - topWorld).roundToInt()
-                                )
-                            }
-                    )
-                }
-            }
-
+    Box(Modifier.fillMaxSize().onSizeChanged { viewportSize = it }) {
+        OsmTileMap(camera, Modifier.fillMaxSize()) {
             devices.forEach { device ->
                 val lat = device.lat ?: return@forEach
                 val lon = device.lon ?: return@forEach
-                val pin = latLonToWorld(lat, lon, zoom, tileSizePx)
                 val markerSize = 44.dp
-                val markerPx = with(density) { markerSize.toPx() }
-                Box(
-                    modifier = Modifier
-                        .size(markerSize)
-                        .offset {
-                            IntOffset(
-                                x = (pin.x - leftWorld - markerPx / 2).roundToInt(),
-                                // Anchor the pin's point at the coordinate, not its centre.
-                                y = (pin.y - topWorld - markerPx).roundToInt()
-                            )
-                        },
-                    contentAlignment = Alignment.Center
+                Surface(
+                    // Anchor the pin's bottom at the coordinate, not its centre.
+                    modifier = Modifier.atLocation(lat, lon, anchorY = 1f).size(markerSize),
+                    shape = CircleShape,
+                    color = MaterialTheme.colorScheme.primary,
+                    shadowElevation = 4.dp
                 ) {
-                    Surface(
-                        modifier = Modifier.size(markerSize),
-                        shape = CircleShape,
-                        color = MaterialTheme.colorScheme.primary,
-                        shadowElevation = 4.dp
-                    ) {
-                        Box(contentAlignment = Alignment.Center) {
-                            if (device.pictureUrl != null) {
-                                AsyncImage(
-                                    device.pictureUrl, device.name,
-                                    Modifier.fillMaxSize().clip(CircleShape),
-                                    contentScale = ContentScale.Crop
-                                )
-                            } else {
-                                MdiIcon(
-                                    device.iconSlug,
-                                    tint = MaterialTheme.colorScheme.onPrimary,
-                                    size = 22.dp
-                                )
-                            }
+                    Box(contentAlignment = Alignment.Center) {
+                        if (device.pictureUrl != null) {
+                            AsyncImage(
+                                device.pictureUrl, device.name,
+                                Modifier.fillMaxSize().clip(CircleShape),
+                                contentScale = ContentScale.Crop
+                            )
+                        } else {
+                            MdiIcon(
+                                device.iconSlug,
+                                tint = MaterialTheme.colorScheme.onPrimary,
+                                size = 22.dp
+                            )
                         }
                     }
                 }
@@ -678,8 +592,8 @@ private fun DeviceMap(devices: List<TrackedDevice>, refreshTick: Int) {
             modifier = Modifier.align(Alignment.TopEnd).padding(8.dp),
             verticalArrangement = Arrangement.spacedBy(6.dp)
         ) {
-            MapZoomControl(Icons.Default.Add) { setZoom(zoom + 1) }
-            MapZoomControl(Icons.Default.Remove) { setZoom(zoom - 1) }
+            MapZoomControl(Icons.Default.Add) { scope.launch { camera.animateZoomBy(1f) } }
+            MapZoomControl(Icons.Default.Remove) { scope.launch { camera.animateZoomBy(-1f) } }
         }
 
         Surface(

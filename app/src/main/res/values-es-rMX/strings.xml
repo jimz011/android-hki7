@@ -3968,6 +3968,7 @@
         <item>Los sensores de dispositivos adicionales ahora están desactivados de forma predeterminada en instalaciones nuevas. Si ya los usas, permanecen puestos.</item>
         <item>Android Auto muestra los accesos directos de cada casa que hayas agregado. Cada botón funciona sin importar qué casa esté abierta en su teléfono, y cuando se muestra más de una casa, cada botón dice a qué casa pertenece.</item>
         <item>HKI 7 se mantiene rápido durante sesiones largas en lugar de volverse lento cuanto más tiempo está abierto.</item>
+        <item>Los mapas siguen tus dedos suavemente cuando los pellizcas para hacer zoom y el mapa permanece completo mientras se cargan nuevos detalles.</item>
         <item>Las instantáneas de la cámara y los mapas de vacío del robot ya no dejan de cargarse después de un tiempo. También se detienen mientras HKI 7 está en segundo plano y se actualizan cuando regresas.</item>
         <item>Los controles deslizantes para persianas, contraventanas y otras cubiertas siguen respondiendo después de cada cambio y ya no retroceden mientras los arrastras.</item>
         <item>La rueda de colores de las luces responde de manera confiable y los controles deslizantes de brillo, temperatura de color y color ya no saltan mientras los arrastra.</item>

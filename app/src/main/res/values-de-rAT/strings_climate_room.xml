@@ -586,6 +586,7 @@
         <item>Zusätzliche Gerätesensoren sind bei Neuinstallationen jetzt standardmäßig deaktiviert. Wenn Sie sie bereits verwenden, bleiben sie eingeschaltet.</item>
         <item>Android Auto zeigt die Verknüpfungen aller von Ihnen hinzugefügten Häuser an. Jede Taste funktioniert unabhängig davon, welches Haus auf Ihrem Telefon geöffnet ist. Wenn mehr als ein Haus angezeigt wird, wird auf jeder Taste angegeben, zu welchem Haus sie gehört.</item>
         <item>HKI 7 bleibt bei langen Sitzungen schnell, anstatt langsam träge zu werden, je länger es geöffnet ist.</item>
+        <item>Karten folgen Ihren Fingern reibungslos, wenn Sie zum Zoomen kneifen, und die Karte bleibt ausgefüllt, während neue Details geladen werden.</item>
         <item>Kamera-Schnappschüsse und Karten von Saugrobotern hören nicht mehr nach einer Weile auf zu laden. Sie pausieren außerdem, während HKI 7 im Hintergrund ist, und aktualisieren sich, sobald Sie zurückkehren.</item>
         <item>Regler für Rollläden, Markisen und andere Abdeckungen reagieren nach jeder Änderung weiter und springen beim Ziehen nicht mehr zurück.</item>
         <item>Das Farbrad für Lampen reagiert zuverlässig, und die Regler für Helligkeit, Farbtemperatur und Farbe springen beim Ziehen nicht mehr.</item>

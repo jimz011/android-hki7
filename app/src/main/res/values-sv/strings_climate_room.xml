@@ -51,6 +51,7 @@
         <item>Extra enhetssensorer är nu avstängda som standard vid nya installationer. Om du redan använder dem, stannar de kvar.</item>
         <item>Android Auto visar genvägarna för varje hem du har lagt till. Varje knapp fungerar oavsett vilket hem som är öppet på din telefon, och när mer än ett hem visas säger varje knapp vilket hem den tillhör.</item>
         <item>HKI 7 håller sig snabb under långa pass istället för att långsamt bli trög ju längre den är öppen.</item>
+        <item>Kartor följer dina fingrar smidigt när du nyper för att zooma, och kartan förblir ifylld medan nya detaljer laddas.</item>
         <item>Kameraögonblicksbilder och robotvakuumkartor slutar inte längre laddas efter ett tag. De pausar också medan HKI 7 är i bakgrunden och uppdateras när du kommer tillbaka.</item>
         <item>Reglage för persienner, jalusier och andra skydd fortsätter att svara efter varje byte och hoppar inte längre tillbaka medan du drar dem.</item>
         <item>Färghjulet för ljus reagerar på ett tillförlitligt sätt, och reglagen för ljusstyrka, färgtemperatur och färg hoppar inte längre medan du drar dem.</item>

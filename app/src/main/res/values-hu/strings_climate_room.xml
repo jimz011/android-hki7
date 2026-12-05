@@ -34,6 +34,7 @@
         <item>A kiegészítő eszközérzékelők alapértelmezés szerint ki vannak kapcsolva az új telepítéseknél. Ha már használja őket, akkor maradnak.</item>
         <item>Az Android Auto megjeleníti az összes hozzáadott otthon parancsikonjait. Minden gomb működik, függetlenül attól, hogy melyik otthon van nyitva a telefonon, és ha egynél több otthon látható, minden gomb jelzi, hogy melyik otthonhoz tartozik.</item>
         <item>HKI 7 gyors marad a hosszú munkamenetek során, ahelyett, hogy lassan lanyhulna, minél tovább van nyitva.</item>
+        <item>A térképek simán követik az ujjait, amikor a nagyításhoz összehúzza, és a térkép kitöltve marad, amíg az új részletek betöltődnek.</item>
         <item>A fényképezőgép pillanatfelvételei és a robotvákuumtérképek betöltése egy idő után már nem áll le. Szünetet is tartanak, amíg HKI 7 a háttérben van, és frissítik, amikor visszatér.</item>
         <item>A redőnyök, redőnyök és egyéb burkolatok csúszkái minden csere után folyamatosan reagálnak, és már nem ugranak vissza, miközben húzza őket.</item>
         <item>A fények színköre megbízhatóan reagál, és a fényerő, a színhőmérséklet és a színcsúszkák már nem ugrálnak húzás közben.</item>

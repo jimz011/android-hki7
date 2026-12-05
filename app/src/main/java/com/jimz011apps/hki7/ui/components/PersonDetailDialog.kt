@@ -17,6 +17,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -296,111 +297,22 @@ private suspend fun reverseGeocode(lat: Double, lon: Double): String? = withCont
 
 @Composable
 private fun OpenStreetMapPreview(lat: Double, lon: Double, imageUrl: String?) {
-    var zoom by remember(lat, lon) { mutableIntStateOf(15) }
-    val context = LocalContext.current
-    val darkTiles = MapTiles.useDarkTiles()
-    val density = LocalDensity.current
-    var viewportSize by remember { mutableStateOf(IntSize.Zero) }
-    val tileSizePx = with(density) { 256.dp.toPx() }
-    var center by remember(lat, lon, tileSizePx) {
-        mutableStateOf(latLonToWorld(lat, lon, zoom, tileSizePx))
-    }
-    val markerSize = 64.dp
-    val markerSizePx = with(density) { markerSize.toPx() }
-
-    fun setZoom(nextZoom: Int, focal: Offset? = null) {
-        val clampedZoom = nextZoom.coerceIn(3, 19)
-        if (clampedZoom == zoom) return
-
-        val scale = 1 shl kotlin.math.abs(clampedZoom - zoom)
-        val zoomFactor = if (clampedZoom > zoom) scale.toDouble() else 1.0 / scale.toDouble()
-        val viewportCenter = Offset(viewportSize.width / 2f, viewportSize.height / 2f)
-        val focalPoint = focal ?: viewportCenter
-        val focalOffset = focalPoint - viewportCenter
-        val focalWorld = WorldPoint(center.x + focalOffset.x, center.y + focalOffset.y)
-
-        center = clampWorldPoint(
-            WorldPoint(
-                x = focalWorld.x * zoomFactor - focalOffset.x,
-                y = focalWorld.y * zoomFactor - focalOffset.y
-            ),
-            clampedZoom,
-            tileSizePx
-        )
-        zoom = clampedZoom
-    }
-
-    LaunchedEffect(lat, lon, tileSizePx) {
-        zoom = 15
-        center = latLonToWorld(lat, lon, 15, tileSizePx)
-    }
+    val camera = rememberMapCamera(lat, lon, 15f)
+    val scope = rememberCoroutineScope()
+    // A new location (the person moved) re-centres; a pan or pinch never does.
+    LaunchedEffect(lat, lon) { camera.moveTo(lat, lon, 15f) }
 
     Box(
         modifier = Modifier
             .fillMaxSize()
             .clip(itemCornerShape())
             .background(Color(0xFF151515))
-            .onSizeChanged { viewportSize = it }
-            .pointerInput(lat, lon, zoom, viewportSize, tileSizePx) {
-                detectTransformGestures { centroid, pan, gestureZoom, _ ->
-                    center = clampWorldPoint(
-                        WorldPoint(center.x - pan.x, center.y - pan.y),
-                        zoom,
-                        tileSizePx
-                    )
-
-                    if (gestureZoom > 1.18f) {
-                        setZoom(zoom + 1, centroid)
-                    } else if (gestureZoom < 0.85f) {
-                        setZoom(zoom - 1, centroid)
-                    }
-                }
-            }
     ) {
-        if (viewportSize.width > 0 && viewportSize.height > 0) {
-            val leftWorld = center.x - viewportSize.width / 2.0
-            val topWorld = center.y - viewportSize.height / 2.0
-            val firstTileX = floor(leftWorld / tileSizePx).toInt() - 1
-            val lastTileX = floor((leftWorld + viewportSize.width) / tileSizePx).toInt() + 1
-            val firstTileY = floor(topWorld / tileSizePx).toInt() - 1
-            val lastTileY = floor((topWorld + viewportSize.height) / tileSizePx).toInt() + 1
-            val maxTile = (1 shl zoom) - 1
-
-            for (tileY in firstTileY..lastTileY) {
-                if (tileY !in 0..maxTile) continue
-                for (tileX in firstTileX..lastTileX) {
-                    val wrappedX = wrapTileX(tileX, zoom)
-                    AsyncImage(
-                        model = ImageRequest.Builder(context)
-                            .data(MapTiles.url(zoom, wrappedX, tileY, darkTiles))
-                            .httpHeaders(NetworkHeaders.Builder().add("User-Agent", "HKI7 Android").build())
-                            .crossfade(true)
-                            .build(),
-                        contentDescription = null,
-                        contentScale = ContentScale.FillBounds,
-                        colorFilter = MapTiles.colorFilter(darkTiles),
-                        modifier = Modifier
-                            .size(with(density) { tileSizePx.toDp() })
-                            .offset {
-                                IntOffset(
-                                    x = (tileX * tileSizePx - leftWorld).roundToInt(),
-                                    y = (tileY * tileSizePx - topWorld).roundToInt()
-                                )
-                            }
-                    )
-                }
-            }
-
-            val markerWorld = latLonToWorld(lat, lon, zoom, tileSizePx)
+        OsmTileMap(camera, Modifier.fillMaxSize()) {
             Surface(
                 modifier = Modifier
-                    .offset {
-                        IntOffset(
-                            x = (markerWorld.x - leftWorld - markerSizePx / 2f).roundToInt(),
-                            y = (markerWorld.y - topWorld - markerSizePx / 2f).roundToInt()
-                        )
-                    }
-                    .size(markerSize),
+                    .atLocation(lat, lon)
+                    .size(64.dp),
                 shape = CircleShape,
                 border = BorderStroke(2.dp, Color.White),
                 color = Color.DarkGray,
@@ -424,8 +336,8 @@ private fun OpenStreetMapPreview(lat: Double, lon: Double, imageUrl: String?) {
                 .padding(10.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            MapZoomButton(icon = Icons.Default.Add, onClick = { setZoom(zoom + 1) })
-            MapZoomButton(icon = Icons.Default.Remove, onClick = { setZoom(zoom - 1) })
+            MapZoomButton(icon = Icons.Default.Add, onClick = { scope.launch { camera.animateZoomBy(1f) } })
+            MapZoomButton(icon = Icons.Default.Remove, onClick = { scope.launch { camera.animateZoomBy(-1f) } })
         }
 
         Surface(
