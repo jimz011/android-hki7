@@ -1986,6 +1986,44 @@ data class HKIF1Widget(
     override val visibilityMatch: String = VISIBILITY_MATCH_ALL
 ) : HKIRoomWidget()
 
+/**
+ * A home-lab service card: downloads (SABnzbd, NZBGet, qBittorrent, Transmission), upcoming and
+ * recently added media (Sonarr, Radarr, Plex), AdGuard Home or Ombi, picked by [kind].
+ *
+ * Like [HKIF1Widget] it stores no entity ids. Each kind finds its entities through the entity
+ * registry by integration (platform), so renaming an entity or adding a second download client
+ * never needs the card to be set up again.
+ */
+@Serializable
+@SerialName("homelab")
+data class HKIHomelabWidget(
+    override val id: String,
+    override val width: String = "full",
+    /** [HOMELAB_KIND_DOWNLOADS] | [HOMELAB_KIND_MEDIA] | [HOMELAB_KIND_ADGUARD] | [HOMELAB_KIND_OMBI]. */
+    val kind: String = HOMELAB_KIND_DOWNLOADS,
+    val title: String? = null,
+    val isSquare: Boolean = false,
+    val cornerRadius: Int = 28,
+    val backgroundUrl: String? = null,
+    /** Integrations (platform names) the user switched off for this card; empty shows all. */
+    val hiddenSources: List<String> = emptyList(),
+    override val isHidden: Boolean = false,
+    override val visibilityStart: String? = null,
+    override val visibilityEnd: String? = null,
+    override val visibilityRangeMode: String = "show",
+    override val visibilityRecurrence: String = "none",
+    override val visibilityConditionEntityId: String? = null,
+    override val visibilityConditionState: String? = null,
+    override val visibilityConditionNegate: Boolean = false,
+    override val visibilityConditions: List<HKIVisibilityCondition> = emptyList(),
+    override val visibilityMatch: String = VISIBILITY_MATCH_ALL
+) : HKIRoomWidget()
+
+const val HOMELAB_KIND_DOWNLOADS = "downloads"
+const val HOMELAB_KIND_MEDIA = "media"
+const val HOMELAB_KIND_ADGUARD = "adguard"
+const val HOMELAB_KIND_OMBI = "ombi"
+
 @Serializable
 @SerialName("battery_card")
 data class HKIBatteryCardWidget(

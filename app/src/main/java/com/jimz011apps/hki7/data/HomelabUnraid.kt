@@ -1,0 +1,249 @@
+package com.jimz011apps.hki7.data
+
+import java.util.Locale
+
+/**
+ * An Unraid server as its Home Assistant integration reports it, grouped into the parts Unraid's
+ * own dashboard has: system, array and disks, parity, shares, Docker, VMs, UPS and network.
+ *
+ * Three integrations are in use (domalab's ha-unraid and its management-agent successor, and
+ * chris-mc1's `unraid_api`) and none of them shares a key scheme with another, so classification
+ * works on the object ids, which all three build the same way: `<server>_<part>_<metric>`. The
+ * server prefix is found as the longest prefix every id shares and dropped first.
+ */
+enum class UnraidDiskRole { PARITY, DATA, CACHE, POOL, FLASH, OTHER }
+
+data class UnraidDisk(
+    val key: String,
+    val name: String,
+    val role: UnraidDiskRole,
+    /** metric ("usage", "temperature", "health", "free", "used", "size", "spin", "status") → entity id. */
+    val metrics: Map<String, String>,
+) {
+    val entityIds get() = metrics.values.toList()
+}
+
+data class UnraidShare(val key: String, val name: String, val metrics: Map<String, String>) {
+    val entityIds get() = metrics.values.toList()
+}
+
+/** A Docker container or VM: its on/off switch plus any readings. */
+data class UnraidWorkload(
+    val key: String,
+    val name: String,
+    val switchId: String?,
+    val metrics: Map<String, String>,
+) {
+    val entityIds get() = listOfNotNull(switchId) + metrics.values
+}
+
+data class UnraidServer(
+    val system: Map<String, String>,
+    val array: Map<String, String>,
+    val parity: Map<String, String>,
+    val disks: List<UnraidDisk>,
+    val shares: List<UnraidShare>,
+    val containers: List<UnraidWorkload>,
+    val vms: List<UnraidWorkload>,
+    val ups: List<String>,
+    val network: List<String>,
+    val temperatures: List<String>,
+    val fans: List<String>,
+    val buttons: List<String>,
+    val other: List<String>,
+) {
+    val entityIds: List<String>
+        get() = system.values + array.values + parity.values + disks.flatMap { it.entityIds } + shares.flatMap { it.entityIds } +
+            containers.flatMap { it.entityIds } + vms.flatMap { it.entityIds } + ups + network + temperatures + fans + buttons + other
+    val isEmpty get() = entityIds.isEmpty()
+}
+
+private val DISK_RE = Regex("""^(parity\d*|disk\d+|cache\w*?|pool\w*?|flash|boot|nvme\d*n?\d*|sd[a-z]{1,2})(?:_|$)""")
+
+/** A disk metric's name from the rest of its id ("usage", "temperature", …). */
+private fun diskMetric(rest: String, domain: String): String = when {
+    domain == "binary_sensor" && ("health" in rest || "smart" in rest || "problem" in rest) -> "health"
+    "spin" in rest || "standby" in rest || "sleep" in rest || "active" in rest -> "spin"
+    "temp" in rest -> "temperature"
+    "free" in rest -> "free"
+    "used" in rest -> "used"
+    "size" in rest || "total" in rest || "capacity" in rest -> "size"
+    "usage" in rest || "utili" in rest || "percent" in rest -> "usage"
+    "health" in rest || "smart" in rest -> "health"
+    "status" in rest || "state" in rest -> "status"
+    "read" in rest -> "read"
+    "write" in rest -> "write"
+    "error" in rest -> "errors"
+    rest.isEmpty() -> if (domain == "binary_sensor") "health" else "usage"
+    else -> rest
+}
+
+private fun prettify(raw: String): String =
+    raw.replace('_', ' ').trim().split(' ').filter { it.isNotEmpty() }.joinToString(" ") { word ->
+        if (word.length <= 3 && word.any(Char::isDigit).not() && word.lowercase() in setOf("vm", "ups", "cpu", "ram")) word.uppercase()
+        else word.replaceFirstChar { it.titlecase(Locale.getDefault()) }
+    }
+
+fun buildUnraidServer(
+    registry: List<HAEntityRegistryEntry>,
+    devices: List<HADeviceRegistryEntry>,
+    states: Map<String, HAEntity>,
+): UnraidServer {
+    val entries = registry.filter { it.platform in HomelabPlatform.UNRAID && it.disabled_by == null }
+    val devicesById = devices.associateBy { it.id }
+    val objectIds = entries.map { it.entity_id.substringAfter('.') }
+    // Common `<server>_` prefix (e.g. "tower_" or "unraid_"), dropped before classifying.
+    val prefix = objectIds.takeIf { it.size > 1 }?.reduce { acc, s -> acc.commonPrefixWith(s) }
+        ?.let { it.substring(0, it.lastIndexOf('_') + 1) }.orEmpty()
+
+    val system = linkedMapOf<String, String>()
+    val array = linkedMapOf<String, String>()
+    val parity = linkedMapOf<String, String>()
+    val disks = linkedMapOf<String, MutableMap<String, String>>()
+    val diskNames = mutableMapOf<String, String>()
+    val shares = linkedMapOf<String, MutableMap<String, String>>()
+    val containers = linkedMapOf<String, Pair<String?, MutableMap<String, String>>>()
+    val vms = linkedMapOf<String, Pair<String?, MutableMap<String, String>>>()
+    val ups = mutableListOf<String>()
+    val network = mutableListOf<String>()
+    val temperatures = mutableListOf<String>()
+    val fans = mutableListOf<String>()
+    val buttons = mutableListOf<String>()
+    val other = mutableListOf<String>()
+
+    fun workload(map: LinkedHashMap<String, Pair<String?, MutableMap<String, String>>>, name: String, domain: String, entityId: String, metric: String) {
+        val current = map.getOrPut(name) { null to mutableMapOf() }
+        if (domain == "switch" && current.first == null) map[name] = entityId to current.second
+        else current.second[metric] = entityId
+    }
+
+    entries.forEach { e ->
+        val domain = e.entity_id.substringBefore('.')
+        val obj = e.entity_id.substringAfter('.')
+        val rest = obj.removePrefix(prefix).removePrefix("unraid_")
+        val device = e.device_id?.let(devicesById::get)
+        val deviceModel = device?.model.orEmpty().lowercase()
+        val deviceName = device?.name_by_user ?: device?.name
+        val friendly = states[e.entity_id]?.friendlyName.orEmpty().lowercase()
+        when {
+            domain == "button" -> buttons += e.entity_id
+            rest.startsWith("container_") || rest.startsWith("docker_") || "docker" in deviceModel || "container" in deviceModel -> {
+                val name = when {
+                    "docker" in deviceModel || "container" in deviceModel -> deviceName ?: rest
+                    else -> rest.removePrefix("container_").removePrefix("docker_")
+                }
+                val base = name.substringBeforeLast("_cpu").substringBeforeLast("_memory").substringBeforeLast("_state").substringBeforeLast("_status")
+                if (rest == "docker_service" || rest == "docker" || rest == "docker_containers" || rest.startsWith("docker_service")) system["docker"] = e.entity_id
+                else workload(containers, base, domain, e.entity_id, rest.substringAfterLast('_'))
+            }
+            rest.startsWith("vm_") || "virtual machine" in deviceModel || " vm" in friendly && domain == "switch" -> {
+                val name = if ("virtual machine" in deviceModel) deviceName ?: rest else rest.removePrefix("vm_")
+                val base = name.substringBeforeLast("_cpu").substringBeforeLast("_memory").substringBeforeLast("_state")
+                if (rest == "vm_service" || rest == "vms") system["vms"] = e.entity_id
+                else workload(vms, base, domain, e.entity_id, rest.substringAfterLast('_'))
+            }
+            "parity_check" in rest || "parity_status" in rest || "parity_sync" in rest || rest.startsWith("parity_last") ||
+                rest.startsWith("parity_history") || rest == "parity_progress" || rest == "parity_speed" -> {
+                val metric = when {
+                    "progress" in rest -> "progress"
+                    "speed" in rest -> "speed"
+                    "error" in rest -> "errors"
+                    "last" in rest || "history" in rest || "date" in rest -> "last"
+                    "duration" in rest || "elapsed" in rest -> "duration"
+                    "eta" in rest || "remaining" in rest -> "eta"
+                    domain == "binary_sensor" || "running" in rest -> "running"
+                    else -> "status"
+                }
+                parity[metric] = e.entity_id
+            }
+            DISK_RE.containsMatchIn(rest) && !rest.startsWith("disks_") -> {
+                val diskKey = DISK_RE.find(rest)!!.groupValues[1]
+                val metric = diskMetric(rest.removePrefix(diskKey).trim('_'), domain)
+                val map = disks.getOrPut(diskKey) { mutableMapOf() }
+                if (metric !in map) map[metric] = e.entity_id
+                deviceName?.takeIf { "disk" in deviceModel || deviceModel.isBlank() }?.let { diskNames.putIfAbsent(diskKey, it) }
+            }
+            rest.startsWith("share_") || rest.endsWith("_share_usage") || "share" in deviceModel -> {
+                val name = if ("share" in deviceModel && deviceName != null) deviceName.lowercase().replace(' ', '_')
+                else rest.removePrefix("share_").substringBeforeLast("_usage").substringBeforeLast("_free").substringBeforeLast("_used").substringBeforeLast("_size")
+                val metric = diskMetric(rest.removePrefix("share_").removePrefix(name).trim('_'), domain)
+                shares.getOrPut(name) { mutableMapOf() }.putIfAbsent(metric, e.entity_id)
+            }
+            rest.startsWith("array") -> {
+                val metric = when {
+                    "usage" in rest || "utili" in rest || "percent" in rest -> "usage"
+                    "free" in rest -> "free"
+                    "used" in rest -> "used"
+                    "size" in rest || "total" in rest -> "size"
+                    "disk" in rest && "count" in rest -> "disks"
+                    else -> "state"
+                }
+                array.putIfAbsent(metric, e.entity_id)
+            }
+            rest.startsWith("ups") || "_ups_" in rest -> ups += e.entity_id
+            rest.startsWith("network") || rest.startsWith("eth") || rest.startsWith("bond") || rest.startsWith("br0") ||
+                "_inbound" in rest || "_outbound" in rest -> network += e.entity_id
+            "fan" in rest -> fans += e.entity_id
+            rest.startsWith("cpu") && ("usage" in rest || "load" in rest || "utili" in rest || rest == "cpu") -> system.putIfAbsent("cpu", e.entity_id)
+            (rest.startsWith("ram") || rest.startsWith("memory")) && ("usage" in rest || "used" in rest || "utili" in rest || rest == "ram" || rest == "memory") -> system.putIfAbsent("ram", e.entity_id)
+            "temp" in rest -> {
+                if (rest.startsWith("cpu")) system.putIfAbsent("cpu_temp", e.entity_id)
+                else if ("motherboard" in rest || "board" in rest || "mb_" in rest) system.putIfAbsent("board_temp", e.entity_id)
+                temperatures += e.entity_id
+            }
+            "uptime" in rest -> system.putIfAbsent("uptime", e.entity_id)
+            "version" in rest || rest == "os" -> system.putIfAbsent("version", e.entity_id)
+            rest == "server_power" || rest == "power" || rest == "server_status" || rest == "status" || rest == "server" -> system.putIfAbsent("status", e.entity_id)
+            "load" in rest -> system.putIfAbsent("load", e.entity_id)
+            else -> other += e.entity_id
+        }
+    }
+
+    fun role(key: String) = when {
+        key.startsWith("parity") -> UnraidDiskRole.PARITY
+        key.startsWith("disk") -> UnraidDiskRole.DATA
+        key.startsWith("cache") -> UnraidDiskRole.CACHE
+        key.startsWith("pool") || key.startsWith("nvme") -> UnraidDiskRole.POOL
+        key == "flash" || key == "boot" -> UnraidDiskRole.FLASH
+        else -> UnraidDiskRole.OTHER
+    }
+    val diskList = disks.map { (key, metrics) ->
+        UnraidDisk(key, diskNames[key] ?: prettify(key.replace(Regex("([a-z])(\\d)"), "$1_$2")), role(key), metrics)
+    }.sortedWith(compareBy({ it.role.ordinal }, { it.key.filter(Char::isDigit).toIntOrNull() ?: 0 }, { it.key }))
+
+    return UnraidServer(
+        system = system,
+        array = array,
+        parity = parity,
+        disks = diskList,
+        shares = shares.map { (k, m) -> UnraidShare(k, prettify(k), m) }.sortedBy { it.name.lowercase() },
+        containers = containers.map { (k, v) -> UnraidWorkload(k, states[v.first]?.friendlyName?.takeIf { v.first != null }?.let(::cleanWorkloadName) ?: prettify(k), v.first, v.second) }.sortedBy { it.name.lowercase() },
+        vms = vms.map { (k, v) -> UnraidWorkload(k, states[v.first]?.friendlyName?.takeIf { v.first != null }?.let(::cleanWorkloadName) ?: prettify(k), v.first, v.second) }.sortedBy { it.name.lowercase() },
+        ups = ups,
+        network = network,
+        temperatures = temperatures,
+        fans = fans,
+        buttons = buttons,
+        other = other
+    )
+}
+
+/** "Unraid Container Plex" / "Tower VM Windows 11" → "Plex" / "Windows 11". */
+private fun cleanWorkloadName(name: String): String =
+    name.replace(Regex("(?i)^.*?(container|docker|vm)\\s+"), "").ifBlank { name }
+
+/** A disk's fill in percent: its usage sensor, or used / size where only those exist. */
+fun HAEntity?.percentOrNull(): Double? = this?.numberValue?.takeIf { unit == "%" || unit == null }
+
+fun unraidUsagePercent(usage: HAEntity?, used: HAEntity?, size: HAEntity?, free: HAEntity?): Double? {
+    usage?.numberValue?.let { if (usage.unit == "%" || usage.unit == null) return it }
+    val usedBytes = used?.sizeOrNull()
+    val sizeBytes = size?.sizeOrNull()
+    val freeBytes = free?.sizeOrNull()
+    return when {
+        usedBytes != null && sizeBytes != null && sizeBytes > 0 -> usedBytes / sizeBytes * 100
+        usedBytes != null && freeBytes != null && usedBytes + freeBytes > 0 -> usedBytes / (usedBytes + freeBytes) * 100
+        freeBytes != null && sizeBytes != null && sizeBytes > 0 -> (1 - freeBytes / sizeBytes) * 100
+        else -> null
+    }
+}

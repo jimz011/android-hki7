@@ -75,6 +75,13 @@
         <item>Slike poslane s obavijesti sada se također prikazuju na ploči s obavijestima u aplikaciji i skočnom banneru.</item>
         <item>"Battery+ only" sada navodi samo Battery+ senzore iz Battery Notes, tako da se baterije više ne pojavljuju dvaput.</item>
         <item>Obavijesti sada prikazuju trenutnu ikonu aplikacije.</item>
+        <item>Novi widget Preuzimanja za SABnzbd, NZBGet, qBittorrent i Transmission: brzine uživo, koliko je preostalo, svaki torrent u redu čekanja te pauziranje ili nastavak jednim dodirom.</item>
+        <item>Novi widget Nadolazeći mediji sa sljedećim epizodama iz Sonarra i filmovima iz Radarra, onim što je Plex nedavno dodao i tko trenutno gleda.</item>
+        <item>Novi widget AdGuard Home s blokiranim upitima i prekidačem za pauziranje zaštite, uz prekidače za filtriranje, sigurno pregledavanje i roditeljsku zaštitu.</item>
+        <item>Novi widget Ombi zahtjevi: pregledajte zahtjeve na čekanju i odobrene zahtjeve te zatražite film, seriju ili album izravno s nadzorne ploče.</item>
+        <item>Stranica UniFi Network pojavljuje se nakon Baterije kada je instalirana integracija UniFi, s vašim pristupnikom, preklopnicima, pristupnim točkama, Wi-Fi mrežama i klijentima.</item>
+        <item>Stranica Unraid pojavljuje se nakon UniFija kada je instalirana integracija Unraid, s iskorištenošću polja, paritetom, svakim diskom, dijeljenjima, Docker spremnicima i virtualnim strojevima.</item>
+        <item>NZBHydra je nova povezana aplikacija u Postavke › Povezane aplikacije. Pretražujte sve svoje indeksere i pošaljite rezultat izravno u SABnzbd ili NZBGet. NZB datoteka nikad se ne preuzima na vaš telefon.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

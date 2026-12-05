@@ -75,6 +75,13 @@
         <item>Obrázky odoslané s upozornením sa teraz zobrazujú aj na paneli upozornení v aplikácii a na kontextovom banneri.</item>
         <item>„Len batéria+“ teraz uvádza iba snímače batérie+ z Battery Notes, takže batérie sa už nezobrazujú dvakrát.</item>
         <item>V upozorneniach sa teraz zobrazuje ikona aktuálnej aplikácie.</item>
+        <item>Nový widget Sťahovanie pre SABnzbd, NZBGet, qBittorrent a Transmission: rýchlosti v reálnom čase, koľko zostáva, každý torrent v poradí a pozastavenie alebo pokračovanie jedným ťuknutím.</item>
+        <item>Nový widget Nadchádzajúce médiá s ďalšími dielmi zo Sonarru a filmami z Radarru, tým, čo Plex nedávno pridal, a kto práve pozerá.</item>
+        <item>Nový widget AdGuard Home s blokovanými dopytmi a prepínačom na pozastavenie ochrany, k tomu prepínače filtrovania, bezpečného prehliadania a rodičovskej kontroly.</item>
+        <item>Nový widget Požiadavky Ombi: zobrazte čakajúce a schválené požiadavky a požiadajte o film, seriál alebo album priamo z nástenky.</item>
+        <item>Za Batériou sa zobrazí stránka UniFi Network, ak je nainštalovaná integrácia UniFi, s vašou bránou, prepínačmi, prístupovými bodmi, sieťami Wi-Fi a klientmi.</item>
+        <item>Za UniFi sa zobrazí stránka Unraid, ak je nainštalovaná integrácia Unraid, s využitím poľa, paritou, každým diskom, zdieľanými priečinkami, kontajnermi Docker a virtuálnymi počítačmi.</item>
+        <item>NZBHydra je nová pripojená aplikácia v Nastavenia › Pripojené aplikácie. Prehľadávajte všetky svoje indexery a pošlite výsledok priamo do SABnzbd alebo NZBGet. Súbor NZB sa nikdy nesťahuje do telefónu.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

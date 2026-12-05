@@ -88,6 +88,9 @@ fun navTargetOptions(areas: List<HAArea>): List<Pair<String, String>> =
         "climate" to stringResource(R.string.dlg_climate),
         "security" to stringResource(R.string.dlg_security),
         "battery" to stringResource(R.string.dlg_battery),
+        "unifi" to stringResource(R.string.nav_unifi),
+        "unraid" to stringResource(R.string.nav_unraid),
+        "nzbhydra" to stringResource(R.string.nav_nzbhydra),
         "settings" to stringResource(R.string.dlg_settings),
     ) + areas.sortedBy { it.name }.map {
         "room:${it.area_id}" to stringResource(R.string.dlg_room_value, it.name)

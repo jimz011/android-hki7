@@ -515,6 +515,9 @@ private val topLevelRedirectRoutes: List<String> = listOf(
     Screen.Energy.route,
     Screen.Climate.route,
     Screen.Battery.route,
+    Screen.Unifi.route,
+    Screen.Unraid.route,
+    Screen.NzbHydra.route,
 )
 
 /** The single notification grabber drawn over the tab pager, at the spot the current page reported.
@@ -730,9 +733,29 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
     // Parental controls: routes an admin hid from this user. `home` is never removed so the
     // user always lands somewhere. This is UX-level hiding, not a security boundary.
     val parentalHiddenViews by prefs.parentalHiddenViews.collectAsState(initial = emptyList())
-    val screens = remember(navBarOrder, navBarHidden, customPages, parentalHiddenViews) {
+    // UniFi / Unraid tabs appear only when their integration is installed, NZBHydra once its
+    // connected app is set up (always in the demo). An empty registry means "not loaded yet", so
+    // the last answer is kept rather than flashing the tabs away on reconnect.
+    val tabRegistry by viewModel.entityRegistry.collectAsState()
+    val tabCurrentUrl by viewModel.currentUrl.collectAsState()
+    val nzbHydraConfigured by remember(appCtx) { com.jimz011apps.hki7.data.NzbHydraStore.configuredFlow(appCtx) }.collectAsState(initial = false)
+    val integrationTabsHolder = remember { arrayOf(emptySet<String>()) }
+    val integrationTabs = remember(tabRegistry) {
+        if (tabRegistry.isNotEmpty()) {
+            val platforms = tabRegistry.mapTo(HashSet()) { it.platform }
+            integrationTabsHolder[0] = buildSet {
+                if ("unifi" in platforms) add(Screen.Unifi.route)
+                if (platforms.any { it in com.jimz011apps.hki7.data.HomelabPlatform.UNRAID }) add(Screen.Unraid.route)
+            }
+        }
+        integrationTabsHolder[0]
+    }
+    val availableGatedTabs = remember(integrationTabs, nzbHydraConfigured, tabCurrentUrl) {
+        if (nzbHydraConfigured || com.jimz011apps.hki7.data.isDemoServerUrl(tabCurrentUrl)) integrationTabs + Screen.NzbHydra.route else integrationTabs
+    }
+    val screens = remember(navBarOrder, navBarHidden, customPages, parentalHiddenViews, availableGatedTabs) {
         val hiddenByParent = parentalHiddenViews.toSet() - Screen.Home.route
-        NavBarConfig.visibleTabs(navBarOrder, navBarHidden, customPages)
+        NavBarConfig.visibleTabs(navBarOrder, navBarHidden, customPages, availableGatedTabs)
             .filter { it.route !in hiddenByParent }
     }
     // Refresh this user's policy from the hki7 component whenever we're authenticated.
@@ -1193,6 +1216,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 // Hidden from the bar: there is no tab to land on, so the pushed view is all that
                 // is left — with its own back arrow, which is the behaviour being avoided above.
                 navController.navigate(Screen.Battery.WIDGET_ROUTE)
+            } else if (route == Screen.NzbHydra.route) {
+                navController.navigate(Screen.NzbHydra.STANDALONE_ROUTE)
             }
             true
         }
@@ -1311,6 +1336,9 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                                 Screen.Energy -> EnergyScreen(viewModel, isActive = isSettled)
                                 Screen.Climate -> ClimateScreen(viewModel)
                                 Screen.Battery -> BatteryScreen(viewModel, navController, showBackButton = false)
+                                Screen.Unifi -> UnifiScreen(viewModel)
+                                Screen.Unraid -> UnraidScreen(viewModel)
+                                Screen.NzbHydra -> NzbHydraScreen(viewModel)
                                 is Screen.Custom -> HAHomeScreen(
                                     viewModel,
                                     navController,
@@ -1345,6 +1373,7 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                     }
                 }
                 composable(Screen.Battery.WIDGET_ROUTE) { BatteryScreen(viewModel, navController, showBackButton = true) }
+                composable(Screen.NzbHydra.STANDALONE_ROUTE) { NzbHydraScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(
                     route = Screen.CUSTOM_PAGE_ROUTE,
                     arguments = listOf(navArgument("pageId") { type = NavType.StringType })

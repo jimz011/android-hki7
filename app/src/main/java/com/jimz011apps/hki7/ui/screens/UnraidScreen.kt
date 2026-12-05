@@ -1,0 +1,648 @@
+package com.jimz011apps.hki7.ui.screens
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import com.jimz011apps.hki7.R
+import com.jimz011apps.hki7.data.HAEntity
+import com.jimz011apps.hki7.data.UnraidDisk
+import com.jimz011apps.hki7.data.UnraidDiskRole
+import com.jimz011apps.hki7.data.UnraidServer
+import com.jimz011apps.hki7.data.UnraidWorkload
+import com.jimz011apps.hki7.data.buildUnraidServer
+import com.jimz011apps.hki7.data.attrString
+import com.jimz011apps.hki7.data.formatBytes
+import com.jimz011apps.hki7.data.formatEta
+import com.jimz011apps.hki7.data.formatRate
+import com.jimz011apps.hki7.data.isUnavailable
+import com.jimz011apps.hki7.data.numberValue
+import com.jimz011apps.hki7.data.rateOrNull
+import com.jimz011apps.hki7.data.sizeOrNull
+import com.jimz011apps.hki7.data.unit
+import com.jimz011apps.hki7.data.unraidUsagePercent
+import com.jimz011apps.hki7.data.HomelabPlatform
+import com.jimz011apps.hki7.ui.MainViewModel
+import com.jimz011apps.hki7.ui.components.HKIPage
+import com.jimz011apps.hki7.ui.components.LocalMediaPlayerBarInset
+import com.jimz011apps.hki7.ui.components.ScrollToTopOnTabReselect
+import com.jimz011apps.hki7.ui.components.itemCornerShape
+import com.jimz011apps.hki7.ui.components.surfaceGradient
+import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
+import com.jimz011apps.hki7.ui.utils.MdiIcon
+import java.time.Duration
+import java.time.OffsetDateTime
+import java.util.Locale
+import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
+
+const val UNRAID_PAGE_KEY = "unraid"
+
+private val UnraidOrange = Color(0xFFF15A2C)
+private val HealthyGreen = Color(0xFF34C759)
+private val WarnAmber = Color(0xFFFF9F0A)
+private val HotRed = Color(0xFFFF453A)
+
+private class UnraidStates(val byId: Map<String, HAEntity>) {
+    operator fun get(id: String?): HAEntity? = id?.let(byId::get)
+}
+
+private fun usageColor(percent: Double?): Color = when {
+    percent == null -> Color.Gray
+    percent >= 90 -> HotRed
+    percent >= 75 -> WarnAmber
+    else -> HealthyGreen
+}
+
+private fun tempColor(celsius: Double?): Color = when {
+    celsius == null -> Color.Gray
+    celsius >= 55 -> HotRed
+    celsius >= 45 -> WarnAmber
+    else -> HealthyGreen
+}
+
+private fun pct(value: Double?) = value?.let { String.format(Locale.getDefault(), "%.0f%%", it) }
+private fun temp(entity: HAEntity?) = entity?.numberValue?.let { String.format(Locale.getDefault(), "%.0f%s", it, entity.unit ?: "°C") }
+private fun bytes(entity: HAEntity?) = entity?.sizeOrNull()?.let(::formatBytes)
+
+private fun uptime(entity: HAEntity?): String? {
+    entity ?: return null
+    val since = runCatching { OffsetDateTime.parse(entity.state) }.getOrNull()
+    val seconds = since?.let { Duration.between(it, OffsetDateTime.now()).seconds }
+        ?: entity.numberValue?.let { v -> if (entity.unit == "h") (v * 3600).toLong() else if (entity.unit == "d") (v * 86400).toLong() else v.toLong() }
+    return formatEta(seconds)
+}
+
+/** A disk is healthy unless its health reading says otherwise (binary problem sensor on, or a non-"passed" text). */
+private fun diskProblem(health: HAEntity?): Boolean = when {
+    health == null || health.isUnavailable -> false
+    health.entity_id.startsWith("binary_sensor.") -> health.state == "on" && health.attrString("device_class").let { it == null || it == "problem" }
+    else -> health.state.lowercase() !in setOf("passed", "ok", "healthy", "good", "pass", "active", "dsk_ok", "normal")
+}
+
+private fun diskSpunDown(spin: HAEntity?): Boolean = spin != null && when {
+    spin.entity_id.startsWith("binary_sensor.") -> spin.state == "off"
+    else -> spin.state.lowercase() in setOf("standby", "spun_down", "spun down", "idle", "sleeping")
+}
+
+@Composable
+fun UnraidScreen(viewModel: MainViewModel) {
+    val registry by viewModel.entityRegistry.collectAsState()
+    val devices by viewModel.deviceRegistry.collectAsState()
+    LaunchedEffect(Unit) { viewModel.fetchRegistries() }
+
+    val namesSnapshot = remember(registry) {
+        viewModel.entitiesForNow(registry.filter { it.platform in HomelabPlatform.UNRAID }.map { it.entity_id }).associateBy { it.entity_id }
+    }
+    val server = remember(registry, devices, namesSnapshot) { buildUnraidServer(registry, devices, namesSnapshot) }
+    val ids = remember(server) { server.entityIds }
+    val flow = remember(viewModel, ids) { viewModel.entitiesFor(ids) }
+    val entities by flow.collectAsState()
+    val states = remember(entities) { UnraidStates(entities.associateBy { it.entity_id }) }
+    val actions = rememberHomelabActions(viewModel)
+
+    var section by rememberSaveable { mutableStateOf("overview") }
+    var openDisk by remember { mutableStateOf<UnraidDisk?>(null) }
+
+    val arrayUsage = unraidUsagePercent(states[server.array["usage"]], states[server.array["used"]], states[server.array["size"]], states[server.array["free"]])
+    val subtitle = when {
+        server.isEmpty -> stringResource(R.string.unraid_subtitle_empty)
+        else -> stringResource(R.string.unraid_subtitle, server.disks.count { it.role != UnraidDiskRole.FLASH }, server.containers.count { states[it.switchId]?.state == "on" })
+    }
+
+    HKIPage(
+        viewModel = viewModel,
+        title = stringResource(R.string.unraid_title),
+        subtitle = subtitle,
+        pageKey = UNRAID_PAGE_KEY,
+        pageSettingsTitle = stringResource(R.string.unraid_page_settings),
+        showBadgeBar = false,
+        headerBar = if (server.isEmpty) null else ({
+            Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                buildList {
+                    add("overview" to (R.string.unraid_section_overview to "mdi:view-dashboard"))
+                    if (server.disks.isNotEmpty()) add("disks" to (R.string.unraid_section_disks to "mdi:harddisk"))
+                    if (server.shares.isNotEmpty()) add("shares" to (R.string.unraid_section_shares to "mdi:folder-network"))
+                    if (server.containers.isNotEmpty()) add("docker" to (R.string.unraid_section_docker to "mdi:docker"))
+                    if (server.vms.isNotEmpty()) add("vms" to (R.string.unraid_section_vms to "mdi:monitor-multiple"))
+                    add("system" to (R.string.unraid_section_system to "mdi:chip"))
+                }.forEach { (key, value) ->
+                    FilterChip(
+                        selected = section == key,
+                        onClick = { section = key },
+                        label = { Text(stringResource(value.first)) },
+                        leadingIcon = { MdiIcon(value.second, size = 16.dp) }
+                    )
+                }
+            }
+        })
+    ) { padding ->
+        if (server.isEmpty) {
+            HomelabEmptyState("si:unraid", stringResource(R.string.unraid_empty), Modifier.fillMaxSize().padding(padding).padding(top = 80.dp))
+            return@HKIPage
+        }
+        val listState = rememberLazyListState()
+        ScrollToTopOnTabReselect("unraid") { listState.animateScrollToItem(0) }
+        LazyColumn(
+            state = listState,
+            modifier = Modifier.fillMaxSize().padding(padding),
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 96.dp + LocalMediaPlayerBarInset.current),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            if (section == "overview") {
+                item { UnraidHero(server, states, arrayUsage) }
+                if (server.parity.isNotEmpty()) item { UnraidParityCard(server, states) }
+            }
+            if (section == "overview" || section == "disks") {
+                server.disks.groupBy { it.role }.forEach { (role, disks) ->
+                    item { HomelabSectionLabel(stringResource(roleLabel(role)), disks.size.toString()) }
+                    disks.chunked(2).forEach { pair ->
+                        item(key = "disks-" + pair.joinToString { it.key }) {
+                            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                                pair.forEach { disk -> UnraidDiskTile(disk, states, Modifier.weight(1f)) { openDisk = disk } }
+                                if (pair.size == 1) Box(Modifier.weight(1f))
+                            }
+                        }
+                    }
+                }
+            }
+            if (section == "disks" && server.parity.isNotEmpty()) item { UnraidParityCard(server, states) }
+            if ((section == "overview" || section == "shares") && server.shares.isNotEmpty()) {
+                item { HomelabSectionLabel(stringResource(R.string.unraid_section_shares), server.shares.size.toString()) }
+                item(key = "shares") {
+                    HomelabRow {
+                        val shown = if (section == "overview") server.shares.take(6) else server.shares
+                        shown.forEach { share ->
+                            val usage = unraidUsagePercent(states[share.metrics["usage"]], states[share.metrics["used"]], states[share.metrics["size"]], states[share.metrics["free"]])
+                            UsageLine("mdi:folder", share.name, usage, bytes(states[share.metrics["free"]])?.let { stringResource(R.string.unraid_free, it) })
+                        }
+                        if (section == "overview" && server.shares.size > 6) {
+                            TextButton(onClick = { section = "shares" }) { Text(stringResource(R.string.unraid_show_all, server.shares.size)) }
+                        }
+                    }
+                }
+            }
+            if ((section == "overview" || section == "docker") && server.containers.isNotEmpty()) {
+                item {
+                    HomelabSectionLabel(
+                        stringResource(R.string.unraid_section_docker),
+                        stringResource(R.string.unraid_running, server.containers.count { states[it.switchId]?.state == "on" }, server.containers.size)
+                    )
+                }
+                item(key = "docker") { WorkloadList(server.containers, states, actions, "mdi:docker", if (section == "overview") 8 else Int.MAX_VALUE) { section = "docker" } }
+            }
+            if ((section == "overview" || section == "vms") && server.vms.isNotEmpty()) {
+                item {
+                    HomelabSectionLabel(
+                        stringResource(R.string.unraid_section_vms),
+                        stringResource(R.string.unraid_running, server.vms.count { states[it.switchId]?.state == "on" }, server.vms.size)
+                    )
+                }
+                item(key = "vms") { WorkloadList(server.vms, states, actions, "mdi:monitor", Int.MAX_VALUE) {} }
+            }
+            if (section == "system") {
+                item { UnraidHero(server, states, arrayUsage) }
+                if (server.temperatures.isNotEmpty() || server.fans.isNotEmpty()) {
+                    item { HomelabSectionLabel(stringResource(R.string.unraid_temperatures)) }
+                    item(key = "temps") {
+                        HomelabRow {
+                            server.temperatures.forEach { id ->
+                                val e = states[id]
+                                ReadingLine("mdi:thermometer", e?.friendlyName ?: id, temp(e) ?: "—", tempColor(e?.numberValue))
+                            }
+                            server.fans.forEach { id ->
+                                val e = states[id]
+                                ReadingLine("mdi:fan", e?.friendlyName ?: id, e?.let { "${it.state}${it.unit?.let { u -> " $u" } ?: ""}" } ?: "—", null)
+                            }
+                        }
+                    }
+                }
+                if (server.ups.isNotEmpty()) {
+                    item { HomelabSectionLabel(stringResource(R.string.unraid_ups)) }
+                    item(key = "ups") { HomelabRow { server.ups.forEach { id -> GenericLine(states[id], id, "mdi:battery-charging") } } }
+                }
+                if (server.network.isNotEmpty()) {
+                    item { HomelabSectionLabel(stringResource(R.string.unraid_network)) }
+                    item(key = "net") {
+                        HomelabRow {
+                            server.network.forEach { id ->
+                                val e = states[id]
+                                val rate = e?.rateOrNull()
+                                ReadingLine("mdi:ethernet", e?.friendlyName ?: id, rate?.let(::formatRate) ?: e?.let { "${it.state}${it.unit?.let { u -> " $u" } ?: ""}" } ?: "—", null)
+                            }
+                        }
+                    }
+                }
+                if (server.buttons.isNotEmpty()) {
+                    item { HomelabSectionLabel(stringResource(R.string.unraid_actions)) }
+                    item(key = "buttons") {
+                        var confirm by remember { mutableStateOf<String?>(null) }
+                        HomelabRow {
+                            server.buttons.forEach { id ->
+                                val e = states[id]
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    HomelabIconBadge(buttonIcon(id), MaterialTheme.colorScheme.primary, 30.dp)
+                                    Text(e?.friendlyName ?: id, Modifier.weight(1f).padding(start = 10.dp), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                    TextButton(onClick = { confirm = id }, enabled = e?.isUnavailable != true) { Text(stringResource(R.string.unraid_press)) }
+                                }
+                            }
+                        }
+                        confirm?.let { id ->
+                            AlertDialog(
+                                onDismissRequest = { confirm = null },
+                                title = { Text(states[id]?.friendlyName ?: id) },
+                                text = { Text(stringResource(R.string.unraid_confirm_action)) },
+                                confirmButton = { TextButton(onClick = { actions.press(id); confirm = null }) { Text(stringResource(R.string.unraid_press)) } },
+                                dismissButton = { TextButton(onClick = { confirm = null }) { Text(stringResource(android.R.string.cancel)) } }
+                            )
+                        }
+                    }
+                }
+                if (server.other.isNotEmpty()) {
+                    item { HomelabSectionLabel(stringResource(R.string.unraid_other)) }
+                    item(key = "other") { HomelabRow { server.other.forEach { id -> GenericLine(states[id], id, "mdi:information-outline") } } }
+                }
+            }
+        }
+    }
+
+    openDisk?.let { disk -> UnraidDiskDialog(disk, states) { openDisk = null } }
+}
+
+private fun buttonIcon(id: String) = when {
+    "reboot" in id || "restart" in id -> "mdi:restart"
+    "shutdown" in id || "power" in id -> "mdi:power"
+    "parity" in id -> "mdi:shield-check"
+    "spin" in id -> "mdi:sleep"
+    else -> "mdi:gesture-tap-button"
+}
+
+private fun roleLabel(role: UnraidDiskRole) = when (role) {
+    UnraidDiskRole.PARITY -> R.string.unraid_role_parity
+    UnraidDiskRole.DATA -> R.string.unraid_role_data
+    UnraidDiskRole.CACHE -> R.string.unraid_role_cache
+    UnraidDiskRole.POOL -> R.string.unraid_role_pool
+    UnraidDiskRole.FLASH -> R.string.unraid_role_flash
+    UnraidDiskRole.OTHER -> R.string.unraid_role_other
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Hero: a server chassis with drive bays, plus the array ring and CPU/RAM
+// ─────────────────────────────────────────────────────────────────────────────
+
+@Composable
+private fun UnraidHero(server: UnraidServer, states: UnraidStates, arrayUsage: Double?) {
+    val appColors = LocalHKIAppColors.current
+    val status = states[server.system["status"]] ?: states[server.array["state"]]
+    val arrayState = states[server.array["state"]]?.state
+    val started = arrayState == null || arrayState.lowercase() in setOf("started", "on", "running", "normal")
+    val problems = server.disks.count { diskProblem(states[it.metrics["health"]]) }
+    val headline = when {
+        problems > 0 -> stringResource(R.string.unraid_status_disk_problems, problems)
+        !started -> stringResource(R.string.unraid_status_stopped)
+        else -> stringResource(R.string.unraid_status_healthy)
+    }
+    val accent = when {
+        problems > 0 -> HotRed
+        !started -> WarnAmber
+        else -> HealthyGreen
+    }
+    val cpu = states[server.system["cpu"]]?.numberValue
+    val ram = states[server.system["ram"]]?.numberValue
+    val cpuTemp = states[server.system["cpu_temp"]]
+    Surface(Modifier.fillMaxWidth(), shape = itemCornerShape(), color = Color.Transparent, shadowElevation = 2.dp) {
+        Column(Modifier.background(surfaceGradient(appColors.elevated)).padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                UnraidChassis(
+                    bays = server.disks.filter { it.role != UnraidDiskRole.FLASH }.map { disk ->
+                        when {
+                            diskProblem(states[disk.metrics["health"]]) -> HotRed
+                            diskSpunDown(states[disk.metrics["spin"]]) -> appColors.onMuted.copy(alpha = 0.5f)
+                            else -> HealthyGreen
+                        }
+                    },
+                    size = 92.dp
+                )
+                Column(Modifier.weight(1f)) {
+                    Text(stringResource(R.string.unraid_server_health), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold)
+                    Text(headline, color = appColors.onSurface, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, maxLines = 2)
+                    val detail = listOfNotNull(
+                        states[server.system["version"]]?.state?.takeIf { it.isNotBlank() && it != "unknown" }?.let { "Unraid $it" },
+                        uptime(states[server.system["uptime"]])?.let { stringResource(R.string.unraid_uptime, it) },
+                        status?.state?.takeIf { server.system["status"] != null && it != "on" && it != "off" }
+                    )
+                    if (detail.isNotEmpty()) Text(detail.joinToString(" · "), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    Row(Modifier.padding(top = 6.dp)) { HomelabStatusChip(if (started) stringResource(R.string.unraid_array_started) else stringResource(R.string.unraid_array_stopped), accent) }
+                }
+            }
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                UsageRing(arrayUsage, 84.dp, stringResource(R.string.unraid_array))
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    val used = bytes(states[server.array["used"]])
+                    val size = bytes(states[server.array["size"]])
+                    val free = bytes(states[server.array["free"]])
+                    if (used != null || free != null) {
+                        Text(
+                            listOfNotNull(used?.let { u -> size?.let { "$u / $it" } ?: u }, free?.let { stringResource(R.string.unraid_free, it) }).joinToString(" · "),
+                            color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold
+                        )
+                    }
+                    if (cpu != null) MeterLine(stringResource(R.string.unraid_cpu), cpu, cpuTemp?.let { temp(it) })
+                    if (ram != null) MeterLine(stringResource(R.string.unraid_ram), ram, null)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun MeterLine(label: String, percent: Double, trailing: String?) {
+    val appColors = LocalHKIAppColors.current
+    Column {
+        Row {
+            Text(label, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, modifier = Modifier.weight(1f))
+            Text(listOfNotNull(pct(percent), trailing).joinToString(" · "), color = appColors.onSurface, style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold)
+        }
+        HomelabProgressBar((percent / 100).toFloat().coerceIn(0f, 1f), usageColor(percent), Modifier.padding(top = 3.dp))
+    }
+}
+
+@Composable
+private fun UsageRing(percent: Double?, size: Dp, label: String) {
+    val appColors = LocalHKIAppColors.current
+    val color = usageColor(percent)
+    val track = appColors.onMuted.copy(alpha = 0.15f)
+    Box(Modifier.size(size), contentAlignment = Alignment.Center) {
+        Canvas(Modifier.fillMaxSize()) {
+            val stroke = this.size.minDimension * 0.11f
+            val inset = stroke / 2
+            val arcSize = Size(this.size.width - stroke, this.size.height - stroke)
+            drawArc(track, 135f, 270f, false, Offset(inset, inset), arcSize, style = Stroke(stroke, cap = StrokeCap.Round))
+            if (percent != null) drawArc(color, 135f, 270f * (percent / 100).toFloat().coerceIn(0f, 1f), false, Offset(inset, inset), arcSize, style = Stroke(stroke, cap = StrokeCap.Round))
+        }
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(pct(percent) ?: "—", color = appColors.onSurface, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+            Text(label, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+        }
+    }
+}
+
+/** A 2U-ish server front: a row of drive bays, each lit by its disk's state. */
+@Composable
+private fun UnraidChassis(bays: List<Color>, size: Dp) {
+    val appColors = LocalHKIAppColors.current
+    val body = appColors.onSurface.copy(alpha = 0.12f)
+    val bay = appColors.onSurface.copy(alpha = 0.22f)
+    Canvas(Modifier.size(size)) {
+        val w = this.size.width
+        val h = this.size.height
+        val top = h * 0.18f
+        val bodyH = h * 0.64f
+        drawRoundRect(body, Offset(0f, top), Size(w, bodyH), CornerRadius(w * 0.08f))
+        drawRoundRect(UnraidOrange, Offset(w * 0.06f, top + bodyH * 0.1f), Size(w * 0.1f, bodyH * 0.8f), CornerRadius(w * 0.03f))
+        val count = bays.size.coerceIn(4, 12)
+        val cols = if (count > 6) (count + 1) / 2 else count
+        val rows = if (count > 6) 2 else 1
+        val areaX = w * 0.2f
+        val areaW = w * 0.75f
+        val gap = w * 0.02f
+        val bayW = (areaW - gap * (cols - 1)) / cols
+        val bayH = (bodyH * 0.8f - gap * (rows - 1)) / rows
+        for (i in 0 until count) {
+            val c = i % cols
+            val r = i / cols
+            val x = areaX + c * (bayW + gap)
+            val y = top + bodyH * 0.1f + r * (bayH + gap)
+            drawRoundRect(bay, Offset(x, y), Size(bayW, bayH), CornerRadius(bayW * 0.2f))
+            val led = bays.getOrNull(i) ?: Color.Transparent
+            drawCircle(led, radius = bayW * 0.18f, center = Offset(x + bayW / 2, y + bayH - bayW * 0.35f))
+        }
+    }
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Parity
+// ─────────────────────────────────────────────────────────────────────────────
+
+@Composable
+private fun UnraidParityCard(server: UnraidServer, states: UnraidStates) {
+    val appColors = LocalHKIAppColors.current
+    val progress = states[server.parity["progress"]]?.numberValue
+    val running = states[server.parity["running"]]?.state == "on" ||
+        (progress != null && progress in 0.01..99.99) ||
+        states[server.parity["status"]]?.state?.lowercase()?.let { "running" in it || "progress" in it || "checking" in it } == true
+    val errors = states[server.parity["errors"]]?.numberValue?.toInt()
+    val last = states[server.parity["last"]]
+    HomelabRow {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            HomelabIconBadge("mdi:shield-check", if (errors != null && errors > 0) HotRed else if (running) MaterialTheme.colorScheme.primary else HealthyGreen)
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.unraid_parity), color = appColors.onSurface, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+                val line = when {
+                    running -> stringResource(R.string.unraid_parity_running, pct(progress) ?: "…")
+                    last != null && !last.isUnavailable -> stringResource(R.string.unraid_parity_last, lastCheckText(last))
+                    else -> states[server.parity["status"]]?.state ?: stringResource(R.string.unraid_parity_idle)
+                }
+                Text(line, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+            }
+            if (errors != null) HomelabStatusChip(stringResource(R.string.unraid_parity_errors, errors), if (errors > 0) HotRed else HealthyGreen)
+        }
+        if (running) {
+            HomelabProgressBar(progress?.let { (it / 100).toFloat() }, MaterialTheme.colorScheme.primary, Modifier.padding(top = 8.dp))
+            val extra = listOfNotNull(
+                states[server.parity["speed"]]?.let { it.rateOrNull()?.let(::formatRate) ?: "${it.state} ${it.unit.orEmpty()}".trim() },
+                states[server.parity["eta"]]?.let { e -> e.state.takeIf { it.isNotBlank() } }
+            )
+            if (extra.isNotEmpty()) Text(extra.joinToString(" · "), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, modifier = Modifier.padding(top = 4.dp))
+        }
+    }
+}
+
+private fun lastCheckText(entity: HAEntity): String {
+    val parsed = runCatching { OffsetDateTime.parse(entity.state) }.getOrNull() ?: return entity.state
+    val days = Duration.between(parsed, OffsetDateTime.now()).toDays()
+    return parsed.toLocalDate().toString() + if (days >= 0) " ($days d)" else ""
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Disks
+// ─────────────────────────────────────────────────────────────────────────────
+
+@Composable
+private fun UnraidDiskTile(disk: UnraidDisk, states: UnraidStates, modifier: Modifier, onClick: () -> Unit) {
+    val appColors = LocalHKIAppColors.current
+    val usage = unraidUsagePercent(states[disk.metrics["usage"]], states[disk.metrics["used"]], states[disk.metrics["size"]], states[disk.metrics["free"]])
+    val t = states[disk.metrics["temperature"]]
+    val problem = diskProblem(states[disk.metrics["health"]])
+    val asleep = diskSpunDown(states[disk.metrics["spin"]])
+    HomelabRow(modifier, onClick = onClick) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            HomelabIconBadge(
+                when (disk.role) {
+                    UnraidDiskRole.PARITY -> "mdi:shield-half-full"
+                    UnraidDiskRole.CACHE, UnraidDiskRole.POOL -> "mdi:lightning-bolt"
+                    UnraidDiskRole.FLASH -> "mdi:usb-flash-drive"
+                    else -> "mdi:harddisk"
+                },
+                if (problem) HotRed else if (asleep) appColors.onMuted else UnraidOrange,
+                30.dp
+            )
+            Column(Modifier.weight(1f)) {
+                Text(disk.name, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                Text(
+                    when {
+                        problem -> stringResource(R.string.unraid_disk_problem)
+                        asleep -> stringResource(R.string.unraid_disk_spun_down)
+                        else -> temp(t) ?: stringResource(R.string.unraid_disk_active)
+                    },
+                    color = if (problem) HotRed else if (!asleep && t != null) tempColor(t.numberValue) else appColors.onMuted,
+                    style = MaterialTheme.typography.labelSmall
+                )
+            }
+        }
+        if (disk.role != UnraidDiskRole.PARITY || usage != null) {
+            HomelabProgressBar(usage?.let { (it / 100).toFloat().coerceIn(0f, 1f) }, usageColor(usage), Modifier.padding(top = 8.dp))
+            Text(
+                listOfNotNull(pct(usage), bytes(states[disk.metrics["free"]])?.let { stringResource(R.string.unraid_free, it) }).joinToString(" · ").ifEmpty { "—" },
+                color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, modifier = Modifier.padding(top = 3.dp)
+            )
+        }
+    }
+}
+
+@Composable
+private fun UnraidDiskDialog(disk: UnraidDisk, states: UnraidStates, onDismiss: () -> Unit) {
+    var tab by remember { mutableStateOf("info") }
+    HomelabDialog(
+        title = disk.name,
+        icon = "mdi:harddisk",
+        tabs = listOf("info" to stringResource(R.string.unraid_disk_details)),
+        selected = tab,
+        onSelect = { tab = it },
+        onDismiss = onDismiss
+    ) {
+        val usage = unraidUsagePercent(states[disk.metrics["usage"]], states[disk.metrics["used"]], states[disk.metrics["size"]], states[disk.metrics["free"]])
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            UsageRing(usage, 96.dp, stringResource(roleLabel(disk.role)))
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                bytes(states[disk.metrics["used"]])?.let { ReadingLine("mdi:database", stringResource(R.string.unraid_used), it, null) }
+                bytes(states[disk.metrics["free"]])?.let { ReadingLine("mdi:database-outline", stringResource(R.string.unraid_free_label), it, null) }
+                bytes(states[disk.metrics["size"]])?.let { ReadingLine("mdi:harddisk", stringResource(R.string.unraid_size), it, null) }
+            }
+        }
+        disk.metrics.filterKeys { it !in setOf("usage", "used", "free", "size") }.forEach { (metric, id) ->
+            val e = states[id]
+            when (metric) {
+                "temperature" -> ReadingLine("mdi:thermometer", stringResource(R.string.unraid_temperature), temp(e) ?: "—", tempColor(e?.numberValue))
+                "health" -> ReadingLine(
+                    "mdi:heart-pulse", stringResource(R.string.unraid_health),
+                    if (diskProblem(e)) stringResource(R.string.unraid_disk_problem) else stringResource(R.string.unraid_disk_healthy),
+                    if (diskProblem(e)) HotRed else HealthyGreen
+                )
+                "spin" -> ReadingLine("mdi:sleep", stringResource(R.string.unraid_spin), if (diskSpunDown(e)) stringResource(R.string.unraid_disk_spun_down) else stringResource(R.string.unraid_disk_active), null)
+                else -> GenericLine(e, id, "mdi:information-outline")
+            }
+        }
+    }
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Lines
+// ─────────────────────────────────────────────────────────────────────────────
+
+@Composable
+private fun UsageLine(icon: String, name: String, percent: Double?, trailing: String?) {
+    val appColors = LocalHKIAppColors.current
+    Column(Modifier.fillMaxWidth().padding(vertical = 3.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            MdiIcon(icon, size = 16.dp, tint = appColors.onMuted)
+            Text(name, Modifier.weight(1f), color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(listOfNotNull(pct(percent), trailing).joinToString(" · "), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+        }
+        HomelabProgressBar(percent?.let { (it / 100).toFloat().coerceIn(0f, 1f) }, usageColor(percent), Modifier.padding(top = 4.dp, start = 24.dp), height = 4.dp)
+    }
+}
+
+@Composable
+private fun ReadingLine(icon: String, label: String, value: String, color: Color?) {
+    val appColors = LocalHKIAppColors.current
+    Row(Modifier.fillMaxWidth().padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        MdiIcon(icon, size = 16.dp, tint = appColors.onMuted)
+        Text(label, Modifier.weight(1f), color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Text(value, color = color ?: appColors.onSurface, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
+    }
+}
+
+@Composable
+private fun GenericLine(entity: HAEntity?, id: String, icon: String) {
+    val value = entity?.let { e ->
+        e.sizeOrNull()?.takeIf { e.unit?.endsWith("B") == true }?.let(::formatBytes)
+            ?: "${e.state}${e.unit?.let { " $it" } ?: ""}"
+    } ?: "—"
+    ReadingLine(icon, entity?.friendlyName ?: id, value, null)
+}
+
+@Composable
+private fun WorkloadList(
+    items: List<UnraidWorkload>,
+    states: UnraidStates,
+    actions: HomelabActions,
+    icon: String,
+    limit: Int,
+    onShowAll: () -> Unit
+) {
+    val sorted = items.sortedWith(compareBy({ states[it.switchId]?.state != "on" }, { it.name.lowercase() }))
+    HomelabRow {
+        sorted.take(limit).forEach { w ->
+            val sw = states[w.switchId]
+            val cpu = w.metrics.entries.firstOrNull { "cpu" in it.key }?.let { states[it.value]?.numberValue }
+            val mem = w.metrics.entries.firstOrNull { "mem" in it.key }?.let { states[it.value] }
+            val subtitle = listOfNotNull(
+                cpu?.let { "CPU ${pct(it)}" },
+                mem?.let { m -> m.sizeOrNull()?.takeIf { m.unit?.endsWith("B") == true }?.let(::formatBytes) ?: pct(m.numberValue) }
+            ).joinToString(" · ").ifEmpty { null }
+            if (w.switchId != null) {
+                HomelabSwitchRow(w.name, subtitle, icon, sw?.state == "on", enabled = sw?.isUnavailable == false) { actions.setSwitch(w.switchId, it) }
+            } else {
+                ReadingLine(icon, w.name, subtitle ?: "—", null)
+            }
+        }
+        if (items.size > limit) TextButton(onClick = onShowAll) { Text(stringResource(R.string.unraid_show_all, items.size)) }
+    }
+}

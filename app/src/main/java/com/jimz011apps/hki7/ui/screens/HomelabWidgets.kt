@@ -1,0 +1,604 @@
+package com.jimz011apps.hki7.ui.screens
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.jimz011apps.hki7.R
+import com.jimz011apps.hki7.data.HAEntityRegistryEntry
+import com.jimz011apps.hki7.data.HKIHomelabWidget
+import com.jimz011apps.hki7.data.HOMELAB_KIND_ADGUARD
+import com.jimz011apps.hki7.data.HOMELAB_KIND_DOWNLOADS
+import com.jimz011apps.hki7.data.HOMELAB_KIND_MEDIA
+import com.jimz011apps.hki7.data.HOMELAB_KIND_OMBI
+import com.jimz011apps.hki7.data.HomelabPlatform
+import com.jimz011apps.hki7.data.homelabPlatformIcon
+import com.jimz011apps.hki7.data.homelabPlatformName
+import com.jimz011apps.hki7.data.isWidgetVisibleNow
+import com.jimz011apps.hki7.ui.MainViewModel
+import com.jimz011apps.hki7.ui.components.EditRemoveBadge
+import com.jimz011apps.hki7.ui.components.EditSettingsButton
+import com.jimz011apps.hki7.ui.components.WidgetBackground
+import com.jimz011apps.hki7.ui.components.WidgetBackgroundSelector
+import com.jimz011apps.hki7.ui.components.WidgetWidthSelector
+import com.jimz011apps.hki7.ui.components.fadingEdges
+import com.jimz011apps.hki7.ui.components.itemCornerShape
+import com.jimz011apps.hki7.ui.components.surfaceGradient
+import com.jimz011apps.hki7.ui.components.toVisibilitySpec
+import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
+import com.jimz011apps.hki7.ui.utils.MdiIcon
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
+import kotlin.time.Duration
+import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Kinds
+// ─────────────────────────────────────────────────────────────────────────────
+
+fun newHomelabWidget(kind: String) = HKIHomelabWidget(id = java.util.UUID.randomUUID().toString(), width = "full", kind = kind)
+
+/** Integrations each card kind reads, in the order its settings list them. */
+fun homelabKindPlatforms(kind: String): List<String> = when (kind) {
+    HOMELAB_KIND_DOWNLOADS -> HomelabPlatform.DOWNLOADERS
+    HOMELAB_KIND_MEDIA -> listOf(HomelabPlatform.SONARR, HomelabPlatform.RADARR, HomelabPlatform.PLEX)
+    HOMELAB_KIND_ADGUARD -> listOf(HomelabPlatform.ADGUARD)
+    HOMELAB_KIND_OMBI -> listOf(HomelabPlatform.OMBI)
+    else -> emptyList()
+}
+
+@Composable
+fun homelabKindTitle(kind: String): String = stringResource(
+    when (kind) {
+        HOMELAB_KIND_MEDIA -> R.string.homelab_media_title
+        HOMELAB_KIND_ADGUARD -> R.string.homelab_adguard_title
+        HOMELAB_KIND_OMBI -> R.string.homelab_ombi_title
+        else -> R.string.homelab_downloads_title
+    }
+)
+
+fun homelabKindIcon(kind: String): String = when (kind) {
+    HOMELAB_KIND_MEDIA -> "mdi:movie-open"
+    HOMELAB_KIND_ADGUARD -> "si:adguard"
+    HOMELAB_KIND_OMBI -> "mdi:ticket"
+    else -> "mdi:download-network"
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Entry point
+// ─────────────────────────────────────────────────────────────────────────────
+
+@Composable
+fun HomelabWidgetItem(
+    widget: HKIHomelabWidget,
+    viewModel: MainViewModel,
+    isEditMode: Boolean,
+    onDelete: () -> Unit,
+    onSettings: () -> Unit,
+) {
+    if (!isWidgetVisibleNow(widget) && !isEditMode) return
+    LaunchedEffect(Unit) { viewModel.fetchRegistries() }
+    val currentUrl by viewModel.currentUrl.collectAsState()
+    androidx.compose.runtime.CompositionLocalProvider(LocalHomelabCurrentUrl provides currentUrl) {
+    Box(Modifier.fillMaxWidth()) {
+        when (widget.kind) {
+            HOMELAB_KIND_MEDIA -> MediaHomelabCard(widget, viewModel, isEditMode)
+            HOMELAB_KIND_ADGUARD -> AdGuardHomelabCard(widget, viewModel, isEditMode)
+            HOMELAB_KIND_OMBI -> OmbiHomelabCard(widget, viewModel, isEditMode)
+            else -> DownloadsHomelabCard(widget, viewModel, isEditMode)
+        }
+        if (isEditMode) {
+            EditSettingsButton(onClick = onSettings, modifier = Modifier.align(Alignment.Center))
+            EditRemoveBadge(onClick = onDelete, modifier = Modifier.align(Alignment.TopEnd))
+        }
+    }
+    }
+}
+
+/** The registry entries of the platforms [widget] shows, minus those switched off in its settings. */
+@Composable
+internal fun rememberHomelabRegistry(widget: HKIHomelabWidget, viewModel: MainViewModel): List<HAEntityRegistryEntry> {
+    val registry by viewModel.entityRegistry.collectAsState()
+    val platforms = homelabKindPlatforms(widget.kind) - widget.hiddenSources.toSet()
+    return remember(registry, platforms) { registry.filter { it.platform in platforms && it.disabled_by == null } }
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Card scaffold
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * The frame every home-lab card shares: the dashboard's card surface at 16:9 (or square), the
+ * title row with its icon and a status chip, and [content] below it. Unlike the camera-style
+ * cards these show their numbers on the card itself — a download speed or a blocked count is
+ * what people glance at, and hiding it behind a tap would make the card a button.
+ */
+@Composable
+internal fun HomelabCardFrame(
+    widget: HKIHomelabWidget,
+    icon: String,
+    title: String,
+    status: String?,
+    statusColor: Color,
+    onClick: (() -> Unit)?,
+    content: @Composable ColumnScope.() -> Unit
+) {
+    val appColors = LocalHKIAppColors.current
+    val currentUrl = LocalHomelabCurrentUrl.current
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .aspectRatio(if (widget.isSquare) 1f else 16f / 9f)
+            .clip(RoundedCornerShape(widget.cornerRadius.dp))
+            .background(surfaceGradient(appColors.elevated))
+            .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
+        shape = RoundedCornerShape(widget.cornerRadius.dp),
+        color = Color.Transparent
+    ) {
+        Box {
+            if (!widget.backgroundUrl.isNullOrBlank()) {
+                WidgetBackground(widget.backgroundUrl, currentUrl)
+                Box(
+                    Modifier.fillMaxSize().background(
+                        Brush.verticalGradient(listOf(appColors.elevated.copy(alpha = 0.55f), appColors.elevated.copy(alpha = 0.9f)))
+                    )
+                )
+            }
+            Column(Modifier.fillMaxSize().padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    HomelabIconBadge(icon, MaterialTheme.colorScheme.primary, 30.dp)
+                    Text(
+                        widget.title ?: title,
+                        modifier = Modifier.weight(1f),
+                        color = appColors.onSurface,
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis
+                    )
+                    if (status != null) HomelabStatusChip(status, statusColor)
+                }
+                Column(Modifier.fillMaxWidth().weight(1f), content = content)
+            }
+        }
+    }
+}
+
+/** Card frames need the HA base URL for relative background paths; provided once per dashboard. */
+internal val LocalHomelabCurrentUrl = androidx.compose.runtime.staticCompositionLocalOf { "" }
+
+@Composable
+internal fun HomelabIconBadge(icon: String, color: Color, size: Dp = 34.dp) {
+    Box(
+        Modifier.size(size).background(color.copy(alpha = 0.15f), RoundedCornerShape(size * 0.3f)),
+        contentAlignment = Alignment.Center
+    ) {
+        MdiIcon(icon, tint = color, size = size * 0.55f)
+    }
+}
+
+@Composable
+internal fun HomelabStatusChip(text: String, color: Color) {
+    Surface(color = color.copy(alpha = 0.16f), shape = RoundedCornerShape(50)) {
+        Row(
+            Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(5.dp)
+        ) {
+            Box(Modifier.size(6.dp).background(color, CircleShape))
+            Text(
+                text, color = LocalHKIAppColors.current.onSurface,
+                style = MaterialTheme.typography.labelSmall, maxLines = 1
+            )
+        }
+    }
+}
+
+/** A big value with a small label under it, for card and hero stats. */
+@Composable
+internal fun RowScope.HomelabStat(value: String, label: String, icon: String? = null, color: Color? = null, big: Boolean = false) {
+    val appColors = LocalHKIAppColors.current
+    Column(Modifier.weight(1f)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+            if (icon != null) MdiIcon(icon, tint = color ?: appColors.onMuted, size = if (big) 18.dp else 14.dp)
+            Text(
+                value,
+                color = appColors.onSurface,
+                style = if (big) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.Bold,
+                maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis
+            )
+        }
+        Text(label, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+    }
+}
+
+@Composable
+internal fun HomelabProgressBar(fraction: Float?, color: Color, modifier: Modifier = Modifier, height: Dp = 6.dp) {
+    Box(modifier.fillMaxWidth().height(height).background(color.copy(alpha = 0.14f), RoundedCornerShape(height))) {
+        if (fraction != null) {
+            Box(
+                Modifier.fillMaxWidth(fraction.coerceIn(0.015f, 1f)).fillMaxHeight()
+                    .background(color, RoundedCornerShape(height))
+            )
+        }
+    }
+}
+
+@Composable
+internal fun HomelabSectionLabel(text: String, trailing: String? = null) {
+    val appColors = LocalHKIAppColors.current
+    Row(Modifier.fillMaxWidth().padding(top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text(
+            text.uppercase(), modifier = Modifier.weight(1f),
+            style = MaterialTheme.typography.labelSmall, color = appColors.onMuted,
+            fontWeight = FontWeight.Bold, letterSpacing = 0.8.sp
+        )
+        if (trailing != null) Text(trailing, style = MaterialTheme.typography.labelSmall, color = appColors.onMuted)
+    }
+}
+
+@Composable
+internal fun HomelabEmptyState(icon: String, message: String, modifier: Modifier = Modifier) {
+    val appColors = LocalHKIAppColors.current
+    Column(
+        modifier.fillMaxWidth().padding(20.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        MdiIcon(icon, tint = appColors.onMuted.copy(alpha = 0.45f), size = 36.dp)
+        Text(message, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center)
+    }
+}
+
+/** A rounded row container used for list items inside dialogs and views. */
+@Composable
+internal fun HomelabRow(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
+    val appColors = LocalHKIAppColors.current
+    Surface(
+        modifier = modifier.fillMaxWidth().clip(itemCornerShape())
+            .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
+        shape = itemCornerShape(),
+        color = appColors.subtleSurface
+    ) {
+        Column(Modifier.padding(horizontal = 12.dp, vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(6.dp), content = content)
+    }
+}
+
+/** A labelled toggle bound to a switch entity. */
+@Composable
+internal fun HomelabSwitchRow(
+    title: String,
+    subtitle: String?,
+    icon: String,
+    checked: Boolean,
+    enabled: Boolean = true,
+    onCheckedChange: (Boolean) -> Unit
+) {
+    val appColors = LocalHKIAppColors.current
+    Row(Modifier.fillMaxWidth().padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        HomelabIconBadge(icon, if (checked) MaterialTheme.colorScheme.primary else appColors.onMuted, 30.dp)
+        Column(Modifier.weight(1f)) {
+            Text(title, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            if (subtitle != null) Text(subtitle, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        }
+        Switch(checked = checked, onCheckedChange = onCheckedChange, enabled = enabled)
+    }
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Service calls from cards
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** Fire-and-report service call for card controls; failures land in a short toast. */
+@Composable
+internal fun rememberHomelabActions(viewModel: MainViewModel): HomelabActions {
+    val scope = rememberCoroutineScope()
+    val context = LocalContext.current
+    val failed = stringResource(R.string.homelab_action_failed)
+    return remember(viewModel, scope) {
+        HomelabActions { domain, service, payload ->
+            scope.launch {
+                runCatching { viewModel.callServiceRawAwait(domain, service, payload) }
+                    .onFailure {
+                        android.widget.Toast.makeText(context, failed.format(it.message ?: ""), android.widget.Toast.LENGTH_SHORT).show()
+                    }
+            }
+        }
+    }
+}
+
+internal fun interface HomelabActions {
+    fun call(domain: String, service: String, payload: JsonObject)
+
+    fun press(entityId: String) = call("button", "press", buildJsonObject { put("entity_id", entityId) })
+    fun setSwitch(entityId: String, on: Boolean) =
+        call(entityId.substringBefore('.'), if (on) "turn_on" else "turn_off", buildJsonObject { put("entity_id", entityId) })
+    fun setNumber(entityId: String, value: Double) =
+        call("number", "set_value", buildJsonObject { put("entity_id", entityId); put("value", JsonPrimitive(value)) })
+}
+
+/**
+ * The response of a data-returning service, refreshed every [every] while this is composed (and
+ * once when [key] changes). Held in composition state rather than the view model, so nothing is
+ * left running once the card or dialog leaves the screen.
+ */
+@Composable
+internal fun <T> rememberServiceData(
+    key: Any?,
+    every: Duration?,
+    initial: T,
+    load: suspend () -> T
+): ServiceData<T> {
+    var data by remember(key) { mutableStateOf(ServiceData(initial, loading = true, error = null)) }
+    var refreshTick by remember(key) { mutableIntStateOf(0) }
+    LaunchedEffect(key, refreshTick) {
+        while (true) {
+            data = data.copy(loading = true)
+            data = runCatching { load() }
+                .fold({ ServiceData(it, loading = false, error = null) }, { ServiceData(data.value, loading = false, error = it.message ?: it.toString()) })
+            if (every == null) break
+            delay(every)
+        }
+    }
+    return data.copy(refresh = { refreshTick++ })
+}
+
+internal data class ServiceData<T>(
+    val value: T,
+    val loading: Boolean,
+    val error: String?,
+    val refresh: () -> Unit = {}
+)
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Dialog scaffold
+// ─────────────────────────────────────────────────────────────────────────────
+
+@Composable
+internal fun HomelabDialog(
+    title: String,
+    icon: String,
+    tabs: List<Pair<String, String>>,
+    selected: String,
+    onSelect: (String) -> Unit,
+    onDismiss: () -> Unit,
+    headerTrailing: (@Composable () -> Unit)? = null,
+    content: @Composable ColumnScope.() -> Unit
+) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        stableHeight = true,
+        dismissOnTapOutside = true,
+        icon = { MdiIcon(icon, tint = MaterialTheme.colorScheme.primary, size = 24.dp) },
+        title = {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text(title, modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                headerTrailing?.invoke()
+            }
+        },
+        text = {
+            Column(Modifier.fillMaxHeight(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                if (tabs.size > 1) {
+                    // Intrinsic height: the strip's overflow chevron fills the height it is given, and
+                    // this column has the dialog's whole fixed height to give.
+                    com.jimz011apps.hki7.ui.components.SettingsTabRow(
+                        tabs = tabs, selected = selected, onSelect = onSelect,
+                        modifier = Modifier.height(androidx.compose.foundation.layout.IntrinsicSize.Min)
+                    )
+                }
+                val scroll = rememberScrollState()
+                Column(
+                    Modifier.weight(1f).fadingEdges(scroll).verticalScroll(scroll),
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                    content = content
+                )
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_close_bbfa773)) } }
+    )
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Settings
+// ─────────────────────────────────────────────────────────────────────────────
+
+@Composable
+fun HomelabWidgetSettingsDialog(
+    widget: HKIHomelabWidget,
+    viewModel: MainViewModel,
+    onDismiss: () -> Unit,
+    onSave: (HKIHomelabWidget) -> Unit
+) {
+    var title by remember(widget) { mutableStateOf(widget.title ?: "") }
+    var width by remember(widget) { mutableStateOf(if (widget.width == "third") "half" else widget.width) }
+    var isSquare by remember(widget) { mutableStateOf(widget.isSquare) }
+    var backgroundUrl by remember(widget) { mutableStateOf(widget.backgroundUrl) }
+    var hidden by remember(widget) { mutableStateOf(widget.hiddenSources.toSet()) }
+    var page by remember(widget) { mutableStateOf("sources") }
+    var visSpec by remember(widget) { mutableStateOf(widget.toVisibilitySpec()) }
+    val registry by viewModel.entityRegistry.collectAsState()
+    LaunchedEffect(Unit) { viewModel.fetchRegistries() }
+    val appColors = LocalHKIAppColors.current
+
+    val scroll = rememberScrollState()
+    AlertDialog(
+        stableHeight = true,
+        onDismissRequest = onDismiss,
+        title = {
+            com.jimz011apps.hki7.ui.components.ModernSettingsDialogTitle(
+                homelabKindTitle(widget.kind),
+                stringResource(R.string.homelab_settings_subtitle)
+            )
+        },
+        text = {
+            Column(
+                modifier = Modifier.fillMaxHeight().fadingEdges(scroll).verticalScroll(scroll),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                com.jimz011apps.hki7.ui.components.SettingsTabRow(
+                    tabs = listOf(
+                        "sources" to stringResource(R.string.widgets_tab_data_sources),
+                        "appearance" to stringResource(R.string.widgets_tab_appearance),
+                        "visibility" to stringResource(R.string.ui_visibility_7d9ff4f)
+                    ),
+                    selected = page,
+                    onSelect = { page = it }
+                )
+                when (page) {
+                    "sources" -> {
+                        OutlinedTextField(
+                            value = title, onValueChange = { title = it },
+                            label = { Text(stringResource(R.string.ui_title_768e0c1)) },
+                            placeholder = { Text(homelabKindTitle(widget.kind)) },
+                            singleLine = true, modifier = Modifier.fillMaxWidth()
+                        )
+                        com.jimz011apps.hki7.ui.components.SettingsSubcategory(
+                            stringResource(R.string.homelab_sources_title),
+                            stringResource(R.string.homelab_sources_subtitle)
+                        )
+                        homelabKindPlatforms(widget.kind).forEach { platform ->
+                            val count = registry.count { it.platform == platform && it.disabled_by == null }
+                            HomelabSwitchRow(
+                                title = homelabPlatformName(platform),
+                                subtitle = if (count > 0) stringResource(R.string.homelab_source_found, count)
+                                else stringResource(R.string.homelab_source_missing),
+                                icon = homelabPlatformIcon(platform),
+                                checked = platform !in hidden,
+                                enabled = count > 0
+                            ) { on -> hidden = if (on) hidden - platform else hidden + platform }
+                        }
+                        Text(
+                            stringResource(R.string.homelab_sources_help),
+                            style = MaterialTheme.typography.bodySmall, color = appColors.onMuted
+                        )
+                    }
+                    "appearance" -> {
+                        WidgetWidthSelector(width = width, onWidthChange = { width = it })
+                        Text(stringResource(R.string.ui_shape_ea5c1a2), style = MaterialTheme.typography.labelLarge)
+                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            FilterChip(selected = !isSquare, onClick = { isSquare = false }, label = { Text(stringResource(R.string.ui_standard_2dfa660)) })
+                            FilterChip(selected = isSquare, onClick = { isSquare = true }, label = { Text(stringResource(R.string.ui_square_82810cb)) })
+                        }
+                        WidgetBackgroundSelector(backgroundUrl) { backgroundUrl = it }
+                    }
+                    else -> {
+                        com.jimz011apps.hki7.ui.components.SettingsSubcategory(
+                            stringResource(R.string.ui_visibility_7d9ff4f),
+                            stringResource(R.string.ui_hide_this_button_or_schedule_when_it_appears_a28bf66)
+                        )
+                        com.jimz011apps.hki7.ui.components.VisibilityEditor(visSpec) { visSpec = it }
+                    }
+                }
+                Spacer(Modifier.height(4.dp))
+            }
+        },
+        confirmButton = {
+            Button(onClick = {
+                onSave(
+                    widget.copy(
+                        title = title.ifBlank { null },
+                        width = width,
+                        isSquare = isSquare,
+                        backgroundUrl = backgroundUrl,
+                        hiddenSources = hidden.toList(),
+                        isHidden = visSpec.hidden,
+                        visibilityStart = visSpec.start,
+                        visibilityEnd = visSpec.end,
+                        visibilityRangeMode = visSpec.rangeMode,
+                        visibilityRecurrence = visSpec.recurrence,
+                        visibilityConditionEntityId = visSpec.conditionEntityId,
+                        visibilityConditionState = visSpec.conditionState,
+                        visibilityConditionNegate = visSpec.conditionNegate,
+                        visibilityConditions = visSpec.conditions,
+                        visibilityMatch = visSpec.match
+                    )
+                )
+            }) { Text(stringResource(R.string.ui_save_efc007a)) }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
+    )
+}
+
+/**
+ * A column that shows only the children that fit whole: a card's client or request list keeps
+ * its 16:9 frame on every screen size and font scale instead of cutting the last row in half.
+ * Rows sit at the bottom of the space.
+ */
+@Composable
+internal fun HomelabFitColumn(
+    modifier: Modifier = Modifier,
+    spacing: Dp = 6.dp,
+    content: @Composable () -> Unit
+) {
+    androidx.compose.ui.layout.Layout(content = content, modifier = modifier) { measurables, constraints ->
+        val gap = spacing.roundToPx()
+        val loose = constraints.copy(minHeight = 0)
+        val placeables = ArrayList<androidx.compose.ui.layout.Placeable>()
+        var used = 0
+        for (m in measurables) {
+            val p = m.measure(loose)
+            val next = used + (if (placeables.isEmpty()) 0 else gap) + p.height
+            if (constraints.hasBoundedHeight && next > constraints.maxHeight) break
+            placeables += p
+            used = next
+        }
+        val width = placeables.maxOfOrNull { it.width }?.coerceAtLeast(constraints.minWidth) ?: constraints.minWidth
+        val height = if (constraints.hasBoundedHeight) constraints.maxHeight else used.coerceAtLeast(constraints.minHeight)
+        layout(width, height) {
+            // Rows sit at the foot, so whatever space is left stays between them and the stats.
+            var y = height - used
+            placeables.forEach { it.placeRelative(0, y); y += it.height + gap }
+        }
+    }
+}

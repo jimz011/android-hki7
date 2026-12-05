@@ -301,6 +301,13 @@
         <item>이제 알림과 함께 전송된 사진이 앱 내 알림 패널과 팝업 배너에도 표시됩니다.</item>
         <item>이제 "배터리+ 전용"에는 배터리 메모의 배터리+ 센서만 나열되므로 배터리가 더 이상 두 번 표시되지 않습니다.</item>
         <item>이제 알림에 현재 앱 아이콘이 표시됩니다.</item>
+        <item>SABnzbd, NZBGet, qBittorrent, Transmission용 새 다운로드 위젯: 실시간 속도, 남은 양, 대기열의 각 토렌트, 한 번 탭으로 일시정지 또는 재개.</item>
+        <item>Sonarr의 다음 에피소드와 Radarr의 영화, Plex에 최근 추가된 항목, 지금 시청 중인 사람을 보여주는 새 예정 미디어 위젯.</item>
+        <item>차단된 쿼리와 보호 일시정지 스위치, 그리고 필터링, 세이프 브라우징, 자녀 보호 스위치가 있는 새 AdGuard Home 위젯.</item>
+        <item>새 Ombi 요청 위젯: 대기 중이거나 승인된 요청을 보고 대시보드에서 영화, 프로그램 또는 앨범을 요청하세요.</item>
+        <item>UniFi 통합이 설치되어 있으면 배터리 다음에 UniFi Network 페이지가 나타나 게이트웨이, 스위치, 액세스 포인트, Wi-Fi 네트워크, 클라이언트를 보여줍니다.</item>
+        <item>Unraid 통합이 설치되어 있으면 UniFi 다음에 Unraid 페이지가 나타나 어레이 사용량, 패리티, 모든 디스크, 공유, Docker 컨테이너, 가상 머신을 보여줍니다.</item>
+        <item>NZBHydra는 설정 › 연결된 앱에 있는 새 연결 앱입니다. 모든 인덱서를 검색하고 결과를 SABnzbd 또는 NZBGet으로 바로 보내세요. NZB 파일은 절대 휴대폰에 다운로드되지 않습니다.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

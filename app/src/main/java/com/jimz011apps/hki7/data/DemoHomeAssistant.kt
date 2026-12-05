@@ -65,6 +65,7 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
         val lock = Any()
         val states = LinkedHashMap<String, HAEntity>().apply {
             demoEntities().forEach { put(it.entity_id, it) }
+            DemoHomelab.entities().forEach { put(it.entity_id, it) }
         }
         val changes = MutableSharedFlow<HAStateChange>(extraBufferCapacity = 256)
         val AMBIENT_PERIOD = 20.seconds
@@ -126,9 +127,9 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
 
     override suspend fun getFloors(): List<HAFloor> = demoFloors()
 
-    override suspend fun getEntityRegistry(): List<HAEntityRegistryEntry> = demoEntityRegistry()
+    override suspend fun getEntityRegistry(): List<HAEntityRegistryEntry> = demoEntityRegistry() + DemoHomelab.registry()
 
-    override suspend fun getDeviceRegistry(): List<HADeviceRegistryEntry> = demoDeviceRegistry()
+    override suspend fun getDeviceRegistry(): List<HADeviceRegistryEntry> = demoDeviceRegistry() + DemoHomelab.devices
 
     override suspend fun getConfigEntries(domain: String?): List<HAConfigEntry> = emptyList()
 
@@ -156,7 +157,18 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
         startMillis: Long,
         endMillis: Long
     ): Map<String, List<HACalendarEvent>> = entityIds.distinct().associateWith { entityId ->
-        if (entityId == "calendar.family") demoCalendarEvents(startMillis, endMillis) else emptyList()
+        if (entityId == "calendar.family") demoCalendarEvents(startMillis, endMillis)
+        else DemoHomelab.calendarEvents(entityId, startMillis, endMillis)
+    }
+
+    override suspend fun callServiceForResponse(
+        domain: String,
+        service: String,
+        serviceData: JsonObject,
+        target: JsonObject?
+    ): JsonObject? {
+        delay(250)
+        return DemoHomelab.serviceResponse(domain, service)
     }
 
     override fun subscribeStateChanges(): Flow<HAStateChange> = changes
@@ -376,6 +388,7 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
 
     private fun applyService(domain: String, service: String, call: HAServiceCall) {
         val entityId = call.entity_id
+        DemoHomelab.sideEffects(domain, service, entityId).forEach { (id, state) -> update(id) { it.copy(state = state) } }
         when (domain) {
             "light" -> applyLightService(service, call)
             "switch", "input_boolean", "siren" -> applyOnOff(entityId, service)

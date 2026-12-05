@@ -30,6 +30,7 @@ import com.jimz011apps.hki7.data.newActionItemId
 import com.jimz011apps.hki7.data.HKIButtonConfig
 import com.jimz011apps.hki7.data.HKIButtonStack
 import com.jimz011apps.hki7.data.HKIBatteryCardWidget
+import com.jimz011apps.hki7.data.HKIHomelabWidget
 import com.jimz011apps.hki7.data.HKICalendarWidget
 import com.jimz011apps.hki7.data.HKIF1Widget
 import com.jimz011apps.hki7.data.HKITodoWidget
@@ -208,6 +209,7 @@ fun HAHomeScreen(
     var editingTodoWidget by remember { mutableStateOf<Pair<String?, HKITodoWidget>?>(null) }
     var pendingParcelsWidgetContainerId by remember { mutableStateOf<String?>(null) }
     var editingBatteryWidget by remember { mutableStateOf<Pair<String?, HKIBatteryCardWidget>?>(null) }
+    var editingHomelabWidget by remember { mutableStateOf<Pair<String?, HKIHomelabWidget>?>(null) }
     var editingParcelsWidget by remember { mutableStateOf<Pair<String?, HKIParcelsWidget>?>(null) }
     var editingClimateCard by remember { mutableStateOf<Pair<String?, HKIClimateCardWidget>?>(null) }
     var editingClimateStack by remember { mutableStateOf<Pair<String?, HKIClimateStack>?>(null) }
@@ -463,6 +465,13 @@ fun HAHomeScreen(
                 isEditMode = isEditMode,
                 onDelete = { deleteChildFromSwipingStack(parent.id, child.id) },
                 onSettings = { editingBatteryWidget = parent.id to child }
+            )
+            is HKIHomelabWidget -> HomelabWidgetItem(
+                widget = styleOverride?.let { child.copy(width = "full", isSquare = it.isSquare, cornerRadius = it.cornerRadius) } ?: child.copy(width = "full"),
+                viewModel = viewModel,
+                isEditMode = isEditMode,
+                onDelete = { deleteChildFromSwipingStack(parent.id, child.id) },
+                onSettings = { editingHomelabWidget = parent.id to child }
             )
             is HKIWasteCollectionWidget -> WasteCollectionWidgetItem(
                 widget = styleOverride?.let { child.copy(width = "full", isSquare = it.isSquare, cornerRadius = it.cornerRadius) } ?: child.copy(width = "full"),
@@ -768,6 +777,10 @@ fun HAHomeScreen(
                                     onDelete = {},
                                     onSettings = {}
                                 )
+                                is HKIHomelabWidget -> HomelabWidgetItem(
+                                    widget = widget, viewModel = viewModel, isEditMode = false,
+                                    onDelete = {}, onSettings = {}
+                                )
                                 is HKIWasteCollectionWidget -> WasteCollectionWidgetItem(
                                     widget = widget, viewModel = viewModel, isEditMode = false,
                                     onDelete = {}, onSettings = {}, onUpdate = {}
@@ -970,6 +983,13 @@ fun HAHomeScreen(
                                 isEditMode = isEditMode,
                                 onDelete = { viewModel.deleteWidget(HOME_WIDGET_AREA, widget.id) },
                                 onSettings = { editingBatteryWidget = null to widget }
+                            )
+                            is HKIHomelabWidget -> HomelabWidgetItem(
+                                widget = widget,
+                                viewModel = viewModel,
+                                isEditMode = isEditMode,
+                                onDelete = { viewModel.deleteWidget(HOME_WIDGET_AREA, widget.id) },
+                                onSettings = { editingHomelabWidget = null to widget }
                             )
                             is HKIWasteCollectionWidget -> WasteCollectionWidgetItem(
                                 widget = widget,
@@ -1277,6 +1297,10 @@ fun HAHomeScreen(
                 viewModel.addWidgetToArea(HOME_WIDGET_AREA, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
                 showAddWidget = false
             },
+            onAddHomelabWidget = { kind ->
+                viewModel.addWidgetToArea(HOME_WIDGET_AREA, newHomelabWidget(kind))
+                showAddWidget = false
+            },
             allEntities = entities
         )
     }
@@ -1357,6 +1381,10 @@ fun HAHomeScreen(
             },
             onAddBatteryCard = { useNotes ->
                 addChildToSwipingStack(stackId, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
+                addingToSwipingStackId = null
+            },
+            onAddHomelabWidget = { kind ->
+                addChildToSwipingStack(stackId, newHomelabWidget(kind))
                 addingToSwipingStackId = null
             },
             allEntities = entities
@@ -2064,6 +2092,18 @@ fun HAHomeScreen(
                 if (containerId == null) viewModel.updateWidget(HOME_WIDGET_AREA, updated)
                 else updateChildInSwipingStack(containerId, updated)
                 editingBatteryWidget = null
+            }
+        )
+    }
+    editingHomelabWidget?.let { (containerId, widget) ->
+        HomelabWidgetSettingsDialog(
+            widget = widget,
+            viewModel = viewModel,
+            onDismiss = { editingHomelabWidget = null },
+            onSave = { updated ->
+                if (containerId == null) viewModel.updateWidget(HOME_WIDGET_AREA, updated)
+                else updateChildInSwipingStack(containerId, updated)
+                editingHomelabWidget = null
             }
         )
     }
