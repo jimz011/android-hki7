@@ -626,6 +626,13 @@
         <item>Afbeeldingen die met een melding zijn verzonden, worden nu ook weergegeven in het meldingenpaneel en de pop-upbanner van de app.</item>
         <item>"Alleen batterij+" vermeldt nu alleen de batterij+-sensoren uit Batterijnotities, zodat batterijen niet langer twee keer verschijnen.</item>
         <item>Meldingen tonen nu het huidige app-pictogram.</item>
+        <item>Nieuwe Downloads-widget voor SABnzbd, NZBGet, qBittorrent en Transmission: live snelheden, wat er nog over is, elke torrent in de wachtrij, en pauzeren of hervatten met één tik.</item>
+        <item>Nieuwe widget Aankomende media met de volgende afleveringen uit Sonarr en films uit Radarr, wat Plex onlangs heeft toegevoegd en wie er nu kijkt.</item>
+        <item>Nieuwe AdGuard Home-widget met geblokkeerde zoekopdrachten en een schakelaar om de bescherming te pauzeren, plus schakelaars voor filtering, veilig browsen en ouderlijk toezicht.</item>
+        <item>Nieuwe widget Ombi-verzoeken: bekijk openstaande en goedgekeurde verzoeken en vraag een film, serie of album aan vanaf het dashboard.</item>
+        <item>Een UniFi Network-pagina verschijnt na Batterij als de UniFi-integratie is geïnstalleerd, met je gateway, switches, access points, wifinetwerken en clients.</item>
+        <item>Een Unraid-pagina verschijnt na UniFi als een Unraid-integratie is geïnstalleerd, met arraygebruik, pariteit, elke schijf, shares, Docker-containers en virtuele machines.</item>
+        <item>NZBHydra is een nieuwe gekoppelde app onder Instellingen › Gekoppelde apps. Doorzoek al je indexers en stuur een resultaat direct naar SABnzbd of NZBGet. Het NZB-bestand wordt nooit naar je telefoon gedownload.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

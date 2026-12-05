@@ -268,7 +268,7 @@ import java.util.UUID
 import coil3.compose.AsyncImage
 
 private enum class SettingsSection {
-    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NFC_TAGS, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
+    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, NFC_TAGS, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
 }
 
 /** The Home Assistant frontend paths reachable from the Home Assistant category. */
@@ -369,6 +369,7 @@ private fun sectionTitle(section: SettingsSection): String = stringResource(when
     SettingsSection.FAMILY_SHARING -> R.string.settings_title_family_sharing
     SettingsSection.CONNECTED_APPS -> R.string.settings_title_connected_apps
     SettingsSection.TIDYSHOP -> R.string.settings_title_tidyshop
+    SettingsSection.NZBHYDRA -> R.string.settings_title_nzbhydra
     SettingsSection.NFC_TAGS -> R.string.settings_title_nfc_tags
     SettingsSection.BACKUP_RESTORE -> R.string.settings_title_backup_restore
     SettingsSection.ACCOUNT -> R.string.settings_title_account
@@ -403,6 +404,7 @@ private fun sectionSubtitle(section: SettingsSection): String = stringResource(w
     SettingsSection.FAMILY_SHARING -> R.string.settings_subtitle_family_sharing
     SettingsSection.CONNECTED_APPS -> R.string.settings_subtitle_connected_apps
     SettingsSection.TIDYSHOP -> R.string.settings_subtitle_tidyshop
+    SettingsSection.NZBHYDRA -> R.string.settings_subtitle_nzbhydra
     SettingsSection.NFC_TAGS -> R.string.settings_subtitle_nfc_tags
     SettingsSection.ABOUT -> R.string.settings_subtitle_about
     SettingsSection.LICENSE -> R.string.settings_subtitle_license
@@ -430,7 +432,7 @@ private fun sectionIcon(section: SettingsSection): ImageVector = when (section) 
     SettingsSection.DEVICE -> Icons.Default.PhoneAndroid
     SettingsSection.BACKUP_RESTORE -> Icons.Default.Backup
     SettingsSection.FAMILY_SHARING -> Icons.Default.Shield
-    SettingsSection.CONNECTED_APPS, SettingsSection.TIDYSHOP -> Icons.Default.Extension
+    SettingsSection.CONNECTED_APPS, SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA -> Icons.Default.Extension
     SettingsSection.NFC_TAGS -> Icons.Default.Nfc
     SettingsSection.ABOUT -> Icons.Default.Info
     SettingsSection.LICENSE -> Icons.Default.Description
@@ -445,7 +447,7 @@ private fun parentSection(section: SettingsSection): SettingsSection = when (sec
     SettingsSection.CORNERS, SettingsSection.ICONS -> SettingsSection.APPEARANCE
     SettingsSection.NAV_BAR, SettingsSection.MEDIA_PLAYERS, SettingsSection.POPUPS -> SettingsSection.DASHBOARD
     SettingsSection.PROFILE -> SettingsSection.ACCOUNT
-    SettingsSection.TIDYSHOP -> SettingsSection.CONNECTED_APPS
+    SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA -> SettingsSection.CONNECTED_APPS
     else -> SettingsSection.MENU
 }
 
@@ -465,6 +467,7 @@ fun SettingsDialog(
     val initialSection = when (initialRoute) {
         SETTINGS_ROUTE_FAMILY_EVENTS -> SettingsSection.FAMILY_SHARING
         SETTINGS_ROUTE_TIDYSHOP -> SettingsSection.TIDYSHOP
+        com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_NZBHYDRA -> SettingsSection.NZBHYDRA
         SETTINGS_ROUTE_NFC_TAGS -> SettingsSection.NFC_TAGS
         else -> SettingsSection.MENU
     }
@@ -1700,6 +1703,22 @@ fun SettingsDialog(
                                 NavBarConfig.orderedConfigurable(navBarOrder, customPages)
                             }
                             val hiddenSet = navBarHidden.toSet()
+                            // Gated tabs stay listed so they can be ordered ahead of time, with a
+                            // note saying why they are not in the bar yet.
+                            val navRegistry by viewModel.entityRegistry.collectAsState()
+                            val navCurrentUrl by viewModel.currentUrl.collectAsState()
+                            val nzbHydraReady by remember(context) { com.jimz011apps.hki7.data.NzbHydraStore.configuredFlow(context) }.collectAsState(initial = false)
+                            val unifiNote = stringResource(R.string.nav_tab_needs_unifi)
+                            val unraidNote = stringResource(R.string.nav_tab_needs_unraid)
+                            val nzbNote = stringResource(R.string.nav_tab_needs_nzbhydra)
+                            val gatedNotes = remember(navRegistry, nzbHydraReady, navCurrentUrl, unifiNote, unraidNote, nzbNote) {
+                                val platforms = navRegistry.mapTo(HashSet()) { it.platform }
+                                buildMap {
+                                    if (navRegistry.isNotEmpty() && "unifi" !in platforms) put(Screen.Unifi.route, unifiNote)
+                                    if (navRegistry.isNotEmpty() && platforms.none { it in com.jimz011apps.hki7.data.HomelabPlatform.UNRAID }) put(Screen.Unraid.route, unraidNote)
+                                    if (!nzbHydraReady && !com.jimz011apps.hki7.data.isDemoServerUrl(navCurrentUrl)) put(Screen.NzbHydra.route, nzbNote)
+                                }
+                            }
                             var showPageEditor by remember { mutableStateOf(false) }
                             var editingPage by remember { mutableStateOf<HKICustomPage?>(null) }
                             SettingsPanel {
@@ -1733,6 +1752,7 @@ fun SettingsDialog(
                                         screen = screen,
                                         fixed = false,
                                         visible = screen.route !in hiddenSet,
+                                        note = gatedNotes[screen.route],
                                         canMoveUp = index > 0,
                                         canMoveDown = index < configurable.lastIndex,
                                         onToggleVisible = {
@@ -3334,6 +3354,25 @@ fun SettingsDialog(
                                     else -> stringResource(R.string.connected_apps_tidyshop_subtitle)
                                 },
                             ) { section = SettingsSection.TIDYSHOP }
+                            SettingsChoice(
+                                Icons.Default.Search,
+                                stringResource(R.string.connected_apps_nzbhydra),
+                                nzbHydraConnectedAppsSubtitle(),
+                            ) { section = SettingsSection.NZBHYDRA }
+                        }
+                        SettingsSection.NZBHYDRA -> {
+                            val openTopLevel = com.jimz011apps.hki7.ui.components.LocalOpenTopLevelRoute.current
+                            SettingsSubcategory(
+                                stringResource(R.string.connected_apps_nzbhydra),
+                                stringResource(R.string.settings_subtitle_nzbhydra)
+                            )
+                            NzbHydraSettingsContent(
+                                panel = { content -> SettingsPanel(content) },
+                                onOpenSearch = {
+                                    onDismiss()
+                                    openTopLevel?.invoke(com.jimz011apps.hki7.ui.Screen.NzbHydra.route)
+                                }
+                            )
                         }
                         SettingsSection.TIDYSHOP -> {
                             var urlInput by remember(tidyShopState.serverUrl) {
@@ -5265,7 +5304,9 @@ private fun NavTabRow(
     onToggleVisible: () -> Unit,
     onMoveUp: () -> Unit,
     onMoveDown: () -> Unit,
-    onEdit: (() -> Unit)? = null
+    onEdit: (() -> Unit)? = null,
+    /** Why the tab is not in the bar even though it is not hidden (its integration is missing). */
+    note: String? = null
 ) {
     val appColors = LocalHKIAppColors.current
     Surface(
@@ -5285,12 +5326,16 @@ private fun NavTabRow(
                 }
             }
             Spacer(Modifier.width(14.dp))
-            Text(
-                screen.localizedTitle(),
-                color = appColors.onSurface,
-                style = MaterialTheme.typography.titleMedium,
-                modifier = Modifier.weight(1f)
-            )
+            Column(Modifier.weight(1f)) {
+                Text(
+                    screen.localizedTitle(),
+                    color = if (note != null) appColors.onMuted else appColors.onSurface,
+                    style = MaterialTheme.typography.titleMedium
+                )
+                if (note != null) {
+                    Text(note, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                }
+            }
             if (fixed) {
                 Icon(
                     Icons.Default.Lock,

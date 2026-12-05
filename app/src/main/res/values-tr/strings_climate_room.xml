@@ -625,6 +625,13 @@
         <item>Bildirimle gönderilen resimler artık uygulama içi bildirim panelinde ve açılır banner\'da da gösteriliyor.</item>
         <item>"Yalnızca Pil+" artık yalnızca Pil Notlarındaki Pil+ sensörlerini listeliyor, böylece piller artık iki kez görünmüyor.</item>
         <item>Bildirimler artık geçerli uygulama simgesini gösteriyor.</item>
+        <item>SABnzbd, NZBGet, qBittorrent ve Transmission için yeni İndirmeler bileşeni: canlı hızlar, kalan miktar, kuyruktaki her torrent ve tek dokunuşla duraklatma veya sürdürme.</item>
+        <item>Sonarr\'dan sıradaki bölümleri, Radarr\'dan filmleri, Plex\'e son eklenenleri ve şu anda kimin izlediğini gösteren yeni Yaklaşan Medya bileşeni.</item>
+        <item>Engellenen sorgular ve korumayı duraklatma anahtarıyla yeni AdGuard Home bileşeni; ayrıca filtreleme, güvenli gezinme ve ebeveyn denetimi anahtarları.</item>
+        <item>Yeni Ombi İstekleri bileşeni: bekleyen ve onaylanan istekleri görün, panodan bir film, dizi veya albüm isteyin.</item>
+        <item>UniFi entegrasyonu kurulu olduğunda Pil\'den sonra bir UniFi Network sayfası görünür; ağ geçidiniz, anahtarlarınız, erişim noktalarınız, Wi-Fi ağlarınız ve istemcilerinizle.</item>
+        <item>Bir Unraid entegrasyonu kurulu olduğunda UniFi\'den sonra bir Unraid sayfası görünür; dizi kullanımı, eşlik, her disk, paylaşımlar, Docker kapsayıcıları ve sanal makinelerle.</item>
+        <item>NZBHydra, Ayarlar › Bağlı uygulamalar altında yeni bir bağlı uygulamadır. Tüm dizinleyicilerinizde arama yapın ve bir sonucu doğrudan SABnzbd veya NZBGet\'e gönderin. NZB dosyası asla telefonunuza indirilmez.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

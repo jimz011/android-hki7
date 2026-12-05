@@ -626,6 +626,13 @@
         <item>Las imágenes enviadas con una notificación ahora también se muestran en el panel de notificaciones de la aplicación y en el banner emergente.</item>
         <item>"Solo batería+" ahora enumera solo los sensores Batería+ de Notas sobre batería, por lo que las baterías ya no aparecen dos veces.</item>
         <item>Las notificaciones ahora muestran el ícono de la aplicación actual.</item>
+        <item>Nuevo widget de Descargas para SABnzbd, NZBGet, qBittorrent y Transmission: velocidades en directo, lo que queda, cada torrent de la cola, y pausar o reanudar con un toque.</item>
+        <item>Nuevo widget de Próximos contenidos con los siguientes episodios de Sonarr y películas de Radarr, lo que Plex añadió hace poco y quién está viendo ahora.</item>
+        <item>Nuevo widget de AdGuard Home con las consultas bloqueadas y un interruptor para pausar la protección, además de interruptores de filtrado, navegación segura y control parental.</item>
+        <item>Nuevo widget de Solicitudes de Ombi: consulta las solicitudes pendientes y aprobadas, y solicita una película, serie o álbum desde el panel.</item>
+        <item>Aparece una página de UniFi Network después de Batería cuando la integración de UniFi está instalada, con tu puerta de enlace, switches, puntos de acceso, redes Wi-Fi y clientes.</item>
+        <item>Aparece una página de Unraid después de UniFi cuando hay una integración de Unraid instalada, con el uso del array, la paridad, cada disco, los recursos compartidos, los contenedores Docker y las máquinas virtuales.</item>
+        <item>NZBHydra es una nueva app conectada en Ajustes › Apps conectadas. Busca en todos tus indexadores y envía un resultado directamente a SABnzbd o NZBGet. El NZB nunca se descarga en tu teléfono.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

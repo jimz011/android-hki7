@@ -54,6 +54,13 @@
         <item>Pictures sent with a notification now also show in the in-app notification panel and pop-up banner.</item>
         <item>"Battery+ only" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.</item>
         <item>Notifications now show the current app icon.</item>
+        <item>New Downloads widget for SABnzbd, NZBGet, qBittorrent and Transmission: live speeds, what is left, each torrent in the queue, and pause or resume with one tap.</item>
+        <item>New Upcoming Media widget with the next Sonarr episodes and Radarr movies, what Plex added recently and who is watching now.</item>
+        <item>New AdGuard Home widget with blocked queries and a switch to pause protection, plus filtering, safe browsing and parental control switches.</item>
+        <item>New Ombi Requests widget: see pending and approved requests and request a movie, show or album from the dashboard.</item>
+        <item>A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.</item>
+        <item>An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.</item>
+        <item>NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.</item>
     </string-array>
 
 </resources>

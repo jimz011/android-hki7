@@ -4067,6 +4067,23 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         }
     }
 
+    /** Calls a service that returns data (`return_response`). Throws when HA is not connected or
+     *  the call fails, so the caller can show why. */
+    suspend fun callServiceForResponse(
+        domain: String,
+        service: String,
+        serviceData: JsonObject = JsonObject(emptyMap()),
+        target: JsonObject? = null
+    ): JsonObject? {
+        val currentClient = client ?: error("Home Assistant is not connected")
+        return withContext(Dispatchers.IO) {
+            currentClient.callServiceForResponse(domain, service, serviceData, target)
+        }
+    }
+
+    /** True while the app is showing the built-in demo home rather than a real server. */
+    fun isDemoMode(): Boolean = isDemoServerUrl(_currentUrl.value)
+
     /** Runs a service call from UI that needs completion/error feedback instead of silently
      * dispatching work into [viewModelScope]. */
     suspend fun callServiceRawAwait(domain: String, service: String, payload: JsonObject) {

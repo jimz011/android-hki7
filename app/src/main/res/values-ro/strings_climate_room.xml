@@ -74,6 +74,13 @@
         <item>Imaginile trimise cu o notificare apar acum și în panoul de notificări din aplicație și în bannerul pop-up.</item>
         <item>„Numai baterie+” listează acum numai senzorii Battery+ din Battery Notes, astfel încât bateriile nu mai apar de două ori.</item>
         <item>Notificările arată acum pictograma aplicației curente.</item>
+        <item>Widget nou Descărcări pentru SABnzbd, NZBGet, qBittorrent și Transmission: viteze în timp real, cât a mai rămas, fiecare torrent din coadă și pauză sau reluare cu o singură atingere.</item>
+        <item>Widget nou Media în curând cu următoarele episoade din Sonarr și filme din Radarr, ce a adăugat recent Plex și cine urmărește acum.</item>
+        <item>Widget nou AdGuard Home cu interogările blocate și un comutator pentru a întrerupe protecția, plus comutatoare pentru filtrare, navigare sigură și control parental.</item>
+        <item>Widget nou Cereri Ombi: vezi cererile în așteptare și aprobate și cere un film, un serial sau un album din panou.</item>
+        <item>O pagină UniFi Network apare după Baterie când integrarea UniFi este instalată, cu gateway-ul, switch-urile, punctele de acces, rețelele Wi-Fi și clienții tăi.</item>
+        <item>O pagină Unraid apare după UniFi când este instalată o integrare Unraid, cu utilizarea matricei, paritatea, fiecare disc, partajările, containerele Docker și mașinile virtuale.</item>
+        <item>NZBHydra este o aplicație conectată nouă în Setări › Aplicații conectate. Caută în toți indexatorii și trimite un rezultat direct către SABnzbd sau NZBGet. Fișierul NZB nu este descărcat niciodată pe telefon.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

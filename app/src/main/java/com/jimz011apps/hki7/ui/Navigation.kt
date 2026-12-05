@@ -27,6 +27,12 @@ sealed class Screen(
     object Battery  : Screen("battery",  "Battery",  Icons.Default.BatteryAlert) {
         const val WIDGET_ROUTE = "battery/widget"
     }
+    object Unifi    : Screen("unifi",    "UniFi",    Icons.Default.Router, mdiIcon = "mdi:router-network")
+    object Unraid   : Screen("unraid",   "Unraid",   Icons.Default.Storage, mdiIcon = "mdi:server")
+    object NzbHydra : Screen("nzbhydra", "NZBHydra", Icons.Default.Search, mdiIcon = "mdi:magnify-scan") {
+        /** The search pushed over the current view, for when its tab is not in the bar. */
+        const val STANDALONE_ROUTE = "nzbhydra/standalone"
+    }
     object Settings : Screen("settings", "Settings", Icons.Default.Settings)
     data class Custom(val page: HKICustomPage) : Screen(
         route = "custom_page/${page.id}",
@@ -47,6 +53,9 @@ fun Screen.localizedTitle(): String = when (this) {
     Screen.Energy -> stringResource(R.string.nav_energy)
     Screen.Climate -> stringResource(R.string.nav_climate)
     Screen.Battery -> stringResource(R.string.nav_battery)
+    Screen.Unifi -> stringResource(R.string.nav_unifi)
+    Screen.Unraid -> stringResource(R.string.nav_unraid)
+    Screen.NzbHydra -> stringResource(R.string.nav_nzbhydra)
     Screen.Settings -> stringResource(R.string.nav_settings)
     Screen.RoomDetail -> stringResource(R.string.nav_room_detail)
     is Screen.Custom -> page.name
@@ -66,6 +75,9 @@ fun navRouteForTarget(target: String): String? = when {
     target == "energy" -> Screen.Energy.route
     target == "climate" -> Screen.Climate.route
     target == "battery" -> Screen.Battery.route
+    target == "unifi" -> Screen.Unifi.route
+    target == "unraid" -> Screen.Unraid.route
+    target == "nzbhydra" -> Screen.NzbHydra.route
     target == "settings" -> Screen.Settings.route
     target.startsWith("room:") -> Screen.RoomDetail.createRoute(target.removePrefix("room:"))
     else -> null
@@ -73,7 +85,14 @@ fun navRouteForTarget(target: String): String? = when {
 
 object NavBarConfig {
     val fixed: List<Screen> = listOf(Screen.Home, Screen.Rooms)
-    val configurable: List<Screen> = listOf(Screen.Climate, Screen.Security, Screen.Energy, Screen.Battery)
+    val configurable: List<Screen> = listOf(Screen.Climate, Screen.Security, Screen.Energy, Screen.Battery, Screen.Unifi, Screen.Unraid, Screen.NzbHydra)
+
+    /**
+     * Tabs that only appear once what they show exists: UniFi and Unraid need their Home Assistant
+     * integration, NZBHydra needs its connected app set up. The caller passes the routes that are
+     * currently available; a gated tab that is not stays out of the bar even if never hidden.
+     */
+    val gated: Set<String> = setOf(Screen.Unifi.route, Screen.Unraid.route, Screen.NzbHydra.route)
 
     /** Configurable tabs in the saved order; unknown/legacy routes are dropped and new ones appended. */
     fun orderedConfigurable(savedOrder: List<String>, customPages: List<HKICustomPage> = emptyList()): List<Screen> {
@@ -85,8 +104,15 @@ object NavBarConfig {
     }
 
     /** Tabs shown in the bottom bar: the fixed pair followed by the visible configurable tabs. */
-    fun visibleTabs(savedOrder: List<String>, hidden: List<String>, customPages: List<HKICustomPage> = emptyList()): List<Screen> {
+    fun visibleTabs(
+        savedOrder: List<String>,
+        hidden: List<String>,
+        customPages: List<HKICustomPage> = emptyList(),
+        availableGated: Set<String> = emptySet()
+    ): List<Screen> {
         val hiddenSet = hidden.toSet()
-        return fixed + orderedConfigurable(savedOrder, customPages).filter { it.route !in hiddenSet }
+        return fixed + orderedConfigurable(savedOrder, customPages).filter {
+            it.route !in hiddenSet && (it.route !in gated || it.route in availableGated)
+        }
     }
 }

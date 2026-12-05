@@ -91,6 +91,13 @@
         <item>Ilmoituksen mukana lähetetyt kuvat näkyvät nyt myös sovelluksen sisäisessä ilmoituspaneelissa ja ponnahdusbannerissa.</item>
         <item>"Vain akku+" näyttää nyt vain Battery+-anturit Battery Notesista, joten paristot eivät enää näy kahdesti.</item>
         <item>Ilmoitukset näyttävät nyt nykyisen sovelluksen kuvakkeen.</item>
+        <item>Uusi Lataukset-widget SABnzbd-, NZBGet-, qBittorrent- ja Transmission-ohjelmille: reaaliaikaiset nopeudet, jäljellä oleva määrä, jokainen jonossa oleva torrent sekä keskeytys tai jatkaminen yhdellä napautuksella.</item>
+        <item>Uusi Tulevat mediat -widget näyttää seuraavat jaksot Sonarrista ja elokuvat Radarrista, mitä Plexiin on äskettäin lisätty ja kuka katsoo juuri nyt.</item>
+        <item>Uusi AdGuard Home -widget näyttää estetyt kyselyt ja kytkimen suojauksen keskeyttämiseen sekä kytkimet suodatukselle, turvalliselle selaukselle ja lapsilukolle.</item>
+        <item>Uusi Ombi-pyynnöt-widget: näe odottavat ja hyväksytyt pyynnöt ja pyydä elokuvaa, sarjaa tai albumia suoraan kojelaudalta.</item>
+        <item>UniFi Network -sivu näkyy Akun jälkeen, kun UniFi-integraatio on asennettu, ja siinä ovat yhdyskäytävä, kytkimet, tukiasemat, Wi-Fi-verkot ja asiakkaat.</item>
+        <item>Unraid-sivu näkyy UniFin jälkeen, kun Unraid-integraatio on asennettu, ja siinä ovat levyryhmän käyttö, pariteetti, jokainen levy, jaot, Docker-säiliöt ja virtuaalikoneet.</item>
+        <item>NZBHydra on uusi yhdistetty sovellus kohdassa Asetukset › Yhdistetyt sovellukset. Hae kaikista indeksoijistasi ja lähetä tulos suoraan SABnzbdiin tai NZBGetiin. NZB-tiedostoa ei koskaan ladata puhelimeesi.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

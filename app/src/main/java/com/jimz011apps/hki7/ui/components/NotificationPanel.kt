@@ -98,6 +98,9 @@ const val SETTINGS_ROUTE_FAMILY_EVENTS = "family_events"
 /** Route for Settings › Connected apps › TidyShop, used by the to-do widget's Sync tab. */
 const val SETTINGS_ROUTE_TIDYSHOP = "connected_apps_tidyshop"
 
+/** Route for Settings › Connected apps › NZBHydra, used by the NZBHydra search page's setup prompt. */
+const val SETTINGS_ROUTE_NZBHYDRA = "connected_apps_nzbhydra"
+
 /** Route for Settings › NFC tags. */
 const val SETTINGS_ROUTE_NFC_TAGS = "nfc_tags"
 

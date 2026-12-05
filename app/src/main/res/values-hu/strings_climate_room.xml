@@ -74,6 +74,13 @@
         <item>Az értesítéssel küldött képek mostantól az alkalmazáson belüli értesítési panelen és a felugró szalaghirdetésen is megjelennek.</item>
         <item>A „Csak akkumulátor+” felirat mostantól csak a Battery+ érzékelőket jeleníti meg a Battery Notes-ból, így az elemek már nem jelennek meg kétszer.</item>
         <item>Az értesítések most az aktuális alkalmazás ikonját mutatják.</item>
+        <item>Új Letöltések widget a SABnzbd, NZBGet, qBittorrent és Transmission alkalmazásokhoz: élő sebességek, a hátralévő mennyiség, a sor minden torrentje, valamint szüneteltetés vagy folytatás egy koppintással.</item>
+        <item>Új Közelgő médiatartalmak widget a Sonarr következő epizódjaival és a Radarr filmjeivel, a Plexbe nemrég felvett tartalmakkal és azzal, hogy éppen ki néz valamit.</item>
+        <item>Új AdGuard Home widget a blokkolt lekérdezésekkel és a védelem szüneteltetésére szolgáló kapcsolóval, valamint a szűrés, a biztonságos böngészés és a szülői felügyelet kapcsolóival.</item>
+        <item>Új Ombi-kérések widget: tekintsd meg a függőben lévő és jóváhagyott kéréseket, és kérj filmet, sorozatot vagy albumot közvetlenül az irányítópultról.</item>
+        <item>A UniFi-integráció telepítésekor az Akkumulátor után megjelenik egy UniFi Network oldal az átjáróval, a kapcsolókkal, a hozzáférési pontokkal, a Wi-Fi-hálózatokkal és a kliensekkel.</item>
+        <item>Unraid-integráció telepítésekor a UniFi után megjelenik egy Unraid oldal a tömb kihasználtságával, a paritással, minden lemezzel, a megosztásokkal, a Docker-konténerekkel és a virtuális gépekkel.</item>
+        <item>Az NZBHydra egy új csatlakoztatott alkalmazás a Beállítások › Csatlakoztatott alkalmazások alatt. Keress az összes indexelődben, és küldj egy találatot közvetlenül a SABnzbd-nek vagy az NZBGetnek. Az NZB-fájl soha nem töltődik le a telefonodra.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

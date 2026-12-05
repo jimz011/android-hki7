@@ -64,6 +64,11 @@ import androidx.compose.material.icons.automirrored.filled.Notes
 import androidx.compose.material.icons.automirrored.filled.ShortText
 import androidx.compose.material.icons.automirrored.filled.ShowChart
 import androidx.compose.material.icons.automirrored.filled.ViewQuilt
+import androidx.compose.material.icons.filled.Dns
+import androidx.compose.material.icons.filled.Download
+import androidx.compose.material.icons.filled.Movie
+import androidx.compose.material.icons.filled.Shield
+import androidx.compose.material.icons.filled.Theaters
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Remove
 import androidx.compose.material.icons.filled.Air
@@ -187,6 +192,11 @@ import com.jimz011apps.hki7.data.VISIBILITY_MATCH_ALL
 import com.jimz011apps.hki7.data.isButtonVisibleNow
 import com.jimz011apps.hki7.data.visibilityConditionEntityIds
 import com.jimz011apps.hki7.data.HKIBatteryCardWidget
+import com.jimz011apps.hki7.data.HKIHomelabWidget
+import com.jimz011apps.hki7.data.HOMELAB_KIND_ADGUARD
+import com.jimz011apps.hki7.data.HOMELAB_KIND_DOWNLOADS
+import com.jimz011apps.hki7.data.HOMELAB_KIND_MEDIA
+import com.jimz011apps.hki7.data.HOMELAB_KIND_OMBI
 import com.jimz011apps.hki7.data.HKICalendarWidget
 import com.jimz011apps.hki7.data.HKIF1Widget
 import com.jimz011apps.hki7.data.HKITodoWidget
@@ -340,6 +350,7 @@ fun HKIRoomWidget.withStackChildStyle(isSquare: Boolean, cornerRadius: Int): HKI
     is HKIWeatherWidget -> copy(cornerRadius = cornerRadius)
     is HKICalendarWidget -> copy(isSquare = isSquare, cornerRadius = cornerRadius)
     is HKIBatteryCardWidget -> copy(isSquare = isSquare, cornerRadius = cornerRadius)
+    is HKIHomelabWidget -> copy(isSquare = isSquare, cornerRadius = cornerRadius)
     is HKIWasteCollectionWidget -> copy(isSquare = isSquare, cornerRadius = cornerRadius)
     is HKIFindDevicesWidget -> copy(isSquare = isSquare, cornerRadius = cornerRadius)
     is HKIF1Widget -> copy(isSquare = isSquare, cornerRadius = cornerRadius)
@@ -441,6 +452,7 @@ fun RoomDetailScreen(
     var pendingWasteWidgetContainerId by remember { mutableStateOf<String?>(null) }
     var pendingParcelsWidgetContainerId by remember { mutableStateOf<String?>(null) }
     var editingBatteryWidget by remember { mutableStateOf<Pair<String?, HKIBatteryCardWidget>?>(null) }
+    var editingHomelabWidget by remember { mutableStateOf<Pair<String?, HKIHomelabWidget>?>(null) }
     var editingParcelsWidget by remember { mutableStateOf<Pair<String?, HKIParcelsWidget>?>(null) }
     var editingClimateCard by remember { mutableStateOf<Pair<String?, HKIClimateCardWidget>?>(null) }
     var editingClimateStack by remember { mutableStateOf<Pair<String?, HKIClimateStack>?>(null) }
@@ -833,6 +845,13 @@ fun RoomDetailScreen(
                 onDelete = { deleteChildFromSwipingStack(parent.id, child.id) },
                 onSettings = { editingBatteryWidget = parent.id to child }
             )
+            is HKIHomelabWidget -> HomelabWidgetItem(
+                widget = styleOverride?.let { child.copy(width = "full", isSquare = it.isSquare, cornerRadius = it.cornerRadius) } ?: child.copy(width = "full"),
+                viewModel = viewModel,
+                isEditMode = isEditMode,
+                onDelete = { deleteChildFromSwipingStack(parent.id, child.id) },
+                onSettings = { editingHomelabWidget = parent.id to child }
+            )
             is HKIEnergyStack -> EnergyStackWidgetItem(
                 stack = child.copy(width = "full"),
                 viewModel = viewModel,
@@ -1144,6 +1163,10 @@ fun RoomDetailScreen(
                                     onDelete = {},
                                     onSettings = {}
                                 )
+                                is HKIHomelabWidget -> HomelabWidgetItem(
+                                    widget = widget, viewModel = viewModel, isEditMode = false,
+                                    onDelete = {}, onSettings = {}
+                                )
                                 is HKIWasteCollectionWidget -> WasteCollectionWidgetItem(
                                     widget = widget, viewModel = viewModel, isEditMode = false,
                                     onDelete = {}, onSettings = {}, onUpdate = {}
@@ -1378,6 +1401,13 @@ fun RoomDetailScreen(
                             isEditMode = isEditMode,
                             onDelete = { viewModel.deleteWidget(areaId, widget.id) },
                             onSettings = { editingBatteryWidget = null to widget }
+                        )
+                        is HKIHomelabWidget -> HomelabWidgetItem(
+                            widget = widget,
+                            viewModel = viewModel,
+                            isEditMode = isEditMode,
+                            onDelete = { viewModel.deleteWidget(areaId, widget.id) },
+                            onSettings = { editingHomelabWidget = null to widget }
                         )
                         is HKIWasteCollectionWidget -> WasteCollectionWidgetItem(
                             widget = widget,
@@ -1651,6 +1681,10 @@ fun RoomDetailScreen(
                 viewModel.addWidgetToArea(areaId, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
                 showAddWidgetDialog = false
             },
+            onAddHomelabWidget = { kind ->
+                viewModel.addWidgetToArea(areaId, newHomelabWidget(kind))
+                showAddWidgetDialog = false
+            },
             allEntities = allEntities
         )
     }
@@ -1689,6 +1723,18 @@ fun RoomDetailScreen(
                 if (containerId == null) viewModel.updateWidget(areaId, updated)
                 else updateChildInSwipingStack(containerId, updated)
                 editingBatteryWidget = null
+            }
+        )
+    }
+    editingHomelabWidget?.let { (containerId, widget) ->
+        HomelabWidgetSettingsDialog(
+            widget = widget,
+            viewModel = viewModel,
+            onDismiss = { editingHomelabWidget = null },
+            onSave = { updated ->
+                if (containerId == null) viewModel.updateWidget(areaId, updated)
+                else updateChildInSwipingStack(containerId, updated)
+                editingHomelabWidget = null
             }
         )
     }
@@ -2103,6 +2149,10 @@ fun RoomDetailScreen(
             },
             onAddBatteryCard = { useNotes ->
                 addChildToSwipingStack(stackId, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
+                addingToSwipingStackId = null
+            },
+            onAddHomelabWidget = { kind ->
+                addChildToSwipingStack(stackId, newHomelabWidget(kind))
                 addingToSwipingStackId = null
             },
             allEntities = allEntities
@@ -3074,6 +3124,12 @@ private enum class WidgetPickerCategory(
         R.string.cr_widget_category_information_description,
         Icons.AutoMirrored.Filled.Notes
     ),
+    HOMELAB(
+        "homelab",
+        R.string.cr_widget_category_homelab,
+        R.string.cr_widget_category_homelab_description,
+        Icons.Default.Dns
+    ),
     LAYOUT(
         "layout",
         R.string.cr_widget_category_layout,
@@ -3125,6 +3181,8 @@ fun AddRoomWidgetDialog(
     onAddSensorGraphWidget: (() -> Unit)? = null,
     onAddSensorGraphStack: (() -> Unit)? = null,
     onAddBatteryCard: ((Boolean) -> Unit)? = null,
+    /** Adds a homelab card of the given HOMELAB_KIND_*. */
+    onAddHomelabWidget: ((String) -> Unit)? = null,
     allEntities: List<HAEntity> = emptyList()
 ) {
     val appColors = LocalHKIAppColors.current
@@ -3195,7 +3253,21 @@ fun AddRoomWidgetDialog(
         }
         if (present) null else R.string.cr_widget_requires_waste
     }
+    // Homelab cards: matched on the ids the integrations give their sensors, which carry the
+    // integration's own name unless the user renamed every one of them.
+    fun homelabReason(needles: List<String>, reason: Int): Int? =
+        if (sensorLikeEntities.any { e -> needles.any { e.entity_id.contains(it, ignoreCase = true) } }) null else reason
+    val downloadsUnavailableReason = remember(sensorLikeEntities) { homelabReason(listOf("sabnzbd", "nzbget", "qbittorrent", "transmission", "deluge"), R.string.homelab_requires_downloads) }
+    val mediaUnavailableReason = remember(sensorLikeEntities) { homelabReason(listOf("sonarr", "radarr", "plex"), R.string.homelab_requires_media) }
+    val adguardUnavailableReason = remember(sensorLikeEntities) { homelabReason(listOf("adguard"), R.string.homelab_requires_adguard) }
+    val ombiUnavailableReason = remember(sensorLikeEntities) { homelabReason(listOf("ombi"), R.string.homelab_requires_ombi) }
     val topWidgets = buildList {
+        if (onAddHomelabWidget != null) {
+            add(PickerWidget(Icons.Default.Download, R.string.homelab_downloads_title, R.string.homelab_downloads_description, "download sabnzbd nzbget qbittorrent transmission torrent usenet queue speed", WidgetPickerCategory.HOMELAB, unavailableReason = downloadsUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_DOWNLOADS); onDismiss() })
+            add(PickerWidget(Icons.Default.Movie, R.string.homelab_media_title, R.string.homelab_media_description, "plex sonarr radarr upcoming recently added movies tv shows episodes media", WidgetPickerCategory.HOMELAB, unavailableReason = mediaUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_MEDIA); onDismiss() })
+            add(PickerWidget(Icons.Default.Shield, R.string.homelab_adguard_title, R.string.homelab_adguard_description, "adguard dns ad blocker filtering protection queries", WidgetPickerCategory.HOMELAB, unavailableReason = adguardUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_ADGUARD); onDismiss() })
+            add(PickerWidget(Icons.Default.Theaters, R.string.homelab_ombi_title, R.string.homelab_ombi_description, "ombi request movie tv music requests approvals", WidgetPickerCategory.HOMELAB, unavailableReason = ombiUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_OMBI); onDismiss() })
+        }
         if (onAddAdaptiveLightingWidget != null) add(
             PickerWidget(
                 Icons.Default.LightMode,

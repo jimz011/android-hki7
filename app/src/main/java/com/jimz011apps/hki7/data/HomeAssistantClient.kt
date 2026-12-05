@@ -957,6 +957,38 @@ open class HomeAssistantClient(
         }
     }
 
+    /**
+     * Calls a service that answers with data (`return_response`), such as `sonarr.get_upcoming`
+     * or `qbittorrent.get_torrents`, and returns the response object; null when it has none.
+     */
+    open suspend fun callServiceForResponse(
+        domain: String,
+        service: String,
+        serviceData: JsonObject = JsonObject(emptyMap()),
+        target: JsonObject? = null
+    ): JsonObject? {
+        return withWebSocket {
+            val response = sendCommand(
+                "call_service",
+                buildMap {
+                    put("domain", JsonPrimitive(domain))
+                    put("service", JsonPrimitive(service))
+                    put("service_data", serviceData)
+                    if (target != null) put("target", target)
+                    put("return_response", JsonPrimitive(true))
+                }
+            )
+            if ((response["success"] as? JsonPrimitive)?.booleanOrNull == false) {
+                val error = response["error"] as? JsonObject
+                throw Exception(
+                    (error?.get("message") as? JsonPrimitive)?.contentOrNull ?: "$domain.$service failed"
+                )
+            }
+            val result = response["result"] as? JsonObject ?: return@withWebSocket null
+            (result["response"] as? JsonObject) ?: result
+        }
+    }
+
     open suspend fun getCalendarEvents(
         entityIds: List<String>,
         startMillis: Long,

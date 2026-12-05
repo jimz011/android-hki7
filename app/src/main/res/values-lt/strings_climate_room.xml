@@ -74,6 +74,13 @@
         <item>Nuotraukos, išsiųstos su pranešimu, dabar taip pat rodomos pranešimų skydelyje ir iššokančiajame reklamjuoste.</item>
         <item>„Tik baterija+“ dabar pateikia tik Battery+ jutiklius iš Battery Notes, todėl baterijos neberodomos du kartus.</item>
         <item>Pranešimuose dabar rodoma dabartinės programos piktograma.</item>
+        <item>Naujas Atsisiuntimų valdiklis, skirtas SABnzbd, NZBGet, qBittorrent ir Transmission: greičiai realiuoju laiku, kiek liko, kiekvienas eilėje esantis torentas ir pristabdymas ar tęsimas vienu bakstelėjimu.</item>
+        <item>Naujas Artėjančios medijos valdiklis su kitomis Sonarr serijomis ir Radarr filmais, tuo, ką Plex neseniai pridėjo, ir kas šiuo metu žiūri.</item>
+        <item>Naujas AdGuard Home valdiklis su užblokuotomis užklausomis ir jungikliu apsaugai pristabdyti, taip pat filtravimo, saugaus naršymo ir tėvų kontrolės jungikliais.</item>
+        <item>Naujas Ombi užklausų valdiklis: matykite laukiančias ir patvirtintas užklausas ir užsisakykite filmą, serialą ar albumą tiesiai iš skydelio.</item>
+        <item>Įdiegus UniFi integraciją, po Baterijos atsiranda UniFi Network puslapis su jūsų šliuzu, komutatoriais, prieigos taškais, Wi-Fi tinklais ir klientais.</item>
+        <item>Įdiegus Unraid integraciją, po UniFi atsiranda Unraid puslapis su masyvo užimtumu, paritetu, kiekvienu disku, bendrinimais, Docker konteineriais ir virtualiosiomis mašinomis.</item>
+        <item>NZBHydra yra nauja prijungta programa, esanti Nustatymai › Prijungtos programos. Ieškokite visuose savo indeksuotojuose ir siųskite rezultatą tiesiai į SABnzbd arba NZBGet. NZB failas niekada neatsisiunčiamas į jūsų telefoną.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_3_1">

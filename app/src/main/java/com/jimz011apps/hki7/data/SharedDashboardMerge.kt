@@ -243,6 +243,10 @@ internal fun mergeWidgetAesthetics(incoming: HKIRoomWidget, local: HKIRoomWidget
             local as HKIBatteryCardWidget
             incoming.copy(width = local.width, title = local.title, icon = local.icon, isSquare = local.isSquare, cornerRadius = local.cornerRadius, backgroundUrl = local.backgroundUrl)
         }
+        is HKIHomelabWidget -> {
+            local as HKIHomelabWidget
+            incoming.copy(width = local.width, title = local.title, isSquare = local.isSquare, cornerRadius = local.cornerRadius, backgroundUrl = local.backgroundUrl, hiddenSources = local.hiddenSources)
+        }
         is HKIParcelsWidget -> {
             local as HKIParcelsWidget
             incoming.copy(
