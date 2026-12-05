@@ -217,6 +217,9 @@ private const val WEATHER_FORECAST_TTL_MS = 10 * 60 * 1000L
 
 /** Calendar widgets refresh often enough to feel current without refetching on every recomposition. */
 private const val CALENDAR_EVENTS_TTL_MS = 2 * 60 * 1000L
+/** Calendar windows kept in memory: enough for every calendar on screen plus some paging back and
+ *  forth, without holding every week anyone ever looked at for the rest of the session. */
+private const val MAX_CALENDAR_CACHE_WINDOWS = 24
 
 /** Home Assistant floors do not own HKI's card layout; new imports always start from HKI defaults. */
 internal fun HAFloor.withDefaultRoomLayout() = copy(
@@ -943,27 +946,37 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     fun entitiesFor(entityIds: Collection<String>): StateFlow<List<HAEntity>> {
         val ids = entityIds.distinct()
         if (ids.isEmpty()) return MutableStateFlow(emptyList())
-        return combine(ids.map(::entityState)) { states -> states.filterNotNull() }
-            .distinctUntilChanged()
-            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), entitiesForNow(ids))
+        // Derived rather than stateIn: see DerivedStateFlow for why a per-call stateIn leaked.
+        return DerivedStateFlow(
+            current = { entitiesForNow(ids) },
+            updates = combine(ids.map(::entityState)) { states -> states.filterNotNull() }
+        )
     }
 
-    fun entitiesMatching(predicate: (HAEntity) -> Boolean): StateFlow<List<HAEntity>> =
+    private fun matchingUpdates(predicate: (HAEntity) -> Boolean): Flow<List<HAEntity>> =
         _entitiesById
             .map { byId -> byId.values.filter(predicate) }
             .distinctUntilChanged()
             .flowOn(Dispatchers.Default)
-            .stateIn(
+
+    fun entitiesMatching(predicate: (HAEntity) -> Boolean): StateFlow<List<HAEntity>> =
+        DerivedStateFlow(
+            current = { _entitiesById.value.values.filter(predicate) },
+            updates = matchingUpdates(predicate)
+        )
+
+    /** Shares broad/domain selectors used by multiple widgets so the global entity map is filtered
+     * once per update rather than once per widget instance. The key must uniquely describe the
+     * predicate and any values it captures. These keep a shared coroutine on purpose — one per
+     * key, and keys come from configuration, so their number is bounded. */
+    fun entitiesMatching(selectorKey: String, predicate: (HAEntity) -> Boolean): StateFlow<List<HAEntity>> =
+        matchingEntitySelectors.computeIfAbsent(selectorKey) {
+            matchingUpdates(predicate).stateIn(
                 viewModelScope,
                 SharingStarted.WhileSubscribed(5_000),
                 _entitiesById.value.values.filter(predicate)
             )
-
-    /** Shares broad/domain selectors used by multiple widgets so the global entity map is filtered
-     * once per update rather than once per widget instance. The key must uniquely describe the
-     * predicate and any values it captures. */
-    fun entitiesMatching(selectorKey: String, predicate: (HAEntity) -> Boolean): StateFlow<List<HAEntity>> =
-        matchingEntitySelectors.computeIfAbsent(selectorKey) { entitiesMatching(predicate) }
+        }
 
     /** A full live entity list for pickers/dialogs, or a frozen current snapshot for dashboard
      * containers whose children own narrower entity subscriptions. */
@@ -1240,14 +1253,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     private val weatherForecastFetchedAt = mutableMapOf<String, Long>()
 
     fun weatherForecastFor(cacheKey: String): StateFlow<List<HAWeatherForecast>> =
-        _weatherForecastCache
-            .map { it[cacheKey].orEmpty() }
-            .distinctUntilChanged()
-            .stateIn(
-                viewModelScope,
-                SharingStarted.WhileSubscribed(5_000),
-                weatherForecastForNow(cacheKey)
-            )
+        DerivedStateFlow(
+            current = { weatherForecastForNow(cacheKey) },
+            updates = _weatherForecastCache.map { it[cacheKey].orEmpty() }
+        )
 
     fun weatherForecastForNow(cacheKey: String): List<HAWeatherForecast> =
         _weatherForecastCache.value[cacheKey].orEmpty()
@@ -1257,14 +1266,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     private val calendarEventsFetchedAt = mutableMapOf<String, Long>()
 
     fun calendarEventsFor(cacheKey: String): StateFlow<List<HACalendarEvent>> =
-        _calendarEvents
-            .map { it[cacheKey].orEmpty() }
-            .distinctUntilChanged()
-            .stateIn(
-                viewModelScope,
-                SharingStarted.WhileSubscribed(5_000),
-                calendarEventsForNow(cacheKey)
-            )
+        DerivedStateFlow(
+            current = { calendarEventsForNow(cacheKey) },
+            updates = _calendarEvents.map { it[cacheKey].orEmpty() }
+        )
 
     fun calendarEventsForNow(cacheKey: String): List<HACalendarEvent> =
         _calendarEvents.value[cacheKey].orEmpty()
@@ -1311,7 +1316,20 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     .values
                     .flatten()
             }.onSuccess { events ->
-                _calendarEvents.value += key to events
+                // Keys carry their time window, so every day, week or month a calendar shows adds
+                // one and the old ones never come back. Keep the most recently fetched few.
+                _calendarEvents.update { cache ->
+                    val next = cache + (key to events)
+                    if (next.size <= MAX_CALENDAR_CACHE_WINDOWS) next
+                    else {
+                        val keep = next.keys
+                            .sortedByDescending { calendarEventsFetchedAt[it] ?: 0L }
+                            .take(MAX_CALENDAR_CACHE_WINDOWS)
+                            .toSet()
+                        calendarEventsFetchedAt.keys.retainAll(keep)
+                        next.filterKeys { it in keep }
+                    }
+                }
             }.onFailure {
                 calendarEventsFetchedAt.remove(key)
                 addLog("Calendar fetch failed: ${it.message}")

@@ -517,6 +517,29 @@ private val topLevelRedirectRoutes: List<String> = listOf(
     Screen.Battery.route,
 )
 
+/** The single notification grabber drawn over the tab pager, at the spot the current page reported.
+ *
+ *  Its own composable so that reading `currentPage` — which changes on every swipe — recomposes
+ *  only this small tab, not the pager host around it. */
+@Composable
+private fun androidx.compose.foundation.layout.BoxScope.PagerNotificationGrabber(
+    grabberTops: Map<Int, androidx.compose.ui.unit.Dp>,
+    pagerState: androidx.compose.foundation.pager.PagerState,
+) {
+    val top = grabberTops[pagerState.currentPage] ?: return
+    val openNotifications = com.jimz011apps.hki7.ui.components.LocalOpenNotifications.current
+    Box(
+        modifier = Modifier
+            .align(Alignment.TopStart)
+            .offset(y = top)
+            .width(8.dp)
+            .height(64.dp)
+            .clip(androidx.compose.foundation.shape.RoundedCornerShape(topEnd = 8.dp, bottomEnd = 8.dp))
+            .background(MaterialTheme.colorScheme.primary)
+            .clickable { openNotifications?.invoke() }
+    )
+}
+
 @Composable
 fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
     val navController = rememberNavController()
@@ -1300,23 +1323,17 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                         }
                     }
                 }
-                    grabberTops[pagerState.currentPage]?.let { top ->
-                        val openNotifications = com.jimz011apps.hki7.ui.components.LocalOpenNotifications.current
-                        Box(
-                            modifier = Modifier
-                                .align(Alignment.TopStart)
-                                .offset(y = top)
-                                .width(8.dp)
-                                .height(64.dp)
-                                .clip(androidx.compose.foundation.shape.RoundedCornerShape(topEnd = 8.dp, bottomEnd = 8.dp))
-                                .background(MaterialTheme.colorScheme.primary)
-                                .clickable { openNotifications?.invoke() }
-                        )
+                    PagerNotificationGrabber(grabberTops, pagerState)
                     }
-                    }
+                }
                 // The tab routes stay registered as redirects. Dashboard buttons, badges, and popups
                 // all navigate by route through handleActionOutcome/navRouteForTarget, and keeping
                 // them resolvable means none of those call sites had to learn about the pager.
+                //
+                // Registered here, at graph level. They used to sit inside the tabs destination's
+                // content, which ran `composable(...)` again on every recomposition of the pager
+                // host — six destinations added to an already-built graph per swipe, never used
+                // and never freed, which is part of what made long sessions sluggish.
                 topLevelRedirectRoutes.forEach { route ->
                     composable(route) {
                         LaunchedEffect(Unit) {
@@ -1325,7 +1342,6 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                                 .takeIf { it >= 0 }
                                 ?.let { pagerState.animateScrollToPage(it) }
                         }
-                    }
                     }
                 }
                 composable(Screen.Battery.WIDGET_ROUTE) { BatteryScreen(viewModel, navController, showBackButton = true) }
