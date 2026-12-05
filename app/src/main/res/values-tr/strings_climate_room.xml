@@ -583,6 +583,8 @@
         <item>Sol kenardaki bildirim yakalayıcı, sayfalar arasında kaydırma yapmak yerine her sayfa arasında geçiş yaptığınızda yerinde kalır.</item>
         <item>Ayarlar\'da Ekran Koruyucu ve Cihaz\'ı içeren yeni bir Tablet Modu başlığı vardır, bu nedenle duvardaki tablet seçenekleri birlikte gruplandırılmıştır.</item>
         <item>Yeni yüklemelerde ekstra cihaz sensörleri artık varsayılan olarak kapalıdır. Zaten kullanıyorsanız, açık kalırlar.</item>
+        <item>Android Auto, eklediğiniz her evin kısayollarını gösterir. Telefonunuzda hangi ev açık olursa olsun her düğme çalışıyor ve birden fazla ev gösterildiğinde her düğme hangi eve ait olduğunu söylüyor.</item>
+        <item>HKI 7, açık olduğu sürece yavaş yavaş yavaşlamak yerine, uzun oturumlar sırasında hızlı kalır.</item>
         <item>Kamera anlık görüntüleri ve robot vakum haritalarının yüklenmesi artık bir süre sonra durmuyor. Ayrıca HKI 7 arka plandayken duraklatılır ve geri döndüğünüzde yenilenirler.</item>
         <item>Panjurlar, panjurlar ve diğer kapaklar için kaydırıcılar her değişiklikten sonra yanıt vermeye devam eder ve onları sürüklerken artık geri atlamaz.</item>
         <item>Işıkların renk tekerleği güvenilir bir şekilde yanıt verir ve parlaklık, renk sıcaklığı ve renk kaydırıcıları artık sürüklerken atlama yapmaz.</item>

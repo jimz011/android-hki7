@@ -3966,6 +3966,8 @@
         <item>O coletor de notificações na borda esquerda permanece no lugar enquanto você desliza entre as páginas em vez de deslizar em cada uma delas.</item>
         <item>As configurações têm um novo título Modo Tablet com Protetor de tela e Dispositivo, para que as opções do tablet de parede sejam agrupadas.</item>
         <item>Sensores extras de dispositivos agora estão desativados por padrão em novas instalações. Se você já os usa, eles permanecem.</item>
+        <item>O Android Auto mostra os atalhos de cada casa que você adicionou. Cada botão funciona independentemente da página inicial aberta no seu telefone e, quando mais de uma página inicial é exibida, cada botão indica a qual página inicial ele pertence.</item>
+        <item>HKI 7 permanece rápido durante sessões longas, em vez de ficar lento quanto mais tempo fica aberto.</item>
         <item>Os instantâneos da câmera e os mapas de vácuo do robô não param mais de carregar depois de um tempo. Eles também pausam enquanto HKI 7 está em segundo plano e são atualizados quando você volta.</item>
         <item>Os controles deslizantes para persianas, venezianas e outras coberturas continuam respondendo após cada alteração e não voltam mais enquanto você os arrasta.</item>
         <item>A roda de cores das luzes responde de forma confiável e o brilho, a temperatura da cor e os controles deslizantes de cores não saltam mais enquanto você os arrasta.</item>

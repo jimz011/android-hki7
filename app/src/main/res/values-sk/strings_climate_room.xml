@@ -32,6 +32,8 @@
         <item>Držiak upozornení na ľavom okraji zostáva na svojom mieste, keď prechádzate medzi stránkami namiesto posúvania po každej z nich.</item>
         <item>Nastavenia majú nový nadpis Režim tabletu so šetričom obrazovky a zariadením, takže možnosti tabletu na stene sú zoskupené.</item>
         <item>Ďalšie senzory zariadenia sú teraz pri nových inštaláciách predvolene vypnuté. Ak ich už používate, zostanú zapnuté.</item>
+        <item>Android Auto zobrazuje skratky každej domácnosti, ktorú ste pridali. Každé tlačidlo funguje bez ohľadu na to, ktorá domácnosť je na telefóne otvorená, a keď sa zobrazuje viac ako jedna domácnosť, každé tlačidlo hovorí, ku ktorej domácnosti patrí.</item>
+        <item>HKI 7 zostáva rýchly počas dlhých sedení namiesto toho, aby sa pomaly zdržiaval, čím dlhšie je otvorený.</item>
         <item>Snímky z fotoaparátu a mapy robotického vysávača sa už po chvíli neprestanú načítavať. Tiež sa pozastavia, keď je HKI 7 na pozadí, a obnovia sa, keď sa vrátite.</item>
         <item>Posuvníky žalúzií, žalúzií a iných krytov reagujú po každej zmene a už neskočia späť, keď ich ťaháte.</item>
         <item>Farebné koliesko pre svetlá reaguje spoľahlivo a posúvače jasu, farebnej teploty a farieb už pri ťahaní nepreskakujú.</item>

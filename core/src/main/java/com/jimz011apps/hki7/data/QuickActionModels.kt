@@ -32,7 +32,31 @@ data class HKIQuickAction(
     val showInCar: Boolean = true,
     /** Whether the Wear OS surface offers this entry. */
     val showOnWatch: Boolean = true,
+    /**
+     * The Home Assistant home this entry belongs to (a stored instance id).
+     *
+     * The list is shared by every home on the phone, but an entity id only means something on
+     * the server it came from: without this, switching homes left the car showing the previous
+     * home's shortcuts and sending them to a server that does not have them. Null for entries
+     * saved before homes were recorded; those follow the active home until the phone sees their
+     * entity there and claims them.
+     */
+    val instanceId: String? = null,
 )
+
+/**
+ * The home [this] runs against: its own, or the active one for an entry that predates homes.
+ *
+ * An entry naming a home that is not among [knownInstanceIds] (restored from a backup made on
+ * another phone, or a home since removed and added again) is treated as unassigned too, rather
+ * than as a tile that can never work. An empty [knownInstanceIds] means "do not check".
+ */
+fun HKIQuickAction.homeId(
+    activeInstanceId: String?,
+    knownInstanceIds: Set<String> = emptySet(),
+): String? = instanceId
+    ?.takeIf { knownInstanceIds.isEmpty() || it in knownInstanceIds }
+    ?: activeInstanceId
 
 /** What a quick action actually does once resolved. */
 enum class QuickActionKind {

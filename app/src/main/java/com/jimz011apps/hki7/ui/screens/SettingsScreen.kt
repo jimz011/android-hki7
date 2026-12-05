@@ -2308,6 +2308,11 @@ fun SettingsDialog(
                         }
                         SettingsSection.QUICK_ACTIONS -> {
                             val quickActions by prefs.quickActions.collectAsState(initial = emptyList())
+                            // Each entry belongs to the home it was made on; rows from another home
+                            // say which, since their entity is not in the list this home loaded.
+                            val qaActiveHomeId by prefs.activeHomeAssistantInstanceId.collectAsState(initial = null)
+                            val qaHomeNames by prefs.homeAssistantInstances
+                                .collectAsState(initial = emptyList())
                             val qaEntities by viewModel.entities.collectAsState()
                             val qaAreas by viewModel.areas.collectAsState()
                             // Off-dashboard surfaces reach entities that are not on the user's
@@ -2352,7 +2357,10 @@ fun SettingsDialog(
                                         addingQuickAction = false
                                         val entityId = ids.firstOrNull().orEmpty()
                                         if (entityId.isNotBlank()) {
-                                            val created = HKIQuickAction(entityId = entityId)
+                                            val created = HKIQuickAction(
+                                                entityId = entityId,
+                                                instanceId = qaActiveHomeId,
+                                            )
                                             saveQuickActions(quickActions + created)
                                             // Straight into the editor: a fresh entry on a domain
                                             // with no one-tap default would otherwise sit in the
@@ -2468,6 +2476,9 @@ fun SettingsDialog(
                                     QuickActionRow(
                                         quickAction = qa,
                                         entity = qaEntityById[qa.entityId],
+                                        otherHomeName = qa.instanceId
+                                            ?.takeIf { it != qaActiveHomeId }
+                                            ?.let { id -> qaHomeNames.firstOrNull { it.id == id }?.name },
                                         carAvailable = carAvailable,
                                         onToggleCar = { show ->
                                             saveQuickActions(

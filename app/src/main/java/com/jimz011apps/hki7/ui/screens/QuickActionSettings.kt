@@ -45,6 +45,8 @@ internal fun quickActionIconSlug(quickAction: HKIQuickAction, entity: HAEntity?)
 internal fun QuickActionRow(
     quickAction: HKIQuickAction,
     entity: HAEntity?,
+    /** Set when the entry belongs to a home other than the one open now. */
+    otherHomeName: String? = null,
     carAvailable: Boolean,
     onToggleCar: (Boolean) -> Unit,
     onToggleWatch: (Boolean) -> Unit,
@@ -92,7 +94,7 @@ internal fun QuickActionRow(
                 }
             } else {
                 Text(
-                    quickAction.entityId,
+                    listOfNotNull(quickAction.entityId, otherHomeName).joinToString(" · "),
                     color = appColors.onMuted,
                     style = MaterialTheme.typography.bodySmall,
                     maxLines = 1,

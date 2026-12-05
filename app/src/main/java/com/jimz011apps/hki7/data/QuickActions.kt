@@ -29,39 +29,82 @@ object QuickActions {
         data class Failed(val message: String?) : Result
     }
 
+    /** One car entry and the home it runs against. */
+    data class HomeEntry(val quickAction: HKIQuickAction, val instanceId: String)
+
     /**
-     * The entries a given surface may show: curated order, minus anything the household admin has
+     * Every entry the car may offer, from every home on the phone, in curated order.
+     *
+     * The car does not follow the active home: each entry stays attached to the home it was made
+     * on, so a household with two homes sees both sets and every tile works, with nothing to
+     * switch while driving. An entry whose home is not on this phone follows the active home.
+     *
+     * The household policy is *not* applied here, because it differs per home — the car applies
+     * [policyFor] each home once it has a connection to it.
+     */
+    suspend fun forCar(context: Context, activeInstanceId: String): List<HomeEntry> {
+        val prefs = PreferencesManager(context)
+        val known = prefs.homeAssistantInstances.first().map { it.id }.toSet()
+        return prefs.quickActionsOnce()
+            .filter { it.showInCar }
+            .filter { it.resolvedKind() != QuickActionKind.UNSUPPORTED }
+            .mapNotNull { quickAction ->
+                val home = quickAction.homeId(activeInstanceId, known) ?: return@mapNotNull null
+                HomeEntry(quickAction, home)
+            }
+    }
+
+    /**
+     * The entries the watch may show: curated order, minus anything the household admin has
      * hidden from this user, minus anything that would do nothing.
      *
+     * Only the active home's: the watch is handed that one home's credentials, so an entry of
+     * another home would be a tile that can never work.
+     *
      * The policy filter is re-applied on every read rather than only when the list is edited,
-     * so revoking access to an entity takes effect on the car surface without the owner of the
-     * watch or car having to touch their list.
+     * so revoking access to an entity takes effect without the owner of the watch having to
+     * touch their list.
      */
-    suspend fun forCar(context: Context): List<HKIQuickAction> =
-        visible(context) { it.showInCar }
-
-    /** As [forCar], for the Wear OS surface. */
-    suspend fun forWatch(context: Context): List<HKIQuickAction> =
-        visible(context) { it.showOnWatch }
-
-    private suspend fun visible(
-        context: Context,
-        surface: (HKIQuickAction) -> Boolean,
-    ): List<HKIQuickAction> {
+    suspend fun forWatch(context: Context): List<HKIQuickAction> {
         val prefs = PreferencesManager(context)
+        val activeId = prefs.activeHomeAssistantInstanceId.first()
+        val known = prefs.homeAssistantInstances.first().map { it.id }.toSet()
         val policy = prefs.enforcedSearchPolicyNow()
         return prefs.quickActionsOnce()
-            .filter(surface)
+            .filter { it.showOnWatch }
+            .filter { it.homeId(activeId, known) == activeId }
             .filter { it.resolvedKind() != QuickActionKind.UNSUPPORTED }
             .filter { policy.canSearchEntity(it.entityId) }
+    }
+
+    /**
+     * The household policy that applies to this user on [instanceId].
+     *
+     * The active home's is cached by the phone. Any other home's is asked for over [client],
+     * a connection to that home: the cached one belongs to a different household and says
+     * nothing about this one. Throws when that home cannot answer, so a caller never treats an
+     * outage as "unrestricted".
+     */
+    suspend fun policyFor(
+        context: Context,
+        instanceId: String,
+        client: HomeAssistantClient,
+    ): Hki7Policy {
+        val prefs = PreferencesManager(context)
+        if (prefs.activeHomeAssistantInstanceId.first() == instanceId) return prefs.enforcedSearchPolicyNow()
+        // No companion component means no household policy can exist on that server.
+        val identity = client.hki7WhoAmI() ?: return Hki7Policy()
+        if (identity.isAdmin || identity.isOwner) return Hki7Policy()
+        return client.hki7GetMyPolicy()
     }
 
     /** Runs one entry against Home Assistant. Safe to call from any phone-side surface. */
     suspend fun run(context: Context, quickAction: HKIQuickAction): Result {
         val prefs = PreferencesManager(context)
         prefs.ensureHomeAssistantInstanceStore()
-        val instanceId = prefs.activeHomeAssistantInstanceId.first() ?: return Result.NotConfigured
-        return run(context, quickAction, instanceId)
+        val activeId = prefs.activeHomeAssistantInstanceId.first() ?: return Result.NotConfigured
+        val known = prefs.homeAssistantInstances.first().map { it.id }.toSet()
+        return run(context, quickAction, quickAction.homeId(activeId, known) ?: activeId)
     }
 
     suspend fun run(
@@ -72,17 +115,18 @@ object QuickActions {
         val resolved = quickAction.resolvedAction()
         val kind = quickAction.resolvedKind()
         if (kind == QuickActionKind.UNSUPPORTED) return Result.Unsupported
-        // Re-check the household policy at the moment of the call: the list may have been curated
-        // before an admin restricted this entity.
-        if (!PreferencesManager(context).enforcedSearchPolicyNow().canSearchEntity(quickAction.entityId)) {
-            return Result.Unsupported
-        }
         // Hki7Endpoint prefers the external URL, which is the right bias here — a phone driving a
         // car screen is by definition away from the home Wi-Fi the internal URL needs.
         // The call must throw out of the block rather than be caught inside it: that is how
         // Hki7Endpoint sees a rejected token and retries once with a refreshed one.
         return try {
             Hki7Endpoint.withClient(context, instanceId) { client ->
+                // Re-check the household policy at the moment of the call: the list may have been
+                // curated before an admin restricted this entity. Asked of the home the entry
+                // belongs to, which is not necessarily the one the phone has open.
+                if (!policyFor(context, instanceId, client).canSearchEntity(quickAction.entityId)) {
+                    return@withClient Result.Unsupported
+                }
                 when (kind) {
                     QuickActionKind.TOGGLE -> client.toggleEntity(quickAction.targetEntityId()!!)
                     QuickActionKind.CALL_SERVICE -> {

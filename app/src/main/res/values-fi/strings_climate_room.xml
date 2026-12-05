@@ -49,6 +49,8 @@
         <item>Vasemmassa reunassa oleva ilmoitusten tartuntalaite pysyy paikallaan, kun pyyhkäiset sivujen välillä sen sijaan, että liukuisit jokaisen mukana.</item>
         <item>Asetuksissa on uusi Tablet Mode -otsikko, jossa on näytönsäästäjä ja laite, joten seinätabletin vaihtoehdot on ryhmitelty yhteen.</item>
         <item>Ylimääräiset laiteanturit ovat nyt oletuksena pois päältä uusissa asennuksissa. Jos käytät niitä jo, ne pysyvät päällä.</item>
+        <item>Android Auto näyttää jokaisen lisäämäsi kodin pikakuvakkeet. Jokainen painike toimii riippumatta siitä, mikä koti puhelimessasi on auki, ja kun useampi kuin yksi koti näkyy, jokainen painike kertoo, mihin kotiin se kuuluu.</item>
+        <item>HKI 7 pysyy nopeana pitkien istuntojen aikana sen sijaan, että se hidastuu, mitä kauemmin se on auki.</item>
         <item>Kameran tilannekuvat ja robottityhjiökartat eivät enää lakkaa latautumasta hetken kuluttua. Ne myös pysähtyvät, kun HKI 7 on taustalla, ja päivittyvät, kun palaat.</item>
         <item>Sälekaihtimien, ikkunaluukkujen ja muiden kansien liukusäätimet reagoivat jokaisen vaihdon jälkeen eivätkä enää hyppää taaksepäin, kun vedät niitä.</item>
         <item>Valojen väripyörä reagoi luotettavasti, eivätkä kirkkaus, värilämpötila ja väriliukusäätimet enää hyppää, kun vedät niitä.</item>

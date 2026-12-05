@@ -22,6 +22,8 @@ import com.jimz011apps.hki7.R
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HKIQuickAction
 import com.jimz011apps.hki7.data.Hki7Endpoint
+import com.jimz011apps.hki7.data.Hki7Policy
+import com.jimz011apps.hki7.data.canSearchEntity
 import com.jimz011apps.hki7.data.HomeAssistantClient
 import com.jimz011apps.hki7.data.PreferencesManager
 import com.jimz011apps.hki7.data.QuickActions
@@ -35,6 +37,7 @@ import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
@@ -52,13 +55,18 @@ import kotlinx.coroutines.withContext
  * a manual refresh button on a car screen is a control the driver should never have needed.
  * (The Wear OS app deliberately does the opposite and polls over REST: a watch cannot afford to
  * hold a socket open, whereas a phone driving a car screen is usually plugged in.)
+ *
+ * Every home on the phone is on the grid at once. Each shortcut belongs to the home it was made
+ * on and talks to that home, with a connection and subscription per home. The car never switches
+ * homes: that would be one more control to operate while driving, and it would quietly change
+ * which home the phone has open. When more than one home is shown, each tile names its home.
  */
 class QuickActionsCarScreen(carContext: CarContext) : Screen(carContext) {
 
     /** A quick action with everything the template needs already resolved. */
     private data class CarItem(
         val quickAction: HKIQuickAction,
-        /** Home whose state produced this item; taps stay on that home during a switch. */
+        /** The home this tile belongs to and runs against. */
         val target: CarActionTarget,
         val title: String,
         val stateLabel: String?,
@@ -83,22 +91,30 @@ class QuickActionsCarScreen(carContext: CarContext) : Screen(carContext) {
     private var state: State = State.Loading
 
     /**
-     * Lives for as long as the screen does, rather than one client per call.
+     * One per home on the grid, living as long as the screen does rather than one client per call.
      *
      * A subscription needs a connection that outlives the request that opened it, and reusing one
      * client also keeps the socket warm so a tap does not pay for a fresh TLS handshake.
      */
-    private var client: HomeAssistantClient? = null
+    private val clients = mutableMapOf<String, HomeAssistantClient>()
 
-    /** The entities currently on the grid, kept up to date by the subscription. */
-    private val entities = mutableMapOf<String, HAEntity>()
-    private var quickActions: List<HKIQuickAction> = emptyList()
+    /** The entities currently on the grid, by home, kept up to date by the subscriptions. */
+    private val entities = mutableMapOf<CarEntityKey, HAEntity>()
+    private var entries: List<QuickActions.HomeEntry> = emptyList()
+    private var homeNames: Map<String, String> = emptyMap()
     private var renderedInstanceId: String? = null
     private var hasRenderedInstance = false
 
+    /**
+     * Everything that touches the state above runs here: one thread at a time, so the per-home
+     * subscriptions can update [entities] side by side without a lock.
+     */
+    @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
+    private val worker = Dispatchers.Default.limitedParallelism(1)
+
     init {
         // Collected off the main thread, matching how MainViewModel runs the same subscription.
-        lifecycleScope.launch(Dispatchers.Default) {
+        lifecycleScope.launch(worker) {
             // Re-runs on every return to the foreground: the phone may have been used to edit the
             // list, or an admin may have restricted an entity, since the car last showed this.
             // Leaving the foreground cancels the block, which tears the subscription down with it.
@@ -112,8 +128,7 @@ class QuickActionsCarScreen(carContext: CarContext) : Screen(carContext) {
         }
         lifecycle.addObserver(object : DefaultLifecycleObserver {
             override fun onDestroy(owner: LifecycleOwner) {
-                client?.dispose()
-                client = null
+                disposeClients()
             }
         })
     }
@@ -121,117 +136,163 @@ class QuickActionsCarScreen(carContext: CarContext) : Screen(carContext) {
     /** [invalidate] is main-thread only, and everything here runs on [Dispatchers.Default]. */
     private suspend fun redraw() = withContext(Dispatchers.Main) { invalidate() }
 
-    private suspend fun loadAndSubscribe(instanceId: String?) {
+    private fun disposeClients() {
+        clients.values.forEach { runCatching { it.dispose() } }
+        clients.clear()
+    }
+
+    /** Loads every home's shortcuts and keeps them live. Re-run when the active home changes,
+     *  because entries saved before homes were recorded follow the active one. */
+    private suspend fun loadAndSubscribe(activeId: String?) {
         // Only show the spinner when there is nothing to show. Coming back to the car screen with
-        // items already rendered should not blank them while the socket reconnects.
+        // items already rendered should not blank them while the sockets reconnect.
         if (state !is State.Ready || carInstanceChanged(
-                hasRenderedInstance, renderedInstanceId, instanceId
+                hasRenderedInstance, renderedInstanceId, activeId
             )
         ) {
             state = State.Loading
             redraw()
         }
 
-        client?.dispose()
-        client = null
+        disposeClients()
         entities.clear()
-        if (instanceId == null) {
-            state = State.NotConfigured
-            renderedInstanceId = null
-            hasRenderedInstance = true
-            redraw()
+        if (activeId == null) {
+            show(State.NotConfigured, activeId)
             return
         }
-        val active = try {
-            Hki7Endpoint.createVerifiedClient(carContext, instanceId)?.also { client = it }
-        } catch (cancelled: CancellationException) {
-            throw cancelled
-        } catch (error: Exception) {
-            Log.w(TAG, "Car screen could not connect to Home Assistant", error)
-            state = State.Unavailable
-            renderedInstanceId = instanceId
-            hasRenderedInstance = true
-            redraw()
-            return
-        }
-        if (active == null) {
-            state = State.NotConfigured
-            renderedInstanceId = instanceId
-            hasRenderedInstance = true
-            redraw()
+        val prefs = PreferencesManager(carContext)
+        homeNames = prefs.homeAssistantInstances.first().associate { it.id to it.name }
+        val candidates = QuickActions.forCar(carContext, activeId)
+        if (candidates.isEmpty()) {
+            show(State.Empty, activeId)
             return
         }
 
-        quickActions = QuickActions.forCar(carContext).take(gridLimit())
-        if (quickActions.isEmpty()) {
-            state = State.Empty
-            renderedInstanceId = instanceId
-            hasRenderedInstance = true
-            redraw()
+        // Connect to each home that has shortcuts, and ask it what this user may use there. A
+        // home that cannot be reached right now simply contributes nothing; the others still work.
+        var anyFailed = false
+        val allowed = mutableMapOf<String, Hki7Policy>()
+        for (home in candidates.map { it.instanceId }.distinct()) {
+            val client = try {
+                Hki7Endpoint.createVerifiedClient(carContext, home)
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (error: Exception) {
+                Log.w(TAG, "Car screen could not connect to a Home Assistant home", error)
+                anyFailed = true
+                null
+            } ?: continue
+            val policy = try {
+                QuickActions.policyFor(carContext, home, client)
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (error: Exception) {
+                // Unknown restrictions are treated as restrictive: leave this home off the grid.
+                Log.w(TAG, "Car screen could not read a home's household policy", error)
+                anyFailed = true
+                client.dispose()
+                continue
+            }
+            clients[home] = client
+            allowed[home] = policy
+        }
+        if (clients.isEmpty()) {
+            show(if (anyFailed) State.Unavailable else State.NotConfigured, activeId)
             return
         }
 
-        // Seed with a snapshot; the subscription only carries changes, so without this the grid
+        entries = candidates
+            .filter { entry ->
+                allowed[entry.instanceId]?.canSearchEntity(entry.quickAction.entityId) == true
+            }
+            .take(gridLimit())
+        if (entries.isEmpty()) {
+            show(State.Empty, activeId)
+            return
+        }
+
+        // Seed with a snapshot; the subscriptions only carry changes, so without this the grid
         // would stay blank until something in the house happened to move.
         val initialEntities = try {
             coroutineScope {
-                quickActions
-                    .map { async { runCatching { active.getEntityState(it.entityId) }.getOrNull() } }
-                    .awaitAll()
-                    .filterNotNull()
+                entries.map { entry ->
+                    async {
+                        val client = clients[entry.instanceId] ?: return@async null
+                        runCatching { client.getEntityState(entry.quickAction.entityId) }
+                            .getOrNull()
+                            ?.let { CarEntityKey(entry.instanceId, it.entity_id) to it }
+                    }
+                }.awaitAll().filterNotNull()
             }
         } catch (cancelled: CancellationException) {
             throw cancelled
         } catch (_: Exception) {
             emptyList()
         }
-        initialEntities.forEach { entities[it.entity_id] = it }
+        initialEntities.forEach { (key, entity) -> entities[key] = entity }
 
-        rebuild(instanceId)
+        rebuild(activeId)
 
-        // Runs until the screen stops, at which point repeatOnLifecycle cancels it and the
-        // subscription is torn down with it.
-        try {
-            active.subscribeStateChanges().collect { change ->
-                if (quickActions.none { it.entityId == change.entityId }) return@collect
-                val newState = change.newState
-                if (newState == null) entities.remove(change.entityId)
-                else entities[change.entityId] = newState
-                rebuild(instanceId)
-            }
-        } catch (cancelled: CancellationException) {
-            throw cancelled
-        } catch (_: Exception) {
-            // Keep the last snapshot visible; a lifecycle restart will reconnect.
-        } finally {
-            if (client === active) {
-                active.dispose()
-                client = null
+        // One subscription per home, each running until the screen stops, at which point
+        // repeatOnLifecycle cancels them and the sockets are torn down with them.
+        coroutineScope {
+            clients.toMap().forEach { (home, client) ->
+                launch {
+                    val watched = entries.filter { it.instanceId == home }
+                        .map { it.quickAction.entityId }
+                        .toSet()
+                    try {
+                        client.subscribeStateChanges().collect { change ->
+                            if (change.entityId !in watched) return@collect
+                            val key = CarEntityKey(home, change.entityId)
+                            val newState = change.newState
+                            if (newState == null) entities.remove(key) else entities[key] = newState
+                            rebuild(activeId)
+                        }
+                    } catch (cancelled: CancellationException) {
+                        throw cancelled
+                    } catch (_: Exception) {
+                        // Keep the last snapshot visible; a lifecycle restart will reconnect.
+                    } finally {
+                        if (clients[home] === client) {
+                            client.dispose()
+                            clients.remove(home)
+                        }
+                    }
+                }
             }
         }
     }
 
-    /** Rebuilds the rendered items from the current entity states and redraws. */
-    private suspend fun rebuild(instanceId: String) {
-        // Rasterising glyphs loads the icon-font tables on first use; keep that off the main thread.
-        val items = withContext(Dispatchers.Default) {
-            quickActions.map { quickAction ->
-                val entity = entities[quickAction.entityId]
-                CarItem(
-                    quickAction = quickAction,
-                    target = CarActionTarget(instanceId),
-                    title = title(quickAction, entity),
-                    stateLabel = entity
-                        ?.takeUnless { it.entity_id.substringBefore('.') in TIMESTAMP_STATE_DOMAINS }
-                        ?.let(::stateLabel),
-                    icon = icon(quickAction, entity),
-                )
-            }
-        }
-        state = State.Ready(items)
-        renderedInstanceId = instanceId
+    private suspend fun show(next: State, activeId: String?) {
+        state = next
+        renderedInstanceId = activeId
         hasRenderedInstance = true
         redraw()
+    }
+
+    /** Rebuilds the rendered items from the current entity states and redraws. */
+    private suspend fun rebuild(activeId: String) {
+        // Only worth naming the home when the grid mixes homes; with one it is just noise.
+        val multipleHomes = entries.map { it.instanceId }.distinct().size > 1
+        // Rasterising glyphs loads the icon-font tables on first use; this runs on [worker],
+        // off the main thread.
+        val items = entries.map { entry ->
+            val quickAction = entry.quickAction
+            val entity = entities[CarEntityKey(entry.instanceId, quickAction.entityId)]
+            val stateLabel = entity
+                ?.takeUnless { it.entity_id.substringBefore('.') in TIMESTAMP_STATE_DOMAINS }
+                ?.let(::stateLabel)
+            val homeName = homeNames[entry.instanceId]?.takeIf { multipleHomes }
+            CarItem(
+                quickAction = quickAction,
+                target = CarActionTarget(entry.instanceId),
+                title = title(quickAction, entity),
+                stateLabel = listOfNotNull(stateLabel, homeName).joinToString(" · ").ifBlank { null },
+                icon = icon(quickAction, entity),
+            )
+        }
+        show(State.Ready(items), activeId)
     }
 
     override fun onGetTemplate(): Template = when (val current = state) {
@@ -332,3 +393,6 @@ internal fun carInstanceChanged(
 ): Boolean = !hasRenderedInstance || renderedInstanceId != activeInstanceId
 
 internal data class CarActionTarget(val instanceId: String)
+
+/** An entity on one particular home: two homes can both have a `light.kitchen`. */
+internal data class CarEntityKey(val instanceId: String, val entityId: String)

@@ -1547,6 +1547,14 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     fun publishWearConfig() {
         viewModelScope.launch {
             runCatching {
+                // Quick actions saved before they recorded their home are assigned to this one
+                // now that its entities are known, so the car can reach them after a switch.
+                prefs.activeHomeAssistantInstanceId.first()?.let { activeId ->
+                    prefs.claimUnassignedQuickActions(
+                        activeId,
+                        _entitiesById.value.keys + _entityRegistry.value.map { it.entity_id }
+                    )
+                }
                 val policy = prefs.enforcedSearchPolicyNow()
                 val rooms = buildWearRooms(
                     areas = _areas.value,

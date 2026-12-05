@@ -13,6 +13,8 @@ Items marked with \* require the HKI 7 Cloud Component integration.
 - The notification grabber is drawn once by the tab pager instead of by every page, so it stays in place while swiping between views. Pages only report where it goes; it follows the current page.
 - Settings › Tablet Mode is a new heading that holds Screensaver and Device. NFC Tags, Connected Apps and Developer Tools are now title case.
 - Extra device sensors are off by default on new installs. The setting is now always written out; stores and JSON backups saved before 1.4.0, where "on" was the unwritten default, are read as on, so existing users keep their sensors.
+- Quick actions remember the home they were added on (`instanceId`). Android Auto shows every home's shortcuts on one grid, with a connection, live subscription and household-policy check per home, and names the home on each tile when the grid mixes homes; previously the car kept showing the last home's shortcuts after a switch and sent them to the wrong server. The car never switches homes itself. Existing shortcuts are assigned to a home once the phone loads it and finds their entity; the watch only gets the active home's, since it only has that home's credentials.
+- Fixed the app getting sluggish over long sessions. Per-widget entity, forecast and calendar selectors each left a `stateIn` sharing coroutine in the view model every time they entered composition, and the tab redirect routes were re-registered on every recomposition of the pager host; both grew with every swipe. Selectors now run only while collected, the routes are registered once, and the calendar cache keeps at most 24 windows.
 
 ### From 1.3.3 (not released separately)
 

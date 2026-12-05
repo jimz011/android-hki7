@@ -32,6 +32,8 @@
         <item>Uchwyt powiadomień na lewej krawędzi pozostaje na miejscu, gdy przesuwasz się między stronami, zamiast przesuwać się wraz z każdą z nich.</item>
         <item>Ustawienia mają nowy nagłówek Tryb tabletu z Wygaszaczem ekranu i Urządzeniem, więc opcje tabletu ściennego są pogrupowane razem.</item>
         <item>Dodatkowe czujniki urządzeń są teraz domyślnie wyłączone w przypadku nowych instalacji. Jeśli już z nich korzystasz, pozostaną włączone.</item>
+        <item>Android Auto pokazuje skróty do każdego dodanego domu. Każdy przycisk działa niezależnie od tego, który dom jest otwarty w telefonie, a gdy wyświetlanych jest więcej niż jeden dom, każdy przycisk informuje, do którego domu należy.</item>
+        <item>HKI 7 pozostaje szybki podczas długich sesji, zamiast powoli zwalniać, im dłużej jest otwarty.</item>
         <item>Migawki z kamer i mapy próżniowe robota nie przestają się już ładować po pewnym czasie. Zatrzymują się także, gdy HKI 7 jest w tle i odświeżają, gdy wrócisz.</item>
         <item>Suwaki do rolet, okiennic i innych osłon reagują po każdej zmianie i nie cofają się już podczas ich przeciągania.</item>
         <item>Koło kolorów świateł reaguje niezawodnie, a suwaki jasności, temperatury barwowej i kolorów nie przeskakują już podczas ich przeciągania.</item>

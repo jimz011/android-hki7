@@ -845,6 +845,28 @@ class PreferencesManager(
         }
     }
 
+    /**
+     * Assigns entries saved before quick actions knew their home to [instanceId], for each one
+     * whose entity that home actually has.
+     *
+     * Called once the active home's entities are loaded, so an existing list settles into the
+     * right homes as the user uses them, without asking. An entity id present in neither home
+     * stays unassigned and keeps following the active home, exactly as before.
+     */
+    suspend fun claimUnassignedQuickActions(instanceId: String, entityIds: Set<String>) {
+        if (entityIds.isEmpty()) return
+        context.dataStore.edit { p ->
+            val current: List<HKIQuickAction> = decodeBackup(p[quickActionsKey], emptyList())
+            // A home this phone does not have (a backup from elsewhere) counts as unassigned.
+            val known = instancesFrom(p).map { it.id }.toSet()
+            fun claimable(qa: HKIQuickAction) =
+                qa.entityId in entityIds && (qa.instanceId == null || (known.isNotEmpty() && qa.instanceId !in known))
+            if (current.none(::claimable)) return@edit
+            val claimed = current.map { if (claimable(it)) it.copy(instanceId = instanceId) else it }
+            p[quickActionsKey] = appJson.encodeToString(claimed)
+        }
+    }
+
     // Media players: local display names and which players may show the mini player bar.
     val mediaPlayerCustomNames: Flow<Map<String, String>> = context.dataStore.data.map { preferences ->
         val jsonStr = preferences[mediaPlayerNamesKey] ?: return@map emptyMap()
