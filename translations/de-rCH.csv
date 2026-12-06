@@ -2085,7 +2085,7 @@ ui_display_574ff9b,,Display,Anzeige,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Anzeige, verknüpfte Elemente und Dialoglayout",
 ui_display_mode_627bc30,,Display mode,Anzeigemodus,
 ui_display_order_5f1293a,,Display order,Reihenfolge anzeigen,
-ui_done_e9b450d,,Done,Erledigt,
+ui_done_e9b450d,,Done,Fertig,
 ui_door_locked_4b46012,,Door\nLocked,Tür\nGesperrt,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Tür\nOffen,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),"Türsensor (schaltet die Schlosskarte rot, wenn sie geöffnet ist)",
@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi-Netzwerk,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Geräte online: %1$d/%2$d · Kunden: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Nicht verbunden,
-unifi_page_settings,,UniFi page,UniFi-Seite,
+unifi_page_settings,,UniFi settings,UniFi-Einstellungen,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Die UniFi-Netzwerkintegration wurde in Home Assistant nicht gefunden.,don't translate Home Assistant
 unifi_section_overview,,Overview,Übersicht,
 unifi_section_devices,,Devices,Geräte,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Häfen,
 unifi_tab_outlets,,Outlets,Outlets,
 unifi_tab_more,,More,Mehr,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Warte, bis Home Assistant den QR-Code erstellt. Direkt nach dem Einschalten dauert das etwa eine halbe Minute.",don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,QR-Code ausschalten,
+unifi_device_no_clients,,No clients are connected right now.,Gerade sind keine Clients verbunden.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant meldet nicht, an welchem Switch ein kabelgebundener Client hängt, daher stehen hier alle kabelgebundenen Clients, die online sind.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"Client-Tracker sind in Home Assistant ausgeschaltet. Schalte sie im Bereich Geräte dieser Seite ein, um zu sehen, wer verbunden ist.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,Port %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Status-LED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Firmware %1$s ist verfügbar (installiert: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,Andere,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Festplatten: %1$d · Laufende Container: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Nicht verbunden,
-unraid_page_settings,,Unraid page,Unraid-Seite,
+unraid_page_settings,,Unraid settings,Unraid-Einstellungen,
 unraid_empty,,No Unraid integration was found in Home Assistant,In Home Assistant wurde keine Unraid-Integration gefunden.,don't translate Home Assistant
 unraid_section_overview,,Overview,Übersicht,
 unraid_section_disks,,Disks,Festplatten,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,Array gestartet,
 unraid_array_stopped,,Array stopped,Array gestoppt,
 unraid_uptime,,Up %1$s,Up %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s kostenlos,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s von %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Frei,
 unraid_used,,Used,Gebraucht,
 unraid_size,,Size,Grösse,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Keine,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Durchsuchen Sie jeden Indexer gleichzeitig,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra-Seite,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra-Einstellungen,
 nzbhydra_search_hint,,"Search movies, shows, music…","Suchen Sie nach Filmen, Shows, Musik ...",
 nzbhydra_search_open,,Search NZBHydra,Suchen Sie nach NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,"Geben Sie einen Titel ein, um Ihre Indexer zu durchsuchen",
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Die Anzahl
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Ermöglichen Sie ihnen, zu sehen, wie viele Clients jeder Access Point und Switch bedient.",
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydras Downloader,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Die Ergebnisse gehen an den Downloader, mit dem NZBHydra selbst eingerichtet ist (sein primärer Downloader), und Hydra wendet seine eigene Kategoriezuordnung an. Geben Sie Hydras Login nur ein, wenn Hydra die Authentifizierung aktiviert hat.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",Steht eine Single-Sign-on-Seite (etwa OIDC) vor NZBHydra? Melde dich hier einmal auf Hydras Seite an und tippe dann auf Fertig. Die Sitzung bleibt in der App und wird nur an Hydra gesendet.,
+nzbhydra_sign_in,,Sign in to NZBHydra,Bei NZBHydra anmelden,
+nzbhydra_sign_in_done,,Done,Fertig,
+nzbhydra_sign_out,,Sign out,Abmelden,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra-Benutzername (optional),
 homelab_open_page,,Open page,Seite öffnen,
 homelab_open_unifi,,Open UniFi,Öffnen Sie UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Die Download-Geschwindigkeit im Download-Widget wird alle 10 Sekunden aktualisiert, während es auf dem Bildschirm angezeigt wird.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Wenn die Navigationsleiste mehr Registerkarten enthält, als hineinpassen, wird die Leiste durch Wischen zunächst bis zum Ende gescrollt, bevor zur nächsten Registerkarte gewechselt wird.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",Der Benachrichtigungs-Grabber wird jetzt auch auf Raumseiten angezeigt und die Nach-Namen-Ansicht der Widget-Auswahl verwendet quadratische Kacheln.,
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-Access-Points listen ihre verbundenen Clients auf, und ein WLAN-QR-Code lässt sich wieder ausschalten. Unraid zeigt neben jedem Prozentwert den belegten und den gesamten Speicher, und NZBHydra kann sich über eine Single-Sign-on-Seite wie OIDC anmelden, um seinen eigenen Downloader zu nutzen.",
 security_entity_count,one,%1$d entity,%1$d Entität,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d Entitäten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Dashboard-Wechsel erlauben,
@@ -4409,7 +4420,7 @@ widgets_todo_add_placeholder,,Add an item…,Einen Artikel hinzufügen…,
 widgets_todo_read_only,,You don't have permission to edit this list.,"Sie sind nicht berechtigt, diese Liste zu bearbeiten.",
 widgets_todo_filter_active,,To do,Zu tun,
 widgets_todo_filter_all,,All,Alle,
-widgets_todo_filter_done,,Done,Erledigt,
+widgets_todo_filter_done,,Done,Fertig,
 widgets_todo_clear_completed,,Clear completed,Klar abgeschlossen,
 widgets_todo_completed_section,,Completed (%1$d),Abgeschlossen (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,Neuer Tab,

@@ -849,6 +849,28 @@ open class HomeAssistantClient(
         }
     }
 
+    /** Disables an entity again, as the user would in HA's entity settings. Admin only. */
+    open suspend fun disableEntity(entityId: String) {
+        withWebSocket {
+            requireCommandSuccess(
+                sendCommand("config/entity_registry/update", mapOf("entity_id" to JsonPrimitive(entityId), "disabled_by" to JsonPrimitive("user"))),
+                "config/entity_registry/update"
+            )
+        }
+    }
+
+    /**
+     * An image entity's current picture (`/api/image_proxy/<entity_id>`), fetched with the session's
+     * token instead of the short-lived token in its `entity_picture`. Null while HA has no image yet.
+     */
+    open suspend fun getImageEntityBytes(entityId: String): ByteArray? = withAuthHandling {
+        val response = client.get("$baseUrl/api/image_proxy/$entityId") {
+            header(HttpHeaders.Authorization, "Bearer $accessToken")
+        }
+        if (!response.status.isSuccess()) return@withAuthHandling null
+        response.body<ByteArray>()
+    }
+
     open suspend fun getDeviceRegistry(): List<HADeviceRegistryEntry> {
         return withWebSocket {
             val response = requireCommandSuccess(sendCommand("config/device_registry/list"), "config/device_registry/list")

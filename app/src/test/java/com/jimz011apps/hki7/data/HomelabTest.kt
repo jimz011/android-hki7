@@ -189,6 +189,27 @@ class HomelabTest {
     }
 
     @Test
+    fun `unifi port child devices fold into their switch`() {
+        val mac = "aa:00:00:00:00:01"
+        val reg = listOf(
+            HAEntityRegistryEntry(entity_id = "sensor.sw_state", platform = "unifi", unique_id = "device_state-$mac", device_id = "sw"),
+            HAEntityRegistryEntry(entity_id = "switch.sw_port_3_poe", platform = "unifi", unique_id = "poe-${mac}_3", device_id = "p3"),
+            HAEntityRegistryEntry(entity_id = "sensor.sw_port_3_poe_power", platform = "unifi", unique_id = "poe_power-${mac}_3", device_id = "p3"),
+            HAEntityRegistryEntry(entity_id = "switch.sw_port_5", platform = "unifi", unique_id = "port-${mac}_5", device_id = "p5"),
+        )
+        val devs = listOf(
+            HADeviceRegistryEntry(id = "sw", name = "Rack Switch", manufacturer = "Ubiquiti Networks", model = "USW-24-PoE"),
+            HADeviceRegistryEntry(id = "p3", name = "NAS", via_device_id = "sw"),
+            HADeviceRegistryEntry(id = "p5", name = "Port 5", via_device_id = "sw"),
+        )
+        val model = buildUnifiModel(reg, devs, emptyMap())
+        assertEquals(listOf("Rack Switch"), model.devices.map { it.name })
+        assertEquals(listOf(3, 5), model.devices.single().ports.map { it.index })
+        assertEquals("NAS", model.devices.single().ports.first().label)
+        assertTrue(model.clients.isEmpty())
+    }
+
+    @Test
     fun `usage falls back to used and size`() {
         val used = HAEntity("sensor.a", "30", Json.parseToJsonElement("""{"unit_of_measurement":"TB"}""").jsonObject)
         val size = HAEntity("sensor.b", "40", Json.parseToJsonElement("""{"unit_of_measurement":"TB"}""").jsonObject)

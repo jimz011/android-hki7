@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi-nettverk,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Enheter online: %1$d/%2$d · Kunder: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Ikke tilkoblet,
-unifi_page_settings,,UniFi page,UniFi-siden,
+unifi_page_settings,,UniFi settings,UniFi innstillinger,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,UniFi Network-integrasjonen ble ikke funnet i Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Oversikt,
 unifi_section_devices,,Devices,Enheter,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Porter,
 unifi_tab_outlets,,Outlets,Utsalgssteder,
 unifi_tab_more,,More,Flere,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Venter på at Home Assistant lager QR-koden. Rett etter at den er slått på tar dette omtrent et halvt minutt.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Slå av QR-kode,
+unifi_device_no_clients,,No clients are connected right now.,Ingen klienter er tilkoblet akkurat nå.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant oppgir ikke hvilken switch en kablet klient er koblet til, så her vises alle kablede klienter som er tilkoblet.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Klientsporere er slått av i Home Assistant. Slå dem på i Enheter-delen på denne siden for å se hvem som er tilkoblet.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,Port %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Status LED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Fastvare %1$s er tilgjengelig (installert: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,Annen,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Disker: %1$d · Beholdere som kjører: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Ikke tilkoblet,
-unraid_page_settings,,Unraid page,Unraid side,
+unraid_page_settings,,Unraid settings,Unraid innstillinger,
 unraid_empty,,No Unraid integration was found in Home Assistant,Ingen Unraid-integrasjon ble funnet i Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Oversikt,
 unraid_section_disks,,Disks,Disker,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,Array startet,
 unraid_array_stopped,,Array stopped,Array stoppet,
 unraid_uptime,,Up %1$s,Opp %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s gratis,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s av %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Gratis,
 unraid_used,,Used,Brukt,
 unraid_size,,Size,Størrelse,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Ingen,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Søk i hver indekser på en gang,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra-siden,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra innstillinger,
 nzbhydra_search_hint,,"Search movies, shows, music…","Søk etter filmer, serier, musikk ...",
 nzbhydra_search_open,,Search NZBHydra,Søk etter NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,Skriv inn en tittel for å søke i indekseringene dine,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Antall kli
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Gjør dem i stand til å se hvor mange klienter hvert tilgangspunkt og svitsj betjener.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydras nedlaster,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Resultatene går til nedlasteren NZBHydra selv er satt opp med (den primære), og Hydra bruker sin egen kategorikartlegging. Fyll inn Hydras pålogging kun hvis Hydra har autentisering slått på.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.","Står det en enkel pålogging-side (som OIDC) foran NZBHydra? Logg inn på Hydras side her én gang, og trykk deretter på Ferdig. Økten blir i appen og sendes bare til Hydra.",
+nzbhydra_sign_in,,Sign in to NZBHydra,Logg inn på NZBHydra,
+nzbhydra_sign_in_done,,Done,Ferdig,
+nzbhydra_sign_out,,Sign out,Logg ut,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra brukernavn (valgfritt),
 homelab_open_page,,Open page,Åpne siden,
 homelab_open_unifi,,Open UniFi,Åpne UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Nedlastingshastigheter på nedlastingswidgeten oppdateres hvert 10. sekund mens den er på skjermen.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Når navigasjonslinjen har flere faner enn det passer, ruller et sveip først linjen til slutten før du går til neste fane.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Varslingsfangeren vises nå også på romsider, og widgetvelgerens etternavnsvisning bruker firkantede fliser.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-tilgangspunkter viser tilkoblede klienter, og en Wi-Fi-QR-kode kan slås av igjen. Unraid viser brukt og total plass ved siden av hver prosent, og NZBHydra kan logge inn via en enkel pålogging-side som OIDC for å bruke sin egen nedlaster.",
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillat å bytte dashbord,

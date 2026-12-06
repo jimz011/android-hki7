@@ -822,7 +822,7 @@
     <string name="dlg_display_linked_entities_and_dialog_layout">Näyttö, linkitetyt entiteetit ja valintaikkunan asettelu</string>
     <string name="dlg_display_mode">Näyttötila</string>
     <string name="dlg_display_order">Näytä järjestys</string>
-    <string name="dlg_done">Tehty</string>
+    <string name="dlg_done">Valmis</string>
     <string name="dlg_door_sensors">Oven anturit</string>
     <string name="dlg_edit">Muokata</string>
     <string name="dlg_empty_bin">Tyhjä roskakori: %1$s</string>
@@ -1839,7 +1839,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">Näyttö, linkitetyt entiteetit ja valintaikkunan asettelu</string>
     <string name="ui_display_mode_627bc30">Näyttötila</string>
     <string name="ui_display_order_5f1293a">Näytä järjestys</string>
-    <string name="ui_done_e9b450d">Tehty</string>
+    <string name="ui_done_e9b450d">Valmis</string>
     <string name="ui_door_locked_4b46012">Ovi\nLukittu</string>
     <string name="ui_door_open_74899a4">Ovi\nAvaa</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">Ovitunnistin (muuttuu lukkokortin punaiseksi avattaessa)</string>
@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi verkko</string>
     <string name="unifi_subtitle">Laitteet verkossa: %1$d/%2$d · Asiakkaat: %3$d</string>
     <string name="unifi_subtitle_empty">Ei yhdistetty</string>
-    <string name="unifi_page_settings">UniFi-sivu</string>
+    <string name="unifi_page_settings">UniFi asetukset</string>
     <string name="unifi_empty">UniFi-verkkointegraatiota ei löytynyt kohteesta Home Assistant</string>
     <string name="unifi_section_overview">Yleiskatsaus</string>
     <string name="unifi_section_devices">Laitteet</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Portit</string>
     <string name="unifi_tab_outlets">Pistorasiat</string>
     <string name="unifi_tab_more">Lisää</string>
+    <string name="unifi_wlan_qr_loading">Odotetaan, että Home Assistant luo QR-koodin. Heti käyttöönoton jälkeen tämä kestää noin puoli minuuttia.</string>
+    <string name="unifi_wlan_qr_disable">Poista QR-koodi käytöstä</string>
+    <string name="unifi_device_no_clients">Yhtään asiakasta ei ole nyt yhdistetty.</string>
+    <string name="unifi_switch_clients_note">Home Assistant ei kerro, mihin kytkimeen langallinen asiakas on liitetty, joten tässä näkyvät kaikki verkossa olevat langalliset asiakkaat.</string>
+    <string name="unifi_device_clients_trackers_off">Asiakasseurannat on poistettu käytöstä Home Assistantissa. Ota ne käyttöön tämän sivun Laitteet-osiossa nähdäksesi, kuka on yhdistetty.</string>
     <string name="unifi_port_n">Portti %1$d</string>
     <string name="unifi_led">Tilan merkkivalo</string>
     <string name="unifi_firmware_available">Laiteohjelmisto %1$s on saatavilla (asennettu: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Levyt: %1$d · Käynnissä olevat säilöt: %2$d</string>
     <string name="unraid_subtitle_empty">Ei yhdistetty</string>
-    <string name="unraid_page_settings">Unraid sivu</string>
+    <string name="unraid_page_settings">Unraid asetukset</string>
     <string name="unraid_empty">Unraid-integraatiota ei löytynyt kohteesta Home Assistant</string>
     <string name="unraid_section_overview">Yleiskatsaus</string>
     <string name="unraid_section_disks">Levyt</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Array pysähtyi</string>
     <string name="unraid_uptime">Ylös %1$s</string>
     <string name="unraid_free">%1$s ilmainen</string>
+    <string name="unraid_used_of">%1$s / %2$s</string>
     <string name="unraid_free_label">Ilmainen</string>
     <string name="unraid_used">Käytetty</string>
     <string name="unraid_size">Koko</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Ei mitään</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Hae jokaisesta indeksoijasta kerralla</string>
-    <string name="nzbhydra_page_settings">NZBHydra-sivu</string>
+    <string name="nzbhydra_page_settings">NZBHydra asetukset</string>
     <string name="nzbhydra_search_hint">Hae elokuvia, ohjelmia, musiikkia…</string>
     <string name="nzbhydra_search_open">Etsi NZBHydra</string>
     <string name="nzbhydra_start_hint">Kirjoita otsikko etsiäksesi indeksoijia</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Ota ne käyttöön nähdäkseen, kuinka monta asiakasta kukin tukiasema ja kytkin palvelee.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydran latausohjelma</string>
     <string name="nzbhydra_downloader_hydra_hint">Tulokset menevät latausohjelmaan, jossa NZBHydra itse on asetettu (sen ensisijainen), ja Hydra käyttää omaa luokkakartoitustaan. Täytä Hydran kirjautuminen vain, jos Hydrassa on todennus päällä.</string>
+    <string name="nzbhydra_sign_in_hint">Onko NZBHydran edessä kertakirjautumissivu (kuten OIDC)? Kirjaudu tässä kerran Hydran sivulle ja napauta sitten Valmis. Istunto pysyy sovelluksessa ja lähetetään vain Hydralle.</string>
+    <string name="nzbhydra_sign_in">Kirjaudu NZBHydraan</string>
+    <string name="nzbhydra_sign_in_done">Valmis</string>
+    <string name="nzbhydra_sign_out">Kirjaudu ulos</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra-käyttäjänimi (valinnainen)</string>
     <string name="homelab_open_page">Avaa sivu</string>
     <string name="homelab_open_unifi">Avaa UniFi</string>
@@ -4088,7 +4098,7 @@
     <string name="widgets_todo_read_only">Sinulla ei ole lupaa muokata tätä luetteloa.</string>
     <string name="widgets_todo_filter_active">tehdä</string>
     <string name="widgets_todo_filter_all">Kaikki</string>
-    <string name="widgets_todo_filter_done">Tehty</string>
+    <string name="widgets_todo_filter_done">Valmis</string>
     <string name="widgets_todo_clear_completed">Tyhjennys valmis</string>
     <string name="widgets_todo_completed_section">Valmis (%1$d)</string>
     <string name="widgets_todo_new_category">Uusi välilehti</string>

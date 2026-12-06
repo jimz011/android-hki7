@@ -2090,7 +2090,7 @@
     <string name="unifi_title">UniFi-netwerk</string>
     <string name="unifi_subtitle">Apparaten online: %1$d/%2$d · Klanten: %3$d</string>
     <string name="unifi_subtitle_empty">Niet verbonden</string>
-    <string name="unifi_page_settings">UniFi-pagina</string>
+    <string name="unifi_page_settings">UniFi-instellingen</string>
     <string name="unifi_empty">De UniFi-netwerkintegratie is niet gevonden in Home Assistant</string>
     <string name="unifi_section_overview">Overzicht</string>
     <string name="unifi_section_devices">Apparaten</string>
@@ -2125,6 +2125,11 @@
     <string name="unifi_tab_ports">Poorten</string>
     <string name="unifi_tab_outlets">Stopcontacten</string>
     <string name="unifi_tab_more">Meer</string>
+    <string name="unifi_wlan_qr_loading">Wachten tot Home Assistant de QR-code maakt. Direct na het inschakelen duurt dit ongeveer een halve minuut.</string>
+    <string name="unifi_wlan_qr_disable">QR-code uitschakelen</string>
+    <string name="unifi_device_no_clients">Er zijn nu geen clients verbonden.</string>
+    <string name="unifi_switch_clients_note">Home Assistant meldt niet op welke switch een bekabelde client is aangesloten, dus hier staan alle bekabelde clients die online zijn.</string>
+    <string name="unifi_device_clients_trackers_off">Clienttrackers staan uit in Home Assistant. Zet ze aan in het onderdeel Apparaten op deze pagina om te zien wie er verbonden is.</string>
     <string name="unifi_port_n">Poort %1$d</string>
     <string name="unifi_led">Status-LED</string>
     <string name="unifi_firmware_available">Firmware %1$s is beschikbaar (geïnstalleerd: %2$s)</string>
@@ -2159,7 +2164,7 @@
     <string name="unraid_title">Ongeplunderd</string>
     <string name="unraid_subtitle">Schijven: %1$d · Containers actief: %2$d</string>
     <string name="unraid_subtitle_empty">Niet verbonden</string>
-    <string name="unraid_page_settings">Niet-gehackte pagina</string>
+    <string name="unraid_page_settings">Unraid-instellingen</string>
     <string name="unraid_empty">Er is geen Unraid-integratie gevonden in Home Assistant</string>
     <string name="unraid_section_overview">Overzicht</string>
     <string name="unraid_section_disks">Schijven</string>
@@ -2176,6 +2181,7 @@
     <string name="unraid_array_stopped">Array gestopt</string>
     <string name="unraid_uptime">Omhoog %1$s</string>
     <string name="unraid_free">%1$s gratis</string>
+    <string name="unraid_used_of">%1$s van %2$s</string>
     <string name="unraid_free_label">Vrij</string>
     <string name="unraid_used">Gebruikt</string>
     <string name="unraid_size">Maat</string>
@@ -2236,7 +2242,7 @@
     <string name="nzbhydra_downloader_none">Geen</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Doorzoek elke indexeerder tegelijk</string>
-    <string name="nzbhydra_page_settings">NZBHydra-pagina</string>
+    <string name="nzbhydra_page_settings">NZBHydra-instellingen</string>
     <string name="nzbhydra_search_hint">Zoek films, programma\'s, muziek...</string>
     <string name="nzbhydra_search_open">Zoek NZBHydra</string>
     <string name="nzbhydra_start_hint">Typ een titel om uw indexeerders te doorzoeken</string>
@@ -2300,8 +2306,12 @@
     <string name="unifi_enable_in_ha">Inschakelen in Home Assistant</string>
     <string name="unifi_device_clients_disabled_title">Clienttellingen per apparaat zijn uitgeschakeld</string>
     <string name="unifi_device_clients_disabled_body">Geef ze de mogelijkheid om te zien hoeveel clients elk toegangspunt en elke switch bedient.</string>
-    <string name="nzbhydra_downloader_hydra">Downloader van NZBHydra</string>
+    <string name="nzbhydra_downloader_hydra">NZBHydra\'s downloader</string>
     <string name="nzbhydra_downloader_hydra_hint">De resultaten gaan naar de downloader waarmee NZBHydra zelf is ingesteld (de primaire), en Hydra past zijn eigen categorietoewijzing toe. Vul de login van Hydra alleen in als Hydra-authenticatie is ingeschakeld.</string>
+    <string name="nzbhydra_sign_in_hint">Staat er een single sign-on-pagina (zoals OIDC) voor NZBHydra? Log hier één keer in op de pagina van Hydra en tik dan op Klaar. De sessie blijft in de app en wordt alleen naar Hydra gestuurd.</string>
+    <string name="nzbhydra_sign_in">Inloggen bij NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Klaar</string>
+    <string name="nzbhydra_sign_out">Uitloggen</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra-gebruikersnaam (optioneel)</string>
     <string name="homelab_open_page">Pagina openen</string>
     <string name="homelab_open_unifi">UniFi openen</string>
@@ -2846,8 +2856,4 @@
     <string name="widgets_todo_sync_no_lists">Er zijn geen lijsten gevonden op de familieserver.</string>
     <string name="widgets_todo_tidyshop_read_only">U kunt deze lijst bekijken, maar niet wijzigen.</string>
     <string name="widgets_todo_tidyshop_check_only">U kunt items afvinken, maar de lijst zelf niet wijzigen.</string>
-    <plurals name="homelab_unifi_updates">
-        <item quantity="one">%1$d update</item>
-        <item quantity="other">%1$d updates</item>
-    </plurals>
 </resources>

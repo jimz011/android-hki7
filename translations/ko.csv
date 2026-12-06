@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi 네트워크,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,온라인 장치: %1$d/%2$d · 클라이언트: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,연결되지 않음,
-unifi_page_settings,,UniFi page,UniFi 페이지,
+unifi_page_settings,,UniFi settings,UniFi 설정,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Home Assistant에서 UniFi 네트워크 통합을 찾을 수 없습니다.,don't translate Home Assistant
 unifi_section_overview,,Overview,개요,
 unifi_section_devices,,Devices,기기,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,상태,
 unifi_tab_ports,,Ports,포트,
 unifi_tab_outlets,,Outlets,콘센트,
 unifi_tab_more,,More,더,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Home Assistant가 QR 코드를 만들기를 기다리는 중입니다. 켠 직후에는 30초 정도 걸립니다.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,QR 코드 끄기,
+unifi_device_no_clients,,No clients are connected right now.,지금 연결된 클라이언트가 없습니다.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant는 유선 클라이언트가 어느 스위치에 연결되어 있는지 알려 주지 않으므로, 온라인 상태인 모든 유선 클라이언트를 표시합니다.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Home Assistant에서 클라이언트 추적기가 꺼져 있습니다. 누가 연결되어 있는지 보려면 이 페이지의 기기 섹션에서 켜세요.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,포트 %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,상태 LED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),펌웨어 %1$s 사용 가능(설치됨: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,다른,
 unraid_title,,Unraid,미습,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,디스크: %1$d · 실행 중인 컨테이너: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,연결되지 않음,
-unraid_page_settings,,Unraid page,언레이드 페이지,
+unraid_page_settings,,Unraid settings,Unraid 설정,
 unraid_empty,,No Unraid integration was found in Home Assistant,Home Assistant에서 Unraid 통합을 찾을 수 없습니다.,don't translate Home Assistant
 unraid_section_overview,,Overview,개요,
 unraid_section_disks,,Disks,디스크,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,어레이가 시작되었습니다.,
 unraid_array_stopped,,Array stopped,어레이가 중지되었습니다.,
 unraid_uptime,,Up %1$s,위로 %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s 무료,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s / %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,무료,
 unraid_used,,Used,사용된,
 unraid_size,,Size,크기,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,없음,
 nzbhydra_title,,NZBHydra,NZB히드라,
 nzbhydra_subtitle,,Search every indexer at once,모든 인덱서를 한 번에 검색,
-nzbhydra_page_settings,,NZBHydra page,NZB히드라 페이지,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra 설정,
 nzbhydra_search_hint,,"Search movies, shows, music…","영화, 프로그램, 음악 검색…",
 nzbhydra_search_open,,Search NZBHydra,NZBHydra 검색,
 nzbhydra_start_hint,,Type a title to search your indexers,인덱서를 검색하려면 제목을 입력하세요.,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,장치별 
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,각 액세스 포인트와 스위치가 서비스하는 클라이언트 수를 확인할 수 있습니다.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra의 다운로더,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",결과는 NZBHydra 자체가 설정된 다운로더(기본 다운로더)로 이동하며 Hydra는 자체 카테고리 매핑을 적용합니다. Hydra에 인증이 설정된 경우에만 Hydra의 로그인 정보를 입력하세요.,
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",NZBHydra 앞에 OIDC 같은 통합 로그인(SSO) 페이지가 있나요? 여기서 Hydra 페이지에 한 번 로그인한 뒤 완료를 탭하세요. 세션은 앱에만 저장되며 Hydra에만 전송됩니다.,
+nzbhydra_sign_in,,Sign in to NZBHydra,NZBHydra에 로그인,
+nzbhydra_sign_in_done,,Done,완료,
+nzbhydra_sign_out,,Sign out,로그아웃,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra 사용자 이름(선택 사항),
 homelab_open_page,,Open page,페이지 열기,
 homelab_open_unifi,,Open UniFi,오픈 유니파이,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,다운로드 위젯의 다운로드 속도는 화면에 표시되는 동안 10초마다 새로고침됩니다.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",탐색 모음에 탭이 너무 많아지면 스와이프를 통해 먼저 막대를 끝까지 스크롤한 후 다음 탭으로 이동합니다.,
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",알림 그래버는 이제 룸 페이지에도 표시되며 위젯 선택기의 이름별 보기는 정사각형 타일을 사용합니다.,
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi 액세스 포인트에 연결된 클라이언트가 표시되고, Wi-Fi QR 코드를 다시 끌 수 있습니다. Unraid는 각 백분율 옆에 사용 공간과 전체 공간을 보여 주며, NZBHydra는 자체 다운로더를 쓰기 위해 OIDC 같은 SSO 페이지로 로그인할 수 있습니다.",
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,

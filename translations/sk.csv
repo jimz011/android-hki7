@@ -3202,7 +3202,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,"Om
 unifi_title,,UniFi Network,UniFi sieť,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Zariadenia online: %1$d/%2$d · Klienti: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Nepripojené,
-unifi_page_settings,,UniFi page,UniFi stránka,
+unifi_page_settings,,UniFi settings,UniFi nastavenia,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Integrácia siete UniFi sa v Home Assistant nenašla,don't translate Home Assistant
 unifi_section_overview,,Overview,Prehľad,
 unifi_section_devices,,Devices,Zariadenia,
@@ -3237,6 +3237,11 @@ unifi_tab_status,,Status,Stav,
 unifi_tab_ports,,Ports,Porty,
 unifi_tab_outlets,,Outlets,Predajne,
 unifi_tab_more,,More,Viac,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Čaká sa, kým Home Assistant vytvorí QR kód. Hneď po zapnutí to trvá asi pol minúty.",don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Vypnúť QR kód,
+unifi_device_no_clients,,No clients are connected right now.,Momentálne nie sú pripojení žiadni klienti.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant neuvádza, do ktorého switchu je káblový klient zapojený, preto sa tu zobrazujú všetci káblový klienti online.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"Sledovanie klientov je v Home Assistante vypnuté. Zapnite ho v sekcii Zariadenia na tejto stránke, aby ste videli, kto je pripojený.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,Port %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Stavová LED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Firmvér %1$s je k dispozícii (nainštalovaný: %2$s),app fills in %1$s %2$s — keep them
@@ -3271,7 +3276,7 @@ unifi_rules_other,,Other,Iné,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Disky: %1$d · Spustené kontajnery: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Nepripojené,
-unraid_page_settings,,Unraid page,Unraid stránka,
+unraid_page_settings,,Unraid settings,Unraid nastavenia,
 unraid_empty,,No Unraid integration was found in Home Assistant,V Home Assistant sa nenašla žiadna integrácia Unraid,don't translate Home Assistant
 unraid_section_overview,,Overview,Prehľad,
 unraid_section_disks,,Disks,Disky,
@@ -3288,6 +3293,7 @@ unraid_array_started,,Array started,Pole začalo,
 unraid_array_stopped,,Array stopped,Array sa zastavil,
 unraid_uptime,,Up %1$s,Hore %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s zadarmo,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s z %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Zadarmo,
 unraid_used,,Used,Použité,
 unraid_size,,Size,Veľkosť,
@@ -3348,7 +3354,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,žiadne,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Hľadajte v každom indexátore naraz,
-nzbhydra_page_settings,,NZBHydra page,Stránka NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra nastavenia,
 nzbhydra_search_hint,,"Search movies, shows, music…","Vyhľadávajte filmy, relácie, hudbu…",
 nzbhydra_search_open,,Search NZBHydra,Hľadať NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,"Ak chcete vyhľadávať v indexovačoch, zadajte názov",
@@ -3414,6 +3420,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Počty kli
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Umožnite im vidieť, koľko klientov obsluhuje každý prístupový bod a prepínač.",
 nzbhydra_downloader_hydra,,NZBHydra's downloader,Downloader NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Výsledky idú do sťahovacieho programu NZBHydra sám je nastavený (jeho primárny) a Hydra aplikuje svoje vlastné mapovanie kategórií. Prihlasovacie meno Hydry vyplňte iba vtedy, ak má Hydra zapnutú autentifikáciu.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",Je pred NZBHydra stránka jednotného prihlásenia (napr. OIDC)? Prihláste sa tu raz na stránke Hydry a potom ťuknite na Hotovo. Relácia zostane v aplikácii a odosiela sa len do Hydry.,
+nzbhydra_sign_in,,Sign in to NZBHydra,Prihlásiť sa do NZBHydra,
+nzbhydra_sign_in_done,,Done,Hotovo,
+nzbhydra_sign_out,,Sign out,Odhlásiť sa,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),Používateľské meno NZBHydra (voliteľné),
 homelab_open_page,,Open page,Otvorte stránku,
 homelab_open_unifi,,Open UniFi,Otvorte UniFi,
@@ -3631,6 +3641,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Rýchlosti sťahovania vo widgete Sťahovanie sa obnovujú každých 10 sekúnd, kým je na obrazovke.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Keď má navigačná lišta viac kariet, než sa zmestí, potiahnutie najprv posunie lištu na jej koniec a až potom prejde na ďalšiu kartu.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",Úchyt upozornení sa teraz zobrazuje aj na stránkach miestností a zobrazenie podľa názvu vo výbere widgetov používa štvorcové dlaždice.,
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Prístupové body UniFi zobrazujú pripojených klientov a QR kód Wi-Fi možno znova vypnúť. Unraid ukazuje obsadené a celkové miesto vedľa každého percenta a NZBHydra sa môže prihlásiť cez stránku jednotného prihlásenia, napr. OIDC, aby používala vlastný sťahovací program.",
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

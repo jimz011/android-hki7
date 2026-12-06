@@ -72,6 +72,7 @@
         <item>Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.</item>
         <item>When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.</item>
         <item>The notification grabber now also shows on room pages, and the widget picker\'s by-name view uses square tiles.</item>
+        <item>UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.</item>
     </string-array>
 
 </resources>

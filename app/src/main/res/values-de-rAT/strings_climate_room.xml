@@ -692,5 +692,6 @@
         <item>Die Download-Geschwindigkeit im Download-Widget wird alle 10 Sekunden aktualisiert, während es auf dem Bildschirm angezeigt wird.</item>
         <item>Wenn die Navigationsleiste mehr Registerkarten enthält, als hineinpassen, wird die Leiste durch Wischen zunächst bis zum Ende gescrollt, bevor zur nächsten Registerkarte gewechselt wird.</item>
         <item>Der Benachrichtigungs-Grabber wird jetzt auch auf Raumseiten angezeigt und die Nach-Namen-Ansicht der Widget-Auswahl verwendet quadratische Kacheln.</item>
+        <item>UniFi-Access-Points listen ihre verbundenen Clients auf, und ein WLAN-QR-Code lässt sich wieder ausschalten. Unraid zeigt neben jedem Prozentwert den belegten und den gesamten Speicher, und NZBHydra kann sich über eine Single-Sign-on-Seite wie OIDC anmelden, um seinen eigenen Downloader zu nutzen.</item>
     </string-array>
 </resources>

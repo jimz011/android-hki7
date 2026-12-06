@@ -1085,7 +1085,7 @@ dlg_display,,Display,Visa,
 dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout","Display, länkade enheter och dialogruta",
 dlg_display_mode,,Display mode,Visningsläge,
 dlg_display_order,,Display order,Visa ordning,
-dlg_done,,Done,Gjort,
+dlg_done,,Done,Klar,
 dlg_door_sensors,,Door sensors,Dörrsensorer,
 dlg_edit,,Edit,Redigera,
 dlg_empty_bin,,Empty bin: %1$s,Töm papperskorgen: %1$s,app fills in %1$s — keep them
@@ -2085,7 +2085,7 @@ ui_display_574ff9b,,Display,Visa,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Display, länkade enheter och dialogruta",
 ui_display_mode_627bc30,,Display mode,Visningsläge,
 ui_display_order_5f1293a,,Display order,Visa ordning,
-ui_done_e9b450d,,Done,Gjort,
+ui_done_e9b450d,,Done,Klar,
 ui_door_locked_4b46012,,Door\nLocked,Dörr\nLåst,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Dörr\nÖppna,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Dörrsensor (gör låskortet rött när det är öppet),
@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi nätverk,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Enheter online: %1$d/%2$d · Kunder: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Ej ansluten,
-unifi_page_settings,,UniFi page,UniFi sida,
+unifi_page_settings,,UniFi settings,UniFi inställningar,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,UniFi Network-integrationen hittades inte i Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Översikt,
 unifi_section_devices,,Devices,Enheter,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Hamnar,
 unifi_tab_outlets,,Outlets,Uttag,
 unifi_tab_more,,More,Mer,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Väntar på att Home Assistant skapar QR-koden. Direkt efter att den slagits på tar det ungefär en halv minut.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Stäng av QR-kod,
+unifi_device_no_clients,,No clients are connected right now.,Inga klienter är anslutna just nu.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant rapporterar inte vilken switch en trådbunden klient sitter i, så här visas alla trådbundna klienter som är online.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Klientspårare är avstängda i Home Assistant. Slå på dem under Enheter på den här sidan för att se vem som är ansluten.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,Port %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Status LED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Firmware %1$s är tillgänglig (installerad: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,Andra,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Diskar: %1$d · Behållare som körs: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Ej ansluten,
-unraid_page_settings,,Unraid page,Unraid sida,
+unraid_page_settings,,Unraid settings,Unraid inställningar,
 unraid_empty,,No Unraid integration was found in Home Assistant,Ingen Unraid-integrering hittades i Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Översikt,
 unraid_section_disks,,Disks,Diskar,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,Array startade,
 unraid_array_stopped,,Array stopped,Arrayen stannade,
 unraid_uptime,,Up %1$s,Upp %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s gratis,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s av %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Gratis,
 unraid_used,,Used,Begagnad,
 unraid_size,,Size,Storlek,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Ingen,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Sök i varje indexerare på en gång,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra sida,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra inställningar,
 nzbhydra_search_hint,,"Search movies, shows, music…","Sök efter filmer, program, musik...",
 nzbhydra_search_open,,Search NZBHydra,Sök efter NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,Skriv en titel för att söka i dina indexerare,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Antal klie
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Gör det möjligt för dem att se hur många klienter varje åtkomstpunkt och switch betjänar.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydras nedladdningsprogram,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Resultaten går till nedladdaren som NZBHydra själv är konfigurerad med (dess primära), och Hydra tillämpar sin egen kategorimappning. Fyll i Hydras inloggning endast om Hydra har autentisering aktiverad.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",Finns det en sida för enkel inloggning (som OIDC) framför NZBHydra? Logga in på Hydras sida här en gång och tryck sedan på Klar. Sessionen stannar i appen och skickas bara till Hydra.,
+nzbhydra_sign_in,,Sign in to NZBHydra,Logga in på NZBHydra,
+nzbhydra_sign_in_done,,Done,Klar,
+nzbhydra_sign_out,,Sign out,Logga ut,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra användarnamn (valfritt),
 homelab_open_page,,Open page,Öppna sidan,
 homelab_open_unifi,,Open UniFi,Öppna UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Nedladdningshastigheter på widgeten Nedladdningar uppdateras var tionde sekund medan den är på skärmen.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","När navigeringsfältet har fler flikar än vad som passar, rullar ett svep först fältet till dess ände innan det går till nästa flik.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Aviseringsfångaren visas nu också på rumssidor, och widgetväljarens bynamnvy använder fyrkantiga brickor.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-åtkomstpunkter visar sina anslutna klienter, och en Wi-Fi-QR-kod kan stängas av igen. Unraid visar använt och totalt utrymme bredvid varje procentsats, och NZBHydra kan logga in via en sida för enkel inloggning som OIDC för att använda sin egen nedladdare.",
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillåt byte av instrumentpaneler,
@@ -4409,7 +4420,7 @@ widgets_todo_add_placeholder,,Add an item…,Lägg till ett objekt...,
 widgets_todo_read_only,,You don't have permission to edit this list.,Du har inte behörighet att redigera den här listan.,
 widgets_todo_filter_active,,To do,Att göra,
 widgets_todo_filter_all,,All,Alla,
-widgets_todo_filter_done,,Done,Gjort,
+widgets_todo_filter_done,,Done,Klar,
 widgets_todo_clear_completed,,Clear completed,Rensa klar,
 widgets_todo_completed_section,,Completed (%1$d),Slutförd (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,Ny flik,

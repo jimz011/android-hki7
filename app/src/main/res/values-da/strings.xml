@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi netværk</string>
     <string name="unifi_subtitle">Enheder online: %1$d/%2$d · Kunder: %3$d</string>
     <string name="unifi_subtitle_empty">Ikke forbundet</string>
-    <string name="unifi_page_settings">UniFi side</string>
+    <string name="unifi_page_settings">UniFi indstillinger</string>
     <string name="unifi_empty">UniFi Network-integrationen blev ikke fundet i Home Assistant</string>
     <string name="unifi_section_overview">Oversigt</string>
     <string name="unifi_section_devices">Enheder</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Havne</string>
     <string name="unifi_tab_outlets">Outlets</string>
     <string name="unifi_tab_more">Mere</string>
+    <string name="unifi_wlan_qr_loading">Venter på, at Home Assistant laver QR-koden. Lige efter at den er slået til, tager det omkring et halvt minut.</string>
+    <string name="unifi_wlan_qr_disable">Slå QR-kode fra</string>
+    <string name="unifi_device_no_clients">Ingen klienter er forbundet lige nu.</string>
+    <string name="unifi_switch_clients_note">Home Assistant oplyser ikke, hvilken switch en kablet klient sidder i, så her vises alle kablede klienter, der er online.</string>
+    <string name="unifi_device_clients_trackers_off">Klientsporere er slået fra i Home Assistant. Slå dem til under Enheder på denne side for at se, hvem der er forbundet.</string>
     <string name="unifi_port_n">Port %1$d</string>
     <string name="unifi_led">Status LED</string>
     <string name="unifi_firmware_available">Firmware %1$s er tilgængelig (installeret: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Diske: %1$d · Containere, der kører: %2$d</string>
     <string name="unraid_subtitle_empty">Ikke forbundet</string>
-    <string name="unraid_page_settings">Unraid side</string>
+    <string name="unraid_page_settings">Unraid indstillinger</string>
     <string name="unraid_empty">Ingen Unraid-integration blev fundet i Home Assistant</string>
     <string name="unraid_section_overview">Oversigt</string>
     <string name="unraid_section_disks">Diske</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Array stoppede</string>
     <string name="unraid_uptime">Op %1$s</string>
     <string name="unraid_free">%1$s gratis</string>
+    <string name="unraid_used_of">%1$s af %2$s</string>
     <string name="unraid_free_label">Gratis</string>
     <string name="unraid_used">Brugt</string>
     <string name="unraid_size">Størrelse</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Ingen</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Søg i hver indekser på én gang</string>
-    <string name="nzbhydra_page_settings">NZBHydra side</string>
+    <string name="nzbhydra_page_settings">NZBHydra indstillinger</string>
     <string name="nzbhydra_search_hint">Søg efter film, serier, musik...</string>
     <string name="nzbhydra_search_open">Søg efter NZBHydra</string>
     <string name="nzbhydra_start_hint">Indtast en titel for at søge i dine indeksere</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Giv dem mulighed for at se, hvor mange klienter hvert adgangspunkt og switch betjener.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydras downloader</string>
     <string name="nzbhydra_downloader_hydra_hint">Resultaterne går til downloaderen NZBHydra selv er sat op med (den primære), og Hydra anvender sin egen kategorikortlægning. Udfyld kun Hydras login, hvis Hydra har autentificering slået til.</string>
+    <string name="nzbhydra_sign_in_hint">Står der en single sign-on-side (som OIDC) foran NZBHydra? Log ind på Hydras side her én gang, og tryk derefter på Færdig. Sessionen bliver i appen og sendes kun til Hydra.</string>
+    <string name="nzbhydra_sign_in">Log ind på NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Færdig</string>
+    <string name="nzbhydra_sign_out">Log ud</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra brugernavn (valgfrit)</string>
     <string name="homelab_open_page">Åbn side</string>
     <string name="homelab_open_unifi">Åbn UniFi</string>

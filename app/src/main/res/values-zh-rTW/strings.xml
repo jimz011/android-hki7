@@ -4519,7 +4519,7 @@
     <string name="nzbhydra_no_downloader">在設定中設定 SABnzbd 或 NZBGet 以傳送結果。</string>
     <string name="nzbhydra_no_results">沒有結果。請嘗試減少關鍵字或換一個類別。</string>
     <string name="nzbhydra_open_settings">開啟設定</string>
-    <string name="nzbhydra_page_settings">NZBHydra 頁面</string>
+    <string name="nzbhydra_page_settings">NZBHydra 設定</string>
     <string name="nzbhydra_passworded">有密碼</string>
     <string name="nzbhydra_recent">最近搜尋</string>
     <string name="nzbhydra_results_for">「%2$s」的 %1$d 個結果</string>
@@ -4581,7 +4581,7 @@
     <string name="unifi_network_health">網路狀態</string>
     <string name="unifi_offline">離線</string>
     <string name="unifi_online">在線的</string>
-    <string name="unifi_page_settings">UniFi 頁面</string>
+    <string name="unifi_page_settings">UniFi 設定</string>
     <string name="unifi_port_n">連接埠 %1$d</string>
     <string name="unifi_power_cycle">斷電重啟</string>
     <string name="unifi_restart">重新啟動</string>
@@ -4651,7 +4651,7 @@
     <string name="unraid_health">健康狀態</string>
     <string name="unraid_network">網路</string>
     <string name="unraid_other">其他讀數</string>
-    <string name="unraid_page_settings">Unraid 頁面</string>
+    <string name="unraid_page_settings">Unraid 設定</string>
     <string name="unraid_parity">同位檢查</string>
     <string name="unraid_parity_errors">錯誤：%1$d</string>
     <string name="unraid_parity_idle">沒有正在進行的檢查</string>
@@ -4739,4 +4739,14 @@
         <item quantity="one">%1$d 個更新</item>
         <item quantity="other">%1$d 個更新</item>
     </plurals>
+    <string name="nzbhydra_sign_in">登入 NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">完成</string>
+    <string name="nzbhydra_sign_in_hint">NZBHydra 前面有單一登入頁面（例如 OIDC）嗎？在這裡登入一次 Hydra 的頁面，然後點按「完成」。工作階段會保留在 App 中，只會傳送給 Hydra。</string>
+    <string name="nzbhydra_sign_out">登出</string>
+    <string name="unifi_device_clients_trackers_off">Home Assistant 中的用戶端追蹤器已關閉。在此頁面的「裝置」區段將其開啟，即可查看誰已連線。</string>
+    <string name="unifi_device_no_clients">目前沒有已連線的用戶端。</string>
+    <string name="unifi_switch_clients_note">Home Assistant 不會回報有線用戶端接在哪台交換器上，因此這裡會列出所有在線的有線用戶端。</string>
+    <string name="unifi_wlan_qr_disable">關閉 QR 碼</string>
+    <string name="unifi_wlan_qr_loading">正在等待 Home Assistant 產生 QR 碼。剛開啟時大約需要半分鐘。</string>
+    <string name="unraid_used_of">%1$s / %2$s</string>
 </resources>

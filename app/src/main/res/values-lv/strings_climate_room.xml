@@ -140,5 +140,6 @@
         <item>Lejupielāžu logrīka lejupielādes ātrumi atjaunojas ik pēc 10 sekundēm, kamēr tas ir ekrānā.</item>
         <item>Ja navigācijas joslā ir vairāk cilņu, nekā ietilpst, vilkšana vispirms ritina joslu līdz galam un tikai tad pāriet uz nākamo cilni.</item>
         <item>Paziņojumu rokturis tagad redzams arī istabu lapās, un logrīku atlasītāja skats pēc nosaukuma izmanto kvadrātveida flīzes.</item>
+        <item>UniFi piekļuves punkti rāda pievienotos klientus, un Wi-Fi QR kodu var atkal izslēgt. Unraid blakus katram procentam rāda izmantoto un kopējo vietu, un NZBHydra var pieteikties caur vienotās pieteikšanās lapu, piemēram, OIDC, lai izmantotu savu lejupielādētāju.</item>
     </string-array>
 </resources>

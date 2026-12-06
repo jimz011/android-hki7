@@ -822,7 +822,7 @@
     <string name="dlg_display_linked_entities_and_dialog_layout">Οθόνη, συνδεδεμένες οντότητες και διάταξη διαλόγου</string>
     <string name="dlg_display_mode">Λειτουργία εμφάνισης</string>
     <string name="dlg_display_order">Παρουσίαση σειράς</string>
-    <string name="dlg_done">Γινώμενος</string>
+    <string name="dlg_done">Τέλος</string>
     <string name="dlg_door_sensors">Αισθητήρες πόρτας</string>
     <string name="dlg_edit">Εκδίδω</string>
     <string name="dlg_empty_bin">Άδειος κάδος: %1$s</string>
@@ -1839,7 +1839,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">Οθόνη, συνδεδεμένες οντότητες και διάταξη διαλόγου</string>
     <string name="ui_display_mode_627bc30">Λειτουργία εμφάνισης</string>
     <string name="ui_display_order_5f1293a">Παρουσίαση σειράς</string>
-    <string name="ui_done_e9b450d">Γινώμενος</string>
+    <string name="ui_done_e9b450d">Τέλος</string>
     <string name="ui_door_locked_4b46012">Πόρτα\nΚλειδωμένο</string>
     <string name="ui_door_open_74899a4">Πόρτα\nΑνοίξτε</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">Αισθητήρας πόρτας (γίνεται κόκκινος όταν ανοίγει)</string>
@@ -2946,7 +2946,7 @@
     <string name="unifi_title">Δίκτυο UniFi</string>
     <string name="unifi_subtitle">Συσκευές στο διαδίκτυο: %1$d/%2$d · Πελάτες: %3$d</string>
     <string name="unifi_subtitle_empty">Δεν είναι συνδεδεμένο</string>
-    <string name="unifi_page_settings">Σελίδα UniFi</string>
+    <string name="unifi_page_settings">Ρυθμίσεις UniFi</string>
     <string name="unifi_empty">Η ενοποίηση του δικτύου UniFi δεν βρέθηκε στο Home Assistant</string>
     <string name="unifi_section_overview">Επισκόπηση</string>
     <string name="unifi_section_devices">Συσκευές</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">λιμάνια</string>
     <string name="unifi_tab_outlets">Πρίζες</string>
     <string name="unifi_tab_more">Περισσότερο</string>
+    <string name="unifi_wlan_qr_loading">Αναμονή για να δημιουργήσει το Home Assistant τον κωδικό QR. Αμέσως μετά την ενεργοποίηση διαρκεί περίπου μισό λεπτό.</string>
+    <string name="unifi_wlan_qr_disable">Απενεργοποίηση κωδικού QR</string>
+    <string name="unifi_device_no_clients">Δεν υπάρχουν συνδεδεμένοι πελάτες αυτή τη στιγμή.</string>
+    <string name="unifi_switch_clients_note">Το Home Assistant δεν αναφέρει σε ποιο switch είναι συνδεδεμένος ένας ενσύρματος πελάτης, οπότε εδώ εμφανίζονται όλοι οι ενσύρματοι πελάτες που είναι online.</string>
+    <string name="unifi_device_clients_trackers_off">Οι ιχνηλάτες πελατών είναι απενεργοποιημένοι στο Home Assistant. Ενεργοποιήστε τους στην ενότητα Συσκευές αυτής της σελίδας για να δείτε ποιος είναι συνδεδεμένος.</string>
     <string name="unifi_port_n">Λιμάνι %1$d</string>
     <string name="unifi_led">LED κατάστασης</string>
     <string name="unifi_firmware_available">Το υλικολογισμικό %1$s είναι διαθέσιμο (εγκατεστημένο: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Δίσκοι: %1$d · Εμπορευματοκιβώτια σε λειτουργία: %2$d</string>
     <string name="unraid_subtitle_empty">Δεν είναι συνδεδεμένο</string>
-    <string name="unraid_page_settings">Unraid σελίδα</string>
+    <string name="unraid_page_settings">Ρυθμίσεις Unraid</string>
     <string name="unraid_empty">Δεν βρέθηκε ενσωμάτωση Unraid στο Home Assistant</string>
     <string name="unraid_section_overview">Επισκόπηση</string>
     <string name="unraid_section_disks">Δίσκοι</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Η συστοιχία σταμάτησε</string>
     <string name="unraid_uptime">Πάνω %1$s</string>
     <string name="unraid_free">%1$s δωρεάν</string>
+    <string name="unraid_used_of">%1$s από %2$s</string>
     <string name="unraid_free_label">Δωρεάν</string>
     <string name="unraid_used">Μεταχειρισμένος</string>
     <string name="unraid_size">Μέγεθος</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Κανένας</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Αναζητήστε κάθε ευρετήριο ταυτόχρονα</string>
-    <string name="nzbhydra_page_settings">Σελίδα NZBHydra</string>
+    <string name="nzbhydra_page_settings">Ρυθμίσεις NZBHydra</string>
     <string name="nzbhydra_search_hint">Αναζήτηση ταινιών, εκπομπών, μουσικής…</string>
     <string name="nzbhydra_search_open">Αναζήτηση NZBHydra</string>
     <string name="nzbhydra_start_hint">Πληκτρολογήστε έναν τίτλο για να αναζητήσετε τους ευρετηριοδότες σας</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Ενεργοποιήστε τα για να δουν πόσους πελάτες εξυπηρετεί κάθε σημείο πρόσβασης και διακόπτης.</string>
     <string name="nzbhydra_downloader_hydra">Πρόγραμμα λήψης του NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">Τα αποτελέσματα πηγαίνουν στο πρόγραμμα λήψης με το οποίο έχει ρυθμιστεί το ίδιο το NZBHydra (το κύριο του) και το Hydra εφαρμόζει τη δική του χαρτογράφηση κατηγορίας. Συμπληρώστε τα στοιχεία σύνδεσης Hydra μόνο εάν η Hydra έχει ενεργοποιημένη τον έλεγχο ταυτότητας.</string>
+    <string name="nzbhydra_sign_in_hint">Υπάρχει σελίδα ενιαίας σύνδεσης (όπως OIDC) μπροστά από το NZBHydra; Συνδεθείτε εδώ μία φορά στη σελίδα του Hydra και πατήστε Τέλος. Η συνεδρία μένει στην εφαρμογή και αποστέλλεται μόνο στο Hydra.</string>
+    <string name="nzbhydra_sign_in">Σύνδεση στο NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Τέλος</string>
+    <string name="nzbhydra_sign_out">Αποσύνδεση</string>
     <string name="nzbhydra_settings_hydra_username">Όνομα χρήστη NZBHydra (προαιρετικό)</string>
     <string name="homelab_open_page">Άνοιγμα σελίδας</string>
     <string name="homelab_open_unifi">Ανοίξτε το UniFi</string>
@@ -4088,7 +4098,7 @@
     <string name="widgets_todo_read_only">Δεν έχετε άδεια να επεξεργαστείτε αυτήν τη λίστα.</string>
     <string name="widgets_todo_filter_active">Να κάνουμε</string>
     <string name="widgets_todo_filter_all">Ολοι</string>
-    <string name="widgets_todo_filter_done">Γινώμενος</string>
+    <string name="widgets_todo_filter_done">Τέλος</string>
     <string name="widgets_todo_clear_completed">Η εκκαθάριση ολοκληρώθηκε</string>
     <string name="widgets_todo_completed_section">Ολοκληρώθηκε (%1$d)</string>
     <string name="widgets_todo_new_category">Νέα καρτέλα</string>

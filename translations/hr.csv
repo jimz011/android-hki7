@@ -3182,7 +3182,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi Network,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Uređaji na mreži: %1$d/%2$d · Klijenti: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Nije povezano,
-unifi_page_settings,,UniFi page,Stranica UniFi,
+unifi_page_settings,,UniFi settings,UniFi postavke,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Integracija UniFi Network nije pronađena u Home Assistantu,don't translate Home Assistant
 unifi_section_overview,,Overview,Pregled,
 unifi_section_devices,,Devices,Uređaji,
@@ -3217,6 +3217,11 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Priključci,
 unifi_tab_outlets,,Outlets,Utičnice,
 unifi_tab_more,,More,Više,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Čeka se da Home Assistant izradi QR kôd. Odmah nakon uključivanja to traje oko pola minute.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Isključi QR kôd,
+unifi_device_no_clients,,No clients are connected right now.,Trenutačno nema povezanih klijenata.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant ne javlja na koji je preklopnik spojen žičani klijent, pa su ovdje navedeni svi žičani klijenti koji su na mreži.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Praćenje klijenata isključeno je u Home Assistantu. Uključite ga u odjeljku Uređaji na ovoj stranici da biste vidjeli tko je povezan.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,Priključak %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,LED statusa,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Dostupan je firmver %1$s (instaliran: %2$s),app fills in %1$s %2$s — keep them
@@ -3251,7 +3256,7 @@ unifi_rules_other,,Other,Ostalo,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Diskovi: %1$d · Pokrenuti spremnici: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Nije povezano,
-unraid_page_settings,,Unraid page,Stranica Unraid,
+unraid_page_settings,,Unraid settings,Unraid postavke,
 unraid_empty,,No Unraid integration was found in Home Assistant,U Home Assistantu nije pronađena integracija Unraid,don't translate Home Assistant
 unraid_section_overview,,Overview,Pregled,
 unraid_section_disks,,Disks,Diskovi,
@@ -3268,6 +3273,7 @@ unraid_array_started,,Array started,Polje je pokrenuto,
 unraid_array_stopped,,Array stopped,Polje je zaustavljeno,
 unraid_uptime,,Up %1$s,Radi %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,Slobodno %1$s,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s od %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Slobodno,
 unraid_used,,Used,Iskorišteno,
 unraid_size,,Size,Veličina,
@@ -3328,7 +3334,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Nijedan,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Pretraži sve indeksere odjednom,
-nzbhydra_page_settings,,NZBHydra page,Stranica NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra postavke,
 nzbhydra_search_hint,,"Search movies, shows, music…","Traži filmove, serije, glazbu…",
 nzbhydra_search_open,,Search NZBHydra,Pretraži NZBHydru,
 nzbhydra_start_hint,,Type a title to search your indexers,Upišite naslov za pretraživanje indeksera,
@@ -3394,6 +3400,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Brojanje k
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Omogućite im da vide koliko klijenata poslužuje svaka pristupna točka i prekidač.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra program za preuzimanje,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Rezultati idu u program za preuzimanje s kojim je postavljena sama NZBHydra (njegov primarni), a Hydra primjenjuje vlastito mapiranje kategorija. Ispunite Hydrinu prijavu samo ako Hydra ima uključenu autentifikaciju.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.","Nalazi li se ispred NZBHydre stranica jedinstvene prijave (npr. OIDC)? Ovdje se jednom prijavite na Hydrinu stranicu, a zatim dodirnite Gotovo. Sesija ostaje u aplikaciji i šalje se samo Hydri.",
+nzbhydra_sign_in,,Sign in to NZBHydra,Prijava u NZBHydra,
+nzbhydra_sign_in_done,,Done,Gotovo,
+nzbhydra_sign_out,,Sign out,Odjava,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra korisničko ime (nije obavezno),
 homelab_open_page,,Open page,Otvorena stranica,
 homelab_open_unifi,,Open UniFi,Otvori UniFi,
@@ -3609,6 +3619,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Brzine preuzimanja u widgetu Preuzimanja osvježavaju se svakih 10 sekundi dok je na zaslonu.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Kada navigacijska traka ima više kartica nego što stane, povlačenje najprije pomiče traku do kraja prije prelaska na sljedeću karticu.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Ručka obavijesti sada se prikazuje i na stranicama prostorija, a prikaz po nazivu u biraču widgeta koristi kvadratne pločice.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi pristupne točke prikazuju povezane klijente, a Wi-Fi QR kôd može se ponovno isključiti. Unraid uz svaki postotak prikazuje zauzeti i ukupni prostor, a NZBHydra se može prijaviti putem stranice jedinstvene prijave poput OIDC-a kako bi koristila vlastiti program za preuzimanje.",
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,

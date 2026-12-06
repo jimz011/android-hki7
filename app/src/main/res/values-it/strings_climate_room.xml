@@ -692,5 +692,6 @@
         <item>Le velocità di download sul widget Download si aggiornano ogni 10 secondi mentre è sullo schermo.</item>
         <item>Quando la barra di navigazione ha più schede di quante ne possano contenere, uno scorrimento fa scorrere la barra fino alla fine prima di passare alla scheda successiva.</item>
         <item>L\\\'acquisizione delle notifiche ora viene visualizzata anche sulle pagine delle stanze virtuali e la visualizzazione per nome del selettore widget utilizza riquadri quadrati.</item>
+        <item>Gli access point UniFi elencano i client connessi e un codice QR Wi-Fi può essere di nuovo disattivato. Unraid mostra lo spazio usato e totale accanto a ogni percentuale, e NZBHydra può accedere tramite una pagina di accesso unico come OIDC per usare il proprio downloader.</item>
     </string-array>
 </resources>

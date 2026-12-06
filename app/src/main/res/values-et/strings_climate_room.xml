@@ -140,5 +140,6 @@
         <item>Allalaadimiste vidina allalaadimiskiirused värskenduvad iga 10 sekundi järel, kuni see on ekraanil.</item>
         <item>Kui navigeerimisribal on rohkem vahekaarte, kui mahub, kerib pühkimine riba esmalt lõpuni ja alles siis liigub järgmisele vahekaardile.</item>
         <item>Teavituste käepide on nüüd nähtav ka ruumide lehtedel ning vidinavalija nimepõhine vaade kasutab ruudukujulisi paane.</item>
+        <item>UniFi pääsupunktid näitavad ühendatud kliente ja Wi-Fi QR-koodi saab uuesti välja lülitada. Unraid näitab iga protsendi kõrval kasutatud ja kogu ruumi ning NZBHydra saab oma allalaadija kasutamiseks sisse logida ühekordse sisselogimise lehe, näiteks OIDC kaudu.</item>
     </string-array>
 </resources>

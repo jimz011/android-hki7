@@ -4474,7 +4474,7 @@
     <string name="nzbhydra_no_downloader">在设置中配置 SABnzbd 或 NZBGet 以发送结果。</string>
     <string name="nzbhydra_no_results">没有结果。请尝试减少关键词或换一个类别。</string>
     <string name="nzbhydra_open_settings">打开设置</string>
-    <string name="nzbhydra_page_settings">NZBHydra 页面</string>
+    <string name="nzbhydra_page_settings">NZBHydra 设置</string>
     <string name="nzbhydra_passworded">有密码</string>
     <string name="nzbhydra_recent">最近搜索</string>
     <string name="nzbhydra_results_for">“%2$s”的 %1$d 个结果</string>
@@ -4536,7 +4536,7 @@
     <string name="unifi_network_health">网络状态</string>
     <string name="unifi_offline">离线</string>
     <string name="unifi_online">在线的</string>
-    <string name="unifi_page_settings">UniFi 页面</string>
+    <string name="unifi_page_settings">UniFi 设置</string>
     <string name="unifi_port_n">端口 %1$d</string>
     <string name="unifi_power_cycle">断电重启</string>
     <string name="unifi_restart">重启</string>
@@ -4606,7 +4606,7 @@
     <string name="unraid_health">健康状况</string>
     <string name="unraid_network">网络</string>
     <string name="unraid_other">其他读数</string>
-    <string name="unraid_page_settings">Unraid 页面</string>
+    <string name="unraid_page_settings">Unraid 设置</string>
     <string name="unraid_parity">校验</string>
     <string name="unraid_parity_errors">错误：%1$d</string>
     <string name="unraid_parity_idle">没有正在进行的检查</string>
@@ -4694,4 +4694,14 @@
         <item quantity="one">%1$d 个更新</item>
         <item quantity="other">%1$d 个更新</item>
     </plurals>
+    <string name="nzbhydra_sign_in">登录 NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">完成</string>
+    <string name="nzbhydra_sign_in_hint">NZBHydra 前面有单点登录页面（例如 OIDC）吗？在这里登录一次 Hydra 的页面，然后点按“完成”。会话保存在应用中，只会发送给 Hydra。</string>
+    <string name="nzbhydra_sign_out">退出登录</string>
+    <string name="unifi_device_clients_trackers_off">Home Assistant 中的客户端跟踪器已关闭。在本页面的“设备”部分将其开启，即可查看谁已连接。</string>
+    <string name="unifi_device_no_clients">当前没有已连接的客户端。</string>
+    <string name="unifi_switch_clients_note">Home Assistant 不会报告有线客户端接在哪台交换机上，因此这里列出所有在线的有线客户端。</string>
+    <string name="unifi_wlan_qr_disable">关闭二维码</string>
+    <string name="unifi_wlan_qr_loading">正在等待 Home Assistant 生成二维码。刚开启时大约需要半分钟。</string>
+    <string name="unraid_used_of">%1$s / %2$s</string>
 </resources>

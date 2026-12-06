@@ -3182,7 +3182,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi Network,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Ierīces tiešsaistē: %1$d/%2$d · Klienti: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Nav savienots,
-unifi_page_settings,,UniFi page,UniFi lapa,
+unifi_page_settings,,UniFi settings,UniFi iestatījumi,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Home Assistant netika atrasta UniFi Network integrācija,don't translate Home Assistant
 unifi_section_overview,,Overview,Pārskats,
 unifi_section_devices,,Devices,Ierīces,
@@ -3217,6 +3217,11 @@ unifi_tab_status,,Status,Statuss,
 unifi_tab_ports,,Ports,Porti,
 unifi_tab_outlets,,Outlets,Kontaktligzdas,
 unifi_tab_more,,More,Vairāk,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Gaida, kamēr Home Assistant izveidos QR kodu. Uzreiz pēc ieslēgšanas tas aizņem apmēram pusminūti.",don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Izslēgt QR kodu,
+unifi_device_no_clients,,No clients are connected right now.,Pašlaik nav pievienotu klientu.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant neziņo, kuram komutatoram pievienots vadu klients, tāpēc šeit redzami visi tiešsaistē esošie vadu klienti.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"Klientu izsekotāji Home Assistant ir izslēgti. Ieslēdziet tos šīs lapas sadaļā Ierīces, lai redzētu, kas ir pievienots.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,Ports %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Statusa LED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Pieejama programmaparatūra %1$s (instalēta: %2$s),app fills in %1$s %2$s — keep them
@@ -3251,7 +3256,7 @@ unifi_rules_other,,Other,Cits,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Diski: %1$d · Darbojas konteineri: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Nav savienots,
-unraid_page_settings,,Unraid page,Unraid lapa,
+unraid_page_settings,,Unraid settings,Unraid iestatījumi,
 unraid_empty,,No Unraid integration was found in Home Assistant,Home Assistant netika atrasta Unraid integrācija,don't translate Home Assistant
 unraid_section_overview,,Overview,Pārskats,
 unraid_section_disks,,Disks,Diski,
@@ -3268,6 +3273,7 @@ unraid_array_started,,Array started,Masīvs palaists,
 unraid_array_stopped,,Array stopped,Masīvs apturēts,
 unraid_uptime,,Up %1$s,Darbojas %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,Brīvs %1$s,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s no %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Brīvs,
 unraid_used,,Used,Izmantots,
 unraid_size,,Size,Izmērs,
@@ -3328,7 +3334,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Nav,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Meklēt visos indeksētājos vienlaikus,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra lapa,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra iestatījumi,
 nzbhydra_search_hint,,"Search movies, shows, music…","Meklēt filmas, seriālus, mūziku…",
 nzbhydra_search_open,,Search NZBHydra,Meklēt NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,"Ievadiet nosaukumu, lai meklētu savos indeksētājos",
@@ -3394,6 +3400,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Klientu sk
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Iespējojiet tos, lai redzētu, cik klientu apkalpo katrs piekļuves punkts un slēdzis.",
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra lejupielādētājs,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Rezultāti nonāk lejupielādētājā, kurā ir iestatīts pats NZBHydra (tā primārais), un Hydra izmanto savu kategoriju kartēšanu. Aizpildiet Hydra login tikai tad, ja Hydra ir ieslēgta autentifikācija.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.","Vai pirms NZBHydra ir vienotās pieteikšanās lapa (piemēram, OIDC)? Piesakieties šeit vienreiz Hydra lapā un pēc tam pieskarieties Gatavs. Sesija paliek lietotnē un tiek sūtīta tikai uz Hydra.",
+nzbhydra_sign_in,,Sign in to NZBHydra,Pieteikties NZBHydra,
+nzbhydra_sign_in_done,,Done,Gatavs,
+nzbhydra_sign_out,,Sign out,Izrakstīties,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra lietotājvārds (pēc izvēles),
 homelab_open_page,,Open page,Atvērt lapu,
 homelab_open_unifi,,Open UniFi,Atveriet UniFi,
@@ -3609,6 +3619,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Lejupielāžu logrīka lejupielādes ātrumi atjaunojas ik pēc 10 sekundēm, kamēr tas ir ekrānā.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Ja navigācijas joslā ir vairāk cilņu, nekā ietilpst, vilkšana vispirms ritina joslu līdz galam un tikai tad pāriet uz nākamo cilni.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Paziņojumu rokturis tagad redzams arī istabu lapās, un logrīku atlasītāja skats pēc nosaukuma izmanto kvadrātveida flīzes.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi piekļuves punkti rāda pievienotos klientus, un Wi-Fi QR kodu var atkal izslēgt. Unraid blakus katram procentam rāda izmantoto un kopējo vietu, un NZBHydra var pieteikties caur vienotās pieteikšanās lapu, piemēram, OIDC, lai izmantotu savu lejupielādētāju.",
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,

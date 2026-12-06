@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi hálózat</string>
     <string name="unifi_subtitle">Online eszközök: %1$d/%2$d · Ügyfelek: %3$d</string>
     <string name="unifi_subtitle_empty">Nincs csatlakoztatva</string>
-    <string name="unifi_page_settings">UniFi oldal</string>
+    <string name="unifi_page_settings">UniFi beállítások</string>
     <string name="unifi_empty">A UniFi Network integráció nem található itt: Home Assistant</string>
     <string name="unifi_section_overview">Áttekintés</string>
     <string name="unifi_section_devices">Eszközök</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Portok</string>
     <string name="unifi_tab_outlets">Outlets</string>
     <string name="unifi_tab_more">Több</string>
+    <string name="unifi_wlan_qr_loading">Várakozás arra, hogy a Home Assistant elkészítse a QR-kódot. Közvetlenül a bekapcsolás után ez körülbelül fél percig tart.</string>
+    <string name="unifi_wlan_qr_disable">QR-kód kikapcsolása</string>
+    <string name="unifi_device_no_clients">Jelenleg nincs csatlakozott kliens.</string>
+    <string name="unifi_switch_clients_note">A Home Assistant nem jelzi, melyik switchbe van dugva egy vezetékes kliens, ezért itt minden online vezetékes kliens látható.</string>
+    <string name="unifi_device_clients_trackers_off">A kliensek követése ki van kapcsolva a Home Assistantben. Kapcsold be ennek az oldalnak az Eszközök részében, hogy lásd, ki csatlakozik.</string>
     <string name="unifi_port_n">%1$d port</string>
     <string name="unifi_led">Állapot LED</string>
     <string name="unifi_firmware_available">A %1$s firmware elérhető (telepítve: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Lemezek: %1$d · Futó tárolók: %2$d</string>
     <string name="unraid_subtitle_empty">Nincs csatlakoztatva</string>
-    <string name="unraid_page_settings">Unraid oldal</string>
+    <string name="unraid_page_settings">Unraid beállítások</string>
     <string name="unraid_empty">Nem található Unraid integráció itt: Home Assistant</string>
     <string name="unraid_section_overview">Áttekintés</string>
     <string name="unraid_section_disks">Lemezek</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Array megállt</string>
     <string name="unraid_uptime">Fel %1$s</string>
     <string name="unraid_free">%1$s ingyenes</string>
+    <string name="unraid_used_of">%1$s / %2$s</string>
     <string name="unraid_free_label">Ingyenes</string>
     <string name="unraid_used">Használt</string>
     <string name="unraid_size">Méret</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Egyik sem</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Keressen minden indexelőt egyszerre</string>
-    <string name="nzbhydra_page_settings">NZBHydra oldal</string>
+    <string name="nzbhydra_page_settings">NZBHydra beállítások</string>
     <string name="nzbhydra_search_hint">Filmek, műsorok, zene keresése…</string>
     <string name="nzbhydra_search_open">Keresés NZBHydra</string>
     <string name="nzbhydra_start_hint">Írjon be egy címet az indexelők kereséséhez</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Engedélyezze számukra, hogy lássák, hány klienst szolgálnak ki az egyes hozzáférési pontok és kapcsolók.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra letöltő</string>
     <string name="nzbhydra_downloader_hydra_hint">Az eredmények az NZBHydra letöltőhöz kerülnek (az elsődleges), és a Hydra saját kategórialeképezést alkalmaz. Csak akkor adja meg a Hydra bejelentkezési adatait, ha a Hydra hitelesítés be van kapcsolva.</string>
+    <string name="nzbhydra_sign_in_hint">Egyszeri bejelentkezési oldal (például OIDC) áll az NZBHydra előtt? Jelentkezz be itt egyszer a Hydra oldalán, majd koppints a Kész gombra. A munkamenet az alkalmazásban marad, és csak a Hydrának lesz elküldve.</string>
+    <string name="nzbhydra_sign_in">Bejelentkezés az NZBHydrába</string>
+    <string name="nzbhydra_sign_in_done">Kész</string>
+    <string name="nzbhydra_sign_out">Kijelentkezés</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra felhasználónév (opcionális)</string>
     <string name="homelab_open_page">Nyissa meg az oldalt</string>
     <string name="homelab_open_unifi">Nyissa meg az UniFi-t</string>

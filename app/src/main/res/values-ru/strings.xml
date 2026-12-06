@@ -822,7 +822,7 @@
     <string name="dlg_display_linked_entities_and_dialog_layout">Отображение, связанные объекты и макет диалога</string>
     <string name="dlg_display_mode">Режим отображения</string>
     <string name="dlg_display_order">Порядок отображения</string>
-    <string name="dlg_done">Сделанный</string>
+    <string name="dlg_done">Готово</string>
     <string name="dlg_door_sensors">Дверные датчики</string>
     <string name="dlg_edit">Редактировать</string>
     <string name="dlg_empty_bin">Пустая корзина: %1$s</string>
@@ -1839,7 +1839,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">Отображение, связанные объекты и макет диалога</string>
     <string name="ui_display_mode_627bc30">Режим отображения</string>
     <string name="ui_display_order_5f1293a">Порядок отображения</string>
-    <string name="ui_done_e9b450d">Сделанный</string>
+    <string name="ui_done_e9b450d">Готово</string>
     <string name="ui_door_locked_4b46012">Дверь\nЗаблокировано</string>
     <string name="ui_door_open_74899a4">Дверь\nОткрыть</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">Датчик двери (при открытии карта замка становится красной)</string>
@@ -2946,7 +2946,7 @@
     <string name="unifi_title">сеть UniFi</string>
     <string name="unifi_subtitle">Устройства в сети: %1$d/%2$d · Клиенты: %3$d</string>
     <string name="unifi_subtitle_empty">Не подключено</string>
-    <string name="unifi_page_settings">Страница UniFi</string>
+    <string name="unifi_page_settings">UniFi настройки</string>
     <string name="unifi_empty">Интеграция с сетью UniFi не найдена в Home Assistant.</string>
     <string name="unifi_section_overview">Обзор</string>
     <string name="unifi_section_devices">Устройства</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Порты</string>
     <string name="unifi_tab_outlets">Аутлеты</string>
     <string name="unifi_tab_more">Более</string>
+    <string name="unifi_wlan_qr_loading">Ожидание, пока Home Assistant создаст QR-код. Сразу после включения это занимает около полуминуты.</string>
+    <string name="unifi_wlan_qr_disable">Выключить QR-код</string>
+    <string name="unifi_device_no_clients">Сейчас нет подключённых клиентов.</string>
+    <string name="unifi_switch_clients_note">Home Assistant не сообщает, к какому коммутатору подключён проводной клиент, поэтому здесь показаны все проводные клиенты в сети.</string>
+    <string name="unifi_device_clients_trackers_off">Отслеживание клиентов выключено в Home Assistant. Включите его в разделе «Устройства» на этой странице, чтобы видеть, кто подключён.</string>
     <string name="unifi_port_n">Порт %1$d</string>
     <string name="unifi_led">Светодиод состояния</string>
     <string name="unifi_firmware_available">Доступна прошивка %1$s (установлена: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Не набег</string>
     <string name="unraid_subtitle">Диски: %1$d · Работающие контейнеры: %2$d</string>
     <string name="unraid_subtitle_empty">Не подключено</string>
-    <string name="unraid_page_settings">Необработанная страница</string>
+    <string name="unraid_page_settings">Unraid настройки</string>
     <string name="unraid_empty">Интеграция Unraid не найдена в Home Assistant.</string>
     <string name="unraid_section_overview">Обзор</string>
     <string name="unraid_section_disks">Диски</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Массив остановлен</string>
     <string name="unraid_uptime">Вверх %1$s</string>
     <string name="unraid_free">%1$s бесплатно</string>
+    <string name="unraid_used_of">%1$s из %2$s</string>
     <string name="unraid_free_label">Бесплатно</string>
     <string name="unraid_used">Использовал</string>
     <string name="unraid_size">Размер</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Никто</string>
     <string name="nzbhydra_title">НЗБГидра</string>
     <string name="nzbhydra_subtitle">Искать каждый индексатор одновременно</string>
-    <string name="nzbhydra_page_settings">Страница NZBHydra</string>
+    <string name="nzbhydra_page_settings">NZBHydra настройки</string>
     <string name="nzbhydra_search_hint">Поиск фильмов, шоу, музыки…</string>
     <string name="nzbhydra_search_open">Поиск NZBHydra</string>
     <string name="nzbhydra_start_hint">Введите заголовок для поиска в индексаторах</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Включите их, чтобы увидеть, сколько клиентов обслуживает каждая точка доступа и коммутатор.</string>
     <string name="nzbhydra_downloader_hydra">Загрузчик NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">Результаты передаются в загрузчик, с помощью которого настроена сама NZBHydra (основная), и Hydra применяет собственное сопоставление категорий. Заполняйте логин Гидры только в том случае, если на Гидре включена аутентификация.</string>
+    <string name="nzbhydra_sign_in_hint">Перед NZBHydra стоит страница единого входа (например, OIDC)? Войдите здесь один раз на странице Hydra, затем нажмите «Готово». Сеанс остаётся в приложении и отправляется только в Hydra.</string>
+    <string name="nzbhydra_sign_in">Войти в NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Готово</string>
+    <string name="nzbhydra_sign_out">Выйти</string>
     <string name="nzbhydra_settings_hydra_username">Имя пользователя NZBHydra (необязательно)</string>
     <string name="homelab_open_page">Открыть страницу</string>
     <string name="homelab_open_unifi">Открыть ЮниФи</string>
@@ -4088,7 +4098,7 @@
     <string name="widgets_todo_read_only">У вас нет разрешения на редактирование этого списка.</string>
     <string name="widgets_todo_filter_active">Делать</string>
     <string name="widgets_todo_filter_all">Все</string>
-    <string name="widgets_todo_filter_done">Сделанный</string>
+    <string name="widgets_todo_filter_done">Готово</string>
     <string name="widgets_todo_clear_completed">Очистить завершено</string>
     <string name="widgets_todo_completed_section">Завершено (%1$d)</string>
     <string name="widgets_todo_new_category">Новая вкладка</string>

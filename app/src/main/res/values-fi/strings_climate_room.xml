@@ -157,5 +157,6 @@
         <item>Lataukset-widgetin latausnopeudet päivittyvät 10 sekunnin välein, kun se on näytöllä.</item>
         <item>Kun siirtymispalkissa on enemmän välilehtiä kuin mahtuu, pyyhkäisy vierittää palkkia ensin sen loppuun ennen siirtymistä seuraavaan välilehteen.</item>
         <item>Ilmoitusten sieppaaja näkyy nyt myös huonesivuilla, ja widget-valitsimen niminäkymässä käytetään neliömäisiä laattoja.</item>
+        <item>UniFi-tukiasemat näyttävät yhdistetyt asiakkaansa, ja Wi-Fi-QR-koodin voi poistaa taas käytöstä. Unraid näyttää käytetyn ja kokonaistilan jokaisen prosenttiluvun vieressä, ja NZBHydra voi kirjautua kertakirjautumissivun, kuten OIDC:n, kautta käyttääkseen omaa lataajaansa.</item>
     </string-array>
 </resources>

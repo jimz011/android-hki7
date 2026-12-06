@@ -750,7 +750,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">Görüntüleme, bağlantılı varlıklar ve iletişim düzeni düzeni</string>
     <string name="ui_display_mode_627bc30">Ekran modu</string>
     <string name="ui_display_order_5f1293a">Görüntüleme sırası</string>
-    <string name="ui_done_e9b450d">Tamamlamak</string>
+    <string name="ui_done_e9b450d">Bitti</string>
     <string name="ui_door_locked_4b46012">Kapı\nKilitli</string>
     <string name="ui_door_open_74899a4">Kapı\nAçık</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">Kapı sensörü (açıldığında kilit kartını kırmızıya çevirir)</string>
@@ -1857,7 +1857,7 @@
     <string name="unifi_title">UniFi Ağı</string>
     <string name="unifi_subtitle">Çevrimiçi cihazlar: %1$d/%2$d · İstemciler: %3$d</string>
     <string name="unifi_subtitle_empty">Bağlı değil</string>
-    <string name="unifi_page_settings">UniFi sayfası</string>
+    <string name="unifi_page_settings">UniFi ayarları</string>
     <string name="unifi_empty">UniFi Ağı entegrasyonu Home Assistant\'da bulunamadı</string>
     <string name="unifi_section_overview">Genel bakış</string>
     <string name="unifi_section_devices">Cihazlar</string>
@@ -1892,6 +1892,11 @@
     <string name="unifi_tab_ports">Limanlar</string>
     <string name="unifi_tab_outlets">Satış noktaları</string>
     <string name="unifi_tab_more">Daha</string>
+    <string name="unifi_wlan_qr_loading">Home Assistant\'ın QR kodunu oluşturması bekleniyor. Açtıktan hemen sonra bu yaklaşık yarım dakika sürer.</string>
+    <string name="unifi_wlan_qr_disable">QR kodunu kapat</string>
+    <string name="unifi_device_no_clients">Şu anda bağlı istemci yok.</string>
+    <string name="unifi_switch_clients_note">Home Assistant kablolu bir istemcinin hangi switch\'e takılı olduğunu bildirmez, bu yüzden burada çevrimiçi olan tüm kablolu istemciler listelenir.</string>
+    <string name="unifi_device_clients_trackers_off">İstemci izleyicileri Home Assistant\'ta kapalı. Kimin bağlı olduğunu görmek için bunları bu sayfanın Cihazlar bölümünde açın.</string>
     <string name="unifi_port_n">Bağlantı Noktası %1$d</string>
     <string name="unifi_led">Durum LED\'i</string>
     <string name="unifi_firmware_available">%1$s cihaz yazılımı mevcut (kurulu: %2$s)</string>
@@ -1926,7 +1931,7 @@
     <string name="unraid_title">Baskını geri al</string>
     <string name="unraid_subtitle">Diskler: %1$d · Çalışan kapsayıcılar: %2$d</string>
     <string name="unraid_subtitle_empty">Bağlı değil</string>
-    <string name="unraid_page_settings">Baskını kaldır sayfası</string>
+    <string name="unraid_page_settings">Unraid ayarları</string>
     <string name="unraid_empty">Home Assistant\'da Unraid entegrasyonu bulunamadı</string>
     <string name="unraid_section_overview">Genel bakış</string>
     <string name="unraid_section_disks">Diskler</string>
@@ -1943,6 +1948,7 @@
     <string name="unraid_array_stopped">Dizi durduruldu</string>
     <string name="unraid_uptime">Yukarı %1$s</string>
     <string name="unraid_free">%1$s ücretsiz</string>
+    <string name="unraid_used_of">%1$s / %2$s</string>
     <string name="unraid_free_label">Özgür</string>
     <string name="unraid_used">Kullanılmış</string>
     <string name="unraid_size">Boyut</string>
@@ -2003,7 +2009,7 @@
     <string name="nzbhydra_downloader_none">Yok</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Her indeksleyiciyi aynı anda arayın</string>
-    <string name="nzbhydra_page_settings">NZBHydra sayfası</string>
+    <string name="nzbhydra_page_settings">NZBHydra ayarları</string>
     <string name="nzbhydra_search_hint">Filmleri, programları, müzikleri arayın…</string>
     <string name="nzbhydra_search_open">NZBHydra\'da arama yapın</string>
     <string name="nzbhydra_start_hint">Dizin oluşturucularınızda arama yapmak için bir başlık yazın</string>
@@ -2069,6 +2075,10 @@
     <string name="unifi_device_clients_disabled_body">Her erişim noktası ve anahtarın kaç istemciye hizmet verdiğini görmelerini sağlayın.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra\'nın indiricisi</string>
     <string name="nzbhydra_downloader_hydra_hint">Sonuçlar, NZBHydra\'nın kurulduğu indiriciye (birincil olanı) gider ve Hydra kendi kategori eşlemesini uygular. Hydra\'nın oturum açma bilgilerini yalnızca Hydra\'da kimlik doğrulama açıksa doldurun.</string>
+    <string name="nzbhydra_sign_in_hint">NZBHydra\'nın önünde tek oturum açma sayfası (OIDC gibi) mı var? Burada Hydra\'nın sayfasında bir kez oturum açın, ardından Bitti\'ye dokunun. Oturum uygulamada kalır ve yalnızca Hydra\'ya gönderilir.</string>
+    <string name="nzbhydra_sign_in">NZBHydra\'da oturum aç</string>
+    <string name="nzbhydra_sign_in_done">Bitti</string>
+    <string name="nzbhydra_sign_out">Oturumu kapat</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra kullanıcı adı (isteğe bağlı)</string>
     <string name="homelab_open_page">Sayfayı aç</string>
     <string name="homelab_open_unifi">UniFi\'yi açın</string>
@@ -2492,7 +2502,7 @@
     <string name="widgets_todo_read_only">Bu listeyi düzenleme izniniz yok.</string>
     <string name="widgets_todo_filter_active">yapmak</string>
     <string name="widgets_todo_filter_all">Tüm</string>
-    <string name="widgets_todo_filter_done">Tamamlamak</string>
+    <string name="widgets_todo_filter_done">Bitti</string>
     <string name="widgets_todo_clear_completed">Tamamlananları temizle</string>
     <string name="widgets_todo_completed_section">Tamamlandı (%1$d)</string>
     <string name="widgets_todo_new_category">Yeni sekme</string>
@@ -2620,8 +2630,4 @@
     <string name="widgets_todo_sync_no_lists">Aile sunucusunda hiçbir liste bulunamadı.</string>
     <string name="widgets_todo_tidyshop_read_only">Bu listeye bakabilirsin ama değiştiremezsin.</string>
     <string name="widgets_todo_tidyshop_check_only">Öğeleri işaretleyebilirsiniz ancak listenin kendisini değiştiremezsiniz.</string>
-    <plurals name="homelab_unifi_updates">
-        <item quantity="one">%1$d güncelleme</item>
-        <item quantity="other">%1$d güncelleme</item>
-    </plurals>
 </resources>

@@ -691,5 +691,6 @@
         <item>İndirilenler widget\\\'ındaki indirme hızları, ekrandayken her 10 saniyede bir yenilenir.</item>
         <item>Gezinti çubuğunda sığmayacak kadar çok sekme olduğunda, bir sonraki sekmeye geçmeden önce kaydırma işlemi ilk olarak çubuğu sonuna kadar kaydırır.</item>
         <item>Bildirim yakalayıcı artık oda sayfalarında da gösteriliyor ve widget seçicinin ada göre görünümünde kare döşemeler kullanılıyor.</item>
+        <item>UniFi erişim noktaları bağlı istemcilerini listeler ve bir Wi-Fi QR kodu yeniden kapatılabilir. Unraid her yüzdenin yanında kullanılan ve toplam alanı gösterir, NZBHydra ise kendi indiricisini kullanmak için OIDC gibi tek oturum açma sayfasıyla oturum açabilir.</item>
     </string-array>
 </resources>

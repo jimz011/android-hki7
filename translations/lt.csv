@@ -3202,7 +3202,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,„
 unifi_title,,UniFi Network,UniFi tinklas,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Prisijungę įrenginiai: %1$d/%2$d · Klientai: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Neprisijungęs,
-unifi_page_settings,,UniFi page,UniFi puslapis,
+unifi_page_settings,,UniFi settings,UniFi nustatymai,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,„UniFi“ tinklo integracija nerasta Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Apžvalga,
 unifi_section_devices,,Devices,Prietaisai,
@@ -3237,6 +3237,11 @@ unifi_tab_status,,Status,Būsena,
 unifi_tab_ports,,Ports,Uostai,
 unifi_tab_outlets,,Outlets,Išparduotuvės,
 unifi_tab_more,,More,Daugiau,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Laukiama, kol Home Assistant sukurs QR kodą. Iškart įjungus tai užtrunka maždaug pusę minutės.",don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Išjungti QR kodą,
+unifi_device_no_clients,,No clients are connected right now.,Šiuo metu prijungtų klientų nėra.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant nepraneša, prie kurio komutatoriaus prijungtas laidinis klientas, todėl čia rodomi visi prisijungę laidiniai klientai.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"Klientų sekikliai Home Assistant išjungti. Įjunkite juos šio puslapio skiltyje Įrenginiai, kad matytumėte, kas prisijungęs.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,Prievadas %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Būsenos šviesos diodas,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Yra programinė įranga %1$s (įdiegta: %2$s),app fills in %1$s %2$s — keep them
@@ -3271,7 +3276,7 @@ unifi_rules_other,,Other,Kita,
 unraid_title,,Unraid,Atsikratyti,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Diskai: %1$d · Veikia konteineriai: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Neprisijungęs,
-unraid_page_settings,,Unraid page,Neuždengtas puslapis,
+unraid_page_settings,,Unraid settings,Unraid nustatymai,
 unraid_empty,,No Unraid integration was found in Home Assistant,Home Assistant Unraid integracijos nerasta,don't translate Home Assistant
 unraid_section_overview,,Overview,Apžvalga,
 unraid_section_disks,,Disks,Diskai,
@@ -3288,6 +3293,7 @@ unraid_array_started,,Array started,Masyvas prasidėjo,
 unraid_array_stopped,,Array stopped,Masyvas sustojo,
 unraid_uptime,,Up %1$s,Aukštyn %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s nemokama,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s iš %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Nemokama,
 unraid_used,,Used,Naudota,
 unraid_size,,Size,Dydis,
@@ -3348,7 +3354,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Nėra,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Ieškokite kiekvieno indeksuotojo vienu metu,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra puslapis,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra nustatymai,
 nzbhydra_search_hint,,"Search movies, shows, music…","Ieškokite filmų, laidų, muzikos…",
 nzbhydra_search_open,,Search NZBHydra,Ieškoti NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,"Įveskite pavadinimą, kad galėtumėte ieškoti indeksuotojų",
@@ -3414,6 +3420,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Klientų s
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Įgalinkite juos, kad pamatytų, kiek klientų aptarnauja kiekvienas prieigos taškas ir jungiklis.",
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra parsisiuntimo programa,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Rezultatai patenka į parsisiuntimo programą, kurioje nustatyta pati NZBHydra (jo pagrindinė), o „Hydra“ taiko savo kategorijų atvaizdavimą. Įveskite „Hydra“ prisijungimo duomenis tik tuo atveju, jei „Hydra“ įjungtas autentifikavimas.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.","Ar prieš NZBHydra yra bendrojo prisijungimo puslapis (pvz., OIDC)? Čia vieną kartą prisijunkite Hydra puslapyje ir bakstelėkite Atlikta. Seansas lieka programėlėje ir siunčiamas tik į Hydra.",
+nzbhydra_sign_in,,Sign in to NZBHydra,Prisijungti prie NZBHydra,
+nzbhydra_sign_in_done,,Done,Atlikta,
+nzbhydra_sign_out,,Sign out,Atsijungti,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra vartotojo vardas (neprivaloma),
 homelab_open_page,,Open page,Atidaryti puslapį,
 homelab_open_unifi,,Open UniFi,Atidarykite „UniFi“.,
@@ -3631,6 +3641,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Atsisiuntimų valdiklio atsisiuntimo greičiai atnaujinami kas 10 sekundžių, kol jis rodomas ekrane.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Kai naršymo juostoje yra daugiau skirtukų nei telpa, perbraukimas pirmiausia slenka juostą iki galo ir tik tada pereina į kitą skirtuką.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Pranešimų rankenėlė dabar rodoma ir kambarių puslapiuose, o valdiklių parinkiklio rodinys pagal pavadinimą naudoja kvadratines plyteles.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi prieigos taškai rodo prijungtus klientus, o Wi-Fi QR kodą galima vėl išjungti. Unraid šalia kiekvieno procento rodo užimtą ir bendrą vietą, o NZBHydra gali prisijungti per bendrojo prisijungimo puslapį, pvz., OIDC, kad naudotų savo atsisiuntimo programą.",
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

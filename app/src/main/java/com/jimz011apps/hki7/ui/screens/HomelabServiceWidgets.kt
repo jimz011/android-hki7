@@ -354,7 +354,11 @@ internal fun UnraidHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
                         Text(disk.name, color = appColors.onSurface, style = MaterialTheme.typography.bodySmall, modifier = Modifier.width(96.dp), maxLines = 1, overflow = TextOverflow.Ellipsis)
                         HomelabProgressBar(diskUsage?.toFloat()?.div(100f), usageColor(diskUsage), Modifier.weight(1f))
                         Text(
-                            listOfNotNull(pct(diskUsage), states[disk.metrics["temperature"]]?.numberValue?.let { String.format(Locale.getDefault(), "%.0f°", it) }).joinToString(" · "),
+                            listOfNotNull(
+                                pct(diskUsage),
+                                unraidSpace(disk.metrics, states).let { s -> s.used?.let { u -> s.total?.let { "$u / $it" } } ?: s.free?.let { stringResource(R.string.unraid_free, it) } },
+                                states[disk.metrics["temperature"]]?.numberValue?.let { String.format(Locale.getDefault(), "%.0f°", it) }
+                            ).joinToString(" · "),
                             color = appColors.onMuted, style = MaterialTheme.typography.labelSmall
                         )
                     }

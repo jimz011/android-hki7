@@ -1085,7 +1085,7 @@ dlg_display,,Display,Näyttö,
 dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout","Näyttö, linkitetyt entiteetit ja valintaikkunan asettelu",
 dlg_display_mode,,Display mode,Näyttötila,
 dlg_display_order,,Display order,Näytä järjestys,
-dlg_done,,Done,Tehty,
+dlg_done,,Done,Valmis,
 dlg_door_sensors,,Door sensors,Oven anturit,
 dlg_edit,,Edit,Muokata,
 dlg_empty_bin,,Empty bin: %1$s,Tyhjä roskakori: %1$s,app fills in %1$s — keep them
@@ -2085,7 +2085,7 @@ ui_display_574ff9b,,Display,Näyttö,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Näyttö, linkitetyt entiteetit ja valintaikkunan asettelu",
 ui_display_mode_627bc30,,Display mode,Näyttötila,
 ui_display_order_5f1293a,,Display order,Näytä järjestys,
-ui_done_e9b450d,,Done,Tehty,
+ui_done_e9b450d,,Done,Valmis,
 ui_door_locked_4b46012,,Door\nLocked,Ovi\nLukittu,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Ovi\nAvaa,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Ovitunnistin (muuttuu lukkokortin punaiseksi avattaessa),
@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi verkko,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Laitteet verkossa: %1$d/%2$d · Asiakkaat: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Ei yhdistetty,
-unifi_page_settings,,UniFi page,UniFi-sivu,
+unifi_page_settings,,UniFi settings,UniFi asetukset,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,UniFi-verkkointegraatiota ei löytynyt kohteesta Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Yleiskatsaus,
 unifi_section_devices,,Devices,Laitteet,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Portit,
 unifi_tab_outlets,,Outlets,Pistorasiat,
 unifi_tab_more,,More,Lisää,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Odotetaan, että Home Assistant luo QR-koodin. Heti käyttöönoton jälkeen tämä kestää noin puoli minuuttia.",don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Poista QR-koodi käytöstä,
+unifi_device_no_clients,,No clients are connected right now.,Yhtään asiakasta ei ole nyt yhdistetty.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant ei kerro, mihin kytkimeen langallinen asiakas on liitetty, joten tässä näkyvät kaikki verkossa olevat langalliset asiakkaat.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"Asiakasseurannat on poistettu käytöstä Home Assistantissa. Ota ne käyttöön tämän sivun Laitteet-osiossa nähdäksesi, kuka on yhdistetty.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,Portti %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Tilan merkkivalo,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Laiteohjelmisto %1$s on saatavilla (asennettu: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,muu,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Levyt: %1$d · Käynnissä olevat säilöt: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Ei yhdistetty,
-unraid_page_settings,,Unraid page,Unraid sivu,
+unraid_page_settings,,Unraid settings,Unraid asetukset,
 unraid_empty,,No Unraid integration was found in Home Assistant,Unraid-integraatiota ei löytynyt kohteesta Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Yleiskatsaus,
 unraid_section_disks,,Disks,Levyt,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,Array alkoi,
 unraid_array_stopped,,Array stopped,Array pysähtyi,
 unraid_uptime,,Up %1$s,Ylös %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s ilmainen,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s / %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Ilmainen,
 unraid_used,,Used,Käytetty,
 unraid_size,,Size,Koko,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Ei mitään,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Hae jokaisesta indeksoijasta kerralla,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra-sivu,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra asetukset,
 nzbhydra_search_hint,,"Search movies, shows, music…","Hae elokuvia, ohjelmia, musiikkia…",
 nzbhydra_search_open,,Search NZBHydra,Etsi NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,Kirjoita otsikko etsiäksesi indeksoijia,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Laitekohta
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Ota ne käyttöön nähdäkseen, kuinka monta asiakasta kukin tukiasema ja kytkin palvelee.",
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydran latausohjelma,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Tulokset menevät latausohjelmaan, jossa NZBHydra itse on asetettu (sen ensisijainen), ja Hydra käyttää omaa luokkakartoitustaan. Täytä Hydran kirjautuminen vain, jos Hydrassa on todennus päällä.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",Onko NZBHydran edessä kertakirjautumissivu (kuten OIDC)? Kirjaudu tässä kerran Hydran sivulle ja napauta sitten Valmis. Istunto pysyy sovelluksessa ja lähetetään vain Hydralle.,
+nzbhydra_sign_in,,Sign in to NZBHydra,Kirjaudu NZBHydraan,
+nzbhydra_sign_in_done,,Done,Valmis,
+nzbhydra_sign_out,,Sign out,Kirjaudu ulos,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra-käyttäjänimi (valinnainen),
 homelab_open_page,,Open page,Avaa sivu,
 homelab_open_unifi,,Open UniFi,Avaa UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Lataukset-widgetin latausnopeudet päivittyvät 10 sekunnin välein, kun se on näytöllä.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Kun siirtymispalkissa on enemmän välilehtiä kuin mahtuu, pyyhkäisy vierittää palkkia ensin sen loppuun ennen siirtymistä seuraavaan välilehteen.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Ilmoitusten sieppaaja näkyy nyt myös huonesivuilla, ja widget-valitsimen niminäkymässä käytetään neliömäisiä laattoja.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-tukiasemat näyttävät yhdistetyt asiakkaansa, ja Wi-Fi-QR-koodin voi poistaa taas käytöstä. Unraid näyttää käytetyn ja kokonaistilan jokaisen prosenttiluvun vieressä, ja NZBHydra voi kirjautua kertakirjautumissivun, kuten OIDC:n, kautta käyttääkseen omaa lataajaansa.",
 security_entity_count,one,%1$d entity,%1$d entiteetti,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteetit,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Salli kojelaudan vaihtaminen,
@@ -4409,7 +4420,7 @@ widgets_todo_add_placeholder,,Add an item…,Lisää kohde…,
 widgets_todo_read_only,,You don't have permission to edit this list.,Sinulla ei ole lupaa muokata tätä luetteloa.,
 widgets_todo_filter_active,,To do,tehdä,
 widgets_todo_filter_all,,All,Kaikki,
-widgets_todo_filter_done,,Done,Tehty,
+widgets_todo_filter_done,,Done,Valmis,
 widgets_todo_clear_completed,,Clear completed,Tyhjennys valmis,
 widgets_todo_completed_section,,Completed (%1$d),Valmis (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,Uusi välilehti,

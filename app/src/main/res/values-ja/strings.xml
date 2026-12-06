@@ -2946,7 +2946,7 @@
     <string name="unifi_title">ユニファイネットワーク</string>
     <string name="unifi_subtitle">オンラインのデバイス: %1$d/%2$d · クライアント: %3$d</string>
     <string name="unifi_subtitle_empty">接続されていません</string>
-    <string name="unifi_page_settings">UniFiページ</string>
+    <string name="unifi_page_settings">UniFi の設定</string>
     <string name="unifi_empty">UniFi Network 統合が Home Assistant で見つかりませんでした</string>
     <string name="unifi_section_overview">概要</string>
     <string name="unifi_section_devices">デバイス</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">ポート</string>
     <string name="unifi_tab_outlets">アウトレット</string>
     <string name="unifi_tab_more">もっと</string>
+    <string name="unifi_wlan_qr_loading">Home Assistant が QR コードを作成するのを待っています。オンにした直後は 30 秒ほどかかります。</string>
+    <string name="unifi_wlan_qr_disable">QR コードをオフにする</string>
+    <string name="unifi_device_no_clients">現在接続しているクライアントはありません。</string>
+    <string name="unifi_switch_clients_note">Home Assistant は有線クライアントがどのスイッチにつながっているかを報告しないため、オンラインの有線クライアントをすべて表示します。</string>
+    <string name="unifi_device_clients_trackers_off">Home Assistant でクライアントトラッカーがオフになっています。接続中のデバイスを見るには、このページの「デバイス」セクションでオンにしてください。</string>
     <string name="unifi_port_n">ポート %1$d</string>
     <string name="unifi_led">ステータスLED</string>
     <string name="unifi_firmware_available">ファームウェア %1$s が利用可能です (インストール済み: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">アンレイド</string>
     <string name="unraid_subtitle">ディスク: %1$d · 実行中のコンテナ: %2$d</string>
     <string name="unraid_subtitle_empty">接続されていません</string>
-    <string name="unraid_page_settings">アンレイドページ</string>
+    <string name="unraid_page_settings">Unraid の設定</string>
     <string name="unraid_empty">Home Assistant に Unraid 統合が見つかりませんでした</string>
     <string name="unraid_section_overview">概要</string>
     <string name="unraid_section_disks">ディスク</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">アレイが停止しました</string>
     <string name="unraid_uptime">上 %1$s</string>
     <string name="unraid_free">%1$s 無料</string>
+    <string name="unraid_used_of">%1$s / %2$s</string>
     <string name="unraid_free_label">無料</string>
     <string name="unraid_used">使用済み</string>
     <string name="unraid_size">サイズ</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">なし</string>
     <string name="nzbhydra_title">NZBヒドラ</string>
     <string name="nzbhydra_subtitle">すべてのインデクサーを一度に検索</string>
-    <string name="nzbhydra_page_settings">NZBヒドラのページ</string>
+    <string name="nzbhydra_page_settings">NZBHydra の設定</string>
     <string name="nzbhydra_search_hint">映画、番組、音楽を検索…</string>
     <string name="nzbhydra_search_open">NZBヒドラを検索</string>
     <string name="nzbhydra_start_hint">タイトルを入力してインデクサーを検索します</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">各アクセス ポイントとスイッチがサービスを提供するクライアントの数を確認できるようにします。</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra のダウンローダー</string>
     <string name="nzbhydra_downloader_hydra_hint">結果は NZBHydra 自体がセットアップされているダウンローダー (プライマリ ダウンローダー) に送られ、Hydra は独自のカテゴリ マッピングを適用します。 Hydra の認証がオンになっている場合にのみ、Hydra のログインを入力します。</string>
+    <string name="nzbhydra_sign_in_hint">NZBHydra の前にシングルサインオンのページ（OIDC など）がありますか？ここで一度 Hydra のページにサインインしてから「完了」をタップしてください。セッションはアプリ内に保持され、Hydra にのみ送信されます。</string>
+    <string name="nzbhydra_sign_in">NZBHydra にサインイン</string>
+    <string name="nzbhydra_sign_in_done">完了</string>
+    <string name="nzbhydra_sign_out">サインアウト</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra ユーザー名 (オプション)</string>
     <string name="homelab_open_page">ページを開く</string>
     <string name="homelab_open_unifi">オープンユニファイ</string>

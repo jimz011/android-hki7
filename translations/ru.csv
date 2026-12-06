@@ -1117,7 +1117,7 @@ dlg_display,,Display,Отображать,
 dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout","Отображение, связанные объекты и макет диалога",
 dlg_display_mode,,Display mode,Режим отображения,
 dlg_display_order,,Display order,Порядок отображения,
-dlg_done,,Done,Сделанный,
+dlg_done,,Done,Готово,
 dlg_door_sensors,,Door sensors,Дверные датчики,
 dlg_edit,,Edit,Редактировать,
 dlg_empty_bin,,Empty bin: %1$s,Пустая корзина: %1$s,app fills in %1$s — keep them
@@ -2125,7 +2125,7 @@ ui_display_574ff9b,,Display,Отображать,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Отображение, связанные объекты и макет диалога",
 ui_display_mode_627bc30,,Display mode,Режим отображения,
 ui_display_order_5f1293a,,Display order,Порядок отображения,
-ui_done_e9b450d,,Done,Сделанный,
+ui_done_e9b450d,,Done,Готово,
 ui_door_locked_4b46012,,Door\nLocked,Дверь\nЗаблокировано,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Дверь\nОткрыть,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Датчик двери (при открытии карта замка становится красной),
@@ -3202,7 +3202,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,"Om
 unifi_title,,UniFi Network,сеть UniFi,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Устройства в сети: %1$d/%2$d · Клиенты: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Не подключено,
-unifi_page_settings,,UniFi page,Страница UniFi,
+unifi_page_settings,,UniFi settings,UniFi настройки,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Интеграция с сетью UniFi не найдена в Home Assistant.,don't translate Home Assistant
 unifi_section_overview,,Overview,Обзор,
 unifi_section_devices,,Devices,Устройства,
@@ -3237,6 +3237,11 @@ unifi_tab_status,,Status,Статус,
 unifi_tab_ports,,Ports,Порты,
 unifi_tab_outlets,,Outlets,Аутлеты,
 unifi_tab_more,,More,Более,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Ожидание, пока Home Assistant создаст QR-код. Сразу после включения это занимает около полуминуты.",don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Выключить QR-код,
+unifi_device_no_clients,,No clients are connected right now.,Сейчас нет подключённых клиентов.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant не сообщает, к какому коммутатору подключён проводной клиент, поэтому здесь показаны все проводные клиенты в сети.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"Отслеживание клиентов выключено в Home Assistant. Включите его в разделе «Устройства» на этой странице, чтобы видеть, кто подключён.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,Порт %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Светодиод состояния,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Доступна прошивка %1$s (установлена: %2$s),app fills in %1$s %2$s — keep them
@@ -3271,7 +3276,7 @@ unifi_rules_other,,Other,Другой,
 unraid_title,,Unraid,Не набег,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Диски: %1$d · Работающие контейнеры: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Не подключено,
-unraid_page_settings,,Unraid page,Необработанная страница,
+unraid_page_settings,,Unraid settings,Unraid настройки,
 unraid_empty,,No Unraid integration was found in Home Assistant,Интеграция Unraid не найдена в Home Assistant.,don't translate Home Assistant
 unraid_section_overview,,Overview,Обзор,
 unraid_section_disks,,Disks,Диски,
@@ -3288,6 +3293,7 @@ unraid_array_started,,Array started,Массив запущен,
 unraid_array_stopped,,Array stopped,Массив остановлен,
 unraid_uptime,,Up %1$s,Вверх %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s бесплатно,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s из %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Бесплатно,
 unraid_used,,Used,Использовал,
 unraid_size,,Size,Размер,
@@ -3348,7 +3354,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Никто,
 nzbhydra_title,,NZBHydra,НЗБГидра,
 nzbhydra_subtitle,,Search every indexer at once,Искать каждый индексатор одновременно,
-nzbhydra_page_settings,,NZBHydra page,Страница NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra настройки,
 nzbhydra_search_hint,,"Search movies, shows, music…","Поиск фильмов, шоу, музыки…",
 nzbhydra_search_open,,Search NZBHydra,Поиск NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,Введите заголовок для поиска в индексаторах,
@@ -3414,6 +3420,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Подсч
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Включите их, чтобы увидеть, сколько клиентов обслуживает каждая точка доступа и коммутатор.",
 nzbhydra_downloader_hydra,,NZBHydra's downloader,Загрузчик NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Результаты передаются в загрузчик, с помощью которого настроена сама NZBHydra (основная), и Hydra применяет собственное сопоставление категорий. Заполняйте логин Гидры только в том случае, если на Гидре включена аутентификация.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.","Перед NZBHydra стоит страница единого входа (например, OIDC)? Войдите здесь один раз на странице Hydra, затем нажмите «Готово». Сеанс остаётся в приложении и отправляется только в Hydra.",
+nzbhydra_sign_in,,Sign in to NZBHydra,Войти в NZBHydra,
+nzbhydra_sign_in_done,,Done,Готово,
+nzbhydra_sign_out,,Sign out,Выйти,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),Имя пользователя NZBHydra (необязательно),
 homelab_open_page,,Open page,Открыть страницу,
 homelab_open_unifi,,Open UniFi,Открыть ЮниФи,
@@ -3631,6 +3641,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Скорость загрузки в виджете «Загрузки» обновляется каждые 10 секунд, пока он отображается на экране.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Если на панели навигации больше вкладок, чем поместилось, смахивание сначала прокручивает панель до конца, а затем переходит к следующей вкладке.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Средство захвата уведомлений теперь также отображается на страницах комнат, а в представлении имени виджета используются квадратные плитки.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Точки доступа UniFi показывают подключённых клиентов, а QR-код Wi-Fi можно снова выключить. Unraid показывает занятое и общее место рядом с каждым процентом, а NZBHydra может войти через страницу единого входа, например OIDC, чтобы использовать собственный загрузчик.",
 security_entity_count,one,%1$d entity,%1$d объект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d объектов,app fills in %1$d — keep them
 security_entity_count,few,,%1$d объектов,
@@ -4497,7 +4508,7 @@ widgets_todo_add_placeholder,,Add an item…,Добавить элемент…,
 widgets_todo_read_only,,You don't have permission to edit this list.,У вас нет разрешения на редактирование этого списка.,
 widgets_todo_filter_active,,To do,Делать,
 widgets_todo_filter_all,,All,Все,
-widgets_todo_filter_done,,Done,Сделанный,
+widgets_todo_filter_done,,Done,Готово,
 widgets_todo_clear_completed,,Clear completed,Очистить завершено,
 widgets_todo_completed_section,,Completed (%1$d),Завершено (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,Новая вкладка,

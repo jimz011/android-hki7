@@ -1149,7 +1149,7 @@ dlg_display,,Display,عرض,
 dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout",العرض والكيانات المرتبطة وتخطيط الحوار,
 dlg_display_mode,,Display mode,وضع العرض,
 dlg_display_order,,Display order,ترتيب العرض,
-dlg_done,,Done,منتهي,
+dlg_done,,Done,تم,
 dlg_door_sensors,,Door sensors,حساسات الباب,
 dlg_edit,,Edit,يحرر,
 dlg_empty_bin,,Empty bin: %1$s,سلة فارغة: %1$s,app fills in %1$s — keep them
@@ -2165,7 +2165,7 @@ ui_display_574ff9b,,Display,عرض,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout",العرض والكيانات المرتبطة وتخطيط الحوار,
 ui_display_mode_627bc30,,Display mode,وضع العرض,
 ui_display_order_5f1293a,,Display order,ترتيب العرض,
-ui_done_e9b450d,,Done,منتهي,
+ui_done_e9b450d,,Done,تم,
 ui_door_locked_4b46012,,Door\nLocked,باب\nمغلق,\n = line break
 ui_door_open_74899a4,,Door\nOpen,باب\nمفتوح,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),مستشعر الباب (يحول بطاقة القفل إلى اللون الأحمر عند فتحها),
@@ -3242,7 +3242,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,ي�
 unifi_title,,UniFi Network,شبكة يونيفي,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,الأجهزة المتصلة بالإنترنت: %1$d/%2$d · العملاء: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,غير متصل,
-unifi_page_settings,,UniFi page,صفحة يونيفي,
+unifi_page_settings,,UniFi settings,إعدادات UniFi,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,لم يتم العثور على تكامل شبكة UniFi في Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,ملخص,
 unifi_section_devices,,Devices,الأجهزة,
@@ -3277,6 +3277,11 @@ unifi_tab_status,,Status,حالة,
 unifi_tab_ports,,Ports,الموانئ,
 unifi_tab_outlets,,Outlets,منافذ,
 unifi_tab_more,,More,أكثر,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,في انتظار أن ينشئ Home Assistant رمز QR. بعد التشغيل مباشرة يستغرق ذلك نحو نصف دقيقة.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,إيقاف رمز QR,
+unifi_device_no_clients,,No clients are connected right now.,لا توجد أجهزة عميلة متصلة الآن.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.",لا يذكر Home Assistant المحوّل الذي يتصل به جهاز عميل سلكي، لذلك تعرض هذه القائمة كل الأجهزة العميلة السلكية المتصلة.,don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,متتبعات الأجهزة العميلة متوقفة في Home Assistant. شغّلها من قسم الأجهزة في هذه الصفحة لترى من هو متصل.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,المنفذ %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,مؤشر LED للحالة,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),البرنامج الثابت %1$s متاح (المثبت: %2$s),app fills in %1$s %2$s — keep them
@@ -3311,7 +3316,7 @@ unifi_rules_other,,Other,آخر,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,الأقراص: %1$d · الحاويات قيد التشغيل: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,غير متصل,
-unraid_page_settings,,Unraid page,صفحة Unraid,
+unraid_page_settings,,Unraid settings,إعدادات Unraid,
 unraid_empty,,No Unraid integration was found in Home Assistant,لم يتم العثور على تكامل Unraid في Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,ملخص,
 unraid_section_disks,,Disks,الأقراص,
@@ -3328,6 +3333,7 @@ unraid_array_started,,Array started,بدأ المصفوفة,
 unraid_array_stopped,,Array stopped,توقف المصفوفة,
 unraid_uptime,,Up %1$s,للأعلى %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s مجاني,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s من %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,حر,
 unraid_used,,Used,مستخدم,
 unraid_size,,Size,مقاس,
@@ -3388,7 +3394,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,لا أحد,
 nzbhydra_title,,NZBHydra,NZBهيدرا,
 nzbhydra_subtitle,,Search every indexer at once,ابحث في كل مفهرس مرة واحدة,
-nzbhydra_page_settings,,NZBHydra page,صفحة NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,إعدادات NZBHydra,
 nzbhydra_search_hint,,"Search movies, shows, music…",ابحث عن الأفلام والعروض والموسيقى...,
 nzbhydra_search_open,,Search NZBHydra,بحث في NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,اكتب عنوانًا للبحث في المفهرسات الخاصة بك,
@@ -3454,6 +3460,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,تم إي�
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,قم بتمكينهم من معرفة عدد العملاء الذين تخدمهم كل نقطة وصول ومحول.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,تنزيل NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",تذهب النتائج إلى أداة التنزيل التي تم إعداد NZBHydra بها (البرنامج الأساسي)، وتطبق Hydra تعيين الفئات الخاصة بها. قم بملء معلومات تسجيل دخول Hydra فقط في حالة تشغيل مصادقة Hydra.,
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",هل توجد صفحة تسجيل دخول موحّد (مثل OIDC) أمام NZBHydra؟ سجّل الدخول هنا مرة واحدة في صفحة Hydra ثم اضغط تم. تبقى الجلسة في التطبيق ولا تُرسل إلا إلى Hydra.,
+nzbhydra_sign_in,,Sign in to NZBHydra,تسجيل الدخول إلى NZBHydra,
+nzbhydra_sign_in_done,,Done,تم,
+nzbhydra_sign_out,,Sign out,تسجيل الخروج,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),اسم مستخدم NZBHydra (اختياري),
 homelab_open_page,,Open page,افتح الصفحة,
 homelab_open_unifi,,Open UniFi,افتح يونيفي,
@@ -3675,6 +3685,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,يتم تحديث سرعات التنزيل على أداة التنزيلات كل 10 ثوانٍ أثناء ظهورها على الشاشة.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",عندما يحتوي شريط التنقل على علامات تبويب أكثر من الملائمة، يؤدي التمرير السريع أولاً إلى تمرير الشريط إلى نهايته قبل الانتقال إلى علامة التبويب التالية.,
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",يظهر ملتقط الإشعارات الآن أيضًا على صفحات الغرفة، ويستخدم عرض الاسم حسب منتقي الأدوات مربعات مربعة.,
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",تعرض نقاط الوصول في UniFi الأجهزة العميلة المتصلة بها، ويمكن إيقاف رمز QR لشبكة Wi-Fi مجددًا. يعرض Unraid المساحة المستخدمة والإجمالية بجانب كل نسبة مئوية، ويمكن لـ NZBHydra تسجيل الدخول عبر صفحة دخول موحّد مثل OIDC لاستخدام أداة التنزيل الخاصة به.,
 security_entity_count,one,%1$d entity,%1$d الكيان,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d الكيانات,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d الكيانات,
@@ -4585,7 +4596,7 @@ widgets_todo_add_placeholder,,Add an item…,إضافة عنصر…,
 widgets_todo_read_only,,You don't have permission to edit this list.,ليس لديك الإذن بتعديل هذه القائمة.,
 widgets_todo_filter_active,,To do,للقيام به,
 widgets_todo_filter_all,,All,الجميع,
-widgets_todo_filter_done,,Done,منتهي,
+widgets_todo_filter_done,,Done,تم,
 widgets_todo_clear_completed,,Clear completed,اكتمل المسح,
 widgets_todo_completed_section,,Completed (%1$d),مكتمل (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,علامة تبويب جديدة,

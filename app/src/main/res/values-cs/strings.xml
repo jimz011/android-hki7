@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi síť</string>
     <string name="unifi_subtitle">Zařízení online: %1$d/%2$d · Klienti: %3$d</string>
     <string name="unifi_subtitle_empty">Nepřipojeno</string>
-    <string name="unifi_page_settings">UniFi stránka</string>
+    <string name="unifi_page_settings">UniFi nastavení</string>
     <string name="unifi_empty">Integrace sítě UniFi nebyla v Home Assistant nalezena</string>
     <string name="unifi_section_overview">Přehled</string>
     <string name="unifi_section_devices">Zařízení</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Porty</string>
     <string name="unifi_tab_outlets">Vývody</string>
     <string name="unifi_tab_more">Více</string>
+    <string name="unifi_wlan_qr_loading">Čeká se, až Home Assistant vytvoří QR kód. Hned po zapnutí to trvá asi půl minuty.</string>
+    <string name="unifi_wlan_qr_disable">Vypnout QR kód</string>
+    <string name="unifi_device_no_clients">Momentálně nejsou připojeni žádní klienti.</string>
+    <string name="unifi_switch_clients_note">Home Assistant neuvádí, do kterého switche je kabelový klient zapojen, proto se zde zobrazují všichni kabeloví klienti online.</string>
+    <string name="unifi_device_clients_trackers_off">Sledování klientů je v Home Assistantu vypnuté. Zapněte je v sekci Zařízení na této stránce, abyste viděli, kdo je připojen.</string>
     <string name="unifi_port_n">Port %1$d</string>
     <string name="unifi_led">Stavová LED</string>
     <string name="unifi_firmware_available">Firmware %1$s je k dispozici (nainstalovaný: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Disky: %1$d · Běžící kontejnery: %2$d</string>
     <string name="unraid_subtitle_empty">Nepřipojeno</string>
-    <string name="unraid_page_settings">Unraid stránka</string>
+    <string name="unraid_page_settings">Unraid nastavení</string>
     <string name="unraid_empty">V Home Assistant nebyla nalezena žádná integrace Unraid</string>
     <string name="unraid_section_overview">Přehled</string>
     <string name="unraid_section_disks">Disky</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Array se zastavil</string>
     <string name="unraid_uptime">Nahoru %1$s</string>
     <string name="unraid_free">%1$s zdarma</string>
+    <string name="unraid_used_of">%1$s z %2$s</string>
     <string name="unraid_free_label">Uvolnit</string>
     <string name="unraid_used">Použitý</string>
     <string name="unraid_size">Velikost</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Žádný</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Prohledejte všechny indexery najednou</string>
-    <string name="nzbhydra_page_settings">Stránka NZBHydra</string>
+    <string name="nzbhydra_page_settings">NZBHydra nastavení</string>
     <string name="nzbhydra_search_hint">Hledat filmy, pořady, hudbu…</string>
     <string name="nzbhydra_search_open">Hledat NZBHydra</string>
     <string name="nzbhydra_start_hint">Chcete-li prohledat indexátory, zadejte název</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Umožněte jim vidět, kolik klientů obsluhuje každý přístupový bod a přepínač.</string>
     <string name="nzbhydra_downloader_hydra">Stahovací program NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">Výsledky jdou do downloaderu NZBHydra sama je nastavena s (jeho primárním) a Hydra aplikuje své vlastní mapování kategorií. Přihlašovací jméno Hydry vyplňte pouze v případě, že má Hydra zapnuté ověřování.</string>
+    <string name="nzbhydra_sign_in_hint">Je před NZBHydra stránka jednotného přihlášení (např. OIDC)? Přihlaste se zde jednou na stránce Hydry a pak klepněte na Hotovo. Relace zůstane v aplikaci a odesílá se jen do Hydry.</string>
+    <string name="nzbhydra_sign_in">Přihlásit se k NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Hotovo</string>
+    <string name="nzbhydra_sign_out">Odhlásit se</string>
     <string name="nzbhydra_settings_hydra_username">Uživatelské jméno NZBHydra (volitelné)</string>
     <string name="homelab_open_page">Otevřít stránku</string>
     <string name="homelab_open_unifi">Otevřete UniFi</string>

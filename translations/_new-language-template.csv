@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,,ne
 unifi_title,,UniFi Network,,needs translation
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,,needs translation; app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,,needs translation
-unifi_page_settings,,UniFi page,,needs translation
+unifi_page_settings,,UniFi settings,,needs translation
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,,needs translation; don't translate Home Assistant
 unifi_section_overview,,Overview,,needs translation
 unifi_section_devices,,Devices,,needs translation
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,,needs translation
 unifi_tab_ports,,Ports,,needs translation
 unifi_tab_outlets,,Outlets,,needs translation
 unifi_tab_more,,More,,needs translation
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,,needs translation; don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,,needs translation
+unifi_device_no_clients,,No clients are connected right now.,,needs translation
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.",,needs translation; don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,,needs translation; don't translate Home Assistant
 unifi_port_n,,Port %1$d,,needs translation; app fills in %1$d — keep them
 unifi_led,,Status LED,,needs translation
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),,needs translation; app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,,needs translation
 unraid_title,,Unraid,,needs translation
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,,needs translation; app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,,needs translation
-unraid_page_settings,,Unraid page,,needs translation
+unraid_page_settings,,Unraid settings,,needs translation
 unraid_empty,,No Unraid integration was found in Home Assistant,,needs translation; don't translate Home Assistant
 unraid_section_overview,,Overview,,needs translation
 unraid_section_disks,,Disks,,needs translation
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,,needs translation
 unraid_array_stopped,,Array stopped,,needs translation
 unraid_uptime,,Up %1$s,,needs translation; app fills in %1$s — keep them
 unraid_free,,%1$s free,,needs translation; app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,,needs translation; app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,,needs translation
 unraid_used,,Used,,needs translation
 unraid_size,,Size,,needs translation
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,,needs translation
 nzbhydra_title,,NZBHydra,,needs translation
 nzbhydra_subtitle,,Search every indexer at once,,needs translation
-nzbhydra_page_settings,,NZBHydra page,,needs translation
+nzbhydra_page_settings,,NZBHydra settings,,needs translation
 nzbhydra_search_hint,,"Search movies, shows, music…",,needs translation
 nzbhydra_search_open,,Search NZBHydra,,needs translation
 nzbhydra_start_hint,,Type a title to search your indexers,,needs translation
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,,needs tra
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,,needs translation
 nzbhydra_downloader_hydra,,NZBHydra's downloader,,needs translation
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",,needs translation
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",,needs translation
+nzbhydra_sign_in,,Sign in to NZBHydra,,needs translation
+nzbhydra_sign_in_done,,Done,,needs translation
+nzbhydra_sign_out,,Sign out,,needs translation
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),,needs translation
 homelab_open_page,,Open page,,needs translation
 homelab_open_unifi,,Open UniFi,,needs translation
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,,needs translation
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",,needs translation
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",,needs translation
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",,needs translation
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,,needs translation; app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,,needs translation

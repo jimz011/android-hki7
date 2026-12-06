@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Az 
 unifi_title,,UniFi Network,UniFi hálózat,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Online eszközök: %1$d/%2$d · Ügyfelek: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Nincs csatlakoztatva,
-unifi_page_settings,,UniFi page,UniFi oldal,
+unifi_page_settings,,UniFi settings,UniFi beállítások,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,A UniFi Network integráció nem található itt: Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Áttekintés,
 unifi_section_devices,,Devices,Eszközök,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Állapot,
 unifi_tab_ports,,Ports,Portok,
 unifi_tab_outlets,,Outlets,Outlets,
 unifi_tab_more,,More,Több,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Várakozás arra, hogy a Home Assistant elkészítse a QR-kódot. Közvetlenül a bekapcsolás után ez körülbelül fél percig tart.",don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,QR-kód kikapcsolása,
+unifi_device_no_clients,,No clients are connected right now.,Jelenleg nincs csatlakozott kliens.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","A Home Assistant nem jelzi, melyik switchbe van dugva egy vezetékes kliens, ezért itt minden online vezetékes kliens látható.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"A kliensek követése ki van kapcsolva a Home Assistantben. Kapcsold be ennek az oldalnak az Eszközök részében, hogy lásd, ki csatlakozik.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,%1$d port,app fills in %1$d — keep them
 unifi_led,,Status LED,Állapot LED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),A %1$s firmware elérhető (telepítve: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,Más,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Lemezek: %1$d · Futó tárolók: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Nincs csatlakoztatva,
-unraid_page_settings,,Unraid page,Unraid oldal,
+unraid_page_settings,,Unraid settings,Unraid beállítások,
 unraid_empty,,No Unraid integration was found in Home Assistant,Nem található Unraid integráció itt: Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Áttekintés,
 unraid_section_disks,,Disks,Lemezek,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,A tömb elindult,
 unraid_array_stopped,,Array stopped,Array megállt,
 unraid_uptime,,Up %1$s,Fel %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s ingyenes,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s / %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Ingyenes,
 unraid_used,,Used,Használt,
 unraid_size,,Size,Méret,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Egyik sem,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Keressen minden indexelőt egyszerre,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra oldal,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra beállítások,
 nzbhydra_search_hint,,"Search movies, shows, music…","Filmek, műsorok, zene keresése…",
 nzbhydra_search_open,,Search NZBHydra,Keresés NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,Írjon be egy címet az indexelők kereséséhez,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Az eszköz
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Engedélyezze számukra, hogy lássák, hány klienst szolgálnak ki az egyes hozzáférési pontok és kapcsolók.",
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra letöltő,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Az eredmények az NZBHydra letöltőhöz kerülnek (az elsődleges), és a Hydra saját kategórialeképezést alkalmaz. Csak akkor adja meg a Hydra bejelentkezési adatait, ha a Hydra hitelesítés be van kapcsolva.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.","Egyszeri bejelentkezési oldal (például OIDC) áll az NZBHydra előtt? Jelentkezz be itt egyszer a Hydra oldalán, majd koppints a Kész gombra. A munkamenet az alkalmazásban marad, és csak a Hydrának lesz elküldve.",
+nzbhydra_sign_in,,Sign in to NZBHydra,Bejelentkezés az NZBHydrába,
+nzbhydra_sign_in_done,,Done,Kész,
+nzbhydra_sign_out,,Sign out,Kijelentkezés,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra felhasználónév (opcionális),
 homelab_open_page,,Open page,Nyissa meg az oldalt,
 homelab_open_unifi,,Open UniFi,Nyissa meg az UniFi-t,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"A Letöltések widget letöltési sebessége 10 másodpercenként frissül, amíg a képernyőn van.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Ha a navigációs sávban több lap van, mint amennyi elfér, a csúsztatással először a sáv a végére görget, mielőtt a következő lapra lépne.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Az értesítési gyűjtő mostantól a szobák oldalain is megjelenik, a widgetválasztó név szerinti nézete pedig négyzet alakú csempéket használ.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","A UniFi hozzáférési pontok listázzák a csatlakozott klienseiket, a Wi-Fi QR-kód pedig újra kikapcsolható. Az Unraid minden százalék mellett mutatja a foglalt és a teljes helyet, az NZBHydra pedig egyszeri bejelentkezési oldalon, például OIDC-n keresztül is be tud jelentkezni, hogy a saját letöltőjét használja.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

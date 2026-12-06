@@ -1085,7 +1085,7 @@ dlg_display,,Display,Επίδειξη,
 dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout","Οθόνη, συνδεδεμένες οντότητες και διάταξη διαλόγου",
 dlg_display_mode,,Display mode,Λειτουργία εμφάνισης,
 dlg_display_order,,Display order,Παρουσίαση σειράς,
-dlg_done,,Done,Γινώμενος,
+dlg_done,,Done,Τέλος,
 dlg_door_sensors,,Door sensors,Αισθητήρες πόρτας,
 dlg_edit,,Edit,Εκδίδω,
 dlg_empty_bin,,Empty bin: %1$s,Άδειος κάδος: %1$s,app fills in %1$s — keep them
@@ -2085,7 +2085,7 @@ ui_display_574ff9b,,Display,Επίδειξη,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Οθόνη, συνδεδεμένες οντότητες και διάταξη διαλόγου",
 ui_display_mode_627bc30,,Display mode,Λειτουργία εμφάνισης,
 ui_display_order_5f1293a,,Display order,Παρουσίαση σειράς,
-ui_done_e9b450d,,Done,Γινώμενος,
+ui_done_e9b450d,,Done,Τέλος,
 ui_door_locked_4b46012,,Door\nLocked,Πόρτα\nΚλειδωμένο,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Πόρτα\nΑνοίξτε,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Αισθητήρας πόρτας (γίνεται κόκκινος όταν ανοίγει),
@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Τ�
 unifi_title,,UniFi Network,Δίκτυο UniFi,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Συσκευές στο διαδίκτυο: %1$d/%2$d · Πελάτες: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Δεν είναι συνδεδεμένο,
-unifi_page_settings,,UniFi page,Σελίδα UniFi,
+unifi_page_settings,,UniFi settings,Ρυθμίσεις UniFi,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Η ενοποίηση του δικτύου UniFi δεν βρέθηκε στο Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Επισκόπηση,
 unifi_section_devices,,Devices,Συσκευές,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Κατάσταση,
 unifi_tab_ports,,Ports,λιμάνια,
 unifi_tab_outlets,,Outlets,Πρίζες,
 unifi_tab_more,,More,Περισσότερο,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Αναμονή για να δημιουργήσει το Home Assistant τον κωδικό QR. Αμέσως μετά την ενεργοποίηση διαρκεί περίπου μισό λεπτό.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Απενεργοποίηση κωδικού QR,
+unifi_device_no_clients,,No clients are connected right now.,Δεν υπάρχουν συνδεδεμένοι πελάτες αυτή τη στιγμή.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Το Home Assistant δεν αναφέρει σε ποιο switch είναι συνδεδεμένος ένας ενσύρματος πελάτης, οπότε εδώ εμφανίζονται όλοι οι ενσύρματοι πελάτες που είναι online.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Οι ιχνηλάτες πελατών είναι απενεργοποιημένοι στο Home Assistant. Ενεργοποιήστε τους στην ενότητα Συσκευές αυτής της σελίδας για να δείτε ποιος είναι συνδεδεμένος.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,Λιμάνι %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,LED κατάστασης,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Το υλικολογισμικό %1$s είναι διαθέσιμο (εγκατεστημένο: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,Αλλος,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Δίσκοι: %1$d · Εμπορευματοκιβώτια σε λειτουργία: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Δεν είναι συνδεδεμένο,
-unraid_page_settings,,Unraid page,Unraid σελίδα,
+unraid_page_settings,,Unraid settings,Ρυθμίσεις Unraid,
 unraid_empty,,No Unraid integration was found in Home Assistant,Δεν βρέθηκε ενσωμάτωση Unraid στο Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Επισκόπηση,
 unraid_section_disks,,Disks,Δίσκοι,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,Η συστοιχία ξεκίνησε,
 unraid_array_stopped,,Array stopped,Η συστοιχία σταμάτησε,
 unraid_uptime,,Up %1$s,Πάνω %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s δωρεάν,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s από %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Δωρεάν,
 unraid_used,,Used,Μεταχειρισμένος,
 unraid_size,,Size,Μέγεθος,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Κανένας,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Αναζητήστε κάθε ευρετήριο ταυτόχρονα,
-nzbhydra_page_settings,,NZBHydra page,Σελίδα NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,Ρυθμίσεις NZBHydra,
 nzbhydra_search_hint,,"Search movies, shows, music…","Αναζήτηση ταινιών, εκπομπών, μουσικής…",
 nzbhydra_search_open,,Search NZBHydra,Αναζήτηση NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,Πληκτρολογήστε έναν τίτλο για να αναζητήσετε τους ευρετηριοδότες σας,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Οι με�
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Ενεργοποιήστε τα για να δουν πόσους πελάτες εξυπηρετεί κάθε σημείο πρόσβασης και διακόπτης.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,Πρόγραμμα λήψης του NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",Τα αποτελέσματα πηγαίνουν στο πρόγραμμα λήψης με το οποίο έχει ρυθμιστεί το ίδιο το NZBHydra (το κύριο του) και το Hydra εφαρμόζει τη δική του χαρτογράφηση κατηγορίας. Συμπληρώστε τα στοιχεία σύνδεσης Hydra μόνο εάν η Hydra έχει ενεργοποιημένη τον έλεγχο ταυτότητας.,
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",Υπάρχει σελίδα ενιαίας σύνδεσης (όπως OIDC) μπροστά από το NZBHydra; Συνδεθείτε εδώ μία φορά στη σελίδα του Hydra και πατήστε Τέλος. Η συνεδρία μένει στην εφαρμογή και αποστέλλεται μόνο στο Hydra.,
+nzbhydra_sign_in,,Sign in to NZBHydra,Σύνδεση στο NZBHydra,
+nzbhydra_sign_in_done,,Done,Τέλος,
+nzbhydra_sign_out,,Sign out,Αποσύνδεση,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),Όνομα χρήστη NZBHydra (προαιρετικό),
 homelab_open_page,,Open page,Άνοιγμα σελίδας,
 homelab_open_unifi,,Open UniFi,Ανοίξτε το UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Οι ταχύτητες λήψης στο widget Λήψεις ανανεώνονται κάθε 10 δευτερόλεπτα όσο είναι στην οθόνη.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Όταν η γραμμή πλοήγησης έχει περισσότερες καρτέλες από όσες χωρούν, ένα σάρωμα κυλά πρώτα τη γραμμή ως το τέλος της πριν περάσει στην επόμενη καρτέλα.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Η λαβή ειδοποιήσεων εμφανίζεται πλέον και στις σελίδες δωματίων, και η προβολή κατά όνομα στην επιλογή widget χρησιμοποιεί τετράγωνα πλακίδια.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Τα σημεία πρόσβασης UniFi εμφανίζουν τους συνδεδεμένους πελάτες τους και ο κωδικός QR του Wi-Fi μπορεί να απενεργοποιηθεί ξανά. Το Unraid δείχνει τον χρησιμοποιημένο και τον συνολικό χώρο δίπλα σε κάθε ποσοστό, και το NZBHydra μπορεί να συνδεθεί μέσω σελίδας ενιαίας σύνδεσης όπως το OIDC για να χρησιμοποιεί το δικό του πρόγραμμα λήψης.",
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,
@@ -4409,7 +4420,7 @@ widgets_todo_add_placeholder,,Add an item…,Προσθήκη στοιχείου
 widgets_todo_read_only,,You don't have permission to edit this list.,Δεν έχετε άδεια να επεξεργαστείτε αυτήν τη λίστα.,
 widgets_todo_filter_active,,To do,Να κάνουμε,
 widgets_todo_filter_all,,All,Ολοι,
-widgets_todo_filter_done,,Done,Γινώμενος,
+widgets_todo_filter_done,,Done,Τέλος,
 widgets_todo_clear_completed,,Clear completed,Η εκκαθάριση ολοκληρώθηκε,
 widgets_todo_completed_section,,Completed (%1$d),Ολοκληρώθηκε (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,Νέα καρτέλα,

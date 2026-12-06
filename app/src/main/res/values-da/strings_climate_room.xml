@@ -140,5 +140,6 @@
         <item>Downloadhastigheder i Downloads-widgetten opdateres hvert 10. sekund, mens den er på skærmen.</item>
         <item>Når navigationslinjen har flere faner, end der er plads til, ruller et swipe først linjen til enden, før der skiftes til næste fane.</item>
         <item>Notifikationshåndtaget vises nu også på rumsider, og widgetvælgerens visning efter navn bruger kvadratiske felter.</item>
+        <item>UniFi-adgangspunkter viser deres forbundne klienter, og en Wi-Fi-QR-kode kan slås fra igen. Unraid viser brugt og samlet plads ved siden af hver procent, og NZBHydra kan logge ind via en single sign-on-side som OIDC for at bruge sin egen downloader.</item>
     </string-array>
 </resources>

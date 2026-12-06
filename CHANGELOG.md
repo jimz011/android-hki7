@@ -34,6 +34,11 @@ Items marked with \* require the HKI 7 Cloud Component integration.
 - The Downloads widget asks Home Assistant to update its clients' speed sensors every 10 s while visible (`homeassistant.update_entity`); the SABnzbd integration otherwise polls every 30 s.
 - When the navigation bar overflows, a swipe on it first scrolls the bar to that end; only a swipe with nothing left to reveal changes tab.
 - The notification grabber also shows on room pages.
+- UniFi ports are child devices in Home Assistant (`port-<mac>_<n>`); they now fold into their switch instead of showing as devices of their own, and carry the port name set on the controller. The device dialog of an access point lists its clients (tracker `ap_mac`); a switch lists the online wired clients, since the trackers do not say which switch they hang off.
+- The Wi-Fi QR code loads through `/api/image_proxy` with the session token, waits while Home Assistant reloads UniFi after enabling it, and can be turned off again (`disabled_by: user`).
+- Unraid disks, shares and the array show used, free and total space from domalab's usage-sensor attributes when there are no separate size sensors.
+- NZBHydra's downloader works behind a single sign-on proxy (OIDC): sign in once in an in-app WebView, and its cookies go with the internal-API calls. A login page or redirect in their place now says so instead of failing to parse.
+- Home lab half-width cards centre their picture on the whole card; the UniFi, Unraid and NZBHydra page menus read "… settings".
 
 ### From 1.3.3 (not released separately)
 

@@ -140,5 +140,6 @@
         <item>A Letöltések widget letöltési sebessége 10 másodpercenként frissül, amíg a képernyőn van.</item>
         <item>Ha a navigációs sávban több lap van, mint amennyi elfér, a csúsztatással először a sáv a végére görget, mielőtt a következő lapra lépne.</item>
         <item>Az értesítési gyűjtő mostantól a szobák oldalain is megjelenik, a widgetválasztó név szerinti nézete pedig négyzet alakú csempéket használ.</item>
+        <item>A UniFi hozzáférési pontok listázzák a csatlakozott klienseiket, a Wi-Fi QR-kód pedig újra kikapcsolható. Az Unraid minden százalék mellett mutatja a foglalt és a teljes helyet, az NZBHydra pedig egyszeri bejelentkezési oldalon, például OIDC-n keresztül is be tud jelentkezni, hogy a saját letöltőjét használja.</item>
     </string-array>
 </resources>

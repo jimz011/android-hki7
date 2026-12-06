@@ -822,7 +822,7 @@
     <string name="dlg_display_linked_entities_and_dialog_layout">Wyświetlanie, połączone elementy i układ okna dialogowego</string>
     <string name="dlg_display_mode">Tryb wyświetlania</string>
     <string name="dlg_display_order">Kolejność wyświetlania</string>
-    <string name="dlg_done">Zrobione</string>
+    <string name="dlg_done">Gotowe</string>
     <string name="dlg_door_sensors">Czujniki drzwi</string>
     <string name="dlg_edit">Redagować</string>
     <string name="dlg_empty_bin">Pusty kosz: %1$s</string>
@@ -1839,7 +1839,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">Wyświetlanie, połączone elementy i układ okna dialogowego</string>
     <string name="ui_display_mode_627bc30">Tryb wyświetlania</string>
     <string name="ui_display_order_5f1293a">Kolejność wyświetlania</string>
-    <string name="ui_done_e9b450d">Zrobione</string>
+    <string name="ui_done_e9b450d">Gotowe</string>
     <string name="ui_door_locked_4b46012">Drzwi\nZablokowane</string>
     <string name="ui_door_open_74899a4">Drzwi\nOtwórz</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">Czujnik drzwi (po otwarciu zmienia kolor karty zamka na czerwony)</string>
@@ -2946,7 +2946,7 @@
     <string name="unifi_title">Sieć UniFi</string>
     <string name="unifi_subtitle">Urządzenia online: %1$d/%2$d · Klienci: %3$d</string>
     <string name="unifi_subtitle_empty">Nie podłączony</string>
-    <string name="unifi_page_settings">strona UniFi</string>
+    <string name="unifi_page_settings">Ustawienia UniFi</string>
     <string name="unifi_empty">Nie znaleziono integracji UniFi Network w Home Assistant</string>
     <string name="unifi_section_overview">Przegląd</string>
     <string name="unifi_section_devices">Urządzenia</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Porty</string>
     <string name="unifi_tab_outlets">Wyloty</string>
     <string name="unifi_tab_more">Więcej</string>
+    <string name="unifi_wlan_qr_loading">Czekam, aż Home Assistant utworzy kod QR. Tuż po włączeniu trwa to około pół minuty.</string>
+    <string name="unifi_wlan_qr_disable">Wyłącz kod QR</string>
+    <string name="unifi_device_no_clients">Obecnie nie ma podłączonych klientów.</string>
+    <string name="unifi_switch_clients_note">Home Assistant nie podaje, do którego przełącznika jest podłączony klient przewodowy, więc tutaj widać wszystkich przewodowych klientów online.</string>
+    <string name="unifi_device_clients_trackers_off">Śledzenie klientów jest wyłączone w Home Assistant. Włącz je w sekcji Urządzenia na tej stronie, aby zobaczyć, kto jest połączony.</string>
     <string name="unifi_port_n">Port %1$d</string>
     <string name="unifi_led">Dioda stanu</string>
     <string name="unifi_firmware_available">Oprogramowanie sprzętowe %1$s jest dostępne (zainstalowane: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Dyski: %1$d · Działające kontenery: %2$d</string>
     <string name="unraid_subtitle_empty">Nie podłączony</string>
-    <string name="unraid_page_settings">Strona bez nalotu</string>
+    <string name="unraid_page_settings">Ustawienia Unraid</string>
     <string name="unraid_empty">Nie znaleziono integracji Unraid w Home Assistant</string>
     <string name="unraid_section_overview">Przegląd</string>
     <string name="unraid_section_disks">Dyski</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Tablica zatrzymana</string>
     <string name="unraid_uptime">W górę %1$s</string>
     <string name="unraid_free">%1$s bezpłatnie</string>
+    <string name="unraid_used_of">%1$s z %2$s</string>
     <string name="unraid_free_label">Bezpłatny</string>
     <string name="unraid_used">Używany</string>
     <string name="unraid_size">Rozmiar</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Nic</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Przeszukuj każdy indeksator na raz</string>
-    <string name="nzbhydra_page_settings">Strona NZBHydry</string>
+    <string name="nzbhydra_page_settings">Ustawienia NZBHydra</string>
     <string name="nzbhydra_search_hint">Szukaj filmów, programów, muzyki…</string>
     <string name="nzbhydra_search_open">Szukaj NZBHydra</string>
     <string name="nzbhydra_start_hint">Wpisz tytuł, aby przeszukać indeksatory</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Pozwól im zobaczyć, ilu klientów obsługuje każdy punkt dostępu i przełącznik.</string>
     <string name="nzbhydra_downloader_hydra">Narzędzie do pobierania NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">Wyniki trafiają do narzędzia pobierania, w którym skonfigurowano NZBHydra (jego główny), a Hydra stosuje własne mapowanie kategorii. Wpisz login Hydry tylko wtedy, gdy Hydra ma włączone uwierzytelnianie.</string>
+    <string name="nzbhydra_sign_in_hint">Czy przed NZBHydra jest strona jednokrotnego logowania (np. OIDC)? Zaloguj się tu raz na stronie Hydry, a potem dotknij Gotowe. Sesja zostaje w aplikacji i jest wysyłana tylko do Hydry.</string>
+    <string name="nzbhydra_sign_in">Zaloguj się do NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Gotowe</string>
+    <string name="nzbhydra_sign_out">Wyloguj się</string>
     <string name="nzbhydra_settings_hydra_username">Nazwa użytkownika NZBHydra (opcjonalnie)</string>
     <string name="homelab_open_page">Otwórz stronę</string>
     <string name="homelab_open_unifi">Otwórz UniFi</string>
@@ -4088,7 +4098,7 @@
     <string name="widgets_todo_read_only">Nie masz uprawnień do edytowania tej listy.</string>
     <string name="widgets_todo_filter_active">Zrobić</string>
     <string name="widgets_todo_filter_all">Wszystko</string>
-    <string name="widgets_todo_filter_done">Zrobione</string>
+    <string name="widgets_todo_filter_done">Gotowe</string>
     <string name="widgets_todo_clear_completed">Wyczyść zakończone</string>
     <string name="widgets_todo_completed_section">Ukończono (%1$d)</string>
     <string name="widgets_todo_new_category">Nowa zakładka</string>

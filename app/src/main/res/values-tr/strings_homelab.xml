@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d güncelleme</item>
+        <item quantity="other">%1$d güncelleme</item>
+    </plurals>
+</resources>

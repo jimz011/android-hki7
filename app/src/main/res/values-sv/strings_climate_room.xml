@@ -157,5 +157,6 @@
         <item>Nedladdningshastigheter på widgeten Nedladdningar uppdateras var tionde sekund medan den är på skärmen.</item>
         <item>När navigeringsfältet har fler flikar än vad som passar, rullar ett svep först fältet till dess ände innan det går till nästa flik.</item>
         <item>Aviseringsfångaren visas nu också på rumssidor, och widgetväljarens bynamnvy använder fyrkantiga brickor.</item>
+        <item>UniFi-åtkomstpunkter visar sina anslutna klienter, och en Wi-Fi-QR-kod kan stängas av igen. Unraid visar använt och totalt utrymme bredvid varje procentsats, och NZBHydra kan logga in via en sida för enkel inloggning som OIDC för att använda sin egen nedladdare.</item>
     </string-array>
 </resources>

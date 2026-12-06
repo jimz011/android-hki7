@@ -822,7 +822,7 @@
     <string name="dlg_display_linked_entities_and_dialog_layout">תצוגה, ישויות מקושרות ופריסה של דו-שיח</string>
     <string name="dlg_display_mode">מצב תצוגה</string>
     <string name="dlg_display_order">הצג סדר</string>
-    <string name="dlg_done">נַעֲשָׂה</string>
+    <string name="dlg_done">סיום</string>
     <string name="dlg_door_sensors">חיישני דלת</string>
     <string name="dlg_edit">לַעֲרוֹך</string>
     <string name="dlg_empty_bin">סל ריק: %1$s</string>
@@ -1839,7 +1839,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">תצוגה, ישויות מקושרות ופריסה של דו-שיח</string>
     <string name="ui_display_mode_627bc30">מצב תצוגה</string>
     <string name="ui_display_order_5f1293a">הצג סדר</string>
-    <string name="ui_done_e9b450d">נַעֲשָׂה</string>
+    <string name="ui_done_e9b450d">סיום</string>
     <string name="ui_door_locked_4b46012">דלת\nנעול</string>
     <string name="ui_door_open_74899a4">דלת\nפתוח</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">חיישן דלת (הופך את כרטיס הנעילה לאדום כאשר הוא פתוח)</string>
@@ -2946,7 +2946,7 @@
     <string name="unifi_title">רשת יוניפי</string>
     <string name="unifi_subtitle">מכשירים מקוונים: %1$d/%2$d · לקוחות: %3$d</string>
     <string name="unifi_subtitle_empty">לא מחובר</string>
-    <string name="unifi_page_settings">עמוד UniFi</string>
+    <string name="unifi_page_settings">הגדרות UniFi</string>
     <string name="unifi_empty">שילוב רשת UniFi לא נמצא ב-Home Assistant</string>
     <string name="unifi_section_overview">סקירה כללית</string>
     <string name="unifi_section_devices">התקנים</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">נמלים</string>
     <string name="unifi_tab_outlets">שקעים</string>
     <string name="unifi_tab_more">יוֹתֵר</string>
+    <string name="unifi_wlan_qr_loading">ממתינים ש-Home Assistant ייצור את קוד ה-QR. מיד אחרי ההפעלה זה לוקח כחצי דקה.</string>
+    <string name="unifi_wlan_qr_disable">כיבוי קוד QR</string>
+    <string name="unifi_device_no_clients">אין כרגע לקוחות מחוברים.</string>
+    <string name="unifi_switch_clients_note">Home Assistant לא מדווח לאיזה מתג מחובר לקוח קווי, ולכן מוצגים כאן כל הלקוחות הקוויים שמחוברים.</string>
+    <string name="unifi_device_clients_trackers_off">מעקב הלקוחות כבוי ב-Home Assistant. הפעילו אותו בקטע המכשירים בדף זה כדי לראות מי מחובר.</string>
     <string name="unifi_port_n">יציאה %1$d</string>
     <string name="unifi_led">נורית מצב</string>
     <string name="unifi_firmware_available">קושחה %1$s זמינה (מותקנת: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">ללא פשיטה</string>
     <string name="unraid_subtitle">דיסקים: %1$d · מיכלים פועלים: %2$d</string>
     <string name="unraid_subtitle_empty">לא מחובר</string>
-    <string name="unraid_page_settings">דף לא פשיטה</string>
+    <string name="unraid_page_settings">הגדרות Unraid</string>
     <string name="unraid_empty">לא נמצאה שילוב Unraid ב-Home Assistant</string>
     <string name="unraid_section_overview">סקירה כללית</string>
     <string name="unraid_section_disks">דיסקים</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">המערך נעצר</string>
     <string name="unraid_uptime">למעלה %1$s</string>
     <string name="unraid_free">%1$s חינם</string>
+    <string name="unraid_used_of">%1$s מתוך %2$s</string>
     <string name="unraid_free_label">לְשַׁחְרֵר</string>
     <string name="unraid_used">מְשׁוּמָשׁ</string>
     <string name="unraid_size">גוֹדֶל</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">אַף לֹא אֶחָד</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">חפש בכל אינדקס בבת אחת</string>
-    <string name="nzbhydra_page_settings">עמוד NZBHydra</string>
+    <string name="nzbhydra_page_settings">הגדרות NZBHydra</string>
     <string name="nzbhydra_search_hint">חפש סרטים, תוכניות, מוזיקה...</string>
     <string name="nzbhydra_search_open">חפש ב-NZBHydra</string>
     <string name="nzbhydra_start_hint">הקלד כותרת כדי לחפש באינדקסים שלך</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">אפשרו להם לראות כמה לקוחות כל נקודת גישה ומתג משרתים.</string>
     <string name="nzbhydra_downloader_hydra">ההורדה של NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">התוצאות עוברות לתוכנת ההורדה ש-NZBHydra עצמה מוגדרת איתו (הראשי שלה), וה-Hydra מחילה מיפוי קטגוריות משלה. מלא את פרטי הכניסה של Hydra רק אם האימות מופעל על הידרה.</string>
+    <string name="nzbhydra_sign_in_hint">יש דף כניסה יחידה (כמו OIDC) לפני NZBHydra? היכנסו כאן פעם אחת לדף של Hydra ואז הקישו על סיום. ההפעלה נשמרת באפליקציה ונשלחת רק ל-Hydra.</string>
+    <string name="nzbhydra_sign_in">כניסה ל-NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">סיום</string>
+    <string name="nzbhydra_sign_out">יציאה</string>
     <string name="nzbhydra_settings_hydra_username">שם משתמש NZBHydra (אופציונלי)</string>
     <string name="homelab_open_page">פתח עמוד</string>
     <string name="homelab_open_unifi">פתח את UniFi</string>
@@ -4088,7 +4098,7 @@
     <string name="widgets_todo_read_only">אין לך הרשאה לערוך רשימה זו.</string>
     <string name="widgets_todo_filter_active">לעשות</string>
     <string name="widgets_todo_filter_all">כֹּל</string>
-    <string name="widgets_todo_filter_done">נַעֲשָׂה</string>
+    <string name="widgets_todo_filter_done">סיום</string>
     <string name="widgets_todo_clear_completed">נקה הושלם</string>
     <string name="widgets_todo_completed_section">הושלם (%1$d)</string>
     <string name="widgets_todo_new_category">כרטיסייה חדשה</string>

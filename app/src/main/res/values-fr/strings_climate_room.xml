@@ -699,5 +699,6 @@
         <item>Les vitesses de téléchargement sur le widget Téléchargements sont actualisées toutes les 10 secondes lorsqu\\\'il est à l\\\'écran.</item>
         <item>Lorsque la barre de navigation comporte plus d\\\'onglets que nécessaire, un simple balayage fait d\\\'abord défiler la barre jusqu\\\'à sa fin avant de passer à l\\\'onglet suivant.</item>
         <item>Le capteur de notifications s\\\'affiche désormais également sur les pages des salles et la vue par nom du sélecteur de widgets utilise des tuiles carrées.</item>
+        <item>Les points d\'accès UniFi listent leurs clients connectés, et un code QR Wi-Fi peut être désactivé à nouveau. Unraid affiche l\'espace utilisé et total à côté de chaque pourcentage, et NZBHydra peut se connecter via une page d\'authentification unique comme OIDC pour utiliser son propre téléchargeur.</item>
     </string-array>
 </resources>

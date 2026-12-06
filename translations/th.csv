@@ -1085,7 +1085,7 @@ dlg_display,,Display,แสดง,
 dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout",จอแสดงผล เอนทิตีที่เชื่อมโยง และโครงร่างกล่องโต้ตอบ,
 dlg_display_mode,,Display mode,โหมดการแสดงผล,
 dlg_display_order,,Display order,แสดงลำดับ,
-dlg_done,,Done,เสร็จแล้ว,
+dlg_done,,Done,เสร็จสิ้น,
 dlg_door_sensors,,Door sensors,เซ็นเซอร์ประตู,
 dlg_edit,,Edit,แก้ไข,
 dlg_empty_bin,,Empty bin: %1$s,ถังว่างเปล่า: %1$s,app fills in %1$s — keep them
@@ -2085,7 +2085,7 @@ ui_display_574ff9b,,Display,แสดง,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout",จอแสดงผล เอนทิตีที่เชื่อมโยง และโครงร่างกล่องโต้ตอบ,
 ui_display_mode_627bc30,,Display mode,โหมดการแสดงผล,
 ui_display_order_5f1293a,,Display order,แสดงลำดับ,
-ui_done_e9b450d,,Done,เสร็จแล้ว,
+ui_done_e9b450d,,Done,เสร็จสิ้น,
 ui_door_locked_4b46012,,Door\nLocked,ประตู\nล็อคแล้ว,\n = line break
 ui_door_open_74899a4,,Door\nOpen,ประตู\nเปิด,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),เซ็นเซอร์ประตู (เปลี่ยนเป็นการ์ดล็อคสีแดงเมื่อเปิด),
@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,เครือข่ายยูนิไฟ,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,อุปกรณ์ออนไลน์: %1$d/%2$d · ลูกค้า: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,ไม่ได้เชื่อมต่อ,
-unifi_page_settings,,UniFi page,ยูนิไฟเพจ,
+unifi_page_settings,,UniFi settings,การตั้งค่า UniFi,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,ไม่พบการรวมเครือข่าย UniFi ใน Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,ภาพรวม,
 unifi_section_devices,,Devices,อุปกรณ์,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,สถานะ,
 unifi_tab_ports,,Ports,พอร์ต,
 unifi_tab_outlets,,Outlets,เอาท์เล็ต,
 unifi_tab_more,,More,มากกว่า,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,กำลังรอให้ Home Assistant สร้างคิวอาร์โค้ด หลังเปิดใช้งานใหม่ๆ จะใช้เวลาประมาณครึ่งนาที,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,ปิดคิวอาร์โค้ด,
+unifi_device_no_clients,,No clients are connected right now.,ขณะนี้ไม่มีไคลเอนต์ที่เชื่อมต่ออยู่,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.",Home Assistant ไม่ได้บอกว่าไคลเอนต์แบบใช้สายเสียบอยู่กับสวิตช์ตัวใด จึงแสดงไคลเอนต์แบบใช้สายทั้งหมดที่ออนไลน์อยู่,don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,ตัวติดตามไคลเอนต์ปิดอยู่ใน Home Assistant เปิดได้ในส่วนอุปกรณ์ของหน้านี้เพื่อดูว่าใครเชื่อมต่ออยู่,don't translate Home Assistant
 unifi_port_n,,Port %1$d,พอร์ต %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,ไฟ LED แสดงสถานะ,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),เฟิร์มแวร์ %1$s พร้อมใช้งานแล้ว (ติดตั้งแล้ว: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,อื่น,
 unraid_title,,Unraid,ยกเลิกการจู่โจม,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,ดิสก์: %1$d · คอนเทนเนอร์ที่ทำงานอยู่: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,ไม่ได้เชื่อมต่อ,
-unraid_page_settings,,Unraid page,หน้าที่ไม่ได้ตรวจค้น,
+unraid_page_settings,,Unraid settings,การตั้งค่า Unraid,
 unraid_empty,,No Unraid integration was found in Home Assistant,ไม่พบการรวม Unraid ใน Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,ภาพรวม,
 unraid_section_disks,,Disks,ดิสก์,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,อาร์เรย์เริ่มต�
 unraid_array_stopped,,Array stopped,อาร์เรย์หยุดแล้ว,
 unraid_uptime,,Up %1$s,ขึ้น %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s ฟรี,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s จาก %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,ฟรี,
 unraid_used,,Used,ใช้แล้ว,
 unraid_size,,Size,ขนาด,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,ไม่มี,
 nzbhydra_title,,NZBHydra,NZBไฮดรา,
 nzbhydra_subtitle,,Search every indexer at once,ค้นหาทุกตัวสร้างดัชนีพร้อมกัน,
-nzbhydra_page_settings,,NZBHydra page,เพจ NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,การตั้งค่า NZBHydra,
 nzbhydra_search_hint,,"Search movies, shows, music…",ค้นหาภาพยนตร์ รายการ เพลง...,
 nzbhydra_search_open,,Search NZBHydra,ค้นหา NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,พิมพ์ชื่อเพื่อค้นหาตัวสร้างดัชนีของคุณ,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,จำน�
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,เปิดใช้งานเพื่อดูว่าแต่ละจุดเข้าใช้งานและสวิตช์ให้บริการไคลเอ็นต์จำนวนเท่าใด,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,โปรแกรมดาวน์โหลดของ NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",ผลลัพธ์ไปที่ตัวดาวน์โหลด NZBHydra เองได้รับการตั้งค่าด้วย (อันหลัก) และ Hydra จะใช้การแมปหมวดหมู่ของตัวเอง กรอกข้อมูลเข้าสู่ระบบของ Hydra เฉพาะเมื่อ Hydra เปิดการตรวจสอบสิทธิ์แล้วเท่านั้น,
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",มีหน้าลงชื่อเข้าใช้ครั้งเดียว (เช่น OIDC) อยู่หน้า NZBHydra หรือไม่ ลงชื่อเข้าใช้หน้าของ Hydra ที่นี่หนึ่งครั้ง แล้วแตะเสร็จสิ้น เซสชันจะอยู่ในแอปและส่งไปยัง Hydra เท่านั้น,
+nzbhydra_sign_in,,Sign in to NZBHydra,ลงชื่อเข้าใช้ NZBHydra,
+nzbhydra_sign_in_done,,Done,เสร็จสิ้น,
+nzbhydra_sign_out,,Sign out,ออกจากระบบ,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),ชื่อผู้ใช้ NZBHydra (ไม่บังคับ),
 homelab_open_page,,Open page,เปิดหน้า,
 homelab_open_unifi,,Open UniFi,เปิด UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,ความเร็วในการดาวน์โหลดบนวิดเจ็ตดาวน์โหลดจะรีเฟรชทุกๆ 10 วินาทีขณะที่วิดเจ็ตอยู่บนหน้าจอ,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",เมื่อแถบนำทางมีแท็บมากเกินพอดี การปัดจะเลื่อนแถบนั้นไปจนสุดก่อนจะย้ายไปยังแท็บถัดไป,
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",ตอนนี้ตัวดึงการแจ้งเตือนจะแสดงบนหน้าห้องด้วย และมุมมองตามชื่อของเครื่องมือเลือกวิดเจ็ตจะใช้ไทล์สี่เหลี่ยม,
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",จุดเข้าใช้งาน UniFi แสดงไคลเอนต์ที่เชื่อมต่ออยู่ และปิดคิวอาร์โค้ด Wi-Fi ได้อีกครั้ง Unraid แสดงพื้นที่ที่ใช้และพื้นที่ทั้งหมดข้างเปอร์เซ็นต์แต่ละค่า และ NZBHydra ลงชื่อเข้าใช้ผ่านหน้าลงชื่อเข้าใช้ครั้งเดียวอย่าง OIDC เพื่อใช้ตัวดาวน์โหลดของตัวเองได้,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,
@@ -4409,7 +4420,7 @@ widgets_todo_add_placeholder,,Add an item…,เพิ่มรายการ..
 widgets_todo_read_only,,You don't have permission to edit this list.,คุณไม่ได้รับอนุญาตให้แก้ไขรายการนี้,
 widgets_todo_filter_active,,To do,ที่จะทำ,
 widgets_todo_filter_all,,All,ทั้งหมด,
-widgets_todo_filter_done,,Done,เสร็จแล้ว,
+widgets_todo_filter_done,,Done,เสร็จสิ้น,
 widgets_todo_clear_completed,,Clear completed,เคลียร์เสร็จแล้ว,
 widgets_todo_completed_section,,Completed (%1$d),เสร็จสิ้น (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,แท็บใหม่,

@@ -307,12 +307,29 @@ open class NzbHydraClient(private val config: NzbHydraConfig) {
     private val hydraCookies = mutableMapOf<String, String>()
 
     private fun hydraOpen(path: String): HttpURLConnection = open(config.url + path).apply {
+        // A single sign-on proxy (OIDC and the like) answers an unauthenticated call with a
+        // redirect to its login page; following it would only hand back HTML.
+        instanceFollowRedirects = false
         if (config.hydraUsername.isNotBlank()) {
             val token = Base64.getEncoder().encodeToString("${config.hydraUsername}:${config.hydraPassword}".toByteArray())
             setRequestProperty("Authorization", "Basic $token")
         }
-        if (hydraCookies.isNotEmpty()) setRequestProperty("Cookie", hydraCookies.entries.joinToString("; ") { "${it.key}=${it.value}" })
-        hydraCookies["XSRF-TOKEN"]?.let { setRequestProperty("X-XSRF-TOKEN", it) }
+        val cookies = nzbHydraSignInCookies(config.url) + hydraCookies
+        if (cookies.isNotEmpty()) setRequestProperty("Cookie", cookies.entries.joinToString("; ") { "${it.key}=${it.value}" })
+        cookies["XSRF-TOKEN"]?.let { setRequestProperty("X-XSRF-TOKEN", it) }
+    }
+
+    /** Turns a login page or refusal in front of Hydra's internal API into something to act on. */
+    private fun checkHydraResponse(connection: HttpURLConnection, code: Int) {
+        val html = connection.contentType?.contains("html", ignoreCase = true) == true
+        if (code in 300..399 || (code in 200..299 && html)) throw NzbHydraException(
+            "A login page answered instead of NZBHydra. Tap \"Sign in to NZBHydra\" in its settings, then try again."
+        )
+        if (code == 401 || code == 403) throw NzbHydraException(
+            if (config.hydraUsername.isBlank()) "NZBHydra refused the request ($code). Sign in to NZBHydra, or add Hydra's username and password."
+            else "NZBHydra refused the login ($code)."
+        )
+        if (code !in 200..299) throw NzbHydraException("NZBHydra: HTTP $code")
     }
 
     private fun collectCookies(connection: HttpURLConnection) {
@@ -328,8 +345,7 @@ open class NzbHydraClient(private val config: NzbHydraConfig) {
         val body = try {
             val code = connection.responseCode
             collectCookies(connection)
-            if (code == 401 || code == 403) throw NzbHydraException("NZBHydra refused the login ($code). Add Hydra's username and password.")
-            if (code !in 200..299) throw NzbHydraException("NZBHydra: HTTP $code")
+            checkHydraResponse(connection, code)
             connection.inputStream.bufferedReader().use { it.readText() }
         } finally {
             connection.disconnect()
@@ -361,7 +377,14 @@ open class NzbHydraClient(private val config: NzbHydraConfig) {
             setRequestProperty("Content-Type", "application/json")
         }
         connection.outputStream.use { it.write(payload.toString().toByteArray()) }
-        val body = readBody(connection)
+        val body = try {
+            val code = connection.responseCode
+            collectCookies(connection)
+            checkHydraResponse(connection, code)
+            connection.inputStream.bufferedReader().use { it.readText() }
+        } finally {
+            connection.disconnect()
+        }
         val json = runCatching { Json.parseToJsonElement(body) as? JsonObject }.getOrNull()
         if (json != null && json["successful"].bool() == false) {
             throw NzbHydraException(json["message"].str() ?: "NZBHydra could not add the NZB")
@@ -536,6 +559,27 @@ private class DemoNzbHydraClient(config: NzbHydraConfig) : NzbHydraClient(config
     override suspend fun testDownloader(): String { delay(300); return "SABnzbd 4.4.1 (demo)" }
     override suspend fun downloaderCategories(): List<String> = listOf("movies", "tv", "audio", "software")
     override suspend fun send(result: NzbSearchResult, category: String?): String { delay(600); return "SABnzbd_nzo_demo" }
+}
+
+/**
+ * Cookies the in-app sign-in left for Hydra's address: the session of a single sign-on proxy
+ * (OIDC and the like) in front of Hydra's web UI, which its internal API needs. Empty outside
+ * Android (unit tests) or before anyone signed in.
+ */
+internal fun nzbHydraSignInCookies(url: String): Map<String, String> = runCatching {
+    android.webkit.CookieManager.getInstance().getCookie(url)
+}.getOrNull().orEmpty().split(';').mapNotNull { part ->
+    val name = part.substringBefore('=').trim()
+    if (name.isEmpty()) null else name to part.substringAfter('=', "").trim()
+}.toMap()
+
+/** Forgets the in-app sign-in for Hydra's address. */
+internal fun clearNzbHydraSignIn(url: String) {
+    runCatching {
+        val manager = android.webkit.CookieManager.getInstance()
+        nzbHydraSignInCookies(url).keys.forEach { manager.setCookie(url, "$it=; Max-Age=0; Path=/") }
+        manager.flush()
+    }
 }
 
 /** Hydra's id for a result, from its NZB link: `…/getnzb/api/<id>?apikey=…`. */

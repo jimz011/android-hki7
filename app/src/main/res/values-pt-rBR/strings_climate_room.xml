@@ -65,5 +65,6 @@
         <item>As velocidades de download no widget Downloads são atualizadas a cada 10 segundos enquanto ele está na tela.</item>
         <item>Quando a barra de navegação tem mais guias do que cabem, um toque primeiro rola a barra até o final antes de passar para a próxima guia.</item>
         <item>O coletor de notificações agora também é exibido nas páginas das salas, e a visualização por nome do seletor de widgets usa blocos quadrados.</item>
+        <item>Os pontos de acesso UniFi mostram os clientes conectados e um código QR de Wi-Fi pode ser desativado de novo. O Unraid mostra o espaço usado e total ao lado de cada porcentagem, e o NZBHydra pode fazer login por uma página de login único como OIDC para usar seu próprio gerenciador de downloads.</item>
     </string-array>
 </resources>

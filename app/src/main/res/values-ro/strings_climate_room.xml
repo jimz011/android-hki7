@@ -140,5 +140,6 @@
         <item>Vitezele de descărcare din widgetul Descărcări se reîmprospătează la fiecare 10 secunde când este pe ecran.</item>
         <item>Când bara de navigare are mai multe file decât încape, mai întâi o glisare derulează bara până la capăt înainte de a trece la următoarea filă.</item>
         <item>Aplicația de captare a notificărilor se afișează acum și pe paginile camerei, iar vizualizarea după nume a selectorului de widgeturi folosește plăci pătrate.</item>
+        <item>Punctele de acces UniFi își afișează clienții conectați, iar un cod QR Wi-Fi poate fi dezactivat din nou. Unraid afișează spațiul folosit și total lângă fiecare procent, iar NZBHydra se poate conecta printr-o pagină de autentificare unică precum OIDC pentru a-și folosi propriul program de descărcare.</item>
     </string-array>
 </resources>

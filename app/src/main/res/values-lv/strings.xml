@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi Network</string>
     <string name="unifi_subtitle">Ierīces tiešsaistē: %1$d/%2$d · Klienti: %3$d</string>
     <string name="unifi_subtitle_empty">Nav savienots</string>
-    <string name="unifi_page_settings">UniFi lapa</string>
+    <string name="unifi_page_settings">UniFi iestatījumi</string>
     <string name="unifi_empty">Home Assistant netika atrasta UniFi Network integrācija</string>
     <string name="unifi_section_overview">Pārskats</string>
     <string name="unifi_section_devices">Ierīces</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Porti</string>
     <string name="unifi_tab_outlets">Kontaktligzdas</string>
     <string name="unifi_tab_more">Vairāk</string>
+    <string name="unifi_wlan_qr_loading">Gaida, kamēr Home Assistant izveidos QR kodu. Uzreiz pēc ieslēgšanas tas aizņem apmēram pusminūti.</string>
+    <string name="unifi_wlan_qr_disable">Izslēgt QR kodu</string>
+    <string name="unifi_device_no_clients">Pašlaik nav pievienotu klientu.</string>
+    <string name="unifi_switch_clients_note">Home Assistant neziņo, kuram komutatoram pievienots vadu klients, tāpēc šeit redzami visi tiešsaistē esošie vadu klienti.</string>
+    <string name="unifi_device_clients_trackers_off">Klientu izsekotāji Home Assistant ir izslēgti. Ieslēdziet tos šīs lapas sadaļā Ierīces, lai redzētu, kas ir pievienots.</string>
     <string name="unifi_port_n">Ports %1$d</string>
     <string name="unifi_led">Statusa LED</string>
     <string name="unifi_firmware_available">Pieejama programmaparatūra %1$s (instalēta: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Diski: %1$d · Darbojas konteineri: %2$d</string>
     <string name="unraid_subtitle_empty">Nav savienots</string>
-    <string name="unraid_page_settings">Unraid lapa</string>
+    <string name="unraid_page_settings">Unraid iestatījumi</string>
     <string name="unraid_empty">Home Assistant netika atrasta Unraid integrācija</string>
     <string name="unraid_section_overview">Pārskats</string>
     <string name="unraid_section_disks">Diski</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Masīvs apturēts</string>
     <string name="unraid_uptime">Darbojas %1$s</string>
     <string name="unraid_free">Brīvs %1$s</string>
+    <string name="unraid_used_of">%1$s no %2$s</string>
     <string name="unraid_free_label">Brīvs</string>
     <string name="unraid_used">Izmantots</string>
     <string name="unraid_size">Izmērs</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Nav</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Meklēt visos indeksētājos vienlaikus</string>
-    <string name="nzbhydra_page_settings">NZBHydra lapa</string>
+    <string name="nzbhydra_page_settings">NZBHydra iestatījumi</string>
     <string name="nzbhydra_search_hint">Meklēt filmas, seriālus, mūziku…</string>
     <string name="nzbhydra_search_open">Meklēt NZBHydra</string>
     <string name="nzbhydra_start_hint">Ievadiet nosaukumu, lai meklētu savos indeksētājos</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Iespējojiet tos, lai redzētu, cik klientu apkalpo katrs piekļuves punkts un slēdzis.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra lejupielādētājs</string>
     <string name="nzbhydra_downloader_hydra_hint">Rezultāti nonāk lejupielādētājā, kurā ir iestatīts pats NZBHydra (tā primārais), un Hydra izmanto savu kategoriju kartēšanu. Aizpildiet Hydra login tikai tad, ja Hydra ir ieslēgta autentifikācija.</string>
+    <string name="nzbhydra_sign_in_hint">Vai pirms NZBHydra ir vienotās pieteikšanās lapa (piemēram, OIDC)? Piesakieties šeit vienreiz Hydra lapā un pēc tam pieskarieties Gatavs. Sesija paliek lietotnē un tiek sūtīta tikai uz Hydra.</string>
+    <string name="nzbhydra_sign_in">Pieteikties NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Gatavs</string>
+    <string name="nzbhydra_sign_out">Izrakstīties</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra lietotājvārds (pēc izvēles)</string>
     <string name="homelab_open_page">Atvērt lapu</string>
     <string name="homelab_open_unifi">Atveriet UniFi</string>

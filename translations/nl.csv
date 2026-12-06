@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi-netwerk,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Apparaten online: %1$d/%2$d · Klanten: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Niet verbonden,
-unifi_page_settings,,UniFi page,UniFi-pagina,
+unifi_page_settings,,UniFi settings,UniFi-instellingen,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,De UniFi-netwerkintegratie is niet gevonden in Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Overzicht,
 unifi_section_devices,,Devices,Apparaten,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Poorten,
 unifi_tab_outlets,,Outlets,Stopcontacten,
 unifi_tab_more,,More,Meer,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Wachten tot Home Assistant de QR-code maakt. Direct na het inschakelen duurt dit ongeveer een halve minuut.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,QR-code uitschakelen,
+unifi_device_no_clients,,No clients are connected right now.,Er zijn nu geen clients verbonden.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant meldt niet op welke switch een bekabelde client is aangesloten, dus hier staan alle bekabelde clients die online zijn.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Clienttrackers staan uit in Home Assistant. Zet ze aan in het onderdeel Apparaten op deze pagina om te zien wie er verbonden is.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,Poort %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Status-LED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Firmware %1$s is beschikbaar (geïnstalleerd: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,Ander,
 unraid_title,,Unraid,Ongeplunderd,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Schijven: %1$d · Containers actief: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Niet verbonden,
-unraid_page_settings,,Unraid page,Niet-gehackte pagina,
+unraid_page_settings,,Unraid settings,Unraid-instellingen,
 unraid_empty,,No Unraid integration was found in Home Assistant,Er is geen Unraid-integratie gevonden in Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Overzicht,
 unraid_section_disks,,Disks,Schijven,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,Array gestart,
 unraid_array_stopped,,Array stopped,Array gestopt,
 unraid_uptime,,Up %1$s,Omhoog %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s gratis,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s van %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Vrij,
 unraid_used,,Used,Gebruikt,
 unraid_size,,Size,Maat,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Geen,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Doorzoek elke indexeerder tegelijk,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra-pagina,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra-instellingen,
 nzbhydra_search_hint,,"Search movies, shows, music…","Zoek films, programma's, muziek...",
 nzbhydra_search_open,,Search NZBHydra,Zoek NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,Typ een titel om uw indexeerders te doorzoeken,
@@ -3372,8 +3378,12 @@ unifi_wlan_phone_settings,,Wi-Fi settings,Wi-Fi-instellingen,
 unifi_enable_in_ha,,Enable in Home Assistant,Inschakelen in Home Assistant,don't translate Home Assistant
 unifi_device_clients_disabled_title,,Per-device client counts are off,Clienttellingen per apparaat zijn uitgeschakeld,
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Geef ze de mogelijkheid om te zien hoeveel clients elk toegangspunt en elke switch bedient.,
-nzbhydra_downloader_hydra,,NZBHydra's downloader,Downloader van NZBHydra,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra's downloader,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","De resultaten gaan naar de downloader waarmee NZBHydra zelf is ingesteld (de primaire), en Hydra past zijn eigen categorietoewijzing toe. Vul de login van Hydra alleen in als Hydra-authenticatie is ingeschakeld.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",Staat er een single sign-on-pagina (zoals OIDC) voor NZBHydra? Log hier één keer in op de pagina van Hydra en tik dan op Klaar. De sessie blijft in de app en wordt alleen naar Hydra gestuurd.,
+nzbhydra_sign_in,,Sign in to NZBHydra,Inloggen bij NZBHydra,
+nzbhydra_sign_in_done,,Done,Klaar,
+nzbhydra_sign_out,,Sign out,Uitloggen,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra-gebruikersnaam (optioneel),
 homelab_open_page,,Open page,Pagina openen,
 homelab_open_unifi,,Open UniFi,UniFi openen,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Downloadsnelheden in de Downloads-widget worden elke 10 seconden ververst zolang die in beeld is.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Als de navigatiebalk meer tabbladen heeft dan er passen, scrolt een veeg de balk eerst naar het einde voordat naar het volgende tabblad wordt gegaan.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","De meldingengreep verschijnt nu ook op kamerpagina's, en de weergave op naam in de widgetkiezer gebruikt vierkante tegels.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-toegangspunten tonen hun verbonden clients, en een wifi-QR-code kan weer worden uitgeschakeld. Unraid toont gebruikte en totale ruimte naast elk percentage, en NZBHydra kan inloggen via een single sign-on-pagina zoals OIDC om zijn eigen downloader te gebruiken.",
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,

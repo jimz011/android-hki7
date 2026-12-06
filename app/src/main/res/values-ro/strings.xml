@@ -822,7 +822,7 @@
     <string name="dlg_display_linked_entities_and_dialog_layout">Afișare, entități legate și aspect de dialog</string>
     <string name="dlg_display_mode">Modul de afișare</string>
     <string name="dlg_display_order">Ordinea de afișare</string>
-    <string name="dlg_done">Făcut</string>
+    <string name="dlg_done">Gata</string>
     <string name="dlg_door_sensors">Senzori pentru usi</string>
     <string name="dlg_edit">Edita</string>
     <string name="dlg_empty_bin">Coș gol: %1$s</string>
@@ -1839,7 +1839,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">Afișare, entități legate și aspect de dialog</string>
     <string name="ui_display_mode_627bc30">Modul de afișare</string>
     <string name="ui_display_order_5f1293a">Ordinea de afișare</string>
-    <string name="ui_done_e9b450d">Făcut</string>
+    <string name="ui_done_e9b450d">Gata</string>
     <string name="ui_door_locked_4b46012">Ușă\nBlocat</string>
     <string name="ui_door_open_74899a4">Ușă\nDeschide</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">Senzor de ușă (devine roșu cardul de blocare când este deschis)</string>
@@ -2946,7 +2946,7 @@
     <string name="unifi_title">Rețeaua UniFi</string>
     <string name="unifi_subtitle">Dispozitive online: %1$d/%2$d · Clienți: %3$d</string>
     <string name="unifi_subtitle_empty">Nu este conectat</string>
-    <string name="unifi_page_settings">Pagina UniFi</string>
+    <string name="unifi_page_settings">Setări UniFi</string>
     <string name="unifi_empty">Integrarea UniFi Network nu a fost găsită în Home Assistant</string>
     <string name="unifi_section_overview">Prezentare generală</string>
     <string name="unifi_section_devices">Dispozitive</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Porturi</string>
     <string name="unifi_tab_outlets">Prize</string>
     <string name="unifi_tab_more">Mai mult</string>
+    <string name="unifi_wlan_qr_loading">Se așteaptă ca Home Assistant să creeze codul QR. Imediat după activare durează cam o jumătate de minut.</string>
+    <string name="unifi_wlan_qr_disable">Dezactivează codul QR</string>
+    <string name="unifi_device_no_clients">Momentan nu este conectat niciun client.</string>
+    <string name="unifi_switch_clients_note">Home Assistant nu raportează la ce switch este conectat un client prin cablu, așa că aici apar toți clienții prin cablu care sunt online.</string>
+    <string name="unifi_device_clients_trackers_off">Urmăritoarele de clienți sunt dezactivate în Home Assistant. Activează-le în secțiunea Dispozitive a acestei pagini ca să vezi cine este conectat.</string>
     <string name="unifi_port_n">Port %1$d</string>
     <string name="unifi_led">LED de stare</string>
     <string name="unifi_firmware_available">Firmware-ul %1$s este disponibil (instalat: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Discuri: %1$d · Containere care rulează: %2$d</string>
     <string name="unraid_subtitle_empty">Nu este conectat</string>
-    <string name="unraid_page_settings">Pagina neraid</string>
+    <string name="unraid_page_settings">Setări Unraid</string>
     <string name="unraid_empty">Nu a fost găsită nicio integrare Unraid în Home Assistant</string>
     <string name="unraid_section_overview">Prezentare generală</string>
     <string name="unraid_section_disks">Discuri</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Array sa oprit</string>
     <string name="unraid_uptime">Sus %1$s</string>
     <string name="unraid_free">%1$s gratuit</string>
+    <string name="unraid_used_of">%1$s din %2$s</string>
     <string name="unraid_free_label">Gratuit</string>
     <string name="unraid_used">Folosit</string>
     <string name="unraid_size">Dimensiune</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Nici unul</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Căutați fiecare indexator simultan</string>
-    <string name="nzbhydra_page_settings">Pagina NZBHydra</string>
+    <string name="nzbhydra_page_settings">Setări NZBHydra</string>
     <string name="nzbhydra_search_hint">Căutați filme, emisiuni, muzică...</string>
     <string name="nzbhydra_search_open">Căutați NZBHydra</string>
     <string name="nzbhydra_start_hint">Introduceți un titlu pentru a căuta indexatorii</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Permiteți-le să vadă câți clienți deservește fiecare punct de acces și comutator.</string>
     <string name="nzbhydra_downloader_hydra">Programul de descărcare al NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">Rezultatele merg la descărcatorul cu care este configurat NZBHydra (cel principal), iar Hydra își aplică propria sa cartografiere a categoriilor. Completați autentificarea Hydra numai dacă Hydra are autentificarea activată.</string>
+    <string name="nzbhydra_sign_in_hint">Există o pagină de autentificare unică (de exemplu OIDC) în fața NZBHydra? Conectează-te aici o dată pe pagina Hydra, apoi atinge Gata. Sesiunea rămâne în aplicație și este trimisă doar către Hydra.</string>
+    <string name="nzbhydra_sign_in">Conectează-te la NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Gata</string>
+    <string name="nzbhydra_sign_out">Deconectează-te</string>
     <string name="nzbhydra_settings_hydra_username">Nume de utilizator NZBHydra (opțional)</string>
     <string name="homelab_open_page">Deschide pagina</string>
     <string name="homelab_open_unifi">Deschide UniFi</string>
@@ -4088,7 +4098,7 @@
     <string name="widgets_todo_read_only">Nu aveți permisiunea de a edita această listă.</string>
     <string name="widgets_todo_filter_active">De făcut</string>
     <string name="widgets_todo_filter_all">Toate</string>
-    <string name="widgets_todo_filter_done">Făcut</string>
+    <string name="widgets_todo_filter_done">Gata</string>
     <string name="widgets_todo_clear_completed">Ștergere finalizată</string>
     <string name="widgets_todo_completed_section">Finalizat (%1$d)</string>
     <string name="widgets_todo_new_category">Filă nouă</string>

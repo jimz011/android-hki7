@@ -822,7 +822,7 @@
     <string name="dlg_display_linked_entities_and_dialog_layout">จอแสดงผล เอนทิตีที่เชื่อมโยง และโครงร่างกล่องโต้ตอบ</string>
     <string name="dlg_display_mode">โหมดการแสดงผล</string>
     <string name="dlg_display_order">แสดงลำดับ</string>
-    <string name="dlg_done">เสร็จแล้ว</string>
+    <string name="dlg_done">เสร็จสิ้น</string>
     <string name="dlg_door_sensors">เซ็นเซอร์ประตู</string>
     <string name="dlg_edit">แก้ไข</string>
     <string name="dlg_empty_bin">ถังว่างเปล่า: %1$s</string>
@@ -1839,7 +1839,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">จอแสดงผล เอนทิตีที่เชื่อมโยง และโครงร่างกล่องโต้ตอบ</string>
     <string name="ui_display_mode_627bc30">โหมดการแสดงผล</string>
     <string name="ui_display_order_5f1293a">แสดงลำดับ</string>
-    <string name="ui_done_e9b450d">เสร็จแล้ว</string>
+    <string name="ui_done_e9b450d">เสร็จสิ้น</string>
     <string name="ui_door_locked_4b46012">ประตู\nล็อคแล้ว</string>
     <string name="ui_door_open_74899a4">ประตู\nเปิด</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">เซ็นเซอร์ประตู (เปลี่ยนเป็นการ์ดล็อคสีแดงเมื่อเปิด)</string>
@@ -2946,7 +2946,7 @@
     <string name="unifi_title">เครือข่ายยูนิไฟ</string>
     <string name="unifi_subtitle">อุปกรณ์ออนไลน์: %1$d/%2$d · ลูกค้า: %3$d</string>
     <string name="unifi_subtitle_empty">ไม่ได้เชื่อมต่อ</string>
-    <string name="unifi_page_settings">ยูนิไฟเพจ</string>
+    <string name="unifi_page_settings">การตั้งค่า UniFi</string>
     <string name="unifi_empty">ไม่พบการรวมเครือข่าย UniFi ใน Home Assistant</string>
     <string name="unifi_section_overview">ภาพรวม</string>
     <string name="unifi_section_devices">อุปกรณ์</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">พอร์ต</string>
     <string name="unifi_tab_outlets">เอาท์เล็ต</string>
     <string name="unifi_tab_more">มากกว่า</string>
+    <string name="unifi_wlan_qr_loading">กำลังรอให้ Home Assistant สร้างคิวอาร์โค้ด หลังเปิดใช้งานใหม่ๆ จะใช้เวลาประมาณครึ่งนาที</string>
+    <string name="unifi_wlan_qr_disable">ปิดคิวอาร์โค้ด</string>
+    <string name="unifi_device_no_clients">ขณะนี้ไม่มีไคลเอนต์ที่เชื่อมต่ออยู่</string>
+    <string name="unifi_switch_clients_note">Home Assistant ไม่ได้บอกว่าไคลเอนต์แบบใช้สายเสียบอยู่กับสวิตช์ตัวใด จึงแสดงไคลเอนต์แบบใช้สายทั้งหมดที่ออนไลน์อยู่</string>
+    <string name="unifi_device_clients_trackers_off">ตัวติดตามไคลเอนต์ปิดอยู่ใน Home Assistant เปิดได้ในส่วนอุปกรณ์ของหน้านี้เพื่อดูว่าใครเชื่อมต่ออยู่</string>
     <string name="unifi_port_n">พอร์ต %1$d</string>
     <string name="unifi_led">ไฟ LED แสดงสถานะ</string>
     <string name="unifi_firmware_available">เฟิร์มแวร์ %1$s พร้อมใช้งานแล้ว (ติดตั้งแล้ว: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">ยกเลิกการจู่โจม</string>
     <string name="unraid_subtitle">ดิสก์: %1$d · คอนเทนเนอร์ที่ทำงานอยู่: %2$d</string>
     <string name="unraid_subtitle_empty">ไม่ได้เชื่อมต่อ</string>
-    <string name="unraid_page_settings">หน้าที่ไม่ได้ตรวจค้น</string>
+    <string name="unraid_page_settings">การตั้งค่า Unraid</string>
     <string name="unraid_empty">ไม่พบการรวม Unraid ใน Home Assistant</string>
     <string name="unraid_section_overview">ภาพรวม</string>
     <string name="unraid_section_disks">ดิสก์</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">อาร์เรย์หยุดแล้ว</string>
     <string name="unraid_uptime">ขึ้น %1$s</string>
     <string name="unraid_free">%1$s ฟรี</string>
+    <string name="unraid_used_of">%1$s จาก %2$s</string>
     <string name="unraid_free_label">ฟรี</string>
     <string name="unraid_used">ใช้แล้ว</string>
     <string name="unraid_size">ขนาด</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">ไม่มี</string>
     <string name="nzbhydra_title">NZBไฮดรา</string>
     <string name="nzbhydra_subtitle">ค้นหาทุกตัวสร้างดัชนีพร้อมกัน</string>
-    <string name="nzbhydra_page_settings">เพจ NZBHydra</string>
+    <string name="nzbhydra_page_settings">การตั้งค่า NZBHydra</string>
     <string name="nzbhydra_search_hint">ค้นหาภาพยนตร์ รายการ เพลง...</string>
     <string name="nzbhydra_search_open">ค้นหา NZBHydra</string>
     <string name="nzbhydra_start_hint">พิมพ์ชื่อเพื่อค้นหาตัวสร้างดัชนีของคุณ</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">เปิดใช้งานเพื่อดูว่าแต่ละจุดเข้าใช้งานและสวิตช์ให้บริการไคลเอ็นต์จำนวนเท่าใด</string>
     <string name="nzbhydra_downloader_hydra">โปรแกรมดาวน์โหลดของ NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">ผลลัพธ์ไปที่ตัวดาวน์โหลด NZBHydra เองได้รับการตั้งค่าด้วย (อันหลัก) และ Hydra จะใช้การแมปหมวดหมู่ของตัวเอง กรอกข้อมูลเข้าสู่ระบบของ Hydra เฉพาะเมื่อ Hydra เปิดการตรวจสอบสิทธิ์แล้วเท่านั้น</string>
+    <string name="nzbhydra_sign_in_hint">มีหน้าลงชื่อเข้าใช้ครั้งเดียว (เช่น OIDC) อยู่หน้า NZBHydra หรือไม่ ลงชื่อเข้าใช้หน้าของ Hydra ที่นี่หนึ่งครั้ง แล้วแตะเสร็จสิ้น เซสชันจะอยู่ในแอปและส่งไปยัง Hydra เท่านั้น</string>
+    <string name="nzbhydra_sign_in">ลงชื่อเข้าใช้ NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">เสร็จสิ้น</string>
+    <string name="nzbhydra_sign_out">ออกจากระบบ</string>
     <string name="nzbhydra_settings_hydra_username">ชื่อผู้ใช้ NZBHydra (ไม่บังคับ)</string>
     <string name="homelab_open_page">เปิดหน้า</string>
     <string name="homelab_open_unifi">เปิด UniFi</string>
@@ -4088,7 +4098,7 @@
     <string name="widgets_todo_read_only">คุณไม่ได้รับอนุญาตให้แก้ไขรายการนี้</string>
     <string name="widgets_todo_filter_active">ที่จะทำ</string>
     <string name="widgets_todo_filter_all">ทั้งหมด</string>
-    <string name="widgets_todo_filter_done">เสร็จแล้ว</string>
+    <string name="widgets_todo_filter_done">เสร็จสิ้น</string>
     <string name="widgets_todo_clear_completed">เคลียร์เสร็จแล้ว</string>
     <string name="widgets_todo_completed_section">เสร็จสิ้น (%1$d)</string>
     <string name="widgets_todo_new_category">แท็บใหม่</string>

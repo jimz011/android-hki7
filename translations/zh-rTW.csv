@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi Network,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,連線裝置：%1$d/%2$d · 用戶端：%3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,未連接,
-unifi_page_settings,,UniFi page,UniFi 頁面,
+unifi_page_settings,,UniFi settings,UniFi 設定,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,在 Home Assistant 中找不到 UniFi Network 整合,don't translate Home Assistant
 unifi_section_overview,,Overview,總覽,
 unifi_section_devices,,Devices,裝置,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,狀態,
 unifi_tab_ports,,Ports,連接埠,
 unifi_tab_outlets,,Outlets,插座,
 unifi_tab_more,,More,更多,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,正在等待 Home Assistant 產生 QR 碼。剛開啟時大約需要半分鐘。,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,關閉 QR 碼,
+unifi_device_no_clients,,No clients are connected right now.,目前沒有已連線的用戶端。,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.",Home Assistant 不會回報有線用戶端接在哪台交換器上，因此這裡會列出所有在線的有線用戶端。,don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Home Assistant 中的用戶端追蹤器已關閉。在此頁面的「裝置」區段將其開啟，即可查看誰已連線。,don't translate Home Assistant
 unifi_port_n,,Port %1$d,連接埠 %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,狀態指示燈,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),韌體 %1$s 可用（已安裝：%2$s）,app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,其他,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,磁碟：%1$d · 執行中的容器：%2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,未連接,
-unraid_page_settings,,Unraid page,Unraid 頁面,
+unraid_page_settings,,Unraid settings,Unraid 設定,
 unraid_empty,,No Unraid integration was found in Home Assistant,在 Home Assistant 中找不到 Unraid 整合,don't translate Home Assistant
 unraid_section_overview,,Overview,總覽,
 unraid_section_disks,,Disks,磁碟,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,陣列已啟動,
 unraid_array_stopped,,Array stopped,陣列已停止,
 unraid_uptime,,Up %1$s,已運作 %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,可用 %1$s,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s / %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,可用,
 unraid_used,,Used,已使用,
 unraid_size,,Size,大小,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,無,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,一次搜尋所有索引器,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra 頁面,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra 設定,
 nzbhydra_search_hint,,"Search movies, shows, music…",搜尋電影、影集、音樂…,
 nzbhydra_search_open,,Search NZBHydra,搜尋 NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,輸入標題以搜尋你的索引器,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,每台設�
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,使他們能夠查看每個存取點和交換器服務的用戶端數量。,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra 的下載器,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",結果將發送至 NZBHydra 本身設定的下載器（其主要下載器），並且 Hydra 應用其自己的類別映射。僅當 Hydra 啟用身份驗證時才填寫 Hydra 的登入名稱。,
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",NZBHydra 前面有單一登入頁面（例如 OIDC）嗎？在這裡登入一次 Hydra 的頁面，然後點按「完成」。工作階段會保留在 App 中，只會傳送給 Hydra。,
+nzbhydra_sign_in,,Sign in to NZBHydra,登入 NZBHydra,
+nzbhydra_sign_in_done,,Done,完成,
+nzbhydra_sign_out,,Sign out,登出,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra 使用者名稱（可選）,
 homelab_open_page,,Open page,開啟頁面,
 homelab_open_unifi,,Open UniFi,開啟 UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,下載小工具在螢幕上顯示時，下載速度每 10 秒刷新一次。,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",當導覽列的選項卡數量過多時，滑動操作會先將導覽列捲動到末尾，然後再移動到下一個選項卡。,
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",通知抓取器現在也顯示在房間頁面上，並且小部件選擇器的按名稱視圖使用方形圖塊。,
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",UniFi 存取點會列出已連線的用戶端，Wi-Fi QR 碼也能再次關閉。Unraid 會在每個百分比旁顯示已用空間與總空間；NZBHydra 可透過 OIDC 等單一登入頁面登入，以使用它自己的下載器。,
 security_entity_count,one,%1$d entity,%1$d 個實體,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

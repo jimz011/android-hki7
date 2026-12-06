@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi Network</string>
     <string name="unifi_subtitle">Uređaji na mreži: %1$d/%2$d · Klijenti: %3$d</string>
     <string name="unifi_subtitle_empty">Nije povezano</string>
-    <string name="unifi_page_settings">Stranica UniFi</string>
+    <string name="unifi_page_settings">UniFi postavke</string>
     <string name="unifi_empty">Integracija UniFi Network nije pronađena u Home Assistantu</string>
     <string name="unifi_section_overview">Pregled</string>
     <string name="unifi_section_devices">Uređaji</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Priključci</string>
     <string name="unifi_tab_outlets">Utičnice</string>
     <string name="unifi_tab_more">Više</string>
+    <string name="unifi_wlan_qr_loading">Čeka se da Home Assistant izradi QR kôd. Odmah nakon uključivanja to traje oko pola minute.</string>
+    <string name="unifi_wlan_qr_disable">Isključi QR kôd</string>
+    <string name="unifi_device_no_clients">Trenutačno nema povezanih klijenata.</string>
+    <string name="unifi_switch_clients_note">Home Assistant ne javlja na koji je preklopnik spojen žičani klijent, pa su ovdje navedeni svi žičani klijenti koji su na mreži.</string>
+    <string name="unifi_device_clients_trackers_off">Praćenje klijenata isključeno je u Home Assistantu. Uključite ga u odjeljku Uređaji na ovoj stranici da biste vidjeli tko je povezan.</string>
     <string name="unifi_port_n">Priključak %1$d</string>
     <string name="unifi_led">LED statusa</string>
     <string name="unifi_firmware_available">Dostupan je firmver %1$s (instaliran: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Diskovi: %1$d · Pokrenuti spremnici: %2$d</string>
     <string name="unraid_subtitle_empty">Nije povezano</string>
-    <string name="unraid_page_settings">Stranica Unraid</string>
+    <string name="unraid_page_settings">Unraid postavke</string>
     <string name="unraid_empty">U Home Assistantu nije pronađena integracija Unraid</string>
     <string name="unraid_section_overview">Pregled</string>
     <string name="unraid_section_disks">Diskovi</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Polje je zaustavljeno</string>
     <string name="unraid_uptime">Radi %1$s</string>
     <string name="unraid_free">Slobodno %1$s</string>
+    <string name="unraid_used_of">%1$s od %2$s</string>
     <string name="unraid_free_label">Slobodno</string>
     <string name="unraid_used">Iskorišteno</string>
     <string name="unraid_size">Veličina</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Nijedan</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Pretraži sve indeksere odjednom</string>
-    <string name="nzbhydra_page_settings">Stranica NZBHydra</string>
+    <string name="nzbhydra_page_settings">NZBHydra postavke</string>
     <string name="nzbhydra_search_hint">Traži filmove, serije, glazbu…</string>
     <string name="nzbhydra_search_open">Pretraži NZBHydru</string>
     <string name="nzbhydra_start_hint">Upišite naslov za pretraživanje indeksera</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Omogućite im da vide koliko klijenata poslužuje svaka pristupna točka i prekidač.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra program za preuzimanje</string>
     <string name="nzbhydra_downloader_hydra_hint">Rezultati idu u program za preuzimanje s kojim je postavljena sama NZBHydra (njegov primarni), a Hydra primjenjuje vlastito mapiranje kategorija. Ispunite Hydrinu prijavu samo ako Hydra ima uključenu autentifikaciju.</string>
+    <string name="nzbhydra_sign_in_hint">Nalazi li se ispred NZBHydre stranica jedinstvene prijave (npr. OIDC)? Ovdje se jednom prijavite na Hydrinu stranicu, a zatim dodirnite Gotovo. Sesija ostaje u aplikaciji i šalje se samo Hydri.</string>
+    <string name="nzbhydra_sign_in">Prijava u NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Gotovo</string>
+    <string name="nzbhydra_sign_out">Odjava</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra korisničko ime (nije obavezno)</string>
     <string name="homelab_open_page">Otvorena stranica</string>
     <string name="homelab_open_unifi">Otvori UniFi</string>

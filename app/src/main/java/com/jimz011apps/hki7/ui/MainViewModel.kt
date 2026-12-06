@@ -4097,6 +4097,20 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         return runCatching { entityIds.forEach { currentClient.enableEntity(it) } }.also { fetchRegistries(force = true) }
     }
 
+    /** Disables registry entities again (the reverse of [enableEntities]), then re-reads the registries. */
+    suspend fun disableEntities(entityIds: List<String>): Result<Unit> {
+        val currentClient = client ?: return Result.failure(IllegalStateException("Home Assistant is not connected"))
+        if (isDemoMode() || entityIds.isEmpty()) return Result.success(Unit)
+        return runCatching { entityIds.forEach { currentClient.disableEntity(it) } }.also { fetchRegistries(force = true) }
+    }
+
+    /** An image entity's picture, fetched with the session token; null when there is none yet. */
+    suspend fun fetchImageEntity(entityId: String): ByteArray? {
+        val currentClient = client ?: return null
+        if (isDemoMode()) return null
+        return runCatching { currentClient.getImageEntityBytes(entityId) }.getOrNull()
+    }
+
     /** Asks Home Assistant to poll [entityIds]' integrations now. The new states arrive as ordinary
      *  state_changed events, so unlike [callServiceRawAwait] nothing is re-fetched afterwards. */
     suspend fun requestEntityUpdate(entityIds: List<String>) {

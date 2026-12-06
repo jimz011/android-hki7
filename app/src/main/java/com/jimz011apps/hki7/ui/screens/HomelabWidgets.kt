@@ -278,9 +278,9 @@ private fun HomelabHeroCard(
                 )
             }
             if (heroImage == null || !widget.backgroundUrl.isNullOrBlank()) {
-                // Leave the room the label takes at the foot, so the visual centres in what is left.
+                // Centred on the whole card, like the other picture cards; the label pill may overlap it.
                 Box(
-                    Modifier.fillMaxSize().padding(start = 10.dp, end = 10.dp, top = 10.dp, bottom = if (widget.isSquare) 52.dp else 44.dp),
+                    Modifier.fillMaxSize().padding(10.dp),
                     contentAlignment = Alignment.Center
                 ) { hero(widget.isSquare) }
             }

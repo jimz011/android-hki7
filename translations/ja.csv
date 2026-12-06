@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,ユニファイネットワーク,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,オンラインのデバイス: %1$d/%2$d · クライアント: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,接続されていません,
-unifi_page_settings,,UniFi page,UniFiページ,
+unifi_page_settings,,UniFi settings,UniFi の設定,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,UniFi Network 統合が Home Assistant で見つかりませんでした,don't translate Home Assistant
 unifi_section_overview,,Overview,概要,
 unifi_section_devices,,Devices,デバイス,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,状態,
 unifi_tab_ports,,Ports,ポート,
 unifi_tab_outlets,,Outlets,アウトレット,
 unifi_tab_more,,More,もっと,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Home Assistant が QR コードを作成するのを待っています。オンにした直後は 30 秒ほどかかります。,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,QR コードをオフにする,
+unifi_device_no_clients,,No clients are connected right now.,現在接続しているクライアントはありません。,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.",Home Assistant は有線クライアントがどのスイッチにつながっているかを報告しないため、オンラインの有線クライアントをすべて表示します。,don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Home Assistant でクライアントトラッカーがオフになっています。接続中のデバイスを見るには、このページの「デバイス」セクションでオンにしてください。,don't translate Home Assistant
 unifi_port_n,,Port %1$d,ポート %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,ステータスLED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),ファームウェア %1$s が利用可能です (インストール済み: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,他の,
 unraid_title,,Unraid,アンレイド,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,ディスク: %1$d · 実行中のコンテナ: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,接続されていません,
-unraid_page_settings,,Unraid page,アンレイドページ,
+unraid_page_settings,,Unraid settings,Unraid の設定,
 unraid_empty,,No Unraid integration was found in Home Assistant,Home Assistant に Unraid 統合が見つかりませんでした,don't translate Home Assistant
 unraid_section_overview,,Overview,概要,
 unraid_section_disks,,Disks,ディスク,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,アレイが開始されました,
 unraid_array_stopped,,Array stopped,アレイが停止しました,
 unraid_uptime,,Up %1$s,上 %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s 無料,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s / %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,無料,
 unraid_used,,Used,使用済み,
 unraid_size,,Size,サイズ,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,なし,
 nzbhydra_title,,NZBHydra,NZBヒドラ,
 nzbhydra_subtitle,,Search every indexer at once,すべてのインデクサーを一度に検索,
-nzbhydra_page_settings,,NZBHydra page,NZBヒドラのページ,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra の設定,
 nzbhydra_search_hint,,"Search movies, shows, music…",映画、番組、音楽を検索…,
 nzbhydra_search_open,,Search NZBHydra,NZBヒドラを検索,
 nzbhydra_start_hint,,Type a title to search your indexers,タイトルを入力してインデクサーを検索します,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,デバイ�
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,各アクセス ポイントとスイッチがサービスを提供するクライアントの数を確認できるようにします。,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra のダウンローダー,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",結果は NZBHydra 自体がセットアップされているダウンローダー (プライマリ ダウンローダー) に送られ、Hydra は独自のカテゴリ マッピングを適用します。 Hydra の認証がオンになっている場合にのみ、Hydra のログインを入力します。,
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",NZBHydra の前にシングルサインオンのページ（OIDC など）がありますか？ここで一度 Hydra のページにサインインしてから「完了」をタップしてください。セッションはアプリ内に保持され、Hydra にのみ送信されます。,
+nzbhydra_sign_in,,Sign in to NZBHydra,NZBHydra にサインイン,
+nzbhydra_sign_in_done,,Done,完了,
+nzbhydra_sign_out,,Sign out,サインアウト,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra ユーザー名 (オプション),
 homelab_open_page,,Open page,ページを開く,
 homelab_open_unifi,,Open UniFi,オープンユニファイ,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,ダウンロード ウィジェットのダウンロード速度は、画面上に表示されている間 10 秒ごとに更新されます。,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",ナビゲーション バーに収まりきらないタブがある場合、スワイプすると、次のタブに移動する前に、まずバーが最後までスクロールされます。,
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",通知グラバーはルーム ページにも表示されるようになり、ウィジェット ピッカーの名前別ビューでは正方形のタイルが使用されます。,
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",UniFi のアクセスポイントに接続中のクライアントが表示され、Wi-Fi の QR コードを再びオフにできるようになりました。Unraid は各パーセンテージの横に使用容量と総容量を表示し、NZBHydra は OIDC などのシングルサインオンページ経由でサインインして独自のダウンローダーを使えます。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

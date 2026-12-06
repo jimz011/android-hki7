@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,UniFi Network,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Seadmeid võrgus: %1$d/%2$d · Kliente: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Pole ühendatud,
-unifi_page_settings,,UniFi page,UniFi leht,
+unifi_page_settings,,UniFi settings,UniFi seaded,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Home Assistantist ei leitud UniFi Networki integratsiooni,don't translate Home Assistant
 unifi_section_overview,,Overview,Ülevaade,
 unifi_section_devices,,Devices,Seadmed,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Olek,
 unifi_tab_ports,,Ports,Pordid,
 unifi_tab_outlets,,Outlets,Pistikupesad,
 unifi_tab_more,,More,Rohkem,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Ootan, kuni Home Assistant QR-koodi loob. Kohe pärast sisselülitamist võtab see umbes pool minutit.",don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Lülita QR-kood välja,
+unifi_device_no_clients,,No clients are connected right now.,Praegu pole ühtegi klienti ühendatud.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant ei teata, millisesse lülitisse juhtmega klient on ühendatud, seega on siin kõik võrgus olevad juhtmega kliendid.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"Kliendijälgijad on Home Assistantis välja lülitatud. Lülita need selle lehe jaotises Seadmed sisse, et näha, kes on ühendatud.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,Port %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Oleku LED,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Saadaval on püsivara %1$s (paigaldatud: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,Muu,
 unraid_title,,Unraid,Tabamata,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Kettaid: %1$d · Töötavaid konteinereid: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Pole ühendatud,
-unraid_page_settings,,Unraid page,Unraidi leht,
+unraid_page_settings,,Unraid settings,Unraid seaded,
 unraid_empty,,No Unraid integration was found in Home Assistant,Home Assistantist ei leitud Unraidi integratsiooni,don't translate Home Assistant
 unraid_section_overview,,Overview,Ülevaade,
 unraid_section_disks,,Disks,Kettad,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,Massiiv on käivitatud,
 unraid_array_stopped,,Array stopped,Massiiv on peatatud,
 unraid_uptime,,Up %1$s,Töös %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s tasuta,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s / %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Vaba,
 unraid_used,,Used,Kasutatud,
 unraid_size,,Size,Suurus,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Mitte ühtegi,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Otsi kõigist indekseerijatest korraga,
-nzbhydra_page_settings,,NZBHydra page,NZBHydra leht,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra seaded,
 nzbhydra_search_hint,,"Search movies, shows, music…","Otsi filme, sarju, muusikat…",
 nzbhydra_search_open,,Search NZBHydra,Otsi NZBHydrast,
 nzbhydra_start_hint,,Type a title to search your indexers,"Sisesta pealkiri, et otsida oma indekseerijatest",
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Seadmete k
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Lubage neil näha, mitut klienti iga pääsupunkt ja lüliti teenindab.",
 nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra allalaadija,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Tulemused lähevad allalaadijasse, kus NZBHydra ise on seadistatud (selle esmane) ja Hydra rakendab oma kategooriate kaardistamist. Täitke Hydra sisselogimine ainult siis, kui Hydras on autentimine sisse lülitatud.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",Kas NZBHydra ees on ühekordse sisselogimise leht (näiteks OIDC)? Logi siin üks kord Hydra lehele sisse ja puuduta siis Valmis. Seanss jääb rakendusse ja saadetakse ainult Hydrale.,
+nzbhydra_sign_in,,Sign in to NZBHydra,Logi NZBHydrasse sisse,
+nzbhydra_sign_in_done,,Done,Valmis,
+nzbhydra_sign_out,,Sign out,Logi välja,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra kasutajanimi (valikuline),
 homelab_open_page,,Open page,Ava leht,
 homelab_open_unifi,,Open UniFi,Avage UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Allalaadimiste vidina allalaadimiskiirused värskenduvad iga 10 sekundi järel, kuni see on ekraanil.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Kui navigeerimisribal on rohkem vahekaarte, kui mahub, kerib pühkimine riba esmalt lõpuni ja alles siis liigub järgmisele vahekaardile.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",Teavituste käepide on nüüd nähtav ka ruumide lehtedel ning vidinavalija nimepõhine vaade kasutab ruudukujulisi paane.,
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi pääsupunktid näitavad ühendatud kliente ja Wi-Fi QR-koodi saab uuesti välja lülitada. Unraid näitab iga protsendi kõrval kasutatud ja kogu ruumi ning NZBHydra saab oma allalaadija kasutamiseks sisse logida ühekordse sisselogimise lehe, näiteks OIDC kaudu.",
 security_entity_count,one,%1$d entity,%1$d üksus,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d üksused,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Lubage armatuurlaudu vahetada,

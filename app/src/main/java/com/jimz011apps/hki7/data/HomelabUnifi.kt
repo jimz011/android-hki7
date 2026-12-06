@@ -143,6 +143,8 @@ private val DEVICE_KEYS = setOf(
 )
 
 private val MAC_RE = Regex("""(?i)^[0-9a-f]{2}(:[0-9a-f]{2}){5}$""")
+/** `<mac>_<n>`: a port or outlet of the device with that MAC. */
+private val SUB_DEVICE_RE = Regex("""(?i)^([0-9a-f]{2}(?::[0-9a-f]{2}){5})_\d+$""")
 
 /** Port index from ids like `poe-<mac>_7` or `switch.office_switch_port_7_poe`. */
 private fun portIndex(entry: HAEntityRegistryEntry): Int? {
@@ -160,8 +162,22 @@ fun buildUnifiModel(
     val devicesById = devices.associateBy { it.id }
     fun deviceName(id: String?) = id?.let(devicesById::get)?.let { it.name_by_user ?: it.name }
 
-    val byDevice = core.groupBy { it.device_id }
-    val disabledByDevice = registry.filter { it.platform == HomelabPlatform.UNIFI && it.disabled_by != null }.groupBy { it.device_id }
+    // Ports and outlets are child devices of their switch / PDU (identifier `port-<mac>_<n>`,
+    // linked by via_device_id), so grouping by device alone lists every port as a device of its
+    // own. Fold an entity whose unique id is `<key>-<mac>_<n>` into the device owning that MAC.
+    val macDevice = HashMap<String, String>()
+    registry.filter { it.platform == HomelabPlatform.UNIFI }.forEach { e ->
+        val rest = e.unique_id?.substringAfter('-', "").orEmpty()
+        val owner = e.device_id; if (owner != null && MAC_RE.matches(rest)) macDevice.putIfAbsent(rest.lowercase(Locale.ROOT), owner)
+    }
+    fun ownerOf(e: HAEntityRegistryEntry): String? {
+        val match = SUB_DEVICE_RE.find(e.unique_id?.substringAfter('-', "").orEmpty()) ?: return e.device_id
+        return macDevice[match.groupValues[1].lowercase(Locale.ROOT)]
+            ?: e.device_id?.let(devicesById::get)?.via_device_id
+            ?: e.device_id
+    }
+    val byDevice = core.groupBy { ownerOf(it) }
+    val disabledByDevice = registry.filter { it.platform == HomelabPlatform.UNIFI && it.disabled_by != null }.groupBy { ownerOf(it) }
     val networkDevices = mutableListOf<UnifiDevice>()
     val wlans = mutableListOf<UnifiWlan>()
     val clients = mutableListOf<UnifiClient>()
@@ -204,9 +220,11 @@ fun buildUnifiModel(
                 val portEntries = entries.filter { it.unifiKey() in setOf("poe", "port", "poe_power", "power_cycle", "port_rx", "port_tx", "port_link_speed") }
                 val ports = portEntries.groupBy { portIndex(it) }.map { (index, list) ->
                     fun pk(vararg wanted: String) = list.firstOrNull { it.unifiKey() in wanted }?.entity_id
+                    // The port's own child device carries the name set on the controller.
+                    val portName = list.firstNotNullOfOrNull { e -> e.device_id?.takeIf { it != deviceId }?.let(::deviceName) }
                     UnifiPort(
                         index = index,
-                        label = index?.let { "Port $it" } ?: (states[list.first().entity_id]?.friendlyName ?: "Port"),
+                        label = portName ?: index?.let { "Port $it" } ?: (states[list.first().entity_id]?.friendlyName ?: "Port"),
                         poeSwitchId = pk("poe"),
                         portSwitchId = pk("port"),
                         poePowerId = pk("poe_power"),

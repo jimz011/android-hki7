@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,O O
 unifi_title,,UniFi Network,UniFi Network,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Dispositivos online: %1$d/%2$d · Clientes: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Não conectado,
-unifi_page_settings,,UniFi page,Página UniFi,
+unifi_page_settings,,UniFi settings,Definições de UniFi,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,A integração UniFi Network não foi encontrada no Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Visão geral,
 unifi_section_devices,,Devices,Dispositivos,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Estado,
 unifi_tab_ports,,Ports,Portas,
 unifi_tab_outlets,,Outlets,Tomadas,
 unifi_tab_more,,More,Mais,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,À espera que o Home Assistant crie o código QR. Logo após ativar demora cerca de meio minuto.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Desativar código QR,
+unifi_device_no_clients,,No clients are connected right now.,Não há clientes ligados neste momento.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","O Home Assistant não indica a que switch está ligado um cliente com fios, por isso aqui aparecem todos os clientes com fios que estão online.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Os rastreadores de clientes estão desativados no Home Assistant. Ative-os na secção Dispositivos desta página para ver quem está ligado.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,Porta %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,LED de estado,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),O firmware %1$s está disponível (instalado: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,Outros,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Discos: %1$d · Contentores em execução: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Não conectado,
-unraid_page_settings,,Unraid page,Página Unraid,
+unraid_page_settings,,Unraid settings,Definições de Unraid,
 unraid_empty,,No Unraid integration was found in Home Assistant,Nenhuma integração Unraid foi encontrada no Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Visão geral,
 unraid_section_disks,,Disks,Discos,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,Matriz iniciada,
 unraid_array_stopped,,Array stopped,Matriz parada,
 unraid_uptime,,Up %1$s,Ativo há %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s livres,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s de %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Livre,
 unraid_used,,Used,Utilizado,
 unraid_size,,Size,Tamanho,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Nenhum,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Pesquise em todos os indexadores de uma vez,
-nzbhydra_page_settings,,NZBHydra page,Página NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,Definições de NZBHydra,
 nzbhydra_search_hint,,"Search movies, shows, music…","Pesquisar filmes, séries, música…",
 nzbhydra_search_open,,Search NZBHydra,Pesquisar no NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,Escreva um título para pesquisar nos seus indexadores,
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,As contage
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Permita que vejam quantos clientes cada ponto de acesso e switch serve.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,Downloader do NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",Os resultados vão para o downloader com o qual o próprio NZBHydra está configurado (o seu principal) e o Hydra aplica o seu próprio mapeamento de categorias. Preencha o login do Hydra apenas se o Hydra tiver a autenticação ativada.,
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",Existe uma página de início de sessão único (como OIDC) à frente do NZBHydra? Inicie sessão aqui uma vez na página do Hydra e toque em Concluído. A sessão fica na app e só é enviada ao Hydra.,
+nzbhydra_sign_in,,Sign in to NZBHydra,Iniciar sessão no NZBHydra,
+nzbhydra_sign_in_done,,Done,Concluído,
+nzbhydra_sign_out,,Sign out,Terminar sessão,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),Nome de utilizador NZBHydra (opcional),
 homelab_open_page,,Open page,Abrir página,
 homelab_open_unifi,,Open UniFi,Abra o UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,As velocidades de download no widget Downloads são atualizadas a cada 10 segundos enquanto este está no ecrã.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Quando a barra de navegação tem mais separadores do que os que cabem, um toque faz primeiro percorrer a barra até ao fim antes de passar para o separador seguinte.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","O coletor de notificações é agora também apresentado nas páginas das salas, e a visualização por nome do seletor de widgets utiliza blocos quadrados.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Os pontos de acesso UniFi mostram os clientes ligados e um código QR de Wi-Fi pode voltar a ser desativado. O Unraid mostra o espaço usado e total ao lado de cada percentagem, e o NZBHydra pode iniciar sessão através de uma página de início de sessão único como OIDC para usar o seu próprio gestor de transferências.",
 security_entity_count,one,%1$d entity,%1$d entidade,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entidades,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Permitir mudar de painel,

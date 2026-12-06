@@ -822,7 +822,7 @@
     <string name="dlg_display_linked_entities_and_dialog_layout">العرض والكيانات المرتبطة وتخطيط الحوار</string>
     <string name="dlg_display_mode">وضع العرض</string>
     <string name="dlg_display_order">ترتيب العرض</string>
-    <string name="dlg_done">منتهي</string>
+    <string name="dlg_done">تم</string>
     <string name="dlg_door_sensors">حساسات الباب</string>
     <string name="dlg_edit">يحرر</string>
     <string name="dlg_empty_bin">سلة فارغة: %1$s</string>
@@ -1839,7 +1839,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">العرض والكيانات المرتبطة وتخطيط الحوار</string>
     <string name="ui_display_mode_627bc30">وضع العرض</string>
     <string name="ui_display_order_5f1293a">ترتيب العرض</string>
-    <string name="ui_done_e9b450d">منتهي</string>
+    <string name="ui_done_e9b450d">تم</string>
     <string name="ui_door_locked_4b46012">باب\nمغلق</string>
     <string name="ui_door_open_74899a4">باب\nمفتوح</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">مستشعر الباب (يحول بطاقة القفل إلى اللون الأحمر عند فتحها)</string>
@@ -2946,7 +2946,7 @@
     <string name="unifi_title">شبكة يونيفي</string>
     <string name="unifi_subtitle">الأجهزة المتصلة بالإنترنت: %1$d/%2$d · العملاء: %3$d</string>
     <string name="unifi_subtitle_empty">غير متصل</string>
-    <string name="unifi_page_settings">صفحة يونيفي</string>
+    <string name="unifi_page_settings">إعدادات UniFi</string>
     <string name="unifi_empty">لم يتم العثور على تكامل شبكة UniFi في Home Assistant</string>
     <string name="unifi_section_overview">ملخص</string>
     <string name="unifi_section_devices">الأجهزة</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">الموانئ</string>
     <string name="unifi_tab_outlets">منافذ</string>
     <string name="unifi_tab_more">أكثر</string>
+    <string name="unifi_wlan_qr_loading">في انتظار أن ينشئ Home Assistant رمز QR. بعد التشغيل مباشرة يستغرق ذلك نحو نصف دقيقة.</string>
+    <string name="unifi_wlan_qr_disable">إيقاف رمز QR</string>
+    <string name="unifi_device_no_clients">لا توجد أجهزة عميلة متصلة الآن.</string>
+    <string name="unifi_switch_clients_note">لا يذكر Home Assistant المحوّل الذي يتصل به جهاز عميل سلكي، لذلك تعرض هذه القائمة كل الأجهزة العميلة السلكية المتصلة.</string>
+    <string name="unifi_device_clients_trackers_off">متتبعات الأجهزة العميلة متوقفة في Home Assistant. شغّلها من قسم الأجهزة في هذه الصفحة لترى من هو متصل.</string>
     <string name="unifi_port_n">المنفذ %1$d</string>
     <string name="unifi_led">مؤشر LED للحالة</string>
     <string name="unifi_firmware_available">البرنامج الثابت %1$s متاح (المثبت: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">الأقراص: %1$d · الحاويات قيد التشغيل: %2$d</string>
     <string name="unraid_subtitle_empty">غير متصل</string>
-    <string name="unraid_page_settings">صفحة Unraid</string>
+    <string name="unraid_page_settings">إعدادات Unraid</string>
     <string name="unraid_empty">لم يتم العثور على تكامل Unraid في Home Assistant</string>
     <string name="unraid_section_overview">ملخص</string>
     <string name="unraid_section_disks">الأقراص</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">توقف المصفوفة</string>
     <string name="unraid_uptime">للأعلى %1$s</string>
     <string name="unraid_free">%1$s مجاني</string>
+    <string name="unraid_used_of">%1$s من %2$s</string>
     <string name="unraid_free_label">حر</string>
     <string name="unraid_used">مستخدم</string>
     <string name="unraid_size">مقاس</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">لا أحد</string>
     <string name="nzbhydra_title">NZBهيدرا</string>
     <string name="nzbhydra_subtitle">ابحث في كل مفهرس مرة واحدة</string>
-    <string name="nzbhydra_page_settings">صفحة NZBHydra</string>
+    <string name="nzbhydra_page_settings">إعدادات NZBHydra</string>
     <string name="nzbhydra_search_hint">ابحث عن الأفلام والعروض والموسيقى...</string>
     <string name="nzbhydra_search_open">بحث في NZBHydra</string>
     <string name="nzbhydra_start_hint">اكتب عنوانًا للبحث في المفهرسات الخاصة بك</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">قم بتمكينهم من معرفة عدد العملاء الذين تخدمهم كل نقطة وصول ومحول.</string>
     <string name="nzbhydra_downloader_hydra">تنزيل NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">تذهب النتائج إلى أداة التنزيل التي تم إعداد NZBHydra بها (البرنامج الأساسي)، وتطبق Hydra تعيين الفئات الخاصة بها. قم بملء معلومات تسجيل دخول Hydra فقط في حالة تشغيل مصادقة Hydra.</string>
+    <string name="nzbhydra_sign_in_hint">هل توجد صفحة تسجيل دخول موحّد (مثل OIDC) أمام NZBHydra؟ سجّل الدخول هنا مرة واحدة في صفحة Hydra ثم اضغط تم. تبقى الجلسة في التطبيق ولا تُرسل إلا إلى Hydra.</string>
+    <string name="nzbhydra_sign_in">تسجيل الدخول إلى NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">تم</string>
+    <string name="nzbhydra_sign_out">تسجيل الخروج</string>
     <string name="nzbhydra_settings_hydra_username">اسم مستخدم NZBHydra (اختياري)</string>
     <string name="homelab_open_page">افتح الصفحة</string>
     <string name="homelab_open_unifi">افتح يونيفي</string>
@@ -4088,7 +4098,7 @@
     <string name="widgets_todo_read_only">ليس لديك الإذن بتعديل هذه القائمة.</string>
     <string name="widgets_todo_filter_active">للقيام به</string>
     <string name="widgets_todo_filter_all">الجميع</string>
-    <string name="widgets_todo_filter_done">منتهي</string>
+    <string name="widgets_todo_filter_done">تم</string>
     <string name="widgets_todo_clear_completed">اكتمل المسح</string>
     <string name="widgets_todo_completed_section">مكتمل (%1$d)</string>
     <string name="widgets_todo_new_category">علامة تبويب جديدة</string>

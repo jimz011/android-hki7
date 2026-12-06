@@ -3162,7 +3162,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,"Om
 unifi_title,,UniFi Network,UniFi мрежа,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Устройства онлайн: %1$d/%2$d · Клиенти: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Не е свързан,
-unifi_page_settings,,UniFi page,UniFi страница,
+unifi_page_settings,,UniFi settings,UniFi настройки,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Интеграцията на UniFi Network не е намерена в Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Преглед,
 unifi_section_devices,,Devices,устройства,
@@ -3197,6 +3197,11 @@ unifi_tab_status,,Status,Статус,
 unifi_tab_ports,,Ports,Портове,
 unifi_tab_outlets,,Outlets,Изходи,
 unifi_tab_more,,More,повече,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Изчакване Home Assistant да създаде QR кода. Веднага след включване това отнема около половин минута.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Изключване на QR кода,
+unifi_device_no_clients,,No clients are connected right now.,В момента няма свързани клиенти.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant не съобщава към кой суич е включен кабелен клиент, затова тук са изброени всички кабелни клиенти онлайн.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"Проследяването на клиенти е изключено в Home Assistant. Включете го в раздела Устройства на тази страница, за да видите кой е свързан.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,Порт %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Светодиод за състояние,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Наличен е фърмуер %1$s (инсталиран: %2$s),app fills in %1$s %2$s — keep them
@@ -3231,7 +3236,7 @@ unifi_rules_other,,Other,други,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Дискове: %1$d · Работещи контейнери: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Не е свързан,
-unraid_page_settings,,Unraid page,Unraid страница,
+unraid_page_settings,,Unraid settings,Unraid настройки,
 unraid_empty,,No Unraid integration was found in Home Assistant,Не е намерена интеграция на Unraid в Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Преглед,
 unraid_section_disks,,Disks,Дискове,
@@ -3248,6 +3253,7 @@ unraid_array_started,,Array started,Масивът стартира,
 unraid_array_stopped,,Array stopped,Масивът спря,
 unraid_uptime,,Up %1$s,Нагоре %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s безплатно,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s от %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,безплатно,
 unraid_used,,Used,Използвани,
 unraid_size,,Size,Размер,
@@ -3308,7 +3314,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Няма,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Търсете всеки индексатор наведнъж,
-nzbhydra_page_settings,,NZBHydra page,Страница NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,NZBHydra настройки,
 nzbhydra_search_hint,,"Search movies, shows, music…","Търсете филми, предавания, музика...",
 nzbhydra_search_open,,Search NZBHydra,Търсете NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,"Въведете заглавие, за да търсите във вашите индексатори",
@@ -3374,6 +3380,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Броят
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Позволете им да видят колко клиенти обслужва всяка точка за достъп и комутатор.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,Програма за изтегляне на NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Резултатите отиват в програмата за изтегляне, с която е настроена самата NZBHydra (основната), а Hydra прилага свое собствено картографиране на категории. Попълнете данните за вход на Hydra само ако Hydra има включено удостоверяване.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",Има ли страница за единен вход (например OIDC) пред NZBHydra? Влезте тук веднъж в страницата на Hydra и после докоснете Готово. Сесията остава в приложението и се изпраща само до Hydra.,
+nzbhydra_sign_in,,Sign in to NZBHydra,Вход в NZBHydra,
+nzbhydra_sign_in_done,,Done,Готово,
+nzbhydra_sign_out,,Sign out,Изход,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),Потребителско име на NZBHydra (по избор),
 homelab_open_page,,Open page,Отворена страница,
 homelab_open_unifi,,Open UniFi,Отворете UniFi,
@@ -3587,6 +3597,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Скоростите на изтегляне на приспособлението за изтегляне се опресняват на всеки 10 секунди, докато е на екрана.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Когато лентата за навигация има повече раздели, отколкото се побира, плъзгането първо превърта лентата до края й, преди да премине към следващия раздел.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Инструментът за грабване на известия вече се показва и на страниците на стаите, а изгледът по име на инструмента за избор на джаджи използва квадратни плочки.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Точките за достъп UniFi показват свързаните си клиенти, а QR кодът за Wi-Fi може отново да се изключи. Unraid показва заетото и общото място до всеки процент, а NZBHydra може да влезе през страница за единен вход като OIDC, за да използва собствения си инструмент за изтегляне.",
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,

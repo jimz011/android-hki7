@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi Network</string>
     <string name="unifi_subtitle">Seadmeid võrgus: %1$d/%2$d · Kliente: %3$d</string>
     <string name="unifi_subtitle_empty">Pole ühendatud</string>
-    <string name="unifi_page_settings">UniFi leht</string>
+    <string name="unifi_page_settings">UniFi seaded</string>
     <string name="unifi_empty">Home Assistantist ei leitud UniFi Networki integratsiooni</string>
     <string name="unifi_section_overview">Ülevaade</string>
     <string name="unifi_section_devices">Seadmed</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Pordid</string>
     <string name="unifi_tab_outlets">Pistikupesad</string>
     <string name="unifi_tab_more">Rohkem</string>
+    <string name="unifi_wlan_qr_loading">Ootan, kuni Home Assistant QR-koodi loob. Kohe pärast sisselülitamist võtab see umbes pool minutit.</string>
+    <string name="unifi_wlan_qr_disable">Lülita QR-kood välja</string>
+    <string name="unifi_device_no_clients">Praegu pole ühtegi klienti ühendatud.</string>
+    <string name="unifi_switch_clients_note">Home Assistant ei teata, millisesse lülitisse juhtmega klient on ühendatud, seega on siin kõik võrgus olevad juhtmega kliendid.</string>
+    <string name="unifi_device_clients_trackers_off">Kliendijälgijad on Home Assistantis välja lülitatud. Lülita need selle lehe jaotises Seadmed sisse, et näha, kes on ühendatud.</string>
     <string name="unifi_port_n">Port %1$d</string>
     <string name="unifi_led">Oleku LED</string>
     <string name="unifi_firmware_available">Saadaval on püsivara %1$s (paigaldatud: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Tabamata</string>
     <string name="unraid_subtitle">Kettaid: %1$d · Töötavaid konteinereid: %2$d</string>
     <string name="unraid_subtitle_empty">Pole ühendatud</string>
-    <string name="unraid_page_settings">Unraidi leht</string>
+    <string name="unraid_page_settings">Unraid seaded</string>
     <string name="unraid_empty">Home Assistantist ei leitud Unraidi integratsiooni</string>
     <string name="unraid_section_overview">Ülevaade</string>
     <string name="unraid_section_disks">Kettad</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Massiiv on peatatud</string>
     <string name="unraid_uptime">Töös %1$s</string>
     <string name="unraid_free">%1$s tasuta</string>
+    <string name="unraid_used_of">%1$s / %2$s</string>
     <string name="unraid_free_label">Vaba</string>
     <string name="unraid_used">Kasutatud</string>
     <string name="unraid_size">Suurus</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Mitte ühtegi</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Otsi kõigist indekseerijatest korraga</string>
-    <string name="nzbhydra_page_settings">NZBHydra leht</string>
+    <string name="nzbhydra_page_settings">NZBHydra seaded</string>
     <string name="nzbhydra_search_hint">Otsi filme, sarju, muusikat…</string>
     <string name="nzbhydra_search_open">Otsi NZBHydrast</string>
     <string name="nzbhydra_start_hint">Sisesta pealkiri, et otsida oma indekseerijatest</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Lubage neil näha, mitut klienti iga pääsupunkt ja lüliti teenindab.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra allalaadija</string>
     <string name="nzbhydra_downloader_hydra_hint">Tulemused lähevad allalaadijasse, kus NZBHydra ise on seadistatud (selle esmane) ja Hydra rakendab oma kategooriate kaardistamist. Täitke Hydra sisselogimine ainult siis, kui Hydras on autentimine sisse lülitatud.</string>
+    <string name="nzbhydra_sign_in_hint">Kas NZBHydra ees on ühekordse sisselogimise leht (näiteks OIDC)? Logi siin üks kord Hydra lehele sisse ja puuduta siis Valmis. Seanss jääb rakendusse ja saadetakse ainult Hydrale.</string>
+    <string name="nzbhydra_sign_in">Logi NZBHydrasse sisse</string>
+    <string name="nzbhydra_sign_in_done">Valmis</string>
+    <string name="nzbhydra_sign_out">Logi välja</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra kasutajanimi (valikuline)</string>
     <string name="homelab_open_page">Ava leht</string>
     <string name="homelab_open_unifi">Avage UniFi</string>

@@ -140,5 +140,6 @@
         <item>Prędkości pobierania w widżecie Pobieranie odświeżają się co 10 sekund, gdy jest on wyświetlany na ekranie.</item>
         <item>Jeśli na pasku nawigacyjnym znajduje się więcej kart, niż się mieści, przesunięcie najpierw przewinie pasek do końca, a następnie przejdzie do następnej karty.</item>
         <item>Narzędzie do pobierania powiadomień jest teraz widoczne także na stronach pokoi, a widok według nazwy w selektorze widżetów wykorzystuje kwadratowe kafelki.</item>
+        <item>Punkty dostępowe UniFi pokazują podłączonych klientów, a kod QR sieci Wi-Fi można znowu wyłączyć. Unraid pokazuje zajęte i całkowite miejsce obok każdej wartości procentowej, a NZBHydra może zalogować się przez stronę jednokrotnego logowania, np. OIDC, aby używać własnego programu do pobierania.</item>
     </string-array>
 </resources>

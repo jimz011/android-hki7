@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi 네트워크</string>
     <string name="unifi_subtitle">온라인 장치: %1$d/%2$d · 클라이언트: %3$d</string>
     <string name="unifi_subtitle_empty">연결되지 않음</string>
-    <string name="unifi_page_settings">UniFi 페이지</string>
+    <string name="unifi_page_settings">UniFi 설정</string>
     <string name="unifi_empty">Home Assistant에서 UniFi 네트워크 통합을 찾을 수 없습니다.</string>
     <string name="unifi_section_overview">개요</string>
     <string name="unifi_section_devices">기기</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">포트</string>
     <string name="unifi_tab_outlets">콘센트</string>
     <string name="unifi_tab_more">더</string>
+    <string name="unifi_wlan_qr_loading">Home Assistant가 QR 코드를 만들기를 기다리는 중입니다. 켠 직후에는 30초 정도 걸립니다.</string>
+    <string name="unifi_wlan_qr_disable">QR 코드 끄기</string>
+    <string name="unifi_device_no_clients">지금 연결된 클라이언트가 없습니다.</string>
+    <string name="unifi_switch_clients_note">Home Assistant는 유선 클라이언트가 어느 스위치에 연결되어 있는지 알려 주지 않으므로, 온라인 상태인 모든 유선 클라이언트를 표시합니다.</string>
+    <string name="unifi_device_clients_trackers_off">Home Assistant에서 클라이언트 추적기가 꺼져 있습니다. 누가 연결되어 있는지 보려면 이 페이지의 기기 섹션에서 켜세요.</string>
     <string name="unifi_port_n">포트 %1$d</string>
     <string name="unifi_led">상태 LED</string>
     <string name="unifi_firmware_available">펌웨어 %1$s 사용 가능(설치됨: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">미습</string>
     <string name="unraid_subtitle">디스크: %1$d · 실행 중인 컨테이너: %2$d</string>
     <string name="unraid_subtitle_empty">연결되지 않음</string>
-    <string name="unraid_page_settings">언레이드 페이지</string>
+    <string name="unraid_page_settings">Unraid 설정</string>
     <string name="unraid_empty">Home Assistant에서 Unraid 통합을 찾을 수 없습니다.</string>
     <string name="unraid_section_overview">개요</string>
     <string name="unraid_section_disks">디스크</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">어레이가 중지되었습니다.</string>
     <string name="unraid_uptime">위로 %1$s</string>
     <string name="unraid_free">%1$s 무료</string>
+    <string name="unraid_used_of">%1$s / %2$s</string>
     <string name="unraid_free_label">무료</string>
     <string name="unraid_used">사용된</string>
     <string name="unraid_size">크기</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">없음</string>
     <string name="nzbhydra_title">NZB히드라</string>
     <string name="nzbhydra_subtitle">모든 인덱서를 한 번에 검색</string>
-    <string name="nzbhydra_page_settings">NZB히드라 페이지</string>
+    <string name="nzbhydra_page_settings">NZBHydra 설정</string>
     <string name="nzbhydra_search_hint">영화, 프로그램, 음악 검색…</string>
     <string name="nzbhydra_search_open">NZBHydra 검색</string>
     <string name="nzbhydra_start_hint">인덱서를 검색하려면 제목을 입력하세요.</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">각 액세스 포인트와 스위치가 서비스하는 클라이언트 수를 확인할 수 있습니다.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra의 다운로더</string>
     <string name="nzbhydra_downloader_hydra_hint">결과는 NZBHydra 자체가 설정된 다운로더(기본 다운로더)로 이동하며 Hydra는 자체 카테고리 매핑을 적용합니다. Hydra에 인증이 설정된 경우에만 Hydra의 로그인 정보를 입력하세요.</string>
+    <string name="nzbhydra_sign_in_hint">NZBHydra 앞에 OIDC 같은 통합 로그인(SSO) 페이지가 있나요? 여기서 Hydra 페이지에 한 번 로그인한 뒤 완료를 탭하세요. 세션은 앱에만 저장되며 Hydra에만 전송됩니다.</string>
+    <string name="nzbhydra_sign_in">NZBHydra에 로그인</string>
+    <string name="nzbhydra_sign_in_done">완료</string>
+    <string name="nzbhydra_sign_out">로그아웃</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra 사용자 이름(선택 사항)</string>
     <string name="homelab_open_page">페이지 열기</string>
     <string name="homelab_open_unifi">오픈 유니파이</string>

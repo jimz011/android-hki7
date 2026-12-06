@@ -4519,7 +4519,7 @@
     <string name="nzbhydra_no_downloader">Configure SABnzbd o NZBGet en Configuración para enviar resultados.</string>
     <string name="nzbhydra_no_results">Sin resultados. Pruebe con menos palabras u otra categoría.</string>
     <string name="nzbhydra_open_settings">Abrir ajustes</string>
-    <string name="nzbhydra_page_settings">Página de NZBHydra</string>
+    <string name="nzbhydra_page_settings">Ajustes de NZBHydra</string>
     <string name="nzbhydra_passworded">Con contraseña</string>
     <string name="nzbhydra_recent">Búsquedas recientes</string>
     <string name="nzbhydra_results_for">%1$d resultados para “%2$s”</string>
@@ -4581,7 +4581,7 @@
     <string name="unifi_network_health">Salud de la red</string>
     <string name="unifi_offline">Desconectado</string>
     <string name="unifi_online">En línea</string>
-    <string name="unifi_page_settings">página unifi</string>
+    <string name="unifi_page_settings">Ajustes de UniFi</string>
     <string name="unifi_port_n">Puerto %1$d</string>
     <string name="unifi_power_cycle">Ciclo de energía</string>
     <string name="unifi_restart">Reanudar</string>
@@ -4651,7 +4651,7 @@
     <string name="unraid_health">Salud</string>
     <string name="unraid_network">Red</string>
     <string name="unraid_other">Otras lecturas</string>
-    <string name="unraid_page_settings">página no asaltada</string>
+    <string name="unraid_page_settings">Ajustes de Unraid</string>
     <string name="unraid_parity">Paridad</string>
     <string name="unraid_parity_errors">Errores: %1$d</string>
     <string name="unraid_parity_idle">No hay verificación en ejecución</string>
@@ -4739,4 +4739,14 @@
         <item quantity="one">%1$d actualización</item>
         <item quantity="other">%1$d actualizaciones</item>
     </plurals>
+    <string name="nzbhydra_sign_in">Iniciar sesión en NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Listo</string>
+    <string name="nzbhydra_sign_in_hint">¿Hay una página de inicio de sesión único (como OIDC) delante de NZBHydra? Inicia sesión aquí una vez en la página de Hydra y toca Listo. La sesión se queda en la app y solo se envía a Hydra.</string>
+    <string name="nzbhydra_sign_out">Cerrar sesión</string>
+    <string name="unifi_device_clients_trackers_off">Los rastreadores de clientes están desactivados en Home Assistant. Actívalos en la sección Dispositivos de esta página para ver quién está conectado.</string>
+    <string name="unifi_device_no_clients">No hay clientes conectados ahora mismo.</string>
+    <string name="unifi_switch_clients_note">Home Assistant no indica a qué switch está conectado un cliente por cable, así que aquí aparecen todos los clientes por cable que están en línea.</string>
+    <string name="unifi_wlan_qr_disable">Desactivar código QR</string>
+    <string name="unifi_wlan_qr_loading">Esperando a que Home Assistant genere el código QR. Justo después de activarlo tarda alrededor de medio minuto.</string>
+    <string name="unraid_used_of">%1$s de %2$s</string>
 </resources>

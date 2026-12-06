@@ -157,5 +157,6 @@
         <item>Nedlastingshastigheter på nedlastingswidgeten oppdateres hvert 10. sekund mens den er på skjermen.</item>
         <item>Når navigasjonslinjen har flere faner enn det passer, ruller et sveip først linjen til slutten før du går til neste fane.</item>
         <item>Varslingsfangeren vises nå også på romsider, og widgetvelgerens etternavnsvisning bruker firkantede fliser.</item>
+        <item>UniFi-tilgangspunkter viser tilkoblede klienter, og en Wi-Fi-QR-kode kan slås av igjen. Unraid viser brukt og total plass ved siden av hver prosent, og NZBHydra kan logge inn via en enkel pålogging-side som OIDC for å bruke sin egen nedlaster.</item>
     </string-array>
 </resources>

@@ -1117,7 +1117,7 @@ dlg_display,,Display,לְהַצִיג,
 dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout","תצוגה, ישויות מקושרות ופריסה של דו-שיח",
 dlg_display_mode,,Display mode,מצב תצוגה,
 dlg_display_order,,Display order,הצג סדר,
-dlg_done,,Done,נַעֲשָׂה,
+dlg_done,,Done,סיום,
 dlg_door_sensors,,Door sensors,חיישני דלת,
 dlg_edit,,Edit,לַעֲרוֹך,
 dlg_empty_bin,,Empty bin: %1$s,סל ריק: %1$s,app fills in %1$s — keep them
@@ -2125,7 +2125,7 @@ ui_display_574ff9b,,Display,לְהַצִיג,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","תצוגה, ישויות מקושרות ופריסה של דו-שיח",
 ui_display_mode_627bc30,,Display mode,מצב תצוגה,
 ui_display_order_5f1293a,,Display order,הצג סדר,
-ui_done_e9b450d,,Done,נַעֲשָׂה,
+ui_done_e9b450d,,Done,סיום,
 ui_door_locked_4b46012,,Door\nLocked,דלת\nנעול,\n = line break
 ui_door_open_74899a4,,Door\nOpen,דלת\nפתוח,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),חיישן דלת (הופך את כרטיס הנעילה לאדום כאשר הוא פתוח),
@@ -3202,7 +3202,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,רשת יוניפי,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,מכשירים מקוונים: %1$d/%2$d · לקוחות: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,לא מחובר,
-unifi_page_settings,,UniFi page,עמוד UniFi,
+unifi_page_settings,,UniFi settings,הגדרות UniFi,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,שילוב רשת UniFi לא נמצא ב-Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,סקירה כללית,
 unifi_section_devices,,Devices,התקנים,
@@ -3237,6 +3237,11 @@ unifi_tab_status,,Status,סטָטוּס,
 unifi_tab_ports,,Ports,נמלים,
 unifi_tab_outlets,,Outlets,שקעים,
 unifi_tab_more,,More,יוֹתֵר,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,ממתינים ש-Home Assistant ייצור את קוד ה-QR. מיד אחרי ההפעלה זה לוקח כחצי דקה.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,כיבוי קוד QR,
+unifi_device_no_clients,,No clients are connected right now.,אין כרגע לקוחות מחוברים.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant לא מדווח לאיזה מתג מחובר לקוח קווי, ולכן מוצגים כאן כל הלקוחות הקוויים שמחוברים.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,מעקב הלקוחות כבוי ב-Home Assistant. הפעילו אותו בקטע המכשירים בדף זה כדי לראות מי מחובר.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,יציאה %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,נורית מצב,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),קושחה %1$s זמינה (מותקנת: %2$s),app fills in %1$s %2$s — keep them
@@ -3271,7 +3276,7 @@ unifi_rules_other,,Other,אַחֵר,
 unraid_title,,Unraid,ללא פשיטה,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,דיסקים: %1$d · מיכלים פועלים: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,לא מחובר,
-unraid_page_settings,,Unraid page,דף לא פשיטה,
+unraid_page_settings,,Unraid settings,הגדרות Unraid,
 unraid_empty,,No Unraid integration was found in Home Assistant,לא נמצאה שילוב Unraid ב-Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,סקירה כללית,
 unraid_section_disks,,Disks,דיסקים,
@@ -3288,6 +3293,7 @@ unraid_array_started,,Array started,מערך התחיל,
 unraid_array_stopped,,Array stopped,המערך נעצר,
 unraid_uptime,,Up %1$s,למעלה %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s חינם,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s מתוך %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,לְשַׁחְרֵר,
 unraid_used,,Used,מְשׁוּמָשׁ,
 unraid_size,,Size,גוֹדֶל,
@@ -3348,7 +3354,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,אַף לֹא אֶחָד,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,חפש בכל אינדקס בבת אחת,
-nzbhydra_page_settings,,NZBHydra page,עמוד NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,הגדרות NZBHydra,
 nzbhydra_search_hint,,"Search movies, shows, music…","חפש סרטים, תוכניות, מוזיקה...",
 nzbhydra_search_open,,Search NZBHydra,חפש ב-NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,הקלד כותרת כדי לחפש באינדקסים שלך,
@@ -3414,6 +3420,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,ספירת
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,אפשרו להם לראות כמה לקוחות כל נקודת גישה ומתג משרתים.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,ההורדה של NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","התוצאות עוברות לתוכנת ההורדה ש-NZBHydra עצמה מוגדרת איתו (הראשי שלה), וה-Hydra מחילה מיפוי קטגוריות משלה. מלא את פרטי הכניסה של Hydra רק אם האימות מופעל על הידרה.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.",יש דף כניסה יחידה (כמו OIDC) לפני NZBHydra? היכנסו כאן פעם אחת לדף של Hydra ואז הקישו על סיום. ההפעלה נשמרת באפליקציה ונשלחת רק ל-Hydra.,
+nzbhydra_sign_in,,Sign in to NZBHydra,כניסה ל-NZBHydra,
+nzbhydra_sign_in_done,,Done,סיום,
+nzbhydra_sign_out,,Sign out,יציאה,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),שם משתמש NZBHydra (אופציונלי),
 homelab_open_page,,Open page,פתח עמוד,
 homelab_open_unifi,,Open UniFi,פתח את UniFi,
@@ -3631,6 +3641,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,מהירויות הורדה בווידג\\'ט הורדות רענן כל 10 שניות בזמן שהוא על המסך.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","כאשר סרגל הניווט כולל יותר כרטיסיות ממה שמתאים, החלקה תחילה גוללת את הסרגל עד לקצהו לפני המעבר ללשונית הבאה.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","חוטף ההודעות מופיע כעת גם בדפי חדרים, ותצוגת השם של בוחר הווידג\\'טים משתמשת באריחים מרובעים.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","נקודות גישה של UniFi מציגות את הלקוחות המחוברים אליהן, ואפשר לכבות שוב קוד QR של Wi-Fi. Unraid מציג נפח בשימוש ונפח כולל ליד כל אחוז, ו-NZBHydra יכול להיכנס דרך דף כניסה יחידה כמו OIDC כדי להשתמש במוריד שלו.",
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,
@@ -4497,7 +4508,7 @@ widgets_todo_add_placeholder,,Add an item…,הוסף פריט...,
 widgets_todo_read_only,,You don't have permission to edit this list.,אין לך הרשאה לערוך רשימה זו.,
 widgets_todo_filter_active,,To do,לעשות,
 widgets_todo_filter_all,,All,כֹּל,
-widgets_todo_filter_done,,Done,נַעֲשָׂה,
+widgets_todo_filter_done,,Done,סיום,
 widgets_todo_clear_completed,,Clear completed,נקה הושלם,
 widgets_todo_completed_section,,Completed (%1$d),הושלם (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,כרטיסייה חדשה,

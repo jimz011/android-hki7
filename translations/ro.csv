@@ -1101,7 +1101,7 @@ dlg_display,,Display,Afişa,
 dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout","Afișare, entități legate și aspect de dialog",
 dlg_display_mode,,Display mode,Modul de afișare,
 dlg_display_order,,Display order,Ordinea de afișare,
-dlg_done,,Done,Făcut,
+dlg_done,,Done,Gata,
 dlg_door_sensors,,Door sensors,Senzori pentru usi,
 dlg_edit,,Edit,Edita,
 dlg_empty_bin,,Empty bin: %1$s,Coș gol: %1$s,app fills in %1$s — keep them
@@ -2105,7 +2105,7 @@ ui_display_574ff9b,,Display,Afişa,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Afișare, entități legate și aspect de dialog",
 ui_display_mode_627bc30,,Display mode,Modul de afișare,
 ui_display_order_5f1293a,,Display order,Ordinea de afișare,
-ui_done_e9b450d,,Done,Făcut,
+ui_done_e9b450d,,Done,Gata,
 ui_door_locked_4b46012,,Door\nLocked,Ușă\nBlocat,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Ușă\nDeschide,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Senzor de ușă (devine roșu cardul de blocare când este deschis),
@@ -3182,7 +3182,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,Rețeaua UniFi,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Dispozitive online: %1$d/%2$d · Clienți: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Nu este conectat,
-unifi_page_settings,,UniFi page,Pagina UniFi,
+unifi_page_settings,,UniFi settings,Setări UniFi,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Integrarea UniFi Network nu a fost găsită în Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Prezentare generală,
 unifi_section_devices,,Devices,Dispozitive,
@@ -3217,6 +3217,11 @@ unifi_tab_status,,Status,Stare,
 unifi_tab_ports,,Ports,Porturi,
 unifi_tab_outlets,,Outlets,Prize,
 unifi_tab_more,,More,Mai mult,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Se așteaptă ca Home Assistant să creeze codul QR. Imediat după activare durează cam o jumătate de minut.,don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Dezactivează codul QR,
+unifi_device_no_clients,,No clients are connected right now.,Momentan nu este conectat niciun client.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant nu raportează la ce switch este conectat un client prin cablu, așa că aici apar toți clienții prin cablu care sunt online.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,Urmăritoarele de clienți sunt dezactivate în Home Assistant. Activează-le în secțiunea Dispozitive a acestei pagini ca să vezi cine este conectat.,don't translate Home Assistant
 unifi_port_n,,Port %1$d,Port %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,LED de stare,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Firmware-ul %1$s este disponibil (instalat: %2$s),app fills in %1$s %2$s — keep them
@@ -3251,7 +3256,7 @@ unifi_rules_other,,Other,Alte,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Discuri: %1$d · Containere care rulează: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Nu este conectat,
-unraid_page_settings,,Unraid page,Pagina neraid,
+unraid_page_settings,,Unraid settings,Setări Unraid,
 unraid_empty,,No Unraid integration was found in Home Assistant,Nu a fost găsită nicio integrare Unraid în Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Prezentare generală,
 unraid_section_disks,,Disks,Discuri,
@@ -3268,6 +3273,7 @@ unraid_array_started,,Array started,Array a început,
 unraid_array_stopped,,Array stopped,Array sa oprit,
 unraid_uptime,,Up %1$s,Sus %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s gratuit,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s din %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Gratuit,
 unraid_used,,Used,Folosit,
 unraid_size,,Size,Dimensiune,
@@ -3328,7 +3334,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Nici unul,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Căutați fiecare indexator simultan,
-nzbhydra_page_settings,,NZBHydra page,Pagina NZBHydra,
+nzbhydra_page_settings,,NZBHydra settings,Setări NZBHydra,
 nzbhydra_search_hint,,"Search movies, shows, music…","Căutați filme, emisiuni, muzică...",
 nzbhydra_search_open,,Search NZBHydra,Căutați NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,Introduceți un titlu pentru a căuta indexatorii,
@@ -3394,6 +3400,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Numărări
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Permiteți-le să vadă câți clienți deservește fiecare punct de acces și comutator.,
 nzbhydra_downloader_hydra,,NZBHydra's downloader,Programul de descărcare al NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Rezultatele merg la descărcatorul cu care este configurat NZBHydra (cel principal), iar Hydra își aplică propria sa cartografiere a categoriilor. Completați autentificarea Hydra numai dacă Hydra are autentificarea activată.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.","Există o pagină de autentificare unică (de exemplu OIDC) în fața NZBHydra? Conectează-te aici o dată pe pagina Hydra, apoi atinge Gata. Sesiunea rămâne în aplicație și este trimisă doar către Hydra.",
+nzbhydra_sign_in,,Sign in to NZBHydra,Conectează-te la NZBHydra,
+nzbhydra_sign_in_done,,Done,Gata,
+nzbhydra_sign_out,,Sign out,Deconectează-te,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),Nume de utilizator NZBHydra (opțional),
 homelab_open_page,,Open page,Deschide pagina,
 homelab_open_unifi,,Open UniFi,Deschide UniFi,
@@ -3609,6 +3619,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Vitezele de descărcare din widgetul Descărcări se reîmprospătează la fiecare 10 secunde când este pe ecran.,
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Când bara de navigare are mai multe file decât încape, mai întâi o glisare derulează bara până la capăt înainte de a trece la următoarea filă.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Aplicația de captare a notificărilor se afișează acum și pe paginile camerei, iar vizualizarea după nume a selectorului de widgeturi folosește plăci pătrate.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Punctele de acces UniFi își afișează clienții conectați, iar un cod QR Wi-Fi poate fi dezactivat din nou. Unraid afișează spațiul folosit și total lângă fiecare procent, iar NZBHydra se poate conecta printr-o pagină de autentificare unică precum OIDC pentru a-și folosi propriul program de descărcare.",
 security_entity_count,one,%1$d entity,%1$d entitate,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entități,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entități,
@@ -4453,7 +4464,7 @@ widgets_todo_add_placeholder,,Add an item…,Adăugați un articol...,
 widgets_todo_read_only,,You don't have permission to edit this list.,Nu aveți permisiunea de a edita această listă.,
 widgets_todo_filter_active,,To do,De făcut,
 widgets_todo_filter_all,,All,Toate,
-widgets_todo_filter_done,,Done,Făcut,
+widgets_todo_filter_done,,Done,Gata,
 widgets_todo_clear_completed,,Clear completed,Ștergere finalizată,
 widgets_todo_completed_section,,Completed (%1$d),Finalizat (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,Filă nouă,

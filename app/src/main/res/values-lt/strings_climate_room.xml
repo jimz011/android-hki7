@@ -140,5 +140,6 @@
         <item>Atsisiuntimų valdiklio atsisiuntimo greičiai atnaujinami kas 10 sekundžių, kol jis rodomas ekrane.</item>
         <item>Kai naršymo juostoje yra daugiau skirtukų nei telpa, perbraukimas pirmiausia slenka juostą iki galo ir tik tada pereina į kitą skirtuką.</item>
         <item>Pranešimų rankenėlė dabar rodoma ir kambarių puslapiuose, o valdiklių parinkiklio rodinys pagal pavadinimą naudoja kvadratines plyteles.</item>
+        <item>UniFi prieigos taškai rodo prijungtus klientus, o Wi-Fi QR kodą galima vėl išjungti. Unraid šalia kiekvieno procento rodo užimtą ir bendrą vietą, o NZBHydra gali prisijungti per bendrojo prisijungimo puslapį, pvz., OIDC, kad naudotų savo atsisiuntimo programą.</item>
     </string-array>
 </resources>

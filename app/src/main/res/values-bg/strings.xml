@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi мрежа</string>
     <string name="unifi_subtitle">Устройства онлайн: %1$d/%2$d · Клиенти: %3$d</string>
     <string name="unifi_subtitle_empty">Не е свързан</string>
-    <string name="unifi_page_settings">UniFi страница</string>
+    <string name="unifi_page_settings">UniFi настройки</string>
     <string name="unifi_empty">Интеграцията на UniFi Network не е намерена в Home Assistant</string>
     <string name="unifi_section_overview">Преглед</string>
     <string name="unifi_section_devices">устройства</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Портове</string>
     <string name="unifi_tab_outlets">Изходи</string>
     <string name="unifi_tab_more">повече</string>
+    <string name="unifi_wlan_qr_loading">Изчакване Home Assistant да създаде QR кода. Веднага след включване това отнема около половин минута.</string>
+    <string name="unifi_wlan_qr_disable">Изключване на QR кода</string>
+    <string name="unifi_device_no_clients">В момента няма свързани клиенти.</string>
+    <string name="unifi_switch_clients_note">Home Assistant не съобщава към кой суич е включен кабелен клиент, затова тук са изброени всички кабелни клиенти онлайн.</string>
+    <string name="unifi_device_clients_trackers_off">Проследяването на клиенти е изключено в Home Assistant. Включете го в раздела Устройства на тази страница, за да видите кой е свързан.</string>
     <string name="unifi_port_n">Порт %1$d</string>
     <string name="unifi_led">Светодиод за състояние</string>
     <string name="unifi_firmware_available">Наличен е фърмуер %1$s (инсталиран: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Дискове: %1$d · Работещи контейнери: %2$d</string>
     <string name="unraid_subtitle_empty">Не е свързан</string>
-    <string name="unraid_page_settings">Unraid страница</string>
+    <string name="unraid_page_settings">Unraid настройки</string>
     <string name="unraid_empty">Не е намерена интеграция на Unraid в Home Assistant</string>
     <string name="unraid_section_overview">Преглед</string>
     <string name="unraid_section_disks">Дискове</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Масивът спря</string>
     <string name="unraid_uptime">Нагоре %1$s</string>
     <string name="unraid_free">%1$s безплатно</string>
+    <string name="unraid_used_of">%1$s от %2$s</string>
     <string name="unraid_free_label">безплатно</string>
     <string name="unraid_used">Използвани</string>
     <string name="unraid_size">Размер</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Няма</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Търсете всеки индексатор наведнъж</string>
-    <string name="nzbhydra_page_settings">Страница NZBHydra</string>
+    <string name="nzbhydra_page_settings">NZBHydra настройки</string>
     <string name="nzbhydra_search_hint">Търсете филми, предавания, музика...</string>
     <string name="nzbhydra_search_open">Търсете NZBHydra</string>
     <string name="nzbhydra_start_hint">Въведете заглавие, за да търсите във вашите индексатори</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Позволете им да видят колко клиенти обслужва всяка точка за достъп и комутатор.</string>
     <string name="nzbhydra_downloader_hydra">Програма за изтегляне на NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">Резултатите отиват в програмата за изтегляне, с която е настроена самата NZBHydra (основната), а Hydra прилага свое собствено картографиране на категории. Попълнете данните за вход на Hydra само ако Hydra има включено удостоверяване.</string>
+    <string name="nzbhydra_sign_in_hint">Има ли страница за единен вход (например OIDC) пред NZBHydra? Влезте тук веднъж в страницата на Hydra и после докоснете Готово. Сесията остава в приложението и се изпраща само до Hydra.</string>
+    <string name="nzbhydra_sign_in">Вход в NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Готово</string>
+    <string name="nzbhydra_sign_out">Изход</string>
     <string name="nzbhydra_settings_hydra_username">Потребителско име на NZBHydra (по избор)</string>
     <string name="homelab_open_page">Отворена страница</string>
     <string name="homelab_open_unifi">Отворете UniFi</string>

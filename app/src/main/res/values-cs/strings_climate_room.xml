@@ -140,5 +140,6 @@
         <item>Rychlosti stahování ve widgetu Stahování se obnovují každých 10 sekund, dokud je na obrazovce.</item>
         <item>Když má navigační lišta více karet, než se vejde, přejetí nejprve posune lištu na její konec a teprve pak přejde na další kartu.</item>
         <item>Úchyt oznámení se nyní zobrazuje i na stránkách místností a zobrazení podle názvu ve výběru widgetů používá čtvercové dlaždice.</item>
+        <item>Přístupové body UniFi zobrazují připojené klienty a QR kód Wi-Fi lze znovu vypnout. Unraid ukazuje obsazené a celkové místo vedle každého procenta a NZBHydra se může přihlásit přes stránku jednotného přihlášení, např. OIDC, aby používala vlastní stahovací program.</item>
     </string-array>
 </resources>

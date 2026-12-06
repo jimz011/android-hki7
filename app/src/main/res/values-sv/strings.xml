@@ -822,7 +822,7 @@
     <string name="dlg_display_linked_entities_and_dialog_layout">Display, länkade enheter och dialogruta</string>
     <string name="dlg_display_mode">Visningsläge</string>
     <string name="dlg_display_order">Visa ordning</string>
-    <string name="dlg_done">Gjort</string>
+    <string name="dlg_done">Klar</string>
     <string name="dlg_door_sensors">Dörrsensorer</string>
     <string name="dlg_edit">Redigera</string>
     <string name="dlg_empty_bin">Töm papperskorgen: %1$s</string>
@@ -1839,7 +1839,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">Display, länkade enheter och dialogruta</string>
     <string name="ui_display_mode_627bc30">Visningsläge</string>
     <string name="ui_display_order_5f1293a">Visa ordning</string>
-    <string name="ui_done_e9b450d">Gjort</string>
+    <string name="ui_done_e9b450d">Klar</string>
     <string name="ui_door_locked_4b46012">Dörr\nLåst</string>
     <string name="ui_door_open_74899a4">Dörr\nÖppna</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">Dörrsensor (gör låskortet rött när det är öppet)</string>
@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi nätverk</string>
     <string name="unifi_subtitle">Enheter online: %1$d/%2$d · Kunder: %3$d</string>
     <string name="unifi_subtitle_empty">Ej ansluten</string>
-    <string name="unifi_page_settings">UniFi sida</string>
+    <string name="unifi_page_settings">UniFi inställningar</string>
     <string name="unifi_empty">UniFi Network-integrationen hittades inte i Home Assistant</string>
     <string name="unifi_section_overview">Översikt</string>
     <string name="unifi_section_devices">Enheter</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Hamnar</string>
     <string name="unifi_tab_outlets">Uttag</string>
     <string name="unifi_tab_more">Mer</string>
+    <string name="unifi_wlan_qr_loading">Väntar på att Home Assistant skapar QR-koden. Direkt efter att den slagits på tar det ungefär en halv minut.</string>
+    <string name="unifi_wlan_qr_disable">Stäng av QR-kod</string>
+    <string name="unifi_device_no_clients">Inga klienter är anslutna just nu.</string>
+    <string name="unifi_switch_clients_note">Home Assistant rapporterar inte vilken switch en trådbunden klient sitter i, så här visas alla trådbundna klienter som är online.</string>
+    <string name="unifi_device_clients_trackers_off">Klientspårare är avstängda i Home Assistant. Slå på dem under Enheter på den här sidan för att se vem som är ansluten.</string>
     <string name="unifi_port_n">Port %1$d</string>
     <string name="unifi_led">Status LED</string>
     <string name="unifi_firmware_available">Firmware %1$s är tillgänglig (installerad: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Diskar: %1$d · Behållare som körs: %2$d</string>
     <string name="unraid_subtitle_empty">Ej ansluten</string>
-    <string name="unraid_page_settings">Unraid sida</string>
+    <string name="unraid_page_settings">Unraid inställningar</string>
     <string name="unraid_empty">Ingen Unraid-integrering hittades i Home Assistant</string>
     <string name="unraid_section_overview">Översikt</string>
     <string name="unraid_section_disks">Diskar</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Arrayen stannade</string>
     <string name="unraid_uptime">Upp %1$s</string>
     <string name="unraid_free">%1$s gratis</string>
+    <string name="unraid_used_of">%1$s av %2$s</string>
     <string name="unraid_free_label">Gratis</string>
     <string name="unraid_used">Begagnad</string>
     <string name="unraid_size">Storlek</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Ingen</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Sök i varje indexerare på en gång</string>
-    <string name="nzbhydra_page_settings">NZBHydra sida</string>
+    <string name="nzbhydra_page_settings">NZBHydra inställningar</string>
     <string name="nzbhydra_search_hint">Sök efter filmer, program, musik...</string>
     <string name="nzbhydra_search_open">Sök efter NZBHydra</string>
     <string name="nzbhydra_start_hint">Skriv en titel för att söka i dina indexerare</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Gör det möjligt för dem att se hur många klienter varje åtkomstpunkt och switch betjänar.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydras nedladdningsprogram</string>
     <string name="nzbhydra_downloader_hydra_hint">Resultaten går till nedladdaren som NZBHydra själv är konfigurerad med (dess primära), och Hydra tillämpar sin egen kategorimappning. Fyll i Hydras inloggning endast om Hydra har autentisering aktiverad.</string>
+    <string name="nzbhydra_sign_in_hint">Finns det en sida för enkel inloggning (som OIDC) framför NZBHydra? Logga in på Hydras sida här en gång och tryck sedan på Klar. Sessionen stannar i appen och skickas bara till Hydra.</string>
+    <string name="nzbhydra_sign_in">Logga in på NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Klar</string>
+    <string name="nzbhydra_sign_out">Logga ut</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra användarnamn (valfritt)</string>
     <string name="homelab_open_page">Öppna sidan</string>
     <string name="homelab_open_unifi">Öppna UniFi</string>
@@ -4088,7 +4098,7 @@
     <string name="widgets_todo_read_only">Du har inte behörighet att redigera den här listan.</string>
     <string name="widgets_todo_filter_active">Att göra</string>
     <string name="widgets_todo_filter_all">Alla</string>
-    <string name="widgets_todo_filter_done">Gjort</string>
+    <string name="widgets_todo_filter_done">Klar</string>
     <string name="widgets_todo_clear_completed">Rensa klar</string>
     <string name="widgets_todo_completed_section">Slutförd (%1$d)</string>
     <string name="widgets_todo_new_category">Ny flik</string>

@@ -2946,7 +2946,7 @@
     <string name="unifi_title">UniFi tinklas</string>
     <string name="unifi_subtitle">Prisijungę įrenginiai: %1$d/%2$d · Klientai: %3$d</string>
     <string name="unifi_subtitle_empty">Neprisijungęs</string>
-    <string name="unifi_page_settings">UniFi puslapis</string>
+    <string name="unifi_page_settings">UniFi nustatymai</string>
     <string name="unifi_empty">„UniFi“ tinklo integracija nerasta Home Assistant</string>
     <string name="unifi_section_overview">Apžvalga</string>
     <string name="unifi_section_devices">Prietaisai</string>
@@ -2981,6 +2981,11 @@
     <string name="unifi_tab_ports">Uostai</string>
     <string name="unifi_tab_outlets">Išparduotuvės</string>
     <string name="unifi_tab_more">Daugiau</string>
+    <string name="unifi_wlan_qr_loading">Laukiama, kol Home Assistant sukurs QR kodą. Iškart įjungus tai užtrunka maždaug pusę minutės.</string>
+    <string name="unifi_wlan_qr_disable">Išjungti QR kodą</string>
+    <string name="unifi_device_no_clients">Šiuo metu prijungtų klientų nėra.</string>
+    <string name="unifi_switch_clients_note">Home Assistant nepraneša, prie kurio komutatoriaus prijungtas laidinis klientas, todėl čia rodomi visi prisijungę laidiniai klientai.</string>
+    <string name="unifi_device_clients_trackers_off">Klientų sekikliai Home Assistant išjungti. Įjunkite juos šio puslapio skiltyje Įrenginiai, kad matytumėte, kas prisijungęs.</string>
     <string name="unifi_port_n">Prievadas %1$d</string>
     <string name="unifi_led">Būsenos šviesos diodas</string>
     <string name="unifi_firmware_available">Yra programinė įranga %1$s (įdiegta: %2$s)</string>
@@ -3015,7 +3020,7 @@
     <string name="unraid_title">Atsikratyti</string>
     <string name="unraid_subtitle">Diskai: %1$d · Veikia konteineriai: %2$d</string>
     <string name="unraid_subtitle_empty">Neprisijungęs</string>
-    <string name="unraid_page_settings">Neuždengtas puslapis</string>
+    <string name="unraid_page_settings">Unraid nustatymai</string>
     <string name="unraid_empty">Home Assistant Unraid integracijos nerasta</string>
     <string name="unraid_section_overview">Apžvalga</string>
     <string name="unraid_section_disks">Diskai</string>
@@ -3032,6 +3037,7 @@
     <string name="unraid_array_stopped">Masyvas sustojo</string>
     <string name="unraid_uptime">Aukštyn %1$s</string>
     <string name="unraid_free">%1$s nemokama</string>
+    <string name="unraid_used_of">%1$s iš %2$s</string>
     <string name="unraid_free_label">Nemokama</string>
     <string name="unraid_used">Naudota</string>
     <string name="unraid_size">Dydis</string>
@@ -3092,7 +3098,7 @@
     <string name="nzbhydra_downloader_none">Nėra</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Ieškokite kiekvieno indeksuotojo vienu metu</string>
-    <string name="nzbhydra_page_settings">NZBHydra puslapis</string>
+    <string name="nzbhydra_page_settings">NZBHydra nustatymai</string>
     <string name="nzbhydra_search_hint">Ieškokite filmų, laidų, muzikos…</string>
     <string name="nzbhydra_search_open">Ieškoti NZBHydra</string>
     <string name="nzbhydra_start_hint">Įveskite pavadinimą, kad galėtumėte ieškoti indeksuotojų</string>
@@ -3158,6 +3164,10 @@
     <string name="unifi_device_clients_disabled_body">Įgalinkite juos, kad pamatytų, kiek klientų aptarnauja kiekvienas prieigos taškas ir jungiklis.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra parsisiuntimo programa</string>
     <string name="nzbhydra_downloader_hydra_hint">Rezultatai patenka į parsisiuntimo programą, kurioje nustatyta pati NZBHydra (jo pagrindinė), o „Hydra“ taiko savo kategorijų atvaizdavimą. Įveskite „Hydra“ prisijungimo duomenis tik tuo atveju, jei „Hydra“ įjungtas autentifikavimas.</string>
+    <string name="nzbhydra_sign_in_hint">Ar prieš NZBHydra yra bendrojo prisijungimo puslapis (pvz., OIDC)? Čia vieną kartą prisijunkite Hydra puslapyje ir bakstelėkite Atlikta. Seansas lieka programėlėje ir siunčiamas tik į Hydra.</string>
+    <string name="nzbhydra_sign_in">Prisijungti prie NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Atlikta</string>
+    <string name="nzbhydra_sign_out">Atsijungti</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra vartotojo vardas (neprivaloma)</string>
     <string name="homelab_open_page">Atidaryti puslapį</string>
     <string name="homelab_open_unifi">Atidarykite „UniFi“.</string>

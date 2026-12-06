@@ -42,6 +42,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.foundation.Image
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.CornerRadius
@@ -628,6 +630,7 @@ private fun UnifiDeviceDialog(device: UnifiDevice, model: UnifiModel, states: Un
     var confirm by remember { mutableStateOf<Pair<String, () -> Unit>?>(null) }
     val tabs = buildList {
         add("status" to stringResource(R.string.unifi_tab_status))
+        if (device.type == UnifiDeviceType.ACCESS_POINT || device.type == UnifiDeviceType.SWITCH) add("clients" to stringResource(R.string.unifi_stat_clients))
         if (device.ports.isNotEmpty() || device.outlets.isNotEmpty()) add("ports" to stringResource(if (device.outlets.isNotEmpty() && device.ports.isEmpty()) R.string.unifi_tab_outlets else R.string.unifi_tab_ports))
         if (device.otherIds.isNotEmpty()) add("more" to stringResource(R.string.unifi_tab_more))
     }
@@ -751,6 +754,25 @@ private fun UnifiDeviceDialog(device: UnifiDevice, model: UnifiModel, states: Un
                     ) { actions.setSwitch(switchId, it) }
                 }
             }
+            "clients" -> {
+                // Client trackers name the AP a wireless client is on (`ap_mac`), but not the switch
+                // a wired one is plugged into: a switch can only show the wired clients overall.
+                val wired = device.type != UnifiDeviceType.ACCESS_POINT
+                val connected = model.clients.filter { client ->
+                    val tracker = states[client.trackerId] ?: return@filter false
+                    if (tracker.state != "home") return@filter false
+                    val apMac = tracker.attrString("ap_mac")
+                    if (wired) apMac.isNullOrBlank() && tracker.attrString("essid").isNullOrBlank()
+                    else device.mac != null && apMac.equals(device.mac, ignoreCase = true)
+                }.sortedBy { it.name.lowercase() }
+                if (wired) Text(stringResource(R.string.unifi_switch_clients_note), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                when {
+                    connected.isNotEmpty() -> connected.forEach { UnifiClientRow(it, states, actions) }
+                    model.clients.none { it.trackerId != null } && model.disabledClientTrackerIds.isNotEmpty() ->
+                        Text(stringResource(R.string.unifi_device_clients_trackers_off), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                    else -> Text(stringResource(R.string.unifi_device_no_clients), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                }
+            }
             else -> device.otherIds.forEach { id ->
                 val e = states[id] ?: return@forEach
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
@@ -810,19 +832,55 @@ private fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: Mai
     HomelabDialog(
         title = wlan.name, icon = "mdi:wifi", tabs = emptyList(), selected = "", onSelect = {}, onDismiss = onDismiss
     ) {
-        val qr = states[wlan.qrImageId]?.entityPicture
-        if (qr != null) {
+        val qrId = wlan.qrImageId
+        if (qrId != null) {
+            // Fetched with the session token: the token inside entity_picture rotates every few
+            // minutes, and right after enabling HA needs ~30 s to reload UniFi before there is an
+            // image at all, so keep trying for a while.
+            val qrEntity = states[qrId]
+            val qrBitmap by androidx.compose.runtime.produceState<androidx.compose.ui.graphics.ImageBitmap?>(null, qrId, qrEntity?.state) {
+                repeat(24) {
+                    val bytes = viewModel.fetchImageEntity(qrId)
+                    val bitmap = bytes?.let { runCatching { android.graphics.BitmapFactory.decodeByteArray(it, 0, it.size) }.getOrNull() }
+                    if (bitmap != null) { value = bitmap.asImageBitmap(); return@produceState }
+                    kotlinx.coroutines.delay(5_000)
+                }
+            }
+            val fallback = qrEntity?.entityPicture?.let { if (it.startsWith("http")) it else currentUrl.trimEnd('/') + it }
             Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
                 Surface(color = Color.White, shape = RoundedCornerShape(16.dp)) {
-                    AsyncImage(
-                        if (qr.startsWith("http")) qr else currentUrl.trimEnd('/') + qr,
-                        stringResource(R.string.unifi_wlan_qr),
-                        Modifier.size(220.dp).padding(12.dp),
-                        contentScale = ContentScale.Fit
-                    )
+                    val bitmap = qrBitmap
+                    when {
+                        bitmap != null -> Image(bitmap, stringResource(R.string.unifi_wlan_qr), Modifier.size(220.dp).padding(12.dp), contentScale = ContentScale.Fit)
+                        fallback != null && viewModel.isDemoMode() -> AsyncImage(fallback, stringResource(R.string.unifi_wlan_qr), Modifier.size(220.dp).padding(12.dp), contentScale = ContentScale.Fit)
+                        else -> Box(Modifier.size(220.dp), contentAlignment = Alignment.Center) {
+                            Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                                androidx.compose.material3.CircularProgressIndicator(color = UnifiBlue, strokeWidth = 3.dp, modifier = Modifier.size(28.dp))
+                                Text(stringResource(R.string.unifi_wlan_qr_loading), color = Color.DarkGray, style = MaterialTheme.typography.labelSmall, modifier = Modifier.padding(horizontal = 16.dp))
+                            }
+                        }
+                    }
                 }
             }
             Text(stringResource(R.string.unifi_wlan_qr_hint), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, modifier = Modifier.fillMaxWidth())
+            var disabling by remember(qrId) { mutableStateOf(false) }
+            TextButton(
+                enabled = !disabling,
+                onClick = {
+                    disabling = true
+                    scope.launch {
+                        viewModel.disableEntities(listOfNotNull(qrId, wlan.regenerateButtonId)).onFailure {
+                            disabling = false
+                            android.widget.Toast.makeText(context, it.message ?: "", android.widget.Toast.LENGTH_LONG).show()
+                        }
+                    }
+                },
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                MdiIcon("mdi:qrcode-remove", size = 16.dp)
+                Spacer(Modifier.width(8.dp))
+                Text(stringResource(R.string.unifi_wlan_qr_disable))
+            }
         } else if (wlan.qrImageId == null && wlan.disabledQrImageId != null) {
             // The integration ships the QR code entity disabled; enabling it reloads UniFi in HA (~30 s).
             HomelabRow {

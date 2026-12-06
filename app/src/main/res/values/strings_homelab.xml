@@ -145,7 +145,7 @@
     <string name="unifi_title">UniFi Network</string>
     <string name="unifi_subtitle">Devices online: %1$d/%2$d · Clients: %3$d</string>
     <string name="unifi_subtitle_empty">Not connected</string>
-    <string name="unifi_page_settings">UniFi page</string>
+    <string name="unifi_page_settings">UniFi settings</string>
     <string name="unifi_empty">The UniFi Network integration was not found in Home Assistant</string>
     <string name="unifi_section_overview">Overview</string>
     <string name="unifi_section_devices">Devices</string>
@@ -180,6 +180,11 @@
     <string name="unifi_tab_ports">Ports</string>
     <string name="unifi_tab_outlets">Outlets</string>
     <string name="unifi_tab_more">More</string>
+    <string name="unifi_wlan_qr_loading">Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.</string>
+    <string name="unifi_wlan_qr_disable">Turn off QR code</string>
+    <string name="unifi_device_no_clients">No clients are connected right now.</string>
+    <string name="unifi_switch_clients_note">Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.</string>
+    <string name="unifi_device_clients_trackers_off">Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.</string>
     <string name="unifi_port_n">Port %1$d</string>
     <string name="unifi_led">Status LED</string>
     <string name="unifi_firmware_available">Firmware %1$s is available (installed: %2$s)</string>
@@ -216,7 +221,7 @@
     <string name="unraid_title">Unraid</string>
     <string name="unraid_subtitle">Disks: %1$d · Containers running: %2$d</string>
     <string name="unraid_subtitle_empty">Not connected</string>
-    <string name="unraid_page_settings">Unraid page</string>
+    <string name="unraid_page_settings">Unraid settings</string>
     <string name="unraid_empty">No Unraid integration was found in Home Assistant</string>
     <string name="unraid_section_overview">Overview</string>
     <string name="unraid_section_disks">Disks</string>
@@ -233,6 +238,7 @@
     <string name="unraid_array_stopped">Array stopped</string>
     <string name="unraid_uptime">Up %1$s</string>
     <string name="unraid_free">%1$s free</string>
+    <string name="unraid_used_of">%1$s of %2$s</string>
     <string name="unraid_free_label">Free</string>
     <string name="unraid_used">Used</string>
     <string name="unraid_size">Size</string>
@@ -297,7 +303,7 @@
     <!-- NZBHydra: search -->
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Search every indexer at once</string>
-    <string name="nzbhydra_page_settings">NZBHydra page</string>
+    <string name="nzbhydra_page_settings">NZBHydra settings</string>
     <string name="nzbhydra_search_hint">Search movies, shows, music…</string>
     <string name="nzbhydra_search_open">Search NZBHydra</string>
     <string name="nzbhydra_start_hint">Type a title to search your indexers</string>
@@ -363,6 +369,10 @@
     <string name="unifi_device_clients_disabled_body">Enable them to see how many clients each access point and switch serves.</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra\'s downloader</string>
     <string name="nzbhydra_downloader_hydra_hint">Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra\'s login only if Hydra has authentication turned on.</string>
+    <string name="nzbhydra_sign_in_hint">Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra\'s page here once, then tap Done. The session stays in the app and is only sent to Hydra.</string>
+    <string name="nzbhydra_sign_in">Sign in to NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Done</string>
+    <string name="nzbhydra_sign_out">Sign out</string>
     <string name="nzbhydra_settings_hydra_username">NZBHydra username (optional)</string>
     <string name="homelab_open_page">Open page</string>
     <string name="homelab_open_unifi">Open UniFi</string>

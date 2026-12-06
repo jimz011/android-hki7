@@ -50,6 +50,9 @@ import com.jimz011apps.hki7.data.NzbHydraClient
 import com.jimz011apps.hki7.data.NzbHydraConfig
 import com.jimz011apps.hki7.data.NzbHydraStore
 import com.jimz011apps.hki7.data.normalizeServiceUrl
+import com.jimz011apps.hki7.data.clearNzbHydraSignIn
+import androidx.compose.foundation.layout.height
+import androidx.compose.ui.draw.clip
 import com.jimz011apps.hki7.ui.components.itemCornerShape
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
@@ -165,6 +168,31 @@ internal fun NzbHydraSettingsContent(
             }
             if (type == NZB_DOWNLOADER_HYDRA) {
                 Text(stringResource(R.string.nzbhydra_downloader_hydra_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                // Hydra behind a single sign-on proxy (OIDC and the like): its internal API only
+                // answers a browser session, so sign in once in a WebView and reuse its cookies.
+                var signingIn by remember { mutableStateOf(false) }
+                Text(stringResource(R.string.nzbhydra_sign_in_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    OutlinedButton(
+                        onClick = {
+                            val finishing = signingIn
+                            signingIn = !signingIn
+                            if (finishing && draft.hasDownloader) {
+                                dlTest = TestState.Running
+                                scope.launch {
+                                    dlTest = runCatching { NzbHydraClient(draft).testDownloader() }
+                                        .fold({ TestState.Ok(it) }, { TestState.Failed(it.message ?: it.javaClass.simpleName) })
+                                }
+                            }
+                        },
+                        enabled = draft.url.isNotBlank()
+                    ) { Text(stringResource(if (signingIn) R.string.nzbhydra_sign_in_done else R.string.nzbhydra_sign_in)) }
+                    TextButton(
+                        onClick = { clearNzbHydraSignIn(draft.url); signingIn = false; dlTest = TestState.Idle },
+                        enabled = draft.url.isNotBlank()
+                    ) { Text(stringResource(R.string.nzbhydra_sign_out)) }
+                }
+                if (signingIn) HydraSignInWebView(draft.url)
                 OutlinedTextField(
                     value = hydraUser, onValueChange = { hydraUser = it; dlTest = TestState.Idle },
                     label = { Text(stringResource(R.string.nzbhydra_settings_hydra_username)) },
@@ -268,6 +296,32 @@ internal fun NzbHydraSettingsContent(
             dismissButton = { TextButton(onClick = { confirmDisconnect = false }) { Text(stringResource(android.R.string.cancel)) } }
         )
     }
+}
+
+/** Hydra's own web page, for signing in through whatever login sits in front of it. */
+@android.annotation.SuppressLint("SetJavaScriptEnabled")
+@Composable
+private fun HydraSignInWebView(url: String) {
+    androidx.compose.ui.viewinterop.AndroidView(
+        factory = { ctx ->
+            android.webkit.WebView(ctx).apply {
+                settings.javaScriptEnabled = true
+                settings.domStorageEnabled = true
+                android.webkit.CookieManager.getInstance().setAcceptCookie(true)
+                android.webkit.CookieManager.getInstance().setAcceptThirdPartyCookies(this, true)
+                webViewClient = android.webkit.WebViewClient()
+                loadUrl(url)
+            }
+        },
+        onRelease = { view ->
+            android.webkit.CookieManager.getInstance().flush()
+            view.destroy()
+        },
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(480.dp)
+            .clip(itemCornerShape())
+    )
 }
 
 @Composable

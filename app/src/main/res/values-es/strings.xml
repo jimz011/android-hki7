@@ -750,7 +750,7 @@
     <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">Visualización, entidades vinculadas y diseño de diálogo</string>
     <string name="ui_display_mode_627bc30">Modo de visualización</string>
     <string name="ui_display_order_5f1293a">Orden de visualización</string>
-    <string name="ui_done_e9b450d">Hecho</string>
+    <string name="ui_done_e9b450d">Listo</string>
     <string name="ui_door_locked_4b46012">puerta\nbloqueado</string>
     <string name="ui_door_open_74899a4">puerta\nAbierto</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">Sensor de puerta (hace que la tarjeta de bloqueo se vuelva roja cuando está abierta)</string>
@@ -1857,7 +1857,7 @@
     <string name="unifi_title">Red UniFi</string>
     <string name="unifi_subtitle">Dispositivos en línea: %1$d/%2$d · Clientes: %3$d</string>
     <string name="unifi_subtitle_empty">No conectado</string>
-    <string name="unifi_page_settings">página unifi</string>
+    <string name="unifi_page_settings">Ajustes de UniFi</string>
     <string name="unifi_empty">La integración de la red UniFi no se encontró en Home Assistant</string>
     <string name="unifi_section_overview">Resumen</string>
     <string name="unifi_section_devices">Dispositivos</string>
@@ -1892,6 +1892,11 @@
     <string name="unifi_tab_ports">Puertos</string>
     <string name="unifi_tab_outlets">Puntos de venta</string>
     <string name="unifi_tab_more">Más</string>
+    <string name="unifi_wlan_qr_loading">Esperando a que Home Assistant genere el código QR. Justo después de activarlo tarda alrededor de medio minuto.</string>
+    <string name="unifi_wlan_qr_disable">Desactivar código QR</string>
+    <string name="unifi_device_no_clients">No hay clientes conectados ahora mismo.</string>
+    <string name="unifi_switch_clients_note">Home Assistant no indica a qué switch está conectado un cliente por cable, así que aquí aparecen todos los clientes por cable que están en línea.</string>
+    <string name="unifi_device_clients_trackers_off">Los rastreadores de clientes están desactivados en Home Assistant. Actívalos en la sección Dispositivos de esta página para ver quién está conectado.</string>
     <string name="unifi_port_n">Puerto %1$d</string>
     <string name="unifi_led">LED de estado</string>
     <string name="unifi_firmware_available">El firmware %1$s está disponible (instalado: %2$s)</string>
@@ -1926,7 +1931,7 @@
     <string name="unraid_title">sin asaltar</string>
     <string name="unraid_subtitle">Discos: %1$d · Contenedores en ejecución: %2$d</string>
     <string name="unraid_subtitle_empty">No conectado</string>
-    <string name="unraid_page_settings">página no asaltada</string>
+    <string name="unraid_page_settings">Ajustes de Unraid</string>
     <string name="unraid_empty">No se encontró integración Unraid en Home Assistant</string>
     <string name="unraid_section_overview">Resumen</string>
     <string name="unraid_section_disks">Discos</string>
@@ -1943,6 +1948,7 @@
     <string name="unraid_array_stopped">Matriz detenida</string>
     <string name="unraid_uptime">Arriba %1$s</string>
     <string name="unraid_free">%1$s gratis</string>
+    <string name="unraid_used_of">%1$s de %2$s</string>
     <string name="unraid_free_label">Gratis</string>
     <string name="unraid_used">Usado</string>
     <string name="unraid_size">Tamaño</string>
@@ -2003,7 +2009,7 @@
     <string name="nzbhydra_downloader_none">Ninguno</string>
     <string name="nzbhydra_title">NZBHydra</string>
     <string name="nzbhydra_subtitle">Busque en todos los indexadores a la vez</string>
-    <string name="nzbhydra_page_settings">Página de NZBHydra</string>
+    <string name="nzbhydra_page_settings">Ajustes de NZBHydra</string>
     <string name="nzbhydra_search_hint">Busca películas, programas, música…</string>
     <string name="nzbhydra_search_open">Buscar NZBHydra</string>
     <string name="nzbhydra_start_hint">Escriba un título para buscar en sus indexadores</string>
@@ -2069,6 +2075,10 @@
     <string name="unifi_device_clients_disabled_body">Permítales ver a cuántos clientes atiende cada punto de acceso y conmutador.</string>
     <string name="nzbhydra_downloader_hydra">Descargador de NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">Los resultados van al descargador con el que está configurado NZBHydra (el principal), y Hydra aplica su propio mapeo de categorías. Complete el inicio de sesión de Hydra solo si Hydra tiene la autenticación activada.</string>
+    <string name="nzbhydra_sign_in_hint">¿Hay una página de inicio de sesión único (como OIDC) delante de NZBHydra? Inicia sesión aquí una vez en la página de Hydra y toca Listo. La sesión se queda en la app y solo se envía a Hydra.</string>
+    <string name="nzbhydra_sign_in">Iniciar sesión en NZBHydra</string>
+    <string name="nzbhydra_sign_in_done">Listo</string>
+    <string name="nzbhydra_sign_out">Cerrar sesión</string>
     <string name="nzbhydra_settings_hydra_username">Nombre de usuario de NZBHydra (opcional)</string>
     <string name="homelab_open_page">Abrir página</string>
     <string name="homelab_open_unifi">Abrir UniFi</string>
@@ -2492,7 +2502,7 @@
     <string name="widgets_todo_read_only">No tienes permiso para editar esta lista.</string>
     <string name="widgets_todo_filter_active">Hacer</string>
     <string name="widgets_todo_filter_all">Todo</string>
-    <string name="widgets_todo_filter_done">Hecho</string>
+    <string name="widgets_todo_filter_done">Listo</string>
     <string name="widgets_todo_clear_completed">Borrar completado</string>
     <string name="widgets_todo_completed_section">Completado (%1$d)</string>
     <string name="widgets_todo_new_category">Nueva pestaña</string>
@@ -2620,8 +2630,4 @@
     <string name="widgets_todo_sync_no_lists">No se encontraron listas en el servidor familiar.</string>
     <string name="widgets_todo_tidyshop_read_only">Puedes mirar esta lista, pero no cambiarla.</string>
     <string name="widgets_todo_tidyshop_check_only">Puede marcar elementos, pero no cambiar la lista en sí.</string>
-    <plurals name="homelab_unifi_updates">
-        <item quantity="one">%1$d actualización</item>
-        <item quantity="other">%1$d actualizaciones</item>
-    </plurals>
 </resources>

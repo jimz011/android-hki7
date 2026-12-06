@@ -692,5 +692,6 @@
         <item>Downloadsnelheden in de Downloads-widget worden elke 10 seconden ververst zolang die in beeld is.</item>
         <item>Als de navigatiebalk meer tabbladen heeft dan er passen, scrolt een veeg de balk eerst naar het einde voordat naar het volgende tabblad wordt gegaan.</item>
         <item>De meldingengreep verschijnt nu ook op kamerpagina\'s, en de weergave op naam in de widgetkiezer gebruikt vierkante tegels.</item>
+        <item>UniFi-toegangspunten tonen hun verbonden clients, en een wifi-QR-code kan weer worden uitgeschakeld. Unraid toont gebruikte en totale ruimte naast elk percentage, en NZBHydra kan inloggen via een single sign-on-pagina zoals OIDC om zijn eigen downloader te gebruiken.</item>
     </string-array>
 </resources>

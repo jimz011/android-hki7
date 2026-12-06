@@ -101,6 +101,33 @@ private fun pct(value: Double?) = value?.let { String.format(Locale.getDefault()
 private fun temp(entity: HAEntity?) = entity?.numberValue?.let { String.format(Locale.getDefault(), "%.0f%s", it, entity.unit ?: "°C") }
 private fun bytes(entity: HAEntity?) = entity?.sizeOrNull()?.let(::formatBytes)
 
+/** Used / free / total space of a disk, share or the array. */
+internal data class UnraidSpace(val used: String?, val free: String?, val total: String?) {
+    /** "1.2 TB of 4 TB", or "800 GB free" when the total is unknown. */
+    @Composable
+    fun summary(): String? = when {
+        used != null && total != null -> stringResource(R.string.unraid_used_of, used, total)
+        free != null -> stringResource(R.string.unraid_free, free)
+        else -> used
+    }
+}
+
+/**
+ * Space from the part's own used/free/size sensors where it has them, else from its usage
+ * sensor's attributes: domalab's integration puts `used`, `free` and `total` there, already
+ * formatted ("1.2 TB"), next to a percentage-only state.
+ */
+internal fun unraidSpace(metrics: Map<String, String>, states: UnraidStates): UnraidSpace {
+    val usage = states[metrics["usage"]]
+    fun attr(key: String) = usage?.attrString(key)?.trim()?.takeIf { it.isNotEmpty() }
+        ?.let { v -> v.toDoubleOrNull()?.let(::formatBytes) ?: v }
+    return UnraidSpace(
+        used = bytes(states[metrics["used"]]) ?: attr("used"),
+        free = bytes(states[metrics["free"]]) ?: attr("free"),
+        total = bytes(states[metrics["size"]]) ?: attr("total") ?: attr("size")
+    )
+}
+
 private fun uptime(entity: HAEntity?): String? {
     entity ?: return null
     val since = runCatching { OffsetDateTime.parse(entity.state) }.getOrNull()
@@ -211,7 +238,7 @@ fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                         val shown = if (section == "overview") server.shares.take(6) else server.shares
                         shown.forEach { share ->
                             val usage = unraidUsagePercent(states[share.metrics["usage"]], states[share.metrics["used"]], states[share.metrics["size"]], states[share.metrics["free"]])
-                            UsageLine("mdi:folder", share.name, usage, bytes(states[share.metrics["free"]])?.let { stringResource(R.string.unraid_free, it) })
+                            UsageLine("mdi:folder", share.name, usage, unraidSpace(share.metrics, states).summary())
                         }
                         if (section == "overview" && server.shares.size > 6) {
                             TextButton(onClick = { section = "shares" }) { Text(stringResource(R.string.unraid_show_all, server.shares.size)) }
@@ -382,9 +409,10 @@ private fun UnraidHero(server: UnraidServer, states: UnraidStates, arrayUsage: D
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                 UsageRing(arrayUsage, 84.dp, stringResource(R.string.unraid_array))
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    val used = bytes(states[server.array["used"]])
-                    val size = bytes(states[server.array["size"]])
-                    val free = bytes(states[server.array["free"]])
+                    val space = unraidSpace(server.array, states)
+                    val used = space.used
+                    val size = space.total
+                    val free = space.free
                     if (used != null || free != null) {
                         Text(
                             listOfNotNull(used?.let { u -> size?.let { "$u / $it" } ?: u }, free?.let { stringResource(R.string.unraid_free, it) }).joinToString(" · "),
@@ -547,7 +575,7 @@ private fun UnraidDiskTile(disk: UnraidDisk, states: UnraidStates, modifier: Mod
         if (disk.role != UnraidDiskRole.PARITY || usage != null) {
             HomelabProgressBar(usage?.let { (it / 100).toFloat().coerceIn(0f, 1f) }, usageColor(usage), Modifier.padding(top = 8.dp))
             Text(
-                listOfNotNull(pct(usage), bytes(states[disk.metrics["free"]])?.let { stringResource(R.string.unraid_free, it) }).joinToString(" · ").ifEmpty { "—" },
+                listOfNotNull(pct(usage), unraidSpace(disk.metrics, states).summary()).joinToString(" · ").ifEmpty { "—" },
                 color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, modifier = Modifier.padding(top = 3.dp)
             )
         }
@@ -569,9 +597,10 @@ private fun UnraidDiskDialog(disk: UnraidDisk, states: UnraidStates, onDismiss: 
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
             UsageRing(usage, 96.dp, stringResource(roleLabel(disk.role)))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                bytes(states[disk.metrics["used"]])?.let { ReadingLine("mdi:database", stringResource(R.string.unraid_used), it, null) }
-                bytes(states[disk.metrics["free"]])?.let { ReadingLine("mdi:database-outline", stringResource(R.string.unraid_free_label), it, null) }
-                bytes(states[disk.metrics["size"]])?.let { ReadingLine("mdi:harddisk", stringResource(R.string.unraid_size), it, null) }
+                val space = unraidSpace(disk.metrics, states)
+                space.used?.let { ReadingLine("mdi:database", stringResource(R.string.unraid_used), it, null) }
+                space.free?.let { ReadingLine("mdi:database-outline", stringResource(R.string.unraid_free_label), it, null) }
+                space.total?.let { ReadingLine("mdi:harddisk", stringResource(R.string.unraid_size), it, null) }
             }
         }
         disk.metrics.filterKeys { it !in setOf("usage", "used", "free", "size") }.forEach { (metric, id) ->

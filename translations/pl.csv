@@ -1117,7 +1117,7 @@ dlg_display,,Display,Wyświetlacz,
 dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout","Wyświetlanie, połączone elementy i układ okna dialogowego",
 dlg_display_mode,,Display mode,Tryb wyświetlania,
 dlg_display_order,,Display order,Kolejność wyświetlania,
-dlg_done,,Done,Zrobione,
+dlg_done,,Done,Gotowe,
 dlg_door_sensors,,Door sensors,Czujniki drzwi,
 dlg_edit,,Edit,Redagować,
 dlg_empty_bin,,Empty bin: %1$s,Pusty kosz: %1$s,app fills in %1$s — keep them
@@ -2125,7 +2125,7 @@ ui_display_574ff9b,,Display,Wyświetlacz,
 ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Wyświetlanie, połączone elementy i układ okna dialogowego",
 ui_display_mode_627bc30,,Display mode,Tryb wyświetlania,
 ui_display_order_5f1293a,,Display order,Kolejność wyświetlania,
-ui_done_e9b450d,,Done,Zrobione,
+ui_done_e9b450d,,Done,Gotowe,
 ui_door_locked_4b46012,,Door\nLocked,Drzwi\nZablokowane,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Drzwi\nOtwórz,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Czujnik drzwi (po otwarciu zmienia kolor karty zamka na czerwony),
@@ -3202,7 +3202,7 @@ homelab_ombi_request_note,,Ombi picks the best match for the title you type.,Omb
 unifi_title,,UniFi Network,Sieć UniFi,
 unifi_subtitle,,Devices online: %1$d/%2$d · Clients: %3$d,Urządzenia online: %1$d/%2$d · Klienci: %3$d,app fills in %1$d %2$d %3$d — keep them
 unifi_subtitle_empty,,Not connected,Nie podłączony,
-unifi_page_settings,,UniFi page,strona UniFi,
+unifi_page_settings,,UniFi settings,Ustawienia UniFi,
 unifi_empty,,The UniFi Network integration was not found in Home Assistant,Nie znaleziono integracji UniFi Network w Home Assistant,don't translate Home Assistant
 unifi_section_overview,,Overview,Przegląd,
 unifi_section_devices,,Devices,Urządzenia,
@@ -3237,6 +3237,11 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Porty,
 unifi_tab_outlets,,Outlets,Wyloty,
 unifi_tab_more,,More,Więcej,
+unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Czekam, aż Home Assistant utworzy kod QR. Tuż po włączeniu trwa to około pół minuty.",don't translate Home Assistant
+unifi_wlan_qr_disable,,Turn off QR code,Wyłącz kod QR,
+unifi_device_no_clients,,No clients are connected right now.,Obecnie nie ma podłączonych klientów.,
+unifi_switch_clients_note,,"Home Assistant does not report which switch a wired client is plugged into, so this lists every wired client that is online.","Home Assistant nie podaje, do którego przełącznika jest podłączony klient przewodowy, więc tutaj widać wszystkich przewodowych klientów online.",don't translate Home Assistant
+unifi_device_clients_trackers_off,,Client trackers are switched off in Home Assistant. Turn them on in the Devices section of this page to see who is connected.,"Śledzenie klientów jest wyłączone w Home Assistant. Włącz je w sekcji Urządzenia na tej stronie, aby zobaczyć, kto jest połączony.",don't translate Home Assistant
 unifi_port_n,,Port %1$d,Port %1$d,app fills in %1$d — keep them
 unifi_led,,Status LED,Dioda stanu,
 unifi_firmware_available,,Firmware %1$s is available (installed: %2$s),Oprogramowanie sprzętowe %1$s jest dostępne (zainstalowane: %2$s),app fills in %1$s %2$s — keep them
@@ -3271,7 +3276,7 @@ unifi_rules_other,,Other,Inny,
 unraid_title,,Unraid,Unraid,
 unraid_subtitle,,Disks: %1$d · Containers running: %2$d,Dyski: %1$d · Działające kontenery: %2$d,app fills in %1$d %2$d — keep them
 unraid_subtitle_empty,,Not connected,Nie podłączony,
-unraid_page_settings,,Unraid page,Strona bez nalotu,
+unraid_page_settings,,Unraid settings,Ustawienia Unraid,
 unraid_empty,,No Unraid integration was found in Home Assistant,Nie znaleziono integracji Unraid w Home Assistant,don't translate Home Assistant
 unraid_section_overview,,Overview,Przegląd,
 unraid_section_disks,,Disks,Dyski,
@@ -3288,6 +3293,7 @@ unraid_array_started,,Array started,Tablica uruchomiona,
 unraid_array_stopped,,Array stopped,Tablica zatrzymana,
 unraid_uptime,,Up %1$s,W górę %1$s,app fills in %1$s — keep them
 unraid_free,,%1$s free,%1$s bezpłatnie,app fills in %1$s — keep them
+unraid_used_of,,%1$s of %2$s,%1$s z %2$s,app fills in %1$s %2$s — keep them
 unraid_free_label,,Free,Bezpłatny,
 unraid_used,,Used,Używany,
 unraid_size,,Size,Rozmiar,
@@ -3348,7 +3354,7 @@ nzbhydra_settings_disconnect_body,,Removes the NZBHydra and downloader addresses
 nzbhydra_downloader_none,,None,Nic,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Przeszukuj każdy indeksator na raz,
-nzbhydra_page_settings,,NZBHydra page,Strona NZBHydry,
+nzbhydra_page_settings,,NZBHydra settings,Ustawienia NZBHydra,
 nzbhydra_search_hint,,"Search movies, shows, music…","Szukaj filmów, programów, muzyki…",
 nzbhydra_search_open,,Search NZBHydra,Szukaj NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,"Wpisz tytuł, aby przeszukać indeksatory",
@@ -3414,6 +3420,10 @@ unifi_device_clients_disabled_title,,Per-device client counts are off,Liczba kli
 unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Pozwól im zobaczyć, ilu klientów obsługuje każdy punkt dostępu i przełącznik.",
 nzbhydra_downloader_hydra,,NZBHydra's downloader,Narzędzie do pobierania NZBHydra,
 nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Wyniki trafiają do narzędzia pobierania, w którym skonfigurowano NZBHydra (jego główny), a Hydra stosuje własne mapowanie kategorii. Wpisz login Hydry tylko wtedy, gdy Hydra ma włączone uwierzytelnianie.",
+nzbhydra_sign_in_hint,,"Does a single sign-on page (such as OIDC) sit in front of NZBHydra? Sign in on Hydra's page here once, then tap Done. The session stays in the app and is only sent to Hydra.","Czy przed NZBHydra jest strona jednokrotnego logowania (np. OIDC)? Zaloguj się tu raz na stronie Hydry, a potem dotknij Gotowe. Sesja zostaje w aplikacji i jest wysyłana tylko do Hydry.",
+nzbhydra_sign_in,,Sign in to NZBHydra,Zaloguj się do NZBHydra,
+nzbhydra_sign_in_done,,Done,Gotowe,
+nzbhydra_sign_out,,Sign out,Wyloguj się,
 nzbhydra_settings_hydra_username,,NZBHydra username (optional),Nazwa użytkownika NZBHydra (opcjonalnie),
 homelab_open_page,,Open page,Otwórz stronę,
 homelab_open_unifi,,Open UniFi,Otwórz UniFi,
@@ -3631,6 +3641,7 @@ cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itse
 cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Prędkości pobierania w widżecie Pobieranie odświeżają się co 10 sekund, gdy jest on wyświetlany na ekranie.",
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Jeśli na pasku nawigacyjnym znajduje się więcej kart, niż się mieści, przesunięcie najpierw przewinie pasek do końca, a następnie przejdzie do następnej karty.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Narzędzie do pobierania powiadomień jest teraz widoczne także na stronach pokoi, a widok według nazwy w selektorze widżetów wykorzystuje kwadratowe kafelki.",
+cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Punkty dostępowe UniFi pokazują podłączonych klientów, a kod QR sieci Wi-Fi można znowu wyłączyć. Unraid pokazuje zajęte i całkowite miejsce obok każdej wartości procentowej, a NZBHydra może zalogować się przez stronę jednokrotnego logowania, np. OIDC, aby używać własnego programu do pobierania.",
 security_entity_count,one,%1$d entity,Podmiot %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d podmioty,app fills in %1$d — keep them
 security_entity_count,few,,%1$d podmioty,
@@ -4497,7 +4508,7 @@ widgets_todo_add_placeholder,,Add an item…,Dodaj element…,
 widgets_todo_read_only,,You don't have permission to edit this list.,Nie masz uprawnień do edytowania tej listy.,
 widgets_todo_filter_active,,To do,Zrobić,
 widgets_todo_filter_all,,All,Wszystko,
-widgets_todo_filter_done,,Done,Zrobione,
+widgets_todo_filter_done,,Done,Gotowe,
 widgets_todo_clear_completed,,Clear completed,Wyczyść zakończone,
 widgets_todo_completed_section,,Completed (%1$d),Ukończono (%1$d),app fills in %1$d — keep them
 widgets_todo_new_category,,New tab,Nowa zakładka,

@@ -140,5 +140,6 @@
         <item>Brzine preuzimanja u widgetu Preuzimanja osvježavaju se svakih 10 sekundi dok je na zaslonu.</item>
         <item>Kada navigacijska traka ima više kartica nego što stane, povlačenje najprije pomiče traku do kraja prije prelaska na sljedeću karticu.</item>
         <item>Ručka obavijesti sada se prikazuje i na stranicama prostorija, a prikaz po nazivu u biraču widgeta koristi kvadratne pločice.</item>
+        <item>UniFi pristupne točke prikazuju povezane klijente, a Wi-Fi QR kôd može se ponovno isključiti. Unraid uz svaki postotak prikazuje zauzeti i ukupni prostor, a NZBHydra se može prijaviti putem stranice jedinstvene prijave poput OIDC-a kako bi koristila vlastiti program za preuzimanje.</item>
     </string-array>
 </resources>
