@@ -95,7 +95,7 @@ private fun rememberMediaBundle(widget: HKIHomelabWidget, viewModel: MainViewMod
         registry.filter { it.platform == HomelabPlatform.PLEX && it.entity_id.startsWith("sensor.") }.map { it.entity_id }
     }
 
-    val sonarr = rememberServiceData(sonarrEntries, every = 30.minutes, initial = emptyList<MediaItem>()) {
+    val sonarr = rememberServiceData(sonarrEntries, every = 30.minutes, initial = emptyList<MediaItem>(), cacheKey = "sonarr_upcoming") {
         sonarrEntries.flatMap { entry ->
             parseSonarrUpcoming(
                 viewModel.callServiceForResponse("sonarr", "get_upcoming", buildJsonObject {
@@ -105,7 +105,7 @@ private fun rememberMediaBundle(widget: HKIHomelabWidget, viewModel: MainViewMod
             )
         }
     }
-    val posters = rememberServiceData(radarrEntries, every = null, initial = emptyMap<String, Pair<String?, String?>>()) {
+    val posters = rememberServiceData(radarrEntries, every = null, initial = emptyMap<String, Pair<String?, String?>>(), cacheKey = "radarr_posters") {
         radarrEntries.fold(emptyMap()) { acc, entry ->
             acc + parseRadarrPosters(viewModel.callServiceForResponse("radarr", "get_movies", buildJsonObject { put("entry_id", entry) }))
         }

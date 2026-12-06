@@ -519,21 +519,42 @@ internal fun <T> rememberServiceData(
     key: Any?,
     every: Duration?,
     initial: T,
+    /**
+     * Keeps the last good value for the life of the process under this name (plus [key]), so a
+     * card that scrolls off and back starts from what it showed instead of from [initial] and a
+     * fresh round of calls; one failed or cut-off reload then cannot blank its pictures.
+     */
+    cacheKey: String? = null,
     load: suspend () -> T
 ): ServiceData<T> {
-    var data by remember(key) { mutableStateOf(ServiceData(initial, loading = true, error = null)) }
+    val fullKey = cacheKey?.let { "$it|$key" }
+    var data by remember(key) {
+        @Suppress("UNCHECKED_CAST")
+        val cached = fullKey?.takeIf(serviceDataCache::containsKey)?.let { serviceDataCache[it] as T }
+        mutableStateOf(ServiceData(cached ?: initial, loading = cached == null, error = null))
+    }
     var refreshTick by remember(key) { mutableIntStateOf(0) }
     LaunchedEffect(key, refreshTick) {
         while (true) {
             data = data.copy(loading = true)
-            data = runCatching { load() }
-                .fold({ ServiceData(it, loading = false, error = null) }, { ServiceData(data.value, loading = false, error = it.message ?: it.toString()) })
+            data = try {
+                val value = load()
+                if (fullKey != null && value != null) serviceDataCache[fullKey] = value
+                ServiceData(value, loading = false, error = null)
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                ServiceData(data.value, loading = false, error = e.message ?: e.toString())
+            }
             if (every == null) break
             delay(every)
         }
     }
     return data.copy(refresh = { refreshTick++ })
 }
+
+/** Last good [rememberServiceData] values by cache key; see its `cacheKey`. */
+private val serviceDataCache = java.util.concurrent.ConcurrentHashMap<String, Any>()
 
 internal data class ServiceData<T>(
     val value: T,
