@@ -159,8 +159,20 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
     val thisWeek = bundle.upcoming.count { it.at?.let { at -> ChronoUnit.DAYS.between(LocalDate.now(), at.toLocalDate()) < 7 } == true }
 
     val shelf = bundle.upcoming.ifEmpty { bundle.recent }
-    // Half-width: the next poster fills the card and the label says what and when.
-    val next = shelf.firstOrNull()
+    // Half-width: a poster fills the card and the label says what and when; it cycles through
+    // what is coming (the first dozen) every few seconds while the card is on screen.
+    val halfWidth = widget.width != "full"
+    val cycle = minOf(shelf.size, 12)
+    var heroIndex by remember(widget.id) { mutableStateOf(0) }
+    LaunchedEffect(halfWidth, cycle) {
+        heroIndex = 0
+        if (!halfWidth || cycle < 2) return@LaunchedEffect
+        while (true) {
+            kotlinx.coroutines.delay(6_000)
+            heroIndex = (heroIndex + 1) % cycle
+        }
+    }
+    val next = if (halfWidth && cycle > 0) shelf[heroIndex % cycle] else shelf.firstOrNull()
     val nextWhen = next?.let { shortWhen(it) }.orEmpty()
     HomelabCardFrame(
         widget = widget,

@@ -39,6 +39,7 @@ Items marked with \* require the HKI 7 Cloud Component integration.
 - Unraid disks, shares and the array show used, free and total space from domalab's usage-sensor attributes when there are no separate size sensors.
 - NZBHydra's downloader works behind a single sign-on proxy (OIDC): sign in once in an in-app WebView, and its cookies go with the internal-API calls. A login page or redirect in their place now says so instead of failing to parse.
 - Home lab half-width cards centre their picture on the whole card; the UniFi, Unraid and NZBHydra page menus read "… settings".
+- The half-width Upcoming Media card cycles through the next dozen titles every 6 s, sliding each poster in, while it is on screen.
 
 ### From 1.3.3 (not released separately)
 

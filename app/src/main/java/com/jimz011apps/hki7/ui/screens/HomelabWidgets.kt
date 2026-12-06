@@ -40,6 +40,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.animation.togetherWith
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
@@ -272,10 +273,20 @@ private fun HomelabHeroCard(
         Box {
             when {
                 !widget.backgroundUrl.isNullOrBlank() -> WidgetBackground(widget.backgroundUrl, currentUrl)
-                heroImage != null -> coil3.compose.AsyncImage(
-                    heroImage, null, Modifier.fillMaxSize(),
-                    contentScale = androidx.compose.ui.layout.ContentScale.Crop
-                )
+                // A card that cycles through pictures slides the next one in from the right.
+                heroImage != null -> androidx.compose.animation.AnimatedContent(
+                    targetState = heroImage,
+                    transitionSpec = {
+                        (androidx.compose.animation.slideInHorizontally(androidx.compose.animation.core.tween(600)) { it } togetherWith
+                            androidx.compose.animation.slideOutHorizontally(androidx.compose.animation.core.tween(600)) { -it })
+                    },
+                    label = "homelabHero"
+                ) { url ->
+                    coil3.compose.AsyncImage(
+                        url, null, Modifier.fillMaxSize(),
+                        contentScale = androidx.compose.ui.layout.ContentScale.Crop
+                    )
+                }
             }
             if (heroImage == null || !widget.backgroundUrl.isNullOrBlank()) {
                 // Centred on the whole card, like the other picture cards; the label pill may overlap it.
