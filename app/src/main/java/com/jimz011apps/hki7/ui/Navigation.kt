@@ -27,8 +27,13 @@ sealed class Screen(
     object Battery  : Screen("battery",  "Battery",  Icons.Default.BatteryAlert) {
         const val WIDGET_ROUTE = "battery/widget"
     }
-    object Unifi    : Screen("unifi",    "UniFi",    Icons.Default.Router, mdiIcon = "mdi:router-network")
-    object Unraid   : Screen("unraid",   "Unraid",   Icons.Default.Storage, mdiIcon = "mdi:server")
+    object Unifi    : Screen("unifi",    "UniFi",    Icons.Default.Router, mdiIcon = "mdi:router-network") {
+        /** The view pushed over the current one, for a widget when the tab is not in the bar. */
+        const val STANDALONE_ROUTE = "unifi/standalone"
+    }
+    object Unraid   : Screen("unraid",   "Unraid",   Icons.Default.Storage, mdiIcon = "mdi:server") {
+        const val STANDALONE_ROUTE = "unraid/standalone"
+    }
     object NzbHydra : Screen("nzbhydra", "NZBHydra", Icons.Default.Search, mdiIcon = "mdi:magnify-scan") {
         /** The search pushed over the current view, for when its tab is not in the bar. */
         const val STANDALONE_ROUTE = "nzbhydra/standalone"

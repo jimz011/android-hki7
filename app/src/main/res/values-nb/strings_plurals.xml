@@ -76,6 +76,10 @@
         <item quantity="one">%1$d enhet</item>
         <item quantity="other">%1$d enheter</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d oppdatering</item>
+        <item quantity="other">%1$d oppdateringer</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d brev</item>
         <item quantity="other">%1$d bokstaver</item>

@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,%1$s に送信されました,app fills in %1$s — 
 nzbhydra_send_again,,Send again,再送信,
 nzbhydra_send_failed,,Could not send: %1$s,送信できませんでした: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,結果を送信するには、設定で SABnzbd または NZBGet を設定します。,
+homelab_adguard_partly,,Protected on %1$d of %2$d,%2$d の %1$d で保護されています,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d クライアント トラッカーが無効になっています,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,UniFi 統合により、無効なクライアント トラッカーが作成されます。ネットワーク上に誰がいるかを確認できるようにします。,
+unifi_uplink_via,,via %1$s,%1$s 経由,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,フィード %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,QRコードで参加する,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant では、このネットワークの QR コードがオフになっています。,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,QRコードをオンにする,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,有効。 Home Assistant は約 30 秒で UniFi をリロードします。,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,名前をコピーする,
+unifi_wlan_phone_settings,,Wi-Fi settings,Wi-Fi設定,
+unifi_enable_in_ha,,Enable in Home Assistant,Home Assistant で有効にする,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,デバイスごとのクライアント数がオフになる,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,各アクセス ポイントとスイッチがサービスを提供するクライアントの数を確認できるようにします。,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra のダウンローダー,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",結果は NZBHydra 自体がセットアップされているダウンローダー (プライマリ ダウンローダー) に送られ、Hydra は独自のカテゴリ マッピングを適用します。 Hydra の認証がオンになっている場合にのみ、Hydra のログインを入力します。,
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra ユーザー名 (オプション),
+homelab_open_page,,Open page,ページを開く,
+homelab_open_unifi,,Open UniFi,オープンユニファイ,
+homelab_open_unraid,,Open Unraid,アンレイドを開く,
+homelab_open_nzbhydra,,Open NZBHydra,NZBヒドラを開く,
+homelab_plex_recent_title,,Plex Recently Added,最近追加されたプレックス,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Plex サーバー上の最新の映画とエピソードとポスター,
+homelab_plex_recent_today,,%1$d added today,%1$d が今日追加されました,app fills in %1$d — keep them
+homelab_plex_all,,All,すべて,
+homelab_plex_movies,,Movies,映画,
+homelab_plex_episodes,,Episodes,エピソード,
+homelab_plex_music,,Music,音楽,
+homelab_plex_other,,Other,他の,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Home Assistant に Plex または最近追加された Plex の統合が必要です。,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,ユニファイネットワーク,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance",UniFi デバイス、クライアント、インターネット トラフィックの概要,
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d オンライン · %3$d クライアント,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d 件のアップデート,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Home Assistant での UniFi Network 統合が必要です。,don't translate Home Assistant
+homelab_unraid_title,,Unraid,アンレイド,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server",Unraid サーバーのアレイ使用量、CPU、メモリ、ディスク、コンテナ,
+homelab_unraid_status,,Array %1$s · %2$d containers,配列 %1$s · %2$d コンテナ,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d ディスクには注意が必要です,app fills in %1$d — keep them
+homelab_unraid_array,,Array,配列,
+homelab_unraid_containers,,Containers,コンテナ,
+homelab_unraid_hottest,,Hottest disk,最もホットなディスク,
+homelab_unraid_disks,,Disks,ディスク,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Home Assistant で Unraid の統合が必要です。,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBヒドラ,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,インデクサーを検索し、結果をダウンローダーに送信します,
+homelab_nzbhydra_tap_to_search,,Tap to search,タップして検索,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,最初に [設定] › [接続済みアプリ] で NZBHydra をセットアップします。,
 logs_title,,Connection log,接続ログ,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,アプリのホーム アシスタントへの接続の動作,don't translate Home Assistant
 logs_empty,,Connection log,接続ログ,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.",UniFi 統合がインストールされていると、バッテリーの後に UniFi Network ページが表示され、ゲートウェイ、スイッチ、アクセスポイント、Wi-Fi ネットワーク、クライアントを確認できます。,
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.",Unraid 統合がインストールされていると、UniFi の後に Unraid ページが表示され、アレイの使用量、パリティ、各ディスク、共有、Docker コンテナ、仮想マシンを確認できます。,
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra は 設定 › 連携アプリ にある新しい連携アプリです。すべてのインデクサーを検索し、結果を SABnzbd または NZBGet に直接送信できます。NZB ファイルがスマートフォンにダウンロードされることはありません。,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,ポスターと背景を備えた新しい Plex 最近追加されたウィジェット。タイトルをタップして Plex で開きます。,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.",新しい UniFi Network、Unraid、NZBHydra ウィジェット。 1 つをタップすると概要が表示され、全ページへのボタンが表示されます。 NZBHydra ウィジェットを使用すると、クイック検索が開きます。,
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.",半幅または正方形のホーム ラボ ウィジェットには、他の絵カードと同様に、ラベルが付いた 1 つの大きな画像が表示されるようになりました。ウィジェット ピッカーは、統合が見つからない場合に最初にインストールする統合を示します。,
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.",UniFi では、実際の製品の写真、各デバイスがどのデバイスに接続されているか、デバイス内のポートのみが表示されます。 Home Assistant がオフになっているクライアント トラッカー、デバイスごとのクライアント数、Wi-Fi QR コードは、アプリからオンにできます。,don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.",Unraid はすべてのディスクをリストし、各 Docker コンテナーを 1 回表示し、ダーク テーマでアクション リストを読み取ることができるようになりました。,
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.",AdGuard ホーム ウィジェットは、それぞれに独自の保護スイッチを備えたすべての AdGuard サーバーを組み合わせます。,
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.",NZBHydra は、NZBHydra 自体が使用するダウンローダーに結果を送信でき、インデクサーが提供する場合はカバー アートを表示します。画像をタップすると大きく表示されます。,
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,ダウンロード ウィジェットのダウンロード速度は、画面上に表示されている間 10 秒ごとに更新されます。,
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",ナビゲーション バーに収まりきらないタブがある場合、スワイプすると、次のタブに移動する前に、まずバーが最後までスクロールされます。,
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",通知グラバーはルーム ページにも表示されるようになり、ウィジェット ピッカーの名前別ビューでは正方形のタイルが使用されます。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

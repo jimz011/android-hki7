@@ -45,6 +45,11 @@ data class UnifiDevice(
     val trackerId: String?,
     val rxId: String?,
     val txId: String?,
+    /** The device's MAC, from its entities' unique ids; what other devices' uplink sensors name. */
+    val mac: String? = null,
+    val uplinkMacId: String? = null,
+    /** The per-device client count sensor, which the integration creates disabled. */
+    val disabledClientsId: String? = null,
     val ports: List<UnifiPort>,
     /** Outlets on PDUs and smart plugs: switch id → power sensor id. */
     val outlets: List<Pair<String, String?>>,
@@ -52,7 +57,7 @@ data class UnifiDevice(
     val otherIds: List<String>,
 ) {
     val entityIds: List<String>
-        get() = listOfNotNull(stateId, uptimeId, cpuId, memoryId, temperatureId, clientsId, updateId, restartButtonId, ledLightId, trackerId, rxId, txId) +
+        get() = listOfNotNull(stateId, uptimeId, cpuId, memoryId, temperatureId, clientsId, updateId, restartButtonId, ledLightId, trackerId, rxId, txId, uplinkMacId) +
             ports.flatMap { it.entityIds } + outlets.flatMap { listOfNotNull(it.first, it.second) } + otherIds
 }
 
@@ -62,6 +67,9 @@ data class UnifiWlan(
     val clientsId: String?,
     val qrImageId: String?,
     val regenerateButtonId: String?,
+    /** The integration creates the QR code and new-password entities disabled; the app can enable them. */
+    val disabledQrImageId: String? = null,
+    val disabledRegenerateButtonId: String? = null,
 ) {
     val entityIds get() = listOfNotNull(switchId, clientsId, qrImageId, regenerateButtonId)
 }
@@ -91,6 +99,8 @@ data class UnifiModel(
     val rules: List<UnifiRule>,
     /** Integration-wide entities that fit nowhere else (e.g. the IPS engine update). */
     val otherIds: List<String>,
+    /** Client trackers HA made but left disabled (the integration's default for new clients). */
+    val disabledClientTrackerIds: List<String> = emptyList(),
 ) {
     val entityIds: List<String>
         get() = devices.flatMap { it.entityIds } + wlans.flatMap { it.entityIds } + clients.flatMap { it.entityIds } +
@@ -132,6 +142,8 @@ private val DEVICE_KEYS = setOf(
     "device_memory_utilization", "wan_latency", "ups_battery", "ups_load"
 )
 
+private val MAC_RE = Regex("""(?i)^[0-9a-f]{2}(:[0-9a-f]{2}){5}$""")
+
 /** Port index from ids like `poe-<mac>_7` or `switch.office_switch_port_7_poe`. */
 private fun portIndex(entry: HAEntityRegistryEntry): Int? {
     entry.unique_id?.substringAfterLast('_')?.toIntOrNull()?.let { return it }
@@ -149,6 +161,7 @@ fun buildUnifiModel(
     fun deviceName(id: String?) = id?.let(devicesById::get)?.let { it.name_by_user ?: it.name }
 
     val byDevice = core.groupBy { it.device_id }
+    val disabledByDevice = registry.filter { it.platform == HomelabPlatform.UNIFI && it.disabled_by != null }.groupBy { it.device_id }
     val networkDevices = mutableListOf<UnifiDevice>()
     val wlans = mutableListOf<UnifiWlan>()
     val clients = mutableListOf<UnifiClient>()
@@ -182,7 +195,9 @@ fun buildUnifiModel(
                 switchId = k("wlan"),
                 clientsId = k("wlan_clients"),
                 qrImageId = k("qr_code"),
-                regenerateButtonId = k("regenerate_password")
+                regenerateButtonId = k("regenerate_password"),
+                disabledQrImageId = disabledByDevice[deviceId]?.firstOrNull { it.unifiKey() == "qr_code" }?.entity_id,
+                disabledRegenerateButtonId = disabledByDevice[deviceId]?.firstOrNull { it.unifiKey() == "regenerate_password" }?.entity_id
             )
             deviceId == null -> entries.forEach { e -> other += e.entity_id }
             isNetworkDevice -> {
@@ -209,7 +224,7 @@ fun buildUnifiModel(
                 val known = setOfNotNull(
                     k("device_state"), k("device_uptime", "uptime"), k("cpu_utilization", "device_cpu_utilization"),
                     k("memory_utilization", "device_memory_utilization"), k("device_temperature"), k("device_clients"),
-                    k("device_update"), k("device_restart"), k("led"), k("rx"), k("tx")
+                    k("device_update"), k("device_restart"), k("led"), k("rx"), k("tx"), k("device_uplink_mac")
                 ) + ports.flatMap { it.entityIds } + outlets.flatMap { listOfNotNull(it.first, it.second) }
                 val tracker = entries.firstOrNull { it.entity_id.startsWith("device_tracker.") }?.entity_id
                 networkDevices += UnifiDevice(
@@ -230,6 +245,10 @@ fun buildUnifiModel(
                     trackerId = tracker,
                     rxId = k("rx"),
                     txId = k("tx"),
+                    mac = entries.firstNotNullOfOrNull { e -> e.unique_id?.substringAfter('-', "")?.takeIf { MAC_RE.matches(it) } }
+                        ?: entries.firstNotNullOfOrNull { e -> e.unique_id?.takeIf { MAC_RE.matches(it) } },
+                    uplinkMacId = k("device_uplink_mac"),
+                    disabledClientsId = disabledByDevice[deviceId]?.firstOrNull { it.unifiKey() == "device_clients" }?.entity_id,
                     ports = ports,
                     outlets = outlets,
                     otherIds = entries.map { it.entity_id }.filter { it !in known && it != tracker }
@@ -281,7 +300,11 @@ fun buildUnifiModel(
         wlans = wlans.sortedBy { it.name.lowercase() },
         clients = clients.sortedBy { it.name.lowercase() },
         rules = rules.sortedWith(compareBy({ it.kind.ordinal }, { (it.name ?: it.entityId).lowercase() })),
-        otherIds = other
+        otherIds = other,
+        disabledClientTrackerIds = registry.filter {
+            it.platform == HomelabPlatform.UNIFI && it.disabled_by != null && it.entity_id.startsWith("device_tracker.") &&
+                it.unique_id?.contains('-') == true
+        }.map { it.entity_id }
     )
 }
 

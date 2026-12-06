@@ -586,6 +586,54 @@
         <item>Correction des relevés de température et d\'énergie en tchèque, slovaque, grec, norvégien, suédois et danois, où les chiffres s\'affichaient mal ou pouvaient faire planter l\'écran.</item>
         <item>Quelque chose de mal formulé dans votre langue ? Chaque langue est désormais un fichier unique que vous pouvez corriger sur GitHub, aucun code n\'est nécessaire.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Correction : le curseur du thermostat dans la fenêtre climat se figeait après la première modification jusqu’à sa réouverture.</item>
+        <item>Nouveaux boutons + et − à côté du curseur du thermostat. Choisissez leur pas (0,1, 0,5 ou 1 degré) dans les réglages de la fenêtre.</item>
+        <item>Les pièces peuvent afficher leur consommation électrique : choisissez des capteurs de puissance sous Énergie dans les réglages de la pièce et l’en-tête affiche 21°C / 45% / 440W.</item>
+        <item>Les boutons peuvent afficher leur consommation électrique au bout de leur ligne d’état. Un capteur PowerCalc, ou le capteur de puissance du même appareil, est proposé automatiquement.</item>
+        <item>Colis : supprimez un colis depuis son historique de suivi et choisissez vous-même le transporteur lors d’un ajout. Tous les transporteurs que Home Assistant peut suivre sont proposés, même ceux absents du widget.</item>
+        <item>Le widget Colis connaît désormais les 94 intégrations de colis, dont DHL, UPS, FedEx, USPS, bpost et La Poste, avec leurs logos. Un colis DHL international n’est plus envoyé à DHL NL.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Nouveau : Paramètres › Balises NFC. HKI 7 lit et écrit les mêmes balises que l\'application officielle Home Assistant, et un appui n\'importe où dans l\'application déclenche l\'événement tag_scanned que vos automatisations écoutent.</item>
+        <item>Les tags fonctionnent même lorsque HKI 7 est fermé : l\'analyse est signalée sans l\'ouverture de l\'application, comme dans l\'application officielle. Laissez Lire les balises pendant que HKI 7 est fermé lors de l\'écriture d\'une balise ; désactivez-le pour écrire des balises simples pour un foyer qui utilise également l\'application officielle.</item>
+        <item>Le widget de liste de courses peut désormais afficher vos listes de famille TidyShop au lieu des siennes. Chaque liste partagée avec vous apparaît sous forme d\'onglet, et cocher quelque chose atteint le reste du foyer en quelques secondes.</item>
+        <item>Ce que vous pouvez faire avec une liste synchronisée est décidé par le serveur familial : une liste que vous pouvez uniquement consulter reste en lecture seule, et une liste que vous pouvez cocher mais pas modifier vous permet de vérifier les éléments sans les modifier. Les propres autorisations de votre tableau de bord s\'appliquent toujours en premier.</item>
+        <item>Nouveau : Paramètres &gt; Applications connectées, pour les autres applications à partir desquelles HKI 7 peut s\'extraire. TidyShop est le premier. La connexion utilise un code plutôt qu\'un mot de passe : ce téléphone fabrique sa propre clé, qui ne le quitte jamais et ne peut pas être mise en sauvegarde.</item>
+        <item>Les listes de familles ne restent actives que lorsque HKI 7 est à l\'écran. Fermé ou dans votre poche, il ne contient aucune connexion et ne planifie aucun travail, la fonctionnalité ne coûte donc rien en batterie.</item>
+        <item>Android Auto ne dit plus qu\'il ne peut pas atteindre Home Assistant tant que vous n\'ouvrez pas HKI 7 sur votre téléphone. La voiture renouvelle désormais automatiquement une session expirée.</item>
+        <item>Les cartes proviennent désormais d\'OpenStreetMap, car le service de cartographie précédent a commencé à tamponner ses cartes avec API KEY REQUIRED. Dans un thème sombre, la carte est assombrie pour correspondre.</item>
+        <item>La montre peut explorer une maison de démonstration hors ligne à partir de la page Essayer la maison de démonstration sur son écran de configuration.</item>
+        <item>L\'énergie ne baisse plus le tarif 2 lorsque le tarif 1 est également choisi comme total, et la puissance en watts est formatée comme tous les autres chiffres.</item>
+        <item>Sécurité : une entité que vous vous attribuez peut désormais faire partie de plusieurs groupes, comme un contact dans Doors et Windows.</item>
+        <item>Les tableaux de bord partagés ramènent des widgets qu\'une ancienne version ne pouvait pas lire, comme l\'horloge, et les images de notification données sous forme d\'adresse multimédia Home Assistant se chargent désormais.</item>
+        <item>Correction de la fermeture de l\'en-tête déroulant lorsque vous faites défiler ses boutons, et de la liste des personnes d\'une salle se fermant dès son ouverture.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 apparaît désormais sur Android Auto. L\'écran de la voiture affiche une grille de vos actions rapides avec leur état actuel, et un simple clic les exécute. Android Auto dessine les propres modèles de Google et masque tout ce qui dépasse une limite qu\'il fixe pendant que la voiture roule, de sorte qu\'il affiche une courte liste que vous organisez plutôt que votre tableau de bord.</item>
+        <item>Il existe désormais une application Wear OS. Il affiche vos actions rapides avec l\'état en direct et vos pièces en dessous, et parle directement à Home Assistant, de sorte qu\'il continue de fonctionner lorsque votre téléphone se trouve dans une autre pièce.</item>
+        <item>La configuration de la montre ne prend rien. Votre téléphone lui transmet l\'adresse du serveur, un jeton, vos actions rapides et vos salles, il n\'y a donc aucune connexion sur la montre.</item>
+        <item>Nouveau : Paramètres › Android Auto et Wear OS. Choisissez la poignée d\'objets que vous souhaitez avoir à portée de main depuis la voiture et depuis votre poignet, chacun avec son propre nom, son icône et son action de pression, affichés ou masqués par surface. La liste vous appartient plutôt que celle d\'un tableau de bord, donc changer de tableau de bord la laisse tranquille.</item>
+        <item>Les autorisations familiales s\'appliquent à la voiture et à la montre. Une entité restreinte n\'apparaît jamais dans le picker, n\'atteint jamais la montre et cesse de travailler dans la voiture dès que l\'accès est révoqué.</item>
+        <item>Les paramètres vous avertissent lorsqu\'une action rapide ne ferait rien en dehors du tableau de bord. Les appareils sans signification univoque en un seul clic, comme un verrou ou un panneau d\'alarme, vous demandent de choisir Basculer ou une action Home Assistant plutôt que de deviner une direction pendant que vous conduisez.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 vérifie désormais une session Home Assistant enregistrée avant de démarrer ses connexions REST, WebSocket et push. Les informations d\'identification rejetées sont actualisées une fois de manière coordonnée ou vous ramènent à la connexion, au lieu de produire suffisamment d\'échecs d\'authentification simultanés pour déclencher l\'interdiction IP de Home Assistant.</item>
+        <item>Une réponse 403 Forbidden suspend désormais les tentatives de connexion et de télémétrie sans supprimer votre connexion enregistrée, et vous dirige vers les paramètres d\'interdiction IP ou de proxy inverse de Home Assistant au lieu d\'afficher une erreur JSON.</item>
+        <item>Les longs messages d\'accueil et les titres de page se réduisent désormais à l\'espace à côté des personnes et des indicateurs d\'état tout en restant sur une seule ligne. Cela corrige les lettres finales enroulées sur une deuxième rangée sur des écrans étroits.</item>
+        <item>La vue Énergie peut désormais afficher une connexion triphasée important et exportant simultanément, ce qui se produit lorsque l\'énergie solaire n\'est autorisée que sur une seule phase : cette phase renvoie tandis que les deux autres continuent de dessiner. Activez « Importation/exportation par phase » sous Paramètres &gt; Énergie &gt; Électricité pour cartographier la puissance d\'importation et d\'exportation pour L1, L2 et L3. La tuile électricité montre alors les deux chiffres au lieu du solde, et la carte Maintenant les répartit par phase. HKI 7 indique la configuration lorsqu\'il voit un compteur signalant l\'exportation par phase et remplit les emplacements de votre appareil source d\'électricité. Désactivé par défaut ; les connexions monophasées ne sont pas affectées.</item>
+        <item>Si vous avez installé HKI 7 depuis Google Play, vous n\'êtes plus informé d\'une version que Play ne peut pas encore installer. Les versions sont d\'abord publiées sur GitHub et arrivent progressivement sur Play, de sorte que l\'avis peut pointer vers une version qui n\'existait pas pour votre appareil. Les copies installées en dehors de Play entendent toujours parler d\'une version dès sa publication.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Le retour depuis les paramètres Home Assistant, les outils de développement ou HACS restaure désormais la même position dans les paramètres HKI 7 au lieu de rouvrir en haut.</item>
+        <item>Android 17 demande désormais l\'accès au réseau local avant de trouver ou de se connecter directement à Home Assistant, afin que les serveurs locaux continuent de fonctionner avec l\'API 37. Paramètres &gt; La connexion indique si elle est autorisée et peut demander à nouveau, lorsque la mise à niveau d\'Android 17 arrive longtemps après l\'installation.</item>
+        <item>Les notifications de mise à jour apparaissent désormais également dans le panneau de notification de HKI 7, avec un lien « Voir ce qui a changé » vers les notes de version. La notification système disparaît une fois que vous la faites glisser ; celui-ci reste et la vérification des mises à jour sous Paramètres &gt; À propos le ramène.</item>
+        <item>Les vignettes d’autorisation dans les paramètres sont désormais mises à jour dès que vous revenez après en avoir accordé une. L\'emplacement, l\'optimisation de la batterie et l\'utilisation en arrière-plan ont continué à afficher l\'ancien état jusqu\'à ce que les paramètres soient fermés et rouverts.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Les fenêtres contextuelles pour rideaux, stores, volets et portes de garage sont dotées de boutons de position rapide (0, 25, 75 et 100 %) sous le curseur.</item>
         <item>Le capteur de notification sur le bord gauche reste en place pendant que vous glissez entre les pages au lieu de glisser avec chacune d\'elles.</item>
@@ -641,54 +689,15 @@
         <item>Une page UniFi Network apparaît après Batterie quand l\'intégration UniFi est installée, avec votre passerelle, vos switchs, points d\'accès, réseaux Wi-Fi et clients.</item>
         <item>Une page Unraid apparaît après UniFi quand une intégration Unraid est installée, avec l\'occupation de la grappe, la parité, chaque disque, les partages, les conteneurs Docker et les machines virtuelles.</item>
         <item>NZBHydra est une nouvelle application connectée dans Paramètres › Applications connectées. Cherchez dans tous vos indexeurs et envoyez un résultat directement à SABnzbd ou NZBGet. Le fichier NZB n\'est jamais téléchargé sur votre téléphone.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Correction : le curseur du thermostat dans la fenêtre climat se figeait après la première modification jusqu’à sa réouverture.</item>
-        <item>Nouveaux boutons + et − à côté du curseur du thermostat. Choisissez leur pas (0,1, 0,5 ou 1 degré) dans les réglages de la fenêtre.</item>
-        <item>Les pièces peuvent afficher leur consommation électrique : choisissez des capteurs de puissance sous Énergie dans les réglages de la pièce et l’en-tête affiche 21°C / 45% / 440W.</item>
-        <item>Les boutons peuvent afficher leur consommation électrique au bout de leur ligne d’état. Un capteur PowerCalc, ou le capteur de puissance du même appareil, est proposé automatiquement.</item>
-        <item>Colis : supprimez un colis depuis son historique de suivi et choisissez vous-même le transporteur lors d’un ajout. Tous les transporteurs que Home Assistant peut suivre sont proposés, même ceux absents du widget.</item>
-        <item>Le widget Colis connaît désormais les 94 intégrations de colis, dont DHL, UPS, FedEx, USPS, bpost et La Poste, avec leurs logos. Un colis DHL international n’est plus envoyé à DHL NL.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Nouveau : Paramètres › Balises NFC. HKI 7 lit et écrit les mêmes balises que l\'application officielle Home Assistant, et un appui n\'importe où dans l\'application déclenche l\'événement tag_scanned que vos automatisations écoutent.</item>
-        <item>Les tags fonctionnent même lorsque HKI 7 est fermé : l\'analyse est signalée sans l\'ouverture de l\'application, comme dans l\'application officielle. Laissez Lire les balises pendant que HKI 7 est fermé lors de l\'écriture d\'une balise ; désactivez-le pour écrire des balises simples pour un foyer qui utilise également l\'application officielle.</item>
-        <item>Le widget de liste de courses peut désormais afficher vos listes de famille TidyShop au lieu des siennes. Chaque liste partagée avec vous apparaît sous forme d\'onglet, et cocher quelque chose atteint le reste du foyer en quelques secondes.</item>
-        <item>Ce que vous pouvez faire avec une liste synchronisée est décidé par le serveur familial : une liste que vous pouvez uniquement consulter reste en lecture seule, et une liste que vous pouvez cocher mais pas modifier vous permet de vérifier les éléments sans les modifier. Les propres autorisations de votre tableau de bord s\'appliquent toujours en premier.</item>
-        <item>Nouveau : Paramètres &gt; Applications connectées, pour les autres applications à partir desquelles HKI 7 peut s\'extraire. TidyShop est le premier. La connexion utilise un code plutôt qu\'un mot de passe : ce téléphone fabrique sa propre clé, qui ne le quitte jamais et ne peut pas être mise en sauvegarde.</item>
-        <item>Les listes de familles ne restent actives que lorsque HKI 7 est à l\'écran. Fermé ou dans votre poche, il ne contient aucune connexion et ne planifie aucun travail, la fonctionnalité ne coûte donc rien en batterie.</item>
-        <item>Android Auto ne dit plus qu\'il ne peut pas atteindre Home Assistant tant que vous n\'ouvrez pas HKI 7 sur votre téléphone. La voiture renouvelle désormais automatiquement une session expirée.</item>
-        <item>Les cartes proviennent désormais d\'OpenStreetMap, car le service de cartographie précédent a commencé à tamponner ses cartes avec API KEY REQUIRED. Dans un thème sombre, la carte est assombrie pour correspondre.</item>
-        <item>La montre peut explorer une maison de démonstration hors ligne à partir de la page Essayer la maison de démonstration sur son écran de configuration.</item>
-        <item>L\'énergie ne baisse plus le tarif 2 lorsque le tarif 1 est également choisi comme total, et la puissance en watts est formatée comme tous les autres chiffres.</item>
-        <item>Sécurité : une entité que vous vous attribuez peut désormais faire partie de plusieurs groupes, comme un contact dans Doors et Windows.</item>
-        <item>Les tableaux de bord partagés ramènent des widgets qu\'une ancienne version ne pouvait pas lire, comme l\'horloge, et les images de notification données sous forme d\'adresse multimédia Home Assistant se chargent désormais.</item>
-        <item>Correction de la fermeture de l\'en-tête déroulant lorsque vous faites défiler ses boutons, et de la liste des personnes d\'une salle se fermant dès son ouverture.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 apparaît désormais sur Android Auto. L\'écran de la voiture affiche une grille de vos actions rapides avec leur état actuel, et un simple clic les exécute. Android Auto dessine les propres modèles de Google et masque tout ce qui dépasse une limite qu\'il fixe pendant que la voiture roule, de sorte qu\'il affiche une courte liste que vous organisez plutôt que votre tableau de bord.</item>
-        <item>Il existe désormais une application Wear OS. Il affiche vos actions rapides avec l\'état en direct et vos pièces en dessous, et parle directement à Home Assistant, de sorte qu\'il continue de fonctionner lorsque votre téléphone se trouve dans une autre pièce.</item>
-        <item>La configuration de la montre ne prend rien. Votre téléphone lui transmet l\'adresse du serveur, un jeton, vos actions rapides et vos salles, il n\'y a donc aucune connexion sur la montre.</item>
-        <item>Nouveau : Paramètres › Android Auto et Wear OS. Choisissez la poignée d\'objets que vous souhaitez avoir à portée de main depuis la voiture et depuis votre poignet, chacun avec son propre nom, son icône et son action de pression, affichés ou masqués par surface. La liste vous appartient plutôt que celle d\'un tableau de bord, donc changer de tableau de bord la laisse tranquille.</item>
-        <item>Les autorisations familiales s\'appliquent à la voiture et à la montre. Une entité restreinte n\'apparaît jamais dans le picker, n\'atteint jamais la montre et cesse de travailler dans la voiture dès que l\'accès est révoqué.</item>
-        <item>Les paramètres vous avertissent lorsqu\'une action rapide ne ferait rien en dehors du tableau de bord. Les appareils sans signification univoque en un seul clic, comme un verrou ou un panneau d\'alarme, vous demandent de choisir Basculer ou une action Home Assistant plutôt que de deviner une direction pendant que vous conduisez.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 vérifie désormais une session Home Assistant enregistrée avant de démarrer ses connexions REST, WebSocket et push. Les informations d\'identification rejetées sont actualisées une fois de manière coordonnée ou vous ramènent à la connexion, au lieu de produire suffisamment d\'échecs d\'authentification simultanés pour déclencher l\'interdiction IP de Home Assistant.</item>
-        <item>Une réponse 403 Forbidden suspend désormais les tentatives de connexion et de télémétrie sans supprimer votre connexion enregistrée, et vous dirige vers les paramètres d\'interdiction IP ou de proxy inverse de Home Assistant au lieu d\'afficher une erreur JSON.</item>
-        <item>Les longs messages d\'accueil et les titres de page se réduisent désormais à l\'espace à côté des personnes et des indicateurs d\'état tout en restant sur une seule ligne. Cela corrige les lettres finales enroulées sur une deuxième rangée sur des écrans étroits.</item>
-        <item>La vue Énergie peut désormais afficher une connexion triphasée important et exportant simultanément, ce qui se produit lorsque l\'énergie solaire n\'est autorisée que sur une seule phase : cette phase renvoie tandis que les deux autres continuent de dessiner. Activez « Importation/exportation par phase » sous Paramètres &gt; Énergie &gt; Électricité pour cartographier la puissance d\'importation et d\'exportation pour L1, L2 et L3. La tuile électricité montre alors les deux chiffres au lieu du solde, et la carte Maintenant les répartit par phase. HKI 7 indique la configuration lorsqu\'il voit un compteur signalant l\'exportation par phase et remplit les emplacements de votre appareil source d\'électricité. Désactivé par défaut ; les connexions monophasées ne sont pas affectées.</item>
-        <item>Si vous avez installé HKI 7 depuis Google Play, vous n\'êtes plus informé d\'une version que Play ne peut pas encore installer. Les versions sont d\'abord publiées sur GitHub et arrivent progressivement sur Play, de sorte que l\'avis peut pointer vers une version qui n\'existait pas pour votre appareil. Les copies installées en dehors de Play entendent toujours parler d\'une version dès sa publication.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Le retour depuis les paramètres Home Assistant, les outils de développement ou HACS restaure désormais la même position dans les paramètres HKI 7 au lieu de rouvrir en haut.</item>
-        <item>Android 17 demande désormais l\'accès au réseau local avant de trouver ou de se connecter directement à Home Assistant, afin que les serveurs locaux continuent de fonctionner avec l\'API 37. Paramètres &gt; La connexion indique si elle est autorisée et peut demander à nouveau, lorsque la mise à niveau d\'Android 17 arrive longtemps après l\'installation.</item>
-        <item>Les notifications de mise à jour apparaissent désormais également dans le panneau de notification de HKI 7, avec un lien « Voir ce qui a changé » vers les notes de version. La notification système disparaît une fois que vous la faites glisser ; celui-ci reste et la vérification des mises à jour sous Paramètres &gt; À propos le ramène.</item>
-        <item>Les vignettes d’autorisation dans les paramètres sont désormais mises à jour dès que vous revenez après en avoir accordé une. L\'emplacement, l\'optimisation de la batterie et l\'utilisation en arrière-plan ont continué à afficher l\'ancien état jusqu\'à ce que les paramètres soient fermés et rouverts.</item>
+        <item>Nouveau widget Plex récemment ajouté avec des affiches et des arrière-plans. Appuyez sur un titre pour l\\\'ouvrir dans Plex.</item>
+        <item>Nouveaux widgets UniFi Network, Unraid et NZBHydra. Appuyez sur un pour un résumé avec un bouton pour accéder à la page entière ; le widget NZBHydra ouvre une recherche rapide.</item>
+        <item>Les widgets de laboratoire à domicile en demi-largeur ou carrés affichent désormais une grande image avec une étiquette, comme les autres cartes illustrées. Le sélecteur de widgets vous indique quelle intégration installer en premier lorsqu\\\'il en manque une.</item>
+        <item>UniFi affiche de vraies photos de produits, l\\\'appareil via lequel chacun se connecte et les ports uniquement à l\\\'intérieur d\\\'un appareil. Les trackers clients, le nombre de clients par appareil et les codes QR Wi-Fi désactivés par Home Assistant peuvent être activés à partir de l\\\'application.</item>
+        <item>Unraid répertorie désormais tous les disques, affiche chaque conteneur Docker une fois et la liste des actions est lisible sur les thèmes sombres.</item>
+        <item>Le widget AdGuard Home combine tous vos serveurs AdGuard, chacun avec son propre commutateur de protection.</item>
+        <item>NZBHydra peut envoyer les résultats au téléchargeur que NZBHydra lui-même utilise et affiche la pochette lorsqu\\\'un indexeur la fournit. Appuyez sur l\\\'image pour l\\\'agrandir.</item>
+        <item>Les vitesses de téléchargement sur le widget Téléchargements sont actualisées toutes les 10 secondes lorsqu\\\'il est à l\\\'écran.</item>
+        <item>Lorsque la barre de navigation comporte plus d\\\'onglets que nécessaire, un simple balayage fait d\\\'abord défiler la barre jusqu\\\'à sa fin avant de passer à l\\\'onglet suivant.</item>
+        <item>Le capteur de notifications s\\\'affiche désormais également sur les pages des salles et la vue par nom du sélecteur de widgets utilise des tuiles carrées.</item>
     </string-array>
 </resources>

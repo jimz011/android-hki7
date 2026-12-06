@@ -27,6 +27,54 @@
         <item>S-au remediat citirile de temperatură și energie în cehă, slovacă, greacă, norvegiană, suedeză și daneză, unde numerele erau afișate greșit sau puteau bloca ecranul.</item>
         <item>Ceva scris prost în limba ta? Fiecare limbă este acum un singur fișier pe care îl puteți corecta pe GitHub, fără a fi nevoie de cod.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Remediat: glisorul termostatului din fereastra de climă se bloca după prima modificare până la redeschiderea ferestrei.</item>
+        <item>Butoane noi + și − lângă glisorul termostatului. Alege pasul lor (0,1, 0,5 sau 1 grad) în setările ferestrei.</item>
+        <item>Camerele își pot afișa consumul de energie: alege senzori de putere la Energie în setările camerei, iar antetul va afișa 21°C / 45% / 440W.</item>
+        <item>Butoanele pot afișa consumul de energie la capătul rândului de stare. Un senzor PowerCalc sau senzorul de putere al aceluiași dispozitiv este sugerat automat.</item>
+        <item>Colete: elimină un colet din istoricul de urmărire și alege singur curierul când adaugi unul. Sunt oferiți toți curierii pe care Home Assistant îi poate urmări, chiar și cei care nu sunt în widget.</item>
+        <item>Widgetul de colete cunoaște acum toate cele 94 de integrări pentru colete, inclusiv DHL, UPS, FedEx, USPS, bpost și La Poste, cu siglele lor. Un colet DHL internațional nu mai este trimis la DHL NL.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Nou: Setări › Etichete NFC. HKI 7 citește și scrie aceleași etichete ca și aplicația oficială Home Assistant, iar o atingere oriunde în aplicație declanșează evenimentul tag_scanned pe care îl ascultă automatizările.</item>
+        <item>Etichetele funcționează chiar și atunci când HKI 7 este închis: scanarea este raportată fără deschiderea aplicației, ca în aplicația oficială. Lăsați etichetele Citiți în timp ce HKI 7 este închis atunci când scrieți o etichetă; dezactivați-l pentru a scrie etichete simple pentru o gospodărie care utilizează și aplicația oficială.</item>
+        <item>Widgetul pentru liste de cumpărături poate afișa acum listele de familie TidyShop în loc de propriile sale. Fiecare listă partajată cu dvs. apare ca o filă, iar dacă bifați ceva, ajunge la restul gospodăriei în câteva secunde.</item>
+        <item>Ce puteți face cu o listă sincronizată este decis de serverul familiei: o listă pe care o puteți consulta rămâne doar în citire, iar una pe care o puteți bifa, dar pe care nu o puteți edita, vă permite să verificați elementele fără a le modifica. Permisiunile proprii ale tabloului de bord încă se aplică în partea de sus.</item>
+        <item>Nou: Setări › Aplicațiile conectate, pentru alte aplicații din care HKI 7 poate extrage. TidyShop este primul. Conectarea folosește mai degrabă un cod decât o parolă: acest telefon își face propria cheie, care nu o părăsește niciodată și nu poate fi pusă într-o copie de rezervă.</item>
+        <item>Listele de familie rămân live numai când HKI 7 este pe ecran. Închis sau în buzunar, nu are nicio conexiune și nu programează nicio lucrare, astfel încât funcția nu costă nimic în baterie.</item>
+        <item>Android Auto nu mai spune că nu poate ajunge la Home Assistant până când deschideți HKI 7 pe telefon. Mașina reînnoiește acum o sesiune expirată de la sine.</item>
+        <item>Hărțile provin acum de la OpenStreetMap, deoarece serviciul de hărți anterior a început să-și imprime hărțile cu CHEIA API NECESARĂ. Într-o temă întunecată, harta este întunecată pentru a se potrivi.</item>
+        <item>Ceasul poate explora o pagină demonstrativă offline din pagina Încercați demo de pe ecranul său de configurare.</item>
+        <item>Energia nu mai scade tariful 2 atunci când tariful 1 este ales și ca total, iar puterea în wați este formatată ca orice altă cifră.</item>
+        <item>Securitate: o entitate pe care o atribuiți dvs. poate fi acum în mai mult de un grup, cum ar fi un contact atât în Doors, cât și în Windows.</item>
+        <item>Tablourile de bord partajate aduc înapoi widget-uri pe care o versiune mai veche nu le putea citi, cum ar fi Ceasul, iar imaginile de notificare date ca adresă media Home Assistant se încarcă acum.</item>
+        <item>S-a remediat închiderea antetului derulant în timp ce derulați butoanele sale, iar lista de persoane dintr-o cameră se închidea imediat ce se deschidea.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 apare acum pe Android Auto. Ecranul mașinii afișează o grilă a acțiunilor tale rapide cu starea lor curentă, iar o atingere le rulează. Android Auto desenează propriile șabloane Google și ascunde orice depășește limita pe care o stabilește în timp ce mașina este în mișcare, așa că arată o listă scurtă pe care o îngrijești mai degrabă decât tabloul de bord.</item>
+        <item>Acum există o aplicație Wear OS. Afișează acțiunile tale rapide cu starea live și camerele de dedesubt și vorbește direct cu Home Assistant, astfel încât să funcționeze în continuare atunci când telefonul tău se află într-o altă cameră.</item>
+        <item>Configurarea ceasului nu necesită nimic. Telefonul îi înmânează adresa serverului, un token, acțiunile tale rapide și camerele tale, astfel încât să nu fie deloc conectat la ceas.</item>
+        <item>Nou: Setări › Android Auto &amp; Wear OS. Alegeți câteva lucruri pe care le doriți la îndemână din mașină și de la încheietura mâinii, fiecare cu propriul nume, pictogramă și acțiune de atingere, afișate sau ascunse pe suprafață. Lista este a ta mai degrabă decât a unui tablou de bord, așa că schimbarea tablourilor de bord o lasă în pace.</item>
+        <item>Permisiunile familiei se aplică pentru mașină și ceas. O entitate restricționată nu apare niciodată în selector, nu ajunge niciodată la ceas și încetează să lucreze în mașină de îndată ce accesul este revocat.</item>
+        <item>Setările vă avertizează când o acțiune rapidă nu ar face nimic în afara tabloului de bord. Dispozitivele fără semnificație clară la o atingere, cum ar fi o încuietoare sau un panou de alarmă, vă solicită să alegeți Comutare sau o acțiune Home Assistant în loc să ghiciți o direcție în timp ce conduceți.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 verifică acum o sesiune salvată Home Assistant înainte de a începe conexiunile REST, WebSocket și push. Acreditările respinse sunt reîmprospătate o dată într-un mod coordonat sau vă revin la autentificare, în loc să producă suficiente eșecuri de autentificare simultane pentru a declanșa interdicția IP a Home Assistant.</item>
+        <item>Un răspuns 403 Forbidden întrerupe acum conexiunea și încercările de telemetrie fără a șterge datele de conectare salvate și vă indică setările de interdicție IP sau proxy inversă ale Home Assistant în loc să afișați o eroare JSON.</item>
+        <item>Salutările lungi și titlurile paginilor se micșorează acum în spațiul de lângă oameni și indicatorii de stare, rămânând pe o singură linie. Acest lucru fixează ultimele litere care se împachetează pe un al doilea rând pe ecranele înguste.</item>
+        <item>Vizualizarea Energie poate afișa acum o conexiune trifazată care se importă și se exportă simultan, ceea ce se întâmplă acolo unde solarul este permis doar într-o singură fază: acea fază se reface în timp ce celelalte două continuă să deseneze. Activați „Import/export pe fază” din Setări › Energie › Electricitate pentru a mapa puterea de import și export pentru L1, L2 și L3. Piața de energie electrică arată apoi ambele cifre în loc de sold, iar cardul Acum le desprinde pe fază. HKI 7 points the setting out when it sees a meter reporting export per phase, and fills the slots from your electricity source device. Oprit implicit; conexiunile monofazate nu sunt afectate.</item>
+        <item>Dacă ați instalat HKI 7 de pe Google Play, nu vi se mai spune despre o versiune Play pe care nu se poate instala încă. Lansările sunt publicate mai întâi pe GitHub și ajung în Play treptat, astfel încât notificarea ar putea indica o versiune care nu exista pentru dispozitivul dvs. Copiile instalate în afara Play încă aud despre o lansare de îndată ce aceasta este publicată.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Revenind de la Setări Home Assistant, Instrumentele pentru dezvoltatori sau HACS restabilește acum aceeași poziție în Setări HKI 7 în loc să se redeschidă în partea de sus.</item>
+        <item>Android 17 solicită acum acces la rețeaua locală înainte de a găsi sau de a se conecta direct la Home Assistant, astfel încât serverele locale continuă să lucreze cu API 37. Setări › Conexiune arată dacă este permisă și poate cere din nou, pentru când upgrade-ul Android 17 sosește mult după configurare.</item>
+        <item>Notificările de actualizare apar acum și în panoul de notificări al lui HKI 7, cu un link „Vezi ce s-a schimbat” către notele de lansare. Notificarea de sistem dispare odată ce o glisați; acesta rămâne, iar verificarea actualizărilor în Setări › Despre îl aduce înapoi.</item>
+        <item>Dale de permisiuni din Setări se actualizează acum imediat ce revii de la acordarea uneia. Locația, optimizarea bateriei și utilizarea în fundal au continuat să arate starea veche până când Setările au fost închise și redeschise.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Popup-urile pentru perdele, jaluzele, obloane și uși de garaj au butoane de poziție rapidă (0, 25, 75 și 100 la sută) sub glisor.</item>
         <item>Elementul de captare a notificărilor de pe marginea stângă rămâne în poziție în timp ce glisați între pagini în loc să glisați împreună cu fiecare.</item>
@@ -82,54 +130,15 @@
         <item>O pagină UniFi Network apare după Baterie când integrarea UniFi este instalată, cu gateway-ul, switch-urile, punctele de acces, rețelele Wi-Fi și clienții tăi.</item>
         <item>O pagină Unraid apare după UniFi când este instalată o integrare Unraid, cu utilizarea matricei, paritatea, fiecare disc, partajările, containerele Docker și mașinile virtuale.</item>
         <item>NZBHydra este o aplicație conectată nouă în Setări › Aplicații conectate. Caută în toți indexatorii și trimite un rezultat direct către SABnzbd sau NZBGet. Fișierul NZB nu este descărcat niciodată pe telefon.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Remediat: glisorul termostatului din fereastra de climă se bloca după prima modificare până la redeschiderea ferestrei.</item>
-        <item>Butoane noi + și − lângă glisorul termostatului. Alege pasul lor (0,1, 0,5 sau 1 grad) în setările ferestrei.</item>
-        <item>Camerele își pot afișa consumul de energie: alege senzori de putere la Energie în setările camerei, iar antetul va afișa 21°C / 45% / 440W.</item>
-        <item>Butoanele pot afișa consumul de energie la capătul rândului de stare. Un senzor PowerCalc sau senzorul de putere al aceluiași dispozitiv este sugerat automat.</item>
-        <item>Colete: elimină un colet din istoricul de urmărire și alege singur curierul când adaugi unul. Sunt oferiți toți curierii pe care Home Assistant îi poate urmări, chiar și cei care nu sunt în widget.</item>
-        <item>Widgetul de colete cunoaște acum toate cele 94 de integrări pentru colete, inclusiv DHL, UPS, FedEx, USPS, bpost și La Poste, cu siglele lor. Un colet DHL internațional nu mai este trimis la DHL NL.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Nou: Setări › Etichete NFC. HKI 7 citește și scrie aceleași etichete ca și aplicația oficială Home Assistant, iar o atingere oriunde în aplicație declanșează evenimentul tag_scanned pe care îl ascultă automatizările.</item>
-        <item>Etichetele funcționează chiar și atunci când HKI 7 este închis: scanarea este raportată fără deschiderea aplicației, ca în aplicația oficială. Lăsați etichetele Citiți în timp ce HKI 7 este închis atunci când scrieți o etichetă; dezactivați-l pentru a scrie etichete simple pentru o gospodărie care utilizează și aplicația oficială.</item>
-        <item>Widgetul pentru liste de cumpărături poate afișa acum listele de familie TidyShop în loc de propriile sale. Fiecare listă partajată cu dvs. apare ca o filă, iar dacă bifați ceva, ajunge la restul gospodăriei în câteva secunde.</item>
-        <item>Ce puteți face cu o listă sincronizată este decis de serverul familiei: o listă pe care o puteți consulta rămâne doar în citire, iar una pe care o puteți bifa, dar pe care nu o puteți edita, vă permite să verificați elementele fără a le modifica. Permisiunile proprii ale tabloului de bord încă se aplică în partea de sus.</item>
-        <item>Nou: Setări › Aplicațiile conectate, pentru alte aplicații din care HKI 7 poate extrage. TidyShop este primul. Conectarea folosește mai degrabă un cod decât o parolă: acest telefon își face propria cheie, care nu o părăsește niciodată și nu poate fi pusă într-o copie de rezervă.</item>
-        <item>Listele de familie rămân live numai când HKI 7 este pe ecran. Închis sau în buzunar, nu are nicio conexiune și nu programează nicio lucrare, astfel încât funcția nu costă nimic în baterie.</item>
-        <item>Android Auto nu mai spune că nu poate ajunge la Home Assistant până când deschideți HKI 7 pe telefon. Mașina reînnoiește acum o sesiune expirată de la sine.</item>
-        <item>Hărțile provin acum de la OpenStreetMap, deoarece serviciul de hărți anterior a început să-și imprime hărțile cu CHEIA API NECESARĂ. Într-o temă întunecată, harta este întunecată pentru a se potrivi.</item>
-        <item>Ceasul poate explora o pagină demonstrativă offline din pagina Încercați demo de pe ecranul său de configurare.</item>
-        <item>Energia nu mai scade tariful 2 atunci când tariful 1 este ales și ca total, iar puterea în wați este formatată ca orice altă cifră.</item>
-        <item>Securitate: o entitate pe care o atribuiți dvs. poate fi acum în mai mult de un grup, cum ar fi un contact atât în Doors, cât și în Windows.</item>
-        <item>Tablourile de bord partajate aduc înapoi widget-uri pe care o versiune mai veche nu le putea citi, cum ar fi Ceasul, iar imaginile de notificare date ca adresă media Home Assistant se încarcă acum.</item>
-        <item>S-a remediat închiderea antetului derulant în timp ce derulați butoanele sale, iar lista de persoane dintr-o cameră se închidea imediat ce se deschidea.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 apare acum pe Android Auto. Ecranul mașinii afișează o grilă a acțiunilor tale rapide cu starea lor curentă, iar o atingere le rulează. Android Auto desenează propriile șabloane Google și ascunde orice depășește limita pe care o stabilește în timp ce mașina este în mișcare, așa că arată o listă scurtă pe care o îngrijești mai degrabă decât tabloul de bord.</item>
-        <item>Acum există o aplicație Wear OS. Afișează acțiunile tale rapide cu starea live și camerele de dedesubt și vorbește direct cu Home Assistant, astfel încât să funcționeze în continuare atunci când telefonul tău se află într-o altă cameră.</item>
-        <item>Configurarea ceasului nu necesită nimic. Telefonul îi înmânează adresa serverului, un token, acțiunile tale rapide și camerele tale, astfel încât să nu fie deloc conectat la ceas.</item>
-        <item>Nou: Setări › Android Auto &amp; Wear OS. Alegeți câteva lucruri pe care le doriți la îndemână din mașină și de la încheietura mâinii, fiecare cu propriul nume, pictogramă și acțiune de atingere, afișate sau ascunse pe suprafață. Lista este a ta mai degrabă decât a unui tablou de bord, așa că schimbarea tablourilor de bord o lasă în pace.</item>
-        <item>Permisiunile familiei se aplică pentru mașină și ceas. O entitate restricționată nu apare niciodată în selector, nu ajunge niciodată la ceas și încetează să lucreze în mașină de îndată ce accesul este revocat.</item>
-        <item>Setările vă avertizează când o acțiune rapidă nu ar face nimic în afara tabloului de bord. Dispozitivele fără semnificație clară la o atingere, cum ar fi o încuietoare sau un panou de alarmă, vă solicită să alegeți Comutare sau o acțiune Home Assistant în loc să ghiciți o direcție în timp ce conduceți.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 verifică acum o sesiune salvată Home Assistant înainte de a începe conexiunile REST, WebSocket și push. Acreditările respinse sunt reîmprospătate o dată într-un mod coordonat sau vă revin la autentificare, în loc să producă suficiente eșecuri de autentificare simultane pentru a declanșa interdicția IP a Home Assistant.</item>
-        <item>Un răspuns 403 Forbidden întrerupe acum conexiunea și încercările de telemetrie fără a șterge datele de conectare salvate și vă indică setările de interdicție IP sau proxy inversă ale Home Assistant în loc să afișați o eroare JSON.</item>
-        <item>Salutările lungi și titlurile paginilor se micșorează acum în spațiul de lângă oameni și indicatorii de stare, rămânând pe o singură linie. Acest lucru fixează ultimele litere care se împachetează pe un al doilea rând pe ecranele înguste.</item>
-        <item>Vizualizarea Energie poate afișa acum o conexiune trifazată care se importă și se exportă simultan, ceea ce se întâmplă acolo unde solarul este permis doar într-o singură fază: acea fază se reface în timp ce celelalte două continuă să deseneze. Activați „Import/export pe fază” din Setări › Energie › Electricitate pentru a mapa puterea de import și export pentru L1, L2 și L3. Piața de energie electrică arată apoi ambele cifre în loc de sold, iar cardul Acum le desprinde pe fază. HKI 7 points the setting out when it sees a meter reporting export per phase, and fills the slots from your electricity source device. Oprit implicit; conexiunile monofazate nu sunt afectate.</item>
-        <item>Dacă ați instalat HKI 7 de pe Google Play, nu vi se mai spune despre o versiune Play pe care nu se poate instala încă. Lansările sunt publicate mai întâi pe GitHub și ajung în Play treptat, astfel încât notificarea ar putea indica o versiune care nu exista pentru dispozitivul dvs. Copiile instalate în afara Play încă aud despre o lansare de îndată ce aceasta este publicată.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Revenind de la Setări Home Assistant, Instrumentele pentru dezvoltatori sau HACS restabilește acum aceeași poziție în Setări HKI 7 în loc să se redeschidă în partea de sus.</item>
-        <item>Android 17 solicită acum acces la rețeaua locală înainte de a găsi sau de a se conecta direct la Home Assistant, astfel încât serverele locale continuă să lucreze cu API 37. Setări › Conexiune arată dacă este permisă și poate cere din nou, pentru când upgrade-ul Android 17 sosește mult după configurare.</item>
-        <item>Notificările de actualizare apar acum și în panoul de notificări al lui HKI 7, cu un link „Vezi ce s-a schimbat” către notele de lansare. Notificarea de sistem dispare odată ce o glisați; acesta rămâne, iar verificarea actualizărilor în Setări › Despre îl aduce înapoi.</item>
-        <item>Dale de permisiuni din Setări se actualizează acum imediat ce revii de la acordarea uneia. Locația, optimizarea bateriei și utilizarea în fundal au continuat să arate starea veche până când Setările au fost închise și redeschise.</item>
+        <item>Nou widget Plex adăugat recent cu postere și fundal. Atingeți un titlu pentru a-l deschide în Plex.</item>
+        <item>Noi widget-uri UniFi Network, Unraid și NZBHydra. Atingeți unul pentru un rezumat cu un buton la pagina completă; widgetul NZBHydra deschide o căutare rapidă.</item>
+        <item>Widgeturile de laborator de acasă la jumătate de lățime sau pătrat arată acum o imagine mare cu o etichetă, ca și celelalte carduri cu imagini. Selectorul de widget-uri vă spune ce integrare să instalați mai întâi atunci când lipsește una.</item>
+        <item>UniFi arată fotografii reale ale produselor, prin care dispozitiv se conectează fiecare și porturi numai în interiorul unui dispozitiv. Următoarele clienților, numărul de clienți pe dispozitiv și codurile QR Wi-Fi pe care Home Assistant le-a dezactivat pot fi activate din aplicație.</item>
+        <item>Unraid listează acum fiecare disc, arată fiecare container Docker o dată, iar lista de acțiuni poate fi citită pe teme întunecate.</item>
+        <item>Widgetul AdGuard Home combină toate serverele dvs. AdGuard, fiecare cu propriul comutator de protecție.</item>
+        <item>NZBHydra poate trimite rezultate către programul de descărcare pe care îl folosește NZBHydra și arată coperta atunci când o furnizează un indexator. Atingeți imaginea pentru a o vedea mai mare.</item>
+        <item>Vitezele de descărcare din widgetul Descărcări se reîmprospătează la fiecare 10 secunde când este pe ecran.</item>
+        <item>Când bara de navigare are mai multe file decât încape, mai întâi o glisare derulează bara până la capăt înainte de a trece la următoarea filă.</item>
+        <item>Aplicația de captare a notificărilor se afișează acum și pe paginile camerei, iar vizualizarea după nume a selectorului de widgeturi folosește plăci pătrate.</item>
     </string-array>
 </resources>

@@ -89,7 +89,13 @@ fun buildUnraidServer(
     devices: List<HADeviceRegistryEntry>,
     states: Map<String, HAEntity>,
 ): UnraidServer {
-    val entries = registry.filter { it.platform in HomelabPlatform.UNRAID && it.disabled_by == null }
+    // Only entities HA is actually running: a registry entry with no state (or one HA restored
+    // from storage because the integration stopped providing it) is a container or disk that has
+    // since gone away.
+    val entries = registry.filter {
+        it.platform in HomelabPlatform.UNRAID && it.disabled_by == null &&
+            (states.isEmpty() || states[it.entity_id]?.let { s -> s.attributes?.get("restored")?.toString() != "true" } == true)
+    }
     val devicesById = devices.associateBy { it.id }
     val objectIds = entries.map { it.entity_id.substringAfter('.') }
     // Common `<server>_` prefix (e.g. "tower_" or "unraid_"), dropped before classifying.
@@ -156,6 +162,13 @@ fun buildUnraidServer(
                 }
                 parity[metric] = e.entity_id
             }
+            // domalab's current scheme: `disk_<name>_<metric>`, where the name is whatever Unraid
+            // calls the device ("disk1", "parity", "cache", "data_ssd", "flash").
+            rest.startsWith("disk_") -> {
+                val (diskKey, metric) = splitDiskMetric(rest.removePrefix("disk_"), domain)
+                val map = disks.getOrPut(diskKey) { mutableMapOf() }
+                if (metric !in map) map[metric] = e.entity_id
+            }
             DISK_RE.containsMatchIn(rest) && !rest.startsWith("disks_") -> {
                 val diskKey = DISK_RE.find(rest)!!.groupValues[1]
                 val metric = diskMetric(rest.removePrefix(diskKey).trim('_'), domain)
@@ -199,13 +212,30 @@ fun buildUnraidServer(
         }
     }
 
+    // A container's readings ("<name>_update", "<name>_cpu") are separate entities; fold each into
+    // the container whose switch carries its name.
+    fun mergeReadings(map: LinkedHashMap<String, Pair<String?, MutableMap<String, String>>>) {
+        val owners = map.filter { it.value.first != null }.keys.sortedByDescending { it.length }
+        map.keys.toList().forEach { key ->
+            val entry = map[key] ?: return@forEach
+            if (entry.first != null) return@forEach
+            val owner = owners.firstOrNull { key.startsWith(it + "_") } ?: return@forEach
+            val suffix = key.removePrefix(owner + "_")
+            entry.second.values.forEach { id -> map.getValue(owner).second.putIfAbsent(suffix, id) }
+            map.remove(key)
+        }
+    }
+    mergeReadings(containers)
+    mergeReadings(vms)
+
     fun role(key: String) = when {
         key.startsWith("parity") -> UnraidDiskRole.PARITY
         key.startsWith("disk") -> UnraidDiskRole.DATA
         key.startsWith("cache") -> UnraidDiskRole.CACHE
         key.startsWith("pool") || key.startsWith("nvme") -> UnraidDiskRole.POOL
         key == "flash" || key == "boot" -> UnraidDiskRole.FLASH
-        else -> UnraidDiskRole.OTHER
+        "cache" in key -> UnraidDiskRole.CACHE
+        else -> UnraidDiskRole.POOL
     }
     val diskList = disks.map { (key, metrics) ->
         UnraidDisk(key, diskNames[key] ?: prettify(key.replace(Regex("([a-z])(\\d)"), "$1_$2")), role(key), metrics)
@@ -226,6 +256,18 @@ fun buildUnraidServer(
         buttons = buttons,
         other = other
     )
+}
+
+private val DISK_METRIC_SUFFIXES = listOf(
+    "spin_status", "smart_status", "health", "usage", "temperature", "temp", "free", "used", "size", "total",
+    "status", "state", "spin", "standby", "reads", "writes", "errors", "read", "write"
+)
+
+/** "data_ssd_usage" → ("data_ssd", "usage"); "parity_spin_status" → ("parity", "spin"). */
+internal fun splitDiskMetric(rest: String, domain: String): Pair<String, String> {
+    val suffix = DISK_METRIC_SUFFIXES.firstOrNull { rest.endsWith("_$it") }
+    val name = if (suffix != null) rest.removeSuffix("_$suffix") else rest
+    return name to diskMetric(suffix.orEmpty(), domain)
 }
 
 /** "Unraid Container Plex" / "Tower VM Windows 11" → "Plex" / "Windows 11". */

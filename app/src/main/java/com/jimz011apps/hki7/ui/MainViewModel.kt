@@ -4086,6 +4086,29 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
 
     /** Runs a service call from UI that needs completion/error feedback instead of silently
      * dispatching work into [viewModelScope]. */
+    /** Enables a disabled entity in HA's registry and reloads the registries, so the feature
+     *  that needed it (a Wi-Fi QR code) can use it once the integration has reloaded. */
+    suspend fun enableEntity(entityId: String): Result<Unit> = enableEntities(listOf(entityId))
+
+    /** Enables registry-disabled entities, then re-reads the registries once. */
+    suspend fun enableEntities(entityIds: List<String>): Result<Unit> {
+        val currentClient = client ?: return Result.failure(IllegalStateException("Home Assistant is not connected"))
+        if (isDemoMode() || entityIds.isEmpty()) return Result.success(Unit)
+        return runCatching { entityIds.forEach { currentClient.enableEntity(it) } }.also { fetchRegistries(force = true) }
+    }
+
+    /** Asks Home Assistant to poll [entityIds]' integrations now. The new states arrive as ordinary
+     *  state_changed events, so unlike [callServiceRawAwait] nothing is re-fetched afterwards. */
+    suspend fun requestEntityUpdate(entityIds: List<String>) {
+        if (entityIds.isEmpty() || isDemoMode()) return
+        val currentClient = client ?: return
+        runCatching {
+            currentClient.callServiceRaw("homeassistant", "update_entity", buildJsonObject {
+                put("entity_id", kotlinx.serialization.json.JsonArray(entityIds.map { kotlinx.serialization.json.JsonPrimitive(it) }))
+            })
+        }
+    }
+
     suspend fun callServiceRawAwait(domain: String, service: String, payload: JsonObject) {
         val currentClient = client ?: error("Home Assistant is not connected")
         currentClient.callServiceRaw(domain, service, payload)

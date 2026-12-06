@@ -62,6 +62,16 @@
         <item>A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.</item>
         <item>An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.</item>
         <item>NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.</item>
+        <item>New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.</item>
+        <item>New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.</item>
+        <item>Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.</item>
+        <item>UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.</item>
+        <item>Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.</item>
+        <item>The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.</item>
+        <item>NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.</item>
+        <item>Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.</item>
+        <item>When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.</item>
+        <item>The notification grabber now also shows on room pages, and the widget picker\'s by-name view uses square tiles.</item>
     </string-array>
 
 </resources>

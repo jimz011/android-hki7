@@ -23,6 +23,10 @@ data class MediaItem(
     val overview: String? = null,
     val network: String? = null,
     val hasFile: Boolean? = null,
+    /** Where to open the title (a Plex deep link), when the source gives one. */
+    val link: String? = null,
+    val rating: String? = null,
+    val genres: String? = null,
 )
 
 enum class MediaKind { EPISODE, MOVIE, MUSIC, OTHER }
@@ -155,3 +159,49 @@ fun plexNowPlaying(activity: HAEntity?): List<Pair<String, String>> =
         ?.filter { (key, _) -> key !in setOf("friendly_name", "icon", "unit_of_measurement", "state_class", "device_class", "attribution") }
         ?.mapNotNull { (key, value) -> value.str()?.let { key to it } }
         .orEmpty()
+
+/**
+ * Items from a sensor in the upcoming-media-card format (`plex_recently_added`,
+ * `sonarr_upcoming_media`, `radarr_upcoming_media`): a `data` array whose first element holds the
+ * card's line templates and whose others are titles. Their poster and fanart paths are relative
+ * to Home Assistant and pre-signed (`authSig`), so they load without the access token; [baseUrl]
+ * makes them absolute.
+ */
+fun parseUpcomingMediaCard(entity: HAEntity, source: String, baseUrl: String, zone: ZoneId = ZoneId.systemDefault()): List<MediaItem> {
+    val data = entity.attributes?.get("data") as? kotlinx.serialization.json.JsonArray ?: return emptyList()
+    fun url(path: String?): String? = when {
+        path.isNullOrBlank() -> null
+        path.startsWith("http") -> path
+        path.startsWith("/") -> baseUrl.trimEnd('/') + path
+        else -> null
+    }
+    val isMovie = entity.entity_id.contains("movie") || source == HomelabPlatform.RADARR
+    return data.mapNotNull { element ->
+        val item = element as? JsonObject ?: return@mapNotNull null
+        val title = item["title"].str() ?: return@mapNotNull null
+        if (item.containsKey("title_default")) return@mapNotNull null
+        val number = item["number"].str()
+        val episode = item["episode"].str()
+        val at = parseInstant(item["airdate"].str(), zone)
+        MediaItem(
+            title = title,
+            subtitle = listOfNotNull(number, episode).joinToString(" · ").ifBlank { null }
+                ?: item["aired"].str()?.take(4),
+            at = at,
+            allDay = item["airdate"].str()?.length == 10,
+            posterUrl = url(item["poster"].str()),
+            fanartUrl = url(item["fanart"].str()),
+            source = source,
+            kind = when {
+                number != null || item["season_num"].str() != null -> MediaKind.EPISODE
+                isMovie -> MediaKind.MOVIE
+                else -> MediaKind.OTHER
+            },
+            overview = item["summary"].str(),
+            network = item["studio"].str(),
+            link = item["deep_link"].str(),
+            rating = item["rating"].str(),
+            genres = item["genres"].str(),
+        )
+    }
+}

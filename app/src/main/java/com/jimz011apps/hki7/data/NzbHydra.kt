@@ -43,6 +43,8 @@ import javax.xml.parsers.DocumentBuilderFactory
 const val NZB_DOWNLOADER_NONE = ""
 const val NZB_DOWNLOADER_SABNZBD = "sabnzbd"
 const val NZB_DOWNLOADER_NZBGET = "nzbget"
+/** Hand results to whichever downloader NZBHydra itself has configured (its primary one). */
+const val NZB_DOWNLOADER_HYDRA = "hydra"
 
 data class NzbHydraConfig(
     val url: String = "",
@@ -56,10 +58,14 @@ data class NzbHydraConfig(
     val downloaderPassword: String = "",
     /** Downloader category to file sends under; blank uses the downloader's default. */
     val defaultCategory: String = "",
+    /** NZBHydra's own login, only needed for [NZB_DOWNLOADER_HYDRA] when Hydra has auth turned on. */
+    val hydraUsername: String = "",
+    val hydraPassword: String = "",
 ) {
     val isConfigured: Boolean get() = url.isNotBlank() && apiKey.isNotBlank()
+    val usesHydraDownloader: Boolean get() = downloaderType == NZB_DOWNLOADER_HYDRA
     val hasDownloader: Boolean
-        get() = downloaderUrl.isNotBlank() && when (downloaderType) {
+        get() = if (usesHydraDownloader) isConfigured else downloaderUrl.isNotBlank() && when (downloaderType) {
             NZB_DOWNLOADER_SABNZBD -> downloaderApiKey.isNotBlank()
             NZB_DOWNLOADER_NZBGET -> true
             else -> false
@@ -81,6 +87,8 @@ object NzbHydraStore {
     private val DL_USER = stringPreferencesKey("downloader_username")
     private val DL_PASSWORD = stringPreferencesKey("downloader_password")
     private val CATEGORY = stringPreferencesKey("default_category")
+    private val HYDRA_USER = stringPreferencesKey("hydra_username")
+    private val HYDRA_PASSWORD = stringPreferencesKey("hydra_password")
     private val RECENT = stringPreferencesKey("recent_searches")
 
     fun configFlow(context: Context): Flow<NzbHydraConfig> = context.applicationContext.nzbHydraStore.data.map { p ->
@@ -92,7 +100,9 @@ object NzbHydraStore {
             downloaderApiKey = p[DL_API_KEY].orEmpty(),
             downloaderUsername = p[DL_USER].orEmpty(),
             downloaderPassword = p[DL_PASSWORD].orEmpty(),
-            defaultCategory = p[CATEGORY].orEmpty()
+            defaultCategory = p[CATEGORY].orEmpty(),
+            hydraUsername = p[HYDRA_USER].orEmpty(),
+            hydraPassword = p[HYDRA_PASSWORD].orEmpty()
         )
     }
 
@@ -108,6 +118,8 @@ object NzbHydraStore {
             p[DL_USER] = config.downloaderUsername.trim()
             p[DL_PASSWORD] = config.downloaderPassword
             p[CATEGORY] = config.defaultCategory.trim()
+            p[HYDRA_USER] = config.hydraUsername.trim()
+            p[HYDRA_PASSWORD] = config.hydraPassword
         }
     }
 
@@ -160,6 +172,8 @@ data class NzbSearchResult(
     val files: Int?,
     val comments: String?,
     val passworded: Boolean,
+    /** Cover art the indexer attached (newznab `coverurl`), when there is any. */
+    val imageUrl: String? = null,
 )
 
 data class NzbSearchPage(val results: List<NzbSearchResult>, val total: Int?, val offset: Int)
@@ -197,6 +211,10 @@ open class NzbHydraClient(private val config: NzbHydraConfig) {
     /** Version string of the configured downloader. */
     open suspend fun testDownloader(): String = withContext(Dispatchers.IO) {
         when (config.downloaderType) {
+            NZB_DOWNLOADER_HYDRA -> {
+                val downloader = hydraDownloader() ?: throw NzbHydraException("NZBHydra has no downloader configured")
+                "NZBHydra › " + downloader.name
+            }
             NZB_DOWNLOADER_SABNZBD -> {
                 val body = get("${config.downloaderUrl}/api?mode=version&output=json&apikey=${enc(config.downloaderApiKey)}")
                 val json = Json.parseToJsonElement(body) as? JsonObject
@@ -212,6 +230,8 @@ open class NzbHydraClient(private val config: NzbHydraConfig) {
     open suspend fun downloaderCategories(): List<String> = withContext(Dispatchers.IO) {
         runCatching {
             when (config.downloaderType) {
+                // Hydra maps categories itself, per its own downloader settings.
+                NZB_DOWNLOADER_HYDRA -> emptyList()
                 NZB_DOWNLOADER_SABNZBD -> {
                     val body = get("${config.downloaderUrl}/api?mode=get_cats&output=json&apikey=${enc(config.downloaderApiKey)}")
                     ((Json.parseToJsonElement(body) as? JsonObject)?.get("categories") as? JsonArray)
@@ -238,6 +258,7 @@ open class NzbHydraClient(private val config: NzbHydraConfig) {
         if (!config.hasDownloader) throw NzbHydraException("No downloader configured")
         val cat = category?.takeIf { it.isNotBlank() } ?: config.defaultCategory.takeIf { it.isNotBlank() }
         when (config.downloaderType) {
+            NZB_DOWNLOADER_HYDRA -> sendViaHydra(result, cat)
             NZB_DOWNLOADER_SABNZBD -> {
                 val params = buildList {
                     add("mode" to "addurl")
@@ -273,6 +294,79 @@ open class NzbHydraClient(private val config: NzbHydraConfig) {
                 id.toString()
             }
         }
+    }
+
+    // ── NZBHydra's own downloader ────────────────────────────────────────────
+    // Hydra's web UI adds results through its internal API, the one place that knows which
+    // downloader Hydra uses. Hydra then makes the downloader fetch the NZB from Hydra: the phone
+    // only passes the result's id along and never touches the NZB itself.
+
+    private class HydraDownloader(val name: String, val defaultCategory: String?)
+
+    /** Session cookies (Hydra's CSRF token) collected from the first internal-API call. */
+    private val hydraCookies = mutableMapOf<String, String>()
+
+    private fun hydraOpen(path: String): HttpURLConnection = open(config.url + path).apply {
+        if (config.hydraUsername.isNotBlank()) {
+            val token = Base64.getEncoder().encodeToString("${config.hydraUsername}:${config.hydraPassword}".toByteArray())
+            setRequestProperty("Authorization", "Basic $token")
+        }
+        if (hydraCookies.isNotEmpty()) setRequestProperty("Cookie", hydraCookies.entries.joinToString("; ") { "${it.key}=${it.value}" })
+        hydraCookies["XSRF-TOKEN"]?.let { setRequestProperty("X-XSRF-TOKEN", it) }
+    }
+
+    private fun collectCookies(connection: HttpURLConnection) {
+        connection.headerFields?.entries?.filter { it.key.equals("Set-Cookie", ignoreCase = true) }?.flatMap { it.value }?.forEach { header ->
+            val pair = header.substringBefore(';')
+            val name = pair.substringBefore('=').trim()
+            if (name.isNotEmpty()) hydraCookies[name] = pair.substringAfter('=', "").trim()
+        }
+    }
+
+    private fun hydraDownloader(): HydraDownloader? {
+        val connection = hydraOpen("/internalapi/config/safe")
+        val body = try {
+            val code = connection.responseCode
+            collectCookies(connection)
+            if (code == 401 || code == 403) throw NzbHydraException("NZBHydra refused the login ($code). Add Hydra's username and password.")
+            if (code !in 200..299) throw NzbHydraException("NZBHydra: HTTP $code")
+            connection.inputStream.bufferedReader().use { it.readText() }
+        } finally {
+            connection.disconnect()
+        }
+        val downloading = (Json.parseToJsonElement(body) as? JsonObject)?.get("downloading").obj() ?: return null
+        val downloaders = (downloading["downloaders"] as? JsonArray).orEmpty().mapNotNull { it as? JsonObject }
+            .filter { it["enabled"].bool() != false }
+        val primary = downloading["primaryDownloader"].str()
+        val chosen = downloaders.firstOrNull { it["name"].str() == primary } ?: downloaders.firstOrNull() ?: return null
+        return HydraDownloader(chosen["name"].str() ?: return null, chosen["defaultCategory"].str())
+    }
+
+    private fun sendViaHydra(result: NzbSearchResult, category: String?): String {
+        val downloader = hydraDownloader() ?: throw NzbHydraException("NZBHydra has no downloader configured")
+        val id = hydraResultId(result.link) ?: throw NzbHydraException("This result did not come from NZBHydra")
+        val payload = buildJsonObject {
+            put("downloaderName", downloader.name)
+            put("searchResults", buildJsonArray {
+                add(buildJsonObject {
+                    id.toLongOrNull()?.let { put("searchResultId", it) } ?: put("searchResultId", id)
+                    result.categoryId?.let { put("originalCategory", it) }
+                })
+            })
+            (category ?: downloader.defaultCategory)?.let { put("category", it) }
+        }
+        val connection = hydraOpen("/internalapi/downloader/addNzbs").apply {
+            requestMethod = "PUT"
+            doOutput = true
+            setRequestProperty("Content-Type", "application/json")
+        }
+        connection.outputStream.use { it.write(payload.toString().toByteArray()) }
+        val body = readBody(connection)
+        val json = runCatching { Json.parseToJsonElement(body) as? JsonObject }.getOrNull()
+        if (json != null && json["successful"].bool() == false) {
+            throw NzbHydraException(json["message"].str() ?: "NZBHydra could not add the NZB")
+        }
+        return downloader.name
     }
 
     private fun nzbGetRpc(method: String, params: JsonArray): kotlinx.serialization.json.JsonElement? {
@@ -388,7 +482,10 @@ fun parseNewznab(text: String): NzbSearchPage {
             grabs = attrs["grabs"]?.toIntOrNull(),
             files = attrs["files"]?.toIntOrNull(),
             comments = child("comments"),
-            passworded = attrs["password"]?.let { it == "1" || it == "2" } == true
+            passworded = attrs["password"]?.let { it == "1" || it == "2" } == true,
+            imageUrl = listOf("coverurl", "cover", "poster", "backdropcoverurl").firstNotNullOfOrNull { key ->
+                attrs[key]?.takeIf { it.startsWith("http://") || it.startsWith("https://") }
+            }
         )
     }
     return NzbSearchPage(results, total, 0)
@@ -440,3 +537,7 @@ private class DemoNzbHydraClient(config: NzbHydraConfig) : NzbHydraClient(config
     override suspend fun downloaderCategories(): List<String> = listOf("movies", "tv", "audio", "software")
     override suspend fun send(result: NzbSearchResult, category: String?): String { delay(600); return "SABnzbd_nzo_demo" }
 }
+
+/** Hydra's id for a result, from its NZB link: `…/getnzb/api/<id>?apikey=…`. */
+internal fun hydraResultId(link: String): String? =
+    Regex("""/getnzb(?:/api)?/([^/?#]+)""").find(link)?.groupValues?.get(1)?.takeIf { it.isNotBlank() }

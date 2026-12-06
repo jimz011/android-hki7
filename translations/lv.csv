@@ -3377,6 +3377,57 @@ nzbhydra_sent,,Sent to %1$s,Nosūtīts uz %1$s,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,Nosūtīt vēlreiz,
 nzbhydra_send_failed,,Could not send: %1$s,Neizdevās nosūtīt: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,"Lai sūtītu rezultātus, iestatījumos iestatiet SABnzbd vai NZBGet.",
+homelab_adguard_partly,,Protected on %1$d of %2$d,Aizsargāts %1$d no %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d klientu izsekotāji ir atspējoti,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"UniFi integrācija izveido klientu izsekotāju atspējošanu. Ļaujiet viņiem redzēt, kas ir jūsu tīklā.",
+unifi_uplink_via,,via %1$s,caur %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Plūsmas %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,Pievienoties ar QR kodu,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant ir izslēgts šī tīkla ātrās atbildes kods.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,Ieslēdziet QR kodu,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Iespējots. Home Assistant atkārtoti ielādē UniFi aptuveni 30 sekundēs.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Kopēt nosaukumu,
+unifi_wlan_phone_settings,,Wi-Fi settings,Wi-Fi iestatījumi,
+unifi_enable_in_ha,,Enable in Home Assistant,Iespējot Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Klientu skaits katrā ierīcē ir izslēgts,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Iespējojiet tos, lai redzētu, cik klientu apkalpo katrs piekļuves punkts un slēdzis.",
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra lejupielādētājs,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Rezultāti nonāk lejupielādētājā, kurā ir iestatīts pats NZBHydra (tā primārais), un Hydra izmanto savu kategoriju kartēšanu. Aizpildiet Hydra login tikai tad, ja Hydra ir ieslēgta autentifikācija.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra lietotājvārds (pēc izvēles),
+homelab_open_page,,Open page,Atvērt lapu,
+homelab_open_unifi,,Open UniFi,Atveriet UniFi,
+homelab_open_unraid,,Open Unraid,Atveriet Unraid,
+homelab_open_nzbhydra,,Open NZBHydra,Atveriet NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,Plex Nesen pievienots,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Jaunākās filmas un sērijas jūsu Plex serverī ar to plakātiem,
+homelab_plex_recent_today,,%1$d added today,%1$d pievienots šodien,app fills in %1$d — keep them
+homelab_plex_all,,All,Visi,
+homelab_plex_movies,,Movies,Filmas,
+homelab_plex_episodes,,Episodes,Epizodes,
+homelab_plex_music,,Music,Mūzika,
+homelab_plex_other,,Other,Cits,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Nepieciešama Plex vai Plex nesen pievienotā integrācija Home Assistant.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,UniFi Network,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Jūsu UniFi ierīces, klienti un interneta trafika īsumā",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d tiešsaistē · %3$d klienti,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d atjauninājums,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d atjauninājumi,app fills in %1$d — keep them
+homelab_unifi_updates,zero,,%1$d atjauninājumi,
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Nepieciešama UniFi tīkla integrācija Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Unraid,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Jūsu Unraid servera masīva lietojums, centrālais procesors, atmiņa, diski un konteineri",
+homelab_unraid_status,,Array %1$s · %2$d containers,Masīvs %1$s · %2$d konteineri,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d diskiem jāpievērš uzmanība,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Masīvs,
+homelab_unraid_containers,,Containers,Konteineri,
+homelab_unraid_hottest,,Hottest disk,Karstākais disks,
+homelab_unraid_disks,,Disks,Diski,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Nepieciešama Unraid integrācija Home Assistant.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,Meklējiet indeksētājos un nosūtiet rezultātu savam lejupielādētājam,
+homelab_nzbhydra_tap_to_search,,Tap to search,"Pieskarieties, lai meklētu",
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Iestatiet NZBHydra sadaļā Iestatījumi › Vispirms pievienotās lietotnes.,
 logs_title,,Connection log,Savienojumu žurnāls,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ko dara lietotnes savienojums ar Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Savienojumu žurnāls,
@@ -3548,6 +3599,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","Ja ir instalēta UniFi integrācija, aiz Akumulatora parādās UniFi Network lapa ar jūsu vārteju, komutatoriem, piekļuves punktiem, Wi-Fi tīkliem un klientiem.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","Ja ir instalēta Unraid integrācija, aiz UniFi parādās Unraid lapa ar masīva noslodzi, paritāti, katru disku, koplietojumiem, Docker konteineriem un virtuālajām mašīnām.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra ir jauna savienotā lietotne sadaļā Iestatījumi › Savienotās lietotnes. Meklējiet visos savos indeksētājos un nosūtiet rezultātu tieši uz SABnzbd vai NZBGet. NZB fails nekad netiek lejupielādēts jūsu tālrunī.,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,"Jauns Plex logrīks “Nesen pievienots” ar plakātiem un foniem. Pieskarieties nosaukumam, lai to atvērtu Plex.",
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Jauni UniFi Network, Unraid un NZBHydra logrīki. Pieskarieties, lai skatītu kopsavilkumu ar pogu uz pilno lapu; NZBHydra logrīks atver ātro meklēšanu.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","Mājas laboratorijas logrīki pusplatumā vai kvadrātā tagad rāda vienu lielu attēlu ar etiķeti, tāpat kā citas attēlu kartītes. Logrīku atlasītājs norāda, kura integrācija vispirms jāinstalē, ja tās trūkst.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi rāda īstus produktu fotoattēlus, caur kuru ierīci katra pievienojas, un portus tikai ierīces iekšpusē. Klientu izsekotājus, klientu skaitu katrā ierīcē un Wi-Fi QR kodus, ko Home Assistant izslēdza, var ieslēgt lietotnē.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Unraid tagad parāda katru disku, katru Docker konteineru tikai vienreiz, un darbību saraksts ir salasāms tumšajās tēmās.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","AdGuard Home logrīks apvieno visus jūsu AdGuard serverus, katram ar savu aizsardzības slēdzi.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.","NZBHydra var sūtīt rezultātus uz lejupielādētāju, ko izmanto pati NZBHydra, un rāda vāku attēlus, ja indeksētājs tos nodrošina. Pieskarieties attēlam, lai to redzētu lielāku.",
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Lejupielāžu logrīka lejupielādes ātrumi atjaunojas ik pēc 10 sekundēm, kamēr tas ir ekrānā.",
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Ja navigācijas joslā ir vairāk cilņu, nekā ietilpst, vilkšana vispirms ritina joslu līdz galam un tikai tad pāriet uz nākamo cilni.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Paziņojumu rokturis tagad redzams arī istabu lapās, un logrīku atlasītāja skats pēc nosaukuma izmanto kvadrātveida flīzes.",
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,

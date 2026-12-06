@@ -114,6 +114,12 @@
         <item quantity="many">%1$d ישויות</item>
         <item quantity="other">%1$d ישויות</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d עדכון</item>
+        <item quantity="two">%1$d עדכונים</item>
+        <item quantity="many">%1$d עדכונים</item>
+        <item quantity="other">%1$d עדכונים</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d מכתב</item>
         <item quantity="two">%1$d אותיות</item>

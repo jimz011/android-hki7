@@ -42,6 +42,7 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import com.jimz011apps.hki7.R
+import com.jimz011apps.hki7.data.NZB_DOWNLOADER_HYDRA
 import com.jimz011apps.hki7.data.NZB_DOWNLOADER_NONE
 import com.jimz011apps.hki7.data.NZB_DOWNLOADER_NZBGET
 import com.jimz011apps.hki7.data.NZB_DOWNLOADER_SABNZBD
@@ -95,6 +96,8 @@ internal fun NzbHydraSettingsContent(
     var dlUser by remember { mutableStateOf("") }
     var dlPass by remember { mutableStateOf("") }
     var category by remember { mutableStateOf("") }
+    var hydraUser by remember { mutableStateOf("") }
+    var hydraPass by remember { mutableStateOf("") }
     var loaded by remember { mutableStateOf(false) }
     LaunchedEffect(saved) {
         val s = saved ?: return@LaunchedEffect
@@ -102,13 +105,15 @@ internal fun NzbHydraSettingsContent(
             url = s.url; apiKey = s.apiKey; type = s.downloaderType; dlUrl = s.downloaderUrl
             dlKey = s.downloaderApiKey; dlUser = s.downloaderUsername; dlPass = s.downloaderPassword
             category = s.defaultCategory
+            hydraUser = s.hydraUsername; hydraPass = s.hydraPassword
             loaded = true
         }
     }
     val draft = NzbHydraConfig(
         url = normalizeServiceUrl(url), apiKey = apiKey.trim(), downloaderType = type,
         downloaderUrl = normalizeServiceUrl(dlUrl), downloaderApiKey = dlKey.trim(),
-        downloaderUsername = dlUser.trim(), downloaderPassword = dlPass, defaultCategory = category.trim()
+        downloaderUsername = dlUser.trim(), downloaderPassword = dlPass, defaultCategory = category.trim(),
+        hydraUsername = hydraUser.trim(), hydraPassword = hydraPass
     )
     var hydraTest by remember { mutableStateOf<TestState>(TestState.Idle) }
     var dlTest by remember { mutableStateOf<TestState>(TestState.Idle) }
@@ -151,13 +156,29 @@ internal fun NzbHydraSettingsContent(
             androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 listOf(
                     NZB_DOWNLOADER_NONE to stringResource(R.string.nzbhydra_downloader_none),
+                    NZB_DOWNLOADER_HYDRA to stringResource(R.string.nzbhydra_downloader_hydra),
                     NZB_DOWNLOADER_SABNZBD to "SABnzbd",
                     NZB_DOWNLOADER_NZBGET to "NZBGet"
                 ).forEach { (key, label) ->
                     FilterChip(selected = type == key, onClick = { type = key; dlTest = TestState.Idle; categories = emptyList() }, label = { Text(label, maxLines = 1, softWrap = false) })
                 }
             }
-            if (type != NZB_DOWNLOADER_NONE) {
+            if (type == NZB_DOWNLOADER_HYDRA) {
+                Text(stringResource(R.string.nzbhydra_downloader_hydra_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                OutlinedTextField(
+                    value = hydraUser, onValueChange = { hydraUser = it; dlTest = TestState.Idle },
+                    label = { Text(stringResource(R.string.nzbhydra_settings_hydra_username)) },
+                    singleLine = true, modifier = Modifier.fillMaxWidth(), shape = itemCornerShape()
+                )
+                SecretField(hydraPass, { hydraPass = it; dlTest = TestState.Idle }, stringResource(R.string.nzbhydra_settings_password))
+                TestRow(dlTest, enabled = draft.hasDownloader) {
+                    dlTest = TestState.Running
+                    scope.launch {
+                        dlTest = runCatching { NzbHydraClient(draft).testDownloader() }
+                            .fold({ TestState.Ok(it) }, { TestState.Failed(it.message ?: it.javaClass.simpleName) })
+                    }
+                }
+            } else if (type != NZB_DOWNLOADER_NONE) {
                 OutlinedTextField(
                     value = dlUrl, onValueChange = { dlUrl = it; dlTest = TestState.Idle },
                     label = { Text(stringResource(R.string.nzbhydra_settings_downloader_url)) },
@@ -239,6 +260,7 @@ internal fun NzbHydraSettingsContent(
                     scope.launch {
                         NzbHydraStore.clear(context)
                         url = ""; apiKey = ""; type = NZB_DOWNLOADER_NONE; dlUrl = ""; dlKey = ""; dlUser = ""; dlPass = ""; category = ""
+                        hydraUser = ""; hydraPass = ""
                         hydraTest = TestState.Idle; dlTest = TestState.Idle; categories = emptyList(); savedNote = false
                     }
                 }) { Text(stringResource(R.string.nzbhydra_settings_disconnect), color = MaterialTheme.colorScheme.error) }

@@ -114,6 +114,12 @@
         <item quantity="many">%1$d podmioty</item>
         <item quantity="other">%1$d podmioty</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d aktualizacja</item>
+        <item quantity="few">%1$d aktualizacji</item>
+        <item quantity="many">%1$d aktualizacji</item>
+        <item quantity="other">%1$d aktualizacji</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d list</item>
         <item quantity="few">%1$d litery</item>

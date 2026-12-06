@@ -57,6 +57,9 @@
     <plurals name="global_search_entity_count">
         <item quantity="other">%1$d เอนทิตี</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="other">อัปเดต %1$d รายการ</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="other">%1$d ตัวอักษร</item>
     </plurals>

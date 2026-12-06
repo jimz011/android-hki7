@@ -1218,6 +1218,10 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 navController.navigate(Screen.Battery.WIDGET_ROUTE)
             } else if (route == Screen.NzbHydra.route) {
                 navController.navigate(Screen.NzbHydra.STANDALONE_ROUTE)
+            } else if (route == Screen.Unifi.route) {
+                navController.navigate(Screen.Unifi.STANDALONE_ROUTE)
+            } else if (route == Screen.Unraid.route) {
+                navController.navigate(Screen.Unraid.STANDALONE_ROUTE)
             }
             true
         }
@@ -1374,6 +1378,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 }
                 composable(Screen.Battery.WIDGET_ROUTE) { BatteryScreen(viewModel, navController, showBackButton = true) }
                 composable(Screen.NzbHydra.STANDALONE_ROUTE) { NzbHydraScreen(viewModel, onBack = { navController.popBackStack() }) }
+                composable(Screen.Unifi.STANDALONE_ROUTE) { UnifiScreen(viewModel, onBack = { navController.popBackStack() }) }
+                composable(Screen.Unraid.STANDALONE_ROUTE) { UnraidScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(
                     route = Screen.CUSTOM_PAGE_ROUTE,
                     arguments = listOf(navArgument("pageId") { type = NavType.StringType })

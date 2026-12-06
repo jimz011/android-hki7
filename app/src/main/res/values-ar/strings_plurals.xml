@@ -152,6 +152,14 @@
         <item quantity="many">%1$d الكيانات</item>
         <item quantity="other">%1$d الكيانات</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="zero">%1$d تحديثات</item>
+        <item quantity="one">%1$d تحديث</item>
+        <item quantity="two">%1$d تحديثات</item>
+        <item quantity="few">%1$d تحديثات</item>
+        <item quantity="many">%1$d تحديثات</item>
+        <item quantity="other">%1$d تحديثات</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="zero">%1$d الحروف</item>
         <item quantity="one">%1$d الرسالة</item>

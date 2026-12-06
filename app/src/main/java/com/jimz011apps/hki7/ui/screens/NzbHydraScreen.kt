@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -52,6 +53,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
@@ -62,6 +64,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.jimz011apps.hki7.R
+import com.jimz011apps.hki7.data.NZB_DOWNLOADER_HYDRA
 import com.jimz011apps.hki7.data.NZB_DOWNLOADER_NZBGET
 import com.jimz011apps.hki7.data.NZB_DOWNLOADER_SABNZBD
 import com.jimz011apps.hki7.data.NzbCategory
@@ -117,6 +120,7 @@ fun NzbHydraScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
     var error by remember { mutableStateOf<String?>(null) }
     var selected by remember { mutableStateOf<NzbSearchResult?>(null) }
     var sent by remember { mutableStateOf(setOf<String>()) }
+    var zoomed by remember { mutableStateOf<String?>(null) }
 
     val effectiveConfig = config?.let { if (demo && !it.isConfigured) it.copy(url = "http://demo.nzbhydra", apiKey = "demo", downloaderType = NZB_DOWNLOADER_SABNZBD, downloaderUrl = "http://demo.sabnzbd", downloaderApiKey = "demo") else it }
     val client = remember(effectiveConfig, demo) { effectiveConfig?.let { NzbHydraClient.forConfig(it, demo) } }
@@ -246,7 +250,8 @@ fun NzbHydraScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                                         result = result,
                                         isSent = (result.guid ?: result.link) in sent,
                                         canSend = effectiveConfig.hasDownloader,
-                                        onClick = { selected = result }
+                                        onClick = { selected = result },
+                                        onImageClick = { zoomed = it }
                                     )
                                 }
                                 val more = (total ?: 0) > results.size
@@ -271,9 +276,11 @@ fun NzbHydraScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
             client = client,
             alreadySent = (result.guid ?: result.link) in sent,
             onSent = { sent = sent + (result.guid ?: result.link) },
-            onDismiss = { selected = null }
+            onDismiss = { selected = null },
+            onImageClick = { zoomed = it }
         )
     }
+    zoomed?.let { HydraImagePopup(it) { zoomed = null } }
 }
 
 @Composable
@@ -425,8 +432,42 @@ private fun HydraResultTools(
     }
 }
 
+/** A result's cover art, small: tapping it opens [HydraImagePopup]. */
 @Composable
-private fun HydraResultCard(result: NzbSearchResult, isSent: Boolean, canSend: Boolean, onClick: () -> Unit) {
+internal fun HydraResultImage(url: String, width: androidx.compose.ui.unit.Dp, onClick: (String) -> Unit) {
+    val appColors = LocalHKIAppColors.current
+    coil3.compose.AsyncImage(
+        url, null,
+        Modifier.width(width).aspectRatio(2f / 3f)
+            .clip(RoundedCornerShape(8.dp))
+            .background(appColors.subtleSurface)
+            .clickable { onClick(url) },
+        contentScale = androidx.compose.ui.layout.ContentScale.Crop
+    )
+}
+
+/** The cover art full size, over everything; any tap closes it. */
+@Composable
+internal fun HydraImagePopup(url: String, onDismiss: () -> Unit) {
+    androidx.compose.ui.window.Dialog(
+        onDismissRequest = onDismiss,
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)
+    ) {
+        Box(
+            Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.85f)).clickable(onClick = onDismiss).padding(24.dp),
+            contentAlignment = Alignment.Center
+        ) {
+            coil3.compose.AsyncImage(
+                url, null,
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)),
+                contentScale = androidx.compose.ui.layout.ContentScale.FillWidth
+            )
+        }
+    }
+}
+
+@Composable
+internal fun HydraResultCard(result: NzbSearchResult, isSent: Boolean, canSend: Boolean, onClick: () -> Unit, onImageClick: (String) -> Unit = {}) {
     val appColors = LocalHKIAppColors.current
     Surface(
         modifier = Modifier.fillMaxWidth().clickable(onClick = onClick),
@@ -439,7 +480,8 @@ private fun HydraResultCard(result: NzbSearchResult, isSent: Boolean, canSend: B
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            HomelabIconBadge(categoryIcon(categoryForId(result.categoryId)), MaterialTheme.colorScheme.primary, 36.dp)
+            if (result.imageUrl != null) HydraResultImage(result.imageUrl, 44.dp, onImageClick)
+            else HomelabIconBadge(categoryIcon(categoryForId(result.categoryId)), MaterialTheme.colorScheme.primary, 36.dp)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(
                     result.title.replace('.', ' ').replace('_', ' '),
@@ -484,13 +526,14 @@ private fun HydraMetaChip(icon: String, text: String) {
 private enum class SendState { IDLE, SENDING, SENT, FAILED }
 
 @Composable
-private fun HydraSendDialog(
+internal fun HydraSendDialog(
     result: NzbSearchResult,
     config: NzbHydraConfig,
     client: NzbHydraClient?,
     alreadySent: Boolean,
     onSent: () -> Unit,
-    onDismiss: () -> Unit
+    onDismiss: () -> Unit,
+    onImageClick: (String) -> Unit = {}
 ) {
     val appColors = LocalHKIAppColors.current
     val scope = rememberCoroutineScope()
@@ -501,6 +544,7 @@ private fun HydraSendDialog(
     val downloaderName = when (config.downloaderType) {
         NZB_DOWNLOADER_SABNZBD -> "SABnzbd"
         NZB_DOWNLOADER_NZBGET -> "NZBGet"
+        NZB_DOWNLOADER_HYDRA -> "NZBHydra"
         else -> null
     }
     LaunchedEffect(client) {
@@ -527,7 +571,10 @@ private fun HydraSendDialog(
         title = { Text(stringResource(R.string.nzbhydra_send_title)) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text(result.title, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    result.imageUrl?.let { HydraResultImage(it, 72.dp, onImageClick) }
+                    Text(result.title, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+                }
                 HomelabRow {
                     Row {
                         HomelabStat(result.sizeBytes?.let { formatBytes(it.toDouble()) } ?: "—", stringResource(R.string.nzbhydra_size), "mdi:harddisk")

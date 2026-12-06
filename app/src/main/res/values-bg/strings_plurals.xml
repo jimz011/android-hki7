@@ -76,6 +76,10 @@
         <item quantity="one">%1$d обект</item>
         <item quantity="other">%1$d обекти</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d актуализация</item>
+        <item quantity="other">%1$d актуализации</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d писмо</item>
         <item quantity="other">%1$d букви</item>

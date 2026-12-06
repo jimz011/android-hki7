@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,Στάλθηκε στο %1$s,app fills in %1$s — k
 nzbhydra_send_again,,Send again,Στείλτε ξανά,
 nzbhydra_send_failed,,Could not send: %1$s,Δεν ήταν δυνατή η αποστολή: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Ρυθμίστε το SABnzbd ή το NZBGet στις Ρυθμίσεις για αποστολή αποτελεσμάτων.,
+homelab_adguard_partly,,Protected on %1$d of %2$d,Προστατεύεται στις %1$d από %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,Τα προγράμματα παρακολούθησης πελατών %1$d είναι απενεργοποιημένα,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,Η ενοποίηση UniFi δημιουργεί απενεργοποιημένα προγράμματα παρακολούθησης πελατών. Ενεργοποιήστε τους για να δουν ποιος είναι στο δίκτυό σας.,
+unifi_uplink_via,,via %1$s,μέσω %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Τροφοδοτεί %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,Εγγραφείτε με έναν κωδικό QR,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Ο Home Assistant έχει απενεργοποιήσει τον κωδικό QR για αυτό το δίκτυο.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,Ενεργοποιήστε τον κωδικό QR,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Ενεργοποιημένο. Το Home Assistant φορτώνει ξανά το UniFi σε περίπου 30 δευτερόλεπτα.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Αντιγραφή ονόματος,
+unifi_wlan_phone_settings,,Wi-Fi settings,Ρυθμίσεις Wi-Fi,
+unifi_enable_in_ha,,Enable in Home Assistant,Ενεργοποίηση σε Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Οι μετρήσεις πελατών ανά συσκευή είναι απενεργοποιημένες,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Ενεργοποιήστε τα για να δουν πόσους πελάτες εξυπηρετεί κάθε σημείο πρόσβασης και διακόπτης.,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,Πρόγραμμα λήψης του NZBHydra,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",Τα αποτελέσματα πηγαίνουν στο πρόγραμμα λήψης με το οποίο έχει ρυθμιστεί το ίδιο το NZBHydra (το κύριο του) και το Hydra εφαρμόζει τη δική του χαρτογράφηση κατηγορίας. Συμπληρώστε τα στοιχεία σύνδεσης Hydra μόνο εάν η Hydra έχει ενεργοποιημένη τον έλεγχο ταυτότητας.,
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),Όνομα χρήστη NZBHydra (προαιρετικό),
+homelab_open_page,,Open page,Άνοιγμα σελίδας,
+homelab_open_unifi,,Open UniFi,Ανοίξτε το UniFi,
+homelab_open_unraid,,Open Unraid,Ανοίξτε το Unraid,
+homelab_open_nzbhydra,,Open NZBHydra,Ανοίξτε το NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,Το Plex προστέθηκε πρόσφατα,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","Οι πιο πρόσφατες ταινίες και επεισόδια στον διακομιστή Plex, με τις αφίσες τους",
+homelab_plex_recent_today,,%1$d added today,Το %1$d προστέθηκε σήμερα,app fills in %1$d — keep them
+homelab_plex_all,,All,Ολοι,
+homelab_plex_movies,,Movies,Κινηματογράφος,
+homelab_plex_episodes,,Episodes,Επεισόδια,
+homelab_plex_music,,Music,Μουσική,
+homelab_plex_other,,Other,Αλλος,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Χρειάζεται την ενσωμάτωση Plex ή Plex που προστέθηκε πρόσφατα στο Home Assistant.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,Δίκτυο UniFi,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Οι συσκευές UniFi, οι πελάτες και η επισκεψιμότητα στο διαδίκτυο με μια ματιά",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d πελάτες,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d ενημέρωση,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d ενημερώσεις,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Χρειάζεται την ενσωμάτωση του UniFi Network στο Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Unraid,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Χρήση συστοιχίας, CPU, μνήμη, δίσκοι και κοντέινερ του διακομιστή σας Unraid",
+homelab_unraid_status,,Array %1$s · %2$d containers,Πίνακας %1$s · %2$d κοντέινερ,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,Οι δίσκοι %1$d χρειάζονται προσοχή,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Παράταξη,
+homelab_unraid_containers,,Containers,Εμπορευματοκιβώτια,
+homelab_unraid_hottest,,Hottest disk,Ο πιο καυτός δίσκος,
+homelab_unraid_disks,,Disks,Δίσκοι,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Χρειάζεται ενσωμάτωση Unraid στο Home Assistant.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,Αναζητήστε τα ευρετήρια σας και στείλτε ένα αποτέλεσμα στο πρόγραμμα λήψης,
+homelab_nzbhydra_tap_to_search,,Tap to search,Πατήστε για αναζήτηση,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Ρυθμίστε το NZBHydra στις Ρυθμίσεις › Πρώτα οι συνδεδεμένες εφαρμογές.,
 logs_title,,Connection log,Ημερολόγιο σύνδεσης,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Τι έκανε η σύνδεση της εφαρμογής με Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ημερολόγιο σύνδεσης,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","Μια σελίδα UniFi Network εμφανίζεται μετά την Μπαταρία όταν είναι εγκατεστημένη η ενσωμάτωση UniFi, με την πύλη, τους μεταγωγείς, τα σημεία πρόσβασης, τα δίκτυα Wi-Fi και τους πελάτες σας.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","Μια σελίδα Unraid εμφανίζεται μετά το UniFi όταν είναι εγκατεστημένη μια ενσωμάτωση Unraid, με τη χρήση της συστοιχίας, την ισοτιμία, κάθε δίσκο, τους κοινόχρηστους φακέλους, τα κοντέινερ Docker και τις εικονικές μηχανές.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,Το NZBHydra είναι μια νέα συνδεδεμένη εφαρμογή στις Ρυθμίσεις › Συνδεδεμένες εφαρμογές. Αναζητήστε σε όλους τους indexers σας και στείλτε ένα αποτέλεσμα απευθείας στο SABnzbd ή το NZBGet. Το αρχείο NZB δεν κατεβαίνει ποτέ στο τηλέφωνό σας.,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,Νέο widget «Πρόσφατες προσθήκες» του Plex με αφίσες και φόντα. Πατήστε έναν τίτλο για να τον ανοίξετε στο Plex.,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Νέα widget για UniFi Network, Unraid και NZBHydra. Πατήστε ένα για σύνοψη με κουμπί προς την πλήρη σελίδα· το widget του NZBHydra ανοίγει γρήγορη αναζήτηση.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","Τα widget του home lab σε μισό πλάτος ή τετράγωνα δείχνουν τώρα μία μεγάλη εικόνα με ετικέτα, όπως οι άλλες κάρτες εικόνας. Η επιλογή widget σας λέει ποια ενσωμάτωση να εγκαταστήσετε πρώτα όταν λείπει.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","Το UniFi δείχνει πραγματικές φωτογραφίες προϊόντων, μέσω ποιας συσκευής συνδέεται η καθεμία, και θύρες μόνο μέσα σε μια συσκευή. Οι ιχνηλάτες πελατών, οι μετρήσεις πελατών ανά συσκευή και οι κωδικοί QR Wi-Fi που απενεργοποίησε το Home Assistant μπορούν να ενεργοποιηθούν από την εφαρμογή.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Το Unraid εμφανίζει τώρα κάθε δίσκο, δείχνει κάθε κοντέινερ Docker μία φορά, και η λίστα Ενέργειες διαβάζεται σε σκούρα θέματα.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","Το widget του AdGuard Home συνδυάζει όλους τους διακομιστές AdGuard σας, ο καθένας με τον δικό του διακόπτη προστασίας.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.","Το NZBHydra μπορεί να στέλνει αποτελέσματα στο πρόγραμμα λήψης που χρησιμοποιεί το ίδιο, και δείχνει εξώφυλλα όταν τα παρέχει ένας indexer. Πατήστε την εικόνα για να τη δείτε μεγαλύτερη.",
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Οι ταχύτητες λήψης στο widget Λήψεις ανανεώνονται κάθε 10 δευτερόλεπτα όσο είναι στην οθόνη.,
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Όταν η γραμμή πλοήγησης έχει περισσότερες καρτέλες από όσες χωρούν, ένα σάρωμα κυλά πρώτα τη γραμμή ως το τέλος της πριν περάσει στην επόμενη καρτέλα.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Η λαβή ειδοποιήσεων εμφανίζεται πλέον και στις σελίδες δωματίων, και η προβολή κατά όνομα στην επιλογή widget χρησιμοποιεί τετράγωνα πλακίδια.",
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,

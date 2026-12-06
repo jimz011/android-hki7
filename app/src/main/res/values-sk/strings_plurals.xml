@@ -114,6 +114,12 @@
         <item quantity="many">%1$d entity</item>
         <item quantity="other">%1$d entity</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d aktualizácia</item>
+        <item quantity="few">%1$d aktualizácií</item>
+        <item quantity="many">%1$d aktualizácií</item>
+        <item quantity="other">%1$d aktualizácií</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d písmeno</item>
         <item quantity="few">%1$d písmen</item>

@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,,needs translation; app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,,needs translation
 nzbhydra_send_failed,,Could not send: %1$s,,needs translation; app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,,needs translation
+homelab_adguard_partly,,Protected on %1$d of %2$d,,needs translation; app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,,needs translation
+unifi_uplink_via,,via %1$s,,needs translation; app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,,needs translation; app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,,needs translation; app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,,needs translation
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,,needs translation; don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,,needs translation
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,,needs translation; don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,,needs translation
+unifi_wlan_phone_settings,,Wi-Fi settings,,needs translation
+unifi_enable_in_ha,,Enable in Home Assistant,,needs translation; don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,,needs translation
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,,needs translation
+nzbhydra_downloader_hydra,,NZBHydra's downloader,,needs translation
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",,needs translation
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),,needs translation
+homelab_open_page,,Open page,,needs translation
+homelab_open_unifi,,Open UniFi,,needs translation
+homelab_open_unraid,,Open Unraid,,needs translation
+homelab_open_nzbhydra,,Open NZBHydra,,needs translation
+homelab_plex_recent_title,,Plex Recently Added,,needs translation
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",,needs translation
+homelab_plex_recent_today,,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_plex_all,,All,,needs translation
+homelab_plex_movies,,Movies,,needs translation
+homelab_plex_episodes,,Episodes,,needs translation
+homelab_plex_music,,Music,,needs translation
+homelab_plex_other,,Other,,needs translation
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,,needs translation; don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,,needs translation
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance",,needs translation
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,,needs translation; app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,,needs translation; don't translate Home Assistant
+homelab_unraid_title,,Unraid,,needs translation
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server",,needs translation
+homelab_unraid_status,,Array %1$s · %2$d containers,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,,needs translation; app fills in %1$d — keep them
+homelab_unraid_array,,Array,,needs translation
+homelab_unraid_containers,,Containers,,needs translation
+homelab_unraid_hottest,,Hottest disk,,needs translation
+homelab_unraid_disks,,Disks,,needs translation
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,,needs translation; don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,,needs translation
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,,needs translation
+homelab_nzbhydra_tap_to_search,,Tap to search,,needs translation
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,,needs translation
 logs_title,,Connection log,,needs translation
 logs_subtitle,,What the app's connection to Home Assistant has been doing,,needs translation; don't translate Home Assistant
 logs_empty,,Connection log,,needs translation
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.",,needs translation
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.",,needs translation
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,,needs translation
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,,needs translation
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.",,needs translation
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.",,needs translation
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.",,needs translation
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.",,needs translation
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.",,needs translation
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,,needs translation
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",,needs translation
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",,needs translation
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,,needs translation; app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,,needs translation

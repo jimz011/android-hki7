@@ -3397,6 +3397,58 @@ nzbhydra_sent,,Sent to %1$s,נשלח אל %1$s,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,שלח שוב,
 nzbhydra_send_failed,,Could not send: %1$s,לא ניתן לשלוח: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,הגדר את SABnzbd או NZBGet בהגדרות כדי לשלוח תוצאות.,
+homelab_adguard_partly,,Protected on %1$d of %2$d,מוגן על %1$d מתוך %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d עוקבי לקוחות מושבתים,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,שילוב ה-UniFi יוצר עוקבי לקוחות מושבתים. אפשר להם לראות מי נמצא ברשת שלך.,
+unifi_uplink_via,,via %1$s,דרך %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,הזנות %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,הצטרף עם קוד QR,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,קוד ה-QR עבור רשת זו כבוי ל-Home Assistant.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,הפעל קוד QR,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,מופעל. Home Assistant טוען מחדש את UniFi תוך כ-30 שניות.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,העתק שם,
+unifi_wlan_phone_settings,,Wi-Fi settings,הגדרות Wi-Fi,
+unifi_enable_in_ha,,Enable in Home Assistant,אפשר ב-Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,ספירת לקוחות לכל מכשיר מושבתת,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,אפשרו להם לראות כמה לקוחות כל נקודת גישה ומתג משרתים.,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,ההורדה של NZBHydra,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","התוצאות עוברות לתוכנת ההורדה ש-NZBHydra עצמה מוגדרת איתו (הראשי שלה), וה-Hydra מחילה מיפוי קטגוריות משלה. מלא את פרטי הכניסה של Hydra רק אם האימות מופעל על הידרה.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),שם משתמש NZBHydra (אופציונלי),
+homelab_open_page,,Open page,פתח עמוד,
+homelab_open_unifi,,Open UniFi,פתח את UniFi,
+homelab_open_unraid,,Open Unraid,פתח את Unraid,
+homelab_open_nzbhydra,,Open NZBHydra,פתח את NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,Plex נוסף לאחרונה,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","הסרטים והפרקים החדשים ביותר בשרת Plex שלך, עם הפוסטרים שלהם",
+homelab_plex_recent_today,,%1$d added today,%1$d נוסף היום,app fills in %1$d — keep them
+homelab_plex_all,,All,כֹּל,
+homelab_plex_movies,,Movies,סרטים,
+homelab_plex_episodes,,Episodes,פרקים,
+homelab_plex_music,,Music,מוּסִיקָה,
+homelab_plex_other,,Other,אַחֵר,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,זקוק לשילוב של Plex או Plex שנוספו לאחרונה ב-Home Assistant.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,רשת יוניפי,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","מכשירי ה-UniFi, הלקוחות ותעבורת האינטרנט שלך במבט חטוף",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d באינטרנט · %3$d לקוחות,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d עדכון,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d עדכונים,app fills in %1$d — keep them
+homelab_unifi_updates,two,,%1$d עדכונים,
+homelab_unifi_updates,many,,%1$d עדכונים,
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,זקוק לשילוב רשת UniFi ב-Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,ללא פשיטה,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","שימוש במערך, מעבד, זיכרון, דיסקים ומכולות של שרת ה-Unraid שלך",
+homelab_unraid_status,,Array %1$s · %2$d containers,מערך %1$s · %2$d מכולות,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d דיסקים זקוקים לתשומת לב,app fills in %1$d — keep them
+homelab_unraid_array,,Array,מַעֲרָך,
+homelab_unraid_containers,,Containers,מיכלים,
+homelab_unraid_hottest,,Hottest disk,הדיסק הכי חם,
+homelab_unraid_disks,,Disks,דיסקים,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,זקוק לאינטגרציה של Unraid ב-Home Assistant.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,חפש במכשירי האינדקס שלך ושלח תוצאה למורד שלך,
+homelab_nzbhydra_tap_to_search,,Tap to search,הקש כדי לחפש,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,תחילה הגדר את NZBHydra בהגדרות › אפליקציות מחוברות.,
 logs_title,,Connection log,יומן חיבורים,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,מה עשה החיבור של האפליקציה ל-Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,יומן חיבורים,
@@ -3569,6 +3621,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","דף UniFi Network מופיע אחרי סוללה כשאינטגרציית UniFi מותקנת, עם השער, המתגים, נקודות הגישה, רשתות ה-Wi-Fi והלקוחות שלכם.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","דף Unraid מופיע אחרי UniFi כשאינטגרציית Unraid מותקנת, עם ניצול המערך, הזוגיות, כל דיסק, השיתופים, מכולות Docker והמכונות הווירטואליות.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra היא אפליקציה מקושרת חדשה תחת הגדרות › אפליקציות מקושרות. חפשו בכל האינדקסרים ושלחו תוצאה ישירות ל-SABnzbd או ל-NZBGet. קובץ ה-NZB לעולם לא יורד לטלפון.,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,ווידג\\'ט חדש של Plex שנוסף לאחרונה עם פוסטרים ותפאורות. הקש על כותרת כדי לפתוח אותה ב-Plex.,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","ווידג\\'טים חדשים של רשת UniFi, Unraid ו-NZBHydra. הקש על אחד לסיכום עם כפתור לדף המלא; הווידג\\'ט NZBHydra פותח חיפוש מהיר.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","ווידג\\'טים של מעבדה ביתית ברוחב חצי או ריבוע מציגים כעת תמונה אחת גדולה עם תווית, כמו שאר כרטיסי התמונות. בוחר הווידג\\'טים אומר לך איזו אינטגרציה להתקין תחילה כאשר אחד חסר.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi מציג תמונות מוצר אמיתיות, דרך איזה מכשיר כל אחד מתחבר, ויוצא רק בתוך מכשיר. מעקבי לקוחות, ספירת לקוחות לכל מכשיר וקודי QR של Wi-Fi שHome Assistant כיבו ניתנים להפעלה מהאפליקציה.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Unraid מציג כעת כל דיסק, מציג כל מיכל Docker פעם אחת, ורשימת הפעולות ניתנת לקריאה בנושאים אפלים.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","הווידג\\'ט של AdGuard Home משלב את כל שרתי AdGuard שלך, כל אחד עם מתג הגנה משלו.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.","NZBHydra יכולה לשלוח תוצאות לתוכנת ההורדה שבה משתמש NZBHydra עצמה, ומציגה אמנות כיסוי כאשר אינדקס מספק אותה. הקש על התמונה כדי לראות אותה בגדול.",
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,מהירויות הורדה בווידג\\'ט הורדות רענן כל 10 שניות בזמן שהוא על המסך.,
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","כאשר סרגל הניווט כולל יותר כרטיסיות ממה שמתאים, החלקה תחילה גוללת את הסרגל עד לקצהו לפני המעבר ללשונית הבאה.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","חוטף ההודעות מופיע כעת גם בדפי חדרים, ותצוגת השם של בוחר הווידג\\'טים משתמשת באריחים מרובעים.",
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

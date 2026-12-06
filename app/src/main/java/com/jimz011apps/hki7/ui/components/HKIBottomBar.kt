@@ -30,6 +30,9 @@ import androidx.compose.ui.unit.LayoutDirection
 import kotlin.math.abs
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -64,8 +67,10 @@ fun HKIBottomBar(
     selectedIndex: Int? = null,
     /** Called with forward = true for a swipe to the next tab (leftwards, or rightwards in a
      *  right-to-left layout) and false for the previous one. When set, a horizontal drag on the bar
-     *  always moves one tab instead of scrolling the bar, which keeps the selected tab centred by
-     *  itself. Null keeps the bar's own scrolling. */
+     *  moves one tab instead of dragging the bar along. While the bar overflows, a swipe first
+     *  brings the bar to its end in that direction, so every tab can be seen before paging on;
+     *  only a swipe with nothing left to reveal moves to the next tab. Null keeps the bar's own
+     *  scrolling. */
     onSwipe: ((forward: Boolean) -> Unit)? = null,
     content: @Composable RowScope.() -> Unit
 ) {
@@ -77,6 +82,20 @@ fun HKIBottomBar(
     var viewportWidthPx by remember { mutableIntStateOf(0) }
     val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     val currentOnSwipe by rememberUpdatedState(onSwipe)
+    val scope = rememberCoroutineScope()
+    // Set when a swipe scrolled the bar: the selected tab then stays where it is on screen instead
+    // of being pulled back to the middle, which would undo the scroll the user just asked for.
+    var scrolledBySwipe by remember { mutableStateOf(false) }
+    val handleSwipe: (Boolean) -> Unit = { forward ->
+        val canReveal = scrollable && (if (forward) scrollState.canScrollForward else scrollState.canScrollBackward)
+        if (canReveal) {
+            scrolledBySwipe = true
+            scope.launch { scrollState.animateScrollTo(if (forward) scrollState.maxValue else 0) }
+        } else {
+            currentOnSwipe?.invoke(forward)
+        }
+    }
+    val currentHandleSwipe by rememberUpdatedState(handleSwipe)
 
     // Tabs are fixed-width in scrollable mode, so the target offset is arithmetic — no per-item
     // onGloballyPositioned bookkeeping needed. maxValue is a key because the row is measured after
@@ -88,6 +107,11 @@ fun HKIBottomBar(
             val spacingPx = with(density) { TabSpacing.toPx() }
             val paddingPx = with(density) { TabRowPadding.toPx() }
             val tabStart = paddingPx + selectedIndex * (tabWidthPx + spacingPx)
+            if (scrolledBySwipe) {
+                val visible = tabStart >= scrollState.value && tabStart + tabWidthPx <= scrollState.value + viewportWidthPx
+                if (visible) return@LaunchedEffect
+            }
+            scrolledBySwipe = false
             val centred = tabStart - (viewportWidthPx - tabWidthPx) / 2f
             scrollState.animateScrollTo(centred.toInt().coerceIn(0, scrollState.maxValue))
         }
@@ -110,7 +134,7 @@ fun HKIBottomBar(
             )
             .then(
                 if (onSwipe != null) {
-                    Modifier.pointerInput(rtl) { detectBarSwipes(rtl) { forward -> currentOnSwipe?.invoke(forward) } }
+                    Modifier.pointerInput(rtl) { detectBarSwipes(rtl) { forward -> currentHandleSwipe(forward) } }
                 } else Modifier
             )
     ) {

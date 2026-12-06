@@ -76,6 +76,10 @@
         <item quantity="one">%1$d οντότητα</item>
         <item quantity="other">%1$d οντότητες</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d ενημέρωση</item>
+        <item quantity="other">%1$d ενημερώσεις</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d επιστολή</item>
         <item quantity="other">%1$d γράμματα</item>

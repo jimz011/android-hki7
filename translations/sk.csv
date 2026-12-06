@@ -3397,6 +3397,58 @@ nzbhydra_sent,,Sent to %1$s,Odoslané na adresu %1$s,app fills in %1$s — keep 
 nzbhydra_send_again,,Send again,Odoslať znova,
 nzbhydra_send_failed,,Could not send: %1$s,Nepodarilo sa odoslať: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,"Ak chcete odosielať výsledky, nastavte SABnzbd alebo NZBGet v Nastaveniach.",
+homelab_adguard_partly,,Protected on %1$d of %2$d,Chránené na %1$d z %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,Klientske sledovače %1$d sú zakázané,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"Integrácia UniFi spôsobí, že sledovače klientov sú deaktivované. Umožnite im vidieť, kto je vo vašej sieti.",
+unifi_uplink_via,,via %1$s,cez %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Informačné kanály %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,Pripojte sa pomocou QR kódu,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant má vypnutý QR kód pre túto sieť.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,Zapnite QR kód,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Povolené. Home Assistant znova načíta UniFi za približne 30 sekúnd.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Skopírovať meno,
+unifi_wlan_phone_settings,,Wi-Fi settings,Nastavenia Wi-Fi,
+unifi_enable_in_ha,,Enable in Home Assistant,Povoliť v Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Počty klientov podľa zariadenia sú vypnuté,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Umožnite im vidieť, koľko klientov obsluhuje každý prístupový bod a prepínač.",
+nzbhydra_downloader_hydra,,NZBHydra's downloader,Downloader NZBHydra,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Výsledky idú do sťahovacieho programu NZBHydra sám je nastavený (jeho primárny) a Hydra aplikuje svoje vlastné mapovanie kategórií. Prihlasovacie meno Hydry vyplňte iba vtedy, ak má Hydra zapnutú autentifikáciu.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),Používateľské meno NZBHydra (voliteľné),
+homelab_open_page,,Open page,Otvorte stránku,
+homelab_open_unifi,,Open UniFi,Otvorte UniFi,
+homelab_open_unraid,,Open Unraid,Otvorte Unraid,
+homelab_open_nzbhydra,,Open NZBHydra,Otvorte NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,Plex Nedávno pridané,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Najnovšie filmy a epizódy na vašom serveri Plex s ich plagátmi,
+homelab_plex_recent_today,,%1$d added today,%1$d pridané dnes,app fills in %1$d — keep them
+homelab_plex_all,,All,Všetky,
+homelab_plex_movies,,Movies,Filmy,
+homelab_plex_episodes,,Episodes,Epizódy,
+homelab_plex_music,,Music,Hudba,
+homelab_plex_other,,Other,Iné,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Vyžaduje nedávno pridanú integráciu Plex alebo Plex v Home Assistant.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,UniFi sieť,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Vaše UniFi zariadenia, klienti a internetová prevádzka na prvý pohľad",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d klientov,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d aktualizácia,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d aktualizácií,app fills in %1$d — keep them
+homelab_unifi_updates,few,,%1$d aktualizácií,
+homelab_unifi_updates,many,,%1$d aktualizácií,
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Vyžaduje integráciu siete UniFi v Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Unraid,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Využitie poľa, CPU, pamäť, disky a kontajnery vášho Unraid servera",
+homelab_unraid_status,,Array %1$s · %2$d containers,Pole %1$s · %2$d kontajnerov,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d disky vyžadujú pozornosť,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Pole,
+homelab_unraid_containers,,Containers,Kontajnery,
+homelab_unraid_hottest,,Hottest disk,Najhorúcejší disk,
+homelab_unraid_disks,,Disks,Disky,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Vyžaduje integráciu Unraid v Home Assistant.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,Vyhľadajte svoje indexátory a pošlite výsledok do vášho sťahovača,
+homelab_nzbhydra_tap_to_search,,Tap to search,Klepnutím spustíte vyhľadávanie,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Najprv nastavte NZBHydra v Nastaveniach › Pripojené aplikácie.,
 logs_title,,Connection log,Protokol pripojenia,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Čo robilo pripojenie aplikácie k Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Protokol pripojenia,
@@ -3569,6 +3621,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","Za Batériou sa zobrazí stránka UniFi Network, ak je nainštalovaná integrácia UniFi, s vašou bránou, prepínačmi, prístupovými bodmi, sieťami Wi-Fi a klientmi.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","Za UniFi sa zobrazí stránka Unraid, ak je nainštalovaná integrácia Unraid, s využitím poľa, paritou, každým diskom, zdieľanými priečinkami, kontajnermi Docker a virtuálnymi počítačmi.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra je nová pripojená aplikácia v Nastavenia › Pripojené aplikácie. Prehľadávajte všetky svoje indexery a pošlite výsledok priamo do SABnzbd alebo NZBGet. Súbor NZB sa nikdy nesťahuje do telefónu.,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,Nový widget Plex Nedávno pridané s plagátmi a pozadiami. Ťuknutím na titul ho otvoríte v Plexe.,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Nové widgety UniFi Network, Unraid a NZBHydra. Ťuknutím zobrazíte prehľad s tlačidlom na celú stránku; widget NZBHydra otvorí rýchle vyhľadávanie.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","Widgety domáceho labu v polovičnej šírke alebo štvorcové teraz ukazujú jeden veľký obrázok so štítkom, ako ostatné obrázkové karty. Výber widgetov povie, ktorú integráciu treba najprv nainštalovať, ak chýba.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi zobrazuje skutočné fotografie produktov, cez ktoré zariadenie sa každé pripája, a porty už len vo vnútri zariadenia. Sledovanie klientov, počty klientov na zariadenie a QR kódy Wi-Fi, ktoré Home Assistant vypol, možno zapnúť z aplikácie.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Unraid teraz uvádza každý disk, každý kontajner Docker zobrazí len raz a zoznam Akcií je čitateľný aj v tmavých témach.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","Widget AdGuard Home spája všetky vaše servery AdGuard, každý s vlastným prepínačom ochrany.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.","NZBHydra dokáže posielať výsledky do sťahovacieho programu, ktorý sama používa, a zobrazuje obálky, ak ich indexer poskytuje. Ťuknutím na obrázok ho zväčšíte.",
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Rýchlosti sťahovania vo widgete Sťahovanie sa obnovujú každých 10 sekúnd, kým je na obrazovke.",
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Keď má navigačná lišta viac kariet, než sa zmestí, potiahnutie najprv posunie lištu na jej koniec a až potom prejde na ďalšiu kartu.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",Úchyt upozornení sa teraz zobrazuje aj na stránkach miestností a zobrazenie podľa názvu vo výbere widgetov používa štvorcové dlaždice.,
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

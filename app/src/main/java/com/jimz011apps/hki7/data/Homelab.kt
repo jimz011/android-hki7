@@ -29,6 +29,8 @@ object HomelabPlatform {
     const val RADARR = "radarr"
     const val ADGUARD = "adguard"
     const val OMBI = "ombi"
+    /** The upcoming-media-card companion: recently added titles with posters. */
+    const val PLEX_RECENTLY_ADDED = "plex_recently_added"
 
     val DOWNLOADERS = listOf(SABNZBD, NZBGET, QBITTORRENT, TRANSMISSION)
 
@@ -48,6 +50,7 @@ fun homelabPlatformName(platform: String): String = when (platform) {
     HomelabPlatform.TRANSMISSION -> "Transmission"
     HomelabPlatform.UNIFI -> "UniFi Network"
     HomelabPlatform.PLEX -> "Plex"
+    HomelabPlatform.PLEX_RECENTLY_ADDED -> "Plex Recently Added"
     HomelabPlatform.SONARR -> "Sonarr"
     HomelabPlatform.RADARR -> "Radarr"
     HomelabPlatform.ADGUARD -> "AdGuard Home"
@@ -62,7 +65,7 @@ fun homelabPlatformIcon(platform: String): String = when (platform) {
     HomelabPlatform.QBITTORRENT -> "si:qbittorrent"
     HomelabPlatform.TRANSMISSION -> "si:transmission"
     HomelabPlatform.UNIFI -> "si:ubiquiti"
-    HomelabPlatform.PLEX -> "si:plex"
+    HomelabPlatform.PLEX, HomelabPlatform.PLEX_RECENTLY_ADDED -> "si:plex"
     HomelabPlatform.SONARR -> "si:sonarr"
     HomelabPlatform.RADARR -> "si:radarr"
     HomelabPlatform.ADGUARD -> "si:adguard"

@@ -27,6 +27,54 @@
         <item>Fiksna očitanja temperature i energije na češkom, slovačkom, grčkom, norveškom, švedskom i danskom, gdje su se brojke pokazivale pogrešno ili su mogle srušiti zaslon.</item>
         <item>Nešto loše napisano na vašem jeziku? Svaki je jezik sada jedna datoteka koju možete ispraviti na GitHubu, bez potrebe za kodom.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Ispravljeno: klizač termostata u prozoru klime zaglavio bi se nakon prve promjene dok se prozor ponovno ne otvori.</item>
+        <item>Nove tipke + i − pokraj klizača termostata. Njihov korak (0,1, 0,5 ili 1 stupanj) odaberite u postavkama prozora.</item>
+        <item>Prostorije mogu prikazivati potrošnju struje: u postavkama prostorije pod Energija odaberite senzore snage i zaglavlje će prikazati 21°C / 45% / 440W.</item>
+        <item>Tipke mogu prikazivati potrošnju struje na kraju retka stanja. Automatski se predlaže senzor PowerCalc ili senzor snage istog uređaja.</item>
+        <item>Pošiljke: uklonite pošiljku iz povijesti praćenja i sami odaberite dostavljača pri dodavanju. Nude se svi dostavljači koje Home Assistant može pratiti, čak i oni kojih nema u widgetu.</item>
+        <item>Widget za pošiljke sada poznaje sve 94 integracije za pošiljke, uključujući DHL, UPS, FedEx, USPS, bpost i La Poste, s njihovim logotipima. Međunarodna DHL pošiljka više se ne šalje u DHL NL.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Novo: Postavke › NFC oznake. HKI 7 čita i piše iste oznake kao i službena aplikacija Home Assistant, a dodir bilo gdje u aplikaciji pokreće događaj tag_scanned koji vaše automatizacije slušaju.</item>
+        <item>Oznake rade čak i dok je HKI 7 zatvoren: skeniranje se prijavljuje bez otvaranja aplikacije, kao u službenoj aplikaciji. Ostavite Čitanje oznaka dok je HKI 7 zatvoreno tijekom pisanja oznake; isključite ga za pisanje običnih oznaka za kućanstvo koje također koristi službenu aplikaciju.</item>
+        <item>Widget popisa za kupnju sada može prikazati vaše TidyShop obiteljske popise umjesto vlastitih. Svaki popis podijeljen s vama pojavljuje se kao kartica, a označavanje nečega dopire do ostatka kućanstva u roku od nekoliko sekundi.</item>
+        <item>O tome što možete učiniti sa sinkroniziranim popisom odlučuje obiteljski poslužitelj: popis koji možete samo gledati ostaje samo za čitanje, a onaj koji možete označiti, ali ne i uređivati, omogućuje vam provjeru stavki bez mijenjanja. Vlastita dopuštenja vaše nadzorne ploče i dalje se primjenjuju na vrhu.</item>
+        <item>Novo: Postavke › Povezane aplikacije, za druge aplikacije iz kojih HKI 7 može povući. TidyShop je prvi. Povezivanje koristi kod umjesto lozinke: ovaj telefon stvara vlastiti ključ koji ga nikada ne napušta i ne može se staviti u rezervnu kopiju.</item>
+        <item>Popisi obitelji ostaju aktivni samo dok je HKI 7 na zaslonu. Zatvorena ili u vašem džepu ne drži vezu i ne planira rad, tako da značajka ne troši ništa na bateriju.</item>
+        <item>Android Auto više ne govori da ne može pristupiti Home Assistant dok ne otvorite HKI 7 na svom telefonu. Automobil sada sam obnavlja isteklu sesiju.</item>
+        <item>Karte sada dolaze iz OpenStreetMap-a, jer je prethodna kartografska usluga počela žigosati svoje karte s POTREBNIM API KEY-om. U tamnoj temi karta je zatamnjena kako bi odgovarala.</item>
+        <item>Sat može istraživati offline demo početnu stranicu iz Pokušajte demo početnu stranicu na svom zaslonu za postavljanje.</item>
+        <item>Energija više ne smanjuje tarifu 2 kada je tarifa 1 također odabrana kao ukupna, a snaga u vatima formatirana je kao i svaka druga brojka.</item>
+        <item>Sigurnost: entitet koji sami sebi dodijelite sada može biti u više od jedne grupe, kao što je kontakt u Doorsima i Windowsima.</item>
+        <item>Zajedničke nadzorne ploče vraćaju widgete koje starija verzija nije mogla pročitati, kao što je sat, i slike obavijesti dane kao Home Assistant medijska adresa koja se sada učitava.</item>
+        <item>Popravljeno je zatvaranje padajućeg zaglavlja dok se pomičete po njegovim gumbima, a popis ljudi u sobi zatvarao se čim se otvori.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 sada se pojavljuje na Android Auto. Zaslon automobila prikazuje mrežu vaših brzih radnji s njihovim trenutnim stanjem, a dodir ih pokreće. Android Auto crta Googleove vlastite predloške i skriva sve što prelazi ograničenje koje je postavio dok se automobil kreće, tako da prikazuje kratki popis koji sami pripremate, a ne vašu nadzornu ploču.</item>
+        <item>Sada postoji aplikacija Wear OS. Prikazuje vaše brze radnje sa stanjem uživo i vašim sobama ispod te razgovara izravno s Home Assistant, tako da nastavlja raditi kada je vaš telefon u drugoj prostoriji.</item>
+        <item>Postavljanje sata ne zahtijeva ništa. Vaš mu telefon predaje adresu poslužitelja, token, vaše brze akcije i vaše sobe, tako da na satu uopće nema prijave.</item>
+        <item>Novo: Postavke › Android Auto &amp; Wear OS. Odaberite pregršt stvari koje želite na dohvat ruke iz automobila i sa svog zapešća, svaka sa svojim imenom, ikonom i radnjom dodira, prikazana ili skrivena po površini. Popis je vaš, a ne nadzorne ploče, tako da ga promjena nadzornih ploča ostavlja na miru.</item>
+        <item>Obiteljska dopuštenja odnose se na automobil i sat. Ograničeni entitet nikada se ne pojavljuje u alatu za odabir, nikada ne dolazi do sata i prestaje raditi u automobilu čim se pristup opozove.</item>
+        <item>Postavke vas upozoravaju kada brza radnja ne bi učinila ništa s nadzorne ploče. Uređaji bez nedvosmislenog značenja jednim dodirom, poput brave ili alarmne ploče, traže od vas da odaberete Preklopnik ili radnju Home Assistant umjesto da pogađate smjer dok vozite.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 sada provjerava spremljenu Home Assistant sesiju prije pokretanja svojih REST, WebSocket i push veza. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant\'s IP ban.</item>
+        <item>Odgovor 403 Forbidden sada pauzira povezivanje i ponovne pokušaje telemetrije bez brisanja vaše spremljene prijave i upućuje vas na Home Assistant zabranu IP-a ili postavke obrnutog proxyja umjesto prikazivanja JSON pogreške.</item>
+        <item>Dugi pozdravi i naslovi stranica sada se smanjuju na prostor pored osoba i indikatora statusa dok ostaju u jednom retku. Ovo popravlja završna slova koja se prelamaju u drugi red na uskim zaslonima.</item>
+        <item>Prikaz energije sada može prikazati trofaznu vezu koja se istovremeno uvozi i izvozi, što se događa kada je solarna energija dopuštena samo na jednoj fazi: ta faza se vraća dok druge dvije nastavljaju crtati. Uključite "Pofazni uvoz/izvoz" pod Postavke › Energija › Električna energija za mapiranje uvoza i izvoza energije za L1, L2 i L3. Pločica električne energije zatim prikazuje obje brojke umjesto stanja, a kartica Now ih rastavlja po fazama. HKI 7 pokazuje postavku kada vidi mjerač koji izvješćuje o izvozu po fazi i ispunjava utore vašeg uređaja izvora električne energije. Isključeno prema zadanim postavkama; jednofazni priključci nisu pogođeni.</item>
+        <item>Ako ste instalirali HKI 7 s Google Playa, više vam se ne govori o izdanju koje Play još ne može instalirati. Izdanja se prvo objavljuju na GitHubu i postupno stižu do Playa, tako da obavijest može upućivati na verziju koja nije postojala za vaš uređaj. Kopije instalirane izvan Playa i dalje se čuju za izdanje čim se objavi.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Povratak iz Home Assistant postavki, alata za razvojne programere ili HACS sada vraća istu poziciju u HKI 7 postavkama umjesto ponovnog otvaranja na vrhu.</item>
+        <item>Android 17 sada traži pristup lokalnoj mreži prije nego što pronađe ili se izravno poveže s Home Assistant, tako da lokalni poslužitelji nastavljaju raditi s API-jem 37. Postavke › Veza pokazuje je li dopuštena i može ponovo pitati kada nadogradnja za Android 17 stigne dugo nakon postavljanja.</item>
+        <item>Obavijesti o ažuriranju sada se pojavljuju i na vlastitoj ploči s obavijestima HKI 7, s vezom “Pogledajte što se promijenilo” na napomene o izdanju. Obavijest sustava nestaje nakon što je prijeđete; ovaj ostaje, a provjera ažuriranja pod Postavke › O vraća ga.</item>
+        <item>Pločice dopuštenja u Postavkama sada se ažuriraju čim se vratite nakon davanja dopuštenja. Lokacija, optimizacija baterije i upotreba u pozadini prikazivali su staro stanje sve dok Postavke nisu zatvorene i ponovno otvorene.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Skočni prozori za zavjese, rolete, grilje i garažna vrata imaju gumbe za brzi položaj (0, 25, 75 i 100 posto) ispod klizača.</item>
         <item>Grabber obavijesti na lijevom rubu ostaje na mjestu dok prelazite između stranica umjesto da klizite uz svaku od njih.</item>
@@ -82,54 +130,15 @@
         <item>Stranica UniFi Network pojavljuje se nakon Baterije kada je instalirana integracija UniFi, s vašim pristupnikom, preklopnicima, pristupnim točkama, Wi-Fi mrežama i klijentima.</item>
         <item>Stranica Unraid pojavljuje se nakon UniFija kada je instalirana integracija Unraid, s iskorištenošću polja, paritetom, svakim diskom, dijeljenjima, Docker spremnicima i virtualnim strojevima.</item>
         <item>NZBHydra je nova povezana aplikacija u Postavke › Povezane aplikacije. Pretražujte sve svoje indeksere i pošaljite rezultat izravno u SABnzbd ili NZBGet. NZB datoteka nikad se ne preuzima na vaš telefon.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Ispravljeno: klizač termostata u prozoru klime zaglavio bi se nakon prve promjene dok se prozor ponovno ne otvori.</item>
-        <item>Nove tipke + i − pokraj klizača termostata. Njihov korak (0,1, 0,5 ili 1 stupanj) odaberite u postavkama prozora.</item>
-        <item>Prostorije mogu prikazivati potrošnju struje: u postavkama prostorije pod Energija odaberite senzore snage i zaglavlje će prikazati 21°C / 45% / 440W.</item>
-        <item>Tipke mogu prikazivati potrošnju struje na kraju retka stanja. Automatski se predlaže senzor PowerCalc ili senzor snage istog uređaja.</item>
-        <item>Pošiljke: uklonite pošiljku iz povijesti praćenja i sami odaberite dostavljača pri dodavanju. Nude se svi dostavljači koje Home Assistant može pratiti, čak i oni kojih nema u widgetu.</item>
-        <item>Widget za pošiljke sada poznaje sve 94 integracije za pošiljke, uključujući DHL, UPS, FedEx, USPS, bpost i La Poste, s njihovim logotipima. Međunarodna DHL pošiljka više se ne šalje u DHL NL.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Novo: Postavke › NFC oznake. HKI 7 čita i piše iste oznake kao i službena aplikacija Home Assistant, a dodir bilo gdje u aplikaciji pokreće događaj tag_scanned koji vaše automatizacije slušaju.</item>
-        <item>Oznake rade čak i dok je HKI 7 zatvoren: skeniranje se prijavljuje bez otvaranja aplikacije, kao u službenoj aplikaciji. Ostavite Čitanje oznaka dok je HKI 7 zatvoreno tijekom pisanja oznake; isključite ga za pisanje običnih oznaka za kućanstvo koje također koristi službenu aplikaciju.</item>
-        <item>Widget popisa za kupnju sada može prikazati vaše TidyShop obiteljske popise umjesto vlastitih. Svaki popis podijeljen s vama pojavljuje se kao kartica, a označavanje nečega dopire do ostatka kućanstva u roku od nekoliko sekundi.</item>
-        <item>O tome što možete učiniti sa sinkroniziranim popisom odlučuje obiteljski poslužitelj: popis koji možete samo gledati ostaje samo za čitanje, a onaj koji možete označiti, ali ne i uređivati, omogućuje vam provjeru stavki bez mijenjanja. Vlastita dopuštenja vaše nadzorne ploče i dalje se primjenjuju na vrhu.</item>
-        <item>Novo: Postavke › Povezane aplikacije, za druge aplikacije iz kojih HKI 7 može povući. TidyShop je prvi. Povezivanje koristi kod umjesto lozinke: ovaj telefon stvara vlastiti ključ koji ga nikada ne napušta i ne može se staviti u rezervnu kopiju.</item>
-        <item>Popisi obitelji ostaju aktivni samo dok je HKI 7 na zaslonu. Zatvorena ili u vašem džepu ne drži vezu i ne planira rad, tako da značajka ne troši ništa na bateriju.</item>
-        <item>Android Auto više ne govori da ne može pristupiti Home Assistant dok ne otvorite HKI 7 na svom telefonu. Automobil sada sam obnavlja isteklu sesiju.</item>
-        <item>Karte sada dolaze iz OpenStreetMap-a, jer je prethodna kartografska usluga počela žigosati svoje karte s POTREBNIM API KEY-om. U tamnoj temi karta je zatamnjena kako bi odgovarala.</item>
-        <item>Sat može istraživati offline demo početnu stranicu iz Pokušajte demo početnu stranicu na svom zaslonu za postavljanje.</item>
-        <item>Energija više ne smanjuje tarifu 2 kada je tarifa 1 također odabrana kao ukupna, a snaga u vatima formatirana je kao i svaka druga brojka.</item>
-        <item>Sigurnost: entitet koji sami sebi dodijelite sada može biti u više od jedne grupe, kao što je kontakt u Doorsima i Windowsima.</item>
-        <item>Zajedničke nadzorne ploče vraćaju widgete koje starija verzija nije mogla pročitati, kao što je sat, i slike obavijesti dane kao Home Assistant medijska adresa koja se sada učitava.</item>
-        <item>Popravljeno je zatvaranje padajućeg zaglavlja dok se pomičete po njegovim gumbima, a popis ljudi u sobi zatvarao se čim se otvori.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 sada se pojavljuje na Android Auto. Zaslon automobila prikazuje mrežu vaših brzih radnji s njihovim trenutnim stanjem, a dodir ih pokreće. Android Auto crta Googleove vlastite predloške i skriva sve što prelazi ograničenje koje je postavio dok se automobil kreće, tako da prikazuje kratki popis koji sami pripremate, a ne vašu nadzornu ploču.</item>
-        <item>Sada postoji aplikacija Wear OS. Prikazuje vaše brze radnje sa stanjem uživo i vašim sobama ispod te razgovara izravno s Home Assistant, tako da nastavlja raditi kada je vaš telefon u drugoj prostoriji.</item>
-        <item>Postavljanje sata ne zahtijeva ništa. Vaš mu telefon predaje adresu poslužitelja, token, vaše brze akcije i vaše sobe, tako da na satu uopće nema prijave.</item>
-        <item>Novo: Postavke › Android Auto &amp; Wear OS. Odaberite pregršt stvari koje želite na dohvat ruke iz automobila i sa svog zapešća, svaka sa svojim imenom, ikonom i radnjom dodira, prikazana ili skrivena po površini. Popis je vaš, a ne nadzorne ploče, tako da ga promjena nadzornih ploča ostavlja na miru.</item>
-        <item>Obiteljska dopuštenja odnose se na automobil i sat. Ograničeni entitet nikada se ne pojavljuje u alatu za odabir, nikada ne dolazi do sata i prestaje raditi u automobilu čim se pristup opozove.</item>
-        <item>Postavke vas upozoravaju kada brza radnja ne bi učinila ništa s nadzorne ploče. Uređaji bez nedvosmislenog značenja jednim dodirom, poput brave ili alarmne ploče, traže od vas da odaberete Preklopnik ili radnju Home Assistant umjesto da pogađate smjer dok vozite.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 sada provjerava spremljenu Home Assistant sesiju prije pokretanja svojih REST, WebSocket i push veza. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant\'s IP ban.</item>
-        <item>Odgovor 403 Forbidden sada pauzira povezivanje i ponovne pokušaje telemetrije bez brisanja vaše spremljene prijave i upućuje vas na Home Assistant zabranu IP-a ili postavke obrnutog proxyja umjesto prikazivanja JSON pogreške.</item>
-        <item>Dugi pozdravi i naslovi stranica sada se smanjuju na prostor pored osoba i indikatora statusa dok ostaju u jednom retku. Ovo popravlja završna slova koja se prelamaju u drugi red na uskim zaslonima.</item>
-        <item>Prikaz energije sada može prikazati trofaznu vezu koja se istovremeno uvozi i izvozi, što se događa kada je solarna energija dopuštena samo na jednoj fazi: ta faza se vraća dok druge dvije nastavljaju crtati. Uključite "Pofazni uvoz/izvoz" pod Postavke › Energija › Električna energija za mapiranje uvoza i izvoza energije za L1, L2 i L3. Pločica električne energije zatim prikazuje obje brojke umjesto stanja, a kartica Now ih rastavlja po fazama. HKI 7 pokazuje postavku kada vidi mjerač koji izvješćuje o izvozu po fazi i ispunjava utore vašeg uređaja izvora električne energije. Isključeno prema zadanim postavkama; jednofazni priključci nisu pogođeni.</item>
-        <item>Ako ste instalirali HKI 7 s Google Playa, više vam se ne govori o izdanju koje Play još ne može instalirati. Izdanja se prvo objavljuju na GitHubu i postupno stižu do Playa, tako da obavijest može upućivati na verziju koja nije postojala za vaš uređaj. Kopije instalirane izvan Playa i dalje se čuju za izdanje čim se objavi.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Povratak iz Home Assistant postavki, alata za razvojne programere ili HACS sada vraća istu poziciju u HKI 7 postavkama umjesto ponovnog otvaranja na vrhu.</item>
-        <item>Android 17 sada traži pristup lokalnoj mreži prije nego što pronađe ili se izravno poveže s Home Assistant, tako da lokalni poslužitelji nastavljaju raditi s API-jem 37. Postavke › Veza pokazuje je li dopuštena i može ponovo pitati kada nadogradnja za Android 17 stigne dugo nakon postavljanja.</item>
-        <item>Obavijesti o ažuriranju sada se pojavljuju i na vlastitoj ploči s obavijestima HKI 7, s vezom “Pogledajte što se promijenilo” na napomene o izdanju. Obavijest sustava nestaje nakon što je prijeđete; ovaj ostaje, a provjera ažuriranja pod Postavke › O vraća ga.</item>
-        <item>Pločice dopuštenja u Postavkama sada se ažuriraju čim se vratite nakon davanja dopuštenja. Lokacija, optimizacija baterije i upotreba u pozadini prikazivali su staro stanje sve dok Postavke nisu zatvorene i ponovno otvorene.</item>
+        <item>Novi Plex widget Nedavno dodano s posterima i pozadinama. Dodirnite naslov da biste ga otvorili u Plexu.</item>
+        <item>Novi widgeti za UniFi Network, Unraid i NZBHydra. Dodirnite jedan za sažetak s gumbom za cijelu stranicu; NZBHydra widget otvara brzo pretraživanje.</item>
+        <item>Widgeti kućnog laboratorija u pola širine ili kvadratni sada prikazuju jednu veliku sliku s oznakom, kao i ostale slikovne kartice. Birač widgeta kaže koju integraciju prvo treba instalirati kada nedostaje.</item>
+        <item>UniFi prikazuje prave fotografije proizvoda, preko kojeg se uređaja svaki povezuje, i portove samo unutar uređaja. Praćenje klijenata, broj klijenata po uređaju i Wi-Fi QR kodove koje je Home Assistant isključio možete uključiti iz aplikacije.</item>
+        <item>Unraid sada navodi svaki disk, svaki Docker spremnik prikazuje samo jednom, a popis Radnji čitljiv je u tamnim temama.</item>
+        <item>AdGuard Home widget objedinjuje sve vaše AdGuard poslužitelje, svaki sa svojim prekidačem zaštite.</item>
+        <item>NZBHydra može slati rezultate u program za preuzimanje koji sama koristi i prikazuje naslovnice kada ih indeksator pruža. Dodirnite sliku da biste je vidjeli veću.</item>
+        <item>Brzine preuzimanja u widgetu Preuzimanja osvježavaju se svakih 10 sekundi dok je na zaslonu.</item>
+        <item>Kada navigacijska traka ima više kartica nego što stane, povlačenje najprije pomiče traku do kraja prije prelaska na sljedeću karticu.</item>
+        <item>Ručka obavijesti sada se prikazuje i na stranicama prostorija, a prikaz po nazivu u biraču widgeta koristi kvadratne pločice.</item>
     </string-array>
 </resources>

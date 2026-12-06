@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,已发送到 %1$s,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,再次发送,
 nzbhydra_send_failed,,Could not send: %1$s,无法发送：%1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,在设置中配置 SABnzbd 或 NZBGet 以发送结果。,
+homelab_adguard_partly,,Protected on %1$d of %2$d,受 %2$d 的 %1$d 保护,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d 客户端跟踪器已禁用,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,UniFi 集成会禁用客户端跟踪器。使他们能够看到谁在您的网络上。,
+unifi_uplink_via,,via %1$s,来自 %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,饲料 %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,使用二维码加入,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant 已关闭该网络的 QR 码。,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,开启二维码,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,已启用。 Home Assistant 在大约 30 秒内重新加载 UniFi。,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,复制姓名,
+unifi_wlan_phone_settings,,Wi-Fi settings,无线网络设置,
+unifi_enable_in_ha,,Enable in Home Assistant,在 Home Assistant 中启用,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,每台设备的客户端数量已关闭,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,使他们能够查看每个接入点和交换机服务的客户端数量。,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra 的下载器,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",结果将发送至 NZBHydra 本身设置的下载器（其主要下载器），并且 Hydra 应用其自己的类别映射。仅当 Hydra 启用身份验证时才填写 Hydra 的登录名。,
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra 用户名（可选）,
+homelab_open_page,,Open page,打开页面,
+homelab_open_unifi,,Open UniFi,打开 UniFi,
+homelab_open_unraid,,Open Unraid,打开Unraid,
+homelab_open_nzbhydra,,Open NZBHydra,打开 NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,最近添加的 Plex,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Plex 服务器上的最新电影和剧集及其海报,
+homelab_plex_recent_today,,%1$d added today,%1$d 今天添加,app fills in %1$d — keep them
+homelab_plex_all,,All,全部,
+homelab_plex_movies,,Movies,电影,
+homelab_plex_episodes,,Episodes,剧集数,
+homelab_plex_music,,Music,音乐,
+homelab_plex_other,,Other,其他,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,需要 Home Assistant 中的 Plex 或最近添加的 Plex 集成。,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,UniFi Network,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance",您的 UniFi 设备、客户端和互联网流量一目了然,
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d 在线 · %3$d 客户,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d 个更新,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d 个更新,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,需要在 Home Assistant 中集成 UniFi 网络。,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Unraid,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server",Unraid 服务器的阵列使用情况、CPU、内存、磁盘和容器,
+homelab_unraid_status,,Array %1$s · %2$d containers,数组 %1$s · %2$d 容器,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d 磁盘需要注意,app fills in %1$d — keep them
+homelab_unraid_array,,Array,阵列,
+homelab_unraid_containers,,Containers,集装箱,
+homelab_unraid_hottest,,Hottest disk,最热盘,
+homelab_unraid_disks,,Disks,磁盘,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,需要在 Home Assistant 中进行 Unraid 集成。,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,搜索您的索引器并将结果发送到您的下载器,
+homelab_nzbhydra_tap_to_search,,Tap to search,点击搜索,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,首先在“设置”>“连接的应用程序”中设置 NZBHydra。,
 logs_title,,Connection log,连接日志,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,应用程序与 Home Assistant 的连接做了什么,don't translate Home Assistant
 logs_empty,,Connection log,连接日志,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.",安装 UniFi 集成后，电池之后会出现 UniFi Network 页面，显示你的网关、交换机、接入点、Wi-Fi 网络和客户端。,
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.",安装 Unraid 集成后，UniFi 之后会出现 Unraid 页面，显示阵列用量、校验、每块磁盘、共享、Docker 容器和虚拟机。,
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra 是 设置 › 已连接的应用 中的新应用。搜索你所有的索引器，并将结果直接发送到 SABnzbd 或 NZBGet。NZB 文件绝不会下载到你的手机上。,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,新的 Plex 最近添加了带有海报和背景的小部件。点击标题即可在 Plex 中将其打开。,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.",新的 UniFi 网络、Unraid 和 NZBHydra 小部件。点击其中一个即可查看摘要，并通过按钮查看整页； NZBHydra 小部件可打开快速搜索。,
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.",半宽或方形的家庭实验室小部件现在显示一张带有标签的大图片，就像其他图片卡一样。小部件选择器会告诉您在缺少集成时首先安装哪个集成。,
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.",UniFi 显示真实的产品照片、每个设备连接的设备以及仅在设备内部的端口。可以从应用程序打开 Home Assistant 关闭的客户跟踪器、每设备客户计数和 Wi-Fi QR 码。,don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.",Unraid 现在列出每个磁盘，显示每个 Docker 容器一次，并且操作列表在深色主题上可读。,
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.",AdGuard Home 小部件结合了所有 AdGuard 服务器，每个服务器都有自己的保护开关。,
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.",NZBHydra 可以将结果发送到 NZBHydra 本身使用的下载器，并在索引器提供时显示封面艺术。点击图像可查看更大的图像。,
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,下载小部件在屏幕上显示时，下载速度每 10 秒刷新一次。,
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",当导航栏的选项卡数量过多时，滑动操作会首先将导航栏滚动到末尾，然后再移动到下一个选项卡。,
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",通知抓取器现在也显示在房间页面上，并且小部件选择器的按名称视图使用方形图块。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

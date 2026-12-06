@@ -76,6 +76,10 @@
         <item quantity="one">%1$d üksus</item>
         <item quantity="other">%1$d üksused</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d uuendus</item>
+        <item quantity="other">%1$d uuendust</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d täht</item>
         <item quantity="other">%1$d tähte</item>

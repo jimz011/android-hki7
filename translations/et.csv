@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,Saadetud: %1$s,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,Saada uuesti,
 nzbhydra_send_failed,,Could not send: %1$s,Saatmine ebaõnnestus: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Tulemuste saatmiseks seadista seadetes SABnzbd või NZBGet.,
+homelab_adguard_partly,,Protected on %1$d of %2$d,Kaitstud %1$d / %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d kliendi jälgijad on keelatud,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"UniFi integreerimine loob kliendi jälgijad keelatud. Lubage neil näha, kes on teie võrgus.",
+unifi_uplink_via,,via %1$s,kaudu %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Vood %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,Liitu QR-koodiga,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant on selle võrgu QR-koodi välja lülitanud.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,Lülitage QR-kood sisse,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Lubatud. Home Assistant laadib UniFi uuesti umbes 30 sekundiga.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Kopeeri nimi,
+unifi_wlan_phone_settings,,Wi-Fi settings,Wi-Fi seaded,
+unifi_enable_in_ha,,Enable in Home Assistant,Luba rakenduses Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Seadmete klientide arv on välja lülitatud,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Lubage neil näha, mitut klienti iga pääsupunkt ja lüliti teenindab.",
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra allalaadija,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Tulemused lähevad allalaadijasse, kus NZBHydra ise on seadistatud (selle esmane) ja Hydra rakendab oma kategooriate kaardistamist. Täitke Hydra sisselogimine ainult siis, kui Hydras on autentimine sisse lülitatud.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra kasutajanimi (valikuline),
+homelab_open_page,,Open page,Ava leht,
+homelab_open_unifi,,Open UniFi,Avage UniFi,
+homelab_open_unraid,,Open Unraid,Avage Unraid,
+homelab_open_nzbhydra,,Open NZBHydra,Avage NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,Plex Hiljuti lisatud,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Uusimad filmid ja episoodid teie Plexi serveris koos nende plakatitega,
+homelab_plex_recent_today,,%1$d added today,%1$d lisati täna,app fills in %1$d — keep them
+homelab_plex_all,,All,Kõik,
+homelab_plex_movies,,Movies,Filmid,
+homelab_plex_episodes,,Episodes,Episoodid,
+homelab_plex_music,,Music,Muusika,
+homelab_plex_other,,Other,Muu,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Vajab Plexi või Plexi hiljuti lisatud integreerimist Home Assistant-sse.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,UniFi Network,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Teie UniFi-seadmed, kliendid ja Interneti-liiklus lühidalt",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d võrgus · %3$d kliente,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d uuendus,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d uuendust,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Vajab UniFi võrgu integreerimist Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Tabamata,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Teie Unraid-serveri massiivikasutus, protsessor, mälu, kettad ja konteinerid",
+homelab_unraid_status,,Array %1$s · %2$d containers,Massiiv %1$s · %2$d konteinerit,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d kettad vajavad tähelepanu,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Massiiv,
+homelab_unraid_containers,,Containers,Konteinerid,
+homelab_unraid_hottest,,Hottest disk,Kuum ketas,
+homelab_unraid_disks,,Disks,Kettad,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Vajab Unraidi integreerimist Home Assistant-sse.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,Otsige oma indekseerijatest ja saatke tulemus allalaadijale,
+homelab_nzbhydra_tap_to_search,,Tap to search,Puudutage otsimiseks,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Seadistage NZBHydra kõigepealt jaotises Seaded › Ühendatud rakendused.,
 logs_title,,Connection log,Ühenduse logi,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mida on teinud rakenduse ühendus seadmega Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ühenduse logi,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","Kui UniFi integratsioon on paigaldatud, ilmub aku järel UniFi Networki leht sinu lüüsi, kommutaatorite, pääsupunktide, Wi-Fi-võrkude ja klientidega.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","Kui Unraidi integratsioon on paigaldatud, ilmub UniFi järel Unraidi leht massiivi kasutuse, paarsuse, iga ketta, jagamiste, Dockeri konteinerite ja virtuaalmasinatega.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra on uus ühendatud rakendus jaotises Seaded › Ühendatud rakendused. Otsi kõigist oma indekseerijatest ja saada tulemus otse SABnzbd-sse või NZBGetti. NZB-faili ei laadita kunagi sinu telefoni.,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,"Uus Plexi vidin Hiljuti lisatud koos plakatite ja taustadega. Puuduta pealkirja, et see Plexis avada.",
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Uued UniFi Networki, Unraidi ja NZBHydra vidinad. Puuduta ühte, et näha kokkuvõtet nupuga täislehele; NZBHydra vidin avab kiirotsingu.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","Kodulabori vidinad poollaiuses või ruudukujulisena näitavad nüüd ühte suurt pilti koos sildiga, nagu teised pildikaardid. Vidinavalija ütleb, milline integratsioon tuleb enne paigaldada, kui see puudub.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi näitab päris tootefotosid, millise seadme kaudu iga seade ühendub, ja porte ainult seadme sees. Kliendijälgijad, seadmepõhised kliendiarvud ja Wi-Fi QR-koodid, mille Home Assistant välja lülitas, saab rakendusest sisse lülitada.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Unraid näitab nüüd iga ketast, iga Dockeri konteinerit ainult korra ning toimingute loend on tumedates teemades loetav.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","AdGuard Home'i vidin ühendab kõik sinu AdGuardi serverid, igaühel oma kaitselüliti.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.","NZBHydra saab saata tulemused allalaadijale, mida NZBHydra ise kasutab, ja näitab kaanepilte, kui indekseerija neid pakub. Puuduta pilti, et seda suuremalt näha.",
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Allalaadimiste vidina allalaadimiskiirused värskenduvad iga 10 sekundi järel, kuni see on ekraanil.",
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Kui navigeerimisribal on rohkem vahekaarte, kui mahub, kerib pühkimine riba esmalt lõpuni ja alles siis liigub järgmisele vahekaardile.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",Teavituste käepide on nüüd nähtav ka ruumide lehtedel ning vidinavalija nimepõhine vaade kasutab ruudukujulisi paane.,
 security_entity_count,one,%1$d entity,%1$d üksus,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d üksused,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Lubage armatuurlaudu vahetada,

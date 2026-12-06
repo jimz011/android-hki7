@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
@@ -57,7 +58,11 @@ import com.jimz011apps.hki7.data.HKIHomelabWidget
 import com.jimz011apps.hki7.data.HOMELAB_KIND_ADGUARD
 import com.jimz011apps.hki7.data.HOMELAB_KIND_DOWNLOADS
 import com.jimz011apps.hki7.data.HOMELAB_KIND_MEDIA
+import com.jimz011apps.hki7.data.HOMELAB_KIND_NZBHYDRA
 import com.jimz011apps.hki7.data.HOMELAB_KIND_OMBI
+import com.jimz011apps.hki7.data.HOMELAB_KIND_PLEX_RECENT
+import com.jimz011apps.hki7.data.HOMELAB_KIND_UNIFI
+import com.jimz011apps.hki7.data.HOMELAB_KIND_UNRAID
 import com.jimz011apps.hki7.data.HomelabPlatform
 import com.jimz011apps.hki7.data.homelabPlatformIcon
 import com.jimz011apps.hki7.data.homelabPlatformName
@@ -95,6 +100,9 @@ fun homelabKindPlatforms(kind: String): List<String> = when (kind) {
     HOMELAB_KIND_MEDIA -> listOf(HomelabPlatform.SONARR, HomelabPlatform.RADARR, HomelabPlatform.PLEX)
     HOMELAB_KIND_ADGUARD -> listOf(HomelabPlatform.ADGUARD)
     HOMELAB_KIND_OMBI -> listOf(HomelabPlatform.OMBI)
+    HOMELAB_KIND_PLEX_RECENT -> listOf(HomelabPlatform.PLEX_RECENTLY_ADDED, HomelabPlatform.PLEX)
+    HOMELAB_KIND_UNIFI -> listOf(HomelabPlatform.UNIFI)
+    HOMELAB_KIND_UNRAID -> HomelabPlatform.UNRAID.toList()
     else -> emptyList()
 }
 
@@ -104,6 +112,10 @@ fun homelabKindTitle(kind: String): String = stringResource(
         HOMELAB_KIND_MEDIA -> R.string.homelab_media_title
         HOMELAB_KIND_ADGUARD -> R.string.homelab_adguard_title
         HOMELAB_KIND_OMBI -> R.string.homelab_ombi_title
+        HOMELAB_KIND_PLEX_RECENT -> R.string.homelab_plex_recent_title
+        HOMELAB_KIND_UNIFI -> R.string.homelab_unifi_title
+        HOMELAB_KIND_UNRAID -> R.string.homelab_unraid_title
+        HOMELAB_KIND_NZBHYDRA -> R.string.homelab_nzbhydra_title
         else -> R.string.homelab_downloads_title
     }
 )
@@ -112,6 +124,10 @@ fun homelabKindIcon(kind: String): String = when (kind) {
     HOMELAB_KIND_MEDIA -> "mdi:movie-open"
     HOMELAB_KIND_ADGUARD -> "si:adguard"
     HOMELAB_KIND_OMBI -> "mdi:ticket"
+    HOMELAB_KIND_PLEX_RECENT -> "si:plex"
+    HOMELAB_KIND_UNIFI -> "si:ubiquiti"
+    HOMELAB_KIND_UNRAID -> "si:unraid"
+    HOMELAB_KIND_NZBHYDRA -> "mdi:magnify-scan"
     else -> "mdi:download-network"
 }
 
@@ -136,6 +152,10 @@ fun HomelabWidgetItem(
             HOMELAB_KIND_MEDIA -> MediaHomelabCard(widget, viewModel, isEditMode)
             HOMELAB_KIND_ADGUARD -> AdGuardHomelabCard(widget, viewModel, isEditMode)
             HOMELAB_KIND_OMBI -> OmbiHomelabCard(widget, viewModel, isEditMode)
+            HOMELAB_KIND_PLEX_RECENT -> PlexRecentHomelabCard(widget, viewModel, isEditMode)
+            HOMELAB_KIND_UNIFI -> UnifiHomelabCard(widget, viewModel, isEditMode)
+            HOMELAB_KIND_UNRAID -> UnraidHomelabCard(widget, viewModel, isEditMode)
+            HOMELAB_KIND_NZBHYDRA -> NzbHydraHomelabCard(widget, viewModel, isEditMode)
             else -> DownloadsHomelabCard(widget, viewModel, isEditMode)
         }
         if (isEditMode) {
@@ -172,8 +192,16 @@ internal fun HomelabCardFrame(
     status: String?,
     statusColor: Color,
     onClick: (() -> Unit)?,
+    /** A picture for the half-width card (a poster), shown behind the label instead of [hero]. */
+    heroImage: String? = null,
+    /** What a half-width card shows instead of [content]: one centred visual over the label pill. */
+    hero: (@Composable BoxScope.(square: Boolean) -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit
 ) {
+    if (hero != null && widget.width != "full") {
+        HomelabHeroCard(widget, icon, title, status, statusColor, onClick, heroImage, hero)
+        return
+    }
     val appColors = LocalHKIAppColors.current
     val currentUrl = LocalHomelabCurrentUrl.current
     Surface(
@@ -211,6 +239,108 @@ internal fun HomelabCardFrame(
                 Column(Modifier.fillMaxWidth().weight(1f), content = content)
             }
         }
+    }
+}
+
+/**
+ * The half-width card: the same footprint, background handling and bottom-left label pill as the
+ * camera, vacuum, Find my devices and F1 cards, with [hero] as the one thing it shows.
+ */
+@Composable
+private fun HomelabHeroCard(
+    widget: HKIHomelabWidget,
+    icon: String,
+    title: String,
+    status: String?,
+    statusColor: Color,
+    onClick: (() -> Unit)?,
+    heroImage: String?,
+    hero: @Composable BoxScope.(square: Boolean) -> Unit
+) {
+    val appColors = LocalHKIAppColors.current
+    val currentUrl = LocalHomelabCurrentUrl.current
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .aspectRatio(if (widget.isSquare) 1f else 16f / 9f)
+            .clip(RoundedCornerShape(widget.cornerRadius.dp))
+            .background(surfaceGradient(appColors.elevated))
+            .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
+        shape = RoundedCornerShape(widget.cornerRadius.dp),
+        color = Color.Transparent
+    ) {
+        Box {
+            when {
+                !widget.backgroundUrl.isNullOrBlank() -> WidgetBackground(widget.backgroundUrl, currentUrl)
+                heroImage != null -> coil3.compose.AsyncImage(
+                    heroImage, null, Modifier.fillMaxSize(),
+                    contentScale = androidx.compose.ui.layout.ContentScale.Crop
+                )
+            }
+            if (heroImage == null || !widget.backgroundUrl.isNullOrBlank()) {
+                // Leave the room the label takes at the foot, so the visual centres in what is left.
+                Box(
+                    Modifier.fillMaxSize().padding(start = 10.dp, end = 10.dp, top = 10.dp, bottom = if (widget.isSquare) 52.dp else 44.dp),
+                    contentAlignment = Alignment.Center
+                ) { hero(widget.isSquare) }
+            }
+            Box(
+                Modifier.fillMaxSize().background(
+                    Brush.verticalGradient(listOf(Color.Transparent, Color.Transparent, appColors.elevated.copy(alpha = 0.88f)))
+                )
+            )
+            HomelabLabelPill(widget.title ?: title, status, statusColor, Modifier.align(Alignment.BottomStart).padding(10.dp))
+            if (widget.isSquare || heroImage != null) {
+                Box(Modifier.align(Alignment.TopEnd).padding(10.dp)) {
+                    HomelabIconBadge(icon, if (heroImage != null) Color.White else MaterialTheme.colorScheme.primary, 26.dp)
+                }
+            }
+        }
+    }
+}
+
+/** The black label the dashboard's picture cards carry: title, then a status dot and line. */
+@Composable
+internal fun HomelabLabelPill(title: String, status: String?, statusColor: Color, modifier: Modifier = Modifier) {
+    Surface(modifier = modifier, color = Color.Black.copy(alpha = 0.55f), shape = itemCornerShape()) {
+        Column(Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
+            Text(
+                title, color = Color.White, style = MaterialTheme.typography.labelMedium,
+                fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis
+            )
+            if (status != null) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Box(Modifier.size(5.dp).background(statusColor, CircleShape))
+                    Text(
+                        status, color = Color.White.copy(alpha = 0.7f), style = MaterialTheme.typography.labelSmall,
+                        fontSize = 10.sp, maxLines = 1, overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** A big number with a caption under it, for half-width heroes. */
+@Composable
+internal fun HomelabHeroValue(value: String, caption: String, icon: String? = null, color: Color? = null, square: Boolean = false) {
+    val appColors = LocalHKIAppColors.current
+    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(2.dp)) {
+        if (icon != null && square) {
+            Box(Modifier.size(52.dp).background((color ?: MaterialTheme.colorScheme.primary).copy(alpha = 0.16f), RoundedCornerShape(14.dp)), contentAlignment = Alignment.Center) {
+                MdiIcon(icon, tint = color ?: MaterialTheme.colorScheme.primary, size = 28.dp)
+            }
+            Spacer(Modifier.height(6.dp))
+        }
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            if (icon != null && !square) MdiIcon(icon, tint = color ?: MaterialTheme.colorScheme.primary, size = 22.dp)
+            Text(
+                value, color = appColors.onSurface,
+                style = if (square) MaterialTheme.typography.headlineMedium else MaterialTheme.typography.headlineSmall,
+                fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis
+            )
+        }
+        Text(caption, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
 
@@ -414,6 +544,9 @@ internal fun HomelabDialog(
     onSelect: (String) -> Unit,
     onDismiss: () -> Unit,
     headerTrailing: (@Composable () -> Unit)? = null,
+    /** A button to the service's full page, for summary dialogs. */
+    openLabel: String? = null,
+    onOpen: (() -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit
 ) {
     AlertDialog(
@@ -445,7 +578,14 @@ internal fun HomelabDialog(
                 )
             }
         },
-        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_close_bbfa773)) } }
+        confirmButton = {
+            if (onOpen != null) {
+                Button(onClick = { onDismiss(); onOpen() }) { Text(openLabel ?: stringResource(R.string.homelab_open_page)) }
+            } else {
+                TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_close_bbfa773)) }
+            }
+        },
+        dismissButton = if (onOpen != null) ({ TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_close_bbfa773)) } }) else null
     )
 }
 

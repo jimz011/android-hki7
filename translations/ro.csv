@@ -3377,6 +3377,57 @@ nzbhydra_sent,,Sent to %1$s,Trimis către %1$s,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,Trimite din nou,
 nzbhydra_send_failed,,Could not send: %1$s,Nu s-a putut trimite: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Configurați SABnzbd sau NZBGet în Setări pentru a trimite rezultate.,
+homelab_adguard_partly,,Protected on %1$d of %2$d,Protejat pe %1$d din %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d instrumentele de urmărire a clienților sunt dezactivate,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,Integrarea UniFi creează dispozitive de urmărire a clienților dezactivate. Permiteți-le să vadă cine este în rețeaua dvs.,
+unifi_uplink_via,,via %1$s,prin %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Fluxuri %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,Alăturați-vă cu un cod QR,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant are codul QR pentru această rețea dezactivat.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,Activați codul QR,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Activat. Home Assistant reîncarcă UniFi în aproximativ 30 de secunde.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Copiați numele,
+unifi_wlan_phone_settings,,Wi-Fi settings,Setări Wi-Fi,
+unifi_enable_in_ha,,Enable in Home Assistant,Activați în Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Numărările de clienți pe dispozitiv sunt dezactivate,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Permiteți-le să vadă câți clienți deservește fiecare punct de acces și comutator.,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,Programul de descărcare al NZBHydra,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Rezultatele merg la descărcatorul cu care este configurat NZBHydra (cel principal), iar Hydra își aplică propria sa cartografiere a categoriilor. Completați autentificarea Hydra numai dacă Hydra are autentificarea activată.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),Nume de utilizator NZBHydra (opțional),
+homelab_open_page,,Open page,Deschide pagina,
+homelab_open_unifi,,Open UniFi,Deschide UniFi,
+homelab_open_unraid,,Open Unraid,Deschide Unraid,
+homelab_open_nzbhydra,,Open NZBHydra,Deschideți NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,Plex Adăugat recent,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","Cele mai noi filme și episoade de pe serverul dvs. Plex, cu afișele lor",
+homelab_plex_recent_today,,%1$d added today,%1$d adăugat astăzi,app fills in %1$d — keep them
+homelab_plex_all,,All,Toate,
+homelab_plex_movies,,Movies,Filme,
+homelab_plex_episodes,,Episodes,Episoade,
+homelab_plex_music,,Music,Muzică,
+homelab_plex_other,,Other,Alte,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Are nevoie de integrarea Plex sau Plex adăugat recent în Home Assistant.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,Rețeaua UniFi,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Dispozitivele dvs. UniFi, clienții și traficul de internet dintr-o privire",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d clienți,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d actualizare,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d actualizări,app fills in %1$d — keep them
+homelab_unifi_updates,few,,%1$d actualizări,
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Necesita integrarea rețelei UniFi în Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Unraid,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Utilizarea matricei, CPU, memorie, discuri și containere ale serverului dvs. Unraid",
+homelab_unraid_status,,Array %1$s · %2$d containers,Matrice %1$s · %2$d containere,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,Discurile %1$d necesită atenție,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Matrice,
+homelab_unraid_containers,,Containers,Containere,
+homelab_unraid_hottest,,Hottest disk,Cel mai tare disc,
+homelab_unraid_disks,,Disks,Discuri,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Necesită o integrare Unraid în Home Assistant.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,Căutați indexatoarele și trimiteți un rezultat către programul de descărcare,
+homelab_nzbhydra_tap_to_search,,Tap to search,Atingeți pentru a căuta,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Configurați mai întâi NZBHydra în Setări › Aplicații conectate.,
 logs_title,,Connection log,Jurnal de conectare,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ce face conexiunea aplicației la Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Jurnal de conectare,
@@ -3548,6 +3599,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","O pagină UniFi Network apare după Baterie când integrarea UniFi este instalată, cu gateway-ul, switch-urile, punctele de acces, rețelele Wi-Fi și clienții tăi.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","O pagină Unraid apare după UniFi când este instalată o integrare Unraid, cu utilizarea matricei, paritatea, fiecare disc, partajările, containerele Docker și mașinile virtuale.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra este o aplicație conectată nouă în Setări › Aplicații conectate. Caută în toți indexatorii și trimite un rezultat direct către SABnzbd sau NZBGet. Fișierul NZB nu este descărcat niciodată pe telefon.,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,Nou widget Plex adăugat recent cu postere și fundal. Atingeți un titlu pentru a-l deschide în Plex.,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Noi widget-uri UniFi Network, Unraid și NZBHydra. Atingeți unul pentru un rezumat cu un buton la pagina completă; widgetul NZBHydra deschide o căutare rapidă.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","Widgeturile de laborator de acasă la jumătate de lățime sau pătrat arată acum o imagine mare cu o etichetă, ca și celelalte carduri cu imagini. Selectorul de widget-uri vă spune ce integrare să instalați mai întâi atunci când lipsește una.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi arată fotografii reale ale produselor, prin care dispozitiv se conectează fiecare și porturi numai în interiorul unui dispozitiv. Următoarele clienților, numărul de clienți pe dispozitiv și codurile QR Wi-Fi pe care Home Assistant le-a dezactivat pot fi activate din aplicație.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Unraid listează acum fiecare disc, arată fiecare container Docker o dată, iar lista de acțiuni poate fi citită pe teme întunecate.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","Widgetul AdGuard Home combină toate serverele dvs. AdGuard, fiecare cu propriul comutator de protecție.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.",NZBHydra poate trimite rezultate către programul de descărcare pe care îl folosește NZBHydra și arată coperta atunci când o furnizează un indexator. Atingeți imaginea pentru a o vedea mai mare.,
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Vitezele de descărcare din widgetul Descărcări se reîmprospătează la fiecare 10 secunde când este pe ecran.,
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Când bara de navigare are mai multe file decât încape, mai întâi o glisare derulează bara până la capăt înainte de a trece la următoarea filă.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Aplicația de captare a notificărilor se afișează acum și pe paginile camerei, iar vizualizarea după nume a selectorului de widgeturi folosește plăci pătrate.",
 security_entity_count,one,%1$d entity,%1$d entitate,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entități,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entități,

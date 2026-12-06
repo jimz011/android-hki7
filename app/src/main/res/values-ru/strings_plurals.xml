@@ -114,6 +114,12 @@
         <item quantity="many">%1$d объектов</item>
         <item quantity="other">%1$d объектов</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d обновление</item>
+        <item quantity="few">%1$d обновлений</item>
+        <item quantity="many">%1$d обновлений</item>
+        <item quantity="other">%1$d обновлений</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d письмо</item>
         <item quantity="few">%1$d букв</item>

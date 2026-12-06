@@ -76,6 +76,10 @@
         <item quantity="one">%1$d entitás</item>
         <item quantity="other">%1$d entitások</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d frissítés</item>
+        <item quantity="other">%1$d frissítés</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d levél</item>
         <item quantity="other">%1$d betűk</item>

@@ -44,6 +44,54 @@
         <item>Kiinteät lämpötila- ja energialukemat tšekin, slovakin, kreikan, norjan, ruotsin ja tanskan kielellä, joissa numerot näyttivät väärin tai voivat kaataa näytön.</item>
         <item>Onko kielelläsi jotain huonosti sanottu? Jokainen kieli on nyt yksi tiedosto, jonka voit korjata GitHubissa ilman koodia.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Korjattu: ilmastoikkunan termostaatin liukusäädin jumittui ensimmäisen muutoksen jälkeen, kunnes ikkuna avattiin uudelleen.</item>
+        <item>Uudet + ja − painikkeet termostaatin liukusäätimen vieressä. Valitse niiden askel (0,1, 0,5 tai 1 aste) ikkunan asetuksista.</item>
+        <item>Huoneet voivat näyttää sähkönkulutuksensa: valitse tehoanturit huoneen asetuksista kohdasta Energia, niin otsikossa näkyy 21°C / 45% / 440W.</item>
+        <item>Painikkeet voivat näyttää sähkönkulutuksen tilarivinsä lopussa. PowerCalc-anturia tai saman laitteen tehoanturia ehdotetaan automaattisesti.</item>
+        <item>Paketit: poista paketti sen seurantahistoriasta ja valitse kuljetusyhtiö itse, kun lisäät paketin. Kaikki Home Assistantin seuraamat kuljetusyhtiöt ovat valittavissa, myös ne, jotka eivät ole widgetissä.</item>
+        <item>Pakettiwidget tuntee nyt kaikki 94 pakettiintegraatiota, kuten DHL, UPS, FedEx, USPS, bpost ja La Poste, logoineen. Kansainvälistä DHL-pakettia ei enää lähetetä DHL NL:lle.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Uutta: Asetukset › NFC-tunnisteet. HKI 7 lukee ja kirjoittaa samat tunnisteet kuin virallinen Home Assistant-sovellus, ja napautus missä tahansa sovelluksessa käynnistää tag_scanned-tapahtuman, jota automaatiosi kuuntelevat.</item>
+        <item>Tunnisteet toimivat myös silloin, kun HKI 7 on suljettu: skannaus raportoidaan ilman sovelluksen avaamista, kuten virallisessa sovelluksessa. Jätä Lue tagit, kun HKI 7 on suljettuna, kun kirjoitat tunnistetta; kytke se pois päältä kirjoittaaksesi tavallisia tunnisteita kotitaloudelle, joka käyttää myös virallista sovellusta.</item>
+        <item>Ostoslista-widget voi nyt näyttää TidyShop-perheluettelosi omansa sijaan. Jokainen kanssasi jaettu luettelo näkyy välilehtenä, ja jonkin kohdan rastittaminen tavoittaa muun kotitalouden muutamassa sekunnissa.</item>
+        <item>Perhepalvelin päättää, mitä voit tehdä synkronoidulle luettelolle: luettelo, jota voit tarkastella vain, pysyy vain luku -tilassa, ja luettelo, jonka voit valita, mutta jota et muokata, antaa sinun tarkistaa kohteita muuttamatta niitä. Hallintapaneelisi omat käyttöoikeudet ovat edelleen voimassa ylhäällä.</item>
+        <item>Uutta: Asetukset › Yhdistetyt sovellukset, muille sovelluksille HKI 7 voi hakea. TidyShop on ensimmäinen. Yhdistäminen käyttää koodia salasanan sijaan: tämä puhelin tekee oman avaimen, joka ei koskaan poistu siitä eikä sitä voi laittaa varmuuskopioon.</item>
+        <item>Perheluettelot pysyvät voimassa vain, kun HKI 7 on näytöllä. Suljettuna tai taskussa se ei pidä yhteyttä eikä ajasta työtä, joten ominaisuus ei maksa akkua.</item>
+        <item>Android Auto ei enää sano, että se ei voi tavoittaa Home Assistant ennen kuin avaat HKI 7 puhelimessasi. Auto uusii nyt vanhentuneen istunnon itsestään.</item>
+        <item>Kartat tulevat nyt OpenStreetMapista, koska edellinen karttapalvelu alkoi leimata karttoihin API-AVAIN VAATIVA. Tummassa teemassa karttaa tummennetaan vastaamaan sitä.</item>
+        <item>Kello voi tutkia offline-demo-kotiversiota Try-demo-kodista sen asetusnäytöllä.</item>
+        <item>Energia ei enää pudota tariffia 2, kun tariffi 1 valitaan myös kokonaissummaksi, ja teho watteina muotoillaan kuten kaikki muutkin luvut.</item>
+        <item>Suojaus: itse määrittämäsi entiteetti voi nyt olla useammassa kuin yhdessä ryhmässä, kuten yhteyshenkilö sekä Doorsissa että Windowsissa.</item>
+        <item>Jaetut kojelaudat tuovat takaisin widgetit, joita vanhempi versio ei voinut lukea, kuten Kello, ja ilmoituskuvat, jotka on annettu Home Assistant-mediaosoitteena, latautuvat nyt.</item>
+        <item>Korjattu alasvetootsikko, joka sulkeutuu, kun vierität sen painikkeita, ja huoneen henkilöluettelo, joka sulkeutuu heti sen avattua.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 näkyy nyt Android Autossa. Auton näyttö näyttää ruudukon nopeista toimistasi niiden nykyisen tilan kanssa, ja napautus suorittaa ne. Android Auto piirtää Googlen omia malleja ja piilottaa kaiken asettamansa rajan ylittävän auton liikkuessa, joten se näyttää kojelaudan sijaan lyhyen luettelon, jonka valitset.</item>
+        <item>Nyt on olemassa Wear OS -sovellus. Se näyttää nopeat toiminnot live-tilassa ja alla olevat huoneet ja puhuu suoraan Home Assistant, joten se toimii edelleen, kun puhelimesi on toisessa huoneessa.</item>
+        <item>Kellon asettaminen ei vie mitään. Puhelimesi luovuttaa sille palvelimen osoitteen, tunnuksen, nopeat toiminnot ja huoneesi, joten kelloon ei kirjaudu ollenkaan.</item>
+        <item>Uutta: Asetukset › Android Auto &amp; Wear OS. Valitse kourallinen asioita, joita haluat käden ulottuvilla autosta ja ranteestasi. Jokaisella on oma nimi, kuvake ja napautustoiminto, joka näkyy tai piilotetaan pinnan mukaan. Luettelo on sinun eikä kojelaudan, joten kojelaudan vaihtaminen jättää sen rauhaan.</item>
+        <item>Perheen luvat koskevat autoa ja kelloa. Rajoitettu entiteetti ei koskaan näy poimijassa, ei koskaan saavuta kelloa ja lakkaa toimimasta autossa heti, kun pääsy peruutetaan.</item>
+        <item>Asetukset varoittavat sinua, kun nopea toiminto ei tee mitään pois kojelaudalta. Laitteet, joilla ei ole yksiselitteistä yhden kosketuksen merkitystä, kuten lukko tai hälytyspaneeli, pyytävät sinua valitsemaan Toggle tai Home Assistant toiminnon sen sijaan, että arvaat suunnan ajon aikana.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 tarkistaa nyt tallennetun Home Assistant-istunnon ennen REST-, WebSocket- ja push-yhteyksien käynnistämistä. Hylätyt tunnistetiedot päivitetään kerran koordinoidulla tavalla tai palauttavat sinut kirjautumiseen sen sijaan, että syntyisi tarpeeksi samanaikaisia todennusvirheitä Home Assistant:n IP-kiellon laukaisemiseksi.</item>
+        <item>403 Kielletty -vastaus keskeyttää nyt yhteyden ja telemetrian uudelleenyritykset poistamatta tallennettua kirjautumistietoasi ja ohjaa sinut Home Assistant IP-kiellon tai käänteisen välityspalvelimen asetuksiin sen sijaan, että näyttäisi JSON-virheen.</item>
+        <item>Pitkät tervehdykset ja sivujen otsikot kutistuvat nyt ihmisten ja tilailmaisimien viereen ja pysyvät samalla rivillä. Tämä korjaa viimeiset kirjaimet toiselle riville kapeilla näytöillä.</item>
+        <item>Energia-näkymässä voidaan nyt näyttää kolmivaiheinen yhteys, joka tuo ja vie yhtä aikaa, mikä tapahtuu silloin, kun aurinkoenergia on sallittu vain yhdessä vaiheessa: tämä vaihe syöttää takaisin, kun taas kaksi muuta jatkavat piirtämistä. Kytke vaiheittainen tuonti/vienti päälle kohdasta Asetukset › Energia › Sähkö kartoittamaan tuonti- ja vientitehot L1:lle, L2:lle ja L3:lle. Sähköruutu näyttää sitten molemmat luvut saldon sijaan, ja Nyt-kortti jakaa ne vaiheittain. HKI 7 osoittaa asetuksen, kun se näkee mittarin raportoivan vientiä vaiheittain ja täyttää paikat sähkönlähdelaitteeltasi. Oletuksena pois päältä; ei vaikuta yksivaiheisiin liitäntöihin.</item>
+        <item>Jos asensit HKI 7 Google Playsta, sinulle ei enää kerrota julkaisusta, jota Play ei voi vielä asentaa. Julkaisut julkaistaan ensin GitHubissa ja ne saapuvat Playhin vähitellen, joten ilmoitus saattaa viitata versioon, jota laitteellesi ei ollut olemassa. Playn ulkopuolelle asennetut kopiot kuulevat silti julkaisusta heti, kun se julkaistaan.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Palaamalla Home Assistant Asetuksista, Kehittäjätyökalut tai HACS palauttaa nyt saman sijainnin HKI 7-asetuksiin sen sijaan, että avattaisiin uudelleen yläreunasta.</item>
+        <item>Android 17 pyytää nyt pääsyä paikalliseen verkkoon ennen kuin se löytää tai muodostaa yhteyden suoraan Home Assistant, joten paikalliset palvelimet toimivat edelleen API 37:n kanssa. Asetukset › Yhteys näyttää, onko se sallittu, ja voi kysyä uudelleen, kun Android 17 -päivitys saapuu kauan asennuksen jälkeen.</item>
+        <item>Päivitysilmoitukset näkyvät nyt myös HKI 7:n omassa ilmoituspaneelissa, jossa on "Katso, mikä muuttui" -linkki julkaisutietoihin. Järjestelmän ilmoitus katoaa, kun pyyhkäiset sen pois. tämä pysyy, ja päivitysten tarkistaminen kohdassa Asetukset › Tietoja tuo sen takaisin.</item>
+        <item>Asetusten käyttöoikeusruudut päivittyvät nyt heti, kun palaat myöntämättä lupaa. Sijainti, akun optimointi ja taustakäyttö näyttivät edelleen vanhaa tilaa, kunnes Asetukset suljettiin ja avattiin uudelleen.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Verhojen, kaihtimien, ikkunaluukkujen ja autotallin ovien ponnahdusikkunoissa on pika-asentopainikkeet (0, 25, 75 ja 100 prosenttia) liukusäätimen alla.</item>
         <item>Vasemmassa reunassa oleva ilmoitusten tartuntalaite pysyy paikallaan, kun pyyhkäiset sivujen välillä sen sijaan, että liukuisit jokaisen mukana.</item>
@@ -99,54 +147,15 @@
         <item>UniFi Network -sivu näkyy Akun jälkeen, kun UniFi-integraatio on asennettu, ja siinä ovat yhdyskäytävä, kytkimet, tukiasemat, Wi-Fi-verkot ja asiakkaat.</item>
         <item>Unraid-sivu näkyy UniFin jälkeen, kun Unraid-integraatio on asennettu, ja siinä ovat levyryhmän käyttö, pariteetti, jokainen levy, jaot, Docker-säiliöt ja virtuaalikoneet.</item>
         <item>NZBHydra on uusi yhdistetty sovellus kohdassa Asetukset › Yhdistetyt sovellukset. Hae kaikista indeksoijistasi ja lähetä tulos suoraan SABnzbdiin tai NZBGetiin. NZB-tiedostoa ei koskaan ladata puhelimeesi.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Korjattu: ilmastoikkunan termostaatin liukusäädin jumittui ensimmäisen muutoksen jälkeen, kunnes ikkuna avattiin uudelleen.</item>
-        <item>Uudet + ja − painikkeet termostaatin liukusäätimen vieressä. Valitse niiden askel (0,1, 0,5 tai 1 aste) ikkunan asetuksista.</item>
-        <item>Huoneet voivat näyttää sähkönkulutuksensa: valitse tehoanturit huoneen asetuksista kohdasta Energia, niin otsikossa näkyy 21°C / 45% / 440W.</item>
-        <item>Painikkeet voivat näyttää sähkönkulutuksen tilarivinsä lopussa. PowerCalc-anturia tai saman laitteen tehoanturia ehdotetaan automaattisesti.</item>
-        <item>Paketit: poista paketti sen seurantahistoriasta ja valitse kuljetusyhtiö itse, kun lisäät paketin. Kaikki Home Assistantin seuraamat kuljetusyhtiöt ovat valittavissa, myös ne, jotka eivät ole widgetissä.</item>
-        <item>Pakettiwidget tuntee nyt kaikki 94 pakettiintegraatiota, kuten DHL, UPS, FedEx, USPS, bpost ja La Poste, logoineen. Kansainvälistä DHL-pakettia ei enää lähetetä DHL NL:lle.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Uutta: Asetukset › NFC-tunnisteet. HKI 7 lukee ja kirjoittaa samat tunnisteet kuin virallinen Home Assistant-sovellus, ja napautus missä tahansa sovelluksessa käynnistää tag_scanned-tapahtuman, jota automaatiosi kuuntelevat.</item>
-        <item>Tunnisteet toimivat myös silloin, kun HKI 7 on suljettu: skannaus raportoidaan ilman sovelluksen avaamista, kuten virallisessa sovelluksessa. Jätä Lue tagit, kun HKI 7 on suljettuna, kun kirjoitat tunnistetta; kytke se pois päältä kirjoittaaksesi tavallisia tunnisteita kotitaloudelle, joka käyttää myös virallista sovellusta.</item>
-        <item>Ostoslista-widget voi nyt näyttää TidyShop-perheluettelosi omansa sijaan. Jokainen kanssasi jaettu luettelo näkyy välilehtenä, ja jonkin kohdan rastittaminen tavoittaa muun kotitalouden muutamassa sekunnissa.</item>
-        <item>Perhepalvelin päättää, mitä voit tehdä synkronoidulle luettelolle: luettelo, jota voit tarkastella vain, pysyy vain luku -tilassa, ja luettelo, jonka voit valita, mutta jota et muokata, antaa sinun tarkistaa kohteita muuttamatta niitä. Hallintapaneelisi omat käyttöoikeudet ovat edelleen voimassa ylhäällä.</item>
-        <item>Uutta: Asetukset › Yhdistetyt sovellukset, muille sovelluksille HKI 7 voi hakea. TidyShop on ensimmäinen. Yhdistäminen käyttää koodia salasanan sijaan: tämä puhelin tekee oman avaimen, joka ei koskaan poistu siitä eikä sitä voi laittaa varmuuskopioon.</item>
-        <item>Perheluettelot pysyvät voimassa vain, kun HKI 7 on näytöllä. Suljettuna tai taskussa se ei pidä yhteyttä eikä ajasta työtä, joten ominaisuus ei maksa akkua.</item>
-        <item>Android Auto ei enää sano, että se ei voi tavoittaa Home Assistant ennen kuin avaat HKI 7 puhelimessasi. Auto uusii nyt vanhentuneen istunnon itsestään.</item>
-        <item>Kartat tulevat nyt OpenStreetMapista, koska edellinen karttapalvelu alkoi leimata karttoihin API-AVAIN VAATIVA. Tummassa teemassa karttaa tummennetaan vastaamaan sitä.</item>
-        <item>Kello voi tutkia offline-demo-kotiversiota Try-demo-kodista sen asetusnäytöllä.</item>
-        <item>Energia ei enää pudota tariffia 2, kun tariffi 1 valitaan myös kokonaissummaksi, ja teho watteina muotoillaan kuten kaikki muutkin luvut.</item>
-        <item>Suojaus: itse määrittämäsi entiteetti voi nyt olla useammassa kuin yhdessä ryhmässä, kuten yhteyshenkilö sekä Doorsissa että Windowsissa.</item>
-        <item>Jaetut kojelaudat tuovat takaisin widgetit, joita vanhempi versio ei voinut lukea, kuten Kello, ja ilmoituskuvat, jotka on annettu Home Assistant-mediaosoitteena, latautuvat nyt.</item>
-        <item>Korjattu alasvetootsikko, joka sulkeutuu, kun vierität sen painikkeita, ja huoneen henkilöluettelo, joka sulkeutuu heti sen avattua.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 näkyy nyt Android Autossa. Auton näyttö näyttää ruudukon nopeista toimistasi niiden nykyisen tilan kanssa, ja napautus suorittaa ne. Android Auto piirtää Googlen omia malleja ja piilottaa kaiken asettamansa rajan ylittävän auton liikkuessa, joten se näyttää kojelaudan sijaan lyhyen luettelon, jonka valitset.</item>
-        <item>Nyt on olemassa Wear OS -sovellus. Se näyttää nopeat toiminnot live-tilassa ja alla olevat huoneet ja puhuu suoraan Home Assistant, joten se toimii edelleen, kun puhelimesi on toisessa huoneessa.</item>
-        <item>Kellon asettaminen ei vie mitään. Puhelimesi luovuttaa sille palvelimen osoitteen, tunnuksen, nopeat toiminnot ja huoneesi, joten kelloon ei kirjaudu ollenkaan.</item>
-        <item>Uutta: Asetukset › Android Auto &amp; Wear OS. Valitse kourallinen asioita, joita haluat käden ulottuvilla autosta ja ranteestasi. Jokaisella on oma nimi, kuvake ja napautustoiminto, joka näkyy tai piilotetaan pinnan mukaan. Luettelo on sinun eikä kojelaudan, joten kojelaudan vaihtaminen jättää sen rauhaan.</item>
-        <item>Perheen luvat koskevat autoa ja kelloa. Rajoitettu entiteetti ei koskaan näy poimijassa, ei koskaan saavuta kelloa ja lakkaa toimimasta autossa heti, kun pääsy peruutetaan.</item>
-        <item>Asetukset varoittavat sinua, kun nopea toiminto ei tee mitään pois kojelaudalta. Laitteet, joilla ei ole yksiselitteistä yhden kosketuksen merkitystä, kuten lukko tai hälytyspaneeli, pyytävät sinua valitsemaan Toggle tai Home Assistant toiminnon sen sijaan, että arvaat suunnan ajon aikana.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 tarkistaa nyt tallennetun Home Assistant-istunnon ennen REST-, WebSocket- ja push-yhteyksien käynnistämistä. Hylätyt tunnistetiedot päivitetään kerran koordinoidulla tavalla tai palauttavat sinut kirjautumiseen sen sijaan, että syntyisi tarpeeksi samanaikaisia todennusvirheitä Home Assistant:n IP-kiellon laukaisemiseksi.</item>
-        <item>403 Kielletty -vastaus keskeyttää nyt yhteyden ja telemetrian uudelleenyritykset poistamatta tallennettua kirjautumistietoasi ja ohjaa sinut Home Assistant IP-kiellon tai käänteisen välityspalvelimen asetuksiin sen sijaan, että näyttäisi JSON-virheen.</item>
-        <item>Pitkät tervehdykset ja sivujen otsikot kutistuvat nyt ihmisten ja tilailmaisimien viereen ja pysyvät samalla rivillä. Tämä korjaa viimeiset kirjaimet toiselle riville kapeilla näytöillä.</item>
-        <item>Energia-näkymässä voidaan nyt näyttää kolmivaiheinen yhteys, joka tuo ja vie yhtä aikaa, mikä tapahtuu silloin, kun aurinkoenergia on sallittu vain yhdessä vaiheessa: tämä vaihe syöttää takaisin, kun taas kaksi muuta jatkavat piirtämistä. Kytke vaiheittainen tuonti/vienti päälle kohdasta Asetukset › Energia › Sähkö kartoittamaan tuonti- ja vientitehot L1:lle, L2:lle ja L3:lle. Sähköruutu näyttää sitten molemmat luvut saldon sijaan, ja Nyt-kortti jakaa ne vaiheittain. HKI 7 osoittaa asetuksen, kun se näkee mittarin raportoivan vientiä vaiheittain ja täyttää paikat sähkönlähdelaitteeltasi. Oletuksena pois päältä; ei vaikuta yksivaiheisiin liitäntöihin.</item>
-        <item>Jos asensit HKI 7 Google Playsta, sinulle ei enää kerrota julkaisusta, jota Play ei voi vielä asentaa. Julkaisut julkaistaan ensin GitHubissa ja ne saapuvat Playhin vähitellen, joten ilmoitus saattaa viitata versioon, jota laitteellesi ei ollut olemassa. Playn ulkopuolelle asennetut kopiot kuulevat silti julkaisusta heti, kun se julkaistaan.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Palaamalla Home Assistant Asetuksista, Kehittäjätyökalut tai HACS palauttaa nyt saman sijainnin HKI 7-asetuksiin sen sijaan, että avattaisiin uudelleen yläreunasta.</item>
-        <item>Android 17 pyytää nyt pääsyä paikalliseen verkkoon ennen kuin se löytää tai muodostaa yhteyden suoraan Home Assistant, joten paikalliset palvelimet toimivat edelleen API 37:n kanssa. Asetukset › Yhteys näyttää, onko se sallittu, ja voi kysyä uudelleen, kun Android 17 -päivitys saapuu kauan asennuksen jälkeen.</item>
-        <item>Päivitysilmoitukset näkyvät nyt myös HKI 7:n omassa ilmoituspaneelissa, jossa on "Katso, mikä muuttui" -linkki julkaisutietoihin. Järjestelmän ilmoitus katoaa, kun pyyhkäiset sen pois. tämä pysyy, ja päivitysten tarkistaminen kohdassa Asetukset › Tietoja tuo sen takaisin.</item>
-        <item>Asetusten käyttöoikeusruudut päivittyvät nyt heti, kun palaat myöntämättä lupaa. Sijainti, akun optimointi ja taustakäyttö näyttivät edelleen vanhaa tilaa, kunnes Asetukset suljettiin ja avattiin uudelleen.</item>
+        <item>Uusi Plex Äskettäin lisätty widget julisteilla ja taustoilla. Napauta otsikkoa avataksesi sen Plexissä.</item>
+        <item>Uudet UniFi-verkko-, Unraid- ja NZBHydra-widgetit. Napauta yhtä nähdäksesi yhteenvedon painikkeella koko sivulle; NZBHydra-widget avaa pikahaun.</item>
+        <item>Puolileveät tai neliönmuotoiset kotilaboratorion widgetit näyttävät nyt yhden suuren kuvan, jossa on tarra, kuten muutkin kuvakortit. Widget-valitsin kertoo, mikä integraatio asennetaan ensin, kun sellainen puuttuu.</item>
+        <item>UniFi näyttää oikeita tuotekuvia, minkä laitteen kautta kukin yhdistää, ja portit vain laitteen sisällä. Asiakasseurantalaitteet, laitekohtaiset asiakasmäärät ja Wi-Fi QR-koodit, jotka Home Assistant on sammutettu, voidaan ottaa käyttöön sovelluksesta.</item>
+        <item>Unraid luettelee nyt jokaisen levyn, näyttää jokaisen Docker-säiliön kerran, ja Actions-luettelo on luettavissa tummilla teemoilla.</item>
+        <item>AdGuard Home -widget yhdistää kaikki AdGuard-palvelimesi, joista jokaisella on oma suojakytkin.</item>
+        <item>NZBHydra voi lähettää tulokset latauslaitteeseen, jota NZBHydra itse käyttää, ja näyttää kansikuvan, kun indeksointiohjelma tarjoaa sen. Napauta kuvaa nähdäksesi sen suurempana.</item>
+        <item>Lataukset-widgetin latausnopeudet päivittyvät 10 sekunnin välein, kun se on näytöllä.</item>
+        <item>Kun siirtymispalkissa on enemmän välilehtiä kuin mahtuu, pyyhkäisy vierittää palkkia ensin sen loppuun ennen siirtymistä seuraavaan välilehteen.</item>
+        <item>Ilmoitusten sieppaaja näkyy nyt myös huonesivuilla, ja widget-valitsimen niminäkymässä käytetään neliömäisiä laattoja.</item>
     </string-array>
 </resources>

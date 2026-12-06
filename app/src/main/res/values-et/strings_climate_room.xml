@@ -27,6 +27,54 @@
         <item>Fikseeritud temperatuuri- ja energianäidud tšehhi, slovaki, kreeka, norra, rootsi ja taani keeles, kus numbrid näitasid valesti või võivad ekraan kokku kukkuda.</item>
         <item>Kas teie keeles on midagi halvasti sõnastatud? Iga keel on nüüd üks fail, mida saate GitHubis parandada, koodi pole vaja.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Parandatud: kliimaakna termostaadi liugur jäi pärast esimest muudatust kinni, kuni aken uuesti avati.</item>
+        <item>Uued nupud + ja − termostaadi liuguri kõrval. Vali nende samm (0,1, 0,5 või 1 kraad) akna seadetes.</item>
+        <item>Ruumid saavad näidata oma elektritarbimist: vali ruumi seadetes jaotises Energia võimsusandurid ja päis näitab 21°C / 45% / 440W.</item>
+        <item>Nupud saavad näidata elektritarbimist olekurea lõpus. PowerCalci andur või sama seadme võimsusandur pakutakse automaatselt.</item>
+        <item>Pakid: eemalda pakk selle jälgimisajaloost ja vali lisamisel vedaja ise. Pakutakse kõiki vedajaid, keda Home Assistant suudab jälgida, ka neid, keda vidinas pole.</item>
+        <item>Pakkide vidin tunneb nüüd kõiki 94 pakiintegratsiooni, sh DHL, UPS, FedEx, USPS, bpost ja La Poste, koos logodega. Rahvusvahelist DHL-i pakki enam DHL NL-ile ei saadeta.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Uus: Seaded › NFC-sildid. HKI 7 loeb ja kirjutab samu silte, mis ametlik rakendus Home Assistant ning kui puudutate kõikjal rakenduses, käivitatakse sündmus tag_scanned, mida teie automatiseeringud kuulavad.</item>
+        <item>Sildid töötavad isegi siis, kui HKI 7 on suletud: skannimisest teatatakse ilma rakendust avamata, nagu ametlikus rakenduses. Jätke märgendi kirjutamisel sisselülitatud sildid, kui HKI 7 on suletud; lülitage see välja, et kirjutada lihtsaid silte leibkonna jaoks, mis kasutab ka ametlikku rakendust.</item>
+        <item>Ostunimekirja vidin saab nüüd näidata teie TidyShopi perenimekirju enda enda asemel. Iga teiega jagatud loend kuvatakse vahekaardina ja millegi ära märkimine jõuab mõne sekundi jooksul ülejäänud leibkonnani.</item>
+        <item>See, mida saate sünkroonitud loendiga teha, otsustab pereserver: loend, mida saate vaadata, jääb kirjutuskaitstuks, ja loend, mille saate märgistada, kuid mitte muuta, võimaldab teil kontrollida üksusi neid muutmata. Peal kehtivad endiselt teie juhtpaneeli enda load.</item>
+        <item>Uus: Seaded › Ühendatud rakendused, teiste rakenduste jaoks saab HKI 7 hankida. TidyShop on esimene. Ühenduse loomiseks kasutatakse parooli asemel pigem koodi: see telefon teeb oma võtme, mis ei lahku sellest kunagi ja mida ei saa varundada.</item>
+        <item>Perekonnaloendid jäävad avaldama ainult siis, kui HKI 7 on ekraanil. Suletud või taskus see ei hoia ühendust ega planeeri tööd, nii et see funktsioon ei maksa aku pealt midagi.</item>
+        <item>Android Auto ei ütle enam, et ta ei pääse Home Assistant juurde enne, kui avate oma telefonis HKI 7. Auto uuendab nüüd aegunud seanssi ise.</item>
+        <item>Kaardid pärinevad nüüd OpenStreetMapist, kuna eelmine kaarditeenus alustas oma kaartide tembeldamist API KEY REQUIRED. Tumeda teema puhul on kaart tumendatud, et see sobiks.</item>
+        <item>Kell saab oma seadistusekraanil tutvuda võrguühenduseta demo avalehega Proovige demo kodu.</item>
+        <item>Energia ei langeta enam tariifi 2, kui kogusummaks on valitud ka tariif 1 ja võimsus vattides vormindatakse nagu iga teine arv.</item>
+        <item>Turvalisus: üksus, mille te endale määrate, võib nüüd kuuluda rohkem kui ühte rühma, näiteks kontakt nii Doorsis kui ka Windowsis.</item>
+        <item>Jagatud armatuurlauad toovad tagasi vidinad, mida vanem versioon ei suutnud lugeda, nt kell, ja Home Assistant meediumiaadressina antud teavituspildid laaditakse nüüd.</item>
+        <item>Parandatud on rippmenüü päis, mis sulgub selle nuppude kerimise ajal, ja ruumi inimeste loend, mis sulgub kohe pärast selle avamist.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 kuvatakse nüüd Android Autos. Autoekraanil kuvatakse teie kiirtoimingute ruudustik koos nende hetkeseisuga ja neid käivitab puudutus. Android Auto joonistab Google\'i enda malle ja peidab kõik, mis ületab selle seatud piirangu, kui auto liigub, nii et see kuvab teie armatuurlaua asemel lühikest loendit, mida kureerite.</item>
+        <item>Nüüd on olemas Wear OS-i rakendus. See näitab teie kiireid toiminguid reaalajas olekus ja selle all olevaid ruume ning räägib otse kasutajaga Home Assistant, nii et see töötab ka siis, kui teie telefon on teises toas.</item>
+        <item>Kella seadistamine ei võta midagi. Teie telefon annab talle serveri aadressi, märgi, teie kiirtoimingud ja ruumid, nii et kellas pole üldse sisselogimist.</item>
+        <item>Uus: Seaded › Android Auto ja Wear OS. Valige autost ja randmelt käeulatuses käputäis asju, millest igaühel on oma nimi, ikoon ja puudutustoimingud, mis on igal pinnal kuvatud või peidetud. Loend on pigem teie kui armatuurlaua oma, nii et armatuurlaudade vahetamine jätab selle rahule.</item>
+        <item>Perekonnaload kehtivad autole ja kellale. Piiratud üksus ei ilmu kunagi valijas, ei jõua kunagi kellani ja lõpetab autos töötamise niipea, kui juurdepääs tühistatakse.</item>
+        <item>Seaded hoiatab teid, kui kiire toiming ei tee armatuurlaualt midagi. Seadmed, millel pole ühemõttelist ühe puudutuse tähendust, nagu lukk või häirepaneel, paluvad teil sõidu ajal suunda arvamise asemel valida Lülita või toimingu Home Assistant.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 kontrollib nüüd salvestatud Home Assistant seanssi enne REST-, WebSocketi- ja tõukeühenduste käivitamist. Tagasilükatud mandaate värskendatakse üks kord kooskõlastatult või suunatakse teid uuesti sisse logima, selle asemel, et tekitada piisavalt samaaegseid autentimistõrkeid, et käivitada Home Assistant IP-keeld.</item>
+        <item>403 Keelatud vastus peatab nüüd ühenduse ja telemeetria uuesti katsed ilma teie salvestatud sisselogimist kustutamata ning suunab teid JSON-i tõrke kuvamise asemel Home Assistant IP-keelu või pöördpuhverserveri sätetele.</item>
+        <item>Pikad tervitused ja lehtede pealkirjad kahanevad nüüd inimeste ja olekuindikaatorite kõrvale ruumi, jäädes samal ajal ühele reale. See fikseerib kitsastel ekraanidel viimased tähed teisele reale.</item>
+        <item>Energiavaade võib nüüd näidata kolmefaasilist ühendust, mis impordib ja ekspordib korraga, mis juhtub siis, kui päikeseenergia on lubatud ainult ühes faasis: see faas annab tagasisidet, ülejäänud kaks jätkavad joonistamist. Lülitage jaotises Seaded › Energia › Elekter sisse "Faasipõhine import/eksport", et kaardistada L1, L2 ja L3 impordi- ja ekspordivõimsus. Elektriplaadil kuvatakse seejärel saldo asemel mõlemad arvud ja kaart Nüüd jagab need faaside kaupa. HKI 7 osutab seadistusele, kui ta näeb iga faasi kohta ekspordiarvestit, ja täidab teie elektriallika seadme pilud. Vaikimisi väljas; ühefaasilisi ühendusi ei mõjuta.</item>
+        <item>Kui installisite rakenduse HKI 7 Google Playst, ei teavitata teid enam versioonist, mida Play ei saa veel installida. Versioonid avaldatakse esmalt GitHubis ja jõuavad Playsse järk-järgult, nii et teade võib viidata versioonile, mida teie seadme jaoks ei eksisteerinud. Väljaspool Playd installitud koopiad kuulevad väljalasest kohe pärast selle avaldamist.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Naastes jaotisest Home Assistant Seaded, Arendaja tööriistad või HACS taastab nüüd sama positsiooni HKI 7 sätetes, selle asemel, et uuesti avada ülaosas.</item>
+        <item>Android 17 küsib nüüd enne Home Assistant leidmist või sellega otse ühenduse loomist juurdepääsu kohalikule võrgule, nii et kohalikud serverid jätkavad API 37-ga töötamist. Seaded › Ühendus näitab, kas see on lubatud, ja saab uuesti küsida, kui Android 17 värskendus saabub kaua pärast seadistamist.</item>
+        <item>Värskendusteatised ilmuvad nüüd ka HKI 7 enda teavituspaneelil koos väljalaskemärkmete lingiga „Vaadake, mis muutus”. Süsteemi märguanne kaob, kui selle ära pühite; see jääb alles ja värskenduste otsimine jaotises Seaded › Teave toob selle tagasi.</item>
+        <item>Seadete lubade paanid värskendatakse nüüd kohe, kui olete loa andnud. Asukoht, aku optimeerimine ja taustakasutus näitasid vana olekut, kuni seaded suleti ja uuesti avati.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Kardinate, ruloode, aknaluukide ja garaažiuste hüpikakendel on liuguri all kiirasendi nupud (0, 25, 75 ja 100 protsenti).</item>
         <item>Vasakpoolses servas olev märguannete haarats jääb paigale, kui libistate lehtede vahel, mitte ei libista lehte mööda.</item>
@@ -82,54 +130,15 @@
         <item>Kui UniFi integratsioon on paigaldatud, ilmub aku järel UniFi Networki leht sinu lüüsi, kommutaatorite, pääsupunktide, Wi-Fi-võrkude ja klientidega.</item>
         <item>Kui Unraidi integratsioon on paigaldatud, ilmub UniFi järel Unraidi leht massiivi kasutuse, paarsuse, iga ketta, jagamiste, Dockeri konteinerite ja virtuaalmasinatega.</item>
         <item>NZBHydra on uus ühendatud rakendus jaotises Seaded › Ühendatud rakendused. Otsi kõigist oma indekseerijatest ja saada tulemus otse SABnzbd-sse või NZBGetti. NZB-faili ei laadita kunagi sinu telefoni.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Parandatud: kliimaakna termostaadi liugur jäi pärast esimest muudatust kinni, kuni aken uuesti avati.</item>
-        <item>Uued nupud + ja − termostaadi liuguri kõrval. Vali nende samm (0,1, 0,5 või 1 kraad) akna seadetes.</item>
-        <item>Ruumid saavad näidata oma elektritarbimist: vali ruumi seadetes jaotises Energia võimsusandurid ja päis näitab 21°C / 45% / 440W.</item>
-        <item>Nupud saavad näidata elektritarbimist olekurea lõpus. PowerCalci andur või sama seadme võimsusandur pakutakse automaatselt.</item>
-        <item>Pakid: eemalda pakk selle jälgimisajaloost ja vali lisamisel vedaja ise. Pakutakse kõiki vedajaid, keda Home Assistant suudab jälgida, ka neid, keda vidinas pole.</item>
-        <item>Pakkide vidin tunneb nüüd kõiki 94 pakiintegratsiooni, sh DHL, UPS, FedEx, USPS, bpost ja La Poste, koos logodega. Rahvusvahelist DHL-i pakki enam DHL NL-ile ei saadeta.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Uus: Seaded › NFC-sildid. HKI 7 loeb ja kirjutab samu silte, mis ametlik rakendus Home Assistant ning kui puudutate kõikjal rakenduses, käivitatakse sündmus tag_scanned, mida teie automatiseeringud kuulavad.</item>
-        <item>Sildid töötavad isegi siis, kui HKI 7 on suletud: skannimisest teatatakse ilma rakendust avamata, nagu ametlikus rakenduses. Jätke märgendi kirjutamisel sisselülitatud sildid, kui HKI 7 on suletud; lülitage see välja, et kirjutada lihtsaid silte leibkonna jaoks, mis kasutab ka ametlikku rakendust.</item>
-        <item>Ostunimekirja vidin saab nüüd näidata teie TidyShopi perenimekirju enda enda asemel. Iga teiega jagatud loend kuvatakse vahekaardina ja millegi ära märkimine jõuab mõne sekundi jooksul ülejäänud leibkonnani.</item>
-        <item>See, mida saate sünkroonitud loendiga teha, otsustab pereserver: loend, mida saate vaadata, jääb kirjutuskaitstuks, ja loend, mille saate märgistada, kuid mitte muuta, võimaldab teil kontrollida üksusi neid muutmata. Peal kehtivad endiselt teie juhtpaneeli enda load.</item>
-        <item>Uus: Seaded › Ühendatud rakendused, teiste rakenduste jaoks saab HKI 7 hankida. TidyShop on esimene. Ühenduse loomiseks kasutatakse parooli asemel pigem koodi: see telefon teeb oma võtme, mis ei lahku sellest kunagi ja mida ei saa varundada.</item>
-        <item>Perekonnaloendid jäävad avaldama ainult siis, kui HKI 7 on ekraanil. Suletud või taskus see ei hoia ühendust ega planeeri tööd, nii et see funktsioon ei maksa aku pealt midagi.</item>
-        <item>Android Auto ei ütle enam, et ta ei pääse Home Assistant juurde enne, kui avate oma telefonis HKI 7. Auto uuendab nüüd aegunud seanssi ise.</item>
-        <item>Kaardid pärinevad nüüd OpenStreetMapist, kuna eelmine kaarditeenus alustas oma kaartide tembeldamist API KEY REQUIRED. Tumeda teema puhul on kaart tumendatud, et see sobiks.</item>
-        <item>Kell saab oma seadistusekraanil tutvuda võrguühenduseta demo avalehega Proovige demo kodu.</item>
-        <item>Energia ei langeta enam tariifi 2, kui kogusummaks on valitud ka tariif 1 ja võimsus vattides vormindatakse nagu iga teine arv.</item>
-        <item>Turvalisus: üksus, mille te endale määrate, võib nüüd kuuluda rohkem kui ühte rühma, näiteks kontakt nii Doorsis kui ka Windowsis.</item>
-        <item>Jagatud armatuurlauad toovad tagasi vidinad, mida vanem versioon ei suutnud lugeda, nt kell, ja Home Assistant meediumiaadressina antud teavituspildid laaditakse nüüd.</item>
-        <item>Parandatud on rippmenüü päis, mis sulgub selle nuppude kerimise ajal, ja ruumi inimeste loend, mis sulgub kohe pärast selle avamist.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 kuvatakse nüüd Android Autos. Autoekraanil kuvatakse teie kiirtoimingute ruudustik koos nende hetkeseisuga ja neid käivitab puudutus. Android Auto joonistab Google\'i enda malle ja peidab kõik, mis ületab selle seatud piirangu, kui auto liigub, nii et see kuvab teie armatuurlaua asemel lühikest loendit, mida kureerite.</item>
-        <item>Nüüd on olemas Wear OS-i rakendus. See näitab teie kiireid toiminguid reaalajas olekus ja selle all olevaid ruume ning räägib otse kasutajaga Home Assistant, nii et see töötab ka siis, kui teie telefon on teises toas.</item>
-        <item>Kella seadistamine ei võta midagi. Teie telefon annab talle serveri aadressi, märgi, teie kiirtoimingud ja ruumid, nii et kellas pole üldse sisselogimist.</item>
-        <item>Uus: Seaded › Android Auto ja Wear OS. Valige autost ja randmelt käeulatuses käputäis asju, millest igaühel on oma nimi, ikoon ja puudutustoimingud, mis on igal pinnal kuvatud või peidetud. Loend on pigem teie kui armatuurlaua oma, nii et armatuurlaudade vahetamine jätab selle rahule.</item>
-        <item>Perekonnaload kehtivad autole ja kellale. Piiratud üksus ei ilmu kunagi valijas, ei jõua kunagi kellani ja lõpetab autos töötamise niipea, kui juurdepääs tühistatakse.</item>
-        <item>Seaded hoiatab teid, kui kiire toiming ei tee armatuurlaualt midagi. Seadmed, millel pole ühemõttelist ühe puudutuse tähendust, nagu lukk või häirepaneel, paluvad teil sõidu ajal suunda arvamise asemel valida Lülita või toimingu Home Assistant.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 kontrollib nüüd salvestatud Home Assistant seanssi enne REST-, WebSocketi- ja tõukeühenduste käivitamist. Tagasilükatud mandaate värskendatakse üks kord kooskõlastatult või suunatakse teid uuesti sisse logima, selle asemel, et tekitada piisavalt samaaegseid autentimistõrkeid, et käivitada Home Assistant IP-keeld.</item>
-        <item>403 Keelatud vastus peatab nüüd ühenduse ja telemeetria uuesti katsed ilma teie salvestatud sisselogimist kustutamata ning suunab teid JSON-i tõrke kuvamise asemel Home Assistant IP-keelu või pöördpuhverserveri sätetele.</item>
-        <item>Pikad tervitused ja lehtede pealkirjad kahanevad nüüd inimeste ja olekuindikaatorite kõrvale ruumi, jäädes samal ajal ühele reale. See fikseerib kitsastel ekraanidel viimased tähed teisele reale.</item>
-        <item>Energiavaade võib nüüd näidata kolmefaasilist ühendust, mis impordib ja ekspordib korraga, mis juhtub siis, kui päikeseenergia on lubatud ainult ühes faasis: see faas annab tagasisidet, ülejäänud kaks jätkavad joonistamist. Lülitage jaotises Seaded › Energia › Elekter sisse "Faasipõhine import/eksport", et kaardistada L1, L2 ja L3 impordi- ja ekspordivõimsus. Elektriplaadil kuvatakse seejärel saldo asemel mõlemad arvud ja kaart Nüüd jagab need faaside kaupa. HKI 7 osutab seadistusele, kui ta näeb iga faasi kohta ekspordiarvestit, ja täidab teie elektriallika seadme pilud. Vaikimisi väljas; ühefaasilisi ühendusi ei mõjuta.</item>
-        <item>Kui installisite rakenduse HKI 7 Google Playst, ei teavitata teid enam versioonist, mida Play ei saa veel installida. Versioonid avaldatakse esmalt GitHubis ja jõuavad Playsse järk-järgult, nii et teade võib viidata versioonile, mida teie seadme jaoks ei eksisteerinud. Väljaspool Playd installitud koopiad kuulevad väljalasest kohe pärast selle avaldamist.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Naastes jaotisest Home Assistant Seaded, Arendaja tööriistad või HACS taastab nüüd sama positsiooni HKI 7 sätetes, selle asemel, et uuesti avada ülaosas.</item>
-        <item>Android 17 küsib nüüd enne Home Assistant leidmist või sellega otse ühenduse loomist juurdepääsu kohalikule võrgule, nii et kohalikud serverid jätkavad API 37-ga töötamist. Seaded › Ühendus näitab, kas see on lubatud, ja saab uuesti küsida, kui Android 17 värskendus saabub kaua pärast seadistamist.</item>
-        <item>Värskendusteatised ilmuvad nüüd ka HKI 7 enda teavituspaneelil koos väljalaskemärkmete lingiga „Vaadake, mis muutus”. Süsteemi märguanne kaob, kui selle ära pühite; see jääb alles ja värskenduste otsimine jaotises Seaded › Teave toob selle tagasi.</item>
-        <item>Seadete lubade paanid värskendatakse nüüd kohe, kui olete loa andnud. Asukoht, aku optimeerimine ja taustakasutus näitasid vana olekut, kuni seaded suleti ja uuesti avati.</item>
+        <item>Uus Plexi vidin Hiljuti lisatud koos plakatite ja taustadega. Puuduta pealkirja, et see Plexis avada.</item>
+        <item>Uued UniFi Networki, Unraidi ja NZBHydra vidinad. Puuduta ühte, et näha kokkuvõtet nupuga täislehele; NZBHydra vidin avab kiirotsingu.</item>
+        <item>Kodulabori vidinad poollaiuses või ruudukujulisena näitavad nüüd ühte suurt pilti koos sildiga, nagu teised pildikaardid. Vidinavalija ütleb, milline integratsioon tuleb enne paigaldada, kui see puudub.</item>
+        <item>UniFi näitab päris tootefotosid, millise seadme kaudu iga seade ühendub, ja porte ainult seadme sees. Kliendijälgijad, seadmepõhised kliendiarvud ja Wi-Fi QR-koodid, mille Home Assistant välja lülitas, saab rakendusest sisse lülitada.</item>
+        <item>Unraid näitab nüüd iga ketast, iga Dockeri konteinerit ainult korra ning toimingute loend on tumedates teemades loetav.</item>
+        <item>AdGuard Home\'i vidin ühendab kõik sinu AdGuardi serverid, igaühel oma kaitselüliti.</item>
+        <item>NZBHydra saab saata tulemused allalaadijale, mida NZBHydra ise kasutab, ja näitab kaanepilte, kui indekseerija neid pakub. Puuduta pilti, et seda suuremalt näha.</item>
+        <item>Allalaadimiste vidina allalaadimiskiirused värskenduvad iga 10 sekundi järel, kuni see on ekraanil.</item>
+        <item>Kui navigeerimisribal on rohkem vahekaarte, kui mahub, kerib pühkimine riba esmalt lõpuni ja alles siis liigub järgmisele vahekaardile.</item>
+        <item>Teavituste käepide on nüüd nähtav ka ruumide lehtedel ning vidinavalija nimepõhine vaade kasutab ruudukujulisi paane.</item>
     </string-array>
 </resources>

@@ -79,7 +79,7 @@ private val HealthyGreen = Color(0xFF34C759)
 private val WarnAmber = Color(0xFFFF9F0A)
 private val HotRed = Color(0xFFFF453A)
 
-private class UnraidStates(val byId: Map<String, HAEntity>) {
+internal class UnraidStates(val byId: Map<String, HAEntity>) {
     operator fun get(id: String?): HAEntity? = id?.let(byId::get)
 }
 
@@ -122,7 +122,7 @@ private fun diskSpunDown(spin: HAEntity?): Boolean = spin != null && when {
 }
 
 @Composable
-fun UnraidScreen(viewModel: MainViewModel) {
+fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
     val registry by viewModel.entityRegistry.collectAsState()
     val devices by viewModel.deviceRegistry.collectAsState()
     LaunchedEffect(Unit) { viewModel.fetchRegistries() }
@@ -153,6 +153,7 @@ fun UnraidScreen(viewModel: MainViewModel) {
         pageKey = UNRAID_PAGE_KEY,
         pageSettingsTitle = stringResource(R.string.unraid_page_settings),
         showBadgeBar = false,
+        onBack = onBack,
         headerBar = if (server.isEmpty) null else ({
             Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 buildList {
@@ -278,7 +279,14 @@ fun UnraidScreen(viewModel: MainViewModel) {
                                 val e = states[id]
                                 Row(verticalAlignment = Alignment.CenterVertically) {
                                     HomelabIconBadge(buttonIcon(id), MaterialTheme.colorScheme.primary, 30.dp)
-                                    Text(e?.friendlyName ?: id, Modifier.weight(1f).padding(start = 10.dp), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                    Text(
+                                        // "Unraid Check container updates" → "Check container updates": the page already says Unraid.
+                                        (e?.friendlyName ?: id).removePrefix("Unraid ").replaceFirstChar { it.uppercase() },
+                                        Modifier.weight(1f).padding(start = 10.dp),
+                                        color = LocalHKIAppColors.current.onSurface,
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        maxLines = 1, overflow = TextOverflow.Ellipsis
+                                    )
                                     TextButton(onClick = { confirm = id }, enabled = e?.isUnavailable != true) { Text(stringResource(R.string.unraid_press)) }
                                 }
                             }

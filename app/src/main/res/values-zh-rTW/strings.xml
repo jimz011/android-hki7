@@ -3961,62 +3961,6 @@
     <string name="settings_local_network_allowed">允許</string>
     <string name="settings_local_network_not_allowed">不允許 — 無法透過您的 Wi-Fi 直接存取 Home Assistant</string>
     <string name="update_see_changes">看看發生了什麼變化</string>
-    <string-array name="cr_whats_new_1_4_0">
-        <item>窗簾、百葉窗、百葉窗和車庫門的彈出窗口在滑塊下方有快速定位按鈕（0%、25%、75% 和 100%）。</item>
-        <item>當您在頁面之間滑動而不是沿著每一頁滑動時，左側邊緣的通知抓取器保持在原位。</item>
-        <item>設定有一個新的平板電腦模式標題，其中包含螢幕保護程式和設備，因此壁式平板電腦選項被分組在一起。</item>
-        <item>現在，新安裝時額外的裝置感測器預設為關閉。如果您已經使用它們，它們會繼續存在。</item>
-        <item>Android Auto 會顯示您新增的每個家庭的捷徑。無論您的手機上開啟哪個家庭，每個按鈕都會起作用，並且當顯示多個家庭時，每個按鈕都會說明它屬於哪個家庭。</item>
-        <item>HKI 7 在長時間會話中保持快速，而不是隨著開啟時間的延長而慢慢變得遲緩。</item>
-        <item>當您捏合縮放時，地圖會平滑地跟隨您的手指，並且在加載新細節時地圖保持填充狀態。</item>
-        <item>相機快照和機器人真空地圖在一段時間後不再停止加載。當 HKI 7 在背景時，它們也會暫停，並在您回來時刷新。</item>
-        <item>百葉窗、百葉窗和其他蓋子的滑塊在每次更改後都會保持響應，並且在拖動它們時不再跳回。</item>
-        <item>燈光色輪反應可靠，亮度、色溫和顏色滑桿在拖曳時不再跳躍。</item>
-        <item>包裹支援與所有 95 個當前承運商整合相匹配，包括 Express One 和 Overseas Express，並具有 DPD 手動追蹤功能。</item>
-        <item>地塊內容在可用時顯示為標題。當整合公開 update_contents 時，從地塊詳細資料中編輯它們；清除該欄位以恢復正常標題。</item>
-        <item>包裹詳細資料無需重新開啟即可更新，並保留寄件者和投遞詳細資料。來自不同承運商且具有相同追蹤號碼的包裹不再混淆。</item>
-        <item>添加小部件不再會凍結具有許多感測器的家庭中的應用程式。</item>
-        <item>「安全」頁面在各自的標題下顯示設備門、開窗偵測和兒童鎖，因此「門、窗和鎖」僅列出真實的內容。重新匯入安全頁面以對現有實體進行排序。</item>
-        <item>「氣候」頁面僅匯入室內和室外讀數，而忽略了電腦、電話和電器溫度。</item>
-        <item>設定 › 主題為開啟的按鈕、圖塊和徽章提供單獨的顏色：主題顏色或您自己的顏色，並帶有強度滑桿以實現柔和的色調。</item>
-        <item>管理員可以一鍵將感測器從安全頁面新增到事件時間線，然後仍然可以編輯清單。</item>
-        <item>滑動導覽列即可轉到下一個或上一個標籤。</item>
-        <item>當您清除所有通知時，通知面板不再向上移動。</item>
-        <item>設定 › 通知可讓您選擇通知在面板中保留的時間（從 12 小時到 30 天）或直到您將其刪除為止。</item>
-        <item>面板中的通知按鈕居中，使用該按鈕也會從 Android 通知列清除該通知。</item>
-        <item>事件可以先顯示最新的事件，也可以按類型分組，最新的類型位於頂部。</item>
-        <item>能源頁面上的頂級消費者忽略了功耗低於 5 W 的裝置。</item>
-        <item>事件過濾器可讓您選擇變更「事件」標籤顯示的每種類型，例如門開啟和關閉但僅偵測到運動，以及是否顯示不可用或未知。</item>
-        <item>現在，在匯入安全頁面時，可以識別來自 tado 的開啟視窗偵測。</item>
-        <item>當「能源」或「安全性」等視圖位於其子頁面之一時，在導覽標籤之間滑動仍可繼續運作。</item>
-        <item>小部件選擇器可以按類別或按網格中名稱的字母順序列出小部件。</item>
-        <item>「氣候」頁面從未匯入一級方程式賽車天氣，並將名為「outside」或「outdoors」的感測器放在「Outside」（外部）而不是「Temperature」（溫度）下。</item>
-        <item>空氣品質使用美國或中國空氣品質指數，取決於 Home Assistant 中設定的國家。</item>
-        <item>安全、氣候和能源設置有一個可見性部分，用於顯示或隱藏整個群組，例如窗戶、兒童鎖或洩漏。</item>
-        <item>每個 Home Assistant 連接都保留自己的主題、字體、圖標和角落，因此您的家和工作可以各有千秋。</item>
-        <item>從「安全性」、「氣候」或「電池」頁面中刪除實體實際上會將其刪除，因此稍後再次添加它會再次顯示它。</item>
-        <item>HACS 現已更名為 Home Assistant 市場，並在新地址開業。</item>
-        <item>「安全」頁面在各自的群組中顯示門、百葉窗、百葉窗、捲簾、窗簾、遮陽篷和通風阻尼器，而不是一個蓋組。</item>
-        <item>在編輯模式下重新排序安全、氣候和能源頁面上的類別圖塊。</item>
-        <item>新的能源流卡在能源頁面上以小部件的形式顯示您的電力來自何處以及去往何處。</item>
-        <item>您選擇多個項目的清單具有「全選」和「取消全選」。</item>
-        <item>在自適應照明小工具設定中取消選取設定檔不再自行重新開啟。</item>
-        <item>相機彈出視窗：當運動、人或門鈴感應器觸發時，HKI 7 顯示攝影機處於活動狀態並在逾時後將其關閉。在設定 › 儀表板 › 彈出視窗下進行設定。</item>
-        <item>適用於壁式平板電腦的新螢幕保護程式：閒置逾時後，全螢幕時鐘顯示可選天氣、室內氣候、日曆和快捷方式（設定 &gt; 螢幕保護程式）。</item>
-        <item>設定 › 裝置可在 Home Assistant 中新增螢幕開/關、亮度、Wi-Fi 和本機 IP 感應器。</item>
-        <item>（可選）將此平板電腦的攝影機共用為本地網路上受令牌保護的串流，以取得 Home Assistant 中的通用攝影機。</item>
-        <item>備份現在包括螢幕保護程式、相機彈出視窗和裝置相機設定。</item>
-        <item>隨通知發送的圖片現在也會顯示在應用程式內通知面板和彈出橫幅中。</item>
-        <item>「僅電池+」現在只列出電池註釋中的電池+感測器，因此電池不再出現兩次。</item>
-        <item>通知現在顯示目前的應用程式圖示。</item>
-        <item>新的下載小工具，支援 SABnzbd、NZBGet、qBittorrent 和 Transmission：即時速度、剩餘量、佇列中的每個種子，輕點一下即可暫停或繼續。</item>
-        <item>新的即將推出的媒體小工具，顯示 Sonarr 的下一集和 Radarr 的電影、Plex 最近新增的內容，以及目前正在觀看的人。</item>
-        <item>新的 AdGuard Home 小工具，顯示已封鎖的查詢並提供暫停保護的開關，另有篩選、安全瀏覽和家長監護開關。</item>
-        <item>新的 Ombi 請求小工具：查看待處理和已核准的請求，並直接在儀表板上請求電影、影集或專輯。</item>
-        <item>安裝 UniFi 整合後，電池之後會出現 UniFi Network 頁面，顯示你的閘道器、交換器、存取點、Wi-Fi 網路和用戶端。</item>
-        <item>安裝 Unraid 整合後，UniFi 之後會出現 Unraid 頁面，顯示陣列用量、同位檢查、每顆磁碟、共用、Docker 容器和虛擬機器。</item>
-        <item>NZBHydra 是 設定 › 已連結的應用程式 中的新應用程式。搜尋你所有的索引器，並將結果直接傳送至 SABnzbd 或 NZBGet。NZB 檔案絕不會下載到你的手機。</item>
-    </string-array>
 
     <string-array name="cr_whats_new_1_3_1">
         <item>已修正：氣候彈出視窗中的恆溫器滑桿在第一次變更後卡住，直到重新開啟視窗。</item>
@@ -4743,4 +4687,56 @@
     <string name="unraid_ups">UPS</string>
     <string name="unraid_uptime">已運作 %1$s</string>
     <string name="unraid_used">已使用</string>
+    <string name="homelab_adguard_partly">受 %2$d 的 %1$d 保護</string>
+    <string name="homelab_nzbhydra_description">搜尋您的索引器並將結果傳送到您的下載器</string>
+    <string name="homelab_nzbhydra_tap_to_search">點擊搜尋</string>
+    <string name="homelab_nzbhydra_title">NZBHydra</string>
+    <string name="homelab_open_nzbhydra">開啟 NZBHydra</string>
+    <string name="homelab_open_page">開啟頁面</string>
+    <string name="homelab_open_unifi">開啟 UniFi</string>
+    <string name="homelab_open_unraid">打開Unraid</string>
+    <string name="homelab_plex_all">全部</string>
+    <string name="homelab_plex_episodes">劇集數</string>
+    <string name="homelab_plex_movies">電影</string>
+    <string name="homelab_plex_music">音樂</string>
+    <string name="homelab_plex_other">其他</string>
+    <string name="homelab_plex_recent_description">Plex 伺服器上的最新電影和劇集及其海報</string>
+    <string name="homelab_plex_recent_title">最近新增的 Plex</string>
+    <string name="homelab_plex_recent_today">%1$d 今天加入</string>
+    <string name="homelab_requires_nzbhydra">首先在「設定」&gt;「連接的應用程式」中設定 NZBHydra。</string>
+    <string name="homelab_requires_plex">需要 Home Assistant 中的 Plex 或最近新增的 Plex 整合。</string>
+    <string name="homelab_requires_unifi">需要在 Home Assistant 中整合 UniFi 網路。</string>
+    <string name="homelab_requires_unraid">需要在 Home Assistant 中進行 Unraid 整合。</string>
+    <string name="homelab_unifi_description">您的 UniFi 裝置、用戶端和網路流量一目了然</string>
+    <string name="homelab_unifi_status">%1$d/%2$d 線上 · %3$d 客戶</string>
+    <string name="homelab_unifi_title">UniFi Network</string>
+    <string name="homelab_unraid_array">陣列</string>
+    <string name="homelab_unraid_containers">貨櫃</string>
+    <string name="homelab_unraid_description">Unraid 伺服器的陣列使用情況、CPU、記憶體、磁碟和容器</string>
+    <string name="homelab_unraid_disk_problems">%1$d 磁碟需要注意</string>
+    <string name="homelab_unraid_disks">磁碟</string>
+    <string name="homelab_unraid_hottest">最熱盤</string>
+    <string name="homelab_unraid_status">陣列 %1$s · %2$d 容器</string>
+    <string name="homelab_unraid_title">Unraid</string>
+    <string name="nzbhydra_downloader_hydra">NZBHydra 的下載器</string>
+    <string name="nzbhydra_downloader_hydra_hint">結果將發送至 NZBHydra 本身設定的下載器（其主要下載器），並且 Hydra 應用其自己的類別映射。僅當 Hydra 啟用身份驗證時才填寫 Hydra 的登入名稱。</string>
+    <string name="nzbhydra_settings_hydra_username">NZBHydra 使用者名稱（可選）</string>
+    <string name="unifi_device_clients_disabled_body">使他們能夠查看每個存取點和交換器服務的用戶端數量。</string>
+    <string name="unifi_device_clients_disabled_title">每台設備的用戶端數量已關閉</string>
+    <string name="unifi_downlinks">飼料 %1$s</string>
+    <string name="unifi_enable_in_ha">在 Home Assistant 中啟用</string>
+    <string name="unifi_poe_summary">PoE %1$d/%2$d</string>
+    <string name="unifi_trackers_disabled_body">UniFi 整合會停用客戶端追蹤器。使他們能夠看到誰在您的網路上。</string>
+    <string name="unifi_trackers_disabled_title">%1$d 用戶端追蹤器已停用</string>
+    <string name="unifi_uplink_via">來自 %1$s</string>
+    <string name="unifi_wlan_copy_name">複製姓名</string>
+    <string name="unifi_wlan_enabling">已啟用。 Home Assistant 在大約 30 秒內重新載入 UniFi。</string>
+    <string name="unifi_wlan_phone_settings">無線網路設定</string>
+    <string name="unifi_wlan_qr_enable">開啟二維碼</string>
+    <string name="unifi_wlan_qr_enable_body">Home Assistant 已關閉該網路的 QR 碼。</string>
+    <string name="unifi_wlan_qr_enable_title">使用 QR 碼加入</string>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d 個更新</item>
+        <item quantity="other">%1$d 個更新</item>
+    </plurals>
 </resources>

@@ -157,6 +157,38 @@ class HomelabTest {
     }
 
     @Test
+    fun `unraid disk_name_metric scheme and container readings fold together`() {
+        val ids = listOf(
+            "sensor.unraid_cpu_usage", "sensor.unraid_disk_disk1_usage", "binary_sensor.unraid_disk_disk1_health",
+            "binary_sensor.unraid_disk_disk1_spin_status", "sensor.unraid_disk_cache_usage", "sensor.unraid_disk_data_ssd_usage",
+            "sensor.unraid_disk_download_cache_usage", "binary_sensor.unraid_disk_parity_health", "sensor.unraid_disk_flash_usage",
+            "binary_sensor.unraid_disks_disabled",
+            "switch.unraid_container_plex_media_server", "binary_sensor.unraid_container_plex_media_server_update",
+            "switch.unraid_container_sonarr", "binary_sensor.unraid_container_sonarr_update",
+            "switch.unraid_container_gone"
+        )
+        val reg = ids.map { HAEntityRegistryEntry(entity_id = it, platform = "unraid", unique_id = it) }
+        val live = ids.associateWith { id ->
+            val attrs = if (id.endsWith("_gone")) """{"restored": true}""" else "{}"
+            HAEntity(entity_id = id, state = if (id.endsWith("_gone")) "unavailable" else "on", attributes = Json.parseToJsonElement(attrs).jsonObject)
+        }
+        val server = buildUnraidServer(reg, emptyList(), live)
+        assertEquals(listOf("parity", "disk1", "cache", "download_cache", "data_ssd", "flash"), server.disks.map { it.key })
+        assertEquals("binary_sensor.unraid_disk_disk1_spin_status", server.disks.first { it.key == "disk1" }.metrics["spin"])
+        assertEquals(UnraidDiskRole.POOL, server.disks.first { it.key == "data_ssd" }.role)
+        assertEquals(listOf("plex_media_server", "sonarr"), server.containers.map { it.key })
+        assertEquals("binary_sensor.unraid_container_sonarr_update", server.containers.last().metrics["update"])
+    }
+
+    @Test
+    fun `disabled unifi client trackers are counted`() {
+        val reg = registry + listOf(
+            HAEntityRegistryEntry(entity_id = "device_tracker.phone", platform = "unifi", unique_id = "default-aa:bb:cc:dd:ee:ff", disabled_by = "integration")
+        )
+        assertEquals(1, buildUnifiModel(reg, devices, states).disabledClientTrackerIds.size)
+    }
+
+    @Test
     fun `usage falls back to used and size`() {
         val used = HAEntity("sensor.a", "30", Json.parseToJsonElement("""{"unit_of_measurement":"TB"}""").jsonObject)
         val size = HAEntity("sensor.b", "40", Json.parseToJsonElement("""{"unit_of_measurement":"TB"}""").jsonObject)
@@ -215,5 +247,70 @@ class HomelabTest {
         assertEquals("http://nas:5076", normalizeServiceUrl(" nas:5076/ "))
         assertEquals("https://hydra.example.test", normalizeServiceUrl("https://hydra.example.test/"))
         assertEquals("", normalizeServiceUrl("  "))
+    }
+
+    @Test
+    fun `hydra result ids come from the nzb link`() {
+        assertEquals("5123456789012345678", hydraResultId("http://nas:5076/getnzb/api/5123456789012345678?apikey=abc"))
+        assertEquals("42", hydraResultId("http://nas:5076/getnzb/42"))
+        assertNull(hydraResultId("http://indexer.test/download/42.nzb"))
+    }
+
+    @Test
+    fun `newznab cover art is picked up`() {
+        val xml = """
+            <?xml version="1.0" encoding="UTF-8"?>
+            <rss version="2.0" xmlns:newznab="http://www.newznab.com/DTD/2010/feeds/attributes/">
+              <channel>
+                <item>
+                  <title>Some.Title.1080p</title>
+                  <link>http://nas:5076/getnzb/api/7?apikey=x</link>
+                  <newznab:attr name="coverurl" value="https://img.example.test/7.jpg"/>
+                </item>
+                <item>
+                  <title>No.Cover</title>
+                  <link>http://nas:5076/getnzb/api/8?apikey=x</link>
+                  <newznab:attr name="coverurl" value="not-a-url"/>
+                </item>
+              </channel>
+            </rss>
+        """.trimIndent()
+        val results = parseNewznab(xml).results
+        assertEquals("https://img.example.test/7.jpg", results[0].imageUrl)
+        assertNull(results[1].imageUrl)
+    }
+
+    @Test
+    fun `upcoming media card sensors become media items`() {
+        val attrs = """{"data":[
+            {"title_default":"${'$'}title","line1_default":"${'$'}episode"},
+            {"airdate":"2026-12-05T07:51:34Z","title":"Some Show","episode":"Pilot","number":"S01E01","season_num":"1","rating":"★ 7.8","genres":"Drama","summary":"It begins.","poster":"/plex_recently_added?metadata=1&authSig=x","fanart":"/plex_recently_added?metadata=1&art=2","deep_link":"https://app.plex.tv/x"},
+            {"airdate":"2026-12-04T19:00:00Z","title":"Some Movie","episode":"","number":"","aired":"1998-06-04","poster":"https://img.example.test/p.jpg"}
+        ]}"""
+        val entity = HAEntity("sensor.plex_recently_added_show", "Online", Json.parseToJsonElement(attrs).jsonObject)
+        val items = parseUpcomingMediaCard(entity, HomelabPlatform.PLEX, "http://ha.local:8123/", ZoneOffset.UTC)
+        assertEquals(2, items.size)
+        val show = items[0]
+        assertEquals("Some Show", show.title)
+        assertEquals("S01E01 · Pilot", show.subtitle)
+        assertEquals(MediaKind.EPISODE, show.kind)
+        assertEquals("http://ha.local:8123/plex_recently_added?metadata=1&authSig=x", show.posterUrl)
+        assertEquals("https://app.plex.tv/x", show.link)
+        assertEquals("★ 7.8", show.rating)
+        assertEquals("1998", items[1].subtitle)
+        assertEquals("https://img.example.test/p.jpg", items[1].posterUrl)
+    }
+
+    @Test
+    fun `unifi catalogue maps model codes to products`() {
+        val json = """{"devices":[
+            {"id":"a1","sysid":"e610","sku":"U6-Lite","shortnames":["UAL6"],"product":{"name":"U6 Lite"},"images":{"default":"hash1"},"line":{"id":"unifi-network"}},
+            {"id":"b2","shortnames":["UAL6"],"product":{"name":"Protect thing"},"images":{},"line":{"id":"unifi-protect"}}
+        ]}"""
+        val catalog = UnifiProductCatalog.parse(json)
+        val product = catalog[UnifiProductCatalog.normalize("UAL6")]
+        assertEquals("U6 Lite", product?.name)
+        assertTrue(product?.imageUrl?.startsWith("https://images.svc.ui.com/?u=") == true)
+        assertEquals("U6 Lite", catalog[UnifiProductCatalog.normalize("u6-lite")]?.name)
     }
 }

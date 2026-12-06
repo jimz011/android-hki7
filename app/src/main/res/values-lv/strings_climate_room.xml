@@ -27,6 +27,54 @@
         <item>Fiksēti temperatūras un enerģijas rādījumi čehu, slovāku, grieķu, norvēģu, zviedru un dāņu valodās, kur skaitļi tika rādīti nepareizi vai var izraisīt ekrāna avāriju.</item>
         <item>Vai jūsu valodā ir kaut kas slikti formulēts? Katra valoda tagad ir viens fails, kuru varat labot GitHub — kods nav nepieciešams.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Labots: klimata loga termostata slīdnis pēc pirmās izmaiņas iestrēga, līdz logs tika atvērts no jauna.</item>
+        <item>Jaunas pogas + un − blakus termostata slīdnim. To soli (0,1, 0,5 vai 1 grāds) izvēlieties loga iestatījumos.</item>
+        <item>Telpas var rādīt savu elektroenerģijas patēriņu: telpas iestatījumu sadaļā Enerģija izvēlieties jaudas sensorus, un galvenē būs redzams 21°C / 45% / 440W.</item>
+        <item>Pogas var rādīt elektroenerģijas patēriņu statusa rindas beigās. Automātiski tiek ieteikts PowerCalc sensors vai tās pašas ierīces jaudas sensors.</item>
+        <item>Sūtījumi: noņemiet sūtījumu no tā izsekošanas vēstures un, pievienojot sūtījumu, pats izvēlieties pārvadātāju. Tiek piedāvāti visi pārvadātāji, kurus Home Assistant var izsekot, arī tie, kuru nav logrīkā.</item>
+        <item>Sūtījumu logrīks tagad pazīst visas 94 sūtījumu integrācijas, tostarp DHL, UPS, FedEx, USPS, bpost un La Poste, ar to logotipiem. Starptautisks DHL sūtījums vairs netiek nosūtīts uz DHL NL.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Jaunums: Iestatījumi › NFC tagi. HKI 7 lasa un raksta tos pašus atzīmes, ko oficiālā lietotne Home Assistant, un, pieskaroties jebkurā vietā lietotnē, tiek aktivizēts notikums tag_scanned, ko klausās jūsu automatizācijas.</item>
+        <item>Atzīmes darbojas pat tad, ja HKI 7 ir aizvērta: skenēšana tiek ziņots, neatverot lietotni, kā tas ir oficiālajā lietotnē. Atstājiet lasīt tagus, kamēr HKI 7 ir aizvērts, rakstot atzīmi; izslēdziet to, lai rakstītu vienkāršas atzīmes mājsaimniecībai, kas izmanto arī oficiālo lietotni.</item>
+        <item>Iepirkumu saraksta logrīks tagad var rādīt jūsu TidyShop ģimeņu sarakstus, nevis savus. Katrs ar jums kopīgotais saraksts tiek parādīts kā cilne, un, atzīmējot kaut ko, pārējā mājsaimniecība dažu sekunžu laikā tiek sasniegta.</item>
+        <item>To, ko varat darīt ar sinhronizētu sarakstu, izlemj ģimenes serveris: saraksts, kuru varat skatīt, paliek tikai lasāms, un saraksts, kuru varat atzīmēt, bet nerediģēt, ļauj pārbaudīt vienumus, tos nemainot. Jūsu informācijas paneļa atļaujas joprojām ir spēkā augšpusē.</item>
+        <item>Jaunums: Iestatījumi › Saistītās lietotnes, citām lietotnēm HKI 7 var iegūt no. TidyShop ir pirmais. Savienojuma izveidei tiek izmantots kods, nevis parole: šis tālrunis izveido savu atslēgu, kas to nekad neatstāj un to nevar ievietot rezerves kopijā.</item>
+        <item>Ģimenes saraksti tiek rādīti tikai tad, kad ekrānā ir redzams HKI 7. Slēgtā vai kabatā tam nav savienojuma un nav plānots darbs, tāpēc šī funkcija neko nemaksā par akumulatoru.</item>
+        <item>Android Auto vairs nenorāda, ka nevar sasniegt Home Assistant, kamēr tālrunī neatverat HKI 7. Tagad automašīna pati atjauno sesiju, kurai beidzies derīguma termiņš.</item>
+        <item>Kartes tagad nāk no OpenStreetMap, jo iepriekšējais karšu pakalpojums sāka apzīmogot savas kartes ar API KEY REQUIRED. Tumšā motīvā karte ir aptumšota, lai tā atbilstu.</item>
+        <item>Pulkstenis tā iestatīšanas ekrānā var izpētīt bezsaistes demonstrācijas sākumlapu no Izmēģiniet demonstrācijas sākumlapas.</item>
+        <item>Enerģija vairs nepazemina 2. tarifu, ja tarifs 1 ir izvēlēts arī kā kopējais, un jauda vatos tiek formatēta tāpat kā visi citi cipari.</item>
+        <item>Drošība: entītija, kuru piešķirat pats, tagad var būt vairāk nekā vienā grupā, piemēram, kontaktpersona gan programmā Doors, gan Windows.</item>
+        <item>Koplietojamie informācijas paneļi atjauno logrīkus, ko vecāka versija nevarēja nolasīt, piemēram, Pulkstenis, un paziņojumu attēli, kas norādīti kā Home Assistant multivides adrese, tagad tiek ielādēti.</item>
+        <item>Novērsta nolaižamā galvene aizvēršanās, ritinot tās pogas, un personu saraksts telpā, kas aizveras, tiklīdz tā tiek atvērta.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 tagad tiek rādīts operētājsistēmā Android Auto. Automašīnas ekrānā tiek parādīts jūsu ātro darbību režģis ar to pašreizējo stāvokli, un ar pieskārienu tās tiek palaistas. Android Auto zīmē paša Google veidnes un slēpj visu, kas pārsniedz noteikto ierobežojumu, kamēr automašīna pārvietojas, tāpēc tiek rādīts īss jūsu atlasītais saraksts, nevis informācijas panelis.</item>
+        <item>Tagad ir pieejama Wear OS lietotne. Tas parāda jūsu ātrās darbības ar reāllaika stāvokli un jūsu telpām zem tā, kā arī tieši sarunājas ar Home Assistant, tāpēc tas turpina darboties, kad tālrunis atrodas citā telpā.</item>
+        <item>Pulksteņa iestatīšana neko neaizņem. Tālrunis nodod tam servera adresi, marķieri, jūsu ātrās darbības un telpas, tāpēc pulkstenī vispār nav iespējams pierakstīties.</item>
+        <item>Jaunums: Iestatījumi › Android Auto un Wear OS. Izvēlieties dažas lietas, ko vēlaties sasniegt no automašīnas un no plaukstas locītavas, katrai no tām ir savs nosaukums, ikona un pieskāriena darbība, kas tiek parādīta vai paslēpta katrai virsmai. Saraksts pieder jums, nevis informācijas panelim, tāpēc, pārslēdzot informācijas paneļus, tas paliek viens.</item>
+        <item>Ģimenes atļaujas attiecas uz automašīnu un pulksteni. Ierobežota vienība nekad neparādās atlasītājā, nekad nesasniedz pulksteni un pārstāj darboties automašīnā, tiklīdz piekļuve tiek atsaukta.</item>
+        <item>Iestatījumi brīdina jūs, ja ātra darbība neko nedarīs ārpus informācijas paneļa. Ierīcēs, kurām nav nepārprotamas viena pieskāriena nozīmes, piemēram, slēdzene vai trauksmes panelis, tiek lūgts izvēlēties Pārslēgt vai Home Assistant darbību, nevis uzminēt virzienu braukšanas laikā.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 tagad pārbauda saglabāto Home Assistant sesiju pirms tās REST, WebSocket un push savienojumu palaišanas. Noraidītie akreditācijas dati tiek saskaņoti vienu reizi atsvaidzināti vai arī tiek atgriezta pieteikšanās, tā vietā, lai radītu pietiekami daudz vienlaicīgas autentifikācijas kļūmju, lai aktivizētu Home Assistant IP aizliegumu.</item>
+        <item>Atbilde 403 Aizliegta tagad aptur savienojuma un telemetrijas mēģinājumus, neizdzēšot saglabāto pieteikuminformāciju, un norāda uz Home Assistant IP aizliegumu vai apgrieztā starpniekservera iestatījumiem, nevis parāda JSON kļūdu.</item>
+        <item>Garie sveicieni un lapu nosaukumi tagad samazinās līdz vietai blakus cilvēkiem un statusa indikatoriem, vienlaikus paliekot vienā rindā. Šauros ekrānos tiek fiksēti pēdējie burti, kas tiek ietīti otrajā rindā.</item>
+        <item>Enerģijas skatā tagad var tikt parādīts trīsfāzu savienojums, kas vienlaikus tiek importēts un eksportēts, kas notiek, ja saules enerģija ir atļauta tikai vienā fāzē: šī fāze atgriežas, bet pārējās divas turpina zīmēt. Sadaļā Iestatījumi › Enerģija › Elektroenerģija ieslēdziet "Katrā fāzē importēt/eksportēt", lai kartētu importa un eksporta jaudu L1, L2 un L3. Pēc tam elektrības blokā bilances vietā tiek rādīti abi skaitļi, un kartītē Tagad tie tiek sadalīti katrā fāzē. HKI 7 norāda uz iestatījumu, kad redz skaitītāju, kas ziņo par eksportu katrā fāzē, un aizpilda spraugas no jūsu elektroenerģijas avota ierīces. Pēc noklusējuma izslēgts; vienfāzes savienojumi netiek ietekmēti.</item>
+        <item>Ja instalējāt HKI 7 no pakalpojuma Google Play, jums vairs netiek ziņots par laidienu, kuru Play vēl nevar instalēt. Laidieni vispirms tiek publicēti vietnē GitHub un pakāpeniski tiek sasniegti pakalpojumā Play, tāpēc paziņojums var norādīt uz versiju, kas jūsu ierīcei nepastāvēja. Ārpus Play instalētās kopijas joprojām saņem informāciju par laidienu, tiklīdz tas tiek publicēts.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Atgriežoties no Home Assistant Iestatījumi, Izstrādātāju rīki vai HACS tagad atjauno to pašu pozīciju HKI 7 iestatījumos, nevis atkārtoti atver augšdaļā.</item>
+        <item>Android 17 tagad pieprasa piekļuvi vietējam tīklam, pirms tiek atrasts vai izveidots tiešs savienojums ar Home Assistant, tāpēc vietējie serveri turpina strādāt ar API 37. Iestatījumi › Savienojums parāda, vai tas ir atļauts, un var vēlreiz jautāt, kad Android 17 jauninājums būs pieejams ilgi pēc iestatīšanas.</item>
+        <item>Paziņojumi par atjauninājumiem tagad tiek rādīti arī paša HKI 7 paziņojumu panelī ar saiti “Skatīt, kas mainījies” uz piezīmēm par laidienu. Sistēmas paziņojums ir pazudis, kad to pavelk prom; šis paliek, un, pārbaudot atjauninājumus sadaļā Iestatījumi › Par, tas tiek atjaunots.</item>
+        <item>Atļauju elementi sadaļā Iestatījumi tagad tiek atjaunināti, tiklīdz atgriežaties pēc atļaujas piešķiršanas. Atrašanās vieta, akumulatora optimizācija un fona lietojums turpināja rādīt iepriekšējo stāvokli, līdz iestatījumi tika aizvērti un atkārtoti atvērti.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Uznirstošajiem logiem aizkariem, žalūzijām, slēģiem un garāžas durvīm zem slīdņa ir ātrās pozīcijas pogas (0, 25, 75 un 100 procenti).</item>
         <item>Paziņojumu satvērējs kreisajā malā paliek vietā, kamēr jūs velkat starp lapām, nevis slīdāt kopā ar katru.</item>
@@ -82,54 +130,15 @@
         <item>Ja ir instalēta UniFi integrācija, aiz Akumulatora parādās UniFi Network lapa ar jūsu vārteju, komutatoriem, piekļuves punktiem, Wi-Fi tīkliem un klientiem.</item>
         <item>Ja ir instalēta Unraid integrācija, aiz UniFi parādās Unraid lapa ar masīva noslodzi, paritāti, katru disku, koplietojumiem, Docker konteineriem un virtuālajām mašīnām.</item>
         <item>NZBHydra ir jauna savienotā lietotne sadaļā Iestatījumi › Savienotās lietotnes. Meklējiet visos savos indeksētājos un nosūtiet rezultātu tieši uz SABnzbd vai NZBGet. NZB fails nekad netiek lejupielādēts jūsu tālrunī.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Labots: klimata loga termostata slīdnis pēc pirmās izmaiņas iestrēga, līdz logs tika atvērts no jauna.</item>
-        <item>Jaunas pogas + un − blakus termostata slīdnim. To soli (0,1, 0,5 vai 1 grāds) izvēlieties loga iestatījumos.</item>
-        <item>Telpas var rādīt savu elektroenerģijas patēriņu: telpas iestatījumu sadaļā Enerģija izvēlieties jaudas sensorus, un galvenē būs redzams 21°C / 45% / 440W.</item>
-        <item>Pogas var rādīt elektroenerģijas patēriņu statusa rindas beigās. Automātiski tiek ieteikts PowerCalc sensors vai tās pašas ierīces jaudas sensors.</item>
-        <item>Sūtījumi: noņemiet sūtījumu no tā izsekošanas vēstures un, pievienojot sūtījumu, pats izvēlieties pārvadātāju. Tiek piedāvāti visi pārvadātāji, kurus Home Assistant var izsekot, arī tie, kuru nav logrīkā.</item>
-        <item>Sūtījumu logrīks tagad pazīst visas 94 sūtījumu integrācijas, tostarp DHL, UPS, FedEx, USPS, bpost un La Poste, ar to logotipiem. Starptautisks DHL sūtījums vairs netiek nosūtīts uz DHL NL.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Jaunums: Iestatījumi › NFC tagi. HKI 7 lasa un raksta tos pašus atzīmes, ko oficiālā lietotne Home Assistant, un, pieskaroties jebkurā vietā lietotnē, tiek aktivizēts notikums tag_scanned, ko klausās jūsu automatizācijas.</item>
-        <item>Atzīmes darbojas pat tad, ja HKI 7 ir aizvērta: skenēšana tiek ziņots, neatverot lietotni, kā tas ir oficiālajā lietotnē. Atstājiet lasīt tagus, kamēr HKI 7 ir aizvērts, rakstot atzīmi; izslēdziet to, lai rakstītu vienkāršas atzīmes mājsaimniecībai, kas izmanto arī oficiālo lietotni.</item>
-        <item>Iepirkumu saraksta logrīks tagad var rādīt jūsu TidyShop ģimeņu sarakstus, nevis savus. Katrs ar jums kopīgotais saraksts tiek parādīts kā cilne, un, atzīmējot kaut ko, pārējā mājsaimniecība dažu sekunžu laikā tiek sasniegta.</item>
-        <item>To, ko varat darīt ar sinhronizētu sarakstu, izlemj ģimenes serveris: saraksts, kuru varat skatīt, paliek tikai lasāms, un saraksts, kuru varat atzīmēt, bet nerediģēt, ļauj pārbaudīt vienumus, tos nemainot. Jūsu informācijas paneļa atļaujas joprojām ir spēkā augšpusē.</item>
-        <item>Jaunums: Iestatījumi › Saistītās lietotnes, citām lietotnēm HKI 7 var iegūt no. TidyShop ir pirmais. Savienojuma izveidei tiek izmantots kods, nevis parole: šis tālrunis izveido savu atslēgu, kas to nekad neatstāj un to nevar ievietot rezerves kopijā.</item>
-        <item>Ģimenes saraksti tiek rādīti tikai tad, kad ekrānā ir redzams HKI 7. Slēgtā vai kabatā tam nav savienojuma un nav plānots darbs, tāpēc šī funkcija neko nemaksā par akumulatoru.</item>
-        <item>Android Auto vairs nenorāda, ka nevar sasniegt Home Assistant, kamēr tālrunī neatverat HKI 7. Tagad automašīna pati atjauno sesiju, kurai beidzies derīguma termiņš.</item>
-        <item>Kartes tagad nāk no OpenStreetMap, jo iepriekšējais karšu pakalpojums sāka apzīmogot savas kartes ar API KEY REQUIRED. Tumšā motīvā karte ir aptumšota, lai tā atbilstu.</item>
-        <item>Pulkstenis tā iestatīšanas ekrānā var izpētīt bezsaistes demonstrācijas sākumlapu no Izmēģiniet demonstrācijas sākumlapas.</item>
-        <item>Enerģija vairs nepazemina 2. tarifu, ja tarifs 1 ir izvēlēts arī kā kopējais, un jauda vatos tiek formatēta tāpat kā visi citi cipari.</item>
-        <item>Drošība: entītija, kuru piešķirat pats, tagad var būt vairāk nekā vienā grupā, piemēram, kontaktpersona gan programmā Doors, gan Windows.</item>
-        <item>Koplietojamie informācijas paneļi atjauno logrīkus, ko vecāka versija nevarēja nolasīt, piemēram, Pulkstenis, un paziņojumu attēli, kas norādīti kā Home Assistant multivides adrese, tagad tiek ielādēti.</item>
-        <item>Novērsta nolaižamā galvene aizvēršanās, ritinot tās pogas, un personu saraksts telpā, kas aizveras, tiklīdz tā tiek atvērta.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 tagad tiek rādīts operētājsistēmā Android Auto. Automašīnas ekrānā tiek parādīts jūsu ātro darbību režģis ar to pašreizējo stāvokli, un ar pieskārienu tās tiek palaistas. Android Auto zīmē paša Google veidnes un slēpj visu, kas pārsniedz noteikto ierobežojumu, kamēr automašīna pārvietojas, tāpēc tiek rādīts īss jūsu atlasītais saraksts, nevis informācijas panelis.</item>
-        <item>Tagad ir pieejama Wear OS lietotne. Tas parāda jūsu ātrās darbības ar reāllaika stāvokli un jūsu telpām zem tā, kā arī tieši sarunājas ar Home Assistant, tāpēc tas turpina darboties, kad tālrunis atrodas citā telpā.</item>
-        <item>Pulksteņa iestatīšana neko neaizņem. Tālrunis nodod tam servera adresi, marķieri, jūsu ātrās darbības un telpas, tāpēc pulkstenī vispār nav iespējams pierakstīties.</item>
-        <item>Jaunums: Iestatījumi › Android Auto un Wear OS. Izvēlieties dažas lietas, ko vēlaties sasniegt no automašīnas un no plaukstas locītavas, katrai no tām ir savs nosaukums, ikona un pieskāriena darbība, kas tiek parādīta vai paslēpta katrai virsmai. Saraksts pieder jums, nevis informācijas panelim, tāpēc, pārslēdzot informācijas paneļus, tas paliek viens.</item>
-        <item>Ģimenes atļaujas attiecas uz automašīnu un pulksteni. Ierobežota vienība nekad neparādās atlasītājā, nekad nesasniedz pulksteni un pārstāj darboties automašīnā, tiklīdz piekļuve tiek atsaukta.</item>
-        <item>Iestatījumi brīdina jūs, ja ātra darbība neko nedarīs ārpus informācijas paneļa. Ierīcēs, kurām nav nepārprotamas viena pieskāriena nozīmes, piemēram, slēdzene vai trauksmes panelis, tiek lūgts izvēlēties Pārslēgt vai Home Assistant darbību, nevis uzminēt virzienu braukšanas laikā.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 tagad pārbauda saglabāto Home Assistant sesiju pirms tās REST, WebSocket un push savienojumu palaišanas. Noraidītie akreditācijas dati tiek saskaņoti vienu reizi atsvaidzināti vai arī tiek atgriezta pieteikšanās, tā vietā, lai radītu pietiekami daudz vienlaicīgas autentifikācijas kļūmju, lai aktivizētu Home Assistant IP aizliegumu.</item>
-        <item>Atbilde 403 Aizliegta tagad aptur savienojuma un telemetrijas mēģinājumus, neizdzēšot saglabāto pieteikuminformāciju, un norāda uz Home Assistant IP aizliegumu vai apgrieztā starpniekservera iestatījumiem, nevis parāda JSON kļūdu.</item>
-        <item>Garie sveicieni un lapu nosaukumi tagad samazinās līdz vietai blakus cilvēkiem un statusa indikatoriem, vienlaikus paliekot vienā rindā. Šauros ekrānos tiek fiksēti pēdējie burti, kas tiek ietīti otrajā rindā.</item>
-        <item>Enerģijas skatā tagad var tikt parādīts trīsfāzu savienojums, kas vienlaikus tiek importēts un eksportēts, kas notiek, ja saules enerģija ir atļauta tikai vienā fāzē: šī fāze atgriežas, bet pārējās divas turpina zīmēt. Sadaļā Iestatījumi › Enerģija › Elektroenerģija ieslēdziet "Katrā fāzē importēt/eksportēt", lai kartētu importa un eksporta jaudu L1, L2 un L3. Pēc tam elektrības blokā bilances vietā tiek rādīti abi skaitļi, un kartītē Tagad tie tiek sadalīti katrā fāzē. HKI 7 norāda uz iestatījumu, kad redz skaitītāju, kas ziņo par eksportu katrā fāzē, un aizpilda spraugas no jūsu elektroenerģijas avota ierīces. Pēc noklusējuma izslēgts; vienfāzes savienojumi netiek ietekmēti.</item>
-        <item>Ja instalējāt HKI 7 no pakalpojuma Google Play, jums vairs netiek ziņots par laidienu, kuru Play vēl nevar instalēt. Laidieni vispirms tiek publicēti vietnē GitHub un pakāpeniski tiek sasniegti pakalpojumā Play, tāpēc paziņojums var norādīt uz versiju, kas jūsu ierīcei nepastāvēja. Ārpus Play instalētās kopijas joprojām saņem informāciju par laidienu, tiklīdz tas tiek publicēts.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Atgriežoties no Home Assistant Iestatījumi, Izstrādātāju rīki vai HACS tagad atjauno to pašu pozīciju HKI 7 iestatījumos, nevis atkārtoti atver augšdaļā.</item>
-        <item>Android 17 tagad pieprasa piekļuvi vietējam tīklam, pirms tiek atrasts vai izveidots tiešs savienojums ar Home Assistant, tāpēc vietējie serveri turpina strādāt ar API 37. Iestatījumi › Savienojums parāda, vai tas ir atļauts, un var vēlreiz jautāt, kad Android 17 jauninājums būs pieejams ilgi pēc iestatīšanas.</item>
-        <item>Paziņojumi par atjauninājumiem tagad tiek rādīti arī paša HKI 7 paziņojumu panelī ar saiti “Skatīt, kas mainījies” uz piezīmēm par laidienu. Sistēmas paziņojums ir pazudis, kad to pavelk prom; šis paliek, un, pārbaudot atjauninājumus sadaļā Iestatījumi › Par, tas tiek atjaunots.</item>
-        <item>Atļauju elementi sadaļā Iestatījumi tagad tiek atjaunināti, tiklīdz atgriežaties pēc atļaujas piešķiršanas. Atrašanās vieta, akumulatora optimizācija un fona lietojums turpināja rādīt iepriekšējo stāvokli, līdz iestatījumi tika aizvērti un atkārtoti atvērti.</item>
+        <item>Jauns Plex logrīks “Nesen pievienots” ar plakātiem un foniem. Pieskarieties nosaukumam, lai to atvērtu Plex.</item>
+        <item>Jauni UniFi Network, Unraid un NZBHydra logrīki. Pieskarieties, lai skatītu kopsavilkumu ar pogu uz pilno lapu; NZBHydra logrīks atver ātro meklēšanu.</item>
+        <item>Mājas laboratorijas logrīki pusplatumā vai kvadrātā tagad rāda vienu lielu attēlu ar etiķeti, tāpat kā citas attēlu kartītes. Logrīku atlasītājs norāda, kura integrācija vispirms jāinstalē, ja tās trūkst.</item>
+        <item>UniFi rāda īstus produktu fotoattēlus, caur kuru ierīci katra pievienojas, un portus tikai ierīces iekšpusē. Klientu izsekotājus, klientu skaitu katrā ierīcē un Wi-Fi QR kodus, ko Home Assistant izslēdza, var ieslēgt lietotnē.</item>
+        <item>Unraid tagad parāda katru disku, katru Docker konteineru tikai vienreiz, un darbību saraksts ir salasāms tumšajās tēmās.</item>
+        <item>AdGuard Home logrīks apvieno visus jūsu AdGuard serverus, katram ar savu aizsardzības slēdzi.</item>
+        <item>NZBHydra var sūtīt rezultātus uz lejupielādētāju, ko izmanto pati NZBHydra, un rāda vāku attēlus, ja indeksētājs tos nodrošina. Pieskarieties attēlam, lai to redzētu lielāku.</item>
+        <item>Lejupielāžu logrīka lejupielādes ātrumi atjaunojas ik pēc 10 sekundēm, kamēr tas ir ekrānā.</item>
+        <item>Ja navigācijas joslā ir vairāk cilņu, nekā ietilpst, vilkšana vispirms ritina joslu līdz galam un tikai tad pāriet uz nākamo cilni.</item>
+        <item>Paziņojumu rokturis tagad redzams arī istabu lapās, un logrīku atlasītāja skats pēc nosaukuma izmanto kvadrātveida flīzes.</item>
     </string-array>
 </resources>

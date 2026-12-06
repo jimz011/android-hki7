@@ -27,6 +27,54 @@
         <item>Rögzített hőmérséklet- és energiaértékek cseh, szlovák, görög, norvég, svéd és dán nyelven, ahol a számok rosszul mutattak, vagy összeomolhatják a képernyőt.</item>
         <item>Valami rosszul van megfogalmazva a nyelveden? Mostantól minden nyelv egyetlen fájl, amelyet kijavíthat a GitHubon, nincs szükség kódra.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Javítva: a klíma felugró ablak termosztátcsúszkája az első módosítás után beragadt, amíg az ablakot újra meg nem nyitották.</item>
+        <item>Új + és − gombok a termosztátcsúszka mellett. A lépésközt (0,1, 0,5 vagy 1 fok) a felugró ablak beállításaiban választhatja ki.</item>
+        <item>A szobák megjeleníthetik az áramfogyasztásukat: válasszon teljesítményérzékelőket a szoba beállításaiban az Energia alatt, és a fejléc 21°C / 45% / 440W formában mutatja.</item>
+        <item>A gombok az állapotsoruk végén megjeleníthetik az áramfogyasztást. Egy PowerCalc érzékelőt vagy ugyanannak az eszköznek a teljesítményérzékelőjét automatikusan felajánlja.</item>
+        <item>Csomagok: távolítson el egy csomagot a követési előzményeiből, és hozzáadáskor válassza ki saját maga a futárszolgálatot. Minden futárszolgálat elérhető, amelyet a Home Assistant követni tud, akkor is, ha nincs a widgeten.</item>
+        <item>A csomag widget most már mind a 94 csomagintegrációt ismeri, köztük a DHL, UPS, FedEx, USPS, bpost és La Poste szolgáltatást, logóikkal együtt. A nemzetközi DHL-csomagok már nem a DHL NL-hez kerülnek.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Új: Beállítások › NFC-címkék. A HKI 7 ugyanazokat a címkéket olvassa és írja, mint a hivatalos Home Assistant, és az alkalmazásban bárhol megérintve aktiválja a tag_scanned eseményt, amelyre az automatizálások figyelnek.</item>
+        <item>A címkék akkor is működnek, ha a HKI 7 be van zárva: a vizsgálatot az alkalmazás megnyitása nélkül jelentik, mint a hivatalos alkalmazásban. Hagyja bekapcsolva a címkék olvasását, amíg a HKI 7 zárva van a címke írásakor; kapcsolja ki, hogy egyszerű címkéket írhasson egy olyan háztartásban, amely a hivatalos alkalmazást is használja.</item>
+        <item>A bevásárlólista widget mostantól a saját TidyShop családlistáit jeleníti meg a sajátja helyett. Minden Önnel megosztott lista lapként jelenik meg, és ha kipipál valamit, másodperceken belül eléri a háztartás többi tagját.</item>
+        <item>Azt, hogy mit tehet a szinkronizált listával, a családszerver dönti el: a csak megtekinthető lista írásvédett marad, a kipipálható, de nem szerkeszthető lista pedig lehetővé teszi az elemek módosítása nélküli ellenőrzését. Az irányítópult saját engedélyei továbbra is érvényesek felül.</item>
+        <item>Új: Beállítások › Csatlakoztatott alkalmazások, más alkalmazásokhoz a HKI 7 letölthető. A TidyShop az első. A csatlakozáshoz jelszó helyett kódot használnak: ez a telefon saját kulcsot készít, amely soha nem hagyja el, és nem tehető tartalékba.</item>
+        <item>A családi listák csak addig maradnak élőben, amíg HKI 7 látható a képernyőn. Zárt állapotban vagy zsebben nem tart kapcsolatot, és nem ütemezi a munkát, így a funkció nem kerül semmibe az akkumulátorba.</item>
+        <item>Az Android Auto már nem állítja, hogy nem tudja elérni a Home Assistant szolgáltatást, amíg meg nem nyitja a HKI 7 alkalmazást a telefonján. Az autó most magától megújítja a lejárt munkamenetet.</item>
+        <item>A térképek most az OpenStreetMap-ből származnak, mivel az előző térképszolgáltatás megkezdte a térképek bélyegzését az API KULCS SZÜKSÉGES funkcióval. Sötét témában a térkép elsötétül, hogy megfeleljen.</item>
+        <item>Az óra a beállítási képernyőjén felfedezheti az offline demó kezdőlapját a Try demo főoldalon.</item>
+        <item>Az energia már nem csökkenti a 2-es tarifát, ha az 1-es tarifát is megválasztják a teljes összegnek, és a wattban kifejezett teljesítmény úgy van formázva, mint minden más adat.</item>
+        <item>Biztonság: a saját maga által hozzárendelt entitás több csoportban is szerepelhet, például a Doorsban és a Windowsban is.</item>
+        <item>A megosztott irányítópultok visszahozzák azokat a modulokat, amelyeket egy régebbi verzió nem tudott olvasni, például az Órát, és most betöltődnek a Home Assistant médiacímként megadott értesítési képek.</item>
+        <item>Javítottuk a legördülő fejléc bezárását, miközben görgeti a gombjait, és az emberek listáját, amely egy helyiségben azonnal bezárul, amint megnyílt.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>A HKI 7 mostantól megjelenik az Android Auto rendszeren. Az autó képernyőjén egy rácson látható a gyors műveletek aktuális állapotával, és egy koppintással futtathatók. Az Android Auto megrajzolja a Google saját sablonjait, és elrejti az általa beállított határon túli dolgokat, miközben az autó halad, így az irányítópult helyett az Ön által összeállított rövid listát jeleníti meg.</item>
+        <item>Most már van egy Wear OS alkalmazás. Megjeleníti a gyors műveleteket élő állapottal és alatta lévő szobákkal, és közvetlenül Home Assistant-val beszél, így tovább működik, amikor a telefon egy másik szobában van.</item>
+        <item>Az óra beállítása nem vesz igénybe semmit. Telefonja átadja neki a szerver címét, egy tokent, a gyors műveleteket és a szobákat, így egyáltalán nem kell bejelentkezni az órára.</item>
+        <item>Új: Beállítások › Android Auto és Wear OS. Válassza ki azt a maroknyi dolgot, amelyet elérhető közelségben szeretne elérni az autóból és a csuklójáról, mindegyiknek saját neve, ikonja és érintési művelete, felületenként megjelenítve vagy elrejtve. A lista az Öné, nem pedig egy irányítópultoé, így az irányítópultok váltása magára hagyja.</item>
+        <item>A családi engedélyek az autóra és az órára vonatkoznak. A korlátozott entitás soha nem jelenik meg a pickerben, soha nem éri el az órát, és a hozzáférés visszavonása után azonnal leáll az autóban.</item>
+        <item>A Beállítások figyelmezteti, ha egy gyors művelet nem tesz semmit az irányítópulton kívül. Azok az eszközök, amelyeknek nincs egyértelmű, egyérintéses jelentése, mint például a zár vagy a riasztópanel, arra kérik, hogy válasszon Váltás vagy egy Home Assistant műveletet az irány kitalálása helyett vezetés közben.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>A HKI 7 most ellenőrzi a mentett Home Assistant munkamenetet, mielőtt elindítaná a REST, WebSocket és push kapcsolatokat. Az elutasított hitelesítési adatok egyszer, összehangolt módon frissülnek, vagy visszatérnek a bejelentkezéshez, ahelyett, hogy elegendő számú hitelesítési hiba lépne fel a Home Assistant IP-tiltásának kiváltásához.</item>
+        <item>A 403-as tiltott válasz most szünetelteti a csatlakozást és a telemetriai újrapróbálkozásokat a mentett bejelentkezés törlése nélkül, és a Home Assistant IP-ban vagy fordított proxybeállításaira irányítja a JSON-hiba megjelenítése helyett.</item>
+        <item>A hosszú üdvözlések és az oldalcímek mostantól az emberek és az állapotjelzők melletti helyre zsugorodnak, miközben egy sorban maradnak. Ez rögzíti az utolsó betűket egy második sorba a keskeny képernyőkön.</item>
+        <item>Az Energia nézet most egy háromfázisú kapcsolatot jelenít meg, amely egyszerre importál és exportál, ami akkor történik, ha a napenergia csak egy fázison engedélyezett: ez a fázis visszacsatol, míg a másik kettő folyamatosan rajzol. Kapcsolja be a "Fázisonkénti import/export" funkciót a Beállítások › Energia › Villamosenergia alatt az L1, L2 és L3 import- és exportteljesítményének leképezéséhez. A villanylapka ekkor mindkét figurát mutatja az egyenleg helyett, és a Most kártya fázisonként szétosztja őket. HKI 7 jelzi a beállítást, amikor azt látja, hogy egy mérő fázisonként exportál, és kitölti a réseket az áramforrás eszközéről. Alapértelmezés szerint ki; az egyfázisú csatlakozásokat nem érinti.</item>
+        <item>Ha a HKI 7 alkalmazást a Google Playről telepítette, akkor többé nem kap értesítést arról, hogy a Play még nem tudja telepíteni. A kiadásokat először a GitHubon teszik közzé, és fokozatosan jutnak el a Playhez, így az értesítés olyan verzióra mutathat, amely nem létezett az Ön eszközén. A Playen kívül telepített példányok továbbra is hallanak a kiadásról, amint közzéteszik.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>A Home Assistant beállításokból visszatérve a Fejlesztői eszközök vagy a HACS most visszaállítja ugyanazt a pozíciót a HKI 7 Beállításokban, ahelyett, hogy felülről nyitná meg újra.</item>
+        <item>Az Android 17 mostantól helyi hálózati hozzáférést kér, mielőtt megtalálná vagy közvetlenül csatlakozna a Home Assistant-hoz, így a helyi szerverek továbbra is az API 37-tel dolgoznak. Beállítások › A kapcsolat megmutatja, hogy engedélyezett-e, és újra kérdezhet, ha jóval a telepítés után megérkezik az Android 17 frissítés.</item>
+        <item>A frissítésekről szóló értesítések mostantól a HKI 7 saját értesítési paneljén is megjelennek, a kiadási megjegyzésekhez mutató „Nézd meg, mi változott” hivatkozással. A rendszerértesítés eltűnik, ha elcsúsztatja; ez megmarad, és a Beállítások › Névjegy menüpont alatti frissítések keresése visszahozza.</item>
+        <item>A Beállításokban található engedélycsempék mostantól frissülnek, amint visszatér az engedély megadása után. A hely, az akkumulátor optimalizálás és a háttérhasználat a régi állapotot mutatta, amíg a Beállításokat be nem zárták és újra meg nem nyitották.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>A függönyök, redőnyök, redőnyök és garázskapuk előugró ablakaiban a csúszka alatt gyorspozícionáló gombok (0, 25, 75 és 100 százalék) találhatók.</item>
         <item>A bal szélen található értesítési megfogó a helyén marad, miközben az oldalak között csúsztat, ahelyett, hogy az egyes oldalakkal együtt csúsztatna.</item>
@@ -82,54 +130,15 @@
         <item>A UniFi-integráció telepítésekor az Akkumulátor után megjelenik egy UniFi Network oldal az átjáróval, a kapcsolókkal, a hozzáférési pontokkal, a Wi-Fi-hálózatokkal és a kliensekkel.</item>
         <item>Unraid-integráció telepítésekor a UniFi után megjelenik egy Unraid oldal a tömb kihasználtságával, a paritással, minden lemezzel, a megosztásokkal, a Docker-konténerekkel és a virtuális gépekkel.</item>
         <item>Az NZBHydra egy új csatlakoztatott alkalmazás a Beállítások › Csatlakoztatott alkalmazások alatt. Keress az összes indexelődben, és küldj egy találatot közvetlenül a SABnzbd-nek vagy az NZBGetnek. Az NZB-fájl soha nem töltődik le a telefonodra.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Javítva: a klíma felugró ablak termosztátcsúszkája az első módosítás után beragadt, amíg az ablakot újra meg nem nyitották.</item>
-        <item>Új + és − gombok a termosztátcsúszka mellett. A lépésközt (0,1, 0,5 vagy 1 fok) a felugró ablak beállításaiban választhatja ki.</item>
-        <item>A szobák megjeleníthetik az áramfogyasztásukat: válasszon teljesítményérzékelőket a szoba beállításaiban az Energia alatt, és a fejléc 21°C / 45% / 440W formában mutatja.</item>
-        <item>A gombok az állapotsoruk végén megjeleníthetik az áramfogyasztást. Egy PowerCalc érzékelőt vagy ugyanannak az eszköznek a teljesítményérzékelőjét automatikusan felajánlja.</item>
-        <item>Csomagok: távolítson el egy csomagot a követési előzményeiből, és hozzáadáskor válassza ki saját maga a futárszolgálatot. Minden futárszolgálat elérhető, amelyet a Home Assistant követni tud, akkor is, ha nincs a widgeten.</item>
-        <item>A csomag widget most már mind a 94 csomagintegrációt ismeri, köztük a DHL, UPS, FedEx, USPS, bpost és La Poste szolgáltatást, logóikkal együtt. A nemzetközi DHL-csomagok már nem a DHL NL-hez kerülnek.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Új: Beállítások › NFC-címkék. A HKI 7 ugyanazokat a címkéket olvassa és írja, mint a hivatalos Home Assistant, és az alkalmazásban bárhol megérintve aktiválja a tag_scanned eseményt, amelyre az automatizálások figyelnek.</item>
-        <item>A címkék akkor is működnek, ha a HKI 7 be van zárva: a vizsgálatot az alkalmazás megnyitása nélkül jelentik, mint a hivatalos alkalmazásban. Hagyja bekapcsolva a címkék olvasását, amíg a HKI 7 zárva van a címke írásakor; kapcsolja ki, hogy egyszerű címkéket írhasson egy olyan háztartásban, amely a hivatalos alkalmazást is használja.</item>
-        <item>A bevásárlólista widget mostantól a saját TidyShop családlistáit jeleníti meg a sajátja helyett. Minden Önnel megosztott lista lapként jelenik meg, és ha kipipál valamit, másodperceken belül eléri a háztartás többi tagját.</item>
-        <item>Azt, hogy mit tehet a szinkronizált listával, a családszerver dönti el: a csak megtekinthető lista írásvédett marad, a kipipálható, de nem szerkeszthető lista pedig lehetővé teszi az elemek módosítása nélküli ellenőrzését. Az irányítópult saját engedélyei továbbra is érvényesek felül.</item>
-        <item>Új: Beállítások › Csatlakoztatott alkalmazások, más alkalmazásokhoz a HKI 7 letölthető. A TidyShop az első. A csatlakozáshoz jelszó helyett kódot használnak: ez a telefon saját kulcsot készít, amely soha nem hagyja el, és nem tehető tartalékba.</item>
-        <item>A családi listák csak addig maradnak élőben, amíg HKI 7 látható a képernyőn. Zárt állapotban vagy zsebben nem tart kapcsolatot, és nem ütemezi a munkát, így a funkció nem kerül semmibe az akkumulátorba.</item>
-        <item>Az Android Auto már nem állítja, hogy nem tudja elérni a Home Assistant szolgáltatást, amíg meg nem nyitja a HKI 7 alkalmazást a telefonján. Az autó most magától megújítja a lejárt munkamenetet.</item>
-        <item>A térképek most az OpenStreetMap-ből származnak, mivel az előző térképszolgáltatás megkezdte a térképek bélyegzését az API KULCS SZÜKSÉGES funkcióval. Sötét témában a térkép elsötétül, hogy megfeleljen.</item>
-        <item>Az óra a beállítási képernyőjén felfedezheti az offline demó kezdőlapját a Try demo főoldalon.</item>
-        <item>Az energia már nem csökkenti a 2-es tarifát, ha az 1-es tarifát is megválasztják a teljes összegnek, és a wattban kifejezett teljesítmény úgy van formázva, mint minden más adat.</item>
-        <item>Biztonság: a saját maga által hozzárendelt entitás több csoportban is szerepelhet, például a Doorsban és a Windowsban is.</item>
-        <item>A megosztott irányítópultok visszahozzák azokat a modulokat, amelyeket egy régebbi verzió nem tudott olvasni, például az Órát, és most betöltődnek a Home Assistant médiacímként megadott értesítési képek.</item>
-        <item>Javítottuk a legördülő fejléc bezárását, miközben görgeti a gombjait, és az emberek listáját, amely egy helyiségben azonnal bezárul, amint megnyílt.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>A HKI 7 mostantól megjelenik az Android Auto rendszeren. Az autó képernyőjén egy rácson látható a gyors műveletek aktuális állapotával, és egy koppintással futtathatók. Az Android Auto megrajzolja a Google saját sablonjait, és elrejti az általa beállított határon túli dolgokat, miközben az autó halad, így az irányítópult helyett az Ön által összeállított rövid listát jeleníti meg.</item>
-        <item>Most már van egy Wear OS alkalmazás. Megjeleníti a gyors műveleteket élő állapottal és alatta lévő szobákkal, és közvetlenül Home Assistant-val beszél, így tovább működik, amikor a telefon egy másik szobában van.</item>
-        <item>Az óra beállítása nem vesz igénybe semmit. Telefonja átadja neki a szerver címét, egy tokent, a gyors műveleteket és a szobákat, így egyáltalán nem kell bejelentkezni az órára.</item>
-        <item>Új: Beállítások › Android Auto és Wear OS. Válassza ki azt a maroknyi dolgot, amelyet elérhető közelségben szeretne elérni az autóból és a csuklójáról, mindegyiknek saját neve, ikonja és érintési művelete, felületenként megjelenítve vagy elrejtve. A lista az Öné, nem pedig egy irányítópultoé, így az irányítópultok váltása magára hagyja.</item>
-        <item>A családi engedélyek az autóra és az órára vonatkoznak. A korlátozott entitás soha nem jelenik meg a pickerben, soha nem éri el az órát, és a hozzáférés visszavonása után azonnal leáll az autóban.</item>
-        <item>A Beállítások figyelmezteti, ha egy gyors művelet nem tesz semmit az irányítópulton kívül. Azok az eszközök, amelyeknek nincs egyértelmű, egyérintéses jelentése, mint például a zár vagy a riasztópanel, arra kérik, hogy válasszon Váltás vagy egy Home Assistant műveletet az irány kitalálása helyett vezetés közben.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>A HKI 7 most ellenőrzi a mentett Home Assistant munkamenetet, mielőtt elindítaná a REST, WebSocket és push kapcsolatokat. Az elutasított hitelesítési adatok egyszer, összehangolt módon frissülnek, vagy visszatérnek a bejelentkezéshez, ahelyett, hogy elegendő számú hitelesítési hiba lépne fel a Home Assistant IP-tiltásának kiváltásához.</item>
-        <item>A 403-as tiltott válasz most szünetelteti a csatlakozást és a telemetriai újrapróbálkozásokat a mentett bejelentkezés törlése nélkül, és a Home Assistant IP-ban vagy fordított proxybeállításaira irányítja a JSON-hiba megjelenítése helyett.</item>
-        <item>A hosszú üdvözlések és az oldalcímek mostantól az emberek és az állapotjelzők melletti helyre zsugorodnak, miközben egy sorban maradnak. Ez rögzíti az utolsó betűket egy második sorba a keskeny képernyőkön.</item>
-        <item>Az Energia nézet most egy háromfázisú kapcsolatot jelenít meg, amely egyszerre importál és exportál, ami akkor történik, ha a napenergia csak egy fázison engedélyezett: ez a fázis visszacsatol, míg a másik kettő folyamatosan rajzol. Kapcsolja be a "Fázisonkénti import/export" funkciót a Beállítások › Energia › Villamosenergia alatt az L1, L2 és L3 import- és exportteljesítményének leképezéséhez. A villanylapka ekkor mindkét figurát mutatja az egyenleg helyett, és a Most kártya fázisonként szétosztja őket. HKI 7 jelzi a beállítást, amikor azt látja, hogy egy mérő fázisonként exportál, és kitölti a réseket az áramforrás eszközéről. Alapértelmezés szerint ki; az egyfázisú csatlakozásokat nem érinti.</item>
-        <item>Ha a HKI 7 alkalmazást a Google Playről telepítette, akkor többé nem kap értesítést arról, hogy a Play még nem tudja telepíteni. A kiadásokat először a GitHubon teszik közzé, és fokozatosan jutnak el a Playhez, így az értesítés olyan verzióra mutathat, amely nem létezett az Ön eszközén. A Playen kívül telepített példányok továbbra is hallanak a kiadásról, amint közzéteszik.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>A Home Assistant beállításokból visszatérve a Fejlesztői eszközök vagy a HACS most visszaállítja ugyanazt a pozíciót a HKI 7 Beállításokban, ahelyett, hogy felülről nyitná meg újra.</item>
-        <item>Az Android 17 mostantól helyi hálózati hozzáférést kér, mielőtt megtalálná vagy közvetlenül csatlakozna a Home Assistant-hoz, így a helyi szerverek továbbra is az API 37-tel dolgoznak. Beállítások › A kapcsolat megmutatja, hogy engedélyezett-e, és újra kérdezhet, ha jóval a telepítés után megérkezik az Android 17 frissítés.</item>
-        <item>A frissítésekről szóló értesítések mostantól a HKI 7 saját értesítési paneljén is megjelennek, a kiadási megjegyzésekhez mutató „Nézd meg, mi változott” hivatkozással. A rendszerértesítés eltűnik, ha elcsúsztatja; ez megmarad, és a Beállítások › Névjegy menüpont alatti frissítések keresése visszahozza.</item>
-        <item>A Beállításokban található engedélycsempék mostantól frissülnek, amint visszatér az engedély megadása után. A hely, az akkumulátor optimalizálás és a háttérhasználat a régi állapotot mutatta, amíg a Beállításokat be nem zárták és újra meg nem nyitották.</item>
+        <item>Új Plex Nemrég hozzáadott widget poszterekkel és hátterekkel. Koppintson egy címre, hogy megnyissa a Plexben.</item>
+        <item>Új UniFi hálózat, Unraid és NZBHydra kütyü. Koppintson az egyikre az összefoglaló megtekintéséhez egy gombbal a teljes oldalra; az NZBHydra widget gyorskeresést nyit meg.</item>
+        <item>A fél szélességű vagy négyzet alakú otthoni labor widgetek most egy nagy, címkével ellátott képet mutatnak, akárcsak a többi képkártya. A widgetválasztó megmondja, melyik integrációt telepítse először, ha valamelyik hiányzik.</item>
+        <item>Az UniFi valós termékfotókat jelenít meg, melyik eszközön keresztül csatlakozik, és csak az eszközön belüli portokat. A Home Assistant kikapcsolt ügyfélkövetők, eszközenkénti kliensszámlálók és Wi-Fi QR-kódok bekapcsolhatók az alkalmazásból.</item>
+        <item>Az Unraid mostantól minden lemezt felsorol, minden Docker-tárolót egyszer megjelenít, és a Műveletek lista olvasható sötét témák esetén.</item>
+        <item>Az AdGuard Home widget egyesíti az összes AdGuard szervert, mindegyik saját védelmi kapcsolóval.</item>
+        <item>Az NZBHydra elküldheti az eredményeket a maga NZBHydra által használt letöltőnek, és megjeleníti a borítót, ha egy indexelő biztosítja. Koppintson a képre, hogy nagyobb méretben jelenítse meg.</item>
+        <item>A Letöltések widget letöltési sebessége 10 másodpercenként frissül, amíg a képernyőn van.</item>
+        <item>Ha a navigációs sávban több lap van, mint amennyi elfér, a csúsztatással először a sáv a végére görget, mielőtt a következő lapra lépne.</item>
+        <item>Az értesítési gyűjtő mostantól a szobák oldalain is megjelenik, a widgetválasztó név szerinti nézete pedig négyzet alakú csempéket használ.</item>
     </string-array>
 </resources>

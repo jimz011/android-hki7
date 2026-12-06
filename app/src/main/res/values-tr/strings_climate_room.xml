@@ -578,6 +578,54 @@
         <item>Çekçe, Slovakça, Yunanca, Norveççe, İsveççe ve Danca dillerinde sayıların yanlış gösterildiği veya ekranın çökmesine neden olabileceği sabit sıcaklık ve enerji okumaları.</item>
         <item>Dilinizde kötü ifade edilen bir şey mi var? Artık her dil GitHub\'da düzeltebileceğiniz tek bir dosyadır; kod gerekmez.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Düzeltildi: iklim açılır penceresindeki termostat kaydırıcısı ilk değişiklikten sonra pencere yeniden açılana kadar takılı kalıyordu.</item>
+        <item>Termostat kaydırıcısının yanında yeni + ve − düğmeleri. Adımlarını (0,1, 0,5 veya 1 derece) açılır pencere ayarlarından seçin.</item>
+        <item>Odalar güç tüketimlerini gösterebilir: oda ayarlarında Enerji altında güç sensörlerini seçin, başlık 21°C / 45% / 440W gösterir.</item>
+        <item>Düğmeler durum satırlarının sonunda güç tüketimini gösterebilir. Bir PowerCalc sensörü ya da aynı cihazdaki güç sensörü otomatik olarak önerilir.</item>
+        <item>Kargolar: bir kargoyu takip geçmişinden kaldırın ve eklerken kargo firmasını kendiniz seçin. Home Assistant’ın takip edebildiği her firma, widget’ta olmasa bile sunulur.</item>
+        <item>Kargo widget’ı artık DHL, UPS, FedEx, USPS, bpost ve La Poste dahil 94 kargo entegrasyonunun tamamını logolarıyla tanıyor. Uluslararası bir DHL kargosu artık DHL NL’ye gönderilmiyor.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Yeni: Ayarlar › NFC etiketleri. HKI 7, resmi Home Assistant uygulamasıyla aynı etiketleri okur ve yazar ve uygulamanın herhangi bir yerine dokunmak, otomasyonlarınızın dinlediği tag_scanned olayını tetikler.</item>
+        <item>Etiketler HKI 7 kapalıyken bile çalışır: tarama, resmi uygulamada olduğu gibi uygulama açılmadan raporlanır. Etiket yazarken HKI 7 kapalıyken Okuma etiketlerini açık bırakın; Resmi uygulamayı da kullanan bir ev için düz etiketler yazmak için bu özelliği kapatın.</item>
+        <item>Alışveriş listesi widget\'ı artık kendi listeleri yerine TidyShop aile listelerinizi gösterebilir. Sizinle paylaşılan her liste bir sekme olarak görünüyor ve bir şeyin işaretlenmesi saniyeler içinde evin geri kalanına ulaşıyor.</item>
+        <item>Senkronize edilmiş bir listeyle ne yapabileceğinize aile sunucusu tarafından karar verilir: yalnızca bakabileceğiniz bir liste salt okunur olarak kalır ve işaretleyebileceğiniz ancak düzenleyemeyeceğiniz bir liste, öğeleri değiştirmeden kontrol etmenize olanak tanır. Kontrol panelinizin kendi izinleri hâlâ en üstte geçerlidir.</item>
+        <item>Yeni: Ayarlar › Bağlı uygulamalar, HKI 7\'nin alabileceği diğer uygulamalar için. TidyShop ilkidir. Bağlanırken şifre yerine kod kullanılır: bu telefon kendi anahtarını oluşturur, bu anahtar asla ondan ayrılmaz ve yedeğe alınamaz.</item>
+        <item>Aile listeleri yalnızca HKI 7 ekrandayken yayında kalır. Kapalıyken veya cebinizdeyken hiçbir bağlantıya sahip değildir ve hiçbir çalışmayı planlamaz; dolayısıyla bu özelliğin pil maliyeti yoktur.</item>
+        <item>Android Auto artık telefonunuzda HKI 7 açılana kadar Home Assistant\'a ulaşılamayacağını söylemiyor. Araç artık süresi dolmuş bir oturumu kendi kendine yeniliyor.</item>
+        <item>Önceki harita hizmeti, haritalarını GEREKLİ API ANAHTARI ile damgalamaya başladığından, haritalar artık OpenStreetMap\'ten geliyor. Karanlık bir temada harita eşleşecek şekilde karartılır.</item>
+        <item>Saat, kurulum ekranında Demoyu dene ana sayfasından çevrimdışı bir demo ana sayfasını keşfedebilir.</item>
+        <item>Toplam olarak tarife 1 seçildiğinde enerji artık tarife 2\'yi düşürmez ve watt cinsinden güç diğer tüm rakamlar gibi biçimlendirilir.</item>
+        <item>Güvenlik: Kendinize atadığınız bir varlık, artık hem Kapılar hem de Windows\'taki bir kişi gibi birden fazla grupta yer alabilir.</item>
+        <item>Paylaşılan kontrol panelleri, Saat gibi eski bir sürümün okuyamadığı widget\'ları geri getiriyor ve Home Assistant medya adresi olarak verilen bildirim görselleri artık yükleniyor.</item>
+        <item>Düğmeleri kaydırdığınızda açılan başlığın kapanması ve odadaki kişi listesinin açılır açılmaz kapanması düzeltildi.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 artık Android Auto\'da görünüyor. Araba ekranı, hızlı eylemlerinizin mevcut durumlarıyla birlikte bir tablosunu gösterir ve bir dokunuşla bunları çalıştırır. Android Auto, Google\'ın kendi şablonlarını çizer ve araç hareket halindeyken belirlediği sınırı aşan her şeyi gizler, böylece kontrol paneliniz yerine sizin belirlediğiniz kısa bir listeyi gösterir.</item>
+        <item>Artık bir Wear OS uygulaması var. Hızlı işlemlerinizi canlı olarak ve altındaki odalarınızı gösterir ve doğrudan Home Assistant ile konuşur, böylece telefonunuz başka bir odadayken çalışmaya devam eder.</item>
+        <item>Saatin ayarlanması hiçbir şey gerektirmez. Telefonunuz ona sunucu adresini, bir jetonu, hızlı işlemlerinizi ve odalarınızı verir, böylece saatte hiçbir oturum açma işlemi gerçekleşmez.</item>
+        <item>Yeni: Ayarlar › Android Auto ve Wear İşletim Sistemi. Arabanızdan ve bileğinizden ulaşabileceğiniz bir avuç şeyi seçin; her birinin kendi adı, simgesi ve dokunma eylemi vardır; her yüzeyde gösterilir veya gizlenir. Liste, bir kontrol panelinden ziyade size aittir, bu nedenle kontrol panellerini değiştirmek onu kendi haline bırakır.</item>
+        <item>Aile izinleri araba ve saat için geçerlidir. Kısıtlanmış bir varlık hiçbir zaman toplayıcıda görünmez, asla nöbetçiye ulaşmaz ve erişim iptal edildiği anda arabada çalışmayı bırakır.</item>
+        <item>Ayarlar, hızlı bir işlemin kontrol panelinden başka bir şey yapamayacağı durumlarda sizi uyarır. Kilit veya alarm paneli gibi tek dokunuşun açık bir anlamı olmayan cihazlar, sürüş sırasında yön tahmin etmek yerine Geçiş\'i veya Home Assistant eylemini seçmenizi ister.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 artık REST, WebSocket ve push bağlantılarını başlatmadan önce kayıtlı bir Home Assistant oturumunu kontrol ediyor. Reddedilen kimlik bilgileri, Home Assistant\'nin IP yasağını tetiklemeye yetecek kadar eşzamanlı kimlik doğrulama hatası üretmek yerine, koordineli bir şekilde bir kez yenilenir veya oturum açmanıza geri döner.</item>
+        <item>403 Yasak yanıtı artık kayıtlı oturum açma bilgilerinizi silmeden bağlantı ve telemetri yeniden denemelerini duraklatıyor ve JSON hatası göstermek yerine sizi Home Assistant\'nin IP yasağı veya ters proxy ayarlarına yönlendiriyor.</item>
+        <item>Uzun selamlaşmalar ve sayfa başlıkları artık tek satırda kalarak kişilerin ve durum göstergelerinin yanındaki alana sığıyor. Bu, son harflerin dar ekranlarda ikinci bir satıra sarılmasını düzeltir.</item>
+        <item>Enerji görünümü artık üç fazlı bir bağlantının aynı anda içe ve dışa aktarımını gösterebiliyor; bu, güneş enerjisinin yalnızca bir fazda kullanılmasına izin verildiğinde gerçekleşir: diğer ikisi çekmeye devam ederken bu faz geri beslenir. L1, L2 ve L3 için içe ve dışa aktarma gücünü haritalandırmak için Ayarlar › Enerji › Elektrik altında "Faz başına içe/dışa aktar" seçeneğini açın. Elektrik karosu daha sonra denge yerine her iki rakamı da gösterir ve Şimdi kartı bunları faz başına dağıtır. HKI 7, faz başına bir sayaç raporu aktarımı gördüğünde ayarı belirtir ve elektrik kaynağı cihazınızdaki yuvaları doldurur. Varsayılan olarak kapalı; tek fazlı bağlantılar etkilenmez.</item>
+        <item>HKI 7 uygulamasını Google Play\'den yüklediyseniz Play\'in henüz yükleyemeyeceği bir sürüm hakkında artık size bilgi verilmez. Sürümler önce GitHub\'da yayınlanır ve yavaş yavaş Play\'e ulaşır; dolayısıyla bildirim, cihazınız için mevcut olmayan bir sürüme işaret edebilir. Play\'in dışına yüklenen kopyalar, yayınlandığı anda yayından haberdar olmaya devam eder.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Home Assistant Ayarlar\'dan, Geliştirici araçlarından veya HACS\'tan geri dönüş artık üstte yeniden açmak yerine HKI 7 Ayarlar\'da aynı konumu geri yüklüyor.</item>
+        <item>Android 17 artık Home Assistant bulmadan veya doğrudan bağlanmadan önce Yerel ağ erişimi istiyor, böylece yerel sunucular API 37 ile çalışmaya devam ediyor. Ayarlar › Bağlantı, buna izin verilip verilmediğini gösterir ve kurulumdan uzun süre sonra Android 17 yükseltmesi geldiğinde tekrar sorabilir.</item>
+        <item>Güncelleme bildirimleri artık HKI 7\'nin kendi bildirim panelinde de, sürüm notlarına giden "Nelerin değiştiğini görün" bağlantısıyla birlikte görünüyor. Sistem bildirimi, kaydırdığınızda kaybolur; bu kalır ve Ayarlar › Hakkında bölümündeki güncellemelerin kontrol edilmesi onu geri getirir.</item>
+        <item>Ayarlar\'daki izin kutucukları artık izin verdikten sonra geri döndüğünüzde güncelleniyor. Konum, pil optimizasyonu ve arka plan kullanımı, Ayarlar kapatılıp yeniden açılana kadar eski durumu göstermeye devam etti.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Perdeler, panjurlar, panjurlar ve garaj kapıları için açılır pencerelerin kaydırıcının altında hızlı konum düğmeleri (yüzde 0, 25, 75 ve 100) bulunur.</item>
         <item>Sol kenardaki bildirim yakalayıcı, sayfalar arasında kaydırma yapmak yerine her sayfa arasında geçiş yaptığınızda yerinde kalır.</item>
@@ -633,54 +681,15 @@
         <item>UniFi entegrasyonu kurulu olduğunda Pil\'den sonra bir UniFi Network sayfası görünür; ağ geçidiniz, anahtarlarınız, erişim noktalarınız, Wi-Fi ağlarınız ve istemcilerinizle.</item>
         <item>Bir Unraid entegrasyonu kurulu olduğunda UniFi\'den sonra bir Unraid sayfası görünür; dizi kullanımı, eşlik, her disk, paylaşımlar, Docker kapsayıcıları ve sanal makinelerle.</item>
         <item>NZBHydra, Ayarlar › Bağlı uygulamalar altında yeni bir bağlı uygulamadır. Tüm dizinleyicilerinizde arama yapın ve bir sonucu doğrudan SABnzbd veya NZBGet\'e gönderin. NZB dosyası asla telefonunuza indirilmez.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Düzeltildi: iklim açılır penceresindeki termostat kaydırıcısı ilk değişiklikten sonra pencere yeniden açılana kadar takılı kalıyordu.</item>
-        <item>Termostat kaydırıcısının yanında yeni + ve − düğmeleri. Adımlarını (0,1, 0,5 veya 1 derece) açılır pencere ayarlarından seçin.</item>
-        <item>Odalar güç tüketimlerini gösterebilir: oda ayarlarında Enerji altında güç sensörlerini seçin, başlık 21°C / 45% / 440W gösterir.</item>
-        <item>Düğmeler durum satırlarının sonunda güç tüketimini gösterebilir. Bir PowerCalc sensörü ya da aynı cihazdaki güç sensörü otomatik olarak önerilir.</item>
-        <item>Kargolar: bir kargoyu takip geçmişinden kaldırın ve eklerken kargo firmasını kendiniz seçin. Home Assistant’ın takip edebildiği her firma, widget’ta olmasa bile sunulur.</item>
-        <item>Kargo widget’ı artık DHL, UPS, FedEx, USPS, bpost ve La Poste dahil 94 kargo entegrasyonunun tamamını logolarıyla tanıyor. Uluslararası bir DHL kargosu artık DHL NL’ye gönderilmiyor.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Yeni: Ayarlar › NFC etiketleri. HKI 7, resmi Home Assistant uygulamasıyla aynı etiketleri okur ve yazar ve uygulamanın herhangi bir yerine dokunmak, otomasyonlarınızın dinlediği tag_scanned olayını tetikler.</item>
-        <item>Etiketler HKI 7 kapalıyken bile çalışır: tarama, resmi uygulamada olduğu gibi uygulama açılmadan raporlanır. Etiket yazarken HKI 7 kapalıyken Okuma etiketlerini açık bırakın; Resmi uygulamayı da kullanan bir ev için düz etiketler yazmak için bu özelliği kapatın.</item>
-        <item>Alışveriş listesi widget\'ı artık kendi listeleri yerine TidyShop aile listelerinizi gösterebilir. Sizinle paylaşılan her liste bir sekme olarak görünüyor ve bir şeyin işaretlenmesi saniyeler içinde evin geri kalanına ulaşıyor.</item>
-        <item>Senkronize edilmiş bir listeyle ne yapabileceğinize aile sunucusu tarafından karar verilir: yalnızca bakabileceğiniz bir liste salt okunur olarak kalır ve işaretleyebileceğiniz ancak düzenleyemeyeceğiniz bir liste, öğeleri değiştirmeden kontrol etmenize olanak tanır. Kontrol panelinizin kendi izinleri hâlâ en üstte geçerlidir.</item>
-        <item>Yeni: Ayarlar › Bağlı uygulamalar, HKI 7\'nin alabileceği diğer uygulamalar için. TidyShop ilkidir. Bağlanırken şifre yerine kod kullanılır: bu telefon kendi anahtarını oluşturur, bu anahtar asla ondan ayrılmaz ve yedeğe alınamaz.</item>
-        <item>Aile listeleri yalnızca HKI 7 ekrandayken yayında kalır. Kapalıyken veya cebinizdeyken hiçbir bağlantıya sahip değildir ve hiçbir çalışmayı planlamaz; dolayısıyla bu özelliğin pil maliyeti yoktur.</item>
-        <item>Android Auto artık telefonunuzda HKI 7 açılana kadar Home Assistant\'a ulaşılamayacağını söylemiyor. Araç artık süresi dolmuş bir oturumu kendi kendine yeniliyor.</item>
-        <item>Önceki harita hizmeti, haritalarını GEREKLİ API ANAHTARI ile damgalamaya başladığından, haritalar artık OpenStreetMap\'ten geliyor. Karanlık bir temada harita eşleşecek şekilde karartılır.</item>
-        <item>Saat, kurulum ekranında Demoyu dene ana sayfasından çevrimdışı bir demo ana sayfasını keşfedebilir.</item>
-        <item>Toplam olarak tarife 1 seçildiğinde enerji artık tarife 2\'yi düşürmez ve watt cinsinden güç diğer tüm rakamlar gibi biçimlendirilir.</item>
-        <item>Güvenlik: Kendinize atadığınız bir varlık, artık hem Kapılar hem de Windows\'taki bir kişi gibi birden fazla grupta yer alabilir.</item>
-        <item>Paylaşılan kontrol panelleri, Saat gibi eski bir sürümün okuyamadığı widget\'ları geri getiriyor ve Home Assistant medya adresi olarak verilen bildirim görselleri artık yükleniyor.</item>
-        <item>Düğmeleri kaydırdığınızda açılan başlığın kapanması ve odadaki kişi listesinin açılır açılmaz kapanması düzeltildi.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 artık Android Auto\'da görünüyor. Araba ekranı, hızlı eylemlerinizin mevcut durumlarıyla birlikte bir tablosunu gösterir ve bir dokunuşla bunları çalıştırır. Android Auto, Google\'ın kendi şablonlarını çizer ve araç hareket halindeyken belirlediği sınırı aşan her şeyi gizler, böylece kontrol paneliniz yerine sizin belirlediğiniz kısa bir listeyi gösterir.</item>
-        <item>Artık bir Wear OS uygulaması var. Hızlı işlemlerinizi canlı olarak ve altındaki odalarınızı gösterir ve doğrudan Home Assistant ile konuşur, böylece telefonunuz başka bir odadayken çalışmaya devam eder.</item>
-        <item>Saatin ayarlanması hiçbir şey gerektirmez. Telefonunuz ona sunucu adresini, bir jetonu, hızlı işlemlerinizi ve odalarınızı verir, böylece saatte hiçbir oturum açma işlemi gerçekleşmez.</item>
-        <item>Yeni: Ayarlar › Android Auto ve Wear İşletim Sistemi. Arabanızdan ve bileğinizden ulaşabileceğiniz bir avuç şeyi seçin; her birinin kendi adı, simgesi ve dokunma eylemi vardır; her yüzeyde gösterilir veya gizlenir. Liste, bir kontrol panelinden ziyade size aittir, bu nedenle kontrol panellerini değiştirmek onu kendi haline bırakır.</item>
-        <item>Aile izinleri araba ve saat için geçerlidir. Kısıtlanmış bir varlık hiçbir zaman toplayıcıda görünmez, asla nöbetçiye ulaşmaz ve erişim iptal edildiği anda arabada çalışmayı bırakır.</item>
-        <item>Ayarlar, hızlı bir işlemin kontrol panelinden başka bir şey yapamayacağı durumlarda sizi uyarır. Kilit veya alarm paneli gibi tek dokunuşun açık bir anlamı olmayan cihazlar, sürüş sırasında yön tahmin etmek yerine Geçiş\'i veya Home Assistant eylemini seçmenizi ister.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 artık REST, WebSocket ve push bağlantılarını başlatmadan önce kayıtlı bir Home Assistant oturumunu kontrol ediyor. Reddedilen kimlik bilgileri, Home Assistant\'nin IP yasağını tetiklemeye yetecek kadar eşzamanlı kimlik doğrulama hatası üretmek yerine, koordineli bir şekilde bir kez yenilenir veya oturum açmanıza geri döner.</item>
-        <item>403 Yasak yanıtı artık kayıtlı oturum açma bilgilerinizi silmeden bağlantı ve telemetri yeniden denemelerini duraklatıyor ve JSON hatası göstermek yerine sizi Home Assistant\'nin IP yasağı veya ters proxy ayarlarına yönlendiriyor.</item>
-        <item>Uzun selamlaşmalar ve sayfa başlıkları artık tek satırda kalarak kişilerin ve durum göstergelerinin yanındaki alana sığıyor. Bu, son harflerin dar ekranlarda ikinci bir satıra sarılmasını düzeltir.</item>
-        <item>Enerji görünümü artık üç fazlı bir bağlantının aynı anda içe ve dışa aktarımını gösterebiliyor; bu, güneş enerjisinin yalnızca bir fazda kullanılmasına izin verildiğinde gerçekleşir: diğer ikisi çekmeye devam ederken bu faz geri beslenir. L1, L2 ve L3 için içe ve dışa aktarma gücünü haritalandırmak için Ayarlar › Enerji › Elektrik altında "Faz başına içe/dışa aktar" seçeneğini açın. Elektrik karosu daha sonra denge yerine her iki rakamı da gösterir ve Şimdi kartı bunları faz başına dağıtır. HKI 7, faz başına bir sayaç raporu aktarımı gördüğünde ayarı belirtir ve elektrik kaynağı cihazınızdaki yuvaları doldurur. Varsayılan olarak kapalı; tek fazlı bağlantılar etkilenmez.</item>
-        <item>HKI 7 uygulamasını Google Play\'den yüklediyseniz Play\'in henüz yükleyemeyeceği bir sürüm hakkında artık size bilgi verilmez. Sürümler önce GitHub\'da yayınlanır ve yavaş yavaş Play\'e ulaşır; dolayısıyla bildirim, cihazınız için mevcut olmayan bir sürüme işaret edebilir. Play\'in dışına yüklenen kopyalar, yayınlandığı anda yayından haberdar olmaya devam eder.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Home Assistant Ayarlar\'dan, Geliştirici araçlarından veya HACS\'tan geri dönüş artık üstte yeniden açmak yerine HKI 7 Ayarlar\'da aynı konumu geri yüklüyor.</item>
-        <item>Android 17 artık Home Assistant bulmadan veya doğrudan bağlanmadan önce Yerel ağ erişimi istiyor, böylece yerel sunucular API 37 ile çalışmaya devam ediyor. Ayarlar › Bağlantı, buna izin verilip verilmediğini gösterir ve kurulumdan uzun süre sonra Android 17 yükseltmesi geldiğinde tekrar sorabilir.</item>
-        <item>Güncelleme bildirimleri artık HKI 7\'nin kendi bildirim panelinde de, sürüm notlarına giden "Nelerin değiştiğini görün" bağlantısıyla birlikte görünüyor. Sistem bildirimi, kaydırdığınızda kaybolur; bu kalır ve Ayarlar › Hakkında bölümündeki güncellemelerin kontrol edilmesi onu geri getirir.</item>
-        <item>Ayarlar\'daki izin kutucukları artık izin verdikten sonra geri döndüğünüzde güncelleniyor. Konum, pil optimizasyonu ve arka plan kullanımı, Ayarlar kapatılıp yeniden açılana kadar eski durumu göstermeye devam etti.</item>
+        <item>Posterler ve arka planlar içeren Yeni Plex Son Eklenen widget. Plex\\\'te açmak için bir başlığa dokunun.</item>
+        <item>Yeni UniFi Ağı, Unraid ve NZBHydra widget\\\'ları. Tam sayfaya giden bir düğmeyle özet için birine dokunun; NZBHydra widget\\\'ı hızlı bir arama açar.</item>
+        <item>Yarım genişlikteki veya kare şeklindeki ev laboratuvarı widget\\\'ları artık diğer resim kartlarında olduğu gibi etiketli büyük bir resim gösteriyor. Widget seçici, bir entegrasyon eksik olduğunda ilk önce hangi entegrasyonun kurulacağını söyler.</item>
+        <item>UniFi, her birinin hangi cihaz üzerinden bağlandığı ve yalnızca bir cihazın içindeki bağlantı noktalarını gösteren gerçek ürün fotoğraflarını gösterir. Home Assistant tarafından kapatılan istemci izleyiciler, cihaz başına istemci sayıları ve Wi-Fi QR kodları uygulamadan açılabilir.</item>
+        <item>Unraid artık her diski listeliyor, her Docker kapsayıcısını bir kez gösteriyor ve Eylemler listesi karanlık temalarda okunabiliyor.</item>
+        <item>AdGuard Home widget\\\'ı, her biri kendi koruma anahtarına sahip olan tüm AdGuard sunucularınızı birleştirir.</item>
+        <item>NZBHydra, sonuçları NZBHydra\\\'nın kullandığı indiriciye gönderebilir ve bir indeksleyici sağladığında kapak resmini gösterir. Daha büyük görmek için resme dokunun.</item>
+        <item>İndirilenler widget\\\'ındaki indirme hızları, ekrandayken her 10 saniyede bir yenilenir.</item>
+        <item>Gezinti çubuğunda sığmayacak kadar çok sekme olduğunda, bir sonraki sekmeye geçmeden önce kaydırma işlemi ilk olarak çubuğu sonuna kadar kaydırır.</item>
+        <item>Bildirim yakalayıcı artık oda sayfalarında da gösteriliyor ve widget seçicinin ada göre görünümünde kare döşemeler kullanılıyor.</item>
     </string-array>
 </resources>

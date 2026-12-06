@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,%1$s로 보냄,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,다시 보내기,
 nzbhydra_send_failed,,Could not send: %1$s,보낼 수 없습니다: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,결과를 보내려면 설정에서 SABnzbd 또는 NZBGet을 설정하세요.,
+homelab_adguard_partly,,Protected on %1$d of %2$d,%2$d의 %1$d에서 보호됨,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d 클라이언트 추적기가 비활성화되었습니다.,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,UniFi 통합으로 인해 클라이언트 트래커가 비활성화됩니다. 네트워크에 누가 있는지 확인할 수 있습니다.,
+unifi_uplink_via,,via %1$s,%1$s을 통해,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,피드 %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,QR코드로 참여하기,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant에는 이 네트워크에 대한 QR 코드가 꺼져 있습니다.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,QR 코드 켜기,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,활성화되었습니다. Home Assistant은 약 30초 안에 UniFi를 다시 로드합니다.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,이름 복사,
+unifi_wlan_phone_settings,,Wi-Fi settings,Wi-Fi 설정,
+unifi_enable_in_ha,,Enable in Home Assistant,Home Assistant에서 활성화,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,장치별 클라이언트 수가 꺼져 있습니다.,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,각 액세스 포인트와 스위치가 서비스하는 클라이언트 수를 확인할 수 있습니다.,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra의 다운로더,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",결과는 NZBHydra 자체가 설정된 다운로더(기본 다운로더)로 이동하며 Hydra는 자체 카테고리 매핑을 적용합니다. Hydra에 인증이 설정된 경우에만 Hydra의 로그인 정보를 입력하세요.,
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra 사용자 이름(선택 사항),
+homelab_open_page,,Open page,페이지 열기,
+homelab_open_unifi,,Open UniFi,오픈 유니파이,
+homelab_open_unraid,,Open Unraid,오픈 언레이드,
+homelab_open_nzbhydra,,Open NZBHydra,NZBHydra 열기,
+homelab_plex_recent_title,,Plex Recently Added,최근 추가된 Plex,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",포스터와 함께 Plex 서버의 최신 영화 및 에피소드,
+homelab_plex_recent_today,,%1$d added today,%1$d 오늘 추가됨,app fills in %1$d — keep them
+homelab_plex_all,,All,전체,
+homelab_plex_movies,,Movies,영화 산업,
+homelab_plex_episodes,,Episodes,에피소드,
+homelab_plex_music,,Music,음악,
+homelab_plex_other,,Other,다른,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Home Assistant에 Plex 또는 Plex 최근 추가 통합이 필요합니다.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,UniFi 네트워크,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","UniFi 장치, 클라이언트, 인터넷 트래픽을 한눈에 살펴보세요",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d 온라인 · %3$d 클라이언트,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,업데이트 %1$d개,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Home Assistant에 UniFi 네트워크 통합이 필요합니다.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,미습,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Unraid 서버의 어레이 사용량, CPU, 메모리, 디스크 및 컨테이너",
+homelab_unraid_status,,Array %1$s · %2$d containers,배열 %1$s · %2$d 컨테이너,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d 디스크에 주의가 필요함,app fills in %1$d — keep them
+homelab_unraid_array,,Array,정렬,
+homelab_unraid_containers,,Containers,컨테이너,
+homelab_unraid_hottest,,Hottest disk,가장 인기 있는 디스크,
+homelab_unraid_disks,,Disks,디스크,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Home Assistant에 Unraid 통합이 필요합니다.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZB히드라,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,인덱서를 검색하고 결과를 다운로더에 보냅니다.,
+homelab_nzbhydra_tap_to_search,,Tap to search,검색하려면 탭하세요.,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,먼저 설정 › 연결된 앱에서 NZBHydra를 설정하세요.,
 logs_title,,Connection log,연결 로그,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,홈어시스턴트에 대한 앱 연결이 수행한 작업,don't translate Home Assistant
 logs_empty,,Connection log,연결 로그,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","UniFi 통합이 설치되어 있으면 배터리 다음에 UniFi Network 페이지가 나타나 게이트웨이, 스위치, 액세스 포인트, Wi-Fi 네트워크, 클라이언트를 보여줍니다.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","Unraid 통합이 설치되어 있으면 UniFi 다음에 Unraid 페이지가 나타나 어레이 사용량, 패리티, 모든 디스크, 공유, Docker 컨테이너, 가상 머신을 보여줍니다.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra는 설정 › 연결된 앱에 있는 새 연결 앱입니다. 모든 인덱서를 검색하고 결과를 SABnzbd 또는 NZBGet으로 바로 보내세요. NZB 파일은 절대 휴대폰에 다운로드되지 않습니다.,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,포스터와 배경이 포함된 새로운 Plex 최근 추가 위젯. 제목을 탭하여 Plex에서 엽니다.,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","새로운 UniFi 네트워크, Unraid 및 NZBHydra 위젯. 전체 페이지로 이동하는 버튼이 있는 요약을 보려면 하나를 탭하세요. NZBHydra 위젯은 빠른 검색을 엽니다.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.",절반 너비 또는 정사각형의 홈 랩 위젯은 이제 다른 그림 카드처럼 레이블이 있는 하나의 큰 그림을 표시합니다. 위젯 선택기는 통합이 누락된 경우 먼저 설치할 통합을 알려줍니다.,
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi는 실제 제품 사진, 각 장치가 어떤 장치를 통해 연결되는지, 장치 내부의 포트만 보여줍니다. Home Assistant이 꺼진 클라이언트 추적기, 장치별 클라이언트 수 및 Wi-Fi QR 코드를 앱에서 켤 수 있습니다.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.",Unraid는 이제 모든 디스크를 나열하고 각 Docker 컨테이너를 한 번 표시하며 어두운 테마에서 작업 목록을 읽을 수 있습니다.,
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.",AdGuard 홈 위젯은 모든 AdGuard 서버를 각각 자체 보호 스위치와 결합합니다.,
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.",NZBHydra는 NZBHydra 자체가 사용하는 다운로더에 결과를 보낼 수 있으며 인덱서가 제공할 때 표지 아트를 표시합니다. 더 크게 보려면 이미지를 탭하세요.,
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,다운로드 위젯의 다운로드 속도는 화면에 표시되는 동안 10초마다 새로고침됩니다.,
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",탐색 모음에 탭이 너무 많아지면 스와이프를 통해 먼저 막대를 끝까지 스크롤한 후 다음 탭으로 이동합니다.,
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",알림 그래버는 이제 룸 페이지에도 표시되며 위젯 선택기의 이름별 보기는 정사각형 타일을 사용합니다.,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,

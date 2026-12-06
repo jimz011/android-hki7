@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,%1$s adresine gönderildi,app fills in %1$s — keep
 nzbhydra_send_again,,Send again,Tekrar gönder,
 nzbhydra_send_failed,,Could not send: %1$s,Gönderilemedi: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Sonuçları göndermek için Ayarlar'da SABnzbd veya NZBGet'i ayarlayın.,
+homelab_adguard_partly,,Protected on %1$d of %2$d,%2$d / %1$d tarihinde korunuyor,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d istemci izleyicileri devre dışı bırakıldı,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"UniFi entegrasyonu, istemci izleyicilerini devre dışı bırakır. Ağınızda kimlerin olduğunu görmelerini sağlayın.",
+unifi_uplink_via,,via %1$s,%1$s aracılığıyla,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Beslemeler %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,QR koduyla katılın,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant bu ağın QR kodunu kapattı.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,QR kodunu açın,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Etkinleştirilmiş. Home Assistant UniFi'yi yaklaşık 30 saniyede yeniden yükler.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Adı kopyala,
+unifi_wlan_phone_settings,,Wi-Fi settings,Wi-Fi ayarları,
+unifi_enable_in_ha,,Enable in Home Assistant,Home Assistant'da etkinleştir,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Cihaz başına istemci sayısı kapalı,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Her erişim noktası ve anahtarın kaç istemciye hizmet verdiğini görmelerini sağlayın.,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra'nın indiricisi,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Sonuçlar, NZBHydra'nın kurulduğu indiriciye (birincil olanı) gider ve Hydra kendi kategori eşlemesini uygular. Hydra'nın oturum açma bilgilerini yalnızca Hydra'da kimlik doğrulama açıksa doldurun.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra kullanıcı adı (isteğe bağlı),
+homelab_open_page,,Open page,Sayfayı aç,
+homelab_open_unifi,,Open UniFi,UniFi'yi açın,
+homelab_open_unraid,,Open Unraid,Unraid'i aç,
+homelab_open_nzbhydra,,Open NZBHydra,NZBHydra'yı açın,
+homelab_plex_recent_title,,Plex Recently Added,Plex Son Eklenenler,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Posterleriyle Plex sunucunuzdaki en yeni filmler ve bölümler,
+homelab_plex_recent_today,,%1$d added today,%1$d bugün eklendi,app fills in %1$d — keep them
+homelab_plex_all,,All,Tüm,
+homelab_plex_movies,,Movies,Filmler,
+homelab_plex_episodes,,Episodes,Bölümler,
+homelab_plex_music,,Music,Müzik,
+homelab_plex_other,,Other,Diğer,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Home Assistant'da Plex veya Son Eklenen Plex entegrasyonu gerekiyor.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,UniFi Ağı,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Bir bakışta UniFi cihazlarınız, müşterileriniz ve internet trafiğiniz",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d çevrimiçi · %3$d istemciler,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d güncelleme,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d güncelleme,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Home Assistant'da UniFi Ağı entegrasyonu gerekiyor.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Baskını geri al,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Unraid sunucunuzun dizi kullanımı, CPU'su, belleği, diskleri ve konteynerleri",
+homelab_unraid_status,,Array %1$s · %2$d containers,Dizi %1$s · %2$d kapsayıcılar,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d disklerle ilgilenilmesi gerekiyor,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Sıralamak,
+homelab_unraid_containers,,Containers,Konteynerler,
+homelab_unraid_hottest,,Hottest disk,En sıcak disk,
+homelab_unraid_disks,,Disks,Diskler,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Home Assistant'da Unraid entegrasyonu gerekiyor.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,Dizin oluşturucularınızı arayın ve sonucu indiricinize gönderin,
+homelab_nzbhydra_tap_to_search,,Tap to search,Aramak için dokunun,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Önce Ayarlar › Bağlı uygulamalar bölümünde NZBHydra'yı kurun.,
 logs_title,,Connection log,Bağlantı günlüğü,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Uygulamanın Home Assistant ile bağlantısı ne yapıyor?,don't translate Home Assistant
 logs_empty,,Connection log,Bağlantı günlüğü,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","UniFi entegrasyonu kurulu olduğunda Pil'den sonra bir UniFi Network sayfası görünür; ağ geçidiniz, anahtarlarınız, erişim noktalarınız, Wi-Fi ağlarınız ve istemcilerinizle.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","Bir Unraid entegrasyonu kurulu olduğunda UniFi'den sonra bir Unraid sayfası görünür; dizi kullanımı, eşlik, her disk, paylaşımlar, Docker kapsayıcıları ve sanal makinelerle.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,"NZBHydra, Ayarlar › Bağlı uygulamalar altında yeni bir bağlı uygulamadır. Tüm dizinleyicilerinizde arama yapın ve bir sonucu doğrudan SABnzbd veya NZBGet'e gönderin. NZB dosyası asla telefonunuza indirilmez.",
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,Posterler ve arka planlar içeren Yeni Plex Son Eklenen widget. Plex\\'te açmak için bir başlığa dokunun.,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Yeni UniFi Ağı, Unraid ve NZBHydra widget\\'ları. Tam sayfaya giden bir düğmeyle özet için birine dokunun; NZBHydra widget\\'ı hızlı bir arama açar.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","Yarım genişlikteki veya kare şeklindeki ev laboratuvarı widget\\'ları artık diğer resim kartlarında olduğu gibi etiketli büyük bir resim gösteriyor. Widget seçici, bir entegrasyon eksik olduğunda ilk önce hangi entegrasyonun kurulacağını söyler.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi, her birinin hangi cihaz üzerinden bağlandığı ve yalnızca bir cihazın içindeki bağlantı noktalarını gösteren gerçek ürün fotoğraflarını gösterir. Home Assistant tarafından kapatılan istemci izleyiciler, cihaz başına istemci sayıları ve Wi-Fi QR kodları uygulamadan açılabilir.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Unraid artık her diski listeliyor, her Docker kapsayıcısını bir kez gösteriyor ve Eylemler listesi karanlık temalarda okunabiliyor.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","AdGuard Home widget\\'ı, her biri kendi koruma anahtarına sahip olan tüm AdGuard sunucularınızı birleştirir.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.","NZBHydra, sonuçları NZBHydra\\'nın kullandığı indiriciye gönderebilir ve bir indeksleyici sağladığında kapak resmini gösterir. Daha büyük görmek için resme dokunun.",
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"İndirilenler widget\\'ındaki indirme hızları, ekrandayken her 10 saniyede bir yenilenir.",
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Gezinti çubuğunda sığmayacak kadar çok sekme olduğunda, bir sonraki sekmeye geçmeden önce kaydırma işlemi ilk olarak çubuğu sonuna kadar kaydırır.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",Bildirim yakalayıcı artık oda sayfalarında da gösteriliyor ve widget seçicinin ada göre görünümünde kare döşemeler kullanılıyor.,
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,

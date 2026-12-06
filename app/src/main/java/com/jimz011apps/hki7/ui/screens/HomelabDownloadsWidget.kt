@@ -63,6 +63,17 @@ private fun rememberDownloadClients(widget: HKIHomelabWidget, viewModel: MainVie
     val devices by viewModel.deviceRegistry.collectAsState()
     val clients = remember(registry, devices) { discoverDownloadClients(registry, devices) }
     val ids = remember(clients) { clients.flatMap { it.entityIds } }
+    // The download integrations poll their servers every 30 s (SABnzbd, NZBGet) or so, which makes
+    // a speed look frozen. While a card is on screen, ask HA to poll now and then; the coordinator
+    // refreshes every entity of that server at once, so one sensor per client is enough.
+    val pollIds = remember(clients) { clients.mapNotNull { it.downloadSpeedEntityId } }
+    androidx.compose.runtime.LaunchedEffect(pollIds) {
+        if (pollIds.isEmpty()) return@LaunchedEffect
+        while (true) {
+            kotlinx.coroutines.delay(10_000)
+            viewModel.requestEntityUpdate(pollIds)
+        }
+    }
     val flow = remember(viewModel, ids) { viewModel.entitiesFor(ids) }
     val entities by flow.collectAsState()
     return remember(entities, clients) {
@@ -118,7 +129,11 @@ internal fun DownloadsHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
         title = stringResource(R.string.homelab_downloads_title),
         status = status,
         statusColor = statusColor,
-        onClick = if (isEditMode) null else ({ showDialog = true })
+        onClick = if (isEditMode) null else ({ showDialog = true }),
+        hero = { square ->
+            if (readings.isEmpty()) MdiIcon("mdi:download-off", tint = appColors.onMuted, size = 40.dp)
+            else HomelabHeroValue(formatRate(totalDown), stringResource(R.string.homelab_download_speed), "mdi:arrow-down-bold", DownloadGreen, square)
+        }
     ) {
         if (readings.isEmpty()) {
             HomelabEmptyState("mdi:download-off", stringResource(R.string.homelab_downloads_none), Modifier.weight(1f))

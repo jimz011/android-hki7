@@ -57,6 +57,9 @@
     <plurals name="global_search_entity_count">
         <item quantity="other">%1$d エンティティ</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="other">%1$d 件のアップデート</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="other">%1$d 文字</item>
     </plurals>

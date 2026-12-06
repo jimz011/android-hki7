@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,ส่งไปที่ %1$s,app fills in %1$s — 
 nzbhydra_send_again,,Send again,ส่งอีกครั้ง,
 nzbhydra_send_failed,,Could not send: %1$s,ไม่สามารถส่ง: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,ตั้งค่า SABnzbd หรือ NZBGet ในการตั้งค่าเพื่อส่งผลลัพธ์,
+homelab_adguard_partly,,Protected on %1$d of %2$d,ป้องกันเมื่อ %1$d จาก %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d ตัวติดตามไคลเอ็นต์ถูกปิดใช้งาน,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,การรวม UniFi ทำให้ตัวติดตามไคลเอนต์ถูกปิดใช้งาน ช่วยให้พวกเขาเห็นว่าใครอยู่ในเครือข่ายของคุณ,
+unifi_uplink_via,,via %1$s,ผ่าน %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,โพอี %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,ฟีด %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,เข้าร่วมด้วยรหัส QR,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant ปิดโค้ด QR สำหรับเครือข่ายนี้แล้ว,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,เปิดรหัส QR,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,เปิดใช้งานแล้ว Home Assistant รีโหลด UniFi ในเวลาประมาณ 30 วินาที,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,คัดลอกชื่อ,
+unifi_wlan_phone_settings,,Wi-Fi settings,การตั้งค่า Wi-Fi,
+unifi_enable_in_ha,,Enable in Home Assistant,เปิดใช้งานใน Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,จำนวนไคลเอ็นต์ต่ออุปกรณ์ปิดอยู่,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,เปิดใช้งานเพื่อดูว่าแต่ละจุดเข้าใช้งานและสวิตช์ให้บริการไคลเอ็นต์จำนวนเท่าใด,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,โปรแกรมดาวน์โหลดของ NZBHydra,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.",ผลลัพธ์ไปที่ตัวดาวน์โหลด NZBHydra เองได้รับการตั้งค่าด้วย (อันหลัก) และ Hydra จะใช้การแมปหมวดหมู่ของตัวเอง กรอกข้อมูลเข้าสู่ระบบของ Hydra เฉพาะเมื่อ Hydra เปิดการตรวจสอบสิทธิ์แล้วเท่านั้น,
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),ชื่อผู้ใช้ NZBHydra (ไม่บังคับ),
+homelab_open_page,,Open page,เปิดหน้า,
+homelab_open_unifi,,Open UniFi,เปิด UniFi,
+homelab_open_unraid,,Open Unraid,เปิด Unraid,
+homelab_open_nzbhydra,,Open NZBHydra,เปิด NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,เพล็กซ์ที่เพิ่มล่าสุด,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",ภาพยนตร์และตอนใหม่ล่าสุดบนเซิร์ฟเวอร์ Plex ของคุณพร้อมโปสเตอร์,
+homelab_plex_recent_today,,%1$d added today,%1$d เพิ่มแล้ววันนี้,app fills in %1$d — keep them
+homelab_plex_all,,All,ทั้งหมด,
+homelab_plex_movies,,Movies,ภาพยนตร์,
+homelab_plex_episodes,,Episodes,ตอน,
+homelab_plex_music,,Music,ดนตรี,
+homelab_plex_other,,Other,อื่น,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,ต้องการการรวม Plex หรือ Plex ที่เพิ่มล่าสุดใน Home Assistant,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,เครือข่ายยูนิไฟ,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance",ภาพรวมอุปกรณ์ UniFi ไคลเอนต์ และการรับส่งข้อมูลอินเทอร์เน็ตของคุณ,
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d ออนไลน์ · ลูกค้า %3$d,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,อัปเดต %1$d รายการ,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,ต้องการการรวมเครือข่าย UniFi ใน Home Assistant,don't translate Home Assistant
+homelab_unraid_title,,Unraid,ยกเลิกการจู่โจม,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server",การใช้งานอาร์เรย์ CPU หน่วยความจำ ดิสก์ และคอนเทนเนอร์ของเซิร์ฟเวอร์ Unraid ของคุณ,
+homelab_unraid_status,,Array %1$s · %2$d containers,อาร์เรย์ %1$s · %2$d คอนเทนเนอร์,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,ดิสก์ %1$d จำเป็นต้องได้รับการดูแล,app fills in %1$d — keep them
+homelab_unraid_array,,Array,อาร์เรย์,
+homelab_unraid_containers,,Containers,ตู้คอนเทนเนอร์,
+homelab_unraid_hottest,,Hottest disk,ดิสก์ที่ร้อนแรงที่สุด,
+homelab_unraid_disks,,Disks,ดิสก์,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,ต้องการการบูรณาการ Unraid ใน Home Assistant,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBไฮดรา,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,ค้นหาตัวสร้างดัชนีของคุณและส่งผลลัพธ์ไปยังผู้ดาวน์โหลดของคุณ,
+homelab_nzbhydra_tap_to_search,,Tap to search,แตะเพื่อค้นหา,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,ตั้งค่า NZBHydra ในการตั้งค่า > แอปที่เชื่อมต่อก่อน,
 logs_title,,Connection log,บันทึกการเชื่อมต่อ,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,การเชื่อมต่อของแอปกับ Home Assistant กำลังทำอะไรอยู่,don't translate Home Assistant
 logs_empty,,Connection log,บันทึกการเชื่อมต่อ,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.",หน้า UniFi Network จะปรากฏหลังแบตเตอรี่เมื่อติดตั้งการผสานรวม UniFi แสดงเกตเวย์ สวิตช์ จุดเข้าใช้งาน เครือข่าย Wi-Fi และไคลเอนต์ของคุณ,
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.",หน้า Unraid จะปรากฏหลัง UniFi เมื่อติดตั้งการผสานรวม Unraid แสดงการใช้งานอาร์เรย์ พาริตี ดิสก์ทุกตัว การแชร์ คอนเทนเนอร์ Docker และเครื่องเสมือน,
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra เป็นแอปที่เชื่อมต่อใหม่ใน การตั้งค่า › แอปที่เชื่อมต่อ ค้นหาจากอินเด็กเซอร์ทั้งหมดของคุณและส่งผลลัพธ์ไปยัง SABnzbd หรือ NZBGet โดยตรง ไฟล์ NZB จะไม่ถูกดาวน์โหลดลงโทรศัพท์ของคุณเลย,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,ใหม่วิดเจ็ต Plex ที่เพิ่มล่าสุดพร้อมโปสเตอร์และฉากหลัง แตะชื่อเพื่อเปิดใน Plex,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","วิดเจ็ต UniFi Network, Unraid และ NZBHydra ใหม่ แตะรายการใดรายการหนึ่งเพื่อดูข้อมูลสรุปพร้อมปุ่มไปยังหน้าเต็ม วิดเจ็ต NZBHydra จะเปิดการค้นหาอย่างรวดเร็ว",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.",วิดเจ็ตโฮมแล็บที่ครึ่งความกว้างหรือสี่เหลี่ยมจัตุรัสจะแสดงรูปภาพขนาดใหญ่หนึ่งภาพพร้อมป้ายกำกับ เช่นเดียวกับการ์ดรูปภาพอื่นๆ เครื่องมือเลือกวิดเจ็ตจะบอกคุณว่าต้องติดตั้งการรวมระบบใดก่อนเมื่อขาดหายไป,
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.",UniFi แสดงภาพถ่ายผลิตภัณฑ์จริง อุปกรณ์ที่แต่ละอุปกรณ์เชื่อมต่อผ่าน และพอร์ตภายในอุปกรณ์เท่านั้น ตัวติดตามลูกค้า จำนวนไคลเอนต์ต่ออุปกรณ์ และรหัส QR Wi-Fi ที่ Home Assistant ปิดอยู่ สามารถเปิดได้จากแอป,don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.",ตอนนี้ Unraid จะแสดงรายการทุกดิสก์ แสดงแต่ละคอนเทนเนอร์ Docker หนึ่งครั้ง และรายการการดำเนินการสามารถอ่านได้บนธีมสีเข้ม,
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.",วิดเจ็ต AdGuard Home รวมเซิร์ฟเวอร์ AdGuard ทั้งหมดของคุณเข้าด้วยกัน โดยแต่ละเซิร์ฟเวอร์มีสวิตช์ป้องกันของตัวเอง,
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.",NZBHydra สามารถส่งผลลัพธ์ไปยังตัวดาวน์โหลดที่ NZBHydra ใช้เอง และแสดงภาพหน้าปกเมื่อตัวจัดทำดัชนีจัดเตรียมไว้ให้ แตะที่ภาพเพื่อดูขนาดใหญ่ขึ้น,
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,ความเร็วในการดาวน์โหลดบนวิดเจ็ตดาวน์โหลดจะรีเฟรชทุกๆ 10 วินาทีขณะที่วิดเจ็ตอยู่บนหน้าจอ,
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",เมื่อแถบนำทางมีแท็บมากเกินพอดี การปัดจะเลื่อนแถบนั้นไปจนสุดก่อนจะย้ายไปยังแท็บถัดไป,
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",ตอนนี้ตัวดึงการแจ้งเตือนจะแสดงบนหน้าห้องด้วย และมุมมองตามชื่อของเครื่องมือเลือกวิดเจ็ตจะใช้ไทล์สี่เหลี่ยม,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

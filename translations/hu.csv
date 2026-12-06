@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,Elküldve: %1$s,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,Küldje el újra,
 nzbhydra_send_failed,,Could not send: %1$s,Nem sikerült elküldeni: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Az eredmények elküldéséhez állítsa be a SABnzbd-t vagy az NZBGet-et a Beállításokban.,
+homelab_adguard_partly,,Protected on %1$d of %2$d,Védett: %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,A %1$d ügyfélkövetők le vannak tiltva,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"Az UniFi integráció letiltja az ügyfélkövetőket. Engedélyezze számukra, hogy lássák, kik vannak a hálózaton.",
+unifi_uplink_via,,via %1$s,ezen keresztül: %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Hírcsatornák %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,Csatlakozzon QR kóddal,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant ki van kapcsolva a QR-kód ehhez a hálózathoz.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,Kapcsolja be a QR-kódot,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Engedélyezve. A Home Assistant körülbelül 30 másodpercen belül újratölti az UniFi-t.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Név másolása,
+unifi_wlan_phone_settings,,Wi-Fi settings,Wi-Fi beállítások,
+unifi_enable_in_ha,,Enable in Home Assistant,Engedélyezés itt: Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Az eszközönkénti kliensszámlálás ki van kapcsolva,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Engedélyezze számukra, hogy lássák, hány klienst szolgálnak ki az egyes hozzáférési pontok és kapcsolók.",
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra letöltő,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Az eredmények az NZBHydra letöltőhöz kerülnek (az elsődleges), és a Hydra saját kategórialeképezést alkalmaz. Csak akkor adja meg a Hydra bejelentkezési adatait, ha a Hydra hitelesítés be van kapcsolva.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra felhasználónév (opcionális),
+homelab_open_page,,Open page,Nyissa meg az oldalt,
+homelab_open_unifi,,Open UniFi,Nyissa meg az UniFi-t,
+homelab_open_unraid,,Open Unraid,Nyissa meg az Unraid-et,
+homelab_open_nzbhydra,,Open NZBHydra,Nyissa meg az NZBHydra-t,
+homelab_plex_recent_title,,Plex Recently Added,Plex Nemrég hozzáadva,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","A legújabb filmek és epizódok a Plex szerveren, plakátjaikkal",
+homelab_plex_recent_today,,%1$d added today,%1$d ma hozzáadva,app fills in %1$d — keep them
+homelab_plex_all,,All,Minden,
+homelab_plex_movies,,Movies,Filmek,
+homelab_plex_episodes,,Episodes,Epizódok,
+homelab_plex_music,,Music,Zene,
+homelab_plex_other,,Other,Más,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,"Szüksége van a Plexre vagy a Plexre, a közelmúltban hozzáadott integrációra a Home Assistant-ban.",don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,UniFi hálózat,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Az Ön UniFi-eszközei, kliensei és internetes forgalma egy pillantással",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d ügyfelek,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d frissítés,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d frissítés,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,UniFi Network integrációt igényel a Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Unraid,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Az Unraid szerver tömbhasználata, CPU, memória, lemezek és konténerek",
+homelab_unraid_status,,Array %1$s · %2$d containers,%1$s tömb · %2$d tároló,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d lemezek figyelmet igényelnek,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Sor,
+homelab_unraid_containers,,Containers,Konténerek,
+homelab_unraid_hottest,,Hottest disk,Legforróbb lemez,
+homelab_unraid_disks,,Disks,Lemezek,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Unraid integrációt igényel a Home Assistant.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,"Keressen az indexelők között, és küldje el az eredményt a letöltőnek",
+homelab_nzbhydra_tap_to_search,,Tap to search,Koppintson a kereséshez,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Állítsa be az NZBHydra szolgáltatást a Beállítások › Először a csatlakoztatott alkalmazásokban.,
 logs_title,,Connection log,Csatlakozási napló,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mit csinál az alkalmazás Home Assistant kapcsolata,don't translate Home Assistant
 logs_empty,,Connection log,Csatlakozási napló,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","A UniFi-integráció telepítésekor az Akkumulátor után megjelenik egy UniFi Network oldal az átjáróval, a kapcsolókkal, a hozzáférési pontokkal, a Wi-Fi-hálózatokkal és a kliensekkel.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","Unraid-integráció telepítésekor a UniFi után megjelenik egy Unraid oldal a tömb kihasználtságával, a paritással, minden lemezzel, a megosztásokkal, a Docker-konténerekkel és a virtuális gépekkel.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,"Az NZBHydra egy új csatlakoztatott alkalmazás a Beállítások › Csatlakoztatott alkalmazások alatt. Keress az összes indexelődben, és küldj egy találatot közvetlenül a SABnzbd-nek vagy az NZBGetnek. Az NZB-fájl soha nem töltődik le a telefonodra.",
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,"Új Plex Nemrég hozzáadott widget poszterekkel és hátterekkel. Koppintson egy címre, hogy megnyissa a Plexben.",
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Új UniFi hálózat, Unraid és NZBHydra kütyü. Koppintson az egyikre az összefoglaló megtekintéséhez egy gombbal a teljes oldalra; az NZBHydra widget gyorskeresést nyit meg.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","A fél szélességű vagy négyzet alakú otthoni labor widgetek most egy nagy, címkével ellátott képet mutatnak, akárcsak a többi képkártya. A widgetválasztó megmondja, melyik integrációt telepítse először, ha valamelyik hiányzik.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","Az UniFi valós termékfotókat jelenít meg, melyik eszközön keresztül csatlakozik, és csak az eszközön belüli portokat. A Home Assistant kikapcsolt ügyfélkövetők, eszközenkénti kliensszámlálók és Wi-Fi QR-kódok bekapcsolhatók az alkalmazásból.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Az Unraid mostantól minden lemezt felsorol, minden Docker-tárolót egyszer megjelenít, és a Műveletek lista olvasható sötét témák esetén.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","Az AdGuard Home widget egyesíti az összes AdGuard szervert, mindegyik saját védelmi kapcsolóval.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.","Az NZBHydra elküldheti az eredményeket a maga NZBHydra által használt letöltőnek, és megjeleníti a borítót, ha egy indexelő biztosítja. Koppintson a képre, hogy nagyobb méretben jelenítse meg.",
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"A Letöltések widget letöltési sebessége 10 másodpercenként frissül, amíg a képernyőn van.",
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Ha a navigációs sávban több lap van, mint amennyi elfér, a csúsztatással először a sáv a végére görget, mielőtt a következő lapra lépne.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Az értesítési gyűjtő mostantól a szobák oldalain is megjelenik, a widgetválasztó név szerinti nézete pedig négyzet alakú csempéket használ.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

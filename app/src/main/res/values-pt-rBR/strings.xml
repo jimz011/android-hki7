@@ -3961,62 +3961,6 @@
     <string name="settings_local_network_allowed">Permitido</string>
     <string name="settings_local_network_not_allowed">Não permitido — Home Assistant não pode ser acessado diretamente no seu Wi-Fi</string>
     <string name="update_see_changes">Veja o que mudou</string>
-    <string-array name="cr_whats_new_1_4_0">
-        <item>Pop-ups para cortinas, persianas, venezianas e portas de garagem possuem botões de posicionamento rápido (0, 25, 75 e 100 por cento) sob o controle deslizante.</item>
-        <item>O coletor de notificações na borda esquerda permanece no lugar enquanto você desliza entre as páginas em vez de deslizar em cada uma delas.</item>
-        <item>As configurações têm um novo título Modo Tablet com Protetor de tela e Dispositivo, para que as opções do tablet de parede sejam agrupadas.</item>
-        <item>Sensores extras de dispositivos agora estão desativados por padrão em novas instalações. Se você já os usa, eles permanecem.</item>
-        <item>O Android Auto mostra os atalhos de cada casa que você adicionou. Cada botão funciona independentemente da página inicial aberta no seu telefone e, quando mais de uma página inicial é exibida, cada botão indica a qual página inicial ele pertence.</item>
-        <item>HKI 7 permanece rápido durante sessões longas, em vez de ficar lento quanto mais tempo fica aberto.</item>
-        <item>Os mapas seguem seus dedos suavemente quando você aperta para ampliar, e o mapa permanece preenchido enquanto novos detalhes são carregados.</item>
-        <item>Os instantâneos da câmera e os mapas de vácuo do robô não param mais de carregar depois de um tempo. Eles também pausam enquanto HKI 7 está em segundo plano e são atualizados quando você volta.</item>
-        <item>Os controles deslizantes para persianas, venezianas e outras coberturas continuam respondendo após cada alteração e não voltam mais enquanto você os arrasta.</item>
-        <item>A roda de cores das luzes responde de forma confiável e o brilho, a temperatura da cor e os controles deslizantes de cores não saltam mais enquanto você os arrasta.</item>
-        <item>O suporte de encomendas corresponde a todas as 95 integrações de operadoras atuais, incluindo Express One e Overseas Express, com rastreamento manual para DPD.</item>
-        <item>O conteúdo do pacote aparece como título quando disponível. Edite-os nos detalhes do pacote quando a integração expor update_contents; limpe o campo para restaurar o título normal.</item>
-        <item>Os detalhes do pacote são atualizados sem reabri-los e mantêm os dados do remetente e da entrega. Encomendas de transportadoras diferentes com o mesmo número de rastreamento não serão mais confundidas.</item>
-        <item>Adicionar um widget não congela mais o aplicativo em residências com muitos sensores.</item>
-        <item>A página Segurança mostra portas de eletrodomésticos, detecção de janelas abertas e travas para crianças sob seus próprios títulos, portanto, Portas, Janelas e Fechaduras listam apenas as reais. Importe novamente a página Segurança para classificar as entidades existentes.</item>
-        <item>A página Clima importa apenas leituras internas e externas e deixa de fora as temperaturas do computador, telefone e eletrodomésticos.</item>
-        <item>Configurações › O tema tem uma cor separada para botões, blocos e emblemas ativados: a cor do tema ou a sua própria, com um controle deslizante de intensidade para um tom mais suave.</item>
-        <item>Os administradores podem adicionar os sensores da página Segurança à linha do tempo de Eventos com um toque e ainda editar a lista posteriormente.</item>
-        <item>Deslize a barra de navegação para ir para a guia seguinte ou anterior.</item>
-        <item>O painel de notificações não sobe mais quando você limpa todas as notificações.</item>
-        <item>Configurações › Notificações permite escolher quanto tempo as notificações permanecem no painel, de 12 horas a 30 dias ou até você excluí-las.</item>
-        <item>Os botões de notificação no painel são centralizados e o uso de um deles também limpa a notificação da aba de notificações do Android.</item>
-        <item>Os eventos podem ser mostrados primeiro ou agrupados por tipo, com o tipo mais recente no topo.</item>
-        <item>Os principais consumidores na página Energia deixam de fora dispositivos que usam menos de 5 W.</item>
-        <item>Os filtros de eventos permitem escolher por tipo quais alterações a guia Eventos mostra, por exemplo, aberturas e fechamentos de portas, mas apenas movimento sendo detectado, e se deseja mostrar indisponível ou desconhecido.</item>
-        <item>A detecção de janela aberta do tado agora é reconhecida quando a página Segurança é importada.</item>
-        <item>Deslizar entre as guias de navegação continua funcionando enquanto uma visualização como Energia ou Segurança está em uma de suas subpáginas.</item>
-        <item>O seletor de widgets pode listar widgets por categoria ou em ordem alfabética por nome em uma grade.</item>
-        <item>A página Clima nunca importa o clima da corrida de Fórmula 1 e coloca sensores denominados externos ou externos em Externo em vez de Temperatura.</item>
-        <item>A qualidade do ar utiliza o índice de qualidade do ar dos EUA ou da China, dependendo do país definido em Home Assistant.</item>
-        <item>As configurações de Segurança, Clima e Energia possuem uma seção Visibilidade para mostrar ou ocultar grupos inteiros, como janelas, travas para crianças ou vazamentos.</item>
-        <item>Cada conexão Home Assistant mantém seu próprio tema, fontes, ícones e cantos, para que sua casa e seu trabalho possam ter sua própria aparência.</item>
-        <item>Remover uma entidade da página Segurança, Clima ou Bateria realmente a remove, portanto, adicioná-la novamente mais tarde mostra-a novamente.</item>
-        <item>O HACS agora se chama Home Assistant Marketplace e abre em seu novo endereço.</item>
-        <item>A página Segurança mostra portões, persianas, persianas, persianas, cortinas, toldos e amortecedores de ventilação em seus próprios grupos, em vez de um grupo Coberturas.</item>
-        <item>Reordene os blocos de categorias nas páginas Segurança, Clima e Energia no modo de edição.</item>
-        <item>Um novo cartão de fluxo de energia mostra de onde vem e para onde vai sua energia, na página Energia e como um widget.</item>
-        <item>As listas onde você escolhe vários itens têm Selecionar tudo e Desmarcar tudo.</item>
-        <item>Desmarcar um perfil nas configurações do widget de iluminação adaptável não é mais ativado automaticamente.</item>
-        <item>Pop-ups da câmera: quando um sensor de movimento, pessoa ou campainha é acionado, HKI 7 mostra a câmera ao vivo e a fecha após um tempo limite. Configure-os em Configurações › Painel › Pop-ups.</item>
-        <item>Novo protetor de tela para tablets de parede: após um tempo limite de inatividade, um relógio em tela cheia com clima opcional, clima interno, calendário e atalhos (Configurações › Protetor de tela).</item>
-        <item>Configurações › O dispositivo pode adicionar tela ligada/desligada, brilho, Wi-Fi e sensores IP locais a este dispositivo em Home Assistant.</item>
-        <item>Opcionalmente, compartilhe a câmera deste tablet como um stream protegido por token em sua rede local, para uma câmera genérica em Home Assistant.</item>
-        <item>Os backups agora incluem protetor de tela, pop-up da câmera e configurações da câmera do dispositivo.</item>
-        <item>As fotos enviadas com uma notificação agora também aparecem no painel de notificação do aplicativo e no banner pop-up.</item>
-        <item>"Battery+ only" agora lista apenas os sensores Battery+ das Battery Notes, para que as baterias não apareçam mais duas vezes.</item>
-        <item>As notificações agora mostram o ícone do aplicativo atual.</item>
-        <item>Novo widget Downloads para SABnzbd, NZBGet, qBittorrent e Transmission: velocidades ao vivo, o que falta, cada torrent na fila, e pausar ou retomar com um toque.</item>
-        <item>Novo widget Mídia em breve com os próximos episódios do Sonarr e filmes do Radarr, o que o Plex adicionou recentemente e quem está assistindo agora.</item>
-        <item>Novo widget AdGuard Home com as consultas bloqueadas e um botão para pausar a proteção, além de botões de filtragem, navegação segura e controle parental.</item>
-        <item>Novo widget Pedidos do Ombi: veja os pedidos pendentes e aprovados e peça um filme, série ou álbum pelo painel.</item>
-        <item>Uma página UniFi Network aparece depois de Bateria quando a integração UniFi está instalada, com seu gateway, switches, pontos de acesso, redes Wi-Fi e clientes.</item>
-        <item>Uma página Unraid aparece depois de UniFi quando uma integração Unraid está instalada, com o uso do array, a paridade, cada disco, os compartilhamentos, os contêineres Docker e as máquinas virtuais.</item>
-        <item>O NZBHydra é um novo app conectado em Configurações › Apps conectados. Pesquise em todos os seus indexadores e envie um resultado direto para o SABnzbd ou NZBGet. O NZB nunca é baixado no seu celular.</item>
-    </string-array>
 
     <string-array name="cr_whats_new_1_3_1">
         <item>Corrigido: o controle deslizante do termostato na janela de clima travava após a primeira alteração até a janela ser reaberta.</item>
@@ -4743,4 +4687,56 @@
     <string name="unraid_ups">Nobreak</string>
     <string name="unraid_uptime">Ativo há %1$s</string>
     <string name="unraid_used">Usado</string>
+    <string name="homelab_adguard_partly">Protegido em %1$d de %2$d</string>
+    <string name="homelab_nzbhydra_description">Pesquise seus indexadores e envie um resultado para seu downloader</string>
+    <string name="homelab_nzbhydra_tap_to_search">Toque para pesquisar</string>
+    <string name="homelab_nzbhydra_title">NZBHydra</string>
+    <string name="homelab_open_nzbhydra">Abra NZBHydra</string>
+    <string name="homelab_open_page">Abrir página</string>
+    <string name="homelab_open_unifi">Abra o UniFi</string>
+    <string name="homelab_open_unraid">Abra o Unraid</string>
+    <string name="homelab_plex_all">Todos</string>
+    <string name="homelab_plex_episodes">Episódios</string>
+    <string name="homelab_plex_movies">Filmes</string>
+    <string name="homelab_plex_music">Música</string>
+    <string name="homelab_plex_other">Outros</string>
+    <string name="homelab_plex_recent_description">Os mais novos filmes e episódios em seu servidor Plex, com seus pôsteres</string>
+    <string name="homelab_plex_recent_title">Plex adicionado recentemente</string>
+    <string name="homelab_plex_recent_today">%1$d adicionado hoje</string>
+    <string name="homelab_requires_nzbhydra">Configure o NZBHydra em Configurações › Aplicativos conectados primeiro.</string>
+    <string name="homelab_requires_plex">Precisa da integração Plex ou Plex recentemente adicionada em Home Assistant.</string>
+    <string name="homelab_requires_unifi">Precisa da integração da rede UniFi em Home Assistant.</string>
+    <string name="homelab_requires_unraid">Precisa de uma integração Unraid em Home Assistant.</string>
+    <string name="homelab_unifi_description">Visão geral dos seus dispositivos UniFi, clientes e tráfego da Internet</string>
+    <string name="homelab_unifi_status">%1$d/%2$d on-line · %3$d clientes</string>
+    <string name="homelab_unifi_title">UniFi Network</string>
+    <string name="homelab_unraid_array">Array</string>
+    <string name="homelab_unraid_containers">Recipientes</string>
+    <string name="homelab_unraid_description">Uso de array, CPU, memória, discos e contêineres do seu servidor Unraid</string>
+    <string name="homelab_unraid_disk_problems">%1$d discos precisam de atenção</string>
+    <string name="homelab_unraid_disks">Discos</string>
+    <string name="homelab_unraid_hottest">Disco mais quente</string>
+    <string name="homelab_unraid_status">Matriz %1$s · %2$d contêineres</string>
+    <string name="homelab_unraid_title">Unraid</string>
+    <string name="nzbhydra_downloader_hydra">Downloader do NZBHydra</string>
+    <string name="nzbhydra_downloader_hydra_hint">Os resultados vão para o downloader com o qual o próprio NZBHydra está configurado (seu principal) e o Hydra aplica seu próprio mapeamento de categoria. Preencha o login do Hydra somente se o Hydra estiver com a autenticação ativada.</string>
+    <string name="nzbhydra_settings_hydra_username">Nome de usuário NZBHydra (opcional)</string>
+    <string name="unifi_device_clients_disabled_body">Permita que eles vejam quantos clientes cada ponto de acesso e switch atende.</string>
+    <string name="unifi_device_clients_disabled_title">As contagens de clientes por dispositivo estão desativadas</string>
+    <string name="unifi_downlinks">Feeds %1$s</string>
+    <string name="unifi_enable_in_ha">Habilitar em Home Assistant</string>
+    <string name="unifi_poe_summary">PoE %1$d/%2$d</string>
+    <string name="unifi_trackers_disabled_body">A integração UniFi desativa os rastreadores de clientes. Permita que eles vejam quem está na sua rede.</string>
+    <string name="unifi_trackers_disabled_title">%1$d rastreadores de cliente estão desativados</string>
+    <string name="unifi_uplink_via">via %1$s</string>
+    <string name="unifi_wlan_copy_name">Copiar nome</string>
+    <string name="unifi_wlan_enabling">Habilitado. Home Assistant recarrega o UniFi em cerca de 30 segundos.</string>
+    <string name="unifi_wlan_phone_settings">Configurações de Wi-Fi</string>
+    <string name="unifi_wlan_qr_enable">Ative o código QR</string>
+    <string name="unifi_wlan_qr_enable_body">Home Assistant está com o código QR desta rede desativado.</string>
+    <string name="unifi_wlan_qr_enable_title">Conectar com um código QR</string>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d atualização</item>
+        <item quantity="other">%1$d atualizações</item>
+    </plurals>
 </resources>

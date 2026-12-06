@@ -95,6 +95,11 @@
         <item quantity="few">%1$d entiteta</item>
         <item quantity="other">%1$d entiteta</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d ažuriranje</item>
+        <item quantity="few">%1$d ažuriranja</item>
+        <item quantity="other">%1$d ažuriranja</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d pismo</item>
         <item quantity="few">%1$d slova</item>

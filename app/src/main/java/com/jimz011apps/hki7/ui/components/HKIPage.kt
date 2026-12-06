@@ -1023,7 +1023,9 @@ fun HKIPage(
             }
         }
 
-        val showGrabber = headerVisible && showNotificationStatus && unreadNotificationCount > 0 && onBack == null
+        // Pushed views with a back arrow have no grabber, except rooms: they are where people
+        // spend their time, and the grabber sits clear of the back arrow at the header's middle.
+        val showGrabber = headerVisible && showNotificationStatus && unreadNotificationCount > 0 && (onBack == null || areaId != null)
         val grabberReporter = LocalNotificationGrabberReporter.current
         if (grabberReporter != null) {
             // Hosted by the pager so it stays put while pages slide underneath it.

@@ -114,6 +114,12 @@
         <item quantity="many">%1$d subjektai</item>
         <item quantity="other">%1$d subjektai</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d naujinys</item>
+        <item quantity="few">%1$d naujiniai</item>
+        <item quantity="many">%1$d naujiniai</item>
+        <item quantity="other">%1$d naujiniai</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d raidė</item>
         <item quantity="few">%1$d raidės</item>

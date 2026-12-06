@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,Sendt til %1$s,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,Send igjen,
 nzbhydra_send_failed,,Could not send: %1$s,Kunne ikke sende: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Sett opp SABnzbd eller NZBGet i Innstillinger for å sende resultater.,
+homelab_adguard_partly,,Protected on %1$d of %2$d,Beskyttet på %1$d av %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d klientsporere er deaktivert,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,UniFi-integrasjonen lager klientsporere deaktivert. Aktiver dem for å se hvem som er på nettverket ditt.,
+unifi_uplink_via,,via %1$s,via %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Innmatinger %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,Bli med med en QR-kode,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant har QR-koden for dette nettverket slått av.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,Slå på QR-kode,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Aktivert. Home Assistant laster UniFi på nytt på omtrent 30 sekunder.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Kopier navn,
+unifi_wlan_phone_settings,,Wi-Fi settings,Wi-Fi-innstillinger,
+unifi_enable_in_ha,,Enable in Home Assistant,Aktiver i Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Antall klienter per enhet er av,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Gjør dem i stand til å se hvor mange klienter hvert tilgangspunkt og svitsj betjener.,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydras nedlaster,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Resultatene går til nedlasteren NZBHydra selv er satt opp med (den primære), og Hydra bruker sin egen kategorikartlegging. Fyll inn Hydras pålogging kun hvis Hydra har autentisering slått på.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra brukernavn (valgfritt),
+homelab_open_page,,Open page,Åpne siden,
+homelab_open_unifi,,Open UniFi,Åpne UniFi,
+homelab_open_unraid,,Open Unraid,Åpne Unraid,
+homelab_open_nzbhydra,,Open NZBHydra,Åpne NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,Plex Nylig lagt til,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","De nyeste filmene og episodene på Plex-serveren din, med deres plakater",
+homelab_plex_recent_today,,%1$d added today,%1$d lagt til i dag,app fills in %1$d — keep them
+homelab_plex_all,,All,Alle,
+homelab_plex_movies,,Movies,Filmer,
+homelab_plex_episodes,,Episodes,Episoder,
+homelab_plex_music,,Music,Musikk,
+homelab_plex_other,,Other,Annen,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Trenger Plex eller Plex nylig lagt til integrasjon i Home Assistant.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,UniFi-nettverk,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","UniFi-enheter, klienter og internetttrafikk på et øyeblikk",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d klienter,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d oppdatering,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d oppdateringer,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Trenger UniFi Network-integrasjonen i Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Unraid,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Matrisebruk, CPU, minne, disker og containere til din Unraid-server",
+homelab_unraid_status,,Array %1$s · %2$d containers,Array %1$s · %2$d containere,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,%1$d disker trenger oppmerksomhet,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Array,
+homelab_unraid_containers,,Containers,Containere,
+homelab_unraid_hottest,,Hottest disk,Hottest disk,
+homelab_unraid_disks,,Disks,Disker,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Trenger en Unraid-integrasjon i Home Assistant.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,Søk i indekseringene dine og send et resultat til nedlasteren,
+homelab_nzbhydra_tap_to_search,,Tap to search,Trykk for å søke,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Konfigurer NZBHydra i Innstillinger › Tilkoblede apper først.,
 logs_title,,Connection log,Tilkoblingslogg,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Hva appens tilkobling til Home Assistant har gjort,don't translate Home Assistant
 logs_empty,,Connection log,Tilkoblingslogg,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","En UniFi Network-side vises etter Batteri når UniFi-integrasjonen er installert, med gatewayen, svitsjene, tilgangspunktene, Wi-Fi-nettverkene og klientene dine.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","En Unraid-side vises etter UniFi når en Unraid-integrasjon er installert, med bruk av arrayet, paritet, hver disk, delte mapper, Docker-containere og virtuelle maskiner.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra er en ny tilkoblet app under Innstillinger › Tilkoblede apper. Søk i alle indekserne dine og send et resultat rett til SABnzbd eller NZBGet. NZB-filen lastes aldri ned til telefonen.,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,Ny Plex nylig lagt til widget med plakater og bakgrunner. Trykk på en tittel for å åpne den i Plex.,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Nye UniFi Network, Unraid og NZBHydra widgets. Trykk på en for et sammendrag med en knapp til hele siden; NZBHydra-widgeten åpner et raskt søk.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","Hjemmelab-widgeter i halv bredde eller firkantet viser nå ett stort bilde med en etikett, som de andre bildekortene. Widgetvelgeren forteller deg hvilken integrasjon du skal installere først når en mangler.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi viser ekte produktbilder, hvilken enhet hver enkelt kobles til, og porter kun inne i en enhet. Klientsporing, klientantall per enhet og Wi-Fi QR-koder som Home Assistant har slått av kan slås på fra appen.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Unraid viser nå hver disk, viser hver Docker-beholder én gang, og handlingslisten er lesbar på mørke temaer.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","AdGuard Home-widgeten kombinerer alle AdGuard-serverne dine, hver med sin egen beskyttelsesbryter.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.","NZBHydra kan sende resultater til nedlasteren NZBHydra selv bruker, og viser omslag når en indekser gir det. Trykk på bildet for å se det større.",
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Nedlastingshastigheter på nedlastingswidgeten oppdateres hvert 10. sekund mens den er på skjermen.,
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Når navigasjonslinjen har flere faner enn det passer, ruller et sveip først linjen til slutten før du går til neste fane.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Varslingsfangeren vises nå også på romsider, og widgetvelgerens etternavnsvisning bruker firkantede fliser.",
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillat å bytte dashbord,

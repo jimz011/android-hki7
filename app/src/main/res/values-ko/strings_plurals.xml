@@ -57,6 +57,9 @@
     <plurals name="global_search_entity_count">
         <item quantity="other">%1$d 엔터티</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="other">업데이트 %1$d개</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="other">%1$d 글자</item>
     </plurals>

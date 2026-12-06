@@ -69,6 +69,9 @@ import androidx.compose.material.icons.filled.Download
 import androidx.compose.material.icons.filled.Movie
 import androidx.compose.material.icons.filled.Shield
 import androidx.compose.material.icons.filled.Theaters
+import androidx.compose.material.icons.filled.Router
+import androidx.compose.material.icons.filled.TravelExplore
+import androidx.compose.material.icons.filled.VideoLibrary
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Remove
 import androidx.compose.material.icons.filled.Air
@@ -1681,6 +1684,7 @@ fun RoomDetailScreen(
                 viewModel.addWidgetToArea(areaId, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
                 showAddWidgetDialog = false
             },
+            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { if (viewModel.isDemoMode()) add("nzbhydra") },
             onAddHomelabWidget = { kind ->
                 viewModel.addWidgetToArea(areaId, newHomelabWidget(kind))
                 showAddWidgetDialog = false
@@ -2151,6 +2155,7 @@ fun RoomDetailScreen(
                 addChildToSwipingStack(stackId, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
                 addingToSwipingStackId = null
             },
+            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { if (viewModel.isDemoMode()) add("nzbhydra") },
             onAddHomelabWidget = { kind ->
                 addChildToSwipingStack(stackId, newHomelabWidget(kind))
                 addingToSwipingStackId = null
@@ -3021,23 +3026,33 @@ fun RoomDetailScreen(
 private var lastWidgetPickerView = "category"
 
 /**
- * Every widget alphabetically in a three-column grid. Every cell is the same size whatever the
- * title's length, so the grid reads as a grid; long titles wrap to two lines and then ellipsize.
+ * Every widget alphabetically in a three-column grid of square tiles. Every cell is the same size
+ * whatever the title's length, so the grid reads as a grid; long titles wrap to two lines and then
+ * ellipsize. A widget whose integration is missing stays tappable and says what to install.
  */
 @Composable
 private fun WidgetNameGrid(widgets: List<PickerWidget>) {
     val appColors = LocalHKIAppColors.current
+    var unavailable by remember { mutableStateOf<PickerWidget?>(null) }
+    unavailable?.let { widget ->
+        androidx.compose.material3.AlertDialog(
+            onDismissRequest = { unavailable = null },
+            icon = { Icon(widget.icon, contentDescription = null) },
+            title = { Text(stringResource(widget.titleRes)) },
+            text = { Text(stringResource(widget.unavailableReason ?: widget.subtitleRes)) },
+            confirmButton = { TextButton(onClick = { unavailable = null }) { Text(stringResource(android.R.string.ok)) } }
+        )
+    }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         widgets.chunked(3).forEach { row ->
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 row.forEach { widget ->
                     val enabled = widget.unavailableReason == null
                     Surface(
-                        onClick = widget.onSelect,
-                        enabled = enabled,
+                        onClick = { if (enabled) widget.onSelect() else unavailable = widget },
                         shape = itemCornerShape(),
                         color = appColors.subtleSurface,
-                        modifier = Modifier.weight(1f).height(96.dp)
+                        modifier = Modifier.weight(1f).aspectRatio(1f)
                     ) {
                         Column(
                             modifier = Modifier.fillMaxSize().padding(8.dp),
@@ -3183,6 +3198,8 @@ fun AddRoomWidgetDialog(
     onAddBatteryCard: ((Boolean) -> Unit)? = null,
     /** Adds a homelab card of the given HOMELAB_KIND_*. */
     onAddHomelabWidget: ((String) -> Unit)? = null,
+    /** Integrations (registry platforms) this Home Assistant has, for the home-lab cards' checks. */
+    homelabPlatforms: Set<String> = emptySet(),
     allEntities: List<HAEntity> = emptyList()
 ) {
     val appColors = LocalHKIAppColors.current
@@ -3255,18 +3272,35 @@ fun AddRoomWidgetDialog(
     }
     // Homelab cards: matched on the ids the integrations give their sensors, which carry the
     // integration's own name unless the user renamed every one of them.
+    // The registry's platforms are checked first: they name the integration whatever the user
+    // called its entities.
     fun homelabReason(needles: List<String>, reason: Int): Int? =
-        if (sensorLikeEntities.any { e -> needles.any { e.entity_id.contains(it, ignoreCase = true) } }) null else reason
-    val downloadsUnavailableReason = remember(sensorLikeEntities) { homelabReason(listOf("sabnzbd", "nzbget", "qbittorrent", "transmission", "deluge"), R.string.homelab_requires_downloads) }
-    val mediaUnavailableReason = remember(sensorLikeEntities) { homelabReason(listOf("sonarr", "radarr", "plex"), R.string.homelab_requires_media) }
-    val adguardUnavailableReason = remember(sensorLikeEntities) { homelabReason(listOf("adguard"), R.string.homelab_requires_adguard) }
-    val ombiUnavailableReason = remember(sensorLikeEntities) { homelabReason(listOf("ombi"), R.string.homelab_requires_ombi) }
+        if (needles.any { it in homelabPlatforms } ||
+            sensorLikeEntities.any { e -> needles.any { e.entity_id.contains(it, ignoreCase = true) } }
+        ) null else reason
+    val downloadsUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("sabnzbd", "nzbget", "qbittorrent", "transmission", "deluge"), R.string.homelab_requires_downloads) }
+    val mediaUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("sonarr", "radarr", "plex"), R.string.homelab_requires_media) }
+    val adguardUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("adguard"), R.string.homelab_requires_adguard) }
+    val ombiUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("ombi"), R.string.homelab_requires_ombi) }
+    val plexRecentUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("plex_recently_added", "plex"), R.string.homelab_requires_plex) }
+    // UniFi and Unraid entity ids carry device names ("u6_lite_zolder_…"), so only the registry counts.
+    val unifiUnavailableReason = remember(homelabPlatforms) { if ("unifi" in homelabPlatforms) null else R.string.homelab_requires_unifi }
+    val unraidUnavailableReason = remember(homelabPlatforms) {
+        if (homelabPlatforms.any { it in com.jimz011apps.hki7.data.HomelabPlatform.UNRAID }) null else R.string.homelab_requires_unraid
+    }
+    val hydraConfigured by remember(context) { com.jimz011apps.hki7.data.NzbHydraStore.configuredFlow(context) }.collectAsState(initial = true)
+    // Demo mode has a canned Hydra, which the call sites flag as a "nzbhydra" platform.
+    val nzbhydraUnavailableReason = if (hydraConfigured || "nzbhydra" in homelabPlatforms) null else R.string.homelab_requires_nzbhydra
     val topWidgets = buildList {
         if (onAddHomelabWidget != null) {
             add(PickerWidget(Icons.Default.Download, R.string.homelab_downloads_title, R.string.homelab_downloads_description, "download sabnzbd nzbget qbittorrent transmission torrent usenet queue speed", WidgetPickerCategory.HOMELAB, unavailableReason = downloadsUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_DOWNLOADS); onDismiss() })
             add(PickerWidget(Icons.Default.Movie, R.string.homelab_media_title, R.string.homelab_media_description, "plex sonarr radarr upcoming recently added movies tv shows episodes media", WidgetPickerCategory.HOMELAB, unavailableReason = mediaUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_MEDIA); onDismiss() })
             add(PickerWidget(Icons.Default.Shield, R.string.homelab_adguard_title, R.string.homelab_adguard_description, "adguard dns ad blocker filtering protection queries", WidgetPickerCategory.HOMELAB, unavailableReason = adguardUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_ADGUARD); onDismiss() })
             add(PickerWidget(Icons.Default.Theaters, R.string.homelab_ombi_title, R.string.homelab_ombi_description, "ombi request movie tv music requests approvals", WidgetPickerCategory.HOMELAB, unavailableReason = ombiUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_OMBI); onDismiss() })
+            add(PickerWidget(Icons.Default.VideoLibrary, R.string.homelab_plex_recent_title, R.string.homelab_plex_recent_description, "plex recently added new movies episodes library posters", WidgetPickerCategory.HOMELAB, unavailableReason = plexRecentUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_PLEX_RECENT); onDismiss() })
+            add(PickerWidget(Icons.Default.Router, R.string.homelab_unifi_title, R.string.homelab_unifi_description, "unifi ubiquiti network wifi access point switch gateway clients", WidgetPickerCategory.HOMELAB, unavailableReason = unifiUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_UNIFI); onDismiss() })
+            add(PickerWidget(Icons.Default.Dns, R.string.homelab_unraid_title, R.string.homelab_unraid_description, "unraid nas server array disks docker containers vm storage", WidgetPickerCategory.HOMELAB, unavailableReason = unraidUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_UNRAID); onDismiss() })
+            add(PickerWidget(Icons.Default.TravelExplore, R.string.homelab_nzbhydra_title, R.string.homelab_nzbhydra_description, "nzbhydra hydra usenet nzb search indexer", WidgetPickerCategory.HOMELAB, unavailableReason = nzbhydraUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_NZBHYDRA); onDismiss() })
         }
         if (onAddAdaptiveLightingWidget != null) add(
             PickerWidget(

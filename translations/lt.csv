@@ -3397,6 +3397,58 @@ nzbhydra_sent,,Sent to %1$s,Išsiųsta %1$s,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,Siųsti dar kartą,
 nzbhydra_send_failed,,Could not send: %1$s,Nepavyko išsiųsti: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,"Norėdami siųsti rezultatus, nustatymuose nustatykite SABnzbd arba NZBGet.",
+homelab_adguard_partly,,Protected on %1$d of %2$d,Apsaugota %1$d iš %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d klientų stebėjimo priemonės išjungtos,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"„UniFi“ integracija sukuria išjungtus klientų stebėjimo įrenginius. Įgalinkite juos matyti, kas yra jūsų tinkle.",
+unifi_uplink_via,,via %1$s,per %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Sklaidos kanalai %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,Prisijunkite naudodami QR kodą,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant šio tinklo QR kodas išjungtas.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,Įjunkite QR kodą,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Įjungta. Home Assistant iš naujo įkelia „UniFi“ maždaug per 30 sekundžių.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Kopijuoti pavadinimą,
+unifi_wlan_phone_settings,,Wi-Fi settings,„Wi-Fi“ nustatymai,
+unifi_enable_in_ha,,Enable in Home Assistant,Įgalinti Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Klientų skaičius kiekvienam įrenginiui išjungtas,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,"Įgalinkite juos, kad pamatytų, kiek klientų aptarnauja kiekvienas prieigos taškas ir jungiklis.",
+nzbhydra_downloader_hydra,,NZBHydra's downloader,NZBHydra parsisiuntimo programa,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Rezultatai patenka į parsisiuntimo programą, kurioje nustatyta pati NZBHydra (jo pagrindinė), o „Hydra“ taiko savo kategorijų atvaizdavimą. Įveskite „Hydra“ prisijungimo duomenis tik tuo atveju, jei „Hydra“ įjungtas autentifikavimas.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),NZBHydra vartotojo vardas (neprivaloma),
+homelab_open_page,,Open page,Atidaryti puslapį,
+homelab_open_unifi,,Open UniFi,Atidarykite „UniFi“.,
+homelab_open_unraid,,Open Unraid,Atidarykite „Unraid“.,
+homelab_open_nzbhydra,,Open NZBHydra,Atidarykite „NZBHydra“.,
+homelab_plex_recent_title,,Plex Recently Added,Plex Neseniai pridėta,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Naujausi filmai ir epizodai jūsų Plex serveryje su jų plakatais,
+homelab_plex_recent_today,,%1$d added today,%1$d pridėta šiandien,app fills in %1$d — keep them
+homelab_plex_all,,All,Visi,
+homelab_plex_movies,,Movies,Filmai,
+homelab_plex_episodes,,Episodes,Epizodai,
+homelab_plex_music,,Music,Muzika,
+homelab_plex_other,,Other,Kita,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Reikia Plex arba Plex Neseniai pridėtos integracijos Home Assistant.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,UniFi tinklas,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Jūsų UniFi įrenginiai, klientai ir interneto srautas vienu žvilgsniu",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d internete · %3$d klientų,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d naujinys,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d naujiniai,app fills in %1$d — keep them
+homelab_unifi_updates,few,,%1$d naujiniai,
+homelab_unifi_updates,many,,%1$d naujiniai,
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Reikia UniFi tinklo integracijos Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,Atsikratyti,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Jūsų Unraid serverio masyvo naudojimas, CPU, atmintis, diskai ir konteineriai",
+homelab_unraid_status,,Array %1$s · %2$d containers,Masyvas %1$s · %2$d sudėtiniai rodiniai,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,Reikia dėmesio %1$d diskams,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Masyvas,
+homelab_unraid_containers,,Containers,Konteineriai,
+homelab_unraid_hottest,,Hottest disk,Karščiausias diskas,
+homelab_unraid_disks,,Disks,Diskai,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Reikia Unraid integracijos Home Assistant.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,Ieškokite savo rodyklėse ir išsiųskite rezultatą į savo atsisiuntimo programą,
+homelab_nzbhydra_tap_to_search,,Tap to search,Palieskite norėdami ieškoti,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Pirmiausia nustatykite „NZBHydra“ skiltyje „Nustatymai ›“ prijungtos programos.,
 logs_title,,Connection log,Ryšių žurnalas,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ką veikė programos ryšys su Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ryšių žurnalas,
@@ -3569,6 +3621,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","Įdiegus UniFi integraciją, po Baterijos atsiranda UniFi Network puslapis su jūsų šliuzu, komutatoriais, prieigos taškais, Wi-Fi tinklais ir klientais.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","Įdiegus Unraid integraciją, po UniFi atsiranda Unraid puslapis su masyvo užimtumu, paritetu, kiekvienu disku, bendrinimais, Docker konteineriais ir virtualiosiomis mašinomis.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,"NZBHydra yra nauja prijungta programa, esanti Nustatymai › Prijungtos programos. Ieškokite visuose savo indeksuotojuose ir siųskite rezultatą tiesiai į SABnzbd arba NZBGet. NZB failas niekada neatsisiunčiamas į jūsų telefoną.",
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,"Naujas Plex valdiklis „Neseniai pridėta“ su plakatais ir fonais. Bakstelėkite pavadinimą, kad atidarytumėte jį Plex.",
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Nauji UniFi Network, Unraid ir NZBHydra valdikliai. Bakstelėkite, kad pamatytumėte suvestinę su mygtuku į visą puslapį; NZBHydra valdiklis atidaro greitą paiešką.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","Namų laboratorijos valdikliai per pusę pločio arba kvadratiniai dabar rodo vieną didelį paveikslėlį su etikete, kaip ir kitos paveikslėlių kortelės. Valdiklių parinkiklis praneša, kurią integraciją pirmiausia įdiegti, jei jos trūksta.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi rodo tikras produktų nuotraukas, per kurį įrenginį kiekvienas jungiasi, o prievadus – tik įrenginio viduje. Klientų sekiklius, klientų skaičių kiekviename įrenginyje ir Wi-Fi QR kodus, kuriuos Home Assistant išjungė, galima įjungti programėlėje.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Unraid dabar rodo kiekvieną diską, kiekvieną Docker konteinerį tik kartą, o veiksmų sąrašas įskaitomas tamsiose temose.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","AdGuard Home valdiklis sujungia visus jūsų AdGuard serverius, kiekvienas su savo apsaugos jungikliu.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.","NZBHydra gali siųsti rezultatus į atsisiuntimo programą, kurią naudoja pati, ir rodo viršelius, kai juos pateikia indeksuotojas. Bakstelėkite paveikslėlį, kad pamatytumėte jį didesnį.",
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,"Atsisiuntimų valdiklio atsisiuntimo greičiai atnaujinami kas 10 sekundžių, kol jis rodomas ekrane.",
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Kai naršymo juostoje yra daugiau skirtukų nei telpa, perbraukimas pirmiausia slenka juostą iki galo ir tik tada pereina į kitą skirtuką.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Pranešimų rankenėlė dabar rodoma ir kambarių puslapiuose, o valdiklių parinkiklio rodinys pagal pavadinimą naudoja kvadratines plyteles.",
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

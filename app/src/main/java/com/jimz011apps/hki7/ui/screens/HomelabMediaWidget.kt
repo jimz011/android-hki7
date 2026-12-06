@@ -158,19 +158,27 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
     var showDialog by remember(widget.id) { mutableStateOf(false) }
     val thisWeek = bundle.upcoming.count { it.at?.let { at -> ChronoUnit.DAYS.between(LocalDate.now(), at.toLocalDate()) < 7 } == true }
 
+    val shelf = bundle.upcoming.ifEmpty { bundle.recent }
+    // Half-width: the next poster fills the card and the label says what and when.
+    val next = shelf.firstOrNull()
+    val nextWhen = next?.let { shortWhen(it) }.orEmpty()
     HomelabCardFrame(
         widget = widget,
         icon = "mdi:movie-open",
         title = stringResource(R.string.homelab_media_title),
         status = when {
             !bundle.available -> stringResource(R.string.homelab_not_found)
+            widget.width != "full" && next != null -> listOf(next.title, nextWhen).filter { it.isNotEmpty() }.joinToString(" · ")
             bundle.nowPlaying.isNotEmpty() -> stringResource(R.string.homelab_media_watching, bundle.nowPlaying.size)
             else -> stringResource(R.string.homelab_media_this_week, thisWeek)
         },
         statusColor = if (bundle.nowPlaying.isNotEmpty()) Color(0xFFE5A00D) else MaterialTheme.colorScheme.primary,
-        onClick = if (isEditMode) null else ({ showDialog = true })
+        onClick = if (isEditMode) null else ({ showDialog = true }),
+        heroImage = next?.posterUrl,
+        hero = { _ ->
+            MdiIcon(if (next != null) mediaKindIcon(next.kind) else "mdi:movie-off", tint = appColors.onMuted, size = 44.dp)
+        }
     ) {
-        val shelf = bundle.upcoming.ifEmpty { bundle.recent }
         when {
             !bundle.available -> HomelabEmptyState("mdi:movie-off", stringResource(R.string.homelab_media_none), Modifier.weight(1f))
             shelf.isEmpty() -> HomelabEmptyState(

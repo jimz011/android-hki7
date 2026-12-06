@@ -95,6 +95,11 @@
         <item quantity="one">%1$d entītija</item>
         <item quantity="other">%1$d entītijām</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="zero">%1$d atjauninājumi</item>
+        <item quantity="one">%1$d atjauninājums</item>
+        <item quantity="other">%1$d atjauninājumi</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="zero">%1$d burti</item>
         <item quantity="one">%1$d burtu</item>

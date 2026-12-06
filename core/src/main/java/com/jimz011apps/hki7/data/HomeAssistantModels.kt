@@ -418,7 +418,9 @@ data class HADeviceRegistryEntry(
     val via_device_id: String? = null,
     val manufacturer: String? = null,
     val model: String? = null,
-    val sw_version: String? = null
+    val sw_version: String? = null,
+    /** The device's own web UI, when its integration knows one (AdGuard, UniFi, …). */
+    val configuration_url: String? = null
 )
 
 @Serializable
@@ -1999,7 +2001,8 @@ data class HKIF1Widget(
 data class HKIHomelabWidget(
     override val id: String,
     override val width: String = "full",
-    /** [HOMELAB_KIND_DOWNLOADS] | [HOMELAB_KIND_MEDIA] | [HOMELAB_KIND_ADGUARD] | [HOMELAB_KIND_OMBI]. */
+    /** [HOMELAB_KIND_DOWNLOADS] | [HOMELAB_KIND_MEDIA] | [HOMELAB_KIND_ADGUARD] | [HOMELAB_KIND_OMBI] |
+     *  [HOMELAB_KIND_PLEX_RECENT] | [HOMELAB_KIND_UNIFI] | [HOMELAB_KIND_UNRAID] | [HOMELAB_KIND_NZBHYDRA]. */
     val kind: String = HOMELAB_KIND_DOWNLOADS,
     val title: String? = null,
     val isSquare: Boolean = false,
@@ -2023,6 +2026,10 @@ const val HOMELAB_KIND_DOWNLOADS = "downloads"
 const val HOMELAB_KIND_MEDIA = "media"
 const val HOMELAB_KIND_ADGUARD = "adguard"
 const val HOMELAB_KIND_OMBI = "ombi"
+const val HOMELAB_KIND_PLEX_RECENT = "plex_recent"
+const val HOMELAB_KIND_UNIFI = "unifi"
+const val HOMELAB_KIND_UNRAID = "unraid"
+const val HOMELAB_KIND_NZBHYDRA = "nzbhydra"
 
 @Serializable
 @SerialName("battery_card")

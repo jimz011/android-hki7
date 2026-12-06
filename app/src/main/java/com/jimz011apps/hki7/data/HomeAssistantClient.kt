@@ -838,6 +838,17 @@ open class HomeAssistantClient(
         }
     }
 
+    /** Enables an entity the integration created disabled (UniFi's Wi-Fi QR code, say). HA reloads
+     *  the integration about 30 s later, after which the entity has a state. Admin only. */
+    open suspend fun enableEntity(entityId: String) {
+        withWebSocket {
+            requireCommandSuccess(
+                sendCommand("config/entity_registry/update", mapOf("entity_id" to JsonPrimitive(entityId), "disabled_by" to JsonNull)),
+                "config/entity_registry/update"
+            )
+        }
+    }
+
     open suspend fun getDeviceRegistry(): List<HADeviceRegistryEntry> {
         return withWebSocket {
             val response = requireCommandSuccess(sendCommand("config/device_registry/list"), "config/device_registry/list")

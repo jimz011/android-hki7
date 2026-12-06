@@ -27,6 +27,54 @@
         <item>Opraveny údaje o teplotě a energii v češtině, slovenštině, řečtině, norštině, švédštině a dánštině, kde se čísla zobrazovala špatně nebo mohla shazovat obrazovku.</item>
         <item>Něco špatně formulovaného ve vašem jazyce? Každý jazyk je nyní jeden soubor, který můžete opravit na GitHubu, není potřeba žádný kód.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Opraveno: posuvník termostatu v okně klimatu po první změně zamrzl, dokud se okno znovu neotevřelo.</item>
+        <item>Nová tlačítka + a − vedle posuvníku termostatu. Jejich krok (0,1, 0,5 nebo 1 stupeň) zvolíte v nastavení okna.</item>
+        <item>Místnosti mohou zobrazovat spotřebu elektřiny: v nastavení místnosti vyberte senzory výkonu v části Energie a záhlaví zobrazí 21°C / 45% / 440W.</item>
+        <item>Tlačítka mohou zobrazovat spotřebu elektřiny na konci stavového řádku. Senzor PowerCalc nebo senzor výkonu stejného zařízení se navrhne automaticky.</item>
+        <item>Zásilky: odeberte zásilku z historie sledování a při přidávání si sami zvolte dopravce. Nabízejí se všichni dopravci, které Home Assistant umí sledovat, i ti, kteří nejsou ve widgetu.</item>
+        <item>Widget zásilek nyní zná všech 94 integrací zásilek, mimo jiné DHL, UPS, FedEx, USPS, bpost a La Poste, včetně log. Mezinárodní zásilka DHL se už neposílá do DHL NL.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Novinka: Nastavení › NFC tagy. HKI 7 čte a zapisuje stejné značky jako oficiální aplikace Home Assistant a klepnutím kdekoli v aplikaci spustíte událost tag_scanned, kterou vaše automatizace naslouchá.</item>
+        <item>Štítky fungují, i když je HKI 7 zavřený: kontrola je hlášena bez otevření aplikace, jako v oficiální aplikaci. Při psaní značky ponechejte Číst značky, když je HKI 7 zavřené; vypněte, abyste mohli psát obyčejné štítky pro domácnost, která také používá oficiální aplikaci.</item>
+        <item>Widget nákupního seznamu nyní může zobrazovat vaše rodinné seznamy TidyShop namísto svých vlastních. Každý seznam sdílený s vámi se zobrazí jako karta a zaškrtnutí něčeho se během několika sekund dostane ke zbytku domácnosti.</item>
+        <item>O tom, co můžete se synchronizovaným seznamem dělat, rozhoduje rodinný server: seznam, na který se můžete pouze podívat, zůstává pouze pro čtení a seznam, který můžete zaškrtnout, ale nikoli upravit, vám umožní kontrolovat položky, aniž byste je měnili. Vlastní oprávnění vašeho řídicího panelu stále platí nahoře.</item>
+        <item>Novinka: Nastavení › Připojené aplikace, pro ostatní aplikace, ze kterých může HKI 7 čerpat. TidyShop je první. Při připojování se místo hesla používá kód: tento telefon si vytváří vlastní klíč, který jej nikdy neopustí a nelze jej uložit do zálohy.</item>
+        <item>Rodinné seznamy zůstávají aktivní, pouze když je na obrazovce HKI 7. Zavřený nebo v kapse nemá žádné připojení a neplánuje žádnou práci, takže tato funkce nestojí nic na baterii.</item>
+        <item>Android Auto již neříká, že nemůže dosáhnout Home Assistant, dokud v telefonu neotevřete HKI 7. Auto nyní samo obnoví relaci, jejíž platnost vypršela.</item>
+        <item>Mapy nyní pocházejí z OpenStreetMap, protože předchozí mapová služba začala své mapy razítkem POŽADOVANÝ KLÍČ API. V tmavém motivu je mapa ztmavena, aby odpovídala.</item>
+        <item>Hodinky mohou na obrazovce nastavení prozkoumat offline ukázkovou domovskou stránku z Try demo home.</item>
+        <item>Energie již nesnižuje tarif 2, když je tarif 1 také zvolen jako součet, a výkon ve wattech je formátován jako každý jiný údaj.</item>
+        <item>Zabezpečení: entita, kterou si přiřadíte, může být nyní ve více než jedné skupině, jako je kontakt ve dveřích a oknech.</item>
+        <item>Sdílené řídicí panely přinášejí zpět widgety, které starší verze neuměla přečíst, jako jsou Hodiny, a nyní se načítají obrázky oznámení zadané jako Home Assistant adresa média.</item>
+        <item>Opraveno zavírání vysouvacího záhlaví při posouvání jeho tlačítek a seznam lidí v místnosti se zavíral, jakmile se otevřela.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 se nyní zobrazuje v systému Android Auto. Obrazovka auta zobrazuje mřížku vašich rychlých akcí s jejich aktuálním stavem a klepnutím je spustíte. Android Auto kreslí vlastní šablony společnosti Google a skrývá vše, co překračuje stanovený limit, když je vůz v pohybu, takže zobrazuje krátký seznam, který si vytvoříte, spíše než váš přístrojový panel.</item>
+        <item>Nyní existuje aplikace Wear OS. Zobrazuje vaše rychlé akce s živým stavem a vašimi místnostmi pod ním a přímo mluví s Home Assistant, takže funguje, když je váš telefon v jiné místnosti.</item>
+        <item>Nastavení hodinek nic nezabere. Váš telefon mu předá adresu serveru, token, vaše rychlé akce a vaše pokoje, takže na hodinkách není vůbec žádné přihlášení.</item>
+        <item>Novinka: Nastavení › Android Auto &amp; Wear OS. Vyberte si hrst věcí, které chcete mít na dosah z auta a ze svého zápěstí, každou s vlastním jménem, ikonou a akcí klepnutí, zobrazenou nebo skrytou podle povrchu. Seznam je váš, nikoli dashboard, takže přepínání dashboardů je ponecháno na pokoji.</item>
+        <item>Na auto a hodinky se vztahují rodinná oprávnění. Omezená entita se nikdy neobjeví v nástroji pro výběr, nikdy se nedostane k hodinkám a přestane fungovat v autě, jakmile je přístup zrušen.</item>
+        <item>Nastavení vás upozorní, když rychlá akce z palubní desky nic neudělá. Zařízení, která nemají jednoznačný význam jediného klepnutí, jako je zámek nebo panel alarmu, vás požádají, abyste během jízdy zvolili přepínání nebo akci Home Assistant, místo abyste hádali směr.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 nyní kontroluje uloženou relaci Home Assistant před zahájením připojení REST, WebSocket a push. Odmítnuté přihlašovací údaje se jednou koordinovaně obnoví nebo vás vrátí k přihlášení, místo toho, aby došlo k dostatečnému počtu současných selhání autentizace ke spuštění zákazu IP adresy Home Assistant.</item>
+        <item>Odpověď 403 Forbidden nyní pozastaví připojení a pokusy o telemetrii, aniž by smazali vaše uložené přihlašovací údaje, a místo zobrazení chyby JSON vás odkáže na nastavení zákazu IP nebo reverzního proxy serveru Home Assistant.</item>
+        <item>Dlouhé pozdravy a názvy stránek se nyní zmenšují na místo vedle lidí a indikátorů stavu a zůstávají na jednom řádku. Tím se opraví poslední zalomení písmen do druhé řady na úzkých obrazovkách.</item>
+        <item>Pohled Energie nyní může zobrazovat import a export třífázového připojení najednou, což se děje tam, kde je solární energie povolena pouze na jedné fázi: tato fáze se vrací zpět, zatímco ostatní dvě pokračují v kreslení. Zapněte „Import/export po fázi“ v části Nastavení › Energie › Elektřina pro mapování importu a exportu energie pro L1, L2 a L3. Na dlaždici elektřiny se pak místo zůstatku zobrazí obě figury a karta Nyní je rozdělí podle fáze. HKI 7 ukazuje nastavení, když vidí měřič hlásící export na fázi, a zaplní sloty z vašeho zařízení zdroje elektřiny. Ve výchozím nastavení vypnuto; jednofázové připojení nejsou ovlivněny.</item>
+        <item>Pokud jste nainstalovali HKI 7 z Google Play, už se vám nebude zobrazovat, že Play zatím nelze nainstalovat. Vydání jsou nejprve publikována na GitHubu a do Play se dostávají postupně, takže oznámení může ukazovat na verzi, která pro vaše zařízení neexistovala. Kopie nainstalované mimo Play stále slyší o vydání, jakmile bude publikováno.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Návrat z Home Assistant Nastavení, Vývojářské nástroje nebo HACS nyní obnoví stejnou pozici v HKI 7 Nastavení namísto opětovného otevření nahoře.</item>
+        <item>Android 17 nyní požaduje přístup k místní síti před vyhledáním nebo přímým připojením k Home Assistant, takže místní servery nadále pracují s rozhraním API 37. Nastavení › Připojení ukazuje, zda je povoleno, a může se ptát znovu, když aktualizace na Android 17 dorazí dlouho po nastavení.</item>
+        <item>Oznámení o aktualizaci se nyní zobrazují také na vlastním panelu oznámení HKI 7 s odkazem „Podívejte se, co se změnilo“ na poznámky k vydání. Jakmile ji odtáhnete, systémová notifikace zmizí; tato zůstane a kontrola aktualizací v části Nastavení › O aplikaci ji vrátí.</item>
+        <item>Dlaždice oprávnění v Nastavení se nyní aktualizují, jakmile se vrátíte z udělení oprávnění. Poloha, optimalizace baterie a využití na pozadí stále ukazovaly starý stav, dokud nebyla Nastavení uzavřena a znovu otevřena.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Vyskakovací okna pro závěsy, žaluzie, rolety a garážová vrata mají tlačítka rychlé polohy (0, 25, 75 a 100 procent) pod jezdcem.</item>
         <item>Držák oznámení na levém okraji zůstává na svém místě, zatímco přejíždíte mezi stránkami namísto posouvání po každé z nich.</item>
@@ -82,54 +130,15 @@
         <item>Po Baterii se zobrazí stránka UniFi Network, pokud je nainstalována integrace UniFi, s vaší bránou, přepínači, přístupovými body, sítěmi Wi-Fi a klienty.</item>
         <item>Po UniFi se zobrazí stránka Unraid, pokud je nainstalována integrace Unraid, s využitím pole, paritou, každým diskem, sdílenými složkami, kontejnery Docker a virtuálními počítači.</item>
         <item>NZBHydra je nová připojená aplikace v Nastavení › Připojené aplikace. Prohledávejte všechny své indexery a pošlete výsledek přímo do SABnzbd nebo NZBGet. Soubor NZB se nikdy nestahuje do telefonu.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Opraveno: posuvník termostatu v okně klimatu po první změně zamrzl, dokud se okno znovu neotevřelo.</item>
-        <item>Nová tlačítka + a − vedle posuvníku termostatu. Jejich krok (0,1, 0,5 nebo 1 stupeň) zvolíte v nastavení okna.</item>
-        <item>Místnosti mohou zobrazovat spotřebu elektřiny: v nastavení místnosti vyberte senzory výkonu v části Energie a záhlaví zobrazí 21°C / 45% / 440W.</item>
-        <item>Tlačítka mohou zobrazovat spotřebu elektřiny na konci stavového řádku. Senzor PowerCalc nebo senzor výkonu stejného zařízení se navrhne automaticky.</item>
-        <item>Zásilky: odeberte zásilku z historie sledování a při přidávání si sami zvolte dopravce. Nabízejí se všichni dopravci, které Home Assistant umí sledovat, i ti, kteří nejsou ve widgetu.</item>
-        <item>Widget zásilek nyní zná všech 94 integrací zásilek, mimo jiné DHL, UPS, FedEx, USPS, bpost a La Poste, včetně log. Mezinárodní zásilka DHL se už neposílá do DHL NL.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Novinka: Nastavení › NFC tagy. HKI 7 čte a zapisuje stejné značky jako oficiální aplikace Home Assistant a klepnutím kdekoli v aplikaci spustíte událost tag_scanned, kterou vaše automatizace naslouchá.</item>
-        <item>Štítky fungují, i když je HKI 7 zavřený: kontrola je hlášena bez otevření aplikace, jako v oficiální aplikaci. Při psaní značky ponechejte Číst značky, když je HKI 7 zavřené; vypněte, abyste mohli psát obyčejné štítky pro domácnost, která také používá oficiální aplikaci.</item>
-        <item>Widget nákupního seznamu nyní může zobrazovat vaše rodinné seznamy TidyShop namísto svých vlastních. Každý seznam sdílený s vámi se zobrazí jako karta a zaškrtnutí něčeho se během několika sekund dostane ke zbytku domácnosti.</item>
-        <item>O tom, co můžete se synchronizovaným seznamem dělat, rozhoduje rodinný server: seznam, na který se můžete pouze podívat, zůstává pouze pro čtení a seznam, který můžete zaškrtnout, ale nikoli upravit, vám umožní kontrolovat položky, aniž byste je měnili. Vlastní oprávnění vašeho řídicího panelu stále platí nahoře.</item>
-        <item>Novinka: Nastavení › Připojené aplikace, pro ostatní aplikace, ze kterých může HKI 7 čerpat. TidyShop je první. Při připojování se místo hesla používá kód: tento telefon si vytváří vlastní klíč, který jej nikdy neopustí a nelze jej uložit do zálohy.</item>
-        <item>Rodinné seznamy zůstávají aktivní, pouze když je na obrazovce HKI 7. Zavřený nebo v kapse nemá žádné připojení a neplánuje žádnou práci, takže tato funkce nestojí nic na baterii.</item>
-        <item>Android Auto již neříká, že nemůže dosáhnout Home Assistant, dokud v telefonu neotevřete HKI 7. Auto nyní samo obnoví relaci, jejíž platnost vypršela.</item>
-        <item>Mapy nyní pocházejí z OpenStreetMap, protože předchozí mapová služba začala své mapy razítkem POŽADOVANÝ KLÍČ API. V tmavém motivu je mapa ztmavena, aby odpovídala.</item>
-        <item>Hodinky mohou na obrazovce nastavení prozkoumat offline ukázkovou domovskou stránku z Try demo home.</item>
-        <item>Energie již nesnižuje tarif 2, když je tarif 1 také zvolen jako součet, a výkon ve wattech je formátován jako každý jiný údaj.</item>
-        <item>Zabezpečení: entita, kterou si přiřadíte, může být nyní ve více než jedné skupině, jako je kontakt ve dveřích a oknech.</item>
-        <item>Sdílené řídicí panely přinášejí zpět widgety, které starší verze neuměla přečíst, jako jsou Hodiny, a nyní se načítají obrázky oznámení zadané jako Home Assistant adresa média.</item>
-        <item>Opraveno zavírání vysouvacího záhlaví při posouvání jeho tlačítek a seznam lidí v místnosti se zavíral, jakmile se otevřela.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 se nyní zobrazuje v systému Android Auto. Obrazovka auta zobrazuje mřížku vašich rychlých akcí s jejich aktuálním stavem a klepnutím je spustíte. Android Auto kreslí vlastní šablony společnosti Google a skrývá vše, co překračuje stanovený limit, když je vůz v pohybu, takže zobrazuje krátký seznam, který si vytvoříte, spíše než váš přístrojový panel.</item>
-        <item>Nyní existuje aplikace Wear OS. Zobrazuje vaše rychlé akce s živým stavem a vašimi místnostmi pod ním a přímo mluví s Home Assistant, takže funguje, když je váš telefon v jiné místnosti.</item>
-        <item>Nastavení hodinek nic nezabere. Váš telefon mu předá adresu serveru, token, vaše rychlé akce a vaše pokoje, takže na hodinkách není vůbec žádné přihlášení.</item>
-        <item>Novinka: Nastavení › Android Auto &amp; Wear OS. Vyberte si hrst věcí, které chcete mít na dosah z auta a ze svého zápěstí, každou s vlastním jménem, ikonou a akcí klepnutí, zobrazenou nebo skrytou podle povrchu. Seznam je váš, nikoli dashboard, takže přepínání dashboardů je ponecháno na pokoji.</item>
-        <item>Na auto a hodinky se vztahují rodinná oprávnění. Omezená entita se nikdy neobjeví v nástroji pro výběr, nikdy se nedostane k hodinkám a přestane fungovat v autě, jakmile je přístup zrušen.</item>
-        <item>Nastavení vás upozorní, když rychlá akce z palubní desky nic neudělá. Zařízení, která nemají jednoznačný význam jediného klepnutí, jako je zámek nebo panel alarmu, vás požádají, abyste během jízdy zvolili přepínání nebo akci Home Assistant, místo abyste hádali směr.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 nyní kontroluje uloženou relaci Home Assistant před zahájením připojení REST, WebSocket a push. Odmítnuté přihlašovací údaje se jednou koordinovaně obnoví nebo vás vrátí k přihlášení, místo toho, aby došlo k dostatečnému počtu současných selhání autentizace ke spuštění zákazu IP adresy Home Assistant.</item>
-        <item>Odpověď 403 Forbidden nyní pozastaví připojení a pokusy o telemetrii, aniž by smazali vaše uložené přihlašovací údaje, a místo zobrazení chyby JSON vás odkáže na nastavení zákazu IP nebo reverzního proxy serveru Home Assistant.</item>
-        <item>Dlouhé pozdravy a názvy stránek se nyní zmenšují na místo vedle lidí a indikátorů stavu a zůstávají na jednom řádku. Tím se opraví poslední zalomení písmen do druhé řady na úzkých obrazovkách.</item>
-        <item>Pohled Energie nyní může zobrazovat import a export třífázového připojení najednou, což se děje tam, kde je solární energie povolena pouze na jedné fázi: tato fáze se vrací zpět, zatímco ostatní dvě pokračují v kreslení. Zapněte „Import/export po fázi“ v části Nastavení › Energie › Elektřina pro mapování importu a exportu energie pro L1, L2 a L3. Na dlaždici elektřiny se pak místo zůstatku zobrazí obě figury a karta Nyní je rozdělí podle fáze. HKI 7 ukazuje nastavení, když vidí měřič hlásící export na fázi, a zaplní sloty z vašeho zařízení zdroje elektřiny. Ve výchozím nastavení vypnuto; jednofázové připojení nejsou ovlivněny.</item>
-        <item>Pokud jste nainstalovali HKI 7 z Google Play, už se vám nebude zobrazovat, že Play zatím nelze nainstalovat. Vydání jsou nejprve publikována na GitHubu a do Play se dostávají postupně, takže oznámení může ukazovat na verzi, která pro vaše zařízení neexistovala. Kopie nainstalované mimo Play stále slyší o vydání, jakmile bude publikováno.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Návrat z Home Assistant Nastavení, Vývojářské nástroje nebo HACS nyní obnoví stejnou pozici v HKI 7 Nastavení namísto opětovného otevření nahoře.</item>
-        <item>Android 17 nyní požaduje přístup k místní síti před vyhledáním nebo přímým připojením k Home Assistant, takže místní servery nadále pracují s rozhraním API 37. Nastavení › Připojení ukazuje, zda je povoleno, a může se ptát znovu, když aktualizace na Android 17 dorazí dlouho po nastavení.</item>
-        <item>Oznámení o aktualizaci se nyní zobrazují také na vlastním panelu oznámení HKI 7 s odkazem „Podívejte se, co se změnilo“ na poznámky k vydání. Jakmile ji odtáhnete, systémová notifikace zmizí; tato zůstane a kontrola aktualizací v části Nastavení › O aplikaci ji vrátí.</item>
-        <item>Dlaždice oprávnění v Nastavení se nyní aktualizují, jakmile se vrátíte z udělení oprávnění. Poloha, optimalizace baterie a využití na pozadí stále ukazovaly starý stav, dokud nebyla Nastavení uzavřena a znovu otevřena.</item>
+        <item>Nový widget Plex Nedávno přidané s plakáty a pozadími. Klepnutím na titul jej otevřete v Plexu.</item>
+        <item>Nové widgety UniFi Network, Unraid a NZBHydra. Klepnutím zobrazíte přehled s tlačítkem na celou stránku; widget NZBHydra otevře rychlé hledání.</item>
+        <item>Widgety domácí laboratoře v poloviční šířce nebo čtvercové nyní ukazují jeden velký obrázek se štítkem, jako ostatní obrázkové karty. Výběr widgetů řekne, kterou integraci je třeba nejprve nainstalovat, pokud chybí.</item>
+        <item>UniFi zobrazuje skutečné fotografie produktů, přes které zařízení se každé připojuje, a porty jen uvnitř zařízení. Sledování klientů, počty klientů na zařízení a QR kódy Wi-Fi, které Home Assistant vypnul, lze zapnout z aplikace.</item>
+        <item>Unraid nyní uvádí každý disk, každý kontejner Docker zobrazí jen jednou a seznam Akcí je čitelný i v tmavých motivech.</item>
+        <item>Widget AdGuard Home spojuje všechny vaše servery AdGuard, každý s vlastním přepínačem ochrany.</item>
+        <item>NZBHydra umí posílat výsledky do stahovacího programu, který sama používá, a zobrazuje obálky, pokud je indexer poskytuje. Klepnutím na obrázek jej zvětšíte.</item>
+        <item>Rychlosti stahování ve widgetu Stahování se obnovují každých 10 sekund, dokud je na obrazovce.</item>
+        <item>Když má navigační lišta více karet, než se vejde, přejetí nejprve posune lištu na její konec a teprve pak přejde na další kartu.</item>
+        <item>Úchyt oznámení se nyní zobrazuje i na stránkách místností a zobrazení podle názvu ve výběru widgetů používá čtvercové dlaždice.</item>
     </string-array>
 </resources>

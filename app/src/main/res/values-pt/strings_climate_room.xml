@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cr_whats_new_1_4_0">
+        <item>Os pop-ups para cortinas, estores, persianas e portas de garagem possuem botões de posicionamento rápido (0, 25, 75 e 100 por cento) sob o deslizador.</item>
+        <item>O coletor de notificações na margem esquerda permanece no lugar enquanto desliza entre as páginas em vez de deslizar em cada uma delas.</item>
+        <item>As definições têm um novo título Modo Tablet com Protetor de ecrã e Dispositivo, para que as opções do tablet de parede sejam agrupadas.</item>
+        <item>Os sensores extra de dispositivos estão agora desativados por defeito em novas instalações. Se já os usa, eles permanecem.</item>
+        <item>O Android Auto mostra os atalhos de cada casa que adicionou. Cada botão funciona independentemente da página inicial aberta no seu telefone e, quando é apresentada mais do que uma página inicial, cada botão indica a que página inicial pertence.</item>
+        <item>HKI 7 permanece rápido durante sessões longas, em vez de ficar lento quanto mais tempo estiver aberto.</item>
+        <item>Os mapas seguem os seus dedos suavemente quando pressiona para ampliar, e o mapa permanece preenchido enquanto novos detalhes são carregados.</item>
+        <item>Os instantâneos da câmara e os mapas de vácuo do robô já não param de carregar passado algum tempo. Também fazem pausa enquanto HKI 7 está em segundo plano e são actualizados quando regressa.</item>
+        <item>Os controlos deslizantes para estores, persianas e outras coberturas continuam a responder após cada alteração e não voltam mais enquanto os arrasta.</item>
+        <item>A roda de cores das luzes responde de forma fiável e o brilho, a temperatura da cor e os controlos deslizantes de cores já não saltam enquanto os arrasta.</item>
+        <item>O suporte de encomendas corresponde a todas as 95 integrações de operadores atuais, incluindo Express One e Overseas Express, com seguimento manual para DPD.</item>
+        <item>O conteúdo do pacote aparece como título quando disponível. Edite-os nos detalhes do pacote quando a integração expor update_contents; limpe o campo para repor o título normal.</item>
+        <item>Os detalhes do pacote são atualizados sem os reabrir e mantêm os dados do remetente e da entrega. Encomendas de transportadoras diferentes com o mesmo número de seguimento já não serão confundidas.</item>
+        <item>Adicionar um widget já não congela a aplicação em casas com muitos sensores.</item>
+        <item>A página Segurança mostra portas de eletrodomésticos, deteção de janelas abertas e fechaduras para crianças sob os seus próprios títulos, pelo que as Portas, Janelas e Fechaduras listam apenas as reais. Importe novamente a página Segurança para classificar as entidades existentes.</item>
+        <item>A página Meteorologia importa apenas leituras internas e externas e deixa de fora as temperaturas do computador, do telefone e dos eletrodomésticos.</item>
+        <item>Definições › O tema tem uma cor separada para os botões, blocos e emblemas ativados: a cor do tema ou a sua própria, com um deslizador de intensidade para um tom mais suave.</item>
+        <item>Os administradores podem adicionar os sensores da página Segurança à linha de tempo de Eventos com um toque e ainda assim editar a lista posteriormente.</item>
+        <item>Deslize a barra de navegação para ir para o separador seguinte ou anterior.</item>
+        <item>O painel de notificações já não sobe quando limpa todas as notificações.</item>
+        <item>Definições › Notificações permite escolher quanto tempo as notificações permanecem no painel, de 12 horas a 30 dias ou até as eliminar.</item>
+        <item>Os botões de notificação no painel estão centrados e a utilização de um deles também limpa a notificação do separador de notificações do Android.</item>
+        <item>Os eventos podem ser mostrados em primeiro lugar ou agrupados por tipo, com o tipo mais recente no topo.</item>
+        <item>Os principais consumidores da página Energia deixam de fora os dispositivos que utilizam menos de 5 W.</item>
+        <item>Os filtros de eventos permitem escolher por tipo quais as alterações que o separador Eventos mostra, por exemplo, aberturas e fechos de portas, mas apenas movimento a ser detetado, e se pretende mostrar indisponível ou desconhecido.</item>
+        <item>A deteção de janela aberta do tado é agora reconhecida quando a página Segurança é importada.</item>
+        <item>Deslizar entre separadores de navegação continua a funcionar enquanto uma vista como Energia ou Segurança estiver numa das suas subpáginas.</item>
+        <item>O seletor de widgets pode listar os widgets por categoria ou por ordem alfabética por nome numa grelha.</item>
+        <item>A página Clima nunca importa o clima da corrida de Fórmula 1 e coloca sensores denominados externos ou externos em Externo em vez de Temperatura.</item>
+        <item>A qualidade do ar utiliza o índice de qualidade do ar dos EUA ou da China, dependendo do país definido em Home Assistant.</item>
+        <item>As definições de Segurança, Clima e Energia possuem uma secção Visibilidade para mostrar ou ocultar grupos inteiros, como janelas, fechos para crianças ou fugas.</item>
+        <item>Cada ligação Home Assistant mantém o seu próprio tema, tipos de letra, ícones e cantos, para que a sua casa e o seu trabalho possam ter o seu próprio aspeto.</item>
+        <item>Remover uma entidade da página Segurança, Meteorologia ou Bateria remove-a realmente, pelo que adicioná-la novamente mais tarde mostra-a novamente.</item>
+        <item>O HACS passa a chamar-se Home Assistant Marketplace e abre no seu novo endereço.</item>
+        <item>A página Segurança mostra portões, persianas, cortinas, persianas, cortinas, toldos e registos de ventilação nos seus próprios grupos, em vez de um grupo Coberturas.</item>
+        <item>Reordene os blocos de categorias nas páginas Segurança, Meteorologia e Energia no modo de edição.</item>
+        <item>Um novo cartão de fluxo de energia mostra de onde vem e para onde vai a sua energia, na página Energia e como widget.</item>
+        <item>As listas onde escolhe vários itens têm Selecionar tudo e Desmarcar tudo.</item>
+        <item>Desmarcar um perfil nas definições do widget de iluminação adaptável já não é ativado automaticamente.</item>
+        <item>Pop-ups da câmara: quando um sensor de movimento, pessoa ou campainha é acionado, HKI 7 mostra a câmara em direto e fecha-a após um tempo limite. Configure-os em Definições › Painel › Pop-ups.</item>
+        <item>Novo protetor de ecrã para tablets de parede: após um tempo limite de inatividade, um relógio de ecrã inteiro com meteorologia opcional, meteorologia interior, calendário e atalhos (Definições › Protetor de ecrã).</item>
+        <item>Definições › O dispositivo pode adicionar ecrã ligado/desligado, brilho, Wi-Fi e sensores IP locais a este dispositivo em Home Assistant.</item>
+        <item>Opcionalmente, partilhe a câmara deste tablet como um stream protegido por tokens na sua rede local, para uma câmara genérica em Home Assistant.</item>
+        <item>Os backups incluem agora o protetor de ecrã, o pop-up da câmara e as definições da câmara do dispositivo.</item>
+        <item>As fotografias enviadas com uma notificação aparecem agora também no painel de notificação da aplicação e no banner pop-up.</item>
+        <item>"Battery+ only" lista agora apenas os sensores Battery+ das Battery Notes, para que as baterias já não apareçam duas vezes.</item>
+        <item>As notificações mostram agora o ícone da aplicação atual.</item>
+        <item>Novo widget Transferências para SABnzbd, NZBGet, qBittorrent e Transmission: velocidades em tempo real, o que falta, cada torrent na fila, e pausar ou retomar com um toque.</item>
+        <item>Novo widget Multimédia em breve com os próximos episódios do Sonarr e filmes do Radarr, o que o Plex adicionou recentemente e quem está a ver agora.</item>
+        <item>Novo widget AdGuard Home com as consultas bloqueadas e um interruptor para pausar a proteção, além de interruptores de filtragem, navegação segura e controlo parental.</item>
+        <item>Novo widget Pedidos Ombi: veja os pedidos pendentes e aprovados e peça um filme, série ou álbum a partir do painel.</item>
+        <item>Aparece uma página UniFi Network a seguir a Bateria quando a integração UniFi está instalada, com o seu gateway, switches, pontos de acesso, redes Wi-Fi e clientes.</item>
+        <item>Aparece uma página Unraid a seguir a UniFi quando uma integração Unraid está instalada, com a utilização da matriz, a paridade, cada disco, as partilhas, os contentores Docker e as máquinas virtuais.</item>
+        <item>O NZBHydra é uma nova app ligada em Definições › Apps ligadas. Pesquise em todos os seus indexadores e envie um resultado diretamente para o SABnzbd ou NZBGet. O NZB nunca é transferido para o seu telemóvel.</item>
+        <item>Novo widget Plex adicionado recentemente com posters e cenários. Toque num título para abri-lo no Plex.</item>
+        <item>Novos widgets UniFi Network, Unraid e NZBHydra. Toque num para obter um resumo com um botão para a página inteira; o widget NZBHydra abre uma pesquisa rápida.</item>
+        <item>Os widgets de laboratório doméstico com meia largura ou quadrados mostram agora uma imagem grande com um rótulo, como os outros cartões de imagem. O seletor de widgets informa qual a integração a instalar primeiro quando falta alguma.</item>
+        <item>O UniFi mostra fotos reais do produto, por que dispositivo cada um se liga e portas apenas dentro de um dispositivo. Os rastreadores de clientes, as contagens de clientes por dispositivo e os códigos QR Wi-Fi que Home Assistant desligados podem ser ativados na aplicação.</item>
+        <item>O Unraid lista agora todos os discos, mostra cada contentor Docker uma vez e a lista de ações pode ser lida em temas escuros.</item>
+        <item>O widget AdGuard Home combina todos os seus servidores AdGuard, cada um com o seu próprio switch de proteção.</item>
+        <item>O NZBHydra pode enviar resultados para o downloader que o próprio NZBHydra utiliza e mostra a arte da capa quando um indexador a fornece. Toque na imagem para a ver maior.</item>
+        <item>As velocidades de download no widget Downloads são atualizadas a cada 10 segundos enquanto este está no ecrã.</item>
+        <item>Quando a barra de navegação tem mais separadores do que os que cabem, um toque faz primeiro percorrer a barra até ao fim antes de passar para o separador seguinte.</item>
+        <item>O coletor de notificações é agora também apresentado nas páginas das salas, e a visualização por nome do seletor de widgets utiliza blocos quadrados.</item>
+    </string-array>
+</resources>

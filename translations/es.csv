@@ -3357,6 +3357,56 @@ nzbhydra_sent,,Sent to %1$s,Enviado a %1$s,app fills in %1$s — keep them
 nzbhydra_send_again,,Send again,Enviar de nuevo,
 nzbhydra_send_failed,,Could not send: %1$s,No se pudo enviar: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Configure SABnzbd o NZBGet en Configuración para enviar resultados.,
+homelab_adguard_partly,,Protected on %1$d of %2$d,Protegido el %1$d de %2$d,app fills in %1$d %2$d — keep them
+unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d los rastreadores de clientes están deshabilitados,app fills in %1$d — keep them
+unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,La integración UniFi desactiva los rastreadores de clientes. Permítales ver quién está en su red.,
+unifi_uplink_via,,via %1$s,vía %1$s,app fills in %1$s — keep them
+unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
+unifi_downlinks,,Feeds %1$s,Feeds %1$s,app fills in %1$s — keep them
+unifi_wlan_qr_enable_title,,Join with a QR code,Únete con un código QR,
+unifi_wlan_qr_enable_body,,Home Assistant has the QR code for this network turned off.,Home Assistant tiene el código QR para esta red desactivado.,don't translate Home Assistant
+unifi_wlan_qr_enable,,Turn on QR code,Activar código QR,
+unifi_wlan_enabling,,Enabled. Home Assistant reloads UniFi in about 30 seconds.,Activado. Home Assistant recarga UniFi en unos 30 segundos.,don't translate Home Assistant
+unifi_wlan_copy_name,,Copy name,Copiar nombre,
+unifi_wlan_phone_settings,,Wi-Fi settings,Configuración de wifi,
+unifi_enable_in_ha,,Enable in Home Assistant,Habilitar en Home Assistant,don't translate Home Assistant
+unifi_device_clients_disabled_title,,Per-device client counts are off,Los recuentos de clientes por dispositivo están desactivados,
+unifi_device_clients_disabled_body,,Enable them to see how many clients each access point and switch serves.,Permítales ver a cuántos clientes atiende cada punto de acceso y conmutador.,
+nzbhydra_downloader_hydra,,NZBHydra's downloader,Descargador de NZBHydra,
+nzbhydra_downloader_hydra_hint,,"Results go to the downloader NZBHydra itself is set up with (its primary one), and Hydra applies its own category mapping. Fill in Hydra's login only if Hydra has authentication turned on.","Los resultados van al descargador con el que está configurado NZBHydra (el principal), y Hydra aplica su propio mapeo de categorías. Complete el inicio de sesión de Hydra solo si Hydra tiene la autenticación activada.",
+nzbhydra_settings_hydra_username,,NZBHydra username (optional),Nombre de usuario de NZBHydra (opcional),
+homelab_open_page,,Open page,Abrir página,
+homelab_open_unifi,,Open UniFi,Abrir UniFi,
+homelab_open_unraid,,Open Unraid,Abierto sin asaltar,
+homelab_open_nzbhydra,,Open NZBHydra,Abrir NZBHydra,
+homelab_plex_recent_title,,Plex Recently Added,Plex añadido recientemente,
+homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","Las películas y episodios más recientes en tu servidor Plex, con sus carteles",
+homelab_plex_recent_today,,%1$d added today,%1$d agregado hoy,app fills in %1$d — keep them
+homelab_plex_all,,All,Todo,
+homelab_plex_movies,,Movies,Cine,
+homelab_plex_episodes,,Episodes,Episodios,
+homelab_plex_music,,Music,Música,
+homelab_plex_other,,Other,Otro,
+homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Necesita la integración de Plex o Plex recientemente agregado en Home Assistant.,don't translate Home Assistant
+homelab_unifi_title,,UniFi Network,Red UniFi,
+homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Tus dispositivos UniFi, clientes y tráfico de Internet de un vistazo",
+homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d en línea · %3$d clientes,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d actualización,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d actualizaciones,app fills in %1$d — keep them
+homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Necesita la integración de la red UniFi en Home Assistant.,don't translate Home Assistant
+homelab_unraid_title,,Unraid,sin asaltar,
+homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Uso de matriz, CPU, memoria, discos y contenedores de su servidor Unraid",
+homelab_unraid_status,,Array %1$s · %2$d containers,Matriz %1$s · %2$d contenedores,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,,%1$d disks need attention,Los discos %1$d necesitan atención,app fills in %1$d — keep them
+homelab_unraid_array,,Array,Formación,
+homelab_unraid_containers,,Containers,Contenedores,
+homelab_unraid_hottest,,Hottest disk,disco más caliente,
+homelab_unraid_disks,,Disks,Discos,
+homelab_requires_unraid,,Needs an Unraid integration in Home Assistant.,Necesita una integración Unraid en Home Assistant.,don't translate Home Assistant
+homelab_nzbhydra_title,,NZBHydra,NZBHydra,
+homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,Busque en sus indexadores y envíe un resultado a su descargador,
+homelab_nzbhydra_tap_to_search,,Tap to search,Toca para buscar,
+homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Configure NZBHydra en Configuración> Aplicaciones conectadas primero.,
 logs_title,,Connection log,Registro de conexión,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Qué ha estado haciendo la conexión de la aplicación con Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Registro de conexión,
@@ -3527,6 +3577,16 @@ cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved reques
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","Aparece una página de UniFi Network después de Batería cuando la integración de UniFi está instalada, con tu puerta de enlace, switches, puntos de acceso, redes Wi-Fi y clientes.",
 cr_whats_new_1_4_0,53,"An Unraid page appears after UniFi when an Unraid integration is installed, with array usage, parity, every disk, shares, Docker containers and virtual machines.","Aparece una página de Unraid después de UniFi cuando hay una integración de Unraid instalada, con el uso del array, la paridad, cada disco, los recursos compartidos, los contenedores Docker y las máquinas virtuales.",
 cr_whats_new_1_4_0,54,NZBHydra is a new connected app under Settings › Connected apps. Search all your indexers and send a result straight to SABnzbd or NZBGet. The NZB is never downloaded to your phone.,NZBHydra es una nueva app conectada en Ajustes › Apps conectadas. Busca en todos tus indexadores y envía un resultado directamente a SABnzbd o NZBGet. El NZB nunca se descarga en tu teléfono.,
+cr_whats_new_1_4_0,55,New Plex Recently Added widget with posters and backdrops. Tap a title to open it in Plex.,Nuevo widget Plex agregado recientemente con carteles y fondos. Toque un título para abrirlo en Plex.,
+cr_whats_new_1_4_0,56,"New UniFi Network, Unraid and NZBHydra widgets. Tap one for a summary with a button to the full page; the NZBHydra widget opens a quick search.","Nuevos widgets UniFi Network, Unraid y NZBHydra. Toque uno para ver un resumen con un botón para ir a la página completa; el widget NZBHydra abre una búsqueda rápida.",
+cr_whats_new_1_4_0,57,"Home lab widgets at half width or square now show one large picture with a label, like the other picture cards. The widget picker tells you which integration to install first when one is missing.","Los widgets de Home Lab de medio ancho o cuadrados ahora muestran una imagen grande con una etiqueta, al igual que las otras tarjetas con imágenes. El selector de widgets le indica qué integración instalar primero cuando falta alguna.",
+cr_whats_new_1_4_0,58,"UniFi shows real product photos, which device each one connects through, and ports only inside a device. Client trackers, per-device client counts and Wi-Fi QR codes that Home Assistant switched off can be turned on from the app.","UniFi muestra fotos reales del producto, a través de qué dispositivo se conecta cada uno y los puertos solo dentro de un dispositivo. Los rastreadores de clientes, los recuentos de clientes por dispositivo y los códigos QR de Wi-Fi que Home Assistant desactivaron se pueden activar desde la aplicación.",don't translate Home Assistant
+cr_whats_new_1_4_0,59,"Unraid now lists every disk, shows each Docker container once, and the Actions list is readable on dark themes.","Unraid ahora enumera todos los discos, muestra cada contenedor Docker una vez y la lista de Acciones se puede leer en temas oscuros.",
+cr_whats_new_1_4_0,60,"The AdGuard Home widget combines all your AdGuard servers, each with its own protection switch.","El widget AdGuard Home combina todos sus servidores AdGuard, cada uno con su propio interruptor de protección.",
+cr_whats_new_1_4_0,61,"NZBHydra can send results to the downloader NZBHydra itself uses, and shows cover art when an indexer provides it. Tap the image to see it larger.",NZBHydra puede enviar resultados al descargador que utiliza el propio NZBHydra y muestra la portada cuando un indexador la proporciona. Toca la imagen para verla más grande.,
+cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 seconds while it is on screen.,Las velocidades de descarga en el widget Descargas se actualizan cada 10 segundos mientras está en la pantalla.,
+cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Cuando la barra de navegación tiene más pestañas de las que caben, al deslizar el dedo primero se desplaza la barra hasta el final antes de pasar a la siguiente pestaña.",
+cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","El capturador de notificaciones ahora también se muestra en las páginas de la sala, y la vista por nombre del selector de widgets utiliza mosaicos cuadrados.",
 security_entity_count,one,%1$d entity,%1$d entidad,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entidades,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Permitir cambiar de panel,

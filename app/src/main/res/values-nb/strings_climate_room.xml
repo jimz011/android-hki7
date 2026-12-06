@@ -44,6 +44,54 @@
         <item>Faste temperatur- og energiavlesninger på tsjekkisk, slovakisk, gresk, norsk, svensk og dansk, der tallene viste feil eller kunne krasje skjermen.</item>
         <item>Noe dårlig formulert på språket ditt? Hvert språk er nå en enkelt fil du kan korrigere på GitHub, ingen kode nødvendig.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Rettet: termostatglidebryteren i klimavinduet låste seg etter første endring til vinduet ble åpnet på nytt.</item>
+        <item>Nye + og − knapper ved siden av termostatglidebryteren. Velg trinnet (0,1, 0,5 eller 1 grad) i innstillingene for vinduet.</item>
+        <item>Rom kan vise strømforbruket sitt: velg effektsensorer under Energi i rominnstillingene, så viser toppteksten 21°C / 45% / 440W.</item>
+        <item>Knapper kan vise strømforbruk på slutten av statuslinjen. En PowerCalc-sensor, eller effektsensoren på samme enhet, foreslås automatisk.</item>
+        <item>Pakker: fjern en pakke fra sporingshistorikken, og velg transportør selv når du legger til en. Alle transportører Home Assistant kan spore tilbys, også de som ikke er på widgeten.</item>
+        <item>Pakkewidgeten kjenner nå alle 94 pakkeintegrasjoner, blant annet DHL, UPS, FedEx, USPS, bpost og La Poste, med logoer. En internasjonal DHL-pakke sendes ikke lenger til DHL NL.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Nytt: Innstillinger › NFC-tagger. HKI 7 leser og skriver de samme taggene som den offisielle Home Assistant-appen, og et trykk hvor som helst i appen utløser tag_scanned-hendelsen automatiseringene dine lytter etter.</item>
+        <item>Tagger fungerer selv når HKI 7 er lukket: skanningen rapporteres uten at appen åpnes, som i den offisielle appen. La Les-tagger stå mens HKI 7 er lukket når du skriver en tag; slå den av for å skrive vanlige tagger for en husholdning som også bruker den offisielle appen.</item>
+        <item>Handlelistewidgeten kan nå vise TidyShop-familielistene dine i stedet for sine egne. Hver liste som deles med deg, vises som en fane, og avkryssing når resten av husstanden i løpet av sekunder.</item>
+        <item>Hva du kan gjøre med en synkronisert liste bestemmes av familieserveren: en liste du bare kan se på forblir skrivebeskyttet, og en du kan krysse av, men ikke redigere lar deg sjekke elementer uten å endre dem. Din dashbords egne tillatelser gjelder fortsatt på toppen.</item>
+        <item>Nytt: Innstillinger › Tilkoblede apper, for andre apper HKI 7 kan trekke fra. TidyShop er den første. Tilkobling bruker en kode i stedet for et passord: denne telefonen lager sin egen nøkkel, som aldri forlater den og kan ikke settes i en sikkerhetskopi.</item>
+        <item>Familielister forblir bare aktive mens HKI 7 er på skjermen. Lukket eller i lommen har den ingen tilkobling og planlegger ikke noe arbeid, så funksjonen koster ingenting i batteri.</item>
+        <item>Android Auto sier ikke lenger at den ikke kan nå Home Assistant før du åpner HKI 7 på telefonen. Bilen fornyer nå en utløpt økt av seg selv.</item>
+        <item>Kart kommer nå fra OpenStreetMap, ettersom den forrige karttjenesten begynte å stemple kartene sine med API NØKKEL KREVES. I et mørkt tema er kartet mørkere for å matche.</item>
+        <item>Klokken kan utforske et offline demohjem fra Try demo home på oppsettskjermen.</item>
+        <item>Energi faller ikke lenger tariff 2 når tariff 1 også velges som total, og effekt i watt formateres som alle andre tall.</item>
+        <item>Sikkerhet: en enhet du tildeler deg selv kan nå være i mer enn én gruppe, for eksempel en kontakt i både dører og vinduer.</item>
+        <item>Delte dashbord bringer tilbake widgets en eldre versjon ikke kunne lese, for eksempel klokken, og varslingsbilder gitt som en Home Assistant medieadresse lastes nå inn.</item>
+        <item>Rettet nedtrekksoverskriften som lukkes mens du ruller knappene, og personlisten på et rom lukkes så snart det åpnet.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 vises nå på Android Auto. Bilskjermen viser et rutenett over dine raske handlinger med gjeldende tilstand, og et trykk kjører dem. Android Auto tegner Googles egne maler og skjuler alt utenfor en grense den setter mens bilen er i bevegelse, slik at den viser en kort liste du velger i stedet for dashbordet ditt.</item>
+        <item>Det er nå en Wear OS-app. Den viser de raske handlingene dine med live-status og rommene under, og snakker direkte til Home Assistant, slik at den fortsetter å fungere når telefonen er i et annet rom.</item>
+        <item>Å sette opp klokken krever ingenting. Telefonen din gir den serveradressen, et token, dine raske handlinger og rommene dine, så det er ingen pålogging på klokken i det hele tatt.</item>
+        <item>Nytt: Innstillinger › Android Auto &amp; Wear OS. Velg håndfull ting du vil ha innen rekkevidde fra bilen og fra håndleddet, hver med sitt eget navn, ikon og trykkhandling, vist eller skjult per overflate. Listen er din i stedet for et dashbords, så bytting av dashbord lar den være i fred.</item>
+        <item>Familietillatelser gjelder for bilen og klokken. En begrenset enhet dukker aldri opp i plukkeren, når aldri klokken, og slutter å jobbe i bilen så snart tilgangen er tilbakekalt.</item>
+        <item>Innstillinger advarer deg når en rask handling ikke vil gjøre noe unna dashbordet. Enheter uten entydig etttrykksbetydning, for eksempel en lås eller et alarmpanel, ber deg velge Toggle eller en Home Assistant-handling i stedet for å gjette en retning mens du kjører.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 sjekker nå en lagret Home Assistant-økt før den starter REST-, WebSocket- og push-tilkoblingene. Avvist legitimasjon oppdateres én gang på en koordinert måte eller returnerer deg til pålogging, i stedet for å produsere nok samtidige autentiseringsfeil til å utløse Home Assistants IP-forbud.</item>
+        <item>Et 403 Forbidden-svar setter nå tilkoblings- og telemetriforsøk på pause uten å slette den lagrede påloggingen din, og peker deg til Home Assistants IP-forbud eller omvendt proxy-innstillinger i stedet for å vise en JSON-feil.</item>
+        <item>Lange hilsener og sidetitler krymper nå til plassen ved siden av personer og statusindikatorer mens de holder seg på én linje. Dette fikser de siste bokstavene på en andre rad på smale skjermer.</item>
+        <item>Energivisningen kan nå vise en trefasetilkobling som importerer og eksporterer samtidig, noe som skjer der solenergi er tillatt på bare én fase: den fasen feeds tilbake mens de to andre fortsetter å tegne. Slå på "Per-fase import/eksport" under Innstillinger › Energi › Strøm for å kartlegge import og eksport av kraft for L1, L2 og L3. Elektrisitetsbrikken viser da begge figurene i stedet for saldoen, og Nå-kortet deler dem ut per fase. HKI 7 viser innstillingen når den ser en måler som rapporterer eksport per fase, og fyller sporene fra strømkildeenheten din. Av som standard; enfaseforbindelser er upåvirket.</item>
+        <item>Hvis du installerte HKI 7 fra Google Play, får du ikke lenger beskjed om en utgivelse som Play ikke kan installere ennå. Utgivelser publiseres på GitHub først og når Play gradvis, så varselet kan peke på en versjon som ikke eksisterte for enheten din. Kopier installert utenfor Play hører fortsatt om en utgivelse så snart den er publisert.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Gå tilbake fra Home Assistant-innstillinger, utviklerverktøy eller HACS gjenoppretter nå samme posisjon i HKI 7-innstillinger i stedet for å åpne på nytt øverst.</item>
+        <item>Android 17 ber nå om lokal nettverkstilgang før den finner eller kobler direkte til Home Assistant, så lokale servere fortsetter å jobbe med API 37. Innstillinger › Tilkobling viser om det er tillatt og kan spørre på nytt, for når Android 17-oppgraderingen kommer lenge etter oppsett.</item>
+        <item>Oppdateringsvarsler vises nå også i HKI 7s eget varslingspanel, med en "Se hva som er endret"-lenke til versjonsnotatene. Systemvarslingen er borte når du sveiper den bort; denne blir værende, og å se etter oppdateringer under Innstillinger › Om bringer den tilbake.</item>
+        <item>Tillatelsesfelt i Innstillinger oppdateres nå så snart du kommer tilbake fra å gi en. Plassering, batterioptimalisering og bakgrunnsbruk fortsatte å vise den gamle tilstanden til Innstillinger ble lukket og gjenåpnet.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Popups for gardiner, persienner, persienner og garasjeporter har hurtigposisjonsknapper (0, 25, 75 og 100 prosent) under glideren.</item>
         <item>Varslingsgriperen på venstre kant forblir på plass mens du sveiper mellom sider i stedet for å skyve sammen med hver side.</item>
@@ -99,54 +147,15 @@
         <item>En UniFi Network-side vises etter Batteri når UniFi-integrasjonen er installert, med gatewayen, svitsjene, tilgangspunktene, Wi-Fi-nettverkene og klientene dine.</item>
         <item>En Unraid-side vises etter UniFi når en Unraid-integrasjon er installert, med bruk av arrayet, paritet, hver disk, delte mapper, Docker-containere og virtuelle maskiner.</item>
         <item>NZBHydra er en ny tilkoblet app under Innstillinger › Tilkoblede apper. Søk i alle indekserne dine og send et resultat rett til SABnzbd eller NZBGet. NZB-filen lastes aldri ned til telefonen.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Rettet: termostatglidebryteren i klimavinduet låste seg etter første endring til vinduet ble åpnet på nytt.</item>
-        <item>Nye + og − knapper ved siden av termostatglidebryteren. Velg trinnet (0,1, 0,5 eller 1 grad) i innstillingene for vinduet.</item>
-        <item>Rom kan vise strømforbruket sitt: velg effektsensorer under Energi i rominnstillingene, så viser toppteksten 21°C / 45% / 440W.</item>
-        <item>Knapper kan vise strømforbruk på slutten av statuslinjen. En PowerCalc-sensor, eller effektsensoren på samme enhet, foreslås automatisk.</item>
-        <item>Pakker: fjern en pakke fra sporingshistorikken, og velg transportør selv når du legger til en. Alle transportører Home Assistant kan spore tilbys, også de som ikke er på widgeten.</item>
-        <item>Pakkewidgeten kjenner nå alle 94 pakkeintegrasjoner, blant annet DHL, UPS, FedEx, USPS, bpost og La Poste, med logoer. En internasjonal DHL-pakke sendes ikke lenger til DHL NL.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Nytt: Innstillinger › NFC-tagger. HKI 7 leser og skriver de samme taggene som den offisielle Home Assistant-appen, og et trykk hvor som helst i appen utløser tag_scanned-hendelsen automatiseringene dine lytter etter.</item>
-        <item>Tagger fungerer selv når HKI 7 er lukket: skanningen rapporteres uten at appen åpnes, som i den offisielle appen. La Les-tagger stå mens HKI 7 er lukket når du skriver en tag; slå den av for å skrive vanlige tagger for en husholdning som også bruker den offisielle appen.</item>
-        <item>Handlelistewidgeten kan nå vise TidyShop-familielistene dine i stedet for sine egne. Hver liste som deles med deg, vises som en fane, og avkryssing når resten av husstanden i løpet av sekunder.</item>
-        <item>Hva du kan gjøre med en synkronisert liste bestemmes av familieserveren: en liste du bare kan se på forblir skrivebeskyttet, og en du kan krysse av, men ikke redigere lar deg sjekke elementer uten å endre dem. Din dashbords egne tillatelser gjelder fortsatt på toppen.</item>
-        <item>Nytt: Innstillinger › Tilkoblede apper, for andre apper HKI 7 kan trekke fra. TidyShop er den første. Tilkobling bruker en kode i stedet for et passord: denne telefonen lager sin egen nøkkel, som aldri forlater den og kan ikke settes i en sikkerhetskopi.</item>
-        <item>Familielister forblir bare aktive mens HKI 7 er på skjermen. Lukket eller i lommen har den ingen tilkobling og planlegger ikke noe arbeid, så funksjonen koster ingenting i batteri.</item>
-        <item>Android Auto sier ikke lenger at den ikke kan nå Home Assistant før du åpner HKI 7 på telefonen. Bilen fornyer nå en utløpt økt av seg selv.</item>
-        <item>Kart kommer nå fra OpenStreetMap, ettersom den forrige karttjenesten begynte å stemple kartene sine med API NØKKEL KREVES. I et mørkt tema er kartet mørkere for å matche.</item>
-        <item>Klokken kan utforske et offline demohjem fra Try demo home på oppsettskjermen.</item>
-        <item>Energi faller ikke lenger tariff 2 når tariff 1 også velges som total, og effekt i watt formateres som alle andre tall.</item>
-        <item>Sikkerhet: en enhet du tildeler deg selv kan nå være i mer enn én gruppe, for eksempel en kontakt i både dører og vinduer.</item>
-        <item>Delte dashbord bringer tilbake widgets en eldre versjon ikke kunne lese, for eksempel klokken, og varslingsbilder gitt som en Home Assistant medieadresse lastes nå inn.</item>
-        <item>Rettet nedtrekksoverskriften som lukkes mens du ruller knappene, og personlisten på et rom lukkes så snart det åpnet.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 vises nå på Android Auto. Bilskjermen viser et rutenett over dine raske handlinger med gjeldende tilstand, og et trykk kjører dem. Android Auto tegner Googles egne maler og skjuler alt utenfor en grense den setter mens bilen er i bevegelse, slik at den viser en kort liste du velger i stedet for dashbordet ditt.</item>
-        <item>Det er nå en Wear OS-app. Den viser de raske handlingene dine med live-status og rommene under, og snakker direkte til Home Assistant, slik at den fortsetter å fungere når telefonen er i et annet rom.</item>
-        <item>Å sette opp klokken krever ingenting. Telefonen din gir den serveradressen, et token, dine raske handlinger og rommene dine, så det er ingen pålogging på klokken i det hele tatt.</item>
-        <item>Nytt: Innstillinger › Android Auto &amp; Wear OS. Velg håndfull ting du vil ha innen rekkevidde fra bilen og fra håndleddet, hver med sitt eget navn, ikon og trykkhandling, vist eller skjult per overflate. Listen er din i stedet for et dashbords, så bytting av dashbord lar den være i fred.</item>
-        <item>Familietillatelser gjelder for bilen og klokken. En begrenset enhet dukker aldri opp i plukkeren, når aldri klokken, og slutter å jobbe i bilen så snart tilgangen er tilbakekalt.</item>
-        <item>Innstillinger advarer deg når en rask handling ikke vil gjøre noe unna dashbordet. Enheter uten entydig etttrykksbetydning, for eksempel en lås eller et alarmpanel, ber deg velge Toggle eller en Home Assistant-handling i stedet for å gjette en retning mens du kjører.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 sjekker nå en lagret Home Assistant-økt før den starter REST-, WebSocket- og push-tilkoblingene. Avvist legitimasjon oppdateres én gang på en koordinert måte eller returnerer deg til pålogging, i stedet for å produsere nok samtidige autentiseringsfeil til å utløse Home Assistants IP-forbud.</item>
-        <item>Et 403 Forbidden-svar setter nå tilkoblings- og telemetriforsøk på pause uten å slette den lagrede påloggingen din, og peker deg til Home Assistants IP-forbud eller omvendt proxy-innstillinger i stedet for å vise en JSON-feil.</item>
-        <item>Lange hilsener og sidetitler krymper nå til plassen ved siden av personer og statusindikatorer mens de holder seg på én linje. Dette fikser de siste bokstavene på en andre rad på smale skjermer.</item>
-        <item>Energivisningen kan nå vise en trefasetilkobling som importerer og eksporterer samtidig, noe som skjer der solenergi er tillatt på bare én fase: den fasen feeds tilbake mens de to andre fortsetter å tegne. Slå på "Per-fase import/eksport" under Innstillinger › Energi › Strøm for å kartlegge import og eksport av kraft for L1, L2 og L3. Elektrisitetsbrikken viser da begge figurene i stedet for saldoen, og Nå-kortet deler dem ut per fase. HKI 7 viser innstillingen når den ser en måler som rapporterer eksport per fase, og fyller sporene fra strømkildeenheten din. Av som standard; enfaseforbindelser er upåvirket.</item>
-        <item>Hvis du installerte HKI 7 fra Google Play, får du ikke lenger beskjed om en utgivelse som Play ikke kan installere ennå. Utgivelser publiseres på GitHub først og når Play gradvis, så varselet kan peke på en versjon som ikke eksisterte for enheten din. Kopier installert utenfor Play hører fortsatt om en utgivelse så snart den er publisert.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Gå tilbake fra Home Assistant-innstillinger, utviklerverktøy eller HACS gjenoppretter nå samme posisjon i HKI 7-innstillinger i stedet for å åpne på nytt øverst.</item>
-        <item>Android 17 ber nå om lokal nettverkstilgang før den finner eller kobler direkte til Home Assistant, så lokale servere fortsetter å jobbe med API 37. Innstillinger › Tilkobling viser om det er tillatt og kan spørre på nytt, for når Android 17-oppgraderingen kommer lenge etter oppsett.</item>
-        <item>Oppdateringsvarsler vises nå også i HKI 7s eget varslingspanel, med en "Se hva som er endret"-lenke til versjonsnotatene. Systemvarslingen er borte når du sveiper den bort; denne blir værende, og å se etter oppdateringer under Innstillinger › Om bringer den tilbake.</item>
-        <item>Tillatelsesfelt i Innstillinger oppdateres nå så snart du kommer tilbake fra å gi en. Plassering, batterioptimalisering og bakgrunnsbruk fortsatte å vise den gamle tilstanden til Innstillinger ble lukket og gjenåpnet.</item>
+        <item>Ny Plex nylig lagt til widget med plakater og bakgrunner. Trykk på en tittel for å åpne den i Plex.</item>
+        <item>Nye UniFi Network, Unraid og NZBHydra widgets. Trykk på en for et sammendrag med en knapp til hele siden; NZBHydra-widgeten åpner et raskt søk.</item>
+        <item>Hjemmelab-widgeter i halv bredde eller firkantet viser nå ett stort bilde med en etikett, som de andre bildekortene. Widgetvelgeren forteller deg hvilken integrasjon du skal installere først når en mangler.</item>
+        <item>UniFi viser ekte produktbilder, hvilken enhet hver enkelt kobles til, og porter kun inne i en enhet. Klientsporing, klientantall per enhet og Wi-Fi QR-koder som Home Assistant har slått av kan slås på fra appen.</item>
+        <item>Unraid viser nå hver disk, viser hver Docker-beholder én gang, og handlingslisten er lesbar på mørke temaer.</item>
+        <item>AdGuard Home-widgeten kombinerer alle AdGuard-serverne dine, hver med sin egen beskyttelsesbryter.</item>
+        <item>NZBHydra kan sende resultater til nedlasteren NZBHydra selv bruker, og viser omslag når en indekser gir det. Trykk på bildet for å se det større.</item>
+        <item>Nedlastingshastigheter på nedlastingswidgeten oppdateres hvert 10. sekund mens den er på skjermen.</item>
+        <item>Når navigasjonslinjen har flere faner enn det passer, ruller et sveip først linjen til slutten før du går til neste fane.</item>
+        <item>Varslingsfangeren vises nå også på romsider, og widgetvelgerens etternavnsvisning bruker firkantede fliser.</item>
     </string-array>
 </resources>

@@ -579,6 +579,54 @@
         <item>Vaste temperatuur- en energiemetingen in het Tsjechisch, Slowaaks, Grieks, Noors, Zweeds en Deens, waarbij de cijfers verkeerd werden weergegeven of het scherm konden crashen.</item>
         <item>Iets slecht verwoord in uw taal? Elke taal is nu één enkel bestand dat je op GitHub kunt corrigeren, zonder dat er code nodig is.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Opgelost: de thermostaatschuifregelaar in de klimaatpopup bleef na de eerste wijziging hangen tot de popup opnieuw werd geopend.</item>
+        <item>Nieuwe + en − knoppen naast de thermostaatschuifregelaar. Kies hun stapgrootte (0,1, 0,5 of 1 graad) in de popup-instellingen.</item>
+        <item>Kamers kunnen hun stroomverbruik tonen: kies vermogenssensoren onder Energie in de kamerinstellingen en de header toont 21°C / 45% / 440W.</item>
+        <item>Knoppen kunnen stroomverbruik tonen aan het einde van hun statusregel. Een PowerCalc-sensor, of de vermogenssensor van hetzelfde apparaat, wordt automatisch voorgesteld.</item>
+        <item>Pakketten: verwijder een pakket vanuit de trackinggeschiedenis en kies zelf de vervoerder bij het toevoegen. Elke vervoerder die Home Assistant kan volgen wordt aangeboden, ook als die niet op de widget staat.</item>
+        <item>De pakketwidget kent nu alle 94 pakketintegraties, waaronder DHL, UPS, FedEx, USPS, bpost en La Poste, met hun logo’s. Een wereldwijd DHL-pakket gaat niet langer naar DHL NL.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Nieuw: Instellingen › NFC-tags. HKI 7 leest en schrijft dezelfde tags als de officiële Home Assistant-app, en een tik ergens in de app activeert de tag_scanned-gebeurtenis waar uw automatiseringen naar luisteren.</item>
+        <item>Tags werken zelfs als HKI 7 gesloten is: de scan wordt gerapporteerd zonder dat de app wordt geopend, zoals in de officiële app. Laat tags lezen staan terwijl HKI 7 gesloten is tijdens het schrijven van een tag; schakel het uit om gewone tags te schrijven voor een huishouden dat ook de officiële app gebruikt.</item>
+        <item>De boodschappenlijstwidget kan nu uw TidyShop-familielijsten weergeven in plaats van zijn eigen. Elke lijst die met jou wordt gedeeld, verschijnt als een tabblad en als je iets aanvinkt, bereikt de rest van het huishouden binnen enkele seconden.</item>
+        <item>Wat u met een gesynchroniseerde lijst mag doen, wordt bepaald door de familieserver: een lijst die u alleen kunt bekijken, blijft alleen-lezen, en een lijst die u kunt aanvinken maar niet kunt bewerken, stelt u in staat items te controleren zonder ze te wijzigen. De eigen rechten van uw dashboard zijn nog steeds bovenaan van toepassing.</item>
+        <item>Nieuw: Instellingen › Verbonden apps, voor andere apps waar HKI 7 uit kan putten. TidyShop is de eerste. Voor het verbinden wordt gebruik gemaakt van een code in plaats van een wachtwoord: deze telefoon maakt zijn eigen sleutel, die deze nooit verlaat en niet in een back-up kan worden opgeslagen.</item>
+        <item>Familielijsten blijven alleen live zolang HKI 7 op het scherm staat. Gesloten of in je zak, hij heeft geen verbinding en plant geen werk, dus de functie kost niets aan de batterij.</item>
+        <item>Android Auto zegt niet langer dat het Home Assistant niet kan bereiken totdat je HKI 7 op je telefoon opent. De auto vernieuwt nu zelf een verlopen sessie.</item>
+        <item>Kaarten komen nu van OpenStreetMap, omdat de vorige kaartservice zijn kaarten begon te stempelen met API KEY REQUIRED. Bij een donker thema wordt de kaart passend donkerder gemaakt.</item>
+        <item>Het horloge kan een offline demo-woning verkennen vanuit Try demo home op het instelscherm.</item>
+        <item>Energie daalt niet langer met tarief 2 als tarief 1 ook als totaal wordt gekozen, en het vermogen in watt wordt opgemaakt zoals elk ander cijfer.</item>
+        <item>Beveiliging: een entiteit die u zelf toewijst, kan nu in meer dan één groep voorkomen, zoals een contactpersoon in zowel Deuren als Windows.</item>
+        <item>Gedeelde dashboards brengen widgets terug die een oudere versie niet kon lezen, zoals de klok, en meldingsafbeeldingen gegeven als een Home Assistant mediaadres worden nu geladen.</item>
+        <item>Probleem opgelost dat de pull-down header sloot terwijl je door de knoppen scrolde, en dat de lijst met mensen in een kamer sloot zodra deze werd geopend.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 verschijnt nu op Android Auto. Het autoscherm toont een raster van uw snelle acties met hun huidige status, en een tik voert ze uit. Android Auto tekent de eigen sjablonen van Google en verbergt alles voorbij de limiet die het stelt terwijl de auto rijdt, zodat het een korte lijst toont die u beheert in plaats van uw dashboard.</item>
+        <item>Er is nu een Wear OS-app. Het toont uw snelle acties met de livestatus en uw onderliggende kamers, en praat rechtstreeks met Home Assistant, zodat het blijft werken als uw telefoon zich in een andere kamer bevindt.</item>
+        <item>Het instellen van het horloge kost niets. Uw telefoon geeft het serveradres, een token, uw snelle acties en uw kamers door, zodat u helemaal niet hoeft in te loggen op het horloge.</item>
+        <item>Nieuw: Instellingen › Android Auto &amp; Wear OS. Kies het handjevol spullen dat je binnen handbereik wilt hebben vanuit de auto en vanaf je pols, elk met een eigen naam, icoontje en tikactie, weergegeven of verborgen per oppervlak. De lijst is van u en niet van een dashboard, dus u kunt niet van dashboard wisselen.</item>
+        <item>Familietoestemmingen zijn van toepassing op de auto en het horloge. Een beperkte entiteit verschijnt nooit in de picker, bereikt nooit het horloge en stopt met werken in de auto zodra de toegang wordt ingetrokken.</item>
+        <item>Instellingen waarschuwt u wanneer een snelle actie niets zou doen buiten het dashboard. Apparaten zonder eenduidige \'one-tap\'-betekenis, zoals een slot of een alarmpaneel, vragen je om Toggle of een Home Assistant-actie te kiezen in plaats van een richting te raden terwijl je rijdt.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 controleert nu een opgeslagen Home Assistant sessie voordat de REST-, WebSocket- en push-verbindingen worden gestart. Geweigerde inloggegevens worden één keer op een gecoördineerde manier vernieuwd of u kunt opnieuw inloggen, in plaats van voldoende gelijktijdige authenticatiefouten te veroorzaken om de IP-ban van Home Assistant te activeren.</item>
+        <item>Een 403 Forbidden-reactie onderbreekt nu de verbindings- en telemetriepogingen zonder uw opgeslagen login te verwijderen, en verwijst u naar de IP-ban- of reverse-proxy-instellingen van Home Assistant in plaats van dat er een JSON-fout wordt weergegeven.</item>
+        <item>Lange begroetingen en paginatitels krimpen nu tot de ruimte naast mensen en statusindicatoren terwijl ze op één regel blijven. Hierdoor worden de laatste letters die op smalle schermen op een tweede rij worden gewikkeld, gefixeerd.</item>
+        <item>De Energieweergave kan nu een driefasige verbinding tonen die in één keer importeert en exporteert, wat gebeurt wanneer zonne-energie slechts op één fase is toegestaan: die fase koppelt terug terwijl de andere twee blijven tekenen. Schakel \'Im/export per fase\' in onder Instellingen › Energie › Elektriciteit om het import- en exportvermogen voor L1, L2 en L3 in kaart te brengen. Op de elektriciteitstegel worden dan beide cijfers weergegeven in plaats van het saldo, en op de Nu-kaart worden ze per fase uitgedeeld. HKI 7 wijst de uitzet aan wanneer hij een meter ziet die export per fase rapporteert, en vult de slots van uw elektriciteitsbronapparaat. Standaard uitgeschakeld; enkelfasige aansluitingen blijven onaangetast.</item>
+        <item>Als u HKI 7 via Google Play heeft geïnstalleerd, wordt u niet langer geïnformeerd over een release die Play nog niet kan installeren. Releases worden eerst op GitHub gepubliceerd en bereiken Play geleidelijk, dus de melding kan verwijzen naar een versie die niet bestond voor uw apparaat. Exemplaren die buiten Play zijn geïnstalleerd, horen nog steeds over een release zodra deze wordt gepubliceerd.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Terugkerend vanuit Home Assistant Instellingen, Ontwikkelaarstools of HACS herstelt nu dezelfde positie in HKI 7 Instellingen in plaats van opnieuw bovenaan te openen.</item>
+        <item>Android 17 vraagt nu om lokale netwerktoegang voordat Home Assistant wordt gevonden of er rechtstreeks verbinding mee wordt gemaakt, zodat lokale servers blijven werken met API 37. Instellingen › Verbinding laat zien of dit is toegestaan en kan opnieuw vragen, voor wanneer de Android 17-upgrade lang na de installatie arriveert.</item>
+        <item>Updatemeldingen verschijnen nu ook in het eigen meldingenpaneel van HKI 7, met een link \'Zie wat er is veranderd\' naar de release-opmerkingen. De systeemmelding is verdwenen zodra u deze wegveegt; deze blijft staan, en als je controleert op updates onder Instellingen ›Over, komt deze terug.</item>
+        <item>Toestemmingstegels in Instellingen worden nu bijgewerkt zodra u terugkomt van het verlenen ervan. Locatie, batterijoptimalisatie en achtergrondgebruik bleven de oude status tonen totdat Instellingen werd gesloten en opnieuw geopend.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Pop-ups voor gordijnen, zonwering, rolluiken en garagedeuren hebben snelpositieknoppen (0, 25, 75 en 100 procent) onder de slider.</item>
         <item>De meldingsgrijper aan de linkerkant blijft op zijn plaats terwijl u tussen pagina\'s veegt in plaats van met elke pagina mee te schuiven.</item>
@@ -634,54 +682,15 @@
         <item>Een UniFi Network-pagina verschijnt na Batterij als de UniFi-integratie is geïnstalleerd, met je gateway, switches, access points, wifinetwerken en clients.</item>
         <item>Een Unraid-pagina verschijnt na UniFi als een Unraid-integratie is geïnstalleerd, met arraygebruik, pariteit, elke schijf, shares, Docker-containers en virtuele machines.</item>
         <item>NZBHydra is een nieuwe gekoppelde app onder Instellingen › Gekoppelde apps. Doorzoek al je indexers en stuur een resultaat direct naar SABnzbd of NZBGet. Het NZB-bestand wordt nooit naar je telefoon gedownload.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Opgelost: de thermostaatschuifregelaar in de klimaatpopup bleef na de eerste wijziging hangen tot de popup opnieuw werd geopend.</item>
-        <item>Nieuwe + en − knoppen naast de thermostaatschuifregelaar. Kies hun stapgrootte (0,1, 0,5 of 1 graad) in de popup-instellingen.</item>
-        <item>Kamers kunnen hun stroomverbruik tonen: kies vermogenssensoren onder Energie in de kamerinstellingen en de header toont 21°C / 45% / 440W.</item>
-        <item>Knoppen kunnen stroomverbruik tonen aan het einde van hun statusregel. Een PowerCalc-sensor, of de vermogenssensor van hetzelfde apparaat, wordt automatisch voorgesteld.</item>
-        <item>Pakketten: verwijder een pakket vanuit de trackinggeschiedenis en kies zelf de vervoerder bij het toevoegen. Elke vervoerder die Home Assistant kan volgen wordt aangeboden, ook als die niet op de widget staat.</item>
-        <item>De pakketwidget kent nu alle 94 pakketintegraties, waaronder DHL, UPS, FedEx, USPS, bpost en La Poste, met hun logo’s. Een wereldwijd DHL-pakket gaat niet langer naar DHL NL.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Nieuw: Instellingen › NFC-tags. HKI 7 leest en schrijft dezelfde tags als de officiële Home Assistant-app, en een tik ergens in de app activeert de tag_scanned-gebeurtenis waar uw automatiseringen naar luisteren.</item>
-        <item>Tags werken zelfs als HKI 7 gesloten is: de scan wordt gerapporteerd zonder dat de app wordt geopend, zoals in de officiële app. Laat tags lezen staan terwijl HKI 7 gesloten is tijdens het schrijven van een tag; schakel het uit om gewone tags te schrijven voor een huishouden dat ook de officiële app gebruikt.</item>
-        <item>De boodschappenlijstwidget kan nu uw TidyShop-familielijsten weergeven in plaats van zijn eigen. Elke lijst die met jou wordt gedeeld, verschijnt als een tabblad en als je iets aanvinkt, bereikt de rest van het huishouden binnen enkele seconden.</item>
-        <item>Wat u met een gesynchroniseerde lijst mag doen, wordt bepaald door de familieserver: een lijst die u alleen kunt bekijken, blijft alleen-lezen, en een lijst die u kunt aanvinken maar niet kunt bewerken, stelt u in staat items te controleren zonder ze te wijzigen. De eigen rechten van uw dashboard zijn nog steeds bovenaan van toepassing.</item>
-        <item>Nieuw: Instellingen › Verbonden apps, voor andere apps waar HKI 7 uit kan putten. TidyShop is de eerste. Voor het verbinden wordt gebruik gemaakt van een code in plaats van een wachtwoord: deze telefoon maakt zijn eigen sleutel, die deze nooit verlaat en niet in een back-up kan worden opgeslagen.</item>
-        <item>Familielijsten blijven alleen live zolang HKI 7 op het scherm staat. Gesloten of in je zak, hij heeft geen verbinding en plant geen werk, dus de functie kost niets aan de batterij.</item>
-        <item>Android Auto zegt niet langer dat het Home Assistant niet kan bereiken totdat je HKI 7 op je telefoon opent. De auto vernieuwt nu zelf een verlopen sessie.</item>
-        <item>Kaarten komen nu van OpenStreetMap, omdat de vorige kaartservice zijn kaarten begon te stempelen met API KEY REQUIRED. Bij een donker thema wordt de kaart passend donkerder gemaakt.</item>
-        <item>Het horloge kan een offline demo-woning verkennen vanuit Try demo home op het instelscherm.</item>
-        <item>Energie daalt niet langer met tarief 2 als tarief 1 ook als totaal wordt gekozen, en het vermogen in watt wordt opgemaakt zoals elk ander cijfer.</item>
-        <item>Beveiliging: een entiteit die u zelf toewijst, kan nu in meer dan één groep voorkomen, zoals een contactpersoon in zowel Deuren als Windows.</item>
-        <item>Gedeelde dashboards brengen widgets terug die een oudere versie niet kon lezen, zoals de klok, en meldingsafbeeldingen gegeven als een Home Assistant mediaadres worden nu geladen.</item>
-        <item>Probleem opgelost dat de pull-down header sloot terwijl je door de knoppen scrolde, en dat de lijst met mensen in een kamer sloot zodra deze werd geopend.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 verschijnt nu op Android Auto. Het autoscherm toont een raster van uw snelle acties met hun huidige status, en een tik voert ze uit. Android Auto tekent de eigen sjablonen van Google en verbergt alles voorbij de limiet die het stelt terwijl de auto rijdt, zodat het een korte lijst toont die u beheert in plaats van uw dashboard.</item>
-        <item>Er is nu een Wear OS-app. Het toont uw snelle acties met de livestatus en uw onderliggende kamers, en praat rechtstreeks met Home Assistant, zodat het blijft werken als uw telefoon zich in een andere kamer bevindt.</item>
-        <item>Het instellen van het horloge kost niets. Uw telefoon geeft het serveradres, een token, uw snelle acties en uw kamers door, zodat u helemaal niet hoeft in te loggen op het horloge.</item>
-        <item>Nieuw: Instellingen › Android Auto &amp; Wear OS. Kies het handjevol spullen dat je binnen handbereik wilt hebben vanuit de auto en vanaf je pols, elk met een eigen naam, icoontje en tikactie, weergegeven of verborgen per oppervlak. De lijst is van u en niet van een dashboard, dus u kunt niet van dashboard wisselen.</item>
-        <item>Familietoestemmingen zijn van toepassing op de auto en het horloge. Een beperkte entiteit verschijnt nooit in de picker, bereikt nooit het horloge en stopt met werken in de auto zodra de toegang wordt ingetrokken.</item>
-        <item>Instellingen waarschuwt u wanneer een snelle actie niets zou doen buiten het dashboard. Apparaten zonder eenduidige \'one-tap\'-betekenis, zoals een slot of een alarmpaneel, vragen je om Toggle of een Home Assistant-actie te kiezen in plaats van een richting te raden terwijl je rijdt.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 controleert nu een opgeslagen Home Assistant sessie voordat de REST-, WebSocket- en push-verbindingen worden gestart. Geweigerde inloggegevens worden één keer op een gecoördineerde manier vernieuwd of u kunt opnieuw inloggen, in plaats van voldoende gelijktijdige authenticatiefouten te veroorzaken om de IP-ban van Home Assistant te activeren.</item>
-        <item>Een 403 Forbidden-reactie onderbreekt nu de verbindings- en telemetriepogingen zonder uw opgeslagen login te verwijderen, en verwijst u naar de IP-ban- of reverse-proxy-instellingen van Home Assistant in plaats van dat er een JSON-fout wordt weergegeven.</item>
-        <item>Lange begroetingen en paginatitels krimpen nu tot de ruimte naast mensen en statusindicatoren terwijl ze op één regel blijven. Hierdoor worden de laatste letters die op smalle schermen op een tweede rij worden gewikkeld, gefixeerd.</item>
-        <item>De Energieweergave kan nu een driefasige verbinding tonen die in één keer importeert en exporteert, wat gebeurt wanneer zonne-energie slechts op één fase is toegestaan: die fase koppelt terug terwijl de andere twee blijven tekenen. Schakel \'Im/export per fase\' in onder Instellingen › Energie › Elektriciteit om het import- en exportvermogen voor L1, L2 en L3 in kaart te brengen. Op de elektriciteitstegel worden dan beide cijfers weergegeven in plaats van het saldo, en op de Nu-kaart worden ze per fase uitgedeeld. HKI 7 wijst de uitzet aan wanneer hij een meter ziet die export per fase rapporteert, en vult de slots van uw elektriciteitsbronapparaat. Standaard uitgeschakeld; enkelfasige aansluitingen blijven onaangetast.</item>
-        <item>Als u HKI 7 via Google Play heeft geïnstalleerd, wordt u niet langer geïnformeerd over een release die Play nog niet kan installeren. Releases worden eerst op GitHub gepubliceerd en bereiken Play geleidelijk, dus de melding kan verwijzen naar een versie die niet bestond voor uw apparaat. Exemplaren die buiten Play zijn geïnstalleerd, horen nog steeds over een release zodra deze wordt gepubliceerd.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Terugkerend vanuit Home Assistant Instellingen, Ontwikkelaarstools of HACS herstelt nu dezelfde positie in HKI 7 Instellingen in plaats van opnieuw bovenaan te openen.</item>
-        <item>Android 17 vraagt nu om lokale netwerktoegang voordat Home Assistant wordt gevonden of er rechtstreeks verbinding mee wordt gemaakt, zodat lokale servers blijven werken met API 37. Instellingen › Verbinding laat zien of dit is toegestaan en kan opnieuw vragen, voor wanneer de Android 17-upgrade lang na de installatie arriveert.</item>
-        <item>Updatemeldingen verschijnen nu ook in het eigen meldingenpaneel van HKI 7, met een link \'Zie wat er is veranderd\' naar de release-opmerkingen. De systeemmelding is verdwenen zodra u deze wegveegt; deze blijft staan, en als je controleert op updates onder Instellingen ›Over, komt deze terug.</item>
-        <item>Toestemmingstegels in Instellingen worden nu bijgewerkt zodra u terugkomt van het verlenen ervan. Locatie, batterijoptimalisatie en achtergrondgebruik bleven de oude status tonen totdat Instellingen werd gesloten en opnieuw geopend.</item>
+        <item>Nieuwe Plex-widget Recent toegevoegd met posters en achtergronden. Tik op een titel om die in Plex te openen.</item>
+        <item>Nieuwe widgets voor UniFi Network, Unraid en NZBHydra. Tik erop voor een overzicht met een knop naar de volledige pagina; de NZBHydra-widget opent een snelle zoekopdracht.</item>
+        <item>Homelab-widgets op halve breedte of vierkant tonen nu één grote afbeelding met een label, net als de andere afbeeldingskaarten. De widgetkiezer vertelt welke integratie je eerst moet installeren als die ontbreekt.</item>
+        <item>UniFi toont echte productfoto\'s, via welk apparaat elk apparaat verbonden is, en poorten alleen nog binnen een apparaat. Clienttrackers, clientaantallen per apparaat en wifi-QR-codes die Home Assistant had uitgeschakeld, kun je vanuit de app inschakelen.</item>
+        <item>Unraid toont nu elke schijf, elke Docker-container één keer, en de lijst Acties is leesbaar in donkere thema\'s.</item>
+        <item>De AdGuard Home-widget combineert al je AdGuard-servers, elk met een eigen beschermingsschakelaar.</item>
+        <item>NZBHydra kan resultaten naar de downloader sturen die NZBHydra zelf gebruikt, en toont coverafbeeldingen als een indexer die levert. Tik op de afbeelding om hem groter te zien.</item>
+        <item>Downloadsnelheden in de Downloads-widget worden elke 10 seconden ververst zolang die in beeld is.</item>
+        <item>Als de navigatiebalk meer tabbladen heeft dan er passen, scrolt een veeg de balk eerst naar het einde voordat naar het volgende tabblad wordt gegaan.</item>
+        <item>De meldingengreep verschijnt nu ook op kamerpagina\'s, en de weergave op naam in de widgetkiezer gebruikt vierkante tegels.</item>
     </string-array>
 </resources>

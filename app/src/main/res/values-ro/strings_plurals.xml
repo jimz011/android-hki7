@@ -95,6 +95,11 @@
         <item quantity="few">%1$d entități</item>
         <item quantity="other">%1$d entități</item>
     </plurals>
+    <plurals name="homelab_unifi_updates">
+        <item quantity="one">%1$d actualizare</item>
+        <item quantity="few">%1$d actualizări</item>
+        <item quantity="other">%1$d actualizări</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d scrisoare</item>
         <item quantity="few">%1$d litere</item>

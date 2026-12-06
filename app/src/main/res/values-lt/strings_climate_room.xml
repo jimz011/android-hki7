@@ -27,6 +27,54 @@
         <item>Fiksuoti temperatūros ir energijos rodmenys čekų, slovakų, graikų, norvegų, švedų ir danų kalbomis, kur skaičiai rodomi neteisingai arba gali sugadinti ekraną.</item>
         <item>Kažkas blogai parašyta jūsų kalba? Dabar kiekviena kalba yra vienas failas, kurį galite taisyti naudodami „GitHub“, kodo nereikia.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_3_1">
+        <item>Ištaisyta: klimato lango termostato slankiklis po pirmo pakeitimo užstrigdavo, kol langas nebuvo atidarytas iš naujo.</item>
+        <item>Nauji mygtukai + ir − šalia termostato slankiklio. Jų žingsnį (0,1, 0,5 arba 1 laipsnis) pasirinkite lango nustatymuose.</item>
+        <item>Kambariai gali rodyti elektros suvartojimą: kambario nustatymų skiltyje Energija pasirinkite galios jutiklius, ir antraštėje bus rodoma 21°C / 45% / 440W.</item>
+        <item>Mygtukai gali rodyti elektros suvartojimą būsenos eilutės gale. PowerCalc jutiklis arba to paties įrenginio galios jutiklis pasiūlomas automatiškai.</item>
+        <item>Siuntos: pašalinkite siuntą iš jos sekimo istorijos ir pridėdami patys pasirinkite vežėją. Siūlomi visi vežėjai, kuriuos gali sekti Home Assistant, net jei jų nėra valdiklyje.</item>
+        <item>Siuntų valdiklis dabar žino visas 94 siuntų integracijas, tarp jų DHL, UPS, FedEx, USPS, bpost ir La Poste, su logotipais. Tarptautinė DHL siunta nebesiunčiama į DHL NL.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_3_0">
+        <item>Naujiena: Nustatymai › NFC žymos. HKI 7 skaito ir įrašo tas pačias žymas kaip ir oficiali Home Assistant programa, o palietimas bet kurioje programos vietoje suaktyvina įvykį tag_scanned, kurio klausosi jūsų automatizatoriai.</item>
+        <item>Žymos veikia net uždarius HKI 7: apie nuskaitymą pranešama programai neatsidarius, kaip ir oficialioje programoje. Rašydami žymą palikite Skaityti žymas, kol HKI 7 uždaryta; išjunkite, kad galėtumėte rašyti paprastas žymes namų ūkiui, kuris taip pat naudoja oficialią programėlę.</item>
+        <item>Pirkinių sąrašo valdiklis dabar gali rodyti jūsų „TidyShop“ šeimos sąrašus, o ne savo. Kiekvienas su jumis bendrinamas sąrašas rodomas kaip skirtukas, o ką nors pažymėjus per kelias sekundes pasiekiama likusi namų ūkio dalis.</item>
+        <item>Ką galite daryti su sinchronizuotu sąrašu, nusprendžia šeimos serveris: sąrašas, kurį galite peržiūrėti, lieka tik skaitomas, o sąrašas, kurį galite pažymėti, bet neredaguoti, leidžia patikrinti elementus jų nekeičiant. Jūsų prietaisų skydelio leidimai vis tiek taikomi viršuje.</item>
+        <item>Naujiena: Nustatymai › Prijungtos programos, kitoms programoms HKI 7 gali gauti iš. „TidyShop“ yra pirmasis. Prisijungiant naudojamas kodas, o ne slaptažodis: šis telefonas sukuria savo raktą, kuris niekada nepalieka jo ir negali būti įtrauktas į atsarginę kopiją.</item>
+        <item>Šeimos sąrašai veikia tik tol, kol ekrane rodoma HKI 7. Uždarytas arba kišenėje jis neturi ryšio ir neplanuoja darbo, todėl ši funkcija nieko nekainuoja.</item>
+        <item>„Android Auto“ nebesako, kad negali pasiekti Home Assistant, kol telefone neatsidarysite HKI 7. Dabar automobilis pats atnaujina pasibaigusią seansą.</item>
+        <item>Žemėlapiai dabar gaunami iš „OpenStreetMap“, nes ankstesnė žemėlapių tarnyba pradėjo antspauduoti savo žemėlapius API KEY REQUIRED. Tamsioje temoje žemėlapis tamsinamas, kad atitiktų.</item>
+        <item>Laikrodis gali naršyti neprisijungus pasiekiamą demonstracinį pagrindinį puslapį, esantį pagrindiniame „Išbandyti demonstracinį variantą“ sąrankos ekrane.</item>
+        <item>Energija nebemažina 2 tarifo, kai kartu pasirenkamas ir 1 tarifas, o galia vatais formatuojama kaip ir visi kiti skaičiai.</item>
+        <item>Sauga: subjektas, kurį priskiriate sau, dabar gali būti daugiau nei vienoje grupėje, pvz., kontaktas tiek „Doors“, tiek „Windows“.</item>
+        <item>Bendrinamos informacijos suvestinės grąžina valdiklius, kurių senesnė versija negalėjo nuskaityti, pvz., Laikrodis, ir pranešimų vaizdai, pateikti kaip Home Assistant medijos adresas.</item>
+        <item>Pataisyta išskleidžiamoji antraštė, kuri užsidaro, kol slenkate jos mygtukais, ir žmonių sąrašas uždaromas, kai tik atidaroma patalpa.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_2_0">
+        <item>HKI 7 dabar rodomas „Android Auto“. Automobilio ekrane rodomas greitų veiksmų tinklelis su dabartine būsena, o bakstelėjimas juos paleidžia. „Android Auto“ piešia „Google“ šablonus ir slepia viską, kas viršija nustatytą ribą, kol automobilis juda, todėl rodomas trumpas sąrašas, kurį kuruojate, o ne jūsų prietaisų skydelis.</item>
+        <item>Dabar yra „Wear OS“ programa. Tai rodo jūsų greitus veiksmus su tiesiogine būsena ir jūsų kambariais apačioje, taip pat tiesiogiai kalbasi su Home Assistant, todėl veikia, kai telefonas yra kitame kambaryje.</item>
+        <item>Laikrodžio nustatymas nieko nereikalauja. Telefonas perduoda serverio adresą, prieigos raktą, greitus veiksmus ir patalpas, todėl laikrodyje iš viso nereikia prisijungti.</item>
+        <item>Naujiena: Nustatymai › Android Auto ir Wear OS. Iš automobilio ir riešo išsirinkite saujelę dalykų, kuriuos norite pasiekti, kiekvienas su savo pavadinimu, piktograma ir palietimo veiksmas, rodomas arba paslėptas kiekviename paviršiuje. Sąrašas priklauso jums, o ne prietaisų skydeliui, todėl perjungiant prietaisų skydelius jis lieka ramybėje.</item>
+        <item>Šeimos leidimai taikomi automobiliui ir laikrodžiui. Apribotas subjektas niekada nerodomas rinkiklyje, nepasiekia laikrodžio ir nustoja veikti automobilyje, kai tik atšaukiama prieiga.</item>
+        <item>Nustatymai įspėja, kai greitas veiksmas nieko nepadarys nutolus nuo prietaisų skydelio. Prietaisai, neturintys vienareikšmio vieno bakstelėjimo reikšmės, pvz., užraktas arba signalizacijos skydelis, prašo pasirinkti Perjungti arba Home Assistant veiksmą, o ne atspėti kryptį važiuojant.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_3">
+        <item>HKI 7 dabar patikrina išsaugotą Home Assistant seansą prieš pradėdamas REST, WebSocket ir tiesioginius ryšius. Atmesti kredencialai atnaujinami vieną kartą suderintu būdu arba grąžinami prisijungti, o ne vienu metu sukuriama pakankamai autentifikavimo klaidų, kad suaktyvintų Home Assistant IP draudimą.</item>
+        <item>403 uždraustas atsakymas dabar pristabdo ryšio ir telemetrijos bandymus, neištrindamas išsaugoto prisijungimo, ir nukreipia į Home Assistant IP uždraudimo arba atvirkštinio tarpinio serverio nustatymus, o ne rodo JSON klaidą.</item>
+        <item>Ilgi sveikinimai ir puslapių pavadinimai dabar susitraukia į vietą šalia žmonių ir būsenos indikatorių, o lieka vienoje eilutėje. Taip pataisomos paskutinės raidės antroje siaurų ekranų eilėje.</item>
+        <item>Dabar energijos rodinyje gali būti rodomas trifazis ryšys, importuojamas ir eksportuojamas vienu metu, o tai atsitinka, kai saulės energija leidžiama tik vienoje fazėje: ta fazė grįžta atgal, o kitos dvi toliau piešia. Skiltyje „Nustatymai“ › Energija › Elektra įjunkite „Per fazinį importą / eksportavimą“, kad būtų galima susieti importo ir eksporto galią L1, L2 ir L3. Tada elektros plytelės rodo abi figūras, o ne likutį, o kortelė Dabar jas išskaido pagal fazę. HKI 7 nurodo nustatymą, kai mato skaitiklį, pranešantį apie eksportą kiekvienai fazei, ir užpildo lizdus iš jūsų elektros šaltinio įrenginio. Išjungta pagal numatytuosius nustatymus; vienos fazės jungtys nepaveikiamos.</item>
+        <item>Jei įdiegėte HKI 7 iš „Google Play“, jums nebebus pranešama apie leidimą, kurio Play dar negali įdiegti. Leidimai pirmiausia skelbiami „GitHub“ ir „Play“ pasiekiami palaipsniui, todėl pranešimas gali nurodyti versiją, kurios jūsų įrenginiui nebuvo. Ne „Play“ įdiegtos kopijos vis tiek girdi apie leidimą, kai tik jis paskelbiamas.</item>
+    </string-array>
+
+    <string-array name="cr_whats_new_1_1_2">
+        <item>Grįžus iš Home Assistant Nustatymai, Kūrėjų įrankiai arba HACS dabar atkuria tą pačią padėtį HKI 7 nustatymuose, o ne iš naujo atidaro viršuje.</item>
+        <item>„Android 17“ dabar prašo prieigos prie vietinio tinklo, prieš surasdama arba tiesiogiai prisijungdama prie Home Assistant, todėl vietiniai serveriai ir toliau dirba su API 37. Nustatymai › Ryšys rodo, ar jis leidžiamas, ir gali dar kartą paklausti, kai „Android 17“ naujinimas bus pristatytas praėjus ilgai po sąrankos.</item>
+        <item>Naujinimo pranešimai dabar taip pat rodomi paties HKI 7 pranešimų skydelyje su nuoroda „Žiūrėkite, kas pasikeitė“ į laidos pastabas. Sistemos pranešimas dingsta, kai jį perbraukiate; šis išlieka, o patikrinus, ar nėra naujinimų skiltyje „Nustatymai“ › „Apie“, jis grąžinamas.</item>
+        <item>Leidimų plytelės nustatymuose dabar atnaujinamos, kai tik grįšite jį suteikę. Vieta, akumuliatoriaus optimizavimas ir naudojimas fone buvo rodomi sena būsena, kol nebuvo uždaryta ir vėl atidaryta „Nustatymai“.</item>
+    </string-array>
     <string-array name="cr_whats_new_1_4_0">
         <item>Užuolaidų, žaliuzių, langinių ir garažo durų iššokantys langai turi greitosios padėties mygtukus (0, 25, 75 ir 100 procentų) po slankikliu.</item>
         <item>Kairiajame krašte esantis pranešimų griebtuvas lieka vietoje, kol braukiate tarp puslapių, o ne slenkate kartu su kiekvienu.</item>
@@ -82,54 +130,15 @@
         <item>Įdiegus UniFi integraciją, po Baterijos atsiranda UniFi Network puslapis su jūsų šliuzu, komutatoriais, prieigos taškais, Wi-Fi tinklais ir klientais.</item>
         <item>Įdiegus Unraid integraciją, po UniFi atsiranda Unraid puslapis su masyvo užimtumu, paritetu, kiekvienu disku, bendrinimais, Docker konteineriais ir virtualiosiomis mašinomis.</item>
         <item>NZBHydra yra nauja prijungta programa, esanti Nustatymai › Prijungtos programos. Ieškokite visuose savo indeksuotojuose ir siųskite rezultatą tiesiai į SABnzbd arba NZBGet. NZB failas niekada neatsisiunčiamas į jūsų telefoną.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_1">
-        <item>Ištaisyta: klimato lango termostato slankiklis po pirmo pakeitimo užstrigdavo, kol langas nebuvo atidarytas iš naujo.</item>
-        <item>Nauji mygtukai + ir − šalia termostato slankiklio. Jų žingsnį (0,1, 0,5 arba 1 laipsnis) pasirinkite lango nustatymuose.</item>
-        <item>Kambariai gali rodyti elektros suvartojimą: kambario nustatymų skiltyje Energija pasirinkite galios jutiklius, ir antraštėje bus rodoma 21°C / 45% / 440W.</item>
-        <item>Mygtukai gali rodyti elektros suvartojimą būsenos eilutės gale. PowerCalc jutiklis arba to paties įrenginio galios jutiklis pasiūlomas automatiškai.</item>
-        <item>Siuntos: pašalinkite siuntą iš jos sekimo istorijos ir pridėdami patys pasirinkite vežėją. Siūlomi visi vežėjai, kuriuos gali sekti Home Assistant, net jei jų nėra valdiklyje.</item>
-        <item>Siuntų valdiklis dabar žino visas 94 siuntų integracijas, tarp jų DHL, UPS, FedEx, USPS, bpost ir La Poste, su logotipais. Tarptautinė DHL siunta nebesiunčiama į DHL NL.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_3_0">
-        <item>Naujiena: Nustatymai › NFC žymos. HKI 7 skaito ir įrašo tas pačias žymas kaip ir oficiali Home Assistant programa, o palietimas bet kurioje programos vietoje suaktyvina įvykį tag_scanned, kurio klausosi jūsų automatizatoriai.</item>
-        <item>Žymos veikia net uždarius HKI 7: apie nuskaitymą pranešama programai neatsidarius, kaip ir oficialioje programoje. Rašydami žymą palikite Skaityti žymas, kol HKI 7 uždaryta; išjunkite, kad galėtumėte rašyti paprastas žymes namų ūkiui, kuris taip pat naudoja oficialią programėlę.</item>
-        <item>Pirkinių sąrašo valdiklis dabar gali rodyti jūsų „TidyShop“ šeimos sąrašus, o ne savo. Kiekvienas su jumis bendrinamas sąrašas rodomas kaip skirtukas, o ką nors pažymėjus per kelias sekundes pasiekiama likusi namų ūkio dalis.</item>
-        <item>Ką galite daryti su sinchronizuotu sąrašu, nusprendžia šeimos serveris: sąrašas, kurį galite peržiūrėti, lieka tik skaitomas, o sąrašas, kurį galite pažymėti, bet neredaguoti, leidžia patikrinti elementus jų nekeičiant. Jūsų prietaisų skydelio leidimai vis tiek taikomi viršuje.</item>
-        <item>Naujiena: Nustatymai › Prijungtos programos, kitoms programoms HKI 7 gali gauti iš. „TidyShop“ yra pirmasis. Prisijungiant naudojamas kodas, o ne slaptažodis: šis telefonas sukuria savo raktą, kuris niekada nepalieka jo ir negali būti įtrauktas į atsarginę kopiją.</item>
-        <item>Šeimos sąrašai veikia tik tol, kol ekrane rodoma HKI 7. Uždarytas arba kišenėje jis neturi ryšio ir neplanuoja darbo, todėl ši funkcija nieko nekainuoja.</item>
-        <item>„Android Auto“ nebesako, kad negali pasiekti Home Assistant, kol telefone neatsidarysite HKI 7. Dabar automobilis pats atnaujina pasibaigusią seansą.</item>
-        <item>Žemėlapiai dabar gaunami iš „OpenStreetMap“, nes ankstesnė žemėlapių tarnyba pradėjo antspauduoti savo žemėlapius API KEY REQUIRED. Tamsioje temoje žemėlapis tamsinamas, kad atitiktų.</item>
-        <item>Laikrodis gali naršyti neprisijungus pasiekiamą demonstracinį pagrindinį puslapį, esantį pagrindiniame „Išbandyti demonstracinį variantą“ sąrankos ekrane.</item>
-        <item>Energija nebemažina 2 tarifo, kai kartu pasirenkamas ir 1 tarifas, o galia vatais formatuojama kaip ir visi kiti skaičiai.</item>
-        <item>Sauga: subjektas, kurį priskiriate sau, dabar gali būti daugiau nei vienoje grupėje, pvz., kontaktas tiek „Doors“, tiek „Windows“.</item>
-        <item>Bendrinamos informacijos suvestinės grąžina valdiklius, kurių senesnė versija negalėjo nuskaityti, pvz., Laikrodis, ir pranešimų vaizdai, pateikti kaip Home Assistant medijos adresas.</item>
-        <item>Pataisyta išskleidžiamoji antraštė, kuri užsidaro, kol slenkate jos mygtukais, ir žmonių sąrašas uždaromas, kai tik atidaroma patalpa.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_2_0">
-        <item>HKI 7 dabar rodomas „Android Auto“. Automobilio ekrane rodomas greitų veiksmų tinklelis su dabartine būsena, o bakstelėjimas juos paleidžia. „Android Auto“ piešia „Google“ šablonus ir slepia viską, kas viršija nustatytą ribą, kol automobilis juda, todėl rodomas trumpas sąrašas, kurį kuruojate, o ne jūsų prietaisų skydelis.</item>
-        <item>Dabar yra „Wear OS“ programa. Tai rodo jūsų greitus veiksmus su tiesiogine būsena ir jūsų kambariais apačioje, taip pat tiesiogiai kalbasi su Home Assistant, todėl veikia, kai telefonas yra kitame kambaryje.</item>
-        <item>Laikrodžio nustatymas nieko nereikalauja. Telefonas perduoda serverio adresą, prieigos raktą, greitus veiksmus ir patalpas, todėl laikrodyje iš viso nereikia prisijungti.</item>
-        <item>Naujiena: Nustatymai › Android Auto ir Wear OS. Iš automobilio ir riešo išsirinkite saujelę dalykų, kuriuos norite pasiekti, kiekvienas su savo pavadinimu, piktograma ir palietimo veiksmas, rodomas arba paslėptas kiekviename paviršiuje. Sąrašas priklauso jums, o ne prietaisų skydeliui, todėl perjungiant prietaisų skydelius jis lieka ramybėje.</item>
-        <item>Šeimos leidimai taikomi automobiliui ir laikrodžiui. Apribotas subjektas niekada nerodomas rinkiklyje, nepasiekia laikrodžio ir nustoja veikti automobilyje, kai tik atšaukiama prieiga.</item>
-        <item>Nustatymai įspėja, kai greitas veiksmas nieko nepadarys nutolus nuo prietaisų skydelio. Prietaisai, neturintys vienareikšmio vieno bakstelėjimo reikšmės, pvz., užraktas arba signalizacijos skydelis, prašo pasirinkti Perjungti arba Home Assistant veiksmą, o ne atspėti kryptį važiuojant.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_3">
-        <item>HKI 7 dabar patikrina išsaugotą Home Assistant seansą prieš pradėdamas REST, WebSocket ir tiesioginius ryšius. Atmesti kredencialai atnaujinami vieną kartą suderintu būdu arba grąžinami prisijungti, o ne vienu metu sukuriama pakankamai autentifikavimo klaidų, kad suaktyvintų Home Assistant IP draudimą.</item>
-        <item>403 uždraustas atsakymas dabar pristabdo ryšio ir telemetrijos bandymus, neištrindamas išsaugoto prisijungimo, ir nukreipia į Home Assistant IP uždraudimo arba atvirkštinio tarpinio serverio nustatymus, o ne rodo JSON klaidą.</item>
-        <item>Ilgi sveikinimai ir puslapių pavadinimai dabar susitraukia į vietą šalia žmonių ir būsenos indikatorių, o lieka vienoje eilutėje. Taip pataisomos paskutinės raidės antroje siaurų ekranų eilėje.</item>
-        <item>Dabar energijos rodinyje gali būti rodomas trifazis ryšys, importuojamas ir eksportuojamas vienu metu, o tai atsitinka, kai saulės energija leidžiama tik vienoje fazėje: ta fazė grįžta atgal, o kitos dvi toliau piešia. Skiltyje „Nustatymai“ › Energija › Elektra įjunkite „Per fazinį importą / eksportavimą“, kad būtų galima susieti importo ir eksporto galią L1, L2 ir L3. Tada elektros plytelės rodo abi figūras, o ne likutį, o kortelė Dabar jas išskaido pagal fazę. HKI 7 nurodo nustatymą, kai mato skaitiklį, pranešantį apie eksportą kiekvienai fazei, ir užpildo lizdus iš jūsų elektros šaltinio įrenginio. Išjungta pagal numatytuosius nustatymus; vienos fazės jungtys nepaveikiamos.</item>
-        <item>Jei įdiegėte HKI 7 iš „Google Play“, jums nebebus pranešama apie leidimą, kurio Play dar negali įdiegti. Leidimai pirmiausia skelbiami „GitHub“ ir „Play“ pasiekiami palaipsniui, todėl pranešimas gali nurodyti versiją, kurios jūsų įrenginiui nebuvo. Ne „Play“ įdiegtos kopijos vis tiek girdi apie leidimą, kai tik jis paskelbiamas.</item>
-    </string-array>
-
-    <string-array name="cr_whats_new_1_1_2">
-        <item>Grįžus iš Home Assistant Nustatymai, Kūrėjų įrankiai arba HACS dabar atkuria tą pačią padėtį HKI 7 nustatymuose, o ne iš naujo atidaro viršuje.</item>
-        <item>„Android 17“ dabar prašo prieigos prie vietinio tinklo, prieš surasdama arba tiesiogiai prisijungdama prie Home Assistant, todėl vietiniai serveriai ir toliau dirba su API 37. Nustatymai › Ryšys rodo, ar jis leidžiamas, ir gali dar kartą paklausti, kai „Android 17“ naujinimas bus pristatytas praėjus ilgai po sąrankos.</item>
-        <item>Naujinimo pranešimai dabar taip pat rodomi paties HKI 7 pranešimų skydelyje su nuoroda „Žiūrėkite, kas pasikeitė“ į laidos pastabas. Sistemos pranešimas dingsta, kai jį perbraukiate; šis išlieka, o patikrinus, ar nėra naujinimų skiltyje „Nustatymai“ › „Apie“, jis grąžinamas.</item>
-        <item>Leidimų plytelės nustatymuose dabar atnaujinamos, kai tik grįšite jį suteikę. Vieta, akumuliatoriaus optimizavimas ir naudojimas fone buvo rodomi sena būsena, kol nebuvo uždaryta ir vėl atidaryta „Nustatymai“.</item>
+        <item>Naujas Plex valdiklis „Neseniai pridėta“ su plakatais ir fonais. Bakstelėkite pavadinimą, kad atidarytumėte jį Plex.</item>
+        <item>Nauji UniFi Network, Unraid ir NZBHydra valdikliai. Bakstelėkite, kad pamatytumėte suvestinę su mygtuku į visą puslapį; NZBHydra valdiklis atidaro greitą paiešką.</item>
+        <item>Namų laboratorijos valdikliai per pusę pločio arba kvadratiniai dabar rodo vieną didelį paveikslėlį su etikete, kaip ir kitos paveikslėlių kortelės. Valdiklių parinkiklis praneša, kurią integraciją pirmiausia įdiegti, jei jos trūksta.</item>
+        <item>UniFi rodo tikras produktų nuotraukas, per kurį įrenginį kiekvienas jungiasi, o prievadus – tik įrenginio viduje. Klientų sekiklius, klientų skaičių kiekviename įrenginyje ir Wi-Fi QR kodus, kuriuos Home Assistant išjungė, galima įjungti programėlėje.</item>
+        <item>Unraid dabar rodo kiekvieną diską, kiekvieną Docker konteinerį tik kartą, o veiksmų sąrašas įskaitomas tamsiose temose.</item>
+        <item>AdGuard Home valdiklis sujungia visus jūsų AdGuard serverius, kiekvienas su savo apsaugos jungikliu.</item>
+        <item>NZBHydra gali siųsti rezultatus į atsisiuntimo programą, kurią naudoja pati, ir rodo viršelius, kai juos pateikia indeksuotojas. Bakstelėkite paveikslėlį, kad pamatytumėte jį didesnį.</item>
+        <item>Atsisiuntimų valdiklio atsisiuntimo greičiai atnaujinami kas 10 sekundžių, kol jis rodomas ekrane.</item>
+        <item>Kai naršymo juostoje yra daugiau skirtukų nei telpa, perbraukimas pirmiausia slenka juostą iki galo ir tik tada pereina į kitą skirtuką.</item>
+        <item>Pranešimų rankenėlė dabar rodoma ir kambarių puslapiuose, o valdiklių parinkiklio rodinys pagal pavadinimą naudoja kvadratines plyteles.</item>
     </string-array>
 </resources>

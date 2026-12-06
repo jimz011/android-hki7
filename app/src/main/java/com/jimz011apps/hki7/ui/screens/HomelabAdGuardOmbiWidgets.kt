@@ -1,6 +1,14 @@
 package com.jimz011apps.hki7.ui.screens
 
 import androidx.compose.foundation.Canvas
+import com.jimz011apps.hki7.ui.utils.MdiIcon
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.draw.scale
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -87,65 +95,135 @@ private val ADGUARD_SENSORS = listOf(
 )
 private val ADGUARD_SWITCHES = listOf("protection", "filtering", "safe_browsing", "parental", "safe_search", "query_log")
 
-private fun resolveAdGuard(registry: List<HAEntityRegistryEntry>): Map<String, String> {
-    val entries = registry.filter { it.platform == HomelabPlatform.ADGUARD }
-    return (ADGUARD_SENSORS.mapNotNull { k -> entries.findKey("sensor", k)?.let { k to it.entity_id } } +
+/** One AdGuard Home server: each config entry of the integration is its own. */
+private class AdGuardInstance(val key: String, val name: String, val ag: KeyedEntities) {
+    val protection get() = ag["switch_protection"]
+    val protectionOn get() = protection?.state == "on"
+}
+
+private fun resolveAdGuard(entries: List<HAEntityRegistryEntry>): Map<String, String> =
+    (ADGUARD_SENSORS.mapNotNull { k -> entries.findKey("sensor", k)?.let { k to it.entity_id } } +
         ADGUARD_SWITCHES.mapNotNull { k -> entries.findKey("switch", k)?.let { "switch_$k" to it.entity_id } } +
         listOfNotNull(entries.firstOrNull { it.entity_id.startsWith("update.") }?.let { "update" to it.entity_id })).toMap()
+
+/** Every AdGuard Home server the widget shows, named by what tells them apart. */
+@Composable
+private fun rememberAdGuardInstances(widget: HKIHomelabWidget, viewModel: MainViewModel): List<AdGuardInstance> {
+    val registry = rememberHomelabRegistry(widget, viewModel)
+    val devices by viewModel.deviceRegistry.collectAsState()
+    val groups = remember(registry, devices) {
+        val byId = devices.associateBy { it.id }
+        val grouped = registry.filter { it.platform == HomelabPlatform.ADGUARD }
+            .groupBy { it.config_entry_id ?: it.device_id ?: "" }
+        grouped.map { (key, entries) ->
+            val device = entries.firstNotNullOfOrNull { e -> e.device_id?.let(byId::get) }
+            val host = device?.configuration_url?.let { runCatching { java.net.URI(it).host }.getOrNull() }
+            val name = device?.name_by_user ?: if (grouped.size > 1) host ?: device?.name else device?.name
+            Triple(key, name ?: "AdGuard Home", resolveAdGuard(entries))
+        }.filter { it.third.isNotEmpty() }.sortedBy { it.second.lowercase() }
+    }
+    val ids = remember(groups) { groups.flatMap { it.third.values } }
+    val flow = remember(viewModel, ids) { viewModel.entitiesFor(ids) }
+    val entities by flow.collectAsState()
+    return remember(entities, groups) {
+        val states = entities.associateBy { it.entity_id }
+        groups.map { (key, name, ids) -> AdGuardInstance(key, name, KeyedEntities(ids, states)) }
+    }
+}
+
+private fun List<AdGuardInstance>.sumOf(key: String): Double? =
+    mapNotNull { it.ag[key]?.numberValue }.takeIf { it.isNotEmpty() }?.sum()
+
+/** Share blocked across every server: blocked over queries, or the servers' own ratio for one. */
+private fun List<AdGuardInstance>.blockedRatio(): Double? {
+    if (size == 1) return first().ag["dns_queries_blocked_ratio"]?.numberValue
+    val queries = sumOf("dns_queries") ?: return null
+    val blocked = sumOf("dns_queries_blocked") ?: return null
+    return if (queries > 0) blocked / queries * 100 else 0.0
 }
 
 @Composable
 internal fun AdGuardHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel, isEditMode: Boolean) {
-    val appColors = LocalHKIAppColors.current
-    val ag = rememberKeyed(widget, viewModel) { resolveAdGuard(it) }
+    val instances = rememberAdGuardInstances(widget, viewModel)
     val actions = rememberHomelabActions(viewModel)
     var showDialog by remember(widget.id) { mutableStateOf(false) }
-    val protection = ag["switch_protection"]
-    val protectionOn = protection?.state == "on"
-    val ratio = ag["dns_queries_blocked_ratio"]?.numberValue
+    val protectedCount = instances.count { it.protectionOn }
+    val ratio = instances.blockedRatio()
+    val allOffline = instances.isNotEmpty() && instances.all { it.protection == null || it.protection?.isUnavailable == true }
+    val status = when {
+        instances.isEmpty() -> stringResource(R.string.homelab_not_found)
+        allOffline -> stringResource(R.string.homelab_status_offline)
+        protectedCount == instances.size -> stringResource(R.string.homelab_adguard_protected)
+        protectedCount == 0 -> stringResource(R.string.homelab_adguard_unprotected)
+        else -> stringResource(R.string.homelab_adguard_partly, protectedCount, instances.size)
+    }
+    val statusColor = when {
+        protectedCount == instances.size && instances.isNotEmpty() -> ShieldGreen
+        protectedCount == 0 -> BlockRed
+        else -> Color(0xFFFF9F0A)
+    }
 
     HomelabCardFrame(
         widget = widget,
         icon = "si:adguard",
         title = stringResource(R.string.homelab_adguard_title),
-        status = when {
-            ag.isEmpty -> stringResource(R.string.homelab_not_found)
-            protection == null || protection.isUnavailable -> stringResource(R.string.homelab_status_offline)
-            protectionOn -> stringResource(R.string.homelab_adguard_protected)
-            else -> stringResource(R.string.homelab_adguard_unprotected)
-        },
-        statusColor = if (protectionOn) ShieldGreen else BlockRed,
-        onClick = if (isEditMode) null else ({ showDialog = true })
+        status = status,
+        statusColor = statusColor,
+        onClick = if (isEditMode) null else ({ showDialog = true }),
+        hero = { square ->
+            if (instances.isEmpty()) MdiIcon("mdi:shield-off", tint = LocalHKIAppColors.current.onMuted, size = 40.dp)
+            else BlockedRing(ratio, Modifier.fillMaxHeight().aspectRatio(1f), compact = !square)
+        }
     ) {
-        if (ag.isEmpty) {
+        if (instances.isEmpty()) {
             HomelabEmptyState("mdi:shield-off", stringResource(R.string.homelab_adguard_none), Modifier.weight(1f))
             return@HomelabCardFrame
         }
         Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
             BlockedRing(ratio, Modifier.fillMaxHeight().aspectRatio(1f))
-            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Row { HomelabStat(formatCount(ag["dns_queries"]?.numberValue), stringResource(R.string.homelab_adguard_queries), "mdi:dns", MaterialTheme.colorScheme.primary) }
-                Row { HomelabStat(formatCount(ag["dns_queries_blocked"]?.numberValue), stringResource(R.string.homelab_adguard_blocked), "mdi:shield-remove", BlockRed) }
-            }
-            ag.id("switch_protection")?.let { id ->
-                androidx.compose.material3.Switch(
-                    checked = protectionOn,
-                    onCheckedChange = { if (!isEditMode) actions.setSwitch(id, it) },
-                    enabled = protection?.isUnavailable == false
-                )
+            Column(Modifier.weight(1f).fillMaxHeight(), verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)) {
+                Row {
+                    HomelabStat(formatCount(instances.sumOf("dns_queries")), stringResource(R.string.homelab_adguard_queries), "mdi:dns", MaterialTheme.colorScheme.primary)
+                    HomelabStat(formatCount(instances.sumOf("dns_queries_blocked")), stringResource(R.string.homelab_adguard_blocked), "mdi:shield-remove", BlockRed)
+                }
+                // A protection switch per server: with two (a primary and a fallback) both have
+                // to be paused for ads to come through, so each needs its own.
+                HomelabFitColumn(Modifier.fillMaxWidth().weight(1f), spacing = 2.dp) {
+                    instances.forEach { instance -> AdGuardInstanceRow(instance, actions, isEditMode, showName = instances.size > 1) }
+                }
             }
         }
     }
-    if (showDialog) AdGuardDialog(widget, ag, actions) { showDialog = false }
+    if (showDialog) AdGuardDialog(widget, instances, actions) { showDialog = false }
+}
+
+@Composable
+private fun AdGuardInstanceRow(instance: AdGuardInstance, actions: HomelabActions, isEditMode: Boolean, showName: Boolean) {
+    val appColors = LocalHKIAppColors.current
+    val id = instance.ag.id("switch_protection") ?: return
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        Box(Modifier.size(7.dp).background(if (instance.protectionOn) ShieldGreen else BlockRed, CircleShape))
+        Text(
+            if (showName) instance.name else stringResource(R.string.homelab_adguard_protection),
+            color = appColors.onSurface, style = MaterialTheme.typography.labelLarge,
+            maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f)
+        )
+        androidx.compose.material3.Switch(
+            checked = instance.protectionOn,
+            onCheckedChange = { if (!isEditMode) actions.setSwitch(id, it) },
+            enabled = instance.protection?.isUnavailable == false,
+            modifier = Modifier.scale(0.8f)
+        )
+    }
 }
 
 /** Donut of the share of DNS queries blocked, the number AdGuard leads with on its own dashboard. */
 @Composable
-private fun BlockedRing(ratio: Double?, modifier: Modifier = Modifier) {
+private fun BlockedRing(ratio: Double?, modifier: Modifier = Modifier, compact: Boolean = false) {
     val appColors = LocalHKIAppColors.current
     Box(modifier, contentAlignment = Alignment.Center) {
         Canvas(Modifier.fillMaxSize().padding(4.dp)) {
-            val stroke = size.minDimension * 0.11f
+            val stroke = size.minDimension * (if (compact) 0.13f else 0.11f)
             val arcSize = Size(size.minDimension - stroke, size.minDimension - stroke)
             val topLeft = Offset((size.width - arcSize.width) / 2, (size.height - arcSize.height) / 2)
             drawArc(ShieldGreen.copy(alpha = 0.22f), -90f, 360f, false, topLeft, arcSize, style = Stroke(stroke, cap = StrokeCap.Round))
@@ -155,23 +233,40 @@ private fun BlockedRing(ratio: Double?, modifier: Modifier = Modifier) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
                 ratio?.let { String.format(Locale.getDefault(), "%.1f%%", it) } ?: "—",
-                color = appColors.onSurface, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold
+                color = appColors.onSurface,
+                style = if (compact) MaterialTheme.typography.labelLarge else MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold, maxLines = 1
             )
-            Text(stringResource(R.string.homelab_adguard_blocked_short), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+            if (!compact) Text(stringResource(R.string.homelab_adguard_blocked_short), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
         }
     }
 }
 
 @Composable
-private fun AdGuardDialog(widget: HKIHomelabWidget, ag: KeyedEntities, actions: HomelabActions, onDismiss: () -> Unit) {
+private fun AdGuardDialog(widget: HKIHomelabWidget, instances: List<AdGuardInstance>, actions: HomelabActions, onDismiss: () -> Unit) {
     val appColors = LocalHKIAppColors.current
     var tab by remember { mutableStateOf("stats") }
+    var selectedKey by remember { mutableStateOf(instances.firstOrNull()?.key) }
     HomelabDialog(
         title = widget.title ?: stringResource(R.string.homelab_adguard_title),
         icon = "si:adguard",
         tabs = listOf("stats" to stringResource(R.string.homelab_adguard_tab_stats), "controls" to stringResource(R.string.homelab_adguard_tab_controls)),
         selected = tab, onSelect = { tab = it }, onDismiss = onDismiss
     ) {
+        if (instances.size > 1) {
+            Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                instances.forEach { instance ->
+                    FilterChip(
+                        selected = selectedKey == instance.key,
+                        onClick = { selectedKey = instance.key },
+                        label = { Text(instance.name, maxLines = 1) },
+                        leadingIcon = { Box(Modifier.size(7.dp).background(if (instance.protectionOn) ShieldGreen else BlockRed, CircleShape)) }
+                    )
+                }
+            }
+        }
+        val instance = instances.firstOrNull { it.key == selectedKey } ?: instances.firstOrNull() ?: return@HomelabDialog
+        val ag = instance.ag
         if (tab == "stats") {
             Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
                 BlockedRing(ag["dns_queries_blocked_ratio"]?.numberValue, Modifier.width(150.dp).aspectRatio(1f))
@@ -210,7 +305,7 @@ private fun AdGuardDialog(widget: HKIHomelabWidget, ag: KeyedEntities, actions: 
                 "safe_search" to (R.string.homelab_adguard_safe_search to "mdi:magnify-scan"),
                 "query_log" to (R.string.homelab_adguard_query_log to "mdi:text-box-search")
             )
-            val protectionOn = ag["switch_protection"]?.state == "on"
+            val protectionOn = instance.protectionOn
             ADGUARD_SWITCHES.forEach { key ->
                 val id = ag.id("switch_$key") ?: return@forEach
                 val entity = ag["switch_$key"]
@@ -274,7 +369,14 @@ internal fun OmbiHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel,
             else -> stringResource(R.string.homelab_ombi_all_handled)
         },
         statusColor = if ((pending ?: 0) > 0) Color(0xFFFF9F0A) else ShieldGreen,
-        onClick = if (isEditMode) null else ({ showDialog = true })
+        onClick = if (isEditMode) null else ({ showDialog = true }),
+        hero = { square ->
+            if (ombi.isEmpty) MdiIcon("mdi:ticket-outline", tint = appColors.onMuted, size = 40.dp)
+            else HomelabHeroValue(
+                formatCount(ombi["pending"]?.numberValue), stringResource(R.string.homelab_ombi_pending),
+                "mdi:timer-sand", if ((pending ?: 0) > 0) Color(0xFFFF9F0A) else ShieldGreen, square
+            )
+        }
     ) {
         if (ombi.isEmpty) {
             HomelabEmptyState("mdi:ticket-outline", stringResource(R.string.homelab_ombi_none), Modifier.weight(1f))
