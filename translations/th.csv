@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,สถานะ,
 unifi_tab_ports,,Ports,พอร์ต,
 unifi_tab_outlets,,Outlets,เอาท์เล็ต,
 unifi_tab_more,,More,มากกว่า,
+homelab_display_title,,Show,แสดง,
+homelab_display_subtitle,,What this card shows,สิ่งที่การ์ดนี้แสดง,
+unifi_display_overview,,Overview,ภาพรวม,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi และคิวอาร์โค้ด,
+unifi_display_devices,,Devices,อุปกรณ์,
+unifi_display_clients,,Clients,ลูกค้า,
+unifi_display_traffic,,Internet traffic,การรับส่งข้อมูลอินเทอร์เน็ต,
+unifi_display_network,,Wi-Fi network,เครือข่าย Wi-Fi,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,คิวอาร์โค้ดปิดอยู่ แตะการ์ดเพื่อเปิด,
+homelab_sab_direct_title,,See SABnzbd's own queue,ดูคิวของ SABnzbd เอง,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,การผสานรวม SABnzbd ของ Home Assistant รายงานเฉพาะยอดรวมและรีเฟรชทุก 30 วินาที เชื่อมต่อกับ SABnzbd โดยตรงเพื่อดูทุกการดาวน์โหลดพร้อมความเร็วแบบสด ที่อยู่และคีย์ API จะอยู่ในโทรศัพท์เครื่องนี้,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,เชื่อมต่อ SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","ใน SABnzbd: Config, General, Security, API Key",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,กำลังรอให้ Home Assistant สร้างคิวอาร์โค้ด หลังเปิดใช้งานใหม่ๆ จะใช้เวลาประมาณครึ่งนาที,don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,ปิดคิวอาร์โค้ด,
 unifi_device_no_clients,,No clients are connected right now.,ขณะนี้ไม่มีไคลเอนต์ที่เชื่อมต่ออยู่,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",เมื่อแถบนำทางมีแท็บมากเกินพอดี การปัดจะเลื่อนแถบนั้นไปจนสุดก่อนจะย้ายไปยังแท็บถัดไป,
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",ตอนนี้ตัวดึงการแจ้งเตือนจะแสดงบนหน้าห้องด้วย และมุมมองตามชื่อของเครื่องมือเลือกวิดเจ็ตจะใช้ไทล์สี่เหลี่ยม,
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",จุดเข้าใช้งาน UniFi แสดงไคลเอนต์ที่เชื่อมต่ออยู่ และปิดคิวอาร์โค้ด Wi-Fi ได้อีกครั้ง Unraid แสดงพื้นที่ที่ใช้และพื้นที่ทั้งหมดข้างเปอร์เซ็นต์แต่ละค่า และ NZBHydra ลงชื่อเข้าใช้ผ่านหน้าลงชื่อเข้าใช้ครั้งเดียวอย่าง OIDC เพื่อใช้ตัวดาวน์โหลดของตัวเองได้,
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",วิดเจ็ต UniFi แสดงเครือข่าย Wi-Fi หนึ่งเครือข่ายพร้อมคิวอาร์โค้ด อุปกรณ์ ไคลเอนต์ หรือการรับส่งข้อมูลอินเทอร์เน็ตแทนภาพรวมได้ วิดเจ็ตดาวน์โหลดอ่านคิวของ SABnzbd ได้โดยตรงพร้อมความเร็วแบบสดและทุกการดาวน์โหลด และ Plex ที่เพิ่มล่าสุดจะพบเซ็นเซอร์ที่ตั้งค่าใน YAML ด้วย,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

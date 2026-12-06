@@ -4752,4 +4752,17 @@
     <string name="unifi_wlan_qr_disable">Desativar código QR</string>
     <string name="unifi_wlan_qr_loading">À espera que o Home Assistant crie o código QR. Logo após ativar demora cerca de meio minuto.</string>
     <string name="unraid_used_of">%1$s de %2$s</string>
+    <string name="homelab_display_subtitle">O que este cartão mostra</string>
+    <string name="homelab_display_title">Mostrar</string>
+    <string name="homelab_sab_direct_body">A integração do SABnzbd no Home Assistant só indica totais e atualiza a cada 30 segundos. Ligue-se diretamente ao SABnzbd para ver cada transferência com a velocidade em direto. O endereço e a chave API ficam neste telemóvel.</string>
+    <string name="homelab_sab_direct_connect">Ligar o SABnzbd</string>
+    <string name="homelab_sab_direct_key_hint">No SABnzbd: Config, General, Security, API Key.</string>
+    <string name="homelab_sab_direct_title">Ver a fila do próprio SABnzbd</string>
+    <string name="unifi_display_clients">Clientes</string>
+    <string name="unifi_display_devices">Dispositivos</string>
+    <string name="unifi_display_network">Rede Wi-Fi</string>
+    <string name="unifi_display_overview">Visão geral</string>
+    <string name="unifi_display_traffic">Tráfego de Internet</string>
+    <string name="unifi_display_wifi">Wi-Fi e código QR</string>
+    <string name="unifi_widget_qr_off">O código QR está desativado. Toque no cartão para o ativar.</string>
 </resources>

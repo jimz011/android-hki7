@@ -59,6 +59,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
+import androidx.compose.ui.graphics.asImageBitmap
 import com.jimz011apps.hki7.R
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HKIHomelabWidget
@@ -91,6 +92,8 @@ import com.jimz011apps.hki7.ui.components.itemCornerShape
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.distinctUntilChanged
 import java.time.LocalDate
 import java.time.ZonedDateTime
 import java.time.format.DateTimeFormatter
@@ -170,6 +173,13 @@ internal fun UnifiHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
     val gateway = model.devices.firstOrNull { it.type == UnifiDeviceType.GATEWAY } ?: model.devices.firstOrNull()
     val updates = model.devices.count { states[it.updateId]?.state == "on" }
     val allUp = online == model.devices.size
+    val mode = widget.displayMode ?: UNIFI_DISPLAY_OVERVIEW
+    if (mode != UNIFI_DISPLAY_OVERVIEW && !model.isEmpty) {
+        androidx.compose.runtime.CompositionLocalProvider(LocalUnifiCatalog provides catalog) {
+            UnifiFocusedCard(widget, viewModel, isEditMode, mode, model, states, gateway, online, clients, allUp, openPage)
+        }
+        return
+    }
 
     androidx.compose.runtime.CompositionLocalProvider(LocalUnifiCatalog provides catalog) {
         HomelabCardFrame(
@@ -234,6 +244,186 @@ internal fun UnifiHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
                     }
                 }
                 model.devices.forEach { device -> UnifiSummaryRow(device, states) }
+            }
+        }
+    }
+}
+
+internal const val UNIFI_DISPLAY_OVERVIEW = "overview"
+internal const val UNIFI_DISPLAY_WIFI = "wifi"
+internal const val UNIFI_DISPLAY_DEVICES = "devices"
+internal const val UNIFI_DISPLAY_CLIENTS = "clients"
+internal const val UNIFI_DISPLAY_TRAFFIC = "traffic"
+
+/** The UniFi card when it is set to show one thing: a Wi-Fi network, devices, clients or traffic. */
+@Composable
+private fun UnifiFocusedCard(
+    widget: HKIHomelabWidget,
+    viewModel: MainViewModel,
+    isEditMode: Boolean,
+    mode: String,
+    model: com.jimz011apps.hki7.data.UnifiModel,
+    states: UnifiStates,
+    gateway: UnifiDevice?,
+    online: Int,
+    clients: Int,
+    allUp: Boolean,
+    openPage: () -> Unit,
+) {
+    val appColors = LocalHKIAppColors.current
+    val actions = rememberHomelabActions(viewModel)
+    var showWlan by remember(widget.id) { mutableStateOf(false) }
+    val wlan = model.wlans.firstOrNull { it.name == widget.displayTarget } ?: model.wlans.firstOrNull()
+    val qrId = wlan?.qrImageId
+    val qr by androidx.compose.runtime.produceState<androidx.compose.ui.graphics.ImageBitmap?>(null, qrId, states[qrId]?.state, mode) {
+        if (mode != UNIFI_DISPLAY_WIFI || qrId == null) return@produceState
+        repeat(12) {
+            val bytes = viewModel.fetchImageEntity(qrId)
+            val bitmap = bytes?.let { runCatching { android.graphics.BitmapFactory.decodeByteArray(it, 0, it.size) }.getOrNull() }
+            if (bitmap != null) { value = bitmap.asImageBitmap(); return@produceState }
+            kotlinx.coroutines.delay(5_000)
+        }
+    }
+    val onlineClients = remember(model, states) {
+        model.clients.filter { states[it.trackerId]?.state == "home" }.sortedBy { it.name.lowercase() }
+    }
+    val wlanOn = wlan?.switchId?.let { states[it]?.state == "on" }
+    val wlanClients = states[wlan?.clientsId]?.numberValue?.toInt()
+    val title = widget.title ?: when (mode) {
+        UNIFI_DISPLAY_WIFI -> wlan?.name ?: stringResource(R.string.unifi_section_wifi)
+        UNIFI_DISPLAY_DEVICES -> stringResource(R.string.unifi_display_devices)
+        UNIFI_DISPLAY_CLIENTS -> stringResource(R.string.unifi_display_clients)
+        else -> stringResource(R.string.unifi_display_traffic)
+    }
+    val status = when (mode) {
+        UNIFI_DISPLAY_WIFI -> listOfNotNull(
+            stringResource(if (wlanOn == false) R.string.unifi_wlan_disabled else R.string.unifi_wlan_enabled),
+            wlanClients?.let { stringResource(R.string.unifi_wlan_clients, it) }
+        ).joinToString(" · ")
+        UNIFI_DISPLAY_DEVICES -> "$online/${model.devices.size}"
+        UNIFI_DISPLAY_CLIENTS -> stringResource(R.string.unifi_wlan_clients, clients)
+        else -> "↓ " + formatRate(states[gateway?.rxId]?.rateOrNull()) + "  ↑ " + formatRate(states[gateway?.txId]?.rateOrNull())
+    }
+    val icon = when (mode) {
+        UNIFI_DISPLAY_WIFI -> "mdi:wifi"
+        UNIFI_DISPLAY_DEVICES -> "mdi:router-network"
+        UNIFI_DISPLAY_CLIENTS -> "mdi:devices"
+        else -> "mdi:swap-vertical"
+    }
+    HomelabCardFrame(
+        widget = widget,
+        icon = icon,
+        title = title,
+        status = status,
+        statusColor = when {
+            mode == UNIFI_DISPLAY_WIFI && wlanOn == false -> appColors.onMuted
+            mode == UNIFI_DISPLAY_DEVICES && !allUp -> WarnAmber
+            else -> GoodGreen
+        },
+        onClick = if (isEditMode) null else ({ if (mode == UNIFI_DISPLAY_WIFI && wlan != null) showWlan = true else openPage() }),
+        hero = { square ->
+            when (mode) {
+                UNIFI_DISPLAY_WIFI -> {
+                    val bitmap = qr
+                    if (bitmap != null) {
+                        androidx.compose.material3.Surface(color = Color.White, shape = RoundedCornerShape(12.dp)) {
+                            androidx.compose.foundation.Image(bitmap, null, Modifier.size(if (square) 120.dp else 84.dp).padding(6.dp))
+                        }
+                    } else MdiIcon(if (wlanOn == false) "mdi:wifi-off" else "mdi:wifi", tint = UnifiBlue, size = 48.dp)
+                }
+                UNIFI_DISPLAY_DEVICES -> HomelabHeroValue("$online/${model.devices.size}", stringResource(R.string.unifi_stat_devices), "mdi:router-network", if (allUp) GoodGreen else WarnAmber, square)
+                UNIFI_DISPLAY_CLIENTS -> HomelabHeroValue(clients.toString(), stringResource(R.string.unifi_stat_clients), "mdi:devices", UnifiBlue, square)
+                else -> HomelabHeroValue(formatRate(states[gateway?.rxId]?.rateOrNull()), stringResource(R.string.unifi_download), "mdi:arrow-down-bold", GoodGreen, square)
+            }
+        }
+    ) {
+        when (mode) {
+            UNIFI_DISPLAY_WIFI -> Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                val bitmap = qr
+                if (bitmap != null) {
+                    androidx.compose.material3.Surface(color = Color.White, shape = RoundedCornerShape(12.dp)) {
+                        androidx.compose.foundation.Image(bitmap, null, Modifier.fillMaxHeight().aspectRatio(1f).padding(6.dp))
+                    }
+                } else {
+                    Box(Modifier.fillMaxHeight().aspectRatio(1f).background(UnifiBlue.copy(alpha = 0.12f), RoundedCornerShape(12.dp)), contentAlignment = Alignment.Center) {
+                        MdiIcon(if (wlanOn == false) "mdi:wifi-off" else "mdi:qrcode", tint = UnifiBlue, size = 36.dp)
+                    }
+                }
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text(wlan?.name ?: "—", color = appColors.onSurface, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Row { HomelabStat(wlanClients?.toString() ?: "—", stringResource(R.string.unifi_stat_clients), "mdi:devices") }
+                    if (qrId == null) Text(stringResource(R.string.unifi_widget_qr_off), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                }
+            }
+            UNIFI_DISPLAY_DEVICES -> HomelabFitColumn(Modifier.fillMaxWidth().weight(1f)) {
+                model.devices.forEach { device ->
+                    val up = unifiDeviceOnline(states[device.stateId], states[device.trackerId])
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        UnifiDeviceVisual(device, up, 26.dp)
+                        Text(device.name, Modifier.weight(1f), color = appColors.onSurface, style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        states[device.clientsId]?.numberValue?.toInt()?.let { Text(it.toString(), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall) }
+                        Box(Modifier.size(7.dp).background(if (up == false) BadRed else GoodGreen, CircleShape))
+                    }
+                }
+            }
+            UNIFI_DISPLAY_CLIENTS -> HomelabFitColumn(Modifier.fillMaxWidth().weight(1f)) {
+                onlineClients.forEach { client ->
+                    val tracker = states[client.trackerId]
+                    val wireless = tracker?.attrString("essid") != null
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        MdiIcon(if (wireless) "mdi:wifi" else "mdi:ethernet", tint = appColors.onMuted, size = 14.dp)
+                        Text(client.name, Modifier.weight(1f), color = appColors.onSurface, style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        tracker?.attrString("ip")?.let { Text(it, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall) }
+                    }
+                }
+                if (onlineClients.isEmpty()) Text(stringResource(R.string.unifi_device_no_clients), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+            }
+            else -> Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically) {
+                HomelabStat(formatRate(states[gateway?.rxId]?.rateOrNull()), stringResource(R.string.unifi_download), "mdi:arrow-down-bold", GoodGreen, big = true)
+                HomelabStat(formatRate(states[gateway?.txId]?.rateOrNull()), stringResource(R.string.unifi_upload), "mdi:arrow-up-bold", UnifiBlue, big = true)
+            }
+        }
+    }
+    if (showWlan && wlan != null) UnifiWlanDialog(wlan, states, viewModel, actions) { showWlan = false }
+}
+
+/** The UniFi card's "Show" choice in its settings, with the Wi-Fi network for the Wi-Fi view. */
+@Composable
+internal fun UnifiDisplayPicker(
+    viewModel: MainViewModel,
+    registry: List<com.jimz011apps.hki7.data.HAEntityRegistryEntry>,
+    mode: String?,
+    target: String?,
+    onChange: (String?, String?) -> Unit,
+) {
+    val devices by viewModel.deviceRegistry.collectAsState()
+    val wlans = remember(registry, devices) { buildUnifiModel(registry, devices, emptyMap()).wlans.map { it.name } }
+    com.jimz011apps.hki7.ui.components.SettingsSubcategory(
+        stringResource(R.string.homelab_display_title),
+        stringResource(R.string.homelab_display_subtitle)
+    )
+    val current = mode ?: UNIFI_DISPLAY_OVERVIEW
+    androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        listOf(
+            UNIFI_DISPLAY_OVERVIEW to R.string.unifi_display_overview,
+            UNIFI_DISPLAY_WIFI to R.string.unifi_display_wifi,
+            UNIFI_DISPLAY_DEVICES to R.string.unifi_display_devices,
+            UNIFI_DISPLAY_CLIENTS to R.string.unifi_display_clients,
+            UNIFI_DISPLAY_TRAFFIC to R.string.unifi_display_traffic,
+        ).forEach { (key, label) ->
+            androidx.compose.material3.FilterChip(
+                selected = current == key,
+                onClick = { onChange(key.takeUnless { it == UNIFI_DISPLAY_OVERVIEW }, target) },
+                label = { Text(stringResource(label)) }
+            )
+        }
+    }
+    if (current == UNIFI_DISPLAY_WIFI && wlans.isNotEmpty()) {
+        Text(stringResource(R.string.unifi_display_network), style = MaterialTheme.typography.labelLarge)
+        androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            val selected = target?.takeIf { it in wlans } ?: wlans.first()
+            wlans.forEach { name ->
+                androidx.compose.material3.FilterChip(selected = selected == name, onClick = { onChange(mode, name) }, label = { Text(name) })
             }
         }
     }
@@ -391,16 +581,25 @@ private fun rememberPlexRecent(widget: HKIHomelabWidget, viewModel: MainViewMode
     val librarySensors = remember(registry) {
         registry.filter { it.platform == HomelabPlatform.PLEX && it.entity_id.startsWith("sensor.") }.map { it.entity_id }
     }
-    val flow = remember(viewModel, cardSensors, librarySensors) { viewModel.entitiesFor(cardSensors + librarySensors) }
+    // Sensors set up in YAML (`platform: plex_recently_added`) have no unique id and so no
+    // registry entry: look for Plex-named sensors among the states too. Only the ids are watched,
+    // so this recomposes when such a sensor appears, not on every state change.
+    val stateIds by remember(viewModel) {
+        viewModel.entitiesById
+            .map { byId -> byId.keys.filter { it.startsWith("sensor.") && it.contains("plex", ignoreCase = true) }.sorted() }
+            .distinctUntilChanged()
+    }.collectAsState(initial = emptyList())
+    val candidates = remember(cardSensors, librarySensors, stateIds) { (cardSensors + stateIds).distinct() - librarySensors.toSet() }
+    val flow = remember(viewModel, candidates, librarySensors) { viewModel.entitiesFor(candidates + librarySensors) }
     val entities by flow.collectAsState()
     val items = remember(entities, currentUrl) {
-        val fromCards = entities.filter { it.entity_id in cardSensors }
+        val fromCards = entities.filter { it.entity_id in candidates }
             .flatMap { parseUpcomingMediaCard(it, HomelabPlatform.PLEX, currentUrl) }
         val list = fromCards.ifEmpty { plexRecentlyAdded(entities.filter { it.entity_id in librarySensors && it.attrString("last_added_item") != null }) }
         list.distinctBy { Triple(it.title.lowercase(), it.subtitle, it.at?.toLocalDate()) }
             .sortedByDescending { it.at?.toInstant() }
     }
-    return items to registry.isNotEmpty()
+    return items to (registry.isNotEmpty() || items.isNotEmpty())
 }
 
 @Composable

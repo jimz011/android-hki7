@@ -821,7 +821,7 @@ private fun UnifiWlanCard(wlan: UnifiWlan, states: UnifiStates, actions: Homelab
 }
 
 @Composable
-private fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: MainViewModel, actions: HomelabActions, onDismiss: () -> Unit) {
+internal fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: MainViewModel, actions: HomelabActions, onDismiss: () -> Unit) {
     val appColors = LocalHKIAppColors.current
     val currentUrl by viewModel.currentUrl.collectAsState()
     var confirmRegenerate by remember { mutableStateOf(false) }
@@ -966,7 +966,7 @@ private fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: Mai
 // ─────────────────────────────────────────────────────────────────────────────
 
 @Composable
-private fun UnifiClientRow(client: UnifiClient, states: UnifiStates, actions: HomelabActions) {
+internal fun UnifiClientRow(client: UnifiClient, states: UnifiStates, actions: HomelabActions) {
     val appColors = LocalHKIAppColors.current
     val tracker = states[client.trackerId]
     val online = tracker?.state == "home"

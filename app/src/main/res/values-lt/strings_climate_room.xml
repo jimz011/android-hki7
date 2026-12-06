@@ -141,5 +141,6 @@
         <item>Kai naršymo juostoje yra daugiau skirtukų nei telpa, perbraukimas pirmiausia slenka juostą iki galo ir tik tada pereina į kitą skirtuką.</item>
         <item>Pranešimų rankenėlė dabar rodoma ir kambarių puslapiuose, o valdiklių parinkiklio rodinys pagal pavadinimą naudoja kvadratines plyteles.</item>
         <item>UniFi prieigos taškai rodo prijungtus klientus, o Wi-Fi QR kodą galima vėl išjungti. Unraid šalia kiekvieno procento rodo užimtą ir bendrą vietą, o NZBHydra gali prisijungti per bendrojo prisijungimo puslapį, pvz., OIDC, kad naudotų savo atsisiuntimo programą.</item>
+        <item>UniFi valdiklis vietoj apžvalgos gali rodyti vieną Wi-Fi tinklą su QR kodu, įrenginius, klientus arba interneto srautą. Atsisiuntimų valdiklis gali tiesiogiai skaityti SABnzbd eilę su tiesioginiu greičiu ir kiekvienu atsisiuntimu, o Plex Neseniai pridėta randa ir YAML nustatytus jutiklius.</item>
     </string-array>
 </resources>

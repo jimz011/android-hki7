@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,Állapot,
 unifi_tab_ports,,Ports,Portok,
 unifi_tab_outlets,,Outlets,Outlets,
 unifi_tab_more,,More,Több,
+homelab_display_title,,Show,Megjelenítés,
+homelab_display_subtitle,,What this card shows,Mit mutasson ez a kártya,
+unifi_display_overview,,Overview,Áttekintés,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi és QR-kód,
+unifi_display_devices,,Devices,Eszközök,
+unifi_display_clients,,Clients,Ügyfelek,
+unifi_display_traffic,,Internet traffic,Internetforgalom,
+unifi_display_network,,Wi-Fi network,Wi-Fi-hálózat,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,A QR-kód ki van kapcsolva. Koppints a kártyára a bekapcsolásához.,
+homelab_sab_direct_title,,See SABnzbd's own queue,A SABnzbd saját sorának megtekintése,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,"A Home Assistant SABnzbd-integrációja csak összesítéseket ad, és 30 másodpercenként frissül. Csatlakozz közvetlenül a SABnzbd-hez, hogy minden letöltést élő sebességgel láss. A cím és az API-kulcs ezen a telefonon marad.",don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,SABnzbd csatlakoztatása,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","A SABnzbd-ben: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Várakozás arra, hogy a Home Assistant elkészítse a QR-kódot. Közvetlenül a bekapcsolás után ez körülbelül fél percig tart.",don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,QR-kód kikapcsolása,
 unifi_device_no_clients,,No clients are connected right now.,Jelenleg nincs csatlakozott kliens.,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Ha a navigációs sávban több lap van, mint amennyi elfér, a csúsztatással először a sáv a végére görget, mielőtt a következő lapra lépne.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Az értesítési gyűjtő mostantól a szobák oldalain is megjelenik, a widgetválasztó név szerinti nézete pedig négyzet alakú csempéket használ.",
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","A UniFi hozzáférési pontok listázzák a csatlakozott klienseiket, a Wi-Fi QR-kód pedig újra kikapcsolható. Az Unraid minden százalék mellett mutatja a foglalt és a teljes helyet, az NZBHydra pedig egyszeri bejelentkezési oldalon, például OIDC-n keresztül is be tud jelentkezni, hogy a saját letöltőjét használja.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","A UniFi widget az áttekintés helyett egy Wi-Fi-hálózatot QR-kóddal, az eszközöket, a klienseket vagy az internetforgalmat is mutathatja. A Letöltések widget közvetlenül olvashatja a SABnzbd sorát élő sebességgel és minden letöltéssel, a Plex Nemrég hozzáadva pedig a YAML-ban beállított érzékelőket is megtalálja.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

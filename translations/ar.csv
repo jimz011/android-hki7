@@ -3277,6 +3277,19 @@ unifi_tab_status,,Status,حالة,
 unifi_tab_ports,,Ports,الموانئ,
 unifi_tab_outlets,,Outlets,منافذ,
 unifi_tab_more,,More,أكثر,
+homelab_display_title,,Show,عرض,
+homelab_display_subtitle,,What this card shows,ما تعرضه هذه البطاقة,
+unifi_display_overview,,Overview,ملخص,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi ورمز QR,
+unifi_display_devices,,Devices,الأجهزة,
+unifi_display_clients,,Clients,العملاء,
+unifi_display_traffic,,Internet traffic,حركة الإنترنت,
+unifi_display_network,,Wi-Fi network,شبكة Wi-Fi,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,رمز QR متوقف. اضغط على البطاقة لتشغيله.,
+homelab_sab_direct_title,,See SABnzbd's own queue,عرض قائمة انتظار SABnzbd نفسها,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,يعرض تكامل SABnzbd في Home Assistant المجاميع فقط ويتحدّث كل 30 ثانية. اتصل بـ SABnzbd مباشرة لترى كل عملية تنزيل مع سرعتها الحية. يبقى العنوان ومفتاح API على هذا الهاتف.,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,ربط SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.",في SABnzbd: Config ثم General ثم Security ثم API Key.,
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,في انتظار أن ينشئ Home Assistant رمز QR. بعد التشغيل مباشرة يستغرق ذلك نحو نصف دقيقة.,don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,إيقاف رمز QR,
 unifi_device_no_clients,,No clients are connected right now.,لا توجد أجهزة عميلة متصلة الآن.,
@@ -3686,6 +3699,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",عندما يحتوي شريط التنقل على علامات تبويب أكثر من الملائمة، يؤدي التمرير السريع أولاً إلى تمرير الشريط إلى نهايته قبل الانتقال إلى علامة التبويب التالية.,
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",يظهر ملتقط الإشعارات الآن أيضًا على صفحات الغرفة، ويستخدم عرض الاسم حسب منتقي الأدوات مربعات مربعة.,
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",تعرض نقاط الوصول في UniFi الأجهزة العميلة المتصلة بها، ويمكن إيقاف رمز QR لشبكة Wi-Fi مجددًا. يعرض Unraid المساحة المستخدمة والإجمالية بجانب كل نسبة مئوية، ويمكن لـ NZBHydra تسجيل الدخول عبر صفحة دخول موحّد مثل OIDC لاستخدام أداة التنزيل الخاصة به.,
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",يمكن لأداة UniFi أن تعرض شبكة Wi-Fi واحدة مع رمز QR أو الأجهزة أو الأجهزة العميلة أو حركة الإنترنت بدلًا من النظرة العامة. ويمكن لأداة التنزيلات قراءة قائمة انتظار SABnzbd مباشرة مع السرعات الحية وكل تنزيل، كما يعثر Plex المضاف حديثًا على المستشعرات المعدّة في YAML.,
 security_entity_count,one,%1$d entity,%1$d الكيان,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d الكيانات,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d الكيانات,

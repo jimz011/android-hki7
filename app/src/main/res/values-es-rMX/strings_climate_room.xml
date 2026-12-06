@@ -66,5 +66,6 @@
         <item>Cuando la barra de navegación tiene más pestañas de las que caben, al deslizar el dedo primero se desplaza la barra hasta el final antes de pasar a la siguiente pestaña.</item>
         <item>El capturador de notificaciones ahora también se muestra en las páginas de la sala, y la vista por nombre del selector de widgets utiliza mosaicos cuadrados.</item>
         <item>Los puntos de acceso UniFi muestran sus clientes conectados y un código QR de Wi-Fi se puede volver a desactivar. Unraid muestra el espacio usado y total junto a cada porcentaje, y NZBHydra puede iniciar sesión a través de una página de inicio de sesión único como OIDC para usar su propio descargador.</item>
+        <item>El widget de UniFi puede mostrar una red Wi-Fi con su código QR, los dispositivos, los clientes o el tráfico de Internet en lugar del resumen. El widget de Descargas puede leer la cola de SABnzbd directamente, con velocidades en vivo y cada descarga, y Plex Añadido recientemente también encuentra sensores configurados en YAML.</item>
     </string-array>
 </resources>

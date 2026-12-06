@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,Κατάσταση,
 unifi_tab_ports,,Ports,λιμάνια,
 unifi_tab_outlets,,Outlets,Πρίζες,
 unifi_tab_more,,More,Περισσότερο,
+homelab_display_title,,Show,Εμφάνιση,
+homelab_display_subtitle,,What this card shows,Τι δείχνει αυτή η κάρτα,
+unifi_display_overview,,Overview,Επισκόπηση,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi και κωδικός QR,
+unifi_display_devices,,Devices,Συσκευές,
+unifi_display_clients,,Clients,Πελάτες,
+unifi_display_traffic,,Internet traffic,Κίνηση διαδικτύου,
+unifi_display_network,,Wi-Fi network,Δίκτυο Wi-Fi,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,Ο κωδικός QR είναι απενεργοποιημένος. Πατήστε την κάρτα για να τον ενεργοποιήσετε.,
+homelab_sab_direct_title,,See SABnzbd's own queue,Δείτε την ουρά του ίδιου του SABnzbd,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,Η ενσωμάτωση SABnzbd του Home Assistant αναφέρει μόνο σύνολα και ανανεώνεται κάθε 30 δευτερόλεπτα. Συνδεθείτε απευθείας στο SABnzbd για να βλέπετε κάθε λήψη με ζωντανή ταχύτητα. Η διεύθυνση και το κλειδί API μένουν σε αυτό το τηλέφωνο.,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,Σύνδεση SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","Στο SABnzbd: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Αναμονή για να δημιουργήσει το Home Assistant τον κωδικό QR. Αμέσως μετά την ενεργοποίηση διαρκεί περίπου μισό λεπτό.,don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,Απενεργοποίηση κωδικού QR,
 unifi_device_no_clients,,No clients are connected right now.,Δεν υπάρχουν συνδεδεμένοι πελάτες αυτή τη στιγμή.,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Όταν η γραμμή πλοήγησης έχει περισσότερες καρτέλες από όσες χωρούν, ένα σάρωμα κυλά πρώτα τη γραμμή ως το τέλος της πριν περάσει στην επόμενη καρτέλα.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Η λαβή ειδοποιήσεων εμφανίζεται πλέον και στις σελίδες δωματίων, και η προβολή κατά όνομα στην επιλογή widget χρησιμοποιεί τετράγωνα πλακίδια.",
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Τα σημεία πρόσβασης UniFi εμφανίζουν τους συνδεδεμένους πελάτες τους και ο κωδικός QR του Wi-Fi μπορεί να απενεργοποιηθεί ξανά. Το Unraid δείχνει τον χρησιμοποιημένο και τον συνολικό χώρο δίπλα σε κάθε ποσοστό, και το NZBHydra μπορεί να συνδεθεί μέσω σελίδας ενιαίας σύνδεσης όπως το OIDC για να χρησιμοποιεί το δικό του πρόγραμμα λήψης.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Το widget του UniFi μπορεί να δείχνει αντί για την επισκόπηση ένα δίκτυο Wi-Fi με τον κωδικό QR του, τις συσκευές, τους πελάτες ή την κίνηση διαδικτύου. Το widget Λήψεις μπορεί να διαβάζει απευθείας την ουρά του SABnzbd, με ζωντανές ταχύτητες και κάθε λήψη, και το Plex Πρόσφατες προσθήκες βρίσκει επίσης αισθητήρες ρυθμισμένους σε YAML.",
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,

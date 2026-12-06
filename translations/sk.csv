@@ -3237,6 +3237,19 @@ unifi_tab_status,,Status,Stav,
 unifi_tab_ports,,Ports,Porty,
 unifi_tab_outlets,,Outlets,Predajne,
 unifi_tab_more,,More,Viac,
+homelab_display_title,,Show,Zobraziť,
+homelab_display_subtitle,,What this card shows,Čo táto karta zobrazuje,
+unifi_display_overview,,Overview,Prehľad,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi a QR kód,
+unifi_display_devices,,Devices,Zariadenia,
+unifi_display_clients,,Clients,klientov,
+unifi_display_traffic,,Internet traffic,Internetová prevádzka,
+unifi_display_network,,Wi-Fi network,Sieť Wi-Fi,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,QR kód je vypnutý. Ťuknutím na kartu ho zapnete.,
+homelab_sab_direct_title,,See SABnzbd's own queue,Zobraziť vlastný front SABnzbd,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,Integrácia SABnzbd v Home Assistante hlási len súhrny a obnovuje sa každých 30 sekúnd. Pripojte sa k SABnzbd priamo a uvidíte každé sťahovanie s aktuálnou rýchlosťou. Adresa a kľúč API zostanú v tomto telefóne.,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,Pripojiť SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","V SABnzbd: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Čaká sa, kým Home Assistant vytvorí QR kód. Hneď po zapnutí to trvá asi pol minúty.",don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,Vypnúť QR kód,
 unifi_device_no_clients,,No clients are connected right now.,Momentálne nie sú pripojení žiadni klienti.,
@@ -3642,6 +3655,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Keď má navigačná lišta viac kariet, než sa zmestí, potiahnutie najprv posunie lištu na jej koniec a až potom prejde na ďalšiu kartu.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",Úchyt upozornení sa teraz zobrazuje aj na stránkach miestností a zobrazenie podľa názvu vo výbere widgetov používa štvorcové dlaždice.,
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Prístupové body UniFi zobrazujú pripojených klientov a QR kód Wi-Fi možno znova vypnúť. Unraid ukazuje obsadené a celkové miesto vedľa každého percenta a NZBHydra sa môže prihlásiť cez stránku jednotného prihlásenia, napr. OIDC, aby používala vlastný sťahovací program.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Widget UniFi môže namiesto prehľadu zobraziť jednu sieť Wi-Fi s QR kódom, zariadenia, klientov alebo internetovú prevádzku. Widget Sťahovanie dokáže čítať front SABnzbd priamo, s aktuálnou rýchlosťou a každým sťahovaním, a Plex Nedávno pridané nájde aj senzory nastavené v YAML.",
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

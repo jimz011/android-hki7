@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Portit,
 unifi_tab_outlets,,Outlets,Pistorasiat,
 unifi_tab_more,,More,Lisää,
+homelab_display_title,,Show,Näytä,
+homelab_display_subtitle,,What this card shows,Mitä kortti näyttää,
+unifi_display_overview,,Overview,Yleiskatsaus,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi ja QR-koodi,
+unifi_display_devices,,Devices,Laitteet,
+unifi_display_clients,,Clients,Asiakkaat,
+unifi_display_traffic,,Internet traffic,Internetliikenne,
+unifi_display_network,,Wi-Fi network,Wi-Fi-verkko,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,QR-koodi on pois päältä. Ota se käyttöön napauttamalla korttia.,
+homelab_sab_direct_title,,See SABnzbd's own queue,Näytä SABnzbd:n oma jono,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,Home Assistantin SABnzbd-integraatio raportoi vain kokonaismäärät ja päivittyy 30 sekunnin välein. Yhdistä suoraan SABnzbd:hen nähdäksesi jokaisen latauksen reaaliaikaisella nopeudella. Osoite ja API-avain pysyvät tässä puhelimessa.,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,Yhdistä SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","SABnzbd:ssä: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Odotetaan, että Home Assistant luo QR-koodin. Heti käyttöönoton jälkeen tämä kestää noin puoli minuuttia.",don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,Poista QR-koodi käytöstä,
 unifi_device_no_clients,,No clients are connected right now.,Yhtään asiakasta ei ole nyt yhdistetty.,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Kun siirtymispalkissa on enemmän välilehtiä kuin mahtuu, pyyhkäisy vierittää palkkia ensin sen loppuun ennen siirtymistä seuraavaan välilehteen.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Ilmoitusten sieppaaja näkyy nyt myös huonesivuilla, ja widget-valitsimen niminäkymässä käytetään neliömäisiä laattoja.",
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-tukiasemat näyttävät yhdistetyt asiakkaansa, ja Wi-Fi-QR-koodin voi poistaa taas käytöstä. Unraid näyttää käytetyn ja kokonaistilan jokaisen prosenttiluvun vieressä, ja NZBHydra voi kirjautua kertakirjautumissivun, kuten OIDC:n, kautta käyttääkseen omaa lataajaansa.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi-widget voi näyttää yleiskatsauksen sijaan yhden Wi-Fi-verkon QR-koodeineen, laitteet, asiakkaat tai internetliikenteen. Lataukset-widget voi lukea SABnzbd:n jonon suoraan reaaliaikaisine nopeuksineen ja kaikkine latauksineen, ja Plex Äskettäin lisätyt löytää myös YAML:llä määritetyt sensorit.",
 security_entity_count,one,%1$d entity,%1$d entiteetti,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteetit,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Salli kojelaudan vaihtaminen,

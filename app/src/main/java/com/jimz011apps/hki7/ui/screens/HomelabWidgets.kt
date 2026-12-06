@@ -637,6 +637,8 @@ fun HomelabWidgetSettingsDialog(
     var isSquare by remember(widget) { mutableStateOf(widget.isSquare) }
     var backgroundUrl by remember(widget) { mutableStateOf(widget.backgroundUrl) }
     var hidden by remember(widget) { mutableStateOf(widget.hiddenSources.toSet()) }
+    var displayMode by remember(widget) { mutableStateOf(widget.displayMode) }
+    var displayTarget by remember(widget) { mutableStateOf(widget.displayTarget) }
     var page by remember(widget) { mutableStateOf("sources") }
     var visSpec by remember(widget) { mutableStateOf(widget.toVisibilitySpec()) }
     val registry by viewModel.entityRegistry.collectAsState()
@@ -694,6 +696,11 @@ fun HomelabWidgetSettingsDialog(
                             stringResource(R.string.homelab_sources_help),
                             style = MaterialTheme.typography.bodySmall, color = appColors.onMuted
                         )
+                        if (widget.kind == HOMELAB_KIND_UNIFI) {
+                            UnifiDisplayPicker(viewModel, registry, displayMode, displayTarget) { mode, target ->
+                                displayMode = mode; displayTarget = target
+                            }
+                        }
                     }
                     "appearance" -> {
                         WidgetWidthSelector(width = width, onWidthChange = { width = it })
@@ -724,6 +731,8 @@ fun HomelabWidgetSettingsDialog(
                         isSquare = isSquare,
                         backgroundUrl = backgroundUrl,
                         hiddenSources = hidden.toList(),
+                        displayMode = displayMode,
+                        displayTarget = displayTarget,
                         isHidden = visSpec.hidden,
                         visibilityStart = visSpec.start,
                         visibilityEnd = visSpec.end,

@@ -38,6 +38,9 @@ Items marked with \* require the HKI 7 Cloud Component integration.
 - The Wi-Fi QR code loads through `/api/image_proxy` with the session token, waits while Home Assistant reloads UniFi after enabling it, and can be turned off again (`disabled_by: user`).
 - Unraid disks, shares and the array show used, free and total space from domalab's usage-sensor attributes when there are no separate size sensors.
 - NZBHydra's downloader works behind a single sign-on proxy (OIDC): sign in once in an in-app WebView, and its cookies go with the internal-API calls. A login page or redirect in their place now says so instead of failing to parse.
+- The UniFi widget has a "Show" setting: the overview, one Wi-Fi network with its QR code and client count, the devices, the clients, or the internet traffic.
+- The Downloads widget can read SABnzbd's own queue (address + API key, kept on the phone; reused from NZBHydra's downloader settings when that sends to SABnzbd). Home Assistant's SABnzbd integration only has totals refreshed every 30 seconds, so the queue tab was empty for SABnzbd.
+- Plex Recently Added also finds YAML-defined sensors (no registry entry) and reads `data` stored as a JSON string.
 - Home lab half-width cards centre their picture on the whole card; the UniFi, Unraid and NZBHydra page menus read "… settings".
 - The half-width Upcoming Media card cycles through the next dozen titles every 6 s, sliding each poster in, while it is on screen.
 - Upcoming Media keeps the last good Sonarr list and Radarr posters for the session, so coming back to a page no longer starts from empty and a failed reload cannot drop pictures until the app restarts.

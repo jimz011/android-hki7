@@ -4749,4 +4749,17 @@
     <string name="unifi_wlan_qr_disable">關閉 QR 碼</string>
     <string name="unifi_wlan_qr_loading">正在等待 Home Assistant 產生 QR 碼。剛開啟時大約需要半分鐘。</string>
     <string name="unraid_used_of">%1$s / %2$s</string>
+    <string name="homelab_display_subtitle">此卡片顯示的內容</string>
+    <string name="homelab_display_title">顯示</string>
+    <string name="homelab_sab_direct_body">Home Assistant 的 SABnzbd 整合只回報總量，並且每 30 秒重新整理一次。直接連線至 SABnzbd，即可查看每個下載及其即時速度。位址與 API 金鑰只會儲存在這支手機上。</string>
+    <string name="homelab_sab_direct_connect">連線 SABnzbd</string>
+    <string name="homelab_sab_direct_key_hint">在 SABnzbd 中：Config › General › Security › API Key。</string>
+    <string name="homelab_sab_direct_title">查看 SABnzbd 自己的佇列</string>
+    <string name="unifi_display_clients">用戶端</string>
+    <string name="unifi_display_devices">裝置</string>
+    <string name="unifi_display_network">Wi-Fi 網路</string>
+    <string name="unifi_display_overview">總覽</string>
+    <string name="unifi_display_traffic">網際網路流量</string>
+    <string name="unifi_display_wifi">Wi-Fi 與 QR 碼</string>
+    <string name="unifi_widget_qr_off">QR 碼已關閉。點按卡片即可開啟。</string>
 </resources>

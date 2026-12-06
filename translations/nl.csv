@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Poorten,
 unifi_tab_outlets,,Outlets,Stopcontacten,
 unifi_tab_more,,More,Meer,
+homelab_display_title,,Show,Tonen,
+homelab_display_subtitle,,What this card shows,Wat deze kaart toont,
+unifi_display_overview,,Overview,Overzicht,
+unifi_display_wifi,,Wi-Fi and QR code,Wifi en QR-code,
+unifi_display_devices,,Devices,Apparaten,
+unifi_display_clients,,Clients,Klanten,
+unifi_display_traffic,,Internet traffic,Internetverkeer,
+unifi_display_network,,Wi-Fi network,Wifi-netwerk,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,De QR-code staat uit. Tik op de kaart om hem aan te zetten.,
+homelab_sab_direct_title,,See SABnzbd's own queue,De eigen wachtrij van SABnzbd bekijken,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,De SABnzbd-integratie van Home Assistant meldt alleen totalen en ververst elke 30 seconden. Maak direct verbinding met SABnzbd om elke download met live snelheden te zien. Het adres en de API-sleutel blijven op deze telefoon.,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,SABnzbd verbinden,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","In SABnzbd: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Wachten tot Home Assistant de QR-code maakt. Direct na het inschakelen duurt dit ongeveer een halve minuut.,don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,QR-code uitschakelen,
 unifi_device_no_clients,,No clients are connected right now.,Er zijn nu geen clients verbonden.,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Als de navigatiebalk meer tabbladen heeft dan er passen, scrolt een veeg de balk eerst naar het einde voordat naar het volgende tabblad wordt gegaan.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","De meldingengreep verschijnt nu ook op kamerpagina's, en de weergave op naam in de widgetkiezer gebruikt vierkante tegels.",
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-toegangspunten tonen hun verbonden clients, en een wifi-QR-code kan weer worden uitgeschakeld. Unraid toont gebruikte en totale ruimte naast elk percentage, en NZBHydra kan inloggen via een single sign-on-pagina zoals OIDC om zijn eigen downloader te gebruiken.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","De UniFi-widget kan in plaats van het overzicht één wifi-netwerk met QR-code, de apparaten, de clients of het internetverkeer tonen. De Downloads-widget kan de wachtrij van SABnzbd rechtstreeks lezen, met live snelheden en elke download, en Plex Recent toegevoegd vindt ook sensoren die in YAML zijn ingesteld.",
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,

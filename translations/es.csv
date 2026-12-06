@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,Estado,
 unifi_tab_ports,,Ports,Puertos,
 unifi_tab_outlets,,Outlets,Puntos de venta,
 unifi_tab_more,,More,Más,
+homelab_display_title,,Show,Mostrar,
+homelab_display_subtitle,,What this card shows,Lo que muestra esta tarjeta,
+unifi_display_overview,,Overview,Resumen,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi y código QR,
+unifi_display_devices,,Devices,Dispositivos,
+unifi_display_clients,,Clients,Clientela,
+unifi_display_traffic,,Internet traffic,Tráfico de Internet,
+unifi_display_network,,Wi-Fi network,Red Wi-Fi,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,El código QR está desactivado. Toca la tarjeta para activarlo.,
+homelab_sab_direct_title,,See SABnzbd's own queue,Ver la cola de SABnzbd,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,La integración de SABnzbd de Home Assistant solo informa totales y se actualiza cada 30 segundos. Conéctate directamente a SABnzbd para ver cada descarga con velocidades en vivo. La dirección y la clave API se quedan en este teléfono.,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,Conectar SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","En SABnzbd: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Esperando a que Home Assistant genere el código QR. Justo después de activarlo tarda alrededor de medio minuto.,don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,Desactivar código QR,
 unifi_device_no_clients,,No clients are connected right now.,No hay clientes conectados ahora mismo.,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Cuando la barra de navegación tiene más pestañas de las que caben, al deslizar el dedo primero se desplaza la barra hasta el final antes de pasar a la siguiente pestaña.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","El capturador de notificaciones ahora también se muestra en las páginas de la sala, y la vista por nombre del selector de widgets utiliza mosaicos cuadrados.",
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Los puntos de acceso UniFi muestran sus clientes conectados y un código QR de Wi-Fi se puede volver a desactivar. Unraid muestra el espacio usado y total junto a cada porcentaje, y NZBHydra puede iniciar sesión a través de una página de inicio de sesión único como OIDC para usar su propio descargador.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","El widget de UniFi puede mostrar una red Wi-Fi con su código QR, los dispositivos, los clientes o el tráfico de Internet en lugar del resumen. El widget de Descargas puede leer la cola de SABnzbd directamente, con velocidades en vivo y cada descarga, y Plex Añadido recientemente también encuentra sensores configurados en YAML.",
 security_entity_count,one,%1$d entity,%1$d entidad,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entidades,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Permitir cambiar de panel,

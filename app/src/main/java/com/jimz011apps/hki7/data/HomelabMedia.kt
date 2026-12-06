@@ -168,7 +168,13 @@ fun plexNowPlaying(activity: HAEntity?): List<Pair<String, String>> =
  * makes them absolute.
  */
 fun parseUpcomingMediaCard(entity: HAEntity, source: String, baseUrl: String, zone: ZoneId = ZoneId.systemDefault()): List<MediaItem> {
-    val data = entity.attributes?.get("data") as? kotlinx.serialization.json.JsonArray ?: return emptyList()
+    // A list in current versions; older ones (and some forks) store it as a JSON string.
+    val raw = entity.attributes?.get("data")
+    val data = raw as? kotlinx.serialization.json.JsonArray
+        ?: (raw as? kotlinx.serialization.json.JsonPrimitive)?.takeIf { it.isString }?.content?.let { text ->
+            runCatching { kotlinx.serialization.json.Json.parseToJsonElement(text) as? kotlinx.serialization.json.JsonArray }.getOrNull()
+        }
+        ?: return emptyList()
     fun url(path: String?): String? = when {
         path.isNullOrBlank() -> null
         path.startsWith("http") -> path

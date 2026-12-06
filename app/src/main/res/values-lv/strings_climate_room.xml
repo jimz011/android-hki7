@@ -141,5 +141,6 @@
         <item>Ja navigācijas joslā ir vairāk cilņu, nekā ietilpst, vilkšana vispirms ritina joslu līdz galam un tikai tad pāriet uz nākamo cilni.</item>
         <item>Paziņojumu rokturis tagad redzams arī istabu lapās, un logrīku atlasītāja skats pēc nosaukuma izmanto kvadrātveida flīzes.</item>
         <item>UniFi piekļuves punkti rāda pievienotos klientus, un Wi-Fi QR kodu var atkal izslēgt. Unraid blakus katram procentam rāda izmantoto un kopējo vietu, un NZBHydra var pieteikties caur vienotās pieteikšanās lapu, piemēram, OIDC, lai izmantotu savu lejupielādētāju.</item>
+        <item>UniFi logrīks pārskata vietā var rādīt vienu Wi-Fi tīklu ar QR kodu, ierīces, klientus vai interneta datplūsmu. Lejupielāžu logrīks var tieši nolasīt SABnzbd rindu ar reāllaika ātrumu un katru lejupielādi, un Plex Nesen pievienots atrod arī YAML iestatītos sensorus.</item>
     </string-array>
 </resources>

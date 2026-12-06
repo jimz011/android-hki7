@@ -693,5 +693,6 @@
         <item>Wenn die Navigationsleiste mehr Registerkarten enthält, als hineinpassen, wird die Leiste durch Wischen zunächst bis zum Ende gescrollt, bevor zur nächsten Registerkarte gewechselt wird.</item>
         <item>Der Benachrichtigungs-Grabber wird jetzt auch auf Raumseiten angezeigt und die Nach-Namen-Ansicht der Widget-Auswahl verwendet quadratische Kacheln.</item>
         <item>UniFi-Access-Points listen ihre verbundenen Clients auf, und ein WLAN-QR-Code lässt sich wieder ausschalten. Unraid zeigt neben jedem Prozentwert den belegten und den gesamten Speicher, und NZBHydra kann sich über eine Single-Sign-on-Seite wie OIDC anmelden, um seinen eigenen Downloader zu nutzen.</item>
+        <item>Das UniFi-Widget kann statt der Übersicht ein WLAN mit QR-Code, die Geräte, die Clients oder den Internetverkehr zeigen. Das Downloads-Widget kann die Warteschlange von SABnzbd direkt lesen, mit Live-Geschwindigkeit und jedem Download, und Plex Kürzlich hinzugefügt findet auch in YAML eingerichtete Sensoren.</item>
     </string-array>
 </resources>

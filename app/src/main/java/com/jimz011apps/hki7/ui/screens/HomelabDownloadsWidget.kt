@@ -16,6 +16,8 @@ import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.TextButton
+import kotlinx.coroutines.launch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -57,11 +59,34 @@ private val DownloadGreen = Color(0xFF34C759)
 private val PausedAmber = Color(0xFFFF9F0A)
 private val UploadBlue = Color(0xFF0A84FF)
 
+/** The clients' readings, plus SABnzbd's own queue when the app can reach SABnzbd directly. */
+private class DownloadsLive(
+    val readings: List<DownloadClientReading>,
+    val hasSabnzbd: Boolean,
+    val sabConfigured: Boolean,
+    val sabQueue: com.jimz011apps.hki7.data.SabnzbdQueue?,
+    val sabError: String?,
+)
+
 @Composable
-private fun rememberDownloadClients(widget: HKIHomelabWidget, viewModel: MainViewModel): List<DownloadClientReading> {
+private fun rememberDownloadClients(widget: HKIHomelabWidget, viewModel: MainViewModel): DownloadsLive {
     val registry = rememberHomelabRegistry(widget, viewModel)
     val devices by viewModel.deviceRegistry.collectAsState()
     val clients = remember(registry, devices) { discoverDownloadClients(registry, devices) }
+    // HA's SABnzbd integration has totals only, refreshed every 30 s. With an address and API key
+    // (its own, or the ones NZBHydra sends to) the queue comes straight from SABnzbd instead.
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val sabConfig by remember(context) { com.jimz011apps.hki7.data.SabnzbdDirectStore.effectiveFlow(context) }
+        .collectAsState(initial = com.jimz011apps.hki7.data.SabnzbdDirectConfig())
+    val sabClient = clients.firstOrNull { it.platform == HomelabPlatform.SABNZBD }
+    val directOn = sabClient != null && sabConfig.isConfigured && !viewModel.isDemoMode()
+    val direct = rememberServiceData(
+        sabConfig to directOn, every = if (directOn) 5.seconds else null,
+        initial = null as com.jimz011apps.hki7.data.SabnzbdQueue?, cacheKey = "sabnzbd_direct"
+    ) {
+        if (!directOn || sabClient == null) null
+        else com.jimz011apps.hki7.data.SabnzbdDirectClient(sabConfig).queue(sabClient.name)
+    }
     val ids = remember(clients) { clients.flatMap { it.entityIds } }
     // The download integrations poll their servers every 30 s (SABnzbd, NZBGet) or so, which makes
     // a speed look frozen. While a card is on screen, ask HA to poll now and then; the coordinator
@@ -76,10 +101,23 @@ private fun rememberDownloadClients(widget: HKIHomelabWidget, viewModel: MainVie
     }
     val flow = remember(viewModel, ids) { viewModel.entitiesFor(ids) }
     val entities by flow.collectAsState()
-    return remember(entities, clients) {
+    val sab = direct.value.takeIf { directOn }
+    val readings = remember(entities, clients, sab) {
         val byId = entities.associateBy { it.entity_id }
-        clients.map { it.read(byId::get) }
+        clients.map { client ->
+            val reading = client.read(byId::get)
+            if (client === sabClient && sab != null) reading.copy(
+                status = sab.status ?: reading.status,
+                downloadBps = sab.speedBps ?: reading.downloadBps,
+                queueBytes = sab.sizeBytes ?: reading.queueBytes,
+                remainingBytes = sab.leftBytes ?: reading.remainingBytes,
+                itemCount = sab.count ?: reading.itemCount,
+                isPaused = sab.paused,
+                isAvailable = true
+            ) else reading
+        }
     }
+    return DownloadsLive(readings, sabClient != null, sabConfig.isConfigured, sab, direct.error.takeIf { directOn })
 }
 
 @Composable
@@ -103,7 +141,8 @@ private fun DownloadClientReading.statusColor(muted: Color): Color = when {
 @Composable
 internal fun DownloadsHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel, isEditMode: Boolean) {
     val appColors = LocalHKIAppColors.current
-    val readings = rememberDownloadClients(widget, viewModel)
+    val live = rememberDownloadClients(widget, viewModel)
+    val readings = live.readings
     var showDialog by remember(widget.id) { mutableStateOf(false) }
     val actions = rememberHomelabActions(viewModel)
 
@@ -156,7 +195,7 @@ internal fun DownloadsHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
         }
     }
 
-    if (showDialog) DownloadsDialog(widget, viewModel, readings, actions) { showDialog = false }
+    if (showDialog) DownloadsDialog(widget, viewModel, live, actions) { showDialog = false }
 }
 
 /** One client in a single line: brand, name, what it is doing, and its pause/resume control. */
@@ -229,12 +268,14 @@ private fun toggleClient(client: DownloadClient, paused: Boolean, actions: Homel
 private fun DownloadsDialog(
     widget: HKIHomelabWidget,
     viewModel: MainViewModel,
-    readings: List<DownloadClientReading>,
+    live: DownloadsLive,
     actions: HomelabActions,
     onDismiss: () -> Unit
 ) {
+    val readings = live.readings
     val appColors = LocalHKIAppColors.current
     var tab by remember { mutableStateOf("clients") }
+    var connectSab by remember { mutableStateOf(false) }
     val fullRegistry by viewModel.entityRegistry.collectAsState()
     val openRoute = LocalOpenTopLevelRoute.current
     val context = androidx.compose.ui.platform.LocalContext.current
@@ -303,10 +344,26 @@ private fun DownloadsDialog(
                 readings.forEach { DownloadClientPanel(it, actions) }
             }
             else -> {
+                if (live.hasSabnzbd && !live.sabConfigured && !viewModel.isDemoMode()) {
+                    HomelabRow {
+                        Text(stringResource(R.string.homelab_sab_direct_title), color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
+                        Text(stringResource(R.string.homelab_sab_direct_body), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                        OutlinedButton(onClick = { connectSab = true }, modifier = Modifier.fillMaxWidth()) {
+                            MdiIcon("mdi:lan-connect", size = 16.dp)
+                            Spacer(Modifier.width(8.dp))
+                            Text(stringResource(R.string.homelab_sab_direct_connect))
+                        }
+                    }
+                }
+                live.sabError?.let { Text(it, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall) }
+                // SABnzbd's own queue first; Sonarr/Radarr items it already holds would repeat it.
+                val sabItems = live.sabQueue?.items.orEmpty()
+                val sabNames = sabItems.map { it.name.lowercase() }.toSet()
+                val allItems = sabItems + queue.value.filterNot { live.sabQueue != null && it.name.lowercase() in sabNames }
                 when {
-                    queue.loading && queue.value.isEmpty() -> HomelabEmptyState("mdi:timer-sand", stringResource(R.string.homelab_loading))
-                    queue.value.isEmpty() -> HomelabEmptyState("mdi:playlist-check", stringResource(R.string.homelab_queue_empty))
-                    else -> queue.value.groupBy { it.source }.forEach { (source, items) ->
+                    queue.loading && allItems.isEmpty() -> HomelabEmptyState("mdi:timer-sand", stringResource(R.string.homelab_loading))
+                    allItems.isEmpty() -> HomelabEmptyState("mdi:playlist-check", stringResource(R.string.homelab_queue_empty))
+                    else -> allItems.groupBy { it.source }.forEach { (source, items) ->
                         HomelabSectionLabel(source, items.size.toString())
                         items.forEach { DownloadItemRow(it) }
                     }
@@ -317,6 +374,61 @@ private fun DownloadsDialog(
             }
         }
     }
+    if (connectSab) SabnzbdConnectDialog { connectSab = false }
+}
+
+/** SABnzbd's address and API key, for its own queue. Saved on this phone only. */
+@Composable
+private fun SabnzbdConnectDialog(onDismiss: () -> Unit) {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val appColors = LocalHKIAppColors.current
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    var url by remember { mutableStateOf("") }
+    var key by remember { mutableStateOf("") }
+    var result by remember { mutableStateOf<String?>(null) }
+    var testing by remember { mutableStateOf(false) }
+    val config = com.jimz011apps.hki7.data.SabnzbdDirectConfig(com.jimz011apps.hki7.data.normalizeServiceUrl(url), key.trim())
+    val okText = stringResource(R.string.nzbhydra_settings_test_ok, "SABnzbd")
+    com.jimz011apps.hki7.ui.components.ModernAlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.homelab_sab_direct_connect)) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text(stringResource(R.string.homelab_sab_direct_body), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                androidx.compose.material3.OutlinedTextField(
+                    value = url, onValueChange = { url = it; result = null },
+                    label = { Text(stringResource(R.string.nzbhydra_settings_url)) },
+                    placeholder = { Text("http://192.168.1.10:8080") },
+                    singleLine = true, modifier = Modifier.fillMaxWidth()
+                )
+                androidx.compose.material3.OutlinedTextField(
+                    value = key, onValueChange = { key = it; result = null },
+                    label = { Text(stringResource(R.string.nzbhydra_settings_api_key)) },
+                    supportingText = { Text(stringResource(R.string.homelab_sab_direct_key_hint)) },
+                    singleLine = true, modifier = Modifier.fillMaxWidth(),
+                    visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation()
+                )
+                OutlinedButton(
+                    enabled = config.isConfigured && !testing,
+                    onClick = {
+                        testing = true
+                        scope.launch {
+                            result = runCatching { com.jimz011apps.hki7.data.SabnzbdDirectClient(config).queue("SABnzbd") }
+                                .fold({ okText }, { it.message ?: it.javaClass.simpleName })
+                            testing = false
+                        }
+                    }
+                ) { Text(stringResource(R.string.nzbhydra_settings_test)) }
+                result?.let { Text(it, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall) }
+            }
+        },
+        confirmButton = {
+            TextButton(enabled = config.isConfigured, onClick = {
+                scope.launch { com.jimz011apps.hki7.data.SabnzbdDirectStore.save(context, config); onDismiss() }
+            }) { Text(stringResource(R.string.nzbhydra_settings_save)) }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
+    )
 }
 
 @Composable

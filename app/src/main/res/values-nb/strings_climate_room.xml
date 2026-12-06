@@ -158,5 +158,6 @@
         <item>Når navigasjonslinjen har flere faner enn det passer, ruller et sveip først linjen til slutten før du går til neste fane.</item>
         <item>Varslingsfangeren vises nå også på romsider, og widgetvelgerens etternavnsvisning bruker firkantede fliser.</item>
         <item>UniFi-tilgangspunkter viser tilkoblede klienter, og en Wi-Fi-QR-kode kan slås av igjen. Unraid viser brukt og total plass ved siden av hver prosent, og NZBHydra kan logge inn via en enkel pålogging-side som OIDC for å bruke sin egen nedlaster.</item>
+        <item>UniFi-widgeten kan vise ett Wi-Fi-nettverk med QR-kode, enhetene, klientene eller internettrafikken i stedet for oversikten. Nedlastinger-widgeten kan lese SABnzbds kø direkte, med direkte hastighet og hver nedlasting, og Plex Nylig lagt til finner også sensorer satt opp i YAML.</item>
     </string-array>
 </resources>

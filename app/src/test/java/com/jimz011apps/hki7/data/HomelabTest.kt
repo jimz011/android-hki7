@@ -323,6 +323,31 @@ class HomelabTest {
     }
 
     @Test
+    fun `upcoming media data stored as a json string is read too`() {
+        val inner = "[{\"title_default\":\"x\"},{\"title\":\"Some Movie\",\"airdate\":\"2026-12-04\",\"poster\":\"/local/p.jpg\"}]"
+        val attrs = kotlinx.serialization.json.buildJsonObject { put("data", kotlinx.serialization.json.JsonPrimitive(inner)) }
+        val items = parseUpcomingMediaCard(HAEntity("sensor.plex_recently_added_movies", "Online", attrs), HomelabPlatform.PLEX, "http://ha.local:8123", ZoneOffset.UTC)
+        assertEquals(listOf("Some Movie"), items.map { it.title })
+        assertEquals("http://ha.local:8123/local/p.jpg", items.single().posterUrl)
+    }
+
+    @Test
+    fun `sabnzbd queue parses totals and slots`() {
+        val json = Json.parseToJsonElement("""{"queue":{"status":"Downloading","paused":false,"kbpersec":"2048.0","mb":"3000","mbleft":"1000","noofslots_total":2,
+            "slots":[{"filename":"Some.Show.S01E01","percentage":"40","status":"Downloading","timeleft":"0:05:00","mb":"1000","mbleft":"600","cat":"tv"},
+                     {"filename":"Other","percentage":"0","status":"Queued","timeleft":"1:00:00:00","mb":"2000","mbleft":"2000","cat":"*"}]}}""").jsonObject
+        val q = parseSabnzbdQueue(json, "SABnzbd")
+        assertEquals(2048.0 * 1024, q.speedBps!!, 0.1)
+        assertEquals(2, q.count)
+        assertFalse(q.paused)
+        assertEquals(listOf("Some.Show.S01E01", "Other"), q.items.map { it.name })
+        assertEquals(300L, q.items[0].etaSeconds)
+        assertEquals(86_400L, q.items[1].etaSeconds)
+        assertEquals("tv", q.items[0].extra)
+        assertNull(q.items[1].extra)
+    }
+
+    @Test
     fun `unifi catalogue maps model codes to products`() {
         val json = """{"devices":[
             {"id":"a1","sysid":"e610","sku":"U6-Lite","shortnames":["UAL6"],"product":{"name":"U6 Lite"},"images":{"default":"hash1"},"line":{"id":"unifi-network"}},

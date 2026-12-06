@@ -4704,4 +4704,17 @@
     <string name="unifi_wlan_qr_disable">关闭二维码</string>
     <string name="unifi_wlan_qr_loading">正在等待 Home Assistant 生成二维码。刚开启时大约需要半分钟。</string>
     <string name="unraid_used_of">%1$s / %2$s</string>
+    <string name="homelab_display_subtitle">此卡片显示的内容</string>
+    <string name="homelab_display_title">显示</string>
+    <string name="homelab_sab_direct_body">Home Assistant 的 SABnzbd 集成只报告总量，并且每 30 秒刷新一次。直接连接 SABnzbd，即可查看每个下载及其实时速度。地址和 API 密钥只保存在这部手机上。</string>
+    <string name="homelab_sab_direct_connect">连接 SABnzbd</string>
+    <string name="homelab_sab_direct_key_hint">在 SABnzbd 中：Config › General › Security › API Key。</string>
+    <string name="homelab_sab_direct_title">查看 SABnzbd 自己的队列</string>
+    <string name="unifi_display_clients">客户端</string>
+    <string name="unifi_display_devices">设备</string>
+    <string name="unifi_display_network">Wi-Fi 网络</string>
+    <string name="unifi_display_overview">概览</string>
+    <string name="unifi_display_traffic">互联网流量</string>
+    <string name="unifi_display_wifi">Wi-Fi 和二维码</string>
+    <string name="unifi_widget_qr_off">二维码已关闭。点按卡片即可开启。</string>
 </resources>

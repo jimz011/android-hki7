@@ -141,5 +141,6 @@
         <item>Kada navigacijska traka ima više kartica nego što stane, povlačenje najprije pomiče traku do kraja prije prelaska na sljedeću karticu.</item>
         <item>Ručka obavijesti sada se prikazuje i na stranicama prostorija, a prikaz po nazivu u biraču widgeta koristi kvadratne pločice.</item>
         <item>UniFi pristupne točke prikazuju povezane klijente, a Wi-Fi QR kôd može se ponovno isključiti. Unraid uz svaki postotak prikazuje zauzeti i ukupni prostor, a NZBHydra se može prijaviti putem stranice jedinstvene prijave poput OIDC-a kako bi koristila vlastiti program za preuzimanje.</item>
+        <item>UniFi widget umjesto pregleda može prikazati jednu Wi-Fi mrežu s QR kôdom, uređaje, klijente ili internetski promet. Widget Preuzimanja može izravno čitati red čekanja SABnzbd-a, s brzinama uživo i svakim preuzimanjem, a Plex Nedavno dodano pronalazi i senzore postavljene u YAML-u.</item>
     </string-array>
 </resources>

@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,状態,
 unifi_tab_ports,,Ports,ポート,
 unifi_tab_outlets,,Outlets,アウトレット,
 unifi_tab_more,,More,もっと,
+homelab_display_title,,Show,表示,
+homelab_display_subtitle,,What this card shows,このカードに表示する内容,
+unifi_display_overview,,Overview,概要,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi と QR コード,
+unifi_display_devices,,Devices,デバイス,
+unifi_display_clients,,Clients,クライアント,
+unifi_display_traffic,,Internet traffic,インターネットトラフィック,
+unifi_display_network,,Wi-Fi network,Wi-Fi ネットワーク,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,QR コードはオフです。カードをタップしてオンにしてください。,
+homelab_sab_direct_title,,See SABnzbd's own queue,SABnzbd のキューを表示,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,Home Assistant の SABnzbd 統合は合計値しか報告せず、30 秒ごとに更新されます。SABnzbd に直接接続すると、すべてのダウンロードをリアルタイムの速度付きで表示できます。アドレスと API キーはこのスマートフォンにのみ保存されます。,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,SABnzbd に接続,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.",SABnzbd の Config › General › Security › API Key にあります。,
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Home Assistant が QR コードを作成するのを待っています。オンにした直後は 30 秒ほどかかります。,don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,QR コードをオフにする,
 unifi_device_no_clients,,No clients are connected right now.,現在接続しているクライアントはありません。,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",ナビゲーション バーに収まりきらないタブがある場合、スワイプすると、次のタブに移動する前に、まずバーが最後までスクロールされます。,
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",通知グラバーはルーム ページにも表示されるようになり、ウィジェット ピッカーの名前別ビューでは正方形のタイルが使用されます。,
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",UniFi のアクセスポイントに接続中のクライアントが表示され、Wi-Fi の QR コードを再びオフにできるようになりました。Unraid は各パーセンテージの横に使用容量と総容量を表示し、NZBHydra は OIDC などのシングルサインオンページ経由でサインインして独自のダウンローダーを使えます。,
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",UniFi ウィジェットは概要の代わりに、QR コード付きの Wi-Fi ネットワーク、デバイス、クライアント、インターネットトラフィックのいずれかを表示できます。ダウンロードウィジェットは SABnzbd のキューを直接読み取り、リアルタイムの速度とすべてのダウンロードを表示できます。Plex 最近追加は YAML で設定したセンサーも検出します。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

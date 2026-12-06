@@ -3237,6 +3237,19 @@ unifi_tab_status,,Status,Būsena,
 unifi_tab_ports,,Ports,Uostai,
 unifi_tab_outlets,,Outlets,Išparduotuvės,
 unifi_tab_more,,More,Daugiau,
+homelab_display_title,,Show,Rodyti,
+homelab_display_subtitle,,What this card shows,Ką rodo ši kortelė,
+unifi_display_overview,,Overview,Apžvalga,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi ir QR kodas,
+unifi_display_devices,,Devices,Prietaisai,
+unifi_display_clients,,Clients,Klientai,
+unifi_display_traffic,,Internet traffic,Interneto srautas,
+unifi_display_network,,Wi-Fi network,Wi-Fi tinklas,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,"QR kodas išjungtas. Bakstelėkite kortelę, kad jį įjungtumėte.",
+homelab_sab_direct_title,,See SABnzbd's own queue,Peržiūrėti paties SABnzbd eilę,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,"Home Assistant SABnzbd integracija praneša tik sumas ir atsinaujina kas 30 sekundžių. Prisijunkite prie SABnzbd tiesiogiai, kad matytumėte kiekvieną atsisiuntimą su tiesioginiu greičiu. Adresas ir API raktas lieka šiame telefone.",don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,Prijungti SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","SABnzbd: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Laukiama, kol Home Assistant sukurs QR kodą. Iškart įjungus tai užtrunka maždaug pusę minutės.",don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,Išjungti QR kodą,
 unifi_device_no_clients,,No clients are connected right now.,Šiuo metu prijungtų klientų nėra.,
@@ -3642,6 +3655,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Kai naršymo juostoje yra daugiau skirtukų nei telpa, perbraukimas pirmiausia slenka juostą iki galo ir tik tada pereina į kitą skirtuką.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Pranešimų rankenėlė dabar rodoma ir kambarių puslapiuose, o valdiklių parinkiklio rodinys pagal pavadinimą naudoja kvadratines plyteles.",
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi prieigos taškai rodo prijungtus klientus, o Wi-Fi QR kodą galima vėl išjungti. Unraid šalia kiekvieno procento rodo užimtą ir bendrą vietą, o NZBHydra gali prisijungti per bendrojo prisijungimo puslapį, pvz., OIDC, kad naudotų savo atsisiuntimo programą.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi valdiklis vietoj apžvalgos gali rodyti vieną Wi-Fi tinklą su QR kodu, įrenginius, klientus arba interneto srautą. Atsisiuntimų valdiklis gali tiesiogiai skaityti SABnzbd eilę su tiesioginiu greičiu ir kiekvienu atsisiuntimu, o Plex Neseniai pridėta randa ir YAML nustatytus jutiklius.",
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

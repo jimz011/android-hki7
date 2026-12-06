@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,Durum,
 unifi_tab_ports,,Ports,Limanlar,
 unifi_tab_outlets,,Outlets,Satış noktaları,
 unifi_tab_more,,More,Daha,
+homelab_display_title,,Show,Göster,
+homelab_display_subtitle,,What this card shows,Bu kartın gösterdiği,
+unifi_display_overview,,Overview,Genel bakış,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi ve QR kodu,
+unifi_display_devices,,Devices,Cihazlar,
+unifi_display_clients,,Clients,Müşteriler,
+unifi_display_traffic,,Internet traffic,İnternet trafiği,
+unifi_display_network,,Wi-Fi network,Wi-Fi ağı,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,QR kodu kapalı. Açmak için karta dokunun.,
+homelab_sab_direct_title,,See SABnzbd's own queue,SABnzbd'nin kendi kuyruğunu gör,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,Home Assistant'ın SABnzbd entegrasyonu yalnızca toplamları bildirir ve 30 saniyede bir yenilenir. Her indirmeyi canlı hızlarıyla görmek için doğrudan SABnzbd'ye bağlanın. Adres ve API anahtarı bu telefonda kalır.,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,SABnzbd'yi bağla,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","SABnzbd'de: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Home Assistant'ın QR kodunu oluşturması bekleniyor. Açtıktan hemen sonra bu yaklaşık yarım dakika sürer.,don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,QR kodunu kapat,
 unifi_device_no_clients,,No clients are connected right now.,Şu anda bağlı istemci yok.,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Gezinti çubuğunda sığmayacak kadar çok sekme olduğunda, bir sonraki sekmeye geçmeden önce kaydırma işlemi ilk olarak çubuğu sonuna kadar kaydırır.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",Bildirim yakalayıcı artık oda sayfalarında da gösteriliyor ve widget seçicinin ada göre görünümünde kare döşemeler kullanılıyor.,
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi erişim noktaları bağlı istemcilerini listeler ve bir Wi-Fi QR kodu yeniden kapatılabilir. Unraid her yüzdenin yanında kullanılan ve toplam alanı gösterir, NZBHydra ise kendi indiricisini kullanmak için OIDC gibi tek oturum açma sayfasıyla oturum açabilir.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi widget'ı genel bakış yerine QR koduyla bir Wi-Fi ağını, cihazları, istemcileri veya internet trafiğini gösterebilir. İndirmeler widget'ı SABnzbd kuyruğunu canlı hızlar ve her indirmeyle doğrudan okuyabilir, Plex Son Eklenenler de YAML ile kurulan sensörleri bulur.",
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,

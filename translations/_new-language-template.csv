@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,,needs translation
 unifi_tab_ports,,Ports,,needs translation
 unifi_tab_outlets,,Outlets,,needs translation
 unifi_tab_more,,More,,needs translation
+homelab_display_title,,Show,,needs translation
+homelab_display_subtitle,,What this card shows,,needs translation
+unifi_display_overview,,Overview,,needs translation
+unifi_display_wifi,,Wi-Fi and QR code,,needs translation
+unifi_display_devices,,Devices,,needs translation
+unifi_display_clients,,Clients,,needs translation
+unifi_display_traffic,,Internet traffic,,needs translation
+unifi_display_network,,Wi-Fi network,,needs translation
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,,needs translation
+homelab_sab_direct_title,,See SABnzbd's own queue,,needs translation
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,,needs translation; don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,,needs translation
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.",,needs translation
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,,needs translation; don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,,needs translation
 unifi_device_no_clients,,No clients are connected right now.,,needs translation
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",,needs translation
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",,needs translation
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",,needs translation
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",,needs translation
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,,needs translation; app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,,needs translation

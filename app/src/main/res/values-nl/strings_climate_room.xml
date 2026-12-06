@@ -693,5 +693,6 @@
         <item>Als de navigatiebalk meer tabbladen heeft dan er passen, scrolt een veeg de balk eerst naar het einde voordat naar het volgende tabblad wordt gegaan.</item>
         <item>De meldingengreep verschijnt nu ook op kamerpagina\'s, en de weergave op naam in de widgetkiezer gebruikt vierkante tegels.</item>
         <item>UniFi-toegangspunten tonen hun verbonden clients, en een wifi-QR-code kan weer worden uitgeschakeld. Unraid toont gebruikte en totale ruimte naast elk percentage, en NZBHydra kan inloggen via een single sign-on-pagina zoals OIDC om zijn eigen downloader te gebruiken.</item>
+        <item>De UniFi-widget kan in plaats van het overzicht één wifi-netwerk met QR-code, de apparaten, de clients of het internetverkeer tonen. De Downloads-widget kan de wachtrij van SABnzbd rechtstreeks lezen, met live snelheden en elke download, en Plex Recent toegevoegd vindt ook sensoren die in YAML zijn ingesteld.</item>
     </string-array>
 </resources>

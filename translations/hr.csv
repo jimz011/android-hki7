@@ -3217,6 +3217,19 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Priključci,
 unifi_tab_outlets,,Outlets,Utičnice,
 unifi_tab_more,,More,Više,
+homelab_display_title,,Show,Prikaži,
+homelab_display_subtitle,,What this card shows,Što ova kartica prikazuje,
+unifi_display_overview,,Overview,Pregled,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi i QR kôd,
+unifi_display_devices,,Devices,Uređaji,
+unifi_display_clients,,Clients,Klijenti,
+unifi_display_traffic,,Internet traffic,Internetski promet,
+unifi_display_network,,Wi-Fi network,Wi-Fi mreža,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,QR kôd je isključen. Dodirnite karticu da biste ga uključili.,
+homelab_sab_direct_title,,See SABnzbd's own queue,Prikaži vlastiti red čekanja SABnzbd-a,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,Integracija SABnzbd u Home Assistantu javlja samo ukupne vrijednosti i osvježava se svakih 30 sekundi. Povežite se izravno sa SABnzbd-om da biste vidjeli svako preuzimanje s brzinom uživo. Adresa i API ključ ostaju na ovom telefonu.,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,Poveži SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","U SABnzbd-u: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,Čeka se da Home Assistant izradi QR kôd. Odmah nakon uključivanja to traje oko pola minute.,don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,Isključi QR kôd,
 unifi_device_no_clients,,No clients are connected right now.,Trenutačno nema povezanih klijenata.,
@@ -3620,6 +3633,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Kada navigacijska traka ima više kartica nego što stane, povlačenje najprije pomiče traku do kraja prije prelaska na sljedeću karticu.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Ručka obavijesti sada se prikazuje i na stranicama prostorija, a prikaz po nazivu u biraču widgeta koristi kvadratne pločice.",
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi pristupne točke prikazuju povezane klijente, a Wi-Fi QR kôd može se ponovno isključiti. Unraid uz svaki postotak prikazuje zauzeti i ukupni prostor, a NZBHydra se može prijaviti putem stranice jedinstvene prijave poput OIDC-a kako bi koristila vlastiti program za preuzimanje.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi widget umjesto pregleda može prikazati jednu Wi-Fi mrežu s QR kôdom, uređaje, klijente ili internetski promet. Widget Preuzimanja može izravno čitati red čekanja SABnzbd-a, s brzinama uživo i svakim preuzimanjem, a Plex Nedavno dodano pronalazi i senzore postavljene u YAML-u.",
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,

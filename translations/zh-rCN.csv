@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,状态,
 unifi_tab_ports,,Ports,端口,
 unifi_tab_outlets,,Outlets,插座,
 unifi_tab_more,,More,更多,
+homelab_display_title,,Show,显示,
+homelab_display_subtitle,,What this card shows,此卡片显示的内容,
+unifi_display_overview,,Overview,概览,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi 和二维码,
+unifi_display_devices,,Devices,设备,
+unifi_display_clients,,Clients,客户端,
+unifi_display_traffic,,Internet traffic,互联网流量,
+unifi_display_network,,Wi-Fi network,Wi-Fi 网络,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,二维码已关闭。点按卡片即可开启。,
+homelab_sab_direct_title,,See SABnzbd's own queue,查看 SABnzbd 自己的队列,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,Home Assistant 的 SABnzbd 集成只报告总量，并且每 30 秒刷新一次。直接连接 SABnzbd，即可查看每个下载及其实时速度。地址和 API 密钥只保存在这部手机上。,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,连接 SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.",在 SABnzbd 中：Config › General › Security › API Key。,
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,正在等待 Home Assistant 生成二维码。刚开启时大约需要半分钟。,don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,关闭二维码,
 unifi_device_no_clients,,No clients are connected right now.,当前没有已连接的客户端。,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.",当导航栏的选项卡数量过多时，滑动操作会首先将导航栏滚动到末尾，然后再移动到下一个选项卡。,
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",通知抓取器现在也显示在房间页面上，并且小部件选择器的按名称视图使用方形图块。,
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",UniFi 接入点会列出已连接的客户端，Wi-Fi 二维码也可以再次关闭。Unraid 在每个百分比旁显示已用空间和总空间；NZBHydra 可通过 OIDC 等单点登录页面登录，以使用它自己的下载器。,
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",UniFi 小组件可改为显示一个带二维码的 Wi-Fi 网络、设备、客户端或互联网流量，而不是概览。下载小组件可以直接读取 SABnzbd 的队列，显示实时速度和每个下载；Plex 最近添加也能找到在 YAML 中设置的传感器。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

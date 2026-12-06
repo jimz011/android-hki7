@@ -2010,6 +2010,11 @@ data class HKIHomelabWidget(
     val backgroundUrl: String? = null,
     /** Integrations (platform names) the user switched off for this card; empty shows all. */
     val hiddenSources: List<String> = emptyList(),
+    /** What the card shows, for kinds that offer a choice (UniFi: overview, wifi, devices,
+     *  clients, traffic). Null is the kind's default. */
+    val displayMode: String? = null,
+    /** The item [displayMode] is about, by name (UniFi wifi: the WLAN). Null picks the first. */
+    val displayTarget: String? = null,
     override val isHidden: Boolean = false,
     override val visibilityStart: String? = null,
     override val visibilityEnd: String? = null,

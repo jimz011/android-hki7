@@ -693,5 +693,6 @@
         <item>Quando la barra di navigazione ha più schede di quante ne possano contenere, uno scorrimento fa scorrere la barra fino alla fine prima di passare alla scheda successiva.</item>
         <item>L\\\'acquisizione delle notifiche ora viene visualizzata anche sulle pagine delle stanze virtuali e la visualizzazione per nome del selettore widget utilizza riquadri quadrati.</item>
         <item>Gli access point UniFi elencano i client connessi e un codice QR Wi-Fi può essere di nuovo disattivato. Unraid mostra lo spazio usato e totale accanto a ogni percentuale, e NZBHydra può accedere tramite una pagina di accesso unico come OIDC per usare il proprio downloader.</item>
+        <item>Il widget UniFi può mostrare una rete Wi-Fi con il suo codice QR, i dispositivi, i client o il traffico Internet invece della panoramica. Il widget Download può leggere direttamente la coda di SABnzbd, con velocità in tempo reale e ogni download, e Plex Aggiunti di recente trova anche i sensori configurati in YAML.</item>
     </string-array>
 </resources>

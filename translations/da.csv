@@ -3197,6 +3197,19 @@ unifi_tab_status,,Status,Status,
 unifi_tab_ports,,Ports,Havne,
 unifi_tab_outlets,,Outlets,Outlets,
 unifi_tab_more,,More,Mere,
+homelab_display_title,,Show,Vis,
+homelab_display_subtitle,,What this card shows,Hvad dette kort viser,
+unifi_display_overview,,Overview,Oversigt,
+unifi_display_wifi,,Wi-Fi and QR code,Wi-Fi og QR-kode,
+unifi_display_devices,,Devices,Enheder,
+unifi_display_clients,,Clients,Kunder,
+unifi_display_traffic,,Internet traffic,Internettrafik,
+unifi_display_network,,Wi-Fi network,Wi-Fi-netværk,
+unifi_widget_qr_off,,The QR code is off. Tap the card to turn it on.,QR-koden er slået fra. Tryk på kortet for at slå den til.,
+homelab_sab_direct_title,,See SABnzbd's own queue,Se SABnzbds egen kø,
+homelab_sab_direct_body,,Home Assistant's SABnzbd integration only reports totals and refreshes every 30 seconds. Connect to SABnzbd directly to list every download with live speeds. The address and API key stay on this phone.,Home Assistants SABnzbd-integration rapporterer kun totaler og opdaterer hvert 30. sekund. Forbind direkte til SABnzbd for at se hver download med live hastighed. Adressen og API-nøglen bliver på denne telefon.,don't translate Home Assistant
+homelab_sab_direct_connect,,Connect SABnzbd,Forbind SABnzbd,
+homelab_sab_direct_key_hint,,"In SABnzbd: Config, General, Security, API Key.","I SABnzbd: Config, General, Security, API Key.",
 unifi_wlan_qr_loading,,Waiting for Home Assistant to make the QR code. Right after turning it on this takes about half a minute.,"Venter på, at Home Assistant laver QR-koden. Lige efter at den er slået til, tager det omkring et halvt minut.",don't translate Home Assistant
 unifi_wlan_qr_disable,,Turn off QR code,Slå QR-kode fra,
 unifi_device_no_clients,,No clients are connected right now.,Ingen klienter er forbundet lige nu.,
@@ -3598,6 +3611,7 @@ cr_whats_new_1_4_0,62,Download speeds on the Downloads widget refresh every 10 s
 cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe first scrolls the bar to its end before moving to the next tab.","Når navigationslinjen har flere faner, end der er plads til, ruller et swipe først linjen til enden, før der skiftes til næste fane.",
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.","Notifikationshåndtaget vises nu også på rumsider, og widgetvælgerens visning efter navn bruger kvadratiske felter.",
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-adgangspunkter viser deres forbundne klienter, og en Wi-Fi-QR-kode kan slås fra igen. Unraid viser brugt og samlet plads ved siden af hver procent, og NZBHydra kan logge ind via en single sign-on-side som OIDC for at bruge sin egen downloader.",
+cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi-widgetten kan vise ét Wi-Fi-netværk med QR-kode, enhederne, klienterne eller internettrafikken i stedet for oversigten. Downloads-widgetten kan læse SABnzbds kø direkte, med live hastighed og hver download, og Plex Senest tilføjet finder også sensorer sat op i YAML.",
 security_entity_count,one,%1$d entity,%1$d enhed,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheder,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillad skift af dashboards,

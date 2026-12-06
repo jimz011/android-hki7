@@ -141,5 +141,6 @@
         <item>Kui navigeerimisribal on rohkem vahekaarte, kui mahub, kerib pühkimine riba esmalt lõpuni ja alles siis liigub järgmisele vahekaardile.</item>
         <item>Teavituste käepide on nüüd nähtav ka ruumide lehtedel ning vidinavalija nimepõhine vaade kasutab ruudukujulisi paane.</item>
         <item>UniFi pääsupunktid näitavad ühendatud kliente ja Wi-Fi QR-koodi saab uuesti välja lülitada. Unraid näitab iga protsendi kõrval kasutatud ja kogu ruumi ning NZBHydra saab oma allalaadija kasutamiseks sisse logida ühekordse sisselogimise lehe, näiteks OIDC kaudu.</item>
+        <item>UniFi vidin saab ülevaate asemel näidata ühte Wi-Fi-võrku koos QR-koodiga, seadmeid, kliente või internetiliiklust. Allalaadimiste vidin saab lugeda SABnzbd järjekorda otse, reaalajas kiiruste ja kõigi allalaadimistega, ning Plex Hiljuti lisatud leiab ka YAML-is seadistatud andurid.</item>
     </string-array>
 </resources>
