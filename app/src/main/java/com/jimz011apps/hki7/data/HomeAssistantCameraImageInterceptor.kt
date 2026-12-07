@@ -15,7 +15,9 @@ internal fun isHomeAssistantCameraImage(url: HttpUrl, serverUrl: String): Boolea
     val root = server.encodedPath.trimEnd('/') + "/api/"
     val endpoint = url.encodedPath.removePrefix(root)
     return url.encodedPath.startsWith(root) &&
-        Regex("camera_proxy(?:_stream)?/camera\\.[a-z0-9_]+").matches(endpoint)
+        (Regex("camera_proxy(?:_stream)?/camera\\.[a-z0-9_]+").matches(endpoint) ||
+            // UniFi Protect event snapshots from its media source: same origin, same session.
+            Regex("unifiprotect/thumbnail/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+").matches(endpoint))
 }
 
 internal class CameraImageCredentials(

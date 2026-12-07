@@ -4756,4 +4756,6 @@
     <string name="unraid_state_running">跑步</string>
     <string name="unraid_state_stopped">已停止</string>
     <string name="unraid_state_unknown">未知</string>
+    <string name="protect_clip_failed">该剪辑无法播放。</string>
+    <string name="protect_events_last_day">过去 24 小时</string>
 </resources>

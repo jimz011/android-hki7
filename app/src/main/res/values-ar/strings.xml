@@ -3251,6 +3251,8 @@
     <string name="unraid_state_stopped">توقف</string>
     <string name="unraid_state_paused">متوقف مؤقتًا</string>
     <string name="unraid_state_unknown">مجهول</string>
+    <string name="protect_events_last_day">آخر 24 ساعة</string>
+    <string name="protect_clip_failed">لا يمكن تشغيل هذا المقطع.</string>
     <string name="logs_title">سجل الاتصال</string>
     <string name="logs_subtitle">ما الذي كان يفعله اتصال التطبيق بـ Home Assistant</string>
     <string name="logs_empty">سجل الاتصال</string>

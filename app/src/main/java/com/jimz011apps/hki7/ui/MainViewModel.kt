@@ -4497,6 +4497,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     }
 
     /** Browses a media player's library (playlists, favorites, …); null when unsupported/offline. */
+    suspend fun browseMediaSource(contentId: String): HAMediaBrowseItem? = client?.browseMediaSource(contentId)
+
+    suspend fun resolveMediaSource(contentId: String): Pair<String, String?>? = client?.resolveMediaSource(contentId)
+
     suspend fun browseMedia(entityId: String, contentId: String? = null, contentType: String? = null): HAMediaBrowseItem? =
         runCatching { client?.browseMedia(entityId, contentId, contentType) }.getOrNull()
 

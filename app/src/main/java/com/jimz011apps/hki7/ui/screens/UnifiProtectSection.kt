@@ -46,6 +46,7 @@ import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.jimz011apps.hki7.R
 import com.jimz011apps.hki7.data.HAEntity
+import com.jimz011apps.hki7.data.HAMediaBrowseItem
 import com.jimz011apps.hki7.data.ProtectDevice
 import com.jimz011apps.hki7.data.ProtectDeviceKind
 import com.jimz011apps.hki7.data.ProtectEvent
@@ -387,8 +388,133 @@ private fun parseInstant(value: String?): Long? = value?.let {
  * The last 24 hours of detections and rings, newest first: each time a detection sensor turned
  * on (with how long it lasted) and each time an event entity fired.
  */
+/**
+ * The camera's recent events from the Protect integration's media source, the same list HA's
+ * Media panel shows: each with its snapshot and a playable clip. Null when the media source is
+ * unavailable or has no folder for this camera, so the caller can fall back to history.
+ *
+ * Folders: root → (console, when there are several) → camera → event type → "Last 24 hours" → events.
+ * The camera folder is found by its title, which is Protect's own camera name.
+ */
+private suspend fun loadProtectMediaEvents(viewModel: MainViewModel, names: List<String>): List<HAMediaBrowseItem>? {
+    val wanted = names.map { it.trim().lowercase(Locale.ROOT) }.filter { it.isNotEmpty() }.toSet()
+    val root = runCatching { viewModel.browseMediaSource("media-source://unifiprotect") }.getOrNull() ?: return null
+    var level = listOf(root)
+    var camera: HAMediaBrowseItem? = null
+    for (depth in 0..2) {
+        camera = level.flatMap { it.children }.firstOrNull { it.title?.trim()?.lowercase(Locale.ROOT) in wanted }
+        if (camera != null) break
+        // Descend into consoles; never into event folders of the "All cameras" entry.
+        level = level.flatMap { it.children }.filter { it.can_expand && it.media_content_id != null }.take(6).mapNotNull { child ->
+            runCatching { viewModel.browseMediaSource(child.media_content_id!!) }.getOrNull()
+        }
+        if (level.isEmpty()) break
+    }
+    val cameraId = camera?.media_content_id ?: return null
+    fun events(item: HAMediaBrowseItem?) = item?.children?.filter { it.can_play && it.media_content_id != null }.orEmpty()
+    // The integration's own id scheme: <camera>:all:recent:1 is every event of the last day.
+    runCatching { viewModel.browseMediaSource("$cameraId:all:recent:1") }.getOrNull()?.let { listing ->
+        events(listing).takeIf { it.isNotEmpty() }?.let { return it }
+    }
+    // Otherwise walk it: first event type ("All"), then its shortest "recent" folder.
+    val types = runCatching { viewModel.browseMediaSource(cameraId) }.getOrNull() ?: return emptyList()
+    val all = types.children.firstOrNull { it.can_expand }?.media_content_id ?: return emptyList()
+    val ranges = runCatching { viewModel.browseMediaSource(all) }.getOrNull() ?: return emptyList()
+    val recent = ranges.children.firstOrNull { it.media_content_id?.contains(":recent:") == true } ?: ranges.children.firstOrNull() ?: return emptyList()
+    return events(runCatching { viewModel.browseMediaSource(recent.media_content_id ?: return emptyList()) }.getOrNull())
+}
+
 @Composable
 private fun ProtectEventList(device: ProtectDevice, states: UnifiStates, viewModel: MainViewModel) {
+    val media = rememberServiceData(
+        key = "protect-media-" + device.deviceId,
+        every = kotlin.time.Duration.parse("60s"),
+        initial = null as List<HAMediaBrowseItem>?,
+        cacheKey = "protect_media"
+    ) { loadProtectMediaEvents(viewModel, listOfNotNull(device.protectName, device.name)) }
+    val clips = media.value
+    when {
+        !clips.isNullOrEmpty() -> ProtectMediaEventList(clips, viewModel)
+        // Still asking the media source: don't flash the history list first.
+        clips == null && media.loading -> HomelabEmptyState("mdi:history", stringResource(R.string.protect_events_loading))
+        else -> ProtectHistoryEventList(device, states, viewModel)
+    }
+}
+
+@Composable
+private fun ProtectMediaEventList(clips: List<HAMediaBrowseItem>, viewModel: MainViewModel) {
+    val appColors = LocalHKIAppColors.current
+    val currentUrl by viewModel.currentUrl.collectAsState()
+    var playing by remember { mutableStateOf<HAMediaBrowseItem?>(null) }
+    fun absolute(path: String?) = path?.let { if (it.startsWith("/")) currentUrl.trimEnd('/') + it else it }
+    HomelabSectionLabel(stringResource(R.string.protect_events_last_day), clips.size.toString())
+    clips.take(100).forEach { clip ->
+        HomelabRow(onClick = { playing = clip }) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Box(Modifier.width(112.dp).aspectRatio(16f / 9f).clip(RoundedCornerShape(8.dp)).background(Color.Black), contentAlignment = Alignment.Center) {
+                    val thumb = absolute(clip.thumbnail)
+                    if (thumb != null) AsyncImage(thumb, clip.title, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                    else MdiIcon(protectEventIcon(clip.title.orEmpty()), tint = Color.White.copy(alpha = 0.6f), size = 22.dp)
+                    MdiIcon("mdi:play-circle", tint = Color.White.copy(alpha = 0.85f), size = 22.dp)
+                }
+                Column(Modifier.weight(1f)) {
+                    Text(clip.title ?: "—", color = appColors.onSurface, style = MaterialTheme.typography.bodySmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    clip.duration?.let { d ->
+                        val seconds = d.toLong()
+                        Text(if (seconds >= 60) "${seconds / 60}m ${seconds % 60}s" else "${seconds}s", color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                    }
+                }
+                MdiIcon(protectEventIcon(clip.title.orEmpty()), tint = MaterialTheme.colorScheme.primary, size = 18.dp)
+            }
+        }
+    }
+    playing?.let { clip -> ProtectClipDialog(clip, viewModel) { playing = null } }
+}
+
+/** Plays one event's clip: the media source resolves it to a signed MP4 on Home Assistant. */
+@Composable
+private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel, onDismiss: () -> Unit) {
+    val appColors = LocalHKIAppColors.current
+    val currentUrl by viewModel.currentUrl.collectAsState()
+    var url by remember(clip.media_content_id) { mutableStateOf<String?>(null) }
+    var failed by remember(clip.media_content_id) { mutableStateOf(false) }
+    LaunchedEffect(clip.media_content_id) {
+        val resolved = runCatching { viewModel.resolveMediaSource(clip.media_content_id!!) }.getOrNull()
+        if (resolved == null) failed = true
+        else url = resolved.first.let { if (it.startsWith("/")) currentUrl.trimEnd('/') + it else it }
+    }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(clip.title ?: stringResource(R.string.protect_tab_events), maxLines = 2, overflow = TextOverflow.Ellipsis) },
+        text = {
+            Box(Modifier.fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(12.dp)).background(Color.Black), contentAlignment = Alignment.Center) {
+                val src = url
+                when {
+                    failed -> Text(stringResource(R.string.protect_clip_failed), color = Color.White, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(16.dp))
+                    src == null -> androidx.compose.material3.CircularProgressIndicator(color = Color.White, modifier = Modifier.size(28.dp))
+                    else -> androidx.compose.ui.viewinterop.AndroidView(
+                        factory = { ctx ->
+                            android.widget.VideoView(ctx).apply {
+                                val controller = android.widget.MediaController(ctx)
+                                controller.setAnchorView(this)
+                                setMediaController(controller)
+                                setOnErrorListener { _, _, _ -> failed = true; true }
+                                setOnPreparedListener { start() }
+                                setVideoURI(android.net.Uri.parse(src))
+                            }
+                        },
+                        onRelease = { it.stopPlayback() },
+                        modifier = Modifier.fillMaxSize()
+                    )
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_close_bbfa773)) } }
+    )
+}
+
+@Composable
+private fun ProtectHistoryEventList(device: ProtectDevice, states: UnifiStates, viewModel: MainViewModel) {
     val appColors = LocalHKIAppColors.current
     val data = rememberServiceData(key = device.deviceId to (device.detectionIds + device.eventIds), every = kotlin.time.Duration.parse("60s"), initial = emptyList<ProtectEvent>()) {
         val out = mutableListOf<ProtectEvent>()

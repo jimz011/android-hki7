@@ -3251,6 +3251,8 @@
     <string name="unraid_state_stopped">Zatrzymany</string>
     <string name="unraid_state_paused">Wstrzymano</string>
     <string name="unraid_state_unknown">Nieznany</string>
+    <string name="protect_events_last_day">Ostatnie 24 godziny</string>
+    <string name="protect_clip_failed">Nie można odtworzyć tego klipu.</string>
     <string name="logs_title">Dziennik połączeń</string>
     <string name="logs_subtitle">Co robi połączenie aplikacji z Home Assistant</string>
     <string name="logs_empty">Dziennik połączeń</string>

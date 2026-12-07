@@ -910,6 +910,25 @@ open class HomeAssistantClient(
         }
     }
 
+    /** Browses a media source (`media-source://unifiprotect/...`), independent of any player. */
+    open suspend fun browseMediaSource(contentId: String): HAMediaBrowseItem? {
+        return withWebSocket {
+            val response = sendCommand("media_source/browse_media", mapOf("media_content_id" to JsonPrimitive(contentId)))
+            if (response["success"]?.jsonPrimitive?.booleanOrNull == false) return@withWebSocket null
+            response["result"]?.let(::decodeMediaBrowseItem)
+        }
+    }
+
+    /** Resolves a playable media-source item to a (signed, relative) URL and its MIME type. */
+    open suspend fun resolveMediaSource(contentId: String): Pair<String, String?>? {
+        return withWebSocket {
+            val response = sendCommand("media_source/resolve_media", mapOf("media_content_id" to JsonPrimitive(contentId)))
+            val result = response["result"] as? JsonObject ?: return@withWebSocket null
+            val url = result["url"]?.jsonPrimitive?.contentOrNull ?: return@withWebSocket null
+            url to result["mime_type"]?.jsonPrimitive?.contentOrNull
+        }
+    }
+
     private fun decodeMediaBrowseItem(element: JsonElement): HAMediaBrowseItem? {
         val item = element as? JsonObject ?: return null
         val metadata = item["metadata"] as? JsonObject

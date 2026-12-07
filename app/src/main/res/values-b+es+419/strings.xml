@@ -4801,4 +4801,6 @@
     <string name="unraid_state_running">Correr</string>
     <string name="unraid_state_stopped">Interrumpido</string>
     <string name="unraid_state_unknown">Desconocida</string>
+    <string name="protect_clip_failed">Este clip no se pudo reproducir.</string>
+    <string name="protect_events_last_day">Últimas 24 horas</string>
 </resources>

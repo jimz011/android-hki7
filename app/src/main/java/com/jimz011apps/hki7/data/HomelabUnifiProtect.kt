@@ -12,6 +12,8 @@ enum class ProtectDeviceKind { CAMERA, DOORBELL, LIGHT, SENSOR, CHIME, VIEWER, L
 data class ProtectDevice(
     val deviceId: String,
     val name: String,
+    /** The name Protect itself uses (before any rename in HA), as its media source titles cameras. */
+    val protectName: String? = null,
     val model: String?,
     val firmware: String?,
     val kind: ProtectDeviceKind,
@@ -102,6 +104,7 @@ fun buildProtectModel(
         ProtectDevice(
             deviceId = deviceId,
             name = name,
+            protectName = device.name,
             model = model,
             firmware = device.sw_version,
             kind = kind,

@@ -3468,6 +3468,8 @@ unraid_state_running,,Running,跑步,
 unraid_state_stopped,,Stopped,已停止,
 unraid_state_paused,,Paused,已暫停,
 unraid_state_unknown,,Unknown,未知,
+protect_events_last_day,,Last 24 hours,過去 24 小時,
+protect_clip_failed,,This clip could not be played.,該剪輯無法播放。,
 logs_title,,Connection log,連線日誌,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,應用程式與 Home Assistant 的連接做了什麼,don't translate Home Assistant
 logs_empty,,Connection log,連線日誌,
@@ -3650,7 +3652,7 @@ cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe f
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",通知抓取器現在也顯示在房間頁面上，並且小部件選擇器的按名稱視圖使用方形圖塊。,
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",UniFi 存取點列出其連線的用戶端，並且可以再次關閉 Wi-Fi 二維碼。 Unraid 在每個百分比旁邊顯示已使用空間和總空間，並且 NZBHydra 可以透過單一登入頁面（例如 OIDC）登入以使用自己的下載器。,
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",UniFi 小工具可以顯示一個 Wi-Fi 網路及其 QR 程式碼、其裝置、其用戶端或網路流量，而不是概覽。下載小部件可以直接讀取 SABnzbd 的佇列，包括即時速度和每次下載，Plex 最近新增的還可以找到在 YAML 中設定的感測器。,
-cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",UniFi Protect 相機、門鈴和感應器顯示在 UniFi 頁面上，並提供即時視圖、其控制和最後一天的事件。下載佇列可以暫停、恢復或停止每個下載和整個佇列，Unraid 容器有一個選單可以啟動、停止、重新啟動或暫停它們及其狀態。另外：每個家庭的 NZBHydra 設置、家庭實驗室頁面的家庭視圖控制、更高的小部件選擇器、適合今天生產的太陽能感測器、更多 UniFi 產品照片以及在查找我的設備中選擇設備時崩潰的修復。,
+cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and playable clips. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",UniFi Protect 相機、門鈴和感應器會顯示在 UniFi 頁面上，並提供即時視圖、其控制以及最後一天的活動以及快照和可播放剪輯。下載佇列可以暫停、恢復或停止每個下載和整個佇列，Unraid 容器有一個選單可以啟動、停止、重新啟動或暫停它們及其狀態。另外：每個家庭的 NZBHydra 設置、家庭實驗室頁面的家庭視圖控制、更高的小部件選擇器、適合當今生產的太陽能感測器、更多 UniFi 產品照片以及在「尋找我的設備」中選擇設備時崩潰的修復。,
 security_entity_count,one,%1$d entity,%1$d 個實體,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

@@ -3251,6 +3251,8 @@
     <string name="unraid_state_stopped">Σταμάτησε</string>
     <string name="unraid_state_paused">Σε παύση</string>
     <string name="unraid_state_unknown">Αγνωστος</string>
+    <string name="protect_events_last_day">Τελευταίες 24 ώρες</string>
+    <string name="protect_clip_failed">Δεν ήταν δυνατή η αναπαραγωγή αυτού του κλιπ.</string>
     <string name="logs_title">Ημερολόγιο σύνδεσης</string>
     <string name="logs_subtitle">Τι έκανε η σύνδεση της εφαρμογής με Home Assistant</string>
     <string name="logs_empty">Ημερολόγιο σύνδεσης</string>

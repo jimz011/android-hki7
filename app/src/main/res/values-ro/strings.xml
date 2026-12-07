@@ -3251,6 +3251,8 @@
     <string name="unraid_state_stopped">oprit</string>
     <string name="unraid_state_paused">Întrerupt</string>
     <string name="unraid_state_unknown">Necunoscut</string>
+    <string name="protect_events_last_day">Ultimele 24 de ore</string>
+    <string name="protect_clip_failed">Acest clip nu a putut fi redat.</string>
     <string name="logs_title">Jurnal de conectare</string>
     <string name="logs_subtitle">Ce face conexiunea aplicației la Home Assistant</string>
     <string name="logs_empty">Jurnal de conectare</string>

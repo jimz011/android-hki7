@@ -2162,6 +2162,8 @@
     <string name="unraid_state_stopped">Durduruldu</string>
     <string name="unraid_state_paused">Duraklatıldı</string>
     <string name="unraid_state_unknown">Bilinmiyor</string>
+    <string name="protect_events_last_day">Son 24 saat</string>
+    <string name="protect_clip_failed">Bu klip oynatılamadı.</string>
     <string name="logs_title">Bağlantı günlüğü</string>
     <string name="logs_subtitle">Uygulamanın Home Assistant ile bağlantısı ne yapıyor?</string>
     <string name="logs_empty">Bağlantı günlüğü</string>

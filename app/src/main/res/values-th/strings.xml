@@ -3251,6 +3251,8 @@
     <string name="unraid_state_stopped">หยุดแล้ว</string>
     <string name="unraid_state_paused">หยุดชั่วคราว</string>
     <string name="unraid_state_unknown">ไม่ทราบ</string>
+    <string name="protect_events_last_day">24ชม.ที่ผ่านมา</string>
+    <string name="protect_clip_failed">คลิปนี้เล่นไม่ได้</string>
     <string name="logs_title">บันทึกการเชื่อมต่อ</string>
     <string name="logs_subtitle">การเชื่อมต่อของแอปกับ Home Assistant กำลังทำอะไรอยู่</string>
     <string name="logs_empty">บันทึกการเชื่อมต่อ</string>

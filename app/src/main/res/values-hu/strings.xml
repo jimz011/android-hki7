@@ -3251,6 +3251,8 @@
     <string name="unraid_state_stopped">Megállt</string>
     <string name="unraid_state_paused">Szüneteltetve</string>
     <string name="unraid_state_unknown">Ismeretlen</string>
+    <string name="protect_events_last_day">Az elmúlt 24 óra</string>
+    <string name="protect_clip_failed">Ezt a klipet nem lehetett lejátszani.</string>
     <string name="logs_title">Csatlakozási napló</string>
     <string name="logs_subtitle">Mit csinál az alkalmazás Home Assistant kapcsolata</string>
     <string name="logs_empty">Csatlakozási napló</string>

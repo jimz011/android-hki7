@@ -3251,6 +3251,8 @@
     <string name="unraid_state_stopped">Zastaveno</string>
     <string name="unraid_state_paused">Pozastaveno</string>
     <string name="unraid_state_unknown">Neznámý</string>
+    <string name="protect_events_last_day">Posledních 24 hodin</string>
+    <string name="protect_clip_failed">Tento klip nelze přehrát.</string>
     <string name="logs_title">Protokol připojení</string>
     <string name="logs_subtitle">Co dělalo připojení aplikace k Home Assistant</string>
     <string name="logs_empty">Protokol připojení</string>

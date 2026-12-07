@@ -2162,6 +2162,8 @@
     <string name="unraid_state_stopped">Interrumpido</string>
     <string name="unraid_state_paused">En pausa</string>
     <string name="unraid_state_unknown">Desconocida</string>
+    <string name="protect_events_last_day">Últimas 24 horas</string>
+    <string name="protect_clip_failed">Este clip no se pudo reproducir.</string>
     <string name="logs_title">Registro de conexión</string>
     <string name="logs_subtitle">Qué ha estado haciendo la conexión de la aplicación con Home Assistant</string>
     <string name="logs_empty">Registro de conexión</string>

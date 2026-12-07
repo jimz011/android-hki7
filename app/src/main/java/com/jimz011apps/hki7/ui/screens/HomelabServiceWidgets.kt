@@ -598,17 +598,38 @@ private fun rememberPlexRecent(widget: HKIHomelabWidget, viewModel: MainViewMode
             }
             .distinctUntilChanged()
     }.collectAsState(initial = emptyList())
-    val candidates = remember(cardSensors, librarySensors, stateIds) { (cardSensors + stateIds).distinct() - librarySensors.toSet() }
+    // The component makes one sensor per library type (`…_movie`, `…_show`) plus, in some setups,
+    // an aggregate of them. The typed ones say what each title is, so when any exist the
+    // aggregate is left out rather than guessed from.
+    val candidates = remember(cardSensors, librarySensors, stateIds) {
+        val all = (cardSensors + stateIds).distinct() - librarySensors.toSet()
+        all.filter { plexRecentSensorKind(it) != null }.ifEmpty { all }
+    }
     val flow = remember(viewModel, candidates, librarySensors) { viewModel.entitiesFor(candidates + librarySensors) }
     val entities by flow.collectAsState()
     val items = remember(entities, currentUrl) {
         val fromCards = entities.filter { it.entity_id in candidates }
-            .flatMap { parseUpcomingMediaCard(it, HomelabPlatform.PLEX, currentUrl) }
+            .flatMap { sensor ->
+                val kind = plexRecentSensorKind(sensor.entity_id)
+                parseUpcomingMediaCard(sensor, HomelabPlatform.PLEX, currentUrl).map { if (kind != null) it.copy(kind = kind) else it }
+            }
         val list = fromCards.ifEmpty { plexRecentlyAdded(entities.filter { it.entity_id in librarySensors && it.attrString("last_added_item") != null }) }
         list.distinctBy { Triple(it.title.lowercase(), it.subtitle, it.at?.toLocalDate()) }
             .sortedByDescending { it.at?.toInstant() }
     }
     return items to (registry.isNotEmpty() || items.isNotEmpty())
+}
+
+/** What a typed Plex Recently Added sensor holds, from its entity id (`sensor.plex_recently_added_show`). */
+internal fun plexRecentSensorKind(entityId: String): com.jimz011apps.hki7.data.MediaKind? {
+    val tail = entityId.substringAfter('.').lowercase().substringAfterLast("recently_added").trim('_')
+    return when {
+        tail.isEmpty() -> null
+        Regex("(^|_)(movie|movies|film|films)(_|$)").containsMatchIn(tail) -> com.jimz011apps.hki7.data.MediaKind.MOVIE
+        Regex("(^|_)(show|shows|tv|series|episode|episodes)(_|$)").containsMatchIn(tail) -> com.jimz011apps.hki7.data.MediaKind.EPISODE
+        Regex("(^|_)(music|album|albums|artist|artists)(_|$)").containsMatchIn(tail) -> com.jimz011apps.hki7.data.MediaKind.MUSIC
+        else -> null
+    }
 }
 
 /** An upcoming-media-card sensor (a `data` list headed by its `title_default` templates) fed by Plex. */

@@ -3251,6 +3251,8 @@
     <string name="unraid_state_stopped">Apstājās</string>
     <string name="unraid_state_paused">Pauzēts</string>
     <string name="unraid_state_unknown">Nezināms</string>
+    <string name="protect_events_last_day">Pēdējās 24 stundas</string>
+    <string name="protect_clip_failed">Šo klipu nevarēja atskaņot.</string>
     <string name="logs_title">Savienojumu žurnāls</string>
     <string name="logs_subtitle">Ko dara lietotnes savienojums ar Home Assistant</string>
     <string name="logs_empty">Savienojumu žurnāls</string>

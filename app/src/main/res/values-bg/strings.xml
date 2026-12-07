@@ -3251,6 +3251,8 @@
     <string name="unraid_state_stopped">Спряно</string>
     <string name="unraid_state_paused">На пауза</string>
     <string name="unraid_state_unknown">неизвестен</string>
+    <string name="protect_events_last_day">Последни 24 часа</string>
+    <string name="protect_clip_failed">Този клип не можа да бъде възпроизведен.</string>
     <string name="logs_title">Дневник на връзката</string>
     <string name="logs_subtitle">Какво прави връзката на приложението с Home Assistant</string>
     <string name="logs_empty">Дневник на връзката</string>

@@ -460,4 +460,6 @@
     <string name="unraid_state_stopped">Stopped</string>
     <string name="unraid_state_paused">Paused</string>
     <string name="unraid_state_unknown">Unknown</string>
+    <string name="protect_events_last_day">Last 24 hours</string>
+    <string name="protect_clip_failed">This clip could not be played.</string>
 </resources>

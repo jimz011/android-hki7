@@ -2162,6 +2162,8 @@
     <string name="unraid_state_stopped">Angehalten</string>
     <string name="unraid_state_paused">Pausiert</string>
     <string name="unraid_state_unknown">Unbekannt</string>
+    <string name="protect_events_last_day">Letzte 24 Stunden</string>
+    <string name="protect_clip_failed">Dieser Clip konnte nicht abgespielt werden.</string>
     <string name="logs_title">Verbindungsprotokoll</string>
     <string name="logs_subtitle">Was die Verbindung der App mit Home Assistant bewirkt hat</string>
     <string name="logs_empty">Verbindungsprotokoll</string>

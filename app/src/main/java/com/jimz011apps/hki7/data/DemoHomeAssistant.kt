@@ -138,6 +138,8 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
     override suspend fun getEnergySolarForecasts(): JsonObject? = null
 
     override suspend fun browseMedia(entityId: String, contentId: String?, contentType: String?): HAMediaBrowseItem? = null
+    override suspend fun browseMediaSource(contentId: String): HAMediaBrowseItem? = null
+    override suspend fun resolveMediaSource(contentId: String): Pair<String, String?>? = null
 
     override suspend fun getActionDefinitions(): List<HAActionDefinition> = emptyList()
 

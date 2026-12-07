@@ -2395,6 +2395,8 @@
     <string name="unraid_state_stopped">Gestopt</string>
     <string name="unraid_state_paused">Gepauzeerd</string>
     <string name="unraid_state_unknown">Onbekend</string>
+    <string name="protect_events_last_day">Afgelopen 24 uur</string>
+    <string name="protect_clip_failed">Deze clip kan niet worden afgespeeld.</string>
     <string name="logs_title">Verbindingslogboek</string>
     <string name="logs_subtitle">Wat de verbinding van de app met Home Assistant heeft gedaan</string>
     <string name="logs_empty">Verbindingslogboek</string>
