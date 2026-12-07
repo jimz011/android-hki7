@@ -130,17 +130,18 @@
         <item>Stranica UniFi Network pojavljuje se nakon Baterije kada je instalirana integracija UniFi, s vašim pristupnikom, preklopnicima, pristupnim točkama, Wi-Fi mrežama i klijentima.</item>
         <item>Stranica Unraid pojavljuje se nakon UniFija kada je instalirana integracija Unraid, s iskorištenošću polja, paritetom, svakim diskom, dijeljenjima, Docker spremnicima i virtualnim strojevima.</item>
         <item>NZBHydra je nova povezana aplikacija u Postavke › Povezane aplikacije. Pretražujte sve svoje indeksere i pošaljite rezultat izravno u SABnzbd ili NZBGet. NZB datoteka nikad se ne preuzima na vaš telefon.</item>
-        <item>Novi Plex widget Nedavno dodano s posterima i pozadinama. Dodirnite naslov da biste ga otvorili u Plexu.</item>
-        <item>Novi widgeti za UniFi Network, Unraid i NZBHydra. Dodirnite jedan za sažetak s gumbom za cijelu stranicu; NZBHydra widget otvara brzo pretraživanje.</item>
-        <item>Widgeti kućnog laboratorija u pola širine ili kvadratni sada prikazuju jednu veliku sliku s oznakom, kao i ostale slikovne kartice. Birač widgeta kaže koju integraciju prvo treba instalirati kada nedostaje.</item>
-        <item>UniFi prikazuje prave fotografije proizvoda, preko kojeg se uređaja svaki povezuje, i portove samo unutar uređaja. Praćenje klijenata, broj klijenata po uređaju i Wi-Fi QR kodove koje je Home Assistant isključio možete uključiti iz aplikacije.</item>
-        <item>Unraid sada navodi svaki disk, svaki Docker spremnik prikazuje samo jednom, a popis Radnji čitljiv je u tamnim temama.</item>
-        <item>AdGuard Home widget objedinjuje sve vaše AdGuard poslužitelje, svaki sa svojim prekidačem zaštite.</item>
-        <item>NZBHydra može slati rezultate u program za preuzimanje koji sama koristi i prikazuje naslovnice kada ih indeksator pruža. Dodirnite sliku da biste je vidjeli veću.</item>
-        <item>Brzine preuzimanja u widgetu Preuzimanja osvježavaju se svakih 10 sekundi dok je na zaslonu.</item>
-        <item>Kada navigacijska traka ima više kartica nego što stane, povlačenje najprije pomiče traku do kraja prije prelaska na sljedeću karticu.</item>
-        <item>Ručka obavijesti sada se prikazuje i na stranicama prostorija, a prikaz po nazivu u biraču widgeta koristi kvadratne pločice.</item>
-        <item>UniFi pristupne točke prikazuju povezane klijente, a Wi-Fi QR kôd može se ponovno isključiti. Unraid uz svaki postotak prikazuje zauzeti i ukupni prostor, a NZBHydra se može prijaviti putem stranice jedinstvene prijave poput OIDC-a kako bi koristila vlastiti program za preuzimanje.</item>
-        <item>UniFi widget umjesto pregleda može prikazati jednu Wi-Fi mrežu s QR kôdom, uređaje, klijente ili internetski promet. Widget Preuzimanja može izravno čitati red čekanja SABnzbd-a, s brzinama uživo i svakim preuzimanjem, a Plex Nedavno dodano pronalazi i senzore postavljene u YAML-u.</item>
+        <item>Novi Plex nedavno dodani widget s posterima i pozadinama. Dodirnite naslov da biste ga otvorili u Plexu.</item>
+        <item>Nova UniFi mreža, Unraid i NZBHydra widgeti. Dodirnite jedan za sažetak s gumbom za prikaz cijele stranice; NZBHydra widget otvara brzo pretraživanje.</item>
+        <item>Widgeti kućnog laboratorija na pola širine ili kvadrata sada prikazuju jednu veliku sliku s oznakom, poput ostalih slikovnih kartica. Izbornik widgeta govori vam koju integraciju prvo instalirati ako jedna nedostaje.</item>
+        <item>UniFi prikazuje fotografije stvarnih proizvoda, kroz koji se uređaj povezuje i priključke samo unutar uređaja. Praćenje klijenata, brojanje klijenata po uređaju i Wi-Fi QR kodovi koje je Home Assistant isključio mogu se uključiti iz aplikacije.</item>
+        <item>Unraid sada navodi svaki disk, prikazuje svaki Docker spremnik jednom, a popis radnji čitljiv je na tamnim temama.</item>
+        <item>AdGuard Home widget kombinira sve vaše AdGuard poslužitelje, svaki sa svojim zaštitnim prekidačem.</item>
+        <item>NZBHydra može poslati rezultate preuzimaču koji NZBHydra sama koristi i prikazuje naslovnicu kada je indekser pruži. Dodirnite sliku da biste je vidjeli veću.</item>
+        <item>Brzine preuzimanja na widgetu za preuzimanja osvježavaju se svakih 10 sekundi dok je na zaslonu.</item>
+        <item>Kada navigacijska traka ima više kartica nego što stane, prelazak prstom prvo pomiče traku do kraja prije pomicanja na sljedeću karticu.</item>
+        <item>Grabber obavijesti sada se također prikazuje na stranicama soba, a prikaz imena alata za odabir widgeta koristi kvadratne pločice.</item>
+        <item>UniFi pristupne točke navode svoje povezane klijente, a Wi-Fi QR kod se može ponovno isključiti. Unraid prikazuje iskorišteni i ukupni prostor pored svakog postotka, a NZBHydra se može prijaviti putem jedinstvene stranice za prijavu kao što je OIDC za korištenje vlastitog programa za preuzimanje.</item>
+        <item>UniFi widget umjesto pregleda može prikazati jednu Wi-Fi mrežu s QR kodom, uređaje, klijente ili internetski promet. Widget za preuzimanja može izravno čitati SABnzbd-ov red čekanja, s brzinama uživo i svakim preuzimanjem, a Plex Recently Added također pronalazi senzore postavljene u YAML-u.</item>
+        <item>UniFi Protect kamere, zvona i senzori pojavljuju se na UniFi stranici s prikazom uživo, njihovim kontrolama i događajima posljednjeg dana. Red preuzimanja može pauzirati, nastaviti ili zaustaviti svako preuzimanje i cijeli red čekanja, a Unraid spremnici imaju izbornik za pokretanje, zaustavljanje, ponovno pokretanje ili pauziranje s njihovim stanjem. Plus: postavke NZBHydra za svaki dom, kontrole obiteljskog prikaza za stranice kućnog laboratorija, viši birač widgeta, pravi solarni senzor za današnju proizvodnju, više UniFi fotografija proizvoda i popravak za pad prilikom odabira uređaja u Find my devices.</item>
     </string-array>
 </resources>

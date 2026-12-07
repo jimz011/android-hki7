@@ -130,17 +130,18 @@
         <item>Ja ir instalēta UniFi integrācija, aiz Akumulatora parādās UniFi Network lapa ar jūsu vārteju, komutatoriem, piekļuves punktiem, Wi-Fi tīkliem un klientiem.</item>
         <item>Ja ir instalēta Unraid integrācija, aiz UniFi parādās Unraid lapa ar masīva noslodzi, paritāti, katru disku, koplietojumiem, Docker konteineriem un virtuālajām mašīnām.</item>
         <item>NZBHydra ir jauna savienotā lietotne sadaļā Iestatījumi › Savienotās lietotnes. Meklējiet visos savos indeksētājos un nosūtiet rezultātu tieši uz SABnzbd vai NZBGet. NZB fails nekad netiek lejupielādēts jūsu tālrunī.</item>
-        <item>Jauns Plex logrīks “Nesen pievienots” ar plakātiem un foniem. Pieskarieties nosaukumam, lai to atvērtu Plex.</item>
-        <item>Jauni UniFi Network, Unraid un NZBHydra logrīki. Pieskarieties, lai skatītu kopsavilkumu ar pogu uz pilno lapu; NZBHydra logrīks atver ātro meklēšanu.</item>
-        <item>Mājas laboratorijas logrīki pusplatumā vai kvadrātā tagad rāda vienu lielu attēlu ar etiķeti, tāpat kā citas attēlu kartītes. Logrīku atlasītājs norāda, kura integrācija vispirms jāinstalē, ja tās trūkst.</item>
-        <item>UniFi rāda īstus produktu fotoattēlus, caur kuru ierīci katra pievienojas, un portus tikai ierīces iekšpusē. Klientu izsekotājus, klientu skaitu katrā ierīcē un Wi-Fi QR kodus, ko Home Assistant izslēdza, var ieslēgt lietotnē.</item>
-        <item>Unraid tagad parāda katru disku, katru Docker konteineru tikai vienreiz, un darbību saraksts ir salasāms tumšajās tēmās.</item>
-        <item>AdGuard Home logrīks apvieno visus jūsu AdGuard serverus, katram ar savu aizsardzības slēdzi.</item>
-        <item>NZBHydra var sūtīt rezultātus uz lejupielādētāju, ko izmanto pati NZBHydra, un rāda vāku attēlus, ja indeksētājs tos nodrošina. Pieskarieties attēlam, lai to redzētu lielāku.</item>
-        <item>Lejupielāžu logrīka lejupielādes ātrumi atjaunojas ik pēc 10 sekundēm, kamēr tas ir ekrānā.</item>
-        <item>Ja navigācijas joslā ir vairāk cilņu, nekā ietilpst, vilkšana vispirms ritina joslu līdz galam un tikai tad pāriet uz nākamo cilni.</item>
-        <item>Paziņojumu rokturis tagad redzams arī istabu lapās, un logrīku atlasītāja skats pēc nosaukuma izmanto kvadrātveida flīzes.</item>
-        <item>UniFi piekļuves punkti rāda pievienotos klientus, un Wi-Fi QR kodu var atkal izslēgt. Unraid blakus katram procentam rāda izmantoto un kopējo vietu, un NZBHydra var pieteikties caur vienotās pieteikšanās lapu, piemēram, OIDC, lai izmantotu savu lejupielādētāju.</item>
-        <item>UniFi logrīks pārskata vietā var rādīt vienu Wi-Fi tīklu ar QR kodu, ierīces, klientus vai interneta datplūsmu. Lejupielāžu logrīks var tieši nolasīt SABnzbd rindu ar reāllaika ātrumu un katru lejupielādi, un Plex Nesen pievienots atrod arī YAML iestatītos sensorus.</item>
+        <item>Jauns Plex Nesen pievienots logrīks ar plakātiem un foniem. Pieskarieties nosaukumam, lai to atvērtu programmā Plex.</item>
+        <item>Jauni UniFi tīkla, Unraid un NZBHydra logrīki. Pieskarieties vienam, lai skatītu kopsavilkumu ar pogu uz pilnu lapu; logrīks NZBHydra atver ātro meklēšanu.</item>
+        <item>Mājas laboratorijas logrīki pusplatumā vai kvadrātā tagad rāda vienu lielu attēlu ar etiķeti, tāpat kā pārējās attēlu kartītes. Logrīku atlasītājs norāda, kuru integrāciju vispirms instalēt, ja tās trūkst.</item>
+        <item>UniFi parāda reālus produktu fotoattēlus, caur kuru ierīci katra savieno, un portus tikai ierīcē. Lietojumprogrammā var ieslēgt klientu izsekotājus, klientu skaitu katrā ierīcē un Wi-Fi QR kodus, kurus Home Assistant izslēdza.</item>
+        <item>Unraid tagad uzskaita katru disku, vienu reizi parāda katru Docker konteineru, un darbību saraksts ir lasāms tumšos motīvos.</item>
+        <item>AdGuard mājas logrīks apvieno visus jūsu AdGuard serverus, katram ir savs aizsardzības slēdzis.</item>
+        <item>NZBHydra var nosūtīt rezultātus lejupielādētājam, ko NZBHydra pati izmanto, un parāda vāka attēlu, kad indeksētājs to nodrošina. Pieskarieties attēlam, lai to redzētu lielāku.</item>
+        <item>Lejupielādes ātrums Lejupielādes logrīkā tiek atsvaidzināts ik pēc 10 sekundēm, kamēr tas ir ekrānā.</item>
+        <item>Ja navigācijas joslā ir vairāk ciļņu, nekā ietilptu, vilkšana vispirms ritina joslu līdz beigām, pirms pāriet uz nākamo cilni.</item>
+        <item>Paziņojumu satvērējs tagad tiek rādīts arī telpu lapās, un logrīku atlasītāja skatā pēc nosaukuma tiek izmantotas kvadrātveida flīzes.</item>
+        <item>UniFi piekļuves punktos ir norādīti savienotie klienti, un Wi-Fi QR kodu var atkal izslēgt. Unraid parāda izmantoto un kopējo vietu blakus katram procentam, un NZBHydra var pierakstīties, izmantojot vienu pierakstīšanās lapu, piemēram, OIDC, lai izmantotu savu lejupielādētāju.</item>
+        <item>UniFi logrīks pārskata vietā var parādīt vienu Wi-Fi tīklu ar tā QR kodu, ierīcēm, klientiem vai interneta trafiku. Logrīks Lejupielādes var tieši nolasīt SABnzbd rindu ar tiešraides ātrumu un katru lejupielādi, un Plex Recently Added atrod arī YAML iestatītos sensorus.</item>
+        <item>UniFi Protect kameras, durvju zvani un sensori parādās UniFi lapā ar tiešraidi, to vadīklām un pēdējo notikumu dienu. Lejupielādes rinda var apturēt, atsākt vai apturēt katru lejupielādi un visu rindu, un Unraid konteineriem ir izvēlne, lai tos sāktu, apturētu, restartētu vai apturētu atbilstoši stāvoklim. Plus: mājas NZBHydra iestatījumi, ģimenes skata vadīklas mājas laboratorijas lapām, augstāks logrīku atlasītājs, pareizais saules sensors mūsdienu ražošanai, vairāk UniFi produktu fotoattēlu un avārijas novēršana, izvēloties ierīci sadaļā Atrodi manas ierīces.</item>
     </string-array>
 </resources>

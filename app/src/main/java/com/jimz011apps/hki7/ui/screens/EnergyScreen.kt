@@ -2973,7 +2973,7 @@ private fun autoMapDeviceEntities(
             solarPowerEntityId = keep("solar_power", cfg.solarPowerEntityId, pick { isPower(it) && name(it).contains("current") }
                 ?: pick { isPower(it) && (name(it).contains("production") || name(it).contains("power")) }
             ),
-            solarEnergyEntityId = keep("solar_kwh", cfg.solarEnergyEntityId, pick { isEnergy(it) && name(it).contains("today") }),
+            solarEnergyEntityId = keep("solar_kwh", cfg.solarEnergyEntityId, pick { isEnergy(it) && com.jimz011apps.hki7.ui.isDailyEnergyName(name(it)) }),
             solarLast7DaysEntityId = keep("solar_7d", cfg.solarLast7DaysEntityId, pick { isEnergy(it) && (name(it).contains("seven") || name(it).contains("7 days")) }),
             solarLifetimeEntityId = keep("solar_lifetime", cfg.solarLifetimeEntityId, pick { isEnergy(it) && name(it).contains("lifetime") })
         )

@@ -117,7 +117,10 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
     // Model from the registry; names need states, but only once — they are re-read live below.
     val namesSnapshot = remember(registry) { viewModel.entitiesForNow(registry.filter { it.platform == "unifi" }.map { it.entity_id }).associateBy { it.entity_id } }
     val model = remember(registry, devices, namesSnapshot) { buildUnifiModel(registry, devices, namesSnapshot) }
-    val ids = remember(model) { model.entityIds }
+    // UniFi Protect, when that integration is installed too: cameras, doorbells and sensors.
+    val protectSnapshot = remember(registry) { viewModel.entitiesForNow(registry.filter { it.platform == com.jimz011apps.hki7.data.HomelabPlatform.UNIFI_PROTECT }.map { it.entity_id }).associateBy { it.entity_id } }
+    val protect = remember(registry, devices, protectSnapshot) { com.jimz011apps.hki7.data.buildProtectModel(registry, devices, protectSnapshot) }
+    val ids = remember(model, protect) { model.entityIds + protect.entityIds }
     val flow = remember(viewModel, ids) { viewModel.entitiesFor(ids) }
     val entities by flow.collectAsState()
     val states = remember(entities) { UnifiStates(entities.associateBy { it.entity_id }) }
@@ -128,6 +131,7 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
     var query by rememberSaveable { mutableStateOf("") }
     var openDevice by remember { mutableStateOf<UnifiDevice?>(null) }
     var openWlan by remember { mutableStateOf<UnifiWlan?>(null) }
+    var openProtect by remember { mutableStateOf<String?>(null) }
 
     val online = model.devices.count { unifiDeviceOnline(states[it.stateId], states[it.trackerId]) == true }
     val clientsOnline = unifiClientsOnline(model, states)
@@ -143,15 +147,16 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
         pageSettingsTitle = stringResource(R.string.unifi_page_settings),
         showBadgeBar = false,
         onBack = onBack,
-        headerBar = if (model.isEmpty) null else ({
+        headerBar = if (model.isEmpty && protect.isEmpty) null else ({
             Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 listOf(
                     "overview" to (R.string.unifi_section_overview to "mdi:view-dashboard"),
                     "devices" to (R.string.unifi_section_devices to "mdi:router-network"),
                     "wifi" to (R.string.unifi_section_wifi to "mdi:wifi"),
                     "clients" to (R.string.unifi_section_clients to "mdi:devices"),
+                    "protect" to (R.string.unifi_section_protect to "mdi:cctv"),
                     "rules" to (R.string.unifi_section_rules to "mdi:shield-lock")
-                ).forEach { (key, value) ->
+                ).filter { it.first != "protect" || !protect.isEmpty }.forEach { (key, value) ->
                     FilterChip(
                         selected = section == key,
                         onClick = { section = key },
@@ -162,7 +167,7 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
             }
         })
     ) { padding ->
-        if (model.isEmpty) {
+        if (model.isEmpty && protect.isEmpty) {
             HomelabEmptyState("si:ubiquiti", stringResource(R.string.unifi_empty), Modifier.fillMaxSize().padding(padding).padding(top = 80.dp))
             return@HKIPage
         }
@@ -174,8 +179,30 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 96.dp + LocalMediaPlayerBarInset.current),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            if (section == "overview") item { UnifiHero(model, states) }
-            if (section == "overview" || section == "devices") {
+            if (section == "overview" && !model.isEmpty) item { UnifiHero(model, states) }
+            if ((section == "overview" || section == "protect") && !protect.isEmpty) {
+                val cameras = protect.cameras
+                if (cameras.isNotEmpty()) {
+                    item { HomelabSectionLabel(stringResource(R.string.protect_cameras), cameras.size.toString()) }
+                    // Two per row, like the Protect app's camera grid.
+                    cameras.chunked(2).forEach { pair ->
+                        item(key = "cam-" + pair.first().deviceId) {
+                            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                                pair.forEach { cam ->
+                                    ProtectCameraCard(cam, states, viewModel, Modifier.weight(1f)) { openProtect = cam.deviceId }
+                                }
+                                if (pair.size == 1) Spacer(Modifier.weight(1f))
+                            }
+                        }
+                    }
+                }
+                val others = protect.devices.filter { !it.isCamera }
+                if (section == "protect" && others.isNotEmpty()) {
+                    item { HomelabSectionLabel(stringResource(R.string.protect_devices), others.size.toString()) }
+                    others.forEach { d -> item(key = "pd-" + d.deviceId) { ProtectDeviceRow(d, states) { openProtect = d.deviceId } } }
+                }
+            }
+            if ((section == "overview" || section == "devices") && model.devices.isNotEmpty()) {
                 item { HomelabSectionLabel(stringResource(R.string.unifi_section_devices), model.devices.size.toString()) }
                 val disabledCounts = model.devices.filter { it.clientsId == null }.mapNotNull { it.disabledClientsId }
                 if (section == "devices" && disabledCounts.isNotEmpty()) {
@@ -267,6 +294,11 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
 
     openDevice?.let { device ->
         UnifiDeviceDialog(model.devices.firstOrNull { it.deviceId == device.deviceId } ?: device, model, states, actions) { openDevice = null }
+    }
+    openProtect?.let { id ->
+        protect.devices.firstOrNull { it.deviceId == id }?.let { d ->
+            ProtectDeviceDialog(d, states, viewModel, actions) { openProtect = null }
+        } ?: run { openProtect = null }
     }
     openWlan?.let { wlan -> UnifiWlanDialog(model.wlans.firstOrNull { it.name == wlan.name } ?: wlan, states, viewModel, actions) { openWlan = null } }
     }

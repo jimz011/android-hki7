@@ -130,17 +130,18 @@
         <item>Za Batériou sa zobrazí stránka UniFi Network, ak je nainštalovaná integrácia UniFi, s vašou bránou, prepínačmi, prístupovými bodmi, sieťami Wi-Fi a klientmi.</item>
         <item>Za UniFi sa zobrazí stránka Unraid, ak je nainštalovaná integrácia Unraid, s využitím poľa, paritou, každým diskom, zdieľanými priečinkami, kontajnermi Docker a virtuálnymi počítačmi.</item>
         <item>NZBHydra je nová pripojená aplikácia v Nastavenia › Pripojené aplikácie. Prehľadávajte všetky svoje indexery a pošlite výsledok priamo do SABnzbd alebo NZBGet. Súbor NZB sa nikdy nesťahuje do telefónu.</item>
-        <item>Nový widget Plex Nedávno pridané s plagátmi a pozadiami. Ťuknutím na titul ho otvoríte v Plexe.</item>
-        <item>Nové widgety UniFi Network, Unraid a NZBHydra. Ťuknutím zobrazíte prehľad s tlačidlom na celú stránku; widget NZBHydra otvorí rýchle vyhľadávanie.</item>
-        <item>Widgety domáceho labu v polovičnej šírke alebo štvorcové teraz ukazujú jeden veľký obrázok so štítkom, ako ostatné obrázkové karty. Výber widgetov povie, ktorú integráciu treba najprv nainštalovať, ak chýba.</item>
-        <item>UniFi zobrazuje skutočné fotografie produktov, cez ktoré zariadenie sa každé pripája, a porty už len vo vnútri zariadenia. Sledovanie klientov, počty klientov na zariadenie a QR kódy Wi-Fi, ktoré Home Assistant vypol, možno zapnúť z aplikácie.</item>
-        <item>Unraid teraz uvádza každý disk, každý kontajner Docker zobrazí len raz a zoznam Akcií je čitateľný aj v tmavých témach.</item>
-        <item>Widget AdGuard Home spája všetky vaše servery AdGuard, každý s vlastným prepínačom ochrany.</item>
-        <item>NZBHydra dokáže posielať výsledky do sťahovacieho programu, ktorý sama používa, a zobrazuje obálky, ak ich indexer poskytuje. Ťuknutím na obrázok ho zväčšíte.</item>
-        <item>Rýchlosti sťahovania vo widgete Sťahovanie sa obnovujú každých 10 sekúnd, kým je na obrazovke.</item>
-        <item>Keď má navigačná lišta viac kariet, než sa zmestí, potiahnutie najprv posunie lištu na jej koniec a až potom prejde na ďalšiu kartu.</item>
-        <item>Úchyt upozornení sa teraz zobrazuje aj na stránkach miestností a zobrazenie podľa názvu vo výbere widgetov používa štvorcové dlaždice.</item>
-        <item>Prístupové body UniFi zobrazujú pripojených klientov a QR kód Wi-Fi možno znova vypnúť. Unraid ukazuje obsadené a celkové miesto vedľa každého percenta a NZBHydra sa môže prihlásiť cez stránku jednotného prihlásenia, napr. OIDC, aby používala vlastný sťahovací program.</item>
-        <item>Widget UniFi môže namiesto prehľadu zobraziť jednu sieť Wi-Fi s QR kódom, zariadenia, klientov alebo internetovú prevádzku. Widget Sťahovanie dokáže čítať front SABnzbd priamo, s aktuálnou rýchlosťou a každým sťahovaním, a Plex Nedávno pridané nájde aj senzory nastavené v YAML.</item>
+        <item>Nový nedávno pridaný widget Plex s plagátmi a kulisami. Klepnutím na názov ho otvoríte v Plex.</item>
+        <item>Nové widgety UniFi Network, Unraid a NZBHydra. Klepnutím na jednu zobrazíte súhrn s tlačidlom na celú stranu; miniaplikácia NZBHydra otvorí rýchle vyhľadávanie.</item>
+        <item>Miniaplikácie domáceho laboratória v polovičnej šírke alebo štvorci teraz zobrazujú jeden veľký obrázok s menovkou, podobne ako ostatné obrázkové karty. Výber miniaplikácií vám povie, ktorá integrácia sa má nainštalovať ako prvá, keď jedna chýba.</item>
+        <item>UniFi zobrazuje skutočné fotografie produktov, cez ktoré zariadenie sa každé z nich pripája a porty iba vo vnútri zariadenia. Sledovače klientov, počty klientov podľa zariadenia a QR kódy Wi-Fi, ktoré sú Home Assistant vypnuté, sa dajú zapnúť z aplikácie.</item>
+        <item>Unraid teraz zobrazuje každý disk, zobrazuje každý kontajner Docker raz a zoznam akcií je čitateľný na tmavých témach.</item>
+        <item>Miniaplikácia AdGuard Home kombinuje všetky vaše servery AdGuard, každý s vlastným ochranným spínačom.</item>
+        <item>NZBHydra môže odosielať výsledky do sťahovacieho programu, ktorý používa samotná NZBHydra, a zobrazuje obal, keď ho indexer poskytne. Klepnutím na obrázok ho zobrazíte väčší.</item>
+        <item>Rýchlosti sťahovania na miniaplikácii Downloads sa obnovujú každých 10 sekúnd, keď je na obrazovke.</item>
+        <item>Keď má navigačný panel viac kariet, než sa zmestí, potiahnutím prstom najprv posuniete panel na jeho koniec a až potom prejdete na ďalšiu kartu.</item>
+        <item>Nástroj na zachytávanie upozornení sa teraz zobrazuje aj na stránkach miestností a zobrazenie podľa názvu nástroja na výber miniaplikácií používa štvorcové dlaždice.</item>
+        <item>Prístupové body UniFi uvádzajú zoznam svojich pripojených klientov a QR kód Wi-Fi je možné znova vypnúť. Unraid zobrazuje využité a celkové miesto vedľa každého percenta a NZBHydra sa môže prihlásiť prostredníctvom jedinej prihlasovacej stránky, ako je OIDC, aby použil svoj vlastný downloader.</item>
+        <item>Widget UniFi dokáže namiesto prehľadu zobraziť jednu Wi-Fi sieť s jej QR kódom, jej zariadenia, klientov alebo internetový prenos. Miniaplikácia Downloads dokáže čítať frontu SABnzbd priamo so živými rýchlosťami a každým sťahovaním a Plex Nedávno pridané tiež nájde senzory nastavené v YAML.</item>
+        <item>Kamery, zvončeky a senzory UniFi Protect sa zobrazujú na stránke UniFi so živým náhľadom, ich ovládacími prvkami a posledným dňom udalostí. Front sťahovania môže pozastaviť, obnoviť alebo zastaviť každé sťahovanie a celý rad a kontajnery Unraid majú ponuku na spustenie, zastavenie, reštart alebo pozastavenie s ich stavom. Navyše: nastavenia NZBHydra pre jednotlivé domácnosti, ovládacie prvky rodinného zobrazenia pre stránky domáceho laboratória, vyšší výber miniaplikácií, správny solárny senzor pre dnešnú produkciu, viac fotografií produktov UniFi a oprava zlyhania pri výbere zariadenia v aplikácii Nájsť moje zariadenia.</item>
     </string-array>
 </resources>

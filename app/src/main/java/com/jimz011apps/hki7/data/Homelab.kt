@@ -24,6 +24,7 @@ object HomelabPlatform {
     const val QBITTORRENT = "qbittorrent"
     const val TRANSMISSION = "transmission"
     const val UNIFI = "unifi"
+    const val UNIFI_PROTECT = "unifiprotect"
     const val PLEX = "plex"
     const val SONARR = "sonarr"
     const val RADARR = "radarr"

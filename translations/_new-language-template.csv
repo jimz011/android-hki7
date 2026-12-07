@@ -3430,6 +3430,44 @@ homelab_nzbhydra_title,,NZBHydra,,needs translation
 homelab_nzbhydra_description,,Search your indexers and send a result to your downloader,,needs translation
 homelab_nzbhydra_tap_to_search,,Tap to search,,needs translation
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,,needs translation
+unifi_section_protect,,Protect,,needs translation
+protect_tab_live,,Live,,needs translation
+protect_tab_controls,,Controls,,needs translation
+protect_tab_events,,Events,,needs translation
+protect_tab_info,,Info,,needs translation
+protect_open_live,,Open live view,,needs translation
+protect_detected,,Detected,,needs translation
+protect_clear,,Clear,,needs translation
+protect_controls_none,,This device has no controls in Home Assistant.,,needs translation; don't translate Home Assistant
+protect_events_none,,No events in the last 24 hours.,,needs translation
+protect_events_loading,,Loading events…,,needs translation
+protect_press,,Press,,needs translation
+protect_confirm_press,,Press %1$s?,,needs translation; app fills in %1$s — keep them
+protect_cameras,,Cameras,,needs translation
+protect_devices,,Other devices,,needs translation
+protect_kind_camera,,Camera,,needs translation
+protect_kind_doorbell,,Doorbell,,needs translation
+protect_kind_light,,Light,,needs translation
+protect_kind_sensor,,Sensor,,needs translation
+protect_kind_chime,,Chime,,needs translation
+protect_kind_viewer,,Viewer,,needs translation
+protect_kind_lock,,Lock,,needs translation
+protect_kind_nvr,,Console,,needs translation
+protect_kind_other,,Device,,needs translation
+homelab_pause_all,,Pause all,,needs translation
+homelab_resume_all,,Resume all,,needs translation
+homelab_stop_item_title,,Stop download?,,needs translation
+homelab_stop_item_body,,%1$s is removed from the queue.,,needs translation; app fills in %1$s — keep them
+homelab_stop_item_confirm,,Stop,,needs translation
+unraid_action_start,,Start,,needs translation
+unraid_action_stop,,Stop,,needs translation
+unraid_action_restart,,Restart,,needs translation
+unraid_action_pause,,Pause,,needs translation
+unraid_action_resume,,Resume,,needs translation
+unraid_state_running,,Running,,needs translation
+unraid_state_stopped,,Stopped,,needs translation
+unraid_state_paused,,Paused,,needs translation
+unraid_state_unknown,,Unknown,,needs translation
 logs_title,,Connection log,,needs translation
 logs_subtitle,,What the app's connection to Home Assistant has been doing,,needs translation; don't translate Home Assistant
 logs_empty,,Connection log,,needs translation
@@ -3612,6 +3650,7 @@ cr_whats_new_1_4_0,63,"When the navigation bar has more tabs than fit, a swipe f
 cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, and the widget picker's by-name view uses square tiles.",,needs translation
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",,needs translation
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",,needs translation
+cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",,needs translation
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,,needs translation; app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,,needs translation

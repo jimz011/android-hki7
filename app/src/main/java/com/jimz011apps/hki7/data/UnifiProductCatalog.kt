@@ -78,8 +78,13 @@ object UnifiProductCatalog {
             val name = device["product"].obj()?.get("name").str() ?: return@forEach
             val image = device["images"].obj()?.get("default").str()
             val product = UnifiProduct(name, image?.let { imageUrl(id, it) })
+            // The controller (and so HA's device registry) reports newer gear by the code under
+            // unifi.network.model ("USWED37" for the Flex 2.5G 8 PoE), which is in none of the
+            // other lists. Protect reports its own type names, matched by product name too.
+            val networkModel = device["unifi"].obj()?.get("network").obj()?.get("model").str()
             val codes = (device["shortnames"].arr()?.mapNotNull { it.str() }.orEmpty()) +
-                listOfNotNull(device["sysid"].str(), device["sku"].str())
+                (device["sysids"].arr()?.mapNotNull { it.str() }.orEmpty()) +
+                listOfNotNull(device["sysid"].str(), device["sku"].str(), networkModel, name, "UniFi $name")
             // Network gear first: Protect and Access share some short codes.
             val isNetwork = device["line"].obj()?.get("id").str() == "unifi-network"
             codes.map(::normalize).filter { it.isNotEmpty() }.forEach { code ->

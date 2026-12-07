@@ -1714,7 +1714,7 @@ fun SettingsDialog(
                             val gatedNotes = remember(navRegistry, nzbHydraReady, navCurrentUrl, unifiNote, unraidNote, nzbNote) {
                                 val platforms = navRegistry.mapTo(HashSet()) { it.platform }
                                 buildMap {
-                                    if (navRegistry.isNotEmpty() && "unifi" !in platforms) put(Screen.Unifi.route, unifiNote)
+                                    if (navRegistry.isNotEmpty() && "unifi" !in platforms && "unifiprotect" !in platforms) put(Screen.Unifi.route, unifiNote)
                                     if (navRegistry.isNotEmpty() && platforms.none { it in com.jimz011apps.hki7.data.HomelabPlatform.UNRAID }) put(Screen.Unraid.route, unraidNote)
                                     if (!nzbHydraReady && !com.jimz011apps.hki7.data.isDemoServerUrl(navCurrentUrl)) put(Screen.NzbHydra.route, nzbNote)
                                 }
@@ -2610,7 +2610,12 @@ fun SettingsDialog(
                                 "climate" to stringResource(R.string.settings_extra_view_climate),
                                 "security" to stringResource(R.string.settings_extra_view_security),
                                 "energy" to stringResource(R.string.settings_extra_view_energy),
-                                "battery" to stringResource(R.string.settings_extra_view_battery)
+                                "battery" to stringResource(R.string.settings_extra_view_battery),
+                                // Home lab views: hidden by route like the rest, whether or not
+                                // this admin's own device has the integration.
+                                "unifi" to stringResource(R.string.unifi_title),
+                                "unraid" to stringResource(R.string.unraid_title),
+                                "nzbhydra" to stringResource(R.string.nzbhydra_title)
                             ) + pcCustomPages.map { "custom_page/${it.id}" to it.name }
                             var familyTab by remember { mutableStateOf(initialFamilyTab ?: "parental") }
                             var searchAccessPicker by remember { mutableStateOf<Pair<String, Boolean>?>(null) }

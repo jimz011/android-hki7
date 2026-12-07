@@ -681,17 +681,18 @@
         <item>UniFi entegrasyonu kurulu olduğunda Pil\'den sonra bir UniFi Network sayfası görünür; ağ geçidiniz, anahtarlarınız, erişim noktalarınız, Wi-Fi ağlarınız ve istemcilerinizle.</item>
         <item>Bir Unraid entegrasyonu kurulu olduğunda UniFi\'den sonra bir Unraid sayfası görünür; dizi kullanımı, eşlik, her disk, paylaşımlar, Docker kapsayıcıları ve sanal makinelerle.</item>
         <item>NZBHydra, Ayarlar › Bağlı uygulamalar altında yeni bir bağlı uygulamadır. Tüm dizinleyicilerinizde arama yapın ve bir sonucu doğrudan SABnzbd veya NZBGet\'e gönderin. NZB dosyası asla telefonunuza indirilmez.</item>
-        <item>Posterler ve arka planlar içeren Yeni Plex Son Eklenen widget. Plex\\\'te açmak için bir başlığa dokunun.</item>
-        <item>Yeni UniFi Ağı, Unraid ve NZBHydra widget\\\'ları. Tam sayfaya giden bir düğmeyle özet için birine dokunun; NZBHydra widget\\\'ı hızlı bir arama açar.</item>
-        <item>Yarım genişlikteki veya kare şeklindeki ev laboratuvarı widget\\\'ları artık diğer resim kartlarında olduğu gibi etiketli büyük bir resim gösteriyor. Widget seçici, bir entegrasyon eksik olduğunda ilk önce hangi entegrasyonun kurulacağını söyler.</item>
+        <item>Posterler ve arka planlar içeren Yeni Plex Son Eklenen widget. Plex\'te açmak için bir başlığa dokunun.</item>
+        <item>Yeni UniFi Ağı, Unraid ve NZBHydra widget\'ları. Tam sayfaya giden bir düğmeyle özet için birine dokunun; NZBHydra widget\'ı hızlı bir arama açar.</item>
+        <item>Yarım genişlikteki veya kare şeklindeki ev laboratuvarı widget\'ları artık diğer resim kartlarında olduğu gibi etiketli büyük bir resim gösteriyor. Widget seçici, bir entegrasyon eksik olduğunda ilk önce hangi entegrasyonun kurulacağını söyler.</item>
         <item>UniFi, her birinin hangi cihaz üzerinden bağlandığı ve yalnızca bir cihazın içindeki bağlantı noktalarını gösteren gerçek ürün fotoğraflarını gösterir. Home Assistant tarafından kapatılan istemci izleyiciler, cihaz başına istemci sayıları ve Wi-Fi QR kodları uygulamadan açılabilir.</item>
         <item>Unraid artık her diski listeliyor, her Docker kapsayıcısını bir kez gösteriyor ve Eylemler listesi karanlık temalarda okunabiliyor.</item>
-        <item>AdGuard Home widget\\\'ı, her biri kendi koruma anahtarına sahip olan tüm AdGuard sunucularınızı birleştirir.</item>
-        <item>NZBHydra, sonuçları NZBHydra\\\'nın kullandığı indiriciye gönderebilir ve bir indeksleyici sağladığında kapak resmini gösterir. Daha büyük görmek için resme dokunun.</item>
-        <item>İndirilenler widget\\\'ındaki indirme hızları, ekrandayken her 10 saniyede bir yenilenir.</item>
+        <item>AdGuard Home widget\'ı, her biri kendi koruma anahtarına sahip olan tüm AdGuard sunucularınızı birleştirir.</item>
+        <item>NZBHydra, sonuçları NZBHydra\'nın kullandığı indiriciye gönderebilir ve bir indeksleyici sağladığında kapak resmini gösterir. Daha büyük görmek için resme dokunun.</item>
+        <item>İndirilenler widget\'ındaki indirme hızları, ekrandayken her 10 saniyede bir yenilenir.</item>
         <item>Gezinti çubuğunda sığmayacak kadar çok sekme olduğunda, bir sonraki sekmeye geçmeden önce kaydırma işlemi ilk olarak çubuğu sonuna kadar kaydırır.</item>
         <item>Bildirim yakalayıcı artık oda sayfalarında da gösteriliyor ve widget seçicinin ada göre görünümünde kare döşemeler kullanılıyor.</item>
-        <item>UniFi erişim noktaları bağlı istemcilerini listeler ve bir Wi-Fi QR kodu yeniden kapatılabilir. Unraid her yüzdenin yanında kullanılan ve toplam alanı gösterir, NZBHydra ise kendi indiricisini kullanmak için OIDC gibi tek oturum açma sayfasıyla oturum açabilir.</item>
-        <item>UniFi widget\'ı genel bakış yerine QR koduyla bir Wi-Fi ağını, cihazları, istemcileri veya internet trafiğini gösterebilir. İndirmeler widget\'ı SABnzbd kuyruğunu canlı hızlar ve her indirmeyle doğrudan okuyabilir, Plex Son Eklenenler de YAML ile kurulan sensörleri bulur.</item>
+        <item>UniFi erişim noktaları bağlı istemcilerini listeler ve Wi-Fi QR kodu tekrar kapatılabilir. Unraid, her yüzde yanında kullanılan alanı ve toplam alanı gösterir ve NZBHydra, kendi indiricisini kullanmak için OIDC gibi tek bir oturum açma sayfası aracılığıyla oturum açabilir.</item>
+        <item>UniFi widget\'ı, genel bakış yerine QR kodu, cihazları, istemcileri veya internet trafiğiyle birlikte bir Wi-Fi ağını gösterebilir. İndirilenler widget\'ı, canlı hızlar ve her indirmeyle birlikte SABnzbd\'nin kuyruğunu doğrudan okuyabilir ve Plex Son Eklenenler ayrıca YAML\'de ayarlanmış sensörleri de bulur.</item>
+        <item>UniFi Koruma kameraları, kapı zilleri ve sensörleri canlı görüntü, kontrolleri ve etkinliklerin son günüyle birlikte UniFi sayfasında görünüyor. İndirilenler kuyruğu, her bir indirmeyi ve tüm kuyruğu duraklatabilir, devam ettirebilir veya durdurabilir ve Unraid kapsayıcıları, bunları durumlarıyla birlikte başlatmak, durdurmak, yeniden başlatmak veya duraklatmak için bir menüye sahiptir. Artı: ev başına NZBHydra ayarları, ev laboratuvar sayfaları için aile görünümü kontrolleri, daha uzun bir widget seçici, günümüzün prodüksiyonu için doğru güneş sensörü, daha fazla UniFi ürün fotoğrafı ve Cihazlarımı Bul\'da bir cihaz seçerken meydana gelen kilitlenme düzeltmesi.</item>
     </string-array>
 </resources>

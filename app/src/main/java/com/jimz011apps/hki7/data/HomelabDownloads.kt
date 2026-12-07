@@ -84,7 +84,18 @@ data class DownloadItem(
     val source: String,
     val extra: String? = null,
     val addedAt: OffsetDateTime? = null,
-)
+    /** What the client calls this item (SABnzbd's nzo_id, Transmission's torrent id), for per-item control. */
+    val itemId: String? = null,
+    /** The integration it came from, and its config entry, when it can be controlled. */
+    val platform: String? = null,
+    val configEntryId: String? = null,
+) {
+    /** SABnzbd (directly) and Transmission (through HA's services) can pause, resume and remove one item. */
+    val isControllable: Boolean
+        get() = itemId != null && (platform == HomelabPlatform.SABNZBD || (platform == HomelabPlatform.TRANSMISSION && configEntryId != null))
+    val isPaused: Boolean
+        get() = status?.let { it.contains("paus", ignoreCase = true) || it.contains("stop", ignoreCase = true) } == true
+}
 
 private val TORRENT_COUNT_KEYS = listOf("active", "paused", "inactive", "seeding", "started", "completed", "errored", "all", "total")
 
@@ -198,7 +209,7 @@ fun DownloadClient.read(byId: (String) -> HAEntity?): DownloadClientReading {
 
 /** Torrents from `qbittorrent.get_torrents` / `transmission.get_torrents`, or a `torrent_info`
  *  attribute from older Transmission builds. */
-fun parseTorrentItems(response: JsonObject?, source: String): List<DownloadItem> =
+fun parseTorrentItems(response: JsonObject?, source: String, platform: String? = null, configEntryId: String? = null): List<DownloadItem> =
     response.responseItems("torrents").map { (key, item) ->
         val percent = item["percent_done"].num() ?: item["progress"].num()?.let { if (it <= 1.0) it * 100 else it }
         DownloadItem(
@@ -210,7 +221,10 @@ fun parseTorrentItems(response: JsonObject?, source: String): List<DownloadItem>
             leftBytes = item["amount_left"].num() ?: item["left_until_done"].num(),
             ratio = item["ratio"].num(),
             source = source,
-            addedAt = item["added_date"].str()?.let { runCatching { OffsetDateTime.parse(it) }.getOrNull() }
+            addedAt = item["added_date"].str()?.let { runCatching { OffsetDateTime.parse(it) }.getOrNull() },
+            itemId = item["id"].str() ?: item["hash"].str(),
+            platform = platform,
+            configEntryId = configEntryId
         )
     }.sortedWith(compareBy<DownloadItem>({ (it.percent ?: 0.0) >= 100.0 }, { -(it.percent ?: 0.0) }))
 

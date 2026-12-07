@@ -66,6 +66,9 @@ private class DownloadsLive(
     val sabConfigured: Boolean,
     val sabQueue: com.jimz011apps.hki7.data.SabnzbdQueue?,
     val sabError: String?,
+    val sabConfig: com.jimz011apps.hki7.data.SabnzbdDirectConfig = com.jimz011apps.hki7.data.SabnzbdDirectConfig(),
+    /** Reload SABnzbd's queue now, after a control changed it. */
+    val refreshSab: () -> Unit = {},
 )
 
 @Composable
@@ -117,7 +120,7 @@ private fun rememberDownloadClients(widget: HKIHomelabWidget, viewModel: MainVie
             ) else reading
         }
     }
-    return DownloadsLive(readings, sabClient != null, sabConfig.isConfigured, sab, direct.error.takeIf { directOn })
+    return DownloadsLive(readings, sabClient != null, sabConfig.isConfigured, sab, direct.error.takeIf { directOn }, sabConfig, direct.refresh)
 }
 
 @Composable
@@ -249,6 +252,12 @@ private fun PauseResumeButton(reading: DownloadClientReading, actions: HomelabAc
     }
 }
 
+private fun canResumeClient(client: DownloadClient) = client.resumeButtonId != null || client.runSwitchId != null || client.platform == HomelabPlatform.NZBGET
+private fun canPauseClient(client: DownloadClient) = client.pauseButtonId != null || client.runSwitchId != null || client.platform == HomelabPlatform.NZBGET
+
+/** [paused] is the state it is in now: true resumes it, false pauses it. */
+private fun setClient(client: DownloadClient, paused: Boolean, actions: HomelabActions) = toggleClient(client, paused, actions)
+
 private fun toggleClient(client: DownloadClient, paused: Boolean, actions: HomelabActions) {
     when {
         paused && client.resumeButtonId != null -> actions.press(client.resumeButtonId)
@@ -291,6 +300,7 @@ private fun DownloadsDialog(
             .distinct()
         torrentClients to arrEntries
     }
+    val queueControl = rememberQueueControl()
     val queue = rememberServiceData(queueSources to (tab == "queue"), every = if (tab == "queue") 10.seconds else null, initial = emptyList<DownloadItem>()) {
         if (tab != "queue") return@rememberServiceData emptyList()
         val (torrentClients, arrEntries) = queueSources
@@ -308,7 +318,7 @@ private fun DownloadsDialog(
                         put("torrent_filter", "all")
                     })
                 }
-                items += parseTorrentItems(response, client.name)
+                items += parseTorrentItems(response, client.name, client.platform, client.configEntryId)
             }
         }
         arrEntries.forEach { (platform, entryId) ->
@@ -365,7 +375,19 @@ private fun DownloadsDialog(
                     allItems.isEmpty() -> HomelabEmptyState("mdi:playlist-check", stringResource(R.string.homelab_queue_empty))
                     else -> allItems.groupBy { it.source }.forEach { (source, items) ->
                         HomelabSectionLabel(source, items.size.toString())
-                        items.forEach { DownloadItemRow(it) }
+                        // The provider's own pause and resume, for its whole queue.
+                        val reading = readings.firstOrNull { it.client.name == source }
+                        val sabDirect = items.any { it.platform == HomelabPlatform.SABNZBD } && live.sabConfig.isConfigured
+                        if (reading != null || sabDirect) {
+                            QueueGroupControls(
+                                canPause = sabDirect || reading?.let { canPauseClient(it.client) } == true,
+                                canResume = sabDirect || reading?.let { canResumeClient(it.client) } == true,
+                                enabled = sabDirect || reading?.isAvailable == true,
+                                onPause = { queueControl.run(live) { if (sabDirect) sab(live).setPaused(true) else setClient(reading!!.client, paused = false, actions) } },
+                                onResume = { queueControl.run(live) { if (sabDirect) sab(live).setPaused(false) else setClient(reading!!.client, paused = true, actions) } },
+                            )
+                        }
+                        items.forEach { item -> DownloadItemRow(item, if (item.isControllable) queueControl.forItem(item, live, actions, queue.refresh) else null) }
                     }
                 }
                 if (queue.error != null) {
@@ -521,8 +543,77 @@ private fun torrentCountLabel(key: String): String = stringResource(
     }
 )
 
+/** Runs queue controls off the main thread and reports failures, like [HomelabActions]. */
+private class QueueControl(
+    private val scope: kotlinx.coroutines.CoroutineScope,
+    private val context: android.content.Context,
+    private val failed: String,
+) {
+    fun run(live: DownloadsLive, after: () -> Unit = {}, block: suspend () -> Unit) {
+        scope.launch {
+            runCatching { block() }
+                .onSuccess { kotlinx.coroutines.delay(400); live.refreshSab(); after() }
+                .onFailure { android.widget.Toast.makeText(context, failed.format(it.message ?: ""), android.widget.Toast.LENGTH_SHORT).show() }
+        }
+    }
+
+    fun forItem(item: DownloadItem, live: DownloadsLive, actions: HomelabActions, refresh: () -> Unit) = ItemControls(
+        paused = item.isPaused,
+        onPause = { run(live, refresh) { itemCommand(item, live, actions, "pause") } },
+        onResume = { run(live, refresh) { itemCommand(item, live, actions, "resume") } },
+        onStop = { run(live, refresh) { itemCommand(item, live, actions, "remove") } },
+    )
+
+    private suspend fun itemCommand(item: DownloadItem, live: DownloadsLive, actions: HomelabActions, command: String) {
+        val id = item.itemId ?: return
+        when (item.platform) {
+            HomelabPlatform.SABNZBD -> when (command) {
+                "pause" -> sab(live).pauseItem(id)
+                "resume" -> sab(live).resumeItem(id)
+                else -> sab(live).deleteItem(id)
+            }
+            HomelabPlatform.TRANSMISSION -> {
+                val service = when (command) { "pause" -> "stop_torrent"; "resume" -> "start_torrent"; else -> "remove_torrent" }
+                actions.call("transmission", service, buildJsonObject {
+                    put("entry_id", item.configEntryId)
+                    put("id", id.toIntOrNull()?.let { kotlinx.serialization.json.JsonPrimitive(it) } ?: kotlinx.serialization.json.JsonPrimitive(id))
+                })
+            }
+        }
+    }
+}
+
+private fun sab(live: DownloadsLive) = com.jimz011apps.hki7.data.SabnzbdDirectClient(live.sabConfig)
+
 @Composable
-private fun DownloadItemRow(item: DownloadItem) {
+private fun rememberQueueControl(): QueueControl {
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val failed = stringResource(R.string.homelab_action_failed)
+    return remember(scope) { QueueControl(scope, context, failed) }
+}
+
+private class ItemControls(val paused: Boolean, val onPause: () -> Unit, val onResume: () -> Unit, val onStop: () -> Unit)
+
+@Composable
+private fun QueueGroupControls(canPause: Boolean, canResume: Boolean, enabled: Boolean, onPause: () -> Unit, onResume: () -> Unit) {
+    if (!canPause && !canResume) return
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        if (canPause) OutlinedButton(onClick = onPause, enabled = enabled, modifier = Modifier.weight(1f)) {
+            MdiIcon("mdi:pause", size = 16.dp)
+            Spacer(Modifier.width(6.dp))
+            Text(stringResource(R.string.homelab_pause_all), maxLines = 1)
+        }
+        if (canResume) OutlinedButton(onClick = onResume, enabled = enabled, modifier = Modifier.weight(1f)) {
+            MdiIcon("mdi:play", size = 16.dp)
+            Spacer(Modifier.width(6.dp))
+            Text(stringResource(R.string.homelab_resume_all), maxLines = 1)
+        }
+    }
+}
+
+@Composable
+private fun DownloadItemRow(item: DownloadItem, controls: ItemControls? = null) {
     val appColors = LocalHKIAppColors.current
     val done = (item.percent ?: 0.0) >= 99.95
     val paused = item.status?.contains("paus", ignoreCase = true) == true || item.status?.contains("stop", ignoreCase = true) == true
@@ -544,5 +635,25 @@ private fun DownloadItemRow(item: DownloadItem) {
             item.extra?.let { add(it) }
         }.joinToString("  ·  ")
         Text(detail, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        if (controls != null) {
+            var confirmStop by remember { mutableStateOf(false) }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.End)) {
+                FilledTonalIconButton(onClick = if (controls.paused) controls.onResume else controls.onPause, modifier = Modifier.size(36.dp)) {
+                    MdiIcon(if (controls.paused) "mdi:play" else "mdi:pause", size = 18.dp)
+                }
+                FilledTonalIconButton(onClick = { confirmStop = true }, modifier = Modifier.size(36.dp)) {
+                    MdiIcon("mdi:stop", size = 18.dp)
+                }
+            }
+            if (confirmStop) {
+                com.jimz011apps.hki7.ui.components.ModernAlertDialog(
+                    onDismissRequest = { confirmStop = false },
+                    title = { Text(stringResource(R.string.homelab_stop_item_title)) },
+                    text = { Text(stringResource(R.string.homelab_stop_item_body, item.name)) },
+                    confirmButton = { androidx.compose.material3.Button(onClick = { confirmStop = false; controls.onStop() }) { Text(stringResource(R.string.homelab_stop_item_confirm)) } },
+                    dismissButton = { TextButton(onClick = { confirmStop = false }) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
+                )
+            }
+        }
     }
 }

@@ -3390,9 +3390,13 @@ fun AddRoomWidgetDialog(
             ),
             elevation = CardDefaults.cardElevation(defaultElevation = 14.dp)
         ) {
+            // Most of the screen: at a fixed 560 dp the picker showed a few rows on tall phones
+            // and grew or shrank as you moved between categories. Capped so short (landscape)
+            // screens still fit the dialog.
+            val pickerHeight = (androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp * 0.85f).dp
             Column(
                 modifier = Modifier
-                    .heightIn(min = 520.dp, max = 560.dp)
+                    .height(pickerHeight.coerceAtMost(900.dp))
                     .background(
                         Brush.verticalGradient(
                             listOf(

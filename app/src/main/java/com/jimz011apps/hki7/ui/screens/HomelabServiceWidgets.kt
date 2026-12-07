@@ -584,9 +584,18 @@ private fun rememberPlexRecent(widget: HKIHomelabWidget, viewModel: MainViewMode
     // Sensors set up in YAML (`platform: plex_recently_added`) have no unique id and so no
     // registry entry: look for Plex-named sensors among the states too. Only the ids are watched,
     // so this recomposes when such a sensor appears, not on every state change.
+    // A YAML sensor named by the user ("Recently Added Movies") has no "plex" in its id at all, so
+    // also take any sensor carrying an upcoming-media-card list whose titles come from Plex.
     val stateIds by remember(viewModel) {
         viewModel.entitiesById
-            .map { byId -> byId.keys.filter { it.startsWith("sensor.") && it.contains("plex", ignoreCase = true) }.sorted() }
+            .map { byId ->
+                byId.values.filter { e ->
+                    e.entity_id.startsWith("sensor.") && (
+                        (e.entity_id.contains("plex", ignoreCase = true) && e.attributes?.containsKey("data") != false) ||
+                            isPlexUpcomingMediaSensor(e)
+                        )
+                }.map { it.entity_id }.sorted()
+            }
             .distinctUntilChanged()
     }.collectAsState(initial = emptyList())
     val candidates = remember(cardSensors, librarySensors, stateIds) { (cardSensors + stateIds).distinct() - librarySensors.toSet() }
@@ -600,6 +609,20 @@ private fun rememberPlexRecent(widget: HKIHomelabWidget, viewModel: MainViewMode
             .sortedByDescending { it.at?.toInstant() }
     }
     return items to (registry.isNotEmpty() || items.isNotEmpty())
+}
+
+/** An upcoming-media-card sensor (a `data` list headed by its `title_default` templates) fed by Plex. */
+internal fun isPlexUpcomingMediaSensor(e: com.jimz011apps.hki7.data.HAEntity): Boolean {
+    val raw = e.attributes?.get("data") ?: return false
+    val text = (raw as? kotlinx.serialization.json.JsonPrimitive)?.takeIf { it.isString }?.content
+    val list = raw as? kotlinx.serialization.json.JsonArray
+        ?: text?.let { runCatching { kotlinx.serialization.json.Json.parseToJsonElement(it) as? kotlinx.serialization.json.JsonArray }.getOrNull() }
+        ?: return false
+    val head = list.firstOrNull() as? kotlinx.serialization.json.JsonObject ?: return false
+    if (!head.containsKey("title_default")) return false
+    if (e.entity_id.contains("recently_added") || e.entity_id.contains("plex", ignoreCase = true)) return true
+    val sample = list.drop(1).take(3).joinToString(" ").lowercase()
+    return "plex" in sample
 }
 
 @Composable

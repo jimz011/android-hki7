@@ -163,6 +163,12 @@ fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
     val entities by flow.collectAsState()
     val states = remember(entities) { UnraidStates(entities.associateBy { it.entity_id }) }
     val actions = rememberHomelabActions(viewModel)
+    // Container and VM services the installed Unraid integration offers (restart, pause …), read
+    // once from HA's service list; start/stop fall back to each container's switch.
+    val workloadServices = rememberServiceData(key = "unraid-services", every = null, initial = emptyList<com.jimz011apps.hki7.data.HAActionDefinition>(), cacheKey = "unraid_services") {
+        viewModel.getAutomationActions().filter { it.key.substringBefore('.') in HomelabPlatform.UNRAID }
+    }.value
+    val entryBySwitch = remember(registry) { registry.filter { it.platform in HomelabPlatform.UNRAID }.associate { it.entity_id to it.config_entry_id } }
 
     var section by rememberSaveable { mutableStateOf("overview") }
     var openDisk by remember { mutableStateOf<UnraidDisk?>(null) }
@@ -253,7 +259,7 @@ fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                         stringResource(R.string.unraid_running, server.containers.count { states[it.switchId]?.state == "on" }, server.containers.size)
                     )
                 }
-                item(key = "docker") { WorkloadList(server.containers, states, actions, "mdi:docker", if (section == "overview") 8 else Int.MAX_VALUE) { section = "docker" } }
+                item(key = "docker") { WorkloadList(server.containers, states, actions, "mdi:docker", if (section == "overview") 8 else Int.MAX_VALUE, WorkloadKind.CONTAINER, workloadServices, entryBySwitch) { section = "docker" } }
             }
             if ((section == "overview" || section == "vms") && server.vms.isNotEmpty()) {
                 item {
@@ -262,7 +268,7 @@ fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                         stringResource(R.string.unraid_running, server.vms.count { states[it.switchId]?.state == "on" }, server.vms.size)
                     )
                 }
-                item(key = "vms") { WorkloadList(server.vms, states, actions, "mdi:monitor", Int.MAX_VALUE) {} }
+                item(key = "vms") { WorkloadList(server.vms, states, actions, "mdi:monitor", Int.MAX_VALUE, WorkloadKind.VM, workloadServices, entryBySwitch) {} }
             }
             if (section == "system") {
                 item { UnraidHero(server, states, arrayUsage) }
@@ -655,6 +661,50 @@ private fun GenericLine(entity: HAEntity?, id: String, icon: String) {
     ReadingLine(icon, entity?.friendlyName ?: id, value, null)
 }
 
+internal enum class WorkloadKind { CONTAINER, VM }
+
+private enum class WorkloadVerb(val icon: String, val label: Int) {
+    START("mdi:play", R.string.unraid_action_start),
+    STOP("mdi:stop", R.string.unraid_action_stop),
+    RESTART("mdi:restart", R.string.unraid_action_restart),
+    PAUSE("mdi:pause", R.string.unraid_action_pause),
+    RESUME("mdi:play-pause", R.string.unraid_action_resume),
+}
+
+/** Which verb an integration service performs on a container or VM, if any ("docker_restart" → RESTART). */
+private fun workloadVerb(service: String, kind: WorkloadKind): WorkloadVerb? {
+    val s = service.substringAfter('.').lowercase(Locale.ROOT)
+    val forKind = when (kind) {
+        WorkloadKind.CONTAINER -> "container" in s || "docker" in s
+        WorkloadKind.VM -> "vm" in s.split('_') || "virtual" in s || s.startsWith("vm")
+    }
+    if (!forKind) return null
+    return when {
+        "restart" in s || "reboot" in s -> WorkloadVerb.RESTART
+        "unpause" in s || "resume" in s -> WorkloadVerb.RESUME
+        "pause" in s -> WorkloadVerb.PAUSE
+        "start" in s -> WorkloadVerb.START
+        "stop" in s || "shutdown" in s -> WorkloadVerb.STOP
+        else -> null
+    }
+}
+
+/** What the workload is doing: its own state/status reading when there is one, else its switch. */
+private fun workloadState(w: UnraidWorkload, states: UnraidStates): String? {
+    val reading = w.metrics.entries.firstOrNull { (k, id) -> (k == "state" || k == "status") && !id.startsWith("button.") }?.let { states[it.value] }
+    reading?.state?.takeUnless { reading.isUnavailable }?.let { return it.lowercase(Locale.ROOT) }
+    return when (states[w.switchId]?.state) { "on" -> "running"; "off" -> "stopped"; else -> null }
+}
+
+@Composable
+private fun workloadStateLabel(state: String?): Pair<String, Color> = when {
+    state == null -> stringResource(R.string.unraid_state_unknown) to Color(0xFF8E8E93)
+    "pause" in state -> stringResource(R.string.unraid_state_paused) to Color(0xFFFF9F0A)
+    state == "running" || state == "on" || state == "started" || state == "up" -> stringResource(R.string.unraid_state_running) to Color(0xFF34C759)
+    state == "stopped" || state == "off" || state == "exited" || state == "shutoff" || state == "down" -> stringResource(R.string.unraid_state_stopped) to Color(0xFF8E8E93)
+    else -> state.replaceFirstChar { it.titlecase(Locale.getDefault()) } to Color(0xFF0A84FF)
+}
+
 @Composable
 private fun WorkloadList(
     items: List<UnraidWorkload>,
@@ -662,24 +712,130 @@ private fun WorkloadList(
     actions: HomelabActions,
     icon: String,
     limit: Int,
+    kind: WorkloadKind,
+    services: List<com.jimz011apps.hki7.data.HAActionDefinition>,
+    entryBySwitch: Map<String, String?>,
     onShowAll: () -> Unit
 ) {
     val sorted = items.sortedWith(compareBy({ states[it.switchId]?.state != "on" }, { it.name.lowercase() }))
+    val verbServices = remember(services, kind) {
+        services.mapNotNull { def -> workloadVerb(def.key, kind)?.let { it to def } }.distinctBy { it.first }.toMap()
+    }
     HomelabRow {
         sorted.take(limit).forEach { w ->
-            val sw = states[w.switchId]
-            val cpu = w.metrics.entries.firstOrNull { "cpu" in it.key }?.let { states[it.value]?.numberValue }
-            val mem = w.metrics.entries.firstOrNull { "mem" in it.key }?.let { states[it.value] }
-            val subtitle = listOfNotNull(
-                cpu?.let { "CPU ${pct(it)}" },
-                mem?.let { m -> m.sizeOrNull()?.takeIf { m.unit?.endsWith("B") == true }?.let(::formatBytes) ?: pct(m.numberValue) }
-            ).joinToString(" · ").ifEmpty { null }
-            if (w.switchId != null) {
-                HomelabSwitchRow(w.name, subtitle, icon, sw?.state == "on", enabled = sw?.isUnavailable == false) { actions.setSwitch(w.switchId, it) }
-            } else {
-                ReadingLine(icon, w.name, subtitle ?: "—", null)
-            }
+            WorkloadRow(w, states, actions, icon, verbServices, entryBySwitch)
         }
         if (items.size > limit) TextButton(onClick = onShowAll) { Text(stringResource(R.string.unraid_show_all, items.size)) }
+    }
+}
+
+/**
+ * A container or VM: its state, readings and a menu of what can be done to it — start and stop
+ * through its switch or the integration's services, restart and pause where the integration (or
+ * a per-container button) offers them.
+ */
+@Composable
+private fun WorkloadRow(
+    w: UnraidWorkload,
+    states: UnraidStates,
+    actions: HomelabActions,
+    icon: String,
+    verbServices: Map<WorkloadVerb, com.jimz011apps.hki7.data.HAActionDefinition>,
+    entryBySwitch: Map<String, String?>,
+) {
+    val appColors = LocalHKIAppColors.current
+    val sw = states[w.switchId]
+    val cpu = w.metrics.entries.firstOrNull { "cpu" in it.key }?.let { states[it.value]?.numberValue }
+    val mem = w.metrics.entries.firstOrNull { "mem" in it.key }?.let { states[it.value] }
+    val subtitle = listOfNotNull(
+        cpu?.let { "CPU ${pct(it)}" },
+        mem?.let { m -> m.sizeOrNull()?.takeIf { m.unit?.endsWith("B") == true }?.let(::formatBytes) ?: pct(m.numberValue) }
+    ).joinToString(" · ").ifEmpty { null }
+    val state = workloadState(w, states)
+    val (stateText, stateColor) = workloadStateLabel(state)
+    val running = state != null && workloadStateLabel(state).second == Color(0xFF34C759)
+    val paused = state?.contains("pause") == true
+
+    // Every verb with a way to do it: a per-container button, the integration's service, or the switch.
+    val buttons = w.metrics.filter { it.value.startsWith("button.") }.mapKeys { it.key.removePrefix("button_") }
+    fun run(verb: WorkloadVerb) {
+        buttons[verb.name.lowercase(Locale.ROOT)]?.let { actions.press(it); return }
+        val def = verbServices[verb]
+        if (def != null) {
+            val identity = sw?.attrString("container_name") ?: sw?.attrString("name") ?: sw?.attrString("vm_name") ?: w.name
+            val id = sw?.attrString("container_id") ?: sw?.attrString("id") ?: sw?.attrString("uuid") ?: identity
+            val payload = kotlinx.serialization.json.buildJsonObject {
+                def.fields.forEach { f ->
+                    val k = f.key.lowercase(Locale.ROOT)
+                    when {
+                        "entry" in k -> w.switchId?.let { entryBySwitch[it] }?.let { put(f.key, kotlinx.serialization.json.JsonPrimitive(it)) }
+                        k.endsWith("_id") || k == "id" || "uuid" in k -> put(f.key, kotlinx.serialization.json.JsonPrimitive(id))
+                        "container" in k || "vm" in k || k == "name" || "domain" in k -> put(f.key, kotlinx.serialization.json.JsonPrimitive(identity))
+                    }
+                }
+                if (def.supportsTarget && w.switchId != null && def.fields.none { "container" in it.key || "vm" in it.key || it.key == "name" }) {
+                    put("entity_id", kotlinx.serialization.json.JsonPrimitive(w.switchId))
+                }
+            }
+            actions.call(def.key.substringBefore('.'), def.key.substringAfter('.'), payload)
+            return
+        }
+        if (w.switchId != null) when (verb) {
+            WorkloadVerb.START, WorkloadVerb.RESUME -> actions.setSwitch(w.switchId, true)
+            WorkloadVerb.STOP, WorkloadVerb.PAUSE -> actions.setSwitch(w.switchId, false)
+            WorkloadVerb.RESTART -> Unit
+        }
+    }
+    val available = WorkloadVerb.entries.filter { verb ->
+        val possible = buttons.containsKey(verb.name.lowercase(Locale.ROOT)) || verbServices.containsKey(verb) ||
+            (w.switchId != null && (verb == WorkloadVerb.START || verb == WorkloadVerb.STOP))
+        possible && when (verb) {
+            WorkloadVerb.START -> !running && !paused
+            WorkloadVerb.STOP -> running || paused
+            WorkloadVerb.RESTART -> running
+            WorkloadVerb.PAUSE -> running
+            WorkloadVerb.RESUME -> paused
+        }
+    }
+    var menu by remember { mutableStateOf(false) }
+    var confirm by remember { mutableStateOf<WorkloadVerb?>(null) }
+    Row(
+        Modifier.fillMaxWidth().padding(vertical = 2.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
+        HomelabIconBadge(icon, if (running) MaterialTheme.colorScheme.primary else appColors.onMuted, 30.dp)
+        Column(Modifier.weight(1f)) {
+            Text(w.name, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            if (subtitle != null) Text(subtitle, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        }
+        HomelabStatusChip(stateText, stateColor)
+        Box {
+            androidx.compose.material3.IconButton(
+                onClick = { menu = true },
+                enabled = available.isNotEmpty() && sw?.isUnavailable != true,
+                modifier = Modifier.size(32.dp)
+            ) { MdiIcon("mdi:dots-vertical", tint = appColors.onMuted, size = 20.dp) }
+            androidx.compose.material3.DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+                available.forEach { verb ->
+                    androidx.compose.material3.DropdownMenuItem(
+                        text = { Text(stringResource(verb.label)) },
+                        leadingIcon = { MdiIcon(verb.icon, size = 18.dp) },
+                        onClick = {
+                            menu = false
+                            if (verb == WorkloadVerb.STOP || verb == WorkloadVerb.RESTART) confirm = verb else run(verb)
+                        }
+                    )
+                }
+            }
+        }
+    }
+    confirm?.let { verb ->
+        AlertDialog(
+            onDismissRequest = { confirm = null },
+            title = { Text(stringResource(R.string.unraid_action_confirm, stringResource(verb.label), w.name)) },
+            confirmButton = { androidx.compose.material3.Button(onClick = { confirm = null; run(verb) }) { Text(stringResource(verb.label)) } },
+            dismissButton = { TextButton(onClick = { confirm = null }) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
+        )
     }
 }

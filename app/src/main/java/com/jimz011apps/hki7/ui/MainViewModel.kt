@@ -603,6 +603,16 @@ internal fun resolveHomeAssistantEnergyCarbonEntity(
         ?: platformCandidates.firstOrNull { registryUnit(it) == "%" }?.entity_id
 }
 
+/** Energy sensors that reset every day (inverters name them "today", "daily", "day"). */
+internal fun isDailyEnergyName(name: String): Boolean =
+    !isCumulativeEnergyName(name) &&
+        listOf("today", "daily", "vandaag", "heute", "aujourd", "oggi", "hoy", "idag", "i dag").any(name::contains) ||
+        Regex("""(day|dag|tag|jour)""").containsMatchIn(name) && !isCumulativeEnergyName(name)
+
+/** Energy sensors that never reset (lifetime/total) or cover a longer period. */
+internal fun isCumulativeEnergyName(name: String): Boolean =
+    listOf("lifetime", "total", "totaal", "gesamt", "year", "month", "week", "7 days", "seven", "jaar", "maand").any(name::contains)
+
 /** Enrich an Energy preferences import with useful entities belonging to the same HA devices.
  * `energy/get_prefs` only names the statistics selected by the user; the live power, phase,
  * current, voltage, and supporting source sensors remain discoverable through the registries. */
@@ -720,9 +730,11 @@ internal fun importRelatedHomeAssistantEnergyEntities(
             solarPowerEntityId = fill("solar_power", result.solarPowerEntityId, entities.pick {
                 isPower(it) && listOf("solar", "production", "current").any(it.normalizedName()::contains)
             } ?: entities.pick { isPower(it) }),
+            // Only a sensor that resets daily: the catch-all fallback used to land on the
+            // inverter's lifetime counter whenever no name said "today".
             solarEnergyEntityId = fill("solar_kwh", result.solarEnergyEntityId, entities.pick {
-                isEnergy(it) && (it.normalizedName().contains("today") || it.normalizedName().contains("daily"))
-            } ?: entities.pick { isEnergy(it) }),
+                isEnergy(it) && isDailyEnergyName(it.normalizedName())
+            } ?: entities.singleOrNull { isEnergy(it) && !isCumulativeEnergyName(it.normalizedName()) }?.entity_id),
             solarLast7DaysEntityId = fill("solar_7d", result.solarLast7DaysEntityId, entities.pick {
                 isEnergy(it) && (it.normalizedName().contains("7 days") || it.normalizedName().contains("seven"))
             }),
@@ -3252,6 +3264,12 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         }
     }
 
+    /** One entity's history, for screens that hold it themselves (UniFi Protect's event list). */
+    suspend fun entityHistoryNow(entityId: String, hours: Long = 24): List<com.jimz011apps.hki7.data.HAHistoryEntry> {
+        val currentClient = client ?: return emptyList()
+        return withContext(Dispatchers.Default) { currentClient.getEntityHistory(entityId, hours, true) }
+    }
+
     fun fetchEntityHistory(entityId: String, hours: Long = 24, significantChangesOnly: Boolean = true) {
         val currentClient = client ?: return
         // Decoding a large history/logbook payload and matching actors across them is real CPU work,
@@ -3691,6 +3709,14 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                 // related device entities inferred above. Individual app overrides remain final.
                 fun roleValue(role: String, currentValue: String?, haValue: String?, inferredValue: String?): String? =
                     if (role in current.customizedEntityRoles) currentValue else haValue ?: inferredValue
+                val haSolarEnergyId = solar?.text("stat_energy_from")
+                val solarTodayId = related.solarEnergyEntityId?.takeIf { id ->
+                    id != haSolarEnergyId && _entities.value.firstOrNull { it.entity_id == id }
+                        ?.let { isDailyEnergyName((it.friendlyName ?: it.entity_id).lowercase()) } == true
+                }.takeIf {
+                    haSolarEnergyId == null || _entities.value.firstOrNull { it.entity_id == haSolarEnergyId }
+                        ?.let { isDailyEnergyName((it.friendlyName ?: it.entity_id).lowercase()) } != true
+                }
                 val imported = related.copy(
                     usesHomeAssistantEnergyPreferences = true,
                     hasImportedRelatedEntities = true,
@@ -3698,7 +3724,15 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     gridExportEntityId = roleValue("export_kwh", current.gridExportEntityId, grid?.text("stat_energy_to"), related.gridExportEntityId),
                     gridPowerEntityId = roleValue("grid_power", current.gridPowerEntityId, gridPowerRate, related.gridPowerEntityId),
                     energyCostEntityId = roleValue("cost", current.energyCostEntityId, grid?.text("stat_cost"), related.energyCostEntityId),
-                    solarEnergyEntityId = roleValue("solar_kwh", current.solarEnergyEntityId, solar?.text("stat_energy_from"), related.solarEnergyEntityId),
+                    // HA's Energy dashboard wants an ever-growing counter, so its solar source is
+                    // usually the lifetime sensor. The app shows this role as "today", so a daily
+                    // sensor on the same device wins and HA's counter fills the lifetime slot.
+                    solarEnergyEntityId = roleValue("solar_kwh", current.solarEnergyEntityId, solarTodayId ?: haSolarEnergyId, related.solarEnergyEntityId),
+                    solarLifetimeEntityId = roleValue(
+                        "solar_lifetime", current.solarLifetimeEntityId,
+                        haSolarEnergyId?.takeIf { solarTodayId != null && related.solarLifetimeEntityId == null },
+                        related.solarLifetimeEntityId
+                    ),
                     solarPowerEntityId = roleValue("solar_power", current.solarPowerEntityId, solarPowerRate, related.solarPowerEntityId),
                     batteryPowerEntityId = roleValue("battery_power", current.batteryPowerEntityId, batteryPowerRate, related.batteryPowerEntityId),
                     batteryEntityId = roleValue("battery_pct", current.batteryEntityId, battery?.text("stat_soc"), related.batteryEntityId),

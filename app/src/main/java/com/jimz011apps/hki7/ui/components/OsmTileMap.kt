@@ -47,6 +47,8 @@ import kotlin.math.tan
 
 private const val MIN_MAP_ZOOM = 3f
 private const val MAX_MAP_ZOOM = 19f
+/** Largest on-screen tile drawn; beyond this the layer is a level or more behind the camera. */
+private const val MAX_TILE_PX = 8192f
 
 /**
  * Where a [OsmTileMap] is looking: a centre and a *continuous* zoom level.
@@ -236,6 +238,14 @@ private fun TileLayer(camera: MapCamera, level: Int, colorFilter: ColorFilter?, 
                     // Size and position from the camera at placement time, so a pinch never
                     // recomposes the tile — and +1px so neighbours overlap instead of seaming.
                     val size = tileScreenSize(camera, level)
+                    // A jump of many levels at once (Find my devices framing one device at 16
+                    // from a world view) lays out a frame with the new zoom before this layer has
+                    // recomposed for the new level: its tiles would be millions of pixels wide,
+                    // which Constraints cannot hold and crashed the app. Skip that frame.
+                    if (size !in 1f..MAX_TILE_PX) {
+                        val empty = measurable.measure(Constraints.fixed(0, 0))
+                        return@layout layout(0, 0) { empty.place(0, 0) }
+                    }
                     val px = size.roundToInt() + 1
                     val placeable = measurable.measure(Constraints.fixed(px, px))
                     layout(px, px) {
@@ -266,7 +276,8 @@ private fun tileOrigin(camera: MapCamera): Offset {
 
 private fun visibleTiles(camera: MapCamera, level: Int): List<TileId> {
     val size = tileScreenSize(camera, level)
-    if (size <= 0f) return emptyList()
+    // Same stale-level case from the other side: tiles a few pixels wide would be thousands.
+    if (size !in 1f..MAX_TILE_PX) return emptyList()
     val origin = tileOrigin(camera)
     val firstX = floor(-origin.x / size).toInt()
     val lastX = floor((camera.viewport.width - origin.x) / size).toInt()

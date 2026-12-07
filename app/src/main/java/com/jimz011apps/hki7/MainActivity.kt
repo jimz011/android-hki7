@@ -744,7 +744,7 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
         if (tabRegistry.isNotEmpty()) {
             val platforms = tabRegistry.mapTo(HashSet()) { it.platform }
             integrationTabsHolder[0] = buildSet {
-                if ("unifi" in platforms) add(Screen.Unifi.route)
+                if ("unifi" in platforms || "unifiprotect" in platforms) add(Screen.Unifi.route)
                 if (platforms.any { it in com.jimz011apps.hki7.data.HomelabPlatform.UNRAID }) add(Screen.Unraid.route)
             }
         }
@@ -1425,6 +1425,10 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                     if (visibleRooms.isEmpty()) {
                         LaunchedEffect(Unit) { navController.popBackStack() }
                     } else {
+                        // Same single grabber as the tab pager: drawn by each room it slid along
+                        // with the header on every swipe.
+                        val roomGrabberTops = remember { androidx.compose.runtime.mutableStateMapOf<Int, androidx.compose.ui.unit.Dp>() }
+                        Box(Modifier.fillMaxSize()) {
                         HorizontalPager(
                             state = roomPagerState,
                             // A room screen is by far the heaviest page in the app. At 0 the pager
@@ -1439,11 +1443,20 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                             userScrollEnabled = !isEditMode,
                             modifier = Modifier.fillMaxSize()
                         ) { page ->
+                            val reportRoomGrabber: (androidx.compose.ui.unit.Dp?) -> Unit = remember(page) {
+                                { top -> if (top == null) roomGrabberTops.remove(page) else roomGrabberTops[page] = top }
+                            }
                             visibleRooms.getOrNull(page)?.let { room ->
+                                CompositionLocalProvider(
+                                    com.jimz011apps.hki7.ui.components.LocalNotificationGrabberReporter provides reportRoomGrabber
+                                ) {
                                 Box(Modifier.fillMaxSize().nestedScroll(pagerHandoffBlocker)) {
                                     RoomDetailScreen(room.area_id, viewModel, navController)
                                 }
+                                }
                             }
+                        }
+                        PagerNotificationGrabber(roomGrabberTops, roomPagerState)
                         }
                     }
                 }

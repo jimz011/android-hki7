@@ -10,6 +10,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.emitAll
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
@@ -47,12 +50,27 @@ data class SabnzbdQueue(
 private val Context.sabnzbdDirectStore: DataStore<Preferences> by preferencesDataStore(name = "sabnzbd_direct")
 
 object SabnzbdDirectStore {
-    private val URL_KEY = stringPreferencesKey("url")
-    private val API_KEY = stringPreferencesKey("api_key")
+    // Per home like NZBHydra ("<home id>/url"); the bare keys are the old single setup.
+    private fun urlKey(home: String) = stringPreferencesKey("$home/url")
+    private fun apiKey(home: String) = stringPreferencesKey("$home/api_key")
+    private val LEGACY_URL = stringPreferencesKey("url")
+    private val LEGACY_API_KEY = stringPreferencesKey("api_key")
 
     /** This screen's own settings. */
-    fun ownFlow(context: Context): Flow<SabnzbdDirectConfig> = context.applicationContext.sabnzbdDirectStore.data.map { p ->
-        SabnzbdDirectConfig(p[URL_KEY].orEmpty(), p[API_KEY].orEmpty())
+    @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
+    fun ownFlow(context: Context): Flow<SabnzbdDirectConfig> = activeHome(context).flatMapLatest { home ->
+        kotlinx.coroutines.flow.flow {
+            context.applicationContext.sabnzbdDirectStore.edit { p ->
+                val url = p[LEGACY_URL]; val key = p[LEGACY_API_KEY]
+                if (url != null || key != null) {
+                    if (p[urlKey(home)] == null) { url?.let { p[urlKey(home)] = it }; key?.let { p[apiKey(home)] = it } }
+                    p.remove(LEGACY_URL); p.remove(LEGACY_API_KEY)
+                }
+            }
+            emitAll(context.applicationContext.sabnzbdDirectStore.data.map { p ->
+                SabnzbdDirectConfig(p[urlKey(home)].orEmpty(), p[apiKey(home)].orEmpty())
+            })
+        }
     }
 
     /** What to use: these settings, else the SABnzbd that NZBHydra already sends to. */
@@ -67,18 +85,50 @@ object SabnzbdDirectStore {
         }
 
     suspend fun save(context: Context, config: SabnzbdDirectConfig) {
+        val home = activeHome(context).first()
         context.applicationContext.sabnzbdDirectStore.edit { p ->
-            p[URL_KEY] = normalizeServiceUrl(config.url)
-            p[API_KEY] = config.apiKey.trim()
+            p[urlKey(home)] = normalizeServiceUrl(config.url)
+            p[apiKey(home)] = config.apiKey.trim()
         }
     }
 
     suspend fun clear(context: Context) {
-        context.applicationContext.sabnzbdDirectStore.edit { it.clear() }
+        val home = activeHome(context).first()
+        context.applicationContext.sabnzbdDirectStore.edit { p -> p.remove(urlKey(home)); p.remove(apiKey(home)) }
     }
 }
 
 class SabnzbdDirectClient(private val config: SabnzbdDirectConfig) {
+    /** Pause or resume the whole queue. */
+    suspend fun setPaused(paused: Boolean) { call(if (paused) "mode=pause" else "mode=resume") }
+
+    /** Pause, resume or remove ([delete]) one queue item by its nzo_id. */
+    suspend fun pauseItem(nzoId: String) { call("mode=queue&name=pause&value=${enc(nzoId)}") }
+    suspend fun resumeItem(nzoId: String) { call("mode=queue&name=resume&value=${enc(nzoId)}") }
+    suspend fun deleteItem(nzoId: String) { call("mode=queue&name=delete&value=${enc(nzoId)}") }
+
+    private fun enc(v: String) = URLEncoder.encode(v, "UTF-8")
+
+    private suspend fun call(query: String): JsonObject = withContext(Dispatchers.IO) {
+        val url = "${config.url.trimEnd('/')}/api?$query&output=json&apikey=${enc(config.apiKey)}"
+        val connection = (URL(url).openConnection() as HttpURLConnection).apply {
+            connectTimeout = 8_000
+            readTimeout = 15_000
+            setRequestProperty("Accept", "application/json")
+            setRequestProperty("User-Agent", "HKI7")
+        }
+        val body = try {
+            val code = connection.responseCode
+            if (code !in 200..299) throw IllegalStateException("SABnzbd: HTTP $code")
+            connection.inputStream.bufferedReader().use { it.readText() }
+        } finally {
+            connection.disconnect()
+        }
+        val json = runCatching { Json.parseToJsonElement(body) as? JsonObject }.getOrNull() ?: JsonObject(emptyMap())
+        (json["error"] as? JsonPrimitive)?.contentOrNull?.let { throw IllegalStateException("SABnzbd: $it") }
+        json
+    }
+
     suspend fun queue(source: String): SabnzbdQueue = withContext(Dispatchers.IO) {
         val url = "${config.url.trimEnd('/')}/api?mode=queue&output=json&apikey=${URLEncoder.encode(config.apiKey, "UTF-8")}"
         val connection = (URL(url).openConnection() as HttpURLConnection).apply {
@@ -131,6 +181,8 @@ internal fun parseSabnzbdQueue(json: JsonObject, source: String): SabnzbdQueue {
             ratio = null,
             source = source,
             extra = slot.text("cat")?.takeUnless { it == "*" },
+            itemId = slot.text("nzo_id"),
+            platform = HomelabPlatform.SABNZBD,
         )
     }
     val paused = (queue["paused"] as? JsonPrimitive)?.contentOrNull?.toBooleanStrictOrNull() ?: (queue.text("status") == "Paused")

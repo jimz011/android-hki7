@@ -10,6 +10,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.emitAll
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
@@ -79,72 +82,110 @@ private val Context.nzbHydraStore: DataStore<Preferences> by preferencesDataStor
  * never part of a JSON settings export or a shared dashboard.
  */
 object NzbHydraStore {
-    private val URL = stringPreferencesKey("url")
-    private val API_KEY = stringPreferencesKey("api_key")
-    private val DL_TYPE = stringPreferencesKey("downloader_type")
-    private val DL_URL = stringPreferencesKey("downloader_url")
-    private val DL_API_KEY = stringPreferencesKey("downloader_api_key")
-    private val DL_USER = stringPreferencesKey("downloader_username")
-    private val DL_PASSWORD = stringPreferencesKey("downloader_password")
-    private val CATEGORY = stringPreferencesKey("default_category")
-    private val HYDRA_USER = stringPreferencesKey("hydra_username")
-    private val HYDRA_PASSWORD = stringPreferencesKey("hydra_password")
-    private val RECENT = stringPreferencesKey("recent_searches")
+    // Every key is stored per home ("<home id>/url"): each home has its own NZBHydra. The bare
+    // keys are the pre-1.4.0-code-51 single setup, moved to whichever home is active on first read.
+    private const val URL = "url"
+    private const val API_KEY = "api_key"
+    private const val DL_TYPE = "downloader_type"
+    private const val DL_URL = "downloader_url"
+    private const val DL_API_KEY = "downloader_api_key"
+    private const val DL_USER = "downloader_username"
+    private const val DL_PASSWORD = "downloader_password"
+    private const val CATEGORY = "default_category"
+    private const val HYDRA_USER = "hydra_username"
+    private const val HYDRA_PASSWORD = "hydra_password"
+    private const val RECENT = "recent_searches"
+    private val ALL = listOf(URL, API_KEY, DL_TYPE, DL_URL, DL_API_KEY, DL_USER, DL_PASSWORD, CATEGORY, HYDRA_USER, HYDRA_PASSWORD, RECENT)
 
-    fun configFlow(context: Context): Flow<NzbHydraConfig> = context.applicationContext.nzbHydraStore.data.map { p ->
+    private fun key(home: String, name: String) = stringPreferencesKey("$home/$name")
+
+    private fun store(context: Context) = context.applicationContext.nzbHydraStore
+
+    @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
+    private fun <T> perHome(context: Context, read: (Preferences, String) -> T): Flow<T> =
+        activeHome(context).flatMapLatest { home ->
+            kotlinx.coroutines.flow.flow {
+                migrateLegacy(context, home)
+                emitAll(store(context).data.map { read(it, home) })
+            }
+        }
+
+    private suspend fun migrateLegacy(context: Context, home: String) {
+        store(context).edit { p ->
+            if (p[stringPreferencesKey(URL)] == null && p[stringPreferencesKey(RECENT)] == null) return@edit
+            ALL.forEach { name ->
+                val legacy = stringPreferencesKey(name)
+                p[legacy]?.let { value -> if (p[key(home, name)] == null) p[key(home, name)] = value }
+                p.remove(legacy)
+            }
+        }
+    }
+
+    fun configFlow(context: Context): Flow<NzbHydraConfig> = perHome(context) { p, home ->
+        fun v(name: String) = p[key(home, name)].orEmpty()
         NzbHydraConfig(
-            url = p[URL].orEmpty(),
-            apiKey = p[API_KEY].orEmpty(),
-            downloaderType = p[DL_TYPE].orEmpty(),
-            downloaderUrl = p[DL_URL].orEmpty(),
-            downloaderApiKey = p[DL_API_KEY].orEmpty(),
-            downloaderUsername = p[DL_USER].orEmpty(),
-            downloaderPassword = p[DL_PASSWORD].orEmpty(),
-            defaultCategory = p[CATEGORY].orEmpty(),
-            hydraUsername = p[HYDRA_USER].orEmpty(),
-            hydraPassword = p[HYDRA_PASSWORD].orEmpty()
+            url = v(URL),
+            apiKey = v(API_KEY),
+            downloaderType = v(DL_TYPE),
+            downloaderUrl = v(DL_URL),
+            downloaderApiKey = v(DL_API_KEY),
+            downloaderUsername = v(DL_USER),
+            downloaderPassword = v(DL_PASSWORD),
+            defaultCategory = v(CATEGORY),
+            hydraUsername = v(HYDRA_USER),
+            hydraPassword = v(HYDRA_PASSWORD)
         )
     }
 
     fun configuredFlow(context: Context): Flow<Boolean> = configFlow(context).map { it.isConfigured }
 
     suspend fun save(context: Context, config: NzbHydraConfig) {
-        context.applicationContext.nzbHydraStore.edit { p ->
-            p[URL] = normalizeServiceUrl(config.url)
-            p[API_KEY] = config.apiKey.trim()
-            p[DL_TYPE] = config.downloaderType
-            p[DL_URL] = normalizeServiceUrl(config.downloaderUrl)
-            p[DL_API_KEY] = config.downloaderApiKey.trim()
-            p[DL_USER] = config.downloaderUsername.trim()
-            p[DL_PASSWORD] = config.downloaderPassword
-            p[CATEGORY] = config.defaultCategory.trim()
-            p[HYDRA_USER] = config.hydraUsername.trim()
-            p[HYDRA_PASSWORD] = config.hydraPassword
+        val home = activeHome(context).first()
+        store(context).edit { p ->
+            p[key(home, URL)] = normalizeServiceUrl(config.url)
+            p[key(home, API_KEY)] = config.apiKey.trim()
+            p[key(home, DL_TYPE)] = config.downloaderType
+            p[key(home, DL_URL)] = normalizeServiceUrl(config.downloaderUrl)
+            p[key(home, DL_API_KEY)] = config.downloaderApiKey.trim()
+            p[key(home, DL_USER)] = config.downloaderUsername.trim()
+            p[key(home, DL_PASSWORD)] = config.downloaderPassword
+            p[key(home, CATEGORY)] = config.defaultCategory.trim()
+            p[key(home, HYDRA_USER)] = config.hydraUsername.trim()
+            p[key(home, HYDRA_PASSWORD)] = config.hydraPassword
         }
     }
 
     suspend fun clear(context: Context) {
-        context.applicationContext.nzbHydraStore.edit { it.clear() }
+        val home = activeHome(context).first()
+        store(context).edit { p -> ALL.forEach { p.remove(key(home, it)) } }
     }
 
-    fun recentSearchesFlow(context: Context): Flow<List<String>> = context.applicationContext.nzbHydraStore.data.map { p ->
-        p[RECENT]?.split('\n')?.filter { it.isNotBlank() }.orEmpty()
+    fun recentSearchesFlow(context: Context): Flow<List<String>> = perHome(context) { p, home ->
+        p[key(home, RECENT)]?.split('\n')?.filter { it.isNotBlank() }.orEmpty()
     }
 
     suspend fun rememberSearch(context: Context, query: String) {
         val q = query.trim().takeIf { it.isNotEmpty() } ?: return
-        context.applicationContext.nzbHydraStore.edit { p ->
-            val current = p[RECENT]?.split('\n')?.filter { it.isNotBlank() }.orEmpty()
-            p[RECENT] = (listOf(q) + current.filterNot { it.equals(q, ignoreCase = true) }).take(8).joinToString("\n")
+        val home = activeHome(context).first()
+        store(context).edit { p ->
+            val current = p[key(home, RECENT)]?.split('\n')?.filter { it.isNotBlank() }.orEmpty()
+            p[key(home, RECENT)] = (listOf(q) + current.filterNot { it.equals(q, ignoreCase = true) }).take(8).joinToString("\n")
         }
     }
 
     suspend fun clearRecentSearches(context: Context) {
-        context.applicationContext.nzbHydraStore.edit { it.remove(RECENT) }
+        val home = activeHome(context).first()
+        store(context).edit { it.remove(key(home, RECENT)) }
     }
 
     suspend fun current(context: Context): NzbHydraConfig = configFlow(context).first()
 }
+
+/** The active home's id, for settings kept per home outside the main store ("default" before any home exists). */
+internal fun activeHome(context: Context): Flow<String> =
+    PreferencesManager(context.applicationContext).activeHomeAssistantInstanceId
+        .map { it?.takeIf { id -> id.isNotBlank() } ?: "default" }
+        .distinctUntilChanged()
 
 /** "nas:5076" → "http://nas:5076"; trailing slashes dropped. */
 fun normalizeServiceUrl(raw: String): String {

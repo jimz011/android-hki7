@@ -682,17 +682,18 @@
         <item>Een UniFi Network-pagina verschijnt na Batterij als de UniFi-integratie is geïnstalleerd, met je gateway, switches, access points, wifinetwerken en clients.</item>
         <item>Een Unraid-pagina verschijnt na UniFi als een Unraid-integratie is geïnstalleerd, met arraygebruik, pariteit, elke schijf, shares, Docker-containers en virtuele machines.</item>
         <item>NZBHydra is een nieuwe gekoppelde app onder Instellingen › Gekoppelde apps. Doorzoek al je indexers en stuur een resultaat direct naar SABnzbd of NZBGet. Het NZB-bestand wordt nooit naar je telefoon gedownload.</item>
-        <item>Nieuwe Plex-widget Recent toegevoegd met posters en achtergronden. Tik op een titel om die in Plex te openen.</item>
-        <item>Nieuwe widgets voor UniFi Network, Unraid en NZBHydra. Tik erop voor een overzicht met een knop naar de volledige pagina; de NZBHydra-widget opent een snelle zoekopdracht.</item>
-        <item>Homelab-widgets op halve breedte of vierkant tonen nu één grote afbeelding met een label, net als de andere afbeeldingskaarten. De widgetkiezer vertelt welke integratie je eerst moet installeren als die ontbreekt.</item>
-        <item>UniFi toont echte productfoto\'s, via welk apparaat elk apparaat verbonden is, en poorten alleen nog binnen een apparaat. Clienttrackers, clientaantallen per apparaat en wifi-QR-codes die Home Assistant had uitgeschakeld, kun je vanuit de app inschakelen.</item>
-        <item>Unraid toont nu elke schijf, elke Docker-container één keer, en de lijst Acties is leesbaar in donkere thema\'s.</item>
-        <item>De AdGuard Home-widget combineert al je AdGuard-servers, elk met een eigen beschermingsschakelaar.</item>
-        <item>NZBHydra kan resultaten naar de downloader sturen die NZBHydra zelf gebruikt, en toont coverafbeeldingen als een indexer die levert. Tik op de afbeelding om hem groter te zien.</item>
-        <item>Downloadsnelheden in de Downloads-widget worden elke 10 seconden ververst zolang die in beeld is.</item>
-        <item>Als de navigatiebalk meer tabbladen heeft dan er passen, scrolt een veeg de balk eerst naar het einde voordat naar het volgende tabblad wordt gegaan.</item>
-        <item>De meldingengreep verschijnt nu ook op kamerpagina\'s, en de weergave op naam in de widgetkiezer gebruikt vierkante tegels.</item>
-        <item>UniFi-toegangspunten tonen hun verbonden clients, en een wifi-QR-code kan weer worden uitgeschakeld. Unraid toont gebruikte en totale ruimte naast elk percentage, en NZBHydra kan inloggen via een single sign-on-pagina zoals OIDC om zijn eigen downloader te gebruiken.</item>
-        <item>De UniFi-widget kan in plaats van het overzicht één wifi-netwerk met QR-code, de apparaten, de clients of het internetverkeer tonen. De Downloads-widget kan de wachtrij van SABnzbd rechtstreeks lezen, met live snelheden en elke download, en Plex Recent toegevoegd vindt ook sensoren die in YAML zijn ingesteld.</item>
+        <item>Nieuwe Plex onlangs toegevoegde widget met posters en achtergronden. Tik op een titel om deze in Plex te openen.</item>
+        <item>Nieuwe UniFi Network-, Unraid- en NZBHydra-widgets. Tik er één voor een samenvatting met een knop naar de volledige pagina; de NZBHydra-widget opent een snelle zoekopdracht.</item>
+        <item>Thuislab-widgets op halve breedte of vierkant tonen nu één grote afbeelding met een label, net als de andere afbeeldingskaarten. De widgetkiezer vertelt u welke integratie u eerst moet installeren als er een ontbreekt.</item>
+        <item>UniFi toont echte productfoto\'s, met welk apparaat elk apparaat verbinding maakt, en poorten alleen binnen een apparaat. Clienttrackers, klantaantallen per apparaat en Wi-Fi QR-codes die Home Assistant zijn uitgeschakeld, kunnen vanuit de app worden ingeschakeld.</item>
+        <item>Unraid vermeldt nu elke schijf, toont elke Docker-container één keer en de lijst Acties is leesbaar bij donkere thema\'s.</item>
+        <item>De AdGuard Home-widget combineert al uw AdGuard-servers, elk met zijn eigen beveiligingsschakelaar.</item>
+        <item>NZBHydra kan resultaten sturen naar de downloader die NZBHydra zelf gebruikt, en toont albumhoezen wanneer een indexer deze levert. Tik op de afbeelding om deze groter te zien.</item>
+        <item>De downloadsnelheden van de Downloads-widget worden elke 10 seconden vernieuwd terwijl deze op het scherm staat.</item>
+        <item>Wanneer de navigatiebalk meer tabbladen bevat dan er passen, schuift een veegbeweging eerst de balk naar het einde voordat u naar het volgende tabblad gaat.</item>
+        <item>De meldingsgrijper wordt nu ook weergegeven op kamerpagina\'s, en de bijnaamweergave van de widgetkiezer maakt gebruik van vierkante tegels.</item>
+        <item>UniFi-toegangspunten vermelden hun verbonden clients en een Wi-Fi QR-code kan weer worden uitgeschakeld. Unraid toont gebruikte en totale ruimte naast elk percentage, en NZBHydra kan inloggen via een enkele aanmeldingspagina zoals OIDC om zijn eigen downloader te gebruiken.</item>
+        <item>De UniFi-widget kan één Wi-Fi-netwerk met zijn QR-code, zijn apparaten, zijn clients of het internetverkeer tonen in plaats van het overzicht. De Downloads-widget kan de wachtrij van SABnzbd direct lezen, met live snelheden en elke download, en Plex Recent Added vindt ook sensoren die zijn ingesteld in YAML.</item>
+        <item>UniFi Protect-camera\'s, deurbellen en sensoren verschijnen op de UniFi-pagina met een liveweergave, hun bediening en de laatste dag met evenementen. De downloadwachtrij kan elke download en de hele wachtrij pauzeren, hervatten of stoppen, en Unraid-containers hebben een menu om ze te starten, stoppen, herstarten of pauzeren met hun status. Plus: NZBHydra-instellingen per huis, bedieningselementen voor gezinsweergave voor de thuislabpagina\'s, een grotere widgetkiezer, de juiste zonnesensor voor de productie van vandaag, meer UniFi-productfoto\'s en een oplossing voor een crash bij het kiezen van een apparaat in Vind mijn apparaten.</item>
     </string-array>
 </resources>

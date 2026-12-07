@@ -131,7 +131,15 @@ fun buildUnraidServer(
         val deviceModel = device?.model.orEmpty().lowercase()
         val deviceName = device?.name_by_user ?: device?.name
         val friendly = states[e.entity_id]?.friendlyName.orEmpty().lowercase()
+        val containerish = rest.startsWith("container_") || rest.startsWith("docker_") || "docker" in deviceModel || "container" in deviceModel
         when {
+            // A container's own restart / start / stop buttons belong with that container.
+            domain == "button" && containerish && listOf("restart", "start", "stop", "pause", "resume", "unpause").any { rest.endsWith("_$it") } -> {
+                val verb = rest.substringAfterLast('_')
+                val name = if ("docker" in deviceModel || "container" in deviceModel) deviceName ?: rest
+                    else rest.removePrefix("container_").removePrefix("docker_").removeSuffix("_$verb")
+                workload(containers, name, domain, e.entity_id, "button_$verb")
+            }
             domain == "button" -> buttons += e.entity_id
             rest.startsWith("container_") || rest.startsWith("docker_") || "docker" in deviceModel || "container" in deviceModel -> {
                 val name = when {

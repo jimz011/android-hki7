@@ -130,17 +130,18 @@
         <item>En UniFi Network-side vises efter Batteri, når UniFi-integrationen er installeret, med din gateway, switche, adgangspunkter, Wi-Fi-netværk og klienter.</item>
         <item>En Unraid-side vises efter UniFi, når en Unraid-integration er installeret, med arrayets forbrug, paritet, hver disk, delinger, Docker-containere og virtuelle maskiner.</item>
         <item>NZBHydra er en ny forbundet app under Indstillinger › Forbundne apps. Søg i alle dine indeksere, og send et resultat direkte til SABnzbd eller NZBGet. NZB-filen downloades aldrig til din telefon.</item>
-        <item>Ny Plex-widget Senest tilføjet med plakater og baggrunde. Tryk på en titel for at åbne den i Plex.</item>
-        <item>Nye widgets til UniFi Network, Unraid og NZBHydra. Tryk på en for et overblik med en knap til hele siden; NZBHydra-widgetten åbner en hurtig søgning.</item>
-        <item>Hjemmelab-widgets i halv bredde eller kvadratiske viser nu ét stort billede med en etiket, ligesom de andre billedkort. Widgetvælgeren fortæller, hvilken integration du skal installere først, når den mangler.</item>
-        <item>UniFi viser rigtige produktfotos, hvilken enhed hver enkelt er forbundet igennem, og porte kun inde i en enhed. Klientsporere, antal klienter pr. enhed og Wi-Fi-QR-koder, som Home Assistant har slået fra, kan slås til fra appen.</item>
-        <item>Unraid viser nu alle diske, viser hver Docker-container én gang, og listen Handlinger kan læses i mørke temaer.</item>
-        <item>AdGuard Home-widgetten samler alle dine AdGuard-servere, hver med sin egen beskyttelseskontakt.</item>
-        <item>NZBHydra kan sende resultater til den downloader, NZBHydra selv bruger, og viser coverbilleder, når en indekser leverer dem. Tryk på billedet for at se det større.</item>
-        <item>Downloadhastigheder i Downloads-widgetten opdateres hvert 10. sekund, mens den er på skærmen.</item>
-        <item>Når navigationslinjen har flere faner, end der er plads til, ruller et swipe først linjen til enden, før der skiftes til næste fane.</item>
-        <item>Notifikationshåndtaget vises nu også på rumsider, og widgetvælgerens visning efter navn bruger kvadratiske felter.</item>
-        <item>UniFi-adgangspunkter viser deres forbundne klienter, og en Wi-Fi-QR-kode kan slås fra igen. Unraid viser brugt og samlet plads ved siden af hver procent, og NZBHydra kan logge ind via en single sign-on-side som OIDC for at bruge sin egen downloader.</item>
-        <item>UniFi-widgetten kan vise ét Wi-Fi-netværk med QR-kode, enhederne, klienterne eller internettrafikken i stedet for oversigten. Downloads-widgetten kan læse SABnzbds kø direkte, med live hastighed og hver download, og Plex Senest tilføjet finder også sensorer sat op i YAML.</item>
+        <item>Ny Plex For nylig tilføjet widget med plakater og baggrunde. Tryk på en titel for at åbne den i Plex.</item>
+        <item>Nye UniFi Network, Unraid og NZBHydra widgets. Tryk på en for at få en oversigt med en knap til hele siden; NZBHydra-widgetten åbner en hurtig søgning.</item>
+        <item>Hjemmelab-widgets i halv bredde eller firkantet viser nu ét stort billede med en etiket, ligesom de andre billedkort. Widgetvælgeren fortæller dig, hvilken integration du skal installere først, når der mangler en.</item>
+        <item>UniFi viser rigtige produktfotos, hvilken enhed hver enkelt forbinder gennem, og porte kun inde i en enhed. Klientsporing, kundeantal pr. enhed og Wi-Fi QR-koder, som Home Assistant har slået fra, kan slås til fra appen.</item>
+        <item>Unraid viser nu hver disk, viser hver Docker-container én gang, og handlingslisten kan læses på mørke temaer.</item>
+        <item>AdGuard Home-widgetten kombinerer alle dine AdGuard-servere, hver med sin egen beskyttelseskontakt.</item>
+        <item>NZBHydra kan sende resultater til den downloader, NZBHydra selv bruger, og viser omslag, når en indekseringsmaskine leverer det. Tryk på billedet for at se det større.</item>
+        <item>Downloadhastigheder på Downloads-widgetten opdateres hvert 10. sekund, mens den er på skærmen.</item>
+        <item>Når navigationslinjen har flere faner end den passer, ruller et stryg først linjen til dens ende, før den flyttes til den næste fane.</item>
+        <item>Notifikationsgrabberen vises nu også på rumsider, og widgetvælgerens bynavnvisning bruger firkantede fliser.</item>
+        <item>UniFi-adgangspunkter viser deres tilsluttede klienter, og en Wi-Fi QR-kode kan slås fra igen. Unraid viser brugt og samlet plads ved siden af hver procentdel, og NZBHydra kan logge ind via en enkelt logon-side såsom OIDC for at bruge sin egen downloader.</item>
+        <item>UniFi-widgetten kan vise ét Wi-Fi-netværk med dets QR-kode, dets enheder, dets klienter eller internettrafikken i stedet for oversigten. Downloads-widgetten kan læse SABnzbds kø direkte med livehastigheder og hver download, og Plex Recently Added finder også sensorer opsat i YAML.</item>
+        <item>UniFi Protect-kameraer, dørklokker og sensorer vises på UniFi-siden med en livevisning, deres kontroller og den sidste dag af begivenheder. Downloads-køen kan pause, genoptage eller stoppe hver download og hele køen, og Unraid-containere har en menu til at starte, stoppe, genstarte eller sætte dem på pause med deres tilstand. Plus: NZBHydra-indstillinger pr. hjem, familievisningskontroller til hjemmelaboratoriets sider, en højere widgetvælger, den rigtige solsensor til dagens produktion, flere UniFi-produktbilleder og en løsning på et nedbrud, når du vælger en enhed i Find mine enheder.</item>
     </string-array>
 </resources>

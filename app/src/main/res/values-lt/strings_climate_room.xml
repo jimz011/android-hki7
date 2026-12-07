@@ -130,17 +130,18 @@
         <item>Įdiegus UniFi integraciją, po Baterijos atsiranda UniFi Network puslapis su jūsų šliuzu, komutatoriais, prieigos taškais, Wi-Fi tinklais ir klientais.</item>
         <item>Įdiegus Unraid integraciją, po UniFi atsiranda Unraid puslapis su masyvo užimtumu, paritetu, kiekvienu disku, bendrinimais, Docker konteineriais ir virtualiosiomis mašinomis.</item>
         <item>NZBHydra yra nauja prijungta programa, esanti Nustatymai › Prijungtos programos. Ieškokite visuose savo indeksuotojuose ir siųskite rezultatą tiesiai į SABnzbd arba NZBGet. NZB failas niekada neatsisiunčiamas į jūsų telefoną.</item>
-        <item>Naujas Plex valdiklis „Neseniai pridėta“ su plakatais ir fonais. Bakstelėkite pavadinimą, kad atidarytumėte jį Plex.</item>
-        <item>Nauji UniFi Network, Unraid ir NZBHydra valdikliai. Bakstelėkite, kad pamatytumėte suvestinę su mygtuku į visą puslapį; NZBHydra valdiklis atidaro greitą paiešką.</item>
-        <item>Namų laboratorijos valdikliai per pusę pločio arba kvadratiniai dabar rodo vieną didelį paveikslėlį su etikete, kaip ir kitos paveikslėlių kortelės. Valdiklių parinkiklis praneša, kurią integraciją pirmiausia įdiegti, jei jos trūksta.</item>
-        <item>UniFi rodo tikras produktų nuotraukas, per kurį įrenginį kiekvienas jungiasi, o prievadus – tik įrenginio viduje. Klientų sekiklius, klientų skaičių kiekviename įrenginyje ir Wi-Fi QR kodus, kuriuos Home Assistant išjungė, galima įjungti programėlėje.</item>
-        <item>Unraid dabar rodo kiekvieną diską, kiekvieną Docker konteinerį tik kartą, o veiksmų sąrašas įskaitomas tamsiose temose.</item>
-        <item>AdGuard Home valdiklis sujungia visus jūsų AdGuard serverius, kiekvienas su savo apsaugos jungikliu.</item>
-        <item>NZBHydra gali siųsti rezultatus į atsisiuntimo programą, kurią naudoja pati, ir rodo viršelius, kai juos pateikia indeksuotojas. Bakstelėkite paveikslėlį, kad pamatytumėte jį didesnį.</item>
-        <item>Atsisiuntimų valdiklio atsisiuntimo greičiai atnaujinami kas 10 sekundžių, kol jis rodomas ekrane.</item>
-        <item>Kai naršymo juostoje yra daugiau skirtukų nei telpa, perbraukimas pirmiausia slenka juostą iki galo ir tik tada pereina į kitą skirtuką.</item>
-        <item>Pranešimų rankenėlė dabar rodoma ir kambarių puslapiuose, o valdiklių parinkiklio rodinys pagal pavadinimą naudoja kvadratines plyteles.</item>
-        <item>UniFi prieigos taškai rodo prijungtus klientus, o Wi-Fi QR kodą galima vėl išjungti. Unraid šalia kiekvieno procento rodo užimtą ir bendrą vietą, o NZBHydra gali prisijungti per bendrojo prisijungimo puslapį, pvz., OIDC, kad naudotų savo atsisiuntimo programą.</item>
-        <item>UniFi valdiklis vietoj apžvalgos gali rodyti vieną Wi-Fi tinklą su QR kodu, įrenginius, klientus arba interneto srautą. Atsisiuntimų valdiklis gali tiesiogiai skaityti SABnzbd eilę su tiesioginiu greičiu ir kiekvienu atsisiuntimu, o Plex Neseniai pridėta randa ir YAML nustatytus jutiklius.</item>
+        <item>Naujas Plex Neseniai pridėtas valdiklis su plakatais ir fonais. Bakstelėkite pavadinimą, kad atidarytumėte jį „Plex“.</item>
+        <item>Nauji UniFi tinklo, Unraid ir NZBHydra valdikliai. Bakstelėkite vieną, kad pamatytumėte santrauką su mygtuku į visą puslapį; NZBHydra valdiklis atidaro greitą paiešką.</item>
+        <item>Namų laboratorijos valdikliai pusės pločio arba kvadratiniai dabar rodo vieną didelį paveikslėlį su etikete, kaip ir kitose paveikslėlių kortelėse. Valdiklių rinkiklis nurodo, kurią integraciją pirmiausia įdiegti, kai jos trūksta.</item>
+        <item>„UniFi“ rodo tikras gaminio nuotraukas, per kurį įrenginį kiekvienas jungia, ir prievadus tik įrenginio viduje. Programoje galima įjungti klientų stebėjimo priemones, klientų skaičių kiekviename įrenginyje ir „Wi-Fi“ QR kodus, kuriuos Home Assistant išjungė.</item>
+        <item>„Unraid“ dabar pateikia visų diskų sąrašą, vieną kartą parodo kiekvieną „Docker“ konteinerį, o veiksmų sąrašą galima skaityti tamsiomis temomis.</item>
+        <item>„AdGuard Home“ valdiklis sujungia visus jūsų „AdGuard“ serverius, kurių kiekvienas turi savo apsaugos jungiklį.</item>
+        <item>„NZBHydra“ gali siųsti rezultatus į „NZBHydra“ naudojamą atsisiuntimo programą ir rodo viršelio iliustraciją, kai ją pateikia indeksavimo priemonė. Bakstelėkite vaizdą, kad pamatytumėte jį didesnį.</item>
+        <item>Atsisiuntimų valdiklio atsisiuntimo greitis atnaujinamas kas 10 sekundžių, kai jis rodomas ekrane.</item>
+        <item>Kai naršymo juostoje yra daugiau skirtukų, nei telpa, perbraukimas pirmiausia slenka juosta iki galo, o po to pereinama prie kito skirtuko.</item>
+        <item>Pranešimų griebtuvas dabar taip pat rodomas kambario puslapiuose, o valdiklių rinkiklio pagal pavadinimą rodinyje naudojamos kvadratinės plytelės.</item>
+        <item>„UniFi“ prieigos taškuose pateikiami prijungti klientai, o „Wi-Fi“ QR kodą galima vėl išjungti. „Unraid“ rodo panaudotą ir bendrą erdvę šalia kiekvieno procento, o „NZBHydra“ gali prisijungti per vieną prisijungimo puslapį, pvz., OIDC, kad galėtų naudoti savo atsisiuntimo programą.</item>
+        <item>„UniFi“ valdiklis vietoj apžvalgos gali rodyti vieną „Wi-Fi“ tinklą su QR kodu, įrenginiais, klientais ar interneto srautu. Atsisiuntimų valdiklis gali tiesiogiai nuskaityti SABnzbd eilę su tiesioginiu greičiu ir kiekvienu atsisiuntimu, o „Plex Recently Added“ taip pat randa jutiklius, nustatytus YAML.</item>
+        <item>UniFi Protect kameros, durų skambučiai ir jutikliai rodomi UniFi puslapyje su tiesioginiu vaizdu, jų valdikliais ir paskutine įvykių diena. Atsisiuntimų eilė gali pristabdyti, tęsti arba sustabdyti kiekvieną atsisiuntimą ir visą eilę, o „Unraid“ konteineriuose yra meniu, kuriuo galima pradėti, sustabdyti, paleisti iš naujo arba pristabdyti juos pagal jų būseną. Plius: individualūs „NZBHydra“ nustatymai, namų laboratorijos puslapių šeimos peržiūros valdikliai, aukštesnis valdiklių rinkiklis, tinkamas saulės jutiklis šiandieninei gamybai, daugiau „UniFi“ produktų nuotraukų ir gedimo, kai renkamasi įrenginį, pataisymas skiltyje „Rasti mano įrenginius“.</item>
     </string-array>
 </resources>
