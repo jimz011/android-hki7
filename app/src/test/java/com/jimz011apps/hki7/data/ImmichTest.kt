@@ -28,6 +28,13 @@ class ImmichTest {
     }
 
     @Test
+    fun durationInMillisecondsFromImmich3() {
+        val asset = parseImmichAsset(Json.parseToJsonElement("""{"id":"v","type":"VIDEO","duration":65120}"""))!!
+        assertEquals("1:05", immichDurationLabel(asset.duration))
+        assertEquals("1:01:01", immichDurationLabel("3661000"))
+    }
+
+    @Test
     fun imageHasNoDuration() {
         val asset = parseImmichAsset(Json.parseToJsonElement("""{"id":"b","type":"IMAGE","duration":"0:00:00.00000"}"""))!!
         assertNull(asset.duration)

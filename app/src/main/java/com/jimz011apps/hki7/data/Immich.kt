@@ -25,11 +25,9 @@ import okhttp3.Interceptor
 import okhttp3.Response
 import java.net.HttpURLConnection
 import java.net.URL
-import java.net.URLEncoder
 import java.time.LocalDate
 import java.time.LocalDateTime
 import java.time.OffsetDateTime
-import java.time.ZoneId
 import java.util.concurrent.ConcurrentHashMap
 
 /**
@@ -216,8 +214,8 @@ open class ImmichClient(private val config: ImmichConfig) {
     /** Today's "on this day" memories, newest year first. */
     suspend fun memories(today: LocalDate = LocalDate.now()): List<ImmichMemory> = withContext(Dispatchers.IO) {
         val modern = runCatching {
-            val at = today.atStartOfDay(ZoneId.systemDefault()).toOffsetDateTime().toString()
-            request("GET", "/api/memories?for=${enc(at)}").arr().orEmpty().mapNotNull { it.obj() }.mapNotNull { m ->
+            // A plain date ("2026-12-08"); Immich 3 rejects a date-time here.
+            request("GET", "/api/memories?for=$today").arr().orEmpty().mapNotNull { it.obj() }.mapNotNull { m ->
                 val assets = m["assets"].arr().orEmpty().mapNotNull { parseImmichAsset(it) }
                 if (assets.isEmpty()) null
                 else ImmichMemory(m["id"].str() ?: return@mapNotNull null, m["data"].obj()?.get("year").num()?.toInt(), assets)
@@ -328,7 +326,6 @@ open class ImmichClient(private val config: ImmichConfig) {
         }
     }
 
-    private fun enc(value: String) = URLEncoder.encode(value, "UTF-8")
 }
 
 internal fun parseImmichAsset(element: JsonElement?): ImmichAsset? {
@@ -346,14 +343,20 @@ internal fun parseImmichAsset(element: JsonElement?): ImmichAsset? {
         country = exif?.get("country").str(),
         camera = listOfNotNull(exif?.get("make").str(), exif?.get("model").str()).distinct().joinToString(" ").ifBlank { null },
         description = exif?.get("description").str(),
-        duration = a["duration"].str()?.takeIf { a["type"].str().equals("VIDEO", ignoreCase = true) }
+        duration = a["duration"].str()?.takeIf { a["type"].str().equals("VIDEO", ignoreCase = true) && it != "0:00:00.00000" }
     )
 }
 
-/** "0:01:05.120" → "1:05". */
+/** "1:05" from Immich 3's milliseconds (65120) or the older "0:01:05.120". */
 fun immichDurationLabel(raw: String?): String? {
-    val parts = raw?.substringBefore('.')?.split(':')?.mapNotNull { it.toIntOrNull() } ?: return null
-    if (parts.size != 3) return null
-    val (h, m, s) = parts
-    return if (h > 0) "%d:%02d:%02d".format(h, m, s) else "%d:%02d".format(m, s)
+    if (raw.isNullOrBlank()) return null
+    val totalSeconds = raw.toLongOrNull()?.let { it / 1000 } ?: run {
+        val parts = raw.substringBefore('.').split(':').mapNotNull { it.toLongOrNull() }
+        if (parts.size != 3) return null
+        parts[0] * 3600 + parts[1] * 60 + parts[2]
+    }
+    val h = totalSeconds / 3600
+    val m = (totalSeconds % 3600) / 60
+    val sec = totalSeconds % 60
+    return if (h > 0) "%d:%02d:%02d".format(h, m, sec) else "%d:%02d".format(m, sec)
 }
