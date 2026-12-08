@@ -6,6 +6,9 @@ import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.systemBarsPadding
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -173,26 +176,24 @@ internal fun NzbHydraSettingsContent(
                 var signingIn by remember { mutableStateOf(false) }
                 Text(stringResource(R.string.nzbhydra_sign_in_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                    OutlinedButton(
-                        onClick = {
-                            val finishing = signingIn
-                            signingIn = !signingIn
-                            if (finishing && draft.hasDownloader) {
-                                dlTest = TestState.Running
-                                scope.launch {
-                                    dlTest = runCatching { NzbHydraClient(draft).testDownloader() }
-                                        .fold({ TestState.Ok(it) }, { TestState.Failed(it.message ?: it.javaClass.simpleName) })
-                                }
-                            }
-                        },
-                        enabled = draft.url.isNotBlank()
-                    ) { Text(stringResource(if (signingIn) R.string.nzbhydra_sign_in_done else R.string.nzbhydra_sign_in)) }
+                    OutlinedButton(onClick = { signingIn = true }, enabled = draft.url.isNotBlank()) {
+                        Text(stringResource(R.string.nzbhydra_sign_in))
+                    }
                     TextButton(
                         onClick = { clearNzbHydraSignIn(draft.url); signingIn = false; dlTest = TestState.Idle },
                         enabled = draft.url.isNotBlank()
                     ) { Text(stringResource(R.string.nzbhydra_sign_out)) }
                 }
-                if (signingIn) HydraSignInWebView(draft.url)
+                if (signingIn) ServiceSignInPage(draft.url, stringResource(R.string.nzbhydra_sign_in)) {
+                    signingIn = false
+                    if (draft.hasDownloader) {
+                        dlTest = TestState.Running
+                        scope.launch {
+                            dlTest = runCatching { NzbHydraClient(draft).testDownloader() }
+                                .fold({ TestState.Ok(it) }, { TestState.Failed(it.message ?: it.javaClass.simpleName) })
+                        }
+                    }
+                }
                 OutlinedTextField(
                     value = hydraUser, onValueChange = { hydraUser = it; dlTest = TestState.Idle },
                     label = { Text(stringResource(R.string.nzbhydra_settings_hydra_username)) },
@@ -298,30 +299,78 @@ internal fun NzbHydraSettingsContent(
     }
 }
 
-/** Hydra's own web page, for signing in through whatever login sits in front of it. */
+/**
+ * A service's own web page, full screen, for signing in through whatever login sits in front of
+ * it (Authentik and other OIDC proxies). Full screen rather than inside the settings dialog:
+ * login pages need the room, and a WebView inside a scrolling dialog can lay out as a blank box.
+ * The session cookies stay in the app's CookieManager, where the service's client reads them.
+ */
 @android.annotation.SuppressLint("SetJavaScriptEnabled")
 @Composable
-internal fun HydraSignInWebView(url: String) {
-    androidx.compose.ui.viewinterop.AndroidView(
-        factory = { ctx ->
-            android.webkit.WebView(ctx).apply {
-                settings.javaScriptEnabled = true
-                settings.domStorageEnabled = true
-                android.webkit.CookieManager.getInstance().setAcceptCookie(true)
-                android.webkit.CookieManager.getInstance().setAcceptThirdPartyCookies(this, true)
-                webViewClient = android.webkit.WebViewClient()
-                loadUrl(url)
+internal fun ServiceSignInPage(url: String, title: String, onDone: () -> Unit) {
+    val appColors = LocalHKIAppColors.current
+    var webView by remember { mutableStateOf<android.webkit.WebView?>(null) }
+    var loading by remember { mutableStateOf(true) }
+    androidx.compose.ui.window.Dialog(
+        onDismissRequest = onDone,
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)
+    ) {
+        androidx.compose.material3.Surface(
+            modifier = Modifier.fillMaxSize(),
+            color = appColors.background
+        ) {
+            Column(Modifier.fillMaxSize().systemBarsPadding().imePadding()) {
+                Row(
+                    Modifier.fillMaxWidth().padding(horizontal = 4.dp, vertical = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    IconButton(onClick = { val w = webView; if (w != null && w.canGoBack()) w.goBack() else onDone() }) {
+                        MdiIcon("mdi:arrow-left", size = 22.dp, tint = appColors.onSurface)
+                    }
+                    Column(Modifier.weight(1f)) {
+                        Text(title, color = appColors.onSurface, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                        Text(url.removePrefix("https://").removePrefix("http://"), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1)
+                    }
+                    IconButton(onClick = { webView?.reload() }) { MdiIcon("mdi:refresh", size = 22.dp, tint = appColors.onSurface) }
+                    Button(onClick = onDone, modifier = Modifier.padding(end = 8.dp)) { Text(stringResource(R.string.nzbhydra_sign_in_done)) }
+                }
+                if (loading) androidx.compose.material3.LinearProgressIndicator(Modifier.fillMaxWidth())
+                androidx.compose.ui.viewinterop.AndroidView(
+                    factory = { ctx ->
+                        android.webkit.WebView(ctx).apply {
+                            layoutParams = android.view.ViewGroup.LayoutParams(
+                                android.view.ViewGroup.LayoutParams.MATCH_PARENT, android.view.ViewGroup.LayoutParams.MATCH_PARENT
+                            )
+                            settings.javaScriptEnabled = true
+                            settings.domStorageEnabled = true
+                            settings.loadWithOverviewMode = true
+                            settings.useWideViewPort = true
+                            android.webkit.CookieManager.getInstance().setAcceptCookie(true)
+                            android.webkit.CookieManager.getInstance().setAcceptThirdPartyCookies(this, true)
+                            webViewClient = object : android.webkit.WebViewClient() {
+                                override fun onPageStarted(view: android.webkit.WebView?, url: String?, favicon: android.graphics.Bitmap?) { loading = true }
+                                override fun onPageFinished(view: android.webkit.WebView?, url: String?) {
+                                    loading = false
+                                    android.webkit.CookieManager.getInstance().flush()
+                                }
+                            }
+                            loadUrl(url)
+                            webView = this
+                        }
+                    },
+                    onRelease = { view ->
+                        android.webkit.CookieManager.getInstance().flush()
+                        view.destroy()
+                    },
+                    modifier = Modifier.fillMaxWidth().weight(1f)
+                )
             }
-        },
-        onRelease = { view ->
-            android.webkit.CookieManager.getInstance().flush()
-            view.destroy()
-        },
-        modifier = Modifier
-            .fillMaxWidth()
-            .height(480.dp)
-            .clip(itemCornerShape())
-    )
+        }
+        androidx.activity.compose.BackHandler {
+            val w = webView
+            if (w != null && w.canGoBack()) w.goBack() else onDone()
+        }
+    }
 }
 
 @Composable

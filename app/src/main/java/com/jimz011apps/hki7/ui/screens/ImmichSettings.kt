@@ -105,20 +105,18 @@ internal fun ImmichSettingsContent(panel: @Composable (@Composable ColumnScope.(
             Text(stringResource(R.string.immich_settings_sso), color = appColors.onSurface, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
             Text(stringResource(R.string.immich_sign_in_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                OutlinedButton(
-                    onClick = {
-                        val finishing = signingIn
-                        signingIn = !signingIn
-                        if (finishing && draft.isConfigured) runTest()
-                    },
-                    enabled = draft.url.isNotBlank()
-                ) { Text(stringResource(if (signingIn) R.string.nzbhydra_sign_in_done else R.string.immich_sign_in)) }
+                OutlinedButton(onClick = { signingIn = true }, enabled = draft.url.isNotBlank()) {
+                    Text(stringResource(R.string.immich_sign_in))
+                }
                 TextButton(
                     onClick = { clearNzbHydraSignIn(draft.url); signingIn = false; test = TestState.Idle },
                     enabled = draft.url.isNotBlank()
                 ) { Text(stringResource(R.string.nzbhydra_sign_out)) }
             }
-            if (signingIn) HydraSignInWebView(draft.url)
+            if (signingIn) ServiceSignInPage(draft.url, stringResource(R.string.immich_sign_in)) {
+                signingIn = false
+                if (draft.isConfigured) runTest()
+            }
         }
     }
 
