@@ -3498,9 +3498,6 @@ protect_kind_nvr,,Console,konsolė,
 protect_kind_other,,Device,Įrenginys,
 homelab_pause_all,,Pause all,Pristabdyti viską,
 homelab_resume_all,,Resume all,Tęsti viską,
-homelab_stop_item_title,,Stop download?,Sustabdyti atsisiuntimą?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s pašalintas iš eilės.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Sustok,
 unraid_action_start,,Start,Pradėti,
 unraid_action_stop,,Stop,Sustok,
 unraid_action_restart,,Restart,Paleisti iš naujo,
@@ -3677,6 +3674,106 @@ spotify_plays,one,%1$d play,%1$d perklausa,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d perklausų,app fills in %1$d — keep them
 spotify_plays,few,,%1$d perklausų,
 spotify_plays,many,,%1$d perklausų,
+homelab_delete_item_title,,Delete download?,Ištrinti atsisiuntimą?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s pašalintas iš eilės.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Ištrinti,
+homelab_service_failed,,Not connected,Neprisijungęs,
+homelab_service_open_settings,,Settings,Nustatymai,
+immich_page_settings,,Immich settings,Immich nustatymai,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s nuotraukos · %2$s vaizdo įrašai,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,"Pasirodo, kai %1$s yra nustatytas skiltyje Prijungtos programos",app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Jūsų Stash biblioteka: scenos, atlikėjai ir studijos",
+settings_title_stash,,Stash,Atidėti,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","HKI 7 bendrauja su Stash tiesiogiai per savo API. Jei „Stash“ nustatėte vartotojo vardą ir slaptažodį, taip pat įklijuokite jo API raktą.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","„Stash“ nustatymai, sauga, API raktas (reikia tik tada, kai „Stash“ turi slaptažodį)",
+homelab_stash_title,,Stash,Atidėti,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Naujausios, atsitiktinės arba dažniausiai grotos scenos arba bibliotekos statistika",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Nustatykite „Stash“ skiltyje „Nustatymai“, „Prijungtos programos“.",
+stash_page_settings,,Stash settings,Atmintinės nustatymai,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s scenos · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Ieškokite scenų,
+stash_tab_recent,,Recently added,Neseniai pridėta,
+stash_tab_played,,Most played,Dauguma žaidė,
+stash_tab_random,,Random,Atsitiktinis,
+stash_tab_performers,,Performers,Atlikėjai,
+stash_tab_studios,,Studios,Studijos,
+stash_display_stats,,Statistics,Statistika,
+stash_display_subtitle,,Show on the widget,Rodyti valdiklyje,
+stash_scenes,,Scenes,Scenos,
+stash_duration,,Total length,Bendras ilgis,
+stash_plays,,Plays,Vaidina,
+stash_no_scenes,,Nothing found,Nieko nerasta,
+stash_scene_count,,%1$d scenes,%1$d scenos,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,žaidė %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Žaisti,
+stash_open_web,,Open in Stash,Atidarykite „Stash“.,
+stash_blur,,Blur previews,Suliejimo peržiūros,
+stash_blur_hint,,Pictures stay blurred until you open a scene,"Nuotraukos išlieka neryškios, kol atidarote sceną",
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,Ieškokite IRC el. knygų kanalų ir išsaugokite knygas tiesiai į šį telefoną,
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 tiesiogiai bendrauja su „OpenBooks“ ir išsaugo atsisiųstas knygas šio telefono „Atsisiuntimai“, „OpenBooks“. „OpenBooks“ leidžia vienu metu prisijungti, todėl ieškodami čia uždarykite tinklalapį.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,Ieškokite el. knygų ir atsisiųskite jas į šį telefoną,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Nustatykite „OpenBooks“ skiltyje „Nustatymai“, „Prijungtos programos“.",
+openbooks_tap_to_search,,Tap to search,Palieskite norėdami ieškoti,
+openbooks_search_hint,,Title or author,Pavadinimas arba autorius,
+openbooks_connected,,Connected,Prisijungta,
+openbooks_connecting,,Connecting,Prisijungimas,
+openbooks_disconnected,,Not connected,Neprisijungęs,
+openbooks_reconnect,,Connect again,Prisijunkite dar kartą,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…",Prisijungimas prie knygų kanalo užtrunka kelias sekundes…,
+openbooks_searching,,"Searching, results can take up to a minute…","Ieškoma, rezultatai gali užtrukti iki minutės…",
+openbooks_no_results,,No books found,Knygų nerasta,
+openbooks_results,,Results,Rezultatai,
+openbooks_all_formats,,All,Visi,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,"Pateikta užklausa %1$s. Jis išsaugomas šiame telefone, kai tik jis gaunamas.",app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,Išsaugota %1$s atsisiuntimų sąraše,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,Šiame telefone,
+openbooks_no_reader,,No app on this phone can open this file.,Jokia šio telefono programa negali atidaryti šio failo.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Ieškokite pagal pavadinimą arba autorių. Pasirinkite rezultatą ir knyga atsisiunčiama į „Atsisiuntimus“, „OpenBooks“.",
+app_lock_settings_title,,App lock,Programėlės užraktas,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN kodas, biometriniai duomenys ir užrakinti puslapiai",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Jūsų PIN kodas ir užraktai saugomi tik šiame įrenginyje jūsų paskyrai. Jų atsarginės kopijos nekuriamos, nebendrinami su jūsų šeima ir nesiunčiami Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 yra užrakintas,don't translate HKI 7
+page_lock_title,,This page is locked,Šis puslapis užrakintas,
+app_lock_enter_pin,,Enter your PIN,Įveskite savo PIN kodą,
+app_lock_wrong_pin,,Wrong PIN,Neteisingas PIN kodas,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Per daug bandymų. Bandykite dar kartą po %1$d sek,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,Atrakinti HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Naudokite biometrinius duomenis,
+app_lock_backspace,,Delete digit,Ištrinti skaitmenį,
+app_lock_ok,,OK,Gerai,
+app_lock_set_pin,,Set a PIN,Nustatykite PIN kodą,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Pasirinkite PIN kodą iš %1$d iki %2$d skaitmenų.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Naujas PIN kodas,
+app_lock_repeat_pin,,Repeat PIN,Pakartokite PIN kodą,
+app_lock_pin_mismatch,,The PINs do not match,PIN kodai nesutampa,
+app_lock_save,,Save,Išsaugoti,
+app_lock_confirm_pin,,Enter your current PIN,Įveskite dabartinį PIN kodą,
+app_lock_whole_app,,Lock the app,Užrakinkite programą,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,"Kai atsidarys HKI 7, paprašykite įvesti PIN kodą arba biometrinius duomenis",don't translate HKI 7
+app_lock_biometrics,,Biometrics,Biometriniai duomenys,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Atrakinkite naudodami piršto atspaudą, veidą arba šio įrenginio ekrano užraktą",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,Šiame įrenginyje nenustatyta jokia biometrinė informacija ar ekrano užraktas,
+app_lock_delay,,Lock again after,Po to vėl užrakinkite,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,"Kiek laiko HKI 7 gali būti fone, kol vėl paklaus",don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Iš karto,
+app_lock_delay_seconds,,%1$d seconds,%1$d sekundžių,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Jokie puslapiai nėra užrakinti. Užrakinkite puslapį iš jo puslapio nustatymų.,
+app_lock_pages_locked,,Locked pages: %1$d,Užrakinti puslapiai: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,Pakeiskite PIN kodą,
+app_lock_remove_pin,,Remove PIN,Pašalinti PIN kodą,
+app_lock_forgot_pin,,Forgot PIN,Pamiršau PIN kodą,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,"Patvirtinkite, kad tai jūs, naudodami šio įrenginio ekrano užraktą, kad pašalintumėte PIN kodą. Programos užraktas ir visi puslapių užraktai išjungti.",
+app_lock_reset,,Remove PIN,Pašalinti PIN kodą,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Pašalinkite HKI 7 PIN kodą,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Programų užrakto nustatymai,
+page_lock_section,,Lock,Užraktas,
+page_lock_section_body,,Protect this page with your PIN,Apsaugokite šį puslapį savo PIN kodu,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Užrakintame puslapyje prieš jį parodant prašoma įvesti PIN kodą arba biometrinius duomenis. Užraktas yra asmeninis: jis taikomas tik šiame įrenginyje, jūsų paskyrai.",
+page_lock_toggle,,Lock this page,Užrakinti šį puslapį,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Atrakinti puslapiai vėl užrakinami, kai programa veikia fone",
 logs_title,,Connection log,Ryšių žurnalas,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ką veikė programos ryšys su Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ryšių žurnalas,
@@ -3864,6 +3961,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","„UniFi Protect“ kameros, durų skambučiai ir jutikliai rodomi „UniFi“ puslapyje su tiesioginiu vaizdu, jų valdikliais ir paskutinę įvykių dieną su momentinėmis nuotraukomis ir klipais, kuriuos galite leisti iki 4 kartų greičiu arba vienu metu praleisti 10 sekundžių. Atsisiuntimų eilė gali pristabdyti, tęsti arba sustabdyti kiekvieną atsisiuntimą ir visą eilę, o „Unraid“ konteineriuose yra meniu, kuriuo galima pradėti, sustabdyti, paleisti iš naujo arba pristabdyti juos pagal jų būseną. Plius: individualūs „NZBHydra“ nustatymai, namų laboratorijos puslapių šeimos peržiūros valdikliai, aukštesnis valdiklių rinkiklis, tinkamas saulės jutiklis šiandieniniam gamybai, daugiau „UniFi“ produktų nuotraukų ir gedimo sprendimas renkantis įrenginį skiltyje „Rasti mano įrenginius“.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich yra nauja prijungta programa. Pridėkite „Immich“ valdiklį kaip nuotraukų rėmelį, tinklelį arba bibliotekos statistiką su nuotraukomis iš „Šią dieną“, naujausių, atsitiktinių, mėgstamiausių, albumo ar asmens. Bakstelėkite jį, norėdami naršyti prisiminimus, albumus ir žmones, leisti vaizdo įrašus ir pažymėti mėgstamiausius.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Dar keturios prijungtos programos su savo valdikliais. MeTube: stebėkite atsisiuntimų eilę ir siųskite nuorodas tiesiai iš bet kurios programos bendrinimo meniu. Tautulli: kas ką žiūri Plex, istorija ir žiūrimiausi. Duplicacy: atsarginių kopijų būsena, saugyklos augimas ir kopijos paleidimas. your_spotify: populiariausi jūsų atlikėjai, dainos ir albumai pagal laikotarpį ir ką klausėte paskutiniu metu.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Užrakinkite programą arba atskirus puslapius PIN kodu ar biometriniais duomenimis, kuriuos nustatote tik jūs ir kurie saugomi tik jūsų telefone. Nauja: Stash puslapis ir valdiklis, OpenBooks atsisiunčia tiesiai į telefoną, pilnas Immich puslapis, nustatymų mygtukas valdikliuose, praradusiuose ryšį, pliuso ir minuso mygtukai apvaliuose klimato rateliuose ir kiekvieno Unraid konteinerio paleidimas iš naujo.",
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

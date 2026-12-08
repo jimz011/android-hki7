@@ -60,7 +60,18 @@ class EdgePanelState(initial: Float = 0f) {
     val progress = Animatable(initial)
 
     val isOpen: Boolean get() = progress.targetValue > 0.5f
-    val isIdleClosed: Boolean get() = progress.value == 0f && !progress.isRunning
+    /**
+     * Closed for every purpose that matters: at (or within a hair of) zero and not heading
+     * anywhere else. `isRunning` is deliberately not required to be false. A close animation left
+     * suspended while the app sat in the background kept the panel "running" at an invisible
+     * fraction, and the transparent scrim above the whole app swallowed every touch.
+     */
+    val isIdleClosed: Boolean get() = progress.value < 0.002f && progress.targetValue <= 0.5f
+
+    /** Snaps a panel that is not meant to be open fully shut; called when the app comes back. */
+    suspend fun settleClosedIfNotOpen() {
+        if (progress.targetValue <= 0.5f && progress.value != 0f) progress.snapTo(0f)
+    }
 
     suspend fun open() = progress.animateTo(1f, OpenSpec)
     suspend fun close() = progress.animateTo(0f, CloseSpec)
@@ -256,7 +267,11 @@ fun EdgePanel(
                 // page underneath it.
                 awaitEachGesture {
                     awaitFirstDown().also { it.consume() }
-                    scope.launch { state.close() }
+                    // snapTo when it is already nearly shut, so a scrim can never outlive a tap
+                    // even if an animation on this scope is stuck.
+                    scope.launch {
+                        if (state.progress.value < 0.05f) state.progress.snapTo(0f) else state.close()
+                    }
                 }
             }
     ) {

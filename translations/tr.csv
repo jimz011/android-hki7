@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,Konsol,
 protect_kind_other,,Device,Cihaz,
 homelab_pause_all,,Pause all,Tümünü duraklat,
 homelab_resume_all,,Resume all,Tümünü devam ettir,
-homelab_stop_item_title,,Stop download?,İndirme durdurulsun mu?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s kuyruktan kaldırıldı.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Durdur,
 unraid_action_start,,Start,Başlat,
 unraid_action_stop,,Stop,Durdur,
 unraid_action_restart,,Restart,Tekrar başlat,
@@ -3627,6 +3624,106 @@ spotify_nothing,,Nothing played in this period,Bu dönemde hiçbir şey oynanmad
 spotify_display_subtitle,,Show on the widget,Widget'ta göster,
 spotify_plays,one,%1$d play,%1$d oynatma,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d oynatma,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,İndirme silinsin mi?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s kuyruktan kaldırıldı.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Sil,
+homelab_service_failed,,Not connected,Bağlı değil,
+homelab_service_open_settings,,Settings,Ayarlar,
+immich_page_settings,,Immich settings,Immich ayarları,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotoğraf · %2$s video,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Bağlı uygulamalar altında %1$s kurulduğunda görünür,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Stash kütüphaneniz: sahneler, sanatçılar ve stüdyolar",
+settings_title_stash,,Stash,Saklamak,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.",HKI 7 Stash ile doğrudan API'si aracılığıyla konuşur. Stash'te bir kullanıcı adı ve şifre belirlediyseniz API anahtarını da yapıştırın.,don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Stash Ayarları, Güvenlik, API anahtarı (yalnızca Stash'in şifresi olduğunda gereklidir)",
+homelab_stash_title,,Stash,Saklamak,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","En son, rastgele veya en çok oynanan sahneler veya kütüphane istatistikleri",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Ayarlar, Bağlı uygulamalar altında Stash'i kurun.",
+stash_page_settings,,Stash settings,Saklama ayarları,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s sahneler · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Sahneleri ara,
+stash_tab_recent,,Recently added,Son eklenen,
+stash_tab_played,,Most played,En çok oynanan,
+stash_tab_random,,Random,Rastgele,
+stash_tab_performers,,Performers,Sanatçılar,
+stash_tab_studios,,Studios,Stüdyolar,
+stash_display_stats,,Statistics,İstatistikler,
+stash_display_subtitle,,Show on the widget,Widget'ta göster,
+stash_scenes,,Scenes,Sahneler,
+stash_duration,,Total length,Toplam uzunluk,
+stash_plays,,Plays,Oynatmalar,
+stash_no_scenes,,Nothing found,Hiçbir şey bulunamadı,
+stash_scene_count,,%1$d scenes,%1$d sahneler,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,%1$d× oynandı,app fills in %1$d — keep them
+stash_play,,Play,Oynat,
+stash_open_web,,Open in Stash,Stash'te aç,
+stash_blur,,Blur previews,Önizlemeleri bulanıklaştır,
+stash_blur_hint,,Pictures stay blurred until you open a scene,Bir sahne açılana kadar resimler bulanık kalır,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,IRC e-kitap kanallarını arayın ve kitapları doğrudan bu telefona kaydedin,
+settings_title_openbooks,,OpenBooks,OpenBook'lar,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 doğrudan OpenBooks ile konuşur ve indirdiğiniz kitapları bu telefondaki İndirilenler, OpenBooks'a kaydeder. OpenBooks aynı anda bir bağlantıya izin verir, bu nedenle burada arama yaparken web sayfasını kapatın.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBook'lar,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,E-kitapları arayın ve bu telefona indirin,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Ayarlar, Bağlı uygulamalar altında OpenBooks'u kurun.",
+openbooks_tap_to_search,,Tap to search,Aramak için dokunun,
+openbooks_search_hint,,Title or author,Başlık veya yazar,
+openbooks_connected,,Connected,Bağlı,
+openbooks_connecting,,Connecting,Bağlanıyor,
+openbooks_disconnected,,Not connected,Bağlı değil,
+openbooks_reconnect,,Connect again,Tekrar bağlanın,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…",Kitap kanalına katılmak birkaç saniyenizi alır…,
+openbooks_searching,,"Searching, results can take up to a minute…",Arama sonuçları bir dakika kadar sürebilir…,
+openbooks_no_results,,No books found,Kitap bulunamadı,
+openbooks_results,,Results,Sonuçlar,
+openbooks_all_formats,,All,Tüm,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,%1$s talep edildi. Gelir gelmez bu telefona kaydedilir.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,%1$s İndirilenler kategorisine kaydedildi,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,Bu telefonda,
+openbooks_no_reader,,No app on this phone can open this file.,Bu telefondaki hiçbir uygulama bu dosyayı açamaz.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Başlığa veya yazara göre arayın. Bir sonuç seçtiğinizde kitap İndirilenler, OpenBooks'a indirilir.",
+app_lock_settings_title,,App lock,Uygulama kilidi,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, biyometri ve kilitli sayfalar",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","PIN'iniz ve kilitleriniz kendi hesabınız için yalnızca bu cihazda saklanır. Yedeklenmezler, ailenizle paylaşılmazlar ve Home Assistant adresine gönderilmezler.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 kilitli,don't translate HKI 7
+page_lock_title,,This page is locked,Bu sayfa kilitli,
+app_lock_enter_pin,,Enter your PIN,PIN'inizi girin,
+app_lock_wrong_pin,,Wrong PIN,Yanlış PIN,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Çok fazla deneme. %1$d saniye içinde tekrar deneyin,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,HKI 7 kilidini açın,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Biyometri kullan,
+app_lock_backspace,,Delete digit,Rakamı sil,
+app_lock_ok,,OK,Tamam,
+app_lock_set_pin,,Set a PIN,Bir PIN belirleyin,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,%1$d ila %2$d haneli bir PIN seçin.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Yeni PIN,
+app_lock_repeat_pin,,Repeat PIN,PIN'i tekrarla,
+app_lock_pin_mismatch,,The PINs do not match,PIN'ler eşleşmiyor,
+app_lock_save,,Save,Kaydetmek,
+app_lock_confirm_pin,,Enter your current PIN,Mevcut PIN'inizi girin,
+app_lock_whole_app,,Lock the app,Uygulamayı kilitle,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,HKI 7 açıldığında PIN'inizi veya biyometrik bilgilerinizi isteyin,don't translate HKI 7
+app_lock_biometrics,,Biometrics,Biyometri,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Bu cihazın parmak iziyle, yüzünüzle veya ekran kilidiyle kilidi açın",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,Bu cihazda biyometri veya ekran kilidi ayarlanmamış,
+app_lock_delay,,Lock again after,Daha sonra tekrar kilitle,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Tekrar sormadan önce HKI 7 arka planda ne kadar süre kalabilir?,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Hemen,
+app_lock_delay_seconds,,%1$d seconds,%1$d saniye,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d dk.,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Hiçbir sayfa kilitli değildir. Bir sayfayı sayfa ayarlarından kilitleyin.,
+app_lock_pages_locked,,Locked pages: %1$d,Kilitli sayfalar: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,PIN'i değiştir,
+app_lock_remove_pin,,Remove PIN,PIN'i kaldır,
+app_lock_forgot_pin,,Forgot PIN,PIN'i unuttum,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,PIN'i kaldırmak için bu cihazın ekran kilidini kullanarak kişinin siz olduğunuzu onaylayın. Uygulama kilidi ve tüm sayfa kilitleri kapatıldı.,
+app_lock_reset,,Remove PIN,PIN'i kaldır,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,HKI 7 PIN'ini kaldırın,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Uygulama kilidi ayarları,
+page_lock_section,,Lock,Kilit,
+page_lock_section_body,,Protect this page with your PIN,Bu sayfayı PIN'inizle koruyun,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",Kilitli bir sayfa gösterilmeden önce PIN'inizi veya biyometrik bilgilerinizi ister. Kilit kişiseldir: hesabınız için yalnızca bu cihazda geçerlidir.,
+page_lock_toggle,,Lock this page,Bu sayfayı kilitle,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Uygulama arka planda olduğunda kilidi açılmış sayfalar tekrar kilitlenir,
 logs_title,,Connection log,Bağlantı günlüğü,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Uygulamanın Home Assistant ile bağlantısı ne yapıyor?,don't translate Home Assistant
 logs_empty,,Connection log,Bağlantı günlüğü,
@@ -3812,6 +3909,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Koruma kameraları, kapı zilleri ve sensörler UniFi sayfasında canlı bir görüntüyle, bunların kontrolleriyle ve olayların son günüyle birlikte anlık görüntüler ve kliplerle birlikte 4 kata kadar hızda oynatabilir veya bir seferde 10 saniye boyunca atlayabilirsiniz. İndirilenler kuyruğu, her bir indirmeyi ve tüm kuyruğu duraklatabilir, devam ettirebilir veya durdurabilir ve Unraid kapsayıcıları, bunları durumlarıyla birlikte başlatmak, durdurmak, yeniden başlatmak veya duraklatmak için bir menüye sahiptir. Artı: ev başına NZBHydra ayarları, ev laboratuvar sayfaları için aile görünümü kontrolleri, daha uzun bir widget seçici, bugünkü üretim için doğru güneş sensörü, daha fazla UniFi ürün fotoğrafı ve Cihazlarımı Bul'da bir cihaz seçerken meydana gelen kilitlenme düzeltmesi.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich yeni bir bağlantılı uygulamadır. Immich widget'ını, Bu gün, en son, rastgele, favoriler, bir albüm veya bir kişiden resimler içeren bir fotoğraf çerçevesi, bir tablo veya kütüphane istatistikleri olarak ekleyin. Anılara, albümlere ve kişilere göz atmak, videoları oynatmak ve favorileri işaretlemek için buna dokunun.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Kendi widgetları olan dört yeni bağlı uygulama. MeTube: indirme kuyruğunu takip edin ve herhangi bir uygulamanın paylaşım menüsünden doğrudan bağlantı gönderin. Tautulli: Plex üzerinde kim ne izliyor, geçmiş ve en çok izlenenler. Duplicacy: yedekleme durumu, depolama büyümesi ve yedekleme başlatma. your_spotify: döneme göre en çok dinlediğiniz sanatçılar, şarkılar ve albümler ile son dinledikleriniz.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Uygulamayı veya tek tek sayfaları PIN ya da biyometriyle kilitleyin; yalnızca sizin tarafınızdan ayarlanır ve yalnızca telefonunuzda saklanır. Yeni: Stash sayfası ve widgetı, OpenBooks doğrudan telefonunuza indirir, tam bir Immich sayfası, bağlantısını kaybeden widgetlarda Ayarlar düğmesi, yuvarlak iklim kadranlarında artı ve eksi düğmeleri ve her Unraid kapsayıcısı için yeniden başlatma.",
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,

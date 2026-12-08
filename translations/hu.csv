@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,Konzol,
 protect_kind_other,,Device,Eszköz,
 homelab_pause_all,,Pause all,Szünet minden,
 homelab_resume_all,,Resume all,Minden folytatása,
-homelab_stop_item_title,,Stop download?,Leállítja a letöltést?,
-homelab_stop_item_body,,%1$s is removed from the queue.,A %1$s eltávolítva a sorból.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Stop,
 unraid_action_start,,Start,Indul,
 unraid_action_stop,,Stop,Stop,
 unraid_action_restart,,Restart,Indítsa újra,
@@ -3627,6 +3624,106 @@ spotify_nothing,,Nothing played in this period,Ebben az időszakban nem játszot
 spotify_display_subtitle,,Show on the widget,Megjelenítés a widgeten,
 spotify_plays,one,%1$d play,%1$d lejátszás,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d lejátszás,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,Törli a letöltést?,
+homelab_delete_item_body,,%1$s is removed from the queue.,A %1$s eltávolítva a sorból.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Töröl,
+homelab_service_failed,,Not connected,Nincs csatlakoztatva,
+homelab_service_open_settings,,Settings,Beállítások elemre,
+immich_page_settings,,Immich settings,Immich beállítások,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotó · %2$s videó,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,"Akkor jelenik meg, ha a %1$s be van állítva a Csatlakoztatott alkalmazások alatt",app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Az Ön Stash-könyvtára: jelenetek, előadók és stúdiók",
+settings_title_stash,,Stash,Biztos helyre eltesz,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","A HKI 7 közvetlenül az API-ján keresztül beszél a Stash-sel. Ha beállít egy felhasználónevet és jelszót a Stash alkalmazásban, illessze be az API-kulcsot is.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Stash beállítások, biztonság, API-kulcs (csak akkor szükséges, ha a Stash-nek van jelszava)",
+homelab_stash_title,,Stash,Biztos helyre eltesz,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Legutóbbi, véletlenszerű vagy legtöbbet játszott jelenetek vagy könyvtári statisztikák",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Állítsa be a Stash alkalmazást a Beállítások, Kapcsolt alkalmazások alatt.",
+stash_page_settings,,Stash settings,Stash beállítások,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s jelenetek · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Jelenetek keresése,
+stash_tab_recent,,Recently added,Nemrég hozzáadva,
+stash_tab_played,,Most played,A legtöbben játszottak,
+stash_tab_random,,Random,Véletlen,
+stash_tab_performers,,Performers,Előadók,
+stash_tab_studios,,Studios,Stúdiók,
+stash_display_stats,,Statistics,Statisztika,
+stash_display_subtitle,,Show on the widget,Megjelenítés a widgeten,
+stash_scenes,,Scenes,Jelenetek,
+stash_duration,,Total length,Teljes hossz,
+stash_plays,,Plays,Játszik,
+stash_no_scenes,,Nothing found,Nem találtunk semmit,
+stash_scene_count,,%1$d scenes,%1$d jelenetek,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,játszott %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Játék,
+stash_open_web,,Open in Stash,Nyissa meg a Stashban,
+stash_blur,,Blur previews,Elmosódott előnézetek,
+stash_blur_hint,,Pictures stay blurred until you open a scene,"A képek elmosódottak maradnak, amíg meg nem nyit egy jelenetet",
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,"Keressen IRC ebook csatornák között, és mentse a könyveket közvetlenül erre a telefonra",
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","A HKI 7 közvetlenül beszél az OpenBooks-szal, és a letöltött könyveket a Letöltések és az OpenBooks mappába menti ezen a telefonon. Az OpenBooks egyszerre csak egy kapcsolatot tesz lehetővé, ezért itt keresés közben zárja be a weboldalát.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,"Keressen e-könyveket, és töltse le őket erre a telefonra",
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Állítsa be az OpenBooks szolgáltatást a Beállítások, Kapcsolt alkalmazások alatt.",
+openbooks_tap_to_search,,Tap to search,Koppintson a kereséshez,
+openbooks_search_hint,,Title or author,Cím vagy szerző,
+openbooks_connected,,Connected,Csatlakozva,
+openbooks_connecting,,Connecting,Csatlakozás,
+openbooks_disconnected,,Not connected,Nincs csatlakoztatva,
+openbooks_reconnect,,Connect again,Csatlakoztassa újra,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…","Csatlakozás a könyvcsatornához, ez néhány másodpercet vesz igénybe…",
+openbooks_searching,,"Searching, results can take up to a minute…","A keresés, a találatok akár egy percig is eltarthatnak…",
+openbooks_no_results,,No books found,Nem található könyv,
+openbooks_results,,Results,Eredmények,
+openbooks_all_formats,,All,Minden,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,"Kért %1$s. Amint megérkezik, a rendszer elmenti erre a telefonra.",app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,%1$s mentve a Letöltések közé,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,Ezen a telefonon,
+openbooks_no_reader,,No app on this phone can open this file.,Ezen a telefonon egyetlen alkalmazás sem tudja megnyitni ezt a fájlt.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Keresés cím vagy szerző szerint. Válasszon egy eredményt, és a könyv letöltődik a Letöltések, OpenBooks mappába.",
+app_lock_settings_title,,App lock,Alkalmazászár,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN kód, biometrikus adatok és zárolt oldalak",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","A PIN-kódot és a zárakat csak ezen az eszközön tároljuk, saját fiókjához. Nincs biztonsági mentésük, nem osztják meg a családjával, és nem küldik el a Home Assistant címre.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,A HKI 7 zárolva van,don't translate HKI 7
+page_lock_title,,This page is locked,Ez az oldal le van zárva,
+app_lock_enter_pin,,Enter your PIN,Írja be a PIN-kódot,
+app_lock_wrong_pin,,Wrong PIN,Hibás PIN,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Túl sok próbálkozás. Próbálja újra %1$d másodperc múlva,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,HKI 7 feloldása,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Használjon biometrikus adatokat,
+app_lock_backspace,,Delete digit,Számjegy törlése,
+app_lock_ok,,OK,RENDBEN,
+app_lock_set_pin,,Set a PIN,Állítson be PIN-kódot,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Válasszon egy %1$d és %2$d számjegyű PIN-kódot.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Új PIN kód,
+app_lock_repeat_pin,,Repeat PIN,Ismételje meg a PIN kódot,
+app_lock_pin_mismatch,,The PINs do not match,A PIN kódok nem egyeznek,
+app_lock_save,,Save,Megtakarítás,
+app_lock_confirm_pin,,Enter your current PIN,Adja meg jelenlegi PIN-kódját,
+app_lock_whole_app,,Lock the app,Zárja le az alkalmazást,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,"Kérje PIN-kódját vagy biometrikus adatait, amikor megnyílik a HKI 7",don't translate HKI 7
+app_lock_biometrics,,Biometrics,Biometrikus adatok,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Feloldása ujjlenyomattal, arccal vagy az eszköz képernyőzárával",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,Nincs biometrikus adat vagy képernyőzár beállítva ezen az eszközön,
+app_lock_delay,,Lock again after,Utána újra zár,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,"Mennyi ideig lehet a HKI 7 a háttérben, mielőtt újra rákérdez",don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Azonnal,
+app_lock_delay_seconds,,%1$d seconds,%1$d másodperc,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Egyetlen oldal sincs zárolva. Zároljon egy oldalt az oldalbeállításokból.,
+app_lock_pages_locked,,Locked pages: %1$d,Zárolt oldalak: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,PIN módosítása,
+app_lock_remove_pin,,Remove PIN,Távolítsa el a PIN-kódot,
+app_lock_forgot_pin,,Forgot PIN,Elfelejtette a PIN-kódot,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,A PIN-kód eltávolításához erősítse meg személyazonosságát az eszköz képernyőzárával. Az alkalmazászár és az összes oldalzár ki van kapcsolva.,
+app_lock_reset,,Remove PIN,Távolítsa el a PIN-kódot,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Távolítsa el a HKI 7 PIN-kódot,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Alkalmazászár beállításai,
+page_lock_section,,Lock,Zár,
+page_lock_section_body,,Protect this page with your PIN,Védje meg ezt az oldalt PIN-kóddal,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","A lezárt oldal megjelenése előtt a PIN-kódot vagy a biometrikus adatokat kéri. A zár személyes jellegű: csak erre az eszközre vonatkozik, az Ön fiókjára.",
+page_lock_toggle,,Lock this page,Zárd be ezt az oldalt,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"A feloldott oldalak ismét zárolódnak, ha az alkalmazás a háttérben működik",
 logs_title,,Connection log,Csatlakozási napló,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mit csinál az alkalmazás Home Assistant kapcsolata,don't translate Home Assistant
 logs_empty,,Connection log,Csatlakozási napló,
@@ -3812,6 +3909,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Az UniFi Protect kamerák, ajtócsengők és érzékelők élő nézetben jelennek meg az UniFi oldalon, azok kezelőszervei és az események utolsó napja pillanatképekkel és klipekkel, amelyeket akár négyszeres sebességgel is lejátszhat, vagy egyszerre 10 másodpercen át ugorhat. A Letöltések sora szüneteltetheti, folytathatja vagy leállíthatja az egyes letöltéseket és az egész sort, az Unraid tárolók pedig rendelkeznek egy menüvel, amellyel elindíthatják, leállíthatják, újraindíthatják vagy szüneteltethetik őket az állapotukkal. Plusz: otthononkénti NZBHydra-beállítások, családi nézet vezérlők a kezdő laboroldalakhoz, magasabb widgetválasztó, megfelelő napelem-érzékelő a mai gyártáshoz, több UniFi-termékfotó, valamint az Eszközök keresése funkcióban eszközválasztáskor bekövetkező összeomlás javítása.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Az Immich egy új csatlakoztatott alkalmazás. Adja hozzá az Immich widgetet képkeretként, rácsként vagy könyvtári statisztikaként, ezen a napon képekkel, legutóbbi, véletlenszerű, kedvencek, album vagy személy képeivel. Koppintson rá az emlékek, albumok és személyek böngészéséhez, videók lejátszásához és kedvencek megjelöléséhez.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Négy új csatlakoztatott alkalmazás saját widgetekkel. MeTube: kövesse a letöltési sort, és küldjön linkeket bármely alkalmazás megosztás menüjéből. Tautulli: ki mit néz a Plexen, előzmények és legnézettebbek. Duplicacy: biztonsági mentések állapota, tárhely növekedése és mentés indítása. your_spotify: kedvenc előadói, dalai és albumai időszakonként, valamint amit legutóbb hallgatott.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Zárold le az alkalmazást vagy egyes oldalakat PIN-kóddal vagy biometriával, amelyet csak te állíthatsz be, és csak a telefonodon tárolódik. Újdonságok: Stash oldal és widget, az OpenBooks közvetlenül a telefonra tölt le, teljes Immich oldal, Beállítások gomb a kapcsolatukat vesztett widgeteken, plusz és mínusz gombok a kerek klímatárcsákon, valamint újraindítás minden Unraid konténerhez.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

@@ -3498,9 +3498,6 @@ protect_kind_nvr,,Console,לְנַחֵם,
 protect_kind_other,,Device,הֶתקֵן,
 homelab_pause_all,,Pause all,השהה הכל,
 homelab_resume_all,,Resume all,המשך הכל,
-homelab_stop_item_title,,Stop download?,להפסיק את ההורדה?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s הוסר מהתור.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,לְהַפְסִיק,
 unraid_action_start,,Start,הַתחָלָה,
 unraid_action_stop,,Stop,לְהַפְסִיק,
 unraid_action_restart,,Restart,הפעל מחדש,
@@ -3677,6 +3674,106 @@ spotify_plays,one,%1$d play,השמעה אחת (%1$d),app fills in %1$d — keep 
 spotify_plays,other,%1$d plays,%1$d השמעות,app fills in %1$d — keep them
 spotify_plays,two,,%1$d השמעות,
 spotify_plays,many,,%1$d השמעות,
+homelab_delete_item_title,,Delete download?,למחוק את ההורדה?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s הוסר מהתור.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,לִמְחוֹק,
+homelab_service_failed,,Not connected,לא מחובר,
+homelab_service_open_settings,,Settings,הגדרות,
+immich_page_settings,,Immich settings,הגדרות Immich,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s תמונות · %2$s סרטונים,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,מופיע לאחר הגדרת %1$s תחת אפליקציות מחוברות,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","ספריית הסטאש שלך: סצנות, אמנים ואולפנים",
+settings_title_stash,,Stash,סְלִיק,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","HKI 7 מדבר עם Stash ישירות דרך ה-API שלו. אם אתה מגדיר שם משתמש וסיסמה ב-Stash, הדבק גם את מפתח ה-API שלו.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","הגדרות Stash, אבטחה, מפתח API (דרוש רק כאשר ל-Stash יש סיסמה)",
+homelab_stash_title,,Stash,סְלִיק,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","סצנות אחרונות, אקראיות או המושמעות ביותר, או סטטיסטיקות של ספרייה",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","הגדר את Stash תחת הגדרות, אפליקציות מחוברות.",
+stash_page_settings,,Stash settings,הגדרות מחסן,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s סצינות · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,חיפוש סצינות,
+stash_tab_recent,,Recently added,נוספה לאחרונה,
+stash_tab_played,,Most played,הכי שיחק,
+stash_tab_random,,Random,אַקרַאִי,
+stash_tab_performers,,Performers,מבצעים,
+stash_tab_studios,,Studios,אולפנים,
+stash_display_stats,,Statistics,סטָטִיסטִיקָה,
+stash_display_subtitle,,Show on the widget,הצג בווידג'ט,
+stash_scenes,,Scenes,סצנות,
+stash_duration,,Total length,אורך כולל,
+stash_plays,,Plays,מחזות,
+stash_no_scenes,,Nothing found,שום דבר לא נמצא,
+stash_scene_count,,%1$d scenes,%1$d סצנות,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,שיחק %1$d×,app fills in %1$d — keep them
+stash_play,,Play,לְשַׂחֵק,
+stash_open_web,,Open in Stash,פתוח בסטאש,
+stash_blur,,Blur previews,טשטוש תצוגות מקדימות,
+stash_blur_hint,,Pictures stay blurred until you open a scene,התמונות נשארות מטושטשות עד שפותחים סצנה,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,חפש בערוצי IRC ספר אלקטרוני ושמור ספרים ישר בטלפון זה,
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 מדבר ישירות עם OpenBooks ושומר את הספרים שאתה מוריד ב'הורדות', ב-OpenBooks בטלפון זה. OpenBooks מאפשר חיבור אחד בכל פעם, אז סגור את דף האינטרנט שלו תוך כדי חיפוש כאן.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,חפש ספרים אלקטרוניים והורד אותם לטלפון זה,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","הגדר את OpenBooks תחת הגדרות, אפליקציות מחוברות.",
+openbooks_tap_to_search,,Tap to search,הקש כדי לחפש,
+openbooks_search_hint,,Title or author,כותרת או מחבר,
+openbooks_connected,,Connected,מְחוּבָּר,
+openbooks_connecting,,Connecting,מְקַשֵׁר,
+openbooks_disconnected,,Not connected,לא מחובר,
+openbooks_reconnect,,Connect again,התחבר שוב,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…","ההצטרפות לערוץ הספרים, זה לוקח כמה שניות...",
+openbooks_searching,,"Searching, results can take up to a minute…","חיפוש, התוצאות עשויות להימשך עד דקה...",
+openbooks_no_results,,No books found,לא נמצאו ספרים,
+openbooks_results,,Results,תוצאות,
+openbooks_all_formats,,All,כֹּל,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,ביקש %1$s. זה נשמר בטלפון הזה ברגע שהוא מגיע.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,%1$s נשמר בהורדות,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,בטלפון הזה,
+openbooks_no_reader,,No app on this phone can open this file.,אף אפליקציה בטלפון זה לא יכולה לפתוח את הקובץ הזה.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","חפש לפי כותרת או מחבר. בחר תוצאה והספר יוריד להורדות, OpenBooks.",
+app_lock_settings_title,,App lock,נעילת אפליקציה,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, ביומטריה ודפים נעולים",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","ה-PIN והמנעולים שלך נשמרים רק במכשיר הזה, לחשבון שלך. הם לא מגובים, לא משותפים עם המשפחה שלך ולא נשלחים אל Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 נעול,don't translate HKI 7
+page_lock_title,,This page is locked,הדף הזה נעול,
+app_lock_enter_pin,,Enter your PIN,הזן את ה-PIN שלך,
+app_lock_wrong_pin,,Wrong PIN,PIN שגוי,
+app_lock_wait,,Too many attempts. Try again in %1$d s,יותר מדי ניסיונות. נסה שוב בעוד %1$d שניות,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,בטל את הנעילה של HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,השתמש ביומטריה,
+app_lock_backspace,,Delete digit,מחק ספרה,
+app_lock_ok,,OK,בְּסֵדֶר,
+app_lock_set_pin,,Set a PIN,הגדר PIN,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,בחר PIN של %1$d עד %2$d ספרות.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,PIN חדש,
+app_lock_repeat_pin,,Repeat PIN,חזור על PIN,
+app_lock_pin_mismatch,,The PINs do not match,מספרי ה-PIN אינם תואמים,
+app_lock_save,,Save,לְהַצִיל,
+app_lock_confirm_pin,,Enter your current PIN,הזן את ה-PIN הנוכחי שלך,
+app_lock_whole_app,,Lock the app,נעל את האפליקציה,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,בקש את ה-PIN או הביומטרי שלך כאשר HKI 7 ייפתח,don't translate HKI 7
+app_lock_biometrics,,Biometrics,ביומטריה,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","בטל את הנעילה באמצעות טביעת אצבע, פנים או נעילת מסך של המכשיר הזה",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,לא הוגדרה ביומטריה או נעילת מסך במכשיר זה,
+app_lock_delay,,Lock again after,ננעל שוב אחרי,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,כמה זמן HKI 7 עשוי להיות ברקע לפני שהוא ישאל שוב,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,מִיָד,
+app_lock_delay_seconds,,%1$d seconds,%1$d שניות,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d דקות,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,אין דפים נעולים. נעל דף מהגדרות הדף שלו.,
+app_lock_pages_locked,,Locked pages: %1$d,דפים נעולים: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,שנה PIN,
+app_lock_remove_pin,,Remove PIN,הסר את ה-PIN,
+app_lock_forgot_pin,,Forgot PIN,שכחת PIN,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,ודא שזה אתה עם נעילת המסך של המכשיר הזה כדי להסיר את ה-PIN. נעילת האפליקציה וכל נעילות הדפים כבויות.,
+app_lock_reset,,Remove PIN,הסר את ה-PIN,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,הסר את ה-PIN HKI 7,don't translate HKI 7
+app_lock_open_settings,,App lock settings,הגדרות נעילת אפליקציה,
+page_lock_section,,Lock,לִנְעוֹל,
+page_lock_section_body,,Protect this page with your PIN,הגן על דף זה באמצעות ה-PIN שלך,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","דף נעול מבקש את ה-PIN או הביומטרי שלך לפני שהוא מופיע. הנעילה היא אישית: היא חלה רק על המכשיר הזה, עבור החשבון שלך.",
+page_lock_toggle,,Lock this page,נעל את הדף הזה,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,דפים לא נעולים ננעלים שוב כשהאפליקציה הייתה ברקע,
 logs_title,,Connection log,יומן חיבורים,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,מה עשה החיבור של האפליקציה ל-Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,יומן חיבורים,
@@ -3864,6 +3961,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","מצלמות UniFi Protect, פעמוני דלת וחיישנים מופיעים בדף UniFi עם תצוגה חיה, הפקדים שלהם והיום האחרון לאירועים עם צילומי מצב וקליפים שתוכלו לשחק במהירות של עד פי 4 או לדלג עד 10 שניות בכל פעם. תור ההורדות יכול להשהות, לחדש או לעצור כל הורדה ואת כל התור, ולמכולות Unraid יש תפריט להתחיל, לעצור, להפעיל מחדש או להשהות אותם עם המצב שלהם. בנוסף: הגדרות NZBHydra לכל בית, בקרות תצוגה משפחתית עבור דפי המעבדה הביתית, בוחר ווידג'טים גבוה יותר, החיישן הסולארי המתאים לייצור היום, תמונות נוספות של מוצר UniFi ותיקון לקריסה בעת בחירת מכשיר ב- Find my devices.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich היא אפליקציה מחוברת חדשה. הוסף את הווידג'ט של Immich כמסגרת תמונה, רשת או סטטיסטיקה של ספרייה, עם תמונות מהיום הזה, אחרונים, אקראי, מועדפים, אלבום או אדם. הקש עליו כדי לעיין בזיכרונות, אלבומים ואנשים, לנגן סרטונים ולסמן למועדפים.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","ארבע אפליקציות מחוברות חדשות עם ווידג׳טים משלהן. MeTube: מעקב אחר תור ההורדות ושליחת קישורים ישירות מתפריט השיתוף של כל אפליקציה. Tautulli: מי צופה במה ב-Plex, היסטוריה והנצפים ביותר. Duplicacy: מצב הגיבויים, גידול האחסון והפעלת גיבוי. your_spotify: האמנים, השירים והאלבומים המובילים שלך לפי תקופה ומה שהשמעת לאחרונה.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","נעלו את האפליקציה או דפים בודדים באמצעות קוד PIN או זיהוי ביומטרי, שרק אתם מגדירים ונשמרים רק בטלפון שלכם. חדש: דף ווידג׳ט של Stash, הורדות OpenBooks ישירות לטלפון, דף Immich מלא, כפתור הגדרות בווידג׳טים שאיבדו את החיבור, כפתורי פלוס ומינוס בחוגות האקלים העגולות והפעלה מחדש לכל קונטיינר של Unraid.",
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

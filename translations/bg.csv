@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,Конзола,
 protect_kind_other,,Device,устройство,
 homelab_pause_all,,Pause all,Пауза на всички,
 homelab_resume_all,,Resume all,Възобновете всички,
-homelab_stop_item_title,,Stop download?,Спиране на изтеглянето?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s се премахва от опашката.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Спрете,
 unraid_action_start,,Start,Започнете,
 unraid_action_stop,,Stop,Спрете,
 unraid_action_restart,,Restart,Рестартирайте,
@@ -3627,6 +3624,106 @@ spotify_nothing,,Nothing played in this period,Нищо играно през т
 spotify_display_subtitle,,Show on the widget,Показване на джаджата,
 spotify_plays,one,%1$d play,%1$d пускане,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d пускания,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,Изтриване на изтеглянето?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s се премахва от опашката.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Изтриване,
+homelab_service_failed,,Not connected,Не е свързан,
+homelab_service_open_settings,,Settings,Настройки,
+immich_page_settings,,Immich settings,Immich настройки,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s снимки · %2$s видеоклипове,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,"Появява се, след като %1$s е настроен под Свързани приложения",app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Вашата библиотека Stash: сцени, изпълнители и студия",
+settings_title_stash,,Stash,Скривалище,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","HKI 7 говори със Stash директно чрез своя API. Ако зададете потребителско име и парола в Stash, поставете и неговия API ключ.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Настройки на Stash, сигурност, API ключ (необходим е само когато Stash има парола)",
+homelab_stash_title,,Stash,Скривалище,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Скорошни, произволни или най-играни сцени или библиотечна статистика",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Настройте Stash в Настройки, Свързани приложения.",
+stash_page_settings,,Stash settings,Настройки на скривалище,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s сцени · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Търсете сцени,
+stash_tab_recent,,Recently added,Наскоро добавен,
+stash_tab_played,,Most played,Най-играни,
+stash_tab_random,,Random,Случаен,
+stash_tab_performers,,Performers,Изпълнители,
+stash_tab_studios,,Studios,Студия,
+stash_display_stats,,Statistics,Статистика,
+stash_display_subtitle,,Show on the widget,Показване на джаджата,
+stash_scenes,,Scenes,Сцени,
+stash_duration,,Total length,Обща дължина,
+stash_plays,,Plays,Пиеси,
+stash_no_scenes,,Nothing found,Нищо не е намерено,
+stash_scene_count,,%1$d scenes,%1$d сцени,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,играе %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Играйте,
+stash_open_web,,Open in Stash,Отворете в Stash,
+stash_blur,,Blur previews,Предварителни прегледи на замъгляване,
+stash_blur_hint,,Pictures stay blurred until you open a scene,"Снимките остават замъглени, докато не отворите сцена",
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,Търсете IRC канали за електронни книги и запазвайте книги направо на този телефон,
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 говори директно с OpenBooks и записва книгите, които сте изтеглили в Downloads, OpenBooks на този телефон. OpenBooks позволява една връзка наведнъж, така че затворете уеб страницата му, докато търсите тук.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,Потърсете електронни книги и ги изтеглете на този телефон,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Настройте OpenBooks в Настройки, Свързани приложения.",
+openbooks_tap_to_search,,Tap to search,Докоснете за търсене,
+openbooks_search_hint,,Title or author,Заглавие или автор,
+openbooks_connected,,Connected,Свързан,
+openbooks_connecting,,Connecting,Свързване,
+openbooks_disconnected,,Not connected,Не е свързан,
+openbooks_reconnect,,Connect again,Свържете отново,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…",Присъединяването към канала за книги отнема няколко секунди...,
+openbooks_searching,,"Searching, results can take up to a minute…","Търсене, резултатите могат да отнемат до минута...",
+openbooks_no_results,,No books found,Няма намерени книги,
+openbooks_results,,Results,Резултати,
+openbooks_all_formats,,All,Всички,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Поискано %1$s. Записва се на този телефон веднага щом пристигне.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,Запазени %1$s в Изтегляния,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,На този телефон,
+openbooks_no_reader,,No app on this phone can open this file.,Никое приложение на този телефон не може да отвори този файл.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Търсене по заглавие или автор. Изберете резултат и книгата се изтегля в Downloads, OpenBooks.",
+app_lock_settings_title,,App lock,Заключване на приложението,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","ПИН, биометрия и заключени страници",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Вашият ПИН и ключалки се съхраняват само на това устройство, за вашия собствен акаунт. Те не се архивират, не се споделят със семейството ви и не се изпращат до Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 е заключен,don't translate HKI 7
+page_lock_title,,This page is locked,Тази страница е заключена,
+app_lock_enter_pin,,Enter your PIN,Въведете своя ПИН,
+app_lock_wrong_pin,,Wrong PIN,Грешен ПИН,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Твърде много опити. Опитайте отново след %1$d s,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,Отключи HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Използвайте биометрични данни,
+app_lock_backspace,,Delete digit,Изтриване на цифра,
+app_lock_ok,,OK,добре,
+app_lock_set_pin,,Set a PIN,Задаване на ПИН,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Изберете ПИН от %1$d до %2$d цифри.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Нов ПИН,
+app_lock_repeat_pin,,Repeat PIN,Повторете PIN,
+app_lock_pin_mismatch,,The PINs do not match,ПИН кодовете не съвпадат,
+app_lock_save,,Save,Запазване,
+app_lock_confirm_pin,,Enter your current PIN,Въведете текущия си PIN,
+app_lock_whole_app,,Lock the app,Заключете приложението,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,"Поискайте вашия ПИН или биометрични данни, когато се отвори HKI 7",don't translate HKI 7
+app_lock_biometrics,,Biometrics,Биометрия,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Отключване с пръстов отпечатък, лице или заключване на екрана на това устройство",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,На това устройство не са настроени биометрични данни или заключване на екрана,
+app_lock_delay,,Lock again after,Заключете отново след това,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,"Колко дълго HKI 7 може да бъде във фонов режим, преди да попита отново",don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Веднага,
+app_lock_delay_seconds,,%1$d seconds,%1$d секунди,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d мин,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Няма заключени страници. Заключете страница от нейните настройки.,
+app_lock_pages_locked,,Locked pages: %1$d,Заключени страници: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,Промяна на PIN,
+app_lock_remove_pin,,Remove PIN,Премахване на PIN,
+app_lock_forgot_pin,,Forgot PIN,Забравен ПИН,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,"Потвърдете, че сте вие със заключването на екрана на това устройство, за да премахнете ПИН кода. Заключването на приложението и всички заключвания на страници са изключени.",
+app_lock_reset,,Remove PIN,Премахване на PIN,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Премахнете ПИН кода HKI 7,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Настройки за заключване на приложения,
+page_lock_section,,Lock,Заключване,
+page_lock_section_body,,Protect this page with your PIN,Защитете тази страница с вашия ПИН,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Заключена страница изисква вашия ПИН или биометрични данни, преди да се покаже. Заключването е лично: прилага се само на това устройство, за вашия акаунт.",
+page_lock_toggle,,Lock this page,Заключете тази страница,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Отключените страници се заключват отново, когато приложението е било във фонов режим",
 logs_title,,Connection log,Дневник на връзката,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Какво прави връзката на приложението с Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Дневник на връзката,
@@ -3812,6 +3909,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Камерите, звънците и сензорите на UniFi Protect се появяват на страницата на UniFi с изглед на живо, техните контроли и последния ден от събития с моментни снимки и клипове, които можете да възпроизвеждате с до 4 пъти скорост или да прескачате през 10 секунди наведнъж. Опашката за изтегляния може да постави на пауза, възобнови или спре всяко изтегляне и цялата опашка, а контейнерите на Unraid имат меню за стартиране, спиране, рестартиране или пауза с тяхното състояние. Плюс: настройки за NZBHydra за всеки дом, контроли за семейния изглед за страниците на домашната лаборатория, по-висок инструмент за избор на джаджи, правилният слънчев сензор за производство днес, повече UniFi продуктови снимки и корекция за срив при избиране на устройство в Find my devices.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich is a new connected app. Добавете приспособлението Immich като рамка за снимки, решетка или библиотечна статистика със снимки от На този ден, скорошни, произволни, любими, албум или човек. Tap it to browse memories, albums and people, play videos and mark favourites.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Още четири свързани приложения със собствени уиджети. MeTube: следете опашката за изтегляне и изпращайте връзки директно от менюто за споделяне на всяко приложение. Tautulli: кой какво гледа в Plex, история и най-гледани. Duplicacy: състояние на резервните копия, растеж на хранилището и стартиране на копие. your_spotify: вашите топ изпълнители, песни и албуми за период и последно слушаното.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Заключете приложението или отделни страници с ПИН или биометрия, настроени само от вас и пазени само на телефона ви. Ново: страница и уиджет за Stash, OpenBooks изтегля директно на телефона, пълна страница за Immich, бутон за настройки в уиджетите, загубили връзка, бутони плюс и минус на кръглите климатични регулатори и рестартиране на всеки контейнер в Unraid.",
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,

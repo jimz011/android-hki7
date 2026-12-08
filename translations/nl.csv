@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,Troosten,
 protect_kind_other,,Device,Apparaat,
 homelab_pause_all,,Pause all,Pauzeer alles,
 homelab_resume_all,,Resume all,Hervat alles,
-homelab_stop_item_title,,Stop download?,Downloaden stoppen?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s wordt uit de wachtrij verwijderd.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Stoppen,
 unraid_action_start,,Start,Starten,
 unraid_action_stop,,Stop,Stoppen,
 unraid_action_restart,,Restart,Opnieuw opstarten,
@@ -3627,6 +3624,106 @@ spotify_nothing,,Nothing played in this period,In deze periode is er niets gespe
 spotify_display_subtitle,,Show on the widget,Toon op de widget,
 spotify_plays,one,%1$d play,%1$d keer afgespeeld,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d keer afgespeeld,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,Downloaden verwijderen?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s wordt uit de wachtrij verwijderd.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Verwijderen,
+homelab_service_failed,,Not connected,Niet verbonden,
+homelab_service_open_settings,,Settings,Instellingen,
+immich_page_settings,,Immich settings,Immich-instellingen,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s foto's · %2$s video's,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Verschijnt zodra %1$s is ingesteld onder Verbonden apps,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Je Stash-bibliotheek: scènes, artiesten en studio's",
+settings_title_stash,,Stash,Opbergplaats,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","HKI 7 praat rechtstreeks met Stash via de API. Als je een gebruikersnaam en wachtwoord in Stash instelt, plak dan ook de API-sleutel ervan.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Stash-instellingen, beveiliging, API-sleutel (alleen nodig als Stash een wachtwoord heeft)",
+homelab_stash_title,,Stash,Opbergplaats,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Recente, willekeurige of meest gespeelde scènes, of bibliotheekstatistieken",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Stel Stash in onder Instellingen, Verbonden apps.",
+stash_page_settings,,Stash settings,Instellingen voor opslag,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s scènes · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Scènes zoeken,
+stash_tab_recent,,Recently added,Recent toegevoegd,
+stash_tab_played,,Most played,Meest gespeeld,
+stash_tab_random,,Random,Willekeurig,
+stash_tab_performers,,Performers,Artiesten,
+stash_tab_studios,,Studios,Studio's,
+stash_display_stats,,Statistics,Statistieken,
+stash_display_subtitle,,Show on the widget,Toon op de widget,
+stash_scenes,,Scenes,Scènes,
+stash_duration,,Total length,Totale lengte,
+stash_plays,,Plays,Speelt,
+stash_no_scenes,,Nothing found,Niets gevonden,
+stash_scene_count,,%1$d scenes,%1$d scènes,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,gespeeld %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Afspelen,
+stash_open_web,,Open in Stash,Openen in Stash,
+stash_blur,,Blur previews,Voorvertoningen vervagen,
+stash_blur_hint,,Pictures stay blurred until you open a scene,Foto's blijven wazig totdat u een scène opent,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,Zoek in IRC-e-boekkanalen en sla boeken rechtstreeks op deze telefoon op,
+settings_title_openbooks,,OpenBooks,OpenBoeken,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 praat rechtstreeks met OpenBooks en slaat de boeken die u downloadt op in Downloads, OpenBooks op deze telefoon. OpenBooks staat één verbinding tegelijk toe, dus sluit de webpagina terwijl u hier zoekt.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBoeken,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,Zoek naar e-boeken en download ze naar deze telefoon,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Stel OpenBooks in onder Instellingen, Verbonden apps.",
+openbooks_tap_to_search,,Tap to search,Tik om te zoeken,
+openbooks_search_hint,,Title or author,Titel of auteur,
+openbooks_connected,,Connected,Verbonden,
+openbooks_connecting,,Connecting,Verbinden,
+openbooks_disconnected,,Not connected,Niet verbonden,
+openbooks_reconnect,,Connect again,Maak opnieuw verbinding,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…","Als je lid wordt van het boekenkanaal, duurt dit een paar seconden...",
+openbooks_searching,,"Searching, results can take up to a minute…",Bij het zoeken kunnen de resultaten maximaal een minuut duren...,
+openbooks_no_results,,No books found,Geen boeken gevonden,
+openbooks_results,,Results,Resultaten,
+openbooks_all_formats,,All,Alle,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,%1$s aangevraagd. Het wordt op deze telefoon opgeslagen zodra het binnenkomt.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,%1$s opgeslagen in downloads,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,Op deze telefoon,
+openbooks_no_reader,,No app on this phone can open this file.,Geen enkele app op deze telefoon kan dit bestand openen.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Zoek op titel of auteur. Kies een resultaat en het boek wordt gedownload naar Downloads, OpenBooks.",
+app_lock_settings_title,,App lock,App-vergrendeling,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, biometrie en vergrendelde pagina's",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Uw pincode en sloten worden alleen op dit apparaat bewaard, voor uw eigen account. Er wordt geen back-up van gemaakt, niet gedeeld met uw familie en niet verzonden naar Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 is vergrendeld,don't translate HKI 7
+page_lock_title,,This page is locked,Deze pagina is vergrendeld,
+app_lock_enter_pin,,Enter your PIN,Voer uw pincode in,
+app_lock_wrong_pin,,Wrong PIN,Verkeerde pincode,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Te veel pogingen. Probeer het over %1$d s opnieuw,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,Ontgrendel HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Gebruik biometrie,
+app_lock_backspace,,Delete digit,Cijfer verwijderen,
+app_lock_ok,,OK,In orde,
+app_lock_set_pin,,Set a PIN,Stel een pincode in,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Kies een pincode van %1$d tot %2$d cijfers.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Nieuwe pincode,
+app_lock_repeat_pin,,Repeat PIN,Herhaal pincode,
+app_lock_pin_mismatch,,The PINs do not match,De pincodes komen niet overeen,
+app_lock_save,,Save,Opslaan,
+app_lock_confirm_pin,,Enter your current PIN,Voer uw huidige pincode in,
+app_lock_whole_app,,Lock the app,Vergrendel de app,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,Vraag om uw pincode of biometrie wanneer HKI 7 wordt geopend,don't translate HKI 7
+app_lock_biometrics,,Biometrics,Biometrie,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Ontgrendel met een vingerafdruk, gezicht of de schermvergrendeling van dit apparaat",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,Er is geen biometrie of schermvergrendeling ingesteld op dit apparaat,
+app_lock_delay,,Lock again after,Daarna weer vergrendelen,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Hoe lang HKI 7 op de achtergrond mag blijven voordat er opnieuw wordt gevraagd,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Onmiddellijk,
+app_lock_delay_seconds,,%1$d seconds,%1$d seconden,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Er zijn geen pagina's vergrendeld. Vergrendel een pagina via de pagina-instellingen.,
+app_lock_pages_locked,,Locked pages: %1$d,Vergrendelde pagina's: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,Wijzig pincode,
+app_lock_remove_pin,,Remove PIN,Pincode verwijderen,
+app_lock_forgot_pin,,Forgot PIN,Pincode vergeten,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Bevestig dat jij het bent met de schermvergrendeling van dit apparaat om de pincode te verwijderen. App-vergrendeling en alle paginavergrendelingen zijn uitgeschakeld.,
+app_lock_reset,,Remove PIN,Pincode verwijderen,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Verwijder de pincode HKI 7,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Instellingen voor app-vergrendeling,
+page_lock_section,,Lock,Sloten,
+page_lock_section_body,,Protect this page with your PIN,Beveilig deze pagina met uw pincode,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Op een vergrendelde pagina wordt om uw pincode of biometrische gegevens gevraagd voordat deze wordt weergegeven. Het slot is persoonlijk: het geldt alleen op dit toestel, voor jouw account.",
+page_lock_toggle,,Lock this page,Vergrendel deze pagina,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Ontgrendelde pagina's worden opnieuw vergrendeld wanneer de app op de achtergrond is geweest,
 logs_title,,Connection log,Verbindingslogboek,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Wat de verbinding van de app met Home Assistant heeft gedaan,don't translate Home Assistant
 logs_empty,,Connection log,Verbindingslogboek,
@@ -3812,6 +3909,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect-camera's, deurbellen en sensoren verschijnen op de UniFi-pagina met een liveweergave, hun bedieningselementen en de laatste dag van gebeurtenissen met snapshots en clips die u met maximaal 4 keer de snelheid kunt afspelen of 10 seconden per keer kunt overslaan. De downloadwachtrij kan elke download en de hele wachtrij pauzeren, hervatten of stoppen, en Unraid-containers hebben een menu om ze te starten, stoppen, herstarten of pauzeren met hun status. Plus: NZBHydra-instellingen per huis, bedieningselementen voor gezinsweergave voor de thuislabpagina's, een grotere widgetkiezer, de juiste zonnesensor voor productie vandaag, meer UniFi-productfoto's en een oplossing voor een crash bij het kiezen van een apparaat in Vind mijn apparaten.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich is een nieuwe verbonden app. Voeg de Immich-widget toe als fotolijst, raster of bibliotheekstatistieken, met foto's van Op deze dag, recent, willekeurig, favorieten, een album of een persoon. Tik erop om door herinneringen, albums en mensen te bladeren, video's af te spelen en favorieten te markeren.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Vier nieuwe gekoppelde apps met eigen widgets. MeTube: volg de downloadwachtrij en stuur links rechtstreeks vanuit het deelmenu van elke app. Tautulli: wie wat kijkt op Plex, geschiedenis en meest bekeken. Duplicacy: back-upstatus, groei van de opslag en een back-up starten. your_spotify: je top artiesten, nummers en albums per periode en wat je als laatste hebt geluisterd.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Vergrendel de app of losse paginas met een pincode of biometrie, alleen door jou ingesteld en alleen op je telefoon bewaard. Nieuw: een Stash-pagina en -widget, OpenBooks downloadt rechtstreeks naar je telefoon, een volledige Immich-pagina, een knop naar Instellingen op widgets die hun verbinding kwijt zijn, plus- en minknoppen op ronde klimaatdraaiknoppen en herstarten voor elke Unraid-container.",
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,

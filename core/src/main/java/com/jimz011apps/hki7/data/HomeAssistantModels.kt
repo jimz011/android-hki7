@@ -2042,6 +2042,8 @@ const val HOMELAB_KIND_METUBE = "metube"
 const val HOMELAB_KIND_TAUTULLI = "tautulli"
 const val HOMELAB_KIND_DUPLICACY = "duplicacy"
 const val HOMELAB_KIND_SPOTIFY = "your_spotify"
+const val HOMELAB_KIND_STASH = "stash"
+const val HOMELAB_KIND_OPENBOOKS = "openbooks"
 
 @Serializable
 @SerialName("battery_card")

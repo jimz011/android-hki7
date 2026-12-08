@@ -113,6 +113,7 @@ internal fun MeTubeHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
 
     HomelabCardFrame(
         widget = widget, icon = "mdi:youtube", title = title,
+        failure = data.error.takeIf { queue == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.METUBE),
         status = when {
             queue == null && data.error != null -> data.error
             active.isNotEmpty() -> stringResource(R.string.metube_downloading, active.size)

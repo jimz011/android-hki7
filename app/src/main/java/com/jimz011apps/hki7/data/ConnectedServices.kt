@@ -24,14 +24,17 @@ import java.util.concurrent.ConcurrentHashMap
 
 /**
  * Self-hosted apps HKI 7 talks to directly (no Home Assistant integration covers what they offer):
- * MeTube, Tautulli, Duplicacy and your_spotify. Each has an address and, where the app uses one,
+ * MeTube, Tautulli, Duplicacy, your_spotify, Stash and OpenBooks. Each has an address and, where the app uses one,
  * a key; both are kept per home in their own store, like NZBHydra and Immich.
  */
 enum class ConnectedService(val id: String, val keyRequired: Boolean) {
     METUBE("metube", keyRequired = false),
     TAUTULLI("tautulli", keyRequired = true),
     DUPLICACY("duplicacy", keyRequired = false),
-    YOUR_SPOTIFY("your_spotify", keyRequired = true);
+    YOUR_SPOTIFY("your_spotify", keyRequired = true),
+    /** The API key is only needed once Stash has credentials set. */
+    STASH("stash", keyRequired = false),
+    OPENBOOKS("openbooks", keyRequired = false);
 
     companion object {
         fun of(id: String?) = entries.firstOrNull { it.id == id }
@@ -79,6 +82,17 @@ object ConnectedServiceStore {
     }
 
     suspend fun current(context: Context, service: ConnectedService): ServiceConfig = configFlow(context, service).first()
+
+    /** A small per-home setting of a service that is not part of its connection (e.g. Stash blur). */
+    @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
+    fun optionFlow(context: Context, service: ConnectedService, name: String): Flow<String?> = activeHome(context).flatMapLatest { home ->
+        store(context).data.map { it[key(home, service, "opt_$name")] }
+    }
+
+    suspend fun setOption(context: Context, service: ConnectedService, name: String, value: String?) {
+        val home = activeHome(context).first()
+        store(context).edit { p -> if (value == null) p.remove(key(home, service, "opt_$name")) else p[key(home, service, "opt_$name")] = value }
+    }
 }
 
 /**
@@ -110,6 +124,7 @@ object ServiceAuth {
 internal fun serviceHeaders(service: ConnectedService, base: String, key: String): Map<String, String> = buildMap {
     if (key.isNotBlank()) when (service) {
         ConnectedService.TAUTULLI -> put("X-Api-Key", key)
+        ConnectedService.STASH -> put("ApiKey", key)
         else -> Unit
     }
     val cookies = nzbHydraSignInCookies(base)

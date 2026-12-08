@@ -84,6 +84,7 @@ internal fun TautulliHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMo
 
     HomelabCardFrame(
         widget = widget, icon = "mdi:chart-box-outline", title = title,
+        failure = activity.error.takeIf { activity.value == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.TAUTULLI),
         status = when {
             activity.value == null && activity.error != null -> activity.error
             sessions.isNotEmpty() -> stringResource(R.string.tautulli_streams, sessions.size)

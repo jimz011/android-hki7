@@ -1,5 +1,8 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlinx.coroutines.launch
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
@@ -758,6 +761,8 @@ private fun WorkloadRow(
 
     // Every verb with a way to do it: a per-container button, the integration's service, or the switch.
     val buttons = w.metrics.filter { it.value.startsWith("button.") }.mapKeys { it.key.removePrefix("button_") }
+    val restartScope = rememberCoroutineScope()
+    val latestSwitch by rememberUpdatedState(sw)
     fun run(verb: WorkloadVerb) {
         buttons[verb.name.lowercase(Locale.ROOT)]?.let { actions.press(it); return }
         val def = verbServices[verb]
@@ -783,12 +788,21 @@ private fun WorkloadRow(
         if (w.switchId != null) when (verb) {
             WorkloadVerb.START, WorkloadVerb.RESUME -> actions.setSwitch(w.switchId, true)
             WorkloadVerb.STOP, WorkloadVerb.PAUSE -> actions.setSwitch(w.switchId, false)
-            WorkloadVerb.RESTART -> Unit
+            // No restart button or service (the domalab integration only has the switch): turn it
+            // off, wait until Unraid reports it stopped, then on again.
+            WorkloadVerb.RESTART -> restartScope.launch {
+                actions.setSwitch(w.switchId, false)
+                kotlinx.coroutines.withTimeoutOrNull(90_000) {
+                    while (latestSwitch?.state != "off") kotlinx.coroutines.delay(500)
+                }
+                kotlinx.coroutines.delay(1_000)
+                actions.setSwitch(w.switchId, true)
+            }
         }
     }
     val available = WorkloadVerb.entries.filter { verb ->
         val possible = buttons.containsKey(verb.name.lowercase(Locale.ROOT)) || verbServices.containsKey(verb) ||
-            (w.switchId != null && (verb == WorkloadVerb.START || verb == WorkloadVerb.STOP))
+            (w.switchId != null && (verb == WorkloadVerb.START || verb == WorkloadVerb.STOP || verb == WorkloadVerb.RESTART))
         possible && when (verb) {
             WorkloadVerb.START -> !running && !paused
             WorkloadVerb.STOP -> running || paused

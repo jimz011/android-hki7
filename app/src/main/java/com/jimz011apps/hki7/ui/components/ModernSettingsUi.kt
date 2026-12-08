@@ -305,7 +305,10 @@ fun SettingsTabRow(
     modifier: Modifier = Modifier
 ) {
     val aestheticsOnly = LocalAestheticsOnlyEditing.current
-    val visibleTabs = if (aestheticsOnly) {
+    // Only a settings dialog is narrowed to its appearance tabs. A viewer (a Protect camera's Live /
+    // Controls / Events / Info, weather, parcels …) has none of those keys, and filtering it left a
+    // family member with aesthetics-only editing no tabs at all.
+    val visibleTabs = if (aestheticsOnly && tabs.any { it.first in aestheticSettingsTabs }) {
         tabs.filter { it.first in aestheticSettingsTabs }
     } else {
         tabs

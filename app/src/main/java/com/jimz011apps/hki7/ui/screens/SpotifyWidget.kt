@@ -100,6 +100,7 @@ internal fun SpotifyHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMod
 
     HomelabCardFrame(
         widget = widget, icon = "si:spotify", title = title,
+        failure = plays.error.takeIf { plays.value == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.YOUR_SPOTIFY),
         status = when {
             plays.value == null && plays.error != null -> plays.error
             plays.value != null -> stringResource(R.string.spotify_plays_period, plays.value!!, spotifyPeriodLabel(period))

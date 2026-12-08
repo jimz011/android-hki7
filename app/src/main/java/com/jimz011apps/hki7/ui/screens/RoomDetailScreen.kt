@@ -65,6 +65,7 @@ import androidx.compose.material.icons.automirrored.filled.ShortText
 import androidx.compose.material.icons.automirrored.filled.ShowChart
 import androidx.compose.material.icons.automirrored.filled.ViewQuilt
 import androidx.compose.material.icons.filled.PhotoLibrary
+import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.LibraryMusic
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Insights
@@ -3303,6 +3304,8 @@ fun AddRoomWidgetDialog(
     val tautulliReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.TAUTULLI)) null else R.string.homelab_requires_tautulli
     val duplicacyReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.DUPLICACY)) null else R.string.homelab_requires_duplicacy
     val spotifyReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY)) null else R.string.homelab_requires_spotify
+    val stashReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.STASH)) null else R.string.homelab_requires_stash
+    val openBooksReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS)) null else R.string.homelab_requires_openbooks
     val nzbhydraUnavailableReason = if (hydraConfigured || "nzbhydra" in homelabPlatforms) null else R.string.homelab_requires_nzbhydra
     val topWidgets = buildList {
         if (onAddHomelabWidget != null) {
@@ -3319,6 +3322,8 @@ fun AddRoomWidgetDialog(
             add(PickerWidget(Icons.Default.Insights, R.string.homelab_tautulli_title, R.string.homelab_tautulli_description, "tautulli plex statistics now playing history most watched users streams", WidgetPickerCategory.HOMELAB, unavailableReason = tautulliReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI); onDismiss() })
             add(PickerWidget(Icons.Default.Backup, R.string.homelab_duplicacy_title, R.string.homelab_duplicacy_description, "duplicacy backup storage schedule restore", WidgetPickerCategory.HOMELAB, unavailableReason = duplicacyReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY); onDismiss() })
             add(PickerWidget(Icons.Default.LibraryMusic, R.string.homelab_spotify_title, R.string.homelab_spotify_description, "your_spotify spotify music statistics top artists songs albums listening history", WidgetPickerCategory.HOMELAB, unavailableReason = spotifyReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY); onDismiss() })
+            add(PickerWidget(Icons.Default.Movie, R.string.homelab_stash_title, R.string.homelab_stash_description, "stash video library scenes performers studios media", WidgetPickerCategory.HOMELAB, unavailableReason = stashReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_STASH); onDismiss() })
+            add(PickerWidget(Icons.Default.MenuBook, R.string.homelab_openbooks_title, R.string.homelab_openbooks_description, "openbooks ebook epub irc books download reader", WidgetPickerCategory.HOMELAB, unavailableReason = openBooksReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS); onDismiss() })
         }
         if (onAddAdaptiveLightingWidget != null) add(
             PickerWidget(
@@ -7250,6 +7255,22 @@ private fun ClimateControlContent(entity: HAEntity, viewModel: MainViewModel, sh
     LaunchedEffect(entity.state) { localMode = entity.state }
     val activeHvacMode = hvacAction ?: localMode
 
+    // + / - for both the slider and the dial. Taps move the target at once and send one call after
+    // a short pause, so tapping five times does not queue five thermostat writes.
+    val step = (stepOverride ?: entity.attributes?.get("target_temp_step")?.jsonPrimitive?.doubleOrNull ?: 0.5)
+        .toFloat().takeIf { it > 0f } ?: 0.5f
+    val nudgeScope = rememberCoroutineScope()
+    var pendingSend by remember { mutableStateOf<kotlinx.coroutines.Job?>(null) }
+    fun nudge(direction: Int) {
+        val snapped = ((localTarget / step).roundToInt() + direction) * step
+        localTarget = snapped.coerceIn(minTemp.toFloat(), maxTemp.toFloat())
+        pendingSend?.cancel()
+        pendingSend = nudgeScope.launch {
+            delay(600)
+            viewModel.setClimateTemp(entity.entity_id, localTarget)
+        }
+    }
+
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -7278,7 +7299,8 @@ private fun ClimateControlContent(entity: HAEntity, viewModel: MainViewModel, sh
                     activeColor = hvacColor(activeHvacMode),
                     activeGradient = hvacGradient(activeHvacMode),
                     onValueChange = { localTarget = it },
-                    onValueChangeFinished = { viewModel.setClimateTemp(entity.entity_id, localTarget) }
+                    onValueChangeFinished = { viewModel.setClimateTemp(entity.entity_id, localTarget) },
+                    onStep = { nudge(it) }
                 )
             } else {
                 VerticalSlider(
@@ -7287,21 +7309,6 @@ private fun ClimateControlContent(entity: HAEntity, viewModel: MainViewModel, sh
                     onValueChangeFinished = { viewModel.setClimateTemp(entity.entity_id, localTarget) },
                     gradient = hvacGradient(activeHvacMode)
                 )
-                // + / - beside the slider. Taps move the target at once and send one call after a
-                // short pause, so tapping five times does not queue five thermostat writes.
-                val step = (stepOverride ?: entity.attributes?.get("target_temp_step")?.jsonPrimitive?.doubleOrNull ?: 0.5)
-                    .toFloat().takeIf { it > 0f } ?: 0.5f
-                val scope = rememberCoroutineScope()
-                var pendingSend by remember { mutableStateOf<kotlinx.coroutines.Job?>(null) }
-                fun nudge(direction: Int) {
-                    val snapped = ((localTarget / step).roundToInt() + direction) * step
-                    localTarget = snapped.coerceIn(minTemp.toFloat(), maxTemp.toFloat())
-                    pendingSend?.cancel()
-                    pendingSend = scope.launch {
-                        delay(600)
-                        viewModel.setClimateTemp(entity.entity_id, localTarget)
-                    }
-                }
                 Column(
                     modifier = Modifier.align(Alignment.CenterEnd).padding(end = 20.dp),
                     verticalArrangement = Arrangement.spacedBy(24.dp),
@@ -7319,16 +7326,16 @@ private fun ClimateControlContent(entity: HAEntity, viewModel: MainViewModel, sh
 }
 
 @Composable
-private fun ClimateStepButton(icon: androidx.compose.ui.graphics.vector.ImageVector, description: String, onClick: () -> Unit) {
+private fun ClimateStepButton(icon: androidx.compose.ui.graphics.vector.ImageVector, description: String, size: androidx.compose.ui.unit.Dp = 56.dp, onClick: () -> Unit) {
     val appColors = LocalHKIAppColors.current
     Surface(
         onClick = onClick,
         shape = itemCornerShape(),
         color = appColors.surface,
-        modifier = Modifier.size(56.dp)
+        modifier = Modifier.size(size)
     ) {
         Box(contentAlignment = Alignment.Center) {
-            Icon(icon, contentDescription = description, tint = appColors.onSurface, modifier = Modifier.size(28.dp))
+            Icon(icon, contentDescription = description, tint = appColors.onSurface, modifier = Modifier.size(size / 2))
         }
     }
 }
@@ -7361,7 +7368,8 @@ private fun ClimateDialogDial(
     activeColor: Color,
     activeGradient: Brush,
     onValueChange: (Float) -> Unit,
-    onValueChangeFinished: () -> Unit
+    onValueChangeFinished: () -> Unit,
+    onStep: ((Int) -> Unit)? = null
 ) {
     val appColors = LocalHKIAppColors.current
     val ringWidth = 38.dp
@@ -7424,6 +7432,13 @@ private fun ClimateDialogDial(
                     Text(stringResource(R.string.ui_target_f762108), style = MaterialTheme.typography.labelSmall, color = appColors.onMuted)
                     Text(stringResource(R.string.ui_1f_b07a377).format(value), style = MaterialTheme.typography.displayMedium, color = appColors.onSurface, fontWeight = FontWeight.Bold)
                 }
+            }
+        }
+        // − and + in the open bottom of the ring, where nothing can be dragged anyway.
+        if (onStep != null) {
+            Row(Modifier.align(Alignment.BottomCenter), horizontalArrangement = Arrangement.spacedBy(20.dp)) {
+                ClimateStepButton(Icons.Default.Remove, stringResource(R.string.cr_climate_step_down), size = 48.dp) { onStep(-1) }
+                ClimateStepButton(Icons.Default.Add, stringResource(R.string.cr_climate_step_up), size = 48.dp) { onStep(1) }
             }
         }
     }

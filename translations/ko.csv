@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,콘솔,
 protect_kind_other,,Device,기기,
 homelab_pause_all,,Pause all,모두 일시중지,
 homelab_resume_all,,Resume all,모두 재개,
-homelab_stop_item_title,,Stop download?,다운로드를 중지하시겠습니까?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s이 대기열에서 제거됩니다.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,정지,
 unraid_action_start,,Start,시작,
 unraid_action_stop,,Stop,정지,
 unraid_action_restart,,Restart,재시작,
@@ -3627,6 +3624,106 @@ spotify_nothing,,Nothing played in this period,이 기간 동안 플레이된 �
 spotify_display_subtitle,,Show on the widget,위젯에 표시,
 spotify_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d회 재생,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,다운로드를 삭제하시겠습니까?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s이 대기열에서 제거됩니다.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,삭제,
+homelab_service_failed,,Not connected,연결되지 않음,
+homelab_service_open_settings,,Settings,설정,
+immich_page_settings,,Immich settings,이미히 설정,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s 사진 · %2$s 동영상,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,연결된 앱 아래에 %1$s이 설정되면 표시됩니다.,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Stash 라이브러리: 장면, 연기자 및 스튜디오",
+settings_title_stash,,Stash,숨기는 장소,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.",HKI 7은 API를 통해 Stash와 직접 통신합니다. Stash에 사용자 이름과 비밀번호를 설정한 경우 해당 API 키도 붙여넣으세요.,don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Stash 설정, 보안, API 키(Stash에 비밀번호가 있는 경우에만 필요)",
+homelab_stash_title,,Stash,숨기는 장소,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","최근, 무작위 또는 가장 많이 재생된 장면 또는 라이브러리 통계",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","설정, 연결된 앱에서 Stash를 설정하세요.",
+stash_page_settings,,Stash settings,보관함 설정,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s 장면 · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,검색 장면,
+stash_tab_recent,,Recently added,최근 추가됨,
+stash_tab_played,,Most played,가장 많이 플레이,
+stash_tab_random,,Random,무작위의,
+stash_tab_performers,,Performers,출연자,
+stash_tab_studios,,Studios,스튜디오,
+stash_display_stats,,Statistics,통계,
+stash_display_subtitle,,Show on the widget,위젯에 표시,
+stash_scenes,,Scenes,장면,
+stash_duration,,Total length,총 길이,
+stash_plays,,Plays,연극,
+stash_no_scenes,,Nothing found,아무것도 발견되지 않았습니다,
+stash_scene_count,,%1$d scenes,%1$d 장면,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,%1$d× 플레이함,app fills in %1$d — keep them
+stash_play,,Play,놀다,
+stash_open_web,,Open in Stash,보관함에서 열기,
+stash_blur,,Blur previews,미리보기 흐리게 하기,
+stash_blur_hint,,Pictures stay blurred until you open a scene,장면을 열 때까지 사진이 흐릿하게 유지됩니다.,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,IRC 전자책 채널을 검색하고 책을 이 전화기에 바로 저장하세요.,
+settings_title_openbooks,,OpenBooks,오픈북,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7은(는) OpenBooks와 직접 통신하여 다운로드한 책을 이 전화기의 다운로드, OpenBooks에 저장합니다. OpenBooks는 한 번에 하나의 연결을 허용하므로 여기에서 검색하는 동안 해당 웹페이지를 닫으세요.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,오픈북,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,eBook을 검색하여 이 휴대전화에 다운로드하세요.,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","설정, 연결된 앱에서 OpenBook을 설정하세요.",
+openbooks_tap_to_search,,Tap to search,검색하려면 탭하세요.,
+openbooks_search_hint,,Title or author,제목 또는 저자,
+openbooks_connected,,Connected,연결됨,
+openbooks_connecting,,Connecting,연결 중,
+openbooks_disconnected,,Not connected,연결되지 않음,
+openbooks_reconnect,,Connect again,다시 연결,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…",도서 채널에 가입하는 데 몇 초 정도 걸립니다…,
+openbooks_searching,,"Searching, results can take up to a minute…","검색, 결과는 최대 1분 정도 걸릴 수 있습니다…",
+openbooks_no_results,,No books found,책을 찾을 수 없습니다.,
+openbooks_results,,Results,결과,
+openbooks_all_formats,,All,전체,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,%1$s을(를) 요청했습니다. 휴대폰이 도착하자마자 이 휴대폰에 저장됩니다.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,다운로드에 %1$s이(가) 저장되었습니다.,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,이 전화에서,
+openbooks_no_reader,,No app on this phone can open this file.,이 휴대전화의 어떤 앱도 이 파일을 열 수 없습니다.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","제목이나 저자로 검색하세요. 결과를 선택하면 책이 다운로드, OpenBooks에 다운로드됩니다.",
+app_lock_settings_title,,App lock,앱 잠금,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, 생체 인식 및 잠긴 페이지",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.",귀하의 PIN과 잠금 장치는 귀하의 계정에 대해 이 장치에만 보관됩니다. 백업되지 않고 가족과 공유되지 않으며 Home Assistant로 전송되지 않습니다.,don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7이(가) 잠겨 있습니다.,don't translate HKI 7
+page_lock_title,,This page is locked,이 페이지는 잠겨 있습니다,
+app_lock_enter_pin,,Enter your PIN,PIN을 입력하세요,
+app_lock_wrong_pin,,Wrong PIN,잘못된 PIN,
+app_lock_wait,,Too many attempts. Try again in %1$d s,시도 횟수가 너무 많습니다. %1$d 초 후에 다시 시도하세요,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,HKI 7 잠금 해제,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,생체 인식 사용,
+app_lock_backspace,,Delete digit,숫자 삭제,
+app_lock_ok,,OK,확인,
+app_lock_set_pin,,Set a PIN,PIN을 설정하세요,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,%1$d~%2$d 자리의 PIN을 선택하세요.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,새 PIN,
+app_lock_repeat_pin,,Repeat PIN,PIN 반복,
+app_lock_pin_mismatch,,The PINs do not match,PIN이 일치하지 않습니다.,
+app_lock_save,,Save,저장,
+app_lock_confirm_pin,,Enter your current PIN,현재 PIN을 입력하세요.,
+app_lock_whole_app,,Lock the app,앱 잠금,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,HKI 7이 열리면 PIN 또는 생체 인식을 요청하세요.,don't translate HKI 7
+app_lock_biometrics,,Biometrics,생체 인식,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","이 기기의 지문, 얼굴 또는 화면 잠금으로 잠금 해제",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,이 기기에는 생체 인식이나 화면 잠금이 설정되어 있지 않습니다.,
+app_lock_delay,,Lock again after,다음 시간 이후에 다시 잠그세요,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,다시 요청하기 전에 HKI 7이 백그라운드에 있을 수 있는 시간,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,즉시,
+app_lock_delay_seconds,,%1$d seconds,%1$d초,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d분,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,잠긴 페이지가 없습니다. 페이지 설정에서 페이지를 잠급니다.,
+app_lock_pages_locked,,Locked pages: %1$d,잠긴 페이지: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,PIN 변경,
+app_lock_remove_pin,,Remove PIN,PIN 삭제,
+app_lock_forgot_pin,,Forgot PIN,PIN을 잊어버렸습니다,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,PIN을 삭제하려면 이 기기의 화면 잠금을 사용하는 사람이 본인인지 확인하세요. 앱 잠금 및 모든 페이지 잠금이 꺼집니다.,
+app_lock_reset,,Remove PIN,PIN 삭제,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,HKI 7 PIN 제거,don't translate HKI 7
+app_lock_open_settings,,App lock settings,앱 잠금 설정,
+page_lock_section,,Lock,잠금,
+page_lock_section_body,,Protect this page with your PIN,PIN으로 이 페이지를 보호하세요,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",잠긴 페이지는 표시되기 전에 PIN이나 생체 인식을 요구합니다. 잠금은 개인적인 것입니다. 이 장치의 계정에만 적용됩니다.,
+page_lock_toggle,,Lock this page,이 페이지를 잠그세요,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,잠금 해제된 페이지는 앱이 백그라운드에 있을 때 다시 잠깁니다.,
 logs_title,,Connection log,연결 로그,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,홈어시스턴트에 대한 앱 연결이 수행한 작업,don't translate Home Assistant
 logs_empty,,Connection log,연결 로그,
@@ -3812,6 +3909,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect 카메라, 초인종 및 센서는 UniFi 페이지에 실시간 보기, 해당 컨트롤, 이벤트 마지막 날의 스냅샷 및 클립과 함께 표시되며 최대 4배 속도로 재생하거나 한 번에 10초 건너뛸 수 있습니다. 다운로드 대기열은 각 다운로드와 전체 대기열을 일시 중지, 재개 또는 중지할 수 있으며 Unraid 컨테이너에는 상태에 따라 시작, 중지, 다시 시작 또는 일시 중지할 수 있는 메뉴가 있습니다. 추가: 가정별 NZBHydra 설정, 홈 랩 페이지에 대한 가족 보기 제어, 더 커진 위젯 선택기, 현재 생산에 적합한 태양광 센서, 더 많은 UniFi 제품 사진, 내 장치 찾기에서 장치를 선택할 때 발생하는 충돌 문제 수정.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich는 새로운 연결된 앱입니다. Immich 위젯을 오늘의 사진, 최근 사진, 무작위 사진, 즐겨찾기, 앨범 또는 사람의 사진과 함께 사진 프레임, 그리드 또는 라이브러리 통계로 추가하세요. 탭하여 추억, 앨범, 인물을 탐색하고, 비디오를 재생하고, 즐겨찾기를 표시하세요.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","전용 위젯이 있는 연결된 앱 4개 추가. MeTube: 다운로드 대기열을 확인하고 모든 앱의 공유 메뉴에서 바로 링크를 보낼 수 있습니다. Tautulli: Plex에서 누가 무엇을 보고 있는지, 기록 및 가장 많이 본 항목. Duplicacy: 백업 상태, 저장 공간 증가 및 백업 시작. your_spotify: 기간별 인기 아티스트, 노래, 앨범과 최근 재생 기록.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","앱 전체나 개별 페이지를 PIN 또는 생체 인식으로 잠그세요. 본인만 설정할 수 있고 휴대전화에만 저장됩니다. 새 기능: Stash 페이지와 위젯, 휴대전화로 바로 받는 OpenBooks 다운로드, 전체 Immich 페이지, 연결이 끊긴 위젯의 설정 버튼, 원형 온도 조절 다이얼의 더하기·빼기 버튼, 모든 Unraid 컨테이너 재시작.",
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,

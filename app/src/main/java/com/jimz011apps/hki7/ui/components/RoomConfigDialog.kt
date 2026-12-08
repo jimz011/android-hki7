@@ -175,12 +175,17 @@ fun RoomConfigDialog(
                     RoomSettingsChoice(Icons.Default.ViewStream, stringResource(R.string.dlg_badge_bar), stringResource(R.string.dlg_alignment_and_display_options)) { section = "badgebar" }
                     RoomSettingsChoice(Icons.Default.Home, stringResource(R.string.dlg_floor), stringResource(R.string.dlg_assign_room_to_floor)) { section = "floor" }
                     RoomSettingsChoice(Icons.Default.Sensors, stringResource(R.string.dlg_room_status), stringResource(R.string.dlg_room_status_summary)) { section = "room status" }
+                    RoomSettingsChoice(Icons.Default.Lock, stringResource(R.string.page_lock_section), stringResource(R.string.page_lock_section_body)) { section = "lock" }
                     if (!aestheticsOnly && allowReimport) {
                         RoomSettingsChoice(Icons.Default.CloudDownload, stringResource(R.string.dlg_reimport_from_home_assistant), stringResource(R.string.dlg_import_or_rebuild_rooms)) { showReimport = true }
                         RoomSettingsChoice(Icons.Default.DeleteSweep, stringResource(R.string.dlg_clear_rooms_view_action), stringResource(R.string.dlg_remove_imported_rooms_and_floors)) {
                             showClearRooms = true
                         }
                     }
+                }
+
+                if (section == "lock") {
+                    PageLockSettings("area:$areaId")
                 }
 
                 if (section == "general") {
@@ -584,6 +589,7 @@ private fun roomSectionLabel(section: String): String = when (section) {
     "badgebar" -> stringResource(R.string.dlg_badge_bar)
     "floor" -> stringResource(R.string.dlg_floor)
     "room status" -> stringResource(R.string.dlg_room_status)
+    "lock" -> stringResource(R.string.page_lock_section)
     else -> section.replaceFirstChar { it.uppercase() }
 }
 

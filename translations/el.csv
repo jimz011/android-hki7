@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,Κονσόλα,
 protect_kind_other,,Device,Συσκευή,
 homelab_pause_all,,Pause all,Παύση όλων,
 homelab_resume_all,,Resume all,Συνέχιση όλων,
-homelab_stop_item_title,,Stop download?,Διακοπή λήψης;,
-homelab_stop_item_body,,%1$s is removed from the queue.,Το %1$s αφαιρείται από την ουρά.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Στάση,
 unraid_action_start,,Start,Αρχή,
 unraid_action_stop,,Stop,Στάση,
 unraid_action_restart,,Restart,Επανεκκίνηση,
@@ -3627,6 +3624,106 @@ spotify_nothing,,Nothing played in this period,Δεν έπαιξε τίποτα 
 spotify_display_subtitle,,Show on the widget,Εμφάνιση στο widget,
 spotify_plays,one,%1$d play,%1$d αναπαραγωγή,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d αναπαραγωγές,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,Διαγραφή λήψης;,
+homelab_delete_item_body,,%1$s is removed from the queue.,Το %1$s αφαιρείται από την ουρά.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Διαγράφω,
+homelab_service_failed,,Not connected,Δεν είναι συνδεδεμένο,
+homelab_service_open_settings,,Settings,Ρυθμίσεις,
+immich_page_settings,,Immich settings,Ρυθμίσεις Immich,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s φωτογραφίες · %2$s βίντεο,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Εμφανίζεται μόλις ρυθμιστεί το %1$s στις Συνδεδεμένες εφαρμογές,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Η βιβλιοθήκη σας Stash: σκηνές, ερμηνευτές και στούντιο",
+settings_title_stash,,Stash,Θέτω κατά μέρος,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","Το HKI 7 συνομιλεί με το Stash απευθείας μέσω του API του. Εάν ορίσετε ένα όνομα χρήστη και έναν κωδικό πρόσβασης στο Stash, επικολλήστε επίσης το κλειδί API του.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Ρυθμίσεις Stash, Ασφάλεια, κλειδί API (απαιτείται μόνο όταν το Stash έχει κωδικό πρόσβασης)",
+homelab_stash_title,,Stash,Θέτω κατά μέρος,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Πρόσφατες, τυχαίες ή πιο παιγμένες σκηνές ή στατιστικά στοιχεία βιβλιοθήκης",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Ρυθμίστε το Stash στις Ρυθμίσεις, Συνδεδεμένες εφαρμογές.",
+stash_page_settings,,Stash settings,Ρυθμίσεις αποθήκευσης,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s σκηνές · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Αναζήτηση σκηνών,
+stash_tab_recent,,Recently added,Προστέθηκε πρόσφατα,
+stash_tab_played,,Most played,Οι περισσότεροι έπαιξαν,
+stash_tab_random,,Random,Τυχαίος,
+stash_tab_performers,,Performers,Ερμηνευτές,
+stash_tab_studios,,Studios,Στούντιο,
+stash_display_stats,,Statistics,Στατιστική,
+stash_display_subtitle,,Show on the widget,Εμφάνιση στο widget,
+stash_scenes,,Scenes,Σκηνές,
+stash_duration,,Total length,Συνολικό μήκος,
+stash_plays,,Plays,Παίζει,
+stash_no_scenes,,Nothing found,Δεν βρέθηκε τίποτα,
+stash_scene_count,,%1$d scenes,%1$d σκηνές,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,έπαιξε %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Παιχνίδι,
+stash_open_web,,Open in Stash,Άνοιγμα στο Stash,
+stash_blur,,Blur previews,Θάμπωμα προεπισκοπήσεων,
+stash_blur_hint,,Pictures stay blurred until you open a scene,Οι εικόνες παραμένουν θολές μέχρι να ανοίξετε μια σκηνή,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,Αναζητήστε κανάλια ebook IRC και αποθηκεύστε βιβλία απευθείας σε αυτό το τηλέφωνο,
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","Το HKI 7 συνομιλεί απευθείας με το OpenBooks και αποθηκεύει τα βιβλία που κατεβάζετε στις Λήψεις, OpenBooks σε αυτό το τηλέφωνο. Το OpenBooks επιτρέπει μία σύνδεση κάθε φορά, επομένως κλείστε την ιστοσελίδα του ενώ κάνετε αναζήτηση εδώ.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,Αναζητήστε ebook και κατεβάστε τα σε αυτό το τηλέφωνο,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Ρυθμίστε το OpenBooks στις Ρυθμίσεις, Συνδεδεμένες εφαρμογές.",
+openbooks_tap_to_search,,Tap to search,Πατήστε για αναζήτηση,
+openbooks_search_hint,,Title or author,Τίτλος ή συγγραφέας,
+openbooks_connected,,Connected,Συνδεδεμένος,
+openbooks_connecting,,Connecting,Συνδετικός,
+openbooks_disconnected,,Not connected,Δεν είναι συνδεδεμένο,
+openbooks_reconnect,,Connect again,Συνδεθείτε ξανά,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…","Εγγραφείτε στο κανάλι βιβλίων, αυτό διαρκεί λίγα δευτερόλεπτα…",
+openbooks_searching,,"Searching, results can take up to a minute…","Η αναζήτηση, τα αποτελέσματα μπορεί να διαρκέσουν έως και ένα λεπτό…",
+openbooks_no_results,,No books found,Δεν βρέθηκαν βιβλία,
+openbooks_results,,Results,Αποτελέσματα,
+openbooks_all_formats,,All,Ολοι,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Ζητήθηκε %1$s. Αποθηκεύεται σε αυτό το τηλέφωνο μόλις φτάσει.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,Αποθηκεύτηκε %1$s στις Λήψεις,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,Σε αυτό το τηλέφωνο,
+openbooks_no_reader,,No app on this phone can open this file.,Καμία εφαρμογή σε αυτό το τηλέφωνο δεν μπορεί να ανοίξει αυτό το αρχείο.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Αναζήτηση ανά τίτλο ή συγγραφέα. Επιλέξτε ένα αποτέλεσμα και το βιβλίο μεταφορτώνεται στις Λήψεις, OpenBooks.",
+app_lock_settings_title,,App lock,Κλείδωμα εφαρμογής,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, βιομετρικά στοιχεία και κλειδωμένες σελίδες",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Το PIN και οι κλειδαριές σας διατηρούνται μόνο σε αυτήν τη συσκευή, για τον δικό σας λογαριασμό. Δεν δημιουργούνται αντίγραφα ασφαλείας, δεν κοινοποιούνται στην οικογένειά σας και δεν αποστέλλονται στο Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,Το HKI 7 είναι κλειδωμένο,don't translate HKI 7
+page_lock_title,,This page is locked,Αυτή η σελίδα είναι κλειδωμένη,
+app_lock_enter_pin,,Enter your PIN,Εισαγάγετε το PIN σας,
+app_lock_wrong_pin,,Wrong PIN,Λάθος PIN,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Πάρα πολλές προσπάθειες. Δοκιμάστε ξανά σε %1$d s,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,Ξεκλείδωμα HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Χρησιμοποιήστε βιομετρικά στοιχεία,
+app_lock_backspace,,Delete digit,Διαγραφή ψηφίου,
+app_lock_ok,,OK,ΕΝΤΑΞΕΙ,
+app_lock_set_pin,,Set a PIN,Ορίστε ένα PIN,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Επιλέξτε ένα PIN από %1$d έως %2$d ψηφία.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Νέο PIN,
+app_lock_repeat_pin,,Repeat PIN,Επαναλάβετε το PIN,
+app_lock_pin_mismatch,,The PINs do not match,Τα PIN δεν ταιριάζουν,
+app_lock_save,,Save,Εκτός,
+app_lock_confirm_pin,,Enter your current PIN,Εισαγάγετε το τρέχον PIN σας,
+app_lock_whole_app,,Lock the app,Κλειδώστε την εφαρμογή,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,Ζητήστε το PIN ή τα βιομετρικά στοιχεία σας όταν ανοίξει το HKI 7,don't translate HKI 7
+app_lock_biometrics,,Biometrics,Βιομετρία,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Ξεκλείδωμα με δακτυλικό αποτύπωμα, πρόσωπο ή κλείδωμα οθόνης αυτής της συσκευής",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,Δεν έχουν ρυθμιστεί βιομετρικά στοιχεία ή κλείδωμα οθόνης σε αυτήν τη συσκευή,
+app_lock_delay,,Lock again after,Κλείδωμα ξανά μετά,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Πόσο καιρό μπορεί να βρίσκεται το HKI 7 στο παρασκήνιο προτού ρωτήσει ξανά,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Αμέσως,
+app_lock_delay_seconds,,%1$d seconds,%1$d δευτερόλεπτα,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d λεπ,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Καμία σελίδα δεν είναι κλειδωμένη. Κλείδωμα μιας σελίδας από τις ρυθμίσεις σελίδας της.,
+app_lock_pages_locked,,Locked pages: %1$d,Κλειδωμένες σελίδες: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,Αλλαγή PIN,
+app_lock_remove_pin,,Remove PIN,Αφαίρεση PIN,
+app_lock_forgot_pin,,Forgot PIN,Ξέχασα το PIN,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Επιβεβαιώστε ότι είστε εσείς με το κλείδωμα οθόνης αυτής της συσκευής για να αφαιρέσετε το PIN. Το κλείδωμα εφαρμογής και όλα τα κλείδωμα σελίδων είναι απενεργοποιημένα.,
+app_lock_reset,,Remove PIN,Αφαίρεση PIN,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Καταργήστε το HKI 7 PIN,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Ρυθμίσεις κλειδώματος εφαρμογής,
+page_lock_section,,Lock,Κλειδαριά,
+page_lock_section_body,,Protect this page with your PIN,Προστατέψτε αυτήν τη σελίδα με το PIN σας,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Μια κλειδωμένη σελίδα ζητά το PIN ή τα βιομετρικά στοιχεία πριν εμφανιστεί. Το κλείδωμα είναι προσωπικό: ισχύει μόνο σε αυτήν τη συσκευή, για τον λογαριασμό σας.",
+page_lock_toggle,,Lock this page,Κλειδώστε αυτή τη σελίδα,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Οι ξεκλείδωτες σελίδες κλειδώνουν ξανά όταν η εφαρμογή βρίσκεται στο παρασκήνιο,
 logs_title,,Connection log,Ημερολόγιο σύνδεσης,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Τι έκανε η σύνδεση της εφαρμογής με Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ημερολόγιο σύνδεσης,
@@ -3812,6 +3909,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Οι κάμερες, τα κουδούνια και οι αισθητήρες UniFi Protect εμφανίζονται στη σελίδα UniFi με ζωντανή προβολή, τα χειριστήρια τους και την τελευταία ημέρα των εκδηλώσεων με στιγμιότυπα και κλιπ που μπορείτε να παίξετε με ταχύτητα έως και 4 φορές ή να παραλείψετε 10 δευτερόλεπτα κάθε φορά. Η ουρά ""Λήψεις"" μπορεί να διακόψει, να συνεχίσει ή να σταματήσει κάθε λήψη και ολόκληρη την ουρά, και τα κοντέινερ Unraid έχουν ένα μενού για έναρξη, διακοπή, επανεκκίνηση ή παύση με την κατάστασή τους. Επιπλέον: ρυθμίσεις NZBHydra ανά σπίτι, στοιχεία ελέγχου οικογενειακής προβολής για τις σελίδες του αρχικού εργαστηρίου, ένα ψηλότερο εργαλείο επιλογής γραφικών στοιχείων, ο σωστός ηλιακός αισθητήρας για παραγωγή σήμερα, περισσότερες φωτογραφίες προϊόντων UniFi και μια επιδιόρθωση για σφάλμα κατά την επιλογή μιας συσκευής στο Find my devices.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Το Immich είναι μια νέα συνδεδεμένη εφαρμογή. Προσθέστε το γραφικό στοιχείο Immich ως κορνίζα, πλέγμα ή στατιστικά βιβλιοθήκης, με εικόνες από αυτήν την ημέρα, πρόσφατες, τυχαίες, αγαπημένα, άλμπουμ ή άτομο. Πατήστε το για περιήγηση σε αναμνήσεις, άλμπουμ και άτομα, αναπαραγωγή βίντεο και επισήμανση αγαπημένων.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Τέσσερις ακόμη συνδεδεμένες εφαρμογές με δικά τους widget. MeTube: παρακολουθήστε την ουρά λήψεων και στείλτε συνδέσμους απευθείας από το μενού κοινοποίησης κάθε εφαρμογής. Tautulli: ποιος βλέπει τι στο Plex, ιστορικό και τα πιο δημοφιλή. Duplicacy: κατάσταση αντιγράφων ασφαλείας, αύξηση αποθηκευτικού χώρου και έναρξη αντιγράφου. your_spotify: οι κορυφαίοι καλλιτέχνες, τραγούδια και άλμπουμ σας ανά περίοδο και ό,τι ακούσατε τελευταία.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Κλειδώστε την εφαρμογή ή μεμονωμένες σελίδες με PIN ή βιομετρικά, που ορίζετε μόνο εσείς και αποθηκεύονται μόνο στο τηλέφωνό σας. Νέα: σελίδα και γραφικό στοιχείο Stash, λήψεις OpenBooks απευθείας στο τηλέφωνο, πλήρης σελίδα Immich, κουμπί Ρυθμίσεων στα γραφικά στοιχεία που έχασαν τη σύνδεση, κουμπιά συν και πλην στους στρογγυλούς επιλογείς κλιματισμού και επανεκκίνηση για κάθε κοντέινερ Unraid.",
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,

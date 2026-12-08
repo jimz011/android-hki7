@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,คอนโซล,
 protect_kind_other,,Device,อุปกรณ์,
 homelab_pause_all,,Pause all,หยุดทั้งหมดชั่วคราว,
 homelab_resume_all,,Resume all,ดำเนินการต่อทั้งหมด,
-homelab_stop_item_title,,Stop download?,หยุดดาวน์โหลดใช่ไหม,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s ถูกลบออกจากคิว,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,หยุด,
 unraid_action_start,,Start,เริ่ม,
 unraid_action_stop,,Stop,หยุด,
 unraid_action_restart,,Restart,รีสตาร์ท,
@@ -3627,6 +3624,106 @@ spotify_nothing,,Nothing played in this period,ช่วงนี้ไม่ไ
 spotify_display_subtitle,,Show on the widget,แสดงบนวิดเจ็ต,
 spotify_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,เล่น %1$d ครั้ง,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,ลบการดาวน์โหลดใช่ไหม,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s ถูกลบออกจากคิว,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,ลบ,
+homelab_service_failed,,Not connected,ไม่ได้เชื่อมต่อ,
+homelab_service_open_settings,,Settings,การตั้งค่า,
+immich_page_settings,,Immich settings,การตั้งค่าอิมมิช,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s รูปภาพ · %2$s วิดีโอ,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,ปรากฏขึ้นเมื่อตั้งค่า %1$s ภายใต้แอปที่เชื่อมต่อ,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios",ห้องสมุด Stash ของคุณ: ฉาก นักแสดง และสตูดิโอ,
+settings_title_stash,,Stash,สะสม,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.",HKI 7 พูดคุยกับ Stash โดยตรงผ่าน API หากคุณตั้งชื่อผู้ใช้และรหัสผ่านใน Stash ให้วางคีย์ API ด้วย,don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","การตั้งค่า Stash, ความปลอดภัย, คีย์ API (จำเป็นเฉพาะเมื่อ Stash มีรหัสผ่าน)",
+homelab_stash_title,,Stash,สะสม,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics",ฉากล่าสุด สุ่มหรือเล่นบ่อยที่สุด หรือสถิติห้องสมุด,
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.",ตั้งค่า Stash ภายใต้การตั้งค่า แอพที่เชื่อมต่อ,
+stash_page_settings,,Stash settings,การตั้งค่าที่ซ่อน,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s ฉาก · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,ค้นหาฉาก,
+stash_tab_recent,,Recently added,เพิ่มล่าสุด,
+stash_tab_played,,Most played,มีการเล่นมากที่สุด,
+stash_tab_random,,Random,สุ่ม,
+stash_tab_performers,,Performers,นักแสดง,
+stash_tab_studios,,Studios,สตูดิโอ,
+stash_display_stats,,Statistics,สถิติ,
+stash_display_subtitle,,Show on the widget,แสดงบนวิดเจ็ต,
+stash_scenes,,Scenes,ฉาก,
+stash_duration,,Total length,ความยาวรวม,
+stash_plays,,Plays,เล่น,
+stash_no_scenes,,Nothing found,ไม่พบอะไรเลย,
+stash_scene_count,,%1$d scenes,%1$d ฉาก,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,เล่นแล้ว %1$d×,app fills in %1$d — keep them
+stash_play,,Play,เล่น,
+stash_open_web,,Open in Stash,เปิดในคลังเก็บของ,
+stash_blur,,Blur previews,การแสดงตัวอย่างแบบเบลอ,
+stash_blur_hint,,Pictures stay blurred until you open a scene,รูปภาพจะเบลอจนกว่าคุณจะเปิดฉาก,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,ค้นหาช่อง ebook ของ IRC และบันทึกหนังสือลงในโทรศัพท์นี้โดยตรง,
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.",HKI 7 พูดคุยกับ OpenBooks โดยตรงและบันทึกหนังสือที่คุณดาวน์โหลดในรูปแบบดาวน์โหลด OpenBooks บนโทรศัพท์เครื่องนี้ OpenBooks อนุญาตการเชื่อมต่อครั้งละหนึ่งรายการ ดังนั้นให้ปิดหน้าเว็บขณะค้นหาที่นี่,don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,ค้นหา eBook และดาวน์โหลดลงในโทรศัพท์เครื่องนี้,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.",ตั้งค่า OpenBooks ภายใต้การตั้งค่า แอพที่เชื่อมต่อ,
+openbooks_tap_to_search,,Tap to search,แตะเพื่อค้นหา,
+openbooks_search_hint,,Title or author,ชื่อเรื่องหรือผู้แต่ง,
+openbooks_connected,,Connected,เชื่อมต่อแล้ว,
+openbooks_connecting,,Connecting,กำลังเชื่อมต่อ,
+openbooks_disconnected,,Not connected,ไม่ได้เชื่อมต่อ,
+openbooks_reconnect,,Connect again,เชื่อมต่ออีกครั้ง,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…",กำลังเข้าร่วมช่องหนังสือ ใช้เวลาไม่กี่วินาที...,
+openbooks_searching,,"Searching, results can take up to a minute…",กำลังค้นหา ผลลัพธ์อาจใช้เวลาถึงหนึ่งนาที...,
+openbooks_no_results,,No books found,ไม่พบหนังสือ,
+openbooks_results,,Results,ผลลัพธ์,
+openbooks_all_formats,,All,ทั้งหมด,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,ร้องขอ %1$s ระบบจะบันทึกลงในโทรศัพท์เครื่องนี้ทันทีที่มาถึง,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,บันทึก %1$s ในการดาวน์โหลดแล้ว,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,บนโทรศัพท์เครื่องนี้,
+openbooks_no_reader,,No app on this phone can open this file.,ไม่มีแอปใดในโทรศัพท์เครื่องนี้ที่สามารถเปิดไฟล์นี้ได้,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","ค้นหาตามชื่อเรื่องหรือผู้แต่ง เลือกผลลัพธ์แล้วหนังสือจะถูกดาวน์โหลดไปที่ Downloads, OpenBooks",
+app_lock_settings_title,,App lock,ล็อคแอพ,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages",PIN ไบโอเมตริกซ์ และเพจที่ถูกล็อค,
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.",PIN และล็อคของคุณจะถูกเก็บไว้บนอุปกรณ์นี้เท่านั้นสำหรับบัญชีของคุณเอง สิ่งเหล่านี้ไม่ได้สำรองข้อมูล ไม่ได้แชร์กับครอบครัวของคุณ และไม่ได้ส่งไปที่ Home Assistant,don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 ถูกล็อค,don't translate HKI 7
+page_lock_title,,This page is locked,หน้านี้ถูกล็อค,
+app_lock_enter_pin,,Enter your PIN,ป้อนรหัส PIN ของคุณ,
+app_lock_wrong_pin,,Wrong PIN,PIN ผิด,
+app_lock_wait,,Too many attempts. Try again in %1$d s,มีความพยายามมากเกินไป ลองอีกครั้งใน %1$d วิ,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,ปลดล็อค HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,ใช้ไบโอเมตริกซ์,
+app_lock_backspace,,Delete digit,ลบหลัก,
+app_lock_ok,,OK,ตกลง,
+app_lock_set_pin,,Set a PIN,ตั้งรหัส PIN,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,เลือก PIN ตั้งแต่ %1$d ถึง %2$d หลัก,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,รหัส PIN ใหม่,
+app_lock_repeat_pin,,Repeat PIN,ทำซ้ำ PIN,
+app_lock_pin_mismatch,,The PINs do not match,PIN ไม่ตรงกัน,
+app_lock_save,,Save,บันทึก,
+app_lock_confirm_pin,,Enter your current PIN,ป้อน PIN ปัจจุบันของคุณ,
+app_lock_whole_app,,Lock the app,ล็อคแอพ,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,ขอ PIN หรือข้อมูลไบโอเมตริกของคุณเมื่อ HKI 7 เปิดขึ้น,don't translate HKI 7
+app_lock_biometrics,,Biometrics,ไบโอเมตริกซ์,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device",ปลดล็อกด้วยลายนิ้วมือ ใบหน้า หรือการล็อกหน้าจอของอุปกรณ์นี้,
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,ไม่มีการตั้งค่าข้อมูลไบโอเมตริกหรือการล็อกหน้าจอบนอุปกรณ์นี้,
+app_lock_delay,,Lock again after,ล็อคอีกครั้งหลังจากนั้น,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,HKI 7 อาจอยู่ในพื้นหลังนานเท่าใดจึงจะถามอีกครั้ง,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,โดยทันที,
+app_lock_delay_seconds,,%1$d seconds,%1$d วินาที,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d นาที,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,ไม่มีหน้าใดที่ถูกล็อค ล็อคเพจจากการตั้งค่าเพจ,
+app_lock_pages_locked,,Locked pages: %1$d,เพจที่ถูกล็อค: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,เปลี่ยนรหัส PIN,
+app_lock_remove_pin,,Remove PIN,ลบ PIN,
+app_lock_forgot_pin,,Forgot PIN,ลืมรหัส PIN,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,ยืนยันว่าเป็นคุณด้วยการล็อกหน้าจอของอุปกรณ์นี้เพื่อนำ PIN ออก การล็อคแอปและการล็อคหน้าทั้งหมดปิดอยู่,
+app_lock_reset,,Remove PIN,ลบ PIN,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,ลบ HKI 7 PIN,don't translate HKI 7
+app_lock_open_settings,,App lock settings,การตั้งค่าการล็อคแอป,
+page_lock_section,,Lock,ล็อค,
+page_lock_section_body,,Protect this page with your PIN,ปกป้องหน้านี้ด้วย PIN ของคุณ,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",เพจที่ถูกล็อคจะขอ PIN หรือข้อมูลชีวมาตรของคุณก่อนที่จะแสดง การล็อคเป็นเรื่องส่วนตัว: ใช้กับอุปกรณ์นี้เท่านั้นสำหรับบัญชีของคุณ,
+page_lock_toggle,,Lock this page,ล็อคหน้านี้,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,หน้าที่ปลดล็อคจะล็อคอีกครั้งเมื่อแอปอยู่ในพื้นหลัง,
 logs_title,,Connection log,บันทึกการเชื่อมต่อ,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,การเชื่อมต่อของแอปกับ Home Assistant กำลังทำอะไรอยู่,don't translate Home Assistant
 logs_empty,,Connection log,บันทึกการเชื่อมต่อ,
@@ -3812,6 +3909,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",กล้อง UniFi Protect กริ่งประตู และเซ็นเซอร์จะปรากฏบนหน้า UniFi พร้อมไลฟ์วิว ส่วนควบคุมและวันสุดท้ายของเหตุการณ์พร้อมสแนปชอตและคลิปที่คุณสามารถเล่นด้วยความเร็วสูงสุด 4 เท่าหรือข้ามผ่านครั้งละ 10 วินาที คิวการดาวน์โหลดสามารถหยุดชั่วคราว ดำเนินการต่อหรือหยุดการดาวน์โหลดแต่ละครั้งและคิวทั้งหมดได้ และคอนเทนเนอร์ Unraid มีเมนูสำหรับเริ่ม หยุด รีสตาร์ท หรือหยุดชั่วคราวตามสถานะ เพิ่มเติม: การตั้งค่า NZBHydra สำหรับแต่ละบ้าน การควบคุมมุมมองครอบครัวสำหรับหน้าห้องปฏิบัติการที่บ้าน ตัวเลือกวิดเจ็ตที่สูงขึ้น เซ็นเซอร์แสงอาทิตย์ที่เหมาะสมสำหรับการผลิตในปัจจุบัน รูปภาพผลิตภัณฑ์ UniFi เพิ่มเติม และการแก้ไขข้อขัดข้องเมื่อเลือกอุปกรณ์ในค้นหาอุปกรณ์ของฉัน,
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich เป็นแอปที่เชื่อมต่อใหม่ เพิ่มวิดเจ็ต Immich เป็นกรอบรูป ตารางหรือสถิติไลบรารี พร้อมรูปภาพจากวันนี้ ล่าสุด สุ่ม รายการโปรด อัลบั้ม หรือบุคคล แตะเพื่อเลือกดูความทรงจำ อัลบั้ม และผู้คน เล่นวิดีโอ และทำเครื่องหมายรายการโปรด,
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",แอปที่เชื่อมต่อใหม่สี่แอปพร้อมวิดเจ็ตของตัวเอง MeTube: ติดตามคิวดาวน์โหลดและส่งลิงก์ได้โดยตรงจากเมนูแชร์ของทุกแอป Tautulli: ใครกำลังดูอะไรบน Plex ประวัติ และที่ดูมากที่สุด Duplicacy: สถานะการสำรองข้อมูล การเติบโตของพื้นที่จัดเก็บ และการเริ่มสำรองข้อมูล your_spotify: ศิลปิน เพลง และอัลบั้มยอดนิยมของคุณตามช่วงเวลา และสิ่งที่คุณฟังล่าสุด,
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","ล็อกแอปหรือบางหน้าด้วย PIN หรือไบโอเมตริก ซึ่งตั้งค่าได้เฉพาะคุณและเก็บไว้บนโทรศัพท์ของคุณเท่านั้น ใหม่: หน้าและวิดเจ็ต Stash, ดาวน์โหลด OpenBooks ลงโทรศัพท์โดยตรง, หน้า Immich แบบเต็ม, ปุ่มการตั้งค่าบนวิดเจ็ตที่ขาดการเชื่อมต่อ, ปุ่มบวกและลบบนหน้าปัดควบคุมอุณหภูมิแบบวงกลม และการรีสตาร์ตคอนเทนเนอร์ Unraid ทุกตัว",
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

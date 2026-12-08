@@ -518,6 +518,8 @@ private val topLevelRedirectRoutes: List<String> = listOf(
     Screen.Unifi.route,
     Screen.Unraid.route,
     Screen.NzbHydra.route,
+    Screen.Immich.route,
+    Screen.Stash.route,
 )
 
 /** The single notification grabber drawn over the tab pager, at the spot the current page reported.
@@ -569,6 +571,9 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
     // expired token, and re-reading what the admin currently requires — or a device could be shown
     // a gate it has no way of ever getting out of, because nothing would fetch the change that
     // lifts it.
+    // App lock sits above everything else, update gates and onboarding included.
+    com.jimz011apps.hki7.ui.components.AppLockLifecycle()
+    com.jimz011apps.hki7.ui.components.AppLockGate()
     val lifecycleOwner = LocalLifecycleOwner.current
     DisposableEffect(lifecycleOwner) {
         val observer = LifecycleEventObserver { _, event ->
@@ -739,6 +744,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
     val tabRegistry by viewModel.entityRegistry.collectAsState()
     val tabCurrentUrl by viewModel.currentUrl.collectAsState()
     val nzbHydraConfigured by remember(appCtx) { com.jimz011apps.hki7.data.NzbHydraStore.configuredFlow(appCtx) }.collectAsState(initial = false)
+    val immichConfigured by remember(appCtx) { com.jimz011apps.hki7.data.ImmichStore.configuredFlow(appCtx) }.collectAsState(initial = false)
+    val stashConfigured by remember(appCtx) { com.jimz011apps.hki7.data.ConnectedServiceStore.configuredFlow(appCtx, com.jimz011apps.hki7.data.ConnectedService.STASH) }.collectAsState(initial = false)
     val integrationTabsHolder = remember { arrayOf(emptySet<String>()) }
     val integrationTabs = remember(tabRegistry) {
         if (tabRegistry.isNotEmpty()) {
@@ -750,8 +757,13 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
         }
         integrationTabsHolder[0]
     }
-    val availableGatedTabs = remember(integrationTabs, nzbHydraConfigured, tabCurrentUrl) {
-        if (nzbHydraConfigured || com.jimz011apps.hki7.data.isDemoServerUrl(tabCurrentUrl)) integrationTabs + Screen.NzbHydra.route else integrationTabs
+    val availableGatedTabs = remember(integrationTabs, nzbHydraConfigured, immichConfigured, stashConfigured, tabCurrentUrl) {
+        buildSet {
+            addAll(integrationTabs)
+            if (nzbHydraConfigured || com.jimz011apps.hki7.data.isDemoServerUrl(tabCurrentUrl)) add(Screen.NzbHydra.route)
+            if (immichConfigured) add(Screen.Immich.route)
+            if (stashConfigured) add(Screen.Stash.route)
+        }
     }
     val screens = remember(navBarOrder, navBarHidden, customPages, parentalHiddenViews, availableGatedTabs) {
         val hiddenByParent = parentalHiddenViews.toSet() - Screen.Home.route
@@ -1066,6 +1078,19 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
     val notificationPanel = remember { EdgePanelState() }
     val instancePanel = remember { EdgePanelState() }
     val drawerScope = rememberCoroutineScope()
+    // Coming back after a long time in the background: a panel caught mid-close stays composed at
+    // an invisible fraction, and its scrim covers the whole app. Shut anything not meant to be open.
+    val panelLifecycleOwner = LocalLifecycleOwner.current
+    DisposableEffect(panelLifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_START) {
+                drawerScope.launch { notificationPanel.settleClosedIfNotOpen() }
+                drawerScope.launch { instancePanel.settleClosedIfNotOpen() }
+            }
+        }
+        panelLifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { panelLifecycleOwner.lifecycle.removeObserver(observer) }
+    }
     // One action for back, everywhere inside the app: go to the previous place, and keep going
     // until Home. Only from Home does back leave the app. It is registered here for the tab pager
     // and again inside the room NavHost destination below. Navigation Compose installs its own
@@ -1222,6 +1247,10 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 navController.navigate(Screen.Unifi.STANDALONE_ROUTE)
             } else if (route == Screen.Unraid.route) {
                 navController.navigate(Screen.Unraid.STANDALONE_ROUTE)
+            } else if (route == Screen.Immich.route) {
+                navController.navigate(Screen.Immich.STANDALONE_ROUTE)
+            } else if (route == Screen.Stash.route) {
+                navController.navigate(Screen.Stash.STANDALONE_ROUTE)
             }
             true
         }
@@ -1343,6 +1372,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                                 Screen.Unifi -> UnifiScreen(viewModel)
                                 Screen.Unraid -> UnraidScreen(viewModel)
                                 Screen.NzbHydra -> NzbHydraScreen(viewModel)
+                                Screen.Immich -> com.jimz011apps.hki7.ui.screens.ImmichScreen(viewModel)
+                                Screen.Stash -> com.jimz011apps.hki7.ui.screens.StashScreen(viewModel)
                                 is Screen.Custom -> HAHomeScreen(
                                     viewModel,
                                     navController,
@@ -1380,6 +1411,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 composable(Screen.NzbHydra.STANDALONE_ROUTE) { NzbHydraScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(Screen.Unifi.STANDALONE_ROUTE) { UnifiScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(Screen.Unraid.STANDALONE_ROUTE) { UnraidScreen(viewModel, onBack = { navController.popBackStack() }) }
+                composable(Screen.Immich.STANDALONE_ROUTE) { com.jimz011apps.hki7.ui.screens.ImmichScreen(viewModel, onBack = { navController.popBackStack() }) }
+                composable(Screen.Stash.STANDALONE_ROUTE) { com.jimz011apps.hki7.ui.screens.StashScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(
                     route = Screen.CUSTOM_PAGE_ROUTE,
                     arguments = listOf(navArgument("pageId") { type = NavType.StringType })

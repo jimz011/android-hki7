@@ -49,6 +49,8 @@ fun connectedServiceName(service: ConnectedService): String = when (service) {
     ConnectedService.TAUTULLI -> "Tautulli"
     ConnectedService.DUPLICACY -> "Duplicacy"
     ConnectedService.YOUR_SPOTIFY -> "your_spotify"
+    ConnectedService.STASH -> "Stash"
+    ConnectedService.OPENBOOKS -> "OpenBooks"
 }
 
 fun connectedServiceIcon(service: ConnectedService): String = when (service) {
@@ -56,6 +58,8 @@ fun connectedServiceIcon(service: ConnectedService): String = when (service) {
     ConnectedService.TAUTULLI -> "mdi:chart-box-outline"
     ConnectedService.DUPLICACY -> "mdi:backup-restore"
     ConnectedService.YOUR_SPOTIFY -> "si:spotify"
+    ConnectedService.STASH -> "mdi:filmstrip-box-multiple"
+    ConnectedService.OPENBOOKS -> "mdi:book-open-page-variant"
 }
 
 @Composable
@@ -65,6 +69,8 @@ private fun serviceSubtitle(service: ConnectedService): String = stringResource(
         ConnectedService.TAUTULLI -> R.string.connected_apps_tautulli_subtitle
         ConnectedService.DUPLICACY -> R.string.connected_apps_duplicacy_subtitle
         ConnectedService.YOUR_SPOTIFY -> R.string.connected_apps_spotify_subtitle
+        ConnectedService.STASH -> R.string.connected_apps_stash_subtitle
+        ConnectedService.OPENBOOKS -> R.string.connected_apps_openbooks_subtitle
     }
 )
 
@@ -86,6 +92,8 @@ internal suspend fun testConnectedService(service: ConnectedService, config: Ser
     ConnectedService.TAUTULLI -> TautulliClient(config).test()
     ConnectedService.DUPLICACY -> DuplicacyClient(config).test()
     ConnectedService.YOUR_SPOTIFY -> YourSpotifyClient(config).test()
+    ConnectedService.STASH -> com.jimz011apps.hki7.data.StashClient(config).test()
+    ConnectedService.OPENBOOKS -> com.jimz011apps.hki7.data.OpenBooksSession.test(config)
 }
 
 /**
@@ -134,6 +142,8 @@ internal fun ConnectedServiceSettingsContent(
                 ConnectedService.TAUTULLI -> R.string.tautulli_settings_intro
                 ConnectedService.DUPLICACY -> R.string.duplicacy_settings_intro
                 ConnectedService.YOUR_SPOTIFY -> R.string.spotify_settings_intro
+                ConnectedService.STASH -> R.string.stash_settings_intro
+                ConnectedService.OPENBOOKS -> R.string.openbooks_settings_intro
             }
         )
     )
@@ -151,6 +161,8 @@ internal fun ConnectedServiceSettingsContent(
                             ConnectedService.TAUTULLI -> "http://192.168.1.10:8181"
                             ConnectedService.DUPLICACY -> "http://192.168.1.10:3875"
                             ConnectedService.YOUR_SPOTIFY -> "https://spotify.example.com/api"
+                            ConnectedService.STASH -> "http://192.168.1.10:9999"
+                            ConnectedService.OPENBOOKS -> "http://192.168.1.10:5228"
                         }
                     )
                 },
@@ -160,13 +172,19 @@ internal fun ConnectedServiceSettingsContent(
             if (service == ConnectedService.YOUR_SPOTIFY) {
                 Text(stringResource(R.string.spotify_settings_url_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
             }
-            if (service == ConnectedService.TAUTULLI || service == ConnectedService.YOUR_SPOTIFY) {
+            if (service == ConnectedService.TAUTULLI || service == ConnectedService.YOUR_SPOTIFY || service == ConnectedService.STASH) {
                 SecretField(
                     key, { key = it; test = TestState.Idle },
                     stringResource(if (service == ConnectedService.YOUR_SPOTIFY) R.string.spotify_settings_token else R.string.nzbhydra_settings_api_key)
                 )
                 Text(
-                    stringResource(if (service == ConnectedService.YOUR_SPOTIFY) R.string.spotify_settings_token_hint else R.string.tautulli_settings_key_hint),
+                    stringResource(
+                        when (service) {
+                            ConnectedService.YOUR_SPOTIFY -> R.string.spotify_settings_token_hint
+                            ConnectedService.STASH -> R.string.stash_settings_key_hint
+                            else -> R.string.tautulli_settings_key_hint
+                        }
+                    ),
                     color = appColors.onMuted, style = MaterialTheme.typography.bodySmall
                 )
             }

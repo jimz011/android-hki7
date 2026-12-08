@@ -95,6 +95,7 @@ internal fun DuplicacyHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
     HomelabCardFrame(
         widget = widget, icon = "mdi:backup-restore", title = title,
         status = status, statusColor = statusColor,
+        failure = backups.error.takeIf { backups.value == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.DUPLICACY),
         onClick = if (isEditMode) null else ({ dialog = true }),
         hero = { square ->
             Box(

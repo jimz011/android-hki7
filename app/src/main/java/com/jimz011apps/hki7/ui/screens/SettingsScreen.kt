@@ -44,6 +44,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Logout
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.PhotoLibrary
+import androidx.compose.material.icons.filled.MenuBook
+import androidx.compose.material.icons.filled.Movie
 import androidx.compose.material.icons.filled.LibraryMusic
 import androidx.compose.material.icons.filled.Insights
 import androidx.compose.material.icons.filled.VideoLibrary
@@ -272,7 +274,7 @@ import java.util.UUID
 import coil3.compose.AsyncImage
 
 private enum class SettingsSection {
-    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, IMMICH, METUBE, TAUTULLI, DUPLICACY, YOUR_SPOTIFY, NFC_TAGS, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
+    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, IMMICH, METUBE, TAUTULLI, DUPLICACY, YOUR_SPOTIFY, STASH, OPENBOOKS, NFC_TAGS, APP_LOCK, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
 }
 
 /** The Home Assistant frontend paths reachable from the Home Assistant category. */
@@ -379,7 +381,10 @@ private fun sectionTitle(section: SettingsSection): String = stringResource(when
     SettingsSection.TAUTULLI -> R.string.settings_title_tautulli
     SettingsSection.DUPLICACY -> R.string.settings_title_duplicacy
     SettingsSection.YOUR_SPOTIFY -> R.string.settings_title_spotify
+    SettingsSection.STASH -> R.string.settings_title_stash
+    SettingsSection.OPENBOOKS -> R.string.settings_title_openbooks
     SettingsSection.NFC_TAGS -> R.string.settings_title_nfc_tags
+    SettingsSection.APP_LOCK -> R.string.app_lock_settings_title
     SettingsSection.BACKUP_RESTORE -> R.string.settings_title_backup_restore
     SettingsSection.ACCOUNT -> R.string.settings_title_account
     SettingsSection.ABOUT -> R.string.settings_title_about
@@ -419,7 +424,10 @@ private fun sectionSubtitle(section: SettingsSection): String = stringResource(w
     SettingsSection.TAUTULLI -> R.string.connected_apps_tautulli_subtitle
     SettingsSection.DUPLICACY -> R.string.connected_apps_duplicacy_subtitle
     SettingsSection.YOUR_SPOTIFY -> R.string.connected_apps_spotify_subtitle
+    SettingsSection.STASH -> R.string.connected_apps_stash_subtitle
+    SettingsSection.OPENBOOKS -> R.string.connected_apps_openbooks_subtitle
     SettingsSection.NFC_TAGS -> R.string.settings_subtitle_nfc_tags
+    SettingsSection.APP_LOCK -> R.string.app_lock_settings_subtitle
     SettingsSection.ABOUT -> R.string.settings_subtitle_about
     SettingsSection.LICENSE -> R.string.settings_subtitle_license
     SettingsSection.SUPPORT -> R.string.settings_subtitle_support
@@ -447,8 +455,10 @@ private fun sectionIcon(section: SettingsSection): ImageVector = when (section) 
     SettingsSection.BACKUP_RESTORE -> Icons.Default.Backup
     SettingsSection.FAMILY_SHARING -> Icons.Default.Shield
     SettingsSection.CONNECTED_APPS, SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH,
-    SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY -> Icons.Default.Extension
+    SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY,
+    SettingsSection.STASH, SettingsSection.OPENBOOKS -> Icons.Default.Extension
     SettingsSection.NFC_TAGS -> Icons.Default.Nfc
+    SettingsSection.APP_LOCK -> Icons.Default.Lock
     SettingsSection.ABOUT -> Icons.Default.Info
     SettingsSection.LICENSE -> Icons.Default.Description
     SettingsSection.SUPPORT -> Icons.Default.Favorite
@@ -463,7 +473,8 @@ private fun parentSection(section: SettingsSection): SettingsSection = when (sec
     SettingsSection.NAV_BAR, SettingsSection.MEDIA_PLAYERS, SettingsSection.POPUPS -> SettingsSection.DASHBOARD
     SettingsSection.PROFILE -> SettingsSection.ACCOUNT
     SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH,
-    SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY -> SettingsSection.CONNECTED_APPS
+    SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY,
+    SettingsSection.STASH, SettingsSection.OPENBOOKS -> SettingsSection.CONNECTED_APPS
     else -> SettingsSection.MENU
 }
 
@@ -489,7 +500,10 @@ fun SettingsDialog(
         connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.TAUTULLI) -> SettingsSection.TAUTULLI
         connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.DUPLICACY) -> SettingsSection.DUPLICACY
         connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY) -> SettingsSection.YOUR_SPOTIFY
+        connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.STASH) -> SettingsSection.STASH
+        connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS) -> SettingsSection.OPENBOOKS
         SETTINGS_ROUTE_NFC_TAGS -> SettingsSection.NFC_TAGS
+        com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_APP_LOCK -> SettingsSection.APP_LOCK
         else -> SettingsSection.MENU
     }
     val initialFamilyTab = if (initialRoute == SETTINGS_ROUTE_FAMILY_EVENTS) "events" else null
@@ -854,6 +868,11 @@ fun SettingsDialog(
                                 stringResource(R.string.settings_title_nfc_tags),
                                 stringResource(R.string.settings_subtitle_nfc_tags),
                             ) { section = SettingsSection.NFC_TAGS }
+                            SettingsChoice(
+                                Icons.Default.Lock,
+                                stringResource(R.string.app_lock_settings_title),
+                                stringResource(R.string.app_lock_settings_subtitle),
+                            ) { section = SettingsSection.APP_LOCK }
                             // Home Assistant's own pages, above the HKI 7 block: they are about the
                             // server rather than about this app. Hidden on the demo home, which has
                             // no server behind it to open.
@@ -1732,12 +1751,18 @@ fun SettingsDialog(
                             val unifiNote = stringResource(R.string.nav_tab_needs_unifi)
                             val unraidNote = stringResource(R.string.nav_tab_needs_unraid)
                             val nzbNote = stringResource(R.string.nav_tab_needs_nzbhydra)
-                            val gatedNotes = remember(navRegistry, nzbHydraReady, navCurrentUrl, unifiNote, unraidNote, nzbNote) {
+                            val immichReady by remember(context) { com.jimz011apps.hki7.data.ImmichStore.configuredFlow(context) }.collectAsState(initial = false)
+                            val stashReady by remember(context) { com.jimz011apps.hki7.data.ConnectedServiceStore.configuredFlow(context, com.jimz011apps.hki7.data.ConnectedService.STASH) }.collectAsState(initial = false)
+                            val immichNote = stringResource(R.string.nav_tab_needs_service, "Immich")
+                            val stashNote = stringResource(R.string.nav_tab_needs_service, "Stash")
+                            val gatedNotes = remember(navRegistry, nzbHydraReady, immichReady, stashReady, navCurrentUrl, unifiNote, unraidNote, nzbNote, immichNote, stashNote) {
                                 val platforms = navRegistry.mapTo(HashSet()) { it.platform }
                                 buildMap {
                                     if (navRegistry.isNotEmpty() && "unifi" !in platforms && "unifiprotect" !in platforms) put(Screen.Unifi.route, unifiNote)
                                     if (navRegistry.isNotEmpty() && platforms.none { it in com.jimz011apps.hki7.data.HomelabPlatform.UNRAID }) put(Screen.Unraid.route, unraidNote)
                                     if (!nzbHydraReady && !com.jimz011apps.hki7.data.isDemoServerUrl(navCurrentUrl)) put(Screen.NzbHydra.route, nzbNote)
+                                    if (!immichReady) put(Screen.Immich.route, immichNote)
+                                    if (!stashReady) put(Screen.Stash.route, stashNote)
                                 }
                             }
                             var showPageEditor by remember { mutableStateOf(false) }
@@ -2636,7 +2661,9 @@ fun SettingsDialog(
                                 // this admin's own device has the integration.
                                 "unifi" to stringResource(R.string.unifi_title),
                                 "unraid" to stringResource(R.string.unraid_title),
-                                "nzbhydra" to stringResource(R.string.nzbhydra_title)
+                                "nzbhydra" to stringResource(R.string.nzbhydra_title),
+                                "immich" to stringResource(R.string.homelab_immich_title),
+                                "stash" to stringResource(R.string.homelab_stash_title)
                             ) + pcCustomPages.map { "custom_page/${it.id}" to it.name }
                             var familyTab by remember { mutableStateOf(initialFamilyTab ?: "parental") }
                             var searchAccessPicker by remember { mutableStateOf<Pair<String, Boolean>?>(null) }
@@ -3395,6 +3422,8 @@ fun SettingsDialog(
                                 com.jimz011apps.hki7.data.ConnectedService.TAUTULLI to SettingsSection.TAUTULLI,
                                 com.jimz011apps.hki7.data.ConnectedService.DUPLICACY to SettingsSection.DUPLICACY,
                                 com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY to SettingsSection.YOUR_SPOTIFY,
+                                com.jimz011apps.hki7.data.ConnectedService.STASH to SettingsSection.STASH,
+                                com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS to SettingsSection.OPENBOOKS,
                             ).forEach { (service, target) ->
                                 SettingsChoice(
                                     when (service) {
@@ -3402,17 +3431,22 @@ fun SettingsDialog(
                                         com.jimz011apps.hki7.data.ConnectedService.TAUTULLI -> Icons.Default.Insights
                                         com.jimz011apps.hki7.data.ConnectedService.DUPLICACY -> Icons.Default.Backup
                                         com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY -> Icons.Default.LibraryMusic
+                                        com.jimz011apps.hki7.data.ConnectedService.STASH -> Icons.Default.Movie
+                                        com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS -> Icons.Default.MenuBook
                                     },
                                     connectedServiceName(service),
                                     connectedServiceRowSubtitle(service),
                                 ) { section = target }
                             }
                         }
-                        SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY -> {
+                        SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY,
+                        SettingsSection.STASH, SettingsSection.OPENBOOKS -> {
                             val service = when (section) {
                                 SettingsSection.METUBE -> com.jimz011apps.hki7.data.ConnectedService.METUBE
                                 SettingsSection.TAUTULLI -> com.jimz011apps.hki7.data.ConnectedService.TAUTULLI
                                 SettingsSection.DUPLICACY -> com.jimz011apps.hki7.data.ConnectedService.DUPLICACY
+                                SettingsSection.STASH -> com.jimz011apps.hki7.data.ConnectedService.STASH
+                                SettingsSection.OPENBOOKS -> com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS
                                 else -> com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY
                             }
                             SettingsSubcategory(connectedServiceName(service), connectedServiceDescription(service))
@@ -3724,6 +3758,9 @@ fun SettingsDialog(
                                     }
                                 )
                             }
+                        }
+                        SettingsSection.APP_LOCK -> {
+                            com.jimz011apps.hki7.ui.components.AppLockSettingsContent()
                         }
                         SettingsSection.NFC_TAGS -> {
                             val nfcActivity by prefs.nfcTagActivity.collectAsState(initial = emptyList())

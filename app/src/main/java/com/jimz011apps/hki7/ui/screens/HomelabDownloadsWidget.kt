@@ -642,15 +642,15 @@ private fun DownloadItemRow(item: DownloadItem, controls: ItemControls? = null) 
                     MdiIcon(if (controls.paused) "mdi:play" else "mdi:pause", size = 18.dp)
                 }
                 FilledTonalIconButton(onClick = { confirmStop = true }, modifier = Modifier.size(36.dp)) {
-                    MdiIcon("mdi:stop", size = 18.dp)
+                    MdiIcon("mdi:delete-outline", size = 18.dp)
                 }
             }
             if (confirmStop) {
                 com.jimz011apps.hki7.ui.components.ModernAlertDialog(
                     onDismissRequest = { confirmStop = false },
-                    title = { Text(stringResource(R.string.homelab_stop_item_title)) },
-                    text = { Text(stringResource(R.string.homelab_stop_item_body, item.name)) },
-                    confirmButton = { androidx.compose.material3.Button(onClick = { confirmStop = false; controls.onStop() }) { Text(stringResource(R.string.homelab_stop_item_confirm)) } },
+                    title = { Text(stringResource(R.string.homelab_delete_item_title)) },
+                    text = { Text(stringResource(R.string.homelab_delete_item_body, item.name)) },
+                    confirmButton = { androidx.compose.material3.Button(onClick = { confirmStop = false; controls.onStop() }) { Text(stringResource(R.string.homelab_delete_item_confirm)) } },
                     dismissButton = { TextButton(onClick = { confirmStop = false }) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
                 )
             }

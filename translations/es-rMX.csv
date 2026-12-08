@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,Consola,
 protect_kind_other,,Device,Dispositivo,
 homelab_pause_all,,Pause all,Pausar todo,
 homelab_resume_all,,Resume all,Reanudar todo,
-homelab_stop_item_title,,Stop download?,¿Detener la descarga?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s se elimina de la cola.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Detener,
 unraid_action_start,,Start,Iniciar,
 unraid_action_stop,,Stop,Detener,
 unraid_action_restart,,Restart,Reanudar,
@@ -3596,8 +3593,8 @@ tautulli_direct_stream,,Direct stream,Transmisión directa,
 tautulli_transcode,,Transcode,Transcodificar,
 tautulli_mbps,,Mbps,mbps,
 tautulli_no_stats,,No statistics yet,Aún no hay estadísticas,
-tautulli_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
-tautulli_plays,other,%1$d plays,,needs translation; app fills in %1$d — keep them
+tautulli_plays,one,%1$d play,%1$d reproducción,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d reproducciones,app fills in %1$d — keep them
 homelab_duplicacy_title,,Duplicacy,Duplicación,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Estado de la copia de seguridad, crecimiento del almacenamiento e inicio de una copia de seguridad",
 duplicacy_all_ok,,All backups OK,Todas las copias de seguridad están bien,
@@ -3627,8 +3624,108 @@ spotify_period_year,,This year,Este año,
 spotify_period_all,,All time,Todo el tiempo,
 spotify_nothing,,Nothing played in this period,No se jugó nada en este período.,
 spotify_display_subtitle,,Show on the widget,Mostrar en el widget,
-spotify_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
-spotify_plays,other,%1$d plays,,needs translation; app fills in %1$d — keep them
+spotify_plays,one,%1$d play,%1$d reproducción,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d reproducciones,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,¿Eliminar descarga?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s se elimina de la cola.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Eliminar,
+homelab_service_failed,,Not connected,No conectado,
+homelab_service_open_settings,,Settings,Ajustes,
+immich_page_settings,,Immich settings,Configuraciones immichas,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotos · %2$s vídeos,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Aparece una vez que %1$s está configurado en Aplicaciones conectadas,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Tu biblioteca Stash: escenas, artistas y estudios",
+settings_title_stash,,Stash,Alijo,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","HKI 7 habla con Stash directamente a través de su API. Si configura un nombre de usuario y contraseña en Stash, pegue también su clave API.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Configuración de Stash, seguridad, clave API (solo es necesaria cuando Stash tiene una contraseña)",
+homelab_stash_title,,Stash,Alijo,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Escenas recientes, aleatorias o más reproducidas, o estadísticas de la biblioteca",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Configure Stash en Configuración, Aplicaciones conectadas.",
+stash_page_settings,,Stash settings,Configuración de alijo,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s escenas · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Buscar escenas,
+stash_tab_recent,,Recently added,Agregado recientemente,
+stash_tab_played,,Most played,Más jugado,
+stash_tab_random,,Random,Aleatorio,
+stash_tab_performers,,Performers,Artistas,
+stash_tab_studios,,Studios,Estudios,
+stash_display_stats,,Statistics,Estadística,
+stash_display_subtitle,,Show on the widget,Mostrar en el widget,
+stash_scenes,,Scenes,Escenas,
+stash_duration,,Total length,longitud total,
+stash_plays,,Plays,juega,
+stash_no_scenes,,Nothing found,No se encontró nada,
+stash_scene_count,,%1$d scenes,%1$d escenas,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,jugado %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Reproducir,
+stash_open_web,,Open in Stash,Abrir en alijo,
+stash_blur,,Blur previews,Vistas previas desenfocadas,
+stash_blur_hint,,Pictures stay blurred until you open a scene,Las imágenes permanecen borrosas hasta que abres una escena.,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,Busque canales de libros electrónicos de IRC y guarde libros directamente en este teléfono,
+settings_title_openbooks,,OpenBooks,Libros abiertos,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 habla con OpenBooks directamente y guarda los libros que descarga en Descargas, OpenBooks en este teléfono. OpenBooks permite una conexión a la vez, así que cierre su página web mientras busca aquí.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,Libros abiertos,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,Busque libros electrónicos y descárguelos en este teléfono,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Configure OpenBooks en Configuración, Aplicaciones conectadas.",
+openbooks_tap_to_search,,Tap to search,Toca para buscar,
+openbooks_search_hint,,Title or author,Título o autor,
+openbooks_connected,,Connected,Conectado,
+openbooks_connecting,,Connecting,Conectando,
+openbooks_disconnected,,Not connected,No conectado,
+openbooks_reconnect,,Connect again,Conéctate de nuevo,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…","Unirse al canal de libros, esto lleva unos segundos...",
+openbooks_searching,,"Searching, results can take up to a minute…","Buscando, los resultados pueden tardar hasta un minuto...",
+openbooks_no_results,,No books found,No se encontraron libros,
+openbooks_results,,Results,Resultados,
+openbooks_all_formats,,All,Todo,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Solicitado %1$s. Se guarda en este teléfono tan pronto como llega.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,Guardado %1$s en Descargas,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,en este teléfono,
+openbooks_no_reader,,No app on this phone can open this file.,Ninguna aplicación en este teléfono puede abrir este archivo.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Búsqueda por título o autor. Elija un resultado y el libro se descargará en Descargas, OpenBooks.",
+app_lock_settings_title,,App lock,Bloqueo de aplicaciones,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, biometría y páginas bloqueadas",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Su PIN y sus bloqueos se conservan únicamente en este dispositivo, para su propia cuenta. No se realiza una copia de seguridad de ellos, no se comparten con su familia y no se envían a Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 está bloqueado,don't translate HKI 7
+page_lock_title,,This page is locked,Esta página está bloqueada,
+app_lock_enter_pin,,Enter your PIN,Introduce tu PIN,
+app_lock_wrong_pin,,Wrong PIN,PIN incorrecto,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Demasiados intentos. Vuelve a intentarlo en %1$d s,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,Desbloquear HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Utilice la biometría,
+app_lock_backspace,,Delete digit,Eliminar dígito,
+app_lock_ok,,OK,Correcto,
+app_lock_set_pin,,Set a PIN,Establecer un PIN,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Elija un PIN de %1$d a %2$d dígitos.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Nuevo PIN,
+app_lock_repeat_pin,,Repeat PIN,Repetir PIN,
+app_lock_pin_mismatch,,The PINs do not match,Los PIN no coinciden,
+app_lock_save,,Save,Ahorrar,
+app_lock_confirm_pin,,Enter your current PIN,Ingrese su PIN actual,
+app_lock_whole_app,,Lock the app,Bloquear la aplicación,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,Solicite su PIN o datos biométricos cuando se abra HKI 7,don't translate HKI 7
+app_lock_biometrics,,Biometrics,Biometría,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Desbloquear con huella digital, rostro o bloqueo de pantalla de este dispositivo",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,No hay datos biométricos ni bloqueo de pantalla configurados en este dispositivo,
+app_lock_delay,,Lock again after,Bloquear de nuevo después,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,¿Cuánto tiempo puede estar HKI 7 en segundo plano antes de que vuelva a preguntar?,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Inmediatamente,
+app_lock_delay_seconds,,%1$d seconds,%1$d segundos,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Ninguna página está bloqueada. Bloquea una página desde su configuración de página.,
+app_lock_pages_locked,,Locked pages: %1$d,Páginas bloqueadas: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,Cambiar PIN,
+app_lock_remove_pin,,Remove PIN,Quitar PIN,
+app_lock_forgot_pin,,Forgot PIN,Olvidé mi PIN,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Confirma que eres tú con el bloqueo de pantalla de este dispositivo para eliminar el PIN. El bloqueo de aplicaciones y todos los bloqueos de páginas están desactivados.,
+app_lock_reset,,Remove PIN,Quitar PIN,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Quitar el PIN HKI 7,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Configuración de bloqueo de aplicaciones,
+page_lock_section,,Lock,Cerraduras,
+page_lock_section_body,,Protect this page with your PIN,Protege esta página con tu PIN,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Una página bloqueada solicita su PIN o datos biométricos antes de mostrarse. El bloqueo es personal: sólo se aplica en este dispositivo, para tu cuenta.",
+page_lock_toggle,,Lock this page,Bloquear esta página,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Las páginas desbloqueadas se vuelven a bloquear cuando la aplicación ha estado en segundo plano.,
 logs_title,,Connection log,Registro de conexión,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Qué ha estado haciendo la conexión de la aplicación con Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Registro de conexión,
@@ -3814,6 +3911,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Las cámaras, timbres y sensores de UniFi Protect aparecen en la página de UniFi con una vista en vivo, sus controles y el último día de eventos con instantáneas y clips que puedes reproducir a una velocidad de hasta 4 veces o saltar 10 segundos a la vez. La cola de Descargas puede pausar, reanudar o detener cada descarga y toda la cola, y los contenedores Unraid tienen un menú para iniciarlas, detenerlas, reiniciarlas o pausarlas con su estado. Además: configuraciones de NZBHydra por hogar, controles de vista familiar para las páginas del laboratorio de inicio, un selector de widgets más alto, el sensor solar adecuado para la producción actual, más fotografías de productos UniFi y una solución para un fallo al seleccionar un dispositivo en Buscar mis dispositivos.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich es una nueva aplicación conectada. Agregue el widget de Immich como un marco de fotos, una cuadrícula o una biblioteca de estadísticas, con imágenes de En este día, recientes, aleatorias, favoritas, un álbum o una persona. Tócalo para buscar recuerdos, álbumes y personas, reproducir vídeos y marcar favoritos.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Cuatro apps conectadas más con sus propios widgets. MeTube: sigue la cola de descargas y envía enlaces directamente desde el menú de compartir de cualquier app. Tautulli: quién ve qué en Plex, historial y lo más visto. Duplicacy: estado de las copias de seguridad, crecimiento del almacenamiento e iniciar una copia. your_spotify: tus artistas, canciones y álbumes más escuchados por periodo y lo último que escuchaste.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Bloquea la app o páginas concretas con un PIN o biometría, configurados solo por ti y guardados solo en tu teléfono. Novedades: una página y un widget de Stash, OpenBooks descarga directamente a tu teléfono, una página completa de Immich, un botón de Ajustes en los widgets que perdieron la conexión, botones de más y menos en los diales redondos de clima y reinicio para cada contenedor de Unraid.",
 security_entity_count,one,%1$d entity,%1$d entidad,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entidades,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Permitir cambiar de panel,

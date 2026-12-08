@@ -187,6 +187,12 @@ fun HKIPage(
     val badgeBarConfig: HKIBadgeBarConfig = previewBadgeBarConfig ?: savedBadgeBarConfig ?: HKIBadgeBarConfig()
     val prefs = viewModel.prefs
     val headerVisible by prefs.headerVisible.collectAsState(initial = true)
+    // Page lock: personal to whoever is signed in on this device (see AppLockStore).
+    val lockKey = pageKey ?: areaId?.let { "area:$it" }
+    val lockContext = androidx.compose.ui.platform.LocalContext.current
+    val lockConfig by remember { com.jimz011apps.hki7.data.AppLockStore.configFlow(lockContext) }.collectAsState(initial = null)
+    val unlockedPages by com.jimz011apps.hki7.data.AppLockSession.unlockedPages.collectAsState()
+    val pageLocked = lockKey != null && lockConfig?.pageLocked(lockKey) == true && lockKey !in unlockedPages
     
     var showWeatherDialog by remember { mutableStateOf(false) }
     var showLeftPillSettings by remember { mutableStateOf(false) }
@@ -1012,14 +1018,14 @@ fun HKIPage(
                 }
             }
 
-            headerBar?.invoke()
+            if (!pageLocked) headerBar?.invoke()
 
             Box(
                 modifier = Modifier
                     .weight(1f)
                     .fillMaxWidth()
             ) {
-                content(PaddingValues())
+                PageLockGate(lockKey) { content(PaddingValues()) }
             }
         }
 
@@ -1137,7 +1143,8 @@ fun HKIPage(
                 showBadgeBarSettings = showBadgeBar,
                 customPage = customPage,
                 onCustomPageSave = onCustomPageSave,
-                extraSections = listOfNotNull(extraPageSettingsSection) + additionalPageSettingsSections,
+                extraSections = listOfNotNull(extraPageSettingsSection) + additionalPageSettingsSections +
+                    (stringResource(R.string.page_lock_section) to { _ -> PageLockSettings(pageKey) }),
                 visibilityGroups = visibilityGroups,
                 aestheticsOnly = aestheticsOnly,
                 onHeaderColorPreview = { previewHeaderColor = it },
@@ -1457,11 +1464,13 @@ fun PageSettingsDialog(
                             stringResource(R.string.page_settings_visibility_description)
                         ) { section = "visibility" }
                     }
+                    val lockLabel = stringResource(R.string.page_lock_section)
                     extraSections.forEachIndexed { index, extra ->
+                        val isLock = extra.first == lockLabel
                         SettingsMenuChoice(
-                            Icons.Default.Tune,
+                            if (isLock) Icons.Default.Lock else Icons.Default.Tune,
                             extra.first,
-                            stringResource(R.string.page_settings_configure)
+                            stringResource(if (isLock) R.string.page_lock_section_body else R.string.page_settings_configure)
                         ) { section = "extra:$index" }
                     }
                 }

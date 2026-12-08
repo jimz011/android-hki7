@@ -44,6 +44,16 @@ Items marked with \* require the HKI 7 Cloud Component integration.
 - Home lab half-width cards centre their picture on the whole card; the UniFi, Unraid and NZBHydra page menus read "… settings".
 - The half-width Upcoming Media card cycles through the next dozen titles every 6 s, sliding each poster in, while it is on screen.
 - Upcoming Media keeps the last good Sonarr list and Radarr posters for the session, so coming back to a page no longer starts from empty and a failed reload cannot drop pictures until the app restarts.
+- **App lock and page locks.** Settings › App lock sets a 4 to 8 digit PIN (stored only as a salted PBKDF2 hash) with optional biometrics through the system prompt, locks the whole app with a re-lock delay of immediately to 15 minutes, and resets a forgotten PIN after the device screen lock. Any page (Page settings › Lock) and any room (Room settings › Lock) can require the PIN. Everything lives in its own on-device store per home login, so it is never part of JSON backups, Family Sharing or Home Assistant, and only the person signed in can change it. Five wrong PINs in a row start a growing wait.
+- **Stash.** A connected app with optional API key, a Stash page (search, recent, most played, random, performers, studios; blur toggle) that Family Sharing can hide, and a widget showing statistics or a slideshow of recent, random or most played scenes. Scenes play their preview and stream in a dialog.
+- **OpenBooks.** A connected app and search widget for an OpenBooks server: search IRC book servers, filter by format and download straight to the phone (Downloads/OpenBooks). OpenBooks accepts one client at a time.
+- **Immich page.** Immich gets its own top-level page with the library (memories, albums, people). Tapping the photo-frame widget opens that photo directly; the grid opens the library, which no longer appears behind the viewer when going back.
+- Widgets of connected apps show "Not connected" with a Settings button when fetching fails (expired login, wrong address), instead of an empty card.
+- Circular climate dialogs get the same − and + buttons as the vertical slider.
+- Unraid containers can always be restarted; with only a switch available the app turns it off, waits for it to stop and turns it back on.
+- The Downloads widget shows a delete button instead of the stop button, because it removes the item from the queue.
+- Fixed restricted family members seeing no tabs (Live, Controls, Events, Info) in a UniFi Protect camera dialog.
+- Returning to the app after hours in the background closes edge panels left half-open, which could leave an invisible layer blocking every touch.
 
 ### From 1.3.3 (not released separately)
 

@@ -3498,9 +3498,6 @@ protect_kind_nvr,,Console,Консоль,
 protect_kind_other,,Device,Устройство,
 homelab_pause_all,,Pause all,Приостановить все,
 homelab_resume_all,,Resume all,Возобновить все,
-homelab_stop_item_title,,Stop download?,Остановить загрузку?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s удаляется из очереди.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Останавливаться,
 unraid_action_start,,Start,Начинать,
 unraid_action_stop,,Stop,Останавливаться,
 unraid_action_restart,,Restart,Перезапуск,
@@ -3677,6 +3674,106 @@ spotify_plays,one,%1$d play,%1$d прослушивание,app fills in %1$d �
 spotify_plays,other,%1$d plays,%1$d прослушиваний,app fills in %1$d — keep them
 spotify_plays,few,,%1$d прослушиваний,
 spotify_plays,many,,%1$d прослушиваний,
+homelab_delete_item_title,,Delete download?,Удалить загрузку?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s удаляется из очереди.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Удалить,
+homelab_service_failed,,Not connected,Не подключено,
+homelab_service_open_settings,,Settings,Настройки,
+immich_page_settings,,Immich settings,Настройки Иммиха,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s фото · %2$s видео,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Появляется после настройки %1$s в разделе «Подключенные приложения».,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Ваша библиотека Stash: сцены, исполнители и студии",
+settings_title_stash,,Stash,Тайник,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","HKI 7 обращается к Stash напрямую через свой API. Если вы установили имя пользователя и пароль в Stash, также вставьте его ключ API.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Настройки Stash, безопасность, ключ API (требуется только в том случае, если у Stash есть пароль)",
+homelab_stash_title,,Stash,Тайник,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Недавние, случайные или наиболее часто воспроизводимые сцены или статистика библиотеки.",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Настройте Stash в разделе «Настройки», «Подключенные приложения».",
+stash_page_settings,,Stash settings,Настройки тайника,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s сцен · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Поиск сцен,
+stash_tab_recent,,Recently added,Недавно добавлено,
+stash_tab_played,,Most played,Самые популярные,
+stash_tab_random,,Random,Случайный,
+stash_tab_performers,,Performers,Исполнители,
+stash_tab_studios,,Studios,Студии,
+stash_display_stats,,Statistics,Статистика,
+stash_display_subtitle,,Show on the widget,Показать на виджете,
+stash_scenes,,Scenes,Сцены,
+stash_duration,,Total length,Общая длина,
+stash_plays,,Plays,Пьесы,
+stash_no_scenes,,Nothing found,Ничего не найдено,
+stash_scene_count,,%1$d scenes,%1$d сцен,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,сыграл %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Играть,
+stash_open_web,,Open in Stash,Открыть в тайнике,
+stash_blur,,Blur previews,Размытие превью,
+stash_blur_hint,,Pictures stay blurred until you open a scene,"Изображения остаются размытыми, пока вы не откроете сцену.",
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,Ищите электронные книги IRC и сохраняйте книги прямо на этот телефон.,
+settings_title_openbooks,,OpenBooks,Открытые книги,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 напрямую взаимодействует с OpenBooks и сохраняет загружаемые вами книги в разделе «Загрузки» OpenBooks на этом телефоне. OpenBooks допускает одно соединение за раз, поэтому закройте его веб-страницу во время поиска здесь.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,Открытые книги,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,Найдите электронные книги и загрузите их на этот телефон.,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Настройте OpenBooks в разделе «Настройки», «Подключенные приложения».",
+openbooks_tap_to_search,,Tap to search,"Нажмите, чтобы найти",
+openbooks_search_hint,,Title or author,Название или автор,
+openbooks_connected,,Connected,Подключено,
+openbooks_connecting,,Connecting,Подключение,
+openbooks_disconnected,,Not connected,Не подключено,
+openbooks_reconnect,,Connect again,Подключитесь снова,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…",Присоединение к книжному каналу занимает несколько секунд…,
+openbooks_searching,,"Searching, results can take up to a minute…","Поиск, результаты могут занять до минуты…",
+openbooks_no_results,,No books found,Книги не найдены,
+openbooks_results,,Results,Результаты,
+openbooks_all_formats,,All,Все,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Запрошен %1$s. Он сохраняется на этом телефоне сразу по прибытии.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,Сохранено %1$s в загрузках.,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,На этом телефоне,
+openbooks_no_reader,,No app on this phone can open this file.,Ни одно приложение на этом телефоне не может открыть этот файл.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Поиск по названию или автору. Выберите результат, и книга будет загружена в раздел «Загрузки» OpenBooks.",
+app_lock_settings_title,,App lock,Блокировка приложения,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","ПИН-код, биометрия и заблокированные страницы",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Ваш PIN-код и блокировки хранятся только на этом устройстве и относятся к вашей учетной записи. Они не копируются, не передаются вашей семье и не отправляются на Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 заблокирован,don't translate HKI 7
+page_lock_title,,This page is locked,Эта страница заблокирована,
+app_lock_enter_pin,,Enter your PIN,Введите свой PIN-код,
+app_lock_wrong_pin,,Wrong PIN,Неправильный PIN-код,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Слишком много попыток. Повторите попытку через %1$d с.,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,Разблокировать HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Используйте биометрию,
+app_lock_backspace,,Delete digit,Удалить цифру,
+app_lock_ok,,OK,ХОРОШО,
+app_lock_set_pin,,Set a PIN,Установить PIN-код,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Выберите PIN-код длиной от %1$d до %2$d цифр.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Новый ПИН-код,
+app_lock_repeat_pin,,Repeat PIN,Повторить PIN-код,
+app_lock_pin_mismatch,,The PINs do not match,PIN-коды не совпадают,
+app_lock_save,,Save,Сохранять,
+app_lock_confirm_pin,,Enter your current PIN,Введите свой текущий PIN-код,
+app_lock_whole_app,,Lock the app,Заблокировать приложение,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,"Попросите свой PIN-код или биометрические данные, когда откроется HKI 7.",don't translate HKI 7
+app_lock_biometrics,,Biometrics,Биометрия,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Разблокировка с помощью отпечатка пальца, лица или блокировки экрана этого устройства.",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,На этом устройстве не настроена биометрия или блокировка экрана.,
+app_lock_delay,,Lock again after,Заблокируйте снова после,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,"Как долго HKI 7 может находиться в фоновом режиме, прежде чем он снова спросит",don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Немедленно,
+app_lock_delay_seconds,,%1$d seconds,%1$d секунд,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d мин.,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Ни одна страница не заблокирована. Заблокируйте страницу в ее настройках.,
+app_lock_pages_locked,,Locked pages: %1$d,Заблокированные страницы: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,Изменить ПИН-код,
+app_lock_remove_pin,,Remove PIN,Удалить PIN-код,
+app_lock_forgot_pin,,Forgot PIN,Забыл PIN-код,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,"Подтвердите, что это вы, используя блокировку экрана этого устройства, чтобы удалить PIN-код. Блокировка приложений и все блокировки страниц отключены.",
+app_lock_reset,,Remove PIN,Удалить PIN-код,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Удалите PIN-код HKI 7.,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Настройки блокировки приложения,
+page_lock_section,,Lock,Замок,
+page_lock_section_body,,Protect this page with your PIN,Защитите эту страницу своим PIN-кодом,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Заблокированная страница запрашивает ваш PIN-код или биометрические данные, прежде чем она появится. Блокировка персональная: она применяется только к этому устройству и к вашей учетной записи.",
+page_lock_toggle,,Lock this page,Заблокировать эту страницу,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Разблокированные страницы снова блокируются, когда приложение работает в фоновом режиме.",
 logs_title,,Connection log,Журнал подключений,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Что делало соединение приложения с Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Журнал подключений,
@@ -3864,6 +3961,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Камеры, дверные звонки и датчики UniFi Protect появляются на странице UniFi с просмотром в реальном времени, их элементами управления и событиями последнего дня со снимками и клипами, которые можно воспроизводить со скоростью до 4 раз или пропускать по 10 секунд за раз. Очередь загрузок может приостанавливать, возобновлять или останавливать каждую загрузку и всю очередь, а в контейнерах Unraid есть меню для запуска, остановки, перезапуска или приостановки их состояния. Плюс: настройки NZBHydra для каждого дома, элементы управления семейным просмотром для домашних страниц лаборатории, более высокое средство выбора виджетов, подходящий солнечный датчик для производства сегодня, больше фотографий продуктов UniFi и исправление сбоя при выборе устройства в разделе «Найти мои устройства».",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich — новое подключенное приложение. Добавьте виджет Иммиха в качестве фоторамки, сетки или статистики библиотеки с фотографиями из «В этот день», недавних, случайных, избранных, альбома или человека. Коснитесь его, чтобы просматривать воспоминания, альбомы и людей, воспроизводить видео и отмечать избранное.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Ещё четыре подключённых приложения со своими виджетами. MeTube: следите за очередью загрузок и отправляйте ссылки прямо из меню «Поделиться» любого приложения. Tautulli: кто что смотрит в Plex, история и самое популярное. Duplicacy: состояние резервных копий, рост хранилища и запуск копирования. your_spotify: ваши топ исполнители, песни и альбомы за период и последние прослушивания.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Блокируйте приложение или отдельные страницы PIN-кодом или биометрией: настраиваете только вы, а данные хранятся только на вашем телефоне. Новое: страница и виджет Stash, загрузки OpenBooks прямо на телефон, полноценная страница Immich, кнопка настроек на виджетах, потерявших подключение, кнопки плюс и минус на круглых регуляторах климата и перезапуск любого контейнера Unraid.",
 security_entity_count,one,%1$d entity,%1$d объект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d объектов,app fills in %1$d — keep them
 security_entity_count,few,,%1$d объектов,

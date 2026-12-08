@@ -3477,9 +3477,6 @@ protect_kind_nvr,,Console,Consolă,
 protect_kind_other,,Device,Dispozitiv,
 homelab_pause_all,,Pause all,Întrerupeți totul,
 homelab_resume_all,,Resume all,Reluați totul,
-homelab_stop_item_title,,Stop download?,Opriți descărcarea?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s este eliminat din coadă.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Stop,
 unraid_action_start,,Start,Început,
 unraid_action_stop,,Stop,Stop,
 unraid_action_restart,,Restart,Repornire,
@@ -3652,6 +3649,106 @@ spotify_display_subtitle,,Show on the widget,Afișați pe widget,
 spotify_plays,one,%1$d play,%1$d redare,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d redări,app fills in %1$d — keep them
 spotify_plays,few,,%1$d redări,
+homelab_delete_item_title,,Delete download?,Ștergeți descărcarea?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s este eliminat din coadă.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Şterge,
+homelab_service_failed,,Not connected,Nu este conectat,
+homelab_service_open_settings,,Settings,Setări,
+immich_page_settings,,Immich settings,Setări Immich,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotografii · %2$s videoclipuri,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Apare odată ce %1$s este configurat în Aplicații conectate,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Biblioteca dvs. Stash: scene, interpreți și studiouri",
+settings_title_stash,,Stash,Stash,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","HKI 7 vorbește cu Stash direct prin API-ul său. Dacă setați un nume de utilizator și o parolă în Stash, lipiți și cheia API.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Setări Stash, securitate, cheie API (necesar numai când Stash are o parolă)",
+homelab_stash_title,,Stash,Stash,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Scene recente, aleatorii sau cele mai jucate sau statistici din bibliotecă",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Configurați Stash în Setări, Aplicații conectate.",
+stash_page_settings,,Stash settings,Setări Stash,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s scene · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Caută scene,
+stash_tab_recent,,Recently added,Adăugat recent,
+stash_tab_played,,Most played,Majoritatea jucate,
+stash_tab_random,,Random,Aleatoriu,
+stash_tab_performers,,Performers,Interpreți,
+stash_tab_studios,,Studios,Studiouri,
+stash_display_stats,,Statistics,Statistici,
+stash_display_subtitle,,Show on the widget,Afișați pe widget,
+stash_scenes,,Scenes,Scene,
+stash_duration,,Total length,Lungime totală,
+stash_plays,,Plays,Joacă,
+stash_no_scenes,,Nothing found,Nu s-a găsit nimic,
+stash_scene_count,,%1$d scenes,%1$d scene,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,jucat %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Juca,
+stash_open_web,,Open in Stash,Deschide în Stash,
+stash_blur,,Blur previews,estomparea previzualizărilor,
+stash_blur_hint,,Pictures stay blurred until you open a scene,Imaginile rămân neclare până când deschideți o scenă,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,Căutați canalele de cărți electronice IRC și salvați cărțile direct pe acest telefon,
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 vorbește direct cu OpenBooks și salvează cărțile pe care le descărcați în Descărcări, OpenBooks pe acest telefon. OpenBooks permite o conexiune la un moment dat, așa că închideți pagina sa web în timp ce căutați aici.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,Căutați cărți electronice și descărcați-le pe acest telefon,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Configurați OpenBooks în Setări, Aplicații conectate.",
+openbooks_tap_to_search,,Tap to search,Atingeți pentru a căuta,
+openbooks_search_hint,,Title or author,Titlul sau autorul,
+openbooks_connected,,Connected,Conectat,
+openbooks_connecting,,Connecting,Conectare,
+openbooks_disconnected,,Not connected,Nu este conectat,
+openbooks_reconnect,,Connect again,Conectați-vă din nou,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…","Vă alăturați canalului de cărți, durează câteva secunde...",
+openbooks_searching,,"Searching, results can take up to a minute…","Căutarea, rezultatele poate dura până la un minut...",
+openbooks_no_results,,No books found,Nu s-au găsit cărți,
+openbooks_results,,Results,Rezultate,
+openbooks_all_formats,,All,Toate,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Solicitat %1$s. Este salvat pe acest telefon imediat ce sosește.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,Salvat %1$s în Descărcări,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,Pe acest telefon,
+openbooks_no_reader,,No app on this phone can open this file.,Nicio aplicație de pe acest telefon nu poate deschide acest fișier.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Căutați după titlu sau autor. Alegeți un rezultat și cartea este descărcată în Descărcări, OpenBooks.",
+app_lock_settings_title,,App lock,Blocare aplicație,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, date biometrice și pagini blocate",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","PIN-ul și încuietorile dvs. sunt păstrate numai pe acest dispozitiv, pentru cont propriu. Nu se face copii de rezervă, nu sunt partajate cu familia și nu sunt trimise către Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 este blocat,don't translate HKI 7
+page_lock_title,,This page is locked,Această pagină este blocată,
+app_lock_enter_pin,,Enter your PIN,Introduceți codul PIN,
+app_lock_wrong_pin,,Wrong PIN,PIN greșit,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Prea multe încercări. Încercați din nou în %1$d s,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,Deblocați HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Utilizați biometria,
+app_lock_backspace,,Delete digit,Ștergeți cifra,
+app_lock_ok,,OK,Bine,
+app_lock_set_pin,,Set a PIN,Setați un PIN,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Alegeți un PIN de la %1$d la %2$d cifre.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,PIN nou,
+app_lock_repeat_pin,,Repeat PIN,Repetați codul PIN,
+app_lock_pin_mismatch,,The PINs do not match,PIN-urile nu se potrivesc,
+app_lock_save,,Save,Salva,
+app_lock_confirm_pin,,Enter your current PIN,Introduceți codul PIN actual,
+app_lock_whole_app,,Lock the app,Blocați aplicația,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,Solicitați codul PIN sau datele biometrice când se deschide HKI 7,don't translate HKI 7
+app_lock_biometrics,,Biometrics,Biometrie,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Deblocați cu amprenta digitală, față sau cu blocarea ecranului acestui dispozitiv",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,Nu sunt configurate elemente biometrice sau blocare a ecranului pe acest dispozitiv,
+app_lock_delay,,Lock again after,Blocați din nou după,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Cât timp poate fi HKI 7 în fundal înainte de a cere din nou,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Imediat,
+app_lock_delay_seconds,,%1$d seconds,%1$d secunde,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Nicio pagină nu este blocată. Blocați o pagină din setările acesteia.,
+app_lock_pages_locked,,Locked pages: %1$d,Pagini blocate: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,Schimbați codul PIN,
+app_lock_remove_pin,,Remove PIN,Eliminați codul PIN,
+app_lock_forgot_pin,,Forgot PIN,Am uitat PIN-ul,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Confirmați că sunteți dvs. cu blocarea ecranului acestui dispozitiv pentru a elimina PIN-ul. Blocarea aplicației și toate blocările paginii sunt dezactivate.,
+app_lock_reset,,Remove PIN,Eliminați codul PIN,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Eliminați codul PIN HKI 7,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Setări de blocare a aplicației,
+page_lock_section,,Lock,Blocare,
+page_lock_section_body,,Protect this page with your PIN,Protejați această pagină cu PIN-ul dvs,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","O pagină blocată vă solicită codul PIN sau datele biometrice înainte de a se afișa. Blocarea este personală: se aplică numai pe acest dispozitiv, pentru contul dvs.",
+page_lock_toggle,,Lock this page,Blocați această pagină,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Paginile deblocate se blochează din nou când aplicația a fost în fundal,
 logs_title,,Connection log,Jurnal de conectare,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ce face conexiunea aplicației la Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Jurnal de conectare,
@@ -3838,6 +3935,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Camerele UniFi Protect, soneriile și senzorii apar pe pagina UniFi cu o vizualizare live, comenzile acestora și ultima zi de evenimente cu instantanee și clipuri pe care le puteți reda cu o viteză de până la 4 ori sau să treceți peste 10 secunde la un moment dat. Coada de descărcări poate întrerupe, relua sau opri fiecare descărcare și întreaga coadă, iar containerele Unraid au un meniu pentru a le porni, opri, reporni sau întrerupe cu starea lor. Plus: setări NZBHydra pentru fiecare casă, comenzi pentru vizualizarea familiei pentru paginile de laborator de acasă, un selector de widget-uri mai înalt, senzorul solar potrivit pentru producția de astăzi, mai multe fotografii ale produselor UniFi și o remediere pentru o blocare la alegerea unui dispozitiv în Găsește-mi dispozitivele.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich este o nouă aplicație conectată. Adăugați widget-ul Immich ca o ramă foto, o grilă sau statistici de bibliotecă, cu imagini din În această zi, recente, aleatoare, favorite, un album sau o persoană. Atingeți-l pentru a căuta amintiri, albume și persoane, pentru a reda videoclipuri și pentru a marca favorite.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Încă patru aplicații conectate cu propriile widgeturi. MeTube: urmăriți coada de descărcări și trimiteți linkuri direct din meniul de partajare al oricărei aplicații. Tautulli: cine ce urmărește pe Plex, istoric și cele mai vizionate. Duplicacy: starea copiilor de rezervă, creșterea spațiului și pornirea unei copii. your_spotify: artiștii, melodiile și albumele preferate pe perioadă și ce ați ascultat ultima dată.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Blochează aplicația sau anumite pagini cu un PIN sau biometrie, setate doar de tine și păstrate doar pe telefonul tău. Nou: o pagină și un widget Stash, OpenBooks descarcă direct pe telefon, o pagină Immich completă, un buton Setări pe widgeturile care și-au pierdut conexiunea, butoane plus și minus pe cadranele rotunde de climatizare și repornire pentru fiecare container Unraid.",
 security_entity_count,one,%1$d entity,%1$d entitate,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entități,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entități,

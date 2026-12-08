@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,Konsoll,
 protect_kind_other,,Device,Enhet,
 homelab_pause_all,,Pause all,Sett alle på pause,
 homelab_resume_all,,Resume all,Fortsett alt,
-homelab_stop_item_title,,Stop download?,Vil du stoppe nedlastingen?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s er fjernet fra køen.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Stoppe,
 unraid_action_start,,Start,Start,
 unraid_action_stop,,Stop,Stoppe,
 unraid_action_restart,,Restart,Start på nytt,
@@ -3627,6 +3624,106 @@ spotify_nothing,,Nothing played in this period,Ingenting spilte i denne perioden
 spotify_display_subtitle,,Show on the widget,Vis på widgeten,
 spotify_plays,one,%1$d play,%1$d avspilling,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d avspillinger,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,Vil du slette nedlastingen?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s er fjernet fra køen.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Slett,
+homelab_service_failed,,Not connected,Ikke tilkoblet,
+homelab_service_open_settings,,Settings,Innstillinger,
+immich_page_settings,,Immich settings,Immiche innstillinger,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s bilder · %2$s videoer,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Vises når %1$s er satt opp under Tilkoblede apper,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Ditt Stash-bibliotek: scener, artister og studioer",
+settings_title_stash,,Stash,Stash,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","HKI 7 snakker med Stash direkte gjennom API-en. Hvis du angir et brukernavn og passord i Stash, limer du også inn API-nøkkelen.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Stash-innstillinger, sikkerhet, API-nøkkel (bare nødvendig når Stash har et passord)",
+homelab_stash_title,,Stash,Stash,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Nylige, tilfeldige eller mest spilte scener, eller bibliotekstatistikk",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Sett opp Stash under Innstillinger, Tilkoblede apper.",
+stash_page_settings,,Stash settings,Stash-innstillinger,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s scener · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Søk etter scener,
+stash_tab_recent,,Recently added,Nylig lagt til,
+stash_tab_played,,Most played,Mest spilte,
+stash_tab_random,,Random,Tilfeldig,
+stash_tab_performers,,Performers,Utøvere,
+stash_tab_studios,,Studios,Studios,
+stash_display_stats,,Statistics,Statistikk,
+stash_display_subtitle,,Show on the widget,Vis på widgeten,
+stash_scenes,,Scenes,Scener,
+stash_duration,,Total length,Total lengde,
+stash_plays,,Plays,Spiller,
+stash_no_scenes,,Nothing found,Ingenting funnet,
+stash_scene_count,,%1$d scenes,%1$d scener,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,spilte %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Spille,
+stash_open_web,,Open in Stash,Åpne i Stash,
+stash_blur,,Blur previews,Uskarpe forhåndsvisninger,
+stash_blur_hint,,Pictures stay blurred until you open a scene,Bilder forblir uskarpe til du åpner en scene,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,Søk i IRC e-bokkanaler og lagre bøker rett på denne telefonen,
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 snakker med OpenBooks direkte og lagrer bøkene du laster ned i Downloads, OpenBooks på denne telefonen. OpenBooks tillater én tilkobling om gangen, så lukk nettsiden mens du søker her.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,Søk etter e-bøker og last dem ned til denne telefonen,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","Sett opp OpenBooks under Innstillinger, Tilkoblede apper.",
+openbooks_tap_to_search,,Tap to search,Trykk for å søke,
+openbooks_search_hint,,Title or author,Tittel eller forfatter,
+openbooks_connected,,Connected,Tilkoblet,
+openbooks_connecting,,Connecting,Kobler til,
+openbooks_disconnected,,Not connected,Ikke tilkoblet,
+openbooks_reconnect,,Connect again,Koble til igjen,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…","Når du blir med i bokkanalen, tar dette noen sekunder...",
+openbooks_searching,,"Searching, results can take up to a minute…","Søker, resultatene kan ta opptil ett minutt...",
+openbooks_no_results,,No books found,Ingen bøker funnet,
+openbooks_results,,Results,Resultater,
+openbooks_all_formats,,All,Alle,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Forespurte %1$s. Den lagres på denne telefonen så snart den kommer.,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,Lagret %1$s i nedlastinger,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,På denne telefonen,
+openbooks_no_reader,,No app on this phone can open this file.,Ingen apper på denne telefonen kan åpne denne filen.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Søk etter tittel eller forfatter. Velg et resultat og boken lastes ned til Downloads, OpenBooks.",
+app_lock_settings_title,,App lock,Applås,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN-kode, biometri og låste sider",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Din PIN-kode og låser lagres kun på denne enheten, for din egen konto. De er ikke sikkerhetskopiert, ikke delt med familien din og ikke sendt til Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 er låst,don't translate HKI 7
+page_lock_title,,This page is locked,Denne siden er låst,
+app_lock_enter_pin,,Enter your PIN,Skriv inn PIN-koden din,
+app_lock_wrong_pin,,Wrong PIN,Feil PIN-kode,
+app_lock_wait,,Too many attempts. Try again in %1$d s,For mange forsøk. Prøv igjen om %1$d s,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,Lås opp HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Bruk biometri,
+app_lock_backspace,,Delete digit,Slett siffer,
+app_lock_ok,,OK,OK,
+app_lock_set_pin,,Set a PIN,Angi en PIN-kode,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Velg en PIN-kode på %1$d til %2$d sifre.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Ny PIN-kode,
+app_lock_repeat_pin,,Repeat PIN,Gjenta PIN-koden,
+app_lock_pin_mismatch,,The PINs do not match,PIN-kodene stemmer ikke overens,
+app_lock_save,,Save,Spare,
+app_lock_confirm_pin,,Enter your current PIN,Skriv inn din nåværende PIN-kode,
+app_lock_whole_app,,Lock the app,Lås appen,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,Be om PIN-kode eller biometri når HKI 7 åpner,don't translate HKI 7
+app_lock_biometrics,,Biometrics,Biometri,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Lås opp med fingeravtrykk, ansikt eller skjermlås på denne enheten",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,Ingen biometri eller skjermlås er konfigurert på denne enheten,
+app_lock_delay,,Lock again after,Lås igjen etter,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Hvor lenge HKI 7 kan være i bakgrunnen før den spør igjen,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Øyeblikkelig,
+app_lock_delay_seconds,,%1$d seconds,%1$d sekunder,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Ingen sider er låst. Lås en side fra sideinnstillingene.,
+app_lock_pages_locked,,Locked pages: %1$d,Låste sider: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,Endre PIN,
+app_lock_remove_pin,,Remove PIN,Fjern PIN-koden,
+app_lock_forgot_pin,,Forgot PIN,Glemte PIN-koden,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Bekreft at det er deg med skjermlåsen til denne enheten for å fjerne PIN-koden. Applås og alle sidelåser er slått av.,
+app_lock_reset,,Remove PIN,Fjern PIN-koden,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Fjern HKI 7 PIN-koden,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Applåsinnstillinger,
+page_lock_section,,Lock,Låse,
+page_lock_section_body,,Protect this page with your PIN,Beskytt denne siden med PIN-koden din,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","En låst side ber om din PIN-kode eller biometri før den vises. Låsen er personlig: den gjelder kun på denne enheten, for din konto.",
+page_lock_toggle,,Lock this page,Lås denne siden,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Ulåste sider låses igjen når appen har vært i bakgrunnen,
 logs_title,,Connection log,Tilkoblingslogg,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Hva appens tilkobling til Home Assistant har gjort,don't translate Home Assistant
 logs_empty,,Connection log,Tilkoblingslogg,
@@ -3812,6 +3909,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect-kameraer, ringeklokker og sensorer vises på UniFi-siden med en live-visning, kontrollene deres og den siste dagen med hendelser med øyeblikksbilder og klipp du kan spille av med opptil 4 ganger hastighet eller hoppe gjennom 10 sekunder om gangen. Nedlastingskøen kan pause, gjenoppta eller stoppe hver nedlasting og hele køen, og Unraid-beholdere har en meny for å starte, stoppe, starte på nytt eller pause dem med status. Pluss: NZBHydra-innstillinger per hjem, familievisningskontroller for hjemmelaboratoriesidene, en høyere widgetvelger, den riktige solsensoren for produksjon i dag, flere UniFi-produktbilder og en løsning for en krasj når du velger en enhet i Finn mine enheter.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich er en ny tilkoblet app. Legg til Immich-widgeten som en fotoramme, et rutenett eller bibliotekstatistikk, med bilder fra På denne dagen, nylig, tilfeldig, favoritter, et album eller en person. Trykk på den for å bla gjennom minner, album og personer, spille av videoer og markere favoritter.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Fire nye tilkoblede apper med egne widgeter. MeTube: følg nedlastingskøen og send lenker rett fra delingsmenyen i alle apper. Tautulli: hvem som ser hva på Plex, historikk og mest sett. Duplicacy: sikkerhetskopistatus, lagringsvekst og start av en sikkerhetskopi. your_spotify: dine mest spilte artister, sanger og album per periode og det du spilte sist.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Lås appen eller enkeltsider med PIN-kode eller biometri, som bare du kan stille inn og som bare lagres på telefonen din. Nytt: en Stash-side og -widget, OpenBooks laster ned rett til telefonen, en fullverdig Immich-side, en Innstillinger-knapp på widgeter som har mistet forbindelsen, pluss- og minusknapper på runde klimahjul og omstart for alle Unraid-containere.",
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillat å bytte dashbord,

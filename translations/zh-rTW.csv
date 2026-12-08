@@ -3456,9 +3456,6 @@ protect_kind_nvr,,Console,主控台,
 protect_kind_other,,Device,裝置,
 homelab_pause_all,,Pause all,全部暫停,
 homelab_resume_all,,Resume all,全部恢復,
-homelab_stop_item_title,,Stop download?,停止下載？,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s 已從佇列中刪除。,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,停止,
 unraid_action_start,,Start,開始,
 unraid_action_stop,,Stop,停止,
 unraid_action_restart,,Restart,重新啟動,
@@ -3627,6 +3624,106 @@ spotify_nothing,,Nothing played in this period,此期間內沒有播放,
 spotify_display_subtitle,,Show on the widget,在小工具上顯示,
 spotify_plays,one,%1$d play,%1$d 次播放,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d 次播放,app fills in %1$d — keep them
+homelab_delete_item_title,,Delete download?,刪除下載？,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s 已從佇列中刪除。,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,刪除,
+homelab_service_failed,,Not connected,未連接,
+homelab_service_open_settings,,Settings,設定,
+immich_page_settings,,Immich settings,Immich 設定,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s 張相片 · %2$s 部影片,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,在已連結的應用程式中設定 %1$s 後顯示,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios",你的 Stash 媒體庫：場景、演員和工作室,
+settings_title_stash,,Stash,Stash,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.",HKI 7 透過 Stash 的 API 直接與其通訊。如果你在 Stash 中設定了使用者名稱和密碼，也請貼上其 API 金鑰。,don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Stash Settings, Security, API key（僅在 Stash 設有密碼時需要）",
+homelab_stash_title,,Stash,Stash,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics",最近、隨機或最常播放的場景，或媒體庫統計,
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.",請在設定 › 已連結的應用程式中設定 Stash。,
+stash_page_settings,,Stash settings,Stash 設定,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s 個場景 · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,搜尋場景,
+stash_tab_recent,,Recently added,最近新增,
+stash_tab_played,,Most played,最常播放,
+stash_tab_random,,Random,隨機的,
+stash_tab_performers,,Performers,演員,
+stash_tab_studios,,Studios,工作室,
+stash_display_stats,,Statistics,統計,
+stash_display_subtitle,,Show on the widget,在小工具上顯示,
+stash_scenes,,Scenes,場景,
+stash_duration,,Total length,總長度,
+stash_plays,,Plays,播放次數,
+stash_no_scenes,,Nothing found,找不到內容,
+stash_scene_count,,%1$d scenes,%1$d 個場景,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,已播放 %1$d 次,app fills in %1$d — keep them
+stash_play,,Play,播放,
+stash_open_web,,Open in Stash,在 Stash 中開啟,
+stash_blur,,Blur previews,模糊預覽,
+stash_blur_hint,,Pictures stay blurred until you open a scene,圖片會保持模糊，直到你開啟場景,
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,搜尋 IRC 電子書頻道，並將書直接儲存到這支手機,
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.",HKI 7 直接與 OpenBooks 通訊，並將你下載的書儲存到這支手機的 Downloads/OpenBooks。OpenBooks 一次只允許一個連線，因此在這裡搜尋時請關閉其網頁。,don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,搜尋電子書並下載到這支手機,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.",請在設定 › 已連結的應用程式中設定 OpenBooks。,
+openbooks_tap_to_search,,Tap to search,輕觸以搜尋,
+openbooks_search_hint,,Title or author,書名或作者,
+openbooks_connected,,Connected,已連接,
+openbooks_connecting,,Connecting,正在連線,
+openbooks_disconnected,,Not connected,未連接,
+openbooks_reconnect,,Connect again,重新連線,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…",正在加入書籍頻道，需要幾秒鐘…,
+openbooks_searching,,"Searching, results can take up to a minute…",正在搜尋，結果可能需要一分鐘…,
+openbooks_no_results,,No books found,找不到書籍,
+openbooks_results,,Results,結果,
+openbooks_all_formats,,All,全部,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,已要求 %1$s。抵達後會立即儲存到這支手機。,app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,已將 %1$s 儲存到 Downloads,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,這支手機上,
+openbooks_no_reader,,No app on this phone can open this file.,這支手機上沒有可開啟此檔案的應用程式。,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.",依書名或作者搜尋。選擇一個結果，書會下載到 Downloads/OpenBooks。,
+app_lock_settings_title,,App lock,應用程式鎖定,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages",PIN 碼、生物辨識和已鎖定的頁面,
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.",你的 PIN 碼和鎖定設定只儲存在這部裝置上，僅屬於你自己的帳戶。它們不會被備份、不會與家人分享，也不會傳送到 Home Assistant。,don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 已鎖定,don't translate HKI 7
+page_lock_title,,This page is locked,此頁面已鎖定,
+app_lock_enter_pin,,Enter your PIN,輸入你的 PIN 碼,
+app_lock_wrong_pin,,Wrong PIN,PIN 碼錯誤,
+app_lock_wait,,Too many attempts. Try again in %1$d s,嘗試次數過多。請在 %1$d 秒後再試,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,解鎖 HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,使用生物辨識,
+app_lock_backspace,,Delete digit,刪除數字,
+app_lock_ok,,OK,好的,
+app_lock_set_pin,,Set a PIN,設定 PIN 碼,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,選擇 %1$d 到 %2$d 位數的 PIN 碼。,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,新 PIN 碼,
+app_lock_repeat_pin,,Repeat PIN,再次輸入 PIN 碼,
+app_lock_pin_mismatch,,The PINs do not match,兩次輸入的 PIN 碼不一致,
+app_lock_save,,Save,節省,
+app_lock_confirm_pin,,Enter your current PIN,輸入目前的 PIN 碼,
+app_lock_whole_app,,Lock the app,鎖定應用程式,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,開啟 HKI 7 時要求輸入 PIN 碼或使用生物辨識,don't translate HKI 7
+app_lock_biometrics,,Biometrics,生物辨識,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device",使用指紋、臉孔或這部裝置的螢幕鎖定解鎖,
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,這部裝置未設定生物辨識或螢幕鎖定,
+app_lock_delay,,Lock again after,多久後重新鎖定,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,HKI 7 在背景多久後需要再次驗證,don't translate HKI 7
+app_lock_delay_immediately,,Immediately,立即,
+app_lock_delay_seconds,,%1$d seconds,%1$d 秒,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d 分鐘,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,沒有鎖定的頁面。可在頁面設定中鎖定頁面。,
+app_lock_pages_locked,,Locked pages: %1$d,已鎖定的頁面：%1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,變更 PIN 碼,
+app_lock_remove_pin,,Remove PIN,移除 PIN 碼,
+app_lock_forgot_pin,,Forgot PIN,忘記 PIN 碼,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,使用這部裝置的螢幕鎖定確認身分以移除 PIN 碼。應用程式鎖定和所有頁面鎖定都會關閉。,
+app_lock_reset,,Remove PIN,移除 PIN 碼,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,移除 HKI 7 的 PIN 碼,don't translate HKI 7
+app_lock_open_settings,,App lock settings,應用程式鎖定設定,
+page_lock_section,,Lock,鎖,
+page_lock_section_body,,Protect this page with your PIN,用你的 PIN 碼保護此頁面,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",鎖定的頁面在顯示前會要求輸入 PIN 碼或使用生物辨識。鎖定是個人的：僅在這部裝置上、對你的帳戶生效。,
+page_lock_toggle,,Lock this page,鎖定此頁面,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,應用程式進入背景後，已解鎖的頁面會重新鎖定,
 logs_title,,Connection log,連線日誌,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,應用程式與 Home Assistant 的連接做了什麼,don't translate Home Assistant
 logs_empty,,Connection log,連線日誌,
@@ -3812,6 +3909,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",UniFi Protect 相機、門鈴和感應器會顯示在 UniFi 頁面上，並提供即時視圖、其控制以及最後一天的活動以及快照和剪輯，您可以以高達 4 倍的速度播放或一次跳過 10 秒。下載佇列可以暫停、恢復或停止每個下載和整個佇列，Unraid 容器有一個選單可以啟動、停止、重新啟動或暫停它們及其狀態。另外：每個家庭的 NZBHydra 設置、家庭實驗室頁面的家庭視圖控制、更高的小部件選擇器、適合當今生產的太陽能感測器、更多 UniFi 產品照片以及在「尋找我的設備」中選擇設備時崩潰的修復。,
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich 是一款新的連網應用程式。將 Immich 小工具新增為相框、網格或庫統計數據，其中包含來自當天、最近、隨機、收藏夾、相簿或人物的圖片。點擊它即可瀏覽回憶、相簿和人物，播放影片並標記收藏夾。,
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",新增四個附專屬小工具的已連結應用程式。MeTube：追蹤下載佇列，並可從任何應用程式的分享選單直接傳送連結。Tautulli：誰在 Plex 上看什麼、觀看紀錄和最常觀看。Duplicacy：備份狀態、儲存空間成長以及啟動備份。your_spotify：依期間顯示你的熱門藝人、歌曲和專輯以及最近播放。,
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.",使用 PIN 碼或生物辨識鎖定整個應用程式或個別頁面，只有你本人能設定，且只儲存在你的手機上。新功能：Stash 頁面和小工具、OpenBooks 直接下載到手機、完整的 Immich 頁面、失去連線的小工具上的設定按鈕、圓形溫控轉盤上的加減按鈕，以及每個 Unraid 容器的重新啟動。,
 security_entity_count,one,%1$d entity,%1$d 個實體,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

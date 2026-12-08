@@ -38,6 +38,12 @@ sealed class Screen(
         /** The search pushed over the current view, for when its tab is not in the bar. */
         const val STANDALONE_ROUTE = "nzbhydra/standalone"
     }
+    object Immich   : Screen("immich",   "Immich",   Icons.Default.PhotoLibrary, mdiIcon = "si:immich") {
+        const val STANDALONE_ROUTE = "immich/standalone"
+    }
+    object Stash    : Screen("stash",    "Stash",    Icons.Default.Movie, mdiIcon = "mdi:filmstrip-box-multiple") {
+        const val STANDALONE_ROUTE = "stash/standalone"
+    }
     object Settings : Screen("settings", "Settings", Icons.Default.Settings)
     data class Custom(val page: HKICustomPage) : Screen(
         route = "custom_page/${page.id}",
@@ -61,6 +67,8 @@ fun Screen.localizedTitle(): String = when (this) {
     Screen.Unifi -> stringResource(R.string.nav_unifi)
     Screen.Unraid -> stringResource(R.string.nav_unraid)
     Screen.NzbHydra -> stringResource(R.string.nav_nzbhydra)
+    Screen.Immich -> stringResource(R.string.homelab_immich_title)
+    Screen.Stash -> stringResource(R.string.homelab_stash_title)
     Screen.Settings -> stringResource(R.string.nav_settings)
     Screen.RoomDetail -> stringResource(R.string.nav_room_detail)
     is Screen.Custom -> page.name
@@ -83,6 +91,8 @@ fun navRouteForTarget(target: String): String? = when {
     target == "unifi" -> Screen.Unifi.route
     target == "unraid" -> Screen.Unraid.route
     target == "nzbhydra" -> Screen.NzbHydra.route
+    target == "immich" -> Screen.Immich.route
+    target == "stash" -> Screen.Stash.route
     target == "settings" -> Screen.Settings.route
     target.startsWith("room:") -> Screen.RoomDetail.createRoute(target.removePrefix("room:"))
     else -> null
@@ -90,14 +100,14 @@ fun navRouteForTarget(target: String): String? = when {
 
 object NavBarConfig {
     val fixed: List<Screen> = listOf(Screen.Home, Screen.Rooms)
-    val configurable: List<Screen> = listOf(Screen.Climate, Screen.Security, Screen.Energy, Screen.Battery, Screen.Unifi, Screen.Unraid, Screen.NzbHydra)
+    val configurable: List<Screen> = listOf(Screen.Climate, Screen.Security, Screen.Energy, Screen.Battery, Screen.Unifi, Screen.Unraid, Screen.NzbHydra, Screen.Immich, Screen.Stash)
 
     /**
      * Tabs that only appear once what they show exists: UniFi and Unraid need their Home Assistant
      * integration, NZBHydra needs its connected app set up. The caller passes the routes that are
      * currently available; a gated tab that is not stays out of the bar even if never hidden.
      */
-    val gated: Set<String> = setOf(Screen.Unifi.route, Screen.Unraid.route, Screen.NzbHydra.route)
+    val gated: Set<String> = setOf(Screen.Unifi.route, Screen.Unraid.route, Screen.NzbHydra.route, Screen.Immich.route, Screen.Stash.route)
 
     /** Configurable tabs in the saved order; unknown/legacy routes are dropped and new ones appended. */
     fun orderedConfigurable(savedOrder: List<String>, customPages: List<HKICustomPage> = emptyList()): List<Screen> {

@@ -3498,9 +3498,6 @@ protect_kind_nvr,,Console,Konzola,
 protect_kind_other,,Device,Zariadenie,
 homelab_pause_all,,Pause all,Pozastaviť všetko,
 homelab_resume_all,,Resume all,Obnoviť všetko,
-homelab_stop_item_title,,Stop download?,Zastaviť sťahovanie?,
-homelab_stop_item_body,,%1$s is removed from the queue.,%1$s sa odstráni z poradia.,app fills in %1$s — keep them
-homelab_stop_item_confirm,,Stop,Stop,
 unraid_action_start,,Start,Štart,
 unraid_action_stop,,Stop,Stop,
 unraid_action_restart,,Restart,Reštartujte,
@@ -3677,6 +3674,106 @@ spotify_plays,one,%1$d play,%1$d prehratie,app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d prehratí,app fills in %1$d — keep them
 spotify_plays,few,,%1$d prehratí,
 spotify_plays,many,,%1$d prehratí,
+homelab_delete_item_title,,Delete download?,Odstrániť sťahovanie?,
+homelab_delete_item_body,,%1$s is removed from the queue.,%1$s sa odstráni z poradia.,app fills in %1$s — keep them
+homelab_delete_item_confirm,,Delete,Odstrániť,
+homelab_service_failed,,Not connected,Nepripojené,
+homelab_service_open_settings,,Settings,Nastavenia,
+immich_page_settings,,Immich settings,Nastavenia Immich,
+immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotografií · %2$s videí,app fills in %1$s %2$s — keep them
+nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Zobrazí sa po nastavení %1$s v časti Pripojené aplikácie,app fills in %1$s — keep them
+connected_apps_stash_subtitle,,"Your Stash library: scenes, performers and studios","Vaša knižnica Stash: scény, interpreti a štúdiá",
+settings_title_stash,,Stash,Skrýša,
+stash_settings_intro,,"HKI 7 talks to Stash directly through its API. If you set a username and password in Stash, also paste its API key.","HKI 7 hovorí so Stashom priamo prostredníctvom svojho API. Ak v Stash nastavíte používateľské meno a heslo, vložte aj jeho kľúč API.",don't translate HKI 7
+stash_settings_key_hint,,"Stash Settings, Security, API key (only needed when Stash has a password)","Nastavenia Stash, Zabezpečenie, kľúč API (potrebné iba vtedy, keď má Stash heslo)",
+homelab_stash_title,,Stash,Skrýša,
+homelab_stash_description,,"Recent, random or most played scenes, or library statistics","Nedávne, náhodné alebo najčastejšie prehrávané scény alebo štatistiky knižnice",
+homelab_requires_stash,,"Set up Stash under Settings, Connected apps.","Nastavte Stash v časti Nastavenia, Pripojené aplikácie.",
+stash_page_settings,,Stash settings,Nastavenia ukladania,
+stash_page_subtitle,,%1$s scenes · %2$s,%1$s scény · %2$s,app fills in %1$s %2$s — keep them
+stash_search_hint,,Search scenes,Vyhľadajte scény,
+stash_tab_recent,,Recently added,Nedávno pridané,
+stash_tab_played,,Most played,Najhranejšie,
+stash_tab_random,,Random,Náhodný,
+stash_tab_performers,,Performers,Účinkujúci,
+stash_tab_studios,,Studios,Štúdiá,
+stash_display_stats,,Statistics,Štatistiky,
+stash_display_subtitle,,Show on the widget,Zobraziť na miniaplikácii,
+stash_scenes,,Scenes,Scény,
+stash_duration,,Total length,Celková dĺžka,
+stash_plays,,Plays,Hrá,
+stash_no_scenes,,Nothing found,Nič sa nenašlo,
+stash_scene_count,,%1$d scenes,%1$d scén,app fills in %1$d — keep them
+stash_played_times,,played %1$d×,hrali %1$d×,app fills in %1$d — keep them
+stash_play,,Play,Hrať,
+stash_open_web,,Open in Stash,Otvoriť v Stash,
+stash_blur,,Blur previews,Rozmazať náhľady,
+stash_blur_hint,,Pictures stay blurred until you open a scene,"Obrázky zostanú rozmazané, kým neotvoríte scénu",
+connected_apps_openbooks_subtitle,,Search IRC ebook channels and save books straight to this phone,Vyhľadávajte kanály elektronických kníh IRC a ukladajte knihy priamo do tohto telefónu,
+settings_title_openbooks,,OpenBooks,OpenBooks,
+openbooks_settings_intro,,"HKI 7 talks to OpenBooks directly and saves the books you download in Downloads, OpenBooks on this phone. OpenBooks allows one connection at a time, so close its web page while searching here.","HKI 7 hovorí priamo s OpenBooks a ukladá stiahnuté knihy do Downloads, OpenBooks v tomto telefóne. OpenBooks umožňuje jedno pripojenie naraz, takže pri vyhľadávaní tu zatvorte jeho webovú stránku.",don't translate HKI 7
+homelab_openbooks_title,,OpenBooks,OpenBooks,
+homelab_openbooks_description,,Search for ebooks and download them to this phone,Vyhľadajte e-knihy a stiahnite si ich do tohto telefónu,
+homelab_requires_openbooks,,"Set up OpenBooks under Settings, Connected apps.","OpenBooks nastavte v časti Nastavenia, Pripojené aplikácie.",
+openbooks_tap_to_search,,Tap to search,Klepnutím spustíte vyhľadávanie,
+openbooks_search_hint,,Title or author,Názov alebo autor,
+openbooks_connected,,Connected,Pripojené,
+openbooks_connecting,,Connecting,Pripája sa,
+openbooks_disconnected,,Not connected,Nepripojené,
+openbooks_reconnect,,Connect again,Pripojte sa znova,
+openbooks_joining,,"Joining the book channel, this takes a few seconds…",Pripojenie sa ku kanálu knihy trvá niekoľko sekúnd...,
+openbooks_searching,,"Searching, results can take up to a minute…",Vyhľadávanie môže trvať až minútu...,
+openbooks_no_results,,No books found,Nenašli sa žiadne knihy,
+openbooks_results,,Results,Výsledky,
+openbooks_all_formats,,All,Všetky,
+openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,"Požadované %1$s. Uloží sa do tohto telefónu hneď, ako príde.",app fills in %1$s — keep them
+openbooks_saved,,Saved %1$s in Downloads,Uložené %1$s v časti Stiahnuté súbory,app fills in %1$s — keep them
+openbooks_on_phone,,On this phone,Na tomto telefóne,
+openbooks_no_reader,,No app on this phone can open this file.,Žiadna aplikácia v tomto telefóne nemôže otvoriť tento súbor.,
+openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Hľadajte podľa názvu alebo autora. Vyberte výsledok a kniha sa stiahne do priečinkov Downloads, OpenBooks.",
+app_lock_settings_title,,App lock,Zámok aplikácie,
+app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, biometria a uzamknuté stránky",
+app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Váš kód PIN a zámky sa uchovávajú iba v tomto zariadení pre váš vlastný účet. Nezálohujú sa, nezdieľajú sa s vašou rodinou a neodosielajú sa do Home Assistant.",don't translate Home Assistant
+app_lock_title,,HKI 7 is locked,HKI 7 je zamknuté,don't translate HKI 7
+page_lock_title,,This page is locked,Táto stránka je zamknutá,
+app_lock_enter_pin,,Enter your PIN,Zadajte svoj PIN,
+app_lock_wrong_pin,,Wrong PIN,Nesprávny PIN,
+app_lock_wait,,Too many attempts. Try again in %1$d s,Príliš veľa pokusov. Skúste to znova o %1$d s,app fills in %1$d — keep them
+app_lock_biometric_prompt,,Unlock HKI 7,Odomknúť HKI 7,don't translate HKI 7
+app_lock_use_biometrics,,Use biometrics,Použite biometriu,
+app_lock_backspace,,Delete digit,Vymazať číslicu,
+app_lock_ok,,OK,OK,
+app_lock_set_pin,,Set a PIN,Nastavte si PIN,
+app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Vyberte si kód PIN v rozsahu %1$d až %2$d číslic.,app fills in %1$d %2$d — keep them
+app_lock_new_pin,,New PIN,Nový PIN,
+app_lock_repeat_pin,,Repeat PIN,Zopakujte PIN,
+app_lock_pin_mismatch,,The PINs do not match,Kódy PIN sa nezhodujú,
+app_lock_save,,Save,Uložiť,
+app_lock_confirm_pin,,Enter your current PIN,Zadajte svoj aktuálny PIN,
+app_lock_whole_app,,Lock the app,Uzamknite aplikáciu,
+app_lock_whole_app_body,,Ask for your PIN or biometrics when HKI 7 opens,Po otvorení HKI 7 si vyžiadajte PIN alebo biometrické údaje,don't translate HKI 7
+app_lock_biometrics,,Biometrics,Biometria,
+app_lock_biometrics_body,,"Unlock with fingerprint, face or the screen lock of this device","Odomknite sa odtlačkom prsta, tvárou alebo zámkom obrazovky tohto zariadenia",
+app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this device,Na tomto zariadení nie sú nastavené žiadne biometrické údaje ani zámka obrazovky,
+app_lock_delay,,Lock again after,Potom znova zamknite,
+app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,"Ako dlho môže byť HKI 7 na pozadí, kým sa znova opýta",don't translate HKI 7
+app_lock_delay_immediately,,Immediately,Okamžite,
+app_lock_delay_seconds,,%1$d seconds,%1$d sekúnd,app fills in %1$d — keep them
+app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
+app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Žiadne stránky nie sú zamknuté. Zamknite stránku v nastaveniach stránky.,
+app_lock_pages_locked,,Locked pages: %1$d,Zamknuté stránky: %1$d,app fills in %1$d — keep them
+app_lock_change_pin,,Change PIN,Zmeniť PIN,
+app_lock_remove_pin,,Remove PIN,Odstráňte PIN,
+app_lock_forgot_pin,,Forgot PIN,Zabudli ste PIN,
+app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,"Ak chcete odstrániť kód PIN, potvrďte, že ste to vy so zámkom obrazovky tohto zariadenia. Zámok aplikácie a všetky zámky stránok sú vypnuté.",
+app_lock_reset,,Remove PIN,Odstráňte PIN,
+app_lock_reset_prompt,,Remove the HKI 7 PIN,Odstráňte HKI 7 PIN,don't translate HKI 7
+app_lock_open_settings,,App lock settings,Nastavenia zámku aplikácie,
+page_lock_section,,Lock,Zamknúť,
+page_lock_section_body,,Protect this page with your PIN,Chráňte túto stránku pomocou kódu PIN,
+page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",Zamknutá stránka si pred zobrazením vyžiada PIN alebo biometrické údaje. Zámok je osobný: vzťahuje sa iba na toto zariadenie pre váš účet.,
+page_lock_toggle,,Lock this page,Zamknúť túto stránku,
+page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Odomknuté stránky sa znova uzamknú, keď je aplikácia na pozadí",
 logs_title,,Connection log,Protokol pripojenia,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Čo robilo pripojenie aplikácie k Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Protokol pripojenia,
@@ -3864,6 +3961,7 @@ cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR c
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Kamery, zvončeky a senzory UniFi Protect sa zobrazia na stránke UniFi so živým zobrazením, ich ovládacími prvkami a posledným dňom udalostí so snímkami a klipmi, ktoré môžete prehrávať až 4-krát rýchlejšie alebo preskočiť 10 sekúnd naraz. Front sťahovania môže pozastaviť, obnoviť alebo zastaviť každé sťahovanie a celý rad a kontajnery Unraid majú ponuku na spustenie, zastavenie, reštart alebo pozastavenie s ich stavom. Navyše: nastavenia NZBHydra pre jednotlivé domácnosti, ovládacie prvky rodinného zobrazenia pre stránky domáceho laboratória, vyšší výber miniaplikácií, správny solárny senzor na dnešnú výrobu, viac fotografií produktov UniFi a oprava zlyhania pri výbere zariadenia v aplikácii Nájsť moje zariadenia.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich je nová pripojená aplikácia. Pridajte miniaplikáciu Immich ako fotorámik, mriežku alebo štatistiku knižnice s obrázkami z V tento deň, nedávne, náhodné, obľúbené, album alebo osoba. Klepnutím naň môžete prehľadávať spomienky, albumy a ľudí, prehrávať videá a označovať obľúbené položky.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Štyri ďalšie prepojené aplikácie s vlastnými widgetmi. MeTube: sledujte frontu sťahovania a posielajte odkazy priamo z ponuky zdieľania ľubovoľnej aplikácie. Tautulli: kto čo pozerá na Plexe, história a najsledovanejšie. Duplicacy: stav záloh, rast úložiska a spustenie zálohy. your_spotify: vaši najpočúvanejší interpreti, skladby a albumy za obdobie a čo ste prehrali naposledy.",
+cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Uzamknite aplikáciu alebo jednotlivé stránky kódom PIN alebo biometriou, ktoré nastavujete iba vy a ktoré zostávajú iba vo vašom telefóne. Novinky: stránka a widget Stash, OpenBooks sťahuje priamo do telefónu, plnohodnotná stránka Immich, tlačidlo Nastavenia pri widgetoch, ktoré stratili pripojenie, tlačidlá plus a mínus na okrúhlych ovládačoch klímy a reštart každého kontajnera Unraid.",
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

@@ -29,6 +29,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.foundation.layout.ColumnScope
+import com.jimz011apps.hki7.ui.components.LocalOpenTopLevelRoute
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -159,6 +161,7 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         val s = stats.value
         HomelabCardFrame(
             widget = widget, icon = "si:immich", title = title,
+            failure = stats.error.takeIf { s == null }, settingsRoute = SETTINGS_ROUTE_IMMICH,
             status = when {
                 s != null -> stringResource(R.string.immich_stat_items, s.photos + s.videos)
                 stats.error != null -> stringResource(R.string.immich_unreachable)
@@ -218,6 +221,7 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
     if (display == IMMICH_DISPLAY_GRID && widget.width == "full") {
         HomelabCardFrame(
             widget = widget, icon = immichSourceIcon(source), title = sourceLabel,
+            failure = data.error.takeIf { assets.isEmpty() }, settingsRoute = SETTINGS_ROUTE_IMMICH,
             status = if (assets.isNotEmpty()) assets.size.toString() else null,
             statusColor = MaterialTheme.colorScheme.primary,
             onClick = if (isEditMode) null else ({ dialog = true })
@@ -249,6 +253,7 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         HomelabCardFrame(
             widget = widget, icon = immichSourceIcon(source),
             title = widget.title ?: sourceLabel,
+            failure = data.error.takeIf { assets.isEmpty() }, settingsRoute = SETTINGS_ROUTE_IMMICH,
             status = current?.let { immichCaption(it, memory) } ?: empty,
             statusColor = MaterialTheme.colorScheme.primary,
             onClick = if (isEditMode) null else ({ dialog = true }),
@@ -259,7 +264,15 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
             }
         ) {}
     }
-    if (dialog) ImmichBrowserDialog(widget, client, source, target, targetName, startAsset = current?.takeIf { display != IMMICH_DISPLAY_GRID }) { dialog = false }
+    if (dialog) {
+        if (display == IMMICH_DISPLAY_GRID && widget.width == "full" || assets.isEmpty()) {
+            ImmichBrowserDialog(widget, client, source, target, targetName) { dialog = false }
+        } else {
+            // The photo frame opens the picture it is showing, swipeable through the same set,
+            // and closing it goes straight back to the dashboard.
+            ImmichViewerDialog(client, assets, index, memory = memory) { dialog = false }
+        }
+    }
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -272,6 +285,38 @@ private const val TAB_FAVORITES = "favorites"
 private const val TAB_ALBUMS = "albums"
 private const val TAB_PEOPLE = "people"
 
+/** Which tab the Immich library is on, and what is open inside it. Shared by the dialog and the page. */
+internal class ImmichLibraryState(tab: String, album: Pair<String, String>?, person: Pair<String, String>?) {
+    var tab by mutableStateOf(tab)
+    var album by mutableStateOf(album)
+    var person by mutableStateOf(person)
+    var viewing by mutableStateOf<Pair<List<ImmichAsset>, Int>?>(null)
+}
+
+@Composable
+internal fun rememberImmichLibraryState(source: ImmichSource = ImmichSource.MEMORIES, target: String? = null, targetName: String? = null) = remember {
+    ImmichLibraryState(
+        tab = when (source) {
+            ImmichSource.MEMORIES -> TAB_MEMORIES
+            ImmichSource.FAVORITES -> TAB_FAVORITES
+            ImmichSource.ALBUM -> TAB_ALBUMS
+            ImmichSource.PERSON -> TAB_PEOPLE
+            else -> TAB_RECENT
+        },
+        album = if (source == ImmichSource.ALBUM && target != null) target to (targetName ?: "") else null,
+        person = if (source == ImmichSource.PERSON && target != null) target to (targetName ?: "") else null,
+    )
+}
+
+@Composable
+internal fun immichLibraryTabs() = listOf(
+    TAB_MEMORIES to stringResource(R.string.immich_source_memories),
+    TAB_RECENT to stringResource(R.string.immich_source_recent),
+    TAB_FAVORITES to stringResource(R.string.immich_source_favorites),
+    TAB_ALBUMS to stringResource(R.string.immich_tab_albums),
+    TAB_PEOPLE to stringResource(R.string.immich_tab_people),
+)
+
 /** Memories, recent pictures, favourites, albums and people, each a grid of thumbnails. */
 @Composable
 private fun ImmichBrowserDialog(
@@ -280,95 +325,83 @@ private fun ImmichBrowserDialog(
     source: ImmichSource,
     target: String?,
     targetName: String?,
-    startAsset: ImmichAsset? = null,
     onDismiss: () -> Unit,
 ) {
-    val appColors = LocalHKIAppColors.current
-    var tab by remember {
-        mutableStateOf(
-            when (source) {
-                ImmichSource.MEMORIES -> TAB_MEMORIES
-                ImmichSource.FAVORITES -> TAB_FAVORITES
-                ImmichSource.ALBUM -> TAB_ALBUMS
-                ImmichSource.PERSON -> TAB_PEOPLE
-                else -> TAB_RECENT
-            }
-        )
-    }
-    // An album or person opened inside its tab: (id, name). Starts at the widget's own one.
-    var album by remember { mutableStateOf(if (source == ImmichSource.ALBUM && target != null) target to (targetName ?: "") else null) }
-    var person by remember { mutableStateOf(if (source == ImmichSource.PERSON && target != null) target to (targetName ?: "") else null) }
-    var viewing by remember { mutableStateOf<Pair<List<ImmichAsset>, Int>?>(null) }
-    LaunchedEffect(startAsset) { if (startAsset != null) viewing = listOf(startAsset) to 0 }
-
+    val state = rememberImmichLibraryState(source, target, targetName)
+    val openPage = LocalOpenTopLevelRoute.current
     HomelabDialog(
         title = widget.title ?: stringResource(R.string.homelab_immich_title),
         icon = "si:immich",
-        tabs = listOf(
-            TAB_MEMORIES to stringResource(R.string.immich_source_memories),
-            TAB_RECENT to stringResource(R.string.immich_source_recent),
-            TAB_FAVORITES to stringResource(R.string.immich_source_favorites),
-            TAB_ALBUMS to stringResource(R.string.immich_tab_albums),
-            TAB_PEOPLE to stringResource(R.string.immich_tab_people),
-        ),
-        selected = tab, onSelect = { tab = it }, onDismiss = onDismiss
+        tabs = immichLibraryTabs(),
+        selected = state.tab, onSelect = { state.tab = it }, onDismiss = onDismiss,
+        onOpen = openPage?.let { open -> { open(com.jimz011apps.hki7.ui.Screen.Immich.route); Unit } }
     ) {
-        when (tab) {
-            TAB_MEMORIES -> {
-                val data = rememberServiceData(key = "memories", every = null, initial = emptyList<com.jimz011apps.hki7.data.ImmichMemory>(), cacheKey = "immich-memories-${client.webUrl("")}") { client.memories() }
-                when {
-                    data.value.isEmpty() -> HomelabEmptyState("mdi:calendar-heart", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.immich_no_memories))
-                    else -> data.value.forEach { memory ->
-                        val years = memory.year?.let { LocalDate.now().year - it }
-                        HomelabSectionLabel(
-                            if (years != null && years > 0) pluralStringResource(R.plurals.immich_years_ago, years, years) else (memory.year?.toString() ?: ""),
-                            memory.assets.size.toString()
-                        )
-                        ImmichThumbGrid(client, memory.assets) { viewing = memory.assets to it }
-                    }
-                }
-            }
-            TAB_RECENT, TAB_FAVORITES -> {
-                val s = if (tab == TAB_RECENT) ImmichSource.RECENT else ImmichSource.FAVORITES
-                ImmichAssetSection(client, s, null) { list, i -> viewing = list to i }
-            }
-            TAB_ALBUMS -> {
-                val open = album
-                if (open != null) {
-                    ImmichBackRow(open.second) { album = null }
-                    ImmichAssetSection(client, ImmichSource.ALBUM, open.first, count = 200) { list, i -> viewing = list to i }
-                } else {
-                    val data = rememberServiceData(key = "albums", every = null, initial = emptyList<ImmichAlbum>()) { client.albums() }
-                    if (data.value.isEmpty()) HomelabEmptyState("mdi:image-album", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.immich_no_albums))
-                    ImmichTileGrid(
-                        items = data.value,
-                        image = { it.coverAssetId?.let(client::thumbnailUrl) },
-                        label = { it.name },
-                        caption = { pluralStringResource(R.plurals.immich_item_count, it.assetCount, it.assetCount) },
-                        circle = false
-                    ) { album = it.id to it.name }
-                }
-            }
-            else -> {
-                val open = person
-                if (open != null) {
-                    ImmichBackRow(open.second) { person = null }
-                    ImmichAssetSection(client, ImmichSource.PERSON, open.first, count = 200) { list, i -> viewing = list to i }
-                } else {
-                    val data = rememberServiceData(key = "people", every = null, initial = emptyList<ImmichPerson>()) { client.people() }
-                    if (data.value.isEmpty()) HomelabEmptyState("mdi:account-group", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.immich_no_people))
-                    ImmichTileGrid(
-                        items = data.value,
-                        image = { client.personUrl(it.id) },
-                        label = { it.name },
-                        caption = { null },
-                        circle = true
-                    ) { person = it.id to it.name }
+        ImmichLibraryBody(client, state)
+    }
+    ImmichLibraryViewer(client, state)
+}
+
+@Composable
+internal fun ImmichLibraryViewer(client: ImmichClient, state: ImmichLibraryState) {
+    state.viewing?.let { (list, start) -> ImmichViewerDialog(client, list, start, memory = state.tab == TAB_MEMORIES) { state.viewing = null } }
+}
+
+@Composable
+internal fun ColumnScope.ImmichLibraryBody(client: ImmichClient, state: ImmichLibraryState) {
+    when (state.tab) {
+        TAB_MEMORIES -> {
+            val data = rememberServiceData(key = "memories", every = null, initial = emptyList<com.jimz011apps.hki7.data.ImmichMemory>(), cacheKey = "immich-memories-${client.webUrl("")}") { client.memories() }
+            when {
+                data.value.isEmpty() -> HomelabEmptyState("mdi:calendar-heart", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.immich_no_memories))
+                else -> data.value.forEach { memory ->
+                    val years = memory.year?.let { LocalDate.now().year - it }
+                    HomelabSectionLabel(
+                        if (years != null && years > 0) pluralStringResource(R.plurals.immich_years_ago, years, years) else (memory.year?.toString() ?: ""),
+                        memory.assets.size.toString()
+                    )
+                    ImmichThumbGrid(client, memory.assets) { state.viewing = memory.assets to it }
                 }
             }
         }
+        TAB_RECENT, TAB_FAVORITES -> {
+            val s = if (state.tab == TAB_RECENT) ImmichSource.RECENT else ImmichSource.FAVORITES
+            ImmichAssetSection(client, s, null) { list, i -> state.viewing = list to i }
+        }
+        TAB_ALBUMS -> {
+            val open = state.album
+            if (open != null) {
+                ImmichBackRow(open.second) { state.album = null }
+                ImmichAssetSection(client, ImmichSource.ALBUM, open.first, count = 200) { list, i -> state.viewing = list to i }
+            } else {
+                val data = rememberServiceData(key = "albums", every = null, initial = emptyList<ImmichAlbum>()) { client.albums() }
+                if (data.value.isEmpty()) HomelabEmptyState("mdi:image-album", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.immich_no_albums))
+                ImmichTileGrid(
+                    items = data.value,
+                    image = { it.coverAssetId?.let(client::thumbnailUrl) },
+                    label = { it.name },
+                    caption = { pluralStringResource(R.plurals.immich_item_count, it.assetCount, it.assetCount) },
+                    circle = false
+                ) { state.album = it.id to it.name }
+            }
+        }
+        else -> {
+            val open = state.person
+            if (open != null) {
+                ImmichBackRow(open.second) { state.person = null }
+                ImmichAssetSection(client, ImmichSource.PERSON, open.first, count = 200) { list, i -> state.viewing = list to i }
+            } else {
+                val data = rememberServiceData(key = "people", every = null, initial = emptyList<ImmichPerson>()) { client.people() }
+                if (data.value.isEmpty()) HomelabEmptyState("mdi:account-group", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.immich_no_people))
+                ImmichTileGrid(
+                    items = data.value,
+                    image = { client.personUrl(it.id) },
+                    label = { it.name },
+                    caption = { null },
+                    circle = true
+                ) { state.person = it.id to it.name }
+            }
+        }
     }
-    viewing?.let { (list, start) -> ImmichViewerDialog(client, list, start, memory = tab == TAB_MEMORIES) { viewing = null } }
 }
 
 @Composable

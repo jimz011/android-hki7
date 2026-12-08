@@ -123,6 +123,8 @@ fun homelabKindTitle(kind: String): String = stringResource(
         com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> R.string.homelab_tautulli_title
         com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> R.string.homelab_duplicacy_title
         com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> R.string.homelab_spotify_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> R.string.homelab_stash_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS -> R.string.homelab_openbooks_title
         else -> R.string.homelab_downloads_title
     }
 )
@@ -140,6 +142,8 @@ fun homelabKindIcon(kind: String): String = when (kind) {
     com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> "mdi:chart-box-outline"
     com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> "mdi:backup-restore"
     com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> "si:spotify"
+    com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> "mdi:filmstrip-box-multiple"
+    com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS -> "mdi:book-open-page-variant"
     else -> "mdi:download-network"
 }
 
@@ -173,6 +177,8 @@ fun HomelabWidgetItem(
             com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> TautulliHomelabCard(widget, viewModel, isEditMode)
             com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> DuplicacyHomelabCard(widget, viewModel, isEditMode)
             com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> SpotifyHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> StashHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS -> OpenBooksHomelabCard(widget, viewModel, isEditMode)
             else -> DownloadsHomelabCard(widget, viewModel, isEditMode)
         }
         if (isEditMode) {
@@ -215,8 +221,41 @@ internal fun HomelabCardFrame(
     hero: (@Composable BoxScope.(square: Boolean) -> Unit)? = null,
     /** Use the picture-card layout at every width (a photo frame), not only at half width. */
     fullBleed: Boolean = false,
+    /**
+     * Why a connected app's data could not be fetched (expired sign-in, wrong key, unreachable).
+     * With [settingsRoute] the card says so, offers a Settings button and a tap opens that app's
+     * settings instead of its dialog. Only set while the fetch is actually failing.
+     */
+    failure: String? = null,
+    settingsRoute: String? = null,
     content: @Composable ColumnScope.() -> Unit
 ) {
+    if (failure != null && settingsRoute != null) {
+        val openSettings = com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute.current
+        val toSettings: (() -> Unit)? = if (onClick == null && openSettings == null) null else ({ openSettings?.invoke(settingsRoute); Unit })
+        HomelabCardFrame(
+            widget = widget, icon = icon, title = title,
+            status = stringResource(R.string.homelab_service_failed), statusColor = Color(0xFFFF453A),
+            onClick = if (onClick == null) null else toSettings,
+            hero = { square -> MdiIcon("mdi:alert-circle-outline", tint = Color(0xFFFF453A), size = if (square) 48.dp else 36.dp) },
+            fullBleed = fullBleed,
+        ) {
+            Column(
+                Modifier.fillMaxWidth().weight(1f),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterVertically)
+            ) {
+                MdiIcon("mdi:alert-circle-outline", tint = Color(0xFFFF453A), size = 28.dp)
+                Text(failure, color = LocalHKIAppColors.current.onMuted, style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center, maxLines = 3, overflow = TextOverflow.Ellipsis)
+                if (onClick != null) androidx.compose.material3.FilledTonalButton(onClick = { openSettings?.invoke(settingsRoute) }) {
+                    MdiIcon("mdi:cog", size = 16.dp)
+                    Spacer(Modifier.width(6.dp))
+                    Text(stringResource(R.string.homelab_service_open_settings))
+                }
+            }
+        }
+        return
+    }
     if (hero != null && (widget.width != "full" || fullBleed)) {
         HomelabHeroCard(widget, icon, title, status, statusColor, onClick, heroImage, hero)
         return
@@ -721,6 +760,7 @@ fun HomelabWidgetSettingsDialog(
                             com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> TautulliWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
                             com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> DuplicacyWidgetOptions(displayMode, onDisplay = { displayMode = it })
                             com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> SpotifyWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> StashWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
                         }
                         if (widget.kind == HOMELAB_KIND_UNIFI) {
                             UnifiDisplayPicker(viewModel, registry, displayMode, displayTarget) { mode, target ->
