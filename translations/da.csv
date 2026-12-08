@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,Dette klip kunne ikke afspil
 homelab_media_tab_tv,,TV,TV,
 homelab_media_tab_movies,,Movies,Film,
 homelab_media_tab_music,,Music,Musik,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Billeder, minder, album og personer fra din Immich-server",
+connected_apps_immich_connected,,Connected to %1$s,Forbundet til %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Dit fotobibliotek på dashboardet,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 taler til din Immich-server direkte med en API-nøgle. Det fungerer overalt, hvor den adresse er tilgængelig: hjemme, via en VPN eller via din omvendte proxy.",don't translate HKI 7
+immich_settings_server,,Immich server,Immich server,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Opret en i Immich under Kontoindstillinger, API-nøgler. At læse aktiver, album, personer, minder og serverinfo er nok; tilføje aktivopdatering for at markere favoritter.",
+immich_settings_sso,,Single sign-on,Single sign-on,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Kun nødvendigt, når en login-side (såsom Authentik eller en anden OIDC-proxy) sidder foran Immich. Log ind på siden her én gang, og tryk derefter på Udført. Sessionen sendes kun til Immich.",
+immich_sign_in,,Sign in to Immich,Log ind på Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Gemt. Tilføj Immich-widgetten fra widgetvælgeren.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Fjerner Immich-adressen og API-nøglen fra denne enhed.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","En fotoramme, et gitter eller biblioteksstatistik fra Immich: minder, favoritter, et album eller en person",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Konfigurer Immich under Indstillinger, Forbundne apps.",
+immich_unreachable,,Immich is not reachable,Immich er ikke tilgængelig,
+immich_source_memories,,On this day,På denne dag,
+immich_source_recent,,Recent,Nylig,
+immich_source_random,,Random,Tilfældig,
+immich_source_favorites,,Favourites,Favoritter,
+immich_source_album,,Album,Album,
+immich_source_person,,Person,Person,
+immich_tab_albums,,Albums,Albums,
+immich_tab_people,,People,Mennesker,
+immich_no_memories,,No memories for today,Ingen minder for i dag,
+immich_no_photos,,No photos here yet,Ingen billeder her endnu,
+immich_no_albums,,No albums,Ingen albums,
+immich_no_people,,No named people,Ingen navngivne personer,
+immich_nothing_to_pick,,Nothing to choose from,Intet at vælge imellem,
+immich_stat_photos,,Photos,Fotos,
+immich_stat_videos,,Videos,Videoer,
+immich_stat_items,,"%1$,d items","%1$,d elementer","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s af %2$s brugt (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","En fotoramme, et gitter af miniaturebilleder eller biblioteksstatistikker",
+immich_display_slideshow,,Photo frame,Fotoramme,
+immich_display_grid,,Grid,Gitter,
+immich_display_stats,,Statistics,Statistik,
+immich_source_title,,Pictures from,Billeder fra,
+immich_interval_title,,Next picture every,Næste billede hver,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotorammen skifter billede i dette tempo. Et gitter i halv bredde fungerer også som en fotoramme.,
+immich_years_ago,one,%1$d year ago,%1$d år siden,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d år siden,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,%1$d vare,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d elementer,app fills in %1$d — keep them
 logs_title,,Connection log,Forbindelseslog,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Hvad appens forbindelse til Home Assistant har gjort,don't translate Home Assistant
 logs_empty,,Connection log,Forbindelseslog,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-adgangspunkter viser deres tilsluttede klienter, og en Wi-Fi QR-kode kan slås fra igen. Unraid viser brugt og samlet plads ved siden af hver procentdel, og NZBHydra kan logge ind via en enkelt logon-side såsom OIDC for at bruge sin egen downloader.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi-widgetten kan vise ét Wi-Fi-netværk med dets QR-kode, dets enheder, dets klienter eller internettrafikken i stedet for oversigten. Downloads-widgetten kan læse SABnzbds kø direkte med livehastigheder og hver download, og Plex Recently Added finder også sensorer opsat i YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect-kameraer, dørklokker og sensorer vises på UniFi-siden med en livevisning, deres kontroller og den sidste dag af begivenheder med snapshots og klip, du kan afspille med op til 4 gange hastighed eller springe gennem 10 sekunder ad gangen. Downloads-køen kan pause, genoptage eller stoppe hver download og hele køen, og Unraid-containere har en menu til at starte, stoppe, genstarte eller sætte dem på pause med deres tilstand. Plus: NZBHydra-indstillinger pr. hjem, familievisningskontroller til hjemmelaboratoriets sider, en højere widgetvælger, den rigtige solsensor til produktion i dag, flere UniFi-produktbilleder og en løsning på et nedbrud, når du vælger en enhed i Find mine enheder.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich er en ny tilsluttet app. Tilføj Immich-widgetten som en fotoramme, et gitter eller biblioteksstatistik med billeder fra På denne dag, seneste, tilfældige, favoritter, et album eller en person. Tryk på den for at gennemse minder, album og personer, afspille videoer og markere favoritter.",
 security_entity_count,one,%1$d entity,%1$d enhed,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheder,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillad skift af dashboards,

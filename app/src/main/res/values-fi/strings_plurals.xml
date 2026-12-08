@@ -78,7 +78,15 @@
     </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d päivitys</item>
-        <item quantity="other">%1$d päivitystä</item>
+        <item quantity="other">%1$d päivitykset</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d kohde</item>
+        <item quantity="other">%1$d kohdetta</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">%1$d vuosi sitten</item>
+        <item quantity="other">%1$d vuotta sitten</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d kirjain</item>

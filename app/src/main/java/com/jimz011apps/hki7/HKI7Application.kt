@@ -20,6 +20,8 @@ class HKI7Application : Application(), SingletonImageLoader.Factory {
             .addInterceptor(HomeAssistantCameraImageInterceptor { url ->
                 loadCameraImageCredentials(prefs, url)
             })
+            // Immich widgets: the API key for the configured server, never in the URL.
+            .addInterceptor(com.jimz011apps.hki7.data.ImmichImageInterceptor())
             .build()
         return ImageLoader.Builder(context)
             .components { add(OkHttpNetworkFetcherFactory(callFactory = { client })) }

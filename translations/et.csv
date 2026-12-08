@@ -3414,8 +3414,8 @@ homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home
 homelab_unifi_title,,UniFi Network,UniFi Network,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Teie UniFi-seadmed, kliendid ja Interneti-liiklus lühidalt",
 homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d võrgus · %3$d kliente,app fills in %1$d %2$d %3$d — keep them
-homelab_unifi_updates,one,%1$d update,%1$d uuendus,app fills in %1$d — keep them
-homelab_unifi_updates,other,%1$d updates,%1$d uuendust,app fills in %1$d — keep them
+homelab_unifi_updates,one,%1$d update,%1$d värskendus,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d värskendused,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Vajab UniFi võrgu integreerimist Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Tabamata,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Teie Unraid-serveri massiivikasutus, protsessor, mälu, kettad ja konteinerid",
@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,Seda klippi ei saanud esitad
 homelab_media_tab_tv,,TV,TV,
 homelab_media_tab_movies,,Movies,Filmid,
 homelab_media_tab_music,,Music,Muusika,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Fotod, mälestused, albumid ja inimesed teie Immichi serverist",
+connected_apps_immich_connected,,Connected to %1$s,Ühendatud võrguga %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Teie fototeek armatuurlaual,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 suhtleb teie Immichi serveriga otse API võtmega. See töötab kõikjal, kus see aadress on kättesaadav: kodus, VPN-i või pöördpuhverserveri kaudu.",don't translate HKI 7
+immich_settings_server,,Immich server,Immichi server,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; lisage lemmikute märkimiseks varavärskendus.",
+immich_settings_sso,,Single sign-on,Ühekordne sisselogimine,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Vajalik ainult siis, kui sisselogimisleht (nt Authentik või mõni muu OIDC puhverserver) asub Immichi ees. Logige siin lehele üks kord sisse, seejärel puudutage Valmis. Seanss saadetakse ainult Immichile.",
+immich_sign_in,,Sign in to Immich,Logige Immichi sisse,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Salvestatud. Lisage vidinavalijast Immichi vidin.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Eemaldab sellest seadmest Immichi aadressi ja API võtme.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Immichi pildiraam, ruudustik või raamatukogu statistika: mälestused, lemmikud, album või inimene",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Seadistage Immich jaotises Seaded, Ühendatud rakendused.",
+immich_unreachable,,Immich is not reachable,Immich ei ole kättesaadav,
+immich_source_memories,,On this day,Sellel päeval,
+immich_source_recent,,Recent,Hiljutised,
+immich_source_random,,Random,Juhuslik,
+immich_source_favorites,,Favourites,Lemmikud,
+immich_source_album,,Album,Album,
+immich_source_person,,Person,Isik,
+immich_tab_albums,,Albums,Albumid,
+immich_tab_people,,People,Inimesed,
+immich_no_memories,,No memories for today,Tänasest pole mälestusi,
+immich_no_photos,,No photos here yet,Siin pole veel fotosid,
+immich_no_albums,,No albums,Albumeid pole,
+immich_no_people,,No named people,Nimetatud inimesi pole,
+immich_nothing_to_pick,,Nothing to choose from,Pole midagi valida,
+immich_stat_photos,,Photos,Fotod,
+immich_stat_videos,,Videos,Videod,
+immich_stat_items,,"%1$,d items","%1$,d üksust","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s/%2$s kasutatud (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Pildiraam, pisipiltide ruudustik või raamatukogu statistika",
+immich_display_slideshow,,Photo frame,Fotoraam,
+immich_display_grid,,Grid,Võre,
+immich_display_stats,,Statistics,Statistika,
+immich_source_title,,Pictures from,Pildid pärit,
+immich_interval_title,,Next picture every,Iga järgmine pilt,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotoraam muudab pilti sellises tempos. Poollaius ruudustik töötab ka pildiraamina.,
+immich_years_ago,one,%1$d year ago,%1$d aasta tagasi,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d aastat tagasi,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,%1$d üksus,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d üksust,app fills in %1$d — keep them
 logs_title,,Connection log,Ühenduse logi,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mida on teinud rakenduse ühendus seadmega Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ühenduse logi,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi pääsupunktid loetlevad nende ühendatud kliendid ja Wi-Fi QR-koodi saab uuesti välja lülitada. Unraid näitab kasutatud ja kogu ruumi iga protsendi kõrval ning NZBHydra saab sisse logida ühe sisselogimislehe kaudu, näiteks OIDC, et kasutada oma allalaadijat.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi vidin suudab ülevaate asemel näidata ühte WiFi-võrku oma QR-koodi, seadmete, klientide või internetiliiklusega. Allalaadimiste vidin suudab lugeda SABnzbd järjekorda otse, reaalajas kiiruste ja iga allalaadimisega ning Plex Recently Added leiab ka YAML-is seadistatud andurid.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protecti kaamerad, uksekellad ja andurid ilmuvad UniFi lehele otsevaatega, nende juhtnupud ja sündmuste viimane päev koos hetktõmmiste ja klippidega, mida saate esitada kuni 4-kordse kiirusega või 10 sekundit korraga vahele jätta. Allalaadimiste järjekord võib peatada, jätkata või peatada iga allalaadimise ja kogu järjekorra ning Unraidi konteineritel on menüü nende käivitamiseks, peatamiseks, taaskäivitamiseks või peatamiseks. Lisaks: kodupõhised NZBHydra seaded, perevaate juhtnupud kodulabori lehtede jaoks, kõrgem vidinavalija, õige päikesesensor täna tootmiseks, rohkem UniFi tootefotosid ja seadme valimisel tekkinud krahhi lahendus jaotises Leia minu seadmed.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich on uus ühendatud rakendus. Lisage Immichi vidin pildiraami, ruudustiku või teegi statistikana koos piltidega sellel päeval, hiljutistest, juhuslikest, lemmikutest, albumist või inimesest. Puudutage seda mälestuste, albumite ja inimeste sirvimiseks, videote esitamiseks ja lemmikute märkimiseks.",
 security_entity_count,one,%1$d entity,%1$d üksus,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d üksused,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Lubage armatuurlaudu vahetada,

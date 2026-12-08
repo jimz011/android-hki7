@@ -115,10 +115,22 @@
         <item quantity="other">%1$d subjektai</item>
     </plurals>
     <plurals name="homelab_unifi_updates">
-        <item quantity="one">%1$d naujinys</item>
-        <item quantity="few">%1$d naujiniai</item>
-        <item quantity="many">%1$d naujiniai</item>
-        <item quantity="other">%1$d naujiniai</item>
+        <item quantity="one">%1$d atnaujinimas</item>
+        <item quantity="few">%1$d atnaujinimai</item>
+        <item quantity="many">%1$d atnaujinimai</item>
+        <item quantity="other">%1$d atnaujinimai</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d elementas</item>
+        <item quantity="few">%1$d elementų</item>
+        <item quantity="many">%1$d elementų</item>
+        <item quantity="other">%1$d elementų</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">Prieš %1$d metus</item>
+        <item quantity="few">Prieš %1$d metus</item>
+        <item quantity="many">Prieš %1$d metus</item>
+        <item quantity="other">Prieš %1$d metus</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d raidė</item>

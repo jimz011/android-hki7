@@ -3415,7 +3415,7 @@ homelab_unifi_title,,UniFi Network,UniFi hálózat,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Az Ön UniFi-eszközei, kliensei és internetes forgalma egy pillantással",
 homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d ügyfelek,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,%1$d frissítés,app fills in %1$d — keep them
-homelab_unifi_updates,other,%1$d updates,%1$d frissítés,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d frissítések,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,UniFi Network integrációt igényel a Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Az Unraid szerver tömbhasználata, CPU, memória, lemezek és konténerek",
@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,Ezt a klipet nem lehetett le
 homelab_media_tab_tv,,TV,tv,
 homelab_media_tab_movies,,Movies,Filmek,
 homelab_media_tab_music,,Music,Zene,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Fényképek, emlékek, albumok és személyek az Immich szerveréről",
+connected_apps_immich_connected,,Connected to %1$s,Csatlakozva a következőhöz: %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Fényképtár az irányítópulton,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","A HKI 7 API-kulccsal közvetlenül kommunikál az Immich-kiszolgálóval. Bárhol működik, ahol a cím elérhető: otthon, VPN-en vagy a fordított proxyn keresztül.",don't translate HKI 7
+immich_settings_server,,Immich server,Immich szerver,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Hozzon létre egyet az Immichben a Fiókbeállítások, API kulcsok alatt. Elegendő eszközök, albumok, személyek, emlékek és szerverinformációk olvasása; elemfrissítés hozzáadása a kedvencek megjelöléséhez.",
+immich_settings_sso,,Single sign-on,Egyszeri bejelentkezés,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Csak akkor szükséges, ha egy bejelentkezési oldal (például Authentik vagy más OIDC-proxy) az Immich előtt található. Jelentkezzen be egyszer az oldalon, majd koppintson a Kész elemre. A munkamenetet csak Immichnek küldi el.",
+immich_sign_in,,Sign in to Immich,Jelentkezzen be az Immichbe,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Mentve. Adja hozzá az Immich widgetet a widgetválasztóból.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Eltávolítja az Immich-címet és az API-kulcsot erről az eszközről.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Képkeret, rács vagy könyvtári statisztikák az Immichtől: emlékek, kedvencek, album vagy személy",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Állítsa be az Immich-et a Beállítások, Kapcsolt alkalmazások alatt.",
+immich_unreachable,,Immich is not reachable,Immich nem elérhető,
+immich_source_memories,,On this day,Ezen a napon,
+immich_source_recent,,Recent,Legutóbbi,
+immich_source_random,,Random,Véletlen,
+immich_source_favorites,,Favourites,Kedvencek,
+immich_source_album,,Album,Album,
+immich_source_person,,Person,Személy,
+immich_tab_albums,,Albums,Albumok,
+immich_tab_people,,People,Emberek,
+immich_no_memories,,No memories for today,Mára nincsenek emlékek,
+immich_no_photos,,No photos here yet,Itt még nincsenek fényképek,
+immich_no_albums,,No albums,Nincsenek albumok,
+immich_no_people,,No named people,Nincsenek megnevezett személyek,
+immich_nothing_to_pick,,Nothing to choose from,Nincs miből választani,
+immich_stat_photos,,Photos,Fényképek,
+immich_stat_videos,,Videos,Videók,
+immich_stat_items,,"%1$,d items","%1$,d elem","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s/%2$s használt (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Képkeret, miniatűrrács vagy könyvtári statisztikák",
+immich_display_slideshow,,Photo frame,Fényképkeret,
+immich_display_grid,,Grid,Rács,
+immich_display_stats,,Statistics,Statisztika,
+immich_source_title,,Pictures from,Képek innen,
+immich_interval_title,,Next picture every,Következő kép minden,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,A képkeret ilyen ütemben változtatja a képet. A félszélességű rács képkeretként is működik.,
+immich_years_ago,one,%1$d year ago,%1$d éve,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d évvel ezelőtt,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,%1$d elem,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d elem,app fills in %1$d — keep them
 logs_title,,Connection log,Csatlakozási napló,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mit csinál az alkalmazás Home Assistant kapcsolata,don't translate Home Assistant
 logs_empty,,Connection log,Csatlakozási napló,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Az UniFi hozzáférési pontok felsorolják a csatlakoztatott klienseiket, és a Wi-Fi QR-kód ismét kikapcsolható. Az Unraid a felhasznált és a teljes területet mutatja az egyes százalékok mellett, az NZBHydra pedig egy egyszeri bejelentkezési oldalon keresztül jelentkezhet be, például az OIDC-n keresztül, hogy saját letöltőjét használja.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Az UniFi widget az áttekintés helyett egy Wi-Fi hálózatot tud megjeleníteni QR kódjával, eszközeivel, klienseivel vagy az internetes forgalommal. A Letöltések widget közvetlenül képes olvasni a SABnzbd sorát, élő sebességgel és minden letöltéssel, a Plex Recently Added pedig a YAML-ben beállított érzékelőket is megtalálja.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Az UniFi Protect kamerák, ajtócsengők és érzékelők élő nézetben jelennek meg az UniFi oldalon, azok kezelőszervei és az események utolsó napja pillanatképekkel és klipekkel, amelyeket akár négyszeres sebességgel is lejátszhat, vagy egyszerre 10 másodpercen át ugorhat. A Letöltések sora szüneteltetheti, folytathatja vagy leállíthatja az egyes letöltéseket és az egész sort, az Unraid tárolók pedig rendelkeznek egy menüvel, amellyel elindíthatják, leállíthatják, újraindíthatják vagy szüneteltethetik őket az állapotukkal. Plusz: otthononkénti NZBHydra-beállítások, családi nézet vezérlők a kezdő laboroldalakhoz, magasabb widgetválasztó, megfelelő napelem-érzékelő a mai gyártáshoz, több UniFi-termékfotó, valamint az Eszközök keresése funkcióban eszközválasztáskor bekövetkező összeomlás javítása.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Az Immich egy új csatlakoztatott alkalmazás. Adja hozzá az Immich widgetet képkeretként, rácsként vagy könyvtári statisztikaként, ezen a napon képekkel, legutóbbi, véletlenszerű, kedvencek, album vagy személy képeivel. Koppintson rá az emlékek, albumok és személyek böngészéséhez, videók lejátszásához és kedvencek megjelöléséhez.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

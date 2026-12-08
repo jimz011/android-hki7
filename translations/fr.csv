@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,Ce clip n'a pas pu être lu.
 homelab_media_tab_tv,,TV,TV,
 homelab_media_tab_movies,,Movies,Films,
 homelab_media_tab_music,,Music,Musique,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Photos, souvenirs, albums et personnes de votre serveur Immich",
+connected_apps_immich_connected,,Connected to %1$s,Connecté à %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Votre photothèque sur le tableau de bord,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 communique directement avec votre serveur Immich avec une clé API. Il fonctionne partout où cette adresse est accessible : à la maison, via un VPN ou via votre proxy inverse.",don't translate HKI 7
+immich_settings_server,,Immich server,Serveur Immich,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Créez-en un dans Immich sous Paramètres du compte, Clés API. La lecture des ressources, des albums, des personnes, des souvenirs et des informations sur le serveur suffit ; ajouter une mise à jour des actifs pour marquer les favoris.",
+immich_settings_sso,,Single sign-on,Authentification unique,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Nécessaire uniquement lorsqu'une page de connexion (telle qu'Authentik ou un autre proxy OIDC) se trouve devant Immich. Connectez-vous une fois sur la page ici, puis appuyez sur Terminé. La séance est envoyée uniquement à Immich.",
+immich_sign_in,,Sign in to Immich,Connectez-vous à Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Enregistré. Ajoutez le widget Immich depuis le sélecteur de widgets.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Supprime l'adresse Immich et la clé API de cet appareil.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Un cadre photo, une grille ou des statistiques de bibliothèque d'Immich : des souvenirs, des favoris, un album ou une personne",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Configurez Immich sous Paramètres, Applications connectées.",
+immich_unreachable,,Immich is not reachable,Immich n'est pas joignable,
+immich_source_memories,,On this day,Ce jour-là,
+immich_source_recent,,Recent,Récent,
+immich_source_random,,Random,Aléatoire,
+immich_source_favorites,,Favourites,Favoris,
+immich_source_album,,Album,Album,
+immich_source_person,,Person,Personne,
+immich_tab_albums,,Albums,Albums,
+immich_tab_people,,People,Personnes,
+immich_no_memories,,No memories for today,Pas de souvenirs pour aujourd'hui,
+immich_no_photos,,No photos here yet,Pas encore de photos ici,
+immich_no_albums,,No albums,Aucun album,
+immich_no_people,,No named people,Aucune personne nommée,
+immich_nothing_to_pick,,Nothing to choose from,Rien à choisir,
+immich_stat_photos,,Photos,Photos,
+immich_stat_videos,,Videos,Vidéos,
+immich_stat_items,,"%1$,d items","%1$,d articles","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s sur %2$s utilisé (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Un cadre photo, une grille de vignettes ou des statistiques de bibliothèque",
+immich_display_slideshow,,Photo frame,Cadre photo,
+immich_display_grid,,Grid,Grille,
+immich_display_stats,,Statistics,Statistiques,
+immich_source_title,,Pictures from,Photos de,
+immich_interval_title,,Next picture every,Photo suivante tous les,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Le cadre photo change d'image à ce rythme. Une grille à mi-largeur fonctionne également comme cadre photo.,
+immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,,needs translation; app fills in %1$d — keep them
+immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
+immich_item_count,other,%1$d items,,needs translation; app fills in %1$d — keep them
 logs_title,,Connection log,Journal de connexion,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ce que fait la connexion de l'application à Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Journal de connexion,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Les points d'accès UniFi répertorient leurs clients connectés et un code QR Wi-Fi peut être à nouveau désactivé. Unraid affiche l'espace utilisé et total à côté de chaque pourcentage, et NZBHydra peut se connecter via une page d'authentification unique telle que OIDC pour utiliser son propre téléchargeur.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Le widget UniFi peut afficher un réseau Wi-Fi avec son code QR, ses appareils, ses clients ou le trafic Internet au lieu de l'aperçu. Le widget Téléchargements peut lire directement la file d'attente de SABnzbd, avec les vitesses en direct et chaque téléchargement, et Plex Récemment ajouté trouve également les capteurs configurés dans YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Les caméras, sonnettes et capteurs UniFi Protect apparaissent sur la page UniFi avec une vue en direct, leurs commandes et le dernier jour d'événements avec des instantanés et des clips que vous pouvez lire jusqu'à 4 fois plus vite ou sauter 10 secondes à la fois. La file d'attente des téléchargements peut mettre en pause, reprendre ou arrêter chaque téléchargement et toute la file d'attente, et les conteneurs Unraid disposent d'un menu pour les démarrer, les arrêter, les redémarrer ou les mettre en pause avec leur état. Plus : paramètres NZBHydra par maison, commandes d'affichage familial pour les pages du laboratoire d'accueil, un sélecteur de widgets plus grand, le bon capteur solaire pour la production aujourd'hui, plus de photos de produits UniFi et un correctif pour un crash lors de la sélection d'un appareil dans Rechercher mes appareils.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich est une nouvelle application connectée. Ajoutez le widget Immich comme cadre photo, grille ou bibliothèque de statistiques, avec des photos de Ce jour, récentes, aléatoires, favorites, un album ou une personne. Appuyez dessus pour parcourir les souvenirs, les albums et les personnes, lire des vidéos et marquer les favoris.",
 security_entity_count,one,%1$d entity,%1$d entité,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entités,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Autoriser le changement de tableau de bord,

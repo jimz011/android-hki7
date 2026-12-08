@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,Bu klip oynatılamadı.,
 homelab_media_tab_tv,,TV,TV,
 homelab_media_tab_movies,,Movies,Filmler,
 homelab_media_tab_music,,Music,Müzik,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Immich sunucunuzdaki fotoğraflar, anılar, albümler ve kişiler",
+connected_apps_immich_connected,,Connected to %1$s,%1$s'ye bağlanıldı,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Kontrol panelindeki fotoğraf kitaplığınız,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 Immich sunucunuzla doğrudan bir API anahtarıyla konuşur. Bu adrese erişilebilen her yerde çalışır: evde, bir VPN üzerinden veya ters proxy'niz aracılığıyla.",don't translate HKI 7
+immich_settings_server,,Immich server,Immich sunucusu,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Immich'te Hesap Ayarları, API Anahtarları altında bir tane oluşturun. Varlıkları, albümleri, kişileri, anıları ve sunucu bilgilerini okumak yeterlidir; favorileri işaretlemek için varlık güncellemesi ekleyin.",
+immich_settings_sso,,Single sign-on,Tek oturum açma,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.",Yalnızca bir oturum açma sayfası (Authentik veya başka bir OIDC proxy'si gibi) Immich'in önünde yer aldığında gereklidir. Buradaki sayfada bir kez oturum açın ve ardından Bitti'ye dokunun. Oturum yalnızca Immich'e gönderilir.,
+immich_sign_in,,Sign in to Immich,Immich'te oturum açın,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Kaydedildi. Widget seçiciden Immich widget'ını ekleyin.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Immich adresini ve API anahtarını bu cihazdan kaldırır.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Immich'ten bir fotoğraf çerçevesi, bir tablo veya kütüphane istatistikleri: anılar, favoriler, bir albüm veya bir kişi",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Ayarlar, Bağlı uygulamalar altında Immich'i kurun.",
+immich_unreachable,,Immich is not reachable,Immich'e ulaşılamıyor,
+immich_source_memories,,On this day,Bu günde,
+immich_source_recent,,Recent,Son,
+immich_source_random,,Random,Rastgele,
+immich_source_favorites,,Favourites,Favoriler,
+immich_source_album,,Album,Albüm,
+immich_source_person,,Person,Kişi,
+immich_tab_albums,,Albums,Albümler,
+immich_tab_people,,People,Kişiler,
+immich_no_memories,,No memories for today,Bugün için hatıra yok,
+immich_no_photos,,No photos here yet,Burada henüz fotoğraf yok,
+immich_no_albums,,No albums,Albüm yok,
+immich_no_people,,No named people,Adlandırılmış kişi yok,
+immich_nothing_to_pick,,Nothing to choose from,Aralarından seçim yapabileceğiniz hiçbir şey yok,
+immich_stat_photos,,Photos,Fotoğraflar,
+immich_stat_videos,,Videos,Videolar,
+immich_stat_items,,"%1$,d items","%1$,d öğe","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s / %2$s kullanıldı (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Bir fotoğraf çerçevesi, küçük resimlerden oluşan bir tablo veya kitaplık istatistikleri",
+immich_display_slideshow,,Photo frame,Fotoğraf çerçevesi,
+immich_display_grid,,Grid,Izgara,
+immich_display_stats,,Statistics,İstatistikler,
+immich_source_title,,Pictures from,Resimler,
+immich_interval_title,,Next picture every,Sonraki resim her,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotoğraf çerçevesi resmi bu hızda değiştirir. Yarı genişlikte bir ızgara aynı zamanda fotoğraf çerçevesi olarak da çalışır.,
+immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,,needs translation; app fills in %1$d — keep them
+immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
+immich_item_count,other,%1$d items,,needs translation; app fills in %1$d — keep them
 logs_title,,Connection log,Bağlantı günlüğü,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Uygulamanın Home Assistant ile bağlantısı ne yapıyor?,don't translate Home Assistant
 logs_empty,,Connection log,Bağlantı günlüğü,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi erişim noktaları bağlı istemcilerini listeler ve Wi-Fi QR kodu tekrar kapatılabilir. Unraid, her yüzde yanında kullanılan alanı ve toplam alanı gösterir ve NZBHydra, kendi indiricisini kullanmak için OIDC gibi tek bir oturum açma sayfası aracılığıyla oturum açabilir.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi widget'ı, genel bakış yerine QR kodu, cihazları, istemcileri veya internet trafiğiyle birlikte bir Wi-Fi ağını gösterebilir. İndirilenler widget'ı, canlı hızlar ve her indirmeyle birlikte SABnzbd'nin kuyruğunu doğrudan okuyabilir ve Plex Son Eklenenler ayrıca YAML'de ayarlanmış sensörleri de bulur.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Koruma kameraları, kapı zilleri ve sensörler UniFi sayfasında canlı bir görüntüyle, bunların kontrolleriyle ve olayların son günüyle birlikte anlık görüntüler ve kliplerle birlikte 4 kata kadar hızda oynatabilir veya bir seferde 10 saniye boyunca atlayabilirsiniz. İndirilenler kuyruğu, her bir indirmeyi ve tüm kuyruğu duraklatabilir, devam ettirebilir veya durdurabilir ve Unraid kapsayıcıları, bunları durumlarıyla birlikte başlatmak, durdurmak, yeniden başlatmak veya duraklatmak için bir menüye sahiptir. Artı: ev başına NZBHydra ayarları, ev laboratuvar sayfaları için aile görünümü kontrolleri, daha uzun bir widget seçici, bugünkü üretim için doğru güneş sensörü, daha fazla UniFi ürün fotoğrafı ve Cihazlarımı Bul'da bir cihaz seçerken meydana gelen kilitlenme düzeltmesi.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich yeni bir bağlantılı uygulamadır. Immich widget'ını, Bu gün, en son, rastgele, favoriler, bir albüm veya bir kişiden resimler içeren bir fotoğraf çerçevesi, bir tablo veya kütüphane istatistikleri olarak ekleyin. Anılara, albümlere ve kişilere göz atmak, videoları oynatmak ve favorileri işaretlemek için buna dokunun.",
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,

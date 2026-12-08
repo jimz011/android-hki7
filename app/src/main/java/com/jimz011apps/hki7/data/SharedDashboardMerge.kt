@@ -245,7 +245,7 @@ internal fun mergeWidgetAesthetics(incoming: HKIRoomWidget, local: HKIRoomWidget
         }
         is HKIHomelabWidget -> {
             local as HKIHomelabWidget
-            incoming.copy(width = local.width, title = local.title, isSquare = local.isSquare, cornerRadius = local.cornerRadius, backgroundUrl = local.backgroundUrl, hiddenSources = local.hiddenSources, displayMode = local.displayMode, displayTarget = local.displayTarget)
+            incoming.copy(width = local.width, title = local.title, isSquare = local.isSquare, cornerRadius = local.cornerRadius, backgroundUrl = local.backgroundUrl, hiddenSources = local.hiddenSources, displayMode = local.displayMode, displayTarget = local.displayTarget, options = local.options)
         }
         is HKIParcelsWidget -> {
             local as HKIParcelsWidget

@@ -3515,6 +3515,55 @@ protect_clip_failed,,This clip could not be played.,Этот клип не уд�
 homelab_media_tab_tv,,TV,ТВ,
 homelab_media_tab_movies,,Movies,Фильмы,
 homelab_media_tab_music,,Music,Музыка,
+connected_apps_immich,,Immich,Иммих,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Фотографии, воспоминания, альбомы и люди с вашего сервера в Иммихе",
+connected_apps_immich_connected,,Connected to %1$s,Подключено к %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Иммих,
+settings_subtitle_immich,,Your photo library on the dashboard,Ваша библиотека фотографий на панели управления,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 напрямую обращается к вашему серверу Immich с помощью ключа API. Он работает везде, где доступен этот адрес: дома, через VPN или через обратный прокси-сервер.",don't translate HKI 7
+immich_settings_server,,Immich server,Иммих сервер,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Создайте его в Иммихе в разделе «Настройки учетной записи», «Ключи API». Достаточно чтения ресурсов, альбомов, людей, воспоминаний и информации о сервере; добавьте обновление актива, чтобы отметить избранное.",
+immich_settings_sso,,Single sign-on,Единый вход,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Требуется только тогда, когда страница входа (например, Authentik или другой прокси-сервер OIDC) находится перед Immich. Войдите на страницу здесь один раз, затем нажмите «Готово». Сессия отправляется только в Иммих.",
+immich_sign_in,,Sign in to Immich,Войдите в Иммих,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Сохранено. Добавьте виджет Иммиха из средства выбора виджетов.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Удаляет адрес Иммиха и ключ API с этого устройства.,
+homelab_immich_title,,Immich,Иммих,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Фоторамка, сетка или статистика библиотеки от Иммиха: воспоминания, избранное, альбом или человек",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Настройте Immich в разделе «Настройки», «Подключенные приложения».",
+immich_unreachable,,Immich is not reachable,Иммих недоступен,
+immich_source_memories,,On this day,В этот день,
+immich_source_recent,,Recent,Недавний,
+immich_source_random,,Random,Случайный,
+immich_source_favorites,,Favourites,Избранное,
+immich_source_album,,Album,Альбом,
+immich_source_person,,Person,Человек,
+immich_tab_albums,,Albums,Альбомы,
+immich_tab_people,,People,Люди,
+immich_no_memories,,No memories for today,Никаких воспоминаний на сегодня,
+immich_no_photos,,No photos here yet,Здесь пока нет фотографий,
+immich_no_albums,,No albums,Нет альбомов,
+immich_no_people,,No named people,Нет названных людей,
+immich_nothing_to_pick,,Nothing to choose from,Не из чего выбирать,
+immich_stat_photos,,Photos,Фотографии,
+immich_stat_videos,,Videos,Видео,
+immich_stat_items,,"%1$,d items","%1$,d предметов","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s из %2$s использовано (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Рамка для фотографий, сетка миниатюр или статистика библиотеки.",
+immich_display_slideshow,,Photo frame,Фоторамка,
+immich_display_grid,,Grid,Сетка,
+immich_display_stats,,Statistics,Статистика,
+immich_source_title,,Pictures from,Фотографии из,
+immich_interval_title,,Next picture every,Следующее фото каждые,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Фоторамка меняет картинку с такой скоростью. Сетка половинной ширины также работает как фоторамка.,
+immich_years_ago,one,%1$d year ago,%1$d год назад,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d лет назад,app fills in %1$d — keep them
+immich_years_ago,few,,%1$d лет назад,
+immich_years_ago,many,,%1$d лет назад,
+immich_item_count,one,%1$d item,%1$d предмет,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d предметов,app fills in %1$d — keep them
+immich_item_count,few,,%1$d предметов,
+immich_item_count,many,,%1$d предметов,
 logs_title,,Connection log,Журнал подключений,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Что делало соединение приложения с Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Журнал подключений,
@@ -3700,6 +3749,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Точки доступа UniFi перечисляют подключенных клиентов, а QR-код Wi-Fi можно снова отключить. Unraid показывает использованное и общее пространство рядом с каждым процентом, а NZBHydra может войти в систему через единую страницу входа, например OIDC, чтобы использовать собственный загрузчик.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Виджет UniFi может вместо обзора отображать одну сеть Wi-Fi с ее QR-кодом, ее устройствами, ее клиентами или интернет-трафиком. Виджет «Загрузки» может напрямую считывать очередь SABnzbd с указанием скорости в реальном времени и каждой загрузки, а «Недавно добавленный» Plex также находит датчики, настроенные в YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Камеры, дверные звонки и датчики UniFi Protect появляются на странице UniFi с просмотром в реальном времени, их элементами управления и событиями последнего дня со снимками и клипами, которые можно воспроизводить со скоростью до 4 раз или пропускать по 10 секунд за раз. Очередь загрузок может приостанавливать, возобновлять или останавливать каждую загрузку и всю очередь, а в контейнерах Unraid есть меню для запуска, остановки, перезапуска или приостановки их состояния. Плюс: настройки NZBHydra для каждого дома, элементы управления семейным просмотром для домашних страниц лаборатории, более высокое средство выбора виджетов, подходящий солнечный датчик для производства сегодня, больше фотографий продуктов UniFi и исправление сбоя при выборе устройства в разделе «Найти мои устройства».",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich — новое подключенное приложение. Добавьте виджет Иммиха в качестве фоторамки, сетки или статистики библиотеки с фотографиями из «В этот день», недавних, случайных, избранных, альбома или человека. Коснитесь его, чтобы просматривать воспоминания, альбомы и людей, воспроизводить видео и отмечать избранное.",
 security_entity_count,one,%1$d entity,%1$d объект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d объектов,app fills in %1$d — keep them
 security_entity_count,few,,%1$d объектов,

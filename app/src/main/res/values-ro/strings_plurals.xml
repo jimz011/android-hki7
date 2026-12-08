@@ -100,6 +100,16 @@
         <item quantity="few">%1$d actualizări</item>
         <item quantity="other">%1$d actualizări</item>
     </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d articol</item>
+        <item quantity="few">%1$d articole</item>
+        <item quantity="other">%1$d articole</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">%1$d an în urmă</item>
+        <item quantity="few">%1$d ani în urmă</item>
+        <item quantity="other">%1$d ani în urmă</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d scrisoare</item>
         <item quantity="few">%1$d litere</item>

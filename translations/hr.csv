@@ -3494,6 +3494,53 @@ protect_clip_failed,,This clip could not be played.,Ovaj isječak nije moguće r
 homelab_media_tab_tv,,TV,TV,
 homelab_media_tab_movies,,Movies,Filmovi,
 homelab_media_tab_music,,Music,Glazba,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Fotografije, uspomene, albumi i ljudi s vašeg Immich poslužitelja",
+connected_apps_immich_connected,,Connected to %1$s,Povezan na %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Vaša biblioteka fotografija na nadzornoj ploči,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 razgovara s vašim Immich poslužiteljem izravno pomoću API ključa. Radi gdje god je ta adresa dostupna: kod kuće, preko VPN-a ili putem vašeg obrnutog proxyja.",don't translate HKI 7
+immich_settings_server,,Immich server,Immich poslužitelj,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Stvorite ga u Immichu pod Postavke računa, API ključevi. Čitanje imovine, albuma, ljudi, sjećanja i informacija o poslužitelju je dovoljno; dodajte ažuriranje sredstava za označavanje favorita.",
+immich_settings_sso,,Single sign-on,Jedinstvena prijava,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Potrebno samo kada se stranica za prijavu (kao što je Authentik ili neki drugi OIDC proxy) nalazi ispred Immicha. Ovdje se jednom prijavite na stranicu, zatim dodirnite Gotovo. Sesija se šalje samo u Immich.",
+immich_sign_in,,Sign in to Immich,Prijavite se na Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Spremljeno. Dodajte widget Immich iz alata za odabir widgeta.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Uklanja Immich adresu i API ključ s ovog uređaja.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Okvir za fotografije, rešetka ili statistika biblioteke iz Immicha: uspomene, favoriti, album ili osoba",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Postavite Immich pod Postavke, Povezane aplikacije.",
+immich_unreachable,,Immich is not reachable,Immich nije dostupan,
+immich_source_memories,,On this day,Na današnji dan,
+immich_source_recent,,Recent,Nedavno,
+immich_source_random,,Random,Slučajno,
+immich_source_favorites,,Favourites,Favoriti,
+immich_source_album,,Album,Album,
+immich_source_person,,Person,Osoba,
+immich_tab_albums,,Albums,Albumi,
+immich_tab_people,,People,Ljudi,
+immich_no_memories,,No memories for today,Nema uspomena za danas,
+immich_no_photos,,No photos here yet,Ovdje još nema fotografija,
+immich_no_albums,,No albums,Nema albuma,
+immich_no_people,,No named people,Nema imenovanih osoba,
+immich_nothing_to_pick,,Nothing to choose from,Ništa za izabrati,
+immich_stat_photos,,Photos,Fotografije,
+immich_stat_videos,,Videos,Video zapisi,
+immich_stat_items,,"%1$,d items","%1$,d stavke","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s od %2$s iskorišteno (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Okvir za fotografije, mreža sličica ili statistika biblioteke",
+immich_display_slideshow,,Photo frame,Okvir za fotografije,
+immich_display_grid,,Grid,Mreža,
+immich_display_stats,,Statistics,Statistika,
+immich_source_title,,Pictures from,Slike iz,
+immich_interval_title,,Next picture every,Sljedeća slika svaka,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Okvir za fotografije mijenja sliku ovim tempom. Rešetka na pola širine služi i kao okvir za fotografije.,
+immich_years_ago,one,%1$d year ago,prije %1$d godine,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,prije %1$d godina,app fills in %1$d — keep them
+immich_years_ago,few,,prije %1$d godina,
+immich_item_count,one,%1$d item,%1$d stavka,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d stavke,app fills in %1$d — keep them
+immich_item_count,few,,%1$d stavke,
 logs_title,,Connection log,Dnevnik povezivanja,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Što je radila veza aplikacije s Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Dnevnik povezivanja,
@@ -3678,6 +3725,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi pristupne točke navode svoje povezane klijente, a Wi-Fi QR kod se može ponovno isključiti. Unraid prikazuje iskorišteni i ukupni prostor pored svakog postotka, a NZBHydra se može prijaviti putem jedinstvene stranice za prijavu kao što je OIDC za korištenje vlastitog programa za preuzimanje.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi widget umjesto pregleda može prikazati jednu Wi-Fi mrežu s QR kodom, uređaje, klijente ili internetski promet. Widget za preuzimanja može izravno čitati SABnzbd-ov red čekanja, s brzinama uživo i svakim preuzimanjem, a Plex Recently Added također pronalazi senzore postavljene u YAML-u.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect kamere, zvona i senzori pojavljuju se na UniFi stranici s prikazom uživo, njihovim kontrolama i posljednjim danom događaja sa snimkama i isječcima koje možete reproducirati do 4 puta brže ili preskakati kroz 10 sekundi odjednom. Red preuzimanja može pauzirati, nastaviti ili zaustaviti svako preuzimanje i cijeli red čekanja, a Unraid spremnici imaju izbornik za pokretanje, zaustavljanje, ponovno pokretanje ili pauziranje s njihovim stanjem. Plus: postavke NZBHydra za svaki dom, kontrole obiteljskog prikaza za stranice kućnog laboratorija, viši birač widgeta, pravi solarni senzor za proizvodnju danas, više UniFi fotografija proizvoda i popravak za pad prilikom odabira uređaja u Find my devices.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich je nova povezana aplikacija. Dodajte Immich widget kao okvir za fotografije, rešetku ili statistiku biblioteke, sa slikama iz Dana, nedavnim, nasumičnim, omiljenim, albumom ili osobom. Dodirnite ga za pregledavanje uspomena, albuma i osoba, reprodukciju videozapisa i označavanje favorita.",
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,

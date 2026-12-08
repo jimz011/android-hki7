@@ -80,6 +80,14 @@
         <item quantity="one">%1$d ενημέρωση</item>
         <item quantity="other">%1$d ενημερώσεις</item>
     </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d στοιχείο</item>
+        <item quantity="other">%1$d στοιχεία</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">%1$d πριν από ένα χρόνο</item>
+        <item quantity="other">%1$d πριν από χρόνια</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d επιστολή</item>
         <item quantity="other">%1$d γράμματα</item>

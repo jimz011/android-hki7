@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,Det här klippet kunde inte 
 homelab_media_tab_tv,,TV,TV,
 homelab_media_tab_movies,,Movies,Filmer,
 homelab_media_tab_music,,Music,Musik,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Foton, minnen, album och personer från din Immich-server",
+connected_apps_immich_connected,,Connected to %1$s,Ansluten till %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Ditt fotobibliotek på instrumentpanelen,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 pratar med din Immich-server direkt med en API-nyckel. Det fungerar varhelst den adressen är tillgänglig: hemma, via ett VPN eller via din omvänd proxy.",don't translate HKI 7
+immich_settings_server,,Immich server,Immich server,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Skapa en i Immich under Kontoinställningar, API-nycklar. Det räcker att läsa tillgångar, album, personer, minnen och serverinformation; lägg till tillgångsuppdatering för att markera favoriter.",
+immich_settings_sso,,Single sign-on,Enkel inloggning,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.",Behövs endast när en inloggningssida (som Authentik eller annan OIDC-proxy) sitter framför Immich. Logga in på sidan här en gång och tryck sedan på Klar. Sessionen skickas endast till Immich.,
+immich_sign_in,,Sign in to Immich,Logga in på Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Sparad. Lägg till Immich-widgeten från widgetväljaren.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Tar bort Immich-adressen och API-nyckeln från den här enheten.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","En fotoram, ett rutnät eller biblioteksstatistik från Immich: minnen, favoriter, ett album eller en person",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Ställ in Immich under Inställningar, Anslutna appar.",
+immich_unreachable,,Immich is not reachable,Immich går inte att nå,
+immich_source_memories,,On this day,På denna dag,
+immich_source_recent,,Recent,Ny,
+immich_source_random,,Random,Slumpmässig,
+immich_source_favorites,,Favourites,Favoriter,
+immich_source_album,,Album,Album,
+immich_source_person,,Person,Person,
+immich_tab_albums,,Albums,Album,
+immich_tab_people,,People,Personer,
+immich_no_memories,,No memories for today,Inga minnen för idag,
+immich_no_photos,,No photos here yet,Inga foton här ännu,
+immich_no_albums,,No albums,Inga album,
+immich_no_people,,No named people,Inga namngivna personer,
+immich_nothing_to_pick,,Nothing to choose from,Inget att välja på,
+immich_stat_photos,,Photos,Foton,
+immich_stat_videos,,Videos,Videor,
+immich_stat_items,,"%1$,d items","%1$,d föremål","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s av %2$s används (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","En fotoram, ett rutnät med miniatyrer eller biblioteksstatistik",
+immich_display_slideshow,,Photo frame,Fotoram,
+immich_display_grid,,Grid,Rutnät,
+immich_display_stats,,Statistics,Statistik,
+immich_source_title,,Pictures from,Bilder från,
+immich_interval_title,,Next picture every,Nästa bild varje,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotoramen ändrar bild i denna takt. Ett rutnät på halv bredd fungerar också som en fotoram.,
+immich_years_ago,one,%1$d year ago,%1$d år sedan,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d år sedan,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,%1$d objekt,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d föremål,app fills in %1$d — keep them
 logs_title,,Connection log,Anslutningslogg,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Vad appens anslutning till Home Assistant har gjort,don't translate Home Assistant
 logs_empty,,Connection log,Anslutningslogg,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-åtkomstpunkter listar sina anslutna klienter, och en Wi-Fi QR-kod kan stängas av igen. Unraid visar använt och totalt utrymme bredvid varje procentandel, och NZBHydra kan logga in via en enkel inloggningssida som OIDC för att använda sin egen nedladdare.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi-widgeten kan visa ett Wi-Fi-nätverk med dess QR-kod, dess enheter, dess klienter eller internettrafiken istället för översikten. Nedladdningswidgeten kan läsa SABnzbds kö direkt, med livehastigheter och varje nedladdning, och Plex Recently Added hittar också sensorer som är inställda i YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect-kameror, dörrklockor och sensorer visas på UniFi-sidan med en livevy, deras kontroller och den sista dagen av händelser med ögonblicksbilder och klipp som du kan spela med upp till 4 gångers hastighet eller hoppa över 10 sekunder åt gången. Nedladdningskön kan pausa, återuppta eller stoppa varje nedladdning och hela kön, och Unraid-behållare har en meny för att starta, stoppa, starta om eller pausa dem med deras tillstånd. Plus: NZBHydra-inställningar per hem, kontroller för familjevyn för hemlabbsidorna, en högre widgetväljare, rätt solsensor för produktion idag, fler UniFi-produktfoton och en lösning för en krasch när du väljer en enhet i Hitta mina enheter.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich är en ny uppkopplad app. Lägg till Immich-widgeten som en fotoram, ett rutnät eller biblioteksstatistik, med bilder från Den här dagen, senaste, slumpmässiga, favoriter, ett album eller en person. Tryck på den för att bläddra bland minnen, album och personer, spela upp videor och markera favoriter.",
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillåt byte av instrumentpaneler,

@@ -3454,10 +3454,10 @@ homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home
 homelab_unifi_title,,UniFi Network,UniFi síť,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Vaše UniFi zařízení, klienti a internetový provoz na první pohled",
 homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d klienti,app fills in %1$d %2$d %3$d — keep them
-homelab_unifi_updates,one,%1$d update,%1$d aktualizace,app fills in %1$d — keep them
-homelab_unifi_updates,other,%1$d updates,%1$d aktualizací,app fills in %1$d — keep them
-homelab_unifi_updates,few,,%1$d aktualizací,
-homelab_unifi_updates,many,,%1$d aktualizací,
+homelab_unifi_updates,one,%1$d update,Aktualizace %1$d,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d aktualizace,app fills in %1$d — keep them
+homelab_unifi_updates,few,,%1$d aktualizace,
+homelab_unifi_updates,many,,%1$d aktualizace,
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Vyžaduje integraci sítě UniFi v Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Využití pole, CPU, paměť, disky a kontejnery vašeho Unraid serveru",
@@ -3515,6 +3515,55 @@ protect_clip_failed,,This clip could not be played.,Tento klip nelze přehrát.,
 homelab_media_tab_tv,,TV,televize,
 homelab_media_tab_movies,,Movies,Filmy,
 homelab_media_tab_music,,Music,Hudba,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Fotografie, vzpomínky, alba a lidé z vašeho serveru Immich",
+connected_apps_immich_connected,,Connected to %1$s,Připojeno k %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Vaše knihovna fotografií na řídicím panelu,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 mluví s vaším serverem Immich přímo pomocí klíče API. Funguje všude, kde je tato adresa dosažitelná: doma, přes VPN nebo přes váš reverzní proxy.",don't translate HKI 7
+immich_settings_server,,Immich server,server Immich,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Vytvořte jej v Immich v části Nastavení účtu, Klíče API. Čtení aktiv, alb, lidí, vzpomínek a informací o serveru stačí; přidat aktualizaci položky k označení oblíbených.",
+immich_settings_sso,,Single sign-on,Jednotné přihlášení,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Potřebné pouze tehdy, když je před Immichem umístěna přihlašovací stránka (jako je Authentik nebo jiný proxy server OIDC). Zde se jednou přihlaste na stránku a potom klepněte na Hotovo. Relace je odeslána pouze Immichovi.",
+immich_sign_in,,Sign in to Immich,Přihlaste se do Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Uloženo. Přidejte widget Immich z výběru widgetů.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Odebere adresu Immich a klíč API z tohoto zařízení.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Fotorámeček, mřížka nebo statistiky knihovny z Immich: vzpomínky, oblíbené položky, album nebo osoba",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Nastavte Immich v části Nastavení, Připojené aplikace.",
+immich_unreachable,,Immich is not reachable,Immich není dosažitelný,
+immich_source_memories,,On this day,V tento den,
+immich_source_recent,,Recent,Nedávné,
+immich_source_random,,Random,Náhodný,
+immich_source_favorites,,Favourites,Oblíbené,
+immich_source_album,,Album,Album,
+immich_source_person,,Person,Osoba,
+immich_tab_albums,,Albums,alba,
+immich_tab_people,,People,Lidé,
+immich_no_memories,,No memories for today,Na dnešek žádné vzpomínky,
+immich_no_photos,,No photos here yet,Zatím zde nejsou žádné fotky,
+immich_no_albums,,No albums,Žádná alba,
+immich_no_people,,No named people,Žádní jmenovaní lidé,
+immich_nothing_to_pick,,Nothing to choose from,Není z čeho vybírat,
+immich_stat_photos,,Photos,Fotografie,
+immich_stat_videos,,Videos,videa,
+immich_stat_items,,"%1$,d items","%1$,d položek","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s z %2$s použitých (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Fotorámeček, mřížka miniatur nebo statistiky knihovny",
+immich_display_slideshow,,Photo frame,Fotorámeček,
+immich_display_grid,,Grid,Mřížka,
+immich_display_stats,,Statistics,Statistika,
+immich_source_title,,Pictures from,Obrázky z,
+immich_interval_title,,Next picture every,Každý další obrázek,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotorámeček tímto tempem mění obrázek. Mřížka v poloviční šířce funguje také jako fotorámeček.,
+immich_years_ago,one,%1$d year ago,před %1$d rokem,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,před %1$d lety,app fills in %1$d — keep them
+immich_years_ago,few,,před %1$d lety,
+immich_years_ago,many,,před %1$d lety,
+immich_item_count,one,%1$d item,%1$d položka,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d položek,app fills in %1$d — keep them
+immich_item_count,few,,%1$d položek,
+immich_item_count,many,,%1$d položek,
 logs_title,,Connection log,Protokol připojení,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Co dělalo připojení aplikace k Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Protokol připojení,
@@ -3700,6 +3749,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Přístupové body UniFi vypisují své připojené klienty a QR kód Wi-Fi lze znovu vypnout. Unraid ukazuje využité a celkové místo vedle každého procenta a NZBHydra se může přihlásit přes jedinou přihlašovací stránku, jako je OIDC, a použít svůj vlastní downloader.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Widget UniFi umí místo přehledu zobrazit jednu Wi-Fi síť s jejím QR kódem, jejími zařízeními, klienty nebo internetovým provozem. Widget Stahování může číst frontu SABnzbd přímo, s aktuální rychlostí a každým stahováním a Plex Nedávno přidané také najde senzory nastavené v YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Kamery, zvonky a senzory UniFi Protect se objeví na stránce UniFi s živým náhledem, jejich ovládacími prvky a posledním dnem událostí se snímky a klipy, které můžete přehrávat až 4krát rychleji nebo přeskakovat 10 sekund najednou. Fronta stahování může pozastavit, obnovit nebo zastavit každé stahování a celou frontu a kontejnery Unraid mají nabídku pro spuštění, zastavení, restartování nebo pozastavení s jejich stavem. Navíc: nastavení NZBHydra pro každou domácnost, ovládací prvky rodinného zobrazení pro stránky domácí laboratoře, vyšší výběr widgetů, správný solární senzor pro dnešní výrobu, více fotografií produktů UniFi a oprava selhání při výběru zařízení v aplikaci Najít moje zařízení.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich je nová připojená aplikace. Přidejte widget Immich jako fotorámeček, mřížku nebo statistiku knihovny s obrázky z V tento den, poslední, náhodné, oblíbené, album nebo osoba. Klepnutím na něj můžete procházet vzpomínky, alba a lidi, přehrávat videa a označovat oblíbené položky.",
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,Deze clip kan niet worden af
 homelab_media_tab_tv,,TV,TV,
 homelab_media_tab_movies,,Movies,Films,
 homelab_media_tab_music,,Music,Muziek,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Foto's, herinneringen, albums en mensen van uw Immich-server",
+connected_apps_immich_connected,,Connected to %1$s,Verbonden met %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Uw fotobibliotheek op het dashboard,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 praat rechtstreeks met uw Immich-server met een API-sleutel. Het werkt overal waar dat adres bereikbaar is: thuis, via een VPN of via uw reverse proxy.",don't translate HKI 7
+immich_settings_server,,Immich server,Immich-server,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Maak er een aan in Immich onder Accountinstellingen, API-sleutels. Het lezen van assets, albums, mensen, herinneringen en serverinformatie is voldoende; voeg itemupdate toe om favorieten te markeren.",
+immich_settings_sso,,Single sign-on,Eenmalige aanmelding,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.",Alleen nodig als er een inlogpagina (zoals Authentik of een andere OIDC-proxy) voor Immich staat. Meld u hier één keer aan op de pagina en tik vervolgens op Gereed. De sessie wordt alleen naar Immich verzonden.,
+immich_sign_in,,Sign in to Immich,Meld u aan bij Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Opgeslagen. Voeg de Immich-widget toe vanuit de widgetkiezer.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Verwijdert het Immich-adres en de API-sleutel van dit apparaat.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Een fotolijst, een raster of bibliotheekstatistieken van Immich: herinneringen, favorieten, een album of een persoon",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Stel Immich in onder Instellingen, Verbonden apps.",
+immich_unreachable,,Immich is not reachable,Immich is niet bereikbaar,
+immich_source_memories,,On this day,Op deze dag,
+immich_source_recent,,Recent,Recent,
+immich_source_random,,Random,Willekeurig,
+immich_source_favorites,,Favourites,Favorieten,
+immich_source_album,,Album,Album,
+immich_source_person,,Person,Persoon,
+immich_tab_albums,,Albums,Albums,
+immich_tab_people,,People,Personen,
+immich_no_memories,,No memories for today,Geen herinneringen voor vandaag,
+immich_no_photos,,No photos here yet,Hier nog geen foto's,
+immich_no_albums,,No albums,Geen albums,
+immich_no_people,,No named people,Geen genoemde personen,
+immich_nothing_to_pick,,Nothing to choose from,Niets om uit te kiezen,
+immich_stat_photos,,Photos,Foto's,
+immich_stat_videos,,Videos,Video's,
+immich_stat_items,,"%1$,d items","%1$,d artikelen","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s van %2$s gebruikt (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Een fotolijst, een raster met miniaturen of bibliotheekstatistieken",
+immich_display_slideshow,,Photo frame,Fotolijst,
+immich_display_grid,,Grid,Rooster,
+immich_display_stats,,Statistics,Statistieken,
+immich_source_title,,Pictures from,Foto's van,
+immich_interval_title,,Next picture every,Volgende foto elke,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,De fotolijst verandert in dit tempo van beeld. Een raster op halve breedte werkt ook als een fotolijst.,
+immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,,needs translation; app fills in %1$d — keep them
+immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
+immich_item_count,other,%1$d items,,needs translation; app fills in %1$d — keep them
 logs_title,,Connection log,Verbindingslogboek,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Wat de verbinding van de app met Home Assistant heeft gedaan,don't translate Home Assistant
 logs_empty,,Connection log,Verbindingslogboek,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi-toegangspunten vermelden hun verbonden clients en een Wi-Fi QR-code kan weer worden uitgeschakeld. Unraid toont gebruikte en totale ruimte naast elk percentage, en NZBHydra kan inloggen via een enkele aanmeldingspagina zoals OIDC om zijn eigen downloader te gebruiken.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","De UniFi-widget kan één Wi-Fi-netwerk met zijn QR-code, zijn apparaten, zijn clients of het internetverkeer tonen in plaats van het overzicht. De Downloads-widget kan de wachtrij van SABnzbd direct lezen, met live snelheden en elke download, en Plex Recent Added vindt ook sensoren die zijn ingesteld in YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect-camera's, deurbellen en sensoren verschijnen op de UniFi-pagina met een liveweergave, hun bedieningselementen en de laatste dag van gebeurtenissen met snapshots en clips die u met maximaal 4 keer de snelheid kunt afspelen of 10 seconden per keer kunt overslaan. De downloadwachtrij kan elke download en de hele wachtrij pauzeren, hervatten of stoppen, en Unraid-containers hebben een menu om ze te starten, stoppen, herstarten of pauzeren met hun status. Plus: NZBHydra-instellingen per huis, bedieningselementen voor gezinsweergave voor de thuislabpagina's, een grotere widgetkiezer, de juiste zonnesensor voor productie vandaag, meer UniFi-productfoto's en een oplossing voor een crash bij het kiezen van een apparaat in Vind mijn apparaten.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich is een nieuwe verbonden app. Voeg de Immich-widget toe als fotolijst, raster of bibliotheekstatistieken, met foto's van Op deze dag, recent, willekeurig, favorieten, een album of een persoon. Tik erop om door herinneringen, albums en mensen te bladeren, video's af te spelen en favorieten te markeren.",
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,

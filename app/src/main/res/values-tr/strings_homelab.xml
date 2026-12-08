@@ -4,4 +4,12 @@
         <item quantity="one">%1$d güncelleme</item>
         <item quantity="other">%1$d güncelleme</item>
     </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">%1$d yıl önce</item>
+        <item quantity="other">%1$d yıl önce</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d öğe</item>
+        <item quantity="other">%1$d öğe</item>
+    </plurals>
 </resources>

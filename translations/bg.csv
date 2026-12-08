@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,Този клип не мо�
 homelab_media_tab_tv,,TV,телевизор,
 homelab_media_tab_movies,,Movies,Филми,
 homelab_media_tab_music,,Music,Музика,
+connected_apps_immich,,Immich,Имич,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Снимки, спомени, албуми и хора от вашия Immich сървър",
+connected_apps_immich_connected,,Connected to %1$s,Свързан с %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Имич,
+settings_subtitle_immich,,Your photo library on the dashboard,Вашата библиотека със снимки на таблото,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 говори директно с вашия Immich сървър с API ключ. Работи навсякъде, където този адрес е достъпен: у дома, през VPN или чрез вашия обратен прокси.",don't translate HKI 7
+immich_settings_server,,Immich server,Immich сървър,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Създайте такъв в Immich под Настройки на акаунта, API ключове. Четенето на активи, албуми, хора, спомени и информация за сървъра е достатъчно; добавете актуализация на активи, за да маркирате любими.",
+immich_settings_sso,,Single sign-on,Единично влизане,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Необходима е само когато страница за влизане (като Authentik или друг OIDC прокси) се намира пред Immich. Влезте веднъж на страницата тук, след което докоснете Готово. Сесията се изпраща само до Immich.",
+immich_sign_in,,Sign in to Immich,Влезте в Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Запазено. Добавете притурката Immich от инструмента за избор на притурки.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Премахва адреса на Immich и API ключа от това устройство.,
+homelab_immich_title,,Immich,Имич,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Рамка за снимки, решетка или библиотечни статистики от Immich: спомени, любими, албум или човек",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Настройте Immich в Настройки, Свързани приложения.",
+immich_unreachable,,Immich is not reachable,Immich не е достъпен,
+immich_source_memories,,On this day,На този ден,
+immich_source_recent,,Recent,Скорошни,
+immich_source_random,,Random,Случаен,
+immich_source_favorites,,Favourites,Любими,
+immich_source_album,,Album,Албум,
+immich_source_person,,Person,Лице,
+immich_tab_albums,,Albums,Албуми,
+immich_tab_people,,People,хора,
+immich_no_memories,,No memories for today,Без спомени за днес,
+immich_no_photos,,No photos here yet,Все още няма снимки тук,
+immich_no_albums,,No albums,Няма албуми,
+immich_no_people,,No named people,Няма посочени хора,
+immich_nothing_to_pick,,Nothing to choose from,Нищо за избор,
+immich_stat_photos,,Photos,Снимки,
+immich_stat_videos,,Videos,Видеоклипове,
+immich_stat_items,,"%1$,d items","%1$,d елемента","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),Използвано %1$s от %2$s (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Фоторамка, мрежа от миниатюри или библиотечна статистика",
+immich_display_slideshow,,Photo frame,Рамка за снимки,
+immich_display_grid,,Grid,Решетка,
+immich_display_stats,,Statistics,Статистика,
+immich_source_title,,Pictures from,Снимки от,
+immich_interval_title,,Next picture every,Следваща снимка всяка,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Фото рамката променя картината с тази скорост. Решетка с половин ширина работи и като рамка за снимки.,
+immich_years_ago,one,%1$d year ago,преди %1$d година,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,преди %1$d години,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,%1$d елемент,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d елемента,app fills in %1$d — keep them
 logs_title,,Connection log,Дневник на връзката,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Какво прави връзката на приложението с Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Дневник на връзката,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi точките за достъп изброяват своите свързани клиенти и Wi-Fi QR кодът може да бъде изключен отново. Unraid показва използваното и общото пространство до всеки процент, а NZBHydra може да влезе чрез страница за единично влизане, като OIDC, за да използва своя собствена програма за изтегляне.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Уиджетът UniFi може да показва една Wi-Fi мрежа с нейния QR код, нейните устройства, нейните клиенти или интернет трафика вместо прегледа. Уиджетът за изтегляния може да чете директно опашката на SABnzbd, със скорости на живо и всяко изтегляне, а Plex Recently Added също намира сензори, настроени в YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Камерите, звънците и сензорите на UniFi Protect се появяват на страницата на UniFi с изглед на живо, техните контроли и последния ден от събития с моментни снимки и клипове, които можете да възпроизвеждате с до 4 пъти скорост или да прескачате през 10 секунди наведнъж. Опашката за изтегляния може да постави на пауза, възобнови или спре всяко изтегляне и цялата опашка, а контейнерите на Unraid имат меню за стартиране, спиране, рестартиране или пауза с тяхното състояние. Плюс: настройки за NZBHydra за всеки дом, контроли за семейния изглед за страниците на домашната лаборатория, по-висок инструмент за избор на джаджи, правилният слънчев сензор за производство днес, повече UniFi продуктови снимки и корекция за срив при избиране на устройство в Find my devices.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich is a new connected app. Добавете приспособлението Immich като рамка за снимки, решетка или библиотечна статистика със снимки от На този ден, скорошни, произволни, любими, албум или човек. Tap it to browse memories, albums and people, play videos and mark favourites.",
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,

@@ -3415,7 +3415,7 @@ homelab_unifi_title,,UniFi Network,UniFi 네트워크,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","UniFi 장치, 클라이언트, 인터넷 트래픽을 한눈에 살펴보세요",
 homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d 온라인 · %3$d 클라이언트,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
-homelab_unifi_updates,other,%1$d updates,업데이트 %1$d개,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d 업데이트,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Home Assistant에 UniFi 네트워크 통합이 필요합니다.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,미습,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Unraid 서버의 어레이 사용량, CPU, 메모리, 디스크 및 컨테이너",
@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,이 클립을 재생할 수 
 homelab_media_tab_tv,,TV,TV,
 homelab_media_tab_movies,,Movies,영화 산업,
 homelab_media_tab_music,,Music,음악,
+connected_apps_immich,,Immich,이미히,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Immich 서버의 사진, 추억, 앨범 및 사람들",
+connected_apps_immich_connected,,Connected to %1$s,%1$s에 연결됨,app fills in %1$s — keep them
+settings_title_immich,,Immich,이미히,
+settings_subtitle_immich,,Your photo library on the dashboard,대시보드의 사진 라이브러리,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7은 API 키를 사용하여 Immich 서버와 직접 통신합니다. 집에서, VPN을 통해, 역방향 프록시를 통해 해당 주소에 연결할 수 있는 모든 곳에서 작동합니다.",don't translate HKI 7
+immich_settings_server,,Immich server,이미히 서버,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","계정 설정, API 키 아래 Immich에서 하나를 만듭니다. 자산, 앨범, 사람, 추억, 서버 정보를 읽는 것만으로도 충분합니다. 즐겨찾기를 표시하려면 자산 업데이트를 추가하세요.",
+immich_settings_sso,,Single sign-on,싱글 사인온(SSO),
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.",로그인 페이지(예: Authentik 또는 다른 OIDC 프록시)가 Immich 앞에 있는 경우에만 필요합니다. 여기 페이지에 한 번 로그인한 다음 완료를 탭하세요. 세션은 Immich에게만 전송됩니다.,
+immich_sign_in,,Sign in to Immich,Immich에 로그인,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,저장되었습니다. 위젯 선택기에서 Immich 위젯을 추가합니다.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,이 기기에서 Immich 주소와 API 키를 삭제합니다.,
+homelab_immich_title,,Immich,이미히,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Immich의 사진 프레임, 그리드 또는 라이브러리 통계: 추억, 좋아하는 것, 앨범 또는 사람",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","설정, 연결된 앱에서 Immich를 설정하세요.",
+immich_unreachable,,Immich is not reachable,이미히(Immich)에게 연락할 수 없습니다,
+immich_source_memories,,On this day,이날,
+immich_source_recent,,Recent,최근의,
+immich_source_random,,Random,무작위의,
+immich_source_favorites,,Favourites,즐겨찾기,
+immich_source_album,,Album,앨범,
+immich_source_person,,Person,사용자,
+immich_tab_albums,,Albums,앨범,
+immich_tab_people,,People,사람,
+immich_no_memories,,No memories for today,오늘은 추억이 없어,
+immich_no_photos,,No photos here yet,아직 사진이 없습니다.,
+immich_no_albums,,No albums,앨범 없음,
+immich_no_people,,No named people,이름이 지정된 사용자 없음,
+immich_nothing_to_pick,,Nothing to choose from,선택할 수 있는 것이 없습니다.,
+immich_stat_photos,,Photos,사진,
+immich_stat_videos,,Videos,비디오,
+immich_stat_items,,"%1$,d items","%1$,d 항목","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s/%2$s 사용됨(%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","사진 프레임, 축소판 그리드 또는 라이브러리 통계",
+immich_display_slideshow,,Photo frame,액자,
+immich_display_grid,,Grid,그리드,
+immich_display_stats,,Statistics,통계,
+immich_source_title,,Pictures from,사진 출처:,
+immich_interval_title,,Next picture every,다음 사진은 매,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,포토 프레임은 이 속도로 사진을 변경합니다. 너비가 절반인 격자는 사진 프레임으로도 작동합니다.,
+immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d년 전,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d 항목,app fills in %1$d — keep them
 logs_title,,Connection log,연결 로그,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,홈어시스턴트에 대한 앱 연결이 수행한 작업,don't translate Home Assistant
 logs_empty,,Connection log,연결 로그,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi 액세스 포인트는 연결된 클라이언트를 나열하며 Wi-Fi QR 코드는 다시 끌 수 있습니다. Unraid는 각 백분율 옆에 사용된 공간과 총 공간을 표시하며, NZBHydra는 OIDC와 같은 단일 로그인 페이지를 통해 로그인하여 자체 다운로더를 사용할 수 있습니다.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi 위젯은 개요 대신 QR 코드, 장치, 클라이언트 또는 인터넷 트래픽과 함께 하나의 Wi-Fi 네트워크를 표시할 수 있습니다. 다운로드 위젯은 실시간 속도 및 모든 다운로드와 함께 SABnzbd의 대기열을 직접 읽을 수 있으며 Plex Recent Added는 YAML에 설정된 센서도 찾습니다.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect 카메라, 초인종 및 센서는 UniFi 페이지에 실시간 보기, 해당 컨트롤, 이벤트 마지막 날의 스냅샷 및 클립과 함께 표시되며 최대 4배 속도로 재생하거나 한 번에 10초 건너뛸 수 있습니다. 다운로드 대기열은 각 다운로드와 전체 대기열을 일시 중지, 재개 또는 중지할 수 있으며 Unraid 컨테이너에는 상태에 따라 시작, 중지, 다시 시작 또는 일시 중지할 수 있는 메뉴가 있습니다. 추가: 가정별 NZBHydra 설정, 홈 랩 페이지에 대한 가족 보기 제어, 더 커진 위젯 선택기, 현재 생산에 적합한 태양광 센서, 더 많은 UniFi 제품 사진, 내 장치 찾기에서 장치를 선택할 때 발생하는 충돌 문제 수정.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich는 새로운 연결된 앱입니다. Immich 위젯을 오늘의 사진, 최근 사진, 무작위 사진, 즐겨찾기, 앨범 또는 사람의 사진과 함께 사진 프레임, 그리드 또는 라이브러리 통계로 추가하세요. 탭하여 추억, 앨범, 인물을 탐색하고, 비디오를 재생하고, 즐겨찾기를 표시하세요.",
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,

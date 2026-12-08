@@ -3454,10 +3454,10 @@ homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home
 homelab_unifi_title,,UniFi Network,UniFi tinklas,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Jūsų UniFi įrenginiai, klientai ir interneto srautas vienu žvilgsniu",
 homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d internete · %3$d klientų,app fills in %1$d %2$d %3$d — keep them
-homelab_unifi_updates,one,%1$d update,%1$d naujinys,app fills in %1$d — keep them
-homelab_unifi_updates,other,%1$d updates,%1$d naujiniai,app fills in %1$d — keep them
-homelab_unifi_updates,few,,%1$d naujiniai,
-homelab_unifi_updates,many,,%1$d naujiniai,
+homelab_unifi_updates,one,%1$d update,%1$d atnaujinimas,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d atnaujinimai,app fills in %1$d — keep them
+homelab_unifi_updates,few,,%1$d atnaujinimai,
+homelab_unifi_updates,many,,%1$d atnaujinimai,
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Reikia UniFi tinklo integracijos Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Atsikratyti,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Jūsų Unraid serverio masyvo naudojimas, CPU, atmintis, diskai ir konteineriai",
@@ -3515,6 +3515,55 @@ protect_clip_failed,,This clip could not be played.,Šio klipo nepavyko paleisti
 homelab_media_tab_tv,,TV,televizorius,
 homelab_media_tab_movies,,Movies,Filmai,
 homelab_media_tab_music,,Music,Muzika,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Nuotraukos, prisiminimai, albumai ir žmonės iš jūsų Immich serverio",
+connected_apps_immich_connected,,Connected to %1$s,Prisijungta prie %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Jūsų nuotraukų biblioteka prietaisų skydelyje,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 tiesiogiai bendrauja su jūsų „Immich“ serveriu naudodamas API raktą. Jis veikia visur, kur tas adresas pasiekiamas: namuose, per VPN arba per atvirkštinį tarpinį serverį.",don't translate HKI 7
+immich_settings_server,,Immich server,Immich serveris,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Sukurkite jį Immich skiltyje Paskyros nustatymai, API raktai. Pakanka perskaityti turtą, albumus, žmones, prisiminimus ir serverio informaciją; pridėkite išteklių atnaujinimą, kad pažymėtumėte mėgstamiausius.",
+immich_settings_sso,,Single sign-on,Vienkartinis prisijungimas,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Reikalingas tik tada, kai prisijungimo puslapis (pvz., „Authentik“ ar kitas OIDC tarpinis serveris) yra priešais „Immich“. Prisijunkite prie puslapio čia vieną kartą, tada bakstelėkite Atlikta. Sesija siunčiama tik Immichui.",
+immich_sign_in,,Sign in to Immich,Prisijunkite prie Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Išsaugota. Pridėkite „Immich“ valdiklį iš valdiklių rinkiklio.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Pašalina Immich adresą ir API raktą iš šio įrenginio.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Nuotraukų rėmelis, tinklelis arba bibliotekos statistika iš „Immich“: prisiminimai, mėgstamiausi, albumas ar asmuo",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Nustatykite „Immich“ skiltyje „Nustatymai“, „Prijungtos programos“.",
+immich_unreachable,,Immich is not reachable,Imichas nepasiekiamas,
+immich_source_memories,,On this day,Šią dieną,
+immich_source_recent,,Recent,Neseniai,
+immich_source_random,,Random,Atsitiktinis,
+immich_source_favorites,,Favourites,Mėgstamiausi,
+immich_source_album,,Album,Albumas,
+immich_source_person,,Person,Asmuo,
+immich_tab_albums,,Albums,Albumai,
+immich_tab_people,,People,Žmonės,
+immich_no_memories,,No memories for today,Šiai dienai prisiminimų nėra,
+immich_no_photos,,No photos here yet,Čia dar nėra nuotraukų,
+immich_no_albums,,No albums,Nėra albumų,
+immich_no_people,,No named people,Nėra įvardytų žmonių,
+immich_nothing_to_pick,,Nothing to choose from,Nėra iš ko rinktis,
+immich_stat_photos,,Photos,Nuotraukos,
+immich_stat_videos,,Videos,Vaizdo įrašai,
+immich_stat_items,,"%1$,d items","%1$,d elementų","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s iš %2$s panaudota (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Nuotraukų rėmelis, miniatiūrų tinklelis arba bibliotekos statistika",
+immich_display_slideshow,,Photo frame,Nuotraukų rėmelis,
+immich_display_grid,,Grid,Tinklelis,
+immich_display_stats,,Statistics,Statistika,
+immich_source_title,,Pictures from,Nuotraukos iš,
+immich_interval_title,,Next picture every,Kitas vaizdas kas,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Nuotraukų rėmelis keičia vaizdą tokiu tempu. Pusės pločio tinklelis taip pat veikia kaip nuotraukų rėmelis.,
+immich_years_ago,one,%1$d year ago,Prieš %1$d metus,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,Prieš %1$d metus,app fills in %1$d — keep them
+immich_years_ago,few,,Prieš %1$d metus,
+immich_years_ago,many,,Prieš %1$d metus,
+immich_item_count,one,%1$d item,%1$d elementas,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d elementų,app fills in %1$d — keep them
+immich_item_count,few,,%1$d elementų,
+immich_item_count,many,,%1$d elementų,
 logs_title,,Connection log,Ryšių žurnalas,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ką veikė programos ryšys su Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ryšių žurnalas,
@@ -3700,6 +3749,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","„UniFi“ prieigos taškuose pateikiami prijungti klientai, o „Wi-Fi“ QR kodą galima vėl išjungti. „Unraid“ rodo panaudotą ir bendrą erdvę šalia kiekvieno procento, o „NZBHydra“ gali prisijungti per vieną prisijungimo puslapį, pvz., OIDC, kad galėtų naudoti savo atsisiuntimo programą.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","„UniFi“ valdiklis vietoj apžvalgos gali rodyti vieną „Wi-Fi“ tinklą su QR kodu, įrenginiais, klientais ar interneto srautu. Atsisiuntimų valdiklis gali tiesiogiai nuskaityti SABnzbd eilę su tiesioginiu greičiu ir kiekvienu atsisiuntimu, o „Plex Recently Added“ taip pat randa jutiklius, nustatytus YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","„UniFi Protect“ kameros, durų skambučiai ir jutikliai rodomi „UniFi“ puslapyje su tiesioginiu vaizdu, jų valdikliais ir paskutinę įvykių dieną su momentinėmis nuotraukomis ir klipais, kuriuos galite leisti iki 4 kartų greičiu arba vienu metu praleisti 10 sekundžių. Atsisiuntimų eilė gali pristabdyti, tęsti arba sustabdyti kiekvieną atsisiuntimą ir visą eilę, o „Unraid“ konteineriuose yra meniu, kuriuo galima pradėti, sustabdyti, paleisti iš naujo arba pristabdyti juos pagal jų būseną. Plius: individualūs „NZBHydra“ nustatymai, namų laboratorijos puslapių šeimos peržiūros valdikliai, aukštesnis valdiklių rinkiklis, tinkamas saulės jutiklis šiandieniniam gamybai, daugiau „UniFi“ produktų nuotraukų ir gedimo sprendimas renkantis įrenginį skiltyje „Rasti mano įrenginius“.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich yra nauja prijungta programa. Pridėkite „Immich“ valdiklį kaip nuotraukų rėmelį, tinklelį arba bibliotekos statistiką su nuotraukomis iš „Šią dieną“, naujausių, atsitiktinių, mėgstamiausių, albumo ar asmens. Bakstelėkite jį, norėdami naršyti prisiminimus, albumus ir žmones, leisti vaizdo įrašus ir pažymėti mėgstamiausius.",
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

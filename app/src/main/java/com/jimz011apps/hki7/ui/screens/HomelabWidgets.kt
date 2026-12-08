@@ -60,6 +60,7 @@ import com.jimz011apps.hki7.data.HOMELAB_KIND_ADGUARD
 import com.jimz011apps.hki7.data.HOMELAB_KIND_DOWNLOADS
 import com.jimz011apps.hki7.data.HOMELAB_KIND_MEDIA
 import com.jimz011apps.hki7.data.HOMELAB_KIND_NZBHYDRA
+import com.jimz011apps.hki7.data.HOMELAB_KIND_IMMICH
 import com.jimz011apps.hki7.data.HOMELAB_KIND_OMBI
 import com.jimz011apps.hki7.data.HOMELAB_KIND_PLEX_RECENT
 import com.jimz011apps.hki7.data.HOMELAB_KIND_UNIFI
@@ -117,6 +118,7 @@ fun homelabKindTitle(kind: String): String = stringResource(
         HOMELAB_KIND_UNIFI -> R.string.homelab_unifi_title
         HOMELAB_KIND_UNRAID -> R.string.homelab_unraid_title
         HOMELAB_KIND_NZBHYDRA -> R.string.homelab_nzbhydra_title
+        HOMELAB_KIND_IMMICH -> R.string.homelab_immich_title
         else -> R.string.homelab_downloads_title
     }
 )
@@ -129,6 +131,7 @@ fun homelabKindIcon(kind: String): String = when (kind) {
     HOMELAB_KIND_UNIFI -> "si:ubiquiti"
     HOMELAB_KIND_UNRAID -> "si:unraid"
     HOMELAB_KIND_NZBHYDRA -> "mdi:magnify-scan"
+    HOMELAB_KIND_IMMICH -> "si:immich"
     else -> "mdi:download-network"
 }
 
@@ -157,6 +160,7 @@ fun HomelabWidgetItem(
             HOMELAB_KIND_UNIFI -> UnifiHomelabCard(widget, viewModel, isEditMode)
             HOMELAB_KIND_UNRAID -> UnraidHomelabCard(widget, viewModel, isEditMode)
             HOMELAB_KIND_NZBHYDRA -> NzbHydraHomelabCard(widget, viewModel, isEditMode)
+            HOMELAB_KIND_IMMICH -> ImmichHomelabCard(widget, viewModel, isEditMode)
             else -> DownloadsHomelabCard(widget, viewModel, isEditMode)
         }
         if (isEditMode) {
@@ -197,9 +201,11 @@ internal fun HomelabCardFrame(
     heroImage: String? = null,
     /** What a half-width card shows instead of [content]: one centred visual over the label pill. */
     hero: (@Composable BoxScope.(square: Boolean) -> Unit)? = null,
+    /** Use the picture-card layout at every width (a photo frame), not only at half width. */
+    fullBleed: Boolean = false,
     content: @Composable ColumnScope.() -> Unit
 ) {
-    if (hero != null && widget.width != "full") {
+    if (hero != null && (widget.width != "full" || fullBleed)) {
         HomelabHeroCard(widget, icon, title, status, statusColor, onClick, heroImage, hero)
         return
     }
@@ -639,6 +645,7 @@ fun HomelabWidgetSettingsDialog(
     var hidden by remember(widget) { mutableStateOf(widget.hiddenSources.toSet()) }
     var displayMode by remember(widget) { mutableStateOf(widget.displayMode) }
     var displayTarget by remember(widget) { mutableStateOf(widget.displayTarget) }
+    var options by remember(widget) { mutableStateOf(widget.options) }
     var page by remember(widget) { mutableStateOf("sources") }
     var visSpec by remember(widget) { mutableStateOf(widget.toVisibilitySpec()) }
     val registry by viewModel.entityRegistry.collectAsState()
@@ -677,7 +684,7 @@ fun HomelabWidgetSettingsDialog(
                             placeholder = { Text(homelabKindTitle(widget.kind)) },
                             singleLine = true, modifier = Modifier.fillMaxWidth()
                         )
-                        com.jimz011apps.hki7.ui.components.SettingsSubcategory(
+                        if (homelabKindPlatforms(widget.kind).isNotEmpty()) com.jimz011apps.hki7.ui.components.SettingsSubcategory(
                             stringResource(R.string.homelab_sources_title),
                             stringResource(R.string.homelab_sources_subtitle)
                         )
@@ -692,10 +699,13 @@ fun HomelabWidgetSettingsDialog(
                                 enabled = count > 0
                             ) { on -> hidden = if (on) hidden - platform else hidden + platform }
                         }
-                        Text(
+                        if (homelabKindPlatforms(widget.kind).isNotEmpty()) Text(
                             stringResource(R.string.homelab_sources_help),
                             style = MaterialTheme.typography.bodySmall, color = appColors.onMuted
                         )
+                        if (widget.kind == HOMELAB_KIND_IMMICH) {
+                            ImmichWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
+                        }
                         if (widget.kind == HOMELAB_KIND_UNIFI) {
                             UnifiDisplayPicker(viewModel, registry, displayMode, displayTarget) { mode, target ->
                                 displayMode = mode; displayTarget = target
@@ -733,6 +743,7 @@ fun HomelabWidgetSettingsDialog(
                         hiddenSources = hidden.toList(),
                         displayMode = displayMode,
                         displayTarget = displayTarget,
+                        options = options,
                         isHidden = visSpec.hidden,
                         visibilityStart = visSpec.start,
                         visibilityEnd = visSpec.end,

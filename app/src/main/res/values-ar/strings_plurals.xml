@@ -153,12 +153,28 @@
         <item quantity="other">%1$d الكيانات</item>
     </plurals>
     <plurals name="homelab_unifi_updates">
-        <item quantity="zero">%1$d تحديثات</item>
-        <item quantity="one">%1$d تحديث</item>
-        <item quantity="two">%1$d تحديثات</item>
-        <item quantity="few">%1$d تحديثات</item>
-        <item quantity="many">%1$d تحديثات</item>
-        <item quantity="other">%1$d تحديثات</item>
+        <item quantity="zero">%1$d التحديثات</item>
+        <item quantity="one">تحديث %1$d</item>
+        <item quantity="two">%1$d التحديثات</item>
+        <item quantity="few">%1$d التحديثات</item>
+        <item quantity="many">%1$d التحديثات</item>
+        <item quantity="other">%1$d التحديثات</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="zero">%1$d العناصر</item>
+        <item quantity="one">%1$d عنصر</item>
+        <item quantity="two">%1$d العناصر</item>
+        <item quantity="few">%1$d العناصر</item>
+        <item quantity="many">%1$d العناصر</item>
+        <item quantity="other">%1$d العناصر</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="zero">%1$d منذ سنوات</item>
+        <item quantity="one">%1$d منذ عام</item>
+        <item quantity="two">%1$d منذ سنوات</item>
+        <item quantity="few">%1$d منذ سنوات</item>
+        <item quantity="many">%1$d منذ سنوات</item>
+        <item quantity="other">%1$d منذ سنوات</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="zero">%1$d الحروف</item>

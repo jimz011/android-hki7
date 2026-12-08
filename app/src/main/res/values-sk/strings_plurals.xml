@@ -115,10 +115,22 @@
         <item quantity="other">%1$d entity</item>
     </plurals>
     <plurals name="homelab_unifi_updates">
-        <item quantity="one">%1$d aktualizácia</item>
-        <item quantity="few">%1$d aktualizácií</item>
-        <item quantity="many">%1$d aktualizácií</item>
-        <item quantity="other">%1$d aktualizácií</item>
+        <item quantity="one">Aktualizácia %1$d</item>
+        <item quantity="few">%1$d aktualizácie</item>
+        <item quantity="many">%1$d aktualizácie</item>
+        <item quantity="other">%1$d aktualizácie</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d položka</item>
+        <item quantity="few">%1$d položiek</item>
+        <item quantity="many">%1$d položiek</item>
+        <item quantity="other">%1$d položiek</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">pred %1$d rokom</item>
+        <item quantity="few">pred %1$d rokmi</item>
+        <item quantity="many">pred %1$d rokmi</item>
+        <item quantity="other">pred %1$d rokmi</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d písmeno</item>

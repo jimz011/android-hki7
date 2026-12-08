@@ -4,4 +4,14 @@
         <item quantity="one">%1$d aggiornamento</item>
         <item quantity="other">%1$d aggiornamenti</item>
     </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">%1$d anno fa</item>
+        <item quantity="many">%1$d anni fa</item>
+        <item quantity="other">%1$d anni fa</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d elemento</item>
+        <item quantity="many">%1$d elementi</item>
+        <item quantity="other">%1$d elementi</item>
+    </plurals>
 </resources>

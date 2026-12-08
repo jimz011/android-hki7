@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,Δεν ήταν δυνατή
 homelab_media_tab_tv,,TV,τηλεόραση,
 homelab_media_tab_movies,,Movies,Κινηματογράφος,
 homelab_media_tab_music,,Music,Μουσική,
+connected_apps_immich,,Immich,Ίμμιχ,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Φωτογραφίες, αναμνήσεις, άλμπουμ και άτομα από τον διακομιστή Immich",
+connected_apps_immich_connected,,Connected to %1$s,Συνδέθηκε στο %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Ίμμιχ,
+settings_subtitle_immich,,Your photo library on the dashboard,Η βιβλιοθήκη φωτογραφιών σας στον πίνακα ελέγχου,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","Το HKI 7 συνομιλεί με τον διακομιστή Immich απευθείας με ένα κλειδί API. Λειτουργεί οπουδήποτε είναι προσβάσιμη αυτή η διεύθυνση: στο σπίτι, μέσω VPN ή μέσω του αντίστροφου διακομιστή μεσολάβησης.",don't translate HKI 7
+immich_settings_server,,Immich server,Διακομιστής Immich,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Δημιουργήστε ένα στο Immich στις Ρυθμίσεις λογαριασμού, Κλειδιά API. Η ανάγνωση στοιχείων, άλμπουμ, ατόμων, αναμνήσεων και πληροφοριών διακομιστή είναι αρκετή. προσθέστε ενημέρωση στοιχείων για να επισημάνετε τα αγαπημένα.",
+immich_settings_sso,,Single sign-on,Ενιαία σύνδεση,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Απαιτείται μόνο όταν μια σελίδα σύνδεσης (όπως το Authentik ή άλλος διακομιστής μεσολάβησης OIDC) βρίσκεται μπροστά από το Immich. Συνδεθείτε στη σελίδα εδώ μία φορά και, στη συνέχεια, πατήστε Τέλος. Η συνεδρία αποστέλλεται μόνο στον Immich.",
+immich_sign_in,,Sign in to Immich,Συνδεθείτε στο Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Αποθηκεύτηκε. Προσθέστε το γραφικό στοιχείο Immich από το εργαλείο επιλογής γραφικών στοιχείων.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Καταργεί τη διεύθυνση Immich και το κλειδί API από αυτήν τη συσκευή.,
+homelab_immich_title,,Immich,Ίμμιχ,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Μια κορνίζα, ένα πλέγμα ή στατιστικά βιβλιοθήκης από τον Immich: αναμνήσεις, αγαπημένα, ένα άλμπουμ ή ένα άτομο",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Ρυθμίστε το Immich στις Ρυθμίσεις, Συνδεδεμένες εφαρμογές.",
+immich_unreachable,,Immich is not reachable,Το Immich δεν είναι προσβάσιμο,
+immich_source_memories,,On this day,Την ημέρα αυτή,
+immich_source_recent,,Recent,Πρόσφατος,
+immich_source_random,,Random,Τυχαίος,
+immich_source_favorites,,Favourites,Αγαπημένα,
+immich_source_album,,Album,Αλμπουμ,
+immich_source_person,,Person,Πρόσωπο,
+immich_tab_albums,,Albums,Άλμπουμ,
+immich_tab_people,,People,Ανθρωποι,
+immich_no_memories,,No memories for today,Δεν υπάρχουν αναμνήσεις για σήμερα,
+immich_no_photos,,No photos here yet,Δεν υπάρχουν φωτογραφίες ακόμα εδώ,
+immich_no_albums,,No albums,Χωρίς άλμπουμ,
+immich_no_people,,No named people,Δεν υπάρχουν επώνυμα άτομα,
+immich_nothing_to_pick,,Nothing to choose from,Δεν υπάρχει τίποτα για να διαλέξετε,
+immich_stat_photos,,Photos,Φωτογραφίες,
+immich_stat_videos,,Videos,Βίντεο,
+immich_stat_items,,"%1$,d items","%1$,d στοιχεία","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),Χρησιμοποιούνται %1$s από %2$s (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Μια κορνίζα, ένα πλέγμα από μικρογραφίες ή στατιστικά στοιχεία βιβλιοθήκης",
+immich_display_slideshow,,Photo frame,Κορνίζα φωτογραφιών,
+immich_display_grid,,Grid,Πλέγμα,
+immich_display_stats,,Statistics,Στατιστική,
+immich_source_title,,Pictures from,Εικόνες από,
+immich_interval_title,,Next picture every,Επόμενη φωτογραφία κάθε,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Η κορνίζα αλλάζει την εικόνα με αυτόν τον ρυθμό. Ένα πλέγμα στο μισό πλάτος λειτουργεί και ως κορνίζα.,
+immich_years_ago,one,%1$d year ago,%1$d πριν από ένα χρόνο,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d πριν από χρόνια,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,%1$d στοιχείο,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d στοιχεία,app fills in %1$d — keep them
 logs_title,,Connection log,Ημερολόγιο σύνδεσης,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Τι έκανε η σύνδεση της εφαρμογής με Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ημερολόγιο σύνδεσης,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Τα σημεία πρόσβασης UniFi παραθέτουν τους συνδεδεμένους πελάτες τους και ένας κωδικός QR Wi-Fi μπορεί να απενεργοποιηθεί ξανά. Το Unraid δείχνει χρησιμοποιημένο και συνολικό χώρο δίπλα σε κάθε ποσοστό και το NZBHydra μπορεί να συνδεθεί μέσω μιας σελίδας σύνδεσης, όπως το OIDC, για να χρησιμοποιήσει το δικό του πρόγραμμα λήψης.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Το γραφικό στοιχείο UniFi μπορεί να εμφανίσει ένα δίκτυο Wi-Fi με τον κωδικό QR, τις συσκευές του, τους πελάτες του ή την επισκεψιμότητα στο Διαδίκτυο αντί για την επισκόπηση. Το γραφικό στοιχείο ""Λήψεις"" μπορεί να διαβάσει την ουρά του SABnzbd απευθείας, με ζωντανές ταχύτητες και κάθε λήψη, και το Plex Recently Added βρίσκει επίσης αισθητήρες που έχουν ρυθμιστεί στο YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Οι κάμερες, τα κουδούνια και οι αισθητήρες UniFi Protect εμφανίζονται στη σελίδα UniFi με ζωντανή προβολή, τα χειριστήρια τους και την τελευταία ημέρα των εκδηλώσεων με στιγμιότυπα και κλιπ που μπορείτε να παίξετε με ταχύτητα έως και 4 φορές ή να παραλείψετε 10 δευτερόλεπτα κάθε φορά. Η ουρά ""Λήψεις"" μπορεί να διακόψει, να συνεχίσει ή να σταματήσει κάθε λήψη και ολόκληρη την ουρά, και τα κοντέινερ Unraid έχουν ένα μενού για έναρξη, διακοπή, επανεκκίνηση ή παύση με την κατάστασή τους. Επιπλέον: ρυθμίσεις NZBHydra ανά σπίτι, στοιχεία ελέγχου οικογενειακής προβολής για τις σελίδες του αρχικού εργαστηρίου, ένα ψηλότερο εργαλείο επιλογής γραφικών στοιχείων, ο σωστός ηλιακός αισθητήρας για παραγωγή σήμερα, περισσότερες φωτογραφίες προϊόντων UniFi και μια επιδιόρθωση για σφάλμα κατά την επιλογή μιας συσκευής στο Find my devices.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Το Immich είναι μια νέα συνδεδεμένη εφαρμογή. Προσθέστε το γραφικό στοιχείο Immich ως κορνίζα, πλέγμα ή στατιστικά βιβλιοθήκης, με εικόνες από αυτήν την ημέρα, πρόσφατες, τυχαίες, αγαπημένα, άλμπουμ ή άτομο. Πατήστε το για περιήγηση σε αναμνήσεις, άλμπουμ και άτομα, αναπαραγωγή βίντεο και επισήμανση αγαπημένων.",
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,

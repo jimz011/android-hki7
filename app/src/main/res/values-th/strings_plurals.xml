@@ -58,7 +58,13 @@
         <item quantity="other">%1$d เอนทิตี</item>
     </plurals>
     <plurals name="homelab_unifi_updates">
-        <item quantity="other">อัปเดต %1$d รายการ</item>
+        <item quantity="other">%1$d อัปเดต</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="other">%1$d รายการ</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="other">%1$d ปีที่แล้ว</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="other">%1$d ตัวอักษร</item>

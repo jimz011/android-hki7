@@ -64,6 +64,7 @@ import androidx.compose.material.icons.automirrored.filled.Notes
 import androidx.compose.material.icons.automirrored.filled.ShortText
 import androidx.compose.material.icons.automirrored.filled.ShowChart
 import androidx.compose.material.icons.automirrored.filled.ViewQuilt
+import androidx.compose.material.icons.filled.PhotoLibrary
 import androidx.compose.material.icons.filled.Dns
 import androidx.compose.material.icons.filled.Download
 import androidx.compose.material.icons.filled.Movie
@@ -3290,6 +3291,8 @@ fun AddRoomWidgetDialog(
     }
     val hydraConfigured by remember(context) { com.jimz011apps.hki7.data.NzbHydraStore.configuredFlow(context) }.collectAsState(initial = true)
     // Demo mode has a canned Hydra, which the call sites flag as a "nzbhydra" platform.
+    val immichConfigured by remember(context) { com.jimz011apps.hki7.data.ImmichStore.configuredFlow(context) }.collectAsState(initial = true)
+    val immichUnavailableReason = if (immichConfigured) null else R.string.homelab_requires_immich
     val nzbhydraUnavailableReason = if (hydraConfigured || "nzbhydra" in homelabPlatforms) null else R.string.homelab_requires_nzbhydra
     val topWidgets = buildList {
         if (onAddHomelabWidget != null) {
@@ -3301,6 +3304,7 @@ fun AddRoomWidgetDialog(
             add(PickerWidget(Icons.Default.Router, R.string.homelab_unifi_title, R.string.homelab_unifi_description, "unifi ubiquiti network wifi access point switch gateway clients", WidgetPickerCategory.HOMELAB, unavailableReason = unifiUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_UNIFI); onDismiss() })
             add(PickerWidget(Icons.Default.Dns, R.string.homelab_unraid_title, R.string.homelab_unraid_description, "unraid nas server array disks docker containers vm storage", WidgetPickerCategory.HOMELAB, unavailableReason = unraidUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_UNRAID); onDismiss() })
             add(PickerWidget(Icons.Default.TravelExplore, R.string.homelab_nzbhydra_title, R.string.homelab_nzbhydra_description, "nzbhydra hydra usenet nzb search indexer", WidgetPickerCategory.HOMELAB, unavailableReason = nzbhydraUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_NZBHYDRA); onDismiss() })
+            add(PickerWidget(Icons.Default.PhotoLibrary, R.string.homelab_immich_title, R.string.homelab_immich_description, "immich photos pictures memories on this day album people slideshow photo frame gallery", WidgetPickerCategory.HOMELAB, unavailableReason = immichUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_IMMICH); onDismiss() })
         }
         if (onAddAdaptiveLightingWidget != null) add(
             PickerWidget(

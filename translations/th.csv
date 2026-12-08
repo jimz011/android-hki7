@@ -3415,7 +3415,7 @@ homelab_unifi_title,,UniFi Network,เครือข่ายยูนิไฟ
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance",ภาพรวมอุปกรณ์ UniFi ไคลเอนต์ และการรับส่งข้อมูลอินเทอร์เน็ตของคุณ,
 homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d ออนไลน์ · ลูกค้า %3$d,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
-homelab_unifi_updates,other,%1$d updates,อัปเดต %1$d รายการ,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d อัปเดต,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,ต้องการการรวมเครือข่าย UniFi ใน Home Assistant,don't translate Home Assistant
 homelab_unraid_title,,Unraid,ยกเลิกการจู่โจม,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server",การใช้งานอาร์เรย์ CPU หน่วยความจำ ดิสก์ และคอนเทนเนอร์ของเซิร์ฟเวอร์ Unraid ของคุณ,
@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,คลิปนี้เล�
 homelab_media_tab_tv,,TV,ทีวี,
 homelab_media_tab_movies,,Movies,ภาพยนตร์,
 homelab_media_tab_music,,Music,ดนตรี,
+connected_apps_immich,,Immich,อิมมิช,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server",รูปภาพ ความทรงจำ อัลบั้ม และผู้คนจากเซิร์ฟเวอร์ Immich ของคุณ,
+connected_apps_immich_connected,,Connected to %1$s,เชื่อมต่อกับ %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,อิมมิช,
+settings_subtitle_immich,,Your photo library on the dashboard,คลังรูปภาพของคุณบนแดชบอร์ด,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.",HKI 7 พูดคุยกับเซิร์ฟเวอร์ Immich ของคุณโดยตรงด้วยคีย์ API มันทำงานได้ทุกที่ที่เข้าถึงที่อยู่นั้นได้: ที่บ้าน ผ่าน VPN หรือผ่านพร็อกซีย้อนกลับของคุณ,don't translate HKI 7
+immich_settings_server,,Immich server,เซิร์ฟเวอร์อิมมิช,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","สร้างหนึ่งใน Immich ภายใต้การตั้งค่าบัญชี, คีย์ API การอ่านเนื้อหา อัลบั้ม ผู้คน ความทรงจำ และข้อมูลเซิร์ฟเวอร์ก็เพียงพอแล้ว เพิ่มการอัปเดตเนื้อหาเพื่อทำเครื่องหมายรายการโปรด",
+immich_settings_sso,,Single sign-on,การลงชื่อเข้าใช้เพียงครั้งเดียว,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.",จำเป็นเฉพาะเมื่อมีหน้าลงชื่อเข้าใช้ (เช่น Authentik หรือพร็อกซี OIDC อื่น) อยู่ด้านหน้า Immich ลงชื่อเข้าใช้เพจที่นี่หนึ่งครั้ง จากนั้นแตะเสร็จสิ้น เซสชั่นจะถูกส่งไปยังอิมมิชเท่านั้น,
+immich_sign_in,,Sign in to Immich,ลงชื่อเข้าใช้อิมมิช,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,บันทึกแล้ว เพิ่มวิดเจ็ต Immich จากตัวเลือกวิดเจ็ต,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,ลบที่อยู่ Immich และคีย์ API ออกจากอุปกรณ์นี้,
+homelab_immich_title,,Immich,อิมมิช,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person",สถิติกรอบรูป ตาราง หรือคลังจาก Immich: ความทรงจำ รายการโปรด อัลบั้ม หรือบุคคล,
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.",ตั้งค่า Immich ภายใต้การตั้งค่า แอพที่เชื่อมต่อ,
+immich_unreachable,,Immich is not reachable,อิมมิชไม่สามารถเข้าถึงได้,
+immich_source_memories,,On this day,ในวันนี้,
+immich_source_recent,,Recent,ล่าสุด,
+immich_source_random,,Random,สุ่ม,
+immich_source_favorites,,Favourites,รายการโปรด,
+immich_source_album,,Album,อัลบั้ม,
+immich_source_person,,Person,บุคคล,
+immich_tab_albums,,Albums,อัลบั้ม,
+immich_tab_people,,People,ประชากร,
+immich_no_memories,,No memories for today,ไม่มีความทรงจำสำหรับวันนี้,
+immich_no_photos,,No photos here yet,ยังไม่มีรูปถ่ายที่นี่,
+immich_no_albums,,No albums,ไม่มีอัลบั้ม,
+immich_no_people,,No named people,ไม่มีชื่อบุคคล,
+immich_nothing_to_pick,,Nothing to choose from,ไม่มีอะไรให้เลือก,
+immich_stat_photos,,Photos,ภาพถ่าย,
+immich_stat_videos,,Videos,วิดีโอ,
+immich_stat_items,,"%1$,d items","%1$,d รายการ","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s จาก %2$s ใช้แล้ว (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics",กรอบรูป ตารางภาพขนาดย่อ หรือสถิติของห้องสมุด,
+immich_display_slideshow,,Photo frame,กรอบรูป,
+immich_display_grid,,Grid,กริด,
+immich_display_stats,,Statistics,สถิติ,
+immich_source_title,,Pictures from,รูปภาพจาก,
+immich_interval_title,,Next picture every,ภาพต่อไปทุก ๆ,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,กรอบรูปจะเปลี่ยนภาพตามจังหวะนี้ เส้นตารางที่มีความกว้างครึ่งหนึ่งก็สามารถใช้เป็นกรอบรูปได้เช่นกัน,
+immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d ปีที่แล้ว,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d รายการ,app fills in %1$d — keep them
 logs_title,,Connection log,บันทึกการเชื่อมต่อ,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,การเชื่อมต่อของแอปกับ Home Assistant กำลังทำอะไรอยู่,don't translate Home Assistant
 logs_empty,,Connection log,บันทึกการเชื่อมต่อ,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",จุดเชื่อมต่อ UniFi แสดงรายการไคลเอนต์ที่เชื่อมต่อ และสามารถปิดรหัส QR ของ Wi-Fi ได้อีกครั้ง Unraid แสดงการใช้และพื้นที่ทั้งหมดถัดจากแต่ละเปอร์เซ็นต์ และ NZBHydra สามารถลงชื่อเข้าใช้ผ่านหน้าลงชื่อเข้าใช้ครั้งเดียว เช่น OIDC เพื่อใช้ตัวดาวน์โหลดของตัวเอง,
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",วิดเจ็ต UniFi สามารถแสดงเครือข่าย Wi-Fi หนึ่งเครือข่ายพร้อมโค้ด QR อุปกรณ์ ไคลเอนต์ หรือการรับส่งข้อมูลอินเทอร์เน็ต แทนที่จะเป็นภาพรวม วิดเจ็ตดาวน์โหลดสามารถอ่านคิวของ SABnzbd ได้โดยตรงด้วยความเร็วสดและทุกการดาวน์โหลด และ Plex ที่เพิ่มล่าสุดยังค้นหาเซ็นเซอร์ที่ตั้งค่าใน YAML,
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",กล้อง UniFi Protect กริ่งประตู และเซ็นเซอร์จะปรากฏบนหน้า UniFi พร้อมไลฟ์วิว ส่วนควบคุมและวันสุดท้ายของเหตุการณ์พร้อมสแนปชอตและคลิปที่คุณสามารถเล่นด้วยความเร็วสูงสุด 4 เท่าหรือข้ามผ่านครั้งละ 10 วินาที คิวการดาวน์โหลดสามารถหยุดชั่วคราว ดำเนินการต่อหรือหยุดการดาวน์โหลดแต่ละครั้งและคิวทั้งหมดได้ และคอนเทนเนอร์ Unraid มีเมนูสำหรับเริ่ม หยุด รีสตาร์ท หรือหยุดชั่วคราวตามสถานะ เพิ่มเติม: การตั้งค่า NZBHydra สำหรับแต่ละบ้าน การควบคุมมุมมองครอบครัวสำหรับหน้าห้องปฏิบัติการที่บ้าน ตัวเลือกวิดเจ็ตที่สูงขึ้น เซ็นเซอร์แสงอาทิตย์ที่เหมาะสมสำหรับการผลิตในปัจจุบัน รูปภาพผลิตภัณฑ์ UniFi เพิ่มเติม และการแก้ไขข้อขัดข้องเมื่อเลือกอุปกรณ์ในค้นหาอุปกรณ์ของฉัน,
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich เป็นแอปที่เชื่อมต่อใหม่ เพิ่มวิดเจ็ต Immich เป็นกรอบรูป ตารางหรือสถิติไลบรารี พร้อมรูปภาพจากวันนี้ ล่าสุด สุ่ม รายการโปรด อัลบั้ม หรือบุคคล แตะเพื่อเลือกดูความทรงจำ อัลบั้ม และผู้คน เล่นวิดีโอ และทำเครื่องหมายรายการโปรด,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

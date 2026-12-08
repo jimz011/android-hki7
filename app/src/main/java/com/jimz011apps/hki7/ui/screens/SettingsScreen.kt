@@ -43,6 +43,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Logout
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
+import androidx.compose.material.icons.filled.PhotoLibrary
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.BatterySaver
 import androidx.compose.material.icons.filled.ChevronRight
@@ -268,7 +269,7 @@ import java.util.UUID
 import coil3.compose.AsyncImage
 
 private enum class SettingsSection {
-    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, NFC_TAGS, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
+    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, IMMICH, NFC_TAGS, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
 }
 
 /** The Home Assistant frontend paths reachable from the Home Assistant category. */
@@ -370,6 +371,7 @@ private fun sectionTitle(section: SettingsSection): String = stringResource(when
     SettingsSection.CONNECTED_APPS -> R.string.settings_title_connected_apps
     SettingsSection.TIDYSHOP -> R.string.settings_title_tidyshop
     SettingsSection.NZBHYDRA -> R.string.settings_title_nzbhydra
+    SettingsSection.IMMICH -> R.string.settings_title_immich
     SettingsSection.NFC_TAGS -> R.string.settings_title_nfc_tags
     SettingsSection.BACKUP_RESTORE -> R.string.settings_title_backup_restore
     SettingsSection.ACCOUNT -> R.string.settings_title_account
@@ -405,6 +407,7 @@ private fun sectionSubtitle(section: SettingsSection): String = stringResource(w
     SettingsSection.CONNECTED_APPS -> R.string.settings_subtitle_connected_apps
     SettingsSection.TIDYSHOP -> R.string.settings_subtitle_tidyshop
     SettingsSection.NZBHYDRA -> R.string.settings_subtitle_nzbhydra
+    SettingsSection.IMMICH -> R.string.settings_subtitle_immich
     SettingsSection.NFC_TAGS -> R.string.settings_subtitle_nfc_tags
     SettingsSection.ABOUT -> R.string.settings_subtitle_about
     SettingsSection.LICENSE -> R.string.settings_subtitle_license
@@ -432,7 +435,7 @@ private fun sectionIcon(section: SettingsSection): ImageVector = when (section) 
     SettingsSection.DEVICE -> Icons.Default.PhoneAndroid
     SettingsSection.BACKUP_RESTORE -> Icons.Default.Backup
     SettingsSection.FAMILY_SHARING -> Icons.Default.Shield
-    SettingsSection.CONNECTED_APPS, SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA -> Icons.Default.Extension
+    SettingsSection.CONNECTED_APPS, SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH -> Icons.Default.Extension
     SettingsSection.NFC_TAGS -> Icons.Default.Nfc
     SettingsSection.ABOUT -> Icons.Default.Info
     SettingsSection.LICENSE -> Icons.Default.Description
@@ -447,7 +450,7 @@ private fun parentSection(section: SettingsSection): SettingsSection = when (sec
     SettingsSection.CORNERS, SettingsSection.ICONS -> SettingsSection.APPEARANCE
     SettingsSection.NAV_BAR, SettingsSection.MEDIA_PLAYERS, SettingsSection.POPUPS -> SettingsSection.DASHBOARD
     SettingsSection.PROFILE -> SettingsSection.ACCOUNT
-    SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA -> SettingsSection.CONNECTED_APPS
+    SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH -> SettingsSection.CONNECTED_APPS
     else -> SettingsSection.MENU
 }
 
@@ -468,6 +471,7 @@ fun SettingsDialog(
         SETTINGS_ROUTE_FAMILY_EVENTS -> SettingsSection.FAMILY_SHARING
         SETTINGS_ROUTE_TIDYSHOP -> SettingsSection.TIDYSHOP
         com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_NZBHYDRA -> SettingsSection.NZBHYDRA
+        com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH -> SettingsSection.IMMICH
         SETTINGS_ROUTE_NFC_TAGS -> SettingsSection.NFC_TAGS
         else -> SettingsSection.MENU
     }
@@ -3364,6 +3368,18 @@ fun SettingsDialog(
                                 stringResource(R.string.connected_apps_nzbhydra),
                                 nzbHydraConnectedAppsSubtitle(),
                             ) { section = SettingsSection.NZBHYDRA }
+                            SettingsChoice(
+                                Icons.Default.PhotoLibrary,
+                                stringResource(R.string.connected_apps_immich),
+                                immichConnectedAppsSubtitle(),
+                            ) { section = SettingsSection.IMMICH }
+                        }
+                        SettingsSection.IMMICH -> {
+                            SettingsSubcategory(
+                                stringResource(R.string.connected_apps_immich),
+                                stringResource(R.string.settings_subtitle_immich)
+                            )
+                            ImmichSettingsContent(panel = { content -> SettingsPanel(content) })
                         }
                         SettingsSection.NZBHYDRA -> {
                             val openTopLevel = com.jimz011apps.hki7.ui.components.LocalOpenTopLevelRoute.current

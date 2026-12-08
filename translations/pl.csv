@@ -3454,10 +3454,10 @@ homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home
 homelab_unifi_title,,UniFi Network,Sieć UniFi,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Twoje urządzenia UniFi, klienci i ruch internetowy w skrócie",
 homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d klienci,app fills in %1$d %2$d %3$d — keep them
-homelab_unifi_updates,one,%1$d update,%1$d aktualizacja,app fills in %1$d — keep them
-homelab_unifi_updates,other,%1$d updates,%1$d aktualizacji,app fills in %1$d — keep them
-homelab_unifi_updates,few,,%1$d aktualizacji,
-homelab_unifi_updates,many,,%1$d aktualizacji,
+homelab_unifi_updates,one,%1$d update,Aktualizacja %1$d,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d aktualizacje,app fills in %1$d — keep them
+homelab_unifi_updates,few,,%1$d aktualizacje,
+homelab_unifi_updates,many,,%1$d aktualizacje,
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Wymaga integracji sieci UniFi w Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Wykorzystanie macierzy, procesor, pamięć, dyski i kontenery serwera Unraid",
@@ -3515,6 +3515,55 @@ protect_clip_failed,,This clip could not be played.,Nie można odtworzyć tego k
 homelab_media_tab_tv,,TV,telewizja,
 homelab_media_tab_movies,,Movies,Kino,
 homelab_media_tab_music,,Music,Muzyka,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Zdjęcia, wspomnienia, albumy i osoby z Twojego serwera Immich",
+connected_apps_immich_connected,,Connected to %1$s,Połączono z %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Twoja biblioteka zdjęć na pulpicie nawigacyjnym,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 komunikuje się bezpośrednio z Twoim serwerem Immich za pomocą klucza API. Działa wszędzie tam, gdzie ten adres jest osiągalny: w domu, przez VPN lub za pośrednictwem zwrotnego proxy.",don't translate HKI 7
+immich_settings_server,,Immich server,Serwer Immich,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Utwórz go w Immich w obszarze Ustawienia konta, Klucze API. Wystarczy czytać zasoby, albumy, osoby, wspomnienia i informacje o serwerze; dodaj aktualizację zasobów, aby oznaczyć ulubione.",
+immich_settings_sso,,Single sign-on,Pojedyncze logowanie,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Potrzebne tylko wtedy, gdy strona logowania (taka jak Authentik lub inny serwer proxy OIDC) znajduje się przed Immichem. Zaloguj się raz na tej stronie, a następnie dotknij Gotowe. Sesja jest wysyłana wyłącznie do Immicha.",
+immich_sign_in,,Sign in to Immich,Zaloguj się do Immicha,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Zapisano. Dodaj widżet Immich z selektora widżetów.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,Usuwa adres Immich i klucz API z tego urządzenia.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Ramka na zdjęcia, siatka lub statystyki biblioteczne z Immich: wspomnienia, ulubione, album lub osoba",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Skonfiguruj Immich w Ustawieniach, Połączone aplikacje.",
+immich_unreachable,,Immich is not reachable,Immich jest nieosiągalny,
+immich_source_memories,,On this day,Tego dnia,
+immich_source_recent,,Recent,Ostatni,
+immich_source_random,,Random,Losowy,
+immich_source_favorites,,Favourites,Ulubione,
+immich_source_album,,Album,Album,
+immich_source_person,,Person,Osoba,
+immich_tab_albums,,Albums,Albumy,
+immich_tab_people,,People,Ludzie,
+immich_no_memories,,No memories for today,Żadnych wspomnień na dzisiaj,
+immich_no_photos,,No photos here yet,Nie ma tu jeszcze żadnych zdjęć,
+immich_no_albums,,No albums,Brak albumów,
+immich_no_people,,No named people,Brak wymienionych osób,
+immich_nothing_to_pick,,Nothing to choose from,Nie ma w czym wybierać,
+immich_stat_photos,,Photos,Zdjęcia,
+immich_stat_videos,,Videos,Filmy,
+immich_stat_items,,"%1$,d items","%1$,d elementy","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s z %2$s używane (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Ramka na zdjęcia, siatka miniatur lub statystyki biblioteczne",
+immich_display_slideshow,,Photo frame,Ramka na zdjęcia,
+immich_display_grid,,Grid,Siatka,
+immich_display_stats,,Statistics,Statystyka,
+immich_source_title,,Pictures from,Zdjęcia z,
+immich_interval_title,,Next picture every,Następne zdjęcie co,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Ramka zmienia obraz w tym tempie. Siatka o połowie szerokości działa również jako ramka na zdjęcia.,
+immich_years_ago,one,%1$d year ago,%1$d rok temu,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d lat temu,app fills in %1$d — keep them
+immich_years_ago,few,,%1$d lat temu,
+immich_years_ago,many,,%1$d lat temu,
+immich_item_count,one,%1$d item,%1$d element,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d elementy,app fills in %1$d — keep them
+immich_item_count,few,,%1$d elementy,
+immich_item_count,many,,%1$d elementy,
 logs_title,,Connection log,Dziennik połączeń,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Co robi połączenie aplikacji z Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Dziennik połączeń,
@@ -3700,6 +3749,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","Punkty dostępu UniFi wyświetlają listę podłączonych klientów, a kod QR Wi-Fi można ponownie wyłączyć. Unraid pokazuje zajęte i całkowite miejsce obok każdego procentu, a NZBHydra może zalogować się za pośrednictwem strony pojedynczego logowania, takiej jak OIDC, aby skorzystać z własnego narzędzia do pobierania.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Widget UniFi może zamiast przeglądu pokazać jedną sieć Wi-Fi z jej kodem QR, jej urządzeniami, klientami lub ruchem internetowym. Widget Pobrane może bezpośrednio odczytać kolejkę SABnzbd, wyświetlając aktualne prędkości i każde pobranie, a Plex Ostatnio dodane wyszukuje również czujniki skonfigurowane w YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Kamery, dzwonki do drzwi i czujniki UniFi Protect pojawiają się na stronie UniFi z podglądem na żywo, ich sterowaniem i ostatnim dniem wydarzeń ze migawkami i klipami, które można odtwarzać z prędkością do 4 razy większą lub pomijać 10 sekund na raz. Kolejka Pobrań może wstrzymywać, wznawiać lub zatrzymywać każde pobieranie i całą kolejkę, a kontenery Unraid mają menu umożliwiające uruchamianie, zatrzymywanie, ponowne uruchamianie lub wstrzymywanie pobierania wraz z ich stanem. Plus: ustawienia NZBHydra dla każdego domu, elementy sterujące widokiem rodzinnym dla stron laboratorium domowego, wyższy selektor widżetów, odpowiedni czujnik słoneczny do dzisiejszej produkcji, więcej zdjęć produktów UniFi i poprawka powodująca awarię podczas wybierania urządzenia w Znajdź moje urządzenia.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich to nowa, połączona aplikacja. Dodaj widżet Immich jako ramkę na zdjęcia, siatkę lub statystyki biblioteczne ze zdjęciami z tego dnia, najnowszymi, losowymi, ulubionymi, albumem lub osobą. Stuknij, aby przeglądać wspomnienia, albumy i osoby, odtwarzać filmy i oznaczać ulubione.",
 security_entity_count,one,%1$d entity,Podmiot %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d podmioty,app fills in %1$d — keep them
 security_entity_count,few,,%1$d podmioty,

@@ -78,7 +78,15 @@
     </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d frissítés</item>
-        <item quantity="other">%1$d frissítés</item>
+        <item quantity="other">%1$d frissítések</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d elem</item>
+        <item quantity="other">%1$d elem</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">%1$d éve</item>
+        <item quantity="other">%1$d évvel ezelőtt</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d levél</item>

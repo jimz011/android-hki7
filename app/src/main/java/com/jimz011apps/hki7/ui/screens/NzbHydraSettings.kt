@@ -59,7 +59,7 @@ import com.jimz011apps.hki7.ui.utils.MdiIcon
 import kotlinx.coroutines.launch
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 
-private sealed interface TestState {
+internal sealed interface TestState {
     data object Idle : TestState
     data object Running : TestState
     data class Ok(val detail: String) : TestState
@@ -301,7 +301,7 @@ internal fun NzbHydraSettingsContent(
 /** Hydra's own web page, for signing in through whatever login sits in front of it. */
 @android.annotation.SuppressLint("SetJavaScriptEnabled")
 @Composable
-private fun HydraSignInWebView(url: String) {
+internal fun HydraSignInWebView(url: String) {
     androidx.compose.ui.viewinterop.AndroidView(
         factory = { ctx ->
             android.webkit.WebView(ctx).apply {
@@ -325,7 +325,7 @@ private fun HydraSignInWebView(url: String) {
 }
 
 @Composable
-private fun SettingsInfoCard(icon: String, text: String) {
+internal fun SettingsInfoCard(icon: String, text: String) {
     val appColors = LocalHKIAppColors.current
     Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         MdiIcon(icon, size = 20.dp, tint = appColors.onMuted)
@@ -334,7 +334,7 @@ private fun SettingsInfoCard(icon: String, text: String) {
 }
 
 @Composable
-private fun SecretField(value: String, onChange: (String) -> Unit, label: String) {
+internal fun SecretField(value: String, onChange: (String) -> Unit, label: String) {
     var visible by remember { mutableStateOf(false) }
     OutlinedTextField(
         value = value, onValueChange = onChange,
@@ -351,7 +351,7 @@ private fun SecretField(value: String, onChange: (String) -> Unit, label: String
 }
 
 @Composable
-private fun TestRow(state: TestState, enabled: Boolean, onTest: () -> Unit) {
+internal fun TestRow(state: TestState, enabled: Boolean, onTest: () -> Unit) {
     val appColors = LocalHKIAppColors.current
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         OutlinedButton(onClick = onTest, enabled = enabled && state != TestState.Running) {

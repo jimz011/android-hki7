@@ -58,7 +58,13 @@
         <item quantity="other">%1$d 엔터티</item>
     </plurals>
     <plurals name="homelab_unifi_updates">
-        <item quantity="other">업데이트 %1$d개</item>
+        <item quantity="other">%1$d 업데이트</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="other">%1$d 항목</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="other">%1$d년 전</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="other">%1$d 글자</item>

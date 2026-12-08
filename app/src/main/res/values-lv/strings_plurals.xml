@@ -100,6 +100,16 @@
         <item quantity="one">%1$d atjauninājums</item>
         <item quantity="other">%1$d atjauninājumi</item>
     </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="zero">%1$d vienumi</item>
+        <item quantity="one">%1$d vienums</item>
+        <item quantity="other">%1$d vienumi</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="zero">pirms %1$d gadiem</item>
+        <item quantity="one">pirms %1$d gada</item>
+        <item quantity="other">pirms %1$d gadiem</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="zero">%1$d burti</item>
         <item quantity="one">%1$d burtu</item>

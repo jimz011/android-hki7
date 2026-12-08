@@ -2002,7 +2002,7 @@ data class HKIHomelabWidget(
     override val id: String,
     override val width: String = "full",
     /** [HOMELAB_KIND_DOWNLOADS] | [HOMELAB_KIND_MEDIA] | [HOMELAB_KIND_ADGUARD] | [HOMELAB_KIND_OMBI] |
-     *  [HOMELAB_KIND_PLEX_RECENT] | [HOMELAB_KIND_UNIFI] | [HOMELAB_KIND_UNRAID] | [HOMELAB_KIND_NZBHYDRA]. */
+     *  [HOMELAB_KIND_PLEX_RECENT] | [HOMELAB_KIND_UNIFI] | [HOMELAB_KIND_UNRAID] | [HOMELAB_KIND_NZBHYDRA] | [HOMELAB_KIND_IMMICH]. */
     val kind: String = HOMELAB_KIND_DOWNLOADS,
     val title: String? = null,
     val isSquare: Boolean = false,
@@ -2015,6 +2015,8 @@ data class HKIHomelabWidget(
     val displayMode: String? = null,
     /** The item [displayMode] is about, by name (UniFi wifi: the WLAN). Null picks the first. */
     val displayTarget: String? = null,
+    /** Kind-specific settings (Immich: source, album or person id, slideshow interval). */
+    val options: Map<String, String> = emptyMap(),
     override val isHidden: Boolean = false,
     override val visibilityStart: String? = null,
     override val visibilityEnd: String? = null,
@@ -2035,6 +2037,7 @@ const val HOMELAB_KIND_PLEX_RECENT = "plex_recent"
 const val HOMELAB_KIND_UNIFI = "unifi"
 const val HOMELAB_KIND_UNRAID = "unraid"
 const val HOMELAB_KIND_NZBHYDRA = "nzbhydra"
+const val HOMELAB_KIND_IMMICH = "immich"
 
 @Serializable
 @SerialName("battery_card")

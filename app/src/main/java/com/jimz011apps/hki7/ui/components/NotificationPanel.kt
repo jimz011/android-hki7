@@ -100,6 +100,7 @@ const val SETTINGS_ROUTE_TIDYSHOP = "connected_apps_tidyshop"
 
 /** Route for Settings › Connected apps › NZBHydra, used by the NZBHydra search page's setup prompt. */
 const val SETTINGS_ROUTE_NZBHYDRA = "connected_apps_nzbhydra"
+const val SETTINGS_ROUTE_IMMICH = "connected_apps_immich"
 
 /** Route for Settings › NFC tags. */
 const val SETTINGS_ROUTE_NFC_TAGS = "nfc_tags"

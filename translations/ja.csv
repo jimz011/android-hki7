@@ -3415,7 +3415,7 @@ homelab_unifi_title,,UniFi Network,ユニファイネットワーク,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance",UniFi デバイス、クライアント、インターネット トラフィックの概要,
 homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d オンライン · %3$d クライアント,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
-homelab_unifi_updates,other,%1$d updates,%1$d 件のアップデート,app fills in %1$d — keep them
+homelab_unifi_updates,other,%1$d updates,%1$d の更新,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Home Assistant での UniFi Network 統合が必要です。,don't translate Home Assistant
 homelab_unraid_title,,Unraid,アンレイド,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server",Unraid サーバーのアレイ使用量、CPU、メモリ、ディスク、コンテナ,
@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,このクリップは再生�
 homelab_media_tab_tv,,TV,テレビ,
 homelab_media_tab_movies,,Movies,映画,
 homelab_media_tab_music,,Music,音楽,
+connected_apps_immich,,Immich,イミッチ,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server",Immich サーバーからの写真、思い出、アルバム、人々,
+connected_apps_immich_connected,,Connected to %1$s,%1$s に接続されました,app fills in %1$s — keep them
+settings_title_immich,,Immich,イミッチ,
+settings_subtitle_immich,,Your photo library on the dashboard,ダッシュボード上の写真ライブラリ,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.",HKI 7 は、API キーを使用して Immich サーバーと直接通信します。自宅、VPN 経由、リバース プロキシ経由など、そのアドレスに到達できる場所ならどこでも機能します。,don't translate HKI 7
+immich_settings_server,,Immich server,イミッチサーバー,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.",Immich の [アカウント設定]、[API キー] で作成します。アセット、アルバム、人物、思い出、サーバー情報を読み取るだけで十分です。アセットの更新を追加してお気に入りにマークを付けます。,
+immich_settings_sso,,Single sign-on,シングルサインオン,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.",サインイン ページ (Authentik または別の OIDC プロキシなど) が Immich の前にある場合にのみ必要です。ここのページに一度サインインして、「完了」をタップします。セッションは Immich にのみ送信されます。,
+immich_sign_in,,Sign in to Immich,イミッチにサインインする,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,保存されました。ウィジェット ピッカーから Immich ウィジェットを追加します。,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,このデバイスから Immich アドレスと API キーを削除します。,
+homelab_immich_title,,Immich,イミッチ,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person",Immich のフォト フレーム、グリッド、ライブラリ統計: 思い出、お気に入り、アルバム、人物,
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.",[設定]、[接続されているアプリ] で Immich をセットアップします。,
+immich_unreachable,,Immich is not reachable,イミッチに到達できません,
+immich_source_memories,,On this day,この日は,
+immich_source_recent,,Recent,最近の,
+immich_source_random,,Random,ランダム,
+immich_source_favorites,,Favourites,お気に入り,
+immich_source_album,,Album,アルバム,
+immich_source_person,,Person,ユーザー,
+immich_tab_albums,,Albums,アルバム,
+immich_tab_people,,People,人物,
+immich_no_memories,,No memories for today,今日の思い出はありません,
+immich_no_photos,,No photos here yet,ここにはまだ写真がありません,
+immich_no_albums,,No albums,アルバムがありません,
+immich_no_people,,No named people,名前のない人,
+immich_nothing_to_pick,,Nothing to choose from,何も選べません,
+immich_stat_photos,,Photos,写真,
+immich_stat_videos,,Videos,動画,
+immich_stat_items,,"%1$,d items","%1$,d アイテム","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%2$s の %1$s が使用されました (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics",フォト フレーム、サムネイルのグリッド、またはライブラリの統計情報,
+immich_display_slideshow,,Photo frame,フォトフレーム,
+immich_display_grid,,Grid,グリッド,
+immich_display_stats,,Statistics,統計,
+immich_source_title,,Pictures from,からの写真,
+immich_interval_title,,Next picture every,次の写真ごとに,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,フォトフレームはこのペースで写真が切り替わります。半幅のグリッドはフォトフレームとしても機能します。,
+immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d年前,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d アイテム,app fills in %1$d — keep them
 logs_title,,Connection log,接続ログ,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,アプリのホーム アシスタントへの接続の動作,don't translate Home Assistant
 logs_empty,,Connection log,接続ログ,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",UniFi アクセス ポイントは接続されているクライアントをリストし、Wi-Fi QR コードを再びオフにすることができます。 Unraid では、各パーセンテージの横に使用済みスペースと合計スペースが表示され、NZBHydra は OIDC などのシングル サインオン ページを通じてサインインして、独自のダウンローダーを使用できます。,
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",UniFi ウィジェットは、概要の代わりに、QR コード付きの 1 つの Wi-Fi ネットワーク、そのデバイス、そのクライアント、またはインターネット トラフィックを表示できます。ダウンロード ウィジェットは、ライブ速度とすべてのダウンロードで SABnzbd のキューを直接読み取ることができ、最近追加された Plex は YAML で設定されたセンサーも検索します。,
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",UniFi Protect カメラ、ドアベル、センサーは、ライブ ビュー、そのコントロール、および最大 4 倍の速度で再生したり、一度に 10 秒間スキップしたりできるスナップショットとクリップを含むイベントの最終日とともに UniFi ページに表示されます。ダウンロード キューでは、各ダウンロードとキュー全体を一時停止、再開、または停止できます。Unraid コンテナには、状態に応じてダウンロードを開始、停止、再起動、一時停止するメニューがあります。さらに: 家庭ごとの NZBHydra 設定、ホーム ラボ ページのファミリー ビュー コントロール、より高いウィジェット ピッカー、今日の生産に適した太陽光センサー、より多くの UniFi 製品写真、および「デバイスを探す」でデバイスを選択する際のクラッシュの修正。,
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich は新しい接続アプリです。 Immich ウィジェットをフォト フレーム、グリッド、またはライブラリ統計として追加し、この日の写真、最近の写真、ランダムな写真、お気に入り、アルバム、または人物の写真を追加します。タップすると、思い出、アルバム、人物を閲覧したり、ビデオを再生したり、お気に入りにマークを付けたりできます。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

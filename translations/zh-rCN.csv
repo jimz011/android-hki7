@@ -3473,6 +3473,51 @@ protect_clip_failed,,This clip could not be played.,该剪辑无法播放。,
 homelab_media_tab_tv,,TV,电视,
 homelab_media_tab_movies,,Movies,电影,
 homelab_media_tab_music,,Music,音乐,
+connected_apps_immich,,Immich,伊米奇,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server",来自 Immich 服务器的照片、回忆、相册和人物,
+connected_apps_immich_connected,,Connected to %1$s,连接到 %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,伊米奇,
+settings_subtitle_immich,,Your photo library on the dashboard,仪表板上的照片库,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.",HKI 7 使用 API 密钥直接与您的 Immich 服务器对话。只要该地址可到达，它就可以工作：在家中、通过 VPN 或通过反向代理。,don't translate HKI 7
+immich_settings_server,,Immich server,伊米奇服务器,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.",在 Immich 的“帐户设置”、“API 密钥”下创建一个。读取资产、专辑、人物、记忆和服务器信息就足够了；添加资产更新以标记收藏夹。,
+immich_settings_sso,,Single sign-on,单点登录,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.",仅当登录页面（例如 Authentik 或其他 OIDC 代理）位于 Immich 前面时才需要。在此处的页面上登录一次，然后点击“完成”。会话仅发送给 Immich。,
+immich_sign_in,,Sign in to Immich,登录 Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,已保存。从小部件选择器添加 Immich 小部件。,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,从此设备中删除 Immich 地址和 API 密钥。,
+homelab_immich_title,,Immich,伊米奇,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person",Immich 的相框、网格或库统计数据：回忆、收藏夹、相册或人物,
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.",在“设置”、“连接的应用程序”下设置 Immich。,
+immich_unreachable,,Immich is not reachable,无法联系到 Immich,
+immich_source_memories,,On this day,在这一天,
+immich_source_recent,,Recent,最近,
+immich_source_random,,Random,随机的,
+immich_source_favorites,,Favourites,收藏夹,
+immich_source_album,,Album,专辑,
+immich_source_person,,Person,人,
+immich_tab_albums,,Albums,专辑,
+immich_tab_people,,People,人们,
+immich_no_memories,,No memories for today,今天没有回忆,
+immich_no_photos,,No photos here yet,这里还没有照片,
+immich_no_albums,,No albums,没有专辑,
+immich_no_people,,No named people,没有指名道姓的人,
+immich_nothing_to_pick,,Nothing to choose from,没有什么可以选择的,
+immich_stat_photos,,Photos,照片,
+immich_stat_videos,,Videos,视频,
+immich_stat_items,,"%1$,d items","%1$,d 项","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),使用了 %2$s 的 %1$s (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics",相框、缩略图网格或图书馆统计数据,
+immich_display_slideshow,,Photo frame,相框,
+immich_display_grid,,Grid,网格,
+immich_display_stats,,Statistics,统计,
+immich_source_title,,Pictures from,图片来自,
+immich_interval_title,,Next picture every,下一张图片每隔,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,相框以这种速度改变图像。半宽的网格也可以用作相框。,
+immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,,needs translation; app fills in %1$d — keep them
+immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
+immich_item_count,other,%1$d items,,needs translation; app fills in %1$d — keep them
 logs_title,,Connection log,连接日志,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,应用程序与 Home Assistant 的连接做了什么,don't translate Home Assistant
 logs_empty,,Connection log,连接日志,
@@ -3656,6 +3701,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.",UniFi 接入点列出其连接的客户端，并且可以再次关闭 Wi-Fi 二维码。 Unraid 在每个百分比旁边显示已用空间和总空间，并且 NZBHydra 可以通过单点登录页面（例如 OIDC）登录以使用自己的下载器。,
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",UniFi 小部件可以显示一个 Wi-Fi 网络及其 QR 代码、其设备、其客户端或互联网流量，而不是概览。下载小部件可以直接读取 SABnzbd 的队列，包括实时速度和每次下载，Plex 最近添加的还可以找到在 YAML 中设置的传感器。,
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",UniFi Protect 摄像头、门铃和传感器会显示在 UniFi 页面上，并提供实时视图、其控件以及最后一天的活动以及快照和剪辑，您可以以高达 4 倍的速度播放或一次跳过 10 秒。下载队列可以暂停、恢复或停止每个下载和整个队列，Unraid 容器有一个菜单可以启动、停止、重新启动或暂停它们及其状态。另外：每个家庭的 NZBHydra 设置、家庭实验室页面的家庭视图控件、更高的小部件选择器、适合当今生产的太阳能传感器、更多 UniFi 产品照片以及在“查找我的设备”中选择设备时崩溃的修复。,
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich 是一款新的联网应用程序。将 Immich 小部件添加为相框、网格或库统计数据，其中包含来自当天、最近、随机、收藏夹、相册或人物的图片。点击它即可浏览回忆、相册和人物，播放视频并标记收藏夹。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

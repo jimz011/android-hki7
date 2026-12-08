@@ -100,6 +100,16 @@
         <item quantity="few">%1$d ažuriranja</item>
         <item quantity="other">%1$d ažuriranja</item>
     </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d stavka</item>
+        <item quantity="few">%1$d stavke</item>
+        <item quantity="other">%1$d stavke</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">prije %1$d godine</item>
+        <item quantity="few">prije %1$d godina</item>
+        <item quantity="other">prije %1$d godina</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d pismo</item>
         <item quantity="few">%1$d slova</item>

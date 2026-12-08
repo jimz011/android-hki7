@@ -77,8 +77,16 @@
         <item quantity="other">%1$d üksused</item>
     </plurals>
     <plurals name="homelab_unifi_updates">
-        <item quantity="one">%1$d uuendus</item>
-        <item quantity="other">%1$d uuendust</item>
+        <item quantity="one">%1$d värskendus</item>
+        <item quantity="other">%1$d värskendused</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d üksus</item>
+        <item quantity="other">%1$d üksust</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">%1$d aasta tagasi</item>
+        <item quantity="other">%1$d aastat tagasi</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d täht</item>

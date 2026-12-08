@@ -120,6 +120,18 @@
         <item quantity="many">%1$d обновлений</item>
         <item quantity="other">%1$d обновлений</item>
     </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d предмет</item>
+        <item quantity="few">%1$d предметов</item>
+        <item quantity="many">%1$d предметов</item>
+        <item quantity="other">%1$d предметов</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">%1$d год назад</item>
+        <item quantity="few">%1$d лет назад</item>
+        <item quantity="many">%1$d лет назад</item>
+        <item quantity="other">%1$d лет назад</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d письмо</item>
         <item quantity="few">%1$d букв</item>

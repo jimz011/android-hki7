@@ -115,10 +115,22 @@
         <item quantity="other">%1$d ישויות</item>
     </plurals>
     <plurals name="homelab_unifi_updates">
-        <item quantity="one">%1$d עדכון</item>
+        <item quantity="one">עדכון %1$d</item>
         <item quantity="two">%1$d עדכונים</item>
         <item quantity="many">%1$d עדכונים</item>
         <item quantity="other">%1$d עדכונים</item>
+    </plurals>
+    <plurals name="immich_item_count">
+        <item quantity="one">%1$d פריט</item>
+        <item quantity="two">%1$d פריטים</item>
+        <item quantity="many">%1$d פריטים</item>
+        <item quantity="other">%1$d פריטים</item>
+    </plurals>
+    <plurals name="immich_years_ago">
+        <item quantity="one">%1$d לפני שנה</item>
+        <item quantity="two">לפני %1$d שנים</item>
+        <item quantity="many">לפני %1$d שנים</item>
+        <item quantity="other">לפני %1$d שנים</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d מכתב</item>

@@ -3494,6 +3494,53 @@ protect_clip_failed,,This clip could not be played.,Šo klipu nevarēja atskaņo
 homelab_media_tab_tv,,TV,TV,
 homelab_media_tab_movies,,Movies,Filmas,
 homelab_media_tab_music,,Music,Mūzika,
+connected_apps_immich,,Immich,Immich,
+connected_apps_immich_subtitle,,"Photos, memories, albums and people from your Immich server","Fotogrāfijas, atmiņas, albumi un cilvēki no jūsu Immich servera",
+connected_apps_immich_connected,,Connected to %1$s,Savienots ar %1$s,app fills in %1$s — keep them
+settings_title_immich,,Immich,Immich,
+settings_subtitle_immich,,Your photo library on the dashboard,Jūsu fotoattēlu bibliotēka informācijas panelī,
+immich_settings_intro,,"HKI 7 talks to your Immich server directly with an API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 sazinās ar jūsu Immich serveri tieši, izmantojot API atslēgu. Tas darbojas visur, kur šī adrese ir sasniedzama: mājās, izmantojot VPN vai apgriezto starpniekserveri.",don't translate HKI 7
+immich_settings_server,,Immich server,Immich serveris,
+immich_settings_api_key_hint,,"Create one in Immich under Account Settings, API Keys. Reading assets, albums, people, memories and server info is enough; add asset update to mark favourites.","Izveidojiet to Immich sadaļā Konta iestatījumi, API atslēgas. Pietiek ar līdzekļu, albumu, cilvēku, atmiņu un servera informācijas lasīšanu; pievienojiet līdzekļu atjauninājumu, lai atzīmētu izlasi.",
+immich_settings_sso,,Single sign-on,Vienotā pierakstīšanās,
+immich_sign_in_hint,,"Only needed when a sign-in page (such as Authentik or another OIDC proxy) sits in front of Immich. Sign in on the page here once, then tap Done. The session is only sent to Immich.","Nepieciešams tikai tad, ja Immich priekšā atrodas pierakstīšanās lapa (piemēram, Authentik vai cits OIDC starpniekserveris). Vienreiz pierakstieties lapā šeit, pēc tam pieskarieties pie Gatavs. Sesija tiek nosūtīta tikai Imičam.",
+immich_sign_in,,Sign in to Immich,Pierakstieties Immich,
+immich_settings_saved,,Saved. Add the Immich widget from the widget picker.,Saglabāts. Pievienojiet logrīku Immich no logrīku atlasītāja.,
+immich_settings_disconnect_body,,Removes the Immich address and API key from this device.,No šīs ierīces tiek noņemta Immich adrese un API atslēga.,
+homelab_immich_title,,Immich,Immich,
+homelab_immich_description,,"A photo frame, a grid or library stats from Immich: memories, favourites, an album or a person","Foto rāmis, režģis vai bibliotēkas statistika no Immich: atmiņas, izlase, albums vai persona",
+homelab_requires_immich,,"Set up Immich under Settings, Connected apps.","Iestatiet Immich sadaļā Iestatījumi, Savienotās lietotnes.",
+immich_unreachable,,Immich is not reachable,Imich nav sasniedzams,
+immich_source_memories,,On this day,Šajā dienā,
+immich_source_recent,,Recent,Nesenie,
+immich_source_random,,Random,Nejauši,
+immich_source_favorites,,Favourites,Izlase,
+immich_source_album,,Album,Albums,
+immich_source_person,,Person,Persona,
+immich_tab_albums,,Albums,Albumi,
+immich_tab_people,,People,Cilvēki,
+immich_no_memories,,No memories for today,Šodien nav atmiņu,
+immich_no_photos,,No photos here yet,Šeit vēl nav nevienas fotogrāfijas,
+immich_no_albums,,No albums,Nav albumu,
+immich_no_people,,No named people,Nav nosauktu personu,
+immich_nothing_to_pick,,Nothing to choose from,Nav ko izvēlēties,
+immich_stat_photos,,Photos,Fotogrāfijas,
+immich_stat_videos,,Videos,Videoklipi,
+immich_stat_items,,"%1$,d items","%1$,d vienumi","app fills in %1$,d — keep them"
+immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s no %2$s izmantots (%3$s),app fills in %1$s %2$s %3$s — keep them
+immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Fotoattēlu rāmis, sīktēlu režģis vai bibliotēkas statistika",
+immich_display_slideshow,,Photo frame,Foto rāmis,
+immich_display_grid,,Grid,Režģis,
+immich_display_stats,,Statistics,Statistika,
+immich_source_title,,Pictures from,Bildes no,
+immich_interval_title,,Next picture every,Nākamā bilde katru,
+immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotoattēlu rāmis maina attēlu šādā tempā. Pusplatuma režģis darbojas arī kā foto rāmis.,
+immich_years_ago,one,%1$d year ago,pirms %1$d gada,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,pirms %1$d gadiem,app fills in %1$d — keep them
+immich_years_ago,zero,,pirms %1$d gadiem,
+immich_item_count,one,%1$d item,%1$d vienums,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d vienumi,app fills in %1$d — keep them
+immich_item_count,zero,,%1$d vienumi,
 logs_title,,Connection log,Savienojumu žurnāls,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ko dara lietotnes savienojums ar Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Savienojumu žurnāls,
@@ -3678,6 +3725,7 @@ cr_whats_new_1_4_0,64,"The notification grabber now also shows on room pages, an
 cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a Wi-Fi QR code can be turned off again. Unraid shows used and total space next to each percentage, and NZBHydra can sign in through a single sign-on page such as OIDC to use its own downloader.","UniFi piekļuves punktos ir norādīti savienotie klienti, un Wi-Fi QR kodu var atkal izslēgt. Unraid parāda izmantoto un kopējo vietu blakus katram procentam, un NZBHydra var pierakstīties, izmantojot vienu pierakstīšanās lapu, piemēram, OIDC, lai izmantotu savu lejupielādētāju.",
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi logrīks pārskata vietā var parādīt vienu Wi-Fi tīklu ar tā QR kodu, ierīcēm, klientiem vai interneta trafiku. Logrīks Lejupielādes var tieši nolasīt SABnzbd rindu ar tiešraides ātrumu un katru lejupielādi, un Plex Recently Added atrod arī YAML iestatītos sensorus.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect kameras, durvju zvani un sensori tiek parādīti UniFi lapā ar tiešraides skatu, to vadīklām un notikumu pēdējo dienu ar momentuzņēmumiem un klipiem, kurus varat atskaņot līdz pat 4 reizēm ātrāk vai vienlaikus izlaist 10 sekundes. Lejupielādes rinda var apturēt, atsākt vai apturēt katru lejupielādi un visu rindu, un Unraid konteineriem ir izvēlne, lai tos sāktu, apturētu, restartētu vai apturētu atbilstoši stāvoklim. Plus: katras mājas NZBHydra iestatījumi, ģimenes skata vadīklas mājas laboratorijas lapām, augstāks logrīku atlasītājs, pareizais saules sensors šodienas ražošanai, vairāk UniFi produktu fotoattēlu un avārijas novēršana, izvēloties ierīci sadaļā Atrodi manas ierīces.",
+cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich ir jauna savienota lietotne. Pievienojiet Immich logrīku kā foto rāmi, režģi vai bibliotēkas statistiku ar attēliem no Šajā dienā, nesenajiem, nejaušajiem, izlases, albuma vai personas attēliem. Pieskarieties tai, lai pārlūkotu atmiņas, albumus un personas, atskaņotu videoklipus un atzīmētu izlasi.",
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,
