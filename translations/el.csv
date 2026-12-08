@@ -3518,6 +3518,115 @@ immich_years_ago,one,%1$d year ago,%1$d πριν από ένα χρόνο,app fi
 immich_years_ago,other,%1$d years ago,%1$d πριν από χρόνια,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d στοιχείο,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d στοιχεία,app fills in %1$d — keep them
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Στείλτε συνδέσμους στο yt-dlp και ακολουθήστε την ουρά λήψης,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Ροές Plex, ιστορικό παρακολούθησης και στατιστικά στοιχεία",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Κατάσταση δημιουργίας αντιγράφων ασφαλείας, ανάπτυξη αποθηκευτικού χώρου και μη αυτόματες εκτελέσεις",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Τα στατιστικά στοιχεία ακρόασης από το your_spotify,
+connected_apps_service_connected,,Connected to %1$s,Συνδέθηκε στο %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Διπλασιασμός,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","Το HKI 7 μιλά απευθείας στο MeTube. Το MeTube δεν έχει κλειδί API, οπότε αν βρίσκεται πίσω από μια σελίδα σύνδεσης (Authentik, Authelia και παρόμοια) χρησιμοποιήστε το κουμπί σύνδεσης παρακάτω μία φορά.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","Το HKI 7 συνομιλεί απευθείας με το Tautulli με το κλειδί API του. Λειτουργεί οπουδήποτε είναι προσβάσιμη αυτή η διεύθυνση: στο σπίτι, μέσω VPN ή μέσω του αντίστροφου διακομιστή μεσολάβησης.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","Το HKI 7 διαβάζει απευθείας τη διεπαφή ιστού Dupliacy. Το Duplicacy δεν έχει κλειδί API, επομένως εάν ζητά κωδικό πρόσβασης ή βρίσκεται πίσω από μια σελίδα σύνδεσης, συνδεθείτε μία φορά με το παρακάτω κουμπί.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","Το HKI 7 διαβάζει τα στατιστικά στοιχεία ακρόασης από το your_spotify API με ένα δημόσιο διακριτικό. Δημιουργήστε ένα στο your_spotify στις Ρυθμίσεις, Λογαριασμός, Δημόσιο διακριτικό.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s διεύθυνση,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","Η διεύθυνση API, που συνήθως τελειώνει σε /api (για παράδειγμα https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Δημόσιο διακριτικό,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Ρυθμίσεις, Λογαριασμός, Δημιουργία δημόσιου διακριτικού στο your_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Ρυθμίσεις Tautulli, Διασύνδεση Ιστού, κλειδί API",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Εάν ο %1$s κάθεται πίσω από μια σελίδα σύνδεσης, συνδεθείτε μία φορά εδώ. Το HKI 7 διατηρεί τη συνεδρία για τα αιτήματά του.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Εάν ο %1$s ζητήσει κωδικό πρόσβασης ή κάθεται πίσω από μια σελίδα σύνδεσης, συνδεθείτε μία φορά εδώ. Το HKI 7 διατηρεί τη συνεδρία για τα αιτήματά του.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Συνδεθείτε στο %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s συνδεδεμένο,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,Να καταργηθεί η σύνδεση %1$s για αυτό το σπίτι; Τα γραφικά στοιχεία που το χρησιμοποιούν θα σας ζητήσουν να το ρυθμίσετε ξανά.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Ρυθμίστε το %1$s στις Ρυθμίσεις, Συνδεδεμένες εφαρμογές.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Ρυθμίστε το MeTube στις Ρυθμίσεις, Συνδεδεμένες εφαρμογές.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Ρυθμίστε το Tautulli στις Ρυθμίσεις, Συνδεδεμένες εφαρμογές.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Ρυθμίστε το Duplicacy στις Ρυθμίσεις, Συνδεδεμένες εφαρμογές.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Ρυθμίστε το your_spotify στις Ρυθμίσεις, Συνδεδεμένες εφαρμογές.",
+service_period_title,,Period,Περίοδος,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Ουρά λήψης, πρόσφατες λήψεις και ένας γρήγορος τρόπος για να προσθέσετε έναν σύνδεσμο",
+metube_downloading,,%1$d downloading,Λήψη %1$d,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,λήψη,
+metube_nothing_queued,,Nothing in the queue,Τίποτα στην ουρά,
+metube_nothing_done,,No finished downloads,Δεν υπάρχουν ολοκληρωμένες λήψεις,
+metube_clear_done,,Clear finished,Καθαρό τελειωμένο,
+metube_add_link,,Add link,Προσθήκη συνδέσμου,
+metube_link_hint,,Video or playlist link,Σύνδεσμος βίντεο ή playlist,
+metube_send,,Download,Λήψη,
+metube_added,,Added to MeTube,Προστέθηκε στο MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Συμβουλή: μοιραστείτε έναν σύνδεσμο από οποιαδήποτε εφαρμογή και επιλέξτε Αποστολή στο MeTube.,
+metube_share_title,,Send to MeTube,Αποστολή στο MeTube,
+metube_share_no_link,,There is no link in what was shared.,Δεν υπάρχει σύνδεσμος σε αυτό που κοινοποιήθηκε.,
+metube_tab_add,,Add,Προσθέτω,
+metube_tab_queue,,Queue,Ουρά,
+metube_tab_done,,Done,Γινώμενος,
+metube_preset_video_best,,"Video, best quality","Βίντεο, καλύτερη ποιότητα",
+metube_preset_1080,,"Video, 1080p","Βίντεο, 1080p",
+metube_preset_720,,"Video, 720p","Βίντεο, 720p",
+metube_preset_mp3,,"Audio, MP3","Ήχος, MP3",
+metube_preset_m4a,,"Audio, M4A","Ήχος, M4A",
+metube_start,,Start,Αρχή,
+metube_status_pending,,Waiting,Αναμονή,
+metube_status_preparing,,Preparing,Προετοιμασία,
+metube_status_finished,,Finished,Πεπερασμένος,
+metube_status_error,,Failed,Αποτυχημένος,
+metube_display_subtitle,,Show on the widget,Εμφάνιση στο widget,
+metube_display_queue,,Queue,Ουρά,
+metube_display_recent,,Recent downloads,Πρόσφατες λήψεις,
+metube_default_preset,,Default format,Προεπιλεγμένη μορφή,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Ποιος παρακολουθεί τι στο Plex, ιστορία και τα περισσότερα",
+tautulli_streams,,%1$d streaming,Μετάδοση %1$d,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Δεν παίζει τίποτα,
+tautulli_tab_now,,Now,Τώρα,
+tautulli_tab_history,,History,Ιστορία,
+tautulli_tab_popular,,Popular,Δημοφιλής,
+tautulli_tab_users,,Users,Χρήστες,
+tautulli_display_subtitle,,Show on the widget,Εμφάνιση στο widget,
+tautulli_display_history,,Recently watched,Πρόσφατα παρακολουθήθηκε,
+tautulli_last_days,,Last %1$d days,Τελευταίες %1$d ημέρες,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Άμεσο παιχνίδι,
+tautulli_direct_stream,,Direct stream,Απευθείας ροή,
+tautulli_transcode,,Transcode,Διακωδικοποίηση,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Δεν υπάρχουν ακόμα στατιστικά στοιχεία,
+tautulli_plays,one,%1$d play,%1$d αναπαραγωγή,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d αναπαραγωγές,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,Διπλασιασμός,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Κατάσταση δημιουργίας αντιγράφων ασφαλείας, ανάπτυξη αποθηκευτικού χώρου και έναρξη δημιουργίας αντιγράφων ασφαλείας",
+duplicacy_all_ok,,All backups OK,Όλα τα αντίγραφα ασφαλείας ΟΚ,
+duplicacy_failed,,%1$d failed,%1$d απέτυχε,app fills in %1$d — keep them
+duplicacy_running,,Running,Τρέξιμο,
+duplicacy_never_run,,Not run yet,Δεν τρέχει ακόμα,
+duplicacy_no_backups,,No backups set up,Δεν έχουν δημιουργηθεί αντίγραφα ασφαλείας,
+duplicacy_backups,,Backups,Αντίγραφα ασφαλείας,
+duplicacy_storages,,Storages,Αποθήκες,
+duplicacy_schedules,,Schedules,Δρομολόγια,
+duplicacy_storage_total,,Stored,Αποθηκευμένο,
+duplicacy_display_storage,,Storage,Αποθήκευση,
+duplicacy_display_subtitle,,Show on the widget,Εμφάνιση στο widget,
+duplicacy_start,,Start,Αρχή,
+duplicacy_stop,,Stop,Στάση,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Κορυφαίοι καλλιτέχνες, τραγούδια και άλμπουμ και τι παίξατε τελευταία",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d παίζει,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Καλλιτέχνες,
+spotify_tab_songs,,Songs,Τραγούδια,
+spotify_tab_albums,,Albums,Άλμπουμ,
+spotify_tab_recent,,Recent,Πρόσφατος,
+spotify_period_today,,Today,Σήμερα,
+spotify_period_week,,This week,Αυτή την εβδομάδα,
+spotify_period_month,,This month,Αυτόν τον μήνα,
+spotify_period_year,,This year,Φέτος,
+spotify_period_all,,All time,Όλο το χρόνο,
+spotify_nothing,,Nothing played in this period,Δεν έπαιξε τίποτα σε αυτή την περίοδο,
+spotify_display_subtitle,,Show on the widget,Εμφάνιση στο widget,
+spotify_plays,one,%1$d play,%1$d αναπαραγωγή,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d αναπαραγωγές,app fills in %1$d — keep them
 logs_title,,Connection log,Ημερολόγιο σύνδεσης,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Τι έκανε η σύνδεση της εφαρμογής με Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ημερολόγιο σύνδεσης,
@@ -3702,6 +3811,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Το γραφικό στοιχείο UniFi μπορεί να εμφανίσει ένα δίκτυο Wi-Fi με τον κωδικό QR, τις συσκευές του, τους πελάτες του ή την επισκεψιμότητα στο Διαδίκτυο αντί για την επισκόπηση. Το γραφικό στοιχείο ""Λήψεις"" μπορεί να διαβάσει την ουρά του SABnzbd απευθείας, με ζωντανές ταχύτητες και κάθε λήψη, και το Plex Recently Added βρίσκει επίσης αισθητήρες που έχουν ρυθμιστεί στο YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Οι κάμερες, τα κουδούνια και οι αισθητήρες UniFi Protect εμφανίζονται στη σελίδα UniFi με ζωντανή προβολή, τα χειριστήρια τους και την τελευταία ημέρα των εκδηλώσεων με στιγμιότυπα και κλιπ που μπορείτε να παίξετε με ταχύτητα έως και 4 φορές ή να παραλείψετε 10 δευτερόλεπτα κάθε φορά. Η ουρά ""Λήψεις"" μπορεί να διακόψει, να συνεχίσει ή να σταματήσει κάθε λήψη και ολόκληρη την ουρά, και τα κοντέινερ Unraid έχουν ένα μενού για έναρξη, διακοπή, επανεκκίνηση ή παύση με την κατάστασή τους. Επιπλέον: ρυθμίσεις NZBHydra ανά σπίτι, στοιχεία ελέγχου οικογενειακής προβολής για τις σελίδες του αρχικού εργαστηρίου, ένα ψηλότερο εργαλείο επιλογής γραφικών στοιχείων, ο σωστός ηλιακός αισθητήρας για παραγωγή σήμερα, περισσότερες φωτογραφίες προϊόντων UniFi και μια επιδιόρθωση για σφάλμα κατά την επιλογή μιας συσκευής στο Find my devices.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Το Immich είναι μια νέα συνδεδεμένη εφαρμογή. Προσθέστε το γραφικό στοιχείο Immich ως κορνίζα, πλέγμα ή στατιστικά βιβλιοθήκης, με εικόνες από αυτήν την ημέρα, πρόσφατες, τυχαίες, αγαπημένα, άλμπουμ ή άτομο. Πατήστε το για περιήγηση σε αναμνήσεις, άλμπουμ και άτομα, αναπαραγωγή βίντεο και επισήμανση αγαπημένων.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Τέσσερις ακόμη συνδεδεμένες εφαρμογές με δικά τους widget. MeTube: παρακολουθήστε την ουρά λήψεων και στείλτε συνδέσμους απευθείας από το μενού κοινοποίησης κάθε εφαρμογής. Tautulli: ποιος βλέπει τι στο Plex, ιστορικό και τα πιο δημοφιλή. Duplicacy: κατάσταση αντιγράφων ασφαλείας, αύξηση αποθηκευτικού χώρου και έναρξη αντιγράφου. your_spotify: οι κορυφαίοι καλλιτέχνες, τραγούδια και άλμπουμ σας ανά περίοδο και ό,τι ακούσατε τελευταία.",
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,

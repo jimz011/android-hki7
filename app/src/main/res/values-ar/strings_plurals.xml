@@ -232,6 +232,22 @@
         <item quantity="many">تم إجراء تغييرات على لوحات المعلومات المشتركة %1$d.</item>
         <item quantity="other">تم إجراء تغييرات على لوحات المعلومات المشتركة %1$d.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="zero">%1$d مرات تشغيل</item>
+        <item quantity="one">تشغيل واحد (%1$d)</item>
+        <item quantity="two">%1$d مرات تشغيل</item>
+        <item quantity="few">%1$d مرات تشغيل</item>
+        <item quantity="many">%1$d مرات تشغيل</item>
+        <item quantity="other">%1$d مرات تشغيل</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="zero">%1$d مرات تشغيل</item>
+        <item quantity="one">تشغيل واحد (%1$d)</item>
+        <item quantity="two">%1$d مرات تشغيل</item>
+        <item quantity="few">%1$d مرات تشغيل</item>
+        <item quantity="many">%1$d مرات تشغيل</item>
+        <item quantity="other">%1$d مرات تشغيل</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="zero">%1$d الأجهزة النشطة</item>
         <item quantity="one">%1$d جهاز نشط</item>

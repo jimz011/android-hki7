@@ -14,4 +14,12 @@
         <item quantity="many">%1$d elementi</item>
         <item quantity="other">%1$d elementi</item>
     </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d riproduzione</item>
+        <item quantity="other">%1$d riproduzioni</item>
+    </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d riproduzione</item>
+        <item quantity="other">%1$d riproduzioni</item>
+    </plurals>
 </resources>

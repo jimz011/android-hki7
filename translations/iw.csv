@@ -3564,6 +3564,119 @@ immich_item_count,one,%1$d item,%1$d פריט,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d פריטים,app fills in %1$d — keep them
 immich_item_count,two,,%1$d פריטים,
 immich_item_count,many,,%1$d פריטים,
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,שלח קישורים ל-yt-dlp ועקוב אחר תור ההורדות,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex מזרים, היסטוריית צפייה וסטטיסטיקות",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","מצב גיבוי, גידול אחסון והרצה ידנית",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,סטטיסטיקת ההאזנה שלך מ-your_spotify,
+connected_apps_service_connected,,Connected to %1$s,מחובר ל%1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,טאוטולי,
+settings_title_duplicacy,,Duplicacy,כפילות,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 מדבר ישירות עם MeTube. ל-MeTube אין מפתח API, אז אם הוא יושב מאחורי דף כניסה (Authentik, Authelia ודומיו) השתמש בלחצן הכניסה למטה פעם אחת.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 מדבר עם Tautulli ישירות עם מפתח ה-API שלו. זה עובד בכל מקום שבו ניתן להגיע לכתובת זו: בבית, דרך VPN או דרך ה-proxy ההפוכה שלך.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 קורא ישירות את ממשק האינטרנט של Duplicacy. לשכפול אין מפתח API, אז אם הוא מבקש סיסמה או יושב מאחורי דף כניסה, היכנס פעם אחת עם הכפתור למטה.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 קורא את הנתונים הסטטיסטיים של ההאזנה שלך מממשק ה-API של your_spotify עם אסימון ציבורי. צור אחד ב-your_spotify תחת הגדרות, חשבון, אסימון ציבורי.",don't translate HKI 7
+service_settings_server,,%1$s address,כתובת %1$s,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","כתובת ה-API, בדרך כלל מסתיימת ב-/api (לדוגמה https://spotify.example.com/api)",
+spotify_settings_token,,Public token,אסימון ציבורי,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","הגדרות, חשבון, צור אסימון ציבורי ב-your_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","הגדרות Tautulli, ממשק אינטרנט, מפתח API",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","אם %1$s יושב מאחורי דף כניסה, היכנס פעם אחת כאן. HKI 7 שומר את הפגישה לבקשותיה.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","אם %1$s מבקש סיסמה או יושב מאחורי דף כניסה, היכנס פעם אחת כאן. HKI 7 שומר את הפגישה לבקשותיה.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,היכנס אל %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s מחובר,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,להסיר את החיבור %1$s עבור הבית הזה? ווידג'טים שמשתמשים בו יבקשו ממך להגדיר אותו שוב.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","הגדר את %1$s תחת הגדרות, אפליקציות מחוברות.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","הגדר את MeTube תחת הגדרות, אפליקציות מחוברות.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","הגדר את Tautulli תחת הגדרות, אפליקציות מחוברות.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","הגדר כפילות תחת הגדרות, אפליקציות מחוברות.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","הגדר את your_spotify תחת הגדרות, אפליקציות מחוברות.",
+service_period_title,,Period,תְקוּפָה,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","תור הורדות, הורדות אחרונות ודרך מהירה להוסיף קישור",
+metube_downloading,,%1$d downloading,%1$d מוריד,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,מוריד,
+metube_nothing_queued,,Nothing in the queue,שום דבר בתור,
+metube_nothing_done,,No finished downloads,אין הורדות שהושלמו,
+metube_clear_done,,Clear finished,ברור סיים,
+metube_add_link,,Add link,הוסף קישור,
+metube_link_hint,,Video or playlist link,קישור לסרטון או לפלייליסט,
+metube_send,,Download,הורד,
+metube_added,,Added to MeTube,נוסף ל-MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,טיפ: שתף קישור מכל אפליקציה ובחר שלח ל-MeTube.,
+metube_share_title,,Send to MeTube,שלח ל-MeTube,
+metube_share_no_link,,There is no link in what was shared.,אין קישור במה ששותף.,
+metube_tab_add,,Add,לְהוֹסִיף,
+metube_tab_queue,,Queue,תוֹר,
+metube_tab_done,,Done,נַעֲשָׂה,
+metube_preset_video_best,,"Video, best quality","וידאו, באיכות הטובה ביותר",
+metube_preset_1080,,"Video, 1080p","וידאו, 1080p",
+metube_preset_720,,"Video, 720p","וידאו, 720p",
+metube_preset_mp3,,"Audio, MP3","אודיו, MP3",
+metube_preset_m4a,,"Audio, M4A","אודיו, M4A",
+metube_start,,Start,הַתחָלָה,
+metube_status_pending,,Waiting,הַמתָנָה,
+metube_status_preparing,,Preparing,עֲרִיכָה,
+metube_status_finished,,Finished,גָמוּר,
+metube_status_error,,Failed,נִכשָׁל,
+metube_display_subtitle,,Show on the widget,הצג בווידג'ט,
+metube_display_queue,,Queue,תוֹר,
+metube_display_recent,,Recent downloads,הורדות אחרונות,
+metube_default_preset,,Default format,פורמט ברירת מחדל,
+homelab_tautulli_title,,Tautulli,טאוטולי,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","מי צופה במה ב-Plex, היסטוריה והכי נצפים",
+tautulli_streams,,%1$d streaming,%1$d סטרימינג,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,שום דבר לא משחק,
+tautulli_tab_now,,Now,עַכשָׁיו,
+tautulli_tab_history,,History,הִיסטוֹרִיָה,
+tautulli_tab_popular,,Popular,פּוֹפּוּלָרִי,
+tautulli_tab_users,,Users,משתמשים,
+tautulli_display_subtitle,,Show on the widget,הצג בווידג'ט,
+tautulli_display_history,,Recently watched,צפו לאחרונה,
+tautulli_last_days,,Last %1$d days,%1$d הימים האחרונים,app fills in %1$d — keep them
+tautulli_direct,,Direct play,משחק ישיר,
+tautulli_direct_stream,,Direct stream,זרם ישיר,
+tautulli_transcode,,Transcode,המרת קוד,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,עדיין אין סטטיסטיקה,
+tautulli_plays,one,%1$d play,השמעה אחת (%1$d),app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d השמעות,app fills in %1$d — keep them
+tautulli_plays,two,,%1$d השמעות,
+tautulli_plays,many,,%1$d השמעות,
+homelab_duplicacy_title,,Duplicacy,כפילות,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","מצב גיבוי, גידול אחסון והתחלת גיבוי",
+duplicacy_all_ok,,All backups OK,כל הגיבויים בסדר,
+duplicacy_failed,,%1$d failed,%1$d נכשל,app fills in %1$d — keep them
+duplicacy_running,,Running,רִיצָה,
+duplicacy_never_run,,Not run yet,עדיין לא רץ,
+duplicacy_no_backups,,No backups set up,לא הוגדרו גיבויים,
+duplicacy_backups,,Backups,גיבויים,
+duplicacy_storages,,Storages,מחסנים,
+duplicacy_schedules,,Schedules,לוחות זמנים,
+duplicacy_storage_total,,Stored,מְאוּחסָן,
+duplicacy_display_storage,,Storage,אִחסוּן,
+duplicacy_display_subtitle,,Show on the widget,הצג בווידג'ט,
+duplicacy_start,,Start,הַתחָלָה,
+duplicacy_stop,,Stop,לְהַפְסִיק,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","אמנים, שירים ואלבומים מובילים ומה שניגנתם לאחרונה",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d משחק,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,אמנים,
+spotify_tab_songs,,Songs,שירים,
+spotify_tab_albums,,Albums,אלבומים,
+spotify_tab_recent,,Recent,לאחרונה,
+spotify_period_today,,Today,הַיוֹם,
+spotify_period_week,,This week,השבוע,
+spotify_period_month,,This month,החודש הזה,
+spotify_period_year,,This year,השנה,
+spotify_period_all,,All time,כל הזמן,
+spotify_nothing,,Nothing played in this period,שום דבר לא שיחק בתקופה הזו,
+spotify_display_subtitle,,Show on the widget,הצג בווידג'ט,
+spotify_plays,one,%1$d play,השמעה אחת (%1$d),app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d השמעות,app fills in %1$d — keep them
+spotify_plays,two,,%1$d השמעות,
+spotify_plays,many,,%1$d השמעות,
 logs_title,,Connection log,יומן חיבורים,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,מה עשה החיבור של האפליקציה ל-Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,יומן חיבורים,
@@ -3750,6 +3863,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","הווידג'ט של UniFi יכול להציג רשת Wi-Fi אחת עם קוד ה-QR שלה, המכשירים שלה, הלקוחות שלה או תעבורת האינטרנט במקום הסקירה הכללית. ווידג'ט ההורדות יכול לקרוא את התור של SABnzbd ישירות, עם מהירויות חיות וכל הורדה, ו-Plex Recently Added גם מוצא חיישנים שהוגדרו ב-YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","מצלמות UniFi Protect, פעמוני דלת וחיישנים מופיעים בדף UniFi עם תצוגה חיה, הפקדים שלהם והיום האחרון לאירועים עם צילומי מצב וקליפים שתוכלו לשחק במהירות של עד פי 4 או לדלג עד 10 שניות בכל פעם. תור ההורדות יכול להשהות, לחדש או לעצור כל הורדה ואת כל התור, ולמכולות Unraid יש תפריט להתחיל, לעצור, להפעיל מחדש או להשהות אותם עם המצב שלהם. בנוסף: הגדרות NZBHydra לכל בית, בקרות תצוגה משפחתית עבור דפי המעבדה הביתית, בוחר ווידג'טים גבוה יותר, החיישן הסולארי המתאים לייצור היום, תמונות נוספות של מוצר UniFi ותיקון לקריסה בעת בחירת מכשיר ב- Find my devices.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich היא אפליקציה מחוברת חדשה. הוסף את הווידג'ט של Immich כמסגרת תמונה, רשת או סטטיסטיקה של ספרייה, עם תמונות מהיום הזה, אחרונים, אקראי, מועדפים, אלבום או אדם. הקש עליו כדי לעיין בזיכרונות, אלבומים ואנשים, לנגן סרטונים ולסמן למועדפים.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","ארבע אפליקציות מחוברות חדשות עם ווידג׳טים משלהן. MeTube: מעקב אחר תור ההורדות ושליחת קישורים ישירות מתפריט השיתוף של כל אפליקציה. Tautulli: מי צופה במה ב-Plex, היסטוריה והנצפים ביותר. Duplicacy: מצב הגיבויים, גידול האחסון והפעלת גיבוי. your_spotify: האמנים, השירים והאלבומים המובילים שלך לפי תקופה ומה שהשמעת לאחרונה.",
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

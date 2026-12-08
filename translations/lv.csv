@@ -3541,6 +3541,117 @@ immich_years_ago,zero,,pirms %1$d gadiem,
 immich_item_count,one,%1$d item,%1$d vienums,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d vienumi,app fills in %1$d — keep them
 immich_item_count,zero,,%1$d vienumi,
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Nosūtiet saites uz yt-dlp un sekojiet lejupielādes rindai,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex straumes, skatīšanās vēsture un statistika",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Dublējuma statuss, krātuves palielināšana un manuāla palaišana",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Jūsu klausīšanās statistika no vietnes your_spotify,
+connected_apps_service_connected,,Connected to %1$s,Savienots ar %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Dublēšanās,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 sazinās tieši ar MeTube. MeTube nav API atslēgas, tādēļ, ja tā atrodas aiz pierakstīšanās lapas (Authentik, Authelia un līdzīgas), izmantojiet zemāk esošo pierakstīšanās pogu.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 tieši sarunājas ar Tautulli, izmantojot savu API atslēgu. Tas darbojas visur, kur šī adrese ir sasniedzama: mājās, izmantojot VPN vai apgriezto starpniekserveri.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 tieši nolasa dublēšanās tīmekļa saskarni. Duplicacy nav API atslēgas, tādēļ, ja tā pieprasa paroli vai atrodas aiz pierakstīšanās lapas, pierakstieties vienreiz, izmantojot tālāk esošo pogu.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 nolasa jūsu klausīšanās statistiku no your_spotify API, izmantojot publisku pilnvaru. Izveidojiet to vietnē your_spotify sadaļā Iestatījumi, Konts, Publiskais marķieris.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s adrese,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","API adrese, kas parasti beidzas ar /api (piemēram, https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Publisks marķieris,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Iestatījumi, konts, ģenerējiet publisko marķieri vietnē your_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli iestatījumi, tīmekļa saskarne, API atslēga",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Ja %1$s atrodas aiz pierakstīšanās lapas, vienreiz pierakstieties šeit. HKI 7 saglabā sesiju saviem pieprasījumiem.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Ja %1$s pieprasa paroli vai atrodas aiz pierakstīšanās lapas, vienreiz pierakstieties šeit. HKI 7 saglabā sesiju saviem pieprasījumiem.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Pierakstīties %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s pievienots,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,"Vai noņemt %1$s savienojumu šai mājai? Logrīki, kas to izmanto, lūgs to iestatīt vēlreiz.",app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Iestatiet %1$s sadaļā Iestatījumi, Saistītās lietotnes.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Iestatiet MeTube sadaļā Iestatījumi, Saistītās lietotnes.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Iestatiet Tautulli sadaļā Iestatījumi, Savienotās lietotnes.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Iestatiet dublēšanos sadaļā Iestatījumi, Saistītās lietotnes.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Iestatiet savu_spotify sadaļā Iestatījumi, Saistītās lietotnes.",
+service_period_title,,Period,Periods,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Lejupielādes rinda, jaunākās lejupielādes un ātrs veids, kā pievienot saiti",
+metube_downloading,,%1$d downloading,%1$d lejupielāde,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,lejupielāde,
+metube_nothing_queued,,Nothing in the queue,Rinda ir tukša,
+metube_nothing_done,,No finished downloads,Nav pabeigtu lejupielāžu,
+metube_clear_done,,Clear finished,Skaidrs pabeigts,
+metube_add_link,,Add link,Pievienot saiti,
+metube_link_hint,,Video or playlist link,Video vai atskaņošanas saraksta saite,
+metube_send,,Download,Lejupielāde,
+metube_added,,Added to MeTube,Pievienots MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Padoms: kopīgojiet saiti no jebkuras lietotnes un izvēlieties Sūtīt uz MeTube.,
+metube_share_title,,Send to MeTube,Sūtīt uz MeTube,
+metube_share_no_link,,There is no link in what was shared.,Kopīgotajam nav saites.,
+metube_tab_add,,Add,Pievienot,
+metube_tab_queue,,Queue,Rinda,
+metube_tab_done,,Done,Gatavs,
+metube_preset_video_best,,"Video, best quality","Video, labākā kvalitāte",
+metube_preset_1080,,"Video, 1080p","Video, 1080p",
+metube_preset_720,,"Video, 720p","Video, 720p",
+metube_preset_mp3,,"Audio, MP3","Audio, MP3",
+metube_preset_m4a,,"Audio, M4A","Audio, M4A",
+metube_start,,Start,Sākt,
+metube_status_pending,,Waiting,Gaida,
+metube_status_preparing,,Preparing,Gatavošanās,
+metube_status_finished,,Finished,Pabeigts,
+metube_status_error,,Failed,Neizdevās,
+metube_display_subtitle,,Show on the widget,Rādīt logrīkā,
+metube_display_queue,,Queue,Rinda,
+metube_display_recent,,Recent downloads,Jaunākās lejupielādes,
+metube_default_preset,,Default format,Noklusējuma formāts,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Kurš ko skatās vietnē Plex, vēsture un visvairāk skatītais",
+tautulli_streams,,%1$d streaming,%1$d straumēšana,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Nekas nespēlējas,
+tautulli_tab_now,,Now,Tagad,
+tautulli_tab_history,,History,Vēsture,
+tautulli_tab_popular,,Popular,Populārs,
+tautulli_tab_users,,Users,Lietotāji,
+tautulli_display_subtitle,,Show on the widget,Rādīt logrīkā,
+tautulli_display_history,,Recently watched,Nesen skatīts,
+tautulli_last_days,,Last %1$d days,Pēdējās %1$d dienas,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Tiešā spēle,
+tautulli_direct_stream,,Direct stream,Tiešā straume,
+tautulli_transcode,,Transcode,Pārkodēt,
+tautulli_mbps,,Mbps,Mb/s,
+tautulli_no_stats,,No statistics yet,Vēl nav statistikas,
+tautulli_plays,one,%1$d play,%1$d atskaņojums,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d atskaņojumi,app fills in %1$d — keep them
+tautulli_plays,zero,,%1$d atskaņojumi,
+homelab_duplicacy_title,,Duplicacy,Dublēšanās,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Dublējuma statuss, krātuves palielināšana un dublēšanas sākšana",
+duplicacy_all_ok,,All backups OK,Visas dublējumkopijas ir kārtībā,
+duplicacy_failed,,%1$d failed,%1$d neizdevās,app fills in %1$d — keep them
+duplicacy_running,,Running,Skriešana,
+duplicacy_never_run,,Not run yet,Vēl neskrēja,
+duplicacy_no_backups,,No backups set up,Dublējumkopijas nav iestatītas,
+duplicacy_backups,,Backups,Dublējumkopijas,
+duplicacy_storages,,Storages,Krātuves,
+duplicacy_schedules,,Schedules,Grafiki,
+duplicacy_storage_total,,Stored,Uzglabāts,
+duplicacy_display_storage,,Storage,Uzglabāšana,
+duplicacy_display_subtitle,,Show on the widget,Rādīt logrīkā,
+duplicacy_start,,Start,Sākt,
+duplicacy_stop,,Stop,Stop,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Populārākie izpildītāji, dziesmas un albumi, kā arī tas, ko pēdējo reizi atskaņojāt",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d atskaņo,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Mākslinieki,
+spotify_tab_songs,,Songs,Dziesmas,
+spotify_tab_albums,,Albums,Albumi,
+spotify_tab_recent,,Recent,Nesenie,
+spotify_period_today,,Today,Šodien,
+spotify_period_week,,This week,Šonedēļ,
+spotify_period_month,,This month,Šomēnes,
+spotify_period_year,,This year,Šogad,
+spotify_period_all,,All time,Visu laiku,
+spotify_nothing,,Nothing played in this period,Šajā periodā nekas netika spēlēts,
+spotify_display_subtitle,,Show on the widget,Rādīt logrīkā,
+spotify_plays,one,%1$d play,%1$d atskaņojums,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d atskaņojumi,app fills in %1$d — keep them
+spotify_plays,zero,,%1$d atskaņojumi,
 logs_title,,Connection log,Savienojumu žurnāls,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ko dara lietotnes savienojums ar Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Savienojumu žurnāls,
@@ -3726,6 +3837,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi logrīks pārskata vietā var parādīt vienu Wi-Fi tīklu ar tā QR kodu, ierīcēm, klientiem vai interneta trafiku. Logrīks Lejupielādes var tieši nolasīt SABnzbd rindu ar tiešraides ātrumu un katru lejupielādi, un Plex Recently Added atrod arī YAML iestatītos sensorus.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect kameras, durvju zvani un sensori tiek parādīti UniFi lapā ar tiešraides skatu, to vadīklām un notikumu pēdējo dienu ar momentuzņēmumiem un klipiem, kurus varat atskaņot līdz pat 4 reizēm ātrāk vai vienlaikus izlaist 10 sekundes. Lejupielādes rinda var apturēt, atsākt vai apturēt katru lejupielādi un visu rindu, un Unraid konteineriem ir izvēlne, lai tos sāktu, apturētu, restartētu vai apturētu atbilstoši stāvoklim. Plus: katras mājas NZBHydra iestatījumi, ģimenes skata vadīklas mājas laboratorijas lapām, augstāks logrīku atlasītājs, pareizais saules sensors šodienas ražošanai, vairāk UniFi produktu fotoattēlu un avārijas novēršana, izvēloties ierīci sadaļā Atrodi manas ierīces.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich ir jauna savienota lietotne. Pievienojiet Immich logrīku kā foto rāmi, režģi vai bibliotēkas statistiku ar attēliem no Šajā dienā, nesenajiem, nejaušajiem, izlases, albuma vai personas attēliem. Pieskarieties tai, lai pārlūkotu atmiņas, albumus un personas, atskaņotu videoklipus un atzīmētu izlasi.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Vēl četras savienotās lietotnes ar saviem logrīkiem. MeTube: sekojiet lejupielāžu rindai un sūtiet saites tieši no jebkuras lietotnes kopīgošanas izvēlnes. Tautulli: kurš ko skatās Plex, vēsture un skatītākie. Duplicacy: dublējumu statuss, krātuves pieaugums un dublējuma palaišana. your_spotify: jūsu populārākie izpildītāji, dziesmas un albumi pa periodiem un pēdējais klausītais.",
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,

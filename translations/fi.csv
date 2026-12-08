@@ -3518,6 +3518,115 @@ immich_years_ago,one,%1$d year ago,%1$d vuosi sitten,app fills in %1$d — keep 
 immich_years_ago,other,%1$d years ago,%1$d vuotta sitten,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d kohde,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d kohdetta,app fills in %1$d — keep them
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Lähetä linkit yt-dlp:hen ja seuraa latausjonoa,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex-streamit, katseluhistoria ja tilastot",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Varmuuskopioinnin tila, tallennustilan kasvu ja manuaaliset ajot",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Kuuntelutilastot your_spotifysta,
+connected_apps_service_connected,,Connected to %1$s,Yhdistetty: %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Päällekkäisyys,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 puhuu suoraan MeTubeen. MeTubella ei ole API-avainta, joten jos se on kirjautumissivun takana (Authentik, Authelia ja vastaavat), käytä alla olevaa kirjautumispainiketta kerran.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 keskustelee Tautullin kanssa suoraan API-avaimellaan. Se toimii kaikkialla, missä osoite on tavoitettavissa: kotona, VPN:n kautta tai käänteisen välityspalvelimen kautta.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 lukee Duplicacy Web -käyttöliittymän suoraan. Duplicacylla ei ole API-avainta, joten jos se pyytää salasanaa tai istuu kirjautumissivun takana, kirjaudu sisään kerran alla olevalla painikkeella.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 lukee kuuntelutilastot your_spotify API:sta julkisella tunnuksella. Luo oma_spotifyssa kohdassa Asetukset, Tili, Julkinen tunnus.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s osoite,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","API-osoite, joka yleensä päättyy /api (esimerkiksi https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Julkinen tunnus,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Asetukset, Tili, Luo julkinen tunnus your_spotifyssa",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli-asetukset, verkkokäyttöliittymä, API-avain",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Jos %1$s istuu kirjautumissivun takana, kirjaudu sisään kerran täällä. HKI 7 säilyttää istunnon pyyntöjään varten.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Jos %1$s pyytää salasanaa tai istuu kirjautumissivun takana, kirjaudu sisään kerran täällä. HKI 7 säilyttää istunnon pyyntöjään varten.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Kirjaudu sisään palveluun %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s yhdistetty,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,Poistetaanko %1$s-yhteys tästä kodista? Sitä käyttävät widgetit pyytävät sinua määrittämään sen uudelleen.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Määritä %1$s kohdassa Asetukset, Yhdistetyt sovellukset.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Määritä MeTube kohdassa Asetukset, Yhdistetyt sovellukset.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Määritä Tautulli kohdasta Asetukset, Yhdistetyt sovellukset.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Määritä päällekkäisyys kohdassa Asetukset, Yhdistetyt sovellukset.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Määritä your_spotify kohdassa Asetukset, Yhdistetyt sovellukset.",
+service_period_title,,Period,Kausi,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Latausjono, viimeisimmät lataukset ja nopea tapa lisätä linkki",
+metube_downloading,,%1$d downloading,%1$d ladataan,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,lataaminen,
+metube_nothing_queued,,Nothing in the queue,Ei mitään jonossa,
+metube_nothing_done,,No finished downloads,Ei valmiita latauksia,
+metube_clear_done,,Clear finished,Selkeä valmis,
+metube_add_link,,Add link,Lisää linkki,
+metube_link_hint,,Video or playlist link,Videon tai soittolistan linkki,
+metube_send,,Download,Lataa,
+metube_added,,Added to MeTube,Lisätty MeTubeen,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Vinkki: jaa linkki mistä tahansa sovelluksesta ja valitse Lähetä MeTubeen.,
+metube_share_title,,Send to MeTube,Lähetä MeTubeen,
+metube_share_no_link,,There is no link in what was shared.,Jaetussa ei ole linkkiä.,
+metube_tab_add,,Add,Lisätä,
+metube_tab_queue,,Queue,Jonottaa,
+metube_tab_done,,Done,Tehty,
+metube_preset_video_best,,"Video, best quality","Video, paras laatu",
+metube_preset_1080,,"Video, 1080p","Video, 1080p",
+metube_preset_720,,"Video, 720p","Video, 720p",
+metube_preset_mp3,,"Audio, MP3","Ääni, MP3",
+metube_preset_m4a,,"Audio, M4A","Ääni, M4A",
+metube_start,,Start,Aloita,
+metube_status_pending,,Waiting,Odottaa,
+metube_status_preparing,,Preparing,Valmistellaan,
+metube_status_finished,,Finished,Valmis,
+metube_status_error,,Failed,Epäonnistui,
+metube_display_subtitle,,Show on the widget,Näytä widgetissä,
+metube_display_queue,,Queue,Jonottaa,
+metube_display_recent,,Recent downloads,Viimeisimmät lataukset,
+metube_default_preset,,Default format,Oletusmuoto,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Kuka katsoo mitä Plexissä, historia ja katsotuimmat",
+tautulli_streams,,%1$d streaming,%1$d suoratoisto,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Ei pelaa mitään,
+tautulli_tab_now,,Now,Nyt,
+tautulli_tab_history,,History,Historia,
+tautulli_tab_popular,,Popular,Suosittu,
+tautulli_tab_users,,Users,Käyttäjät,
+tautulli_display_subtitle,,Show on the widget,Näytä widgetissä,
+tautulli_display_history,,Recently watched,Äskettäin katsottu,
+tautulli_last_days,,Last %1$d days,Viimeiset %1$d päivää,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Suoraa peliä,
+tautulli_direct_stream,,Direct stream,Suora stream,
+tautulli_transcode,,Transcode,Transkoodaus,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Ei vielä tilastoja,
+tautulli_plays,one,%1$d play,%1$d toisto,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d toistoa,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,Päällekkäisyys,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Varmuuskopioinnin tila, tallennustilan kasvu ja varmuuskopioinnin aloittaminen",
+duplicacy_all_ok,,All backups OK,Kaikki varmuuskopiot OK,
+duplicacy_failed,,%1$d failed,%1$d epäonnistui,app fills in %1$d — keep them
+duplicacy_running,,Running,Juoksemassa,
+duplicacy_never_run,,Not run yet,Ei juosta vielä,
+duplicacy_no_backups,,No backups set up,Varmuuskopioita ei ole määritetty,
+duplicacy_backups,,Backups,Varmuuskopiot,
+duplicacy_storages,,Storages,Varastot,
+duplicacy_schedules,,Schedules,Aikataulut,
+duplicacy_storage_total,,Stored,Tallennettu,
+duplicacy_display_storage,,Storage,Varastointi,
+duplicacy_display_subtitle,,Show on the widget,Näytä widgetissä,
+duplicacy_start,,Start,Aloita,
+duplicacy_stop,,Stop,Stop,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Parhaat artistit, kappaleet ja albumit sekä viimeksi soittamasi",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d soi,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Taiteilijat,
+spotify_tab_songs,,Songs,Songs,
+spotify_tab_albums,,Albums,Albumit,
+spotify_tab_recent,,Recent,Viimeaikaiset,
+spotify_period_today,,Today,Tänään,
+spotify_period_week,,This week,Tällä viikolla,
+spotify_period_month,,This month,Tämä kuukausi,
+spotify_period_year,,This year,Tänä vuonna,
+spotify_period_all,,All time,Koko ajan,
+spotify_nothing,,Nothing played in this period,Tänä aikana ei pelattu mitään,
+spotify_display_subtitle,,Show on the widget,Näytä widgetissä,
+spotify_plays,one,%1$d play,%1$d toisto,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d toistoa,app fills in %1$d — keep them
 logs_title,,Connection log,Yhteysloki,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mitä sovelluksen yhteys Home Assistantiin on tehnyt,don't translate Home Assistant
 logs_empty,,Connection log,Yhteysloki,
@@ -3702,6 +3811,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi-widget voi näyttää yhden Wi-Fi-verkon QR-koodinsa, laitteidensa, asiakkaidensa tai Internet-liikenteen kanssa yleiskatsauksen sijaan. Lataukset-widget voi lukea SABnzbd:n jonon suoraan reaaliaikaisilla nopeuksilla ja jokaisella latauksella, ja Plex Recently Added löytää myös YAML:iin asennetut anturit.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect -kamerat, ovikellot ja anturit näkyvät UniFi-sivulla live-näkymällä, niiden säätimillä ja viimeisen päivän tapahtumilla tilannekuvilla ja klipeillä, joita voit toistaa jopa 4-kertaisella nopeudella tai ohittaa 10 sekuntia kerrallaan. Lataukset-jono voi keskeyttää, jatkaa tai pysäyttää jokaisen latauksen ja koko jonon, ja Unraid-säilöissä on valikko niiden käynnistämistä, pysäyttämistä, uudelleenkäynnistämistä tai keskeyttämistä varten. Lisäksi: kotikohtaiset NZBHydra-asetukset, perhenäkymän säätimet kotilaboratoriosivuille, korkeampi widgetinvalitsin, oikea aurinkosensori tuotantoon tänään, lisää UniFi-tuotekuvia ja korjaus kaatumiseen valittaessa laitetta Etsi omat laitteet -kohdasta.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich on uusi yhdistetty sovellus. Lisää Immich-widget valokuvakehykseksi, ruudukoksi tai kirjastotilastoksi, jossa on kuvia Tänä päivänä, viimeaikaisista, satunnaisista, suosikeista, albumista tai henkilöstä. Napauta sitä selataksesi muistoja, albumeja ja ihmisiä, toistaaksesi videoita ja merkitäksesi suosikkeja.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Neljä uutta yhdistettyä sovellusta omine widgeteineen. MeTube: seuraa latausjonoa ja lähetä linkkejä suoraan minkä tahansa sovelluksen jakovalikosta. Tautulli: kuka katsoo mitä Plexissä, historia ja katsotuimmat. Duplicacy: varmuuskopioiden tila, tallennustilan kasvu ja varmuuskopion käynnistys. your_spotify: suosituimmat artistisi, kappaleesi ja albumisi jaksoittain sekä viimeksi kuuntelemasi.",
 security_entity_count,one,%1$d entity,%1$d entiteetti,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteetit,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Salli kojelaudan vaihtaminen,

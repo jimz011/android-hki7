@@ -116,6 +116,14 @@
         <item quantity="one">Πραγματοποιήθηκαν αλλαγές στον κοινόχρηστο πίνακα ελέγχου %1$d.</item>
         <item quantity="other">Πραγματοποιήθηκαν αλλαγές στους κοινόχρηστους πίνακες ελέγχου %1$d.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d αναπαραγωγή</item>
+        <item quantity="other">%1$d αναπαραγωγές</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d αναπαραγωγή</item>
+        <item quantity="other">%1$d αναπαραγωγές</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d ενεργή συσκευή</item>
         <item quantity="other">%1$d ενεργές συσκευές</item>

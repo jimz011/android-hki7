@@ -119,6 +119,10 @@ fun homelabKindTitle(kind: String): String = stringResource(
         HOMELAB_KIND_UNRAID -> R.string.homelab_unraid_title
         HOMELAB_KIND_NZBHYDRA -> R.string.homelab_nzbhydra_title
         HOMELAB_KIND_IMMICH -> R.string.homelab_immich_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_METUBE -> R.string.homelab_metube_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> R.string.homelab_tautulli_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> R.string.homelab_duplicacy_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> R.string.homelab_spotify_title
         else -> R.string.homelab_downloads_title
     }
 )
@@ -132,6 +136,10 @@ fun homelabKindIcon(kind: String): String = when (kind) {
     HOMELAB_KIND_UNRAID -> "si:unraid"
     HOMELAB_KIND_NZBHYDRA -> "mdi:magnify-scan"
     HOMELAB_KIND_IMMICH -> "si:immich"
+    com.jimz011apps.hki7.data.HOMELAB_KIND_METUBE -> "mdi:youtube"
+    com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> "mdi:chart-box-outline"
+    com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> "mdi:backup-restore"
+    com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> "si:spotify"
     else -> "mdi:download-network"
 }
 
@@ -161,6 +169,10 @@ fun HomelabWidgetItem(
             HOMELAB_KIND_UNRAID -> UnraidHomelabCard(widget, viewModel, isEditMode)
             HOMELAB_KIND_NZBHYDRA -> NzbHydraHomelabCard(widget, viewModel, isEditMode)
             HOMELAB_KIND_IMMICH -> ImmichHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_METUBE -> MeTubeHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> TautulliHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> DuplicacyHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> SpotifyHomelabCard(widget, viewModel, isEditMode)
             else -> DownloadsHomelabCard(widget, viewModel, isEditMode)
         }
         if (isEditMode) {
@@ -703,8 +715,12 @@ fun HomelabWidgetSettingsDialog(
                             stringResource(R.string.homelab_sources_help),
                             style = MaterialTheme.typography.bodySmall, color = appColors.onMuted
                         )
-                        if (widget.kind == HOMELAB_KIND_IMMICH) {
-                            ImmichWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
+                        when (widget.kind) {
+                            HOMELAB_KIND_IMMICH -> ImmichWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_METUBE -> MeTubeWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> TautulliWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> DuplicacyWidgetOptions(displayMode, onDisplay = { displayMode = it })
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> SpotifyWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
                         }
                         if (widget.kind == HOMELAB_KIND_UNIFI) {
                             UnifiDisplayPicker(viewModel, registry, displayMode, displayTarget) { mode, target ->

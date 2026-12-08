@@ -3518,6 +3518,115 @@ immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — kee
 immich_years_ago,other,%1$d years ago,%1$d ปีที่แล้ว,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d รายการ,app fills in %1$d — keep them
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,ส่งลิงก์ไปยัง yt-dlp และติดตามคิวการดาวน์โหลด,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics",สตรีม Plex ประวัติการดูและสถิติ,
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs",สถานะการสำรองข้อมูล การเติบโตของพื้นที่จัดเก็บข้อมูล และการรันด้วยตนเอง,
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,สถิติการฟังของคุณจาก your_spotify,
+connected_apps_service_connected,,Connected to %1$s,เชื่อมต่อกับ %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,มีทูป,
+settings_title_tautulli,,Tautulli,เทาตุลลี,
+settings_title_duplicacy,,Duplicacy,การทำซ้ำ,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 พูดคุยกับ MeTube โดยตรง MeTube ไม่มีคีย์ API ดังนั้นหากอยู่หลังหน้าลงชื่อเข้าใช้ (Authentik, Authelia และที่คล้ายกัน) ให้ใช้ปุ่มลงชื่อเข้าใช้ด้านล่างหนึ่งครั้ง",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.",HKI 7 พูดคุยกับ Tautulli โดยตรงด้วยคีย์ API มันทำงานได้ทุกที่ที่เข้าถึงที่อยู่นั้นได้: ที่บ้าน ผ่าน VPN หรือผ่านพร็อกซีย้อนกลับของคุณ,don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.",HKI 7 อ่าน Duplicacy Web interface โดยตรง การทำซ้ำไม่มีคีย์ API ดังนั้นหากระบบถามรหัสผ่านหรืออยู่หลังหน้าลงชื่อเข้าใช้ ให้ลงชื่อเข้าใช้ครั้งเดียวด้วยปุ่มด้านล่าง,don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.",HKI 7 อ่านสถิติการฟังของคุณจาก your_spotify API ด้วยโทเค็นสาธารณะ สร้างหนึ่งใน your_spotify ใต้การตั้งค่า บัญชี โทเค็นสาธารณะ,don't translate HKI 7
+service_settings_server,,%1$s address,%1$s ที่อยู่,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)",ที่อยู่ API ซึ่งมักจะลงท้ายด้วย /api (เช่น https://spotify.example.com/api),
+spotify_settings_token,,Public token,โทเค็นสาธารณะ,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify",การตั้งค่า บัญชี สร้างโทเค็นสาธารณะใน your_spotify,
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","การตั้งค่า Tautulli, เว็บอินเตอร์เฟส, คีย์ API",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.",หาก %1$s อยู่หลังหน้าลงชื่อเข้าใช้ ให้ลงชื่อเข้าใช้ครั้งเดียวที่นี่ HKI 7 เก็บเซสชันตามคำขอ,app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.",หาก %1$s ขอรหัสผ่านหรือนั่งอยู่หลังหน้าลงชื่อเข้าใช้ ให้ลงชื่อเข้าใช้ครั้งเดียวที่นี่ HKI 7 เก็บเซสชันตามคำขอ,app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,ลงชื่อเข้าใช้ %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s เชื่อมต่อแล้ว,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,ลบการเชื่อมต่อ %1$s สำหรับบ้านหลังนี้ใช่ไหม วิดเจ็ตที่ใช้จะขอให้คุณตั้งค่าอีกครั้ง,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.",ตั้งค่า %1$s ภายใต้การตั้งค่า แอปที่เชื่อมต่อ,app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.",ตั้งค่า MeTube ภายใต้การตั้งค่า แอพที่เชื่อมต่อ,
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.",ตั้งค่า Tautulli ภายใต้การตั้งค่า แอพที่เชื่อมต่อ,
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.",ตั้งค่าการทำซ้ำภายใต้การตั้งค่า แอปที่เชื่อมต่อ,
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",ตั้งค่า your_spotify ใต้การตั้งค่า แอพที่เชื่อมต่อ,
+service_period_title,,Period,ระยะเวลา,
+homelab_metube_title,,MeTube,มีทูป,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link",คิวการดาวน์โหลด การดาวน์โหลดล่าสุด และวิธีการเพิ่มลิงก์อย่างรวดเร็ว,
+metube_downloading,,%1$d downloading,%1$d กำลังดาวน์โหลด,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,กำลังดาวน์โหลด,
+metube_nothing_queued,,Nothing in the queue,ไม่มีอะไรอยู่ในคิว,
+metube_nothing_done,,No finished downloads,ไม่มีการดาวน์โหลดเสร็จสิ้น,
+metube_clear_done,,Clear finished,เคลียร์เสร็จแล้ว,
+metube_add_link,,Add link,เพิ่มลิงค์,
+metube_link_hint,,Video or playlist link,ลิงก์วิดีโอหรือเพลย์ลิสต์,
+metube_send,,Download,ดาวน์โหลด,
+metube_added,,Added to MeTube,เพิ่มลงใน MeTube แล้ว,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,เคล็ดลับ: แชร์ลิงก์จากแอปใดก็ได้ และเลือกส่งไปที่ MeTube,
+metube_share_title,,Send to MeTube,ส่งไปที่ MeTube,
+metube_share_no_link,,There is no link in what was shared.,ไม่มีลิงก์ในสิ่งที่แชร์,
+metube_tab_add,,Add,เพิ่ม,
+metube_tab_queue,,Queue,คิว,
+metube_tab_done,,Done,เสร็จแล้ว,
+metube_preset_video_best,,"Video, best quality",วิดีโอคุณภาพดีที่สุด,
+metube_preset_1080,,"Video, 1080p","วิดีโอ, 1080p",
+metube_preset_720,,"Video, 720p","วิดีโอ, 720p",
+metube_preset_mp3,,"Audio, MP3","เสียง, MP3",
+metube_preset_m4a,,"Audio, M4A","เสียง, M4A",
+metube_start,,Start,เริ่ม,
+metube_status_pending,,Waiting,ซึ่งรอคอย,
+metube_status_preparing,,Preparing,กำลังเตรียมตัว,
+metube_status_finished,,Finished,ที่เสร็จเรียบร้อย,
+metube_status_error,,Failed,ล้มเหลว,
+metube_display_subtitle,,Show on the widget,แสดงบนวิดเจ็ต,
+metube_display_queue,,Queue,คิว,
+metube_display_recent,,Recent downloads,ดาวน์โหลดล่าสุด,
+metube_default_preset,,Default format,รูปแบบเริ่มต้น,
+homelab_tautulli_title,,Tautulli,เทาตุลลี,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched",ใครกำลังดูอะไรบน Plex ประวัติศาสตร์และดูมากที่สุด,
+tautulli_streams,,%1$d streaming,%1$d สตรีมมิ่ง,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,ไม่มีอะไรเล่น,
+tautulli_tab_now,,Now,ตอนนี้,
+tautulli_tab_history,,History,ประวัติศาสตร์,
+tautulli_tab_popular,,Popular,เป็นที่นิยม,
+tautulli_tab_users,,Users,ผู้ใช้,
+tautulli_display_subtitle,,Show on the widget,แสดงบนวิดเจ็ต,
+tautulli_display_history,,Recently watched,เพิ่งดู,
+tautulli_last_days,,Last %1$d days,%1$d วันที่ผ่านมา,app fills in %1$d — keep them
+tautulli_direct,,Direct play,เล่นตรง,
+tautulli_direct_stream,,Direct stream,สตรีมโดยตรง,
+tautulli_transcode,,Transcode,แปลงรหัส,
+tautulli_mbps,,Mbps,เมกะบิตต่อวินาที,
+tautulli_no_stats,,No statistics yet,ยังไม่มีสถิติ,
+tautulli_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,เล่น %1$d ครั้ง,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,การทำซ้ำ,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup",สถานะการสำรองข้อมูล การเติบโตของพื้นที่จัดเก็บข้อมูล และการเริ่มต้นการสำรองข้อมูล,
+duplicacy_all_ok,,All backups OK,การสำรองข้อมูลทั้งหมดตกลง,
+duplicacy_failed,,%1$d failed,%1$d ล้มเหลว,app fills in %1$d — keep them
+duplicacy_running,,Running,วิ่ง,
+duplicacy_never_run,,Not run yet,ยังไม่วิ่ง.,
+duplicacy_no_backups,,No backups set up,ไม่มีการตั้งค่าการสำรองข้อมูล,
+duplicacy_backups,,Backups,การสำรองข้อมูล,
+duplicacy_storages,,Storages,ที่เก็บของ,
+duplicacy_schedules,,Schedules,กำหนดการ,
+duplicacy_storage_total,,Stored,เก็บไว้,
+duplicacy_display_storage,,Storage,พื้นที่จัดเก็บ,
+duplicacy_display_subtitle,,Show on the widget,แสดงบนวิดเจ็ต,
+duplicacy_start,,Start,เริ่ม,
+duplicacy_stop,,Stop,หยุด,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last",ศิลปิน เพลงและอัลบั้มยอดนิยม และสิ่งที่คุณเล่นล่าสุด,
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d เล่นแล้ว,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,ศิลปิน,
+spotify_tab_songs,,Songs,เพลง,
+spotify_tab_albums,,Albums,อัลบั้ม,
+spotify_tab_recent,,Recent,ล่าสุด,
+spotify_period_today,,Today,วันนี้,
+spotify_period_week,,This week,สัปดาห์นี้,
+spotify_period_month,,This month,เดือนนี้,
+spotify_period_year,,This year,ในปีนี้,
+spotify_period_all,,All time,ตลอดเวลา,
+spotify_nothing,,Nothing played in this period,ช่วงนี้ไม่ได้เล่นอะไรเลย,
+spotify_display_subtitle,,Show on the widget,แสดงบนวิดเจ็ต,
+spotify_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,เล่น %1$d ครั้ง,app fills in %1$d — keep them
 logs_title,,Connection log,บันทึกการเชื่อมต่อ,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,การเชื่อมต่อของแอปกับ Home Assistant กำลังทำอะไรอยู่,don't translate Home Assistant
 logs_empty,,Connection log,บันทึกการเชื่อมต่อ,
@@ -3702,6 +3811,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",วิดเจ็ต UniFi สามารถแสดงเครือข่าย Wi-Fi หนึ่งเครือข่ายพร้อมโค้ด QR อุปกรณ์ ไคลเอนต์ หรือการรับส่งข้อมูลอินเทอร์เน็ต แทนที่จะเป็นภาพรวม วิดเจ็ตดาวน์โหลดสามารถอ่านคิวของ SABnzbd ได้โดยตรงด้วยความเร็วสดและทุกการดาวน์โหลด และ Plex ที่เพิ่มล่าสุดยังค้นหาเซ็นเซอร์ที่ตั้งค่าใน YAML,
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",กล้อง UniFi Protect กริ่งประตู และเซ็นเซอร์จะปรากฏบนหน้า UniFi พร้อมไลฟ์วิว ส่วนควบคุมและวันสุดท้ายของเหตุการณ์พร้อมสแนปชอตและคลิปที่คุณสามารถเล่นด้วยความเร็วสูงสุด 4 เท่าหรือข้ามผ่านครั้งละ 10 วินาที คิวการดาวน์โหลดสามารถหยุดชั่วคราว ดำเนินการต่อหรือหยุดการดาวน์โหลดแต่ละครั้งและคิวทั้งหมดได้ และคอนเทนเนอร์ Unraid มีเมนูสำหรับเริ่ม หยุด รีสตาร์ท หรือหยุดชั่วคราวตามสถานะ เพิ่มเติม: การตั้งค่า NZBHydra สำหรับแต่ละบ้าน การควบคุมมุมมองครอบครัวสำหรับหน้าห้องปฏิบัติการที่บ้าน ตัวเลือกวิดเจ็ตที่สูงขึ้น เซ็นเซอร์แสงอาทิตย์ที่เหมาะสมสำหรับการผลิตในปัจจุบัน รูปภาพผลิตภัณฑ์ UniFi เพิ่มเติม และการแก้ไขข้อขัดข้องเมื่อเลือกอุปกรณ์ในค้นหาอุปกรณ์ของฉัน,
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich เป็นแอปที่เชื่อมต่อใหม่ เพิ่มวิดเจ็ต Immich เป็นกรอบรูป ตารางหรือสถิติไลบรารี พร้อมรูปภาพจากวันนี้ ล่าสุด สุ่ม รายการโปรด อัลบั้ม หรือบุคคล แตะเพื่อเลือกดูความทรงจำ อัลบั้ม และผู้คน เล่นวิดีโอ และทำเครื่องหมายรายการโปรด,
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",แอปที่เชื่อมต่อใหม่สี่แอปพร้อมวิดเจ็ตของตัวเอง MeTube: ติดตามคิวดาวน์โหลดและส่งลิงก์ได้โดยตรงจากเมนูแชร์ของทุกแอป Tautulli: ใครกำลังดูอะไรบน Plex ประวัติ และที่ดูมากที่สุด Duplicacy: สถานะการสำรองข้อมูล การเติบโตของพื้นที่จัดเก็บ และการเริ่มสำรองข้อมูล your_spotify: ศิลปิน เพลง และอัลบั้มยอดนิยมของคุณตามช่วงเวลา และสิ่งที่คุณฟังล่าสุด,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

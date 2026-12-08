@@ -145,6 +145,16 @@
         <item quantity="few">Unesene promjene na %1$d dijeljenih nadzornih ploča.</item>
         <item quantity="other">Unesene promjene na %1$d dijeljenih nadzornih ploča.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d reprodukcija</item>
+        <item quantity="few">%1$d reprodukcija</item>
+        <item quantity="other">%1$d reprodukcija</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d reprodukcija</item>
+        <item quantity="few">%1$d reprodukcija</item>
+        <item quantity="other">%1$d reprodukcija</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktivni uređaj</item>
         <item quantity="few">%1$d aktivnih uređaja</item>

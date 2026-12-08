@@ -3541,6 +3541,117 @@ immich_years_ago,few,,prije %1$d godina,
 immich_item_count,one,%1$d item,%1$d stavka,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d stavke,app fills in %1$d — keep them
 immich_item_count,few,,%1$d stavke,
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Pošaljite poveznice na yt-dlp i pratite red preuzimanja,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex streamovi, povijest gledanja i statistika",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Status sigurnosne kopije, rast pohrane i ručna pokretanja",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Vaša statistika slušanja s vašeg_spotifyja,
+connected_apps_service_connected,,Connected to %1$s,Povezan na %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Dvostrukost,
+settings_title_spotify,,your_spotify,vaš_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 razgovara izravno s MeTubeom. MeTube nema API ključ, pa ako se nalazi iza stranice za prijavu (Authentik, Authelia i slično), jednom upotrijebite gumb za prijavu ispod.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 razgovara izravno s Tautullijem svojim API ključem. Radi gdje god je ta adresa dostupna: kod kuće, preko VPN-a ili putem vašeg obrnutog proxyja.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 izravno čita Duplicacy Web sučelje. Duplicacy nema API ključ, pa ako traži lozinku ili se nalazi iza stranice za prijavu, prijavite se jednom gumbom ispod.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 čita vašu statistiku slušanja iz your_spotify API-ja s javnim tokenom. Stvorite ga u your_spotify pod Postavke, Račun, Javni token.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s adresa,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","API adresa, koja obično završava na /api (na primjer https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Javni token,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Postavke, Račun, Generiraj javni token u your_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli postavke, web sučelje, API ključ",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Ako %1$s stoji iza stranice za prijavu, prijavite se jednom ovdje. HKI 7 čuva sesiju za svoje zahtjeve.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Ako %1$s traži lozinku ili se nalazi iza stranice za prijavu, prijavite se jednom ovdje. HKI 7 čuva sesiju za svoje zahtjeve.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Prijavite se na %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s povezan,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,Ukloniti vezu %1$s za ovaj dom? Widgeti koji ga koriste tražit će da ga ponovno postavite.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Postavite %1$s pod Postavke, Povezane aplikacije.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Postavite MeTube pod Postavke, Povezane aplikacije.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Postavite Tautulli pod Postavke, Povezane aplikacije.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Postavite Duplicacy pod Postavke, Povezane aplikacije.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Postavite your_spotify pod Postavke, Povezane aplikacije.",
+service_period_title,,Period,Razdoblje,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Red preuzimanja, nedavna preuzimanja i brz način dodavanja veze",
+metube_downloading,,%1$d downloading,%1$d preuzimanje,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,preuzimanje,
+metube_nothing_queued,,Nothing in the queue,Red čekanja je prazan,
+metube_nothing_done,,No finished downloads,Nema završenih preuzimanja,
+metube_clear_done,,Clear finished,Brisanje završeno,
+metube_add_link,,Add link,Dodaj vezu,
+metube_link_hint,,Video or playlist link,Veza na videozapis ili popis za reprodukciju,
+metube_send,,Download,Preuzimanje,
+metube_added,,Added to MeTube,Dodano na MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Savjet: podijelite vezu iz bilo koje aplikacije i odaberite Pošalji na MeTube.,
+metube_share_title,,Send to MeTube,Pošalji na MeTube,
+metube_share_no_link,,There is no link in what was shared.,Ne postoji poveznica u onome što je podijeljeno.,
+metube_tab_add,,Add,Dodati,
+metube_tab_queue,,Queue,Red čekanja,
+metube_tab_done,,Done,Gotovo,
+metube_preset_video_best,,"Video, best quality","Video, najbolja kvaliteta",
+metube_preset_1080,,"Video, 1080p","Video, 1080p",
+metube_preset_720,,"Video, 720p","Video, 720p",
+metube_preset_mp3,,"Audio, MP3","Audio, MP3",
+metube_preset_m4a,,"Audio, M4A","Audio, M4A",
+metube_start,,Start,Start,
+metube_status_pending,,Waiting,Čekanje,
+metube_status_preparing,,Preparing,Priprema,
+metube_status_finished,,Finished,Gotovo,
+metube_status_error,,Failed,neuspješno,
+metube_display_subtitle,,Show on the widget,Prikaži na widgetu,
+metube_display_queue,,Queue,Red čekanja,
+metube_display_recent,,Recent downloads,Nedavna preuzimanja,
+metube_default_preset,,Default format,Zadani format,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Tko što gleda na Plexu, povijest i najgledanije",
+tautulli_streams,,%1$d streaming,%1$d strujanje,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Ništa se ne svira,
+tautulli_tab_now,,Now,Sada,
+tautulli_tab_history,,History,Povijest,
+tautulli_tab_popular,,Popular,Popularan,
+tautulli_tab_users,,Users,Korisnici,
+tautulli_display_subtitle,,Show on the widget,Prikaži na widgetu,
+tautulli_display_history,,Recently watched,Nedavno gledano,
+tautulli_last_days,,Last %1$d days,Zadnjih %1$d dana,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Izravna igra,
+tautulli_direct_stream,,Direct stream,Izravni tok,
+tautulli_transcode,,Transcode,Prekodiraj,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Još nema statistike,
+tautulli_plays,one,%1$d play,%1$d reprodukcija,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d reprodukcija,app fills in %1$d — keep them
+tautulli_plays,few,,%1$d reprodukcija,
+homelab_duplicacy_title,,Duplicacy,Dvostrukost,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Status sigurnosne kopije, povećanje pohrane i pokretanje sigurnosne kopije",
+duplicacy_all_ok,,All backups OK,Sve sigurnosne kopije u redu,
+duplicacy_failed,,%1$d failed,%1$d nije uspio,app fills in %1$d — keep them
+duplicacy_running,,Running,Trčanje,
+duplicacy_never_run,,Not run yet,Još nije pokrenut,
+duplicacy_no_backups,,No backups set up,Nema postavljenih sigurnosnih kopija,
+duplicacy_backups,,Backups,Sigurnosne kopije,
+duplicacy_storages,,Storages,Skladišta,
+duplicacy_schedules,,Schedules,Rasporedi,
+duplicacy_storage_total,,Stored,Pohranjeno,
+duplicacy_display_storage,,Storage,Skladištenje,
+duplicacy_display_subtitle,,Show on the widget,Prikaži na widgetu,
+duplicacy_start,,Start,Start,
+duplicacy_stop,,Stop,Stop,
+homelab_spotify_title,,your_spotify,vaš_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Najbolji izvođači, pjesme i albumi i ono što ste zadnje svirali",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d svira,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Umjetnici,
+spotify_tab_songs,,Songs,Pjesme,
+spotify_tab_albums,,Albums,Albumi,
+spotify_tab_recent,,Recent,Nedavno,
+spotify_period_today,,Today,Danas,
+spotify_period_week,,This week,Ovaj tjedan,
+spotify_period_month,,This month,Ovaj mjesec,
+spotify_period_year,,This year,Ove godine,
+spotify_period_all,,All time,Sve vrijeme,
+spotify_nothing,,Nothing played in this period,Ništa nije igrano u ovom razdoblju,
+spotify_display_subtitle,,Show on the widget,Prikaži na widgetu,
+spotify_plays,one,%1$d play,%1$d reprodukcija,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d reprodukcija,app fills in %1$d — keep them
+spotify_plays,few,,%1$d reprodukcija,
 logs_title,,Connection log,Dnevnik povezivanja,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Što je radila veza aplikacije s Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Dnevnik povezivanja,
@@ -3726,6 +3837,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi widget umjesto pregleda može prikazati jednu Wi-Fi mrežu s QR kodom, uređaje, klijente ili internetski promet. Widget za preuzimanja može izravno čitati SABnzbd-ov red čekanja, s brzinama uživo i svakim preuzimanjem, a Plex Recently Added također pronalazi senzore postavljene u YAML-u.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect kamere, zvona i senzori pojavljuju se na UniFi stranici s prikazom uživo, njihovim kontrolama i posljednjim danom događaja sa snimkama i isječcima koje možete reproducirati do 4 puta brže ili preskakati kroz 10 sekundi odjednom. Red preuzimanja može pauzirati, nastaviti ili zaustaviti svako preuzimanje i cijeli red čekanja, a Unraid spremnici imaju izbornik za pokretanje, zaustavljanje, ponovno pokretanje ili pauziranje s njihovim stanjem. Plus: postavke NZBHydra za svaki dom, kontrole obiteljskog prikaza za stranice kućnog laboratorija, viši birač widgeta, pravi solarni senzor za proizvodnju danas, više UniFi fotografija proizvoda i popravak za pad prilikom odabira uređaja u Find my devices.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich je nova povezana aplikacija. Dodajte Immich widget kao okvir za fotografije, rešetku ili statistiku biblioteke, sa slikama iz Dana, nedavnim, nasumičnim, omiljenim, albumom ili osobom. Dodirnite ga za pregledavanje uspomena, albuma i osoba, reprodukciju videozapisa i označavanje favorita.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Još četiri povezane aplikacije s vlastitim widgetima. MeTube: pratite red preuzimanja i šaljite poveznice izravno iz izbornika za dijeljenje bilo koje aplikacije. Tautulli: tko što gleda na Plexu, povijest i najgledanije. Duplicacy: stanje sigurnosnih kopija, rast pohrane i pokretanje kopije. your_spotify: vaši najslušaniji izvođači, pjesme i albumi po razdoblju te ono što ste zadnje slušali.",
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,

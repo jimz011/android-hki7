@@ -86,6 +86,24 @@
             </intent-filter>
         </activity>
 
+        <!-- "Send to MeTube" in the share menu: shared links go to the active home's MeTube.
+             Translucent and in a task of its own, so it pops up over the sharing app. -->
+        <activity
+            android:name=".ShareToMeTubeActivity"
+            android:exported="true"
+            android:label="@string/metube_share_title"
+            android:icon="@mipmap/ic_launcher"
+            android:theme="@style/Theme.HKI7.Invisible"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+
         <!-- Receives a Home Assistant NFC tag tapped while HKI 7 is not in front (while it is,
              MainActivity's foreground dispatch takes the tap first). Invisible and in a task of its
              own, so reporting a tag neither shows the app nor brings its task forward. -->

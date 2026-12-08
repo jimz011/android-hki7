@@ -87,6 +87,12 @@
     <plurals name="settings_extra_shared_dashboards_pushed">
         <item quantity="other">ผลักดันการเปลี่ยนแปลงไปยังแดชบอร์ดที่ใช้ร่วมกัน %1$d</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="other">เล่น %1$d ครั้ง</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="other">เล่น %1$d ครั้ง</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="other">%1$d อุปกรณ์ที่ใช้งานอยู่</item>
     </plurals>

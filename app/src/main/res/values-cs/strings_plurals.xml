@@ -174,6 +174,18 @@
         <item quantity="many">Odeslané změny do %1$d sdílených řídicích panelů.</item>
         <item quantity="other">Odeslané změny do %1$d sdílených řídicích panelů.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d přehrání</item>
+        <item quantity="few">%1$d přehrání</item>
+        <item quantity="many">%1$d přehrání</item>
+        <item quantity="other">%1$d přehrání</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d přehrání</item>
+        <item quantity="few">%1$d přehrání</item>
+        <item quantity="many">%1$d přehrání</item>
+        <item quantity="other">%1$d přehrání</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktivní zařízení</item>
         <item quantity="few">%1$d aktivních zařízení</item>

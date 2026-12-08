@@ -145,6 +145,16 @@
         <item quantity="few">S-au introdus modificări la %1$d tablouri de bord partajate.</item>
         <item quantity="other">S-au introdus modificări la %1$d tablouri de bord partajate.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d redare</item>
+        <item quantity="few">%1$d redări</item>
+        <item quantity="other">%1$d redări</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d redare</item>
+        <item quantity="few">%1$d redări</item>
+        <item quantity="other">%1$d redări</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d dispozitiv activ</item>
         <item quantity="few">%1$d dispozitive active</item>

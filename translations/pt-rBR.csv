@@ -3514,10 +3514,121 @@ immich_display_stats,,Statistics,Estatísticas,
 immich_source_title,,Pictures from,Fotos de,
 immich_interval_title,,Next picture every,Próxima foto cada,
 immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,A moldura fotográfica muda de imagem nesse ritmo. Uma grade com meia largura também funciona como moldura de foto.,
-immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
-immich_years_ago,other,%1$d years ago,,needs translation; app fills in %1$d — keep them
-immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
-immich_item_count,other,%1$d items,,needs translation; app fills in %1$d — keep them
+immich_years_ago,one,%1$d year ago,há %1$d ano,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,há %1$d anos,app fills in %1$d — keep them
+immich_years_ago,many,,há %1$d anos,
+immich_item_count,one,%1$d item,%1$d item,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d itens,app fills in %1$d — keep them
+immich_item_count,many,,%1$d itens,
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Envie links para o yt-dlp e acompanhe a fila de downloads,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Streams do Plex, histórico e estatísticas",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Status dos backups, crescimento do armazenamento e execuções manuais",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Suas estatísticas de audição do your_spotify,
+connected_apps_service_connected,,Connected to %1$s,Conectado a %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Duplicacy,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","O HKI 7 se comunica diretamente com o MeTube. O MeTube não tem chave de API, então se ele estiver atrás de uma página de login (Authentik, Authelia e similares), use o botão de login abaixo uma vez.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","O HKI 7 se comunica diretamente com o Tautulli usando a chave de API dele. Funciona onde esse endereço estiver acessível: em casa, por VPN ou pelo seu proxy reverso.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","O HKI 7 lê diretamente a interface Duplicacy Web. O Duplicacy não tem chave de API, então se ele pedir uma senha ou estiver atrás de uma página de login, entre uma vez com o botão abaixo.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","O HKI 7 lê suas estatísticas de audição pela API do your_spotify com um token público. Crie um no your_spotify em Settings, Account, Public token.",don't translate HKI 7
+service_settings_server,,%1$s address,Endereço do %1$s,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","O endereço da API, normalmente terminando em /api (por exemplo https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Token público,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Settings, Account, Generate public token no your_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli Settings, Web Interface, API key",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Se o %1$s estiver atrás de uma página de login, entre uma vez aqui. O HKI 7 mantém a sessão para as solicitações dele.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Se o %1$s pedir uma senha ou estiver atrás de uma página de login, entre uma vez aqui. O HKI 7 mantém a sessão para as solicitações dele.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Entrar no %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s conectado,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,Remover a conexão com o %1$s desta casa? Os widgets que a usam pedirão para configurá-la novamente.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Configure o %1$s em Configurações, Apps conectados.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Configure o MeTube em Configurações, Apps conectados.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Configure o Tautulli em Configurações, Apps conectados.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Configure o Duplicacy em Configurações, Apps conectados.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Configure o your_spotify em Configurações, Apps conectados.",
+service_period_title,,Period,Período,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Fila de downloads, downloads recentes e um jeito rápido de adicionar um link",
+metube_downloading,,%1$d downloading,%1$d baixando,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,baixando,
+metube_nothing_queued,,Nothing in the queue,Nada na fila,
+metube_nothing_done,,No finished downloads,Nenhum download concluído,
+metube_clear_done,,Clear finished,Limpar concluídos,
+metube_add_link,,Add link,Adicionar link,
+metube_link_hint,,Video or playlist link,Link de vídeo ou playlist,
+metube_send,,Download,Baixar,
+metube_added,,Added to MeTube,Adicionado ao MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Dica: compartilhe um link de qualquer app e escolha Enviar para o MeTube.,
+metube_share_title,,Send to MeTube,Enviar para o MeTube,
+metube_share_no_link,,There is no link in what was shared.,Não há nenhum link no que foi compartilhado.,
+metube_tab_add,,Add,Adicionar,
+metube_tab_queue,,Queue,Fila,
+metube_tab_done,,Done,Concluídos,
+metube_preset_video_best,,"Video, best quality","Vídeo, melhor qualidade",
+metube_preset_1080,,"Video, 1080p","Vídeo, 1080p",
+metube_preset_720,,"Video, 720p","Vídeo, 720p",
+metube_preset_mp3,,"Audio, MP3","Áudio, MP3",
+metube_preset_m4a,,"Audio, M4A","Áudio, M4A",
+metube_start,,Start,Iniciar,
+metube_status_pending,,Waiting,Aguardando,
+metube_status_preparing,,Preparing,Preparando,
+metube_status_finished,,Finished,Concluído,
+metube_status_error,,Failed,Falhou,
+metube_display_subtitle,,Show on the widget,Mostrar no widget,
+metube_display_queue,,Queue,Fila,
+metube_display_recent,,Recent downloads,Downloads recentes,
+metube_default_preset,,Default format,Formato padrão,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Quem está assistindo o quê no Plex, histórico e mais assistidos",
+tautulli_streams,,%1$d streaming,%1$d em reprodução,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Nada em reprodução,
+tautulli_tab_now,,Now,Agora,
+tautulli_tab_history,,History,Histórico,
+tautulli_tab_popular,,Popular,Populares,
+tautulli_tab_users,,Users,Usuários,
+tautulli_display_subtitle,,Show on the widget,Mostrar no widget,
+tautulli_display_history,,Recently watched,Assistidos recentemente,
+tautulli_last_days,,Last %1$d days,Últimos %1$d dias,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Reprodução direta,
+tautulli_direct_stream,,Direct stream,Stream direto,
+tautulli_transcode,,Transcode,Transcodificação,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Ainda sem estatísticas,
+tautulli_plays,one,%1$d play,%1$d reprodução,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d reproduções,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,Duplicacy,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Status dos backups, crescimento do armazenamento e iniciar um backup",
+duplicacy_all_ok,,All backups OK,Todos os backups OK,
+duplicacy_failed,,%1$d failed,%1$d com falha,app fills in %1$d — keep them
+duplicacy_running,,Running,Em execução,
+duplicacy_never_run,,Not run yet,Ainda não executado,
+duplicacy_no_backups,,No backups set up,Nenhum backup configurado,
+duplicacy_backups,,Backups,Backups,
+duplicacy_storages,,Storages,Armazenamentos,
+duplicacy_schedules,,Schedules,Agendamentos,
+duplicacy_storage_total,,Stored,Armazenado,
+duplicacy_display_storage,,Storage,Armazenamento,
+duplicacy_display_subtitle,,Show on the widget,Mostrar no widget,
+duplicacy_start,,Start,Iniciar,
+duplicacy_stop,,Stop,Parar,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Principais artistas, músicas e álbuns e o que você ouviu por último",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d reproduções,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Artistas,
+spotify_tab_songs,,Songs,Músicas,
+spotify_tab_albums,,Albums,Álbuns,
+spotify_tab_recent,,Recent,Recentes,
+spotify_period_today,,Today,Hoje,
+spotify_period_week,,This week,Esta semana,
+spotify_period_month,,This month,Este mês,
+spotify_period_year,,This year,Este ano,
+spotify_period_all,,All time,Todo o período,
+spotify_nothing,,Nothing played in this period,Nada tocado neste período,
+spotify_display_subtitle,,Show on the widget,Mostrar no widget,
+spotify_plays,one,%1$d play,%1$d reprodução,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d reproduções,app fills in %1$d — keep them
 logs_title,,Connection log,Registro de conexão,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,O que a conexão do aplicativo com o Home Assistant tem feito,don't translate Home Assistant
 logs_empty,,Connection log,Registro de conexão,
@@ -3702,6 +3813,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","O widget UniFi pode mostrar uma rede Wi-Fi com seu código QR, seus dispositivos, seus clientes ou o tráfego da Internet em vez da visão geral. O widget Downloads pode ler a fila do SABnzbd diretamente, com velocidades ao vivo e cada download, e o Plex recentemente adicionado também encontra sensores configurados em YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Câmeras, campainhas e sensores UniFi Protect aparecem na página UniFi com visualização ao vivo, seus controles e o último dia de eventos com instantâneos e clipes que você pode reproduzir em até 4 vezes a velocidade ou pular 10 segundos por vez. A fila de downloads pode pausar, retomar ou parar cada download e toda a fila, e os contêineres Unraid têm um menu para iniciar, parar, reiniciar ou pausá-los com seu estado. Além disso: configurações NZBHydra por casa, controles de visualização familiar para as páginas iniciais do laboratório, um seletor de widget mais alto, o sensor solar certo para produção hoje, mais fotos de produtos UniFi e uma correção para uma falha ao escolher um dispositivo em Encontre meus dispositivos.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich é um novo aplicativo conectado. Adicione o widget Immich como uma moldura de foto, uma grade ou estatísticas de biblioteca, com fotos deste dia, recentes, aleatórias, favoritas, um álbum ou uma pessoa. Toque nele para navegar por memórias, álbuns e pessoas, reproduzir vídeos e marcar favoritos.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Mais quatro apps conectados com seus próprios widgets. MeTube: acompanhe a fila de downloads e envie links direto do menu de compartilhamento de qualquer app. Tautulli: quem está assistindo o quê no Plex, histórico e mais assistidos. Duplicacy: status dos backups, crescimento do armazenamento e iniciar um backup. your_spotify: seus principais artistas, músicas e álbuns por período e o que você ouviu por último.",
 security_entity_count,one,%1$d entity,%1$d entidade,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entidades,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Permitir trocar de painel,

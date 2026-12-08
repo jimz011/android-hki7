@@ -65,6 +65,9 @@ import androidx.compose.material.icons.automirrored.filled.ShortText
 import androidx.compose.material.icons.automirrored.filled.ShowChart
 import androidx.compose.material.icons.automirrored.filled.ViewQuilt
 import androidx.compose.material.icons.filled.PhotoLibrary
+import androidx.compose.material.icons.filled.LibraryMusic
+import androidx.compose.material.icons.filled.Backup
+import androidx.compose.material.icons.filled.Insights
 import androidx.compose.material.icons.filled.Dns
 import androidx.compose.material.icons.filled.Download
 import androidx.compose.material.icons.filled.Movie
@@ -3293,6 +3296,13 @@ fun AddRoomWidgetDialog(
     // Demo mode has a canned Hydra, which the call sites flag as a "nzbhydra" platform.
     val immichConfigured by remember(context) { com.jimz011apps.hki7.data.ImmichStore.configuredFlow(context) }.collectAsState(initial = true)
     val immichUnavailableReason = if (immichConfigured) null else R.string.homelab_requires_immich
+    @Composable
+    fun serviceReady(service: com.jimz011apps.hki7.data.ConnectedService): Boolean =
+        remember(context, service) { com.jimz011apps.hki7.data.ConnectedServiceStore.configuredFlow(context, service) }.collectAsState(initial = true).value
+    val metubeReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.METUBE)) null else R.string.homelab_requires_metube
+    val tautulliReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.TAUTULLI)) null else R.string.homelab_requires_tautulli
+    val duplicacyReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.DUPLICACY)) null else R.string.homelab_requires_duplicacy
+    val spotifyReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY)) null else R.string.homelab_requires_spotify
     val nzbhydraUnavailableReason = if (hydraConfigured || "nzbhydra" in homelabPlatforms) null else R.string.homelab_requires_nzbhydra
     val topWidgets = buildList {
         if (onAddHomelabWidget != null) {
@@ -3305,6 +3315,10 @@ fun AddRoomWidgetDialog(
             add(PickerWidget(Icons.Default.Dns, R.string.homelab_unraid_title, R.string.homelab_unraid_description, "unraid nas server array disks docker containers vm storage", WidgetPickerCategory.HOMELAB, unavailableReason = unraidUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_UNRAID); onDismiss() })
             add(PickerWidget(Icons.Default.TravelExplore, R.string.homelab_nzbhydra_title, R.string.homelab_nzbhydra_description, "nzbhydra hydra usenet nzb search indexer", WidgetPickerCategory.HOMELAB, unavailableReason = nzbhydraUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_NZBHYDRA); onDismiss() })
             add(PickerWidget(Icons.Default.PhotoLibrary, R.string.homelab_immich_title, R.string.homelab_immich_description, "immich photos pictures memories on this day album people slideshow photo frame gallery", WidgetPickerCategory.HOMELAB, unavailableReason = immichUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_IMMICH); onDismiss() })
+            add(PickerWidget(Icons.Default.VideoLibrary, R.string.homelab_metube_title, R.string.homelab_metube_description, "metube youtube yt-dlp video download link share", WidgetPickerCategory.HOMELAB, unavailableReason = metubeReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_METUBE); onDismiss() })
+            add(PickerWidget(Icons.Default.Insights, R.string.homelab_tautulli_title, R.string.homelab_tautulli_description, "tautulli plex statistics now playing history most watched users streams", WidgetPickerCategory.HOMELAB, unavailableReason = tautulliReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI); onDismiss() })
+            add(PickerWidget(Icons.Default.Backup, R.string.homelab_duplicacy_title, R.string.homelab_duplicacy_description, "duplicacy backup storage schedule restore", WidgetPickerCategory.HOMELAB, unavailableReason = duplicacyReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY); onDismiss() })
+            add(PickerWidget(Icons.Default.LibraryMusic, R.string.homelab_spotify_title, R.string.homelab_spotify_description, "your_spotify spotify music statistics top artists songs albums listening history", WidgetPickerCategory.HOMELAB, unavailableReason = spotifyReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY); onDismiss() })
         }
         if (onAddAdaptiveLightingWidget != null) add(
             PickerWidget(

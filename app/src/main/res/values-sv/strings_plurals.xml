@@ -116,6 +116,14 @@
         <item quantity="one">Skickade ändringar till %1$d delad instrumentpanel.</item>
         <item quantity="other">Skickade ändringar i %1$d delade instrumentpaneler.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d uppspelning</item>
+        <item quantity="other">%1$d uppspelningar</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d uppspelning</item>
+        <item quantity="other">%1$d uppspelningar</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktiv enhet</item>
         <item quantity="other">%1$d aktiva enheter</item>

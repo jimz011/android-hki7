@@ -3564,6 +3564,119 @@ immich_item_count,one,%1$d item,%1$d предмет,app fills in %1$d — keep t
 immich_item_count,other,%1$d items,%1$d предметов,app fills in %1$d — keep them
 immich_item_count,few,,%1$d предметов,
 immich_item_count,many,,%1$d предметов,
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Отправляйте ссылки на yt-dlp и следите за очередью загрузки.,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Трансляции Plex, история просмотра и статистика",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Статус резервного копирования, увеличение объема хранилища и запуск вручную",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Ваша статистика прослушивания из your_spotify,
+connected_apps_service_connected,,Connected to %1$s,Подключено к %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Таутулли,
+settings_title_duplicacy,,Duplicacy,Дублирование,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 напрямую общается с MeTube. У MeTube нет ключа API, поэтому, если он находится за страницей входа (Authentik, Authelia и т. д.), один раз нажмите кнопку входа ниже.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 напрямую обращается к Tautulli с помощью своего ключа API. Он работает везде, где доступен этот адрес: дома, через VPN или через обратный прокси-сервер.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 считывает веб-интерфейс дублирования напрямую. У Duplicacy нет ключа API, поэтому, если он запрашивает пароль или находится за страницей входа, войдите в систему один раз с помощью кнопки ниже.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 считывает вашу статистику прослушивания из API your_spotify с помощью общедоступного токена. Создайте его в your_spotify в разделе «Настройки», «Учетная запись», «Публичный токен».",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s адрес,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","Адрес API, обычно заканчивающийся на /api (например, https://spotify.example.com/api).",
+spotify_settings_token,,Public token,Публичный токен,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Настройки, Учетная запись, Создать общедоступный токен в your_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Настройки Tautulli, веб-интерфейс, ключ API",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Если %1$s находится за страницей входа, войдите в систему один раз здесь. HKI 7 сохраняет сеанс для своих запросов.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Если %1$s запрашивает пароль или находится за страницей входа, войдите в систему один раз здесь. HKI 7 сохраняет сеанс для своих запросов.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Войдите в %1$s.,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s подключен,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,"Удалить соединение %1$s для этого дома? Виджеты, которые его используют, попросят вас настроить его заново.",app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Настройте %1$s в разделе «Настройки», «Подключенные приложения».",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Настройте MeTube в разделе «Настройки», «Подключенные приложения».",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Настройте Tautulli в разделе «Настройки», «Подключенные приложения».",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Настройте дубликацию в разделе «Настройки», «Подключенные приложения».",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Настройте your_spotify в разделе «Настройки», «Подключенные приложения».",
+service_period_title,,Period,Период,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Очередь загрузок, последние загрузки и быстрый способ добавить ссылку.",
+metube_downloading,,%1$d downloading,%1$d скачивание,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,загрузка,
+metube_nothing_queued,,Nothing in the queue,В очереди ничего нет,
+metube_nothing_done,,No finished downloads,Нет завершенных загрузок,
+metube_clear_done,,Clear finished,Очистить завершено,
+metube_add_link,,Add link,Добавить ссылку,
+metube_link_hint,,Video or playlist link,Ссылка на видео или плейлист,
+metube_send,,Download,Скачать,
+metube_added,,Added to MeTube,Добавлено на MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Совет: поделитесь ссылкой из любого приложения и выберите «Отправить на MeTube».,
+metube_share_title,,Send to MeTube,Отправить на MeTube,
+metube_share_no_link,,There is no link in what was shared.,"Нет ссылки на то, чем поделились.",
+metube_tab_add,,Add,Добавлять,
+metube_tab_queue,,Queue,Очередь,
+metube_tab_done,,Done,Сделанный,
+metube_preset_video_best,,"Video, best quality","Видео, лучшее качество",
+metube_preset_1080,,"Video, 1080p","Видео, 1080p",
+metube_preset_720,,"Video, 720p","Видео, 720p",
+metube_preset_mp3,,"Audio, MP3","Аудио, MP3",
+metube_preset_m4a,,"Audio, M4A","Аудио, М4А",
+metube_start,,Start,Начинать,
+metube_status_pending,,Waiting,Ожидающий,
+metube_status_preparing,,Preparing,Подготовка,
+metube_status_finished,,Finished,Законченный,
+metube_status_error,,Failed,Неуспешный,
+metube_display_subtitle,,Show on the widget,Показать на виджете,
+metube_display_queue,,Queue,Очередь,
+metube_display_recent,,Recent downloads,Последние загрузки,
+metube_default_preset,,Default format,Формат по умолчанию,
+homelab_tautulli_title,,Tautulli,Таутулли,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Кто что смотрит на Plex, история и самые просматриваемые",
+tautulli_streams,,%1$d streaming,%1$d потоковая передача,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Ничего не играет,
+tautulli_tab_now,,Now,Сейчас,
+tautulli_tab_history,,History,История,
+tautulli_tab_popular,,Popular,Популярный,
+tautulli_tab_users,,Users,Пользователи,
+tautulli_display_subtitle,,Show on the widget,Показать на виджете,
+tautulli_display_history,,Recently watched,Недавно смотрел,
+tautulli_last_days,,Last %1$d days,Последние %1$d дней,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Прямая игра,
+tautulli_direct_stream,,Direct stream,Прямой поток,
+tautulli_transcode,,Transcode,Перекодировать,
+tautulli_mbps,,Mbps,Мбит/с,
+tautulli_no_stats,,No statistics yet,Статистики пока нет,
+tautulli_plays,one,%1$d play,%1$d прослушивание,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d прослушиваний,app fills in %1$d — keep them
+tautulli_plays,few,,%1$d прослушиваний,
+tautulli_plays,many,,%1$d прослушиваний,
+homelab_duplicacy_title,,Duplicacy,Дублирование,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Статус резервного копирования, увеличение объема хранилища и запуск резервного копирования",
+duplicacy_all_ok,,All backups OK,Все резервные копии в порядке,
+duplicacy_failed,,%1$d failed,%1$d не удалось,app fills in %1$d — keep them
+duplicacy_running,,Running,Бег,
+duplicacy_never_run,,Not run yet,Еще не запущен,
+duplicacy_no_backups,,No backups set up,Резервное копирование не настроено,
+duplicacy_backups,,Backups,Резервные копии,
+duplicacy_storages,,Storages,Хранилища,
+duplicacy_schedules,,Schedules,Расписания,
+duplicacy_storage_total,,Stored,Хранится,
+duplicacy_display_storage,,Storage,Хранилище,
+duplicacy_display_subtitle,,Show on the widget,Показать на виджете,
+duplicacy_start,,Start,Начинать,
+duplicacy_stop,,Stop,Останавливаться,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Лучшие исполнители, песни и альбомы, а также то, что вы играли последним",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d играет,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Художники,
+spotify_tab_songs,,Songs,Песни,
+spotify_tab_albums,,Albums,Альбомы,
+spotify_tab_recent,,Recent,Недавний,
+spotify_period_today,,Today,Сегодня,
+spotify_period_week,,This week,На этой неделе,
+spotify_period_month,,This month,В этом месяце,
+spotify_period_year,,This year,В этом году,
+spotify_period_all,,All time,Все время,
+spotify_nothing,,Nothing played in this period,За этот период ничего не играло,
+spotify_display_subtitle,,Show on the widget,Показать на виджете,
+spotify_plays,one,%1$d play,%1$d прослушивание,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d прослушиваний,app fills in %1$d — keep them
+spotify_plays,few,,%1$d прослушиваний,
+spotify_plays,many,,%1$d прослушиваний,
 logs_title,,Connection log,Журнал подключений,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Что делало соединение приложения с Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Журнал подключений,
@@ -3750,6 +3863,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Виджет UniFi может вместо обзора отображать одну сеть Wi-Fi с ее QR-кодом, ее устройствами, ее клиентами или интернет-трафиком. Виджет «Загрузки» может напрямую считывать очередь SABnzbd с указанием скорости в реальном времени и каждой загрузки, а «Недавно добавленный» Plex также находит датчики, настроенные в YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Камеры, дверные звонки и датчики UniFi Protect появляются на странице UniFi с просмотром в реальном времени, их элементами управления и событиями последнего дня со снимками и клипами, которые можно воспроизводить со скоростью до 4 раз или пропускать по 10 секунд за раз. Очередь загрузок может приостанавливать, возобновлять или останавливать каждую загрузку и всю очередь, а в контейнерах Unraid есть меню для запуска, остановки, перезапуска или приостановки их состояния. Плюс: настройки NZBHydra для каждого дома, элементы управления семейным просмотром для домашних страниц лаборатории, более высокое средство выбора виджетов, подходящий солнечный датчик для производства сегодня, больше фотографий продуктов UniFi и исправление сбоя при выборе устройства в разделе «Найти мои устройства».",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich — новое подключенное приложение. Добавьте виджет Иммиха в качестве фоторамки, сетки или статистики библиотеки с фотографиями из «В этот день», недавних, случайных, избранных, альбома или человека. Коснитесь его, чтобы просматривать воспоминания, альбомы и людей, воспроизводить видео и отмечать избранное.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Ещё четыре подключённых приложения со своими виджетами. MeTube: следите за очередью загрузок и отправляйте ссылки прямо из меню «Поделиться» любого приложения. Tautulli: кто что смотрит в Plex, история и самое популярное. Duplicacy: состояние резервных копий, рост хранилища и запуск копирования. your_spotify: ваши топ исполнители, песни и альбомы за период и последние прослушивания.",
 security_entity_count,one,%1$d entity,%1$d объект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d объектов,app fills in %1$d — keep them
 security_entity_count,few,,%1$d объектов,

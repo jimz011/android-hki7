@@ -145,6 +145,16 @@
         <item quantity="one">Pārsūtītas izmaiņas %1$d koplietotajā informācijas panelī.</item>
         <item quantity="other">Pārsūtītas izmaiņas %1$d kopīgotajos informācijas paneļos.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="zero">%1$d atskaņojumi</item>
+        <item quantity="one">%1$d atskaņojums</item>
+        <item quantity="other">%1$d atskaņojumi</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="zero">%1$d atskaņojumi</item>
+        <item quantity="one">%1$d atskaņojums</item>
+        <item quantity="other">%1$d atskaņojumi</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="zero">%1$d aktīvās ierīces</item>
         <item quantity="one">%1$d aktīva ierīce</item>

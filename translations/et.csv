@@ -3518,6 +3518,115 @@ immich_years_ago,one,%1$d year ago,%1$d aasta tagasi,app fills in %1$d — keep 
 immich_years_ago,other,%1$d years ago,%1$d aastat tagasi,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d üksus,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d üksust,app fills in %1$d — keep them
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Saatke lingid yt-dlp-le ja järgige allalaadimisjärjekorda,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plexi vood, vaatamiste ajalugu ja statistika",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Varundamise olek, salvestusruumi suurendamine ja käsitsi käitamine",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Teie kuulamisstatistika saidilt your_spotify,
+connected_apps_service_connected,,Connected to %1$s,Ühendatud võrguga %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Dubleerimine,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 räägib otse MeTube'iga. MeTube'il pole API-võtit, nii et kui see asub sisselogimislehe taga (Authentik, Authelia jms), kasutage allolevat sisselogimisnuppu üks kord.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 räägib Tautulliga otse oma API võtmega. See töötab kõikjal, kus see aadress on kättesaadav: kodus, VPN-i või pöördpuhverserveri kaudu.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 loeb otse duplicacy veebiliidest. Duplicacyl pole API-võtit, nii et kui see küsib parooli või asub sisselogimislehe taga, logige alloleva nupuga üks kord sisse.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 loeb teie kuulamisstatistikat teie_spotify API-st avaliku loaga. Looge see oma_spotify jaotises Seaded, Konto, Avalik luba.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s aadress,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","API-aadress, mis tavaliselt lõpeb /api (näiteks https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Avalik tunnus,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Seaded, konto, genereerige saidis your_spotify avalik luba",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli sätted, veebiliides, API võti",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Kui %1$s istub sisselogimislehe taga, logige siin üks kord sisse. HKI 7 säilitab seansi oma päringute jaoks.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Kui %1$s küsib parooli või istub sisselogimislehe taga, logige siin üks kord sisse. HKI 7 säilitab seansi oma päringute jaoks.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Logige sisse teenusesse %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s ühendatud,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,"Kas eemaldada selle kodu ühendus %1$s? Vidinad, mis seda kasutavad, paluvad teil see uuesti seadistada.",app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Seadistage %1$s jaotises Seaded, Ühendatud rakendused.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Seadistage MeTube jaotises Seaded, Ühendatud rakendused.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Seadistage Tautulli jaotises Seaded, Ühendatud rakendused.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Seadistage Duplicacy jaotises Seaded, Ühendatud rakendused.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Seadistage oma_spotify jaotises Seaded, Ühendatud rakendused.",
+service_period_title,,Period,Periood,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Allalaadimisjärjekord, hiljutised allalaadimised ja kiire viis lingi lisamiseks",
+metube_downloading,,%1$d downloading,%1$d allalaadimine,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,allalaadimine,
+metube_nothing_queued,,Nothing in the queue,Järjekorras pole midagi,
+metube_nothing_done,,No finished downloads,Lõpetatud allalaadimisi pole,
+metube_clear_done,,Clear finished,Selge lõpetatud,
+metube_add_link,,Add link,Lisa link,
+metube_link_hint,,Video or playlist link,Video või esitusloendi link,
+metube_send,,Download,Laadi alla,
+metube_added,,Added to MeTube,MeTube'i lisatud,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Nõuanne: jagage linki mis tahes rakendusest ja valige Saada MeTube'i.,
+metube_share_title,,Send to MeTube,Saada MeTube'i,
+metube_share_no_link,,There is no link in what was shared.,Jagatu juures pole linki.,
+metube_tab_add,,Add,Lisa,
+metube_tab_queue,,Queue,Järjekord,
+metube_tab_done,,Done,Valmis,
+metube_preset_video_best,,"Video, best quality","Video, parim kvaliteet",
+metube_preset_1080,,"Video, 1080p","Video, 1080p",
+metube_preset_720,,"Video, 720p","Video, 720p",
+metube_preset_mp3,,"Audio, MP3","Heli, MP3",
+metube_preset_m4a,,"Audio, M4A","Heli, M4A",
+metube_start,,Start,Alusta,
+metube_status_pending,,Waiting,Ootan,
+metube_status_preparing,,Preparing,Ettevalmistus,
+metube_status_finished,,Finished,Valmis,
+metube_status_error,,Failed,Ebaõnnestunud,
+metube_display_subtitle,,Show on the widget,Kuva vidinal,
+metube_display_queue,,Queue,Järjekord,
+metube_display_recent,,Recent downloads,Viimased allalaadimised,
+metube_default_preset,,Default format,Vaikimisi vorming,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Kes mida Plexis vaatab, ajalugu ja vaadatuim",
+tautulli_streams,,%1$d streaming,%1$d voogesitus,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Midagi ei mängi,
+tautulli_tab_now,,Now,Nüüd,
+tautulli_tab_history,,History,Ajalugu,
+tautulli_tab_popular,,Popular,Populaarne,
+tautulli_tab_users,,Users,Kasutajad,
+tautulli_display_subtitle,,Show on the widget,Kuva vidinal,
+tautulli_display_history,,Recently watched,Hiljuti vaadatud,
+tautulli_last_days,,Last %1$d days,Viimased %1$d päeva,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Otsene mäng,
+tautulli_direct_stream,,Direct stream,Otsene voog,
+tautulli_transcode,,Transcode,Ümberkodeerimine,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Statistika veel puudub,
+tautulli_plays,one,%1$d play,%1$d esitus,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d esitust,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,Dubleerimine,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Varunduse olek, salvestusruumi suurendamine ja varundamise alustamine",
+duplicacy_all_ok,,All backups OK,Kõik varukoopiad korras,
+duplicacy_failed,,%1$d failed,%1$d ebaõnnestus,app fills in %1$d — keep them
+duplicacy_running,,Running,Jooksmine,
+duplicacy_never_run,,Not run yet,Pole veel jooksnud,
+duplicacy_no_backups,,No backups set up,Varukoopiaid pole seadistatud,
+duplicacy_backups,,Backups,Varukoopiad,
+duplicacy_storages,,Storages,Hoidlad,
+duplicacy_schedules,,Schedules,Ajakavad,
+duplicacy_storage_total,,Stored,Salvestatud,
+duplicacy_display_storage,,Storage,Säilitamine,
+duplicacy_display_subtitle,,Show on the widget,Kuva vidinal,
+duplicacy_start,,Start,Alusta,
+duplicacy_stop,,Stop,Peatus,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Parimad esitajad, laulud ja albumid ning viimati esitatu",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d mängib,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Kunstnikud,
+spotify_tab_songs,,Songs,Laulud,
+spotify_tab_albums,,Albums,Albumid,
+spotify_tab_recent,,Recent,Hiljutised,
+spotify_period_today,,Today,Täna,
+spotify_period_week,,This week,Sel nädalal,
+spotify_period_month,,This month,Sel kuul,
+spotify_period_year,,This year,Sel aastal,
+spotify_period_all,,All time,Kogu aeg,
+spotify_nothing,,Nothing played in this period,Sel perioodil ei mängitud midagi,
+spotify_display_subtitle,,Show on the widget,Kuva vidinal,
+spotify_plays,one,%1$d play,%1$d esitus,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d esitust,app fills in %1$d — keep them
 logs_title,,Connection log,Ühenduse logi,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mida on teinud rakenduse ühendus seadmega Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ühenduse logi,
@@ -3702,6 +3811,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi vidin suudab ülevaate asemel näidata ühte WiFi-võrku oma QR-koodi, seadmete, klientide või internetiliiklusega. Allalaadimiste vidin suudab lugeda SABnzbd järjekorda otse, reaalajas kiiruste ja iga allalaadimisega ning Plex Recently Added leiab ka YAML-is seadistatud andurid.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protecti kaamerad, uksekellad ja andurid ilmuvad UniFi lehele otsevaatega, nende juhtnupud ja sündmuste viimane päev koos hetktõmmiste ja klippidega, mida saate esitada kuni 4-kordse kiirusega või 10 sekundit korraga vahele jätta. Allalaadimiste järjekord võib peatada, jätkata või peatada iga allalaadimise ja kogu järjekorra ning Unraidi konteineritel on menüü nende käivitamiseks, peatamiseks, taaskäivitamiseks või peatamiseks. Lisaks: kodupõhised NZBHydra seaded, perevaate juhtnupud kodulabori lehtede jaoks, kõrgem vidinavalija, õige päikesesensor täna tootmiseks, rohkem UniFi tootefotosid ja seadme valimisel tekkinud krahhi lahendus jaotises Leia minu seadmed.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich on uus ühendatud rakendus. Lisage Immichi vidin pildiraami, ruudustiku või teegi statistikana koos piltidega sellel päeval, hiljutistest, juhuslikest, lemmikutest, albumist või inimesest. Puudutage seda mälestuste, albumite ja inimeste sirvimiseks, videote esitamiseks ja lemmikute märkimiseks.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Neli uut ühendatud rakendust oma vidinatega. MeTube: jälgi allalaadimisjärjekorda ja saada linke otse mis tahes rakenduse jagamismenüüst. Tautulli: kes mida Plexis vaatab, ajalugu ja enim vaadatud. Duplicacy: varukoopiate olek, salvestusruumi kasv ja varunduse käivitamine. your_spotify: sinu populaarseimad esitajad, lood ja albumid perioodi kaupa ning viimati kuulatu.",
 security_entity_count,one,%1$d entity,%1$d üksus,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d üksused,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Lubage armatuurlaudu vahetada,

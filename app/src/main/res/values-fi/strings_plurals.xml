@@ -116,6 +116,14 @@
         <item quantity="one">Muutoksia työnnettiin %1$d jaettuun hallintapaneeliin.</item>
         <item quantity="other">Työnnettiin muutoksia %1$d jaettuun hallintapaneeliin.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d toisto</item>
+        <item quantity="other">%1$d toistoa</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d toisto</item>
+        <item quantity="other">%1$d toistoa</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktiivinen laite</item>
         <item quantity="other">%1$d aktiivisia laitteita</item>

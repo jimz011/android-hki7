@@ -22,6 +22,8 @@ class HKI7Application : Application(), SingletonImageLoader.Factory {
             })
             // Immich widgets: the API key for the configured server, never in the URL.
             .addInterceptor(com.jimz011apps.hki7.data.ImmichImageInterceptor())
+            // Tautulli posters: its key as a header, never in the URL.
+            .addInterceptor(com.jimz011apps.hki7.data.ServiceAuthInterceptor())
             .build()
         return ImageLoader.Builder(context)
             .components { add(OkHttpNetworkFetcherFactory(callFactory = { client })) }

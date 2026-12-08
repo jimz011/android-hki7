@@ -3564,6 +3564,119 @@ immich_item_count,one,%1$d item,%1$d položka,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d položiek,app fills in %1$d — keep them
 immich_item_count,few,,%1$d položiek,
 immich_item_count,many,,%1$d položiek,
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Pošlite odkazy na yt-dlp a postupujte podľa poradia sťahovania,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex streamy, história pozerania a štatistiky",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Stav zálohy, nárast úložiska a manuálne spúšťanie",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Štatistiky počúvania z your_spotify,
+connected_apps_service_connected,,Connected to %1$s,Pripojené k %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Duplicita,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 hovorí priamo s MeTube. MeTube nemá žiadny kľúč API, takže ak sa nachádza za prihlasovacou stránkou (Authentik, Authelia a podobne), použite prihlasovacie tlačidlo nižšie.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 hovorí priamo s Tautullim pomocou kľúča API. Funguje všade, kde je táto adresa dostupná: doma, cez VPN alebo cez váš reverzný proxy.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 priamo číta webové rozhranie duplicity. Duplicita nemá žiadny kľúč API, takže ak požaduje heslo alebo sedí za prihlasovacou stránkou, prihláste sa raz pomocou tlačidla nižšie.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 číta vaše štatistiky počúvania z rozhrania your_spotify API pomocou verejného tokenu. Vytvorte si ho v your_spotify v časti Nastavenia, Účet, Verejný token.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s adresu,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","Adresa API, ktorá zvyčajne končí na /api (napríklad https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Verejný token,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Nastavenia, Účet, Generovanie verejného tokenu v your_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Nastavenia Tautulli, webové rozhranie, kľúč API",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Ak sa %1$s nachádza za prihlasovacou stránkou, prihláste sa raz tu. HKI 7 uchováva reláciu pre svoje požiadavky.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Ak %1$s požaduje heslo alebo sedí za prihlasovacou stránkou, prihláste sa raz tu. HKI 7 uchováva reláciu pre svoje požiadavky.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Prihláste sa do %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s pripojené,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,"Chcete odstrániť pripojenie %1$s pre túto domácnosť? Widgety, ktoré ho používajú, vás požiadajú o jeho opätovné nastavenie.",app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Nastavte %1$s v časti Nastavenia, Pripojené aplikácie.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","MeTube nastavte v časti Nastavenia, Pripojené aplikácie.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Nastavte Tautulli v časti Nastavenia, Pripojené aplikácie.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Nastavte Duplikáciu v časti Nastavenia, Pripojené aplikácie.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Nastavte your_spotify v časti Nastavenia, Pripojené aplikácie.",
+service_period_title,,Period,Obdobie,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Poradie sťahovania, posledné stiahnuté súbory a rýchly spôsob pridania odkazu",
+metube_downloading,,%1$d downloading,%1$d sťahovanie,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,sťahovanie,
+metube_nothing_queued,,Nothing in the queue,Nič v rade,
+metube_nothing_done,,No finished downloads,Žiadne dokončené sťahovanie,
+metube_clear_done,,Clear finished,Vymazať hotovo,
+metube_add_link,,Add link,Pridať odkaz,
+metube_link_hint,,Video or playlist link,Odkaz na video alebo zoznam videí,
+metube_send,,Download,Stiahnuť,
+metube_added,,Added to MeTube,Pridané do služby MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Tip: zdieľajte odkaz z ľubovoľnej aplikácie a vyberte možnosť Odoslať do MeTube.,
+metube_share_title,,Send to MeTube,Odoslať do služby MeTube,
+metube_share_no_link,,There is no link in what was shared.,V zdieľanom obsahu nie je žiadny odkaz.,
+metube_tab_add,,Add,Pridať,
+metube_tab_queue,,Queue,Fronta,
+metube_tab_done,,Done,Hotovo,
+metube_preset_video_best,,"Video, best quality","Video, najlepšia kvalita",
+metube_preset_1080,,"Video, 1080p","Video, 1080p",
+metube_preset_720,,"Video, 720p","Video, 720p",
+metube_preset_mp3,,"Audio, MP3","Zvuk, MP3",
+metube_preset_m4a,,"Audio, M4A","Zvuk, M4A",
+metube_start,,Start,Štart,
+metube_status_pending,,Waiting,Čakanie,
+metube_status_preparing,,Preparing,Príprava,
+metube_status_finished,,Finished,Dokončené,
+metube_status_error,,Failed,Nepodarilo sa,
+metube_display_subtitle,,Show on the widget,Zobraziť na miniaplikácii,
+metube_display_queue,,Queue,Fronta,
+metube_display_recent,,Recent downloads,Nedávne stiahnuté súbory,
+metube_default_preset,,Default format,Predvolený formát,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Kto čo pozerá na Plex, história a najsledovanejšie",
+tautulli_streams,,%1$d streaming,%1$d streamovanie,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Nič sa nehrá,
+tautulli_tab_now,,Now,Teraz,
+tautulli_tab_history,,History,História,
+tautulli_tab_popular,,Popular,Populárne,
+tautulli_tab_users,,Users,Používatelia,
+tautulli_display_subtitle,,Show on the widget,Zobraziť na miniaplikácii,
+tautulli_display_history,,Recently watched,Nedávno pozerané,
+tautulli_last_days,,Last %1$d days,Posledných %1$d dní,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Priama hra,
+tautulli_direct_stream,,Direct stream,Priamy prúd,
+tautulli_transcode,,Transcode,Prekódovať,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Zatiaľ žiadne štatistiky,
+tautulli_plays,one,%1$d play,%1$d prehratie,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d prehratí,app fills in %1$d — keep them
+tautulli_plays,few,,%1$d prehratí,
+tautulli_plays,many,,%1$d prehratí,
+homelab_duplicacy_title,,Duplicacy,Duplicita,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Stav zálohy, nárast úložiska a spustenie zálohovania",
+duplicacy_all_ok,,All backups OK,Všetky zálohy OK,
+duplicacy_failed,,%1$d failed,%1$d zlyhalo,app fills in %1$d — keep them
+duplicacy_running,,Running,Beh,
+duplicacy_never_run,,Not run yet,Ešte nebehať,
+duplicacy_no_backups,,No backups set up,Nie sú nastavené žiadne zálohy,
+duplicacy_backups,,Backups,Zálohy,
+duplicacy_storages,,Storages,Úložné priestory,
+duplicacy_schedules,,Schedules,Rozvrhy,
+duplicacy_storage_total,,Stored,Uložené,
+duplicacy_display_storage,,Storage,Skladovanie,
+duplicacy_display_subtitle,,Show on the widget,Zobraziť na miniaplikácii,
+duplicacy_start,,Start,Štart,
+duplicacy_stop,,Stop,Stop,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Najlepší interpreti, skladby a albumy a to, čo ste hrali naposledy",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d hrá,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Umelci,
+spotify_tab_songs,,Songs,Piesne,
+spotify_tab_albums,,Albums,Albumy,
+spotify_tab_recent,,Recent,Nedávne,
+spotify_period_today,,Today,Dnes,
+spotify_period_week,,This week,Tento týždeň,
+spotify_period_month,,This month,Tento mesiac,
+spotify_period_year,,This year,Tento rok,
+spotify_period_all,,All time,Celý čas,
+spotify_nothing,,Nothing played in this period,V tomto období sa nič nehralo,
+spotify_display_subtitle,,Show on the widget,Zobraziť na miniaplikácii,
+spotify_plays,one,%1$d play,%1$d prehratie,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d prehratí,app fills in %1$d — keep them
+spotify_plays,few,,%1$d prehratí,
+spotify_plays,many,,%1$d prehratí,
 logs_title,,Connection log,Protokol pripojenia,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Čo robilo pripojenie aplikácie k Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Protokol pripojenia,
@@ -3750,6 +3863,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Widget UniFi dokáže namiesto prehľadu zobraziť jednu Wi-Fi sieť s jej QR kódom, jej zariadenia, klientov alebo internetový prenos. Miniaplikácia Downloads dokáže čítať frontu SABnzbd priamo so živými rýchlosťami a každým sťahovaním a Plex Nedávno pridané tiež nájde senzory nastavené v YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Kamery, zvončeky a senzory UniFi Protect sa zobrazia na stránke UniFi so živým zobrazením, ich ovládacími prvkami a posledným dňom udalostí so snímkami a klipmi, ktoré môžete prehrávať až 4-krát rýchlejšie alebo preskočiť 10 sekúnd naraz. Front sťahovania môže pozastaviť, obnoviť alebo zastaviť každé sťahovanie a celý rad a kontajnery Unraid majú ponuku na spustenie, zastavenie, reštart alebo pozastavenie s ich stavom. Navyše: nastavenia NZBHydra pre jednotlivé domácnosti, ovládacie prvky rodinného zobrazenia pre stránky domáceho laboratória, vyšší výber miniaplikácií, správny solárny senzor na dnešnú výrobu, viac fotografií produktov UniFi a oprava zlyhania pri výbere zariadenia v aplikácii Nájsť moje zariadenia.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich je nová pripojená aplikácia. Pridajte miniaplikáciu Immich ako fotorámik, mriežku alebo štatistiku knižnice s obrázkami z V tento deň, nedávne, náhodné, obľúbené, album alebo osoba. Klepnutím naň môžete prehľadávať spomienky, albumy a ľudí, prehrávať videá a označovať obľúbené položky.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Štyri ďalšie prepojené aplikácie s vlastnými widgetmi. MeTube: sledujte frontu sťahovania a posielajte odkazy priamo z ponuky zdieľania ľubovoľnej aplikácie. Tautulli: kto čo pozerá na Plexe, história a najsledovanejšie. Duplicacy: stav záloh, rast úložiska a spustenie zálohy. your_spotify: vaši najpočúvanejší interpreti, skladby a albumy za obdobie a čo ste prehrali naposledy.",
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

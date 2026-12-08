@@ -12,4 +12,12 @@
         <item quantity="one">%1$d item</item>
         <item quantity="other">%1$d items</item>
     </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d keer afgespeeld</item>
+        <item quantity="other">%1$d keer afgespeeld</item>
+    </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d keer afgespeeld</item>
+        <item quantity="other">%1$d keer afgespeeld</item>
+    </plurals>
 </resources>

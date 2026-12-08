@@ -44,6 +44,9 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Logout
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.PhotoLibrary
+import androidx.compose.material.icons.filled.LibraryMusic
+import androidx.compose.material.icons.filled.Insights
+import androidx.compose.material.icons.filled.VideoLibrary
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.BatterySaver
 import androidx.compose.material.icons.filled.ChevronRight
@@ -269,7 +272,7 @@ import java.util.UUID
 import coil3.compose.AsyncImage
 
 private enum class SettingsSection {
-    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, IMMICH, NFC_TAGS, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
+    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, IMMICH, METUBE, TAUTULLI, DUPLICACY, YOUR_SPOTIFY, NFC_TAGS, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
 }
 
 /** The Home Assistant frontend paths reachable from the Home Assistant category. */
@@ -372,6 +375,10 @@ private fun sectionTitle(section: SettingsSection): String = stringResource(when
     SettingsSection.TIDYSHOP -> R.string.settings_title_tidyshop
     SettingsSection.NZBHYDRA -> R.string.settings_title_nzbhydra
     SettingsSection.IMMICH -> R.string.settings_title_immich
+    SettingsSection.METUBE -> R.string.settings_title_metube
+    SettingsSection.TAUTULLI -> R.string.settings_title_tautulli
+    SettingsSection.DUPLICACY -> R.string.settings_title_duplicacy
+    SettingsSection.YOUR_SPOTIFY -> R.string.settings_title_spotify
     SettingsSection.NFC_TAGS -> R.string.settings_title_nfc_tags
     SettingsSection.BACKUP_RESTORE -> R.string.settings_title_backup_restore
     SettingsSection.ACCOUNT -> R.string.settings_title_account
@@ -408,6 +415,10 @@ private fun sectionSubtitle(section: SettingsSection): String = stringResource(w
     SettingsSection.TIDYSHOP -> R.string.settings_subtitle_tidyshop
     SettingsSection.NZBHYDRA -> R.string.settings_subtitle_nzbhydra
     SettingsSection.IMMICH -> R.string.settings_subtitle_immich
+    SettingsSection.METUBE -> R.string.connected_apps_metube_subtitle
+    SettingsSection.TAUTULLI -> R.string.connected_apps_tautulli_subtitle
+    SettingsSection.DUPLICACY -> R.string.connected_apps_duplicacy_subtitle
+    SettingsSection.YOUR_SPOTIFY -> R.string.connected_apps_spotify_subtitle
     SettingsSection.NFC_TAGS -> R.string.settings_subtitle_nfc_tags
     SettingsSection.ABOUT -> R.string.settings_subtitle_about
     SettingsSection.LICENSE -> R.string.settings_subtitle_license
@@ -435,7 +446,8 @@ private fun sectionIcon(section: SettingsSection): ImageVector = when (section) 
     SettingsSection.DEVICE -> Icons.Default.PhoneAndroid
     SettingsSection.BACKUP_RESTORE -> Icons.Default.Backup
     SettingsSection.FAMILY_SHARING -> Icons.Default.Shield
-    SettingsSection.CONNECTED_APPS, SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH -> Icons.Default.Extension
+    SettingsSection.CONNECTED_APPS, SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH,
+    SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY -> Icons.Default.Extension
     SettingsSection.NFC_TAGS -> Icons.Default.Nfc
     SettingsSection.ABOUT -> Icons.Default.Info
     SettingsSection.LICENSE -> Icons.Default.Description
@@ -450,7 +462,8 @@ private fun parentSection(section: SettingsSection): SettingsSection = when (sec
     SettingsSection.CORNERS, SettingsSection.ICONS -> SettingsSection.APPEARANCE
     SettingsSection.NAV_BAR, SettingsSection.MEDIA_PLAYERS, SettingsSection.POPUPS -> SettingsSection.DASHBOARD
     SettingsSection.PROFILE -> SettingsSection.ACCOUNT
-    SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH -> SettingsSection.CONNECTED_APPS
+    SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH,
+    SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY -> SettingsSection.CONNECTED_APPS
     else -> SettingsSection.MENU
 }
 
@@ -472,6 +485,10 @@ fun SettingsDialog(
         SETTINGS_ROUTE_TIDYSHOP -> SettingsSection.TIDYSHOP
         com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_NZBHYDRA -> SettingsSection.NZBHYDRA
         com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH -> SettingsSection.IMMICH
+        connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.METUBE) -> SettingsSection.METUBE
+        connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.TAUTULLI) -> SettingsSection.TAUTULLI
+        connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.DUPLICACY) -> SettingsSection.DUPLICACY
+        connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY) -> SettingsSection.YOUR_SPOTIFY
         SETTINGS_ROUTE_NFC_TAGS -> SettingsSection.NFC_TAGS
         else -> SettingsSection.MENU
     }
@@ -3373,6 +3390,35 @@ fun SettingsDialog(
                                 stringResource(R.string.connected_apps_immich),
                                 immichConnectedAppsSubtitle(),
                             ) { section = SettingsSection.IMMICH }
+                            listOf(
+                                com.jimz011apps.hki7.data.ConnectedService.METUBE to SettingsSection.METUBE,
+                                com.jimz011apps.hki7.data.ConnectedService.TAUTULLI to SettingsSection.TAUTULLI,
+                                com.jimz011apps.hki7.data.ConnectedService.DUPLICACY to SettingsSection.DUPLICACY,
+                                com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY to SettingsSection.YOUR_SPOTIFY,
+                            ).forEach { (service, target) ->
+                                SettingsChoice(
+                                    when (service) {
+                                        com.jimz011apps.hki7.data.ConnectedService.METUBE -> Icons.Default.VideoLibrary
+                                        com.jimz011apps.hki7.data.ConnectedService.TAUTULLI -> Icons.Default.Insights
+                                        com.jimz011apps.hki7.data.ConnectedService.DUPLICACY -> Icons.Default.Backup
+                                        com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY -> Icons.Default.LibraryMusic
+                                    },
+                                    connectedServiceName(service),
+                                    connectedServiceRowSubtitle(service),
+                                ) { section = target }
+                            }
+                        }
+                        SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY -> {
+                            val service = when (section) {
+                                SettingsSection.METUBE -> com.jimz011apps.hki7.data.ConnectedService.METUBE
+                                SettingsSection.TAUTULLI -> com.jimz011apps.hki7.data.ConnectedService.TAUTULLI
+                                SettingsSection.DUPLICACY -> com.jimz011apps.hki7.data.ConnectedService.DUPLICACY
+                                else -> com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY
+                            }
+                            SettingsSubcategory(connectedServiceName(service), connectedServiceDescription(service))
+                            androidx.compose.runtime.key(service) {
+                                ConnectedServiceSettingsContent(service, panel = { content -> SettingsPanel(content) })
+                            }
                         }
                         SettingsSection.IMMICH -> {
                             SettingsSubcategory(

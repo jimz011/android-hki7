@@ -2038,6 +2038,10 @@ const val HOMELAB_KIND_UNIFI = "unifi"
 const val HOMELAB_KIND_UNRAID = "unraid"
 const val HOMELAB_KIND_NZBHYDRA = "nzbhydra"
 const val HOMELAB_KIND_IMMICH = "immich"
+const val HOMELAB_KIND_METUBE = "metube"
+const val HOMELAB_KIND_TAUTULLI = "tautulli"
+const val HOMELAB_KIND_DUPLICACY = "duplicacy"
+const val HOMELAB_KIND_SPOTIFY = "your_spotify"
 
 @Serializable
 @SerialName("battery_card")

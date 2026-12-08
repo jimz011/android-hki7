@@ -3564,6 +3564,119 @@ immich_item_count,one,%1$d item,%1$d elementas,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d elementų,app fills in %1$d — keep them
 immich_item_count,few,,%1$d elementų,
 immich_item_count,many,,%1$d elementų,
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Siųskite nuorodas į yt-dlp ir sekite atsisiuntimo eilę,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex srautai, žiūrėjimo istorija ir statistika",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Atsarginės kopijos būsena, saugyklos didinimas ir rankinis paleidimas",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Jūsų klausymosi statistika iš your_spotify,
+connected_apps_service_connected,,Connected to %1$s,Prisijungta prie %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Dubliavimasis,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 tiesiogiai bendrauja su „MeTube“. „MeTube“ neturi API rakto, todėl jei jis yra už prisijungimo puslapio („Authentik“, „Authelia“ ir panašiai), vieną kartą naudokite toliau esantį prisijungimo mygtuką.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 tiesiogiai bendrauja su Tautulli, naudodamas savo API raktą. Jis veikia visur, kur tas adresas pasiekiamas: namuose, per VPN arba per atvirkštinį tarpinį serverį.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 skaito dubliavimo žiniatinklio sąsają tiesiogiai. Duplicacy neturi API rakto, taigi, jei jis prašo slaptažodžio arba yra už prisijungimo puslapio, prisijunkite vieną kartą naudodami toliau pateiktą mygtuką.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 nuskaito jūsų klausymosi statistiką iš your_spotify API su viešuoju prieigos raktu. Sukurkite jį savo_spotify skiltyje Nustatymai, Paskyra, Viešasis prieigos raktas.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s adresą,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","API adresas, kuris paprastai baigiasi /api (pvz., https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Viešas ženklas,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Nustatymai, paskyra, generuokite viešąjį prieigos raktą jūsų_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli nustatymai, žiniatinklio sąsaja, API raktas",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Jei %1$s yra už prisijungimo puslapio, prisijunkite vieną kartą čia. HKI 7 išlaiko sesiją savo užklausoms.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Jei %1$s prašo slaptažodžio arba sėdi už prisijungimo puslapio, prisijunkite vieną kartą čia. HKI 7 išlaiko sesiją savo užklausoms.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Prisijunkite prie %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s prijungtas,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,Pašalinti šių namų %1$s ryšį? Jį naudojantys valdikliai paprašys jį nustatyti dar kartą.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Nustatykite %1$s skiltyje „Nustatymai“, „Prijungtos programos“.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Nustatykite „MeTube“ skiltyje „Nustatymai“, „Prijungtos programos“.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Nustatykite „Tautulli“ skiltyje „Nustatymai“, „Prijungtos programos“.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Nustatykite dubliavimą skiltyje „Nustatymai“, „Prijungtos programos“.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Nustatykite savo_spotify skiltyje „Nustatymai“, „Prijungtos programos“.",
+service_period_title,,Period,Laikotarpis,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Atsisiuntimų eilė, naujausi atsisiuntimai ir greitas būdas pridėti nuorodą",
+metube_downloading,,%1$d downloading,%1$d atsisiunčiama,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,atsisiuntimas,
+metube_nothing_queued,,Nothing in the queue,Eilėje nieko nėra,
+metube_nothing_done,,No finished downloads,Nėra baigtų atsisiuntimų,
+metube_clear_done,,Clear finished,Išvalyti baigta,
+metube_add_link,,Add link,Pridėti nuorodą,
+metube_link_hint,,Video or playlist link,Vaizdo įrašo arba grojaraščio nuoroda,
+metube_send,,Download,Atsisiųsti,
+metube_added,,Added to MeTube,Pridėta prie MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Patarimas: bendrinkite nuorodą iš bet kurios programos ir pasirinkite Siųsti į „MeTube“.,
+metube_share_title,,Send to MeTube,Siųsti į MeTube,
+metube_share_no_link,,There is no link in what was shared.,"Kas buvo bendrinama, nuorodos nėra.",
+metube_tab_add,,Add,Pridėti,
+metube_tab_queue,,Queue,Eilė,
+metube_tab_done,,Done,Atlikta,
+metube_preset_video_best,,"Video, best quality","Vaizdo įrašas, geriausia kokybė",
+metube_preset_1080,,"Video, 1080p","Vaizdo įrašas, 1080p",
+metube_preset_720,,"Video, 720p","Vaizdo įrašas, 720p",
+metube_preset_mp3,,"Audio, MP3","Garsas, MP3",
+metube_preset_m4a,,"Audio, M4A","Garsas, M4A",
+metube_start,,Start,Pradėti,
+metube_status_pending,,Waiting,Laukia,
+metube_status_preparing,,Preparing,Ruošiamasi,
+metube_status_finished,,Finished,Baigta,
+metube_status_error,,Failed,Nepavyko,
+metube_display_subtitle,,Show on the widget,Rodyti valdiklyje,
+metube_display_queue,,Queue,Eilė,
+metube_display_recent,,Recent downloads,Naujausi atsisiuntimai,
+metube_default_preset,,Default format,Numatytasis formatas,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Kas ką žiūri per Plex, istorija ir dažniausiai žiūrima",
+tautulli_streams,,%1$d streaming,%1$d srautinis perdavimas,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Nieko nežaidžia,
+tautulli_tab_now,,Now,Dabar,
+tautulli_tab_history,,History,Istorija,
+tautulli_tab_popular,,Popular,Populiarus,
+tautulli_tab_users,,Users,Vartotojai,
+tautulli_display_subtitle,,Show on the widget,Rodyti valdiklyje,
+tautulli_display_history,,Recently watched,Neseniai žiūrėta,
+tautulli_last_days,,Last %1$d days,Paskutinės %1$d dienos,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Tiesioginis žaidimas,
+tautulli_direct_stream,,Direct stream,Tiesioginis srautas,
+tautulli_transcode,,Transcode,Perkoduoti,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Statistikos kol kas nėra,
+tautulli_plays,one,%1$d play,%1$d perklausa,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d perklausų,app fills in %1$d — keep them
+tautulli_plays,few,,%1$d perklausų,
+tautulli_plays,many,,%1$d perklausų,
+homelab_duplicacy_title,,Duplicacy,Dubliavimasis,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Atsarginės kopijos būsena, saugyklos plėtra ir atsarginės kopijos kūrimo pradžia",
+duplicacy_all_ok,,All backups OK,Visos atsarginės kopijos gerai,
+duplicacy_failed,,%1$d failed,%1$d nepavyko,app fills in %1$d — keep them
+duplicacy_running,,Running,Bėgimas,
+duplicacy_never_run,,Not run yet,Dar nebėgo,
+duplicacy_no_backups,,No backups set up,Jokių atsarginių kopijų nenustatyta,
+duplicacy_backups,,Backups,Atsarginės kopijos,
+duplicacy_storages,,Storages,Saugyklos,
+duplicacy_schedules,,Schedules,Tvarkaraščiai,
+duplicacy_storage_total,,Stored,Saugoma,
+duplicacy_display_storage,,Storage,Sandėliavimas,
+duplicacy_display_subtitle,,Show on the widget,Rodyti valdiklyje,
+duplicacy_start,,Start,Pradėti,
+duplicacy_stop,,Stop,Sustok,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Geriausi atlikėjai, dainos ir albumai bei tai, ką grojote paskutinį kartą",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: groja %1$d,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Menininkai,
+spotify_tab_songs,,Songs,Dainos,
+spotify_tab_albums,,Albums,Albumai,
+spotify_tab_recent,,Recent,Neseniai,
+spotify_period_today,,Today,Šiandien,
+spotify_period_week,,This week,Šią savaitę,
+spotify_period_month,,This month,Šį mėnesį,
+spotify_period_year,,This year,Šiemet,
+spotify_period_all,,All time,Visą laiką,
+spotify_nothing,,Nothing played in this period,Šiuo laikotarpiu niekas nežaidė,
+spotify_display_subtitle,,Show on the widget,Rodyti valdiklyje,
+spotify_plays,one,%1$d play,%1$d perklausa,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d perklausų,app fills in %1$d — keep them
+spotify_plays,few,,%1$d perklausų,
+spotify_plays,many,,%1$d perklausų,
 logs_title,,Connection log,Ryšių žurnalas,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ką veikė programos ryšys su Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ryšių žurnalas,
@@ -3750,6 +3863,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","„UniFi“ valdiklis vietoj apžvalgos gali rodyti vieną „Wi-Fi“ tinklą su QR kodu, įrenginiais, klientais ar interneto srautu. Atsisiuntimų valdiklis gali tiesiogiai nuskaityti SABnzbd eilę su tiesioginiu greičiu ir kiekvienu atsisiuntimu, o „Plex Recently Added“ taip pat randa jutiklius, nustatytus YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","„UniFi Protect“ kameros, durų skambučiai ir jutikliai rodomi „UniFi“ puslapyje su tiesioginiu vaizdu, jų valdikliais ir paskutinę įvykių dieną su momentinėmis nuotraukomis ir klipais, kuriuos galite leisti iki 4 kartų greičiu arba vienu metu praleisti 10 sekundžių. Atsisiuntimų eilė gali pristabdyti, tęsti arba sustabdyti kiekvieną atsisiuntimą ir visą eilę, o „Unraid“ konteineriuose yra meniu, kuriuo galima pradėti, sustabdyti, paleisti iš naujo arba pristabdyti juos pagal jų būseną. Plius: individualūs „NZBHydra“ nustatymai, namų laboratorijos puslapių šeimos peržiūros valdikliai, aukštesnis valdiklių rinkiklis, tinkamas saulės jutiklis šiandieniniam gamybai, daugiau „UniFi“ produktų nuotraukų ir gedimo sprendimas renkantis įrenginį skiltyje „Rasti mano įrenginius“.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich yra nauja prijungta programa. Pridėkite „Immich“ valdiklį kaip nuotraukų rėmelį, tinklelį arba bibliotekos statistiką su nuotraukomis iš „Šią dieną“, naujausių, atsitiktinių, mėgstamiausių, albumo ar asmens. Bakstelėkite jį, norėdami naršyti prisiminimus, albumus ir žmones, leisti vaizdo įrašus ir pažymėti mėgstamiausius.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Dar keturios prijungtos programos su savo valdikliais. MeTube: stebėkite atsisiuntimų eilę ir siųskite nuorodas tiesiai iš bet kurios programos bendrinimo meniu. Tautulli: kas ką žiūri Plex, istorija ir žiūrimiausi. Duplicacy: atsarginių kopijų būsena, saugyklos augimas ir kopijos paleidimas. your_spotify: populiariausi jūsų atlikėjai, dainos ir albumai pagal laikotarpį ir ką klausėte paskutiniu metu.",
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

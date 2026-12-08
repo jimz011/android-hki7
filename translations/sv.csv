@@ -3518,6 +3518,115 @@ immich_years_ago,one,%1$d year ago,%1$d år sedan,app fills in %1$d — keep the
 immich_years_ago,other,%1$d years ago,%1$d år sedan,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d objekt,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d föremål,app fills in %1$d — keep them
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Skicka länkar till yt-dlp och följ nedladdningskön,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex-strömmar, visningshistorik och statistik",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Säkerhetskopieringsstatus, lagringstillväxt och manuella körningar",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Din lyssningsstatistik från your_spotify,
+connected_apps_service_connected,,Connected to %1$s,Ansluten till %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Duplicering,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 pratar med MeTube direkt. MeTube har ingen API-nyckel, så om den sitter bakom en inloggningssida (Authentik, Authelia och liknande) använd inloggningsknappen nedan en gång.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 pratar med Tautulli direkt med sin API-nyckel. Det fungerar varhelst den adressen är tillgänglig: hemma, via ett VPN eller via din omvänd proxy.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 läser Duplicacy-webbgränssnittet direkt. Duplicacy har ingen API-nyckel, så om den ber om ett lösenord eller sitter bakom en inloggningssida, logga in en gång med knappen nedan.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 läser din lyssningsstatistik från your_spotify API med en offentlig token. Skapa en i your_spotify under Inställningar, Konto, Offentlig token.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s adress,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","API-adressen, som vanligtvis slutar på /api (till exempel https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Offentlig token,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Inställningar, Konto, Generera offentlig token i your_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli-inställningar, webbgränssnitt, API-nyckel",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Om %1$s sitter bakom en inloggningssida, logga in en gång här. HKI 7 behåller sessionen för sina förfrågningar.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Om %1$s ber om ett lösenord eller sitter bakom en inloggningssida, logga in en gång här. HKI 7 behåller sessionen för sina förfrågningar.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Logga in på %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s ansluten,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,Vill du ta bort anslutningen %1$s för det här hemmet? Widgetar som använder det kommer att be dig konfigurera det igen.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Ställ in %1$s under Inställningar, Anslutna appar.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Konfigurera MeTube under Inställningar, Anslutna appar.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Ställ in Tautulli under Inställningar, Anslutna appar.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Ställ in Duplicacy under Inställningar, Anslutna appar.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Ställ in your_spotify under Inställningar, Anslutna appar.",
+service_period_title,,Period,Period,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Nedladdningskö, senaste nedladdningar och ett snabbt sätt att lägga till en länk",
+metube_downloading,,%1$d downloading,%1$d laddar ned,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,laddar ner,
+metube_nothing_queued,,Nothing in the queue,Inget i kön,
+metube_nothing_done,,No finished downloads,Inga färdiga nedladdningar,
+metube_clear_done,,Clear finished,Klar klar,
+metube_add_link,,Add link,Lägg till länk,
+metube_link_hint,,Video or playlist link,Video eller spellista länk,
+metube_send,,Download,Ladda ner,
+metube_added,,Added to MeTube,Lades till i MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Tips: dela en länk från valfri app och välj Skicka till MeTube.,
+metube_share_title,,Send to MeTube,Skicka till MeTube,
+metube_share_no_link,,There is no link in what was shared.,Det finns ingen länk i det som delades.,
+metube_tab_add,,Add,Tillägga,
+metube_tab_queue,,Queue,Kö,
+metube_tab_done,,Done,Gjort,
+metube_preset_video_best,,"Video, best quality","Video, bästa kvalitet",
+metube_preset_1080,,"Video, 1080p","Video, 1080p",
+metube_preset_720,,"Video, 720p","Video, 720p",
+metube_preset_mp3,,"Audio, MP3","Ljud, MP3",
+metube_preset_m4a,,"Audio, M4A","Ljud, M4A",
+metube_start,,Start,Start,
+metube_status_pending,,Waiting,Väntan,
+metube_status_preparing,,Preparing,Förbereder,
+metube_status_finished,,Finished,Färdig,
+metube_status_error,,Failed,Misslyckades,
+metube_display_subtitle,,Show on the widget,Visa på widgeten,
+metube_display_queue,,Queue,Kö,
+metube_display_recent,,Recent downloads,Senaste nedladdningar,
+metube_default_preset,,Default format,Standardformat,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Vem tittar på vad på Plex, historia och mest sedda",
+tautulli_streams,,%1$d streaming,%1$d streaming,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Ingenting spelar,
+tautulli_tab_now,,Now,Nu,
+tautulli_tab_history,,History,Historia,
+tautulli_tab_popular,,Popular,Populär,
+tautulli_tab_users,,Users,Användare,
+tautulli_display_subtitle,,Show on the widget,Visa på widgeten,
+tautulli_display_history,,Recently watched,Nyligen sett,
+tautulli_last_days,,Last %1$d days,Senaste %1$d dagar,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Direktspel,
+tautulli_direct_stream,,Direct stream,Direktström,
+tautulli_transcode,,Transcode,Omkoda,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Ingen statistik ännu,
+tautulli_plays,one,%1$d play,%1$d uppspelning,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d uppspelningar,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,Duplicering,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Säkerhetskopieringsstatus, lagringstillväxt och start av säkerhetskopiering",
+duplicacy_all_ok,,All backups OK,Alla säkerhetskopior OK,
+duplicacy_failed,,%1$d failed,%1$d misslyckades,app fills in %1$d — keep them
+duplicacy_running,,Running,Spring,
+duplicacy_never_run,,Not run yet,Inte sprungit än,
+duplicacy_no_backups,,No backups set up,Inga säkerhetskopior har konfigurerats,
+duplicacy_backups,,Backups,Säkerhetskopieringar,
+duplicacy_storages,,Storages,Förråd,
+duplicacy_schedules,,Schedules,Scheman,
+duplicacy_storage_total,,Stored,Lagrat,
+duplicacy_display_storage,,Storage,Lagring,
+duplicacy_display_subtitle,,Show on the widget,Visa på widgeten,
+duplicacy_start,,Start,Start,
+duplicacy_stop,,Stop,Stopp,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Toppartister, låtar och album och vad du spelade senast",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d spelar,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Konstnärer,
+spotify_tab_songs,,Songs,Låtar,
+spotify_tab_albums,,Albums,Album,
+spotify_tab_recent,,Recent,Ny,
+spotify_period_today,,Today,I dag,
+spotify_period_week,,This week,Denna vecka,
+spotify_period_month,,This month,Denna månad,
+spotify_period_year,,This year,I år,
+spotify_period_all,,All time,Hela tiden,
+spotify_nothing,,Nothing played in this period,Ingenting spelade under den här perioden,
+spotify_display_subtitle,,Show on the widget,Visa på widgeten,
+spotify_plays,one,%1$d play,%1$d uppspelning,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d uppspelningar,app fills in %1$d — keep them
 logs_title,,Connection log,Anslutningslogg,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Vad appens anslutning till Home Assistant har gjort,don't translate Home Assistant
 logs_empty,,Connection log,Anslutningslogg,
@@ -3702,6 +3811,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi-widgeten kan visa ett Wi-Fi-nätverk med dess QR-kod, dess enheter, dess klienter eller internettrafiken istället för översikten. Nedladdningswidgeten kan läsa SABnzbds kö direkt, med livehastigheter och varje nedladdning, och Plex Recently Added hittar också sensorer som är inställda i YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect-kameror, dörrklockor och sensorer visas på UniFi-sidan med en livevy, deras kontroller och den sista dagen av händelser med ögonblicksbilder och klipp som du kan spela med upp till 4 gångers hastighet eller hoppa över 10 sekunder åt gången. Nedladdningskön kan pausa, återuppta eller stoppa varje nedladdning och hela kön, och Unraid-behållare har en meny för att starta, stoppa, starta om eller pausa dem med deras tillstånd. Plus: NZBHydra-inställningar per hem, kontroller för familjevyn för hemlabbsidorna, en högre widgetväljare, rätt solsensor för produktion idag, fler UniFi-produktfoton och en lösning för en krasch när du väljer en enhet i Hitta mina enheter.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich är en ny uppkopplad app. Lägg till Immich-widgeten som en fotoram, ett rutnät eller biblioteksstatistik, med bilder från Den här dagen, senaste, slumpmässiga, favoriter, ett album eller en person. Tryck på den för att bläddra bland minnen, album och personer, spela upp videor och markera favoriter.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Fyra nya anslutna appar med egna widgetar. MeTube: följ nedladdningskön och skicka länkar direkt från delningsmenyn i vilken app som helst. Tautulli: vem som tittar på vad i Plex, historik och mest sedda. Duplicacy: säkerhetskopieringsstatus, lagringstillväxt och starta en säkerhetskopiering. your_spotify: dina toppartister, låtar och album per period och vad du spelade senast.",
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillåt byte av instrumentpaneler,

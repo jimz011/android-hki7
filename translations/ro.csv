@@ -3541,6 +3541,117 @@ immich_years_ago,few,,%1$d ani în urmă,
 immich_item_count,one,%1$d item,%1$d articol,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d articole,app fills in %1$d — keep them
 immich_item_count,few,,%1$d articole,
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Trimiteți linkuri către yt-dlp și urmați coada de descărcare,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Fluxuri Plex, istoricul vizionărilor și statistici",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Starea copiei de rezervă, creșterea spațiului de stocare și rulări manuale",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Statisticile dvs. de ascultare de la your_spotify,
+connected_apps_service_connected,,Connected to %1$s,Conectat la %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Duplicare,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 vorbește direct cu MeTube. MeTube nu are cheie API, așa că dacă se află în spatele unei pagini de conectare (Authentik, Authelia și similare), utilizați butonul de conectare de mai jos o dată.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 vorbește cu Tautulli direct cu cheia sa API. Funcționează oriunde este accesibilă acea adresă: acasă, printr-un VPN sau prin proxy invers.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 citește direct interfața Web Duplicacy. Duplicarea nu are cheie API, așa că dacă solicită o parolă sau se află în spatele unei pagini de conectare, conectați-vă o dată cu butonul de mai jos.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7 citește statisticile de ascultare din API-ul your_spotify cu un simbol public. Creați unul în your_spotify sub Setări, Cont, Indicativ public.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s adresa,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","Adresa API, care se termină de obicei în /api (de exemplu https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Jeton public,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Setări, Cont, Generați token public în your_spotify",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Setări Tautulli, interfață web, cheie API",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Dacă %1$s se află în spatele unei pagini de conectare, conectați-vă o dată aici. HKI 7 păstrează sesiunea pentru solicitările sale.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Dacă %1$s solicită o parolă sau se află în spatele unei pagini de conectare, conectați-vă o dată aici. HKI 7 păstrează sesiunea pentru solicitările sale.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Conectați-vă la %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s conectat,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,Eliminați conexiunea %1$s pentru această casă? Widgeturile care îl folosesc vă vor cere să îl configurați din nou.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Configurați %1$s în Setări, Aplicații conectate.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Configurați MeTube în Setări, Aplicații conectate.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Configurați Tautulli în Setări, Aplicații conectate.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Configurați Duplicația în Setări, Aplicații conectate.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Configurați your_spotify în Setări, Aplicații conectate.",
+service_period_title,,Period,Perioadă,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Coada de descărcare, descărcări recente și o modalitate rapidă de a adăuga un link",
+metube_downloading,,%1$d downloading,%1$d se descarcă,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,descărcare,
+metube_nothing_queued,,Nothing in the queue,Nimic în coadă,
+metube_nothing_done,,No finished downloads,Nicio descărcare finalizată,
+metube_clear_done,,Clear finished,Clar terminat,
+metube_add_link,,Add link,Adăugați link,
+metube_link_hint,,Video or playlist link,Link video sau playlist,
+metube_send,,Download,Descărcați,
+metube_added,,Added to MeTube,Adăugat pe MeTube,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,Sfat: partajați un link din orice aplicație și alegeți Trimiteți la MeTube.,
+metube_share_title,,Send to MeTube,Trimite pe MeTube,
+metube_share_no_link,,There is no link in what was shared.,Nu există niciun link în ceea ce a fost distribuit.,
+metube_tab_add,,Add,Adăuga,
+metube_tab_queue,,Queue,Coadă,
+metube_tab_done,,Done,Făcut,
+metube_preset_video_best,,"Video, best quality","Video, cea mai buna calitate",
+metube_preset_1080,,"Video, 1080p","Video, 1080p",
+metube_preset_720,,"Video, 720p","Video, 720p",
+metube_preset_mp3,,"Audio, MP3","Audio, MP3",
+metube_preset_m4a,,"Audio, M4A","Audio, M4A",
+metube_start,,Start,Început,
+metube_status_pending,,Waiting,Aşteptare,
+metube_status_preparing,,Preparing,Pregătirea,
+metube_status_finished,,Finished,Terminat,
+metube_status_error,,Failed,A eșuat,
+metube_display_subtitle,,Show on the widget,Afișați pe widget,
+metube_display_queue,,Queue,Coadă,
+metube_display_recent,,Recent downloads,Descărcări recente,
+metube_default_preset,,Default format,Format implicit,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Cine urmărește ce pe Plex, istorie și cele mai vizionate",
+tautulli_streams,,%1$d streaming,%1$d streaming,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Nu se joacă nimic,
+tautulli_tab_now,,Now,Acum,
+tautulli_tab_history,,History,Istorie,
+tautulli_tab_popular,,Popular,Popular,
+tautulli_tab_users,,Users,Utilizatori,
+tautulli_display_subtitle,,Show on the widget,Afișați pe widget,
+tautulli_display_history,,Recently watched,Vizionat recent,
+tautulli_last_days,,Last %1$d days,Ultimele %1$d zile,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Redare directă,
+tautulli_direct_stream,,Direct stream,Flux direct,
+tautulli_transcode,,Transcode,Transcodare,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Nicio statistică încă,
+tautulli_plays,one,%1$d play,%1$d redare,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d redări,app fills in %1$d — keep them
+tautulli_plays,few,,%1$d redări,
+homelab_duplicacy_title,,Duplicacy,Duplicare,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Starea copiei de rezervă, creșterea spațiului de stocare și începerea unei copii de rezervă",
+duplicacy_all_ok,,All backups OK,Toate backup-urile sunt OK,
+duplicacy_failed,,%1$d failed,%1$d a eșuat,app fills in %1$d — keep them
+duplicacy_running,,Running,Funcţionare,
+duplicacy_never_run,,Not run yet,Nu a alergat încă,
+duplicacy_no_backups,,No backups set up,Nu s-au configurat copii de rezervă,
+duplicacy_backups,,Backups,Backup-uri,
+duplicacy_storages,,Storages,Depozite,
+duplicacy_schedules,,Schedules,Programe,
+duplicacy_storage_total,,Stored,Stocat,
+duplicacy_display_storage,,Storage,Depozitare,
+duplicacy_display_subtitle,,Show on the widget,Afișați pe widget,
+duplicacy_start,,Start,Început,
+duplicacy_stop,,Stop,Stop,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Top artiști, cântece și albume și ce ai cântat ultima dată",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d joacă,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Artiști,
+spotify_tab_songs,,Songs,Cântece,
+spotify_tab_albums,,Albums,Albume,
+spotify_tab_recent,,Recent,Recent,
+spotify_period_today,,Today,Astăzi,
+spotify_period_week,,This week,În această săptămână,
+spotify_period_month,,This month,Luna aceasta,
+spotify_period_year,,This year,Anul acesta,
+spotify_period_all,,All time,Tot timpul,
+spotify_nothing,,Nothing played in this period,Nu s-a jucat nimic în această perioadă,
+spotify_display_subtitle,,Show on the widget,Afișați pe widget,
+spotify_plays,one,%1$d play,%1$d redare,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d redări,app fills in %1$d — keep them
+spotify_plays,few,,%1$d redări,
 logs_title,,Connection log,Jurnal de conectare,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ce face conexiunea aplicației la Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Jurnal de conectare,
@@ -3726,6 +3837,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Widgetul UniFi poate afișa o rețea Wi-Fi cu codul său QR, dispozitivele, clienții sau traficul de internet în loc de prezentarea generală. Widgetul Descărcări poate citi direct coada SABnzbd, cu viteze live și fiecare descărcare, iar Plex Recently Added găsește și senzori configurați în YAML.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Camerele UniFi Protect, soneriile și senzorii apar pe pagina UniFi cu o vizualizare live, comenzile acestora și ultima zi de evenimente cu instantanee și clipuri pe care le puteți reda cu o viteză de până la 4 ori sau să treceți peste 10 secunde la un moment dat. Coada de descărcări poate întrerupe, relua sau opri fiecare descărcare și întreaga coadă, iar containerele Unraid au un meniu pentru a le porni, opri, reporni sau întrerupe cu starea lor. Plus: setări NZBHydra pentru fiecare casă, comenzi pentru vizualizarea familiei pentru paginile de laborator de acasă, un selector de widget-uri mai înalt, senzorul solar potrivit pentru producția de astăzi, mai multe fotografii ale produselor UniFi și o remediere pentru o blocare la alegerea unui dispozitiv în Găsește-mi dispozitivele.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich este o nouă aplicație conectată. Adăugați widget-ul Immich ca o ramă foto, o grilă sau statistici de bibliotecă, cu imagini din În această zi, recente, aleatoare, favorite, un album sau o persoană. Atingeți-l pentru a căuta amintiri, albume și persoane, pentru a reda videoclipuri și pentru a marca favorite.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Încă patru aplicații conectate cu propriile widgeturi. MeTube: urmăriți coada de descărcări și trimiteți linkuri direct din meniul de partajare al oricărei aplicații. Tautulli: cine ce urmărește pe Plex, istoric și cele mai vizionate. Duplicacy: starea copiilor de rezervă, creșterea spațiului și pornirea unei copii. your_spotify: artiștii, melodiile și albumele preferate pe perioadă și ce ați ascultat ultima dată.",
 security_entity_count,one,%1$d entity,%1$d entitate,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entități,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entități,

@@ -3514,10 +3514,119 @@ immich_display_stats,,Statistics,İstatistikler,
 immich_source_title,,Pictures from,Resimler,
 immich_interval_title,,Next picture every,Sonraki resim her,
 immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotoğraf çerçevesi resmi bu hızda değiştirir. Yarı genişlikte bir ızgara aynı zamanda fotoğraf çerçevesi olarak da çalışır.,
-immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
-immich_years_ago,other,%1$d years ago,,needs translation; app fills in %1$d — keep them
-immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
-immich_item_count,other,%1$d items,,needs translation; app fills in %1$d — keep them
+immich_years_ago,one,%1$d year ago,%1$d yıl önce,app fills in %1$d — keep them
+immich_years_ago,other,%1$d years ago,%1$d yıl önce,app fills in %1$d — keep them
+immich_item_count,one,%1$d item,%1$d öğe,app fills in %1$d — keep them
+immich_item_count,other,%1$d items,%1$d öğe,app fills in %1$d — keep them
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,Bağlantıları yt-dlp'ye gönderin ve indirme sırasını takip edin,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex akışları, izleme geçmişi ve istatistikler",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","Yedekleme durumu, depolama alanı büyümesi ve manuel çalıştırmalar",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,your_spotify'dan dinleme istatistikleriniz,
+connected_apps_service_connected,,Connected to %1$s,%1$s'ye bağlanıldı,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,yineleme,
+settings_title_spotify,,your_spotify,senin_spotify'ın,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 doğrudan MeTube ile konuşuyor. MeTube'un API anahtarı yoktur, bu nedenle bir oturum açma sayfasının (Authentik, Authelia ve benzeri) arkasında bulunuyorsa aşağıdaki oturum açma düğmesini bir kez kullanın.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7 Tautulli ile doğrudan API anahtarıyla konuşur. Bu adrese erişilebilen her yerde çalışır: evde, bir VPN üzerinden veya ters proxy'niz aracılığıyla.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","HKI 7 Duplicacy Web arayüzünü doğrudan okur. Duplicacy'nin API anahtarı yoktur, bu nedenle şifre isterse veya bir oturum açma sayfasının arkasında yer alırsa aşağıdaki düğmeyi kullanarak bir kez oturum açın.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7, dinleme istatistiklerinizi your_spotify API'sinden herkese açık bir belirteçle okur. Ayarlar, Hesap, Genel belirteç altında your_spotify'da bir tane oluşturun.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s adresi,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)",Genellikle /api ile biten API adresi (örneğin https://spotify.example.com/api),
+spotify_settings_token,,Public token,Herkese açık jeton,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Ayarlar, Hesap, Your_spotify'da herkese açık belirteç oluştur",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli Ayarları, Web Arayüzü, API anahtarı",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","%1$s bir oturum açma sayfasının arkasında bulunuyorsa, buradan bir kez oturum açın. HKI 7 istekleri için oturumu tutar.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.",%1$s şifre isterse veya bir oturum açma sayfasının arkasında oturuyorsa buradan bir kez oturum açın. HKI 7 istekleri için oturumu tutar.,app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,%1$s adresinde oturum açın,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s bağlandı,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,Bu evin %1$s bağlantısı kaldırılsın mı? Bunu kullanan widget'lar sizden tekrar ayarlamanızı isteyecektir.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Ayarlar, Bağlı uygulamalar altında %1$s kurulumunu yapın.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Ayarlar, Bağlı uygulamalar altında MeTube'u kurun.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Ayarlar, Bağlı uygulamalar altında Tautulli'yi kurun.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Ayarlar, Bağlı uygulamalar altında Çoğaltmayı ayarlayın.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Ayarlar, Bağlı uygulamalar altında your_spotify'ı kurun.",
+service_period_title,,Period,Dönem,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","İndirme kuyruğu, son indirmeler ve bağlantı eklemenin hızlı yolu",
+metube_downloading,,%1$d downloading,%1$d indiriliyor,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,indiriliyor,
+metube_nothing_queued,,Nothing in the queue,Sırada hiçbir şey yok,
+metube_nothing_done,,No finished downloads,Biten indirme yok,
+metube_clear_done,,Clear finished,Temizle tamamlandı,
+metube_add_link,,Add link,Bağlantı ekle,
+metube_link_hint,,Video or playlist link,Video veya oynatma listesi bağlantısı,
+metube_send,,Download,İndirmek,
+metube_added,,Added to MeTube,MeTube'a eklendi,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,İpucu: Herhangi bir uygulamadan bir bağlantı paylaşın ve MeTube'a Gönder'i seçin.,
+metube_share_title,,Send to MeTube,MeTube'a gönder,
+metube_share_no_link,,There is no link in what was shared.,Paylaşılanlarda herhangi bir bağlantı yok.,
+metube_tab_add,,Add,Eklemek,
+metube_tab_queue,,Queue,Sıra,
+metube_tab_done,,Done,Tamamlamak,
+metube_preset_video_best,,"Video, best quality","Video, en iyi kalite",
+metube_preset_1080,,"Video, 1080p","Video, 1080p",
+metube_preset_720,,"Video, 720p","Video, 720p",
+metube_preset_mp3,,"Audio, MP3","Ses, MP3",
+metube_preset_m4a,,"Audio, M4A","Ses, M4A",
+metube_start,,Start,Başlat,
+metube_status_pending,,Waiting,Beklemek,
+metube_status_preparing,,Preparing,Hazırlanıyor,
+metube_status_finished,,Finished,Bitti,
+metube_status_error,,Failed,Arızalı,
+metube_display_subtitle,,Show on the widget,Widget'ta göster,
+metube_display_queue,,Queue,Sıra,
+metube_display_recent,,Recent downloads,Son indirilenler,
+metube_default_preset,,Default format,Varsayılan format,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Plex'te kimler ne izliyor, tarih ve en çok izlenenler",
+tautulli_streams,,%1$d streaming,%1$d akışı,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Hiçbir şey oynatılmıyor,
+tautulli_tab_now,,Now,Şimdi,
+tautulli_tab_history,,History,Geçmiş,
+tautulli_tab_popular,,Popular,Popüler,
+tautulli_tab_users,,Users,Kullanıcılar,
+tautulli_display_subtitle,,Show on the widget,Widget'ta göster,
+tautulli_display_history,,Recently watched,Son zamanlarda izlendi,
+tautulli_last_days,,Last %1$d days,Son %1$d gün,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Doğrudan oyun,
+tautulli_direct_stream,,Direct stream,Doğrudan akış,
+tautulli_transcode,,Transcode,Kod dönüştürme,
+tautulli_mbps,,Mbps,Mb/sn,
+tautulli_no_stats,,No statistics yet,Henüz istatistik yok,
+tautulli_plays,one,%1$d play,%1$d oynatma,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d oynatma,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,yineleme,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Yedekleme durumu, depolama alanı büyümesi ve yedeklemenin başlatılması",
+duplicacy_all_ok,,All backups OK,Tüm yedeklemeler tamam,
+duplicacy_failed,,%1$d failed,%1$d başarısız oldu,app fills in %1$d — keep them
+duplicacy_running,,Running,Koşma,
+duplicacy_never_run,,Not run yet,Henüz çalıştırılmadı,
+duplicacy_no_backups,,No backups set up,Hiçbir yedekleme ayarlanmadı,
+duplicacy_backups,,Backups,Yedeklemeler,
+duplicacy_storages,,Storages,Depolar,
+duplicacy_schedules,,Schedules,Programlar,
+duplicacy_storage_total,,Stored,Saklandı,
+duplicacy_display_storage,,Storage,Depolamak,
+duplicacy_display_subtitle,,Show on the widget,Widget'ta göster,
+duplicacy_start,,Start,Başlat,
+duplicacy_stop,,Stop,Durdur,
+homelab_spotify_title,,your_spotify,senin_spotify'ın,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","En iyi sanatçılar, şarkılar, albümler ve en son dinlediğiniz şarkılar",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d oynatılıyor,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Sanatçılar,
+spotify_tab_songs,,Songs,Şarkılar,
+spotify_tab_albums,,Albums,Albümler,
+spotify_tab_recent,,Recent,Son,
+spotify_period_today,,Today,Bugün,
+spotify_period_week,,This week,Bu hafta,
+spotify_period_month,,This month,Bu ay,
+spotify_period_year,,This year,Bu yıl,
+spotify_period_all,,All time,Tüm zamanlar,
+spotify_nothing,,Nothing played in this period,Bu dönemde hiçbir şey oynanmadı,
+spotify_display_subtitle,,Show on the widget,Widget'ta göster,
+spotify_plays,one,%1$d play,%1$d oynatma,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d oynatma,app fills in %1$d — keep them
 logs_title,,Connection log,Bağlantı günlüğü,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Uygulamanın Home Assistant ile bağlantısı ne yapıyor?,don't translate Home Assistant
 logs_empty,,Connection log,Bağlantı günlüğü,
@@ -3702,6 +3811,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi widget'ı, genel bakış yerine QR kodu, cihazları, istemcileri veya internet trafiğiyle birlikte bir Wi-Fi ağını gösterebilir. İndirilenler widget'ı, canlı hızlar ve her indirmeyle birlikte SABnzbd'nin kuyruğunu doğrudan okuyabilir ve Plex Son Eklenenler ayrıca YAML'de ayarlanmış sensörleri de bulur.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Koruma kameraları, kapı zilleri ve sensörler UniFi sayfasında canlı bir görüntüyle, bunların kontrolleriyle ve olayların son günüyle birlikte anlık görüntüler ve kliplerle birlikte 4 kata kadar hızda oynatabilir veya bir seferde 10 saniye boyunca atlayabilirsiniz. İndirilenler kuyruğu, her bir indirmeyi ve tüm kuyruğu duraklatabilir, devam ettirebilir veya durdurabilir ve Unraid kapsayıcıları, bunları durumlarıyla birlikte başlatmak, durdurmak, yeniden başlatmak veya duraklatmak için bir menüye sahiptir. Artı: ev başına NZBHydra ayarları, ev laboratuvar sayfaları için aile görünümü kontrolleri, daha uzun bir widget seçici, bugünkü üretim için doğru güneş sensörü, daha fazla UniFi ürün fotoğrafı ve Cihazlarımı Bul'da bir cihaz seçerken meydana gelen kilitlenme düzeltmesi.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich yeni bir bağlantılı uygulamadır. Immich widget'ını, Bu gün, en son, rastgele, favoriler, bir albüm veya bir kişiden resimler içeren bir fotoğraf çerçevesi, bir tablo veya kütüphane istatistikleri olarak ekleyin. Anılara, albümlere ve kişilere göz atmak, videoları oynatmak ve favorileri işaretlemek için buna dokunun.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Kendi widgetları olan dört yeni bağlı uygulama. MeTube: indirme kuyruğunu takip edin ve herhangi bir uygulamanın paylaşım menüsünden doğrudan bağlantı gönderin. Tautulli: Plex üzerinde kim ne izliyor, geçmiş ve en çok izlenenler. Duplicacy: yedekleme durumu, depolama büyümesi ve yedekleme başlatma. your_spotify: döneme göre en çok dinlediğiniz sanatçılar, şarkılar ve albümler ile son dinledikleriniz.",
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,

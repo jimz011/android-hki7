@@ -3518,6 +3518,115 @@ immich_years_ago,one,%1$d year ago,%1$d éve,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d évvel ezelőtt,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d elem,app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d elem,app fills in %1$d — keep them
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,"Küldje el a hivatkozásokat az yt-dlp-re, és kövesse a letöltési sort",
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex streamek, megtekintési előzmények és statisztikák",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","A biztonsági mentés állapota, a tárhely bővítése és a kézi futtatások",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,Hallgatási statisztikái a your_spotify-ból,
+connected_apps_service_connected,,Connected to %1$s,Csatlakozva a következőhöz: %1$s,app fills in %1$s — keep them
+settings_title_metube,,MeTube,MeTube,
+settings_title_tautulli,,Tautulli,Tautulli,
+settings_title_duplicacy,,Duplicacy,Duplicacy,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7 közvetlenül beszél a MeTube-val. A MeTube-nak nincs API-kulcsa, ezért ha egy bejelentkezési oldal mögött található (Authentik, Authelia és hasonlók), használja egyszer az alábbi bejelentkezési gombot.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","A HKI 7 közvetlenül beszél Tautullival az API-kulcsával. Bárhol működik, ahol a cím elérhető: otthon, VPN-en vagy a fordított proxyn keresztül.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.","A HKI 7 közvetlenül beolvassa a Duplicacy webes felületet. A Duplicacy-nek nincs API-kulcsa, így ha jelszót kér, vagy egy bejelentkezési oldal mögé ül, jelentkezzen be egyszer az alábbi gombbal.",don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","A HKI 7 nyilvános tokennel olvassa be a hallgatási statisztikákat a your_spotify API-ból. Hozzon létre egyet a your_spotify-ban a Beállítások, Fiók, Nyilvános token alatt.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s címet,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)","Az API-cím, amely általában /api végződésű (például https://spotify.example.com/api)",
+spotify_settings_token,,Public token,Nyilvános token,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","Beállítások, Fiók, Nyilvános token létrehozása a your_spotify-ban",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli beállítások, webes felület, API kulcs",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Ha %1$s egy bejelentkezési oldal mögött ül, jelentkezzen be egyszer itt. A HKI 7 megtartja a munkamenetet a kéréseihez.",app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.","Ha %1$s jelszót kér, vagy egy bejelentkezési oldal mögé ül, jelentkezzen be egyszer itt. A HKI 7 megtartja a munkamenetet a kéréseihez.",app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,Bejelentkezés ide: %1$s,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s csatlakoztatva,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,"Eltávolítja a %1$s kapcsolatot ehhez az otthonhoz? Az ezt használó widgetek felkérik, hogy állítsa be újra.",app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","Állítsa be a %1$s elemet a Beállítások, Kapcsolt alkalmazások alatt.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","Állítsa be a MeTube-ot a Beállítások, Kapcsolt alkalmazások alatt.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","Állítsa be a Tautullit a Beállítások, Kapcsolt alkalmazások alatt.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","Állítsa be az ismétlődést a Beállítások, Kapcsolt alkalmazások alatt.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","Állítsa be a your_spotify-t a Beállítások, Kapcsolt alkalmazások alatt.",
+service_period_title,,Period,Időszak,
+homelab_metube_title,,MeTube,MeTube,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Letöltési sor, legutóbbi letöltések és egy link hozzáadása",
+metube_downloading,,%1$d downloading,%1$d letöltés,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,letöltés,
+metube_nothing_queued,,Nothing in the queue,Nincs semmi a sorban,
+metube_nothing_done,,No finished downloads,Nincsenek befejezett letöltések,
+metube_clear_done,,Clear finished,Tiszta kész,
+metube_add_link,,Add link,Link hozzáadása,
+metube_link_hint,,Video or playlist link,Videó vagy lejátszási lista linkje,
+metube_send,,Download,Letöltés,
+metube_added,,Added to MeTube,Hozzáadva a MeTube-hoz,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,"Tipp: ossza meg a linket bármely alkalmazásból, és válassza a Küldés a MeTube-ba lehetőséget.",
+metube_share_title,,Send to MeTube,Küldje el a MeTube-ba,
+metube_share_no_link,,There is no link in what was shared.,A megosztottakban nincs link.,
+metube_tab_add,,Add,Hozzáadás,
+metube_tab_queue,,Queue,Sor,
+metube_tab_done,,Done,Kész,
+metube_preset_video_best,,"Video, best quality","Videó, legjobb minőségben",
+metube_preset_1080,,"Video, 1080p","Videó, 1080p",
+metube_preset_720,,"Video, 720p","Videó, 720p",
+metube_preset_mp3,,"Audio, MP3","Audio, MP3",
+metube_preset_m4a,,"Audio, M4A","Audio, M4A",
+metube_start,,Start,Indul,
+metube_status_pending,,Waiting,Várakozás,
+metube_status_preparing,,Preparing,Felkészülés,
+metube_status_finished,,Finished,Befejezett,
+metube_status_error,,Failed,Sikertelen,
+metube_display_subtitle,,Show on the widget,Megjelenítés a widgeten,
+metube_display_queue,,Queue,Sor,
+metube_display_recent,,Recent downloads,Legutóbbi letöltések,
+metube_default_preset,,Default format,Alapértelmezett formátum,
+homelab_tautulli_title,,Tautulli,Tautulli,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Ki mit néz a Plexen, a történelem és a legnézettebb",
+tautulli_streams,,%1$d streaming,%1$d streaming,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,Semmi sem játszik,
+tautulli_tab_now,,Now,Jelenleg,
+tautulli_tab_history,,History,Történelem,
+tautulli_tab_popular,,Popular,Népszerű,
+tautulli_tab_users,,Users,Felhasználók,
+tautulli_display_subtitle,,Show on the widget,Megjelenítés a widgeten,
+tautulli_display_history,,Recently watched,Nemrég nézték,
+tautulli_last_days,,Last %1$d days,Az elmúlt %1$d nap,app fills in %1$d — keep them
+tautulli_direct,,Direct play,Közvetlen játék,
+tautulli_direct_stream,,Direct stream,Közvetlen adatfolyam,
+tautulli_transcode,,Transcode,Átkódolás,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,Még nincs statisztika,
+tautulli_plays,one,%1$d play,%1$d lejátszás,app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d lejátszás,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,Duplicacy,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","A biztonsági mentés állapota, a tárhely bővítése és a biztonsági mentés indítása",
+duplicacy_all_ok,,All backups OK,Minden biztonsági mentés rendben van,
+duplicacy_failed,,%1$d failed,%1$d sikertelen,app fills in %1$d — keep them
+duplicacy_running,,Running,Futás,
+duplicacy_never_run,,Not run yet,Még nem futott,
+duplicacy_no_backups,,No backups set up,Nincs biztonsági mentés beállítva,
+duplicacy_backups,,Backups,Biztonsági mentések,
+duplicacy_storages,,Storages,Tárolók,
+duplicacy_schedules,,Schedules,Menetrendek,
+duplicacy_storage_total,,Stored,Tárolva,
+duplicacy_display_storage,,Storage,Tárolás,
+duplicacy_display_subtitle,,Show on the widget,Megjelenítés a widgeten,
+duplicacy_start,,Start,Indul,
+duplicacy_stop,,Stop,Stop,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","Legnépszerűbb előadók, dalok és albumok, valamint az, amit legutóbb játszottál",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d játszik,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,Művészek,
+spotify_tab_songs,,Songs,Dalok,
+spotify_tab_albums,,Albums,Albumok,
+spotify_tab_recent,,Recent,Legutóbbi,
+spotify_period_today,,Today,Ma,
+spotify_period_week,,This week,Ezen a héten,
+spotify_period_month,,This month,Ebben a hónapban,
+spotify_period_year,,This year,Idén,
+spotify_period_all,,All time,Minden alkalommal,
+spotify_nothing,,Nothing played in this period,Ebben az időszakban nem játszott semmi,
+spotify_display_subtitle,,Show on the widget,Megjelenítés a widgeten,
+spotify_plays,one,%1$d play,%1$d lejátszás,app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d lejátszás,app fills in %1$d — keep them
 logs_title,,Connection log,Csatlakozási napló,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mit csinál az alkalmazás Home Assistant kapcsolata,don't translate Home Assistant
 logs_empty,,Connection log,Csatlakozási napló,
@@ -3702,6 +3811,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","Az UniFi widget az áttekintés helyett egy Wi-Fi hálózatot tud megjeleníteni QR kódjával, eszközeivel, klienseivel vagy az internetes forgalommal. A Letöltések widget közvetlenül képes olvasni a SABnzbd sorát, élő sebességgel és minden letöltéssel, a Plex Recently Added pedig a YAML-ben beállított érzékelőket is megtalálja.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","Az UniFi Protect kamerák, ajtócsengők és érzékelők élő nézetben jelennek meg az UniFi oldalon, azok kezelőszervei és az események utolsó napja pillanatképekkel és klipekkel, amelyeket akár négyszeres sebességgel is lejátszhat, vagy egyszerre 10 másodpercen át ugorhat. A Letöltések sora szüneteltetheti, folytathatja vagy leállíthatja az egyes letöltéseket és az egész sort, az Unraid tárolók pedig rendelkeznek egy menüvel, amellyel elindíthatják, leállíthatják, újraindíthatják vagy szüneteltethetik őket az állapotukkal. Plusz: otthononkénti NZBHydra-beállítások, családi nézet vezérlők a kezdő laboroldalakhoz, magasabb widgetválasztó, megfelelő napelem-érzékelő a mai gyártáshoz, több UniFi-termékfotó, valamint az Eszközök keresése funkcióban eszközválasztáskor bekövetkező összeomlás javítása.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Az Immich egy új csatlakoztatott alkalmazás. Adja hozzá az Immich widgetet képkeretként, rácsként vagy könyvtári statisztikaként, ezen a napon képekkel, legutóbbi, véletlenszerű, kedvencek, album vagy személy képeivel. Koppintson rá az emlékek, albumok és személyek böngészéséhez, videók lejátszásához és kedvencek megjelöléséhez.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Négy új csatlakoztatott alkalmazás saját widgetekkel. MeTube: kövesse a letöltési sort, és küldjön linkeket bármely alkalmazás megosztás menüjéből. Tautulli: ki mit néz a Plexen, előzmények és legnézettebbek. Duplicacy: biztonsági mentések állapota, tárhely növekedése és mentés indítása. your_spotify: kedvenc előadói, dalai és albumai időszakonként, valamint amit legutóbb hallgatott.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

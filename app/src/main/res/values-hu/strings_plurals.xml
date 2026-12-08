@@ -116,6 +116,14 @@
         <item quantity="one">Módosítottak a %1$d megosztott irányítópulton.</item>
         <item quantity="other">A %1$d megosztott irányítópultok módosításai megküldve.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d lejátszás</item>
+        <item quantity="other">%1$d lejátszás</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d lejátszás</item>
+        <item quantity="other">%1$d lejátszás</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktív eszköz</item>
         <item quantity="other">%1$d aktív eszköz</item>

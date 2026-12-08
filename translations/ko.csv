@@ -3518,6 +3518,115 @@ immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — kee
 immich_years_ago,other,%1$d years ago,%1$d년 전,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d 항목,app fills in %1$d — keep them
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,yt-dlp에 링크를 보내고 다운로드 대기열을 따르세요.,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics","Plex 스트림, 시청 기록 및 통계",
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs","백업 상태, 스토리지 증가 및 수동 실행",
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,your_spotify의 청취 통계,
+connected_apps_service_connected,,Connected to %1$s,%1$s에 연결됨,app fills in %1$s — keep them
+settings_title_metube,,MeTube,미튜브,
+settings_title_tautulli,,Tautulli,타우툴리,
+settings_title_duplicacy,,Duplicacy,중복,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.","HKI 7은(는) MeTube와 직접 대화합니다. MeTube에는 API 키가 없으므로 로그인 페이지(Authentik, Authelia 등) 뒤에 있는 경우 아래 로그인 버튼을 한 번 사용하세요.",don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.","HKI 7은 API 키를 사용하여 Tautulli와 직접 통신합니다. 집에서, VPN을 통해, 역방향 프록시를 통해 해당 주소에 연결할 수 있는 모든 곳에서 작동합니다.",don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.",HKI 7은 Duplicacy 웹 인터페이스를 직접 읽습니다. 중복에는 API 키가 없으므로 비밀번호를 요구하거나 로그인 페이지 뒤에 앉아 있으면 아래 버튼으로 한 번 로그인하십시오.,don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.","HKI 7은 공개 토큰을 사용하여 your_spotify API에서 청취 통계를 읽습니다. 설정, 계정, 공개 토큰 아래 your_spotify에서 하나를 생성하세요.",don't translate HKI 7
+service_settings_server,,%1$s address,%1$s 주소,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)",일반적으로 /api로 끝나는 API 주소(예: https://spotify.example.com/api),
+spotify_settings_token,,Public token,공개 토큰,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify","설정, 계정, your_spotify에서 공개 토큰 생성",
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key","Tautulli 설정, 웹 인터페이스, API 키",
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.",%1$s이 로그인 페이지 뒤에 있는 경우 여기에서 한 번 로그인하세요. HKI 7은 요청에 대한 세션을 유지합니다.,app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.",%1$s이(가) 비밀번호를 요청하거나 로그인 페이지 뒤에 있는 경우 여기에서 한 번 로그인하세요. HKI 7은 요청에 대한 세션을 유지합니다.,app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,%1$s에 로그인,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s 연결됨,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,이 집의 %1$s 연결을 삭제하시겠습니까? 이를 사용하는 위젯은 이를 다시 설정하라는 메시지를 표시합니다.,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.","설정, 연결된 앱에서 %1$s을(를) 설정하세요.",app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.","설정, 연결된 앱에서 MeTube를 설정하세요.",
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.","설정, 연결된 앱에서 Tautulli를 설정하세요.",
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.","설정, 연결된 앱에서 복제를 설정하세요.",
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.","설정, 연결된 앱에서 your_spotify를 설정하세요.",
+service_period_title,,Period,기간,
+homelab_metube_title,,MeTube,미튜브,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","다운로드 대기열, 최근 다운로드 및 링크를 추가하는 빠른 방법",
+metube_downloading,,%1$d downloading,%1$d 다운로드 중,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,다운로드 중,
+metube_nothing_queued,,Nothing in the queue,대기열에 아무것도 없습니다,
+metube_nothing_done,,No finished downloads,완료된 다운로드가 없습니다.,
+metube_clear_done,,Clear finished,클리어 완료,
+metube_add_link,,Add link,링크 추가,
+metube_link_hint,,Video or playlist link,동영상 또는 재생목록 링크,
+metube_send,,Download,다운로드,
+metube_added,,Added to MeTube,MeTube에 추가됨,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,팁: 모든 앱에서 링크를 공유하고 MeTube로 보내기를 선택하세요.,
+metube_share_title,,Send to MeTube,MeTube로 보내기,
+metube_share_no_link,,There is no link in what was shared.,공유된 내용에는 링크가 없습니다.,
+metube_tab_add,,Add,추가,
+metube_tab_queue,,Queue,대기줄,
+metube_tab_done,,Done,완료,
+metube_preset_video_best,,"Video, best quality","비디오, 최고의 품질",
+metube_preset_1080,,"Video, 1080p","비디오, 1080p",
+metube_preset_720,,"Video, 720p","비디오, 720p",
+metube_preset_mp3,,"Audio, MP3","오디오, MP3",
+metube_preset_m4a,,"Audio, M4A","오디오, M4A",
+metube_start,,Start,시작,
+metube_status_pending,,Waiting,대기 중,
+metube_status_preparing,,Preparing,준비 중,
+metube_status_finished,,Finished,완성된,
+metube_status_error,,Failed,실패한,
+metube_display_subtitle,,Show on the widget,위젯에 표시,
+metube_display_queue,,Queue,대기줄,
+metube_display_recent,,Recent downloads,최근 다운로드,
+metube_default_preset,,Default format,기본 형식,
+homelab_tautulli_title,,Tautulli,타우툴리,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Plex에서 무엇을 시청하고 있는지, 기록 및 가장 많이 시청한 사람",
+tautulli_streams,,%1$d streaming,%1$d 스트리밍,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,재생 중인 항목이 없습니다.,
+tautulli_tab_now,,Now,지금,
+tautulli_tab_history,,History,기록,
+tautulli_tab_popular,,Popular,인기 있는,
+tautulli_tab_users,,Users,사용자,
+tautulli_display_subtitle,,Show on the widget,위젯에 표시,
+tautulli_display_history,,Recently watched,최근 시청함,
+tautulli_last_days,,Last %1$d days,지난 %1$d일,app fills in %1$d — keep them
+tautulli_direct,,Direct play,직접 플레이,
+tautulli_direct_stream,,Direct stream,다이렉트 스트림,
+tautulli_transcode,,Transcode,트랜스코드,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,아직 통계가 없습니다,
+tautulli_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d회 재생,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,중복,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","백업 상태, 스토리지 증가 및 백업 시작",
+duplicacy_all_ok,,All backups OK,모든 백업 OK,
+duplicacy_failed,,%1$d failed,%1$d 실패,app fills in %1$d — keep them
+duplicacy_running,,Running,달리기,
+duplicacy_never_run,,Not run yet,아직 실행되지 않음,
+duplicacy_no_backups,,No backups set up,백업이 설정되지 않았습니다.,
+duplicacy_backups,,Backups,백업,
+duplicacy_storages,,Storages,저장고,
+duplicacy_schedules,,Schedules,일정,
+duplicacy_storage_total,,Stored,저장됨,
+duplicacy_display_storage,,Storage,저장,
+duplicacy_display_subtitle,,Show on the widget,위젯에 표시,
+duplicacy_start,,Start,시작,
+duplicacy_stop,,Stop,정지,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last","인기 아티스트, 노래, 앨범, 마지막으로 연주한 곡",
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d 재생,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,아티스트,
+spotify_tab_songs,,Songs,노래,
+spotify_tab_albums,,Albums,앨범,
+spotify_tab_recent,,Recent,최근의,
+spotify_period_today,,Today,오늘,
+spotify_period_week,,This week,이번주,
+spotify_period_month,,This month,이번 달,
+spotify_period_year,,This year,올해,
+spotify_period_all,,All time,모든 시간,
+spotify_nothing,,Nothing played in this period,이 기간 동안 플레이된 콘텐츠가 없습니다.,
+spotify_display_subtitle,,Show on the widget,위젯에 표시,
+spotify_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d회 재생,app fills in %1$d — keep them
 logs_title,,Connection log,연결 로그,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,홈어시스턴트에 대한 앱 연결이 수행한 작업,don't translate Home Assistant
 logs_empty,,Connection log,연결 로그,
@@ -3702,6 +3811,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.","UniFi 위젯은 개요 대신 QR 코드, 장치, 클라이언트 또는 인터넷 트래픽과 함께 하나의 Wi-Fi 네트워크를 표시할 수 있습니다. 다운로드 위젯은 실시간 속도 및 모든 다운로드와 함께 SABnzbd의 대기열을 직접 읽을 수 있으며 Plex Recent Added는 YAML에 설정된 센서도 찾습니다.",
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.","UniFi Protect 카메라, 초인종 및 센서는 UniFi 페이지에 실시간 보기, 해당 컨트롤, 이벤트 마지막 날의 스냅샷 및 클립과 함께 표시되며 최대 4배 속도로 재생하거나 한 번에 10초 건너뛸 수 있습니다. 다운로드 대기열은 각 다운로드와 전체 대기열을 일시 중지, 재개 또는 중지할 수 있으며 Unraid 컨테이너에는 상태에 따라 시작, 중지, 다시 시작 또는 일시 중지할 수 있는 메뉴가 있습니다. 추가: 가정별 NZBHydra 설정, 홈 랩 페이지에 대한 가족 보기 제어, 더 커진 위젯 선택기, 현재 생산에 적합한 태양광 센서, 더 많은 UniFi 제품 사진, 내 장치 찾기에서 장치를 선택할 때 발생하는 충돌 문제 수정.",
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich는 새로운 연결된 앱입니다. Immich 위젯을 오늘의 사진, 최근 사진, 무작위 사진, 즐겨찾기, 앨범 또는 사람의 사진과 함께 사진 프레임, 그리드 또는 라이브러리 통계로 추가하세요. 탭하여 추억, 앨범, 인물을 탐색하고, 비디오를 재생하고, 즐겨찾기를 표시하세요.",
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","전용 위젯이 있는 연결된 앱 4개 추가. MeTube: 다운로드 대기열을 확인하고 모든 앱의 공유 메뉴에서 바로 링크를 보낼 수 있습니다. Tautulli: Plex에서 누가 무엇을 보고 있는지, 기록 및 가장 많이 본 항목. Duplicacy: 백업 상태, 저장 공간 증가 및 백업 시작. your_spotify: 기간별 인기 아티스트, 노래, 앨범과 최근 재생 기록.",
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,

@@ -116,6 +116,14 @@
         <item quantity="one">Muudatused lükati %1$d jagatud armatuurlauale.</item>
         <item quantity="other">Muudatused lükati %1$d jagatud armatuurlauale.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d esitus</item>
+        <item quantity="other">%1$d esitust</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d esitus</item>
+        <item quantity="other">%1$d esitust</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktiivne seade</item>
         <item quantity="other">%1$d aktiivset seadet</item>

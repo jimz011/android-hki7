@@ -87,6 +87,12 @@
     <plurals name="settings_extra_shared_dashboards_pushed">
         <item quantity="other">%1$d 共有ダッシュボードに変更をプッシュしました。</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="other">%1$d 回再生</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="other">%1$d 回再生</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="other">%1$d アクティブなデバイス</item>
     </plurals>

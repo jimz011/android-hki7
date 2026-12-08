@@ -12,4 +12,12 @@
         <item quantity="one">%1$d öğe</item>
         <item quantity="other">%1$d öğe</item>
     </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d oynatma</item>
+        <item quantity="other">%1$d oynatma</item>
+    </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d oynatma</item>
+        <item quantity="other">%1$d oynatma</item>
+    </plurals>
 </resources>

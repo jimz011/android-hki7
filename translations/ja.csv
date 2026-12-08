@@ -3518,6 +3518,115 @@ immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — kee
 immich_years_ago,other,%1$d years ago,%1$d年前,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
 immich_item_count,other,%1$d items,%1$d アイテム,app fills in %1$d — keep them
+connected_apps_metube_subtitle,,Send links to yt-dlp and follow the download queue,リンクを yt-dlp に送信し、ダウンロード キューをたどります,
+connected_apps_tautulli_subtitle,,"Plex streams, watch history and statistics",Plex ストリーム、視聴履歴と統計,
+connected_apps_duplicacy_subtitle,,"Backup status, storage growth and manual runs",バックアップのステータス、ストレージの増加、および手動実行,
+connected_apps_spotify_subtitle,,Your listening statistics from your_spotify,your_spotify からのリスニング統計,
+connected_apps_service_connected,,Connected to %1$s,%1$s に接続されました,app fills in %1$s — keep them
+settings_title_metube,,MeTube,ミーチューブ,
+settings_title_tautulli,,Tautulli,タウトゥリ,
+settings_title_duplicacy,,Duplicacy,重複,
+settings_title_spotify,,your_spotify,your_spotify,
+metube_settings_intro,,"HKI 7 talks to MeTube directly. MeTube has no API key, so if it sits behind a sign-in page (Authentik, Authelia and similar) use the sign-in button below once.",HKI 7 は MeTube と直接通信します。 MeTube には API キーがないため、サインイン ページ (Authentik、Authelia など) の後ろにある場合は、下のサインイン ボタンを 1 回使用してください。,don't translate HKI 7
+tautulli_settings_intro,,"HKI 7 talks to Tautulli directly with its API key. It works wherever that address is reachable: at home, over a VPN or through your reverse proxy.",HKI 7 は、API キーを使用して Tautulli と直接通信します。自宅、VPN 経由、リバース プロキシ経由など、そのアドレスに到達できる場所ならどこでも機能します。,don't translate HKI 7
+duplicacy_settings_intro,,"HKI 7 reads the Duplicacy Web interface directly. Duplicacy has no API key, so if it asks for a password or sits behind a sign-in page, sign in once with the button below.",HKI 7 は Duplicacy Web インターフェイスを直接読み取ります。 Duplicacy には API キーがないため、パスワードを要求する場合、またはサインイン ページの後ろに表示される場合は、下のボタンを使用して一度サインインしてください。,don't translate HKI 7
+spotify_settings_intro,,"HKI 7 reads your listening statistics from the your_spotify API with a public token. Create one in your_spotify under Settings, Account, Public token.",HKI 7 は、公開トークンを使用して your_spotify API からリスニング統計を読み取ります。 your_spotify の [設定]、[アカウント]、[パブリック トークン] の下に作成します。,don't translate HKI 7
+service_settings_server,,%1$s address,%1$s アドレス,app fills in %1$s — keep them
+spotify_settings_url_hint,,"The API address, usually ending in /api (for example https://spotify.example.com/api)",API アドレス。通常は /api で終わります (例: https://spotify.example.com/api),
+spotify_settings_token,,Public token,パブリックトークン,
+spotify_settings_token_hint,,"Settings, Account, Generate public token in your_spotify",設定、アカウント、your_spotify でのパブリック トークンの生成,
+tautulli_settings_key_hint,,"Tautulli Settings, Web Interface, API key",Tautulli 設定、Web インターフェイス、API キー,
+service_sign_in_hint,,"If %1$s sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.",%1$s がサインイン ページの背後にある場合は、ここで一度サインインします。 HKI 7 は、リクエストのセッションを保持します。,app fills in %1$s — keep them; don't translate HKI 7
+duplicacy_sign_in_hint,,"If %1$s asks for a password or sits behind a sign-in page, sign in once here. HKI 7 keeps the session for its requests.",%1$s がパスワードを要求する場合、またはサインイン ページの後ろに表示されている場合は、ここで一度サインインしてください。 HKI 7 は、リクエストのセッションを保持します。,app fills in %1$s — keep them; don't translate HKI 7
+service_sign_in,,Sign in to %1$s,%1$s にサインインします,app fills in %1$s — keep them
+service_settings_saved,,%1$s connected,%1$s が接続されました,app fills in %1$s — keep them
+service_settings_disconnect_body,,Remove the %1$s connection for this home? Widgets that use it will ask you to set it up again.,この家の %1$s 接続を削除しますか?これを使用するウィジェットでは、再度設定するように求められます。,app fills in %1$s — keep them
+homelab_requires_service,,"Set up %1$s under Settings, Connected apps.",[設定]、[接続されているアプリ] で %1$s を設定します。,app fills in %1$s — keep them
+homelab_requires_metube,,"Set up MeTube under Settings, Connected apps.",[設定]、[接続されているアプリ] で MeTube をセットアップします。,
+homelab_requires_tautulli,,"Set up Tautulli under Settings, Connected apps.",[設定]、[接続されているアプリ] で Tautulli をセットアップします。,
+homelab_requires_duplicacy,,"Set up Duplicacy under Settings, Connected apps.",[設定]、[接続されているアプリ] で [重複] を設定します。,
+homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",[設定]、[接続されているアプリ] で your_spotify を設定します。,
+service_period_title,,Period,期間,
+homelab_metube_title,,MeTube,ミーチューブ,
+homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link",ダウンロードキュー、最近のダウンロード、リンクを追加する簡単な方法,
+metube_downloading,,%1$d downloading,%1$d ダウンロード中,app fills in %1$d — keep them
+metube_downloading_caption,,downloading,ダウンロード,
+metube_nothing_queued,,Nothing in the queue,キューには何もありません,
+metube_nothing_done,,No finished downloads,完了したダウンロードはありません,
+metube_clear_done,,Clear finished,クリア済み,
+metube_add_link,,Add link,リンクを追加,
+metube_link_hint,,Video or playlist link,ビデオまたはプレイリストのリンク,
+metube_send,,Download,ダウンロード,
+metube_added,,Added to MeTube,MeTube に追加されました,
+metube_share_hint,,Tip: share a link from any app and pick Send to MeTube.,ヒント: 任意のアプリからリンクを共有し、[MeTube に送信] を選択します。,
+metube_share_title,,Send to MeTube,MeTube に送信する,
+metube_share_no_link,,There is no link in what was shared.,共有されたものにはリンクがありません。,
+metube_tab_add,,Add,追加,
+metube_tab_queue,,Queue,列,
+metube_tab_done,,Done,完了,
+metube_preset_video_best,,"Video, best quality",ビデオ、最高品質,
+metube_preset_1080,,"Video, 1080p",ビデオ、1080p,
+metube_preset_720,,"Video, 720p",ビデオ、720p,
+metube_preset_mp3,,"Audio, MP3",オーディオ、MP3,
+metube_preset_m4a,,"Audio, M4A",オーディオ、M4A,
+metube_start,,Start,開始,
+metube_status_pending,,Waiting,待っている,
+metube_status_preparing,,Preparing,準備中,
+metube_status_finished,,Finished,終了した,
+metube_status_error,,Failed,失敗した,
+metube_display_subtitle,,Show on the widget,ウィジェット上に表示,
+metube_display_queue,,Queue,列,
+metube_display_recent,,Recent downloads,最近のダウンロード,
+metube_default_preset,,Default format,デフォルトの形式,
+homelab_tautulli_title,,Tautulli,タウトゥリ,
+homelab_tautulli_description,,"Who is watching what on Plex, history and most watched",Plex で誰が何を視聴しているのか、履歴、最も視聴されているのか,
+tautulli_streams,,%1$d streaming,%1$d ストリーミング,app fills in %1$d — keep them
+tautulli_nothing_playing,,Nothing playing,何も遊んでいない,
+tautulli_tab_now,,Now,現在,
+tautulli_tab_history,,History,履歴,
+tautulli_tab_popular,,Popular,人気のある,
+tautulli_tab_users,,Users,ユーザー,
+tautulli_display_subtitle,,Show on the widget,ウィジェット上に表示,
+tautulli_display_history,,Recently watched,最近見た,
+tautulli_last_days,,Last %1$d days,過去 %1$d 日間,app fills in %1$d — keep them
+tautulli_direct,,Direct play,ダイレクトプレイ,
+tautulli_direct_stream,,Direct stream,ダイレクトストリーム,
+tautulli_transcode,,Transcode,トランスコード,
+tautulli_mbps,,Mbps,Mbps,
+tautulli_no_stats,,No statistics yet,まだ統計はありません,
+tautulli_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
+tautulli_plays,other,%1$d plays,%1$d 回再生,app fills in %1$d — keep them
+homelab_duplicacy_title,,Duplicacy,重複,
+homelab_duplicacy_description,,"Backup status, storage growth and starting a backup",バックアップのステータス、ストレージの増加、バックアップの開始,
+duplicacy_all_ok,,All backups OK,すべてのバックアップはOKです,
+duplicacy_failed,,%1$d failed,%1$d が失敗しました,app fills in %1$d — keep them
+duplicacy_running,,Running,ランニング,
+duplicacy_never_run,,Not run yet,まだ実行されていません,
+duplicacy_no_backups,,No backups set up,バックアップが設定されていません,
+duplicacy_backups,,Backups,バックアップ,
+duplicacy_storages,,Storages,ストレージ,
+duplicacy_schedules,,Schedules,スケジュール,
+duplicacy_storage_total,,Stored,保存済み,
+duplicacy_display_storage,,Storage,ストレージ,
+duplicacy_display_subtitle,,Show on the widget,ウィジェット上に表示,
+duplicacy_start,,Start,開始,
+duplicacy_stop,,Stop,停止,
+homelab_spotify_title,,your_spotify,your_spotify,
+homelab_spotify_description,,"Top artists, songs and albums and what you played last",トップアーティスト、曲、アルバム、最後に再生したもの,
+spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d が再生されます,app fills in %2$s %1$d — keep them
+spotify_tab_artists,,Artists,アーティスト,
+spotify_tab_songs,,Songs,歌,
+spotify_tab_albums,,Albums,アルバム,
+spotify_tab_recent,,Recent,最近の,
+spotify_period_today,,Today,今日,
+spotify_period_week,,This week,今週,
+spotify_period_month,,This month,今月,
+spotify_period_year,,This year,今年,
+spotify_period_all,,All time,ずっと,
+spotify_nothing,,Nothing played in this period,この期間に何もプレイされませんでした,
+spotify_display_subtitle,,Show on the widget,ウィジェット上に表示,
+spotify_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
+spotify_plays,other,%1$d plays,%1$d 回再生,app fills in %1$d — keep them
 logs_title,,Connection log,接続ログ,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,アプリのホーム アシスタントへの接続の動作,don't translate Home Assistant
 logs_empty,,Connection log,接続ログ,
@@ -3702,6 +3811,7 @@ cr_whats_new_1_4_0,65,"UniFi access points list their connected clients, and a W
 cr_whats_new_1_4_0,66,"The UniFi widget can show one Wi-Fi network with its QR code, its devices, its clients or the internet traffic instead of the overview. The Downloads widget can read SABnzbd's queue directly, with live speeds and every download, and Plex Recently Added also finds sensors set up in YAML.",UniFi ウィジェットは、概要の代わりに、QR コード付きの 1 つの Wi-Fi ネットワーク、そのデバイス、そのクライアント、またはインターネット トラフィックを表示できます。ダウンロード ウィジェットは、ライブ速度とすべてのダウンロードで SABnzbd のキューを直接読み取ることができ、最近追加された Plex は YAML で設定されたセンサーも検索します。,
 cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on the UniFi page with a live view, their controls and the last day of events with snapshots and clips you can play at up to 4 times speed or skip through 10 seconds at a time. The Downloads queue can pause, resume or stop each download and the whole queue, and Unraid containers have a menu to start, stop, restart or pause them with their state. Plus: per-home NZBHydra settings, family view controls for the home lab pages, a taller widget picker, the right solar sensor for production today, more UniFi product photos, and a fix for a crash when picking a device in Find my devices.",UniFi Protect カメラ、ドアベル、センサーは、ライブ ビュー、そのコントロール、および最大 4 倍の速度で再生したり、一度に 10 秒間スキップしたりできるスナップショットとクリップを含むイベントの最終日とともに UniFi ページに表示されます。ダウンロード キューでは、各ダウンロードとキュー全体を一時停止、再開、または停止できます。Unraid コンテナには、状態に応じてダウンロードを開始、停止、再起動、一時停止するメニューがあります。さらに: 家庭ごとの NZBHydra 設定、ホーム ラボ ページのファミリー ビュー コントロール、より高いウィジェット ピッカー、今日の生産に適した太陽光センサー、より多くの UniFi 製品写真、および「デバイスを探す」でデバイスを選択する際のクラッシュの修正。,
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich は新しい接続アプリです。 Immich ウィジェットをフォト フレーム、グリッド、またはライブラリ統計として追加し、この日の写真、最近の写真、ランダムな写真、お気に入り、アルバム、または人物の写真を追加します。タップすると、思い出、アルバム、人物を閲覧したり、ビデオを再生したり、お気に入りにマークを付けたりできます。,
+cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",専用ウィジェット付きの連携アプリを4つ追加。MeTube：ダウンロードキューを確認し、どのアプリの共有メニューからでもリンクを直接送信。Tautulli：Plex で誰が何を視聴中か、履歴、よく見られた作品。Duplicacy：バックアップの状態、ストレージの増加、バックアップの開始。your_spotify：期間ごとのトップアーティスト、曲、アルバムと最近再生した曲。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

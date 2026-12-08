@@ -116,6 +116,14 @@
         <item quantity="one">Изпратени промени в %1$d споделено табло за управление.</item>
         <item quantity="other">Изпратени промени в %1$d споделени табла за управление.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d пускане</item>
+        <item quantity="other">%1$d пускания</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d пускане</item>
+        <item quantity="other">%1$d пускания</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d активно устройство</item>
         <item quantity="other">%1$d активни устройства</item>

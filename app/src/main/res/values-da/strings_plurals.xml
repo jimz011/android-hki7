@@ -116,6 +116,14 @@
         <item quantity="one">Skubbede ændringer til %1$d delt dashboard.</item>
         <item quantity="other">Skubbede ændringer til %1$d delte dashboards.</item>
     </plurals>
+    <plurals name="spotify_plays">
+        <item quantity="one">%1$d afspilning</item>
+        <item quantity="other">%1$d afspilninger</item>
+    </plurals>
+    <plurals name="tautulli_plays">
+        <item quantity="one">%1$d afspilning</item>
+        <item quantity="other">%1$d afspilninger</item>
+    </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktiv enhed</item>
         <item quantity="other">%1$d aktive enheder</item>
