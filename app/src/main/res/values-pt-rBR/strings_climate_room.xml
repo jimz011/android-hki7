@@ -49,7 +49,7 @@
         <item>"Battery+ only" agora lista apenas os sensores Battery+ das Battery Notes, para que as baterias não apareçam mais duas vezes.</item>
         <item>As notificações agora mostram o ícone do aplicativo atual.</item>
         <item>Novo widget Downloads para SABnzbd, NZBGet, qBittorrent e Transmission: velocidades ao vivo, o que falta, cada torrent na fila, e pausar ou retomar com um toque.</item>
-        <item>Novo widget Mídia em breve com os próximos episódios do Sonarr e filmes do Radarr, o que o Plex adicionou recentemente e quem está assistindo agora.</item>
+        <item>Novo widget de mídia futura com os próximos episódios do Sonarr, filmes do Radarr e álbuns do Lidarr, nas guias TV, Filmes e Música.</item>
         <item>Novo widget AdGuard Home com as consultas bloqueadas e um botão para pausar a proteção, além de botões de filtragem, navegação segura e controle parental.</item>
         <item>Novo widget Pedidos do Ombi: veja os pedidos pendentes e aprovados e peça um filme, série ou álbum pelo painel.</item>
         <item>Uma página UniFi Network aparece depois de Bateria quando a integração UniFi está instalada, com seu gateway, switches, pontos de acesso, redes Wi-Fi e clientes.</item>

@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">不明</string>
     <string name="protect_events_last_day">過去 24 時間</string>
     <string name="protect_clip_failed">このクリップは再生できませんでした。</string>
+    <string name="homelab_media_tab_tv">テレビ</string>
+    <string name="homelab_media_tab_movies">映画</string>
+    <string name="homelab_media_tab_music">音楽</string>
     <string name="logs_title">接続ログ</string>
     <string name="logs_subtitle">アプリのホーム アシスタントへの接続の動作</string>
     <string name="logs_empty">接続ログ</string>

@@ -49,7 +49,7 @@
         <item>「僅電池+」現在只列出電池註釋中的電池+感測器，因此電池不再出現兩次。</item>
         <item>通知現在顯示目前的應用程式圖示。</item>
         <item>新的下載小工具，支援 SABnzbd、NZBGet、qBittorrent 和 Transmission：即時速度、剩餘量、佇列中的每個種子，輕點一下即可暫停或繼續。</item>
-        <item>新的即將推出的媒體小工具，顯示 Sonarr 的下一集和 Radarr 的電影、Plex 最近新增的內容，以及目前正在觀看的人。</item>
+        <item>新的即將推出的媒體小部件，包含電視、電影和音樂選項卡中的下一個 Sonarr 劇集、Radarr 電影和 Lidarr 專輯。</item>
         <item>新的 AdGuard Home 小工具，顯示已封鎖的查詢並提供暫停保護的開關，另有篩選、安全瀏覽和家長監護開關。</item>
         <item>新的 Ombi 請求小工具：查看待處理和已核准的請求，並直接在儀表板上請求電影、影集或專輯。</item>
         <item>安裝 UniFi 整合後，電池之後會出現 UniFi Network 頁面，顯示你的閘道器、交換器、存取點、Wi-Fi 網路和用戶端。</item>

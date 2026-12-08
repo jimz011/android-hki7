@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">Nežinoma</string>
     <string name="protect_events_last_day">Paskutines 24 valandas</string>
     <string name="protect_clip_failed">Šio klipo nepavyko paleisti.</string>
+    <string name="homelab_media_tab_tv">televizorius</string>
+    <string name="homelab_media_tab_movies">Filmai</string>
+    <string name="homelab_media_tab_music">Muzika</string>
     <string name="logs_title">Ryšių žurnalas</string>
     <string name="logs_subtitle">Ką veikė programos ryšys su Home Assistant</string>
     <string name="logs_empty">Ryšių žurnalas</string>

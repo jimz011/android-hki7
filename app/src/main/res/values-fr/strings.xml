@@ -2164,6 +2164,9 @@
     <string name="unraid_state_unknown">Inconnu</string>
     <string name="protect_events_last_day">Dernières 24 heures</string>
     <string name="protect_clip_failed">Ce clip n\'a pas pu être lu.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">Films</string>
+    <string name="homelab_media_tab_music">Musique</string>
     <string name="logs_title">Journal de connexion</string>
     <string name="logs_subtitle">Ce que fait la connexion de l\'application à Home Assistant</string>
     <string name="logs_empty">Journal de connexion</string>

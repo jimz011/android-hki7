@@ -141,7 +141,7 @@
         <item>"Vain akku+" näyttää nyt vain Battery+-anturit Battery Notesista, joten paristot eivät enää näy kahdesti.</item>
         <item>Ilmoitukset näyttävät nyt nykyisen sovelluksen kuvakkeen.</item>
         <item>Uusi Lataukset-widget SABnzbd-, NZBGet-, qBittorrent- ja Transmission-ohjelmille: reaaliaikaiset nopeudet, jäljellä oleva määrä, jokainen jonossa oleva torrent sekä keskeytys tai jatkaminen yhdellä napautuksella.</item>
-        <item>Uusi Tulevat mediat -widget näyttää seuraavat jaksot Sonarrista ja elokuvat Radarrista, mitä Plexiin on äskettäin lisätty ja kuka katsoo juuri nyt.</item>
+        <item>Uusi tuleva media-widget seuraavilla Sonarr-jaksoilla, Radarr-elokuvilla ja Lidarr-albumeilla TV-, Elokuvat- ja Musiikki-välilehdillä.</item>
         <item>Uusi AdGuard Home -widget näyttää estetyt kyselyt ja kytkimen suojauksen keskeyttämiseen sekä kytkimet suodatukselle, turvalliselle selaukselle ja lapsilukolle.</item>
         <item>Uusi Ombi-pyynnöt-widget: näe odottavat ja hyväksytyt pyynnöt ja pyydä elokuvaa, sarjaa tai albumia suoraan kojelaudalta.</item>
         <item>UniFi Network -sivu näkyy Akun jälkeen, kun UniFi-integraatio on asennettu, ja siinä ovat yhdyskäytävä, kytkimet, tukiasemat, Wi-Fi-verkot ja asiakkaat.</item>

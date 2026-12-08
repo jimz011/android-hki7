@@ -675,7 +675,7 @@
         <item>"Yalnızca Pil+" artık yalnızca Pil Notlarındaki Pil+ sensörlerini listeliyor, böylece piller artık iki kez görünmüyor.</item>
         <item>Bildirimler artık geçerli uygulama simgesini gösteriyor.</item>
         <item>SABnzbd, NZBGet, qBittorrent ve Transmission için yeni İndirmeler bileşeni: canlı hızlar, kalan miktar, kuyruktaki her torrent ve tek dokunuşla duraklatma veya sürdürme.</item>
-        <item>Sonarr\'dan sıradaki bölümleri, Radarr\'dan filmleri, Plex\'e son eklenenleri ve şu anda kimin izlediğini gösteren yeni Yaklaşan Medya bileşeni.</item>
+        <item>TV, Filmler ve Müzik sekmelerinde sonraki Sonarr bölümleri, Radarr filmleri ve Lidarr albümlerini içeren Yeni Yaklaşan Medya widget\'ı.</item>
         <item>Engellenen sorgular ve korumayı duraklatma anahtarıyla yeni AdGuard Home bileşeni; ayrıca filtreleme, güvenli gezinme ve ebeveyn denetimi anahtarları.</item>
         <item>Yeni Ombi İstekleri bileşeni: bekleyen ve onaylanan istekleri görün, panodan bir film, dizi veya albüm isteyin.</item>
         <item>UniFi entegrasyonu kurulu olduğunda Pil\'den sonra bir UniFi Network sayfası görünür; ağ geçidiniz, anahtarlarınız, erişim noktalarınız, Wi-Fi ağlarınız ve istemcilerinizle.</item>

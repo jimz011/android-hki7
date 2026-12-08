@@ -124,7 +124,7 @@
         <item>„Pouze baterie+“ nyní uvádí pouze snímače baterie+ z Battery Notes, takže se baterie již nezobrazují dvakrát.</item>
         <item>Oznámení nyní zobrazují ikonu aktuální aplikace.</item>
         <item>Nový widget Stahování pro SABnzbd, NZBGet, qBittorrent a Transmission: rychlosti v reálném čase, kolik zbývá, každý torrent ve frontě a pozastavení nebo pokračování jedním klepnutím.</item>
-        <item>Nový widget Nadcházející média s dalšími díly ze Sonarru a filmy z Radarru, tím, co Plex nedávno přidal, a kdo se právě dívá.</item>
+        <item>Nový widget Nadcházející média s dalšími epizodami Sonarr, filmy Radarr a alby Lidarr na kartách TV, Filmy a Hudba.</item>
         <item>Nový widget AdGuard Home s blokovanými dotazy a přepínačem pro pozastavení ochrany, k tomu přepínače filtrování, bezpečného prohlížení a rodičovské kontroly.</item>
         <item>Nový widget Požadavky Ombi: zobrazte čekající a schválené požadavky a požádejte o film, seriál nebo album přímo z nástěnky.</item>
         <item>Po Baterii se zobrazí stránka UniFi Network, pokud je nainstalována integrace UniFi, s vaší bránou, přepínači, přístupovými body, sítěmi Wi-Fi a klienty.</item>

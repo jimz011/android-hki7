@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">Неизвестный</string>
     <string name="protect_events_last_day">Последние 24 часа</string>
     <string name="protect_clip_failed">Этот клип не удалось воспроизвести.</string>
+    <string name="homelab_media_tab_tv">ТВ</string>
+    <string name="homelab_media_tab_movies">Фильмы</string>
+    <string name="homelab_media_tab_music">Музыка</string>
     <string name="logs_title">Журнал подключений</string>
     <string name="logs_subtitle">Что делало соединение приложения с Home Assistant</string>
     <string name="logs_empty">Журнал подключений</string>

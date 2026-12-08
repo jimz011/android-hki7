@@ -28,6 +28,7 @@ object HomelabPlatform {
     const val PLEX = "plex"
     const val SONARR = "sonarr"
     const val RADARR = "radarr"
+    const val LIDARR = "lidarr"
     const val ADGUARD = "adguard"
     const val OMBI = "ombi"
     /** The upcoming-media-card companion: recently added titles with posters. */
@@ -54,6 +55,7 @@ fun homelabPlatformName(platform: String): String = when (platform) {
     HomelabPlatform.PLEX_RECENTLY_ADDED -> "Plex Recently Added"
     HomelabPlatform.SONARR -> "Sonarr"
     HomelabPlatform.RADARR -> "Radarr"
+    HomelabPlatform.LIDARR -> "Lidarr"
     HomelabPlatform.ADGUARD -> "AdGuard Home"
     HomelabPlatform.OMBI -> "Ombi"
     else -> platform.replace('_', ' ').replaceFirstChar { it.titlecase(Locale.getDefault()) }
@@ -69,6 +71,7 @@ fun homelabPlatformIcon(platform: String): String = when (platform) {
     HomelabPlatform.PLEX, HomelabPlatform.PLEX_RECENTLY_ADDED -> "si:plex"
     HomelabPlatform.SONARR -> "si:sonarr"
     HomelabPlatform.RADARR -> "si:radarr"
+    HomelabPlatform.LIDARR -> "mdi:music-box-multiple"
     HomelabPlatform.ADGUARD -> "si:adguard"
     HomelabPlatform.OMBI -> "mdi:ticket"
     in HomelabPlatform.UNRAID -> "si:unraid"

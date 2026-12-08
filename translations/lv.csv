@@ -3062,7 +3062,7 @@ nav_tab_needs_nzbhydra,,Shown once NZBHydra is set up in Connected apps,"Tiek r�
 cr_widget_category_homelab,,Homelab,Mājas laboratorija,
 cr_widget_category_homelab_description,,"Downloads, media servers and network services","Lejupielādes, multivides serveri un tīkla pakalpojumi",
 homelab_requires_downloads,,"Needs SABnzbd, NZBGet, qBittorrent or Transmission in Home Assistant","Nepieciešams SABnzbd, NZBGet, qBittorrent vai Transmission Home Assistant",don't translate Home Assistant
-homelab_requires_media,,"Needs Sonarr, Radarr or Plex in Home Assistant","Nepieciešams Sonarr, Radarr vai Plex Home Assistant",don't translate Home Assistant
+homelab_requires_media,,"Needs Sonarr, Radarr or Lidarr in Home Assistant","Nepieciešams Sonarr, Radarr vai Plex Home Assistant",don't translate Home Assistant
 homelab_requires_adguard,,Needs the AdGuard Home integration,Nepieciešama AdGuard Home integrācija,
 homelab_requires_ombi,,Needs the Ombi integration,Nepieciešama Ombi integrācija,
 homelab_action_failed,,That did not go through. Check the integration in Home Assistant.,Tas neizdevās. Pārbaudiet integrāciju Home Assistant.,don't translate Home Assistant
@@ -3115,7 +3115,7 @@ homelab_torrents_paused,,Paused,Pauzēts,
 homelab_torrents_seeding,,Seeding,Koplieto,
 homelab_torrents_started,,Started,Palaists,
 homelab_media_title,,Upcoming Media,Gaidāmie mediji,
-homelab_media_description,,Sonarr and Radarr releases and what Plex added recently,Sonarr un Radarr izlaidumi un nesen Plex pievienotais,
+homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr un Radarr izlaidumi un nesen Plex pievienotais,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Home Assistant netika atrasts ne Sonarr, ne Radarr, ne Plex",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,Nākamajās divās nedēļās nekas nav gaidāms,
 homelab_media_recent,,Recently added,Nesen pievienots,
@@ -3491,6 +3491,9 @@ unraid_state_paused,,Paused,Pauzēts,
 unraid_state_unknown,,Unknown,Nezināms,
 protect_events_last_day,,Last 24 hours,Pēdējās 24 stundas,
 protect_clip_failed,,This clip could not be played.,Šo klipu nevarēja atskaņot.,
+homelab_media_tab_tv,,TV,TV,
+homelab_media_tab_movies,,Movies,Filmas,
+homelab_media_tab_music,,Music,Mūzika,
 logs_title,,Connection log,Savienojumu žurnāls,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ko dara lietotnes savienojums ar Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Savienojumu žurnāls,
@@ -3656,7 +3659,7 @@ cr_whats_new_1_4_0,45,Pictures sent with a notification now also show in the in-
 cr_whats_new_1_4_0,46,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","Sadaļā Battery+ tagad ir norādīti tikai Battery+ sensori no Battery Notes, tāpēc baterijas vairs netiek rādītas divas reizes.",
 cr_whats_new_1_4_0,47,Notifications now show the current app icon.,Paziņojumos tagad tiek rādīta pašreizējās lietotnes ikona.,
 cr_whats_new_1_4_0,48,"New Downloads widget for SABnzbd, NZBGet, qBittorrent and Transmission: live speeds, what is left, each torrent in the queue, and pause or resume with one tap.","Jauns lejupielāžu logrīks SABnzbd, NZBGet, qBittorrent un Transmission: ātrumi reāllaikā, cik vēl atlicis, katrs rindā esošais torents un pauze vai turpināšana ar vienu pieskārienu.",
-cr_whats_new_1_4_0,49,"New Upcoming Media widget with the next Sonarr episodes and Radarr movies, what Plex added recently and who is watching now.","Jauns gaidāmo mediju logrīks ar nākamajām Sonarr sērijām un Radarr filmām, to, ko Plex nesen pievienoja, un to, kurš pašlaik skatās.",
+cr_whats_new_1_4_0,49,"New Upcoming Media widget with the next Sonarr episodes, Radarr movies and Lidarr albums, in TV, Movies and Music tabs.","Jauns gaidāmo multivides logrīks ar nākamajām Sonarr sērijām, Radarr filmām un Lidarr albumiem cilnēs TV, filmas un mūzika.",
 cr_whats_new_1_4_0,50,"New AdGuard Home widget with blocked queries and a switch to pause protection, plus filtering, safe browsing and parental control switches.","Jauns AdGuard Home logrīks ar bloķētajiem vaicājumiem un slēdzi aizsardzības apturēšanai, kā arī filtrēšanas, drošas pārlūkošanas un vecāku kontroles slēdžiem.",
 cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved requests and request a movie, show or album from the dashboard.","Jauns Ombi pieprasījumu logrīks: skatiet gaidošos un apstiprinātos pieprasījumus un pieprasiet filmu, seriālu vai albumu tieši no informācijas paneļa.",
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","Ja ir instalēta UniFi integrācija, aiz Akumulatora parādās UniFi Network lapa ar jūsu vārteju, komutatoriem, piekļuves punktiem, Wi-Fi tīkliem un klientiem.",

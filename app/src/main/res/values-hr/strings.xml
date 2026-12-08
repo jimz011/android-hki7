@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">Nepoznato</string>
     <string name="protect_events_last_day">Posljednja 24 sata</string>
     <string name="protect_clip_failed">Ovaj isječak nije moguće reproducirati.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">Filmovi</string>
+    <string name="homelab_media_tab_music">Glazba</string>
     <string name="logs_title">Dnevnik povezivanja</string>
     <string name="logs_subtitle">Što je radila veza aplikacije s Home Assistant</string>
     <string name="logs_empty">Dnevnik povezivanja</string>

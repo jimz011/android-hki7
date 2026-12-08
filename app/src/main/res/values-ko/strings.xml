@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">알 수 없음</string>
     <string name="protect_events_last_day">지난 24시간</string>
     <string name="protect_clip_failed">이 클립을 재생할 수 없습니다.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">영화 산업</string>
+    <string name="homelab_media_tab_music">음악</string>
     <string name="logs_title">연결 로그</string>
     <string name="logs_subtitle">홈어시스턴트에 대한 앱 연결이 수행한 작업</string>
     <string name="logs_empty">연결 로그</string>

@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">Tuntematon</string>
     <string name="protect_events_last_day">Viimeiset 24 tuntia</string>
     <string name="protect_clip_failed">Tätä klippiä ei voitu toistaa.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">Elokuvat</string>
+    <string name="homelab_media_tab_music">Musiikki</string>
     <string name="logs_title">Yhteysloki</string>
     <string name="logs_subtitle">Mitä sovelluksen yhteys Home Assistantiin on tehnyt</string>
     <string name="logs_empty">Yhteysloki</string>

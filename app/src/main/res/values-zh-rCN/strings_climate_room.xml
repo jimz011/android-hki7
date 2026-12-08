@@ -49,7 +49,7 @@
         <item>“仅电池+”现在仅列出电池注释中的电池+传感器，因此电池不再出现两次。</item>
         <item>通知现在显示当前的应用程序图标。</item>
         <item>新的下载小部件，支持 SABnzbd、NZBGet、qBittorrent 和 Transmission：实时速度、剩余量、队列中的每个种子，一键暂停或继续。</item>
-        <item>新的即将推出的媒体小部件，显示 Sonarr 的下一集和 Radarr 的电影、Plex 最近添加的内容以及当前正在观看的人。</item>
+        <item>新的即将推出的媒体小部件，包含电视、电影和音乐选项卡中的下一个 Sonarr 剧集、Radarr 电影和 Lidarr 专辑。</item>
         <item>新的 AdGuard Home 小部件，显示已拦截的查询并提供暂停保护的开关，另有过滤、安全浏览和家长控制开关。</item>
         <item>新的 Ombi 请求小部件：查看待处理和已批准的请求，并直接在仪表板上请求电影、剧集或专辑。</item>
         <item>安装 UniFi 集成后，电池之后会出现 UniFi Network 页面，显示你的网关、交换机、接入点、Wi-Fi 网络和客户端。</item>

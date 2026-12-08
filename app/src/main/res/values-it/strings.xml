@@ -2164,6 +2164,9 @@
     <string name="unraid_state_unknown">Sconosciuta</string>
     <string name="protect_events_last_day">Ultime 24 ore</string>
     <string name="protect_clip_failed">Impossibile riprodurre questo clip.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">Film</string>
+    <string name="homelab_media_tab_music">Musica</string>
     <string name="logs_title">Registro delle connessioni</string>
     <string name="logs_subtitle">Cosa ha fatto la connessione dell\'app a Home Assistant</string>
     <string name="logs_empty">Registro delle connessioni</string>

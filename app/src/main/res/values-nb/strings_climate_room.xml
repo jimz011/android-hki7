@@ -141,7 +141,7 @@
         <item>"Battery+ only" viser nå bare Battery+-sensorene fra Battery Notes, så batteriene vises ikke lenger to ganger.</item>
         <item>Varsler viser nå gjeldende appikon.</item>
         <item>Ny Nedlastinger-widget for SABnzbd, NZBGet, qBittorrent og Transmission: hastigheter i sanntid, hva som gjenstår, hver torrent i køen, og pause eller gjenoppta med ett trykk.</item>
-        <item>Ny widget for kommende medier med de neste episodene fra Sonarr og filmene fra Radarr, hva Plex nylig har lagt til og hvem som ser på nå.</item>
+        <item>Ny kommende Media-widget med de neste Sonarr-episodene, Radarr-filmene og Lidarr-albumene, i kategoriene TV, Filmer og Musikk.</item>
         <item>Ny AdGuard Home-widget med blokkerte forespørsler og en bryter for å sette beskyttelsen på pause, pluss brytere for filtrering, trygg surfing og foreldrekontroll.</item>
         <item>Ny widget for Ombi-forespørsler: se ventende og godkjente forespørsler og be om en film, serie eller et album fra dashbordet.</item>
         <item>En UniFi Network-side vises etter Batteri når UniFi-integrasjonen er installert, med gatewayen, svitsjene, tilgangspunktene, Wi-Fi-nettverkene og klientene dine.</item>

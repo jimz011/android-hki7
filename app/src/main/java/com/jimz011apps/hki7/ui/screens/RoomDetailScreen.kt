@@ -3279,7 +3279,7 @@ fun AddRoomWidgetDialog(
             sensorLikeEntities.any { e -> needles.any { e.entity_id.contains(it, ignoreCase = true) } }
         ) null else reason
     val downloadsUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("sabnzbd", "nzbget", "qbittorrent", "transmission", "deluge"), R.string.homelab_requires_downloads) }
-    val mediaUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("sonarr", "radarr", "plex"), R.string.homelab_requires_media) }
+    val mediaUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("sonarr", "radarr", "lidarr"), R.string.homelab_requires_media) }
     val adguardUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("adguard"), R.string.homelab_requires_adguard) }
     val ombiUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("ombi"), R.string.homelab_requires_ombi) }
     val plexRecentUnavailableReason = remember(sensorLikeEntities, homelabPlatforms) { homelabReason(listOf("plex_recently_added", "plex"), R.string.homelab_requires_plex) }
@@ -3294,7 +3294,7 @@ fun AddRoomWidgetDialog(
     val topWidgets = buildList {
         if (onAddHomelabWidget != null) {
             add(PickerWidget(Icons.Default.Download, R.string.homelab_downloads_title, R.string.homelab_downloads_description, "download sabnzbd nzbget qbittorrent transmission torrent usenet queue speed", WidgetPickerCategory.HOMELAB, unavailableReason = downloadsUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_DOWNLOADS); onDismiss() })
-            add(PickerWidget(Icons.Default.Movie, R.string.homelab_media_title, R.string.homelab_media_description, "plex sonarr radarr upcoming recently added movies tv shows episodes media", WidgetPickerCategory.HOMELAB, unavailableReason = mediaUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_MEDIA); onDismiss() })
+            add(PickerWidget(Icons.Default.Movie, R.string.homelab_media_title, R.string.homelab_media_description, "sonarr radarr lidarr upcoming movies tv shows episodes music albums media", WidgetPickerCategory.HOMELAB, unavailableReason = mediaUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_MEDIA); onDismiss() })
             add(PickerWidget(Icons.Default.Shield, R.string.homelab_adguard_title, R.string.homelab_adguard_description, "adguard dns ad blocker filtering protection queries", WidgetPickerCategory.HOMELAB, unavailableReason = adguardUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_ADGUARD); onDismiss() })
             add(PickerWidget(Icons.Default.Theaters, R.string.homelab_ombi_title, R.string.homelab_ombi_description, "ombi request movie tv music requests approvals", WidgetPickerCategory.HOMELAB, unavailableReason = ombiUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_OMBI); onDismiss() })
             add(PickerWidget(Icons.Default.VideoLibrary, R.string.homelab_plex_recent_title, R.string.homelab_plex_recent_description, "plex recently added new movies episodes library posters", WidgetPickerCategory.HOMELAB, unavailableReason = plexRecentUnavailableReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_PLEX_RECENT); onDismiss() })

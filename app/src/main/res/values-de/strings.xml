@@ -2164,6 +2164,9 @@
     <string name="unraid_state_unknown">Unbekannt</string>
     <string name="protect_events_last_day">Letzte 24 Stunden</string>
     <string name="protect_clip_failed">Dieser Clip konnte nicht abgespielt werden.</string>
+    <string name="homelab_media_tab_tv">Fernseher</string>
+    <string name="homelab_media_tab_movies">Filme</string>
+    <string name="homelab_media_tab_music">Musik</string>
     <string name="logs_title">Verbindungsprotokoll</string>
     <string name="logs_subtitle">Was die Verbindung der App mit Home Assistant bewirkt hat</string>
     <string name="logs_empty">Verbindungsprotokoll</string>

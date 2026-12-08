@@ -3042,7 +3042,7 @@ nav_tab_needs_nzbhydra,,Shown once NZBHydra is set up in Connected apps,在已�
 cr_widget_category_homelab,,Homelab,家庭实验室,
 cr_widget_category_homelab_description,,"Downloads, media servers and network services",下载、媒体服务器和网络服务,
 homelab_requires_downloads,,"Needs SABnzbd, NZBGet, qBittorrent or Transmission in Home Assistant",需要 Home Assistant 中有 SABnzbd、NZBGet、qBittorrent 或 Transmission,don't translate Home Assistant
-homelab_requires_media,,"Needs Sonarr, Radarr or Plex in Home Assistant",需要 Home Assistant 中有 Sonarr、Radarr 或 Plex,don't translate Home Assistant
+homelab_requires_media,,"Needs Sonarr, Radarr or Lidarr in Home Assistant",需要 Home Assistant 中有 Sonarr、Radarr 或 Plex,don't translate Home Assistant
 homelab_requires_adguard,,Needs the AdGuard Home integration,需要 AdGuard Home 集成,
 homelab_requires_ombi,,Needs the Ombi integration,需要 Ombi 集成,
 homelab_action_failed,,That did not go through. Check the integration in Home Assistant.,操作未成功。请检查 Home Assistant 中的集成。,don't translate Home Assistant
@@ -3095,7 +3095,7 @@ homelab_torrents_paused,,Paused,已暂停,
 homelab_torrents_seeding,,Seeding,正在做种,
 homelab_torrents_started,,Started,已启动,
 homelab_media_title,,Upcoming Media,即将推出的媒体,
-homelab_media_description,,Sonarr and Radarr releases and what Plex added recently,Sonarr 和 Radarr 的新发布以及 Plex 最近添加的内容,
+homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr 和 Radarr 的新发布以及 Plex 最近添加的内容,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant",在 Home Assistant 中未找到 Sonarr、Radarr 或 Plex,don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,未来两周没有即将推出的内容,
 homelab_media_recent,,Recently added,最近添加,
@@ -3470,6 +3470,9 @@ unraid_state_paused,,Paused,已暂停,
 unraid_state_unknown,,Unknown,未知,
 protect_events_last_day,,Last 24 hours,过去 24 小时,
 protect_clip_failed,,This clip could not be played.,该剪辑无法播放。,
+homelab_media_tab_tv,,TV,电视,
+homelab_media_tab_movies,,Movies,电影,
+homelab_media_tab_music,,Music,音乐,
 logs_title,,Connection log,连接日志,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,应用程序与 Home Assistant 的连接做了什么,don't translate Home Assistant
 logs_empty,,Connection log,连接日志,
@@ -3634,7 +3637,7 @@ cr_whats_new_1_4_0,45,Pictures sent with a notification now also show in the in-
 cr_whats_new_1_4_0,46,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.",“仅电池+”现在仅列出电池注释中的电池+传感器，因此电池不再出现两次。,
 cr_whats_new_1_4_0,47,Notifications now show the current app icon.,通知现在显示当前的应用程序图标。,
 cr_whats_new_1_4_0,48,"New Downloads widget for SABnzbd, NZBGet, qBittorrent and Transmission: live speeds, what is left, each torrent in the queue, and pause or resume with one tap.",新的下载小部件，支持 SABnzbd、NZBGet、qBittorrent 和 Transmission：实时速度、剩余量、队列中的每个种子，一键暂停或继续。,
-cr_whats_new_1_4_0,49,"New Upcoming Media widget with the next Sonarr episodes and Radarr movies, what Plex added recently and who is watching now.",新的即将推出的媒体小部件，显示 Sonarr 的下一集和 Radarr 的电影、Plex 最近添加的内容以及当前正在观看的人。,
+cr_whats_new_1_4_0,49,"New Upcoming Media widget with the next Sonarr episodes, Radarr movies and Lidarr albums, in TV, Movies and Music tabs.",新的即将推出的媒体小部件，包含电视、电影和音乐选项卡中的下一个 Sonarr 剧集、Radarr 电影和 Lidarr 专辑。,
 cr_whats_new_1_4_0,50,"New AdGuard Home widget with blocked queries and a switch to pause protection, plus filtering, safe browsing and parental control switches.",新的 AdGuard Home 小部件，显示已拦截的查询并提供暂停保护的开关，另有过滤、安全浏览和家长控制开关。,
 cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved requests and request a movie, show or album from the dashboard.",新的 Ombi 请求小部件：查看待处理和已批准的请求，并直接在仪表板上请求电影、剧集或专辑。,
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.",安装 UniFi 集成后，电池之后会出现 UniFi Network 页面，显示你的网关、交换机、接入点、Wi-Fi 网络和客户端。,

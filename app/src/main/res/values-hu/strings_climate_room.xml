@@ -124,7 +124,7 @@
         <item>A „Csak akkumulátor+” felirat mostantól csak a Battery+ érzékelőket jeleníti meg a Battery Notes-ból, így az elemek már nem jelennek meg kétszer.</item>
         <item>Az értesítések most az aktuális alkalmazás ikonját mutatják.</item>
         <item>Új Letöltések widget a SABnzbd, NZBGet, qBittorrent és Transmission alkalmazásokhoz: élő sebességek, a hátralévő mennyiség, a sor minden torrentje, valamint szüneteltetés vagy folytatás egy koppintással.</item>
-        <item>Új Közelgő médiatartalmak widget a Sonarr következő epizódjaival és a Radarr filmjeivel, a Plexbe nemrég felvett tartalmakkal és azzal, hogy éppen ki néz valamit.</item>
+        <item>Új, hamarosan megjelenő médiamodul a következő Sonarr-epizódokkal, Radarr-filmekkel és Lidarr-albumokkal a TV, Filmek és Zene lapokon.</item>
         <item>Új AdGuard Home widget a blokkolt lekérdezésekkel és a védelem szüneteltetésére szolgáló kapcsolóval, valamint a szűrés, a biztonságos böngészés és a szülői felügyelet kapcsolóival.</item>
         <item>Új Ombi-kérések widget: tekintsd meg a függőben lévő és jóváhagyott kéréseket, és kérj filmet, sorozatot vagy albumot közvetlenül az irányítópultról.</item>
         <item>A UniFi-integráció telepítésekor az Akkumulátor után megjelenik egy UniFi Network oldal az átjáróval, a kapcsolókkal, a hozzáférési pontokkal, a Wi-Fi-hálózatokkal és a kliensekkel.</item>

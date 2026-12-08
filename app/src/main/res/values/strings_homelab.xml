@@ -12,7 +12,7 @@
     <string name="cr_widget_category_homelab">Homelab</string>
     <string name="cr_widget_category_homelab_description">Downloads, media servers and network services</string>
     <string name="homelab_requires_downloads">Needs SABnzbd, NZBGet, qBittorrent or Transmission in Home Assistant</string>
-    <string name="homelab_requires_media">Needs Sonarr, Radarr or Plex in Home Assistant</string>
+    <string name="homelab_requires_media">Needs Sonarr, Radarr or Lidarr in Home Assistant</string>
     <string name="homelab_requires_adguard">Needs the AdGuard Home integration</string>
     <string name="homelab_requires_ombi">Needs the Ombi integration</string>
 
@@ -72,7 +72,7 @@
 
     <!-- Media -->
     <string name="homelab_media_title">Upcoming Media</string>
-    <string name="homelab_media_description">Sonarr and Radarr releases and what Plex added recently</string>
+    <string name="homelab_media_description">What Sonarr, Radarr and Lidarr have coming, as TV, movies and music</string>
     <string name="homelab_media_none">No Sonarr, Radarr or Plex found in Home Assistant</string>
     <string name="homelab_media_nothing">Nothing coming up in the next two weeks</string>
     <string name="homelab_media_recent">Recently added</string>
@@ -462,4 +462,7 @@
     <string name="unraid_state_unknown">Unknown</string>
     <string name="protect_events_last_day">Last 24 hours</string>
     <string name="protect_clip_failed">This clip could not be played.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">Movies</string>
+    <string name="homelab_media_tab_music">Music</string>
 </resources>

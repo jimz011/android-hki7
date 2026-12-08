@@ -4803,4 +4803,7 @@
     <string name="unraid_state_unknown">Desconhecido</string>
     <string name="protect_clip_failed">Este clipe não pôde ser reproduzido.</string>
     <string name="protect_events_last_day">Últimas 24 horas</string>
+    <string name="homelab_media_tab_movies">Filmes</string>
+    <string name="homelab_media_tab_music">Música</string>
+    <string name="homelab_media_tab_tv">TV</string>
 </resources>

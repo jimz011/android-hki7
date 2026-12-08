@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">Tundmatu</string>
     <string name="protect_events_last_day">Viimased 24 tundi</string>
     <string name="protect_clip_failed">Seda klippi ei saanud esitada.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">Filmid</string>
+    <string name="homelab_media_tab_music">Muusika</string>
     <string name="logs_title">Ühenduse logi</string>
     <string name="logs_subtitle">Mida on teinud rakenduse ühendus seadmega Home Assistant</string>
     <string name="logs_empty">Ühenduse logi</string>

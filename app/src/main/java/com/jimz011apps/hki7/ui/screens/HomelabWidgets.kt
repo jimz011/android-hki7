@@ -98,7 +98,7 @@ fun newHomelabWidget(kind: String) = HKIHomelabWidget(id = java.util.UUID.random
 /** Integrations each card kind reads, in the order its settings list them. */
 fun homelabKindPlatforms(kind: String): List<String> = when (kind) {
     HOMELAB_KIND_DOWNLOADS -> HomelabPlatform.DOWNLOADERS
-    HOMELAB_KIND_MEDIA -> listOf(HomelabPlatform.SONARR, HomelabPlatform.RADARR, HomelabPlatform.PLEX)
+    HOMELAB_KIND_MEDIA -> listOf(HomelabPlatform.SONARR, HomelabPlatform.RADARR, HomelabPlatform.LIDARR)
     HOMELAB_KIND_ADGUARD -> listOf(HomelabPlatform.ADGUARD)
     HOMELAB_KIND_OMBI -> listOf(HomelabPlatform.OMBI)
     HOMELAB_KIND_PLEX_RECENT -> listOf(HomelabPlatform.PLEX_RECENTLY_ADDED, HomelabPlatform.PLEX)

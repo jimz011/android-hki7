@@ -48,8 +48,6 @@ import com.jimz011apps.hki7.data.homelabPlatformIcon
 import com.jimz011apps.hki7.data.homelabPlatformName
 import com.jimz011apps.hki7.data.parseRadarrPosters
 import com.jimz011apps.hki7.data.parseSonarrUpcoming
-import com.jimz011apps.hki7.data.plexNowPlaying
-import com.jimz011apps.hki7.data.plexRecentlyAdded
 import com.jimz011apps.hki7.data.unit
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
@@ -66,10 +64,11 @@ import kotlin.time.Duration.Companion.minutes
 
 private const val UPCOMING_DAYS = 14L
 
+/** What Sonarr, Radarr and Lidarr have coming. Plex's recently added has its own widget. */
 private class MediaBundle(
     val upcoming: List<MediaItem>,
-    val recent: List<MediaItem>,
-    val nowPlaying: List<Pair<String, String>>,
+    /** Which kinds have a source installed, so their tab shows even while it is empty. */
+    val kinds: Set<MediaKind>,
     val available: Boolean,
     val loading: Boolean,
 )
@@ -91,8 +90,8 @@ private fun rememberMediaBundle(widget: HKIHomelabWidget, viewModel: MainViewMod
     val sonarrCalendars = remember(registry) {
         registry.filter { it.platform == HomelabPlatform.SONARR && it.entity_id.startsWith("calendar.") }.map { it.entity_id }
     }
-    val plexSensors = remember(registry) {
-        registry.filter { it.platform == HomelabPlatform.PLEX && it.entity_id.startsWith("sensor.") }.map { it.entity_id }
+    val lidarrCalendars = remember(registry) {
+        registry.filter { it.platform == HomelabPlatform.LIDARR && it.entity_id.startsWith("calendar.") }.map { it.entity_id }
     }
 
     val sonarr = rememberServiceData(sonarrEntries, every = 30.minutes, initial = emptyList<MediaItem>(), cacheKey = "sonarr_upcoming") {
@@ -115,8 +114,8 @@ private fun rememberMediaBundle(widget: HKIHomelabWidget, viewModel: MainViewMod
         val start = LocalDate.now().atStartOfDay(java.time.ZoneId.systemDefault())
         start.toInstant().toEpochMilli() to start.plusDays(UPCOMING_DAYS + 30).toInstant().toEpochMilli()
     }
-    val calendarIds = remember(radarrCalendars, sonarrCalendars, sonarr.error) {
-        radarrCalendars + if (sonarr.error != null || sonarrEntries.isEmpty()) sonarrCalendars else emptyList()
+    val calendarIds = remember(radarrCalendars, sonarrCalendars, lidarrCalendars, sonarr.error) {
+        radarrCalendars + lidarrCalendars + if (sonarr.error != null || sonarrEntries.isEmpty()) sonarrCalendars else emptyList()
     }
     LaunchedEffect(calendarIds) {
         if (calendarIds.isNotEmpty()) viewModel.fetchCalendarEvents(calendarIds, window.first, window.second)
@@ -126,12 +125,13 @@ private fun rememberMediaBundle(widget: HKIHomelabWidget, viewModel: MainViewMod
     }
     val events by calendarFlow.collectAsState()
 
-    val plexFlow = remember(viewModel, plexSensors) { viewModel.entitiesFor(plexSensors) }
-    val plex by plexFlow.collectAsState()
-
-    return remember(sonarr.value, posters.value, events, plex, sonarr.loading) {
+    return remember(sonarr.value, posters.value, events, sonarr.loading, registry) {
         val fromCalendars = events.groupBy { it.entityId }.flatMap { (entityId, list) ->
-            val source = if (entityId in radarrCalendars) HomelabPlatform.RADARR else HomelabPlatform.SONARR
+            val source = when (entityId) {
+                in radarrCalendars -> HomelabPlatform.RADARR
+                in lidarrCalendars -> HomelabPlatform.LIDARR
+                else -> HomelabPlatform.SONARR
+            }
             calendarEventsToMedia(list, source, posters.value)
         }
         val now = ZonedDateTime.now()
@@ -139,12 +139,15 @@ private fun rememberMediaBundle(widget: HKIHomelabWidget, viewModel: MainViewMod
             .filter { item -> item.at == null || !item.at.isBefore(now.truncatedTo(ChronoUnit.DAYS)) }
             .distinctBy { Triple(it.title.lowercase(), it.subtitle, it.at?.toLocalDate()) }
             .sortedBy { it.at?.toInstant() }
-        val libraries = plex.filter { it.attrString("last_added_item") != null }
-        val activity = plex.firstOrNull { it.unit?.contains("watch", ignoreCase = true) == true }
+        val platforms = registry.mapNotNull { it.platform }.toSet()
         MediaBundle(
             upcoming = upcoming,
-            recent = plexRecentlyAdded(libraries),
-            nowPlaying = plexNowPlaying(activity),
+            kinds = buildSet {
+                if (HomelabPlatform.SONARR in platforms) add(MediaKind.EPISODE)
+                if (HomelabPlatform.RADARR in platforms) add(MediaKind.MOVIE)
+                if (lidarrCalendars.isNotEmpty()) add(MediaKind.MUSIC)
+                upcoming.forEach { add(it.kind) }
+            },
             available = registry.isNotEmpty(),
             loading = sonarr.loading && upcoming.isEmpty()
         )
@@ -158,7 +161,7 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
     var showDialog by remember(widget.id) { mutableStateOf(false) }
     val thisWeek = bundle.upcoming.count { it.at?.let { at -> ChronoUnit.DAYS.between(LocalDate.now(), at.toLocalDate()) < 7 } == true }
 
-    val shelf = bundle.upcoming.ifEmpty { bundle.recent }
+    val shelf = bundle.upcoming
     // Half-width: a poster fills the card and the label says what and when; it cycles through
     // what is coming (the first dozen) every few seconds while the card is on screen.
     val halfWidth = widget.width != "full"
@@ -181,10 +184,9 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
         status = when {
             !bundle.available -> stringResource(R.string.homelab_not_found)
             widget.width != "full" && next != null -> listOf(next.title, nextWhen).filter { it.isNotEmpty() }.joinToString(" · ")
-            bundle.nowPlaying.isNotEmpty() -> stringResource(R.string.homelab_media_watching, bundle.nowPlaying.size)
             else -> stringResource(R.string.homelab_media_this_week, thisWeek)
         },
-        statusColor = if (bundle.nowPlaying.isNotEmpty()) Color(0xFFE5A00D) else MaterialTheme.colorScheme.primary,
+        statusColor = MaterialTheme.colorScheme.primary,
         onClick = if (isEditMode) null else ({ showDialog = true }),
         heroImage = next?.posterUrl,
         hero = { _ ->
@@ -199,9 +201,6 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
                 Modifier.weight(1f)
             )
             else -> {
-                if (bundle.upcoming.isEmpty()) {
-                    Text(stringResource(R.string.homelab_media_recent), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
-                }
                 // A shelf of posters: the card is about recognising what is coming, and cover art
                 // does that faster than a list of titles.
                 Row(
@@ -274,41 +273,28 @@ private fun shortWhen(item: MediaItem): String {
 
 @Composable
 private fun MediaDialog(widget: HKIHomelabWidget, bundle: MediaBundle, onDismiss: () -> Unit) {
-    val appColors = LocalHKIAppColors.current
-    val tabs = buildList {
-        add("upcoming" to stringResource(R.string.homelab_media_tab_upcoming))
-        add("recent" to stringResource(R.string.homelab_media_tab_recent))
-        if (bundle.nowPlaying.isNotEmpty()) add("playing" to stringResource(R.string.homelab_media_tab_playing))
+    // One tab per kind: TV (Sonarr), Movies (Radarr), Music (Lidarr).
+    val order = listOf(
+        MediaKind.EPISODE to R.string.homelab_media_tab_tv,
+        MediaKind.MOVIE to R.string.homelab_media_tab_movies,
+        MediaKind.MUSIC to R.string.homelab_media_tab_music,
+    )
+    val shown = order.filter { it.first in bundle.kinds }.ifEmpty { order.take(2) }
+    val tabs = shown.map { (kind, label) -> kind.name to stringResource(label) }
+    var tab by remember {
+        mutableStateOf(shown.firstOrNull { (kind, _) -> bundle.upcoming.any { it.kind == kind } }?.first?.name ?: tabs.first().first)
     }
-    var tab by remember { mutableStateOf(if (bundle.upcoming.isEmpty() && bundle.recent.isNotEmpty()) "recent" else "upcoming") }
     HomelabDialog(
         title = widget.title ?: stringResource(R.string.homelab_media_title),
         icon = "mdi:movie-open",
         tabs = tabs, selected = tab, onSelect = { tab = it }, onDismiss = onDismiss
     ) {
-        when (tab) {
-            "upcoming" -> {
-                if (bundle.upcoming.isEmpty()) HomelabEmptyState("mdi:calendar-blank", stringResource(R.string.homelab_media_nothing))
-                bundle.upcoming.groupBy { it.at?.toLocalDate() }.forEach { (day, items) ->
-                    HomelabSectionLabel(dayLabel(day))
-                    items.forEach { MediaRow(it) }
-                }
-            }
-            "recent" -> {
-                if (bundle.recent.isEmpty()) HomelabEmptyState("mdi:plex", stringResource(R.string.homelab_media_recent_none))
-                bundle.recent.forEach { MediaRow(it, showAge = true) }
-            }
-            else -> bundle.nowPlaying.forEach { (who, what) ->
-                HomelabRow {
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        HomelabIconBadge("si:plex", Color(0xFFE5A00D), 32.dp)
-                        Column(Modifier.weight(1f)) {
-                            Text(what, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                            Text(who, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1)
-                        }
-                    }
-                }
-            }
+        val kind = runCatching { MediaKind.valueOf(tab) }.getOrDefault(MediaKind.EPISODE)
+        val items = bundle.upcoming.filter { it.kind == kind }
+        if (items.isEmpty()) HomelabEmptyState(mediaKindIcon(kind), stringResource(R.string.homelab_media_nothing))
+        items.groupBy { it.at?.toLocalDate() }.forEach { (day, dayItems) ->
+            HomelabSectionLabel(dayLabel(day))
+            dayItems.forEach { MediaRow(it) }
         }
     }
 }

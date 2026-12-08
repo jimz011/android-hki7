@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">לֹא יְדוּעַ</string>
     <string name="protect_events_last_day">24 השעות האחרונות</string>
     <string name="protect_clip_failed">לא ניתן היה להפעיל את הקליפ הזה.</string>
+    <string name="homelab_media_tab_tv">טֵלֶוִיזִיָה</string>
+    <string name="homelab_media_tab_movies">סרטים</string>
+    <string name="homelab_media_tab_music">מוּסִיקָה</string>
     <string name="logs_title">יומן חיבורים</string>
     <string name="logs_subtitle">מה עשה החיבור של האפליקציה ל-Home Assistant</string>
     <string name="logs_empty">יומן חיבורים</string>

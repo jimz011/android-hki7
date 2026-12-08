@@ -4803,4 +4803,7 @@
     <string name="unraid_state_unknown">未知</string>
     <string name="protect_clip_failed">該剪輯無法播放。</string>
     <string name="protect_events_last_day">過去 24 小時</string>
+    <string name="homelab_media_tab_movies">電影</string>
+    <string name="homelab_media_tab_music">音樂</string>
+    <string name="homelab_media_tab_tv">電視</string>
 </resources>

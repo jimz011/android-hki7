@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">Nezināms</string>
     <string name="protect_events_last_day">Pēdējās 24 stundas</string>
     <string name="protect_clip_failed">Šo klipu nevarēja atskaņot.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">Filmas</string>
+    <string name="homelab_media_tab_music">Mūzika</string>
     <string name="logs_title">Savienojumu žurnāls</string>
     <string name="logs_subtitle">Ko dara lietotnes savienojums ar Home Assistant</string>
     <string name="logs_empty">Savienojumu žurnāls</string>

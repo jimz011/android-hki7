@@ -124,7 +124,7 @@
         <item>Sadaļā Battery+ tagad ir norādīti tikai Battery+ sensori no Battery Notes, tāpēc baterijas vairs netiek rādītas divas reizes.</item>
         <item>Paziņojumos tagad tiek rādīta pašreizējās lietotnes ikona.</item>
         <item>Jauns lejupielāžu logrīks SABnzbd, NZBGet, qBittorrent un Transmission: ātrumi reāllaikā, cik vēl atlicis, katrs rindā esošais torents un pauze vai turpināšana ar vienu pieskārienu.</item>
-        <item>Jauns gaidāmo mediju logrīks ar nākamajām Sonarr sērijām un Radarr filmām, to, ko Plex nesen pievienoja, un to, kurš pašlaik skatās.</item>
+        <item>Jauns gaidāmo multivides logrīks ar nākamajām Sonarr sērijām, Radarr filmām un Lidarr albumiem cilnēs TV, filmas un mūzika.</item>
         <item>Jauns AdGuard Home logrīks ar bloķētajiem vaicājumiem un slēdzi aizsardzības apturēšanai, kā arī filtrēšanas, drošas pārlūkošanas un vecāku kontroles slēdžiem.</item>
         <item>Jauns Ombi pieprasījumu logrīks: skatiet gaidošos un apstiprinātos pieprasījumus un pieprasiet filmu, seriālu vai albumu tieši no informācijas paneļa.</item>
         <item>Ja ir instalēta UniFi integrācija, aiz Akumulatora parādās UniFi Network lapa ar jūsu vārteju, komutatoriem, piekļuves punktiem, Wi-Fi tīkliem un klientiem.</item>

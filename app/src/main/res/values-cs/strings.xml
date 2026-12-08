@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">Neznámý</string>
     <string name="protect_events_last_day">Posledních 24 hodin</string>
     <string name="protect_clip_failed">Tento klip nelze přehrát.</string>
+    <string name="homelab_media_tab_tv">televize</string>
+    <string name="homelab_media_tab_movies">Filmy</string>
+    <string name="homelab_media_tab_music">Hudba</string>
     <string name="logs_title">Protokol připojení</string>
     <string name="logs_subtitle">Co dělalo připojení aplikace k Home Assistant</string>
     <string name="logs_empty">Protokol připojení</string>

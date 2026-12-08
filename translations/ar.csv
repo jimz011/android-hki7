@@ -3122,7 +3122,7 @@ nav_tab_needs_nzbhydra,,Shown once NZBHydra is set up in Connected apps,يتم �
 cr_widget_category_homelab,,Homelab,هوملاب,
 cr_widget_category_homelab_description,,"Downloads, media servers and network services",التنزيلات وخوادم الوسائط وخدمات الشبكة,
 homelab_requires_downloads,,"Needs SABnzbd, NZBGet, qBittorrent or Transmission in Home Assistant",يحتاج إلى SABnzbd أو NZBGet أو qBittorrent أو الإرسال في Home Assistant,don't translate Home Assistant
-homelab_requires_media,,"Needs Sonarr, Radarr or Plex in Home Assistant",يحتاج إلى Sonarr أو Radarr أو Plex في Home Assistant,don't translate Home Assistant
+homelab_requires_media,,"Needs Sonarr, Radarr or Lidarr in Home Assistant",يحتاج إلى Sonarr أو Radarr أو Plex في Home Assistant,don't translate Home Assistant
 homelab_requires_adguard,,Needs the AdGuard Home integration,يحتاج إلى تكامل AdGuard Home,
 homelab_requires_ombi,,Needs the Ombi integration,يحتاج إلى التكامل أومبي,
 homelab_action_failed,,That did not go through. Check the integration in Home Assistant.,هذا لم يمر. تحقق من التكامل في Home Assistant.,don't translate Home Assistant
@@ -3175,7 +3175,7 @@ homelab_torrents_paused,,Paused,متوقف مؤقتًا,
 homelab_torrents_seeding,,Seeding,البذر,
 homelab_torrents_started,,Started,بدأت,
 homelab_media_title,,Upcoming Media,وسائل الإعلام القادمة,
-homelab_media_description,,Sonarr and Radarr releases and what Plex added recently,إصدارات Sonarr وRadarr وما أضافه Plex مؤخرًا,
+homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",إصدارات Sonarr وRadarr وما أضافه Plex مؤخرًا,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant",لم يتم العثور على Sonarr أو Radarr أو Plex في Home Assistant,don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,لا شيء قادم في الأسبوعين المقبلين,
 homelab_media_recent,,Recently added,تمت إضافتها مؤخرًا,
@@ -3554,6 +3554,9 @@ unraid_state_paused,,Paused,متوقف مؤقتًا,
 unraid_state_unknown,,Unknown,مجهول,
 protect_events_last_day,,Last 24 hours,آخر 24 ساعة,
 protect_clip_failed,,This clip could not be played.,لا يمكن تشغيل هذا المقطع.,
+homelab_media_tab_tv,,TV,تلفزيون,
+homelab_media_tab_movies,,Movies,أفلام,
+homelab_media_tab_music,,Music,موسيقى,
 logs_title,,Connection log,سجل الاتصال,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,ما الذي كان يفعله اتصال التطبيق بـ Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,سجل الاتصال,
@@ -3722,7 +3725,7 @@ cr_whats_new_1_4_0,45,Pictures sent with a notification now also show in the in-
 cr_whats_new_1_4_0,46,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","""البطارية + فقط"" تسرد الآن فقط مستشعرات البطارية + من Battery Notes، لذلك لن تظهر البطاريات مرتين بعد الآن.",
 cr_whats_new_1_4_0,47,Notifications now show the current app icon.,تعرض الإشعارات الآن رمز التطبيق الحالي.,
 cr_whats_new_1_4_0,48,"New Downloads widget for SABnzbd, NZBGet, qBittorrent and Transmission: live speeds, what is left, each torrent in the queue, and pause or resume with one tap.",أداة تنزيلات جديدة لـ SABnzbd وNZBGet وqBittorrent وTransmission: سرعات مباشرة، وما تبقى، وكل تورنت في قائمة الانتظار، وإيقاف مؤقت أو استئناف بنقرة واحدة.,
-cr_whats_new_1_4_0,49,"New Upcoming Media widget with the next Sonarr episodes and Radarr movies, what Plex added recently and who is watching now.",أداة جديدة للوسائط القادمة تعرض الحلقات التالية من Sonarr والأفلام من Radarr، وما أضافه Plex مؤخرًا، ومن يشاهد الآن.,
+cr_whats_new_1_4_0,49,"New Upcoming Media widget with the next Sonarr episodes, Radarr movies and Lidarr albums, in TV, Movies and Music tabs.",أداة جديدة للوسائط القادمة مع حلقات Sonarr التالية وأفلام Radarr وألبومات Lidarr، في علامات تبويب التلفزيون والأفلام والموسيقى.,
 cr_whats_new_1_4_0,50,"New AdGuard Home widget with blocked queries and a switch to pause protection, plus filtering, safe browsing and parental control switches.",أداة AdGuard Home جديدة تعرض الاستعلامات المحظورة ومفتاحًا لإيقاف الحماية مؤقتًا، بالإضافة إلى مفاتيح للتصفية والتصفح الآمن والرقابة الأبوية.,
 cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved requests and request a movie, show or album from the dashboard.",أداة طلبات Ombi الجديدة: اطّلع على الطلبات المعلقة والمعتمدة واطلب فيلمًا أو مسلسلًا أو ألبومًا من لوحة التحكم.,
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.",تظهر صفحة UniFi Network بعد البطارية عند تثبيت تكامل UniFi، وتعرض البوابة والمحولات ونقاط الوصول وشبكات Wi-Fi والعملاء.,

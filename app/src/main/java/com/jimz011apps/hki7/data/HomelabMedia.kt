@@ -106,6 +106,15 @@ fun calendarEventsToMedia(
             at = at, allDay = allDay, posterUrl = null, fanartUrl = null,
             source = source, kind = MediaKind.EPISODE, overview = event.description
         )
+    } else if (source == HomelabPlatform.LIDARR) {
+        // "Artist - Album"
+        val artist = summary.substringBefore(" - ").trim()
+        val album = summary.substringAfter(" - ", "").trim()
+        MediaItem(
+            title = album.ifEmpty { summary }, subtitle = artist.takeIf { album.isNotEmpty() },
+            at = at, allDay = allDay, posterUrl = null, fanartUrl = null,
+            source = source, kind = MediaKind.MUSIC, overview = event.description
+        )
     } else {
         val type = Regex("""\(([^()]*)\)\s*$""").find(summary)?.groupValues?.get(1)
         val title = if (type != null) summary.substringBeforeLast('(').trim() else summary

@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">Ukjent</string>
     <string name="protect_events_last_day">Siste 24 timer</string>
     <string name="protect_clip_failed">Dette klippet kunne ikke spilles av.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">Filmer</string>
+    <string name="homelab_media_tab_music">Musikk</string>
     <string name="logs_title">Tilkoblingslogg</string>
     <string name="logs_subtitle">Hva appens tilkobling til Home Assistant har gjort</string>
     <string name="logs_empty">Tilkoblingslogg</string>

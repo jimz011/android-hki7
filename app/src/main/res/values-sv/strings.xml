@@ -3253,6 +3253,9 @@
     <string name="unraid_state_unknown">Okänd</string>
     <string name="protect_events_last_day">Senaste 24 timmarna</string>
     <string name="protect_clip_failed">Det här klippet kunde inte spelas upp.</string>
+    <string name="homelab_media_tab_tv">TV</string>
+    <string name="homelab_media_tab_movies">Filmer</string>
+    <string name="homelab_media_tab_music">Musik</string>
     <string name="logs_title">Anslutningslogg</string>
     <string name="logs_subtitle">Vad appens anslutning till Home Assistant har gjort</string>
     <string name="logs_empty">Anslutningslogg</string>

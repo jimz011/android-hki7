@@ -4758,4 +4758,7 @@
     <string name="unraid_state_unknown">未知</string>
     <string name="protect_clip_failed">该剪辑无法播放。</string>
     <string name="protect_events_last_day">过去 24 小时</string>
+    <string name="homelab_media_tab_movies">电影</string>
+    <string name="homelab_media_tab_music">音乐</string>
+    <string name="homelab_media_tab_tv">电视</string>
 </resources>

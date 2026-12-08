@@ -3082,7 +3082,7 @@ nav_tab_needs_nzbhydra,,Shown once NZBHydra is set up in Connected apps,Отоб
 cr_widget_category_homelab,,Homelab,Домашняя лаборатория,
 cr_widget_category_homelab_description,,"Downloads, media servers and network services","Загрузки, медиа-серверы и сетевые службы",
 homelab_requires_downloads,,"Needs SABnzbd, NZBGet, qBittorrent or Transmission in Home Assistant","Требуется SABnzbd, NZBGet, qBittorrent или передача в Home Assistant.",don't translate Home Assistant
-homelab_requires_media,,"Needs Sonarr, Radarr or Plex in Home Assistant","Требуется Sonarr, Radarr или Plex в Home Assistant.",don't translate Home Assistant
+homelab_requires_media,,"Needs Sonarr, Radarr or Lidarr in Home Assistant","Требуется Sonarr, Radarr или Plex в Home Assistant.",don't translate Home Assistant
 homelab_requires_adguard,,Needs the AdGuard Home integration,Требуется интеграция AdGuard Home.,
 homelab_requires_ombi,,Needs the Ombi integration,Требуется интеграция с Ombi,
 homelab_action_failed,,That did not go through. Check the integration in Home Assistant.,Это не прошло. Проверьте интеграцию в Home Assistant.,don't translate Home Assistant
@@ -3135,7 +3135,7 @@ homelab_torrents_paused,,Paused,Приостановлено,
 homelab_torrents_seeding,,Seeding,Посев,
 homelab_torrents_started,,Started,Началось,
 homelab_media_title,,Upcoming Media,Предстоящие СМИ,
-homelab_media_description,,Sonarr and Radarr releases and what Plex added recently,Релизы Sonarr и Radarr и что Plex недавно добавил,
+homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Релизы Sonarr и Radarr и что Plex недавно добавил,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","В Home Assistant не найдено Sonarr, Radarr или Plex.",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,В ближайшие две недели ничего не произойдет,
 homelab_media_recent,,Recently added,Недавно добавлено,
@@ -3512,6 +3512,9 @@ unraid_state_paused,,Paused,Приостановлено,
 unraid_state_unknown,,Unknown,Неизвестный,
 protect_events_last_day,,Last 24 hours,Последние 24 часа,
 protect_clip_failed,,This clip could not be played.,Этот клип не удалось воспроизвести.,
+homelab_media_tab_tv,,TV,ТВ,
+homelab_media_tab_movies,,Movies,Фильмы,
+homelab_media_tab_music,,Music,Музыка,
 logs_title,,Connection log,Журнал подключений,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Что делало соединение приложения с Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Журнал подключений,
@@ -3678,7 +3681,7 @@ cr_whats_new_1_4_0,45,Pictures sent with a notification now also show in the in-
 cr_whats_new_1_4_0,46,"""Battery+ only"" now lists only the Battery+ sensors from Battery Notes, so batteries no longer appear twice.","«Только батарея+» теперь отображает только датчики батареи+ из заметок о батарее, поэтому батареи больше не отображаются дважды.",
 cr_whats_new_1_4_0,47,Notifications now show the current app icon.,В уведомлениях теперь отображается значок текущего приложения.,
 cr_whats_new_1_4_0,48,"New Downloads widget for SABnzbd, NZBGet, qBittorrent and Transmission: live speeds, what is left, each torrent in the queue, and pause or resume with one tap.","Новый виджет «Загрузки» для SABnzbd, NZBGet, qBittorrent и Transmission: скорость в реальном времени, сколько осталось, каждый торрент в очереди и пауза или продолжение одним касанием.",
-cr_whats_new_1_4_0,49,"New Upcoming Media widget with the next Sonarr episodes and Radarr movies, what Plex added recently and who is watching now.","Новый виджет «Скоро выйдет» со следующими эпизодами из Sonarr и фильмами из Radarr, недавними добавлениями в Plex и тем, кто смотрит сейчас.",
+cr_whats_new_1_4_0,49,"New Upcoming Media widget with the next Sonarr episodes, Radarr movies and Lidarr albums, in TV, Movies and Music tabs.","Новый виджет «Предстоящие медиа» со следующими эпизодами Sonarr, фильмами Radarr и альбомами Lidarr на вкладках «ТВ», «Фильмы» и «Музыка».",
 cr_whats_new_1_4_0,50,"New AdGuard Home widget with blocked queries and a switch to pause protection, plus filtering, safe browsing and parental control switches.","Новый виджет AdGuard Home с заблокированными запросами и переключателем для приостановки защиты, а также переключателями фильтрации, безопасного просмотра и родительского контроля.",
 cr_whats_new_1_4_0,51,"New Ombi Requests widget: see pending and approved requests and request a movie, show or album from the dashboard.","Новый виджет «Запросы Ombi»: смотрите ожидающие и одобренные запросы и запрашивайте фильм, сериал или альбом прямо с панели.",
 cr_whats_new_1_4_0,52,"A UniFi Network page appears after Battery when the UniFi integration is installed, with your gateway, switches, access points, Wi-Fi networks and clients.","Страница UniFi Network появляется после «Батареи», если установлена интеграция UniFi, со шлюзом, коммутаторами, точками доступа, сетями Wi-Fi и клиентами.",

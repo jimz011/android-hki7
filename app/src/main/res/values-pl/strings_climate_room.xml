@@ -124,7 +124,7 @@
         <item>Opcja „Tylko bateria+” wyświetla teraz tylko czujniki baterii+ z Notatek dotyczących baterii, więc baterie nie pojawiają się już dwukrotnie.</item>
         <item>Powiadomienia pokazują teraz bieżącą ikonę aplikacji.</item>
         <item>Nowy widżet Pobieranie dla SABnzbd, NZBGet, qBittorrent i Transmission: prędkości na żywo, ile zostało, każdy torrent w kolejce oraz wstrzymanie lub wznowienie jednym dotknięciem.</item>
-        <item>Nowy widżet Nadchodzące media z kolejnymi odcinkami z Sonarr i filmami z Radarr, tym, co Plex ostatnio dodał, oraz tym, kto teraz ogląda.</item>
+        <item>Nowy widżet Nadchodzące multimedia z kolejnymi odcinkami Sonarr, filmami Radarr i albumami Lidarr w zakładkach Telewizja, Filmy i Muzyka.</item>
         <item>Nowy widżet AdGuard Home z zablokowanymi zapytaniami i przełącznikiem wstrzymania ochrony, a także przełącznikami filtrowania, bezpiecznego przeglądania i kontroli rodzicielskiej.</item>
         <item>Nowy widżet Prośby Ombi: zobacz oczekujące i zatwierdzone prośby oraz poproś o film, serial lub album z pulpitu.</item>
         <item>Strona UniFi Network pojawia się po Baterii, gdy zainstalowana jest integracja UniFi, z bramą, przełącznikami, punktami dostępowymi, sieciami Wi-Fi i klientami.</item>
