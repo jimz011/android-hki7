@@ -3677,10 +3677,10 @@ openbooks_no_results,,No books found,Kirjoja ei löytynyt,
 openbooks_results,,Results,Tulokset,
 openbooks_all_formats,,All,Kaikki,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,"Pyydetty %1$s. Se tallennetaan tähän puhelimeen heti, kun se saapuu.",app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Tallennettu %1$s latauksiin,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s tallennettu,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Tässä puhelimessa,
 openbooks_no_reader,,No app on this phone can open this file.,Mikään tämän puhelimen sovellus ei voi avata tätä tiedostoa.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Hae otsikon tai tekijän mukaan. Valitse tulos ja kirja ladataan Latauksiin, OpenBooksiin.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,"Hae nimen tai kirjoittajan mukaan. Valitse tulos, niin kirja tallennetaan yllä näkyvään kansioon.",
 app_lock_settings_title,,App lock,Sovelluksen lukitus,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN-koodi, biometriset tiedot ja lukitut sivut",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","PIN-koodisi ja lukkosi säilytetään vain tällä laitteella omaa tiliäsi varten. Niitä ei varmuuskopioida, niitä ei jaeta perheesi kanssa eikä lähetetä osoitteeseen Home Assistant.",don't translate Home Assistant
@@ -3715,7 +3715,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Lukitut sivut: %1$d,app fills in %1$d 
 app_lock_change_pin,,Change PIN,Vaihda PIN,
 app_lock_remove_pin,,Remove PIN,Poista PIN,
 app_lock_forgot_pin,,Forgot PIN,Unohditko PIN-koodin,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Vahvista henkilöllisyytesi tämän laitteen näytön lukituksella PIN-koodin poistamiseksi. Sovellusten lukitus ja kaikki sivun lukitukset on poistettu käytöstä.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,"Vahvista henkilöllisyytesi tämän laitteen näytön lukituksella poistaaksesi sovelluksen PIN-koodin. Sovelluslukitus ja sovelluksen PIN-koodia käyttävät sivulukitukset poistetaan; sivut, joilla on oma PIN-koodi, pysyvät lukittuina.",
 app_lock_reset,,Remove PIN,Poista PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Poista HKI 7 PIN-koodi,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Sovelluksen lukitusasetukset,
@@ -3723,7 +3723,21 @@ page_lock_section,,Lock,Lukko,
 page_lock_section_body,,Protect this page with your PIN,Suojaa tämä sivu PIN-koodillasi,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",Lukittu sivu pyytää PIN-koodiasi tai biometrisiä tietoja ennen kuin se näkyy. Lukitus on henkilökohtainen: se koskee vain tätä laitetta tiliäsi varten.,
 page_lock_toggle,,Lock this page,Lukitse tämä sivu,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Avatut sivut lukittuvat uudelleen, kun sovellus on ollut taustalla",
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Kysy PIN-koodia tai biometriikkaa ennen tämän sivun näyttämistä,
+openbooks_save_to,,Save books to,Tallenna kirjat kohteeseen,
+openbooks_default_folder,,"Downloads, OpenBooks","Lataukset, OpenBooks",
+openbooks_change_folder,,Change,Muuttaa,
+stash_fullscreen,,Full screen,Koko näyttö,
+page_lock_pin,,PIN for this page,Tämän sivun PIN-koodi,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",Sovelluksen PIN-koodi tai vain tämän sivun PIN-koodi,
+page_lock_use_app_pin,,App PIN,Sovelluksen PIN,
+page_lock_own_pin,,Own PIN,Oma PIN,
+page_lock_change_pin,,Change page PIN,Vaihda sivun PIN,
+page_lock_delay,,Lock again after leaving,Lukitse uudelleen poistumisen jälkeen,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,Kuinka kauan voit olla poissa sivulta ennen kuin se kysyy uudelleen. HKI 7:stä poistuminen lasketaan sivulta poistumiseksi.,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Heti,
+page_lock_delay_with_app,,With the app,Sovelluksen mukana,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Vahvista henkilöllisyytesi tämän laitteen näytön lukituksella poistaaksesi tämän sivun lukituksen ja PIN-koodin.,
 logs_title,,Connection log,Yhteysloki,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mitä sovelluksen yhteys Home Assistantiin on tehnyt,don't translate Home Assistant
 logs_empty,,Connection log,Yhteysloki,
@@ -3910,6 +3924,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich on uusi yhdistetty sovellus. Lisää Immich-widget valokuvakehykseksi, ruudukoksi tai kirjastotilastoksi, jossa on kuvia Tänä päivänä, viimeaikaisista, satunnaisista, suosikeista, albumista tai henkilöstä. Napauta sitä selataksesi muistoja, albumeja ja ihmisiä, toistaaksesi videoita ja merkitäksesi suosikkeja.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Neljä uutta yhdistettyä sovellusta omine widgeteineen. MeTube: seuraa latausjonoa ja lähetä linkkejä suoraan minkä tahansa sovelluksen jakovalikosta. Tautulli: kuka katsoo mitä Plexissä, historia ja katsotuimmat. Duplicacy: varmuuskopioiden tila, tallennustilan kasvu ja varmuuskopion käynnistys. your_spotify: suosituimmat artistisi, kappaleesi ja albumisi jaksoittain sekä viimeksi kuuntelemasi.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Lukitse sovellus tai yksittäiset sivut PIN-koodilla tai biometriikalla, jotka vain sinä asetat ja jotka tallennetaan vain puhelimeesi. Uutta: Stash-sivu ja -widget, OpenBooks lataa suoraan puhelimeen, täysi Immich-sivu, Asetukset-painike widgeteissä, joiden yhteys on katkennut, plus- ja miinuspainikkeet pyöreissä ilmastosäätimissä sekä uudelleenkäynnistys jokaiselle Unraid-kontille.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Jokaisella lukitulla sivulla voi olla oma PIN-koodi, ja se voi lukittua heti, kun poistut siltä. Kertakirjautuminen (Authentik ja vastaavat) pysyy nyt kirjautuneena, Stash toistaa täydessä soittimessa aikajanalla ja koko näytöllä, OpenBooks tallentaa valitsemaasi kansioon ja yhteytensä menettäneet widgetit näyttävät Asetukset-painikkeen myös ikkunassaan.",
 security_entity_count,one,%1$d entity,%1$d entiteetti,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteetit,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Salli kojelaudan vaihtaminen,

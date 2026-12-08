@@ -3677,10 +3677,10 @@ openbooks_no_results,,No books found,Δεν βρέθηκαν βιβλία,
 openbooks_results,,Results,Αποτελέσματα,
 openbooks_all_formats,,All,Ολοι,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Ζητήθηκε %1$s. Αποθηκεύεται σε αυτό το τηλέφωνο μόλις φτάσει.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Αποθηκεύτηκε %1$s στις Λήψεις,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,Αποθηκεύτηκε το %1$s,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Σε αυτό το τηλέφωνο,
 openbooks_no_reader,,No app on this phone can open this file.,Καμία εφαρμογή σε αυτό το τηλέφωνο δεν μπορεί να ανοίξει αυτό το αρχείο.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Αναζήτηση ανά τίτλο ή συγγραφέα. Επιλέξτε ένα αποτέλεσμα και το βιβλίο μεταφορτώνεται στις Λήψεις, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,Αναζητήστε με τίτλο ή συγγραφέα. Επιλέξτε ένα αποτέλεσμα και το βιβλίο αποθηκεύεται στον φάκελο που φαίνεται παραπάνω.,
 app_lock_settings_title,,App lock,Κλείδωμα εφαρμογής,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, βιομετρικά στοιχεία και κλειδωμένες σελίδες",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Το PIN και οι κλειδαριές σας διατηρούνται μόνο σε αυτήν τη συσκευή, για τον δικό σας λογαριασμό. Δεν δημιουργούνται αντίγραφα ασφαλείας, δεν κοινοποιούνται στην οικογένειά σας και δεν αποστέλλονται στο Home Assistant.",don't translate Home Assistant
@@ -3715,7 +3715,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Κλειδωμένες σελίδες:
 app_lock_change_pin,,Change PIN,Αλλαγή PIN,
 app_lock_remove_pin,,Remove PIN,Αφαίρεση PIN,
 app_lock_forgot_pin,,Forgot PIN,Ξέχασα το PIN,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Επιβεβαιώστε ότι είστε εσείς με το κλείδωμα οθόνης αυτής της συσκευής για να αφαιρέσετε το PIN. Το κλείδωμα εφαρμογής και όλα τα κλείδωμα σελίδων είναι απενεργοποιημένα.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,Επιβεβαιώστε την ταυτότητά σας με το κλείδωμα οθόνης αυτής της συσκευής για να αφαιρέσετε το PIN της εφαρμογής. Το κλείδωμα της εφαρμογής και τα κλειδώματα σελίδων που χρησιμοποιούν το PIN της εφαρμογής απενεργοποιούνται· οι σελίδες με δικό τους PIN παραμένουν κλειδωμένες.,
 app_lock_reset,,Remove PIN,Αφαίρεση PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Καταργήστε το HKI 7 PIN,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Ρυθμίσεις κλειδώματος εφαρμογής,
@@ -3723,7 +3723,21 @@ page_lock_section,,Lock,Κλειδαριά,
 page_lock_section_body,,Protect this page with your PIN,Προστατέψτε αυτήν τη σελίδα με το PIN σας,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Μια κλειδωμένη σελίδα ζητά το PIN ή τα βιομετρικά στοιχεία πριν εμφανιστεί. Το κλείδωμα είναι προσωπικό: ισχύει μόνο σε αυτήν τη συσκευή, για τον λογαριασμό σας.",
 page_lock_toggle,,Lock this page,Κλειδώστε αυτή τη σελίδα,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Οι ξεκλείδωτες σελίδες κλειδώνουν ξανά όταν η εφαρμογή βρίσκεται στο παρασκήνιο,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Ζήτηση PIN ή βιομετρικών πριν εμφανιστεί αυτή η σελίδα,
+openbooks_save_to,,Save books to,Αποθήκευση βιβλίων σε,
+openbooks_default_folder,,"Downloads, OpenBooks","Λήψεις, OpenBooks",
+openbooks_change_folder,,Change,Αλλαγή,
+stash_fullscreen,,Full screen,Πλήρης οθόνη,
+page_lock_pin,,PIN for this page,PIN για αυτή τη σελίδα,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",Το PIN της εφαρμογής ή ένα PIN μόνο για αυτή τη σελίδα,
+page_lock_use_app_pin,,App PIN,PIN εφαρμογής,
+page_lock_own_pin,,Own PIN,Δικό της PIN,
+page_lock_change_pin,,Change page PIN,Αλλαγή PIN σελίδας,
+page_lock_delay,,Lock again after leaving,Νέο κλείδωμα μετά την αποχώρηση,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,Πόσο μπορείτε να λείπετε από τη σελίδα πριν ζητήσει ξανά. Η έξοδος από το HKI 7 μετρά ως αποχώρηση από τη σελίδα.,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Αμέσως,
+page_lock_delay_with_app,,With the app,Μαζί με την εφαρμογή,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Επιβεβαιώστε την ταυτότητά σας με το κλείδωμα οθόνης αυτής της συσκευής για να αφαιρέσετε το κλείδωμα και το PIN αυτής της σελίδας.,
 logs_title,,Connection log,Ημερολόγιο σύνδεσης,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Τι έκανε η σύνδεση της εφαρμογής με Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ημερολόγιο σύνδεσης,
@@ -3910,6 +3924,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Το Immich είναι μια νέα συνδεδεμένη εφαρμογή. Προσθέστε το γραφικό στοιχείο Immich ως κορνίζα, πλέγμα ή στατιστικά βιβλιοθήκης, με εικόνες από αυτήν την ημέρα, πρόσφατες, τυχαίες, αγαπημένα, άλμπουμ ή άτομο. Πατήστε το για περιήγηση σε αναμνήσεις, άλμπουμ και άτομα, αναπαραγωγή βίντεο και επισήμανση αγαπημένων.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Τέσσερις ακόμη συνδεδεμένες εφαρμογές με δικά τους widget. MeTube: παρακολουθήστε την ουρά λήψεων και στείλτε συνδέσμους απευθείας από το μενού κοινοποίησης κάθε εφαρμογής. Tautulli: ποιος βλέπει τι στο Plex, ιστορικό και τα πιο δημοφιλή. Duplicacy: κατάσταση αντιγράφων ασφαλείας, αύξηση αποθηκευτικού χώρου και έναρξη αντιγράφου. your_spotify: οι κορυφαίοι καλλιτέχνες, τραγούδια και άλμπουμ σας ανά περίοδο και ό,τι ακούσατε τελευταία.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Κλειδώστε την εφαρμογή ή μεμονωμένες σελίδες με PIN ή βιομετρικά, που ορίζετε μόνο εσείς και αποθηκεύονται μόνο στο τηλέφωνό σας. Νέα: σελίδα και γραφικό στοιχείο Stash, λήψεις OpenBooks απευθείας στο τηλέφωνο, πλήρης σελίδα Immich, κουμπί Ρυθμίσεων στα γραφικά στοιχεία που έχασαν τη σύνδεση, κουμπιά συν και πλην στους στρογγυλούς επιλογείς κλιματισμού και επανεκκίνηση για κάθε κοντέινερ Unraid.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Κάθε κλειδωμένη σελίδα μπορεί να έχει δικό της PIN και να κλειδώνει ξανά μόλις φύγετε. Η ενιαία σύνδεση (Authentik και παρόμοια) παραμένει πλέον συνδεδεμένη, το Stash παίζει σε πλήρη αναπαραγωγέα με χρονολόγιο και πλήρη οθόνη, το OpenBooks αποθηκεύει σε φάκελο της επιλογής σας και τα γραφικά στοιχεία χωρίς σύνδεση δείχνουν κουμπί Ρυθμίσεων και στο παράθυρό τους.",
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,

@@ -4931,7 +4931,6 @@
     <string name="app_lock_delay_minutes">%1$d 分钟</string>
     <string name="app_lock_delay_seconds">%1$d 秒</string>
     <string name="app_lock_enter_pin">输入你的 PIN</string>
-    <string name="app_lock_forgot_body">使用此设备的屏幕锁确认身份以移除 PIN。应用锁和所有页面锁都会关闭。</string>
     <string name="app_lock_forgot_pin">忘记 PIN</string>
     <string name="app_lock_intro">你的 PIN 和锁定设置只保存在此设备上，仅属于你自己的账户。它们不会被备份，不会与家人共享，也不会发送到 Home Assistant。</string>
     <string name="app_lock_new_pin">新 PIN</string>
@@ -4975,7 +4974,6 @@
     <string name="openbooks_connected">已连接</string>
     <string name="openbooks_connecting">正在连接</string>
     <string name="openbooks_disconnected">未连接</string>
-    <string name="openbooks_intro">按书名或作者搜索。选择一个结果，书会下载到 Downloads/OpenBooks。</string>
     <string name="openbooks_joining">正在加入书籍频道，需要几秒钟…</string>
     <string name="openbooks_no_reader">此手机上没有可以打开此文件的应用。</string>
     <string name="openbooks_no_results">未找到书籍</string>
@@ -4983,7 +4981,6 @@
     <string name="openbooks_reconnect">重新连接</string>
     <string name="openbooks_requested">已请求 %1$s。到达后会立即保存到此手机。</string>
     <string name="openbooks_results">结果</string>
-    <string name="openbooks_saved">已将 %1$s 保存到 Downloads</string>
     <string name="openbooks_search_hint">书名或作者</string>
     <string name="openbooks_searching">正在搜索，结果可能需要一分钟…</string>
     <string name="openbooks_settings_intro">HKI 7 直接与 OpenBooks 通信，并将你下载的书保存到此手机的 Downloads/OpenBooks。OpenBooks 一次只允许一个连接，因此在这里搜索时请关闭其网页。</string>
@@ -4993,7 +4990,6 @@
     <string name="page_lock_section_body">用你的 PIN 保护此页面</string>
     <string name="page_lock_title">此页面已锁定</string>
     <string name="page_lock_toggle">锁定此页面</string>
-    <string name="page_lock_toggle_body">应用进入后台后，已解锁的页面会重新锁定</string>
     <string name="settings_title_openbooks">OpenBooks</string>
     <string name="settings_title_stash">Stash</string>
     <string name="stash_blur">模糊预览</string>
@@ -5018,4 +5014,22 @@
     <string name="stash_tab_random">随机的</string>
     <string name="stash_tab_recent">最近添加</string>
     <string name="stash_tab_studios">工作室</string>
+    <string name="app_lock_forgot_app_body">使用此设备的屏幕锁确认身份以移除应用 PIN。应用锁和使用应用 PIN 的页面锁会关闭；有自己 PIN 的页面仍保持锁定。</string>
+    <string name="openbooks_change_folder">更改</string>
+    <string name="openbooks_default_folder">Downloads/OpenBooks</string>
+    <string name="openbooks_intro_folder">按书名或作者搜索。选择一个结果，书会保存到上方显示的文件夹。</string>
+    <string name="openbooks_save_to">书籍保存到</string>
+    <string name="openbooks_saved_file">已保存 %1$s</string>
+    <string name="page_lock_change_pin">更改页面 PIN</string>
+    <string name="page_lock_delay">离开后重新锁定</string>
+    <string name="page_lock_delay_body">离开此页面多久后需要再次验证。离开 HKI 7 也算离开页面。</string>
+    <string name="page_lock_delay_immediately">立即</string>
+    <string name="page_lock_delay_with_app">随应用一起</string>
+    <string name="page_lock_forgot_body">使用此设备的屏幕锁确认身份以移除此页面的锁定和 PIN。</string>
+    <string name="page_lock_own_pin">独立 PIN</string>
+    <string name="page_lock_pin">此页面的 PIN</string>
+    <string name="page_lock_pin_body">应用 PIN，或仅用于此页面的 PIN</string>
+    <string name="page_lock_toggle_summary">显示此页面前要求输入 PIN 或使用生物识别</string>
+    <string name="page_lock_use_app_pin">应用 PIN</string>
+    <string name="stash_fullscreen">全屏</string>
 </resources>

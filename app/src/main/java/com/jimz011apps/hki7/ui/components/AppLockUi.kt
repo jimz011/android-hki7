@@ -32,6 +32,8 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.jimz011apps.hki7.R
 import com.jimz011apps.hki7.data.APP_LOCK_DELAYS
+import com.jimz011apps.hki7.data.PAGE_LOCK_DELAYS
+import com.jimz011apps.hki7.data.PAGE_LOCK_WITH_APP
 import com.jimz011apps.hki7.data.AppLockConfig
 import com.jimz011apps.hki7.data.AppLockSession
 import com.jimz011apps.hki7.data.AppLockStore
@@ -61,6 +63,7 @@ fun promptDeviceAuth(
     onSuccess: () -> Unit,
 ) {
     if (!deviceAuthAvailable(context, authenticators)) return
+    AppLockSession.authStarting()
     val prompt = BiometricPrompt.Builder(context)
         .setTitle(title)
         .setAllowedAuthenticators(authenticators)
@@ -75,14 +78,13 @@ fun promptDeviceAuth(
 fun AppLockLifecycle() {
     val context = LocalContext.current
     val config by remember { AppLockStore.configFlow(context) }.collectAsState(initial = null)
-    val delaySeconds = config?.delaySeconds ?: 0
     val owner = androidx.lifecycle.compose.LocalLifecycleOwner.current
-    val latestDelay by rememberUpdatedState(delaySeconds)
+    val latestConfig by rememberUpdatedState(config ?: AppLockConfig())
     DisposableEffect(owner) {
         val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
             when (event) {
                 androidx.lifecycle.Lifecycle.Event.ON_STOP -> AppLockSession.onBackground()
-                androidx.lifecycle.Lifecycle.Event.ON_START -> AppLockSession.onForeground(latestDelay)
+                androidx.lifecycle.Lifecycle.Event.ON_START -> AppLockSession.onForeground(latestConfig)
                 else -> Unit
             }
         }
@@ -115,6 +117,12 @@ fun AppLockGate() {
     }
 }
 
+/**
+ * Whether the page is the one on screen. The pagers keep their neighbours composed, so a page
+ * cannot tell from composition alone that it was swiped away; they provide this instead.
+ */
+val LocalPageOnScreen = compositionLocalOf { true }
+
 /** Shows [content] only once the page behind [lockKey] is unlocked, if that page is locked at all. */
 @Composable
 fun PageLockGate(lockKey: String?, content: @Composable () -> Unit) {
@@ -122,6 +130,14 @@ fun PageLockGate(lockKey: String?, content: @Composable () -> Unit) {
     val config by remember { AppLockStore.configFlow(context) }.collectAsState(initial = null)
     val unlocked by AppLockSession.unlockedPages.collectAsState()
     val c = config
+    val onScreen = LocalPageOnScreen.current
+    if (lockKey != null && c != null) {
+        val delay = c.pageDelay(lockKey)
+        LaunchedEffect(lockKey, onScreen) {
+            if (onScreen) AppLockSession.pageEntered(lockKey, delay) else AppLockSession.pageLeft(lockKey)
+        }
+        DisposableEffect(lockKey) { onDispose { AppLockSession.pageLeft(lockKey) } }
+    }
     when {
         lockKey == null -> content()
         c == null -> Box(Modifier.fillMaxSize())
@@ -129,6 +145,7 @@ fun PageLockGate(lockKey: String?, content: @Composable () -> Unit) {
             title = stringResource(R.string.page_lock_title),
             config = c,
             autoBiometric = false,
+            page = lockKey,
             onUnlocked = { AppLockSession.unlockPage(lockKey) },
             modifier = Modifier.fillMaxSize(),
         )
@@ -143,6 +160,8 @@ fun PinLockScreen(
     autoBiometric: Boolean,
     onUnlocked: () -> Unit,
     modifier: Modifier = Modifier,
+    /** The page being unlocked; its own PIN is checked when it has one. */
+    page: String? = null,
 ) {
     val context = LocalContext.current
     val colors = LocalHKIAppColors.current
@@ -171,7 +190,7 @@ fun PinLockScreen(
         checking = true
         val attempt = pin
         scope.launch {
-            val ok = AppLockStore.verifyPin(context, attempt)
+            val ok = AppLockStore.verifyPin(context, attempt, page)
             checking = false
             if (ok) {
                 latestUnlocked()
@@ -329,7 +348,7 @@ fun PinSetupDialog(onDismiss: () -> Unit, onSet: (String) -> Unit) {
 
 /** Asks for the current PIN before something that weakens the lock. */
 @Composable
-fun PinConfirmDialog(config: AppLockConfig, onDismiss: () -> Unit, onConfirmed: () -> Unit) {
+fun PinConfirmDialog(config: AppLockConfig, onDismiss: () -> Unit, page: String? = null, onConfirmed: () -> Unit) {
     Dialog(onDismissRequest = onDismiss, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         Surface(Modifier.fillMaxSize(), color = LocalHKIAppColors.current.background) {
             Box(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing)) {
@@ -337,6 +356,7 @@ fun PinConfirmDialog(config: AppLockConfig, onDismiss: () -> Unit, onConfirmed: 
                     title = stringResource(R.string.app_lock_confirm_pin),
                     config = config,
                     autoBiometric = false,
+                    page = page,
                     onUnlocked = onConfirmed,
                     modifier = Modifier.fillMaxSize(),
                 )
@@ -447,7 +467,7 @@ fun AppLockSettingsContent() {
         ModernAlertDialog(
             onDismissRequest = { forgot = false },
             title = { Text(stringResource(R.string.app_lock_forgot_pin)) },
-            text = { Text(stringResource(R.string.app_lock_forgot_body)) },
+            text = { Text(stringResource(R.string.app_lock_forgot_app_body)) },
             confirmButton = {
                 TextButton(onClick = {
                     forgot = false
@@ -472,8 +492,9 @@ private fun appLockDelayLabel(seconds: Int): String = when {
 }
 
 /**
- * The "Lock" section for a page's settings. Without a PIN it points to Settings › App lock, because
- * the PIN belongs to the person on this device and is set up there.
+ * The "Lock" section for a page's settings: on or off, the app PIN or a PIN of its own, and how
+ * long the page may be left before it asks again. Turning it off or changing the PIN asks for the
+ * page's current PIN first.
  */
 @Composable
 fun PageLockSettings(lockKey: String) {
@@ -482,48 +503,125 @@ fun PageLockSettings(lockKey: String) {
     val scope = rememberCoroutineScope()
     val config by remember { AppLockStore.configFlow(context) }.collectAsState(initial = AppLockConfig())
     val openSettings = LocalOpenSettingsRoute.current
-    var confirmOff by remember { mutableStateOf(false) }
-    var setup by remember { mutableStateOf(false) }
+    val locked = config.pageLocked(lockKey)
+    val ownPin = lockKey in config.pagePins
+    // What to do once a new PIN is entered: (pin) -> Unit.
+    var setupFor by remember { mutableStateOf<((String) -> Unit)?>(null) }
+    var confirmThen by remember { mutableStateOf<(() -> Unit)?>(null) }
+    var forgot by remember { mutableStateOf(false) }
+    val ownerAuthAvailable = remember { deviceAuthAvailable(context, OWNER_AUTHENTICATORS) }
+    val resetTitle = stringResource(R.string.app_lock_reset_prompt)
+
+    fun lockWithOwnPin() {
+        setupFor = { pin ->
+            scope.launch {
+                AppLockStore.setPin(context, pin, page = lockKey)
+                AppLockStore.setPageLocked(context, lockKey, true)
+                AppLockSession.unlockPage(lockKey)
+            }
+        }
+    }
+    fun lockWithAppPin() {
+        if (config.pinSet) scope.launch {
+            AppLockStore.clearPagePin(context, lockKey)
+            AppLockStore.setPageLocked(context, lockKey, true)
+            AppLockSession.unlockPage(lockKey)
+        } else setupFor = { pin ->
+            scope.launch {
+                AppLockStore.setPin(context, pin)
+                AppLockStore.clearPagePin(context, lockKey)
+                AppLockStore.setPageLocked(context, lockKey, true)
+                AppLockSession.unlockPage(lockKey)
+            }
+        }
+    }
+
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Text(stringResource(R.string.page_lock_intro), style = MaterialTheme.typography.bodySmall, color = colors.onMuted)
-        if (!config.pinSet) {
-            FilledTonalButton(onClick = { setup = true }, modifier = Modifier.fillMaxWidth()) {
-                Icon(Icons.Default.Lock, null)
-                Spacer(Modifier.width(8.dp))
-                Text(stringResource(R.string.app_lock_set_pin))
+        LockSwitchRow(
+            stringResource(R.string.page_lock_toggle),
+            stringResource(R.string.page_lock_toggle_summary),
+            locked,
+        ) { on ->
+            if (on) { if (config.pinSet) lockWithAppPin() else lockWithOwnPin() }
+            else confirmThen = { scope.launch { AppLockStore.removePageLock(context, lockKey) } }
+        }
+        if (locked) {
+            SettingsSubcategory(stringResource(R.string.page_lock_pin), stringResource(R.string.page_lock_pin_body))
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                SettingsChoiceChip(
+                    selected = !ownPin,
+                    onClick = { if (ownPin) confirmThen = { lockWithAppPin() } },
+                    label = { Text(stringResource(R.string.page_lock_use_app_pin)) },
+                )
+                SettingsChoiceChip(
+                    selected = ownPin,
+                    onClick = { if (!ownPin) confirmThen = { lockWithOwnPin() } },
+                    label = { Text(stringResource(R.string.page_lock_own_pin)) },
+                )
             }
-        } else {
-            LockSwitchRow(
-                stringResource(R.string.page_lock_toggle),
-                stringResource(R.string.page_lock_toggle_body),
-                lockKey in config.lockedPages,
-            ) { on ->
-                if (on) scope.launch {
-                    AppLockStore.setPageLocked(context, lockKey, true)
-                    AppLockSession.unlockPage(lockKey)
-                } else confirmOff = true
+            if (ownPin) {
+                OutlinedButton(onClick = { confirmThen = { lockWithOwnPin() } }) { Text(stringResource(R.string.page_lock_change_pin)) }
+            }
+            SettingsSubcategory(stringResource(R.string.page_lock_delay), stringResource(R.string.page_lock_delay_body))
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                PAGE_LOCK_DELAYS.forEach { seconds ->
+                    val current = config.pageDelay(lockKey)
+                    SettingsChoiceChip(
+                        selected = current == seconds,
+                        onClick = {
+                            // Locking sooner never needs the PIN; locking later does.
+                            val later = current != PAGE_LOCK_WITH_APP && (seconds == PAGE_LOCK_WITH_APP || seconds > current)
+                            val apply = { scope.launch { AppLockStore.setPageDelay(context, lockKey, seconds) }; Unit }
+                            if (later) confirmThen = apply else apply()
+                        },
+                        label = { Text(pageLockDelayLabel(seconds)) },
+                    )
+                }
+            }
+            if (ownPin && ownerAuthAvailable) {
+                TextButton(onClick = { forgot = true }) { Text(stringResource(R.string.app_lock_forgot_pin)) }
             }
         }
         if (openSettings != null) {
             TextButton(onClick = { openSettings(SETTINGS_ROUTE_APP_LOCK) }) { Text(stringResource(R.string.app_lock_open_settings)) }
         }
     }
-    if (setup) {
-        PinSetupDialog(onDismiss = { setup = false }) { pin ->
-            setup = false
-            scope.launch {
-                AppLockStore.setPin(context, pin)
-                AppLockStore.setPageLocked(context, lockKey, true)
-                AppLockSession.unlockPage(lockKey)
-            }
+    setupFor?.let { onSet ->
+        PinSetupDialog(onDismiss = { setupFor = null }) { pin ->
+            setupFor = null
+            onSet(pin)
         }
     }
-    if (confirmOff) {
-        PinConfirmDialog(config, onDismiss = { confirmOff = false }) {
-            confirmOff = false
-            scope.launch { AppLockStore.setPageLocked(context, lockKey, false) }
+    confirmThen?.let { action ->
+        if (!locked) { confirmThen = null; action() }
+        else PinConfirmDialog(config, onDismiss = { confirmThen = null }, page = lockKey) {
+            confirmThen = null
+            action()
         }
     }
+    if (forgot) {
+        ModernAlertDialog(
+            onDismissRequest = { forgot = false },
+            title = { Text(stringResource(R.string.app_lock_forgot_pin)) },
+            text = { Text(stringResource(R.string.page_lock_forgot_body)) },
+            confirmButton = {
+                TextButton(onClick = {
+                    forgot = false
+                    promptDeviceAuth(context, resetTitle, OWNER_AUTHENTICATORS) { scope.launch { AppLockStore.removePageLock(context, lockKey) } }
+                }) { Text(stringResource(R.string.app_lock_reset)) }
+            },
+            dismissButton = { TextButton(onClick = { forgot = false }) { Text(stringResource(android.R.string.cancel)) } },
+        )
+    }
+}
+
+@Composable
+private fun pageLockDelayLabel(seconds: Int): String = when {
+    seconds == PAGE_LOCK_WITH_APP -> stringResource(R.string.page_lock_delay_with_app)
+    seconds == 0 -> stringResource(R.string.page_lock_delay_immediately)
+    seconds < 60 -> stringResource(R.string.app_lock_delay_seconds, seconds)
+    else -> stringResource(R.string.app_lock_delay_minutes, seconds / 60)
 }
 
 const val SETTINGS_ROUTE_APP_LOCK = "app_lock"

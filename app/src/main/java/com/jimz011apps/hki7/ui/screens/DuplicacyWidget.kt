@@ -145,6 +145,7 @@ private fun DuplicacyDialog(widget: HKIHomelabWidget, client: DuplicacyClient, r
     val scope = rememberCoroutineScope()
     var tab by remember { mutableStateOf("backups") }
     HomelabDialog(
+        settingsRoute = connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.DUPLICACY),
         title = widget.title ?: stringResource(R.string.homelab_duplicacy_title),
         icon = "mdi:backup-restore",
         tabs = listOf("backups" to stringResource(R.string.duplicacy_backups), "storage" to stringResource(R.string.duplicacy_display_storage)),

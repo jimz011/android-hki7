@@ -3702,10 +3702,10 @@ openbooks_no_results,,No books found,Nema pronađenih knjiga,
 openbooks_results,,Results,Rezultati,
 openbooks_all_formats,,All,Sve,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Zatraženo %1$s. Sprema se na ovaj telefon čim stigne.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Spremljeno %1$s u Preuzimanja,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s spremljeno,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Na ovom telefonu,
 openbooks_no_reader,,No app on this phone can open this file.,Nijedna aplikacija na ovom telefonu ne može otvoriti ovu datoteku.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Pretraživanje po naslovu ili autoru. Odaberite rezultat i knjiga se preuzima na Preuzimanja, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,Tražite po naslovu ili autoru. Odaberite rezultat i knjiga se sprema u mapu prikazanu iznad.,
 app_lock_settings_title,,App lock,Zaključavanje aplikacije,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, biometrija i zaključane stranice",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Vaš PIN i brave čuvaju se samo na ovom uređaju, za vaš vlastiti račun. Nema sigurnosne kopije, ne dijeli se s vašom obitelji i ne šalje se na Home Assistant.",don't translate Home Assistant
@@ -3740,7 +3740,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Zaključane stranice: %1$d,app fills i
 app_lock_change_pin,,Change PIN,Promjena PIN-a,
 app_lock_remove_pin,,Remove PIN,Ukloni PIN,
 app_lock_forgot_pin,,Forgot PIN,Zaboravili ste PIN,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Potvrdite da ste to vi pomoću zaključavanja zaslona ovog uređaja kako biste uklonili PIN. Zaključavanje aplikacije i zaključavanje svih stranica su isključeni.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,Potvrdite identitet zaključavanjem zaslona ovog uređaja kako biste uklonili PIN aplikacije. Zaključavanje aplikacije i zaključavanja stranica s PIN-om aplikacije isključuju se; stranice s vlastitim PIN-om ostaju zaključane.,
 app_lock_reset,,Remove PIN,Ukloni PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Uklonite HKI 7 PIN,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Postavke zaključavanja aplikacije,
@@ -3748,7 +3748,21 @@ page_lock_section,,Lock,brava,
 page_lock_section_body,,Protect this page with your PIN,Zaštitite ovu stranicu svojim PIN-om,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Zaključana stranica traži vaš PIN ili biometrijske podatke prije nego što se prikaže. Zaključavanje je osobno: primjenjuje se samo na ovom uređaju, za vaš račun.",
 page_lock_toggle,,Lock this page,Zaključaj ovu stranicu,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Otključane stranice ponovno se zaključavaju kada je aplikacija bila u pozadini,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Traži PIN ili biometriju prije prikaza ove stranice,
+openbooks_save_to,,Save books to,Spremaj knjige u,
+openbooks_default_folder,,"Downloads, OpenBooks","Preuzimanja, OpenBooks",
+openbooks_change_folder,,Change,Promijeniti,
+stash_fullscreen,,Full screen,Cijeli zaslon,
+page_lock_pin,,PIN for this page,PIN ove stranice,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",PIN aplikacije ili PIN samo za ovu stranicu,
+page_lock_use_app_pin,,App PIN,PIN aplikacije,
+page_lock_own_pin,,Own PIN,Vlastiti PIN,
+page_lock_change_pin,,Change page PIN,Promijeni PIN stranice,
+page_lock_delay,,Lock again after leaving,Ponovno zaključaj nakon izlaska,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,Koliko dugo možete biti izvan stranice prije nego što ponovno zatraži. Izlazak iz HKI 7 računa se kao napuštanje stranice.,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Odmah,
+page_lock_delay_with_app,,With the app,S aplikacijom,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Potvrdite identitet zaključavanjem zaslona ovog uređaja kako biste uklonili zaključavanje i PIN ove stranice.,
 logs_title,,Connection log,Dnevnik povezivanja,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Što je radila veza aplikacije s Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Dnevnik povezivanja,
@@ -3936,6 +3950,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich je nova povezana aplikacija. Dodajte Immich widget kao okvir za fotografije, rešetku ili statistiku biblioteke, sa slikama iz Dana, nedavnim, nasumičnim, omiljenim, albumom ili osobom. Dodirnite ga za pregledavanje uspomena, albuma i osoba, reprodukciju videozapisa i označavanje favorita.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Još četiri povezane aplikacije s vlastitim widgetima. MeTube: pratite red preuzimanja i šaljite poveznice izravno iz izbornika za dijeljenje bilo koje aplikacije. Tautulli: tko što gleda na Plexu, povijest i najgledanije. Duplicacy: stanje sigurnosnih kopija, rast pohrane i pokretanje kopije. your_spotify: vaši najslušaniji izvođači, pjesme i albumi po razdoblju te ono što ste zadnje slušali.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Zaključajte aplikaciju ili pojedine stranice PIN-om ili biometrijom koje postavljate samo vi i koji se čuvaju samo na vašem telefonu. Novo: Stash stranica i widget, OpenBooks preuzima izravno na telefon, potpuna Immich stranica, gumb Postavke na widgetima koji su izgubili vezu, gumbi plus i minus na okruglim klimatskim kotačićima i ponovno pokretanje svakog Unraid spremnika.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Svaka zaključana stranica može imati vlastiti PIN i ponovno se zaključati čim je napustite. Jedinstvena prijava (Authentik i slično) sada ostaje prijavljena, Stash se reproducira u punom playeru s vremenskom crtom i cijelim zaslonom, OpenBooks sprema u mapu po izboru, a widgeti bez veze prikazuju gumb Postavke i u svom prozoru.",
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,

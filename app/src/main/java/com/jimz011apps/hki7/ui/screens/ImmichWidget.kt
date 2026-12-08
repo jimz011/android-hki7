@@ -330,6 +330,7 @@ private fun ImmichBrowserDialog(
     val state = rememberImmichLibraryState(source, target, targetName)
     val openPage = LocalOpenTopLevelRoute.current
     HomelabDialog(
+        settingsRoute = com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH,
         title = widget.title ?: stringResource(R.string.homelab_immich_title),
         icon = "si:immich",
         tabs = immichLibraryTabs(),
@@ -348,6 +349,13 @@ internal fun ImmichLibraryViewer(client: ImmichClient, state: ImmichLibraryState
 
 @Composable
 internal fun ColumnScope.ImmichLibraryBody(client: ImmichClient, state: ImmichLibraryState) {
+    // Back leaves an open album or person first, like the back row does. Composed only while one
+    // is open (and the page is on screen), so it is the newest back callback and wins.
+    val inAlbum = state.tab == TAB_ALBUMS && state.album != null
+    val inPerson = state.tab == TAB_PEOPLE && state.person != null
+    if ((inAlbum || inPerson) && com.jimz011apps.hki7.ui.components.LocalPageOnScreen.current) {
+        androidx.activity.compose.BackHandler { if (inAlbum) state.album = null else state.person = null }
+    }
     when (state.tab) {
         TAB_MEMORIES -> {
             val data = rememberServiceData(key = "memories", every = null, initial = emptyList<com.jimz011apps.hki7.data.ImmichMemory>(), cacheKey = "immich-memories-${client.webUrl("")}") { client.memories() }

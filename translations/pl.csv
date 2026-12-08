@@ -3727,10 +3727,10 @@ openbooks_no_results,,No books found,Nie znaleziono książek,
 openbooks_results,,Results,Wyniki,
 openbooks_all_formats,,All,Wszystko,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Zażądano %1$s. Jest on zapisywany na tym telefonie od razu po jego otrzymaniu.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Zapisano %1$s w Pobranych,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,Zapisano %1$s,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Na tym telefonie,
 openbooks_no_reader,,No app on this phone can open this file.,Żadna aplikacja na tym telefonie nie może otworzyć tego pliku.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Szukaj według tytułu lub autora. Wybierz wynik, a książka zostanie pobrana do Pobrane, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,"Szukaj według tytułu lub autora. Wybierz wynik, a książka zostanie zapisana w folderze pokazanym powyżej.",
 app_lock_settings_title,,App lock,Blokada aplikacji,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, dane biometryczne i zablokowane strony",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Twój kod PIN i blokady są przechowywane tylko na tym urządzeniu i na Twoje własne konto. Nie są tworzone kopie zapasowe, nie są udostępniane Twojej rodzinie ani wysyłane do Home Assistant.",don't translate Home Assistant
@@ -3765,7 +3765,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Zablokowane strony: %1$d,app fills in 
 app_lock_change_pin,,Change PIN,Zmień PIN,
 app_lock_remove_pin,,Remove PIN,Usuń PIN,
 app_lock_forgot_pin,,Forgot PIN,Zapomniałem kodu PIN,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,"Potwierdź, że to Ty, za pomocą blokady ekranu tego urządzenia, aby usunąć PIN. Blokada aplikacji i wszystkie blokady stron są wyłączone.",
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,"Potwierdź swoją tożsamość blokadą ekranu tego urządzenia, aby usunąć PIN aplikacji. Blokada aplikacji i blokady stron korzystające z PIN-u aplikacji zostaną wyłączone; strony z własnym PIN-em pozostaną zablokowane.",
 app_lock_reset,,Remove PIN,Usuń PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Usuń PIN HKI 7,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Ustawienia blokady aplikacji,
@@ -3773,7 +3773,21 @@ page_lock_section,,Lock,Zamek,
 page_lock_section_body,,Protect this page with your PIN,Chroń tę stronę swoim kodem PIN,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Zablokowana strona prosi o podanie kodu PIN lub danych biometrycznych, zanim zostanie wyświetlona. Blokada jest osobista: dotyczy tylko tego urządzenia i Twojego konta.",
 page_lock_toggle,,Lock this page,Zablokuj tę stronę,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Odblokowane strony blokują się ponownie, gdy aplikacja działa w tle",
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Pytaj o PIN lub biometrię przed pokazaniem tej strony,
+openbooks_save_to,,Save books to,Zapisuj książki w,
+openbooks_default_folder,,"Downloads, OpenBooks","Pobrane, OpenBooks",
+openbooks_change_folder,,Change,Zmiana,
+stash_fullscreen,,Full screen,Pełny ekran,
+page_lock_pin,,PIN for this page,PIN tej strony,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",PIN aplikacji lub PIN tylko dla tej strony,
+page_lock_use_app_pin,,App PIN,PIN aplikacji,
+page_lock_own_pin,,Own PIN,Własny PIN,
+page_lock_change_pin,,Change page PIN,Zmień PIN strony,
+page_lock_delay,,Lock again after leaving,Zablokuj ponownie po wyjściu,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,"Jak długo możesz być poza tą stroną, zanim znów zapyta. Wyjście z HKI 7 liczy się jako opuszczenie strony.",don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Natychmiast,
+page_lock_delay_with_app,,With the app,Razem z aplikacją,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,"Potwierdź swoją tożsamość blokadą ekranu tego urządzenia, aby usunąć blokadę i PIN tej strony.",
 logs_title,,Connection log,Dziennik połączeń,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Co robi połączenie aplikacji z Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Dziennik połączeń,
@@ -3962,6 +3976,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich to nowa, połączona aplikacja. Dodaj widżet Immich jako ramkę na zdjęcia, siatkę lub statystyki biblioteczne ze zdjęciami z tego dnia, najnowszymi, losowymi, ulubionymi, albumem lub osobą. Stuknij, aby przeglądać wspomnienia, albumy i osoby, odtwarzać filmy i oznaczać ulubione.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Cztery nowe połączone aplikacje z własnymi widżetami. MeTube: śledź kolejkę pobierania i wysyłaj linki prosto z menu udostępniania dowolnej aplikacji. Tautulli: kto co ogląda w Plex, historia i najczęściej oglądane. Duplicacy: stan kopii zapasowych, przyrost miejsca i uruchamianie kopii. your_spotify: Twoi najczęściej słuchani wykonawcy, utwory i albumy w danym okresie oraz ostatnio odtwarzane.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Zablokuj aplikację lub wybrane strony kodem PIN albo biometrią, ustawianymi tylko przez Ciebie i przechowywanymi tylko w Twoim telefonie. Nowości: strona i widżet Stash, OpenBooks pobiera prosto na telefon, pełna strona Immich, przycisk Ustawienia w widżetach, które straciły połączenie, przyciski plus i minus na okrągłych pokrętłach klimatu oraz restart każdego kontenera Unraid.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Każda zablokowana strona może mieć własny PIN i blokować się ponownie zaraz po jej opuszczeniu. Logowanie jednokrotne (Authentik i podobne) pozostaje teraz zalogowane, Stash odtwarza w pełnym odtwarzaczu z osią czasu i pełnym ekranem, OpenBooks zapisuje w wybranym folderze, a widżety bez połączenia pokazują przycisk Ustawienia także w swoim oknie.",
 security_entity_count,one,%1$d entity,Podmiot %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d podmioty,app fills in %1$d — keep them
 security_entity_count,few,,%1$d podmioty,

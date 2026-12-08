@@ -3702,10 +3702,10 @@ openbooks_no_results,,No books found,Nu s-au găsit cărți,
 openbooks_results,,Results,Rezultate,
 openbooks_all_formats,,All,Toate,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Solicitat %1$s. Este salvat pe acest telefon imediat ce sosește.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Salvat %1$s în Descărcări,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s salvat,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Pe acest telefon,
 openbooks_no_reader,,No app on this phone can open this file.,Nicio aplicație de pe acest telefon nu poate deschide acest fișier.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Căutați după titlu sau autor. Alegeți un rezultat și cartea este descărcată în Descărcări, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,Caută după titlu sau autor. Alege un rezultat și cartea este salvată în dosarul afișat mai sus.,
 app_lock_settings_title,,App lock,Blocare aplicație,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, date biometrice și pagini blocate",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","PIN-ul și încuietorile dvs. sunt păstrate numai pe acest dispozitiv, pentru cont propriu. Nu se face copii de rezervă, nu sunt partajate cu familia și nu sunt trimise către Home Assistant.",don't translate Home Assistant
@@ -3740,7 +3740,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Pagini blocate: %1$d,app fills in %1$d
 app_lock_change_pin,,Change PIN,Schimbați codul PIN,
 app_lock_remove_pin,,Remove PIN,Eliminați codul PIN,
 app_lock_forgot_pin,,Forgot PIN,Am uitat PIN-ul,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Confirmați că sunteți dvs. cu blocarea ecranului acestui dispozitiv pentru a elimina PIN-ul. Blocarea aplicației și toate blocările paginii sunt dezactivate.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,Confirmă că ești tu cu blocarea ecranului acestui dispozitiv pentru a elimina PIN-ul aplicației. Blocarea aplicației și blocările de pagină care folosesc PIN-ul aplicației sunt dezactivate; paginile cu PIN propriu rămân blocate.,
 app_lock_reset,,Remove PIN,Eliminați codul PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Eliminați codul PIN HKI 7,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Setări de blocare a aplicației,
@@ -3748,7 +3748,21 @@ page_lock_section,,Lock,Blocare,
 page_lock_section_body,,Protect this page with your PIN,Protejați această pagină cu PIN-ul dvs,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","O pagină blocată vă solicită codul PIN sau datele biometrice înainte de a se afișa. Blocarea este personală: se aplică numai pe acest dispozitiv, pentru contul dvs.",
 page_lock_toggle,,Lock this page,Blocați această pagină,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Paginile deblocate se blochează din nou când aplicația a fost în fundal,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Cere un PIN sau biometrie înainte de a afișa această pagină,
+openbooks_save_to,,Save books to,Salvează cărțile în,
+openbooks_default_folder,,"Downloads, OpenBooks","Descărcări, OpenBooks",
+openbooks_change_folder,,Change,Schimba,
+stash_fullscreen,,Full screen,Ecran complet,
+page_lock_pin,,PIN for this page,PIN pentru această pagină,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",PIN-ul aplicației sau un PIN doar pentru această pagină,
+page_lock_use_app_pin,,App PIN,PIN-ul aplicației,
+page_lock_own_pin,,Own PIN,PIN propriu,
+page_lock_change_pin,,Change page PIN,Schimbă PIN-ul paginii,
+page_lock_delay,,Lock again after leaving,Blochează din nou după plecare,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,Cât timp poți lipsi de pe această pagină înainte să ceară din nou. Ieșirea din HKI 7 contează ca părăsirea paginii.,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Imediat,
+page_lock_delay_with_app,,With the app,Odată cu aplicația,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Confirmă că ești tu cu blocarea ecranului acestui dispozitiv pentru a elimina blocarea și PIN-ul acestei pagini.,
 logs_title,,Connection log,Jurnal de conectare,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ce face conexiunea aplicației la Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Jurnal de conectare,
@@ -3936,6 +3950,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich este o nouă aplicație conectată. Adăugați widget-ul Immich ca o ramă foto, o grilă sau statistici de bibliotecă, cu imagini din În această zi, recente, aleatoare, favorite, un album sau o persoană. Atingeți-l pentru a căuta amintiri, albume și persoane, pentru a reda videoclipuri și pentru a marca favorite.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Încă patru aplicații conectate cu propriile widgeturi. MeTube: urmăriți coada de descărcări și trimiteți linkuri direct din meniul de partajare al oricărei aplicații. Tautulli: cine ce urmărește pe Plex, istoric și cele mai vizionate. Duplicacy: starea copiilor de rezervă, creșterea spațiului și pornirea unei copii. your_spotify: artiștii, melodiile și albumele preferate pe perioadă și ce ați ascultat ultima dată.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Blochează aplicația sau anumite pagini cu un PIN sau biometrie, setate doar de tine și păstrate doar pe telefonul tău. Nou: o pagină și un widget Stash, OpenBooks descarcă direct pe telefon, o pagină Immich completă, un buton Setări pe widgeturile care și-au pierdut conexiunea, butoane plus și minus pe cadranele rotunde de climatizare și repornire pentru fiecare container Unraid.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Fiecare pagină blocată poate avea propriul PIN și se poate bloca din nou imediat ce o părăsești. Autentificarea unică (Authentik și similare) rămâne acum conectată, Stash rulează într-un player complet cu cronologie și ecran complet, OpenBooks salvează într-un dosar ales de tine, iar widgeturile fără conexiune afișează un buton Setări și în dialogul lor.",
 security_entity_count,one,%1$d entity,%1$d entitate,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entități,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entități,

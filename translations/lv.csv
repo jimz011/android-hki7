@@ -3702,10 +3702,10 @@ openbooks_no_results,,No books found,Nav atrasta neviena grāmata,
 openbooks_results,,Results,Rezultāti,
 openbooks_all_formats,,All,Visi,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,"Pieprasīts %1$s. Tas tiek saglabāts šajā tālrunī, tiklīdz tas tiek saņemts.",app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Saglabāts %1$s sadaļā Lejupielādes,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s saglabāts,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Šajā tālrunī,
 openbooks_no_reader,,No app on this phone can open this file.,Neviena šī tālruņa lietotne nevar atvērt šo failu.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Meklēt pēc nosaukuma vai autora. Izvēlieties rezultātu, un grāmata tiks lejupielādēta pakalpojumā Lejupielādes, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,"Meklējiet pēc nosaukuma vai autora. Izvēlieties rezultātu, un grāmata tiks saglabāta augstāk norādītajā mapē.",
 app_lock_settings_title,,App lock,Lietotņu bloķēšana,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, biometriskie dati un bloķētas lapas",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Jūsu PIN un slēdzenes tiek glabātas tikai šajā ierīcē jūsu kontam. Tie netiek dublēti, nav kopīgoti ar jūsu ģimeni un netiek sūtīti uz Home Assistant.",don't translate Home Assistant
@@ -3740,7 +3740,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Slēgtās lapas: %1$d,app fills in %1$
 app_lock_change_pin,,Change PIN,Mainīt PIN,
 app_lock_remove_pin,,Remove PIN,Noņemiet PIN,
 app_lock_forgot_pin,,Forgot PIN,Aizmirsu PIN,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,"Lai noņemtu PIN, apstipriniet savu identitāti, izmantojot šīs ierīces ekrāna bloķēšanu. Lietotņu bloķēšana un visas lapu bloķēšanas ir izslēgtas.",
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,"Apstipriniet savu identitāti ar šīs ierīces ekrāna bloķēšanu, lai noņemtu lietotnes PIN kodu. Lietotnes bloķēšana un lapu bloķēšana ar lietotnes PIN tiek izslēgta; lapas ar savu PIN paliek bloķētas.",
 app_lock_reset,,Remove PIN,Noņemiet PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Noņemiet HKI 7 PIN,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Lietotņu bloķēšanas iestatījumi,
@@ -3748,7 +3748,21 @@ page_lock_section,,Lock,Slēdzene,
 page_lock_section_body,,Protect this page with your PIN,Aizsargājiet šo lapu ar savu PIN,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",Bloķētā lapā pirms parādīšanas tiek prasīts jūsu PIN vai biometriskie dati. Bloķēšana ir personiska: tā attiecas tikai uz šo ierīci jūsu kontam.,
 page_lock_toggle,,Lock this page,Bloķēt šo lapu,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Atbloķētās lapas atkal tiek bloķētas, kad lietotne darbojas fonā",
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Pirms šīs lapas rādīšanas prasīt PIN kodu vai biometriju,
+openbooks_save_to,,Save books to,Saglabāt grāmatas mapē,
+openbooks_default_folder,,"Downloads, OpenBooks","Lejupielādes, OpenBooks",
+openbooks_change_folder,,Change,Mainīt,
+stash_fullscreen,,Full screen,Pilnekrāns,
+page_lock_pin,,PIN for this page,Šīs lapas PIN,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",Lietotnes PIN vai PIN tikai šai lapai,
+page_lock_use_app_pin,,App PIN,Lietotnes PIN,
+page_lock_own_pin,,Own PIN,Savs PIN,
+page_lock_change_pin,,Change page PIN,Mainīt lapas PIN,
+page_lock_delay,,Lock again after leaving,Bloķēt atkārtoti pēc aiziešanas,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,"Cik ilgi varat būt prom no lapas, pirms tā atkal prasa. HKI 7 aizvēršana tiek uzskatīta par lapas atstāšanu.",don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Tūlīt,
+page_lock_delay_with_app,,With the app,Kopā ar lietotni,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,"Apstipriniet savu identitāti ar šīs ierīces ekrāna bloķēšanu, lai noņemtu šīs lapas bloķēšanu un PIN.",
 logs_title,,Connection log,Savienojumu žurnāls,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ko dara lietotnes savienojums ar Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Savienojumu žurnāls,
@@ -3936,6 +3950,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich ir jauna savienota lietotne. Pievienojiet Immich logrīku kā foto rāmi, režģi vai bibliotēkas statistiku ar attēliem no Šajā dienā, nesenajiem, nejaušajiem, izlases, albuma vai personas attēliem. Pieskarieties tai, lai pārlūkotu atmiņas, albumus un personas, atskaņotu videoklipus un atzīmētu izlasi.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Vēl četras savienotās lietotnes ar saviem logrīkiem. MeTube: sekojiet lejupielāžu rindai un sūtiet saites tieši no jebkuras lietotnes kopīgošanas izvēlnes. Tautulli: kurš ko skatās Plex, vēsture un skatītākie. Duplicacy: dublējumu statuss, krātuves pieaugums un dublējuma palaišana. your_spotify: jūsu populārākie izpildītāji, dziesmas un albumi pa periodiem un pēdējais klausītais.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Bloķējiet lietotni vai atsevišķas lapas ar PIN kodu vai biometriju, ko iestatāt tikai jūs un kas tiek glabāti tikai jūsu tālrunī. Jaunums: Stash lapa un logrīks, OpenBooks lejupielādē tieši tālrunī, pilna Immich lapa, iestatījumu poga logrīkos, kas zaudējuši savienojumu, plusa un mīnusa pogas apaļajos klimata regulatoros un katra Unraid konteinera restartēšana.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Katrai bloķētajai lapai var būt savs PIN kods, un tā var bloķēties uzreiz pēc aiziešanas. Vienotā pieteikšanās (Authentik un līdzīgi) tagad paliek pieteikta, Stash atskaņo pilnā atskaņotājā ar laika joslu un pilnekrānu, OpenBooks saglabā jūsu izvēlētā mapē, un logrīki bez savienojuma savā logā arī rāda iestatījumu pogu.",
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,

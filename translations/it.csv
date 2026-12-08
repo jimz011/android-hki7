@@ -3679,10 +3679,10 @@ openbooks_no_results,,No books found,Nessun libro trovato,
 openbooks_results,,Results,Risultati,
 openbooks_all_formats,,All,Tutto,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Richiesto %1$s. Viene salvato su questo telefono non appena arriva.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Salvato %1$s in Download,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s salvato,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Su questo telefono,
 openbooks_no_reader,,No app on this phone can open this file.,Nessuna app su questo telefono può aprire questo file.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Cerca per titolo o autore. Scegli un risultato e il libro verrà scaricato in Download, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,Cerca per titolo o autore. Scegli un risultato e il libro viene salvato nella cartella indicata sopra.,
 app_lock_settings_title,,App lock,Blocco dell'app,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, dati biometrici e pagine bloccate",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Il tuo PIN e i tuoi blocchi vengono conservati solo su questo dispositivo, per il tuo account. Non viene eseguito il backup, non vengono condivisi con la tua famiglia e non vengono inviati a Home Assistant.",don't translate Home Assistant
@@ -3717,7 +3717,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Pagine bloccate: %1$d,app fills in %1$
 app_lock_change_pin,,Change PIN,Cambia PIN,
 app_lock_remove_pin,,Remove PIN,Rimuovi PIN,
 app_lock_forgot_pin,,Forgot PIN,PIN dimenticato,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Conferma che sei tu con il blocco schermo di questo dispositivo per rimuovere il PIN. Il blocco dell'app e tutti i blocchi delle pagine sono disattivati.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,Conferma la tua identità con il blocco schermo di questo dispositivo per rimuovere il PIN dell’app. Il blocco dell’app e i blocchi di pagina che usano il PIN dell’app vengono disattivati; le pagine con un PIN proprio restano bloccate.,
 app_lock_reset,,Remove PIN,Rimuovi PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Rimuovi il PIN HKI 7,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Impostazioni di blocco dell'app,
@@ -3725,7 +3725,21 @@ page_lock_section,,Lock,Serrature,
 page_lock_section_body,,Protect this page with your PIN,Proteggi questa pagina con il tuo PIN,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Una pagina bloccata richiede il PIN o i dati biometrici prima di essere visualizzata. Il blocco è personale: si applica solo su questo dispositivo, per il tuo account.",
 page_lock_toggle,,Lock this page,Blocca questa pagina,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Le pagine sbloccate si bloccano nuovamente quando l'app è rimasta in background,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Chiedi un PIN o la biometria prima di mostrare questa pagina,
+openbooks_save_to,,Save books to,Salva i libri in,
+openbooks_default_folder,,"Downloads, OpenBooks","Download, OpenBooks",
+openbooks_change_folder,,Change,Modifica,
+stash_fullscreen,,Full screen,Schermo intero,
+page_lock_pin,,PIN for this page,PIN di questa pagina,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",Il PIN dell’app o un PIN solo per questa pagina,
+page_lock_use_app_pin,,App PIN,PIN dell’app,
+page_lock_own_pin,,Own PIN,PIN proprio,
+page_lock_change_pin,,Change page PIN,Cambia PIN della pagina,
+page_lock_delay,,Lock again after leaving,Blocca di nuovo dopo l’uscita,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,Per quanto tempo puoi lasciare questa pagina prima che lo richieda. Uscire da HKI 7 conta come lasciare la pagina.,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Immediatamente,
+page_lock_delay_with_app,,With the app,Con l’app,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Conferma la tua identità con il blocco schermo di questo dispositivo per rimuovere il blocco e il PIN di questa pagina.,
 logs_title,,Connection log,Registro delle connessioni,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Cosa ha fatto la connessione dell'app a Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Registro delle connessioni,
@@ -3912,6 +3926,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich è una nuova app connessa. Aggiungi il widget Immich come cornice per foto, griglia o statistiche della libreria, con immagini di In questo giorno, recenti, casuali, preferite, un album o una persona. Toccalo per sfogliare ricordi, album e persone, riprodurre video e contrassegnare i preferiti.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Quattro nuove app collegate con i propri widget. MeTube: segui la coda dei download e invia link direttamente dal menu Condividi di qualsiasi app. Tautulli: chi guarda cosa su Plex, cronologia e titoli più visti. Duplicacy: stato dei backup, crescita dello spazio e avvio di un backup. your_spotify: i tuoi artisti, brani e album preferiti per periodo e gli ultimi ascolti.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Blocca l app o singole pagine con un PIN o la biometria, impostati solo da te e conservati solo sul tuo telefono. Novità: una pagina e un widget Stash, OpenBooks scarica direttamente sul telefono, una pagina Immich completa, un pulsante Impostazioni sui widget che hanno perso la connessione, pulsanti più e meno sui quadranti clima rotondi e riavvio per ogni container Unraid.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Ogni pagina bloccata può avere un proprio PIN e bloccarsi di nuovo appena la lasci. Il single sign-on (Authentik e simili) ora resta connesso, Stash riproduce in un player completo con timeline e schermo intero, OpenBooks salva nella cartella che scegli e i widget senza connessione mostrano un pulsante Impostazioni anche nella loro finestra.",
 security_entity_count,one,%1$d entity,%1$d entità,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entità,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Consenti cambio dashboard,

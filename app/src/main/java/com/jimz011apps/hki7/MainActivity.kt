@@ -1359,7 +1359,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                             { top -> if (top == null) grabberTops.remove(page) else grabberTops[page] = top }
                         }
                         CompositionLocalProvider(
-                            com.jimz011apps.hki7.ui.components.LocalNotificationGrabberReporter provides reportGrabber
+                            com.jimz011apps.hki7.ui.components.LocalNotificationGrabberReporter provides reportGrabber,
+                            com.jimz011apps.hki7.ui.components.LocalPageOnScreen provides isSettled
                         ) {
                         Box(Modifier.fillMaxSize().nestedScroll(pagerHandoffBlocker)) {
                             when (val screen = screens.getOrNull(page)) {
@@ -1481,7 +1482,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                             }
                             visibleRooms.getOrNull(page)?.let { room ->
                                 CompositionLocalProvider(
-                                    com.jimz011apps.hki7.ui.components.LocalNotificationGrabberReporter provides reportRoomGrabber
+                                    com.jimz011apps.hki7.ui.components.LocalNotificationGrabberReporter provides reportRoomGrabber,
+                                    com.jimz011apps.hki7.ui.components.LocalPageOnScreen provides (roomPagerState.settledPage == page)
                                 ) {
                                 Box(Modifier.fillMaxSize().nestedScroll(pagerHandoffBlocker)) {
                                     RoomDetailScreen(room.area_id, viewModel, navController)

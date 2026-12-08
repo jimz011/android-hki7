@@ -685,10 +685,10 @@
     <string name="openbooks_results">Results</string>
     <string name="openbooks_all_formats">All</string>
     <string name="openbooks_requested">Requested %1$s. It is saved to this phone as soon as it arrives.</string>
-    <string name="openbooks_saved">Saved %1$s in Downloads</string>
+    <string name="openbooks_saved_file">Saved %1$s</string>
     <string name="openbooks_on_phone">On this phone</string>
     <string name="openbooks_no_reader">No app on this phone can open this file.</string>
-    <string name="openbooks_intro">Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.</string>
+    <string name="openbooks_intro_folder">Search by title or author. Pick a result and the book is saved in the folder shown above.</string>
     <string name="app_lock_settings_title">App lock</string>
     <string name="app_lock_settings_subtitle">PIN, biometrics and locked pages</string>
     <string name="app_lock_intro">Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.</string>
@@ -723,7 +723,7 @@
     <string name="app_lock_change_pin">Change PIN</string>
     <string name="app_lock_remove_pin">Remove PIN</string>
     <string name="app_lock_forgot_pin">Forgot PIN</string>
-    <string name="app_lock_forgot_body">Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.</string>
+    <string name="app_lock_forgot_app_body">Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.</string>
     <string name="app_lock_reset">Remove PIN</string>
     <string name="app_lock_reset_prompt">Remove the HKI 7 PIN</string>
     <string name="app_lock_open_settings">App lock settings</string>
@@ -731,5 +731,19 @@
     <string name="page_lock_section_body">Protect this page with your PIN</string>
     <string name="page_lock_intro">A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.</string>
     <string name="page_lock_toggle">Lock this page</string>
-    <string name="page_lock_toggle_body">Unlocked pages lock again when the app has been in the background</string>
+    <string name="page_lock_toggle_summary">Ask for a PIN or biometrics before this page shows</string>
+    <string name="openbooks_save_to">Save books to</string>
+    <string name="openbooks_default_folder">Downloads, OpenBooks</string>
+    <string name="openbooks_change_folder">Change</string>
+    <string name="stash_fullscreen">Full screen</string>
+    <string name="page_lock_pin">PIN for this page</string>
+    <string name="page_lock_pin_body">The app PIN, or a PIN only this page uses</string>
+    <string name="page_lock_use_app_pin">App PIN</string>
+    <string name="page_lock_own_pin">Own PIN</string>
+    <string name="page_lock_change_pin">Change page PIN</string>
+    <string name="page_lock_delay">Lock again after leaving</string>
+    <string name="page_lock_delay_body">How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.</string>
+    <string name="page_lock_delay_immediately">Immediately</string>
+    <string name="page_lock_delay_with_app">With the app</string>
+    <string name="page_lock_forgot_body">Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.</string>
 </resources>

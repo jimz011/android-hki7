@@ -88,6 +88,8 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
 import kotlin.time.Duration
+import kotlin.time.Duration.Companion.seconds
+import androidx.compose.runtime.rememberUpdatedState
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -487,7 +489,7 @@ internal fun HomelabSectionLabel(text: String, trailing: String? = null) {
 }
 
 @Composable
-internal fun HomelabEmptyState(icon: String, message: String, modifier: Modifier = Modifier) {
+internal fun HomelabEmptyState(icon: String, message: String, modifier: Modifier = Modifier, onRetry: (() -> Unit)? = null) {
     val appColors = LocalHKIAppColors.current
     Column(
         modifier.fillMaxWidth().padding(20.dp),
@@ -496,6 +498,7 @@ internal fun HomelabEmptyState(icon: String, message: String, modifier: Modifier
     ) {
         MdiIcon(icon, tint = appColors.onMuted.copy(alpha = 0.45f), size = 36.dp)
         Text(message, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center)
+        if (onRetry != null) androidx.compose.material3.TextButton(onClick = onRetry) { Text(stringResource(R.string.ui_try_again_042c862)) }
     }
 }
 
@@ -585,17 +588,25 @@ internal fun <T> rememberServiceData(
     load: suspend () -> T
 ): ServiceData<T> {
     val fullKey = cacheKey?.let { "$it|$key" }
+    val failures = LocalServiceFailures.current
+    val failureId = remember { Any() }
     var data by remember(key) {
         @Suppress("UNCHECKED_CAST")
         val cached = fullKey?.takeIf(serviceDataCache::containsKey)?.let { serviceDataCache[it] as T }
         mutableStateOf(ServiceData(cached ?: initial, loading = cached == null, error = null))
     }
     var refreshTick by remember(key) { mutableIntStateOf(0) }
+    // The latest lambda, so a client rebuilt from changed settings is the one that gets called.
+    val latestLoad by rememberUpdatedState(load)
     LaunchedEffect(key, refreshTick) {
+        // A one-shot load (every == null) that fails is retried a few times: pages are composed
+        // in the background at app start, often before the network is up, and nothing else would
+        // ever ask again.
+        var retries = 0
         while (true) {
             data = data.copy(loading = true)
             data = try {
-                val value = load()
+                val value = latestLoad()
                 if (fullKey != null && value != null) serviceDataCache[fullKey] = value
                 ServiceData(value, loading = false, error = null)
             } catch (e: kotlinx.coroutines.CancellationException) {
@@ -603,12 +614,50 @@ internal fun <T> rememberServiceData(
             } catch (e: Exception) {
                 ServiceData(data.value, loading = false, error = e.message ?: e.toString())
             }
-            if (every == null) break
+            if (every == null) {
+                if (data.error == null || retries >= ONE_SHOT_RETRY_DELAYS.size) break
+                delay(ONE_SHOT_RETRY_DELAYS[retries++])
+                continue
+            }
             delay(every)
         }
     }
+    if (failures != null) {
+        val error = data.error
+        LaunchedEffect(error) { if (error == null) failures.remove(failureId) else failures[failureId] = error }
+        androidx.compose.runtime.DisposableEffect(failures) { onDispose { failures.remove(failureId) } }
+    }
     return data.copy(refresh = { refreshTick++ })
 }
+
+/**
+ * Errors of the service loads inside a dialog or page, so it can offer the way to the service's
+ * settings once something fails to load (an expired sign-in, a changed address).
+ */
+internal val LocalServiceFailures = androidx.compose.runtime.staticCompositionLocalOf<androidx.compose.runtime.snapshots.SnapshotStateMap<Any, String>?> { null }
+
+/** "Not connected" with the error and a button to the service's settings; nothing while all loads succeed. */
+@Composable
+internal fun ServiceFailureBanner(failures: Map<Any, String>, settingsRoute: String?, onBeforeOpen: () -> Unit = {}) {
+    val error = failures.values.firstOrNull() ?: return
+    val openSettings = com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute.current
+    Surface(color = MaterialTheme.colorScheme.errorContainer, shape = com.jimz011apps.hki7.ui.components.itemCornerShape(), modifier = Modifier.fillMaxWidth()) {
+        Row(Modifier.padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            MdiIcon("mdi:alert-circle-outline", tint = MaterialTheme.colorScheme.onErrorContainer, size = 20.dp)
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.homelab_service_failed), color = MaterialTheme.colorScheme.onErrorContainer, style = MaterialTheme.typography.labelLarge)
+                Text(error, color = MaterialTheme.colorScheme.onErrorContainer, style = MaterialTheme.typography.bodySmall, maxLines = 3, overflow = TextOverflow.Ellipsis)
+            }
+            if (settingsRoute != null && openSettings != null) {
+                androidx.compose.material3.FilledTonalButton(onClick = { onBeforeOpen(); openSettings(settingsRoute) }) {
+                    Text(stringResource(R.string.homelab_service_open_settings))
+                }
+            }
+        }
+    }
+}
+
+private val ONE_SHOT_RETRY_DELAYS = listOf(3.seconds, 10.seconds, 30.seconds, 60.seconds)
 
 /** Last good [rememberServiceData] values by cache key; see its `cacheKey`. */
 private val serviceDataCache = java.util.concurrent.ConcurrentHashMap<String, Any>()
@@ -636,8 +685,11 @@ internal fun HomelabDialog(
     /** A button to the service's full page, for summary dialogs. */
     openLabel: String? = null,
     onOpen: (() -> Unit)? = null,
+    /** The connected app's settings, offered when a load in the dialog fails. */
+    settingsRoute: String? = null,
     content: @Composable ColumnScope.() -> Unit
 ) {
+    val failures = remember { androidx.compose.runtime.mutableStateMapOf<Any, String>() }
     AlertDialog(
         onDismissRequest = onDismiss,
         stableHeight = true,
@@ -659,12 +711,15 @@ internal fun HomelabDialog(
                         modifier = Modifier.height(androidx.compose.foundation.layout.IntrinsicSize.Min)
                     )
                 }
+                if (settingsRoute != null) ServiceFailureBanner(failures, settingsRoute, onBeforeOpen = onDismiss)
                 val scroll = rememberScrollState()
-                Column(
-                    Modifier.weight(1f).fadingEdges(scroll).verticalScroll(scroll),
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
-                    content = content
-                )
+                androidx.compose.runtime.CompositionLocalProvider(LocalServiceFailures provides failures.takeIf { settingsRoute != null }) {
+                    Column(
+                        Modifier.weight(1f).fadingEdges(scroll).verticalScroll(scroll),
+                        verticalArrangement = Arrangement.spacedBy(10.dp),
+                        content = content
+                    )
+                }
             }
         },
         confirmButton = {

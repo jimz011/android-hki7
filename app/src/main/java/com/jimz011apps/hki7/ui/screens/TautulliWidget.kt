@@ -169,6 +169,7 @@ private fun TautulliDialog(widget: HKIHomelabWidget, client: TautulliClient, def
     var tab by remember { mutableStateOf("now") }
     var days by remember { mutableStateOf(defaultDays) }
     HomelabDialog(
+        settingsRoute = connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.TAUTULLI),
         title = widget.title ?: stringResource(R.string.homelab_tautulli_title),
         icon = "mdi:chart-box-outline",
         tabs = listOf(

@@ -3677,10 +3677,10 @@ openbooks_no_results,,No books found,未找到书籍,
 openbooks_results,,Results,结果,
 openbooks_all_formats,,All,全部,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,已请求 %1$s。到达后会立即保存到此手机。,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,已将 %1$s 保存到 Downloads,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,已保存 %1$s,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,此手机上,
 openbooks_no_reader,,No app on this phone can open this file.,此手机上没有可以打开此文件的应用。,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.",按书名或作者搜索。选择一个结果，书会下载到 Downloads/OpenBooks。,
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,按书名或作者搜索。选择一个结果，书会保存到上方显示的文件夹。,
 app_lock_settings_title,,App lock,应用锁,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages",PIN、生物识别和已锁定页面,
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.",你的 PIN 和锁定设置只保存在此设备上，仅属于你自己的账户。它们不会被备份，不会与家人共享，也不会发送到 Home Assistant。,don't translate Home Assistant
@@ -3715,7 +3715,7 @@ app_lock_pages_locked,,Locked pages: %1$d,已锁定页面：%1$d,app fills in %1
 app_lock_change_pin,,Change PIN,更改 PIN,
 app_lock_remove_pin,,Remove PIN,移除 PIN,
 app_lock_forgot_pin,,Forgot PIN,忘记 PIN,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,使用此设备的屏幕锁确认身份以移除 PIN。应用锁和所有页面锁都会关闭。,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,使用此设备的屏幕锁确认身份以移除应用 PIN。应用锁和使用应用 PIN 的页面锁会关闭；有自己 PIN 的页面仍保持锁定。,
 app_lock_reset,,Remove PIN,移除 PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,移除 HKI 7 的 PIN,don't translate HKI 7
 app_lock_open_settings,,App lock settings,应用锁设置,
@@ -3723,7 +3723,21 @@ page_lock_section,,Lock,锁,
 page_lock_section_body,,Protect this page with your PIN,用你的 PIN 保护此页面,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",锁定的页面在显示前会要求输入 PIN 或使用生物识别。锁定是个人的：仅在此设备上、对你的账户生效。,
 page_lock_toggle,,Lock this page,锁定此页面,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,应用进入后台后，已解锁的页面会重新锁定,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,显示此页面前要求输入 PIN 或使用生物识别,
+openbooks_save_to,,Save books to,书籍保存到,
+openbooks_default_folder,,"Downloads, OpenBooks",Downloads/OpenBooks,
+openbooks_change_folder,,Change,更改,
+stash_fullscreen,,Full screen,全屏,
+page_lock_pin,,PIN for this page,此页面的 PIN,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",应用 PIN，或仅用于此页面的 PIN,
+page_lock_use_app_pin,,App PIN,应用 PIN,
+page_lock_own_pin,,Own PIN,独立 PIN,
+page_lock_change_pin,,Change page PIN,更改页面 PIN,
+page_lock_delay,,Lock again after leaving,离开后重新锁定,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,离开此页面多久后需要再次验证。离开 HKI 7 也算离开页面。,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,立即,
+page_lock_delay_with_app,,With the app,随应用一起,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,使用此设备的屏幕锁确认身份以移除此页面的锁定和 PIN。,
 logs_title,,Connection log,连接日志,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,应用程序与 Home Assistant 的连接做了什么,don't translate Home Assistant
 logs_empty,,Connection log,连接日志,
@@ -3910,6 +3924,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich 是一款新的联网应用程序。将 Immich 小部件添加为相框、网格或库统计数据，其中包含来自当天、最近、随机、收藏夹、相册或人物的图片。点击它即可浏览回忆、相册和人物，播放视频并标记收藏夹。,
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",新增四个带有专属小部件的已连接应用。MeTube：跟踪下载队列，并可从任意应用的分享菜单直接发送链接。Tautulli：谁在 Plex 上看什么、历史记录和最常观看。Duplicacy：备份状态、存储增长以及启动备份。your_spotify：按时间段显示你的热门艺人、歌曲和专辑以及最近播放。,
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.",使用 PIN 或生物识别锁定整个应用或单个页面，仅由你本人设置，并且只保存在你的手机上。新功能：Stash 页面和小组件、OpenBooks 直接下载到手机、完整的 Immich 页面、失去连接的小组件上的设置按钮、圆形温控表盘上的加减按钮，以及所有 Unraid 容器的重启。,
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.",每个锁定的页面都可以有自己的 PIN，并在你离开后立即重新锁定。单点登录（Authentik 等）现在会保持登录，Stash 在带时间轴和全屏的完整播放器中播放，OpenBooks 保存到你选择的文件夹，失去连接的小组件在对话框中也会显示设置按钮。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

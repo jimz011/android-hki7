@@ -3727,10 +3727,10 @@ openbooks_no_results,,No books found,לא נמצאו ספרים,
 openbooks_results,,Results,תוצאות,
 openbooks_all_formats,,All,כֹּל,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,ביקש %1$s. זה נשמר בטלפון הזה ברגע שהוא מגיע.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,%1$s נשמר בהורדות,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s נשמר,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,בטלפון הזה,
 openbooks_no_reader,,No app on this phone can open this file.,אף אפליקציה בטלפון זה לא יכולה לפתוח את הקובץ הזה.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","חפש לפי כותרת או מחבר. בחר תוצאה והספר יוריד להורדות, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,חפשו לפי כותרת או מחבר. בחרו תוצאה והספר יישמר בתיקייה המוצגת למעלה.,
 app_lock_settings_title,,App lock,נעילת אפליקציה,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, ביומטריה ודפים נעולים",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","ה-PIN והמנעולים שלך נשמרים רק במכשיר הזה, לחשבון שלך. הם לא מגובים, לא משותפים עם המשפחה שלך ולא נשלחים אל Home Assistant.",don't translate Home Assistant
@@ -3765,7 +3765,7 @@ app_lock_pages_locked,,Locked pages: %1$d,דפים נעולים: %1$d,app fills 
 app_lock_change_pin,,Change PIN,שנה PIN,
 app_lock_remove_pin,,Remove PIN,הסר את ה-PIN,
 app_lock_forgot_pin,,Forgot PIN,שכחת PIN,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,ודא שזה אתה עם נעילת המסך של המכשיר הזה כדי להסיר את ה-PIN. נעילת האפליקציה וכל נעילות הדפים כבויות.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,אשרו את זהותכם עם נעילת המסך של המכשיר כדי להסיר את קוד ה-PIN של האפליקציה. נעילת האפליקציה ונעילות הדפים שמשתמשות בקוד האפליקציה יכובו; דפים עם קוד משלהם יישארו נעולים.,
 app_lock_reset,,Remove PIN,הסר את ה-PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,הסר את ה-PIN HKI 7,don't translate HKI 7
 app_lock_open_settings,,App lock settings,הגדרות נעילת אפליקציה,
@@ -3773,7 +3773,21 @@ page_lock_section,,Lock,לִנְעוֹל,
 page_lock_section_body,,Protect this page with your PIN,הגן על דף זה באמצעות ה-PIN שלך,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","דף נעול מבקש את ה-PIN או הביומטרי שלך לפני שהוא מופיע. הנעילה היא אישית: היא חלה רק על המכשיר הזה, עבור החשבון שלך.",
 page_lock_toggle,,Lock this page,נעל את הדף הזה,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,דפים לא נעולים ננעלים שוב כשהאפליקציה הייתה ברקע,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,לבקש קוד PIN או זיהוי ביומטרי לפני הצגת הדף,
+openbooks_save_to,,Save books to,שמירת ספרים ב,
+openbooks_default_folder,,"Downloads, OpenBooks","הורדות, OpenBooks",
+openbooks_change_folder,,Change,לְשַׁנוֹת,
+stash_fullscreen,,Full screen,מסך מלא,
+page_lock_pin,,PIN for this page,קוד PIN לדף הזה,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses","קוד האפליקציה, או קוד לדף הזה בלבד",
+page_lock_use_app_pin,,App PIN,קוד האפליקציה,
+page_lock_own_pin,,Own PIN,קוד משלו,
+page_lock_change_pin,,Change page PIN,שינוי קוד הדף,
+page_lock_delay,,Lock again after leaving,נעילה מחדש אחרי היציאה,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,כמה זמן אפשר להיות מחוץ לדף לפני שיבקש שוב. יציאה מ-HKI 7 נחשבת ליציאה מהדף.,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,מִיָד,
+page_lock_delay_with_app,,With the app,יחד עם האפליקציה,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,אשרו את זהותכם עם נעילת המסך של המכשיר כדי להסיר את הנעילה ואת הקוד של הדף הזה.,
 logs_title,,Connection log,יומן חיבורים,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,מה עשה החיבור של האפליקציה ל-Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,יומן חיבורים,
@@ -3962,6 +3976,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich היא אפליקציה מחוברת חדשה. הוסף את הווידג'ט של Immich כמסגרת תמונה, רשת או סטטיסטיקה של ספרייה, עם תמונות מהיום הזה, אחרונים, אקראי, מועדפים, אלבום או אדם. הקש עליו כדי לעיין בזיכרונות, אלבומים ואנשים, לנגן סרטונים ולסמן למועדפים.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","ארבע אפליקציות מחוברות חדשות עם ווידג׳טים משלהן. MeTube: מעקב אחר תור ההורדות ושליחת קישורים ישירות מתפריט השיתוף של כל אפליקציה. Tautulli: מי צופה במה ב-Plex, היסטוריה והנצפים ביותר. Duplicacy: מצב הגיבויים, גידול האחסון והפעלת גיבוי. your_spotify: האמנים, השירים והאלבומים המובילים שלך לפי תקופה ומה שהשמעת לאחרונה.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","נעלו את האפליקציה או דפים בודדים באמצעות קוד PIN או זיהוי ביומטרי, שרק אתם מגדירים ונשמרים רק בטלפון שלכם. חדש: דף ווידג׳ט של Stash, הורדות OpenBooks ישירות לטלפון, דף Immich מלא, כפתור הגדרות בווידג׳טים שאיבדו את החיבור, כפתורי פלוס ומינוס בחוגות האקלים העגולות והפעלה מחדש לכל קונטיינר של Unraid.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","לכל דף נעול יכול להיות קוד PIN משלו, והוא יכול להינעל מחדש ברגע שיוצאים ממנו. כניסה יחידה (Authentik ודומיו) נשארת עכשיו מחוברת, Stash מתנגן בנגן מלא עם ציר זמן ומסך מלא, OpenBooks שומר בתיקייה שתבחרו, ווידג׳טים שאיבדו את החיבור מציגים כפתור הגדרות גם בחלון שלהם.",
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

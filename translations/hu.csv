@@ -3677,10 +3677,10 @@ openbooks_no_results,,No books found,Nem található könyv,
 openbooks_results,,Results,Eredmények,
 openbooks_all_formats,,All,Minden,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,"Kért %1$s. Amint megérkezik, a rendszer elmenti erre a telefonra.",app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,%1$s mentve a Letöltések közé,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s mentve,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Ezen a telefonon,
 openbooks_no_reader,,No app on this phone can open this file.,Ezen a telefonon egyetlen alkalmazás sem tudja megnyitni ezt a fájlt.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Keresés cím vagy szerző szerint. Válasszon egy eredményt, és a könyv letöltődik a Letöltések, OpenBooks mappába.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,"Keress cím vagy szerző alapján. Válassz egy találatot, és a könyv a fent látható mappába kerül.",
 app_lock_settings_title,,App lock,Alkalmazászár,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN kód, biometrikus adatok és zárolt oldalak",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","A PIN-kódot és a zárakat csak ezen az eszközön tároljuk, saját fiókjához. Nincs biztonsági mentésük, nem osztják meg a családjával, és nem küldik el a Home Assistant címre.",don't translate Home Assistant
@@ -3715,7 +3715,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Zárolt oldalak: %1$d,app fills in %1$
 app_lock_change_pin,,Change PIN,PIN módosítása,
 app_lock_remove_pin,,Remove PIN,Távolítsa el a PIN-kódot,
 app_lock_forgot_pin,,Forgot PIN,Elfelejtette a PIN-kódot,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,A PIN-kód eltávolításához erősítse meg személyazonosságát az eszköz képernyőzárával. Az alkalmazászár és az összes oldalzár ki van kapcsolva.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,Igazold magad az eszköz képernyőzárával az alkalmazás PIN-kódjának törléséhez. Az alkalmazászár és az alkalmazás PIN-kódját használó oldalzárak kikapcsolnak; a saját PIN-kóddal rendelkező oldalak zárva maradnak.,
 app_lock_reset,,Remove PIN,Távolítsa el a PIN-kódot,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Távolítsa el a HKI 7 PIN-kódot,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Alkalmazászár beállításai,
@@ -3723,7 +3723,21 @@ page_lock_section,,Lock,Zár,
 page_lock_section_body,,Protect this page with your PIN,Védje meg ezt az oldalt PIN-kóddal,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","A lezárt oldal megjelenése előtt a PIN-kódot vagy a biometrikus adatokat kéri. A zár személyes jellegű: csak erre az eszközre vonatkozik, az Ön fiókjára.",
 page_lock_toggle,,Lock this page,Zárd be ezt az oldalt,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"A feloldott oldalak ismét zárolódnak, ha az alkalmazás a háttérben működik",
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,PIN-kód vagy biometria kérése az oldal megjelenítése előtt,
+openbooks_save_to,,Save books to,Könyvek mentése ide,
+openbooks_default_folder,,"Downloads, OpenBooks","Letöltések, OpenBooks",
+openbooks_change_folder,,Change,Változás,
+stash_fullscreen,,Full screen,Teljes képernyő,
+page_lock_pin,,PIN for this page,Az oldal PIN-kódja,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",Az alkalmazás PIN-kódja vagy csak ennek az oldalnak a PIN-kódja,
+page_lock_use_app_pin,,App PIN,Alkalmazás PIN,
+page_lock_own_pin,,Own PIN,Saját PIN,
+page_lock_change_pin,,Change page PIN,Oldal PIN-kódjának módosítása,
+page_lock_delay,,Lock again after leaving,Újrazárás az elhagyás után,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,"Mennyi ideig lehetsz távol az oldaltól, mielőtt újra kér. A HKI 7 elhagyása az oldal elhagyásának számít.",don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Azonnal,
+page_lock_delay_with_app,,With the app,Az alkalmazással együtt,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Igazold magad az eszköz képernyőzárával az oldal zárjának és PIN-kódjának törléséhez.,
 logs_title,,Connection log,Csatlakozási napló,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Mit csinál az alkalmazás Home Assistant kapcsolata,don't translate Home Assistant
 logs_empty,,Connection log,Csatlakozási napló,
@@ -3910,6 +3924,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Az Immich egy új csatlakoztatott alkalmazás. Adja hozzá az Immich widgetet képkeretként, rácsként vagy könyvtári statisztikaként, ezen a napon képekkel, legutóbbi, véletlenszerű, kedvencek, album vagy személy képeivel. Koppintson rá az emlékek, albumok és személyek böngészéséhez, videók lejátszásához és kedvencek megjelöléséhez.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Négy új csatlakoztatott alkalmazás saját widgetekkel. MeTube: kövesse a letöltési sort, és küldjön linkeket bármely alkalmazás megosztás menüjéből. Tautulli: ki mit néz a Plexen, előzmények és legnézettebbek. Duplicacy: biztonsági mentések állapota, tárhely növekedése és mentés indítása. your_spotify: kedvenc előadói, dalai és albumai időszakonként, valamint amit legutóbb hallgatott.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Zárold le az alkalmazást vagy egyes oldalakat PIN-kóddal vagy biometriával, amelyet csak te állíthatsz be, és csak a telefonodon tárolódik. Újdonságok: Stash oldal és widget, az OpenBooks közvetlenül a telefonra tölt le, teljes Immich oldal, Beállítások gomb a kapcsolatukat vesztett widgeteken, plusz és mínusz gombok a kerek klímatárcsákon, valamint újraindítás minden Unraid konténerhez.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Minden zárolt oldalnak lehet saját PIN-kódja, és azonnal újra zárolódhat, amint elhagyod. Az egyszeri bejelentkezés (Authentik és hasonlók) mostantól bejelentkezve marad, a Stash teljes lejátszóban fut idővonallal és teljes képernyővel, az OpenBooks a választott mappába ment, a kapcsolatukat vesztett widgetek pedig a párbeszédablakukban is mutatnak Beállítások gombot.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

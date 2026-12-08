@@ -3677,10 +3677,10 @@ openbooks_no_results,,No books found,,needs translation
 openbooks_results,,Results,,needs translation
 openbooks_all_formats,,All,,needs translation
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,,needs translation; app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,,needs translation; app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,,needs translation; app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,,needs translation
 openbooks_no_reader,,No app on this phone can open this file.,,needs translation
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.",,needs translation
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,,needs translation
 app_lock_settings_title,,App lock,,needs translation
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages",,needs translation
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.",,needs translation; don't translate Home Assistant
@@ -3715,7 +3715,7 @@ app_lock_pages_locked,,Locked pages: %1$d,,needs translation; app fills in %1$d 
 app_lock_change_pin,,Change PIN,,needs translation
 app_lock_remove_pin,,Remove PIN,,needs translation
 app_lock_forgot_pin,,Forgot PIN,,needs translation
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,,needs translation
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,,needs translation
 app_lock_reset,,Remove PIN,,needs translation
 app_lock_reset_prompt,,Remove the HKI 7 PIN,,needs translation; don't translate HKI 7
 app_lock_open_settings,,App lock settings,,needs translation
@@ -3723,7 +3723,21 @@ page_lock_section,,Lock,,needs translation
 page_lock_section_body,,Protect this page with your PIN,,needs translation
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",,needs translation
 page_lock_toggle,,Lock this page,,needs translation
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,,needs translation
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,,needs translation
+openbooks_save_to,,Save books to,,needs translation
+openbooks_default_folder,,"Downloads, OpenBooks",,needs translation
+openbooks_change_folder,,Change,,needs translation
+stash_fullscreen,,Full screen,,needs translation
+page_lock_pin,,PIN for this page,,needs translation
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",,needs translation
+page_lock_use_app_pin,,App PIN,,needs translation
+page_lock_own_pin,,Own PIN,,needs translation
+page_lock_change_pin,,Change page PIN,,needs translation
+page_lock_delay,,Lock again after leaving,,needs translation
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,,needs translation; don't translate HKI 7
+page_lock_delay_immediately,,Immediately,,needs translation
+page_lock_delay_with_app,,With the app,,needs translation
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,,needs translation
 logs_title,,Connection log,,needs translation
 logs_subtitle,,What the app's connection to Home Assistant has been doing,,needs translation; don't translate Home Assistant
 logs_empty,,Connection log,,needs translation
@@ -3910,6 +3924,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",,needs translation
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",,needs translation
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.",,needs translation
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.",,needs translation
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,,needs translation; app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,,needs translation

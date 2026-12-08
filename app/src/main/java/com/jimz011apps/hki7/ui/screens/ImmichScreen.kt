@@ -79,7 +79,11 @@ fun ImmichScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                 .padding(start = 16.dp, end = 16.dp, top = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            ImmichLibraryBody(client, state)
+            val failures = androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateMapOf<Any, String>() }
+            ServiceFailureBanner(failures, com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH)
+            androidx.compose.runtime.CompositionLocalProvider(LocalServiceFailures provides failures) {
+                ImmichLibraryBody(client, state)
+            }
             Spacer(Modifier.fillMaxWidth().height(96.dp + LocalMediaPlayerBarInset.current))
         }
     }

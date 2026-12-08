@@ -23,6 +23,8 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
+import androidx.compose.material3.Surface
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -76,6 +78,8 @@ import com.jimz011apps.hki7.ui.components.itemCornerShape
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
 import kotlinx.coroutines.delay
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.DisposableEffect
 import kotlinx.coroutines.launch
 import kotlin.time.Duration.Companion.minutes
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
@@ -289,12 +293,25 @@ fun StashScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
             }
             return@HKIPage
         }
+        // Back steps out of a performer, a studio or a search before it leaves the page.
+        if ((performer != null || studio != null || searched != null) && com.jimz011apps.hki7.ui.components.LocalPageOnScreen.current) {
+            androidx.activity.compose.BackHandler {
+                when {
+                    performer != null -> performer = null
+                    studio != null -> studio = null
+                    else -> { searched = null; query = "" }
+                }
+            }
+        }
         Column(
             Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(start = 16.dp, end = 16.dp, top = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             val p = performer
             val st = studio
+            val failures = remember { androidx.compose.runtime.mutableStateMapOf<Any, String>() }
+            ServiceFailureBanner(failures, connectedServiceSettingsRoute(ConnectedService.STASH))
+            androidx.compose.runtime.CompositionLocalProvider(LocalServiceFailures provides failures) {
             when {
                 searched != null -> StashSceneSection(client, StashSort.RECENT, blur, query = searched, onOpen = { open = it })
                 p != null -> {
@@ -307,17 +324,18 @@ fun StashScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                 }
                 tab == STASH_TAB_PERFORMERS -> {
                     val data = rememberServiceData(key = "performers", every = null, initial = emptyList<StashTile>()) { client.performers(60) }
-                    StashTiles(data.value, data.error, data.loading, circle = true, blur = blur) { performer = it }
+                    StashTiles(data.value, data.error, data.loading, circle = true, blur = blur, onRetry = data.refresh) { performer = it }
                 }
                 tab == STASH_TAB_STUDIOS -> {
                     val data = rememberServiceData(key = "studios", every = null, initial = emptyList<StashTile>()) { client.studios(60) }
-                    StashTiles(data.value, data.error, data.loading, circle = false, blur = blur) { studio = it }
+                    StashTiles(data.value, data.error, data.loading, circle = false, blur = blur, onRetry = data.refresh) { studio = it }
                 }
                 else -> StashSceneSection(
                     client,
                     when (tab) { STASH_TAB_PLAYED -> StashSort.PLAYED; STASH_TAB_RANDOM -> StashSort.RANDOM; else -> StashSort.RECENT },
                     blur, onOpen = { open = it }
                 )
+            }
             }
             Spacer(Modifier.fillMaxWidth().height(96.dp + LocalMediaPlayerBarInset.current))
         }
@@ -351,7 +369,11 @@ private fun ColumnScope.StashSceneSection(
         client.scenes(sort, count = 60, query = query, performerId = performerId, studioId = studioId)
     }
     if (data.value.isEmpty()) {
-        HomelabEmptyState("mdi:filmstrip-box-multiple", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.stash_no_scenes))
+        HomelabEmptyState(
+            "mdi:filmstrip-box-multiple",
+            data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.stash_no_scenes),
+            onRetry = data.refresh.takeIf { !data.loading },
+        )
         return
     }
     data.value.chunked(2).forEach { pair ->
@@ -385,10 +407,10 @@ private fun StashSceneTile(scene: StashScene, blur: Boolean, modifier: Modifier,
 }
 
 @Composable
-private fun StashTiles(items: List<StashTile>, error: String?, loading: Boolean, circle: Boolean, blur: Boolean, onOpen: (StashTile) -> Unit) {
+private fun StashTiles(items: List<StashTile>, error: String?, loading: Boolean, circle: Boolean, blur: Boolean, onRetry: () -> Unit = {}, onOpen: (StashTile) -> Unit) {
     val appColors = LocalHKIAppColors.current
     if (items.isEmpty()) {
-        HomelabEmptyState(if (circle) "mdi:account-star" else "mdi:domain", error ?: stringResource(if (loading) R.string.homelab_loading else R.string.stash_no_scenes))
+        HomelabEmptyState(if (circle) "mdi:account-star" else "mdi:domain", error ?: stringResource(if (loading) R.string.homelab_loading else R.string.stash_no_scenes), onRetry = onRetry.takeIf { !loading })
         return
     }
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -427,6 +449,15 @@ private fun StashSceneDialog(client: StashClient, scene: StashScene, onDismiss: 
     val appColors = LocalHKIAppColors.current
     val context = LocalContext.current
     var playing by remember(scene.id) { mutableStateOf(false) }
+    // Where the inline player picks up again, and (while set) where the full-screen one starts.
+    var resumeAt by remember(scene.id) { mutableIntStateOf(0) }
+    var fullscreenAt by remember(scene.id) { mutableStateOf<Int?>(null) }
+    fullscreenAt?.let { start ->
+        StashFullscreenPlayer(client, scene, start) { pos ->
+            resumeAt = pos
+            fullscreenAt = null
+        }
+    }
     AlertDialog(
         onDismissRequest = onDismiss,
         dismissOnTapOutside = true,
@@ -434,11 +465,25 @@ private fun StashSceneDialog(client: StashClient, scene: StashScene, onDismiss: 
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Box(Modifier.fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(12.dp)).background(Color.Black), contentAlignment = Alignment.Center) {
-                    val video = if (playing) scene.stream else scene.preview
-                    if (video != null) {
-                        StashVideo(client, video, loop = !playing, controls = playing, poster = scene.screenshot)
-                    } else {
-                        scene.screenshot?.let { AsyncImage(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+                    val stream = scene.stream
+                    when {
+                        playing && stream != null && fullscreenAt == null -> StashPlayer(
+                            client, stream, scene.screenshot, startAt = resumeAt, fullscreen = false,
+                            onFullscreen = { pos -> fullscreenAt = pos },
+                        )
+                        else -> {
+                            // The animated preview (or the still) with a Play button: nothing real
+                            // plays until it is asked for.
+                            val preview = scene.preview
+                            if (preview != null && !playing) StashVideo(client, preview, loop = true, controls = false, poster = scene.screenshot)
+                            else scene.screenshot?.let { AsyncImage(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+                            if (stream != null && !playing) {
+                                Surface(
+                                    shape = CircleShape, color = Color.Black.copy(alpha = 0.55f),
+                                    modifier = Modifier.size(64.dp).clip(CircleShape).clickable { playing = true }
+                                ) { Box(contentAlignment = Alignment.Center) { MdiIcon("mdi:play", tint = Color.White, size = 40.dp) } }
+                            }
+                        }
                     }
                 }
                 val facts = listOfNotNull(
@@ -454,8 +499,9 @@ private fun StashSceneDialog(client: StashClient, scene: StashScene, onDismiss: 
                     }
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    if (!playing && scene.stream != null) Button(onClick = { playing = true }) {
-                        MdiIcon("mdi:play", size = 18.dp); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.stash_play))
+                    if (scene.stream != null) Button(onClick = { if (playing) fullscreenAt = resumeAt else { playing = true } }) {
+                        MdiIcon(if (playing) "mdi:fullscreen" else "mdi:play", size = 18.dp); Spacer(Modifier.width(6.dp))
+                        Text(stringResource(if (playing) R.string.stash_fullscreen else R.string.stash_play))
                     }
                     OutlinedButton(onClick = {
                         runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(client.webUrl(scene.id))).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
@@ -489,4 +535,177 @@ private fun StashVideo(client: StashClient, url: String, loop: Boolean, controls
             modifier = Modifier.fillMaxSize()
         )
     }
+}
+
+private fun formatPlayerTime(ms: Int): String {
+    val total = (ms / 1000).coerceAtLeast(0)
+    val h = total / 3600
+    return if (h > 0) "%d:%02d:%02d".format(h, (total % 3600) / 60, total % 60) else "%d:%02d".format(total / 60, total % 60)
+}
+
+/**
+ * The scene itself, with its own controls over the picture (the platform MediaController places
+ * its popup badly inside dialogs): timeline, 10 s back and forward, play/pause and full screen.
+ * Tapping the picture shows or hides them; while playing they fade out after a few seconds.
+ */
+@Composable
+private fun StashPlayer(
+    client: StashClient,
+    url: String,
+    poster: String?,
+    startAt: Int,
+    fullscreen: Boolean,
+    onFullscreen: (Int) -> Unit,
+    onPosition: (Int) -> Unit = {},
+) {
+    var failed by remember(url) { mutableStateOf(false) }
+    var video by remember { mutableStateOf<android.widget.VideoView?>(null) }
+    var playing by remember { mutableStateOf(false) }
+    var position by remember { mutableIntStateOf(startAt) }
+    var duration by remember { mutableIntStateOf(0) }
+    var dragging by remember { mutableStateOf<Float?>(null) }
+    var controls by remember { mutableStateOf(true) }
+    var lastTouch by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    val latestPosition by androidx.compose.runtime.rememberUpdatedState(onPosition)
+    LaunchedEffect(video) {
+        val v = video ?: return@LaunchedEffect
+        while (true) {
+            runCatching {
+                if (dragging == null) position = v.currentPosition
+                if (v.duration > 0) duration = v.duration
+                playing = v.isPlaying
+                latestPosition(position)
+            }
+            if (playing && controls && dragging == null && System.currentTimeMillis() - lastTouch > 3500) controls = false
+            delay(250)
+        }
+    }
+    fun touch() { lastTouch = System.currentTimeMillis() }
+    fun toggle() { video?.let { v -> if (v.isPlaying) v.pause() else v.start() }; touch() }
+    fun seekBy(delta: Int) {
+        val v = video ?: return
+        val target = (v.currentPosition + delta).coerceIn(0, v.duration.takeIf { it > 0 } ?: Int.MAX_VALUE)
+        v.seekTo(target); position = target; touch()
+    }
+    if (failed) {
+        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            poster?.let { AsyncImage(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+            MdiIcon("mdi:alert-circle-outline", tint = Color.White, size = 36.dp)
+        }
+        return
+    }
+    Box(Modifier.fillMaxSize().background(Color.Black)) {
+        androidx.compose.runtime.key(url) {
+            androidx.compose.ui.viewinterop.AndroidView(
+                factory = { ctx ->
+                    android.widget.VideoView(ctx).apply {
+                        setOnErrorListener { _, _, _ -> failed = true; true }
+                        setOnPreparedListener { mp ->
+                            duration = mp.duration
+                            if (startAt > 0) seekTo(startAt)
+                            start()
+                        }
+                        setOnCompletionListener { playing = false; controls = true }
+                        setVideoURI(Uri.parse(url), client.headers())
+                        video = this
+                    }
+                },
+                onRelease = { it.stopPlayback(); video = null },
+                modifier = Modifier.align(Alignment.Center).fillMaxWidth().aspectRatio(16f / 9f, matchHeightConstraintsFirst = fullscreen)
+            )
+        }
+        // Tap anywhere on the picture to show or hide the controls.
+        Box(Modifier.fillMaxSize().clickable(
+            interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }, indication = null
+        ) { controls = !controls; touch() })
+        if (video != null && duration == 0) {
+            androidx.compose.material3.CircularProgressIndicator(color = Color.White, modifier = Modifier.align(Alignment.Center).size(32.dp))
+        }
+        androidx.compose.animation.AnimatedVisibility(
+            visible = controls, enter = androidx.compose.animation.fadeIn(), exit = androidx.compose.animation.fadeOut(),
+            modifier = Modifier.fillMaxSize()
+        ) {
+            Box(Modifier.fillMaxSize()) {
+                Row(Modifier.align(Alignment.Center), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(20.dp)) {
+                    StashRoundButton("mdi:rewind-10", 44.dp) { seekBy(-10_000) }
+                    StashRoundButton(if (playing) "mdi:pause" else "mdi:play", 60.dp) { toggle() }
+                    StashRoundButton("mdi:fast-forward-10", 44.dp) { seekBy(10_000) }
+                }
+                Column(
+                    Modifier.align(Alignment.BottomCenter).fillMaxWidth()
+                        .background(androidx.compose.ui.graphics.Brush.verticalGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.7f))))
+                        .padding(horizontal = 10.dp, vertical = 4.dp)
+                ) {
+                    androidx.compose.material3.Slider(
+                        value = dragging ?: if (duration > 0) position.toFloat() / duration else 0f,
+                        onValueChange = { dragging = it; touch() },
+                        onValueChangeFinished = {
+                            dragging?.let { f -> val target = (f * duration).toInt(); video?.seekTo(target); position = target }
+                            dragging = null; touch()
+                        },
+                        enabled = duration > 0,
+                        colors = androidx.compose.material3.SliderDefaults.colors(thumbColor = Color.White, activeTrackColor = Color.White, inactiveTrackColor = Color.White.copy(alpha = 0.3f)),
+                        modifier = Modifier.height(28.dp)
+                    )
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        val shown = dragging?.let { (it * duration).toInt() } ?: position
+                        Text("${formatPlayerTime(shown)} / ${formatPlayerTime(duration)}", color = Color.White, style = MaterialTheme.typography.labelSmall)
+                        Spacer(Modifier.weight(1f))
+                        androidx.compose.material3.IconButton(onClick = { onFullscreen(video?.currentPosition ?: position) }, modifier = Modifier.size(32.dp)) {
+                            MdiIcon(if (fullscreen) "mdi:fullscreen-exit" else "mdi:fullscreen", tint = Color.White, size = 24.dp)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun StashRoundButton(icon: String, size: androidx.compose.ui.unit.Dp, onClick: () -> Unit) {
+    Surface(shape = CircleShape, color = Color.Black.copy(alpha = 0.5f), modifier = Modifier.size(size).clip(CircleShape).clickable(onClick = onClick)) {
+        Box(contentAlignment = Alignment.Center) { MdiIcon(icon, tint = Color.White, size = size * 0.6f) }
+    }
+}
+
+/** Full screen: black, landscape, system bars hidden; back or the exit button returns to the dialog where it left off. */
+@Composable
+private fun StashFullscreenPlayer(client: StashClient, scene: StashScene, startAt: Int, onExit: (Int) -> Unit) {
+    val stream = scene.stream ?: return
+    var position by remember { mutableIntStateOf(startAt) }
+    val activity = LocalContext.current.findActivity()
+    DisposableEffect(activity) {
+        val previous = activity?.requestedOrientation
+        activity?.requestedOrientation = android.content.pm.ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        onDispose { if (previous != null) activity.requestedOrientation = previous }
+    }
+    androidx.compose.ui.window.Dialog(
+        onDismissRequest = { onExit(position) },
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false),
+    ) {
+        val window = (androidx.compose.ui.platform.LocalView.current.parent as? androidx.compose.ui.window.DialogWindowProvider)?.window
+        DisposableEffect(window) {
+            window?.let { w ->
+                w.setLayout(android.view.ViewGroup.LayoutParams.MATCH_PARENT, android.view.ViewGroup.LayoutParams.MATCH_PARENT)
+                androidx.core.view.WindowCompat.getInsetsController(w, w.decorView).apply {
+                    hide(androidx.core.view.WindowInsetsCompat.Type.systemBars())
+                    systemBarsBehavior = androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+                }
+            }
+            onDispose { }
+        }
+        Box(Modifier.fillMaxSize().background(Color.Black)) {
+            StashPlayer(
+                client, stream, scene.screenshot, startAt = startAt, fullscreen = true,
+                onFullscreen = { pos -> onExit(pos) },
+                onPosition = { position = it },
+            )
+        }
+    }
+}
+
+private tailrec fun android.content.Context.findActivity(): android.app.Activity? = when (this) {
+    is android.app.Activity -> this
+    is android.content.ContextWrapper -> baseContext.findActivity()
+    else -> null
 }

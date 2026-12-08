@@ -176,6 +176,7 @@ private fun SpotifyDialog(widget: HKIHomelabWidget, client: YourSpotifyClient, i
     var tab by remember { mutableStateOf(initialDisplay) }
     var period by remember { mutableStateOf(initialPeriod) }
     HomelabDialog(
+        settingsRoute = connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY),
         title = widget.title ?: stringResource(R.string.homelab_spotify_title),
         icon = "si:spotify",
         tabs = listOf(

@@ -3677,10 +3677,10 @@ openbooks_no_results,,No books found,Няма намерени книги,
 openbooks_results,,Results,Резултати,
 openbooks_all_formats,,All,Всички,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Поискано %1$s. Записва се на този телефон веднага щом пристигне.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Запазени %1$s в Изтегляния,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s е запазено,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,На този телефон,
 openbooks_no_reader,,No app on this phone can open this file.,Никое приложение на този телефон не може да отвори този файл.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Търсене по заглавие или автор. Изберете резултат и книгата се изтегля в Downloads, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,"Търсете по заглавие или автор. Изберете резултат и книгата се запазва в папката, показана по-горе.",
 app_lock_settings_title,,App lock,Заключване на приложението,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","ПИН, биометрия и заключени страници",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Вашият ПИН и ключалки се съхраняват само на това устройство, за вашия собствен акаунт. Те не се архивират, не се споделят със семейството ви и не се изпращат до Home Assistant.",don't translate Home Assistant
@@ -3715,7 +3715,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Заключени страници: %
 app_lock_change_pin,,Change PIN,Промяна на PIN,
 app_lock_remove_pin,,Remove PIN,Премахване на PIN,
 app_lock_forgot_pin,,Forgot PIN,Забравен ПИН,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,"Потвърдете, че сте вие със заключването на екрана на това устройство, за да премахнете ПИН кода. Заключването на приложението и всички заключвания на страници са изключени.",
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,"Потвърдете самоличността си със заключването на екрана на това устройство, за да премахнете ПИН кода на приложението. Заключването на приложението и заключванията на страници с ПИН кода на приложението се изключват; страниците със собствен ПИН остават заключени.",
 app_lock_reset,,Remove PIN,Премахване на PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Премахнете ПИН кода HKI 7,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Настройки за заключване на приложения,
@@ -3723,7 +3723,21 @@ page_lock_section,,Lock,Заключване,
 page_lock_section_body,,Protect this page with your PIN,Защитете тази страница с вашия ПИН,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Заключена страница изисква вашия ПИН или биометрични данни, преди да се покаже. Заключването е лично: прилага се само на това устройство, за вашия акаунт.",
 page_lock_toggle,,Lock this page,Заключете тази страница,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Отключените страници се заключват отново, когато приложението е било във фонов режим",
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Искане на ПИН или биометрия преди показване на тази страница,
+openbooks_save_to,,Save books to,Запазване на книги в,
+openbooks_default_folder,,"Downloads, OpenBooks","Изтегляния, OpenBooks",
+openbooks_change_folder,,Change,промяна,
+stash_fullscreen,,Full screen,Цял екран,
+page_lock_pin,,PIN for this page,ПИН за тази страница,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",ПИН кодът на приложението или ПИН само за тази страница,
+page_lock_use_app_pin,,App PIN,ПИН на приложението,
+page_lock_own_pin,,Own PIN,Собствен ПИН,
+page_lock_change_pin,,Change page PIN,Промяна на ПИН на страницата,
+page_lock_delay,,Lock again after leaving,Ново заключване след напускане,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,"Колко време можете да отсъствате от страницата, преди да поиска отново. Напускането на HKI 7 се брои за напускане на страницата.",don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Веднага,
+page_lock_delay_with_app,,With the app,С приложението,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,"Потвърдете самоличността си със заключването на екрана на това устройство, за да премахнете заключването и ПИН кода на тази страница.",
 logs_title,,Connection log,Дневник на връзката,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Какво прави връзката на приложението с Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Дневник на връзката,
@@ -3910,6 +3924,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich is a new connected app. Добавете приспособлението Immich като рамка за снимки, решетка или библиотечна статистика със снимки от На този ден, скорошни, произволни, любими, албум или човек. Tap it to browse memories, albums and people, play videos and mark favourites.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Още четири свързани приложения със собствени уиджети. MeTube: следете опашката за изтегляне и изпращайте връзки директно от менюто за споделяне на всяко приложение. Tautulli: кой какво гледа в Plex, история и най-гледани. Duplicacy: състояние на резервните копия, растеж на хранилището и стартиране на копие. your_spotify: вашите топ изпълнители, песни и албуми за период и последно слушаното.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Заключете приложението или отделни страници с ПИН или биометрия, настроени само от вас и пазени само на телефона ви. Ново: страница и уиджет за Stash, OpenBooks изтегля директно на телефона, пълна страница за Immich, бутон за настройки в уиджетите, загубили връзка, бутони плюс и минус на кръглите климатични регулатори и рестартиране на всеки контейнер в Unraid.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Всяка заключена страница може да има собствен ПИН и да се заключва отново веднага щом я напуснете. Единният вход (Authentik и подобни) вече остава влязъл, Stash се възпроизвежда в пълен плейър с времева линия и цял екран, OpenBooks запазва в избрана от вас папка, а уиджетите без връзка показват бутон за настройки и в своя прозорец.",
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,

@@ -158,6 +158,7 @@ internal fun serviceRequest(
     body: String? = null,
     contentType: String = "application/json",
     expectHtml: Boolean = false,
+    ssoRetried: Boolean = false,
 ): String {
     val connection = (URL(url).openConnection() as HttpURLConnection).apply {
         requestMethod = method
@@ -176,9 +177,18 @@ internal fun serviceRequest(
         if (body != null) connection.outputStream.use { it.write(body.toByteArray()) }
         val code = connection.responseCode
         val html = connection.contentType?.contains("html", ignoreCase = true) == true
-        if (code in 300..399 || (code in 200..299 && html && !expectHtml)) throw ServiceException(
+        keepSsoCookies(url, connection)
+        if (code in 300..399 || (code in 200..299 && html && !expectHtml)) {
+            // The proxy's own session ran out. With the identity provider's session still alive
+            // a browser gets a new one without asking; do the same once before giving up.
+            if (!ssoRetried && ssoSilentRefresh(url)) {
+                connection.disconnect()
+                return serviceRequest(serviceName, url, method, headers.filterKeys { !it.equals("Cookie", true) } + ssoCookieHeader(url), body, contentType, expectHtml, ssoRetried = true)
+            }
+            throw ServiceException(
             "A login page answered instead of $serviceName. Sign in to $serviceName in its settings, then try again."
-        )
+            )
+        }
         val text = (if (code in 200..299) connection.inputStream else connection.errorStream)?.bufferedReader()?.use { it.readText() }.orEmpty()
         if (code == 401 || code == 403) throw ServiceException("$serviceName refused the request ($code). Check the key.")
         if (code == 404) throw ServiceException("Not found (404). Is this the $serviceName address?")
@@ -203,3 +213,61 @@ fun formatServiceBytes(bytes: Double?): String? {
     while (value >= 1000 && i < units.lastIndex) { value /= 1000; i++ }
     return if (i == 0) "${value.toInt()} B" else "%.1f %s".format(value, units[i])
 }
+
+private fun ssoCookieHeader(url: String): Map<String, String> =
+    nzbHydraSignInCookies(url).takeIf { it.isNotEmpty() }?.let { c -> mapOf("Cookie" to c.entries.joinToString("; ") { "${it.key}=${it.value}" }) }.orEmpty()
+
+/**
+ * Stores cookies a response sets for a service behind single sign-on, so a proxy that renews its
+ * session on use (Authentik, Authelia, oauth2-proxy) keeps the renewed one instead of the original.
+ */
+private fun keepSsoCookies(url: String, connection: HttpURLConnection) {
+    val set = connection.headerFields.entries.filter { it.key?.equals("Set-Cookie", true) == true }.flatMap { it.value }
+    if (set.isEmpty()) return
+    runCatching {
+        val manager = android.webkit.CookieManager.getInstance()
+        if (manager.getCookie(url).isNullOrBlank()) return
+        set.forEach { manager.setCookie(url, it) }
+        manager.flush()
+    }
+}
+
+/**
+ * Follows the sign-on redirects for [target] like a browser would — carrying and storing cookies
+ * for every host on the way — without showing anything. It succeeds when the chain lands back on
+ * the service, which happens when the identity provider still knows the user. When it ends on a
+ * login page instead, the user has to sign in again in the service's settings.
+ */
+internal fun ssoSilentRefresh(target: String): Boolean = runCatching {
+    val manager = android.webkit.CookieManager.getInstance()
+    if (manager.getCookie(target).isNullOrBlank()) return@runCatching false // never signed in through the app
+    val targetHost = URL(target).host
+    var current = URL(target)
+    repeat(12) {
+        val connection = (current.openConnection() as HttpURLConnection).apply {
+            instanceFollowRedirects = false
+            connectTimeout = 10_000
+            readTimeout = 15_000
+            setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android) HKI7")
+            setRequestProperty("Accept", "text/html,application/xhtml+xml,*/*")
+            manager.getCookie(current.toString())?.let { setRequestProperty("Cookie", it) }
+        }
+        try {
+            val code = connection.responseCode
+            connection.headerFields.entries.filter { it.key?.equals("Set-Cookie", true) == true }
+                .flatMap { it.value }.forEach { manager.setCookie(current.toString(), it) }
+            if (code in 300..399) {
+                val location = connection.getHeaderField("Location") ?: return@runCatching false
+                current = URL(current, location)
+            } else {
+                manager.flush()
+                val path = current.path.orEmpty()
+                return@runCatching current.host == targetHost &&
+                    !path.contains("outpost.goauthentik.io") && !path.contains("/if/flow/") && !path.contains("/oauth2/")
+            }
+        } finally {
+            connection.disconnect()
+        }
+    }
+    false
+}.getOrDefault(false)

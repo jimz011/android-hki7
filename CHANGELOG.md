@@ -54,6 +54,13 @@ Items marked with \* require the HKI 7 Cloud Component integration.
 - The Downloads widget shows a delete button instead of the stop button, because it removes the item from the queue.
 - Fixed restricted family members seeing no tabs (Live, Controls, Events, Info) in a UniFi Protect camera dialog.
 - Returning to the app after hours in the background closes edge panels left half-open, which could leave an invisible layer blocking every touch.
+- **Page locks, each with its own PIN and timer.** A locked page uses the app PIN or a PIN of its own, and locks again immediately when you leave it (swiping to another page or leaving the app), after 30 s to 15 min, or together with the app. Pages track whether they are on screen, so a neighbour kept alive by the pager still counts as left. Turning a lock off, switching PIN or choosing a later timer asks for the page PIN; a forgotten page PIN is removed with the device screen lock. The system unlock prompt no longer re-locks the app behind it, and leaving the app for less than 5 s never costs a PIN.
+- **Single sign-on stays signed in.** Cookies a proxy renews (Authentik, Authelia, oauth2-proxy) are kept, and when the proxy session runs out the app follows the sign-on redirects itself, as a browser would, so it only asks you to sign in again when the identity provider session itself has ended.
+- Connected-app dialogs and the Immich and Stash pages show "Not connected" with the error and a Settings button when a load fails; OpenBooks offers Settings next to Connect again.
+- Stash: scenes show their animated preview with a Play button; playing opens a player with timeline, 10 s skip and full screen (landscape, system bars hidden, picks up where it was). One-off loads retry a few times when they fail, and empty lists offer Try again, which fixes the tabs staying empty after the page loaded before the network was up.
+- OpenBooks saves books to a folder you choose (asked on the first download, changeable in the dialog), falling back to Downloads/OpenBooks, and lists the books already there.
+- Back leaves an open Immich album or person, and a Stash performer, studio or search, before it leaves the page.
+- Fixed the squashed loading spinner when adding a MeTube link.
 
 ### From 1.3.3 (not released separately)
 

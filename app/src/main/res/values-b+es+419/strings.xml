@@ -4980,7 +4980,6 @@
     <string name="app_lock_delay_minutes">%1$d min</string>
     <string name="app_lock_delay_seconds">%1$d segundos</string>
     <string name="app_lock_enter_pin">Introduce tu PIN</string>
-    <string name="app_lock_forgot_body">Confirma que eres tú con el bloqueo de pantalla de este dispositivo para eliminar el PIN. El bloqueo de aplicaciones y todos los bloqueos de páginas están desactivados.</string>
     <string name="app_lock_forgot_pin">Olvidé mi PIN</string>
     <string name="app_lock_intro">Su PIN y sus bloqueos se conservan únicamente en este dispositivo, para su propia cuenta. No se realiza una copia de seguridad de ellos, no se comparten con su familia y no se envían a Home Assistant.</string>
     <string name="app_lock_new_pin">Nuevo PIN</string>
@@ -5024,7 +5023,6 @@
     <string name="openbooks_connected">Conectado</string>
     <string name="openbooks_connecting">Conectando</string>
     <string name="openbooks_disconnected">No conectado</string>
-    <string name="openbooks_intro">Búsqueda por título o autor. Elija un resultado y el libro se descargará en Descargas, OpenBooks.</string>
     <string name="openbooks_joining">Unirse al canal de libros, esto lleva unos segundos...</string>
     <string name="openbooks_no_reader">Ninguna aplicación en este teléfono puede abrir este archivo.</string>
     <string name="openbooks_no_results">No se encontraron libros</string>
@@ -5032,7 +5030,6 @@
     <string name="openbooks_reconnect">Conéctate de nuevo</string>
     <string name="openbooks_requested">Solicitado %1$s. Se guarda en este teléfono tan pronto como llega.</string>
     <string name="openbooks_results">Resultados</string>
-    <string name="openbooks_saved">Guardado %1$s en Descargas</string>
     <string name="openbooks_search_hint">Título o autor</string>
     <string name="openbooks_searching">Buscando, los resultados pueden tardar hasta un minuto...</string>
     <string name="openbooks_settings_intro">HKI 7 habla con OpenBooks directamente y guarda los libros que descarga en Descargas, OpenBooks en este teléfono. OpenBooks permite una conexión a la vez, así que cierre su página web mientras busca aquí.</string>
@@ -5042,7 +5039,6 @@
     <string name="page_lock_section_body">Protege esta página con tu PIN</string>
     <string name="page_lock_title">Esta página está bloqueada</string>
     <string name="page_lock_toggle">Bloquear esta página</string>
-    <string name="page_lock_toggle_body">Las páginas desbloqueadas se vuelven a bloquear cuando la aplicación ha estado en segundo plano.</string>
     <string name="settings_title_openbooks">Libros abiertos</string>
     <string name="settings_title_stash">Alijo</string>
     <string name="stash_blur">Vistas previas desenfocadas</string>
@@ -5067,4 +5063,22 @@
     <string name="stash_tab_random">Aleatorio</string>
     <string name="stash_tab_recent">Agregado recientemente</string>
     <string name="stash_tab_studios">Estudios</string>
+    <string name="app_lock_forgot_app_body">Confirma que eres tú con el bloqueo de pantalla de este dispositivo para quitar el PIN de la app. Se desactivan el bloqueo de la app y los bloqueos de página que usan el PIN de la app; las páginas con PIN propio siguen bloqueadas.</string>
+    <string name="openbooks_change_folder">Cambiar</string>
+    <string name="openbooks_default_folder">Descargas, OpenBooks</string>
+    <string name="openbooks_intro_folder">Busca por título o autor. Elige un resultado y el libro se guarda en la carpeta indicada arriba.</string>
+    <string name="openbooks_save_to">Guardar libros en</string>
+    <string name="openbooks_saved_file">%1$s guardado</string>
+    <string name="page_lock_change_pin">Cambiar PIN de la página</string>
+    <string name="page_lock_delay">Volver a bloquear al salir</string>
+    <string name="page_lock_delay_body">Cuánto tiempo puedes salir de esta página antes de que vuelva a pedirlo. Salir de HKI 7 cuenta como salir de la página.</string>
+    <string name="page_lock_delay_immediately">Inmediatamente</string>
+    <string name="page_lock_delay_with_app">Con la app</string>
+    <string name="page_lock_forgot_body">Confirma que eres tú con el bloqueo de pantalla de este dispositivo para quitar el bloqueo y el PIN de esta página.</string>
+    <string name="page_lock_own_pin">PIN propio</string>
+    <string name="page_lock_pin">PIN de esta página</string>
+    <string name="page_lock_pin_body">El PIN de la app o un PIN solo para esta página</string>
+    <string name="page_lock_toggle_summary">Pedir un PIN o biometría antes de mostrar esta página</string>
+    <string name="page_lock_use_app_pin">PIN de la app</string>
+    <string name="stash_fullscreen">Pantalla completa</string>
 </resources>

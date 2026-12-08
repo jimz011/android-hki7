@@ -3677,10 +3677,10 @@ openbooks_no_results,,No books found,ไม่พบหนังสือ,
 openbooks_results,,Results,ผลลัพธ์,
 openbooks_all_formats,,All,ทั้งหมด,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,ร้องขอ %1$s ระบบจะบันทึกลงในโทรศัพท์เครื่องนี้ทันทีที่มาถึง,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,บันทึก %1$s ในการดาวน์โหลดแล้ว,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,บันทึก %1$s แล้ว,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,บนโทรศัพท์เครื่องนี้,
 openbooks_no_reader,,No app on this phone can open this file.,ไม่มีแอปใดในโทรศัพท์เครื่องนี้ที่สามารถเปิดไฟล์นี้ได้,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","ค้นหาตามชื่อเรื่องหรือผู้แต่ง เลือกผลลัพธ์แล้วหนังสือจะถูกดาวน์โหลดไปที่ Downloads, OpenBooks",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,ค้นหาตามชื่อเรื่องหรือผู้แต่ง เลือกผลลัพธ์แล้วหนังสือจะถูกบันทึกในโฟลเดอร์ที่แสดงด้านบน,
 app_lock_settings_title,,App lock,ล็อคแอพ,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages",PIN ไบโอเมตริกซ์ และเพจที่ถูกล็อค,
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.",PIN และล็อคของคุณจะถูกเก็บไว้บนอุปกรณ์นี้เท่านั้นสำหรับบัญชีของคุณเอง สิ่งเหล่านี้ไม่ได้สำรองข้อมูล ไม่ได้แชร์กับครอบครัวของคุณ และไม่ได้ส่งไปที่ Home Assistant,don't translate Home Assistant
@@ -3715,7 +3715,7 @@ app_lock_pages_locked,,Locked pages: %1$d,เพจที่ถูกล็อ�
 app_lock_change_pin,,Change PIN,เปลี่ยนรหัส PIN,
 app_lock_remove_pin,,Remove PIN,ลบ PIN,
 app_lock_forgot_pin,,Forgot PIN,ลืมรหัส PIN,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,ยืนยันว่าเป็นคุณด้วยการล็อกหน้าจอของอุปกรณ์นี้เพื่อนำ PIN ออก การล็อคแอปและการล็อคหน้าทั้งหมดปิดอยู่,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,ยืนยันตัวตนด้วยการล็อกหน้าจอของอุปกรณ์นี้เพื่อลบ PIN ของแอป การล็อกแอปและการล็อกหน้าที่ใช้ PIN ของแอปจะถูกปิด ส่วนหน้าที่มี PIN ของตัวเองจะยังคงล็อกอยู่,
 app_lock_reset,,Remove PIN,ลบ PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,ลบ HKI 7 PIN,don't translate HKI 7
 app_lock_open_settings,,App lock settings,การตั้งค่าการล็อคแอป,
@@ -3723,7 +3723,21 @@ page_lock_section,,Lock,ล็อค,
 page_lock_section_body,,Protect this page with your PIN,ปกป้องหน้านี้ด้วย PIN ของคุณ,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",เพจที่ถูกล็อคจะขอ PIN หรือข้อมูลชีวมาตรของคุณก่อนที่จะแสดง การล็อคเป็นเรื่องส่วนตัว: ใช้กับอุปกรณ์นี้เท่านั้นสำหรับบัญชีของคุณ,
 page_lock_toggle,,Lock this page,ล็อคหน้านี้,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,หน้าที่ปลดล็อคจะล็อคอีกครั้งเมื่อแอปอยู่ในพื้นหลัง,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,ขอ PIN หรือไบโอเมตริกก่อนแสดงหน้านี้,
+openbooks_save_to,,Save books to,บันทึกหนังสือไปที่,
+openbooks_default_folder,,"Downloads, OpenBooks","ดาวน์โหลด, OpenBooks",
+openbooks_change_folder,,Change,เปลี่ยน,
+stash_fullscreen,,Full screen,เต็มหน้าจอ,
+page_lock_pin,,PIN for this page,PIN สำหรับหน้านี้,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",PIN ของแอป หรือ PIN สำหรับหน้านี้เท่านั้น,
+page_lock_use_app_pin,,App PIN,PIN ของแอป,
+page_lock_own_pin,,Own PIN,PIN ของตัวเอง,
+page_lock_change_pin,,Change page PIN,เปลี่ยน PIN ของหน้า,
+page_lock_delay,,Lock again after leaving,ล็อกอีกครั้งหลังออกจากหน้า,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,ระยะเวลาที่คุณออกจากหน้านี้ได้ก่อนที่จะถามอีกครั้ง การออกจาก HKI 7 นับเป็นการออกจากหน้า,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,โดยทันที,
+page_lock_delay_with_app,,With the app,พร้อมกับแอป,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,ยืนยันตัวตนด้วยการล็อกหน้าจอของอุปกรณ์นี้เพื่อลบการล็อกและ PIN ของหน้านี้,
 logs_title,,Connection log,บันทึกการเชื่อมต่อ,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,การเชื่อมต่อของแอปกับ Home Assistant กำลังทำอะไรอยู่,don't translate Home Assistant
 logs_empty,,Connection log,บันทึกการเชื่อมต่อ,
@@ -3910,6 +3924,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich เป็นแอปที่เชื่อมต่อใหม่ เพิ่มวิดเจ็ต Immich เป็นกรอบรูป ตารางหรือสถิติไลบรารี พร้อมรูปภาพจากวันนี้ ล่าสุด สุ่ม รายการโปรด อัลบั้ม หรือบุคคล แตะเพื่อเลือกดูความทรงจำ อัลบั้ม และผู้คน เล่นวิดีโอ และทำเครื่องหมายรายการโปรด,
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",แอปที่เชื่อมต่อใหม่สี่แอปพร้อมวิดเจ็ตของตัวเอง MeTube: ติดตามคิวดาวน์โหลดและส่งลิงก์ได้โดยตรงจากเมนูแชร์ของทุกแอป Tautulli: ใครกำลังดูอะไรบน Plex ประวัติ และที่ดูมากที่สุด Duplicacy: สถานะการสำรองข้อมูล การเติบโตของพื้นที่จัดเก็บ และการเริ่มสำรองข้อมูล your_spotify: ศิลปิน เพลง และอัลบั้มยอดนิยมของคุณตามช่วงเวลา และสิ่งที่คุณฟังล่าสุด,
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","ล็อกแอปหรือบางหน้าด้วย PIN หรือไบโอเมตริก ซึ่งตั้งค่าได้เฉพาะคุณและเก็บไว้บนโทรศัพท์ของคุณเท่านั้น ใหม่: หน้าและวิดเจ็ต Stash, ดาวน์โหลด OpenBooks ลงโทรศัพท์โดยตรง, หน้า Immich แบบเต็ม, ปุ่มการตั้งค่าบนวิดเจ็ตที่ขาดการเชื่อมต่อ, ปุ่มบวกและลบบนหน้าปัดควบคุมอุณหภูมิแบบวงกลม และการรีสตาร์ตคอนเทนเนอร์ Unraid ทุกตัว",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.",แต่ละหน้าที่ล็อกไว้มี PIN ของตัวเองได้และล็อกอีกครั้งทันทีที่คุณออกจากหน้า การลงชื่อเข้าใช้ครั้งเดียว (Authentik และอื่นๆ) จะคงสถานะลงชื่อเข้าใช้แล้ว Stash เล่นในเครื่องเล่นเต็มรูปแบบพร้อมไทม์ไลน์และเต็มหน้าจอ OpenBooks บันทึกในโฟลเดอร์ที่คุณเลือก และวิดเจ็ตที่ขาดการเชื่อมต่อจะแสดงปุ่มการตั้งค่าในกล่องโต้ตอบด้วย,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

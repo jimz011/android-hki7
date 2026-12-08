@@ -3677,10 +3677,10 @@ openbooks_no_results,,No books found,Ingen bøker funnet,
 openbooks_results,,Results,Resultater,
 openbooks_all_formats,,All,Alle,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,Forespurte %1$s. Den lagres på denne telefonen så snart den kommer.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Lagret %1$s i nedlastinger,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s lagret,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,På denne telefonen,
 openbooks_no_reader,,No app on this phone can open this file.,Ingen apper på denne telefonen kan åpne denne filen.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Søk etter tittel eller forfatter. Velg et resultat og boken lastes ned til Downloads, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,"Søk etter tittel eller forfatter. Velg et resultat, så lagres boken i mappen som vises over.",
 app_lock_settings_title,,App lock,Applås,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN-kode, biometri og låste sider",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Din PIN-kode og låser lagres kun på denne enheten, for din egen konto. De er ikke sikkerhetskopiert, ikke delt med familien din og ikke sendt til Home Assistant.",don't translate Home Assistant
@@ -3715,7 +3715,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Låste sider: %1$d,app fills in %1$d �
 app_lock_change_pin,,Change PIN,Endre PIN,
 app_lock_remove_pin,,Remove PIN,Fjern PIN-koden,
 app_lock_forgot_pin,,Forgot PIN,Glemte PIN-koden,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Bekreft at det er deg med skjermlåsen til denne enheten for å fjerne PIN-koden. Applås og alle sidelåser er slått av.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,Bekreft at det er deg med skjermlåsen på denne enheten for å fjerne app-PIN-koden. Applåsen og sidelåsene som bruker app-PIN-koden slås av; sider med egen PIN-kode forblir låst.,
 app_lock_reset,,Remove PIN,Fjern PIN-koden,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Fjern HKI 7 PIN-koden,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Applåsinnstillinger,
@@ -3723,7 +3723,21 @@ page_lock_section,,Lock,Låse,
 page_lock_section_body,,Protect this page with your PIN,Beskytt denne siden med PIN-koden din,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","En låst side ber om din PIN-kode eller biometri før den vises. Låsen er personlig: den gjelder kun på denne enheten, for din konto.",
 page_lock_toggle,,Lock this page,Lås denne siden,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Ulåste sider låses igjen når appen har vært i bakgrunnen,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Be om PIN-kode eller biometri før denne siden vises,
+openbooks_save_to,,Save books to,Lagre bøker i,
+openbooks_default_folder,,"Downloads, OpenBooks","Nedlastinger, OpenBooks",
+openbooks_change_folder,,Change,Endre,
+stash_fullscreen,,Full screen,Fullskjerm,
+page_lock_pin,,PIN for this page,PIN-kode for denne siden,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses","App-PIN-koden, eller en PIN-kode bare for denne siden",
+page_lock_use_app_pin,,App PIN,App-PIN,
+page_lock_own_pin,,Own PIN,Egen PIN,
+page_lock_change_pin,,Change page PIN,Endre side-PIN,
+page_lock_delay,,Lock again after leaving,Lås igjen etter at du forlater,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,Hvor lenge du kan være borte fra siden før den spør igjen. Å forlate HKI 7 regnes som å forlate siden.,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Øyeblikkelig,
+page_lock_delay_with_app,,With the app,Med appen,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Bekreft at det er deg med skjermlåsen på denne enheten for å fjerne låsen og PIN-koden for denne siden.,
 logs_title,,Connection log,Tilkoblingslogg,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Hva appens tilkobling til Home Assistant har gjort,don't translate Home Assistant
 logs_empty,,Connection log,Tilkoblingslogg,
@@ -3910,6 +3924,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich er en ny tilkoblet app. Legg til Immich-widgeten som en fotoramme, et rutenett eller bibliotekstatistikk, med bilder fra På denne dagen, nylig, tilfeldig, favoritter, et album eller en person. Trykk på den for å bla gjennom minner, album og personer, spille av videoer og markere favoritter.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Fire nye tilkoblede apper med egne widgeter. MeTube: følg nedlastingskøen og send lenker rett fra delingsmenyen i alle apper. Tautulli: hvem som ser hva på Plex, historikk og mest sett. Duplicacy: sikkerhetskopistatus, lagringsvekst og start av en sikkerhetskopi. your_spotify: dine mest spilte artister, sanger og album per periode og det du spilte sist.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Lås appen eller enkeltsider med PIN-kode eller biometri, som bare du kan stille inn og som bare lagres på telefonen din. Nytt: en Stash-side og -widget, OpenBooks laster ned rett til telefonen, en fullverdig Immich-side, en Innstillinger-knapp på widgeter som har mistet forbindelsen, pluss- og minusknapper på runde klimahjul og omstart for alle Unraid-containere.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Hver låste side kan ha sin egen PIN-kode og låses igjen så snart du forlater den. Enkel pålogging (Authentik og lignende) forblir nå pålogget, Stash spilles av i en full avspiller med tidslinje og fullskjerm, OpenBooks lagrer i en mappe du velger, og widgeter som har mistet forbindelsen viser også en Innstillinger-knapp i dialogen.",
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillat å bytte dashbord,

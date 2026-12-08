@@ -3677,10 +3677,10 @@ openbooks_no_results,,No books found,Geen boeken gevonden,
 openbooks_results,,Results,Resultaten,
 openbooks_all_formats,,All,Alle,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,%1$s aangevraagd. Het wordt op deze telefoon opgeslagen zodra het binnenkomt.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,%1$s opgeslagen in downloads,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s opgeslagen,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Op deze telefoon,
 openbooks_no_reader,,No app on this phone can open this file.,Geen enkele app op deze telefoon kan dit bestand openen.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Zoek op titel of auteur. Kies een resultaat en het boek wordt gedownload naar Downloads, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,Zoek op titel of auteur. Kies een resultaat en het boek wordt opgeslagen in de map hierboven.,
 app_lock_settings_title,,App lock,App-vergrendeling,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, biometrie en vergrendelde pagina's",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Uw pincode en sloten worden alleen op dit apparaat bewaard, voor uw eigen account. Er wordt geen back-up van gemaakt, niet gedeeld met uw familie en niet verzonden naar Home Assistant.",don't translate Home Assistant
@@ -3715,7 +3715,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Vergrendelde pagina's: %1$d,app fills 
 app_lock_change_pin,,Change PIN,Wijzig pincode,
 app_lock_remove_pin,,Remove PIN,Pincode verwijderen,
 app_lock_forgot_pin,,Forgot PIN,Pincode vergeten,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,Bevestig dat jij het bent met de schermvergrendeling van dit apparaat om de pincode te verwijderen. App-vergrendeling en alle paginavergrendelingen zijn uitgeschakeld.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,Bevestig met de schermvergrendeling van dit apparaat dat jij het bent om de app-pincode te verwijderen. De app-vergrendeling en de paginavergrendelingen met de app-pincode worden uitgeschakeld; paginas met een eigen pincode blijven vergrendeld.,
 app_lock_reset,,Remove PIN,Pincode verwijderen,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Verwijder de pincode HKI 7,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Instellingen voor app-vergrendeling,
@@ -3723,7 +3723,21 @@ page_lock_section,,Lock,Sloten,
 page_lock_section_body,,Protect this page with your PIN,Beveilig deze pagina met uw pincode,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Op een vergrendelde pagina wordt om uw pincode of biometrische gegevens gevraagd voordat deze wordt weergegeven. Het slot is persoonlijk: het geldt alleen op dit toestel, voor jouw account.",
 page_lock_toggle,,Lock this page,Vergrendel deze pagina,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,Ontgrendelde pagina's worden opnieuw vergrendeld wanneer de app op de achtergrond is geweest,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Vraag om een pincode of biometrie voordat deze pagina wordt getoond,
+openbooks_save_to,,Save books to,Boeken opslaan in,
+openbooks_default_folder,,"Downloads, OpenBooks","Downloads, OpenBooks",
+openbooks_change_folder,,Change,Wijzigen,
+stash_fullscreen,,Full screen,Volledig scherm,
+page_lock_pin,,PIN for this page,Pincode voor deze pagina,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses","De app-pincode, of een pincode alleen voor deze pagina",
+page_lock_use_app_pin,,App PIN,App-pincode,
+page_lock_own_pin,,Own PIN,Eigen pincode,
+page_lock_change_pin,,Change page PIN,Paginapincode wijzigen,
+page_lock_delay,,Lock again after leaving,Opnieuw vergrendelen na verlaten,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,Hoe lang je weg kunt zijn van deze pagina voordat ze opnieuw vraagt. HKI 7 verlaten telt als de pagina verlaten.,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Onmiddellijk,
+page_lock_delay_with_app,,With the app,Met de app,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Bevestig met de schermvergrendeling van dit apparaat dat jij het bent om de vergrendeling en pincode van deze pagina te verwijderen.,
 logs_title,,Connection log,Verbindingslogboek,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Wat de verbinding van de app met Home Assistant heeft gedaan,don't translate Home Assistant
 logs_empty,,Connection log,Verbindingslogboek,
@@ -3910,6 +3924,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich is een nieuwe verbonden app. Voeg de Immich-widget toe als fotolijst, raster of bibliotheekstatistieken, met foto's van Op deze dag, recent, willekeurig, favorieten, een album of een persoon. Tik erop om door herinneringen, albums en mensen te bladeren, video's af te spelen en favorieten te markeren.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Vier nieuwe gekoppelde apps met eigen widgets. MeTube: volg de downloadwachtrij en stuur links rechtstreeks vanuit het deelmenu van elke app. Tautulli: wie wat kijkt op Plex, geschiedenis en meest bekeken. Duplicacy: back-upstatus, groei van de opslag en een back-up starten. your_spotify: je top artiesten, nummers en albums per periode en wat je als laatste hebt geluisterd.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Vergrendel de app of losse paginas met een pincode of biometrie, alleen door jou ingesteld en alleen op je telefoon bewaard. Nieuw: een Stash-pagina en -widget, OpenBooks downloadt rechtstreeks naar je telefoon, een volledige Immich-pagina, een knop naar Instellingen op widgets die hun verbinding kwijt zijn, plus- en minknoppen op ronde klimaatdraaiknoppen en herstarten voor elke Unraid-container.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Elke vergrendelde pagina kan een eigen pincode hebben en opnieuw vergrendelen zodra je haar verlaat. Single sign-on (Authentik en vergelijkbaar) blijft nu ingelogd, Stash speelt af in een volledige speler met tijdlijn en volledig scherm, OpenBooks slaat op in een map naar keuze en widgets zonder verbinding tonen ook in hun dialoog een knop naar Instellingen.",
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,

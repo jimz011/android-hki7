@@ -3727,10 +3727,10 @@ openbooks_no_results,,No books found,Nebyly nalezeny žádné knihy,
 openbooks_results,,Results,Výsledky,
 openbooks_all_formats,,All,Vše,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,"Požadováno %1$s. Jakmile dorazí, uloží se do tohoto telefonu.",app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Uloženo %1$s do složky Stažené soubory,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s uloženo,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Na tomto telefonu,
 openbooks_no_reader,,No app on this phone can open this file.,Tento soubor nemůže otevřít žádná aplikace v tomto telefonu.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Hledejte podle názvu nebo autora. Vyberte výsledek a kniha se stáhne do Downloads, OpenBooks.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,Hledejte podle názvu nebo autora. Vyberte výsledek a kniha se uloží do složky zobrazené výše.,
 app_lock_settings_title,,App lock,Zámek aplikace,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN, biometrie a zamčené stránky",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Váš PIN a zámky jsou uloženy pouze v tomto zařízení pro váš vlastní účet. Nejsou zálohovány, nejsou sdíleny s vaší rodinou a nejsou odesílány do Home Assistant.",don't translate Home Assistant
@@ -3765,7 +3765,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Uzamčené stránky: %1$d,app fills in
 app_lock_change_pin,,Change PIN,Změňte PIN,
 app_lock_remove_pin,,Remove PIN,Odstraňte PIN,
 app_lock_forgot_pin,,Forgot PIN,Zapomněli jste PIN,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,"Chcete-li odebrat PIN, potvrďte, že jste to vy se zámkem obrazovky tohoto zařízení. Zámek aplikace a všechny zámky stránek jsou vypnuté.",
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,Potvrďte svou totožnost zámkem obrazovky tohoto zařízení a odstraňte PIN aplikace. Zámek aplikace a zámky stránek s PIN aplikace se vypnou; stránky s vlastním PIN zůstanou zamčené.,
 app_lock_reset,,Remove PIN,Odstraňte PIN,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Odstraňte HKI 7 PIN,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Nastavení zámku aplikace,
@@ -3773,7 +3773,21 @@ page_lock_section,,Lock,Zámek,
 page_lock_section_body,,Protect this page with your PIN,Chraňte tuto stránku pomocí kódu PIN,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",Zamknutá stránka si před zobrazením vyžádá PIN nebo biometrické údaje. Zámek je osobní: vztahuje se pouze na toto zařízení pro váš účet.,
 page_lock_toggle,,Lock this page,Zamknout tuto stránku,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Když byla aplikace spuštěna na pozadí, odemčené stránky se znovu uzamknou",
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Před zobrazením této stránky vyžadovat PIN nebo biometriku,
+openbooks_save_to,,Save books to,Ukládat knihy do,
+openbooks_default_folder,,"Downloads, OpenBooks","Stažené soubory, OpenBooks",
+openbooks_change_folder,,Change,Přeměna,
+stash_fullscreen,,Full screen,Celá obrazovka,
+page_lock_pin,,PIN for this page,PIN této stránky,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",PIN aplikace nebo PIN jen pro tuto stránku,
+page_lock_use_app_pin,,App PIN,PIN aplikace,
+page_lock_own_pin,,Own PIN,Vlastní PIN,
+page_lock_change_pin,,Change page PIN,Změnit PIN stránky,
+page_lock_delay,,Lock again after leaving,Znovu zamknout po odchodu,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,"Jak dlouho můžete být mimo stránku, než se znovu zeptá. Odchod z HKI 7 se počítá jako opuštění stránky.",don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Ihned,
+page_lock_delay_with_app,,With the app,S aplikací,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Potvrďte svou totožnost zámkem obrazovky tohoto zařízení a odstraňte zámek a PIN této stránky.,
 logs_title,,Connection log,Protokol připojení,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Co dělalo připojení aplikace k Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Protokol připojení,
@@ -3962,6 +3976,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich je nová připojená aplikace. Přidejte widget Immich jako fotorámeček, mřížku nebo statistiku knihovny s obrázky z V tento den, poslední, náhodné, oblíbené, album nebo osoba. Klepnutím na něj můžete procházet vzpomínky, alba a lidi, přehrávat videa a označovat oblíbené položky.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Čtyři další propojené aplikace s vlastními widgety. MeTube: sledujte frontu stahování a posílejte odkazy přímo z nabídky sdílení libovolné aplikace. Tautulli: kdo co sleduje na Plexu, historie a nejsledovanější. Duplicacy: stav záloh, růst úložiště a spuštění zálohy. your_spotify: vaši nejposlouchanější interpreti, skladby a alba za období a co jste přehráli naposledy.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Zamkněte aplikaci nebo jednotlivé stránky kódem PIN nebo biometrikou, které nastavujete jen vy a které zůstávají jen ve vašem telefonu. Nově: stránka a widget Stash, OpenBooks stahuje přímo do telefonu, plnohodnotná stránka Immich, tlačítko Nastavení u widgetů, které ztratily připojení, tlačítka plus a minus na kulatých ovladačích klimatu a restart každého kontejneru Unraid.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Každá zamčená stránka může mít vlastní PIN a znovu se zamknout, jakmile ji opustíte. Jednotné přihlášení (Authentik a podobné) nyní zůstává přihlášené, Stash přehrává v plnohodnotném přehrávači s časovou osou a celou obrazovkou, OpenBooks ukládá do zvolené složky a widgety bez připojení zobrazují tlačítko Nastavení i ve svém okně.",
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

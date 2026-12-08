@@ -3777,10 +3777,10 @@ openbooks_no_results,,No books found,لم يتم العثور على كتب,
 openbooks_results,,Results,نتائج,
 openbooks_all_formats,,All,الجميع,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,تم طلب %1$s. يتم حفظه على هذا الهاتف بمجرد وصوله.,app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,تم حفظ %1$s في التنزيلات,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,تم حفظ %1$s,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,على هذا الهاتف,
 openbooks_no_reader,,No app on this phone can open this file.,لا يوجد تطبيق على هذا الهاتف يمكنه فتح هذا الملف.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.",البحث حسب العنوان أو المؤلف. اختر نتيجة وسيتم تنزيل الكتاب إلى Downloads، OpenBooks.,
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,ابحث بالعنوان أو المؤلف. اختر نتيجة ليُحفظ الكتاب في المجلد المعروض أعلاه.,
 app_lock_settings_title,,App lock,قفل التطبيق,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages",رقم التعريف الشخصي والقياسات الحيوية والصفحات المقفلة,
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.",يتم الاحتفاظ برقم التعريف الشخصي والأقفال على هذا الجهاز فقط لحسابك الخاص. لم يتم نسخها احتياطيًا ولم يتم مشاركتها مع عائلتك ولم يتم إرسالها إلى Home Assistant.,don't translate Home Assistant
@@ -3815,7 +3815,7 @@ app_lock_pages_locked,,Locked pages: %1$d,الصفحات المقفلة: %1$d,ap
 app_lock_change_pin,,Change PIN,تغيير رقم التعريف الشخصي,
 app_lock_remove_pin,,Remove PIN,قم بإزالة رقم التعريف الشخصي,
 app_lock_forgot_pin,,Forgot PIN,نسيت رقم التعريف الشخصي,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,تأكد من هويتك باستخدام قفل شاشة هذا الجهاز لإزالة رقم التعريف الشخصي. يتم إيقاف تشغيل قفل التطبيقات وجميع أقفال الصفحات.,
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,أكّد هويتك بقفل شاشة هذا الجهاز لإزالة رمز PIN الخاص بالتطبيق. يُوقف قفل التطبيق وأقفال الصفحات التي تستخدم رمز التطبيق، وتبقى الصفحات التي لها رمز خاص مقفلة.,
 app_lock_reset,,Remove PIN,قم بإزالة رقم التعريف الشخصي,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,قم بإزالة رقم التعريف الشخصي HKI 7,don't translate HKI 7
 app_lock_open_settings,,App lock settings,إعدادات قفل التطبيق,
@@ -3823,7 +3823,21 @@ page_lock_section,,Lock,قفل,
 page_lock_section_body,,Protect this page with your PIN,قم بحماية هذه الصفحة باستخدام رقم التعريف الشخصي (PIN) الخاص بك,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.",تطلب الصفحة المقفلة رقم التعريف الشخصي أو القياسات الحيوية قبل ظهورها. القفل شخصي: فهو ينطبق فقط على هذا الجهاز وعلى حسابك.,
 page_lock_toggle,,Lock this page,قفل هذه الصفحة,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,يتم قفل الصفحات غير المؤمنة مرة أخرى عندما يكون التطبيق في الخلفية,
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,طلب رمز PIN أو القياسات الحيوية قبل عرض هذه الصفحة,
+openbooks_save_to,,Save books to,حفظ الكتب في,
+openbooks_default_folder,,"Downloads, OpenBooks",التنزيلات، OpenBooks,
+openbooks_change_folder,,Change,يتغير,
+stash_fullscreen,,Full screen,ملء الشاشة,
+page_lock_pin,,PIN for this page,رمز PIN لهذه الصفحة,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",رمز التطبيق أو رمز خاص بهذه الصفحة فقط,
+page_lock_use_app_pin,,App PIN,رمز التطبيق,
+page_lock_own_pin,,Own PIN,رمز خاص,
+page_lock_change_pin,,Change page PIN,تغيير رمز الصفحة,
+page_lock_delay,,Lock again after leaving,القفل مجددًا بعد المغادرة,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,المدة التي يمكنك فيها مغادرة هذه الصفحة قبل أن تطلب الرمز مجددًا. مغادرة HKI 7 تُعد مغادرة للصفحة.,don't translate HKI 7
+page_lock_delay_immediately,,Immediately,في الحال,
+page_lock_delay_with_app,,With the app,مع التطبيق,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,أكّد هويتك بقفل شاشة هذا الجهاز لإزالة قفل هذه الصفحة ورمزها.,
 logs_title,,Connection log,سجل الاتصال,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,ما الذي كان يفعله اتصال التطبيق بـ Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,سجل الاتصال,
@@ -4014,6 +4028,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.",Immich هو تطبيق متصل جديد. أضف أداة Immich كإطار صورة، أو شبكة أو إحصائيات مكتبة، مع صور من هذا اليوم، أو حديثة، أو عشوائية، أو مفضلة، أو ألبوم أو شخص. اضغط عليه لتصفح الذكريات والألبومات والأشخاص وتشغيل مقاطع الفيديو ووضع علامة على المفضلة.,
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",أربعة تطبيقات متصلة جديدة مع أدوات خاصة بها. MeTube: تابع قائمة التنزيل وأرسل الروابط مباشرة من قائمة المشاركة في أي تطبيق. Tautulli: من يشاهد ماذا على Plex، والسجل والأكثر مشاهدة. Duplicacy: حالة النسخ الاحتياطي ونمو التخزين وبدء نسخة احتياطية. your_spotify: أبرز الفنانين والأغاني والألبومات لكل فترة وآخر ما استمعت إليه.,
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.",اقفل التطبيق أو صفحات محددة برمز PIN أو بالقياسات الحيوية، يضبطها أنت فقط وتُحفظ على هاتفك فقط. الجديد: صفحة وأداة Stash، وتنزيلات OpenBooks مباشرة إلى هاتفك، وصفحة Immich كاملة، وزر للإعدادات في الأدوات التي فقدت اتصالها، وأزرار زائد وناقص في أقراص المناخ الدائرية، وإعادة تشغيل لكل حاوية Unraid.,
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.",يمكن أن يكون لكل صفحة مقفلة رمز PIN خاص بها وأن تُقفل مجددًا بمجرد مغادرتها. يبقى تسجيل الدخول الموحد (Authentik وما يشبهه) الآن متصلًا، ويعمل Stash في مشغل كامل بشريط زمني وملء الشاشة، ويحفظ OpenBooks في مجلد تختاره، وتعرض الأدوات التي فقدت اتصالها زر الإعدادات في نوافذها أيضًا.,
 security_entity_count,one,%1$d entity,%1$d الكيان,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d الكيانات,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d الكيانات,

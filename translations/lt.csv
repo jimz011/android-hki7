@@ -3727,10 +3727,10 @@ openbooks_no_results,,No books found,Knygų nerasta,
 openbooks_results,,Results,Rezultatai,
 openbooks_all_formats,,All,Visi,
 openbooks_requested,,Requested %1$s. It is saved to this phone as soon as it arrives.,"Pateikta užklausa %1$s. Jis išsaugomas šiame telefone, kai tik jis gaunamas.",app fills in %1$s — keep them
-openbooks_saved,,Saved %1$s in Downloads,Išsaugota %1$s atsisiuntimų sąraše,app fills in %1$s — keep them
+openbooks_saved_file,,Saved %1$s,%1$s išsaugota,app fills in %1$s — keep them
 openbooks_on_phone,,On this phone,Šiame telefone,
 openbooks_no_reader,,No app on this phone can open this file.,Jokia šio telefono programa negali atidaryti šio failo.,
-openbooks_intro,,"Search by title or author. Pick a result and the book is downloaded to Downloads, OpenBooks.","Ieškokite pagal pavadinimą arba autorių. Pasirinkite rezultatą ir knyga atsisiunčiama į „Atsisiuntimus“, „OpenBooks“.",
+openbooks_intro_folder,,Search by title or author. Pick a result and the book is saved in the folder shown above.,Ieškokite pagal pavadinimą ar autorių. Pasirinkite rezultatą ir knyga bus išsaugota aukščiau rodomame aplanke.,
 app_lock_settings_title,,App lock,Programėlės užraktas,
 app_lock_settings_subtitle,,"PIN, biometrics and locked pages","PIN kodas, biometriniai duomenys ir užrakinti puslapiai",
 app_lock_intro,,"Your PIN and locks are kept only on this device, for your own account. They are not backed up, not shared with your family and not sent to Home Assistant.","Jūsų PIN kodas ir užraktai saugomi tik šiame įrenginyje jūsų paskyrai. Jų atsarginės kopijos nekuriamos, nebendrinami su jūsų šeima ir nesiunčiami Home Assistant.",don't translate Home Assistant
@@ -3765,7 +3765,7 @@ app_lock_pages_locked,,Locked pages: %1$d,Užrakinti puslapiai: %1$d,app fills i
 app_lock_change_pin,,Change PIN,Pakeiskite PIN kodą,
 app_lock_remove_pin,,Remove PIN,Pašalinti PIN kodą,
 app_lock_forgot_pin,,Forgot PIN,Pamiršau PIN kodą,
-app_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the PIN. App lock and all page locks are turned off.,"Patvirtinkite, kad tai jūs, naudodami šio įrenginio ekrano užraktą, kad pašalintumėte PIN kodą. Programos užraktas ir visi puslapių užraktai išjungti.",
+app_lock_forgot_app_body,,Confirm it is you with the screen lock of this device to remove the app PIN. App lock and the page locks that use the app PIN are turned off; pages with their own PIN stay locked.,"Patvirtinkite tapatybę šio įrenginio ekrano užraktu, kad pašalintumėte programos PIN kodą. Programos užraktas ir puslapių užraktai, naudojantys programos PIN, išjungiami; puslapiai su savo PIN lieka užrakinti.",
 app_lock_reset,,Remove PIN,Pašalinti PIN kodą,
 app_lock_reset_prompt,,Remove the HKI 7 PIN,Pašalinkite HKI 7 PIN kodą,don't translate HKI 7
 app_lock_open_settings,,App lock settings,Programų užrakto nustatymai,
@@ -3773,7 +3773,21 @@ page_lock_section,,Lock,Užraktas,
 page_lock_section_body,,Protect this page with your PIN,Apsaugokite šį puslapį savo PIN kodu,
 page_lock_intro,,"A locked page asks for your PIN or biometrics before it shows. The lock is personal: it only applies on this device, for your account.","Užrakintame puslapyje prieš jį parodant prašoma įvesti PIN kodą arba biometrinius duomenis. Užraktas yra asmeninis: jis taikomas tik šiame įrenginyje, jūsų paskyrai.",
 page_lock_toggle,,Lock this page,Užrakinti šį puslapį,
-page_lock_toggle_body,,Unlocked pages lock again when the app has been in the background,"Atrakinti puslapiai vėl užrakinami, kai programa veikia fone",
+page_lock_toggle_summary,,Ask for a PIN or biometrics before this page shows,Prašyti PIN kodo ar biometrinių duomenų prieš rodant šį puslapį,
+openbooks_save_to,,Save books to,Saugoti knygas į,
+openbooks_default_folder,,"Downloads, OpenBooks","Atsisiuntimai, OpenBooks",
+openbooks_change_folder,,Change,Keisti,
+stash_fullscreen,,Full screen,Visas ekranas,
+page_lock_pin,,PIN for this page,Šio puslapio PIN,
+page_lock_pin_body,,"The app PIN, or a PIN only this page uses",Programos PIN arba PIN tik šiam puslapiui,
+page_lock_use_app_pin,,App PIN,Programos PIN,
+page_lock_own_pin,,Own PIN,Savas PIN,
+page_lock_change_pin,,Change page PIN,Keisti puslapio PIN,
+page_lock_delay,,Lock again after leaving,Užrakinti vėl išėjus,
+page_lock_delay_body,,How long you can be away from this page before it asks again. Leaving HKI 7 counts as leaving the page.,"Kiek laiko galite būti išėję iš puslapio, kol jis vėl paprašys. Išėjimas iš HKI 7 laikomas puslapio palikimu.",don't translate HKI 7
+page_lock_delay_immediately,,Immediately,Iš karto,
+page_lock_delay_with_app,,With the app,Kartu su programa,
+page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,"Patvirtinkite tapatybę šio įrenginio ekrano užraktu, kad pašalintumėte šio puslapio užraktą ir PIN.",
 logs_title,,Connection log,Ryšių žurnalas,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Ką veikė programos ryšys su Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Ryšių žurnalas,
@@ -3962,6 +3976,7 @@ cr_whats_new_1_4_0,67,"UniFi Protect cameras, doorbells and sensors appear on th
 cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a photo frame, a grid or library statistics, with pictures from On this day, recent, random, favourites, an album or a person. Tap it to browse memories, albums and people, play videos and mark favourites.","Immich yra nauja prijungta programa. Pridėkite „Immich“ valdiklį kaip nuotraukų rėmelį, tinklelį arba bibliotekos statistiką su nuotraukomis iš „Šią dieną“, naujausių, atsitiktinių, mėgstamiausių, albumo ar asmens. Bakstelėkite jį, norėdami naršyti prisiminimus, albumus ir žmones, leisti vaizdo įrašus ir pažymėti mėgstamiausius.",
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Dar keturios prijungtos programos su savo valdikliais. MeTube: stebėkite atsisiuntimų eilę ir siųskite nuorodas tiesiai iš bet kurios programos bendrinimo meniu. Tautulli: kas ką žiūri Plex, istorija ir žiūrimiausi. Duplicacy: atsarginių kopijų būsena, saugyklos augimas ir kopijos paleidimas. your_spotify: populiariausi jūsų atlikėjai, dainos ir albumai pagal laikotarpį ir ką klausėte paskutiniu metu.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Užrakinkite programą arba atskirus puslapius PIN kodu ar biometriniais duomenimis, kuriuos nustatote tik jūs ir kurie saugomi tik jūsų telefone. Nauja: Stash puslapis ir valdiklis, OpenBooks atsisiunčia tiesiai į telefoną, pilnas Immich puslapis, nustatymų mygtukas valdikliuose, praradusiuose ryšį, pliuso ir minuso mygtukai apvaliuose klimato rateliuose ir kiekvieno Unraid konteinerio paleidimas iš naujo.",
+cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Kiekvienas užrakintas puslapis gali turėti savo PIN kodą ir vėl užsirakinti vos jį palikus. Bendras prisijungimas (Authentik ir panašūs) dabar išlieka prisijungęs, Stash groja pilname grotuve su laiko juosta ir visu ekranu, OpenBooks saugo jūsų pasirinktame aplanke, o ryšį praradę valdikliai savo languose taip pat rodo nustatymų mygtuką.",
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

@@ -48,6 +48,15 @@ import com.jimz011apps.hki7.data.OpenBooksSession
 import com.jimz011apps.hki7.data.OpenBooksState
 import com.jimz011apps.hki7.data.ServiceConfig
 import com.jimz011apps.hki7.data.openBookMime
+import com.jimz011apps.hki7.data.ConnectedServiceStore
+import com.jimz011apps.hki7.data.OpenBooksFiles
+import com.jimz011apps.hki7.data.SavedBook
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.components.itemCornerShape
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
@@ -91,6 +100,8 @@ internal fun OpenBooksHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
 
 private enum class BookState { REQUESTED, SAVED }
 
+internal const val OPENBOOKS_OPT_FOLDER = "folder"
+
 /**
  * Search and download. The websocket lives as long as the dialog: OpenBooks joins IRC on connect
  * (a few seconds), searches take a while to come back from the channel, and a requested book
@@ -108,8 +119,42 @@ private fun OpenBooksDialog(config: ServiceConfig, onDismiss: () -> Unit) {
     var searching by remember { mutableStateOf(false) }
     var status by remember { mutableStateOf<Pair<String, Boolean>?>(null) }
     var books by remember { mutableStateOf(mapOf<String, BookState>()) }
-    var saved by remember { mutableStateOf(listOf<Pair<String, Uri>>()) }
     var formatFilter by remember { mutableStateOf<String?>(null) }
+    val scope = rememberCoroutineScope()
+    val folderValue by remember(context) {
+        ConnectedServiceStore.optionFlow(context, ConnectedService.OPENBOOKS, OPENBOOKS_OPT_FOLDER)
+    }.collectAsState(initial = null)
+    val folder = folderValue?.let(Uri::parse)?.takeIf { OpenBooksFiles.hasAccess(context, it) }
+    SideEffect { session.folder = folder }
+    var filesTick by remember { mutableIntStateOf(0) }
+    var saved by remember { mutableStateOf(listOf<SavedBook>()) }
+    LaunchedEffect(folder, filesTick) {
+        saved = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { OpenBooksFiles.list(context, folder) }
+    }
+    var folderName by remember { mutableStateOf<String?>(null) }
+    LaunchedEffect(folder) {
+        folderName = folder?.let { f -> kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { OpenBooksFiles.folderName(context, f) } }
+    }
+    // A download asked for before any folder was chosen waits for the picker, then goes ahead.
+    var pendingBook by remember { mutableStateOf<OpenBook?>(null) }
+    var askedForFolder by remember { mutableStateOf(false) }
+    fun requestDownload(book: OpenBook) {
+        if (session.download(book)) {
+            books = books + (book.full to BookState.REQUESTED)
+            status = context.getString(R.string.openbooks_requested, book.title) to false
+        }
+    }
+    val pickFolder = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
+        if (uri != null) {
+            runCatching {
+                context.contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION)
+            }
+            session.folder = uri
+            scope.launch { ConnectedServiceStore.setOption(context, ConnectedService.OPENBOOKS, OPENBOOKS_OPT_FOLDER, uri.toString()) }
+        }
+        pendingBook?.let { requestDownload(it) }
+        pendingBook = null
+    }
 
     DisposableEffect(session) {
         session.connect()
@@ -124,9 +169,9 @@ private fun OpenBooksDialog(config: ServiceConfig, onDismiss: () -> Unit) {
                 }
                 is OpenBooksEvent.Results -> { results = e.books; searching = false; status = null }
                 is OpenBooksEvent.Saved -> {
-                    saved = listOf(e.name to e.uri) + saved
+                    filesTick++
                     books = books.filterValues { it != BookState.REQUESTED } // whichever was asked for has arrived
-                    status = context.getString(R.string.openbooks_saved, e.name) to false
+                    status = context.getString(R.string.openbooks_saved_file, e.name) to false
                 }
                 is OpenBooksEvent.Failed -> { status = e.message to true; searching = false; books = books.filterValues { it != BookState.REQUESTED } }
             }
@@ -162,14 +207,36 @@ private fun OpenBooksDialog(config: ServiceConfig, onDismiss: () -> Unit) {
             keyboardActions = KeyboardActions(onSearch = { runSearch() })
         )
         if (state == OpenBooksState.CLOSED) {
-            androidx.compose.material3.OutlinedButton(onClick = { session.connect() }) { Text(stringResource(R.string.openbooks_reconnect)) }
+            val openSettings = com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute.current
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                androidx.compose.material3.OutlinedButton(onClick = { session.connect() }) { Text(stringResource(R.string.openbooks_reconnect)) }
+                if (openSettings != null) androidx.compose.material3.FilledTonalButton(onClick = {
+                    onDismiss(); openSettings(connectedServiceSettingsRoute(ConnectedService.OPENBOOKS))
+                }) { Text(stringResource(R.string.homelab_service_open_settings)) }
+            }
         }
         status?.let { (text, danger) ->
             Text(text, color = if (danger) MaterialTheme.colorScheme.error else appColors.onMuted, style = MaterialTheme.typography.bodySmall)
         }
+        // Where books go, and the way to change it.
+        HomelabRow(onClick = { pickFolder.launch(folder) }) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                MdiIcon("mdi:folder-download-outline", tint = appColors.onMuted, size = 20.dp)
+                Column(Modifier.weight(1f)) {
+                    Text(stringResource(R.string.openbooks_save_to), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                    Text(
+                        folderName ?: stringResource(R.string.openbooks_default_folder),
+                        color = appColors.onSurface, style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis
+                    )
+                }
+                Text(stringResource(R.string.openbooks_change_folder), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLarge)
+            }
+        }
         if (saved.isNotEmpty()) {
             HomelabSectionLabel(stringResource(R.string.openbooks_on_phone), saved.size.toString())
-            saved.forEach { (name, uri) ->
+            saved.take(if (results == null) 40 else 5).forEach { book ->
+                val name = book.name
+                val uri = book.uri
                 HomelabRow(onClick = { openSavedBook(context, name, uri) }) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                         MdiIcon("mdi:check-circle", tint = ServiceGreen, size = 20.dp)
@@ -218,9 +285,12 @@ private fun OpenBooksDialog(config: ServiceConfig, onDismiss: () -> Unit) {
                                 BookState.REQUESTED -> CircularProgressIndicator(Modifier.size(24.dp), strokeWidth = 2.dp)
                                 else -> FilledTonalIconButton(
                                     onClick = {
-                                        if (session.download(book)) {
-                                            books = books + (book.full to BookState.REQUESTED)
-                                            status = context.getString(R.string.openbooks_requested, book.title) to false
+                                        if (folder == null && !askedForFolder) {
+                                            askedForFolder = true
+                                            pendingBook = book
+                                            pickFolder.launch(null)
+                                        } else {
+                                            requestDownload(book)
                                         }
                                     },
                                     enabled = state == OpenBooksState.CONNECTED,
@@ -231,7 +301,7 @@ private fun OpenBooksDialog(config: ServiceConfig, onDismiss: () -> Unit) {
                     }
                 }
             }
-            else -> Text(stringResource(R.string.openbooks_intro), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+            else -> Text(stringResource(R.string.openbooks_intro_folder), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
         }
     }
 }

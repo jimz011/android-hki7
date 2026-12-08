@@ -71,6 +71,9 @@ class OpenBooksSession(private val context: Context, config: ServiceConfig) {
     private val _events = MutableSharedFlow<OpenBooksEvent>(extraBufferCapacity = 32)
     val events: SharedFlow<OpenBooksEvent> = _events
 
+    /** Folder the person picked (a document tree); null saves to Downloads/OpenBooks. */
+    @Volatile var folder: Uri? = null
+
     /** IRC nickname once connected. */
     val nickname = MutableStateFlow<String?>(null)
 
@@ -182,6 +185,19 @@ class OpenBooksSession(private val context: Context, config: ServiceConfig) {
                 put(MediaStore.Downloads.IS_PENDING, 1)
             }
             val resolver = context.contentResolver
+            val tree = folder?.takeIf { OpenBooksFiles.hasAccess(context, it) }
+            if (tree != null) {
+                val parent = android.provider.DocumentsContract.buildDocumentUriUsingTree(tree, android.provider.DocumentsContract.getTreeDocumentId(tree))
+                val doc = android.provider.DocumentsContract.createDocument(resolver, parent, mime, name)
+                    ?: throw ServiceException("Could not create $name in the chosen folder")
+                try {
+                    resolver.openOutputStream(doc)?.use { out -> body.byteStream().use { it.copyTo(out) } } ?: throw ServiceException("Could not write to the chosen folder")
+                } catch (e: Exception) {
+                    runCatching { android.provider.DocumentsContract.deleteDocument(resolver, doc) }
+                    throw e
+                }
+                return@withContext doc
+            }
             val uri = resolver.insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, values) ?: throw ServiceException("Could not create the file in Downloads")
             try {
                 resolver.openOutputStream(uri)?.use { out -> body.byteStream().use { it.copyTo(out) } } ?: throw ServiceException("Could not write to Downloads")
@@ -227,4 +243,58 @@ internal fun parseOpenBook(element: JsonElement?): OpenBook? {
         size = o["size"].str()?.takeUnless { it == "N/A" }.orEmpty(),
         full = full,
     )
+}
+
+data class SavedBook(val name: String, val uri: Uri, val modified: Long)
+
+/** The books already on the phone: in the picked folder, or in Downloads/OpenBooks. */
+object OpenBooksFiles {
+    fun hasAccess(context: Context, tree: Uri): Boolean =
+        context.contentResolver.persistedUriPermissions.any { it.uri == tree && it.isWritePermission }
+
+    fun folderName(context: Context, tree: Uri): String? = runCatching {
+        val doc = android.provider.DocumentsContract.buildDocumentUriUsingTree(tree, android.provider.DocumentsContract.getTreeDocumentId(tree))
+        context.contentResolver.query(doc, arrayOf(android.provider.DocumentsContract.Document.COLUMN_DISPLAY_NAME), null, null, null)?.use { c ->
+            if (c.moveToFirst()) c.getString(0) else null
+        }
+    }.getOrNull()
+
+    fun list(context: Context, tree: Uri?, limit: Int = 40): List<SavedBook> = runCatching {
+        val resolver = context.contentResolver
+        val out = mutableListOf<SavedBook>()
+        if (tree != null && hasAccess(context, tree)) {
+            val D = android.provider.DocumentsContract.Document::class
+            val children = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(tree, android.provider.DocumentsContract.getTreeDocumentId(tree))
+            resolver.query(
+                children,
+                arrayOf(
+                    android.provider.DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+                    android.provider.DocumentsContract.Document.COLUMN_DISPLAY_NAME,
+                    android.provider.DocumentsContract.Document.COLUMN_LAST_MODIFIED,
+                    android.provider.DocumentsContract.Document.COLUMN_MIME_TYPE,
+                ),
+                null, null, null
+            )?.use { c ->
+                while (c.moveToNext()) {
+                    if (c.getString(3) == android.provider.DocumentsContract.Document.MIME_TYPE_DIR) continue
+                    out += SavedBook(c.getString(1) ?: continue, android.provider.DocumentsContract.buildDocumentUriUsingTree(tree, c.getString(0)), c.getLong(2))
+                }
+            }
+        } else {
+            resolver.query(
+                MediaStore.Downloads.EXTERNAL_CONTENT_URI,
+                arrayOf(MediaStore.Downloads._ID, MediaStore.Downloads.DISPLAY_NAME, MediaStore.Downloads.DATE_MODIFIED),
+                "${MediaStore.Downloads.RELATIVE_PATH} LIKE ?", arrayOf("Download/OpenBooks%"), null
+            )?.use { c ->
+                while (c.moveToNext()) {
+                    out += SavedBook(
+                        c.getString(1) ?: continue,
+                        android.content.ContentUris.withAppendedId(MediaStore.Downloads.EXTERNAL_CONTENT_URI, c.getLong(0)),
+                        c.getLong(2) * 1000,
+                    )
+                }
+            }
+        }
+        out.sortedByDescending { it.modified }.take(limit)
+    }.getOrDefault(emptyList())
 }

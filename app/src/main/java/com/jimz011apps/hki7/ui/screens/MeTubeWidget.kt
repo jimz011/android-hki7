@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
@@ -196,6 +197,7 @@ private fun MeTubeDialog(
         }
     }
     HomelabDialog(
+        settingsRoute = connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.METUBE),
         title = widget.title ?: stringResource(R.string.homelab_metube_title),
         icon = "mdi:youtube",
         tabs = listOf(
@@ -286,7 +288,7 @@ internal fun MeTubeAddForm(client: MeTubeClient, defaultPreset: MeTubePreset, in
         enabled = link.isNotBlank() && !sending,
         modifier = Modifier.fillMaxWidth()
     ) {
-        if (sending) CircularProgressIndicator(Modifier.padding(end = 8.dp).height(16.dp), strokeWidth = 2.dp, color = MaterialTheme.colorScheme.onPrimary)
+        if (sending) CircularProgressIndicator(Modifier.padding(end = 8.dp).size(16.dp), strokeWidth = 2.dp, color = MaterialTheme.colorScheme.onPrimary)
         Text(stringResource(R.string.metube_send), fontWeight = FontWeight.SemiBold)
     }
     Text(stringResource(R.string.metube_share_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
