@@ -471,41 +471,146 @@ private fun ProtectMediaEventList(clips: List<HAMediaBrowseItem>, viewModel: Mai
     playing?.let { clip -> ProtectClipDialog(clip, viewModel) { playing = null } }
 }
 
-/** Plays one event's clip: the media source resolves it to a signed MP4 on Home Assistant. */
+/** Clip playback speeds offered under the player. */
+private val CLIP_SPEEDS = listOf(0.5f, 1f, 1.5f, 2f, 4f)
+
+private fun formatClipTime(ms: Int): String {
+    val total = (ms / 1000).coerceAtLeast(0)
+    return "%d:%02d".format(total / 60, total % 60)
+}
+
+/**
+ * Plays one event's clip: the media source resolves it to a signed MP4 on Home Assistant.
+ * Own controls instead of MediaController (whose popup misplaces itself in dialogs): a timeline,
+ * 10 s back and forward, play/pause and playback speed.
+ */
 @Composable
 private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel, onDismiss: () -> Unit) {
     val appColors = LocalHKIAppColors.current
     val currentUrl by viewModel.currentUrl.collectAsState()
     var url by remember(clip.media_content_id) { mutableStateOf<String?>(null) }
     var failed by remember(clip.media_content_id) { mutableStateOf(false) }
+    var player by remember { mutableStateOf<android.media.MediaPlayer?>(null) }
+    var video by remember { mutableStateOf<android.widget.VideoView?>(null) }
+    var playing by remember { mutableStateOf(false) }
+    var speed by remember { mutableFloatStateOf(1f) }
+    var position by remember { mutableIntStateOf(0) }
+    var duration by remember { mutableIntStateOf(0) }
+    var dragging by remember { mutableStateOf<Float?>(null) }
     LaunchedEffect(clip.media_content_id) {
         val resolved = runCatching { viewModel.resolveMediaSource(clip.media_content_id!!) }.getOrNull()
         if (resolved == null) failed = true
         else url = resolved.first.let { if (it.startsWith("/")) currentUrl.trimEnd('/') + it else it }
     }
+    // Follow the playhead while the dialog is open.
+    LaunchedEffect(video) {
+        val v = video ?: return@LaunchedEffect
+        while (true) {
+            runCatching {
+                if (dragging == null) position = v.currentPosition
+                if (v.duration > 0) duration = v.duration
+                playing = v.isPlaying
+            }
+            delay(250)
+        }
+    }
+    fun applySpeed(mp: android.media.MediaPlayer?, value: Float) {
+        // Setting a non-zero speed also starts a paused player, so only apply it while playing.
+        if (mp == null || video?.isPlaying != true) return
+        runCatching { mp.playbackParams = mp.playbackParams.setSpeed(value) }
+    }
+    fun seekBy(deltaMs: Int) {
+        val v = video ?: return
+        val target = (v.currentPosition + deltaMs).coerceIn(0, (v.duration.takeIf { it > 0 } ?: Int.MAX_VALUE))
+        v.seekTo(target)
+        position = target
+    }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(clip.title ?: stringResource(R.string.protect_tab_events), maxLines = 2, overflow = TextOverflow.Ellipsis) },
         text = {
-            Box(Modifier.fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(12.dp)).background(Color.Black), contentAlignment = Alignment.Center) {
-                val src = url
-                when {
-                    failed -> Text(stringResource(R.string.protect_clip_failed), color = Color.White, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(16.dp))
-                    src == null -> androidx.compose.material3.CircularProgressIndicator(color = Color.White, modifier = Modifier.size(28.dp))
-                    else -> androidx.compose.ui.viewinterop.AndroidView(
-                        factory = { ctx ->
-                            android.widget.VideoView(ctx).apply {
-                                val controller = android.widget.MediaController(ctx)
-                                controller.setAnchorView(this)
-                                setMediaController(controller)
-                                setOnErrorListener { _, _, _ -> failed = true; true }
-                                setOnPreparedListener { start() }
-                                setVideoURI(android.net.Uri.parse(src))
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Box(Modifier.fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(12.dp)).background(Color.Black), contentAlignment = Alignment.Center) {
+                    val src = url
+                    when {
+                        failed -> Text(stringResource(R.string.protect_clip_failed), color = Color.White, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(16.dp))
+                        src == null -> androidx.compose.material3.CircularProgressIndicator(color = Color.White, modifier = Modifier.size(28.dp))
+                        else -> androidx.compose.ui.viewinterop.AndroidView(
+                            factory = { ctx ->
+                                android.widget.VideoView(ctx).apply {
+                                    setOnErrorListener { _, _, _ -> failed = true; true }
+                                    setOnPreparedListener { mp ->
+                                        player = mp
+                                        duration = mp.duration
+                                        start()
+                                        applySpeed(mp, speed)
+                                    }
+                                    setOnCompletionListener { playing = false }
+                                    setVideoURI(android.net.Uri.parse(src))
+                                    video = this
+                                }
+                            },
+                            onRelease = { it.stopPlayback(); video = null; player = null },
+                            modifier = Modifier.fillMaxSize().clickable {
+                                video?.let { v -> if (v.isPlaying) v.pause() else { v.start(); applySpeed(player, speed) } }
                             }
+                        )
+                    }
+                }
+                if (url != null && !failed) {
+                    Slider(
+                        value = dragging ?: if (duration > 0) position.toFloat() / duration else 0f,
+                        onValueChange = { dragging = it },
+                        onValueChangeFinished = {
+                            dragging?.let { f -> val target = (f * duration).toInt(); video?.seekTo(target); position = target }
+                            dragging = null
                         },
-                        onRelease = { it.stopPlayback() },
-                        modifier = Modifier.fillMaxSize()
+                        enabled = duration > 0
                     )
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        val shown = dragging?.let { (it * duration).toInt() } ?: position
+                        Text(formatClipTime(shown), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                        Spacer(Modifier.weight(1f))
+                        Text(formatClipTime(duration), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                    }
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {
+                        androidx.compose.material3.IconButton(onClick = { seekBy(-10_000) }) {
+                            MdiIcon("mdi:rewind-10", tint = appColors.onSurface, size = 28.dp)
+                        }
+                        Spacer(Modifier.width(12.dp))
+                        Surface(
+                            shape = CircleShape, color = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(52.dp).clip(CircleShape).clickable {
+                                video?.let { v -> if (v.isPlaying) v.pause() else { v.start(); applySpeed(player, speed) } }
+                            }
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                MdiIcon(if (playing) "mdi:pause" else "mdi:play", tint = MaterialTheme.colorScheme.onPrimary, size = 30.dp)
+                            }
+                        }
+                        Spacer(Modifier.width(12.dp))
+                        androidx.compose.material3.IconButton(onClick = { seekBy(10_000) }) {
+                            MdiIcon("mdi:fast-forward-10", tint = appColors.onSurface, size = 28.dp)
+                        }
+                    }
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally)) {
+                        CLIP_SPEEDS.forEach { value ->
+                            val selected = speed == value
+                            Surface(
+                                shape = RoundedCornerShape(50),
+                                color = if (selected) MaterialTheme.colorScheme.primary else appColors.onSurface.copy(alpha = 0.08f),
+                                modifier = Modifier.clip(RoundedCornerShape(50)).clickable { speed = value; applySpeed(player, value) }
+                            ) {
+                                Text(
+                                    (if (value % 1f == 0f) value.toInt().toString() else value.toString()) + "×",
+                                    color = if (selected) MaterialTheme.colorScheme.onPrimary else appColors.onSurface,
+                                    style = MaterialTheme.typography.labelMedium,
+                                    fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal,
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
+                                )
+                            }
+                        }
+                    }
                 }
             }
         },
