@@ -2,6 +2,7 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.ui.components.HKIStandardSlider
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.material.icons.automirrored.filled.MenuBook
@@ -122,7 +123,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
-import androidx.compose.material3.Slider
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
@@ -651,7 +651,7 @@ fun SettingsDialog(
     }
     val avatarPicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         uri?.let {
-            runCatching { context.contentResolver.takePersistableUriPermission(it, Intent.FLAG_GRANT_READ_URI_PERMISSION) }
+            val _ = runCatching { context.contentResolver.takePersistableUriPermission(it, Intent.FLAG_GRANT_READ_URI_PERMISSION) }
             scope.launch { prefs.saveProfileAvatar(it.toString()) }
         }
     }
@@ -690,7 +690,7 @@ fun SettingsDialog(
             }
         }
     }
-    val enableCloudBackup = {
+    val enableCloudBackup: () -> Unit = {
         scope.launch {
             prefs.saveCloudBackup(true)
             CloudBackupWork.schedule(context)
@@ -714,7 +714,7 @@ fun SettingsDialog(
             setupChangedMessage = resources.getString(R.string.settings_extra_drive_authorization_cancelled)
         }
     }
-    val requestDriveAuthorization = {
+    val requestDriveAuthorization: () -> Unit = {
         Identity.getAuthorizationClient(context).authorize(driveAuthorizationRequest())
             .addOnSuccessListener { authorization ->
                 if (authorization.hasResolution()) {
@@ -1112,7 +1112,7 @@ fun SettingsDialog(
                                         // into the app's own settings page beside it.
                                         TextButton(
                                             onClick = {
-                                                runCatching {
+                                                val _ = runCatching {
                                                     context.startActivity(
                                                         Intent(AndroidSettings.ACTION_APPLICATION_DETAILS_SETTINGS).apply {
                                                             data = "package:${context.packageName}".toUri()
@@ -1412,7 +1412,7 @@ fun SettingsDialog(
                                                 putExtra(AndroidSettings.EXTRA_APP_PACKAGE, context.packageName)
                                                 putExtra(AndroidSettings.EXTRA_CHANNEL_ID, PushForegroundService.CHANNEL_ID)
                                             }
-                                            runCatching { context.startActivity(intent) }
+                                            val _ = runCatching { context.startActivity(intent) }
                                         },
                                         modifier = Modifier.fillMaxWidth().height(52.dp),
                                         shape = itemCornerShape()
@@ -2086,7 +2086,7 @@ fun SettingsDialog(
                                         style = MaterialTheme.typography.bodySmall
                                     )
                                 }
-                                Slider(
+                                HKIStandardSlider(
                                     value = localIntensity,
                                     onValueChange = { localIntensity = it },
                                     onValueChangeFinished = { scope.launch { prefs.saveActiveButtonIntensity(localIntensity) } },
@@ -2691,7 +2691,7 @@ fun SettingsDialog(
                                         // next launch — which is why turning room following off, or
                                         // changing its dwell time, appeared to be ignored on the
                                         // very device the admin was editing from.
-                                        runCatching {
+                                        val _ = runCatching {
                                             HaParentalControls.refreshForCurrentUser(context, prefs)
                                         }
                                     }
@@ -3466,7 +3466,7 @@ fun SettingsDialog(
                                 panel = { content -> SettingsPanel(content) },
                                 onOpenSearch = {
                                     onDismiss()
-                                    openTopLevel?.invoke(Screen.NzbHydra.route)
+                                    val _ = openTopLevel?.invoke(Screen.NzbHydra.route)
                                 }
                             )
                         }
@@ -5220,7 +5220,7 @@ private fun RoomFollowUserCard(
                             style = MaterialTheme.typography.bodySmall
                         )
                     }
-                    Slider(
+                    HKIStandardSlider(
                         value = follow.dwellSeconds.coerceIn(
                             Hki7RoomFollow.MIN_DWELL_SECONDS, 120
                         ).toFloat(),
@@ -5537,7 +5537,7 @@ private fun SupportLinkCard(
 }
 
 private fun openExternalUrl(context: android.content.Context, url: String) {
-    runCatching {
+    val _ = runCatching {
         context.startActivity(
             Intent(Intent.ACTION_VIEW, url.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         )

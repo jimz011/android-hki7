@@ -49,7 +49,7 @@ class LocationForegroundService : Service() {
     private val locationCallback = object : LocationCallback() {
         override fun onLocationResult(result: LocationResult) {
             val location = result.lastLocation ?: return
-            scope.launch { runCatching { reportOnce(location) } }
+            scope.launch { val _ = runCatching { reportOnce(location) } }
         }
     }
 
@@ -88,7 +88,7 @@ class LocationForegroundService : Service() {
     private fun registerLocationUpdates() {
         if (!hasLocationPermission()) return
         // Always clear any previous continuous request first (e.g. when leaving high-accuracy mode).
-        runCatching { fusedClient.removeLocationUpdates(locationCallback) }
+        val _ = runCatching { fusedClient.removeLocationUpdates(locationCallback) }
 
         // Normal mode mirrors the official HA app: presence comes from zone geofences (enter/exit)
         // plus the periodic heartbeat, so we deliberately hold NO continuous location request. A
@@ -100,7 +100,7 @@ class LocationForegroundService : Service() {
             .setWaitForAccurateLocation(false)
             .build()
 
-        runCatching {
+        val _ = runCatching {
             fusedClient.requestLocationUpdates(request, locationCallback, Looper.getMainLooper())
         }
     }
@@ -112,7 +112,7 @@ class LocationForegroundService : Service() {
     }
 
     override fun onDestroy() {
-        runCatching { fusedClient.removeLocationUpdates(locationCallback) }
+        val _ = runCatching { fusedClient.removeLocationUpdates(locationCallback) }
         scope.cancel()
         super.onDestroy()
     }
@@ -164,7 +164,7 @@ class LocationForegroundService : Service() {
         private const val HIGH_DISTANCE_M = 0f
 
         fun start(context: Context) {
-            runCatching {
+            val _ = runCatching {
                 ContextCompat.startForegroundService(
                     context,
                     Intent(context, LocationForegroundService::class.java)
@@ -173,7 +173,7 @@ class LocationForegroundService : Service() {
         }
 
         fun stop(context: Context) {
-            runCatching { context.stopService(Intent(context, LocationForegroundService::class.java)) }
+            val _ = runCatching { context.stopService(Intent(context, LocationForegroundService::class.java)) }
         }
     }
 }

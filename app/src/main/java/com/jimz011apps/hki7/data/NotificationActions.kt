@@ -146,7 +146,7 @@ class NotificationActionReceiver : BroadcastReceiver() {
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
             try {
                 if (historyId != null) {
-                    runCatching { markNotificationActionFired(appContext, historyId, action) }
+                    val _ = runCatching { markNotificationActionFired(appContext, historyId, action) }
                 }
                 // Try inline first so a tap feels immediate; a broadcast gets ~10s before the OS
                 // kills it, so anything slower or offline falls back to retryable work.

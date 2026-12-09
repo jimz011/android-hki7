@@ -240,7 +240,7 @@ class DeviceTelemetryReporter(
                     client, webhookUrl, slug, deviceName, batteryLevel, charging, address, panel, readings, log,
                 )
                 prefs.saveMobileAppSensorsRegistered(sensorsMarker)
-                runCatching { client.postWebhook(webhookUrl, updatePayload) }
+                val _ = runCatching { client.postWebhook(webhookUrl, updatePayload) }
             }
         }
 

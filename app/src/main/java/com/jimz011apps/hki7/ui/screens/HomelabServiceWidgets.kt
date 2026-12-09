@@ -116,7 +116,7 @@ private val PlexGold = Color(0xFFE5A00D)
 @Composable
 private fun rememberOpenPage(route: String): () -> Unit {
     val open = LocalOpenTopLevelRoute.current
-    return remember(open, route) { { open?.invoke(route) } }
+    return remember(open, route) { { val _ = open?.invoke(route) } }
 }
 
 /** A ring gauge with its value in the middle, for half-width heroes. */
@@ -758,7 +758,7 @@ private fun PlexRecentDialog(widget: HKIHomelabWidget, items: List<MediaItem>, o
         }
         if (items.isEmpty()) HomelabEmptyState("si:plex", stringResource(R.string.homelab_media_recent_none))
         items.filter { filter == null || it.kind == filter }.forEach { item ->
-            HomelabRow(onClick = item.link?.let { link -> { runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, link.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } } }) {
+            HomelabRow(onClick = item.link?.let { link -> { val _ = runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, link.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } } }) {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     PlexPoster(item.copy(at = null), Modifier.width(56.dp), onClick = (item.posterUrl ?: item.fanartUrl)?.let { url -> { zoomed = url } })
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {

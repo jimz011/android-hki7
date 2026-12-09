@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.ui.components.HKIStandardSlider
 import kotlin.time.Duration.Companion.milliseconds
 import androidx.core.net.toUri
 import android.content.Intent
@@ -141,7 +142,7 @@ internal fun StashHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
             widget = widget, icon = "mdi:filmstrip-box-multiple", title = title,
             failure = stats.error.takeIf { s == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.STASH),
             status = s?.let { formatServiceBytes(it.scenesSize) }, statusColor = MaterialTheme.colorScheme.primary,
-            onClick = if (isEditMode) null else ({ openPage?.invoke(com.jimz011apps.hki7.ui.Screen.Stash.route) }),
+            onClick = if (isEditMode) null else ({ val _ = openPage?.invoke(com.jimz011apps.hki7.ui.Screen.Stash.route) }),
             hero = { square -> HomelabHeroValue("%,d".format(s?.scenes ?: 0), stringResource(R.string.stash_scenes), "mdi:filmstrip", square = square) }
         ) {
             if (s == null) {
@@ -507,7 +508,7 @@ private fun StashSceneDialog(client: StashClient, scene: StashScene, onDismiss: 
                         Text(stringResource(if (playing) R.string.stash_fullscreen else R.string.stash_play))
                     }
                     OutlinedButton(onClick = {
-                        runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, client.webUrl(scene.id).toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+                        val _ = runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, client.webUrl(scene.id).toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
                     }) { MdiIcon("mdi:open-in-new", size = 18.dp); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.stash_open_web)) }
                 }
             }
@@ -573,7 +574,7 @@ private fun StashPlayer(
     LaunchedEffect(video) {
         val v = video ?: return@LaunchedEffect
         while (true) {
-            runCatching {
+            val _ = runCatching {
                 if (dragging == null) position = v.currentPosition
                 if (v.duration > 0) duration = v.duration
                 playing = v.isPlaying
@@ -639,7 +640,7 @@ private fun StashPlayer(
                         .background(androidx.compose.ui.graphics.Brush.verticalGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.7f))))
                         .padding(horizontal = 10.dp, vertical = 4.dp)
                 ) {
-                    androidx.compose.material3.Slider(
+                    HKIStandardSlider(
                         value = dragging ?: if (duration > 0) position.toFloat() / duration else 0f,
                         onValueChange = { dragging = it; touch() },
                         onValueChangeFinished = {

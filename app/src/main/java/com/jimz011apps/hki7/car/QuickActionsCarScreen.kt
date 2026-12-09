@@ -136,7 +136,7 @@ class QuickActionsCarScreen(carContext: CarContext) : Screen(carContext) {
     private suspend fun redraw() = withContext(Dispatchers.Main) { invalidate() }
 
     private fun disposeClients() {
-        clients.values.forEach { runCatching { it.dispose() } }
+        clients.values.forEach { val _ = runCatching { it.dispose() } }
         clients.clear()
     }
 

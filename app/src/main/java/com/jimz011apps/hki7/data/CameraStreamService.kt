@@ -179,14 +179,14 @@ class CameraStreamService : Service(), LifecycleOwner {
             .setBackpressureStrategy(ImageAnalysis.STRATEGY_KEEP_ONLY_LATEST)
             .build()
         analysis.setAnalyzer(cameraExecutor) { image ->
-            runCatching { image.toJpegBytes()?.let { MjpegFrameHub.publish(it) } }
+            val _ = runCatching { image.toJpegBytes()?.let { MjpegFrameHub.publish(it) } }
             image.close()
         }
         runCatching {
             provider.unbindAll()
             provider.bindToLifecycle(this, selector, analysis)
         }.onFailure {
-            runCatching {
+            val _ = runCatching {
                 provider.unbindAll()
                 val fallback = if (facing == DEVICE_CAMERA_BACK) {
                     CameraSelector.DEFAULT_FRONT_CAMERA
@@ -199,7 +199,7 @@ class CameraStreamService : Service(), LifecycleOwner {
     }
 
     private fun unbindCamera() {
-        runCatching { cameraProvider?.unbindAll() }
+        val _ = runCatching { cameraProvider?.unbindAll() }
         cameraProvider = null
         boundPort = null
         boundFacing = null
@@ -259,7 +259,7 @@ class CameraStreamService : Service(), LifecycleOwner {
         val lastError: StateFlow<String?> = _lastError.asStateFlow()
 
         fun start(context: Context) {
-            runCatching {
+            val _ = runCatching {
                 ContextCompat.startForegroundService(
                     context,
                     Intent(context, CameraStreamService::class.java),
@@ -268,7 +268,7 @@ class CameraStreamService : Service(), LifecycleOwner {
         }
 
         fun stop(context: Context) {
-            runCatching { context.stopService(Intent(context, CameraStreamService::class.java)) }
+            val _ = runCatching { context.stopService(Intent(context, CameraStreamService::class.java)) }
             _lastError.value = null
         }
 

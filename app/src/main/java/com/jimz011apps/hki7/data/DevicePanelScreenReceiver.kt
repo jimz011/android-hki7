@@ -38,7 +38,7 @@ class DevicePanelScreenReceiver : BroadcastReceiver() {
 
         private fun unregister(context: Context) {
             val receiver = registered ?: return
-            runCatching { context.unregisterReceiver(receiver) }
+            val _ = runCatching { context.unregisterReceiver(receiver) }
             registered = null
         }
     }

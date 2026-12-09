@@ -66,10 +66,6 @@ android {
 
 configurations.all {
     resolutionStrategy {
-        // Newer libraries constrain kotlin-stdlib to 2.4.0, whose metadata AGP's built-in
-        // Kotlin compiler (2.2.x, reads metadata <= 2.3.0) cannot parse. 2.3.0 is API-compatible
-        // for everything on this classpath. Drop this once AGP's embedded Kotlin reaches 2.4.
-        force("org.jetbrains.kotlin:kotlin-stdlib:2.3.0")
         // The Compose "group mapping" tasks request this at AGP's embedded Kotlin version
         // (2.2.10), which was never published — the artifact only exists from 2.3.0 onward, so
         // resolution fails and the release mapping file never gets written. Pin it to the Kotlin

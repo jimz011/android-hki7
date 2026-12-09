@@ -104,7 +104,7 @@ object TidyShopIdentity {
 
     /** Dropped when the device leaves the family, so the stored key cannot outlive its enrolment. */
     fun deleteKey() {
-        runCatching { keyStore().deleteEntry(KEY_ALIAS) }
+        val _ = runCatching { keyStore().deleteEntry(KEY_ALIAS) }
     }
 
     private fun base64(bytes: ByteArray): String =

@@ -26,14 +26,14 @@ object TileRefresh {
 
     fun requestTiles(context: Context) {
         // Safe to call when the user has not added the tile: the request is simply dropped.
-        runCatching {
+        val _ = runCatching {
             TileService.getUpdater(context).requestUpdate(QuickActionsTileService::class.java)
             TileService.getUpdater(context).requestUpdate(ThermostatTileService::class.java)
         }
     }
 
     fun requestComplications(context: Context) {
-        runCatching {
+        val _ = runCatching {
             ComplicationDataSourceUpdateRequester
                 .create(
                     context,

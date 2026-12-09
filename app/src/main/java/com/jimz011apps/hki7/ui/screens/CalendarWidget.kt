@@ -1340,12 +1340,12 @@ private fun HACalendarEvent.occursOn(day: LocalDate, zone: ZoneId): Boolean {
 
 private fun parseCalendarDateTime(dateTime: String?, date: String?, zone: ZoneId): ZonedDateTime? {
     if (!dateTime.isNullOrBlank()) {
-        runCatching { return OffsetDateTime.parse(dateTime).atZoneSameInstant(zone) }
-        runCatching { return ZonedDateTime.parse(dateTime).withZoneSameInstant(zone) }
-        runCatching { return LocalDateTime.parse(dateTime).atZone(zone) }
+        runCatching { OffsetDateTime.parse(dateTime).atZoneSameInstant(zone) }.getOrNull()?.let { return it }
+        runCatching { ZonedDateTime.parse(dateTime).withZoneSameInstant(zone) }.getOrNull()?.let { return it }
+        runCatching { LocalDateTime.parse(dateTime).atZone(zone) }.getOrNull()?.let { return it }
     }
     if (!date.isNullOrBlank()) {
-        runCatching { return LocalDate.parse(date).atStartOfDay(zone) }
+        runCatching { LocalDate.parse(date).atStartOfDay(zone) }.getOrNull()?.let { return it }
     }
     return null
 }

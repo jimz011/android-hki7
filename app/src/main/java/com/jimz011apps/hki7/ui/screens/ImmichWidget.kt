@@ -336,7 +336,7 @@ private fun ImmichBrowserDialog(
         icon = "si:immich",
         tabs = immichLibraryTabs(),
         selected = state.tab, onSelect = { state.tab = it }, onDismiss = onDismiss,
-        onOpen = openPage?.let { open -> { open(com.jimz011apps.hki7.ui.Screen.Immich.route) } }
+        onOpen = openPage?.let { open -> { val _ = open(com.jimz011apps.hki7.ui.Screen.Immich.route) } }
     ) {
         ImmichLibraryBody(client, state)
     }
@@ -570,7 +570,7 @@ private fun ImmichViewerDialog(client: ImmichClient, assets: List<ImmichAsset>, 
                             }
                         }) { MdiIcon(if (fav) "mdi:heart" else "mdi:heart-outline", tint = if (fav) Color(0xFFE5484D) else appColors.onSurface, size = 24.dp) }
                         IconButton(onClick = {
-                            runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, client.webUrl(asset.id).toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+                            val _ = runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, client.webUrl(asset.id).toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
                         }) { MdiIcon("mdi:open-in-new", tint = appColors.onSurface, size = 22.dp) }
                     }
                 }

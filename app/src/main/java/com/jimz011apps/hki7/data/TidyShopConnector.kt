@@ -287,7 +287,7 @@ class TidyShopConnector(
         } finally {
             val open = eventConnection
             eventConnection = null
-            runCatching { open?.disconnect() }
+            val _ = runCatching { open?.disconnect() }
         }
         null
     }
@@ -296,7 +296,7 @@ class TidyShopConnector(
     fun closeEventStream() {
         val connection = eventConnection
         eventConnection = null
-        runCatching { connection?.disconnect() }
+        val _ = runCatching { connection?.disconnect() }
     }
 
     private suspend fun open(

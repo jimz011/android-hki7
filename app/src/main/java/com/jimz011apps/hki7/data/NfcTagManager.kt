@@ -108,7 +108,7 @@ fun writeUri(tag: Tag, uri: String, appPackage: String? = null): Result<Unit> {
                 ndef.writeNdefMessage(fitting)
                 Result.success(Unit)
             } finally {
-                runCatching { ndef.close() }
+                val _ = runCatching { ndef.close() }
             }
         } else {
             val formatable = NdefFormatable.get(tag) ?: return Result.failure(NfcWriteException.Unsupported)
@@ -117,7 +117,7 @@ fun writeUri(tag: Tag, uri: String, appPackage: String? = null): Result<Unit> {
                 formatable.format(message)
                 Result.success(Unit)
             } finally {
-                runCatching { formatable.close() }
+                val _ = runCatching { formatable.close() }
             }
         }
     } catch (_: TagLostException) {

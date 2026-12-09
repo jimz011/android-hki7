@@ -55,8 +55,6 @@ android {
 
 configurations.all {
     resolutionStrategy {
-        // Same pin as :app â€” AGP's embedded Kotlin cannot read 2.4.0 metadata.
-        force("org.jetbrains.kotlin:kotlin-stdlib:2.3.0")
         force("org.jetbrains.kotlin:compose-group-mapping:${libs.versions.kotlin.get()}")
     }
 }

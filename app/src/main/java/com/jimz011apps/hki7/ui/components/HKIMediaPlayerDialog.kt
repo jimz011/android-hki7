@@ -217,7 +217,7 @@ fun HKIMediaPlayerDialog(
         headerIconContent = if (headerBrandDetected) {
             {
                 val clickMod = if (headerLaunch != null)
-                    Modifier.clickable { runCatching { dialogCtx.startActivity(headerLaunch) } } else Modifier
+                    Modifier.clickable { val _ = runCatching { dialogCtx.startActivity(headerLaunch) } } else Modifier
                 Box(clickMod, contentAlignment = Alignment.Center) {
                     MdiIcon(headerBrand.icon, tint = headerBrand.color ?: appColors.onSurface, size = 28.dp)
                 }
@@ -255,7 +255,7 @@ fun HKIMediaPlayerDialog(
                         Box(
                             Modifier.fillMaxSize().then(
                                 if (headerLaunch != null)
-                                    Modifier.clickable { runCatching { dialogCtx.startActivity(headerLaunch) } }
+                                    Modifier.clickable { val _ = runCatching { dialogCtx.startActivity(headerLaunch) } }
                                 else Modifier
                             ),
                             contentAlignment = Alignment.Center
@@ -905,7 +905,7 @@ fun MediaPlayerMiniBar(
                         // Bare logo (no framing square); tap opens the app when one is installed.
                         Modifier.size(30.dp).then(
                             if (launchIntent != null)
-                                Modifier.clickable { runCatching { badgeContext.startActivity(launchIntent) } }
+                                Modifier.clickable { val _ = runCatching { badgeContext.startActivity(launchIntent) } }
                             else Modifier
                         ),
                         contentAlignment = Alignment.Center

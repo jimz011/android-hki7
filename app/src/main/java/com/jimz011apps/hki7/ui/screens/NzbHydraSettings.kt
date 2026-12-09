@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.ui.components.HKISecretTextField
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
@@ -41,8 +42,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.PasswordVisualTransformation
-import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import com.jimz011apps.hki7.R
 import com.jimz011apps.hki7.data.NZB_DOWNLOADER_HYDRA
@@ -383,12 +382,11 @@ internal fun SettingsInfoCard(icon: String, text: String) {
 @Composable
 internal fun SecretField(value: String, onChange: (String) -> Unit, label: String) {
     var visible by remember { mutableStateOf(false) }
-    OutlinedTextField(
+    HKISecretTextField(
         value = value, onValueChange = onChange,
         label = { Text(label) },
-        singleLine = true, modifier = Modifier.fillMaxWidth(), shape = itemCornerShape(),
-        visualTransformation = if (visible) VisualTransformation.None else PasswordVisualTransformation(),
-        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false),
+        modifier = Modifier.fillMaxWidth(), shape = itemCornerShape(),
+        visible = visible,
         trailingIcon = {
             IconButton(onClick = { visible = !visible }) {
                 Icon(if (visible) Icons.Default.VisibilityOff else Icons.Default.Visibility, contentDescription = null)

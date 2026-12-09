@@ -128,7 +128,7 @@ class ThermostatTileService : TileService() {
             .coerceIn(entity.minTemp, entity.maxTemp)
         // Round to the step so repeated nudges cannot drift onto values the device will not take.
         val snapped = round(target / step) * step
-        runCatching {
+        val _ = runCatching {
             client.callService(
                 "climate",
                 "set_temperature",

@@ -166,9 +166,6 @@ fun AdvancedEntitySearchDialog(
                                     else selectedIds.add(entity.entity_id)
                                 }
                             },
-                            headlineContent = { 
-                                Text(entity.friendlyName ?: entity.entity_id, color = appColors.onSurface, fontWeight = FontWeight.SemiBold) 
-                            },
                             supportingContent = { 
                                 Text(entity.entity_id, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall) 
                             },
@@ -204,7 +201,9 @@ fun AdvancedEntitySearchDialog(
                                 )
                             },
                             colors = ListItemDefaults.colors(containerColor = Color.Transparent)
-                        )
+                        ) {
+                                Text(entity.friendlyName ?: entity.entity_id, color = appColors.onSurface, fontWeight = FontWeight.SemiBold) 
+                        }
                     }
                 }
             }

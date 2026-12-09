@@ -493,8 +493,8 @@ private fun parseXml(text: String): org.w3c.dom.Document {
         isNamespaceAware = true
         // Hydra is a trusted, user-configured server, but never let a response pull in external
         // entities regardless.
-        runCatching { setFeature("http://apache.org/xml/features/disallow-doctype-decl", true) }
-        runCatching { isExpandEntityReferences = false }
+        val _ = runCatching { setFeature("http://apache.org/xml/features/disallow-doctype-decl", true) }
+        val _ = runCatching { isExpandEntityReferences = false }
     }
     return factory.newDocumentBuilder().parse(ByteArrayInputStream(text.toByteArray(Charsets.UTF_8)))
 }
@@ -617,7 +617,7 @@ internal fun nzbHydraSignInCookies(url: String): Map<String, String> = runCatchi
 
 /** Forgets the in-app sign-in for Hydra's address. */
 internal fun clearNzbHydraSignIn(url: String) {
-    runCatching {
+    val _ = runCatching {
         val manager = android.webkit.CookieManager.getInstance()
         nzbHydraSignInCookies(url).keys.forEach { manager.setCookie(url, "$it=; Max-Age=0; Path=/") }
         manager.flush()

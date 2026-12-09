@@ -771,17 +771,17 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
     }
     // Refresh this user's policy from the hki7 component whenever we're authenticated.
     LaunchedEffect(Unit) {
-        runCatching { HaParentalControls.refreshForCurrentUser(appCtx, prefs) }
-        runCatching { HaParentalControls.refreshRoomFollowRoster(appCtx, prefs) }
+        val _ = runCatching { HaParentalControls.refreshForCurrentUser(appCtx, prefs) }
+        val _ = runCatching { HaParentalControls.refreshRoomFollowRoster(appCtx, prefs) }
         // Idempotent — WorkManager keeps one daily job whatever the launch count.
         if (prefs.updateChecksEnabled.first()) {
-            runCatching { com.jimz011apps.hki7.data.UpdateCheckWorker.schedule(appCtx) }
+            val _ = runCatching { com.jimz011apps.hki7.data.UpdateCheckWorker.schedule(appCtx) }
         }
         // A release that adds a sensor bumps SENSOR_SET_REVISION, and the marker stored against
         // the webhook then no longer matches. Kicking one telemetry run here means the new entity
         // appears in Home Assistant on the next launch rather than up to fifteen minutes later,
         // and without anyone having to re-register the device by hand.
-        runCatching {
+        val _ = runCatching {
             if (com.jimz011apps.hki7.data.sensorRegistrationStale(prefs)) {
                 com.jimz011apps.hki7.data.LocationWork.syncNow(appCtx)
             }

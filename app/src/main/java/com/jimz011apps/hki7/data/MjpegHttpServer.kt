@@ -26,7 +26,7 @@ internal object MjpegFrameHub {
         if (current != null && timeoutMs <= 0L) return current
         lock.withLock {
             if (latest.get() === current) {
-                runCatching { newFrame.await(timeoutMs.coerceAtLeast(1L), TimeUnit.MILLISECONDS) }
+                val _ = runCatching { newFrame.await(timeoutMs.coerceAtLeast(1L), TimeUnit.MILLISECONDS) }
             }
         }
         return latest.get() ?: current
@@ -78,7 +78,7 @@ internal class MjpegHttpServer(
 
     fun stop() {
         running = false
-        runCatching { serverSocket?.close() }
+        val _ = runCatching { serverSocket?.close() }
         serverSocket = null
         executor.shutdownNow()
         MjpegFrameHub.clear()
@@ -113,7 +113,7 @@ internal class MjpegHttpServer(
             }
         } catch (_: Exception) {
         } finally {
-            runCatching { socket.close() }
+            val _ = runCatching { socket.close() }
         }
     }
 

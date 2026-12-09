@@ -81,14 +81,14 @@ class BackgroundLocationReceiver : BroadcastReceiver() {
                 .setMinUpdateIntervalMillis(FASTEST_MS)
                 .setMaxUpdateDelayMillis(MAX_DELAY_MS)
                 .build()
-            runCatching {
+            val _ = runCatching {
                 LocationServices.getFusedLocationProviderClient(context)
                     .requestLocationUpdates(request, pendingIntent(context))
             }
         }
 
         fun unregister(context: Context) {
-            runCatching {
+            val _ = runCatching {
                 LocationServices.getFusedLocationProviderClient(context)
                     .removeLocationUpdates(pendingIntent(context))
             }

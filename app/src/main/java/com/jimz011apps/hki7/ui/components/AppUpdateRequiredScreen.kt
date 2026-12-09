@@ -77,7 +77,7 @@ fun AppUpdateRequiredScreen(
     // refreshes the cached requirement that decides whether the gate is shown at all.
     LaunchedEffect(Unit) {
         while (true) {
-            runCatching { HaFamilyDevices.report(context, prefs) }
+            val _ = runCatching { HaFamilyDevices.report(context, prefs) }
             delay(20.seconds)
         }
     }

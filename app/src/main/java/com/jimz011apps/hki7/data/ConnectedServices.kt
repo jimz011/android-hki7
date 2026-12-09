@@ -264,7 +264,7 @@ private fun ssoCookieHeader(url: String): Map<String, String> =
 private fun keepSsoCookies(url: String, connection: HttpURLConnection) {
     val set = connection.headerFields.entries.filter { it.key?.equals("Set-Cookie", true) == true }.flatMap { it.value }
     if (set.isEmpty()) return
-    runCatching {
+    val _ = runCatching {
         val manager = android.webkit.CookieManager.getInstance()
         if (manager.getCookie(url).isNullOrBlank()) return
         set.forEach { manager.setCookie(url, it) }

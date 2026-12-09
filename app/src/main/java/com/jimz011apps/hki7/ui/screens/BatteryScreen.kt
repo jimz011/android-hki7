@@ -759,7 +759,7 @@ fun BatteryCardWidgetItem(
         val openTopLevelRoute = com.jimz011apps.hki7.ui.components.LocalOpenTopLevelRoute.current
         BatteryOverviewDialog(
             batteries = summary.batteries,
-            onOpenBatteryPage = { openTopLevelRoute?.invoke(com.jimz011apps.hki7.ui.Screen.Battery.route) },
+            onOpenBatteryPage = { val _ = openTopLevelRoute?.invoke(com.jimz011apps.hki7.ui.Screen.Battery.route) },
             onDismiss = { showBatteryList = false }
         )
     }

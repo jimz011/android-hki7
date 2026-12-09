@@ -29,7 +29,7 @@ class MjpegHttpServerTest {
                 retry.stop()
             }
         } finally {
-            runCatching { blocker.close() }
+            val _ = runCatching { blocker.close() }
         }
     }
 

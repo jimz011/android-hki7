@@ -9,6 +9,8 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.ui.components.DigitsOnly
+import com.jimz011apps.hki7.ui.components.HKISecretTextField
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import com.jimz011apps.hki7.R
@@ -168,7 +170,6 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -4348,14 +4349,13 @@ fun ButtonConfigDialog(
                             )
                         }
                         if (lockUnlockMode == BUTTON_LOCK_PIN) {
-                            OutlinedTextField(
+                            HKISecretTextField(
                                 value = lockPin,
-                                onValueChange = { lockPin = it.filter { c -> c.isDigit() }.take(12) },
+                                onValueChange = { lockPin = it },
                                 label = { Text(stringResource(R.string.ui_pin_3adadd3)) },
-                                singleLine = true,
                                 isError = lockPinMissing,
-                                visualTransformation = PasswordVisualTransformation(),
-                                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                                inputTransformation = DigitsOnly(12),
+                                keyboardType = KeyboardType.NumberPassword,
                                 modifier = Modifier.fillMaxWidth()
                             )
                             if (lockPinMissing) {
@@ -5211,17 +5211,16 @@ private fun ButtonUnlockPinDialog(
         title = { Text(stringResource(R.string.ui_unlock_button_ad521c4)) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedTextField(
+                HKISecretTextField(
                     value = pin,
                     onValueChange = {
-                        pin = it.filter { c -> c.isDigit() }.take(12)
+                        pin = it
                         hasError = false
                     },
                     label = { Text(stringResource(R.string.ui_pin_3adadd3)) },
-                    singleLine = true,
                     isError = hasError,
-                    visualTransformation = PasswordVisualTransformation(),
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                    inputTransformation = DigitsOnly(12),
+                    keyboardType = KeyboardType.NumberPassword,
                     modifier = Modifier.fillMaxWidth()
                 )
                 if (hasError) {

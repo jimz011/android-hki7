@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.ui.components.HKISecretTextField
 import kotlin.time.Duration.Companion.milliseconds
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.foundation.background
@@ -308,7 +309,7 @@ private fun DownloadsDialog(
         val (torrentClients, arrEntries) = queueSources
         val items = mutableListOf<DownloadItem>()
         torrentClients.forEach { client ->
-            runCatching {
+            val _ = runCatching {
                 val response = if (client.platform == HomelabPlatform.QBITTORRENT) {
                     viewModel.callServiceForResponse("qbittorrent", "get_torrents", buildJsonObject {
                         client.deviceId?.let { put("device_id", it) }
@@ -324,7 +325,7 @@ private fun DownloadsDialog(
             }
         }
         arrEntries.forEach { (platform, entryId) ->
-            runCatching {
+            val _ = runCatching {
                 val response = viewModel.callServiceForResponse(platform, "get_queue", buildJsonObject { put("entry_id", entryId) })
                 items += parseArrQueue(response, homelabPlatformName(platform))
             }
@@ -357,7 +358,7 @@ private fun DownloadsDialog(
         onDismiss = onDismiss
     ) {
         if (hydraConfigured && openRoute != null) {
-            OutlinedButton(onClick = { onDismiss(); openRoute(com.jimz011apps.hki7.ui.Screen.NzbHydra.route) }, modifier = Modifier.fillMaxWidth()) {
+            OutlinedButton(onClick = { onDismiss(); val _ = openRoute(com.jimz011apps.hki7.ui.Screen.NzbHydra.route) }, modifier = Modifier.fillMaxWidth()) {
                 MdiIcon("mdi:magnify", size = 18.dp)
                 Spacer(Modifier.width(8.dp))
                 Text(stringResource(R.string.nzbhydra_search_open))
@@ -450,12 +451,11 @@ private fun SabnzbdConnectDialog(onDismiss: () -> Unit) {
                     placeholder = { Text("http://192.168.1.10:8080") },
                     singleLine = true, modifier = Modifier.fillMaxWidth()
                 )
-                androidx.compose.material3.OutlinedTextField(
+                HKISecretTextField(
                     value = key, onValueChange = { key = it; result = null },
                     label = { Text(stringResource(R.string.nzbhydra_settings_api_key)) },
                     supportingText = { Text(stringResource(R.string.homelab_sab_direct_key_hint)) },
-                    singleLine = true, modifier = Modifier.fillMaxWidth(),
-                    visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation()
+                    modifier = Modifier.fillMaxWidth()
                 )
                 OutlinedButton(
                     enabled = config.isConfigured && !testing,

@@ -48,10 +48,10 @@ internal fun parseArrImages(element: JsonElement?): Map<String, String> = when (
 
 private fun parseInstant(text: String?, zone: ZoneId): ZonedDateTime? {
     if (text.isNullOrBlank()) return null
-    runCatching { return OffsetDateTime.parse(text).atZoneSameInstant(zone) }
-    runCatching { return Instant.parse(text).atZone(zone) }
-    runCatching { return java.time.LocalDateTime.parse(text).atZone(zone) }
-    runCatching { return LocalDate.parse(text.take(10)).atStartOfDay(zone) }
+    val _ = runCatching { return OffsetDateTime.parse(text).atZoneSameInstant(zone) }
+    val _ = runCatching { return Instant.parse(text).atZone(zone) }
+    val _ = runCatching { return java.time.LocalDateTime.parse(text).atZone(zone) }
+    val _ = runCatching { return LocalDate.parse(text.take(10)).atStartOfDay(zone) }
     return null
 }
 

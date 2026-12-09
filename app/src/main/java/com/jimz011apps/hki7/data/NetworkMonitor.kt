@@ -66,13 +66,13 @@ class NetworkMonitor(context: Context) {
     }
 
     init {
-        runCatching {
+        val _ = runCatching {
             connectivityManager?.registerDefaultNetworkCallback(callback)
         }
     }
 
     fun close() {
-        runCatching { connectivityManager?.unregisterNetworkCallback(callback) }
+        val _ = runCatching { connectivityManager?.unregisterNetworkCallback(callback) }
     }
 
     private fun readSsid(): String? = currentWifiSsid(appContext)

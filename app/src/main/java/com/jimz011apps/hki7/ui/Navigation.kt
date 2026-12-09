@@ -3,6 +3,7 @@ package com.jimz011apps.hki7.ui
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
 import com.jimz011apps.hki7.R
+import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ViewQuilt
 import androidx.compose.material.icons.filled.*
@@ -44,7 +45,7 @@ sealed class Screen(
     object Stash    : Screen("stash",    "Stash",    Icons.Default.Movie, mdiIcon = "mdi:filmstrip-box-multiple") {
         const val STANDALONE_ROUTE = "stash/standalone"
     }
-    object CalibreWeb : Screen("calibre_web", "Calibre-Web", Icons.Default.MenuBook, mdiIcon = "mdi:bookshelf") {
+    object CalibreWeb : Screen("calibre_web", "Calibre-Web", Icons.AutoMirrored.Filled.MenuBook, mdiIcon = "mdi:bookshelf") {
         const val STANDALONE_ROUTE = "calibre_web/standalone"
     }
     object Settings : Screen("settings", "Settings", Icons.Default.Settings)

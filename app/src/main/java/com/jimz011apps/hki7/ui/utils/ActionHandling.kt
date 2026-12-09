@@ -20,13 +20,15 @@ fun handleActionOutcome(
     when (outcome) {
         is ActionOutcome.OpenMoreInfo -> openMoreInfo(outcome.entityId)
         is ActionOutcome.Navigate -> navController?.let { nav ->
-            navRouteForTarget(outcome.target)?.let { route -> runCatching { nav.navigate(route) } }
+            navRouteForTarget(outcome.target)?.let { route -> val _ = runCatching { nav.navigate(route) } }
         }
-        is ActionOutcome.OpenUrl -> runCatching {
-            context.startActivity(
-                Intent(Intent.ACTION_VIEW, outcome.url.toUri())
-                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            )
+        is ActionOutcome.OpenUrl -> {
+            val _ = runCatching {
+                context.startActivity(
+                    Intent(Intent.ACTION_VIEW, outcome.url.toUri())
+                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                )
+            }
         }
         ActionOutcome.Handled, ActionOutcome.None -> {}
     }

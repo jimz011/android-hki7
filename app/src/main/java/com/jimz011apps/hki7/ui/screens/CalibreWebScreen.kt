@@ -115,7 +115,7 @@ internal fun CalibreWebHomelabCard(widget: HKIHomelabWidget, viewModel: MainView
         widget = widget, icon = "mdi:bookshelf", title = title,
         failure = newest.error.takeIf { books == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.CALIBRE_WEB),
         status = books?.let { "${it.size} ${stringResource(R.string.calibre_web_card_books)}" }, statusColor = MaterialTheme.colorScheme.primary,
-        onClick = if (isEditMode) null else ({ openPage?.invoke(Screen.CalibreWeb.route) }),
+        onClick = if (isEditMode) null else ({ val _ = openPage?.invoke(Screen.CalibreWeb.route) }),
         hero = { square -> HomelabHeroValue("%,d".format(books?.size ?: 0), stringResource(R.string.calibre_web_tab_new), "mdi:bookshelf", square = square) }
     ) {
         if (books == null) {

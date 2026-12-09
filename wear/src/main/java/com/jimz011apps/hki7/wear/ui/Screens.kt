@@ -8,8 +8,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
-import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.input.TextFieldLineLimits
+import androidx.compose.foundation.text.input.rememberTextFieldState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -186,7 +187,8 @@ fun SetupScreen(
     signingIn: Boolean,
     error: String?,
 ) {
-    var serverUrl by remember { mutableStateOf("") }
+    val serverUrlField = rememberTextFieldState()
+    val serverUrl = serverUrlField.text.toString()
     val listState = rememberScalingLazyListState()
 
     Box(modifier = Modifier.fillMaxSize()) {
@@ -232,22 +234,21 @@ fun SetupScreen(
             item { HkiWearSectionTitle(stringRes(R.string.wear_setup_or_sign_in)) }
             item {
                 BasicTextField(
-                    value = serverUrl,
-                    onValueChange = { serverUrl = it },
-                    singleLine = true,
+                    state = serverUrlField,
+                    lineLimits = TextFieldLineLimits.SingleLine,
                     textStyle = MaterialTheme.typography.bodySmall.copy(color = HkiWearColors.OnSurface),
                     cursorBrush = SolidColor(HkiWearColors.Accent),
                     keyboardOptions = KeyboardOptions(
                         keyboardType = KeyboardType.Uri,
                         imeAction = ImeAction.Go,
                     ),
-                    keyboardActions = KeyboardActions(onGo = { onSignIn(serverUrl) }),
+                    onKeyboardAction = { onSignIn(serverUrlField.text.toString()) },
                     modifier = Modifier
                         .fillMaxWidth()
                         .clip(RoundedCornerShape(HkiWearColors.CornerRadius))
                         .background(HkiWearColors.Surface)
                         .padding(horizontal = 12.dp, vertical = 10.dp),
-                    decorationBox = { inner ->
+                    decorator = { inner ->
                         if (serverUrl.isEmpty()) {
                             Text(
                                 stringRes(R.string.wear_setup_url_hint),

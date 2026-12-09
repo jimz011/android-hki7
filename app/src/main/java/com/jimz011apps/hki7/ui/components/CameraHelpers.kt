@@ -46,7 +46,7 @@ fun rememberCameraRefreshTick(sourceKey: String?, intervalSeconds: Int, enabled:
  * `onRelease`.
  */
 fun WebView.teardownStream() {
-    runCatching {
+    val _ = runCatching {
         stopLoading()
         loadUrl("about:blank")
         onPause()

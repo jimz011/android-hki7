@@ -111,7 +111,7 @@ private fun wasteNextDate(entity: HAEntity, zone: ZoneId): LocalDate? {
     entity.attributes?.let { attrs ->
         listOf("Year_month_day_date", "year_month_day_date").forEach { key ->
             attrs[key]?.jsonPrimitive?.contentOrNull?.let { raw ->
-                runCatching { return LocalDate.parse(raw.take(10)) }
+                runCatching { LocalDate.parse(raw.take(10)) }.getOrNull()?.let { return it }
             }
         }
         listOf("Days_until", "days_until").forEach { key ->
@@ -128,7 +128,7 @@ private fun wasteNextDate(entity: HAEntity, zone: ZoneId): LocalDate? {
     val candidates = listOf(state, state.substringAfter(", ").trim())
     val patterns = listOf("yyyy-MM-dd", "dd-MM-yyyy", "d-M-yyyy", "dd/MM/yyyy", "yyyyMMdd")
     for (candidate in candidates) for (pattern in patterns) {
-        runCatching { return LocalDate.parse(candidate.take(10), DateTimeFormatter.ofPattern(pattern)) }
+        runCatching { LocalDate.parse(candidate.take(10), DateTimeFormatter.ofPattern(pattern)) }.getOrNull()?.let { return it }
     }
     // Day-month without a year: assume the next occurrence.
     for (candidate in candidates) {
@@ -139,8 +139,8 @@ private fun wasteNextDate(entity: HAEntity, zone: ZoneId): LocalDate? {
                 parsed.get(java.time.temporal.ChronoField.MONTH_OF_YEAR),
                 parsed.get(java.time.temporal.ChronoField.DAY_OF_MONTH)
             )
-            return if (date < today) date.plusYears(1) else date
-        }
+            if (date < today) date.plusYears(1) else date
+        }.getOrNull()?.let { return it }
     }
     return null
 }
@@ -633,10 +633,10 @@ private fun WasteWeekCalendar(
 }
 
 private fun wasteEventDate(event: HACalendarEvent, zone: ZoneId): LocalDate? {
-    event.start?.date?.let { runCatching { return LocalDate.parse(it) } }
+    event.start?.date?.let { raw -> runCatching { LocalDate.parse(raw) }.getOrNull()?.let { return it } }
     event.start?.dateTime?.let { raw ->
-        runCatching { return OffsetDateTime.parse(raw).atZoneSameInstant(zone).toLocalDate() }
-        runCatching { return LocalDateTime.parse(raw).atZone(zone).toLocalDate() }
+        runCatching { OffsetDateTime.parse(raw).atZoneSameInstant(zone).toLocalDate() }.getOrNull()?.let { return it }
+        runCatching { LocalDateTime.parse(raw).atZone(zone).toLocalDate() }.getOrNull()?.let { return it }
     }
     return null
 }

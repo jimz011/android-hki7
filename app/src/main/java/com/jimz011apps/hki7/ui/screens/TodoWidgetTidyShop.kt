@@ -2,6 +2,9 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import androidx.compose.foundation.text.input.TextFieldLineLimits
+import com.jimz011apps.hki7.ui.components.DigitsOnly
+import com.jimz011apps.hki7.ui.components.rememberSyncedTextFieldState
 import com.jimz011apps.hki7.R
 
 import android.content.Context
@@ -436,17 +439,15 @@ internal fun TidyShopTodoDialog(widget: HKITodoWidget, onDismiss: () -> Unit) {
                                     border = BorderStroke(1.dp, appColors.onMuted.copy(alpha = 0.55f)),
                                 ) {
                                     BasicTextField(
-                                        value = newItemQuantity,
-                                        onValueChange = { entered ->
-                                            newItemQuantity = entered.filter(Char::isDigit).take(3)
-                                        },
+                                        state = rememberSyncedTextFieldState(newItemQuantity) { newItemQuantity = it },
+                                        inputTransformation = DigitsOnly(3),
                                         modifier = Modifier.fillMaxSize()
                                             .semantics { contentDescription = quantityDescription }
                                             .padding(horizontal = 12.dp, vertical = 11.dp),
-                                        singleLine = true,
+                                        lineLimits = TextFieldLineLimits.SingleLine,
                                         textStyle = MaterialTheme.typography.bodyMedium.copy(color = appColors.onSurface),
                                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                                        decorationBox = { inner ->
+                                        decorator = { inner ->
                                             if (newItemQuantity.isEmpty()) {
                                                 Text(
                                                     "1",

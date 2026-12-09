@@ -209,7 +209,7 @@ fun HaWebPage(
             // a dead end with no way out would be worse than not offering the page at all.
             IconButton(onClick = {
                 val url = webView?.url ?: target
-                runCatching {
+                val _ = runCatching {
                     context.startActivity(
                         Intent(Intent.ACTION_VIEW, url.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                     )

@@ -348,7 +348,7 @@ internal suspend fun pruneNotificationImages(context: Context, history: List<HKI
         val graceCutoff = System.currentTimeMillis() - 60_000
         notificationImageDir(context).listFiles()?.forEach { file ->
             if (file.absolutePath !in referenced && file.lastModified() < graceCutoff) {
-                runCatching { file.delete() }
+                val _ = runCatching { file.delete() }
             }
         }
     }
@@ -593,7 +593,7 @@ class PushForegroundService : Service() {
             val handler = PushNotificationHandler(applicationContext, prefs, profile.id, profile.name)
             try {
                 client.subscribePushNotifications(webhookId).collect { event ->
-                    runCatching { handler.handle(event) }
+                    val _ = runCatching { handler.handle(event) }
                 }
             } catch (e: Exception) {
                 if (isHomeAssistantForbidden(e)) {
@@ -684,7 +684,7 @@ class PushForegroundService : Service() {
             private set
 
         fun start(context: Context) {
-            runCatching {
+            val _ = runCatching {
                 ContextCompat.startForegroundService(context, Intent(context, PushForegroundService::class.java))
             }
         }
@@ -700,7 +700,7 @@ class PushForegroundService : Service() {
         }
 
         fun stop(context: Context) {
-            runCatching { context.stopService(Intent(context, PushForegroundService::class.java)) }
+            val _ = runCatching { context.stopService(Intent(context, PushForegroundService::class.java)) }
         }
     }
 }

@@ -29,17 +29,17 @@ class TelemetryWorker(appContext: Context, params: WorkerParameters) :
         val instances = prefs.homeAssistantInstances.first()
         if (instances.none { it.isAuthenticated && (it.locationEnabled || it.notificationsEnabled) }) {
             // Logged out: stop waking up until the app re-arms us on next login.
-            runCatching { GeofenceManager(applicationContext).sync(prefs) }
+            val _ = runCatching { GeofenceManager(applicationContext).sync(prefs) }
             LocationWork.cancel(applicationContext)
             BackgroundLocationReceiver.unregister(applicationContext)
             return Result.success()
         }
-        runCatching { reportTelemetryNow(applicationContext, prefs) }
-        runCatching { GeofenceManager(applicationContext).sync(prefs) }
+        val _ = runCatching { reportTelemetryNow(applicationContext, prefs) }
+        val _ = runCatching { GeofenceManager(applicationContext).sync(prefs) }
         // Re-arm the passive background location request (lost on force-stop/app update); it keeps
         // the fused provider sampling so geofence transitions are detected promptly.
         if (instances.any { it.locationEnabled && it.isAuthenticated }) {
-            runCatching { BackgroundLocationReceiver.register(applicationContext) }
+            val _ = runCatching { BackgroundLocationReceiver.register(applicationContext) }
         } else {
             BackgroundLocationReceiver.unregister(applicationContext)
         }

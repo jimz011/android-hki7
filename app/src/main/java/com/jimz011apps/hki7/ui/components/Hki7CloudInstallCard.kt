@@ -194,7 +194,7 @@ private fun openCloudComponentPage(context: android.content.Context) {
         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     val opened = runCatching { context.startActivity(appIntent); true }.getOrDefault(false)
     if (!opened) {
-        runCatching {
+        val _ = runCatching {
             context.startActivity(
                 Intent(Intent.ACTION_VIEW, uri).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             )

@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.ui.components.HKIStandardSlider
 import kotlin.time.Duration.Companion.milliseconds
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.core.net.toUri
@@ -23,7 +24,6 @@ import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Slider
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -347,7 +347,7 @@ private fun ProtectControl(id: String, entity: HAEntity?, deviceName: String, ac
                     Text(String.format(LocalConfiguration.current.locales[0], if (step % 1.0 == 0.0) "%.0f" else "%.1f", value) + (entity?.unit?.let { " $it" } ?: ""), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
                 }
                 val steps = if (max > min && step > 0) (((max - min) / step).toInt() - 1).coerceIn(0, 200) else 0
-                Slider(
+                HKIStandardSlider(
                     value = value.coerceIn(min.toFloat(), max.toFloat()),
                     onValueChange = { value = it },
                     onValueChangeFinished = { actions.setNumber(id, value.toDouble()) },
@@ -507,7 +507,7 @@ private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel,
     LaunchedEffect(video) {
         val v = video ?: return@LaunchedEffect
         while (true) {
-            runCatching {
+            val _ = runCatching {
                 if (dragging == null) position = v.currentPosition
                 if (v.duration > 0) duration = v.duration
                 playing = v.isPlaying
@@ -518,7 +518,7 @@ private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel,
     fun applySpeed(mp: android.media.MediaPlayer?, value: Float) {
         // Setting a non-zero speed also starts a paused player, so only apply it while playing.
         if (mp == null || video?.isPlaying != true) return
-        runCatching { mp.playbackParams = mp.playbackParams.setSpeed(value) }
+        val _ = runCatching { mp.playbackParams = mp.playbackParams.setSpeed(value) }
     }
     fun seekBy(deltaMs: Int) {
         val v = video ?: return
@@ -559,7 +559,7 @@ private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel,
                     }
                 }
                 if (url != null && !failed) {
-                    Slider(
+                    HKIStandardSlider(
                         value = dragging ?: if (duration > 0) position.toFloat() / duration else 0f,
                         onValueChange = { dragging = it },
                         onValueChangeFinished = {

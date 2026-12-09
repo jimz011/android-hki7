@@ -976,7 +976,7 @@ internal fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: Ma
                 Text(stringResource(R.string.unifi_wlan_copy_name), maxLines = 1, overflow = TextOverflow.Ellipsis)
             }
             OutlinedButton(
-                onClick = { runCatching { context.startActivity(android.content.Intent(android.provider.Settings.ACTION_WIFI_SETTINGS).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)) } },
+                onClick = { val _ = runCatching { context.startActivity(android.content.Intent(android.provider.Settings.ACTION_WIFI_SETTINGS).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)) } },
                 modifier = Modifier.weight(1f)
             ) {
                 MdiIcon("mdi:wifi-cog", size = 16.dp)

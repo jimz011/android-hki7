@@ -124,8 +124,8 @@ private fun JsonObject.firstArrayText(key: String, field: String): String? =
  */
 internal fun parseF1Instant(raw: String?): ZonedDateTime? {
     val value = raw?.takeIf { it.isNotBlank() } ?: return null
-    runCatching { return OffsetDateTime.parse(value).toZonedDateTime() }
-    runCatching { return ZonedDateTime.parse(value) }
+    runCatching { OffsetDateTime.parse(value).toZonedDateTime() }.getOrNull()?.let { return it }
+    runCatching { ZonedDateTime.parse(value) }.getOrNull()?.let { return it }
     return null
 }
 

@@ -11,7 +11,6 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Backspace
 import androidx.compose.material.icons.filled.Fingerprint
@@ -26,7 +25,6 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -327,24 +325,22 @@ fun PinSetupDialog(onDismiss: () -> Unit, onSet: (String) -> Unit) {
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text(pluralStringResource(R.plurals.app_lock_set_pin_body, PIN_MAX, PIN_MIN, PIN_MAX), style = MaterialTheme.typography.bodySmall)
-                OutlinedTextField(
+                HKISecretTextField(
                     value = first,
-                    onValueChange = { v -> first = v.filter { it.isDigit() }.take(PIN_MAX) },
+                    onValueChange = { first = it },
                     label = { Text(stringResource(R.string.app_lock_new_pin)) },
-                    singleLine = true,
-                    visualTransformation = PasswordVisualTransformation(),
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                    inputTransformation = DigitsOnly(PIN_MAX),
+                    keyboardType = KeyboardType.NumberPassword,
                     modifier = Modifier.fillMaxWidth(),
                 )
-                OutlinedTextField(
+                HKISecretTextField(
                     value = second,
-                    onValueChange = { v -> second = v.filter { it.isDigit() }.take(PIN_MAX) },
+                    onValueChange = { second = it },
                     label = { Text(stringResource(R.string.app_lock_repeat_pin)) },
-                    singleLine = true,
                     isError = mismatch,
                     supportingText = if (mismatch) ({ Text(stringResource(R.string.app_lock_pin_mismatch)) }) else null,
-                    visualTransformation = PasswordVisualTransformation(),
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                    inputTransformation = DigitsOnly(PIN_MAX),
+                    keyboardType = KeyboardType.NumberPassword,
                     modifier = Modifier.fillMaxWidth(),
                 )
             }

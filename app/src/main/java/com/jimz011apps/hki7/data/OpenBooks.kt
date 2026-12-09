@@ -229,7 +229,7 @@ class OpenBooksSession(private val context: Context, config: ServiceConfig) {
                 try {
                     resolver.openOutputStream(doc)?.use { out -> body.byteStream().use { it.copyTo(out) } } ?: throw ServiceException("Could not write to the chosen folder")
                 } catch (e: Exception) {
-                    runCatching { android.provider.DocumentsContract.deleteDocument(resolver, doc) }
+                    val _ = runCatching { android.provider.DocumentsContract.deleteDocument(resolver, doc) }
                     throw e
                 }
                 return@withContext doc

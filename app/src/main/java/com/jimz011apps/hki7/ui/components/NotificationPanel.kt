@@ -342,7 +342,7 @@ private fun NotificationActionButtons(
                     onClick = {
                         when {
                             action.isUri -> {
-                                action.uri?.let { runCatching { uriHandler.openUri(it) } }
+                                action.uri?.let { val _ = runCatching { uriHandler.openUri(it) } }
                                 onActionFired()
                             }
                             action.isReply && inlineReply -> replyingTo = action

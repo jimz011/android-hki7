@@ -51,9 +51,9 @@ internal fun parseOpdsFeed(xml: String, base: String): List<CalibreWebBook> {
     val document = try {
         DocumentBuilderFactory.newInstance().apply {
             isNamespaceAware = false
-            runCatching { setFeature("http://apache.org/xml/features/disallow-doctype-decl", true) }
-            runCatching { setFeature("http://xml.org/sax/features/external-general-entities", false) }
-            runCatching { setFeature("http://xml.org/sax/features/external-parameter-entities", false) }
+            val _ = runCatching { setFeature("http://apache.org/xml/features/disallow-doctype-decl", true) }
+            val _ = runCatching { setFeature("http://xml.org/sax/features/external-general-entities", false) }
+            val _ = runCatching { setFeature("http://xml.org/sax/features/external-parameter-entities", false) }
         }.newDocumentBuilder().parse(InputSource(StringReader(xml)))
     } catch (e: Exception) {
         throw ServiceException("Calibre-Web sent a book list this app could not read")

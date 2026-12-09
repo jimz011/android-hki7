@@ -106,11 +106,11 @@ fun rememberHaDiscovery(active: Boolean): SnapshotStateList<DiscoveredHa> {
             override fun onServiceLost(serviceInfo: NsdServiceInfo) {}
         }
 
-        runCatching { nsd?.discoverServices(HA_SERVICE_TYPE, NsdManager.PROTOCOL_DNS_SD, discoveryListener) }
+        val _ = runCatching { nsd?.discoverServices(HA_SERVICE_TYPE, NsdManager.PROTOCOL_DNS_SD, discoveryListener) }
 
         onDispose {
-            runCatching { nsd?.stopServiceDiscovery(discoveryListener) }
-            runCatching { multicastLock?.release() }
+            val _ = runCatching { nsd?.stopServiceDiscovery(discoveryListener) }
+            val _ = runCatching { multicastLock?.release() }
         }
     }
 

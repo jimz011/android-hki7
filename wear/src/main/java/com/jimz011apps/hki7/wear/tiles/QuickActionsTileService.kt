@@ -97,7 +97,7 @@ class QuickActionsTileService : TileService() {
     private suspend fun run(context: Context, action: HKIQuickAction) {
         val prefs = WearPreferences(context)
         val session = WearSession(prefs)
-        runCatching {
+        val _ = runCatching {
             com.jimz011apps.hki7.wear.data.WearActions.run(
                 createWearHomeClient(prefs, session),
                 action,

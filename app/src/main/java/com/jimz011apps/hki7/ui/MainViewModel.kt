@@ -1786,7 +1786,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
             .filter { it.tag == notification.tag && it.instanceId == notification.instanceId }
             .maxByOrNull { it.timestamp }?.id == notification.id
         if (newestWithTag) {
-            runCatching {
+            val _ = runCatching {
                 (context.getSystemService(Context.NOTIFICATION_SERVICE) as android.app.NotificationManager)
                     .cancel(systemNotificationId(notification.instanceId, notification.tag, notification.id))
             }
@@ -2551,7 +2551,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     // hand-off isn't mistaken for a failure either.
                     val subscription = async {
                         currentClient.subscribePushNotifications(webhookId).collect { event ->
-                            runCatching { handler.handle(event) }
+                            val _ = runCatching { handler.handle(event) }
                         }
                     }
                     // Hand the channel back the moment the service actually comes up, so the same
@@ -4149,7 +4149,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     suspend fun requestEntityUpdate(entityIds: List<String>) {
         if (entityIds.isEmpty() || isDemoMode()) return
         val currentClient = client ?: return
-        runCatching {
+        val _ = runCatching {
             currentClient.callServiceRaw("homeassistant", "update_entity", buildJsonObject {
                 put("entity_id", JsonArray(entityIds.map { JsonPrimitive(it) }))
             })
@@ -4490,7 +4490,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
             // Best-effort server-side revoke so the old session doesn't linger in Home
             // Assistant's active-sessions list after the local tokens are gone.
             if (!url.isNullOrBlank() && !refresh.isNullOrBlank() && !isDemoServerUrl(url)) {
-                runCatching { HomeAssistantClient.revokeRefreshToken(url, refresh) }
+                val _ = runCatching { HomeAssistantClient.revokeRefreshToken(url, refresh) }
             }
         }
     }
@@ -4546,7 +4546,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                 prefs.saveAreaOrder(currentOrder)
                 // Done/Save is the family-dashboard commit point. The app filters to dashboards
                 // owned by this user, and the component independently enforces the same ownership.
-                appContext?.let { runCatching { HaDashboardSharing.pushOwnedUpdates(it, prefs) } }
+                appContext?.let { val _ = runCatching { HaDashboardSharing.pushOwnedUpdates(it, prefs) } }
             }
             _areaWidgetsMapping.value = _areaWidgetsMapping.value.toMap()
             _areaConfigsMapping.value = _areaConfigsMapping.value.toMap()
@@ -4667,7 +4667,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     }
                 }
             }
-            runCatching {
+            val _ = runCatching {
                 androidx.core.content.ContextCompat.registerReceiver(
                     ctx, receiver,
                     android.content.IntentFilter(android.content.Intent.ACTION_BATTERY_CHANGED),
@@ -4676,7 +4676,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
             }
             batteryReceiver = receiver
         } else {
-            batteryReceiver?.let { runCatching { ctx.unregisterReceiver(it) } }
+            batteryReceiver?.let { val _ = runCatching { ctx.unregisterReceiver(it) } }
             batteryReceiver = null
         }
     }
@@ -5054,15 +5054,15 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         val ctx = appContext ?: return
         if (sharedSyncJob?.isActive == true) return
         sharedSyncJob = viewModelScope.launch(Dispatchers.IO) {
-            runCatching { HaParentalControls.refreshForCurrentUser(ctx, prefs) }
-            runCatching { HaParentalControls.refreshRoomFollowRoster(ctx, prefs) }
+            val _ = runCatching { HaParentalControls.refreshForCurrentUser(ctx, prefs) }
+            val _ = runCatching { HaParentalControls.refreshRoomFollowRoster(ctx, prefs) }
             // Tell the component which HKI version this device runs, so an admin can see who is
             // behind. Deliberately here rather than on the mobile_app telemetry path: that one is
             // gated on location or notifications being enabled, and this must cover every device.
-            runCatching { HaFamilyDevices.report(ctx, prefs) }
+            val _ = runCatching { HaFamilyDevices.report(ctx, prefs) }
             // Owner side: push this user's local edits to any dashboards they've shared, so recipients
             // pick them up. Runs first so a recipient's pull below sees the freshest content.
-            runCatching { HaDashboardSharing.pushOwnedUpdates(ctx, prefs) }
+            val _ = runCatching { HaDashboardSharing.pushOwnedUpdates(ctx, prefs) }
             val result = runCatching { HaDashboardSharing.syncUpdates(ctx, prefs) }.getOrNull() ?: return@launch
             if (result.accessLost) {
                 // Never silently replace a centrally-managed dashboard. The host shows the chooser

@@ -86,7 +86,7 @@ object AppUpdateGate {
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         runCatching { context.startActivity(market) }.onFailure { error ->
             if (error !is ActivityNotFoundException) return@onFailure
-            runCatching {
+            val _ = runCatching {
                 context.startActivity(
                     Intent(Intent.ACTION_VIEW, "https://play.google.com/store/apps/details?id=$id".toUri())
                         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)

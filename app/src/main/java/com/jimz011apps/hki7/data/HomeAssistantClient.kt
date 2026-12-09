@@ -829,7 +829,7 @@ open class HomeAssistantClient(
             }
         } finally {
             flowId?.let { id ->
-                runCatching {
+                val _ = runCatching {
                     client.delete("$baseUrl/api/config/config_entries/options/flow/$id") {
                         header(HttpHeaders.Authorization, "Bearer $accessToken")
                     }
@@ -1181,7 +1181,7 @@ open class HomeAssistantClient(
                     if (resultType != "auth_ok") throw Exception("Auth rejected: $resultType")
                 }
             } catch (e: Exception) {
-                runCatching { activeSession.close() }
+                val _ = runCatching { activeSession.close() }
                 throw e
             }
 
@@ -1203,7 +1203,7 @@ open class HomeAssistantClient(
                 } finally {
                     if (connection === conn) connection = null
                     // Unblock this connection's request/subscription waiters so they can error out and reconnect.
-                    conn.channels.values.forEach { runCatching { it.close() } }
+                    conn.channels.values.forEach { val _ = runCatching { it.close() } }
                     conn.channels.clear()
                 }
             }
@@ -1215,9 +1215,9 @@ open class HomeAssistantClient(
     private fun dropConnection() {
         val current = connection ?: return
         connection = null
-        current.channels.values.forEach { runCatching { it.close() } }
+        current.channels.values.forEach { val _ = runCatching { it.close() } }
         current.channels.clear()
-        CoroutineScope(Dispatchers.IO).launch { runCatching { current.session.close() } }
+        CoroutineScope(Dispatchers.IO).launch { val _ = runCatching { current.session.close() } }
     }
 
     private fun webSocketUrl(): String {
@@ -1300,7 +1300,7 @@ open class HomeAssistantClient(
             }
         } finally {
             conn.channels.remove(id)
-            runCatching {
+            val _ = runCatching {
                 conn.session.send(buildJsonObject {
                     put("id", messageId.getAndIncrement())
                     put("type", "unsubscribe_events")
@@ -1352,7 +1352,7 @@ open class HomeAssistantClient(
             }
         } finally {
             conn.channels.remove(id)
-            runCatching {
+            val _ = runCatching {
                 conn.session.send(buildJsonObject {
                     put("id", messageId.getAndIncrement())
                     put("type", "unsubscribe_events")
@@ -1385,7 +1385,7 @@ open class HomeAssistantClient(
             }
         } finally {
             conn.channels.remove(id)
-            runCatching {
+            val _ = runCatching {
                 conn.session.send(buildJsonObject {
                     put("id", messageId.getAndIncrement())
                     put("type", "unsubscribe_events")
@@ -1452,7 +1452,7 @@ open class HomeAssistantClient(
                 if (message["type"]?.jsonPrimitive?.contentOrNull != "event") continue
                 val event = message["event"]?.jsonObject ?: continue
                 event["hass_confirm_id"]?.jsonPrimitive?.contentOrNull?.let { confirmId ->
-                    runCatching {
+                    val _ = runCatching {
                         conn.session.send(buildJsonObject {
                             put("id", messageId.getAndIncrement())
                             put("type", "mobile_app/push_notification_confirm")

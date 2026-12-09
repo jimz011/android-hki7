@@ -538,7 +538,7 @@ internal fun DashboardSetupStep(
             restoreError = resources.getString(R.string.settings_extra_drive_authorization_cancelled)
         }
     }
-    val requestDriveRestore = {
+    val requestDriveRestore: () -> Unit = {
         restoreBusy = true
         restoreError = null
         Identity.getAuthorizationClient(context).authorize(driveAuthorizationRequest())
@@ -569,7 +569,7 @@ internal fun DashboardSetupStep(
     }
     LaunchedEffect(Unit) {
         do {
-            runCatching { com.jimz011apps.hki7.data.HaParentalControls.refreshForCurrentUser(context, prefs) }
+            val _ = runCatching { com.jimz011apps.hki7.data.HaParentalControls.refreshForCurrentUser(context, prefs) }
             val id = runCatching { HaDashboardSharing.whoami(context) }.getOrNull()
             cloudAvailable = id != null
             sharedList = if (id != null)
@@ -1214,7 +1214,7 @@ private fun ServerStep(onBack: () -> Unit, onServerChosen: (String) -> Unit) {
     var manualUrl by remember { mutableStateOf("") }
 
     fun openAppSettings() {
-        runCatching {
+        val _ = runCatching {
             context.startActivity(
                 Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, "package:${context.packageName}".toUri())
             )
@@ -1674,7 +1674,7 @@ private fun PermissionsStep(onFinish: () -> Unit) {
     }
 
     fun openAppSettings() {
-        runCatching {
+        val _ = runCatching {
             context.startActivity(
                 Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, "package:${context.packageName}".toUri())
             )
@@ -1698,7 +1698,7 @@ private fun PermissionsStep(onFinish: () -> Unit) {
                 Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS)
             )
         }.onFailure {
-            runCatching { context.startActivity(Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS)) }
+            val _ = runCatching { context.startActivity(Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS)) }
         }
     }
 
