@@ -11,7 +11,6 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.pm.ServiceInfo
 import android.hardware.display.DisplayManager
-import android.os.Build
 import android.os.IBinder
 import android.util.Size
 import android.view.Display
@@ -214,11 +213,8 @@ class CameraStreamService : Service(), LifecycleOwner {
     private fun startCameraForeground(): Boolean {
         val notification = buildNotification()
         return try {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-                startForeground(NOTIFICATION_ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA)
-            } else {
-                startForeground(NOTIFICATION_ID, notification)
-            }
+            // minSdk is 31, so the typed overload is always available.
+            startForeground(NOTIFICATION_ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA)
             true
         } catch (error: Exception) {
             _lastError.value = error.message ?: error.javaClass.simpleName
