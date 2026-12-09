@@ -61,7 +61,6 @@
     <string name="core_ionizer">Ionizzatore</string>
     <string name="core_media_paused_track">In pausa: %1$s</string>
     <string name="core_optional_display_name">Nome visualizzato personalizzato facoltativo</string>
-    <string name="core_percent_value">%1$d percento</string>
     <string name="core_pm25">PM2,5</string>
     <string name="core_pump">Pompa</string>
     <string name="core_solar_noon">Mezzogiorno solare</string>
@@ -108,12 +107,10 @@
     <string name="page_settings_header_description">Sfondo e colore personalizzato dell\'intestazione</string>
     <string name="page_settings_persons">Persone</string>
     <string name="page_settings_persons_description">Visibilità e ordine</string>
-    <string name="parcel_carrier_summary_with_letters">%1$d in arrivo · %2$d in uscita · %3$d lettere</string>
     <string name="parcel_carriers">Corrieri</string>
     <string name="parcel_choose_carrier">Scegli un corriere</string>
     <string name="parcel_choose_carrier_account">Scegli un account del corriere</string>
     <string name="parcel_delivered">Consegnati</string>
-    <string name="parcel_empty_tab">Nessun pacco %1$s.</string>
     <string name="parcel_generic_carrier">Corriere</string>
     <string name="parcel_incoming">In arrivo</string>
     <string name="parcel_letter_preview">Anteprima lettera</string>
@@ -134,9 +131,6 @@
     <string name="parcel_status_in_transit">In transito</string>
     <string name="parcel_status_out_for_delivery">In consegna</string>
     <string name="parcel_status_ready_to_send">Pronto per la spedizione</string>
-    <string name="parcel_summary">%1$d in arrivo · %2$d in uscita</string>
-    <string name="parcel_summary_with_letter_count">%1$d in arrivo · %2$d in uscita · %3$s</string>
-    <string name="parcel_summary_with_letters">%1$d in arrivo · %2$d in uscita · %3$d lettere</string>
     <string name="parcel_tab_count">%1$s (%2$d)</string>
     <string name="parcel_title">Pacchi</string>
     <string name="parcel_track_new">Traccia un nuovo pacco %1$s tramite il codice di spedizione</string>
@@ -159,8 +153,6 @@
     <string name="security_group_cameras_subtitle">Immagini delle telecamere</string>
     <string name="security_group_co2">CO / CO₂</string>
     <string name="security_group_co2_subtitle">Sensori di monossido e anidride carbonica</string>
-    <string name="security_group_covers">Coperture</string>
-    <string name="security_group_covers_subtitle">Tende, tapparelle e cancelli</string>
     <string name="security_group_doors">Porte</string>
     <string name="security_group_doors_subtitle">Sensori delle porte</string>
     <string name="security_group_fire">Incendio e temperatura</string>
@@ -191,7 +183,6 @@
     <string name="security_metric_locked">Bloccate</string>
     <string name="security_metric_openings">Aperture</string>
     <string name="security_no_search_active">Nessuna ricerca attiva · %1$s</string>
-    <string name="security_reimport">Importa di nuovo</string>
     <string name="security_restore">Ripristina</string>
     <string name="security_settings">Impostazioni di sicurezza</string>
     <string name="security_stat_active">Attivi</string>
@@ -230,7 +221,6 @@
     <string name="universal_pause">Pausa</string>
     <string name="universal_room_number">Stanza %1$d</string>
     <string name="universal_start">Avvia</string>
-    <string name="universal_stop">Ferma</string>
     <string name="universal_vacuum_dock">Base di ricarica</string>
     <string name="weather_cloudy">Nuvoloso</string>
 </resources>

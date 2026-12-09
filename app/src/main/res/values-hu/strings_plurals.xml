@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d másodperc</item>
+        <item quantity="other">%1$d másodperc</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Válasszon egy %1$d és %2$d számjegyű PIN-kódot.</item>
+        <item quantity="other">Válasszon egy %1$d és %2$d számjegyű PIN-kódot.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">Utoljára %1$d napja látták</item>
         <item quantity="other">Utoljára %1$d napja látták</item>
@@ -19,6 +27,14 @@
     <plurals name="core_media_players_playing">
         <item quantity="one">%1$d médialejátszót játszik le</item>
         <item quantity="other">%1$d médialejátszók játszanak</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d százalék</item>
+        <item quantity="other">%1$d százalék</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d/%2$d aktív</item>
+        <item quantity="other">%1$d/%2$d aktív</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automatikus + %d kézi</item>
@@ -68,6 +84,10 @@
         <item quantity="one">%1$d kiválasztva · %2$s</item>
         <item quantity="other">%1$d kiválasztva · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d sikertelen</item>
+        <item quantity="other">%1$d sikertelen</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Böngésszen %1$d entitást ezen az eszközön</item>
         <item quantity="other">Böngésszen %1$d entitást ezen az eszközön</item>
@@ -76,21 +96,69 @@
         <item quantity="one">%1$d entitás</item>
         <item quantity="other">%1$d entitások</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d ma hozzáadva</item>
+        <item quantity="other">%1$d ma hozzáadva</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d található</item>
+        <item quantity="other">%1$d található</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d online · %3$d ügyfelek</item>
+        <item quantity="other">%1$d/%2$d online · %3$d ügyfelek</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d frissítés</item>
         <item quantity="other">%1$d frissítések</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">A %1$d lemez figyelmet igényel</item>
+        <item quantity="other">%1$d lemezek figyelmet igényelnek</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">%1$s tömb · %2$d tároló</item>
+        <item quantity="other">%1$s tömb · %2$d tároló</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d elem</item>
         <item quantity="other">%1$d elem</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d elem</item>
+        <item quantity="other">%1$,d elem</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">%1$d éve</item>
         <item quantity="other">%1$d évvel ezelőtt</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d letöltés</item>
+        <item quantity="other">%1$d letöltés</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">További betöltése (%1$d maradt)</item>
+        <item quantity="other">További betöltése (%1$d maradt)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d találat a „%2$s” kifejezésre</item>
+        <item quantity="other">%1$d találat a „%2$s” kifejezésre</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d levél</item>
         <item quantity="other">%1$d betűk</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d bejövő · %2$d kimenő</item>
+        <item quantity="other">%1$d bejövő · %2$d kimenő</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d bejövő · %2$d kimenő · %3$s</item>
+        <item quantity="other">%1$d bejövő · %2$d kimenő · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d termosztát</item>
+        <item quantity="other">%1$d termosztátok</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d szoba</item>
@@ -100,9 +168,29 @@
         <item quantity="one">%1$d entitás</item>
         <item quantity="other">%1$d entitások</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">%1$d másodperc múlva bezár</item>
+        <item quantity="other">%1$d másodperc múlva bezárul</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">%1$d napja</item>
         <item quantity="other">%1$d napja</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">Mentett %1$d entitást és %2$d domaint. Az idővonal névsora korlátozott.</item>
+        <item quantity="other">Mentett %1$d entitást és %2$d domaint. Az idővonal névsora korlátozott.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d elrejtve</item>
+        <item quantity="other">%1$d elrejtve</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Ez a névsor %2$d entitást fed le, de egy idővonal legfeljebb %1$d-ra fizet elő. Távolítson el egy domaint, vagy adjon hozzá entitásokat név szerint.</item>
+        <item quantity="other">Ez a névsor %2$d entitást fed le, de egy idővonal legfeljebb %1$d-ra fizet elő. Távolítson el egy domaint, vagy adjon hozzá entitásokat név szerint.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Összes %1$s (%2$d entitás)</item>
+        <item quantity="other">Összes %1$s (%2$d entitás)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">%1$d órája</item>
@@ -116,13 +204,49 @@
         <item quantity="one">Módosítottak a %1$d megosztott irányítópulton.</item>
         <item quantity="other">A %1$d megosztott irányítópultok módosításai megküldve.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d nap</item>
+        <item quantity="other">%1$d nap</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d óra</item>
+        <item quantity="other">%1$d óra</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d naptár kiválasztva</item>
+        <item quantity="other">%1$d naptár kiválasztva</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Üresjárati időtúllépés: %1$d másodperc</item>
+        <item quantity="other">Üresjárati időtúllépés: %1$d másodperc</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d lejátszás</item>
         <item quantity="other">%1$d lejátszás</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d lejátszás</item>
+        <item quantity="other">%2$s: %1$d játszik</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d jelenet</item>
+        <item quantity="other">%1$d jelenetek</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Utolsó %1$d nap</item>
+        <item quantity="other">Az elmúlt %1$d nap</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d lejátszás</item>
         <item quantity="other">%1$d lejátszás</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d streaming</item>
+        <item quantity="other">%1$d streaming</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d listán</item>
+        <item quantity="other">%1$d listák</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktív eszköz</item>
@@ -172,6 +296,10 @@
         <item quantity="one">%1$d mozgásérzékelő aktív</item>
         <item quantity="other">%1$d mozgásérzékelők aktívak</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d/%2$d engedélyezve</item>
+        <item quantity="other">%1$d/%2$d engedélyezve</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d nyitott ajtó</item>
         <item quantity="other">%1$d nyitott ajtók</item>
@@ -188,6 +316,22 @@
         <item quantity="one">%1$d füstérzékelő aktív</item>
         <item quantity="other">%1$d füstérzékelők aktívak</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d / %2$d online</item>
+        <item quantity="other">%1$d / %2$d online</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Az összes %1$d ügyfél megjelenítése</item>
+        <item quantity="other">Az összes %1$d ügyfél megjelenítése</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">A %1$d ügyfélkövető le van tiltva</item>
+        <item quantity="other">A %1$d ügyfélkövetők le vannak tiltva</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d/%2$d fut</item>
+        <item quantity="other">%1$d/%2$d fut</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">%1$d akkumulátor figyelmet igényel</item>
         <item quantity="other">%1$d akkumulátorok figyelmet igényelnek</item>
@@ -200,8 +344,24 @@
         <item quantity="one">%1$d alacsony akkumulátor töltöttség</item>
         <item quantity="other">%1$d alacsony akkumulátorszint</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">A kiválasztott %1$d megjelenítése</item>
+        <item quantity="other">A kiválasztott %1$d megjelenítése</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d / %2$d otthon</item>
+        <item quantity="other">%1$d / %2$d otthon</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">Grafikon %1$d · %2$d érzékelő</item>
         <item quantity="other">Grafikon %1$d · %2$d érzékelők</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%1$d/%2$d maradt</item>
+        <item quantity="other">%1$d/%2$d maradt</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d nap</item>
+        <item quantity="other">%1$d nap</item>
     </plurals>
 </resources>

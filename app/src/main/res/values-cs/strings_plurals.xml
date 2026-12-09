@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d sekundy</item>
+        <item quantity="few">%1$d sekund</item>
+        <item quantity="many">%1$d sekund</item>
+        <item quantity="other">%1$d sekund</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Vyberte PIN o velikosti %1$d až %2$d číslic.</item>
+        <item quantity="few">Vyberte PIN o velikosti %1$d až %2$d číslic.</item>
+        <item quantity="many">Vyberte PIN o velikosti %1$d až %2$d číslic.</item>
+        <item quantity="other">Vyberte PIN o velikosti %1$d až %2$d číslic.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">Naposledy online před %1$d dnem</item>
         <item quantity="few">Naposledy online před %1$d dny</item>
@@ -29,6 +41,18 @@
         <item quantity="few">Přehrávají se %1$d přehrávače médií</item>
         <item quantity="many">Přehrávají se %1$d přehrávače médií</item>
         <item quantity="other">Přehrávají se %1$d přehrávače médií</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d procent</item>
+        <item quantity="few">%1$d procent</item>
+        <item quantity="many">%1$d procent</item>
+        <item quantity="other">%1$d procent</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d z %2$d aktivních</item>
+        <item quantity="few">%1$d z %2$d aktivních</item>
+        <item quantity="many">%1$d z %2$d aktivních</item>
+        <item quantity="other">%1$d z %2$d aktivních</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automatická + %d manuální</item>
@@ -102,6 +126,12 @@
         <item quantity="many">%1$d vybráno · %2$s</item>
         <item quantity="other">%1$d vybráno · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d se nezdařilo</item>
+        <item quantity="few">%1$d se nezdařilo</item>
+        <item quantity="many">%1$d se nezdařilo</item>
+        <item quantity="other">%1$d se nezdařilo</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Procházet entitu %1$d na tomto zařízení</item>
         <item quantity="few">Procházet %1$d entity na tomto zařízení</item>
@@ -114,11 +144,41 @@
         <item quantity="many">%1$d entity</item>
         <item quantity="other">%1$d entity</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d přidáno dnes</item>
+        <item quantity="few">%1$d přidáno dnes</item>
+        <item quantity="many">%1$d přidáno dnes</item>
+        <item quantity="other">%1$d přidáno dnes</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d nalezeno</item>
+        <item quantity="few">%1$d nalezeno</item>
+        <item quantity="many">%1$d nalezeno</item>
+        <item quantity="other">%1$d nalezeno</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d online · %3$d klienti</item>
+        <item quantity="few">%1$d/%2$d online · %3$d klienti</item>
+        <item quantity="many">%1$d/%2$d online · %3$d klienti</item>
+        <item quantity="other">%1$d/%2$d online · %3$d klienti</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">Aktualizace %1$d</item>
         <item quantity="few">%1$d aktualizace</item>
         <item quantity="many">%1$d aktualizace</item>
         <item quantity="other">%1$d aktualizace</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d disk vyžaduje pozornost</item>
+        <item quantity="few">%1$d disky vyžadují pozornost</item>
+        <item quantity="many">%1$d disky vyžadují pozornost</item>
+        <item quantity="other">%1$d disky vyžadují pozornost</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Pole %1$s · kontejner %2$d</item>
+        <item quantity="few">Pole %1$s · %2$d kontejnery</item>
+        <item quantity="many">Pole %1$s · %2$d kontejnery</item>
+        <item quantity="other">Pole %1$s · %2$d kontejnery</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d položka</item>
@@ -126,17 +186,59 @@
         <item quantity="many">%1$d položek</item>
         <item quantity="other">%1$d položek</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d položka</item>
+        <item quantity="few">%1$,d položek</item>
+        <item quantity="many">%1$,d položek</item>
+        <item quantity="other">%1$,d položek</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">před %1$d rokem</item>
         <item quantity="few">před %1$d lety</item>
         <item quantity="many">před %1$d lety</item>
         <item quantity="other">před %1$d lety</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d stahování</item>
+        <item quantity="few">%1$d stahování</item>
+        <item quantity="many">%1$d stahování</item>
+        <item quantity="other">%1$d stahování</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Načíst další (zbývá %1$d)</item>
+        <item quantity="few">Načíst další (zbývá %1$d)</item>
+        <item quantity="many">Načíst další (zbývá %1$d)</item>
+        <item quantity="other">Načíst další (zbývá %1$d)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d výsledků pro „%2$s“</item>
+        <item quantity="few">%1$d výsledků pro „%2$s“</item>
+        <item quantity="many">%1$d výsledků pro „%2$s“</item>
+        <item quantity="other">%1$d výsledků pro „%2$s“</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d dopis</item>
         <item quantity="few">%1$d písmen</item>
         <item quantity="many">%1$d písmen</item>
         <item quantity="other">%1$d písmen</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d příchozí · %2$d odchozí</item>
+        <item quantity="few">%1$d příchozí · %2$d odchozí</item>
+        <item quantity="many">%1$d příchozí · %2$d odchozí</item>
+        <item quantity="other">%1$d příchozí · %2$d odchozí</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d příchozí · %2$d odchozí · %3$s</item>
+        <item quantity="few">%1$d příchozí · %2$d odchozí · %3$s</item>
+        <item quantity="many">%1$d příchozí · %2$d odchozí · %3$s</item>
+        <item quantity="other">%1$d příchozí · %2$d odchozí · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d termostat</item>
+        <item quantity="few">%1$d termostaty</item>
+        <item quantity="many">%1$d termostaty</item>
+        <item quantity="other">%1$d termostaty</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d pokoj</item>
@@ -150,11 +252,41 @@
         <item quantity="many">%1$d entity</item>
         <item quantity="other">%1$d entity</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Zavírá se po %1$d sekundě</item>
+        <item quantity="few">Zavře po %1$d sekundách</item>
+        <item quantity="many">Zavře po %1$d sekundách</item>
+        <item quantity="other">Zavře po %1$d sekundách</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">před %1$d dnem</item>
         <item quantity="few">před %1$d dny</item>
         <item quantity="many">před %1$d dny</item>
         <item quantity="other">před %1$d dny</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">Uloženo %1$d entit a %2$d domén. Rozpis časové osy je omezen.</item>
+        <item quantity="few">Uloženo %1$d entit a %2$d domén. Rozpis časové osy je omezen.</item>
+        <item quantity="many">Uloženo %1$d entit a %2$d domén. Rozpis časové osy je omezen.</item>
+        <item quantity="other">Uloženo %1$d entit a %2$d domén. Rozpis časové osy je omezen.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d skryté</item>
+        <item quantity="few">%1$d skryté</item>
+        <item quantity="many">%1$d skryté</item>
+        <item quantity="other">%1$d skryté</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Tento seznam pokrývá %2$d entity, ale časová osa je přihlášena k odběru nejvýše %1$d. Odeberte doménu nebo místo toho přidejte entity podle názvu.</item>
+        <item quantity="few">Tento seznam pokrývá %2$d entity, ale časová osa je přihlášena k odběru nejvýše %1$d. Odeberte doménu nebo místo toho přidejte entity podle názvu.</item>
+        <item quantity="many">Tento seznam pokrývá %2$d entity, ale časová osa je přihlášena k odběru nejvýše %1$d. Odeberte doménu nebo místo toho přidejte entity podle názvu.</item>
+        <item quantity="other">Tento seznam pokrývá %2$d entity, ale časová osa je přihlášena k odběru nejvýše %1$d. Odeberte doménu nebo místo toho přidejte entity podle názvu.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Vše %1$s (entita %2$d)</item>
+        <item quantity="few">Všechny %1$s (%2$d entity)</item>
+        <item quantity="many">Všechny %1$s (%2$d entity)</item>
+        <item quantity="other">Všechny %1$s (%2$d entity)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">před %1$d hodinou</item>
@@ -174,17 +306,71 @@
         <item quantity="many">Odeslané změny do %1$d sdílených řídicích panelů.</item>
         <item quantity="other">Odeslané změny do %1$d sdílených řídicích panelů.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d den</item>
+        <item quantity="few">%1$d dnů</item>
+        <item quantity="many">%1$d dnů</item>
+        <item quantity="other">%1$d dnů</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d hodina</item>
+        <item quantity="few">%1$d hodin</item>
+        <item quantity="many">%1$d hodin</item>
+        <item quantity="other">%1$d hodin</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">Vybrán kalendář %1$d</item>
+        <item quantity="few">Vybráno %1$d kalendářů</item>
+        <item quantity="many">Vybráno %1$d kalendářů</item>
+        <item quantity="other">Vybráno %1$d kalendářů</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Časový limit nečinnosti: %1$d sekundy</item>
+        <item quantity="few">Časový limit nečinnosti: %1$d sekund</item>
+        <item quantity="many">Časový limit nečinnosti: %1$d sekund</item>
+        <item quantity="other">Časový limit nečinnosti: %1$d sekund</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d přehrání</item>
         <item quantity="few">%1$d přehrání</item>
         <item quantity="many">%1$d přehrání</item>
         <item quantity="other">%1$d přehrání</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d hrát</item>
+        <item quantity="few">%2$s: %1$d hraje</item>
+        <item quantity="many">%2$s: %1$d hraje</item>
+        <item quantity="other">%2$s: %1$d hraje</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d scéna</item>
+        <item quantity="few">%1$d scén</item>
+        <item quantity="many">%1$d scén</item>
+        <item quantity="other">%1$d scén</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Poslední %1$d den</item>
+        <item quantity="few">Posledních %1$d dnů</item>
+        <item quantity="many">Posledních %1$d dnů</item>
+        <item quantity="other">Posledních %1$d dnů</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d přehrání</item>
         <item quantity="few">%1$d přehrání</item>
         <item quantity="many">%1$d přehrání</item>
         <item quantity="other">%1$d přehrání</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d streamování</item>
+        <item quantity="few">%1$d streamování</item>
+        <item quantity="many">%1$d streamování</item>
+        <item quantity="other">%1$d streamování</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d seznam</item>
+        <item quantity="few">%1$d seznamy</item>
+        <item quantity="many">%1$d seznamy</item>
+        <item quantity="other">%1$d seznamy</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktivní zařízení</item>
@@ -258,6 +444,12 @@
         <item quantity="many">%1$d pohybové senzory aktivní</item>
         <item quantity="other">%1$d pohybové senzory aktivní</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d z %2$d povoleno</item>
+        <item quantity="few">%1$d z %2$d povoleno</item>
+        <item quantity="many">%1$d z %2$d povoleno</item>
+        <item quantity="other">%1$d z %2$d povoleno</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d otevřené dveře</item>
         <item quantity="few">%1$d otevřené dveře</item>
@@ -282,6 +474,30 @@
         <item quantity="many">%1$d detektory kouře aktivní</item>
         <item quantity="other">%1$d detektory kouře aktivní</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d z %2$d online</item>
+        <item quantity="few">%1$d z %2$d online</item>
+        <item quantity="many">%1$d z %2$d online</item>
+        <item quantity="other">%1$d z %2$d online</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Zobrazit všechny klienty %1$d</item>
+        <item quantity="few">Zobrazit všechny %1$d klienty</item>
+        <item quantity="many">Zobrazit všechny %1$d klienty</item>
+        <item quantity="other">Zobrazit všechny %1$d klienty</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">Sledování klientů %1$d je zakázáno</item>
+        <item quantity="few">Klientské sledovače %1$d jsou zakázány</item>
+        <item quantity="many">Klientské sledovače %1$d jsou zakázány</item>
+        <item quantity="other">Klientské sledovače %1$d jsou zakázány</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d z %2$d běží</item>
+        <item quantity="few">%1$d z %2$d běží</item>
+        <item quantity="many">%1$d z %2$d běží</item>
+        <item quantity="other">%1$d z %2$d běží</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">Baterie %1$d vyžaduje pozornost</item>
         <item quantity="few">Baterie %1$d vyžadují pozornost</item>
@@ -300,10 +516,34 @@
         <item quantity="many">%1$d vybité baterie</item>
         <item quantity="other">%1$d vybité baterie</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Zobrazuje se vybrané %1$d</item>
+        <item quantity="few">Zobrazuje se vybrané %1$d</item>
+        <item quantity="many">Zobrazuje se vybrané %1$d</item>
+        <item quantity="other">Zobrazuje se vybrané %1$d</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d z %2$d domovů</item>
+        <item quantity="few">%1$d z %2$d domovů</item>
+        <item quantity="many">%1$d z %2$d domovů</item>
+        <item quantity="other">%1$d z %2$d domovů</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">Graf %1$d · %2$d senzor</item>
         <item quantity="few">Graf %1$d · %2$d senzory</item>
         <item quantity="many">Graf %1$d · %2$d senzory</item>
         <item quantity="other">Graf %1$d · %2$d senzory</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">Zbývá %1$d z %2$d</item>
+        <item quantity="few">Zbývá %1$d z %2$d</item>
+        <item quantity="many">Zbývá %1$d z %2$d</item>
+        <item quantity="other">Zbývá %1$d z %2$d</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d den</item>
+        <item quantity="few">%1$d dnů</item>
+        <item quantity="many">%1$d dnů</item>
+        <item quantity="other">%1$d dnů</item>
     </plurals>
 </resources>

@@ -18,7 +18,6 @@
     <string name="settings_extra_dashboard_backup_saved">Backup della dashboard salvato.</string>
     <string name="settings_extra_dashboard_copy_name">Copia di %1$s</string>
     <string name="settings_extra_dashboard_default_name">Dashboard %1$d</string>
-    <string name="settings_extra_dashboard_generating">La nuova dashboard viene generata automaticamente.</string>
     <string name="settings_extra_dashboard_mode_auto">Automatico</string>
     <string name="settings_extra_dashboard_mode_manual">Manuale</string>
     <string name="settings_extra_dashboard_restored">Configurazione della dashboard ripristinata.</string>
@@ -44,7 +43,6 @@
     <string name="settings_extra_effect_none">Nessuno</string>
     <string name="settings_extra_effect_pulse">Pulsazione</string>
     <string name="settings_extra_effect_spin">Rotazione</string>
-    <string name="settings_extra_empty_dashboard_created">È stata creata una dashboard vuota.</string>
     <string name="settings_extra_font_atkinson">Atkinson Hyperlegible</string>
     <string name="settings_extra_font_bree_serif">Bree Serif</string>
     <string name="settings_extra_font_comfortaa">Comfortaa</string>
@@ -145,18 +143,22 @@
     <string name="settings_extra_view_security">Sicurezza</string>
     <plurals name="settings_extra_minutes_ago">
         <item quantity="one">%1$d minuto fa</item>
+        <item quantity="many">%1$d minuti fa</item>
         <item quantity="other">%1$d minuti fa</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">%1$d ora fa</item>
+        <item quantity="many">%1$d ore fa</item>
         <item quantity="other">%1$d ore fa</item>
     </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">%1$d giorno fa</item>
+        <item quantity="many">%1$d giorni fa</item>
         <item quantity="other">%1$d giorni fa</item>
     </plurals>
     <plurals name="settings_extra_shared_dashboards_pushed">
         <item quantity="one">Modifiche inviate a %1$d dashboard condivisa.</item>
+        <item quantity="many">Modifiche inviate a %1$d dashboard condivise.</item>
         <item quantity="other">Modifiche inviate a %1$d dashboard condivise.</item>
     </plurals>
     <string name="family_permission_switch_dashboards">Consenti cambio dashboard</string>

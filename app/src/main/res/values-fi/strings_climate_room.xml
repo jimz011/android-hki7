@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 <string-array name="cr_whats_new_1_1_0">
-    <item>Kahdeksantoista muuta kieltä, HKI 7 - 36. Puola, venäjä, tšekki, slovakki, unkari, romania, bulgaria, kroatia, kreikka, liettua, latvia, viro, tanska, thai ja heprea liittyvät luetteloon sekä Itävallan saksa, Sveitsin saksa ja Meksikon espanja. Heprea näyttää käyttöliittymän oikealta vasemmalle, kuten arabia tekee.</item>
+    <item>Kahdeksantoista muuta kieltä, HKI 7 – 36. Puola, venäjä, tšekki, slovakki, unkari, romania, bulgaria, kroatia, kreikka, liettua, latvia, viro, tanska, thai ja heprea liittyvät luetteloon sekä Itävallan saksa, Sveitsin saksa ja Meksikon espanja. Heprea näyttää käyttöliittymän oikealta vasemmalle, kuten arabia tekee.</item>
     <item>HKI 7 toimii nyt Android 12:ssa ja uudemmissa. Se tarvitsi aiemmin Android 14:n, mikä sulki pois monia täysin toimivia puhelimia ja tabletteja.</item>
     <item>Energiakustannukset näkyvät omassa valuutassasi aina eurojen sijaan. HKI 7 seuraa, mitä kustannusanturit raportoivat, ja Energia-asetuksissa on Valuutta-asetus, jos haluat mieluummin valita sellaisen itse.</item>
     <item>Kielenvalitsimessa on hakukenttä ja se on lajiteltu niin, että se tarvitsi 36 merkintää. Jos koskaan päädyt kieleen, jota et osaa lukea, paluumatka on edelleen ensimmäinen asia ruudulla.</item>
@@ -73,6 +73,12 @@
         <item>HKI 7 näkyy nyt Android Autossa. Auton näyttö näyttää ruudukon nopeista toimistasi niiden nykyisen tilan kanssa, ja napautus suorittaa ne. Android Auto piirtää Googlen omia malleja ja piilottaa kaiken asettamansa rajan ylittävän auton liikkuessa, joten se näyttää kojelaudan sijaan lyhyen luettelon, jonka valitset.</item>
         <item>Nyt on olemassa Wear OS -sovellus. Se näyttää nopeat toiminnot live-tilassa ja alla olevat huoneet ja puhuu suoraan Home Assistant, joten se toimii edelleen, kun puhelimesi on toisessa huoneessa.</item>
         <item>Kellon asettaminen ei vie mitään. Puhelimesi luovuttaa sille palvelimen osoitteen, tunnuksen, nopeat toiminnot ja huoneesi, joten kelloon ei kirjaudu ollenkaan.</item>
+        <item>Kello voi myös kirjautua sisään itsenäisesti, kun HKI 7 ei ole puhelimessa. Kelloon kirjoitetaan vain osoite Home Assistant – kirjautumissivu avautuu puhelimesi selaimeen, joten salasanasi pysyy siellä.</item>
+        <item>Nopeat toiminnot ovat myös kelloruutu, yksi pyyhkäisy kellotaulusta ilman avattavaa sovellusta ja kellotaulun komplikaatio, joka näyttää ensimmäisen tilan yhdellä silmäyksellä.</item>
+        <item>Kellosovellus seuraa Home Assistant livenä, kun näyttö on päällä, joten jotain seinälle kytkettyä liikkuu ranteessasi, kun katsot sitä.</item>
+        <item>Toinen kellolaatta säätää yhtä termostaattia ranteesta käsin. Valitse asetuksista, Android Autosta ja Wear OS:stä kumpi.</item>
+        <item>Kellosi voi ilmoittaa omasta akustaan Home Assistant, joten siitä tulee laite siellä ja sen akku voi ohjata automaatioita. Pois päältä, kunnes kytket sen päälle, ja akku lähetetään.</item>
+        <item>Puhelimen Home Assistant palvelimen vaihtaminen siirtää nyt kellon sen mukana.</item>
         <item>Uutta: Asetukset › Android Auto &amp; Wear OS. Valitse kourallinen asioita, joita haluat käden ulottuvilla autosta ja ranteestasi. Jokaisella on oma nimi, kuvake ja napautustoiminto, joka näkyy tai piilotetaan pinnan mukaan. Luettelo on sinun eikä kojelaudan, joten kojelaudan vaihtaminen jättää sen rauhaan.</item>
         <item>Perheen luvat koskevat autoa ja kelloa. Rajoitettu entiteetti ei koskaan näy poimijassa, ei koskaan saavuta kelloa ja lakkaa toimimasta autossa heti, kun pääsy peruutetaan.</item>
         <item>Asetukset varoittavat sinua, kun nopea toiminto ei tee mitään pois kojelaudalta. Laitteet, joilla ei ole yksiselitteistä yhden kosketuksen merkitystä, kuten lukko tai hälytyspaneeli, pyytävät sinua valitsemaan Toggle tai Home Assistant toiminnon sen sijaan, että arvaat suunnan ajon aikana.</item>

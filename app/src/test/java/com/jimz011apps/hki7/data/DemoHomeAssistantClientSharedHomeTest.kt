@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.data
 
+import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.first
@@ -29,7 +30,7 @@ class DemoHomeAssistantClientSharedHomeTest {
 
             actor.toggleEntity(ENTITY)
 
-            val received = withTimeout(5_000) { change.await() }
+            val received = withTimeout(5_000.milliseconds) { change.await() }
             assertNotEquals(before, received.newState?.state)
             assertEquals(received.newState?.state, watcher.getEntityState(ENTITY)?.state)
         } finally {

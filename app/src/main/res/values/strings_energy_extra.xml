@@ -82,7 +82,6 @@
     <string name="energy_extra_card_electricity_totals_usage">Electricity totals and usage</string>
     <string name="energy_extra_card_home_battery">Home battery</string>
     <string name="energy_extra_card_gas_usage">Gas usage</string>
-    <string name="energy_extra_card_city_heating_usage">City-heating usage</string>
     <string name="energy_extra_card_water_usage">Water usage</string>
     <string name="energy_extra_card_device_energy_bars">Device energy bars</string>
     <string name="energy_extra_select_energy_cards">Select energy cards</string>

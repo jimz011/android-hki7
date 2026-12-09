@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.components
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.content.Context
 import android.hardware.biometrics.BiometricManager
 import android.hardware.biometrics.BiometricManager.Authenticators
@@ -21,6 +22,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
@@ -141,7 +143,7 @@ fun PageLockGate(lockKey: String?, content: @Composable () -> Unit) {
     when {
         lockKey == null -> content()
         c == null -> Box(Modifier.fillMaxSize())
-        c.pageLocked(lockKey) && lockKey !in unlocked -> PinLockScreen(
+        pageLockedNow(c, lockKey, unlocked) -> PinLockScreen(
             title = stringResource(R.string.page_lock_title),
             config = c,
             autoBiometric = false,
@@ -152,6 +154,14 @@ fun PageLockGate(lockKey: String?, content: @Composable () -> Unit) {
         else -> content()
     }
 }
+
+/**
+ * Whether [key] shows its lock now. A page whose timer ran out is locked from the first frame it
+ * is drawn again, including while the pager is still sliding it in. Not on screen yet is not a
+ * reason to show its contents: that is exactly when they flashed before the lock.
+ */
+fun pageLockedNow(config: AppLockConfig, key: String, unlocked: Set<String>): Boolean =
+    config.pageLocked(key) && (key !in unlocked || AppLockSession.relockDue(key, config.pageDelay(key)))
 
 @Composable
 fun PinLockScreen(
@@ -177,7 +187,7 @@ fun PinLockScreen(
 
     LaunchedEffect(lockout > 0) {
         while (lockout > 0) {
-            delay(1000)
+            delay(1000.milliseconds)
             lockout = AppLockSession.lockoutRemaining()
         }
     }
@@ -316,7 +326,7 @@ fun PinSetupDialog(onDismiss: () -> Unit, onSet: (String) -> Unit) {
         title = { Text(stringResource(R.string.app_lock_set_pin)) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Text(stringResource(R.string.app_lock_set_pin_body, PIN_MIN, PIN_MAX), style = MaterialTheme.typography.bodySmall)
+                Text(pluralStringResource(R.plurals.app_lock_set_pin_body, PIN_MAX, PIN_MIN, PIN_MAX), style = MaterialTheme.typography.bodySmall)
                 OutlinedTextField(
                     value = first,
                     onValueChange = { v -> first = v.filter { it.isDigit() }.take(PIN_MAX) },
@@ -487,7 +497,7 @@ private fun pluralStringResourceSafe(count: Int): String =
 @Composable
 private fun appLockDelayLabel(seconds: Int): String = when {
     seconds == 0 -> stringResource(R.string.app_lock_delay_immediately)
-    seconds < 60 -> stringResource(R.string.app_lock_delay_seconds, seconds)
+    seconds < 60 -> pluralStringResource(R.plurals.app_lock_delay_seconds, seconds, seconds)
     else -> stringResource(R.string.app_lock_delay_minutes, seconds / 60)
 }
 
@@ -620,7 +630,7 @@ fun PageLockSettings(lockKey: String) {
 private fun pageLockDelayLabel(seconds: Int): String = when {
     seconds == PAGE_LOCK_WITH_APP -> stringResource(R.string.page_lock_delay_with_app)
     seconds == 0 -> stringResource(R.string.page_lock_delay_immediately)
-    seconds < 60 -> stringResource(R.string.app_lock_delay_seconds, seconds)
+    seconds < 60 -> pluralStringResource(R.plurals.app_lock_delay_seconds, seconds, seconds)
     else -> stringResource(R.string.app_lock_delay_minutes, seconds / 60)
 }
 

@@ -14,7 +14,6 @@
     <string name="quick_actions_reorder_subtitle">Drag to set the order they appear in.</string>
     <string name="quick_actions_show_in_car">Show in Android Auto</string>
     <string name="quick_actions_show_on_watch">Show on Wear OS</string>
-    <string name="quick_actions_surfaces">Show on</string>
     <string name="quick_actions_hidden_everywhere">Hidden from the car and your watch.</string>
     <string name="quick_actions_unsupported">Won\'t run in the car or on your watch. Choose Toggle or a Home Assistant action.</string>
     <string name="quick_actions_edit_title">Quick action</string>
@@ -24,22 +23,18 @@
     <string name="quick_actions_remove">Remove</string>
     <string name="quick_actions_when_tapped">When tapped</string>
     <string name="quick_actions_pick_entity">Choose an entity</string>
-    <string name="quick_actions_already_added">Already a quick action</string>
     <string name="quick_actions_car_needs_play">Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.</string>
     <string name="quick_actions_watch_thermostat">Watch thermostat</string>
     <string name="quick_actions_watch_thermostat_subtitle">The thermostats your watch tile adjusts</string>
     <string name="quick_actions_watch_thermostat_none">No thermostat chosen</string>
     <string name="quick_actions_watch_thermostat_cycle">Tap the name on the watch tile to move between them</string>
-    <string name="quick_actions_watch_thermostat_count">%1$d thermostats</string>
     <string name="quick_actions_watch_note">Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.</string>
 
     <!-- The Android Auto surface itself -->
     <string name="car_quick_actions_title">Quick actions</string>
-    <string name="car_loading">Loading</string>
     <string name="car_action_sent">Sent</string>
     <string name="car_action_failed">Couldn\'t reach Home Assistant</string>
     <string name="car_action_unavailable">Not available</string>
-    <string name="car_refresh">Refresh</string>
     <string name="car_not_connected">Not connected to Home Assistant</string>
     <string name="car_no_quick_actions">No quick actions yet</string>
 </resources>

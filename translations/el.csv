@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","Το έργο, η τεχνολογία και οι άνθρωποι πίσω από HKI 7",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,Πυρήνας κοινότητας ανοιχτού κώδικα και προαιρετικά υλικά υψηλής ποιότητας,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,Τρόποι για να βοηθήσετε το HKI 7 να αναπτυχθεί χωρίς να αγοράσετε Premium,don't translate HKI 7
-notification_channel_general,,General,Γενικός,
-location_channel_name,,Location sharing,Κοινή χρήση τοποθεσίας,
-location_notification_title,,Home Assistant location,Home Assistant τοποθεσία,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Κοινή χρήση της τοποθεσίας σας με Home Assistant,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,Σύνδεση ειδοποίησης,
-push_connection_notification_title,,Connected to Home Assistant,Συνδέθηκε στο Home Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,Ακρόαση για ειδοποιήσεις,
 parcel_title,,Parcels,Δέματα,
 parcel_generic_carrier,,Carrier,Μεταφορική,
 parcel_incoming,,Incoming,Εισερχόμενος,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,Παραδόθηκε,
 parcel_outgoing,,Outgoing,Εξερχόμενος,
 parcel_letters,,Letters,Γράμματα,
 parcel_mail,,Mail,Ταχυδρομείο,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d εισερχόμενη · %2$d εξερχόμενη,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d εισερχόμενα · %2$d εξερχόμενα · %3$d γράμματα,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d εισερχόμενα · %2$d εξερχόμενα · %3$d γράμματα,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d εισερχόμενη · %2$d εξερχόμενη · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,Ιστορικό παρακολούθησης,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,Ταξίδι δέματος και ενημερώσεις κατάστασης,
 parcel_choose_carrier_account,,Choose a carrier account,Επιλέξτε έναν λογαριασμό εταιρείας κινητής τηλεφωνίας,
-parcel_empty_tab,,No %1$s parcels.,Όχι %1$s δέματα.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,Δεν υπάρχουν εισερχόμενα δέματα.,
 parcel_no_delivered,,No delivered parcels.,Δεν παραδόθηκαν δέματα.,
 parcel_no_outgoing,,No outgoing parcels.,Χωρίς εξερχόμενα δέματα.,
@@ -117,7 +105,6 @@ security_title,,Security,Ασφάλεια,
 security_subtitle,,Home status and activity,Κατάσταση και δραστηριότητα στο σπίτι,
 security_settings,,Security settings,Ρυθμίσεις ασφαλείας,
 security_entities,,Security entities,Φορείς ασφαλείας,
-security_reimport,,Re-import,Εισάγω πάλι,
 security_group_doors,,Doors,Πόρτες,
 security_group_doors_subtitle,,Door contacts,Επαφές πόρτας,
 security_group_appliance_doors,,Appliance doors,Πόρτες συσκευών,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,Τέντες,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,Τέντες ηλίου πάνω από παράθυρα και βεράντες,
 security_group_dampers,,Vent dampers,Αποσβεστήρες εξαερισμού,
 security_group_dampers_subtitle,,Ventilation dampers and vents,Αποσβεστήρες εξαερισμού και αεραγωγοί,
-security_group_covers,,Covers,Εξώφυλλα,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","Περσίδες, παντζούρια και πύλες",
 security_group_locks,,Locks,Κλειδαριές,
 security_group_locks_subtitle,,Door and gate locks,Κλειδαριές πορτών και πυλών,
 security_group_motion,,Motion,Κίνηση,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,Ανοιχτή πόρτα,
 universal_vacuum_dock,,Dock,Προκυμαία,
 universal_start,,Start,Αρχή,
 universal_pause,,Pause,Παύση,
-universal_stop,,Stop,Στάση,
 universal_locate,,Locate,Εγκατάσταση,
 universal_room_number,,Room %1$d,Δωμάτιο %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,Προαιρετική παράκαμψη εμφανιζόμενου ονόματος,
 core_media_paused_track,,Paused: %1$s,Σε παύση: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d τοις εκατό,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,Τρέχουσα υγρασία,
 core_tank_water_level,,Tank / water level,Δεξαμενή / στάθμη νερού,
 core_pm25,,PM2.5,"PM2,5",
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,Καθαριστές αέρα,
 cr_climate_humidifiers,,Humidifiers,Υγραντήρες,
 cr_temperature_sensors,,Temperature sensors,Αισθητήρες θερμοκρασίας,
 cr_devices_active,,Devices active,Συσκευές ενεργές,
-cr_active_of_total,,%1$d of %2$d active,%1$d από %2$d ενεργό,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,Καμία ενεργή αναζήτηση · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,Σύμπτυξη αναζήτησης,
 cr_expand_search,,Expand search,Αναπτύξτε την αναζήτηση,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","Το HKI 7 εμφανίζεται τώρα στο Android Auto. Η οθόνη του αυτοκινήτου δείχνει ένα πλέγμα των γρήγορων ενεργειών σας με την τρέχουσα κατάστασή τους και ένα πάτημα τις εκτελεί. Το Android Auto σχεδιάζει τα πρότυπα της Google και αποκρύπτει οτιδήποτε υπερβαίνει ένα όριο που θέτει ενώ το αυτοκίνητο κινείται, επομένως εμφανίζει μια σύντομη λίστα που επιμελείτε και όχι τον πίνακα ελέγχου σας.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","Υπάρχει τώρα μια εφαρμογή Wear OS. Δείχνει τις γρήγορες ενέργειές σας με ζωντανή κατάσταση και τα δωμάτιά σας από κάτω και συνομιλεί απευθείας με Home Assistant, ώστε να συνεχίσει να λειτουργεί όταν το τηλέφωνό σας βρίσκεται σε άλλο δωμάτιο.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","Η ρύθμιση του ρολογιού δεν απαιτεί τίποτα. Το τηλέφωνό σας δίνει τη διεύθυνση διακομιστή, ένα διακριτικό, τις γρήγορες ενέργειές σας και τα δωμάτιά σας, επομένως δεν υπάρχει καθόλου σύνδεση στο ρολόι.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Νέο: Ρυθμίσεις › Android Auto & Wear OS. Επιλέξτε τη χούφτα πράγματα που θέλετε σε κοντινή απόσταση από το αυτοκίνητο και τον καρπό σας, το καθένα με το δικό του όνομα, το εικονίδιο και τη δράση του πατήματος, που εμφανίζονται ή κρύβονται ανά επιφάνεια. Η λίστα είναι δική σας και όχι του πίνακα εργαλείων, επομένως η αλλαγή των πινάκων εργαλείων την αφήνει ήσυχη.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Οι οικογενειακές άδειες ισχύουν για το αυτοκίνητο και το ρολόι. Μια περιορισμένη οντότητα δεν εμφανίζεται ποτέ στο εργαλείο επιλογής, δεν φτάνει ποτέ στο ρολόι και σταματά να λειτουργεί στο αυτοκίνητο μόλις ανακληθεί η πρόσβαση.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Οι Ρυθμίσεις σάς προειδοποιούν όταν μια γρήγορη ενέργεια δεν θα έκανε τίποτα μακριά από τον πίνακα εργαλείων. Συσκευές χωρίς σαφή σημασία με ένα πάτημα, όπως ένα κλείδωμα ή ένας πίνακας συναγερμού, σας ζητούν να επιλέξετε Εναλλαγή ή ενέργεια Home Assistant αντί να μαντέψετε μια κατεύθυνση ενώ οδηγείτε.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Το ρολόι μπορεί επίσης να συνδεθεί μόνο του, όταν το HKI 7 δεν είναι στο τηλέφωνο. Μόνο η διεύθυνση Home Assistant πληκτρολογείται στο ρολόι — η σελίδα σύνδεσης ανοίγει στο πρόγραμμα περιήγησης του τηλεφώνου σας, επομένως ο κωδικός πρόσβασής σας παραμένει εκεί.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Οι γρήγορες ενέργειές σας είναι επίσης ένα πλακίδιο ρολογιού, ένα σάρωση από την πρόσοψη ρολογιού χωρίς εφαρμογή για άνοιγμα και μια επιπλοκή με το ρολόι που δείχνει την κατάσταση του πρώτου με μια ματιά.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Η εφαρμογή ρολογιού ακολουθεί Home Assistant ζωντανά ενώ μια οθόνη είναι ενεργοποιημένη, έτσι κάτι που αλλάζει στον τοίχο κινείται στον καρπό σας ενώ το κοιτάτε.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","Ένα δεύτερο πλακίδιο ρολογιού ρυθμίζει έναν θερμοστάτη από τον καρπό σας. Επιλέξτε ποιο στις Ρυθμίσεις, Android Auto και Wear OS.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","Το ρολόι σας μπορεί να αναφέρει τη δική του μπαταρία στο Home Assistant, έτσι γίνεται συσκευή εκεί και η μπαταρία του μπορεί να οδηγεί αυτοματισμούς. Απενεργοποιήστε μέχρι να το ενεργοποιήσετε και η μπαταρία είναι το μόνο που αποστέλλεται.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,Η εναλλαγή των διακομιστών Home Assistant στο τηλέφωνό σας μετακινεί τώρα το ρολόι μαζί του.,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","Νέο: Ρυθμίσεις › Android Auto & Wear OS. Επιλέξτε τη χούφτα πράγματα που θέλετε σε κοντινή απόσταση από το αυτοκίνητο και τον καρπό σας, το καθένα με το δικό του όνομα, το εικονίδιο και τη δράση του πατήματος, που εμφανίζονται ή κρύβονται ανά επιφάνεια. Η λίστα είναι δική σας και όχι του πίνακα εργαλείων, επομένως η αλλαγή των πινάκων εργαλείων την αφήνει ήσυχη.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","Οι οικογενειακές άδειες ισχύουν για το αυτοκίνητο και το ρολόι. Μια περιορισμένη οντότητα δεν εμφανίζεται ποτέ στο εργαλείο επιλογής, δεν φτάνει ποτέ στο ρολόι και σταματά να λειτουργεί στο αυτοκίνητο μόλις ανακληθεί η πρόσβαση.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","Οι Ρυθμίσεις σάς προειδοποιούν όταν μια γρήγορη ενέργεια δεν θα έκανε τίποτα μακριά από τον πίνακα εργαλείων. Συσκευές χωρίς σαφή σημασία με ένα πάτημα, όπως ένα κλείδωμα ή ένας πίνακας συναγερμού, σας ζητούν να επιλέξετε Εναλλαγή ή ενέργεια Home Assistant αντί να μαντέψετε μια κατεύθυνση ενώ οδηγείτε.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","Το HKI 7 ελέγχει τώρα μια αποθηκευμένη περίοδο Home Assistant πριν ξεκινήσει τις συνδέσεις REST, WebSocket και push. Τα διαπιστευτήρια που απορρίφθηκαν ανανεώνονται μία φορά με συντονισμένο τρόπο ή σας επιστρέφουν στη σύνδεση, αντί να δημιουργούνται αρκετές ταυτόχρονες αποτυχίες ελέγχου ταυτότητας για να ενεργοποιηθεί η απαγόρευση IP του Home Assistant.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.","Μια Απαγορευμένη απόκριση 403 διακόπτει πλέον τη σύνδεση και τις επαναλήψεις τηλεμετρίας χωρίς να διαγράψει τα αποθηκευμένα στοιχεία σύνδεσής σας και σας οδηγεί στις ρυθμίσεις απαγόρευσης IP ή αντίστροφης διακομιστή μεσολάβησης του Home Assistant, αντί να εμφανίσετε ένα σφάλμα JSON.",don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,Οι μεγάλοι χαιρετισμοί και οι τίτλοι σελίδων συρρικνώνονται πλέον στο χώρο δίπλα σε άτομα και δείκτες κατάστασης ενώ παραμένουν σε μία γραμμή. Αυτό διορθώνει τα τελικά γράμματα που τυλίγονται σε μια δεύτερη σειρά σε στενές οθόνες.,
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",,needs translation
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",,needs translation; don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,,needs translation; don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,,needs translation
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",,needs translation
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",,"needs translation; don't translate Home Assistant, Google Drive"
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,Συνδεδεμένος,
 tidyshop_status_error,,The last sync did not go through.,Ο τελευταίος συγχρονισμός δεν ολοκληρώθηκε.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,Ο τελευταίος συγχρονισμός δεν ολοκληρώθηκε: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,Αυτή η συσκευή καταργήθηκε από τον οικογενειακό διακομιστή της.,
-tidyshop_lists_found,,%1$d lists,%1$d λίστες,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,Φρεσκάρω,
 tidyshop_lists_title,,Lists,Κονίστρα,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",Τι μπορεί να φτάσει αυτή η συσκευή και τι μπορεί να κάνει με το καθένα,
@@ -982,7 +963,6 @@ core_last_seen_days,one,Last seen %1$d day ago,Τελευταία επίσκεψ
 core_last_seen_days,other,Last seen %1$d days ago,Τελευταία επίσκεψη πριν από %1$d ημέρες,app fills in %1$d — keep them
 core_last_seen_weeks,one,Last seen %1$d week ago,Τελευταία επίσκεψη πριν από %1$d εβδομάδα,app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,Τελευταία επίσκεψη πριν από %1$d εβδομάδες,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 σύνθετο μπλοκ στενογραφίας (διατηρήθηκε αμετάβλητο),
 dlg_24_hour_format,,24-Hour Format,Μορφή 24 ωρών,
 dlg_action_count,,%1$s action,Δράση %1$s,app fills in %1$s — keep them
 dlg_action,,Action,Δράση,
@@ -999,9 +979,7 @@ dlg_add_button,,Add button,Κουμπί προσθήκης,
 dlg_add_custom_buttons,,Add Custom Buttons,Προσθήκη προσαρμοσμένων κουμπιών,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Προσθέστε %1$s περισσότερα για μια πλήρη σειρά.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Προσθήκη στο %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,Προχωρημένος,
 dlg_advanced_action_data_json,,Advanced action data (JSON),Δεδομένα προηγμένων ενεργειών (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s προηγμένα μπλοκ συντομογραφίας (διατηρούνται αμετάβλητα),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,Οντότητες συναγερμού,
 dlg_alarm_pending,,Alarm pending,Συναγερμός σε εκκρεμότητα,
 dlg_alignment,,Alignment,Ευθυγραμμία,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,Ακύρωση όπλισης,
 dlg_change,,Change,Αλλαγή,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,Επιλέξτε μια πλευρά όταν η γραμμή σήματος είναι χωρισμένη,
 dlg_choose_a_state,,Choose a state,Επιλέξτε μια πολιτεία,
-dlg_condition,,Condition,Κατάσταση,
 dlg_condition_is,,Is,Είναι,
 dlg_condition_is_not,,Is not,Δεν είναι,
 dlg_condition_state,,State,Κατάσταση,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,Ορατός,
 dlg_choose_person,,Choose person,Διάλεξε άτομο,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,Ταιριάζει με τον συνδεδεμένο χρήστη Home Assistant. Αυτός ο κανόνας ταξιδεύει με έναν κοινόχρηστο πίνακα ελέγχου.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,Η ορατότητα ατόμου απαιτεί το στοιχείο HKI 7 Cloud. Εγκαταστήστε το για να επιλέξετε Home Assistant χρήστες εδώ.,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,Αγώνας,
-dlg_vis_match_all,,All rules,Όλοι οι κανόνες,
-dlg_vis_match_any,,Any rule,Οποιοσδήποτε κανόνας,
 dlg_vis_or,,OR,Ή,
 dlg_vis_time_schedule,,Time schedule,Χρονοδιάγραμμα,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,Επιλέξτε ένα οπτικό μπλοκ Home Assistant,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,Περίληψη του κλίματος,
 dlg_close,,Close,Κοντά,
 dlg_confirm,,Confirm,Επιβεβαιώνω,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,Ελέγχει %1$s light%2$s σε αυτό το προφίλ.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,Χρονόμετρο αντίστροφης μέτρησης,
 dlg_create_a_flow,,Create a flow,Δημιουργήστε μια ροή,
 dlg_current,,Current %1$s%%,Τρέχον %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,Προσαρμοσμένα κουμπιά,
 dlg_custom_value,,Custom %1$s,Προσαρμοσμένο %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,Προσαρμοσμένο όνομα,
 dlg_custom_seconds,,Custom seconds,Προσαρμοσμένα δευτερόλεπτα,
-dlg_custom_state,,Custom state...,Προσαρμοσμένη κατάσταση...,
+dlg_custom_state,,Custom state…,Προσαρμοσμένη κατάσταση…,
 dlg_date,,Date,Ημερομηνία,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s ημέρα%2$s έως %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,Διαγραφή αυτοματισμού;,
 dlg_delete,,Delete,Διαγράφω,
 dlg_description,,Description,Περιγραφή,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,Προς τα εμπρός,
 dlg_from,,From %1$s,Από %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,Από κράτος,
 dlg_full_day_name,,Full Day Name,Ολοήμερο Όνομα,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,Το %1$s ομαδικό φως%2$s τέθηκε σε παύση για μη αυτόματο έλεγχο.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,Εμφάνιση κεφαλίδας,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),Προσαρμοσμένο χρώμα κεφαλίδας (#RRGGBB),
 dlg_header_pill,,Header pill,Χάπι κεφαλίδας,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",Εισαγάγετε μόνο δωμάτια που δεν έχουν υποστεί επεξεργασία ή ανακατασκευάστε τα πάντα. Η ανοικοδόμηση αφαιρεί όλα τα επεξεργασμένα δωμάτια και ορόφους πριν τα εισαγάγει από την αρχή.,
 dlg_import_unedited,,Import unedited,Εισαγωγή χωρίς επεξεργασία,
 dlg_interactions,,Interactions,Αλληλεπιδράσεις,
-dlg_is,, is,είναι,keep the space at the start/end
-dlg_items,,%1$s items,%1$s στοιχεία,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,Τελευταία εκτέλεση %1$s,app fills in %1$s — keep them
 dlg_left,,Left,Αριστερά,
 dlg_left_side_overflows_right,,Left side overflows right,Η αριστερή πλευρά υπερχειλίζει δεξιά,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,Κλίμα δωματίου,
 dlg_room_name,,Room name,Όνομα δωματίου,
 dlg_run_mode,,Run mode,Λειτουργία εκτέλεσης,
 dlg_running_state_entity,,Running-state entity,Οντότητα κατάστασης λειτουργίας,
-dlg_s_are,,s are,s είναι,
 dlg_save,,Save,Εκτός,
 dlg_save_in_home_assistant,,Save in Home Assistant,Αποθήκευση σε Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,Αποθηκεύτηκε απευθείας στον εγγενή αυτοματισμό,
-dlg_scheduled,,Scheduled,Προγραμματισμένος,
 dlg_search_actions,,Search actions,Ενέργειες αναζήτησης,
 dlg_search_automations,,Search automations,Αυτοματισμοί αναζήτησης,
 dlg_season,,Season,Εποχή,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,Νερό: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,Νερό,
 dlg_weather_details,,Weather details,Λεπτομέρειες καιρού,
 dlg_weather_entities,,Weather entities,Καιρικές οντότητες,
-dlg_when,,When,Οταν,
 dlg_when_and_if_then,,When · And if · Then,Πότε · Και αν · Τότε,
 dlg_widget_width,,Widget width,Πλάτος widget,
 dlg_wind,,Wind,Ανεμος,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,Πλακίδια ζωντ
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,Σύνολα και χρήση ηλεκτρικής ενέργειας,
 energy_extra_card_home_battery,,Home battery,Μπαταρία σπιτιού,
 energy_extra_card_gas_usage,,Gas usage,Χρήση αερίου,
-energy_extra_card_city_heating_usage,,City-heating usage,Χρήση θέρμανσης πόλης,
 energy_extra_card_water_usage,,Water usage,Χρήση νερού,
 energy_extra_card_device_energy_bars,,Device energy bars,Μπάρες ενέργειας συσκευής,
 energy_extra_select_energy_cards,,Select energy cards,Επιλέξτε ενεργειακές κάρτες,
@@ -1581,7 +1546,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,Δεν παρακολουθούνται συμβάντα,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,Επιλέξτε ποιες οντότητες θα εμφανίζονται εδώ στις Ρυθμίσεις › Οικογενειακή κοινή χρήση › Εκδηλώσεις.,
 events_not_configured_member,,Your family admin decides which entities appear here.,Ο διαχειριστής της οικογένειάς σας αποφασίζει ποιες οντότητες εμφανίζονται εδώ.,
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,Το χρονοδιάγραμμα εκδήλωσης χρειάζεται HKI 7 Cloud %1$s.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,Επιλέξτε οντότητες,
 events_no_matches,,No matching events,Δεν υπάρχουν συμβάντα που να ταιριάζουν,
 events_loading,,Loading events…,Φόρτωση συμβάντων…,
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,άρχισε να παίζει,
 event_verb_paused,,was paused,έγινε παύση,
 event_verb_stopped,,stopped,σταμάτησε,
 event_verb_generic,,changed to %1$s,άλλαξε σε %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 σύνθετο μπλοκ στενογραφίας (διατηρήθηκε αμετάβλητο),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f kWh αυτοχρησιμοποιείται (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f από %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,Μορφή 24 ωρών,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.",Ένας γρήγορος πίνακας ελέγχου που δημιουργείται αυτόματα για Home Assistant\nΑς συνδεθούμε στον διακομιστή σας.,don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.",Ένας μοντέρνος πίνακας εργαλείων Android με πρώτη την αφή και συνοδευτικό για Home Assistant.,don't translate Home Assistant
 ui_about_6b21fb7,,About,Για,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,Προστασία από τυχαία αφή,
 ui_account_85dfa32,,Account,Λογαριασμός,
-ui_action_49924bc,,%1$s action,Δράση %1$s,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,Δράση,
-ui_action_data_e5a7704,,Action data,Δεδομένα δράσης,
-ui_action_data_object_8850c05,,Action data object,Αντικείμενο δεδομένων ενέργειας,
-ui_action_details_d623b1c,,Action details,Λεπτομέρειες δράσης,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s ενεργό,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s ενεργό,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,Ενεργός,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • ΕΝΕΡΓΟ,app fills in %1$s �
 ui_active_connection_54db7a1,,Active connection,Ενεργή σύνδεση,
 ui_activity_81c0d91,,Activity,Δραστηριότητα,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,Ένδειξη δραστηριότητας και κατάρρευση,
-ui_adapt_now_c30eb08,,Adapt now,Προσαρμόσου τώρα,
 ui_adaptive_lighting_7587880,,Adaptive lighting,Προσαρμοστικός φωτισμός,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Προσαρμοζόμενος Φωτισμός,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Ο προσαρμοστικός φωτισμός δεν είναι διαθέσιμος,
 ui_add_016df71,,Add (%1$s),Προσθήκη (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,Προσθέστε 4–10 κουμπιά οντοτήτων στη γραμμή πλοήγησης αυτού του διαλόγου.,
 ui_add_61cc55a,,Add,Προσθέτω,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,Προσθέστε και επεξεργαστείτε κάθε γράφημα σε αυτήν τη στοίβα,
-ui_add_at_least_one_step_3620909,,Add at least one step,Προσθέστε τουλάχιστον ένα βήμα,
-ui_add_button_3d7db43,,Add button,Κουμπί προσθήκης,
 ui_add_camera_cf03528,,Add Camera,Προσθήκη κάμερας,
 ui_add_carrier_device_7945283,,Add carrier device,Προσθήκη συσκευής φορέα,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","Προσθήκη τρέχοντος δικτύου ""%1$s""",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,Προσθήκη προσαρμοσμένων κουμπιών,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,Προσθήκη URL προσαρμοσμένης κάμερας,
 ui_add_entities_333152e,,Add entities,Προσθήκη οντοτήτων,
 ui_add_entity_f99dc1d,,Add entity,Προσθήκη οντότητας,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Προσθήκη Home Assistan
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Προσθήκη παρουσίας Home Assistant,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,Προσθέστε μεμονωμένους μετρητές νερού για να συγκρίνετε τη χρήση τους.,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,Προσθέστε %1$s περισσότερα για μια πλήρη σειρά.,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,Προσθέστε μια εστιασμένη κάρτα,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,Προσθήκη ή επεξεργασία οντοτήτων,
 ui_add_parcel_82c0bf8,,Add parcel,Προσθήκη δέματος,
 ui_add_parcel_bde8afb,,Add Parcel,Προσθήκη δέματος,
 ui_add_room_5a95991,,Add Room,Προσθήκη δωματίου,
 ui_add_sensors_d6df16f,,Add sensors,Προσθήκη αισθητήρων,
-ui_add_to_cd52e85,,Add to %1$s,Προσθήκη στο %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,Προσθήκη γραφικού στοιχείου,
 ui_add_widget_dd4416e,,Add widget,Προσθήκη widget,
 ui_adding_ffb2e62,,Adding…,Αθροιση…,
 ui_admin_b38222e,,%1$s (admin),%1$s (διαχειριστής),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Στοιχεία διαχείρισης για τον διακομιστή Home Assistant σας,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,Προχωρημένος,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),Δεδομένα προηγμένων ενεργειών (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s προηγμένα μπλοκ συντομογραφίας (διατηρούνται αμετάβλητα),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,Μόνο αισθητικές αλλαγές,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,Μεταφορείς αδρανών,
 ui_agree_ee68d34,,Agree,Συμφωνώ,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,Καθαριστές αέρα,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.","Οι καθαριστές αέρα είναι οντότητες ανεμιστήρων στο Home Assistant, επομένως δεν μπορούν να εντοπιστούν αυτόματα. Επιλέξτε το δικό σας εδώ.",don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,Τρομάζω,
-ui_alarm_entities_b462ba5,,Alarm entities,Οντότητες συναγερμού,
 ui_alarm_pending_e2c04aa,,Alarm pending,Συναγερμός σε εκκρεμότητα,
 ui_alarm_triggered_641ff6f,,Alarm triggered,Ενεργοποιήθηκε ο συναγερμός,
 ui_alarm_unavailable_867909b,,Alarm unavailable,Ο συναγερμός δεν είναι διαθέσιμος,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Άδεια �
 ui_animated_icons_aa39cfe,,Animated icons,Κινούμενα εικονίδια,
 ui_animation_62afd21,,Animation,Εμψύχωση,
 ui_announced_letter_3a7ac05,,Announced letter,Ανακοινώθηκε επιστολή,
-ui_any_state_c7274cb,,Any state,Οποιοδήποτε κράτος,
 ui_appearance_41def7a,,Appearance,Εμφάνιση,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","Ισχύει για όλα τα κουμπιά του ταμπλό, τα γραφικά στοιχεία, τις στοίβες, τα δωμάτια και τις κάρτες.",
-ui_apply_cfea419,,Apply,Εφαρμόζω,
 ui_archived_eddc813,,Archived,Αρχειοθετήθηκε,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,Είστε βέβαιοι ότι θέλετε να διαγράψετε τις ρυθμίσεις της μπαταρίας;,
 ui_armed_32caa31,,Armed,Ενοπλος,
 ui_armed_away_6834abf,,Armed away,Οπλισμένοι μακριά,
 ui_armed_home_c8d0b44,,Armed home,Οπλισμένο σπίτι,
 ui_armed_night_80659bd,,Armed night,Οπλισμένη νύχτα,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,Όπλιση σε %1$s δευτερόλεπτα,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,Λόγος διαστάσεων,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,Λόγος διαστάσεων που χρησιμοποιείται από κάθε ροή,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,Αστρονομικό · αγγίξτε ή σύρετε,
 ui_at_target_6a8dbb5,,At target,Στο στόχο,
 ui_auto_c614ba7,,Auto,Αυτο,
 ui_auto_dashboard_c7a509a,,Auto dashboard,Αυτόματο ταμπλό,
 ui_auto_discovered_e0643da,,Auto-discovered,Ανακαλύφθηκε αυτόματα,
-ui_auto_generate_0f86c24,,Auto Generate,Αυτόματη δημιουργία,
 ui_auto_generate_1502534,,Auto generate,Αυτόματη δημιουργία,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.",Η αυτόματη παραγωγή είναι μια εφάπαξ αφετηρία. Η Αρχική σελίδα ξεκινά κενή σε οποιαδήποτε από τις δύο λειτουργίες και μπορείτε να εισαγάγετε ξανά δεδομένα Home Assistant αργότερα από μεμονωμένες προβολές.,don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,Εγχειρίδιο Auto + %1$s,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,Αυτόματο / κανένα,
-ui_auto_scan_150eb4b,,Auto-scan,Αυτόματη σάρωση,
 ui_auto_unavailable_33737ba,,Auto / unavailable,Αυτόματο / μη διαθέσιμο,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,Αυτόματη δημιουργία αντιγράφων ασφαλείας cloud,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,Αυτόματη διαμόρφωση: περιλαμβάνονται μόνο αισθητήρες ποσοστού κατηγορίας μπαταρίας.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,Αυτόματη δημιουργία αντιγράφων ασφαλείας τοπικού cloud,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,Αυτόματη σελιδοποίηση και στυλ μετάβασης,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","Δημιουργεί αυτόματα αντίγραφα ασφαλείας των ρυθμίσεων του πίνακα ελέγχου και της εμφάνισης στο δικό σας Home Assistant κάθε μέρα, ώστε να μπορείτε να τα επαναφέρετε ανά πάσα στιγμή. Απαιτεί το προσαρμοσμένο στοιχείο HKI 7 Cloud (εγκαταστήστε το μέσω HACS).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,Αυτοματοποίηση,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n","αυτοματισμών, ακόμη και όταν η εφαρμογή είναι κλειστή ή δεν χρησιμοποιείται.",\n = line break
 ui_autoplay_95619b5,,Autoplay,Αυτόματη αναπαραγωγή,
 ui_average_93a8018,,average,μέσος,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,Τοποθεσία στο π
 ui_background_notifications_563a463,,Background notifications,Ειδοποιήσεις παρασκηνίου,
 ui_background_usage_fd8ed73,,Background Usage,Χρήση στο παρασκήνιο,
 ui_backing_up_f600558,,Backing up…,Δημιουργία αντιγράφων ασφαλείας…,
-ui_backspace_88d130a,,Backspace,Backspace,
 ui_backup_and_restore_a593246,,Backup and Restore,Δημιουργία αντιγράφων ασφαλείας και επαναφορά,
 ui_backup_dd96994,,Backup,Εφεδρικός,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","Τα αντίγραφα ασφαλείας περιέχουν πίνακα εργαλείων, εμφάνιση, προφύλαξη οθόνης, αναδυόμενο παράθυρο κάμερας και διαμόρφωση συσκευής-κάμερας. Οι λεπτομέρειες σύνδεσης, τα δικαιώματα εφαρμογών, η κατάσταση τοποθεσίας και το ιστορικό ειδοποιήσεων δεν περιλαμβάνονται.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,Διάταξη γραμμής σήματος,
 ui_bars_ad5fb3b,,Bars,Μπαρ,
-ui_batt_679d0aa,,Batt,Batt,
 ui_batteries_0970f9d,,Batteries,Μπαταρίες,
 ui_battery_4a9be04,,Battery,Μπαταρία,
-ui_battery_74dff99,,Battery: %1$s,Μπαταρία: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,μπαταρία-προσοχή,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Battery+ / Σημειώσεις μπαταρίας μόνο,
-ui_battery_energy_25638f8,,battery-energy,μπαταρία-ενέργεια,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s οντότητες μπαταρίας ορατές,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,γέμισμα μπαταρίας,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,ΥΓΕΙΑ ΜΠΑΤΑΡΙΩΝ,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,ΜΠΑΤΑΡΙΑ+ ΥΓΕΙΑ,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,Το επίπεδο της μπαταρίας είναι υγιές,
 ui_battery_levels_7c61b65,,Battery Levels,Επίπεδα μπαταρίας,
 ui_battery_optimization_7676ca5,,Battery Optimization,Βελτιστοποίηση μπαταρίας,
-ui_battery_orbit_9aa5d8c,,battery-orbit,μπαταρία-τροχία,
 ui_battery_rules_be75b3c,,Battery rules,Κανόνες μπαταρίας,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),Αισθητήρας μπαταρίας (προαιρετικό),
 ui_behavior_70cb647,,Behavior,Συμπεριφορά,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,Κάμερα,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,Λόγος διαστάσεων κάμερας,
 ui_camera_display_20a9c82,,Camera display,Οθόνη κάμερας,
 ui_camera_feed_cc1f19e,,Camera Feed,Τροφοδοσία κάμερας,
-ui_camera_page_6b1987b,,camera_page,camera_page,
 ui_camera_stack_645ea0f,,Camera Stack,Στοίβα κάμερας,
 ui_camera_url_0eebe87,,Camera URL,URL κάμερας,
 ui_cameras_d3daff3,,Cameras,Κάμερες,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,Δεν είναι δυνατή η πρόσβαση στον διακομιστή,
 ui_cancel_77dfd21,,Cancel,Ματαίωση,
-ui_cancel_arming_5d383c8,,Cancel arming,Ακύρωση όπλισης,
 ui_card_4d4ce73,,Card,Κάρτα,
 ui_card_data_4a42176,,Card & data,Κάρτα & δεδομένα,
 ui_card_entities_e548a55,,Card & entities,Κάρτα & οντότητες,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,Έ�
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,Έλεγχος για το στοιχείο HKI 7 Cloud…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,Επιλέγω,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,Επιλέξτε διαφορετικό διακομιστή,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,Επιλέξτε μια πλευρά όταν η γραμμή σήματος είναι χωρισμένη,
-ui_choose_a_state_7ab7191,,Choose a state,Επιλέξτε μια πολιτεία,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,Επιλέξτε ένα οπτικό μπλοκ Home Assistant,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,Επιλέξτε δράση,
-ui_choose_an_action_e82323b,,Choose an action,Επιλέξτε μια ενέργεια,
-ui_choose_an_entity_00fd1cc,,Choose an entity,Επιλέξτε μια οντότητα,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,Επιλέξτε πρώτα μια οντότητα,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,Επιλέξτε μια διευρυμένη ή συμπαγή κεφαλίδα πίνακα εργαλείων,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,Επιλέξτε εικόνα avatar,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,Επιλέξτε ανάμεσα στην πλήρη κεφαλίδα και μια συμπαγή γραμμή πλοήγησης,
-ui_choose_entity_31b0424,,Choose entity,Επιλέξτε οντότητα,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,Επιλέξτε πώς εμφανίζεται αυτό το τηλέφωνο ή το tablet στο Home Assistant,don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,Επιλέξτε εικονίδιο,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,Επιλέξτε συμπεριλαμβανόμενες κάρτες και παρακάμψεις κοινόχρηστων οντοτήτων,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,Επιλέξτε οντό�
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,Επιλέξτε την προβολή κλίματος και τις προαιρετικές παρακάμψεις οντοτήτων,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,Επιλέξτε την ενεργειακή προβολή και παρακάμψτε τις οντότητές της εάν χρειάζεται,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,Επιλέξτε την οντότητα και το περιεχόμενο της κάρτας,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,Επιλέξτε τις Home Assistant οντότητες που οδηγούν τους ζωντανούς δείκτες αυτού του δωματίου. Οι δείκτες εμφανίζονται μόνο όταν είναι ενεργοί.,don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,Επιλέξτε το Home Assistant που εμφανίζεται στο HKI 7,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,Επιλέξτε την ετικέτα του προγράμματος αναπαραγωγής και του πίνακα ελέγχου,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,Επιλέξτε το προφίλ για αυτό το φως,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,Επιλέξτε τους αισθητήρες που σχεδιάζονται μαζί,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,Επιλέξτε την πηγή και πότε μια μπαταρία θεωρείται χαμηλή,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","Επιλέξτε τι πρέπει να κάνει το πάτημα, το διπλό πάτημα και το κρατήστε πατημένο",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,Επιλέξτε τι πρέπει να ελέγχει αυτή η ενέργεια,
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,Επιλέξτε τι συνοψίζει αυτό το σήμα,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,Επιλέξτε τι δείχνει αυτό το χάπι κεφαλίδας,
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,Επιλέξτε από πού θα επαναφέρετε τη διαμόρφωση του πίνακα εργαλείων.,
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,Επιλέξτε εάν αυτό το άτομο θα εμφανίζεται στην κεφαλίδα Αρχική σελίδα,
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,Επιλέξτε ποια προφίλ μπορεί να ελέγχει αυτό το γραφικό στοιχείο,
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,Εκκαθάριση επιλογή�
 ui_climate_4857860,,Climate,Κλίμα,
 ui_climate_cards_f4996fd,,Climate Cards,Κάρτες για το κλίμα,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,Οι συσκευές κλιματισμού εντοπίζονται αυτόματα. προσθέστε επιπλέον οντότητες εδώ εάν λείπουν.,
-ui_climate_dialog_control_add9f2b,,Climate dialog control,Έλεγχος διαλόγου κλίματος,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,Οι κλιματικές πηγές έχουν προτεραιότητα και χρησιμοποιούν τις τιμές τρέχουσας_θερμοκρασίας και τρέχουσας_υγρασίας.,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,Κάρτες Climate Stack,
-ui_climate_summary_4686577,,Climate summary,Περίληψη του κλίματος,
 ui_climatedooropen_026f1c8,,climateDoorOpen,κλίμαΘύρα Ανοιχτό,
 ui_climatehouse_9c0637a,,climateHouse,κλιματικό σπίτι,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,κλίμαΠαράθυροΆνοιγμα,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,Στήλες,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,Συνδυάστε πολλούς λογαριασμούς από την ίδια εταιρεία κινητής τηλεφωνίας σε μία καρτέλα και λίστα δεμάτων.,
 ui_comfortpulse_100b63b,,comfortPulse,comfortPulse,
 ui_community_source_716abd9,,Community source,Κοινοτική πηγή,
-ui_compact_1df39aa,,Compact,Συμπαγής,
 ui_compact_header_50275e8,,Compact header,Συμπαγής κεφαλίδα,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","Η συμπαγής λειτουργία κρύβει το αριστερό χάπι κεφαλίδας, πρόσωπα, πληροφορίες υπότιτλων/κατάστασης και μετρητές δωματίου. Σύρετε προς τα κάτω στη συμπαγή γραμμή για να ανοίξετε την Αναζήτηση, τις Ροές, την Επεξεργασία και τις Ρυθμίσεις.",
 ui_compact_tile_height_78b57a3,,Compact tile height,Συμπαγές ύψος πλακιδίων,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s διαμορφωμένο φως%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,Επιβεβαιώνω,
 ui_connect_b65463c,,Connect,Συνδέω,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,Συνδέθηκε μέσω Home Assistant Cloud,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,Συνδέθηκε μέσω της εξωτερικής σας διεύθυνσης Home Assistant,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,Ελεγχος,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,Ελέγξτε πώς οι λογαριασμοί γίνονται καρτέλες και λίστες,
 ui_control_layout_4c3b047,,Control layout,Έλεγχος διάταξης,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,Στοιχεία ελέγχου και αισθητήρες ιστορικού που χρησιμοποιούνται από το παράθυρο διαλόγου,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,Ελέγχει %1$s light%2$s σε αυτό το προφίλ.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,Ψύξη,
 ui_copy_af74f7c,,Copy,Αντίγραφο,
 ui_copy_dashboard_2ea354e,,Copy dashboard,Αντιγραφή πίνακα ελέγχου,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,Δεν ήταν δυνατή η �
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Δεν ήταν δυνατή η πρόσβαση στον διακομιστή Home Assistant σας.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,Χρονόμετρο αντίστροφης μέτρησης,
 ui_create_6e157c5,,Create,Δημιουργώ,
-ui_create_a_flow_11b4415,,Create a flow,Δημιουργήστε μια ροή,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,Δημιουργήστε έναν ξεχωριστό πίνακα ελέγχου. Η αυτόματη δημιουργία εισαγωγών μία φορά και στη συνέχεια γίνεται επεξεργάσιμη. Το Start Empty διατηρεί μόνο άτομα διαθέσιμα.,
 ui_create_custom_page_d1f53e7,,Create custom page,Δημιουργία προσαρμοσμένης σελίδας,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Δημιουργήθηκε από Jimz011 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Δημιουργήθηκε από Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","Δημιουργήθηκε από τον Jimz011 με τη βοήθεια εργαλείων ανάπτυξης που υποστηρίζονται από AI. Η κατεύθυνση του προϊόντος, οι επιλογές σχεδιασμού, οι δοκιμές και η ευθύνη για την εφαρμογή που κυκλοφόρησε παραμένουν στον δημιουργό του έργου.",
 ui_created_openly_1cc16d4,,Created openly,Δημιουργήθηκε ανοιχτά,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","Δημιουργεί ένα πλήρες αντίγραφο του ""%1$s"", συμπεριλαμβανομένων όλων των δωματίων, των γραφικών στοιχείων και των ρυθμίσεων σελίδας. Το αντίγραφο προστίθεται στους πίνακες εργαλείων σας χωρίς να μεταβείτε σε αυτό.",app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,Κρίσιμο — �
 ui_current_4fc0e2b,,Current,Ρεύμα,
 ui_current_88a0a02,,%1$s° current,%1$s° ρεύμα,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,Τρέχουσα χρέωση,
-ui_current_e4ef83d,,Current %1$s%%,Τρέχον %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,Τρέχον καιρός,
 ui_currently_loaded_69ef6fb,,Currently loaded,Φορτώνεται αυτήν τη στιγμή,
 ui_custom_081ae3f,,Custom,Εθιμο,
-ui_custom_buttons_c580449,,Custom buttons,Προσαρμοσμένα κουμπιά,
 ui_custom_camera_ada9096,,Custom Camera,Προσαρμοσμένη κάμερα,
 ui_custom_camera_url_8191b15,,Custom camera URL,Προσαρμοσμένη διεύθυνση URL κάμερας,
-ui_custom_ed17691,,Custom %1$s,Προσαρμοσμένο %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,Προσαρμοσμένες οντότητες,
-ui_custom_name_6af17c2,,Custom name,Προσαρμοσμένο όνομα,
 ui_custom_order_a7a5984,,Custom order,Προσαρμοσμένη παραγγελία,
-ui_custom_seconds_7467e28,,Custom seconds,Προσαρμοσμένα δευτερόλεπτα,
-ui_custom_state_378153b,,Custom state...,Προσαρμοσμένη κατάσταση...,
 ui_custom_url_9c155e9,,Custom URL,Προσαρμοσμένη διεύθυνση URL,
 ui_customize_device_energy_b754bb5,,Customize device energy,Προσαρμόστε την ενέργεια της συσκευής,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,Προσαρμόστε τους κορυφαίους καταναλωτές,
 ui_customize_water_devices_81ce5f6,,Customize water devices,Προσαρμόστε τις συσκευές νερού,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,Η ημερήσια δημιουργία αντιγράφων ασφαλείας είναι ενεργή,
 ui_dashboard_d87f47b,,Dashboard,Ταμπλό,
 ui_dashboard_header_36d8656,,Dashboard header,Κεφαλίδα ταμπλό,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","Πίνακες εργαλείων, οπτικό στυλ και καθημερινή πλοήγηση",
 ui_data_series_e5977fb,,Data series,Σειρά δεδομένων,
 ui_data_sources_dadd6ac,,Data sources,Πηγές δεδομένων,
-ui_date_eb9a4bc,,Date,Ημερομηνία,
-ui_datetime_f1e5baf,,DateTime,Ημερομηνία Ώρα,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s ημέρα%2$s έως %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,Μείωση,
 ui_default_808d7dc,,Default,Αθέτηση,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,Προεπιλεγμένο εφέ ανά τύπο,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,Προεπιλεγμέ
 ui_defrosting_c3b2817,,Defrosting,Απόψυξη,
 ui_delete_0c6013a,,"Delete ""%1$s""?","Διαγραφή ""%1$s"";",app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,Διαγραφή %1$s;,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,Διαγραφή αυτοματισμού;,
 ui_delete_f6fdbe4,,Delete,Διαγράφω,
 ui_delete_floor_07c4a91,,Delete floor,Διαγραφή ορόφου,
 ui_delivered_eea956c,,Delivered,Παραδόθηκε,
 ui_demo_mode_a85b728,,Demo mode,Λειτουργία επίδειξης,
-ui_description_55f8ebc,,Description,Περιγραφή,
 ui_details_dc3decb,,Details,Καθέκαστα,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,Ανιχνευμένη ένταση άνθρακα,
-ui_device_8c01559,,Device: %1$s,Συσκευή: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,Συσκευή,
 ui_device_details_39c277d,,Device details,Στοιχεία συσκευής,
 ui_device_details_eb36018,,DEVICE DETAILS,ΣΤΟΙΧΕΙΑ ΣΥΣΚΕΥΗΣ,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,Ενέργεια συσκευής,
 ui_device_helpers_6a8b199,,Device & helpers,Συσκευή και βοηθοί,
 ui_device_name_79d7a15,,Device name,Όνομα συσκευής,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,Παρακολούθηση συσκευής και γεωκωδικοποιημένη τοποθεσία,
-ui_devices_728190e,,devices,συσκευές,
 ui_devices_df485c8,,Devices,Συσκευές,
 ui_dialog_control_63e18cf,,Dialog control,Έλεγχος διαλόγου,
-ui_direction_5a47d4d,,Direction —,Κατεύθυνση -,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,Απενεργοποιήστε τη βελτιστοποίηση μπαταρίας,
 ui_disarmed_aaa4d9e,,Disarmed,Αφοπλισμένος,
 ui_discovered_acbb9e0,,Discovered,Ανακαλυφθείς,
 ui_dismiss_70afe9e,,Dismiss,Απολύω,
-ui_display_574ff9b,,Display,Επίδειξη,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Οθόνη, συνδεδεμένες οντότητες και διάταξη διαλόγου",
-ui_display_mode_627bc30,,Display mode,Λειτουργία εμφάνισης,
-ui_display_order_5f1293a,,Display order,Παρουσίαση σειράς,
 ui_done_e9b450d,,Done,Γινώμενος,
 ui_door_locked_4b46012,,Door\nLocked,Πόρτα\nΚλειδωμένο,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Πόρτα\nΑνοίξτε,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Αισθητήρας πόρτας (γίνεται κόκκινος όταν ανοίγει),
-ui_door_sensors_a7bb309,,Door sensors,Αισθητήρες πόρτας,
 ui_double_tap_a268e89,,Double tap,Διπλό πάτημα,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,Σύρετε οριζόντια κατά μήκος του πλήρους κουμπιού,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,Σύρετε για αναδιάταξη. Χρησιμοποιήστε το κουμπί του ματιού για να αποκρύψετε ένα στοιχείο ή ένα πρόγραμμα όταν εμφανίζεται.,
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,Σύρετε για να ορίσετε τη σειρά που εμφανίζονται οι κάρτες κάτω από το σπίτι στην προβολή ενέργειας.,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,Σύρετε για να ορίσετε τη σειρά που εμφανίζονται οι θερμοστάτες και οι μονάδες AC στην προβολή Κλίμα.,
 ui_drying_7ea61a9,,Drying,Ξήρανση,
-ui_e_e0184ad,,E,μι,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,Κάθε ομάδα ελέγχει ένα μέρος αυτής της σελίδας,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","Κάθε σπίτι διατηρεί τα δικά του στοιχεία σύνδεσης, πίνακα ελέγχου, σύνδεση ειδοποιήσεων και εγγραφή τοποθεσίας",
 ui_edit_5301648,,Edit,Εκδίδω,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,Σύνολο ηλεκτρική�
 ui_elevation_a514da1,,Elevation,Ανύψωση,
 ui_empty_3159fe4,,Empty,Αδειάζω,
 ui_empty_bin_0cbe2d7,,Empty bin,Άδειος κάδος,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,Άδειος κάδος: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),Άδειος κάδος (προαιρετικό εναλλακτικό),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,Άδειο iFrame — ανοίξτε τις ρυθμίσεις του σε λειτουργία επεξεργασίας και εισαγάγετε μια διεύθυνση web.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,Κενό γραφικό στοιχείο σήμανσης — ανοίξτε τις ρυθμίσεις του σε λειτουργία επεξεργασίας για να γράψετε περιεχόμενο.,
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,Ενέργεια,
 ui_energy_cards_c84abda,,Energy Cards,Ενεργειακές κάρτες,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Μετρητές ενέργειας που εισάγονται από τον πίνακα εργαλείων ενέργειας του Home Assistant.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,Κάρτες Energy Stack,
-ui_energyscene_374cbbb,,energyScene,ενεργειακή σκηνή,
 ui_enter_a_pin_4e6a960,,Enter a PIN,Εισαγάγετε ένα PIN,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,Εισαγάγετε ένα έγκυρο αντικείμενο JSON,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,Εισαγάγετε μια διεύθυνση με μη αυτόματο τρόπο,
-ui_enter_code_ab45ae5,,Enter code,Εισαγάγετε κωδικό,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","Εισαγάγετε διεύθυνση URL HTTP, σχετική διαδρομή ή αναγνωριστικό WebRTC (π.χ. poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","Εισαγάγετε τη διεύθυνση URL HTTP, τη σχετική διαδρομή ή τη διαδρομή WebRTC (π.χ. url: poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,"Εισαγάγετε το ίδιο αντικείμενο δεδομένων Home Assistant που εμφανίζεται στο YAML. Το JSON χρησιμοποιείται εδώ, ώστε οι τιμές να διατηρούν τον ακριβή τύπο τους.",don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,Οντότητες · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),Οντότητες (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,οντότητες,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","Οντότητες, εμφάνιση και αλληλεπιδράσεις",
 ui_entities_f7638a2,,Entities,Οντότητες,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,Οντότητες που σηματοδοτούν καταστάσεις δραστηριότητας ή ασφάλειας,
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","Τα εικονίδια οντοτήτων ανάβουν απαλά, περιστρέφονται ή πάλλονται ενώ η συσκευή είναι ενεργοποιημένη. Κινούνται μόνο οι ενεργές συσκευές.",
 ui_entity_integrations_852a3e0,,Entity integrations,Ενσωματώσεις οντοτήτων,
-ui_entity_name_9543eb8,,Entity name,Όνομα οντότητας,
 ui_entity_picture_0569c68,,Entity picture,Εικόνα οντότητας,
 ui_entity_unavailable_3974ddb,,Entity unavailable,Η οντότητα δεν είναι διαθέσιμη,
-ui_event_ad8919a,,Event,Συμβάν,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required",Κάθε συνεισφορά βοηθάει και δεν απαιτείται ποτέ πληρωμή,
 ui_everyday_navigation_e2f1711,,Everyday navigation,Καθημερινή πλοήγηση,
 ui_everyone_c756f6a,,Everyone,Καθένας,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Ακριβές κείμενο ή αριθμός που αναφέρθηκε από Home Assistant,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com ή https://…,
 ui_existing_camera_5fb3653,,Existing Camera,Υπάρχουσα κάμερα,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,Έξοδος από τη λειτουργία επίδειξης,
-ui_exit_full_screen_3d9afda,,Exit full screen,Έξοδος από πλήρη οθόνη,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","Η έξοδος καταργεί το δείγμα αρχικής σελίδας και επιστρέφει στην οθόνη καλωσορίσματος, όπου μπορείτε να συνδέσετε έναν πραγματικό διακομιστή Home Assistant.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,Αναμενόμενη παράδοση,
 ui_expected_today_4af5600,,Expected today,Αναμενόμενο σήμερα,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,Εξωτερική διεύθυνση URL ή Nabu Casa URL,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,Οικογενειακή κοινή χρήση,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,Οι ρυθμίσεις Οικογενειακής κοινής χρήσης ελέγχονται από έναν διαχειριστή Home Assistant. Μπορείτε να χρησιμοποιήσετε έναν πίνακα ελέγχου που είναι κοινόχρηστος μαζί σας παρακάτω.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,Ανεμιστήρας,
 ui_fan_modes_fbaa3df,,Fan & modes,Ανεμιστήρας & λειτουργίες,
 ui_fans_73d38db,,Fans,Θαυμαστές,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,Λήψη κλιματικών οντοτήτων από Home Assistant ξανά.,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,Υλικολογισμικό %1$s,app fills i
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,Πέντε απλές χειρονομίες είναι το μόνο που χρειάζεστε για να ξεπεράσετε HKI 7.,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,Διορθώθηκε η καρτέλα,
 ui_floor_7db82f7,,Floor,Πάτωμα,
-ui_floor_assignment_288a740,,Floor assignment,Ανάθεση ορόφου,
 ui_floor_name_e9d98d6,,Floor name,Όνομα ορόφου,
 ui_floor_settings_640cb8e,,Floor settings,Ρυθμίσεις δαπέδου,
-ui_flowphase_101d9f0,,flowPhase,Φάση ροής,
 ui_flows_1242655,,Flows,Ροές,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,Οι εστιασμένες ομάδες διατηρούν εύκολα τις προηγμένες επιλογές,
 ui_font_family_54a1848,,Font family,Οικογένεια γραμματοσειρών,
 ui_font_size_ef89fc7,,Font size · %1$s%%,Μέγεθος γραμματοσειράς · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,Γραμματοσειρές,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,Επιβολή υψηλού ρυθμού ανανέωσης,
-ui_forecast_528bc4b,,Forecast,Πρόβλεψη,
 ui_forecast_entities_c950412,,Forecast entities,οντότητες πρόβλεψης,
-ui_forget_selection_7864f34,,Forget selection,Ξεχάστε την επιλογή,
-ui_forward_ba4e722,,Forward,Προς τα εμπρός,
-ui_from_ad3b521,,From %1$s,Από %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,Από κράτος,
 ui_full_changelog_ae838e7,,Full changelog,Πλήρες ημερολόγιο αλλαγών,
 ui_full_controls_68749a5,,Full controls,Πλήρεις έλεγχοι,
-ui_full_day_name_25ab7ee,,Full Day Name,Ολοήμερο Όνομα,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),Πλήρες URL ή μια διαδρομή στον διακομιστή Home Assistant σας (π.χ. /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,Αέριο,
 ui_generating_your_rooms_01654a1,,Generating your rooms,Δημιουργία των δωματίων σας,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,Ξεκινήστε,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.",Δώστε σε έναν υγραντήρα έναν ανεμιστήρα / επιλέξτε / input_select για να ελέγξετε την ταχύτητά του. Οι επιλογές του αντικαθιστούν τα τσιπ λειτουργίας του υγραντήρα και οι λειτουργίες μετακινούνται στη γραμμή πλοήγησης του διαλόγου.,
 ui_glow_6ae5a62,,glow,λάμψη,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,glowPulse,
 ui_good_61dedcf,,Good,Καλός,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,Κατάλαβα,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,Κατάλαβα - ας εξερευνήσουμε,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,Γράφημα %1$s · %2$s αισθητήρας%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,Στυλ γραφήματος,
 ui_graphs_7839947,,Graphs,Γραφήματα,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,Πυκνότητα πλέγματος και παρουσίαση κουμπιών,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","Πυκνότητα πλέγματος, πλάτος και σχήμα πλακιδίου",
 ui_grid_phases_0a5eae5,,Grid & phases,Πλέγμα & φάσεις,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,Το %1$s ομαδικό φως%2$s τέθηκε σε παύση για μη αυτόματο έλεγχο.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,Ομαδοποιήστε τις σχετικές κάρτες σε μία ενότητα,
 ui_guide_motion_579dcaf,,guide_motion,οδηγός_κίνηση,
 ui_guide_progress_6138614,,guide_progress,οδηγός_πρόοδος,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$sh,app fills in %1$s — keep them
 ui_header_31341c6,,Header,Επί κεφαλής,
 ui_header_appearance_40327c9,,Header appearance,Εμφάνιση κεφαλίδας,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),Προσαρμοσμένο χρώμα κεφαλίδας (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,Χάπι κεφαλίδας,
 ui_header_text_7f71314,,Header text,Κείμενο κεφαλίδας,
 ui_header_text_f7593e7,,Header Text,Κείμενο κεφαλίδας,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,Διεύθυνση URL ή διαδρομή ταπετσαρίας κεφαλίδας,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s κρυφό,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,Κεκρυμμένος,
 ui_hidden_during_c0afbbc,,Hidden during,Κρυμμένο κατά τη διάρκεια,
 ui_hidden_rooms_f621ba4,,Hidden rooms,Κρυφά δωμάτια,
-ui_hidden_items_advanced_title,,Hidden items (advanced),Κρυφά στοιχεία (προχωρημένα),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,Λίστα αναγνωριστικών οντοτήτων κουμπιών διαχωρισμένων με κόμματα ή αναγνωριστικών σημάτων/γραφικών στοιχείων για απόκρυψη από αυτό το άτομο συγκεκριμένα. Το αναγνωριστικό ενός κουμπιού είναι το αναγνωριστικό οντότητάς του. Το αναγνωριστικό ενός σήματος ή ενός γραφικού στοιχείου εμφανίζεται στις δικές του ρυθμίσεις εμφάνισης.,
 ui_hidden_views_3e16d85,,Hidden views,Κρυφές όψεις,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,Απόκρυψη συγκεκριμένων προβολών ή δωματίων από συγκεκριμένα άτομα για να διατηρήσετε τον πίνακα ελέγχου τους απλό. Αυτό είναι απόκρυψη σε επίπεδο UX — δεν περιορίζει το τι μπορούν να κάνουν στο ίδιο το Home Assistant.,don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,Απόκρυψη ειδοποίησης σύνδεσης,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears",Απόκρυψη αυτού του σήματος ή προγραμματισμός όταν εμφανιστεί,
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears",Απόκρυψη αυτού του κουμπιού ή προγραμματισμός όταν εμφανιστεί,
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,Λειτουργία υψηλής ακρίβειας,
 ui_history_90ccd64,,History,Ιστορία,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","Πώς ενεργοποιείται αυτό το εικονίδιο ενώ η συσκευή είναι ενεργή. Το ""Auto"" ακολουθεί την καθολική ρύθμιση. τα υπόλοιπα το παρακάμπτουν για αυτό το εικονίδιο.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","URL HTTP, σχετική διαδρομή ή όνομα WebRTC (π.χ. url: poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,Υγραντήρες,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,Οι υγραντήρες εντοπίζονται αυτόματα από τον τομέα του υγραντήρα. προσθέστε επιπλέον οντότητες εδώ εάν λείπουν.,
 ui_humidifying_5d5f6c5,,Humidifying,Υγραντικό,
-ui_humidity_65adb9c,,Humidity,Υγρασία,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,Συσκευές ελέγχου υγρασίας,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),Αισθητήρας υγρασίας (διαγράφεται στη Δραστηριότητα),
 ui_icon_716f63b,,Icon,Εικόνισμα,
 ui_icon_animation_5b1faae,,Icon animation,Κινούμενα σχέδια εικονιδίων,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,Κινούμενα σχέδια και εφέ εικονιδίων,
-ui_icon_eeaa97d,,Icon: %1$s,Εικονίδιο: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,Εικονίδιο και σχόλια,
 ui_icons_edb8f6c,,Icons,εικονίδια,
 ui_identity_7e5a975,,Identity,Ταυτότητα,
 ui_identity_and_connection_bee53f8,,Identity and connection,Ταυτότητα και σύνδεση,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","Ταυτότητα, παρουσίαση, δείκτες και συντήρηση",
-ui_idle_cc1ebdd,,Idle,Αεργος,
 ui_image_50e19fd,,Image,Εικών,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","Στυλ εικόνας, μέγεθος, σχήμα και φόντο",
 ui_image_url_or_path_ddd8d74,,Image URL or path,Διεύθυνση URL ή διαδρομή εικόνας,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.",Εισαγάγετε οντότητες που δεν έχουν υποστεί επεξεργασία ή καταργήστε όλες τις τροποποιήσεις ασφαλείας και εισαγάγετε από την αρχή.,
 ui_import_from_family_f9eb88d,,Import from family,Εισαγωγή από οικογένεια,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.",Εισαγάγετε μόνο δωμάτια και οντότητες που δεν έχουν υποστεί επεξεργασία ή καταργήστε όλα τα επεξεργασμένα δωμάτια και ορόφους και εισαγάγετε τα πάντα από την αρχή.,
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",Εισαγάγετε μόνο δωμάτια που δεν έχουν υποστεί επεξεργασία ή ανακατασκευάστε τα πάντα. Η ανοικοδόμηση αφαιρεί όλα τα επεξεργασμένα δωμάτια και ορόφους πριν τα εισαγάγει από την αρχή.,
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,Εισαγωγή αισθητήρων με μπαταρία κατηγορίας συσκευής και μονάδα_μέτρησης %.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.",Εισαγάγετε ρυθμίσεις που δεν έχουν υποστεί επεξεργασία ή καταργήστε όλες τις αλλαγές ενέργειας και εισαγάγετε από την αρχή.,
 ui_import_unedited_4a58143,,Import unedited,Εισαγωγή χωρίς επεξεργασία,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.","Οι εισαγόμενες στοίβες δεν μπορούν να αφαιρεθούν στην αυτόματη λειτουργία. Αντ' αυτού, αποκρύψτε τη στοίβα ή αναλάβετε / μεταβείτε σε χειροκίνητη λειτουργία για να τη διαγράψετε οριστικά.",
 ui_importing_820599d,,Importing…,Εισαγωγή…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Εισαγωγή περιοχών και οντοτήτων από Home Assistant…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s εισερχόμενη · %2$s εξερχόμενη%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s εισερχόμενη · %2$s εξερχόμενη,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,Λανθασμένο PIN,
 ui_increase_5a7fecf,,Increase,Αύξηση,
 ui_individual_water_usage_21dd78c,,Individual water usage,Ατομική χρήση νερού,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,Όνομα παράδειγμα,
 ui_interactions_0b3583e,,Interactions,Αλληλεπιδράσεις,
 ui_internal_url_acab9b2,,Internal URL,Εσωτερική διεύθυνση URL,
 ui_interval_seconds_eaeeb46,,Interval seconds,Διάστημα δευτερόλεπτα,
-ui_is_c24d775,, is,είναι,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,Στρογγυλότητα γωνίας αντικειμένου,
-ui_items_cabff0b,,%1$s items,%1$s στοιχεία,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",Διατηρήστε τις υπάρχουσες τροποποιήσεις ή καταργήστε όλες τις αλλαγές μπαταρίας και εισαγάγετε από την αρχή.,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","Διατηρήστε μόνο τον τίτλο, τη δεξιά κεφαλίδα και το κουμπί επιστροφής όταν μια σελίδα έχει ένα.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,Διατηρεί σύνδεση με Home Assistant για άμεσες ειδοποιήσεις,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,"Διατηρεί την ανίχνευση παρουσίας και τους αυτοματισμούς ζώνης σε λειτουργία. Το Android θα πρέπει να εμφανίζει ""Να επιτρέπεται όλη την ώρα"".",
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Διατηρεί την τοποθεσία της συσκευής σας ενημερωμένη στο Home Assistant,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/h,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Γλώσσες και πλαίσια που χρησιμοποιούνται από την εφαρμογή Android,
 ui_last_backup_05509f8,,Last backup %1$s,Τελευταίο αντίγραφο ασφαλείας %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,Τελευταία %1$sh,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,Τελευταία εκτέλεση %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,Σχέδιο,
 ui_leave_a_tip_5f90f10,,Leave a tip,Αφήστε μια συμβουλή,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,Αφήστε κενό για να χρησιμοποιήσετε το όνομα Home Assistant,don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,Συνδέστε έναν έλεγχο ταχύτητας,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),Συνδεδεμένος έλεγχος ταχύτητας (προαιρετικό),
 ui_live_65c821a,,Live,Ζω,
-ui_live_6990f01,,LIVE,ΖΩ,
-ui_live_indicators_11ef687,,Live indicators,Ζωντανοί δείκτες,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,Αισθητήρες ζωντανής ισχύος που έχουν εισαχθεί από τις διαμορφωμένες συσκευές Energy του Home Assistant.,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,Φόρτωση ενεργειών…,
-ui_loading_actions_877bfd9,,Loading actions...,Φόρτωση ενεργειών...,
 ui_loading_camera_50a8065,,Loading camera…,Φόρτωση κάμερας…,
-ui_loading_device_a3fda88,,Loading device...,Φόρτωση συσκευής...,
+ui_loading_device_a3fda88,,Loading device…,Φόρτωση συσκευής…,
 ui_local_file_576d5ac,,Local file,Τοπικό αρχείο,
 ui_local_network_optional_42aba01,,Local network (optional),Τοπικό δίκτυο (προαιρετικό),
 ui_local_only_05ed059,,Local Only,Μόνο τοπικά,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),Αποσύνδεση (Keep Config),
 ui_low_a124947,,Low,Χαμηλός,
 ui_low_ba7cae2,,%1$s low,%1$s χαμηλό,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s χαμηλή μπαταρία,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,Χαμηλό — προγραμματίστε μια αντικατάσταση,
 ui_low_threshold_1ecfd8b,,Low threshold (%),χαμηλό όριο (%),
-ui_lunar_phase_301b75e,,Lunar phase,Σεληνιακή φάση,
 ui_mail_92379cb,,Mail,Ταχυδρομείο,
 ui_maintenance_94de303,,Maintenance,Συντήρηση,
 ui_manage_items_d854c4b,,Manage items,Διαχείριση στοιχείων,
 ui_manage_order_411f2d9,,Manage order,Διαχείριση παραγγελίας,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,Διαχειρίζεται από διαχειριστή,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,Μη αυτόματη διαμόρφωση: εμφανίζονται μόνο επιλεγμένες οντότητες και συσκευές.,
-ui_map_ab478f3,,Map,Χάρτης,
-ui_map_c5cc79f,,Map: %1$s,Χάρτης: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),Κάμερα χάρτη (για διάλογο),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","Χάρτης, αισθητήρες κατάστασης και δεσμεύσεις ελέγχου",
 ui_map_unavailable_0ccd149,,Map unavailable,Ο χάρτης δεν είναι διαθέσιμος,
 ui_markdown_23e67fc,,Markdown,Χαμήλωση τιμής,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,Οι οντότητες που ταιριάζουν προστίθενται αυτόματα από την κατηγορία συσκευών Home Assistant. Προσθέστε τυχόν οντότητες που λείπουν ή προσαρμοσμένες εδώ.,don't translate Home Assistant
-ui_media_0c77aee,,Media,Μέσα ενημέρωσης,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,Η περιήγηση πολυμέσων δεν είναι διαθέσιμη για αυτήν τη συσκευή αναπαραγωγής.,
-ui_media_library_b9c5845,,Media library,Βιβλιοθήκη πολυμέσων,
-ui_media_players_a4b8cf2,,Media players,Media player,
 ui_media_players_ec25525,,Media Players,Media Players,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","Μηνύματα, ασφάλεια και φορητότητα",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,Τα μηνύματα αποστέλλονται σε αυτήν τη συσκευή μέσω\nΗ υπηρεσία ειδοποιήσεων του Home Assistant εμφανίζεται εδώ.,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,Μετεωρολογικά · αγγίξτε ή σύρετε,
 ui_meter_readings_a3c12c4,,Meter readings,Ενδείξεις μετρητών,
 ui_mixed_climate_5d22eb9,,Mixed climate,Μικτό κλίμα,
-ui_mm_ce9b88b,,%1$s mm,%1$s χλστ,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM d",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,Τρόπος,
 ui_modes_6fc3ca8,,MODES,ΤΡΟΠΟΙ,
 ui_modes_79f5b22,,Modes,Λειτουργίες,
 ui_monitoring_a814345,,Monitoring,Παρακολούθηση,
-ui_moon_846b902,,Moon,Φεγγάρι,
 ui_move_down_260ff8a,,Move down,Μετακίνηση προς τα κάτω,
 ui_move_up_b4f57cd,,Move up,Μετακινηθείτε προς τα πάνω,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Δημόσια άδεια Mozilla 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,Υπολογίζονται κατά μέσο όρο πολλαπλές τιμές κλίματος. Οι τιμές των χωριστών αισθητήρων υπολογίζονται κατά μέσο όρο μόνο όταν δεν έχει επιλεγεί πηγή κλίματος.,
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,Ν,
 ui_name_709a232,,Name,Ονομα,
 ui_name_a_z_257c1c4,,Name A-Z,Όνομα Α-Ζ,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,Το όνομα και το εικονίδιο εμφανίζονται πάνω από αυτό το κοντέινερ,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,Το όνομα και το εικονίδιο εμφανίζονται πάνω από αυτόν τον όροφο,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,Όνομα και εικονίδιο που χρησιμοποιούνται σε όλη την εφαρμογή,
-ui_name_optional_9c9f03a,,Name (optional),Όνομα (προαιρετικό),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","Όνομα, υπότιτλος και εικονίδιο πλοήγησης",
 ui_name_this_device_4d603e2,,Name this device,Ονομάστε αυτήν τη συσκευή,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","Όνομα, πλάτος και εικονίδιο",
 ui_name_z_a_daabfb6,,Name Z-A,Όνομα Ζ-Α,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync","Εγγενείς αυτοματισμοί Home Assistant, πάντα σε συγχρονισμό",don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,Γραμμή πλοήγησης,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,Διαδρομές δικτύου για %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ",δεν εστάλη ποτέ στον προγραμματιστή ή σε τρίτο μέρος και μπορείτε να το μετατρέψετε,keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,Δεν ενεργοποιήθηκε ποτέ,
 ui_new_dashboard_4d3c071,,New Dashboard,Νέος πίνακας ελέγχου,
 ui_new_floor_1389094,,New floor,Νέος όροφος,
-ui_new_flow_d4cef94,,New flow,Νέα ροή,
-ui_next_camera_14994be,,Next camera,Επόμενη κάμερα,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,Δεν υπάρχουν ενεργά δέματα ή αλληλογραφία.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,Καμία δραστηριότητα αυτή την περίοδο,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,Δεν υπάρχουν προς το παρόν διαθέσιμα προφίλ προσαρμοστικού φωτισμού.,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,Δεν υπάρχουν ακόμη κάρτες — ανοίξτε τις ρυθμίσεις στοίβας για να επιλέξετε κάρτες κλίματος.,
 ui_no_climate_data_37d45e0,,No climate data,Δεν υπάρχουν κλιματικά δεδομένα,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,Δεν βρέθηκαν κλιματικές συσκευές. Οι θερμοστάτες και οι μονάδες AC από Home Assistant εμφανίζονται αυτόματα εδώ.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,Δεν υπάρχουν συλλογές τις επόμενες 7 ημέρες.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,Χωρίς προϋποθέσεις — αυτή η ροή συνεχίζεται πάντα,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.",Δεν έχουν κοινοποιηθεί ακόμη κανένας πίνακας ελέγχου μαζί σας. Ζητήστε από έναν διαχειριστή να μοιραστεί ένα ή επιλέξτε μια άλλη επιλογή παραπάνω.,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,Δεν έχουν κοινοποιηθεί ακόμη κανένας πίνακας ελέγχου μαζί σας. Ζητήστε από έναν διαχειριστή να μοιραστεί ένα.,
 ui_no_data_d802d23,,No data,Δεν υπάρχουν δεδομένα,
-ui_no_door_sensor_f6b60c8,,No door sensor,Χωρίς αισθητήρα πόρτας,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,Δεν βρέθηκαν αισθητήρες ενέργειας.,
 ui_no_events_e339ba7,,No events,Δεν υπάρχουν εκδηλώσεις,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,Δεν βρέθηκαν οπαδοί. Οι οντότητες θαυμαστών από Home Assistant εμφανίζονται αυτόματα εδώ.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,Δεν υπάρχει διαθέσιμη πρόβλεψη,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,Δεν υπάρχουν ακόμη γραφήματα — ανοίξτε τις ρυθμίσεις στοίβας για να προσθέσετε γραφήματα αισθητήρων.,
 ui_no_heading_162947f,,No heading,Χωρίς τίτλο,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,Δεν υπάρχει διαθέσιμη ωριαία πρόβλεψη,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,Δεν υπάρ�
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,Χωρίς κάμερα χάρτη\nδιαμορφώθηκε,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,Δεν έχει οριστεί κάμερα χάρτη.\nΔιαμόρφωση στις ρυθμίσεις κουμπιών.,\n = line break
 ui_no_matches_cd0af6c,,No matches,Χωρίς αγώνες,
-ui_no_matching_automations_4489522,,No matching automations,Χωρίς αντίστοιχους αυτοματισμούς,
 ui_no_media_players_found_1248a89,,No media players found.,Δεν βρέθηκαν προγράμματα αναπαραγωγής πολυμέσων.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,Δεν βρέθηκαν εγγενείς αυτοματισμοί Home Assistant,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,Δεν βρέθηκαν χρήστες μη διαχειριστές σε αυτό το Home Assistant.,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,Δεν υπάρχουν ειδοποιήσεις,
 ui_no_notifications_b08626f,,No notifications,Δεν υπάρχουν ειδοποιήσεις,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,Δεν υπάρχουν δ
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,Δεν υπάρχουν άλλες οντότητες σε αυτήν τη συσκευή.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,Δεν βρέθηκαν άλλοι χρήστες σε αυτό το Home Assistant.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,Δεν έχει επιλεγεί δέμα,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,Όχι %1$s δέματα.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,Δεν έχουν διαμορφωθεί αισθητήρες φάσης στις Ρυθμίσεις ενέργειας.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,Δεν βρέθηκαν αισθητήρες ισχύος.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,Δεν βρέθηκαν ακόμη αισθητήρες ισχύος σε αυτήν τη συσκευή (ή στις δευτερεύουσες συσκευές της).,
-ui_no_profile_available_98d6e00,,No profile available,Δεν υπάρχει διαθέσιμο προφίλ,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,Δεν βρέθηκαν αισθητήρες %1$s.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,Δεν έχουν επιλεγεί αισθητήρες — ανοίξτε τις ρυθμίσεις του widget σε λειτουργία επεξεργασίας.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.",Δεν βρέθηκαν ακόμη διακομιστές. Βεβαιωθείτε ότι είστε στο ίδιο Wi-Fi ή πληκτρολογήστε την παρακάτω διεύθυνση.,
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,Δεν υπάρχει συνδεδεμένος έλεγχος ταχύτητας,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),Χωρίς ιστορικό κατάστασης (ενεργοποίηση ιστορικού δεμάτων στις επιλογές ενσωμάτωσης),
 ui_no_stream_available_0535c4e,,No stream available,Δεν υπάρχει διαθέσιμη ροή,
 ui_no_stream_available_6bfd14a,,No Stream Available,Δεν υπάρχει διαθέσιμη ροή,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,Δεν αναφέρθηκαν υποστηριζόμενες λειτουργίες συναγερμού από αυτήν την οντότητα,
-ui_no_target_f919b89,,No target,Κανένας στόχος,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,Δεν έχουν διαμορφωθεί αισθητήρες τιμολόγησης στις Ρυθμίσεις ενέργειας.,
 ui_no_thanks_6d745b3,,No thanks,Όχι ευχαριστώ,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,Δεν υπάρχουν επερχόμενες συλλογές,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,Καμία επιλεγμένη,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,Κανένα — ο χρονοδιακόπτης ακολουθεί μόνο τον χρόνο ολοκλήρωσης,
 ui_not_enough_data_cdb9d58,,Not enough data,Δεν υπάρχουν αρκετά δεδομένα,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,Δεν υπάρχουν αρκετά δεδομένα σε αυτήν την περίοδο,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Δεν φορτώθηκε από Home Assistant,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,Δεν έχει οριστεί,
-ui_nothing_here_7f42022,,Nothing here.,Τίποτα εδώ.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,Τίποτα κρυφό,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,Τίποτα δεν έχει κοινοποιηθεί ακόμα.,
 ui_nothing_removed_d67902f,,Nothing removed.,Δεν αφαιρέθηκε τίποτα.,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,Κοινοποίηση,
 ui_notifications_753a22b,,Notifications,Ειδοποιήσεις,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,Οι ειδοποιήσεις παραδίδονται μέσω της ζωντανής σύνδεσης της εφαρμογής όποτε είναι ανοιχτή — στείλτε τις από Home Assistant με την υπηρεσία ειδοποιήσεων για αυτήν τη συσκευή. Σύρετε προς τα μέσα από την αριστερή άκρη για να δείτε το ιστορικό.,don't translate Home Assistant
 ui_now_e3b8204,,Now,Τώρα,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s από 3 ενεργοποιημένα,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,%1$s%% του σπιτιού,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,ΜΑΚΡΙΑ ΑΠΟ,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,απενεργοποιημένο ανά πάσα στιγμή στις ρυθμίσεις Android.,
 ui_off_e3de5ab,,Off,Μακριά από,
 ui_ok_9ce3bd4,,OK,ΕΝΤΑΞΕΙ,
 ui_on_12469c7,,On - %1$s%%,Ενεργό - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,ΕΠΙ,
 ui_on_e0049a6,,On,Επί,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • ΕΝΕΡΓΟ,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,"Σε αυτά τα δίκτυα Wi-Fi, η εφαρμογή συνδέεται μέσω της εσωτερικής διεύθυνσης URL. οπουδήποτε αλλού χρησιμοποιεί το URL του κύριου διακομιστή παραπάνω.",
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,Εισάγονται μόνο αισθητήρες ποσοστού που ταξινομούνται κατά Home Assistant ως μπαταρίες.,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,Εμφανίζει μόνο οντότητες Battery+ και περιλαμβάνει λεπτομέρειες τύπου μπαταρίας,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Εμφανίστε μόνο οντότητες Battery+ και συμπεριλάβετε τον τύπο, την ποσότητα και τις σχετικές πληροφορίες μπαταρίας.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,Ανοίξτε την κάμερα σε πλήρη οθόνη,
 ui_open_cf9b770,,Open,Ανοιχτό,
 ui_open_history_for_graph_ae801d5,,Open history for graph,Ανοίξτε το ιστορικό για γράφημα,
 ui_open_link_d2de1a2,,Open link,Άνοιγμα συνδέσμου,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,Ανοίξτε το στοιχείο στο GitHub,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,Ανοίξτε αυτό το πλαίσιο σύροντας προς τα αριστερά από την επάνω δεξιά άκρη οποιασδήποτε κεφαλίδας σελίδας.,
 ui_opening_dashboard_8e99930,,Opening dashboard…,Άνοιγμα πίνακα ελέγχου…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,Προαιρετικό πλαίσιο που εμφανίζεται από την κάρτα κλειδώματος,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,Προαιρετικά χειριστήρια και αισθητήρες για πλουσιότερους διαλόγους,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,Προαιρετικό εμφανιζόμενο όνομα και αντικατάσταση εικονιδίου,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,Προαιρετικά πεδία μεταβιβάστηκαν στο Home Assistant,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above","Προαιρετική ετικέτα εμφανίζεται όταν το ""Όνομα"" είναι ενεργοποιημένο παραπάνω",
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,Το προαιρετικό όνομα και το εικονίδιο παρακάμπτονται,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,Προαιρετικό όνομα και εικονίδιο που εμφανίζονται πάνω από αυτήν τη στοίβα,
 ui_optional_premium_5ae8183,,Optional Premium,Προαιρετικό Premium,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","Προαιρετικός τίτλος, πλάτος και υποστηριζόμενο σχήμα",
 ui_options_6bf5da9,,Options,Επιλογές,
 ui_organization_519255a,,Organization,Οργάνωση,
-ui_oscillate_3d3c9bd,,Oscillate,Ταλαντεύομαι,
 ui_outside_cbbef8c,,OUTSIDE,ΕΚΤΟΣ,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","Το εξωτερικό δεν εντοπίζεται ποτέ αυτόματα. Είτε συνδέστε μια καιρική οντότητα (συνήθως μεταφέρει θερμοκρασία, υγρασία και πίεση) είτε επιλέξτε μεμονωμένους εξωτερικούς αισθητήρες παρακάτω. Η θερμοκρασία τροφοδοτεί το πλακίδιο Outside και την εξωτερική ανάγνωση του ήρωα.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,Εξωτερική καιρική οντότητα,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,Όνομα σελίδας,
 ui_page_settings_0a44afc,,Page settings,Ρυθμίσεις σελίδας,
 ui_page_subtitle_8a04084,,Page subtitle,Υπότιτλος σελίδας,
 ui_parcel_9ddaaee,,Parcel,Δέμα,
-ui_parcels_16129ec,,Parcels,Δέματα,
 ui_parental_controls_c4f61d0,,Parental controls,Γονικός έλεγχος,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","Γονικοί έλεγχοι, κοινή χρήση πίνακα εργαλείων και άδειες",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,Γονικός έλεγχος και κοινή χρήση — χρειάζεται το στοιχείο HKI 7 Cloud,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,Παύση,
-ui_pause_adaptation_821b33e,,Pause adaptation,Παύση προσαρμογής,
-ui_pending_timer_dbf15fa,,Pending timer,Χρονόμετρο σε εκκρεμότητα,
 ui_people_b37554f,,People,Ανθρωποι,
 ui_permission_needed_7c7a8e5,,Permission needed,Απαιτείται άδεια,
 ui_permissions_d06d555,,Permissions,Άδειες,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,Παραγγέλνουν άτομα,
 ui_phase_17619b8,,Phase %1$s,Φάση %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,Επιλέξτε μια συσκευή αποτυπώματος άνθρακα,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,Επιλέξτε μια συσκευή για αυτόματη συμπλήρωση των παρακάτω αισθητήρων,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,Επιλέξτε μια συσκευή πηγής ή βελτιστοποιήστε μεμονωμένους ρόλους,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,Επιλέξτε ένα σημείο εκκίνησης. όλα παραμένουν επεξεργάσιμα,
 ui_pickup_b6da461,,Pickup: %1$s,Παραλαβή: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,ΚΑΡΦΙΤΣΑ,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,Τοποθετήστε αυτό το δωμάτιο στη σωστή ομάδα ορόφων,
-ui_placement_ab89d05,,Placement,Τοποθέτηση,
 ui_playback_c8e3087,,Playback,Αναπαραγωγή,
 ui_player_e53407c,,Player,Παίχτης,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,Οι παίκτες συνοψίζονται από την κεφαλίδα και το φύλλο του δωματίου,
-ui_please_wait_5afeca7,,Please wait…,Παρακαλώ περιμένετε…,
 ui_position_d0b0314,,POSITION,ΘΕΣΗ,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),Ταχυδρομικός κώδικας (προαιρετικό),
 ui_power_c2b6b52,,POWER,ΕΞΟΥΣΙΑ,
 ui_power_overview_a204dd7,,Power overview,Επισκόπηση ισχύος,
 ui_power_per_phase_1f38fb0,,Power per phase,Ισχύς ανά φάση,
-ui_precipitation_60d5e73,,Precipitation,Κατακρήμνιση,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","Τα πακέτα εικονιδίων Premium, τα κινούμενα εικονίδια και τα έργα τέχνης, τα θέματα premium, οι υπηρεσίες δικαιωμάτων και τυχόν μονάδες premium με ξεχωριστή σήμανση δεν καλύπτονται από το MPL-2.0. Παραμένουν ιδιόκτητα και έχουν άδεια για προσωπική χρήση μέσω έγκυρου δικαιώματος Premium.",
-ui_presets_6891289,,PRESETS,ΠΡΟΡΥΘΜΙΣΕΙΣ,
-ui_presets_e709e76,,Presets,Προεπιλογές,
 ui_press_ea683ad,,Press,Τύπος,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","Αποτρέπει το Android να καθυστερεί τις ενημερώσεις μπαταρίας, φόρτισης και παρουσίας ενώ η συσκευή είναι σε αδράνεια.",
-ui_previous_camera_5014da7,,Previous camera,Προηγούμενη κάμερα,
 ui_produced_5028c07,,Produced %1$s,Παραγωγή %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,Επισκόπηση παραγωγής,
 ui_profile_ff4fc02,,Profile,Προφίλ,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,Οι διακόπτες προφίλ επηρεάζουν κάθε φως που έχει εκχωρηθεί στο %1$s.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,Προφίλ,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","Πληροφορίες έργου, αδειοδότηση και κοινοτική υποστήριξη",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,Δημοσιεύστε έναν από τους πίνακες ελέγχου στην οικογένειά σας. Οι παραλήπτες το εισάγουν από τις Ρυθμίσεις › Πίνακας ελέγχου και μπορούν να αντλήσουν ενημερώσεις αργότερα. Ορίστε τι μπορούν να αλλάξουν στην ενότητα Δικαιώματα.,
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,Πιέστε τις αλλα
 ui_pushing_3c52088,,Pushing…,Δραστήριος…,
 ui_quick_actions_e47e804,,Quick actions,Γρήγορες ενέργειες,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,quick_start_gesture,
-ui_rain_0a858c9,,Rain,Βροχή,
 ui_rain_map_7c1862a,,Rain map,Χάρτης βροχής,
 ui_rain_map_image_url_0c47012,,Rain map image URL,URL εικόνας χάρτη βροχής,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),URL χάρτη βροχής (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,Επανεισαγωγή μπαταριών,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,Επανεισαγωγή μπαταριών,
 ui_re_import_climate_3ed098c,,Re-import climate,Κλίμα επανεισαγωγής,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,Επανεισαγωγή δωματ�
 ui_re_import_rooms_b49077d,,Re-import Rooms,Επανεισαγωγή Δωματίων,
 ui_re_import_security_411e76d,,Re-import Security,Ασφάλεια επανεισαγωγής,
 ui_re_import_security_fcf0ad8,,Re-import security,Ασφάλεια επανεισαγωγής,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,Αυτοματισμός Home Assistant μόνο για ανάγνωση,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,Διαβάστε το πλήρες MPL 2.0,
 ui_ready_20c7c55,,Ready,Ετοιμος,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,Λάβετε Home Assistant ειδοποιήσεις και ειδοποιήσεις με δυνατότητα δράσης σε αυτήν τη συσκευή.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,Οι συνταγές δημιουργούν κανονικούς αυτοματισμούς Home Assistant. Μπορείτε να συνεχίσετε να τα επεξεργάζεστε είτε στο HKI7 είτε στο Home Assistant.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,ΣΥΝΙΣΤΑΤΑΙ,
 ui_recording_09b5b61,,Recording · ,Ηχογράφηση ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,Φρεσκάρω,
@@ -2653,8 +2428,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,Επαναλαμβάνεται κάθε εβδομάδα — χρησιμοποιούνται μόνο η καθημερινή και η ώρα.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","Επαναλαμβάνεται κάθε χρόνο — το έτος αγνοείται, έτσι π.χ. 24–26 Δεκεμβρίου επαναλαμβάνεται κάθε Χριστούγεννα.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,Απαιτήστε μια επιπλέον χειρονομία ή PIN πριν από την εκτέλεση των ενεργειών,
-ui_required_9100e2e,, (required),(υποχρεούμαι),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,Απαιτούμενη κατάσταση,
 ui_reset_44c57ab,,Reset,Επαναφορά,
 ui_reset_everything_2d6cd07,,Reset Everything,Επαναφορά όλων,
 ui_restart_b134bd5,,Restart,Επανεκκίνηση,
@@ -2665,13 +2438,9 @@ ui_restore_3cbe6d6,,Restore,Επαναφέρω,
 ui_restore_backup_a65eaa8,,Restore backup,Επαναφορά αντιγράφου ασφαλείας,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Επαναφορά από το σύννεφο,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Επαναφορά από Home Assistant,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,Συνέχιση της προσαρμογής,
-ui_resume_b3bd0b5,,Resume,Περίληψη,
 ui_reverse_57f9933,,Reverse,Αντίστροφο,
 ui_right_954daa8,,Right,Δικαίωμα,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,Η δεξιά πλευρά υπερχειλίζει αριστερά,
-ui_room_areas_584c8ee,,Room areas,Χώροι δωματίων,
-ui_room_climate_c57811d,,Room climate,Κλίμα δωματίου,
 ui_room_name_8605e33,,Room name,Όνομα δωματίου,
 ui_room_scale_6602c22,,room-scale,κλίμακας δωματίου,
 ui_rooms_3a28d6f,,Rooms,Δωμάτια,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,περιστροφή,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","Στρογγυλότητα κουμπιών, καρτών και widget",
 ui_run_b1b3926,,Run,Τρέξιμο,
-ui_run_mode_12ce660,,Run mode,Λειτουργία εκτέλεσης,
 ui_running_state_entity_3c8ffde,,Running-state entity,Οντότητα κατάστασης λειτουργίας,
-ui_s_02aa629,,S,μικρό,
-ui_s_are_81c69ca,,s are,s είναι,
 ui_s_refresh_10a9b0b,,%1$ss refresh,Ανανέωση %1$ss,app fills in %1$s — keep them
 ui_save_efc007a,,Save,Εκτός,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Αποθήκευση σε Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,Αποθήκευση τοπικού δικτύου,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,Αποθήκευση ή επαναφορά της διαμόρφωσης του πίνακα εργαλείων,
 ui_save_profile_f597c0e,,Save profile,Αποθήκευση προφίλ,
 ui_save_remote_access_05740bc,,Save Remote Access,Αποθήκευση απομακρυσμένης πρόσβασης,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,Αποθηκεύτηκε απευθείας στον εγγενή αυτοματισμό,
 ui_saving_56a2285,,Saving…,Οικονομία…,
 ui_scanning_36c4a06,,Scanning…,Ερευνα…,
 ui_scheduled_1cd1bda,,Scheduled,Προγραμματισμένος,
-ui_search_actions_9313854,,Search actions,Ενέργειες αναζήτησης,
-ui_search_automations_9172ba9,,Search automations,Αυτοματισμοί αναζήτησης,
 ui_search_batteries_a63e58b,,Search batteries,Αναζήτηση μπαταριών,
 ui_search_bce0641,,Search,Ερευνα,
 ui_search_by_name_28abc03,,Search by name,Αναζήτηση με όνομα,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,Αναζήτηση και φίλτρ
 ui_search_sort_9fe6cb4,,Search & sort,Αναζήτηση & ταξινόμηση,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Αναζητήστε τη βιβλιοθήκη εικονιδίων Material Design,
 ui_search_widgets_9525879,,Search widgets,Αναζήτηση γραφικών στοιχείων,
-ui_season_62255f5,,Season,Εποχή,
-ui_season_card_flip_6683142,,season-card-flip,κάρτα εποχής,
 ui_secondary_line_ca81690,,Secondary line,Δευτερεύουσα γραμμή,
 ui_seconds_5fb1db5,,Seconds,Δευτερόλεπτα,
-ui_securitydoor_929c4fc,,securityDoor,Πόρτα ασφαλείας,
-ui_securitygarage_499e9f7,,securityGarage,γκαράζ ασφαλείας,
-ui_securitygate_0743480,,securityGate,πύλη ασφαλείας,
-ui_securityhouse_08bd121,,securityHouse,Security House,
-ui_securityphase_f4739f6,,securityPhase,Φάση ασφαλείας,
-ui_securitypulse_5340cf8,,securityPulse,SecurityPulse,
-ui_securitywindow_4619bf3,,securityWindow,Παράθυρο ασφαλείας,
 ui_select_0fc8ec5,,Select %1$s,Επιλέξτε %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,Επιλέξτε μια λειτουργία για να συνεχίσετε,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,Επιλέξτε ένα εφέ για να το ενεργοποιήσετε,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,Επιλέξτε μια συσκευή μετατροπέα στο Energy Settings → Solar για να εμφανίσετε τους μετατροπείς της εδώ.,
 ui_select_an_option_08d7aa3,,Select an option,Επιλέξτε μια επιλογή,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,Επιλέξτε Αισθητ�
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,Επιλέξτε Έλεγχος άδειας κάδου,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,Επιλέξτε Ενεργειακή Κάρτα,
 ui_select_entities_affed45,,Select Entities,Επιλέξτε Οντότητες,
-ui_select_entity_4b3713e,,Select Entity,Επιλέξτε Οντότητα,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,Επιλέξτε Οντότητες πρόβλεψης,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,Επιλέξτε Αισθητήρας υγρασίας,
 ui_select_map_camera_d5ae262,,Select Map Camera,Επιλέξτε Κάμερα χάρτη,
 ui_select_media_player_73f4f5b,,Select Media Player,Επιλέξτε Media Player,
-ui_select_media_players_e0da90e,,Select Media Players,Επιλέξτε Media Players,
-ui_select_outside_3593063,,Select outside %1$s,Επιλέξτε εκτός %1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,Επιλέξτε οντότητα κατάστασης λειτουργίας,
 ui_select_sensor_2564e1a,,Select Sensor,Επιλέξτε Αισθητήρας,
 ui_select_sensors_5141d75,,Select Sensors,Επιλέξτε Αισθητήρες,
 ui_select_speed_control_20f7efa,,Select speed control,Επιλέξτε έλεγχο ταχύτητας,
-ui_select_target_entity_654e6ac,,Select Target Entity,Επιλέξτε Οντότητα-στόχος,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,Επιλέξτε Αισθητήρας θερμοκρασίας,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,Επιλέξτε τους πίνακες συναγερμού που συνοψίζονται σε αυτό το χάπι,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","Επιλέξτε για αυτόματη ανίχνευση χάρτη, μπαταρίας και χειριστηρίων",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,Επιλέξτε για αυτόματη συμπλήρωση βοηθητικών οντοτήτων παρακάτω,
 ui_select_vacuum_4663021,,Select Vacuum,Επιλέξτε Κενό,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,Επιλέξτε Οντότητα κενού,
 ui_select_vacuums_7c2d22a,,Select Vacuums,Επιλέξτε κενά,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,Επιλέξτε Waste Sensors,
 ui_select_water_level_562845a,,Select Water Level,Επιλέξτε Στάθμη νερού,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,Επιλέξτε Καιρός,
 ui_select_weather_entity_d489986,,Select Weather Entity,Επιλέξτε Weather Entity,
 ui_select_week_calendar_640f382,,Select Week Calendar,Επιλέξτε Ημερολόγιο εβδομάδας,
 ui_selected_61ed328,,%1$s selected,Επιλέχτηκε %1$s,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · Επιλέχτηκε,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,Επιλέχθηκε %1$s για αυτήν την κάρτα,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s αισθητήρας%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,ΑΙΣΘΗΤΗΡΑΣ,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,Γραφήματα αισθητήρων,
 ui_sensor_picture_c3a0ed2,,Sensor picture,Εικόνα αισθητήρα,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,Ξεχωρι
 ui_server_url_1d5d1ef,,Server URL,URL διακομιστή,
 ui_services_data_7864c0a,,Services & data,Υπηρεσίες & δεδομένα,
 ui_session_f7f1997,,Session,Συνεδρίαση,
-ui_set_448ab73,,Set,Σειρά,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,Ορίστε μια διεύθυνση URL εικόνας χάρτη βροχής στις ρυθμίσεις αυτού του γραφικού στοιχείου,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,Ορίστε το στυλ ελέγχου για κάθε θερμοστάτη σε αυτήν τη σελίδα Κλίμα. Τα αυτόνομα γραφικά στοιχεία κλιματισμού διατηρούν τις δικές τους ρυθμίσεις διάταξης.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","Ορίστε τι μπορεί να κάνει κάθε άτομο — ανά χρήστη, όπως οι κρυφές προβολές παραπάνω. Αυτά ισχύουν όταν χρησιμοποιούν έναν πίνακα ελέγχου που μοιραστήκατε.",
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,Η ρύθμιση άλλαξε,
 ui_setup_progress_1a8adef,,Setup progress,Πρόοδος ρύθμισης,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,Σχήμα και πλάτος στο ταμπλό,
 ui_shape_ea5c1a2,,Shape,Σχήμα,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","Σχήμα, ορατές πληροφορίες και συμπεριφορά εικονιδίων",
 ui_share_09ca55c,,Share,Μερίδιο,
 ui_share_b300e5f,,"Share ""%1$s""","Κοινή χρήση ""%1$s""",app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,Κοινή χρήση πινάκων ελέγχου,
 ui_shared_dashboard_86876c0,,Shared dashboard,Κοινόχρηστος πίνακας ελέγχου,
 ui_shared_with_me_f40ca84,,Shared with me,Κοινή χρήση μαζί μου,
 ui_sharing_ad00590,,Sharing…,Μοιρασιά…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","Εμφάνιση ενός φθίνοντος χρονοδιακόπτη όταν η τιμή είναι χρόνος ολοκλήρωσης (π.χ. χρόνος τελειώματος πλυντηρίου/στεγνωτηρίου). Ενεργός κατά την καταμέτρηση, απενεργοποιημένος στο μηδέν.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),Εμφάνιση μιας ζωντανής κάρτας χάρτη ραντάρ/βροχής — μια οντότητα κάμερας ή μια ενσωματωμένη ιστοσελίδα (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,Εμφάνιση σήματος δραστηριότητας,
 ui_show_badge_bar_827499b,,Show badge bar,Εμφάνιση γραμμής σήματος,
 ui_show_flows_button_9e888be,,Show flows button,Κουμπί εμφάνισης ροών,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,Εμφάνιση στην κεφαλί
 ui_show_persons_c4e81a0,,Show persons,Εμφάνιση προσώπων,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,Εμφάνιση του κουμπιού αυτοματισμών (ροές).,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",Δείξτε την κατάσταση της οντότητας ή ένα από τα χαρακτηριστικά της,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",Δείξτε την κατάσταση της οντότητας ή ένα από τα χαρακτηριστικά της.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,Εμφάνιση του κουμπιού καθολικής αναζήτησης,
 ui_show_widget_name_5ad7fc9,,Show widget name,Εμφάνιση ονόματος γραφικού στοιχείου,
 ui_shown_b1015a1,,%1$s shown,Εμφανίζεται %1$s,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","Εμφανίζει ένα εικονίδιο που ταιριάζει με τον τύπο απορριμμάτων (GFT, PMD, χαρτί,…).",
-ui_side_split_alignment_b9c5399,,Side (split alignment),Πλαϊνή (διαίρεση ευθυγράμμισης),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,Αποσυνδεθείτε με ασφάλεια ή επαναφέρετε αυτήν την εγκατάσταση,
 ui_signing_you_in_10d0636,,Signing you in…,Σύνδεσή σας…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","Μέγεθος, σχήμα και έργο τέχνης",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","Μέγεθος, σχήμα και φόντο",
-ui_snapshot_b08ae37,,Snapshot,Στιγμιότυπο,
 ui_solar_0e26539,,Solar,Ηλιακός,
 ui_solar_noon_599372c,,Solar noon %1$s,Ηλιακό μεσημέρι %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,Ταξινόμηση: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,Συμπεριφορά ανανέωσης πηγής και κάρτας,
 ui_source_device_4ddad2a,,Source device,Συσκευή πηγής,
 ui_span_badges_58c73f2,,Span badges,Κονκάρδες πλάνων,
-ui_speed_265ffc5,,SPEED,ΤΑΧΥΤΗΤΑ,
 ui_speed_control_89a2786,,Speed control,Έλεγχος ταχύτητας,
 ui_spin_a801301,,spin,γνέθω,
 ui_square_82810cb,,Square,Πλατεία,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,Στοίβες,
 ui_standard_2dfa660,,Standard,Πρότυπο,
 ui_start_24758a5,,Start: %1$s,Έναρξη: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,Ξεκινήστε άδεια,
-ui_start_empty_888db50,,Start Empty,Έναρξη Άδειο,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,Έναρξη νέου πίνακα ελέγχου;,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step","Ξεκινήστε με μια χρήσιμη συνταγή και, στη συνέχεια, προσαρμόστε κάθε βήμα",
 ui_state_a725020,,State,Κατάσταση,
 ui_state_bef84bb,,STATE,ΚΑΤΑΣΤΑΣΗ,
-ui_state_text_6749c0a,,State text,Κείμενο κατάστασης,
 ui_stream_df06386,,Stream,Ρεύμα,
 ui_style_99a0efc,,Style,Στυλ,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,Τα δεδομένα ανατολής και δύσης ηλίου δεν είναι διαθέσιμα,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,Υποστή
 ui_support_via_paypal_7184a5d,,Support via PayPal,Υποστήριξη μέσω PayPal,
 ui_support_without_premium_0a4aebd,,Support without Premium,Υποστήριξη χωρίς Premium,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","Υποστηρίζει # επικεφαλίδες, λίστες, > εισαγωγικά, κωδικό ```, **έντονη γραφή**, *πλάγια γραφή*, `κωδικός`, ~~strike~~ και [σύνδεσμοι](https://…).",
-ui_swing_65d8d45,,Swing,Κούνια,
-ui_swing_horizontal_c166cda,,Swing (horizontal),Κούνια (οριζόντια),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,Σύρετε προς τα αριστερά από την επάνω δεξιά άκρη μιας κεφαλίδας σελίδας για εναλλαγή οικίας ανά πάσα στιγμή.,
 ui_switch_b02cbd9,,SWITCH,ΔΙΑΚΟΠΤΗΣ,
 ui_switch_home_e6ceda2,,Switch home,Αλλάξτε σπίτι,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,Σκοτεινό θέμα συστήματος,
 ui_system_light_theme_5bc7623,,System Light Theme,Θέμα Light System,
 ui_systems_idle_584a6f0,,Systems idle,Συστήματα σε αδράνεια,
-ui_t_c2c53d6,,T,Τ,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,Καρτέλες και στοιχεία ελέγχου πολυμέσων εμφανίζονται σε όλη την εφαρμογή,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,Πατήστε εδώ ή χρησιμοποιήστε το κουμπί + ενώ η λειτουργία επεξεργασίας είναι ενεργή για να προσθέσετε γραφικά στοιχεία σε αυτήν τη στοίβα.,
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,Πατήστε εδώ ή χρησιμοποιήστε το κουμπί + ενώ είναι ενεργή η λειτουργία επεξεργασίας για να προσθέσετε οντότητες σε αυτήν τη στοίβα.,
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","Πατήστε, κρατήστε πατημένο και διαλόγου γρήγορες ενέργειες",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,Πατήστε Κοινή χρήση για δημοσίευση ή ενημέρωση,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,Πατήστε + για να προσθέσετε μια κάρτα καιρού,
 ui_tap_to_load_0c49cab,,Tap to load,Πατήστε για φόρτωση,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,Πατήστε X για να επαναφέρετε μια οντότητα στη σελίδα μπαταρίας.,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),ΣΤΟΧΟΣ (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,Στόχος,
-ui_target_entity_optional_cdb68af,,Target entity (optional),Οντότητα-στόχος (προαιρετικό),
 ui_target_f762108,,TARGET,ΣΤΟΧΟΣ,
 ui_technology_d018b08,,Technology,Τεχνολογία,
-ui_temperature_0a9062a,,Temperature,Θερμοκρασία,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,Πηγές θερμοκρασίας και υγρασίας για το δωμάτιο,
 ui_temperature_cc6906a,,TEMPERATURE,ΘΕΡΜΟΚΡΑΣΙΑ,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),Αισθητήρας θερμοκρασίας (διατυπώνεται γραφικά στη Δραστηριότητα),
 ui_text_c3328c3,,Text,Κείμενο,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","Μέγεθος κειμένου, τόλμη και οικογένεια γραμματοσειρών",
-ui_that_profile_35adbf0,,that profile,αυτό το προφίλ,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","Το εφέ που χρησιμοποιείται όταν η κινούμενη εικόνα ενός κουμπιού έχει οριστεί σε ""Auto"". Μπορείτε ακόμα να παρακάμψετε οποιοδήποτε μεμονωμένο κουμπί.",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.","Οι ακριβείς ημερομηνίες που επιλέγετε. Αφήστε ένα όριο ως ""Οποιοδήποτε"" για ένα εύρος ανοιχτού τύπου.",
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,Η επικεφαλίδα που εμφανίζεται μεταξύ των τμημάτων του πίνακα οργάνων,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,Ο πυρήνας της κοινότητας ανοιχτού κώδικα παραμένει χρησιμοποιήσιμος χωρίς Premium. Οι αγορές Premium χρηματοδοτούν επιπλέον οπτικό περιεχόμενο και συνεχή ανάπτυξη. δεν καταργούν τις ελευθερίες που παρέχονται για αρχεία που καλύπτονται από MPL.,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","Η σελίδα ξεκινά κενή με τις δικές της ρυθμίσεις κεφαλίδας και σελίδας, ενώ διατηρείται ο κατάλογος των γραφικών στοιχείων Home.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,Η γρήγορη καφέ αλεπού πηδά πάνω από τον τεμπέλη σκύλο — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.",Η κεφαλίδα και η κάρτα δωματίου εμφανίζουν τα πολυμέσα ενός παίκτη ή έναν αριθμό ενεργών παικτών όταν επιλέγονται πολλοί παίκτες.,
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,Το κείμενο που εμφανίζεται στο ταμπλό,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,Η ιστοσελίδα που εμφανίζεται σε αυτήν την κάρτα,
 ui_theme_a797e30,,Theme,Θέμα,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,Θέμα και γραμμή πλοήγησης,
 ui_thermostat_dial_e6af91b,,Thermostat dial,Διακόπτης θερμοστάτη,
 ui_thermostats_601da0c,,Thermostats,Θερμοστάτες,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,Θερμοστάτες & AC,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.",Αυτά αποθηκεύονται στο σύννεφο. Εισαγάγετε ένα για να το επεξεργαστείτε ή να το μοιραστείτε ξανά ή να το διαγράψετε για να το καταργήσετε από όλους. Οι αλλαγές σας προωθούνται επίσης αυτόματα όταν ανοίγετε την εφαρμογή.,
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,Αυτοί οι σύνδεσμοι ανοίγουν στο πρόγραμμα περιήγησής σας. Οι συμβουλές δεν ξεκλειδώνουν τις λειτουργίες Premium και δεν δημιουργούν υποχρέωση παροχής ατομικής υποστήριξης.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,Αυτά τα δικαιώματα είναι προαιρετικά και μπορούν να αλλάξουν αργότερα στις Ρυθμίσεις Android.,
 ui_thin_100_9e7a443,,Thin (-100),Λεπτό (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),Πιο λεπτό (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,Αυτή η ενέργεια δεν χρησιμοποιεί στόχο οντότητας.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,Αυτή η ενέργεια δεν έχει απαιτούμενο στόχο ή πρόσθετα πεδία.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","Η διαχείριση αυτού του αυτοματισμού γίνεται εκτός της διεπαφής χρήστη του Home Assistant (συνήθως YAML). Το HKI7 μπορεί να το εμφανίσει, αλλά δεν θα το αντικαταστήσει.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,Αυτή η κάρτα χρησιμοποιεί τις δικές της οντότητες,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,Αυτός ο πίνακας εργαλείων δημιουργείται αυτήν τη στιγμή από Home Assistant. Μπορείτε να επεξεργαστείτε δωμάτια μόλις ολοκληρωθεί η εφάπαξ εισαγωγή.,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,Αυτή η οντότητα,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,Αυτή η οντότητα δεν έχει χαρακτηριστικά προς εμφάνιση.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,Αυτή η λυχνία είναι σε παύση για χειροκίνητο έλεγχο.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,Αυτό το όνομα χρησιμοποιείται όταν η συσκευή εγγράφεται με Home Assistant.,don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,Αυτό καταργεί οριστικά αυτόν τον πίνακα εργαλείων και τη διαμόρφωση δωματίου και σελίδας.,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,Αυτό καταργεί όλες τις εισαγόμενες οντότητες μπαταρίας από αυτήν την προβολή.,
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,Αυτό αφαιρεί όλα τα εισαγόμενα δωμάτια και πατώματα από αυτήν την προβολή.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,Αυτό καταργεί όλες τις εισαγόμενες οντότητες ασφαλείας από αυτήν την προβολή.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","Αυτό καταργεί τα στοιχεία σύνδεσής του, τα στοιχεία εγγραφής σε εφαρμογές για κινητά και τους πίνακες εργαλείων HKI από αυτήν τη συσκευή. Ο ίδιος ο διακομιστής Home Assistant δεν έχει αλλάξει.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,Αυτό καταργεί τον εγγενή αυτοματισμό από Home Assistant. Αυτό δεν μπορεί να αναιρεθεί από HKI7.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,Αυτό αφαιρεί τον κοινόχρηστο πίνακα ελέγχου από το cloud για όλους. Τα άτομα που το χρησιμοποιούν αυτήν τη στιγμή επιστρέφουν σε έναν πίνακα εργαλείων που δημιουργείται αυτόματα. Τα τοπικά τους αντίγραφα δεν αγγίζονται μέχρι να ανοίξουν στη συνέχεια την εφαρμογή.,
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","Αυτή η φόρμα πηγαίου κώδικα υπόκειται στους όρους της δημόσιας άδειας Mozilla, έκδοση 2.0. Εάν ένα αντίγραφο του MPL δεν διανεμήθηκε με αυτό το αρχείο, μπορείτε να αποκτήσετε ένα στη διεύθυνση mozilla.org/MPL/2.0/.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,Αυτή η στοίβα δεν έχει στοιχεία.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","Αυτό ταξιδεύει με τον πίνακα εργαλείων, επομένως τα αντίγραφα ασφαλείας στο cloud και η κοινή χρήση της οικογένειας το διατηρούν.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,Πλακάκι,
 ui_tilt_aceae6f,,TILT,ΚΛΙΣΗ,
-ui_time_6c82e6d,,Time,Φορά,
 ui_time_range_9257117,,Time Range,Χρονικό εύρος,
 ui_title_768e0c1,,Title,Τίτλος,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","Τίτλος, συμπεριφορά σύμπτυξης και πλάτος πίνακα ελέγχου",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","Τίτλος, συμπεριφορά σύμπτυξης και πλάτος",
 ui_title_optional_932fc13,,Title (optional),Τίτλος (προαιρετικό),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","Τίτλος, πλάτος και εικονίδιο",
-ui_to_state_2a995a1,,To state,Να δηλώσω,
 ui_today_24345a1,,Today,Σήμερα,
 ui_tomorrow_1948bf2,,Tomorrow,Αύριο,
 ui_top_consumers_0199dbf,,Top consumers,Κορυφαίοι καταναλωτές,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,Κουμπί ξεκλειδώματος,
 ui_unlock_method_dff380e,,Unlock method,Μέθοδος ξεκλειδώματος,
 ui_unlocked_b3da702,,Unlocked,Ακλείδωτος,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,Απεριόριστο φόντο,
-ui_untitled_621521f,,Untitled,Χωρίς τίτλο,
 ui_untitled_event_ef8d264,,Untitled event,Εκδήλωση χωρίς τίτλο,
 ui_upcoming_523baab,,Upcoming,Ανερχόμενος,
 ui_update_fb91e24,,Update,Εκσυγχρονίζω,
 ui_update_location_now_d338c2c,,Update Location Now,Ενημερώστε την τοποθεσία τώρα,
 ui_updated_62d2331,,Updated %1$s,Ενημερώθηκε %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,Επισκόπηση χρήσης,
 ui_use_1d4d43c,,Use,Χρήση,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,Χρησιμοποιήστε έναν πίνακα ελέγχου που έχει μοιραστεί μαζί σας ο διαχειριστής.,
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,Χρήση των οντοτήτων της Ενεργειακής προβολής,
 ui_vacuum_5fe15df,,Vacuum,Κενό,
 ui_vacuum_device_3deae52,,Vacuum device,Συσκευή κενού,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,Οντότητες κενού,
 ui_vacuum_map_8236541,,Vacuum map,Χάρτης κενού,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,Στοίβα κενού,
 ui_vertical_slider_e09cef1,,Vertical slider,Κάθετο ρυθμιστικό,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,Ορατό κατά τη διάρκεια,
 ui_visible_persons_4b7ae6c,,Visible persons,Ορατά πρόσωπα,
 ui_visual_style_bc567f3,,Visual style,Οπτικό στυλ,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Αναμονή για Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,Ταπετσαρία και προαιρετικό προσαρμοσμένο χρώμα,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,Ταπετσαρία και προαιρετικό προσαρμοσμένο χρώμα,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,URL ή διαδρομή ταπετσαρίας,
 ui_waste_collection_7cdf205,,Waste Collection,Συλλογή απορριμμάτων,
 ui_waste_sensors_8bfd3ec,,Waste sensors,Αισθητήρες απορριμμάτων,
 ui_watch_d91ebf5,,Watch,Ρολόι,
-ui_water_5480538,,Water: %1$s,Νερό: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,Νερό,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),Στάθμη νερού (προαιρετικό εναλλακτικό),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,Μετρητές νερού που εισάγονται από τον πίνακα εργαλείων Energy του Home Assistant.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,Θα ελέγξουμε πρώτα το οικιακό σας δίκτυο. μπορείτε επίσης να εισάγετε μια διεύθυνση,
 ui_weather_284af3e,,Weather,Καιρός,
 ui_weather_card_0c6594c,,Weather Card,Κάρτα καιρού,
-ui_weather_details_bc94175,,Weather details,Λεπτομέρειες καιρού,
-ui_weather_entities_0a2c547,,Weather entities,Καιρικές οντότητες,
 ui_weather_entity_402cbd9,,Weather entity,Καιρική οντότητα,
 ui_weather_source_778baeb,,Weather source,Πηγή καιρού,
 ui_weather_stack_4d4f763,,Weather Stack,Στοίβα καιρού,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,Τι κάνει,
 ui_what_s_new_4d8dc5f,,What's new,Τι νέο υπάρχει,
 ui_when_769bb19,,When,Οταν,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,Πότε · Και αν · Τότε,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","Όταν αναφέρετε ένα πρόβλημα, συμπεριλάβετε την έκδοση Android, την έκδοση Home Assistant, την επηρεαζόμενη οντότητα ή την ενσωμάτωση και σαφή βήματα για την αναπαραγωγή του. Η κατάργηση ιδιωτικών διευθύνσεων URL, διακριτικών, ονομάτων και δεδομένων τοποθεσίας συμβάλλει πρώτα στη διατήρηση της ασφάλειας της υποστήριξης.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","Όταν η τιμή είναι χρόνος ολοκλήρωσης (π.χ. χρόνος τελειώματος πλυντηρίου/στεγνωτηρίου), εμφανίστε ένα φθίνον χρονόμετρο. Το κουμπί διαβάζεται ενεργό κατά την καταμέτρηση και απενεργοποιείται στο μηδέν.",
 ui_widget_height_b26de24,,Widget height,Ύψος widget,
 ui_widget_name_55e5340,,Widget name,Όνομα widget,
 ui_widget_presentation_a3a8cdc,,Widget presentation,Παρουσίαση widget,
-ui_widget_width_1d89599,,Widget width,Πλάτος widget,
 ui_width_a58ddf5,,Width,Πλάτος,
 ui_width_and_height_6ed6746,,Width and height,Πλάτος και ύψος,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,Πλάτος και προαιρετικό εικονίδιο,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","Ενσωματώ
 homelab_sources_title,,Sources,Πηγές,
 homelab_sources_subtitle,,Integrations this card reads,Ενσωματώσεις που διαβάζει αυτή η κάρτα,
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,Όλα όσα βρέθηκαν εμφανίζονται. Απενεργοποιήστε μια ενσωμάτωση για να την αφήσετε εκτός αυτής της κάρτας.,
-homelab_source_found,,%1$d found,%1$d βρέθηκε,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,Δεν έχει εγκατασταθεί,
 homelab_downloads_title,,Downloads,Λήψεις,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent και μετάδοση: ταχύτητες, ουρά και παύση",
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,Το SABnzbd έχει προειδο�
 homelab_tab_clients,,Clients,Πελάτες,
 homelab_tab_queue,,Queue,Ουρά,
 homelab_queue_empty,,Nothing in the queue,Τίποτα στην ουρά,
+homelab_tab_history,,History,Ιστορία,
+homelab_history_empty,,Nothing has finished yet,Τίποτα δεν έχει τελειώσει ακόμα,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,Συνδέστε απευθείας το SABnzbd για να εμφανίσετε τα ολοκληρωμένα NZB εδώ,
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Η βιβλιοθήκη Calibre-Web σας: νέα, τυχαία και κορυφαία βιβλία, αναζήτηση και λήψεις",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Συνδέστε πρώτα το Calibre-Web,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Βιβλία, αναζήτηση και λήψεις από τη βιβλιοθήκη Calibre-Web",
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,Η διεύθυνσή σας Calibre-Web και η σύνδεση ενός λογαριασμού που μπορεί να περιηγηθεί και να κατεβάσει βιβλία.,
+calibre_web_settings_key,,Username:password,Όνομα χρήστη: κωδικός πρόσβασης,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.","Το όνομα χρήστη και ο κωδικός πρόσβασης του λογαριασμού, διαχωρισμένα με άνω και κάτω τελεία. Αποθηκεύεται μόνο σε αυτό το τηλέφωνο.",
+calibre_web_tab_new,,New,Νέος,
+calibre_web_tab_random,,Random,Τυχαίος,
+calibre_web_tab_top,,Top rated,Κορυφαία βαθμολογία,
+calibre_web_tab_popular,,Popular,Δημοφιλής,
+calibre_web_search_hint,,Search your library,Αναζητήστε τη βιβλιοθήκη σας,
+calibre_web_empty,,No books here yet,Δεν υπάρχουν βιβλία ακόμα εδώ,
+calibre_web_download,,Download,Λήψη,
+calibre_web_download_started,,Downloading %1$s,Λήψη %1$s,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,Επίσης στο OpenBooks,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,Αναζητήστε στο OpenBooks έναν τίτλο που δεν υπάρχει στη βιβλιοθήκη,
+calibre_web_openbooks_search,,Search OpenBooks,Αναζήτηση OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,Σύνδεση στο OpenBooks…,
+calibre_web_openbooks_saved,,Saved %1$s,Αποθηκεύτηκε το %1$s,app fills in %1$s — keep them
+calibre_web_card_books,,books,βιβλία,
+calibre_web_demo_download,,Demo mode: books are not downloaded,Λειτουργία επίδειξης: δεν γίνεται λήψη των βιβλίων,
+calibre_web_page_settings,,Calibre-Web page settings,Ρυθμίσεις Calibre-Web page,
 homelab_alt_speed,,Alternative speed limits,Εναλλακτικά όρια ταχύτητας,
 homelab_alt_speed_hint,,The slower limits set in the client,Τα πιο αργά όρια που τίθενται στον πελάτη,
 homelab_speed_limit,,Speed limit,Οριο ταχύτητας,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,Ερχόμενα Μέσα,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Κυκλοφορίες Sonarr and Radarr και τι πρόσθεσε πρόσφατα η Plex,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Δεν βρέθηκαν Sonarr, Radarr ή Plex στο Home Assistant",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,Δεν υπάρχει τίποτα για τις επόμενες δύο εβδομάδες,
-homelab_media_recent,,Recently added,Προστέθηκε πρόσφατα,
 homelab_media_recent_none,,Nothing added recently,Τίποτα δεν προστέθηκε πρόσφατα,
 homelab_media_downloaded,,Downloaded,Λήψη,
 homelab_media_this_week,,This week: %1$d,Αυτή την εβδομάδα: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,Παρακολούθηση τώρα: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,Ανερχόμενος,
-homelab_media_tab_recent,,Recent,Πρόσφατος,
-homelab_media_tab_playing,,Now playing,Τώρα παίζει,
 homelab_adguard_title,,AdGuard Home,Αρχική σελίδα AdGuard,
 homelab_adguard_description,,"Blocked queries, protection and filters","Αποκλεισμένα ερωτήματα, προστασία και φίλτρα",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,Το AdGuard Home δεν βρέθηκε στο Home Assistant,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,Νέος κωδικός πρόσβασης,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,Κάθε συσκευή στο %1$s θα πρέπει να συνδεθεί ξανά με τον νέο κωδικό πρόσβασης.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","Αναζήτηση ονόματος, IP ή MAC",
 unifi_clients_none,,No clients match,Δεν ταιριάζουν πελάτες,
-unifi_clients_online,,%1$d of %2$d online,%1$d από %2$d στο διαδίκτυο,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,Εμφάνιση όλων των πελατών %1$d,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,Κανένας κανόνας δεν εκτίθεται σε Home Assistant,don't translate Home Assistant
 unifi_rules_networks,,Networks,Δίκτυα,
 unifi_rules_vpn,,VPN,VPN,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,Καθέκαστα,
 unraid_temperature,,Temperature,Θερμοκρασία,
 unraid_health,,Health,Υγεία,
 unraid_spin,,Spin state,Κατάσταση περιστροφής,
-unraid_running,,%1$d of %2$d running,Εκτελείται %1$d από %2$d,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,Εμφάνιση όλων των %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,Θερμοκρασίες και ανεμιστήρες,
 unraid_ups,,UPS,UPS,
@@ -3334,9 +3053,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,Πληκτρολογή
 nzbhydra_searching,,Searching your indexers…,Αναζήτηση των δεικτών σας…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,Κανένα αποτέλεσμα. Δοκιμάστε λιγότερες λέξεις ή άλλη κατηγορία.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,Ο NZBHydra δεν απάντησε: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,"%1$d αποτελέσματα για ""%2$s""",app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,Εμφάνιση %1$d από %2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),Φόρτωση περισσότερων (απέμεινε %1$d),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,Πρόσφατες αναζητήσεις,
 nzbhydra_setup_title,,Connect NZBHydra,Συνδέστε το NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,Προσθέστε τη διεύθυνση NZBHydra και το κλειδί API στις Ρυθμίσεις για αναζήτηση από εδώ.,
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,Στείλτε ξανά,
 nzbhydra_send_failed,,Could not send: %1$s,Δεν ήταν δυνατή η αποστολή: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Ρυθμίστε το SABnzbd ή το NZBGet στις Ρυθμίσεις για αποστολή αποτελεσμάτων.,
 homelab_adguard_partly,,Protected on %1$d of %2$d,Προστατεύεται στις %1$d από %2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,Τα προγράμματα παρακολούθησης πελατών %1$d είναι απενεργοποιημένα,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,Η ενοποίηση UniFi δημιουργεί απενεργοποιημένα προγράμματα παρακολούθησης πελατών. Ενεργοποιήστε τους για να δουν ποιος είναι στο δίκτυό σας.,
 unifi_uplink_via,,via %1$s,μέσω %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,Ανοίξτε το Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,Ανοίξτε το NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,Το Plex προστέθηκε πρόσφατα,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","Οι πιο πρόσφατες ταινίες και επεισόδια στον διακομιστή Plex, με τις αφίσες τους",
-homelab_plex_recent_today,,%1$d added today,Το %1$d προστέθηκε σήμερα,app fills in %1$d — keep them
 homelab_plex_all,,All,Ολοι,
 homelab_plex_movies,,Movies,Κινηματογράφος,
 homelab_plex_episodes,,Episodes,Επεισόδια,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,Αλλος,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Χρειάζεται την ενσωμάτωση Plex ή Plex που προστέθηκε πρόσφατα στο Home Assistant.,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,Δίκτυο UniFi,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Οι συσκευές UniFi, οι πελάτες και η επισκεψιμότητα στο διαδίκτυο με μια ματιά",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d πελάτες,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,%1$d ενημέρωση,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d ενημερώσεις,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Χρειάζεται την ενσωμάτωση του UniFi Network στο Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Χρήση συστοιχίας, CPU, μνήμη, δίσκοι και κοντέινερ του διακομιστή σας Unraid",
-homelab_unraid_status,,Array %1$s · %2$d containers,Πίνακας %1$s · %2$d κοντέινερ,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,Οι δίσκοι %1$d χρειάζονται προσοχή,app fills in %1$d — keep them
 homelab_unraid_array,,Array,Παράταξη,
 homelab_unraid_containers,,Containers,Εμπορευματοκιβώτια,
 homelab_unraid_hottest,,Hottest disk,Ο πιο καυτός δίσκος,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,Δεν υπάρχουν επώνυμα άτο�
 immich_nothing_to_pick,,Nothing to choose from,Δεν υπάρχει τίποτα για να διαλέξετε,
 immich_stat_photos,,Photos,Φωτογραφίες,
 immich_stat_videos,,Videos,Βίντεο,
-immich_stat_items,,"%1$,d items","%1$,d στοιχεία","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),Χρησιμοποιούνται %1$s από %2$s (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Μια κορνίζα, ένα πλέγμα από μικρογραφίες ή στατιστικά στοιχεία βιβλιοθήκης",
 immich_display_slideshow,,Photo frame,Κορνίζα φωτογραφιών,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,Περίοδος,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Ουρά λήψης, πρόσφατες λήψεις και ένας γρήγορος τρόπος για να προσθέσετε έναν σύνδεσμο",
-metube_downloading,,%1$d downloading,Λήψη %1$d,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,λήψη,
 metube_nothing_queued,,Nothing in the queue,Τίποτα στην ουρά,
 metube_nothing_done,,No finished downloads,Δεν υπάρχουν ολοκληρωμένες λήψεις,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,Πρόσφατες λήψεις,
 metube_default_preset,,Default format,Προεπιλεγμένη μορφή,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Ποιος παρακολουθεί τι στο Plex, ιστορία και τα περισσότερα",
-tautulli_streams,,%1$d streaming,Μετάδοση %1$d,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,Δεν παίζει τίποτα,
 tautulli_tab_now,,Now,Τώρα,
 tautulli_tab_history,,History,Ιστορία,
@@ -3585,7 +3294,6 @@ tautulli_tab_popular,,Popular,Δημοφιλής,
 tautulli_tab_users,,Users,Χρήστες,
 tautulli_display_subtitle,,Show on the widget,Εμφάνιση στο widget,
 tautulli_display_history,,Recently watched,Πρόσφατα παρακολουθήθηκε,
-tautulli_last_days,,Last %1$d days,Τελευταίες %1$d ημέρες,app fills in %1$d — keep them
 tautulli_direct,,Direct play,Άμεσο παιχνίδι,
 tautulli_direct_stream,,Direct stream,Απευθείας ροή,
 tautulli_transcode,,Transcode,Διακωδικοποίηση,
@@ -3596,7 +3304,6 @@ tautulli_plays,other,%1$d plays,%1$d αναπαραγωγές,app fills in %1$d 
 homelab_duplicacy_title,,Duplicacy,Διπλασιασμός,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Κατάσταση δημιουργίας αντιγράφων ασφαλείας, ανάπτυξη αποθηκευτικού χώρου και έναρξη δημιουργίας αντιγράφων ασφαλείας",
 duplicacy_all_ok,,All backups OK,Όλα τα αντίγραφα ασφαλείας ΟΚ,
-duplicacy_failed,,%1$d failed,%1$d απέτυχε,app fills in %1$d — keep them
 duplicacy_running,,Running,Τρέξιμο,
 duplicacy_never_run,,Not run yet,Δεν τρέχει ακόμα,
 duplicacy_no_backups,,No backups set up,Δεν έχουν δημιουργηθεί αντίγραφα ασφαλείας,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,Αρχή,
 duplicacy_stop,,Stop,Στάση,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","Κορυφαίοι καλλιτέχνες, τραγούδια και άλμπουμ και τι παίξατε τελευταία",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d παίζει,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,Καλλιτέχνες,
 spotify_tab_songs,,Songs,Τραγούδια,
 spotify_tab_albums,,Albums,Άλμπουμ,
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,Σκηνές,
 stash_duration,,Total length,Συνολικό μήκος,
 stash_plays,,Plays,Παίζει,
 stash_no_scenes,,Nothing found,Δεν βρέθηκε τίποτα,
-stash_scene_count,,%1$d scenes,%1$d σκηνές,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,έπαιξε %1$d×,app fills in %1$d — keep them
 stash_play,,Play,Παιχνίδι,
 stash_open_web,,Open in Stash,Άνοιγμα στο Stash,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,Χρησιμοποιήστε βιομε�
 app_lock_backspace,,Delete digit,Διαγραφή ψηφίου,
 app_lock_ok,,OK,ΕΝΤΑΞΕΙ,
 app_lock_set_pin,,Set a PIN,Ορίστε ένα PIN,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Επιλέξτε ένα PIN από %1$d έως %2$d ψηφία.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,Νέο PIN,
 app_lock_repeat_pin,,Repeat PIN,Επαναλάβετε το PIN,
 app_lock_pin_mismatch,,The PINs do not match,Τα PIN δεν ταιριάζουν,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,Κλείδωμα ξανά μετά,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Πόσο καιρό μπορεί να βρίσκεται το HKI 7 στο παρασκήνιο προτού ρωτήσει ξανά,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,Αμέσως,
-app_lock_delay_seconds,,%1$d seconds,%1$d δευτερόλεπτα,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d λεπ,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Καμία σελίδα δεν είναι κλειδωμένη. Κλείδωμα μιας σελίδας από τις ρυθμίσεις σελίδας της.,
 app_lock_pages_locked,,Locked pages: %1$d,Κλειδωμένες σελίδες: %1$d,app fills in %1$d — keep them
@@ -3778,6 +3481,86 @@ nfc_write_error_lost,,The tag was moved away before the write finished. Try agai
 nfc_write_error_generic,,Could not write the tag. Try again.,Δεν ήταν δυνατή η εγγραφή της ετικέτας. Προσπαθήστε ξανά.,
 parcel_letter_count,one,%1$d letter,%1$d επιστολή,app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d γράμματα,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,%1$d εισερχόμενη · %2$d εξερχόμενη,app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d εισερχόμενη · %2$d εξερχόμενη,app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,%1$d εισερχόμενη · %2$d εξερχόμενη · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d εισερχόμενη · %2$d εξερχόμενη · %3$s,app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,%1$d τοις εκατό,app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d τοις εκατό,app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,%1$d από %2$d ενεργό,app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d από %2$d ενεργό,app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,λίστα %1$d,app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,%1$d λίστες,app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,%1$d βρέθηκε,app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,%1$d βρέθηκε,app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,%1$d από %2$d στο διαδίκτυο,app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d από %2$d στο διαδίκτυο,app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,Εμφάνιση όλων των πελατών %1$d,app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,Εμφάνιση όλων των πελατών %1$d,app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,Εκτελείται %1$d από %2$d,app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,Εκτελείται %1$d από %2$d,app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,"%1$d αποτελέσματα για ""%2$s""",app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,"%1$d αποτελέσματα για ""%2$s""",app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),Φόρτωση περισσότερων (απέμεινε %1$d),app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),Φόρτωση περισσότερων (απέμεινε %1$d),app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,Η εφαρμογή παρακολούθησης πελάτη %1$d είναι απενεργοποιημένη,app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,Τα προγράμματα παρακολούθησης πελατών %1$d είναι απενεργοποιημένα,app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,Το %1$d προστέθηκε σήμερα,app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,Το %1$d προστέθηκε σήμερα,app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d πελάτες,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d πελάτες,app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,Πίνακας %1$s · %2$d κοντέινερ,app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,Πίνακας %1$s · %2$d κοντέινερ,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,Ο δίσκος %1$d χρειάζεται προσοχή,app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,Οι δίσκοι %1$d χρειάζονται προσοχή,app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item","%1$,d στοιχείο","app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d στοιχεία","app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,Λήψη %1$d,app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,Λήψη %1$d,app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,Μετάδοση %1$d,app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,Μετάδοση %1$d,app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,Τελευταία %1$d ημέρα,app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,Τελευταίες %1$d ημέρες,app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,%1$d απέτυχε,app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d απέτυχε,app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,%2$s: %1$d παίζουν,app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d παίζει,app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,%1$d σκηνή,app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d σκηνές,app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,Επιλέξτε ένα PIN από %1$d έως %2$d ψηφία.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,Επιλέξτε ένα PIN από %1$d έως %2$d ψηφία.,app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,%1$d δευτερόλεπτο,app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d δευτερόλεπτα,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,%1$d θερμοστάτης,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d θερμοστάτες,app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Αποθηκευμένες οντότητες %1$d και τομείς %2$d. Το ρόστερ του χρονοδιαγράμματος είναι περιορισμένο.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Αποθηκευμένες οντότητες %1$d και τομείς %2$d. Το ρόστερ του χρονοδιαγράμματος είναι περιορισμένο.,app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),Όλα %1$s (%2$d οντότητα),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),Όλες οι %1$s (%2$d οντότητες),app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Αυτό το ρόστερ καλύπτει %2$d οντότητες, αλλά ένα χρονοδιάγραμμα εγγράφεται το πολύ σε %1$d. Καταργήστε έναν τομέα ή προσθέστε οντότητες με όνομα.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Αυτό το ρόστερ καλύπτει %2$d οντότητες, αλλά ένα χρονοδιάγραμμα εγγράφεται το πολύ σε %1$d. Καταργήστε έναν τομέα ή προσθέστε οντότητες με όνομα.",app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,%1$d κρυφό,app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d κρυφό,app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,Κλείνει μετά από %1$d δευτερόλεπτο,app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,Κλείνει μετά από %1$d δευτερόλεπτα,app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,Χρονικό όριο αδράνειας: %1$d δευτερόλεπτο,app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,Χρονικό όριο αδράνειας: %1$d δευτερόλεπτα,app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,Επιλέχθηκε το ημερολόγιο %1$d,app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,Επιλέχθηκαν %1$d ημερολόγια,app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,%1$d ώρα,app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d ώρες,app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,%1$d ημέρα,app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d ημέρες,app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,%1$d από %2$d ενεργοποιημένο,app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,%1$d από %2$d ενεργοποιημένο,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,Απομένουν %1$d από %2$d,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,Απομένουν %1$d από %2$d,app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,Εμφάνιση επιλεγμένων %1$d,app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,Εμφάνιση επιλεγμένων %1$d,app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,%1$d από %2$d σπίτι,app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%1$d από %2$d σπίτι,app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,%1$d ημέρα,app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d ημέρες,app fills in %1$d — keep them
 spacer_empty_button,,Empty button,Κενό κουμπί,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,Διαφανές σύμβολο κράτησης θέσης που κρατά μόνο χώρο,
 spacer_add_empty_button,,Add empty button,Προσθήκη κενού κουμπιού,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,Αυτό το ανα�
 popup_settings_title,,Popups,Αναδυόμενα παράθυρα,
 popup_settings_subtitle_section,,Build and edit your custom popups,Δημιουργήστε και επεξεργαστείτε τα προσαρμοσμένα αναδυόμενα παράθυρά σας,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","Τα αναδυόμενα παράθυρα ανοίγουν από ένα κουμπί, ένα σήμα ή ένα κουμπί διαλόγου που έχει οριστεί στην ενέργεια Προσαρμοσμένο αναδυόμενο παράθυρο. Η επεξεργασία περιεχομένου ανοίγει το ίδιο το αναδυόμενο παράθυρο, ώστε να μπορείτε να τακτοποιήσετε τα γραφικά στοιχεία του.",
-button_icon_only,,Icon only,Μόνο εικονίδιο,
 button_icon_size,,Icon size,Μέγεθος εικονιδίου,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","Αυτόματα συρρικνώνεται το εικονίδιο καθώς η στοίβα κερδίζει στήλες, επομένως εξακολουθεί να χωράει ένα στενό κουμπί.",
 button_icon_size_auto,,Auto,Αυτο,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,Εικονίδιο μόνο για κάθε κουμπί,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","Ισχύει για όλα τα κουμπιά αυτής της στοίβας, επομένως δεν χρειάζεται να το ρυθμίσετε σε κάθε ένα.",
 stack_child_icon_size,,Icon size for every button,Μέγεθος εικονιδίου για κάθε κουμπί,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button","Απόκρυψη του ονόματος και της κατάστασης, κεντράροντας το εικονίδιο στο κουμπί",
 action_button,,Action button,Κουμπί δράσης,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","Ένα κουμπί χωρίς οντότητα: δώστε του ένα όνομα, ένα εικονίδιο και οποιαδήποτε ενέργεια",
 action_button_add,,Add action button,Κουμπί προσθήκης ενέργειας,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,Παραγγέλλω πάλι,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,Σύρετε για να ορίσετε τη σειρά με την οποία εμφανίζονται.,
 quick_actions_show_in_car,,Show in Android Auto,Εμφάνιση στο Android Auto,
 quick_actions_show_on_watch,,Show on Wear OS,Εμφάνιση στο Wear OS,
-quick_actions_surfaces,,Show on,Εμφάνιση,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,Κρυμμένο από το αυτοκίνητο και το ρολόι σας.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,Δεν θα τρέχετε στο αυτοκίνητο ή στο ρολόι σας. Επιλέξτε Εναλλαγή ή ενέργεια Home Assistant.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,Γρήγορη δράση,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,Εικόνισμα,
 quick_actions_remove,,Remove,Αφαιρώ,
 quick_actions_when_tapped,,When tapped,Όταν πατηθεί,
 quick_actions_pick_entity,,Choose an entity,Επιλέξτε μια οντότητα,
-quick_actions_already_added,,Already a quick action,Ήδη μια γρήγορη ενέργεια,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Το Android Auto λειτουργεί μόνο σε αντίγραφα που είναι εγκατεστημένα από το Google Play. Η Google δεν επιτρέπει τις εφαρμογές που έχουν εγκατασταθεί με άλλο τρόπο να εμφανίζονται στο αυτοκίνητο, επομένως σε αυτό το αντίγραφο οι γρήγορες ενέργειες φτάνουν στο ρολόι σας αλλά όχι στο αυτοκίνητο.",
 quick_actions_watch_thermostat,,Watch thermostat,Θερμοστάτης ρολογιού,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,Τους θερμοστάτες προσαρμόζει το πλακίδιο του ρολογιού σας,
 quick_actions_watch_thermostat_none,,No thermostat chosen,Δεν έχει επιλεγεί θερμοστάτης,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,Πατήστε το όνομα στο πλακίδιο του ρολογιού για να μετακινηθείτε μεταξύ τους,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d θερμοστάτες,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,Το ρολόι σας μιλάει απευθείας με Home Assistant. Έχει ρυθμιστεί από αυτό το τηλέφωνο — δεν υπάρχει τίποτα για να συνδεθείτε στο ρολόι.,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,Γρήγορες ενέργειες,
-car_loading,,Loading,Φόρτωση,
 car_action_sent,,Sent,Στάλθηκε,
 car_action_failed,,Couldn't reach Home Assistant,Δεν ήταν δυνατή η πρόσβαση στο Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,Μη διαθέσιμο,
-car_refresh,,Refresh,Φρεσκάρω,
 car_not_connected,,Not connected to Home Assistant,Δεν είναι συνδεδεμένο στο Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Δεν υπάρχουν ακόμη γρήγορες ενέργειες,
 parcel_edit_contents,,Edit parcel contents,Επεξεργασία περιεχομένων δεμάτων,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,Προστέθηκε ήδη,
 settings_extra_dashboard_shared_badge,,Shared,Κοινή χρήση,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,Μοιράστηκε μαζί σας από την οικογένειά σας. Πατήστε για φόρτωση,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,Μοιράστηκε μαζί σας από την οικογένειά σας. Φορτώνεται αυτήν τη στιγμή,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,Ο νέος σας πίνακας εργαλείων δημιουργείται αυτόματα.,
 settings_extra_dashboard_mode_auto,,Automatic,Αυτόματο,
 settings_extra_dashboard_mode_manual,,Manual,Εγχειρίδιο,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,Αποκαταστάθηκε η διαμόρφωση του πίνακα ελέγχου.,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,Όλα τα άλλα,
 settings_extra_effect_none,,None,Κανένας,
 settings_extra_effect_pulse,,Pulse,Σφυγμός,
 settings_extra_effect_spin,,Spin,Γνέθω,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,Δημιουργήθηκε ένας κενός πίνακας εργαλείων.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson Υπεραναγνώσιμο,
 settings_extra_font_bree_serif,,Bree Serif,Μπρι Σερίφ,
 settings_extra_font_comfortaa,,Comfortaa,Άνεση,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,Τα πάντα στη σελίδα Ασφάλεια είναι ήδη στη λίστα.,
 settings_extra_events_pick_title,,Entities to show events for,Οντότητες για την εμφάνιση συμβάντων,
 settings_extra_events_save_failed,,Could not save the event roster.,Δεν ήταν δυνατή η αποθήκευση του ρόστερ της εκδήλωσης.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Αποθηκευμένες οντότητες %1$d και τομείς %2$d. Το ρόστερ του χρονοδιαγράμματος είναι περιορισμένο.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),Όλες οι %1$s (%2$d οντότητες),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Αυτό το ρόστερ καλύπτει %2$d οντότητες, αλλά ένα χρονοδιάγραμμα εγγράφεται το πολύ σε %1$d. Καταργήστε έναν τομέα ή προσθέστε οντότητες με όνομα.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,Ποιος βλέπει τι,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,"Όλοι βλέπουν ολόκληρο το χρονοδιάγραμμα, εκτός αν τους αφαιρέσετε κάτι από αυτό.",
 settings_extra_events_sees_everything,,Sees the whole timeline,Βλέπει όλο το χρονοδιάγραμμα,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d κρυφό,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,Διαχειρίζομαι,
 settings_extra_events_hidden_title,,Hide from this person,Απόκρυψη από αυτό το άτομο,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","Η καρτέλα Συμβάντα στο συρτάρι ειδοποιήσεων εμφανίζει την πρόσφατη δραστηριότητα για τις οντότητες που επέλεξε ο διαχειριστής της οικογένειάς σας. Έχει οριστεί για όλη την οικογένεια στην Οικογενειακή κοινή χρήση, όχι ανά συσκευή.",
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,Επιλέγω…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,Επιλέξτε μια σκανδάλη κίνησης ή ατόμου,
 settings_camera_popup_pick_camera,,Choose a camera,Επιλέξτε μια κάμερα,
 settings_camera_popup_pick_helper,,Choose an enable helper,Επιλέξτε έναν βοηθό ενεργοποίησης,
-settings_camera_popup_timeout,,Closes after %1$d seconds,Κλείνει μετά από %1$d δευτερόλεπτα,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,Μόνο όταν αυτός ο βοηθός είναι ενεργοποιημένος,
 settings_camera_popup_helper_none,,Always allowed,Πάντα επιτρέπεται,
 settings_camera_popup_helper_clear,,Clear helper,Ξεκάθαρος βοηθός,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.","Μετά το χρονικό όριο χωρίς αγγίγματα, το HKI 7 εμφανίζει ένα ρολόι πλήρους οθόνης. Ένα αναδυόμενο παράθυρο κάμερας το κλείνει πάντα πρώτο, ώστε το ζωντανό βίντεο να είναι ορατό.",don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,Ενεργοποίηση προφύλαξης οθόνης,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,Εμφάνιση του ρολογιού τοίχου αφού αυτή η συσκευή είναι σε αδράνεια,
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,Χρονικό όριο αδράνειας: %1$d δευτερόλεπτα,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,Σχέδιο,
 settings_screensaver_layout_panel,,Clock and info bar,Ρολόι και γραμμή πληροφοριών,
 settings_screensaver_layout_clock,,Clock only,Μόνο ρολόι,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,Ημερολόγιο,
 settings_screensaver_show_calendar,,Show calendar,Εμφάνιση ημερολογίου,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Προσεχείς εκδηλώσεις από Home Assistant ημερολόγια,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,Επιλέξτε ημερολόγια,
-settings_screensaver_calendars_count,,%1$d calendars selected,Επιλέχθηκαν %1$d ημερολόγια,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,Επιλέξτε καιρό,
 settings_screensaver_pick_temperature,,Choose temperature sensor,Επιλέξτε αισθητήρα θερμοκρασίας,
 settings_screensaver_pick_humidity,,Choose humidity sensor,Επιλέξτε αισθητήρα υγρασίας,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,Ενταση,
 settings_active_buttons_theme,,Theme colour,Χρώμα θέματος,
 settings_notification_retention,,Keep notifications for,Κρατήστε ειδοποιήσεις για,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Οι παλαιότερες ειδοποιήσεις καταργούνται αυτόματα από τον πίνακα ειδοποιήσεων και χωράει το πολύ 200. Οι αρχειοθετημένες ειδοποιήσεις δεν καταργούνται ανάλογα με την ηλικία.,
-settings_notification_retention_hours,,%1$d hours,%1$d ώρες,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d ημέρες,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Μέχρι να τα διαγράψω,
 settings_extra_theme_dark,,Dark,Σκοτάδι,
 settings_extra_theme_green,,Green,Πράσινος,
@@ -4479,7 +4242,6 @@ uif_open,,Open,Ανοιχτό,
 uif_open_doors,,Open doors,Ανοιχτές πόρτες,
 uif_open_settings,,Open settings,Ανοίξτε τις ρυθμίσεις,
 uif_open_windows,,Open windows,Ανοίξτε τα παράθυρα,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d από %2$d ενεργοποιημένο,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,Παύση,
 uif_percentage,,Percentage,Ποσοστό,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,Μπορείτε να αλλάξετε αυτές τις άδειες αργότερα στις Ρυθμίσεις Android.,
@@ -4742,7 +4504,6 @@ widgets_todo_shopping_title,,Shopping List,Λίστα αγορών,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,Μια κοινόχρηστη λίστα ελέγχου στην οποία μπορεί να προσθέσει και να ελέγξει η οικογένειά σας,
 widgets_todo_empty,,No items yet,Δεν υπάρχουν ακόμη στοιχεία,
 widgets_todo_all_done,,All done,Όλα έγιναν,
-widgets_todo_remaining,,%1$d of %2$d left,Απομένουν %1$d από %2$d,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,Προσθήκη στοιχείου…,
 widgets_todo_read_only,,You don't have permission to edit this list.,Δεν έχετε άδεια να επεξεργαστείτε αυτήν τη λίστα.,
 widgets_todo_filter_active,,To do,Να κάνουμε,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,Ελεγμένο από %1$s,app fills 
 widgets_todo_added_by,,Added by %1$s,Προστέθηκε από %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,Γενικός,
 widgets_todo_tab_permissions,,Permissions,Άδειες,
-widgets_todo_list_type,,List type,Τύπος λίστας,
-widgets_todo_type_todo,,To-do,Υποχρεώσεις,
-widgets_todo_type_shopping,,Shopping,Ψώνια,
 widgets_todo_sort_mode,,Sort order,Σειρά ταξινόμησης,
 widgets_todo_sort_manual,,Manual,Εγχειρίδιο,
 widgets_todo_sort_alphabetical,,A–Z,Α–Ζ,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,Συσκευές,
 widgets_find_select_devices,,Select devices,Επιλέξτε συσκευές,
 widgets_find_sources_subtitle,,Trackers to show on the map,Trackers για εμφάνιση στο χάρτη,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,Μπορεί να προστεθεί οποιοδήποτε device_tracker ή οντότητα προσώπου. Αυτές οι συντεταγμένες GPS που αναφέρουν εμφανίζονται στον χάρτη. οι υπόλοιποι εξακολουθούν να αναφέρονται με την κατάστασή τους.,
-widgets_find_my_devices,,My devices,Οι συσκευές μου,
 widgets_find_filter_all,,All,Ολοι,
 widgets_find_filter_devices,,Devices,Συσκευές,
 widgets_find_filter_persons,,People,Ανθρωποι,
-widgets_find_showing_selected,,Showing %1$d selected,Εμφάνιση επιλεγμένων %1$d,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,Εμφάνιση όλων,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Τίποτα αυτού του είδους σε αυτό το γραφικό στοιχείο,
 widgets_find_refresh,,Refresh,Φρεσκάρω,
-widgets_find_summary,,%1$d of %2$d home,%1$d από %2$d σπίτι,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,Δεν έχουν επιλεγεί συσκευές,
 widgets_find_no_location,,None of these devices report a location yet,Καμία από αυτές τις συσκευές δεν αναφέρει ακόμη τοποθεσία,
 widgets_find_no_gps,,No location,Καμία τοποθεσία,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,Αγνωστος,
 cr_widget_find_devices,,Find my devices,Βρείτε τις συσκευές μου,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","Χάρτης των τηλεφώνων, των ετικετών και των ιχνηλατών σας",
 widgets_waste_calendar_range,,Calendar range,Εύρος ημερολογίου,
-widgets_waste_calendar_days,,%1$d days,%1$d ημέρες,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.","Πόσο μπροστά φαίνεται το ημερολόγιο του διαλόγου. Εμφανίζεται ως πλέγμα εβδομάδας, στρογγυλεμένο σε ολόκληρες εβδομάδες.",
 widgets_waste_no_collection_on,,No collection on %1$s,Καμία συλλογή στο %1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,Οργανικά απόβλητα,

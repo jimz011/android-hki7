@@ -29,6 +29,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.jimz011apps.hki7.R
@@ -65,7 +66,7 @@ fun ScreensaverSettingsSection(
             onCheckedChange = { onChange(settings.copy(enabled = it)) },
         )
         Text(
-            stringResource(R.string.settings_screensaver_timeout, timeout.roundToInt()),
+            pluralStringResource(R.plurals.settings_screensaver_timeout, timeout.roundToInt(), timeout.roundToInt()),
             color = appColors.onSurface,
             style = MaterialTheme.typography.titleSmall,
         )
@@ -155,7 +156,7 @@ fun ScreensaverSettingsSection(
         ) {
             Text(
                 if (settings.calendarEntityIds.isEmpty()) stringResource(R.string.settings_screensaver_pick_calendars)
-                else stringResource(R.string.settings_screensaver_calendars_count, settings.calendarEntityIds.size)
+                else pluralStringResource(R.plurals.settings_screensaver_calendars_count, settings.calendarEntityIds.size, settings.calendarEntityIds.size)
             )
         }
     }

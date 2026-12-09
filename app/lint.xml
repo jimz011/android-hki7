@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- Correct as written: Swiss German has no "ß", and the Norwegian, Turkish and Portuguese hits
+         are valid words, idioms ("tek tek") or Home Assistant integration names. -->
+    <issue id="Typos">
+        <ignore path="src/main/res/values-de-rCH" />
+        <ignore path="src/main/res/values-nb" />
+        <ignore path="src/main/res/values-tr" />
+        <ignore path="src/main/res/values-pt" />
+        <ignore path="src/main/res/values-pt-rBR" />
+    </issue>
+    <!-- Hebrew "many" was dropped in CLDR 42 (Android 14), but Android 12 and 13 still ask for it. -->
+    <issue id="UnusedQuantity">
+        <ignore path="src/main/res/values-iw" />
+    </issue>
+</lint>

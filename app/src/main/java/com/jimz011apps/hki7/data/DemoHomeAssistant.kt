@@ -2,6 +2,7 @@
 
 package com.jimz011apps.hki7.data
 
+import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -131,6 +132,12 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
 
     override suspend fun getDeviceRegistry(): List<HADeviceRegistryEntry> = demoDeviceRegistry() + DemoHomelab.devices
 
+    override suspend fun enableEntity(entityId: String) = Unit
+
+    override suspend fun disableEntity(entityId: String) = Unit
+
+    override suspend fun getImageEntityBytes(entityId: String): ByteArray? = null
+
     override suspend fun getConfigEntries(domain: String?): List<HAConfigEntry> = emptyList()
 
     override suspend fun getEnergyPreferences(): JsonObject? = null
@@ -169,7 +176,7 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
         serviceData: JsonObject,
         target: JsonObject?
     ): JsonObject? {
-        delay(250)
+        delay(250.milliseconds)
         return DemoHomelab.serviceResponse(domain, service)
     }
 

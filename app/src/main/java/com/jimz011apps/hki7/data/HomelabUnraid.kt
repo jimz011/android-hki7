@@ -282,9 +282,6 @@ internal fun splitDiskMetric(rest: String, domain: String): Pair<String, String>
 private fun cleanWorkloadName(name: String): String =
     name.replace(Regex("(?i)^.*?(container|docker|vm)\\s+"), "").ifBlank { name }
 
-/** A disk's fill in percent: its usage sensor, or used / size where only those exist. */
-fun HAEntity?.percentOrNull(): Double? = this?.numberValue?.takeIf { unit == "%" || unit == null }
-
 fun unraidUsagePercent(usage: HAEntity?, used: HAEntity?, size: HAEntity?, free: HAEntity?): Double? {
     usage?.numberValue?.let { if (usage.unit == "%" || usage.unit == null) return it }
     val usedBytes = used?.sizeOrNull()

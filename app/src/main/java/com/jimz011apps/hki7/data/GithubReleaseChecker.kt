@@ -1,11 +1,11 @@
 package com.jimz011apps.hki7.data
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
-import android.content.pm.PackageManager
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.net.toUri
@@ -95,7 +95,7 @@ object GithubReleaseChecker {
      * surfacing, since the app works perfectly well without it.
      */
     suspend fun check(): Available? = withContext(Dispatchers.IO) {
-        val body = withTimeoutOrNull(15_000) {
+        val body = withTimeoutOrNull(15_000.milliseconds) {
             runCatching {
                 HttpClient(OkHttp).use { client ->
                     client.get(LATEST_RELEASE_API) {
@@ -182,9 +182,13 @@ object GithubReleaseChecker {
             .setAutoCancel(true)
             .setPriority(NotificationCompat.PRIORITY_DEFAULT)
             .build()
-        return runCatching {
+        // The permission can be revoked between the check above and this call.
+        return try {
             NotificationManagerCompat.from(context).notify(NOTIFICATION_ID, notification)
-        }.isSuccess
+            true
+        } catch (_: SecurityException) {
+            false
+        }
     }
 
     /**

@@ -200,22 +200,12 @@ object VisibilityUserSession {
     }
 }
 
-/** True when [this] has any visibility restriction (a hide, a schedule, or a condition). */
-fun HKIButtonConfig.hasVisibilityRule(): Boolean =
-    hidden || visibilityConditions.isNotEmpty() || !visibilityStart.isNullOrBlank() ||
-        !visibilityEnd.isNullOrBlank() || !visibilityConditionEntityId.isNullOrBlank()
-
 fun isButtonVisibleNow(
     config: HKIButtonConfig,
     resolveEntityState: ((String) -> String?)? = null,
 ): Boolean = isButtonVisibleAt(
     config, LocalDateTime.now(), resolveEntityState, VisibilityUserSession.currentUserId
 )
-
-/** True when [this] has any visibility restriction (a hide, a schedule, or a condition). */
-fun HKIBadge.hasVisibilityRule(): Boolean =
-    hidden || visibilityConditions.isNotEmpty() || !visibilityStart.isNullOrBlank() ||
-        !visibilityEnd.isNullOrBlank() || !visibilityConditionEntityId.isNullOrBlank()
 
 fun isBadgeVisibleAt(
     badge: HKIBadge,
@@ -233,11 +223,6 @@ fun isBadgeVisibleNow(
     badge: HKIBadge,
     resolveEntityState: ((String) -> String?)? = null,
 ): Boolean = isBadgeVisibleAt(badge, LocalDateTime.now(), resolveEntityState)
-
-/** True when [this] has any visibility restriction (a hide, a schedule, or a condition). */
-fun HKIRoomWidget.hasVisibilityRule(): Boolean =
-    isHidden || visibilityConditions.isNotEmpty() || !visibilityStart.isNullOrBlank() ||
-        !visibilityEnd.isNullOrBlank() || !visibilityConditionEntityId.isNullOrBlank()
 
 fun isWidgetVisibleAt(
     widget: HKIRoomWidget,

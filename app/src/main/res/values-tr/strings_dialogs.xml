@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Dialog and widget-editor copy. Stable Home Assistant tokens remain in Kotlin. -->
-    <string name="dlg_1_advanced_shorthand_block_kept_unchanged">1 gelişmiş kısayol bloğu (değişmeden tutulur)</string>
     <string name="dlg_24_hour_format">24 Saat Formatı</string>
     <string name="dlg_action_count">%1$s eylemi</string>
     <string name="dlg_action">Aksiyon</string>
@@ -11,16 +10,14 @@
     <string name="dlg_adapt_now">Şimdi uyum sağlayın</string>
     <string name="dlg_adaptive_lighting">Uyarlanabilir Aydınlatma</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Uyarlanabilir Aydınlatma kullanılamıyor</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Bu iletişim kutusunun gezinme çubuğuna 4-10 varlık düğmesi ekleyin.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Bu iletişim kutusunun gezinme çubuğuna 4–10 varlık düğmesi ekleyin.</string>
     <string name="dlg_add">Eklemek</string>
     <string name="dlg_add_at_least_one_step">En az bir adım ekleyin</string>
     <string name="dlg_add_button">Ekle düğmesi</string>
     <string name="dlg_add_custom_buttons">Özel Düğmeler Ekle</string>
     <string name="dlg_add_more_for_a_full_row">Tam satır için %1$s daha ekleyin.</string>
     <string name="dlg_add_to">%1$s\&apos;ye ekle</string>
-    <string name="dlg_advanced">Gelişmiş</string>
     <string name="dlg_advanced_action_data_json">Gelişmiş eylem verileri (JSON)</string>
-    <string name="dlg_advanced_shorthand_blocks_kept_unchanged">%1$s gelişmiş kısayol blokları (değişmeden tutuldu)</string>
     <string name="dlg_alarm_entities">Alarm varlıkları</string>
     <string name="dlg_alarm_pending">Alarm bekleniyor</string>
     <string name="dlg_alignment">Hizalama</string>
@@ -63,7 +60,6 @@
     <string name="dlg_climate_summary">İklim özeti</string>
     <string name="dlg_close">Kapalı</string>
     <string name="dlg_confirm">Onaylamak</string>
-    <string name="dlg_controls_light_in_this_profile">Bu profildeki %1$s light%2$s öğesini kontrol eder.</string>
     <string name="dlg_countdown_timer">Geri sayım sayacı</string>
     <string name="dlg_create_a_flow">Bir akış oluşturun</string>
     <string name="dlg_current">Mevcut %1$s%%</string>
@@ -73,9 +69,8 @@
     <string name="dlg_custom_value">Özel %1$s</string>
     <string name="dlg_custom_name">Özel ad</string>
     <string name="dlg_custom_seconds">Özel saniyeler</string>
-    <string name="dlg_custom_state">Özel durum...</string>
+    <string name="dlg_custom_state">Özel durum…</string>
     <string name="dlg_date">Tarih</string>
-    <string name="dlg_day_to">%1$s gün%2$s - %3$s arası</string>
     <string name="dlg_delete_automation">Otomasyon silinsin mi?</string>
     <string name="dlg_delete">Silmek</string>
     <string name="dlg_description">Tanım</string>
@@ -84,7 +79,7 @@
     <string name="dlg_device">Cihaz</string>
     <string name="dlg_direction">Yön -</string>
     <string name="dlg_display">Görüntülemek</string>
-    <string name="dlg_display_linked_entities_and_dialog_layout">Görüntüleme, bağlantılı varlıklar ve iletişim düzeni düzeni</string>
+    <string name="dlg_display_linked_entities_and_dialog_layout">Görüntüleme, bağlantılı varlıklar ve iletişim düzeni</string>
     <string name="dlg_display_mode">Ekran modu</string>
     <string name="dlg_display_order">Görüntüleme sırası</string>
     <string name="dlg_done">Tamamlamak</string>
@@ -114,7 +109,6 @@
     <string name="dlg_from">%1$s\&apos;den</string>
     <string name="dlg_from_state">Eyaletten</string>
     <string name="dlg_full_day_name">Tam Gün Adı</string>
-    <string name="dlg_group_light_paused_for_manual_control">%1$s grup ışığı%2$s manuel kontrol için duraklatıldı.</string>
     <string name="dlg_header_appearance">Başlık görünümü</string>
     <string name="dlg_header_custom_color_rrggbb">Başlık özel rengi (#RRGGBB)</string>
     <string name="dlg_header_pill">Başlık hapı</string>
@@ -131,8 +125,6 @@
     <string name="dlg_import_only_rooms_that_have_not_been_edited_or">Yalnızca düzenlenmemiş odaları içe aktarın veya her şeyi yeniden oluşturun. Yeniden oluşturma, düzenlenen tüm odaları ve katları sıfırdan içe aktarmadan önce kaldırır.</string>
     <string name="dlg_import_unedited">Düzenlenmeden içe aktar</string>
     <string name="dlg_interactions">Etkileşimler</string>
-    <string name="dlg_is">öyle</string>
-    <string name="dlg_items">%1$s öğe</string>
     <string name="dlg_last_run">Son çalıştırma %1$s</string>
     <string name="dlg_left">Sol</string>
     <string name="dlg_left_side_overflows_right">Sol taraf sağa taşar</string>
@@ -224,11 +216,9 @@
     <string name="dlg_room_name">Oda adı</string>
     <string name="dlg_run_mode">Çalıştırma modu</string>
     <string name="dlg_running_state_entity">Çalışan durum varlığı</string>
-    <string name="dlg_s_are">bunlar</string>
     <string name="dlg_save">Kaydetmek</string>
     <string name="dlg_save_in_home_assistant">Ev Asistanında Kaydet</string>
     <string name="dlg_saved_directly_in_the_native_automation">Doğrudan yerel otomasyona kaydedildi</string>
-    <string name="dlg_scheduled">planlanmış</string>
     <string name="dlg_search_actions">Arama işlemleri</string>
     <string name="dlg_search_automations">Arama otomasyonları</string>
     <string name="dlg_season">Mevsim</string>
@@ -311,7 +301,6 @@
     <string name="dlg_water">su</string>
     <string name="dlg_weather_details">Hava durumu ayrıntıları</string>
     <string name="dlg_weather_entities">Hava durumu varlıkları</string>
-    <string name="dlg_when">Ne zaman</string>
     <string name="dlg_when_and_if_then">Ne zaman · Ve eğer · O zaman</string>
     <string name="dlg_widget_width">Widget genişliği</string>
     <string name="dlg_wind">Rüzgâr</string>

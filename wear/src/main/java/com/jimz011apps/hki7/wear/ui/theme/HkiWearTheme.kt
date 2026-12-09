@@ -44,8 +44,6 @@ private val HkiColorScheme = ColorScheme(
     error = HkiWearColors.Danger,
 )
 
-val LocalHkiWearColors = staticCompositionLocalOf { HkiWearColors }
-
 @Composable
 fun HkiWearTheme(content: @Composable () -> Unit) {
     MaterialTheme(colorScheme = HkiColorScheme, content = content)

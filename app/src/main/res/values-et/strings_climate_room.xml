@@ -56,6 +56,12 @@
         <item>HKI 7 kuvatakse nüüd Android Autos. Autoekraanil kuvatakse teie kiirtoimingute ruudustik koos nende hetkeseisuga ja neid käivitab puudutus. Android Auto joonistab Google\'i enda malle ja peidab kõik, mis ületab selle seatud piirangu, kui auto liigub, nii et see kuvab teie armatuurlaua asemel lühikest loendit, mida kureerite.</item>
         <item>Nüüd on olemas Wear OS-i rakendus. See näitab teie kiireid toiminguid reaalajas olekus ja selle all olevaid ruume ning räägib otse kasutajaga Home Assistant, nii et see töötab ka siis, kui teie telefon on teises toas.</item>
         <item>Kella seadistamine ei võta midagi. Teie telefon annab talle serveri aadressi, märgi, teie kiirtoimingud ja ruumid, nii et kellas pole üldse sisselogimist.</item>
+        <item>Kell saab ka iseseisvalt sisse logida, kui HKI 7 pole telefonis. Kellale sisestatakse ainult Home Assistant aadress – telefoni brauseris avaneb sisselogimisleht, nii et parool jääb sinna alles.</item>
+        <item>Teie kiired toimingud on ka kella paan, üks pühkimine kella sihverplaadilt, ilma et rakendust avaneks, ja kella sihverplaadi komplikatsioon, mis näitab esimese hetke olekut.</item>
+        <item>Kellarakendus jälgib Home Assistant otseülekandes, kui ekraan on sisse lülitatud, nii et midagi, mis on seinale lülitatud, liigub teie randmel, kui te seda vaatate.</item>
+        <item>Teine kellaplaat reguleerib ühte termostaati teie randmelt. Valige seadete, Android Auto ja Wear OS alt kumb.</item>
+        <item>Teie kell saab oma akust teatada Home Assistant, nii et sellest saab seal seade ja selle aku saab juhtida automatiseerimist. Väljas, kuni selle sisse lülitate, ja aku on kõik, mis saadetakse.</item>
+        <item>Telefonis Home Assistant serverite vahetamine liigutab nüüd kella sellega kaasa.</item>
         <item>Uus: Seaded › Android Auto ja Wear OS. Valige autost ja randmelt käeulatuses käputäis asju, millest igaühel on oma nimi, ikoon ja puudutustoimingud, mis on igal pinnal kuvatud või peidetud. Loend on pigem teie kui armatuurlaua oma, nii et armatuurlaudade vahetamine jätab selle rahule.</item>
         <item>Perekonnaload kehtivad autole ja kellale. Piiratud üksus ei ilmu kunagi valijas, ei jõua kunagi kellani ja lõpetab autos töötamise niipea, kui juurdepääs tühistatakse.</item>
         <item>Seaded hoiatab teid, kui kiire toiming ei tee armatuurlaualt midagi. Seadmed, millel pole ühemõttelist ühe puudutuse tähendust, nagu lukk või häirepaneel, paluvad teil sõidu ajal suunda arvamise asemel valida Lülita või toimingu Home Assistant.</item>

@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Dialog and widget-editor copy. Stable Home Assistant tokens remain in Kotlin. -->
-    <string name="dlg_1_advanced_shorthand_block_kept_unchanged">1 advanced shorthand block (kept unchanged)</string>
     <string name="dlg_24_hour_format">24-Hour Format</string>
     <string name="dlg_action_count">%1$s action</string>
     <string name="dlg_action">Action</string>
@@ -18,9 +17,7 @@
     <string name="dlg_add_custom_buttons">Add Custom Buttons</string>
     <string name="dlg_add_more_for_a_full_row">Add %1$s more for a full row.</string>
     <string name="dlg_add_to">Add to %1$s</string>
-    <string name="dlg_advanced">Advanced</string>
     <string name="dlg_advanced_action_data_json">Advanced action data (JSON)</string>
-    <string name="dlg_advanced_shorthand_blocks_kept_unchanged">%1$s advanced shorthand blocks (kept unchanged)</string>
     <string name="dlg_alarm_entities">Alarm entities</string>
     <string name="dlg_alarm_pending">Alarm pending</string>
     <string name="dlg_alignment">Alignment</string>
@@ -45,7 +42,6 @@
     <string name="dlg_change">Change</string>
     <string name="dlg_choose_a_side_when_the_badge_bar_is_split">Choose a side when the badge bar is split</string>
     <string name="dlg_choose_a_state">Choose a state</string>
-    <string name="dlg_condition">Condition</string>
     <string name="dlg_condition_is">Is</string>
     <string name="dlg_condition_is_not">Is not</string>
     <string name="dlg_condition_state">State</string>
@@ -57,9 +53,6 @@
     <string name="dlg_choose_person">Choose person</string>
     <string name="dlg_person_condition_hint">Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.</string>
     <string name="dlg_person_requires_hki7_cloud">Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.</string>
-    <string name="dlg_vis_match">Match</string>
-    <string name="dlg_vis_match_all">All rules</string>
-    <string name="dlg_vis_match_any">Any rule</string>
     <string name="dlg_vis_or">OR</string>
     <string name="dlg_vis_time_schedule">Time schedule</string>
     <string name="dlg_choose_a_visual_home_assistant_block">Choose a visual Home Assistant block</string>
@@ -80,7 +73,6 @@
     <string name="dlg_climate_summary">Climate summary</string>
     <string name="dlg_close">Close</string>
     <string name="dlg_confirm">Confirm</string>
-    <string name="dlg_controls_light_in_this_profile">Controls %1$s light%2$s in this profile.</string>
     <string name="dlg_countdown_timer">Countdown timer</string>
     <string name="dlg_create_a_flow">Create a flow</string>
     <string name="dlg_current">Current %1$s%%</string>
@@ -90,9 +82,8 @@
     <string name="dlg_custom_value">Custom %1$s</string>
     <string name="dlg_custom_name">Custom name</string>
     <string name="dlg_custom_seconds">Custom seconds</string>
-    <string name="dlg_custom_state">Custom state...</string>
+    <string name="dlg_custom_state">Custom state…</string>
     <string name="dlg_date">Date</string>
-    <string name="dlg_day_to">%1$s day%2$s to %3$s</string>
     <string name="dlg_delete_automation">Delete automation?</string>
     <string name="dlg_delete">Delete</string>
     <string name="dlg_description">Description</string>
@@ -131,7 +122,6 @@
     <string name="dlg_from">From %1$s</string>
     <string name="dlg_from_state">From state</string>
     <string name="dlg_full_day_name">Full Day Name</string>
-    <string name="dlg_group_light_paused_for_manual_control">%1$s group light%2$s paused for manual control.</string>
     <string name="dlg_header_appearance">Header appearance</string>
     <string name="dlg_header_custom_color_rrggbb">Header custom color (#RRGGBB)</string>
     <string name="dlg_header_pill">Header pill</string>
@@ -148,8 +138,6 @@
     <string name="dlg_import_only_rooms_that_have_not_been_edited_or">Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.</string>
     <string name="dlg_import_unedited">Import unedited</string>
     <string name="dlg_interactions">Interactions</string>
-    <string name="dlg_is"> is</string>
-    <string name="dlg_items">%1$s items</string>
     <string name="dlg_last_run">Last run %1$s</string>
     <string name="dlg_left">Left</string>
     <string name="dlg_left_side_overflows_right">Left side overflows right</string>
@@ -241,11 +229,9 @@
     <string name="dlg_room_name">Room name</string>
     <string name="dlg_run_mode">Run mode</string>
     <string name="dlg_running_state_entity">Running-state entity</string>
-    <string name="dlg_s_are">s are</string>
     <string name="dlg_save">Save</string>
     <string name="dlg_save_in_home_assistant">Save in Home Assistant</string>
     <string name="dlg_saved_directly_in_the_native_automation">Saved directly in the native automation</string>
-    <string name="dlg_scheduled">Scheduled</string>
     <string name="dlg_search_actions">Search actions</string>
     <string name="dlg_search_automations">Search automations</string>
     <string name="dlg_season">Season</string>
@@ -328,7 +314,6 @@
     <string name="dlg_water">Water</string>
     <string name="dlg_weather_details">Weather details</string>
     <string name="dlg_weather_entities">Weather entities</string>
-    <string name="dlg_when">When</string>
     <string name="dlg_when_and_if_then">When · And if · Then</string>
     <string name="dlg_widget_width">Widget width</string>
     <string name="dlg_wind">Wind</string>

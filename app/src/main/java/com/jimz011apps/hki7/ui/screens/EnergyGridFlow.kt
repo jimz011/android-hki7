@@ -35,9 +35,6 @@ data class GridFlow(
     /** Drawing and feeding back at once — only reachable with per-phase metering. */
     val bothWays: Boolean get() = importing && exporting
 
-    /** Phases carrying a meaningful flow, as (index, signed watts) pairs. */
-    fun activePhases(): List<Pair<Int, Float>> =
-        phases.mapIndexedNotNull { i, w -> w?.let { i to it } }
 }
 
 internal fun HKIEnergyConfig.powerPhaseId(index: Int): String? = when (index) {

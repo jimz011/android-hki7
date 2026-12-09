@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d sekundit</item>
+        <item quantity="other">%1$d sekundit</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Valige %1$d kuni %2$d-kohaline PIN-kood.</item>
+        <item quantity="other">Valige %1$d kuni %2$d-kohaline PIN-kood.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">Viimati nähtud %1$d päev tagasi</item>
         <item quantity="other">Viimati nähtud %1$d päeva tagasi</item>
@@ -19,6 +27,14 @@
     <plurals name="core_media_players_playing">
         <item quantity="one">%1$d meediapleier mängib</item>
         <item quantity="other">%1$d meediapleierid mängivad</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d protsenti</item>
+        <item quantity="other">%1$d protsenti</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d/%2$d aktiivne</item>
+        <item quantity="other">%1$d/%2$d aktiivne</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automaatne + %d käsitsi</item>
@@ -68,6 +84,10 @@
         <item quantity="one">%1$d valitud · %2$s</item>
         <item quantity="other">%1$d valitud · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d ebaõnnestus</item>
+        <item quantity="other">%1$d ebaõnnestus</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Sirvige selles seadmes olemit %1$d</item>
         <item quantity="other">Sirvige selles seadmes %1$d olemit</item>
@@ -76,21 +96,69 @@
         <item quantity="one">%1$d üksus</item>
         <item quantity="other">%1$d üksused</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d lisati täna</item>
+        <item quantity="other">%1$d lisati täna</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d leitud</item>
+        <item quantity="other">%1$d leitud</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d võrgus · %3$d kliente</item>
+        <item quantity="other">%1$d/%2$d võrgus · %3$d kliente</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d värskendus</item>
         <item quantity="other">%1$d värskendused</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d ketas vajab tähelepanu</item>
+        <item quantity="other">%1$d kettad vajavad tähelepanu</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Massiiv %1$s · %2$d konteiner</item>
+        <item quantity="other">Massiiv %1$s · %2$d konteinerit</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d üksus</item>
         <item quantity="other">%1$d üksust</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d üksus</item>
+        <item quantity="other">%1$,d üksust</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">%1$d aasta tagasi</item>
         <item quantity="other">%1$d aastat tagasi</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d allalaadimine</item>
+        <item quantity="other">%1$d allalaadimine</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Laadi rohkem (%1$d jäänud)</item>
+        <item quantity="other">Laadi rohkem (%1$d jäänud)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d tulemused päringule „%2$s”</item>
+        <item quantity="other">%1$d tulemused päringule „%2$s”</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d täht</item>
         <item quantity="other">%1$d tähte</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d sissetulev · %2$d väljuv</item>
+        <item quantity="other">%1$d sissetulev · %2$d väljuv</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d sissetulev · %2$d väljuv · %3$s</item>
+        <item quantity="other">%1$d sissetulev · %2$d väljuv · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d termostaat</item>
+        <item quantity="other">%1$d termostaadid</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d tuba</item>
@@ -100,9 +168,29 @@
         <item quantity="one">%1$d üksus</item>
         <item quantity="other">%1$d üksused</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Sulgeb %1$d sekundi pärast</item>
+        <item quantity="other">Sulgeb %1$d sekundi pärast</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">%1$d päev tagasi</item>
         <item quantity="other">%1$d päeva tagasi</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">Salvestatud %1$d olemit ja %2$d domeeni. Ajaskaala nimekiri on piiratud.</item>
+        <item quantity="other">Salvestatud %1$d olemit ja %2$d domeeni. Ajaskaala nimekiri on piiratud.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d peidetud</item>
+        <item quantity="other">%1$d peidetud</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">See nimekiri hõlmab %2$d olemit, kuid ajaskaala tellib maksimaalselt %1$d. Eemaldage domeen või lisage selle asemel üksused nime järgi.</item>
+        <item quantity="other">See nimekiri hõlmab %2$d olemit, kuid ajaskaala tellib maksimaalselt %1$d. Eemaldage domeen või lisage selle asemel üksused nime järgi.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Kõik %1$s (%2$d üksus)</item>
+        <item quantity="other">Kõik %1$s (%2$d üksused)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">%1$d tund tagasi</item>
@@ -116,13 +204,49 @@
         <item quantity="one">Muudatused lükati %1$d jagatud armatuurlauale.</item>
         <item quantity="other">Muudatused lükati %1$d jagatud armatuurlauale.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d päev</item>
+        <item quantity="other">%1$d päeva</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d tund</item>
+        <item quantity="other">%1$d tundi</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d kalender on valitud</item>
+        <item quantity="other">%1$d kalendrit on valitud</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Jõudeoleku ajalõpp: %1$d sekund</item>
+        <item quantity="other">Jõudeoleku ajalõpp: %1$d sekundit</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d esitus</item>
         <item quantity="other">%1$d esitust</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d esitus</item>
+        <item quantity="other">%2$s: %1$d mängib</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d stseen</item>
+        <item quantity="other">%1$d stseenid</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Viimane %1$d päev</item>
+        <item quantity="other">Viimased %1$d päeva</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d esitus</item>
         <item quantity="other">%1$d esitust</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d voogesitus</item>
+        <item quantity="other">%1$d voogesitus</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d loend</item>
+        <item quantity="other">%1$d loendid</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktiivne seade</item>
@@ -172,6 +296,10 @@
         <item quantity="one">%1$d liikumisandur on aktiivne</item>
         <item quantity="other">%1$d liikumisandurid on aktiivsed</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d %2$d-st on lubatud</item>
+        <item quantity="other">%1$d %2$d-st on lubatud</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d avatud uks</item>
         <item quantity="other">%1$d avatud uksed</item>
@@ -188,6 +316,22 @@
         <item quantity="one">%1$d suitsuandur aktiivne</item>
         <item quantity="other">%1$d suitsuandurid on aktiivsed</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d / %2$d võrgus</item>
+        <item quantity="other">%1$d / %2$d võrgus</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Kuva kõik %1$d kliendid</item>
+        <item quantity="other">Kuva kõik %1$d kliendid</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d kliendi jälgija on keelatud</item>
+        <item quantity="other">%1$d kliendi jälgijad on keelatud</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d/%2$d töötab</item>
+        <item quantity="other">%1$d/%2$d töötab</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">%1$d aku vajab tähelepanu</item>
         <item quantity="other">%1$d akud vajavad tähelepanu</item>
@@ -200,8 +344,24 @@
         <item quantity="one">%1$d aku on tühi</item>
         <item quantity="other">%1$d tühjad patareid</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Kuvatakse valitud %1$d</item>
+        <item quantity="other">Kuvatakse valitud %1$d</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d %2$d kodust</item>
+        <item quantity="other">%1$d %2$d kodust</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">Graafik %1$d · %2$d andur</item>
         <item quantity="other">Graafik %1$d · %2$d andurid</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%1$d/%2$d on jäänud</item>
+        <item quantity="other">%1$d/%2$d on jäänud</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d päev</item>
+        <item quantity="other">%1$d päeva</item>
     </plurals>
 </resources>

@@ -119,7 +119,7 @@ internal fun EnergyCurrencyPickerDialog(
     onDismiss: () -> Unit,
     onSelected: (String?) -> Unit
 ) {
-    val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     var query by remember { mutableStateOf("") }
     val options = remember(locale) { currencyOptions(locale) }
     val filtered = remember(options, query) {

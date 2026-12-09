@@ -52,7 +52,6 @@
     <string name="tidyshop_status_error">The last sync did not go through.</string>
     <string name="tidyshop_status_error_detail">The last sync did not go through: %1$s</string>
     <string name="tidyshop_status_revoked">This device was removed from its family server.</string>
-    <string name="tidyshop_lists_found">%1$d lists</string>
     <string name="tidyshop_refresh">Refresh</string>
 
     <!-- Lists -->

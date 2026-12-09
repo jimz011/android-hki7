@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.components
 
+import androidx.compose.runtime.mutableIntStateOf
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Context
@@ -103,7 +104,7 @@ fun HaWebPage(
             .build()
             .toString()
     }
-    var progress by remember { mutableStateOf(0) }
+    var progress by remember { mutableIntStateOf(0) }
     var webView by remember { mutableStateOf<WebView?>(null) }
     // Surfaced in the page rather than only logged. A frontend that loads its shell and then dies
     // on a script error looks identical to a blank screen, and "it went grey" is not something
@@ -365,42 +366,6 @@ private class HaExternalAuthBridge(
     private val authJsonProvider: () -> String?,
     private val onAuthenticationFailed: () -> Unit,
 ) {
-    @JavascriptInterface
-    fun getExternalAuth(payload: String) {
-        if (authCallback(payload) != GET_AUTH_CALLBACK) {
-            Log.w(TAG, "Rejected external auth request with an unexpected callback")
-            return
-        }
-        webView.post {
-            if (!sameWebOrigin(baseUrl, webView.url)) {
-                Log.w(TAG, "Rejected external auth request outside the Home Assistant origin")
-                return@post
-            }
-            val authJson = authJsonProvider()
-            if (authJson == null) {
-                onAuthenticationFailed()
-                webView.evaluateJavascript("window.$GET_AUTH_CALLBACK(false);", null)
-            } else {
-                Log.d(TAG, "Supplying external auth to ${baseUrl.toUri().host}")
-                webView.evaluateJavascript("window.$GET_AUTH_CALLBACK(true, $authJson);", null)
-            }
-        }
-    }
-
-    @JavascriptInterface
-    fun revokeExternalAuth(payload: String) {
-        if (authCallback(payload) != REVOKE_AUTH_CALLBACK) {
-            Log.w(TAG, "Rejected external auth revoke request with an unexpected callback")
-            return
-        }
-        webView.post {
-            if (sameWebOrigin(baseUrl, webView.url)) {
-                // Closing an embedded page must not silently sign the entire HKI app out.
-                webView.evaluateJavascript("window.$REVOKE_AUTH_CALLBACK(false);", null)
-            }
-        }
-    }
-
     @JavascriptInterface
     fun externalBus(message: String) {
         val request = runCatching { JSONObject(message) }.getOrNull() ?: return

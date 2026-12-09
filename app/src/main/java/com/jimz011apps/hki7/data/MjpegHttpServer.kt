@@ -127,8 +127,7 @@ internal class MjpegHttpServer(
     private fun tokenMatches(provided: String): Boolean {
         val expected = requiredToken.toByteArray(Charsets.UTF_8)
         val actual = provided.toByteArray(Charsets.UTF_8)
-        if (expected.size != actual.size) return false
-        return java.security.MessageDigest.isEqual(expected, actual)
+        return expected.size == actual.size && java.security.MessageDigest.isEqual(expected, actual)
     }
 
     private fun stream(output: BufferedOutputStream) {

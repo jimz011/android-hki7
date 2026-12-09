@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.screens
 
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -69,10 +70,10 @@ internal fun TautulliHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMo
     var dialog by remember(widget.id) { mutableStateOf(false) }
 
     val activity = rememberServiceData(key = config, every = 15.seconds, initial = null as TautulliActivity?, cacheKey = "tautulli-activity") { client.activity() }
-    val history = rememberServiceData(key = config, every = 5.minutes, initial = emptyList<TautulliHistoryItem>(), cacheKey = "tautulli-history") {
+    val history = rememberServiceData(key = config, every = 5.minutes, initial = emptyList(), cacheKey = "tautulli-history") {
         if (display == TAUTULLI_DISPLAY_POPULAR) emptyList() else client.history(20)
     }
-    val stats = rememberServiceData(key = config to days, every = 30.minutes, initial = emptyList<TautulliStat>(), cacheKey = "tautulli-stats") {
+    val stats = rememberServiceData(key = config to days, every = 30.minutes, initial = emptyList(), cacheKey = "tautulli-stats") {
         if (display == TAUTULLI_DISPLAY_POPULAR) client.homeStats(days, 10) else emptyList()
     }
     val sessions = activity.value?.sessions.orEmpty()
@@ -87,7 +88,7 @@ internal fun TautulliHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMo
         failure = activity.error.takeIf { activity.value == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.TAUTULLI),
         status = when {
             activity.value == null && activity.error != null -> activity.error
-            sessions.isNotEmpty() -> stringResource(R.string.tautulli_streams, sessions.size)
+            sessions.isNotEmpty() -> pluralStringResource(R.plurals.tautulli_streams, sessions.size, sessions.size)
             else -> stringResource(R.string.tautulli_nothing_playing)
         },
         statusColor = if (sessions.isNotEmpty()) primary else appColors.onMuted,
@@ -167,9 +168,9 @@ private fun TautulliHistoryRow(client: TautulliClient, h: TautulliHistoryItem) {
 private fun TautulliDialog(widget: HKIHomelabWidget, client: TautulliClient, defaultDays: Int, onDismiss: () -> Unit) {
     val appColors = LocalHKIAppColors.current
     var tab by remember { mutableStateOf("now") }
-    var days by remember { mutableStateOf(defaultDays) }
+    var days by remember { mutableIntStateOf(defaultDays) }
     HomelabDialog(
-        settingsRoute = connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.TAUTULLI),
+        settingsRoute = connectedServiceSettingsRoute(ConnectedService.TAUTULLI),
         title = widget.title ?: stringResource(R.string.homelab_tautulli_title),
         icon = "mdi:chart-box-outline",
         tabs = listOf(
@@ -205,17 +206,17 @@ private fun TautulliDialog(widget: HKIHomelabWidget, client: TautulliClient, def
                 }
             }
             "history" -> {
-                val data = rememberServiceData(key = "history", every = null, initial = emptyList<TautulliHistoryItem>()) { client.history(50) }
+                val data = rememberServiceData(key = "history", every = null, initial = emptyList()) { client.history(50) }
                 if (data.value.isEmpty()) HomelabEmptyState("mdi:history", data.error ?: stringResource(R.string.homelab_loading))
                 data.value.forEach { HomelabRow { TautulliHistoryRow(client, it) } }
             }
             else -> {
                 Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     TAUTULLI_DAYS.forEach { d ->
-                        androidx.compose.material3.FilterChip(selected = days == d, onClick = { days = d }, label = { Text(stringResource(R.string.tautulli_last_days, d)) })
+                        androidx.compose.material3.FilterChip(selected = days == d, onClick = { days = d }, label = { Text(pluralStringResource(R.plurals.tautulli_last_days, d, d)) })
                     }
                 }
-                val data = rememberServiceData(key = days, every = null, initial = emptyList<TautulliStat>()) { client.homeStats(days, 10) }
+                val data = rememberServiceData(key = days, every = null, initial = emptyList()) { client.homeStats(days, 10) }
                 val wanted = if (tab == "users") listOf("top_users", "top_platforms") else listOf("popular_movies", "popular_tv", "popular_music", "top_movies", "top_tv", "top_music")
                 val shown = data.value.filter { it.id in wanted && it.rows.isNotEmpty() }
                     // "popular_*" counts users, "top_*" plays; show one of each kind, popular first.
@@ -255,7 +256,7 @@ internal fun TautulliWidgetOptions(display: String?, options: Map<String, String
     if (mode == TAUTULLI_DISPLAY_POPULAR) {
         ServiceChoice(
             stringResource(R.string.service_period_title),
-            TAUTULLI_DAYS.map { it.toString() to stringResource(R.string.tautulli_last_days, it) },
+            TAUTULLI_DAYS.map { it.toString() to pluralStringResource(R.plurals.tautulli_last_days, it, it) },
             options[TAUTULLI_OPT_DAYS] ?: "30"
         ) { onOptions(options + (TAUTULLI_OPT_DAYS to it)) }
     }

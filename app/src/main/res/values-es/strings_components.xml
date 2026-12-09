@@ -2,14 +2,17 @@
 <resources>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Ver %1$d entidad de este dispositivo</item>
+        <item quantity="many">Ver %1$d entidades de este dispositivo</item>
         <item quantity="other">Ver %1$d entidades de este dispositivo</item>
     </plurals>
     <plurals name="global_search_entity_count">
         <item quantity="one">%1$d entidad</item>
+        <item quantity="many">%1$d entidades</item>
         <item quantity="other">%1$d entidades</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d habitación</item>
+        <item quantity="many">%1$d habitaciones</item>
         <item quantity="other">%1$d habitaciones</item>
     </plurals>
 </resources>

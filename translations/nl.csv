@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","Het project, de technologie en de mensen achter HKI 7",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,Opensource-communitykern en optionele Premium-onderdelen,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,Manieren om HKI 7 te steunen zonder Premium te kopen,don't translate HKI 7
-notification_channel_general,,General,Algemeen,
-location_channel_name,,Location sharing,Locatie delen,
-location_notification_title,,Home Assistant location,Home Assistant-locatie,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Je locatie wordt gedeeld met Home Assistant,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,Meldingsverbinding,
-push_connection_notification_title,,Connected to Home Assistant,Verbonden met Home Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,Luistert naar meldingen,
 parcel_title,,Parcels,Pakketten,
 parcel_generic_carrier,,Carrier,Vervoerder,
 parcel_incoming,,Incoming,Inkomend,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,Bezorgd,
 parcel_outgoing,,Outgoing,Uitgaand,
 parcel_letters,,Letters,Brieven,
 parcel_mail,,Mail,Post,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d inkomend · %2$d uitgaand,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d inkomend · %2$d uitgaand · %3$d brieven,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d inkomend · %2$d uitgaand · %3$d brieven,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d inkomend · %2$d uitgaand · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,Bezorggeschiedenis,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,Route en statusupdates van het pakket,
 parcel_choose_carrier_account,,Choose a carrier account,Kies een account van een vervoerder,
-parcel_empty_tab,,No %1$s parcels.,Geen %1$s pakketten.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,Geen inkomende pakketten.,
 parcel_no_delivered,,No delivered parcels.,Geen bezorgde pakketten.,
 parcel_no_outgoing,,No outgoing parcels.,Geen uitgaande pakketten.,
@@ -117,7 +105,6 @@ security_title,,Security,Beveiliging,
 security_subtitle,,Home status and activity,Status en activiteit in huis,
 security_settings,,Security settings,Beveiligingsinstellingen,
 security_entities,,Security entities,Beveiligingsentiteiten,
-security_reimport,,Re-import,Opnieuw importeren,
 security_group_doors,,Doors,Deuren,
 security_group_doors_subtitle,,Door contacts,Deurcontacten,
 security_group_appliance_doors,,Appliance doors,Deuren van apparaten,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,Zonneschermen,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,Zonwering boven ramen en terrassen,
 security_group_dampers,,Vent dampers,Ventilatiekleppen,
 security_group_dampers_subtitle,,Ventilation dampers and vents,Ventilatiedempers en ventilatieopeningen,
-security_group_covers,,Covers,Raambekleding,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","Jaloezieën, rolluiken en poorten",
 security_group_locks,,Locks,Sloten,
 security_group_locks_subtitle,,Door and gate locks,Deur- en poortsloten,
 security_group_motion,,Motion,Beweging,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,Deur openen,
 universal_vacuum_dock,,Dock,Naar laadstation,
 universal_start,,Start,Starten,
 universal_pause,,Pause,Pauzeren,
-universal_stop,,Stop,Stoppen,
 universal_locate,,Locate,Lokaliseren,
 universal_room_number,,Room %1$d,Kamer %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,Optionele aangepaste weergavenaam,
 core_media_paused_track,,Paused: %1$s,Gepauzeerd: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d procent,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,Huidige luchtvochtigheid,
 core_tank_water_level,,Tank / water level,Reservoir- / waterniveau,
 core_pm25,,PM2.5,"PM2,5",
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,Luchtreinigers,
 cr_climate_humidifiers,,Humidifiers,Luchtbevochtigers,
 cr_temperature_sensors,,Temperature sensors,Temperatuursensoren,
 cr_devices_active,,Devices active,Actieve apparaten,
-cr_active_of_total,,%1$d of %2$d active,%1$d van %2$d actief,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,Geen zoekopdracht · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,Zoeken inklappen,
 cr_expand_search,,Expand search,Zoeken uitklappen,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","HKI 7 verschijnt nu op Android Auto. Het autoscherm toont een raster van uw snelle acties met hun huidige status, en een tik voert ze uit. Android Auto tekent de eigen sjablonen van Google en verbergt alles voorbij de limiet die het stelt terwijl de auto rijdt, zodat het een korte lijst toont die u beheert in plaats van uw dashboard.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","Er is nu een Wear OS-app. Het toont uw snelle acties met de livestatus en uw onderliggende kamers, en praat rechtstreeks met Home Assistant, zodat het blijft werken als uw telefoon zich in een andere kamer bevindt.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","Het instellen van het horloge kost niets. Uw telefoon geeft het serveradres, een token, uw snelle acties en uw kamers door, zodat u helemaal niet hoeft in te loggen op het horloge.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Nieuw: Instellingen › Android Auto & Wear OS. Kies het handjevol spullen dat je binnen handbereik wilt hebben vanuit de auto en vanaf je pols, elk met een eigen naam, icoontje en tikactie, weergegeven of verborgen per oppervlak. De lijst is van u en niet van een dashboard, dus u kunt niet van dashboard wisselen.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Familietoestemmingen zijn van toepassing op de auto en het horloge. Een beperkte entiteit verschijnt nooit in de picker, bereikt nooit het horloge en stopt met werken in de auto zodra de toegang wordt ingetrokken.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Instellingen waarschuwt u wanneer een snelle actie niets zou doen buiten het dashboard. Apparaten zonder eenduidige 'one-tap'-betekenis, zoals een slot of een alarmpaneel, vragen je om Toggle of een Home Assistant-actie te kiezen in plaats van een richting te raden terwijl je rijdt.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Het horloge kan ook zelfstandig inloggen, bijvoorbeeld als HKI 7 niet aan de telefoon is. Alleen het Home Assistant-adres wordt op het horloge getypt. De inlogpagina wordt geopend in de browser van uw telefoon, dus uw wachtwoord blijft daar staan.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Je snelle acties bestaan ook uit een horlogetegel, één veegbeweging vanaf de wijzerplaat zonder dat je een app hoeft te openen, en een wijzerplaatcomplicatie die de status van de eerste in één oogopslag laat zien.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","De horloge-app volgt Home Assistant live terwijl een scherm aanstaat, zodat iets dat aan de muur wordt geschakeld, op je pols beweegt terwijl je ernaar kijkt.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","Een tweede horlogetegel regelt één thermostaat vanaf je pols. Kies welke onder Instellingen, Android Auto en Wear OS.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","Je horloge kan zijn eigen batterij melden aan Home Assistant, zodat het daar een apparaat wordt en de batterij automatiseringen kan aansturen. Uit totdat u hem inschakelt en de batterij het enige is dat wordt verzonden.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,"Als u van Home Assistant-server op uw telefoon wisselt, beweegt het horloge nu mee.",don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","Nieuw: Instellingen › Android Auto & Wear OS. Kies het handjevol spullen dat je binnen handbereik wilt hebben vanuit de auto en vanaf je pols, elk met een eigen naam, icoontje en tikactie, weergegeven of verborgen per oppervlak. De lijst is van u en niet van een dashboard, dus u kunt niet van dashboard wisselen.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","Familietoestemmingen zijn van toepassing op de auto en het horloge. Een beperkte entiteit verschijnt nooit in de picker, bereikt nooit het horloge en stopt met werken in de auto zodra de toegang wordt ingetrokken.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","Instellingen waarschuwt u wanneer een snelle actie niets zou doen buiten het dashboard. Apparaten zonder eenduidige 'one-tap'-betekenis, zoals een slot of een alarmpaneel, vragen je om Toggle of een Home Assistant-actie te kiezen in plaats van een richting te raden terwijl je rijdt.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7 controleert nu een opgeslagen Home Assistant sessie voordat de REST-, WebSocket- en push-verbindingen worden gestart. Geweigerde inloggegevens worden één keer op een gecoördineerde manier vernieuwd of u kunt opnieuw inloggen, in plaats van voldoende gelijktijdige authenticatiefouten te veroorzaken om de IP-ban van Home Assistant te activeren.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.","Een 403 Forbidden-reactie onderbreekt nu de verbindings- en telemetriepogingen zonder uw opgeslagen login te verwijderen, en verwijst u naar de IP-ban- of reverse-proxy-instellingen van Home Assistant in plaats van dat er een JSON-fout wordt weergegeven.",don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,"Lange begroetingen en paginatitels krimpen nu tot de ruimte naast mensen en statusindicatoren terwijl ze op één regel blijven. Hierdoor worden de laatste letters die op smalle schermen op een tweede rij worden gewikkeld, gefixeerd.",
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.","Opgelost dat de Energie-detailweergaven (Zon, Elektriciteit, Gas, Water, Stadsverwarming, Accu) hun kaarten tegen elkaar aan tekenden zonder koppen. Productie, Voorspelling, Omvormers en de rest gingen schuil achter de kaart eronder; de kaarten houden nu hun koppen en de gebruikelijke tussenruimte.",
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*","Opgelost dat Ouderlijk toezicht niet meer opsloeg. Een verouderde HKI 7 Cloud-component weigert de lijsten Zichtbaar en Onzichtbaar, waardoor het hele beleid mislukte; de rechten worden nu wel opgeslagen en de melding vertelt dat de component moet worden bijgewerkt. Die lijsten filteren alleen entiteitenlijsten zoals de algemene zoekfunctie — een knop op een gezinsdashboard blijft zichtbaar tenzij die voor die persoon expliciet is verborgen.*",don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,* HKI 7 Cloud Component-integratie vereist.,don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.","De dashboards Kamers, Klimaat, Beveiliging, Energie en Batterij benutten tablets en foldables nu beter. Grote kaarten volgen de indeling met één, twee of drie kolommen van Start en kamerdetails, terwijl compacte tegels zich automatisch aanpassen zonder te krap te worden. Kaarten voor Klimaat, Beveiliging en Energie gebruiken op brede schermen een hoogtebewuste masonry-indeling, zodat onder kortere kaarten geen grote lege ruimtes meer ontstaan.",
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.","De dashboards Kamers, Klimaat, Beveiliging, Energie en Batterij benutten tablets en foldables nu beter. Grote kaarten volgen de indeling met één, twee of drie kolommen van Start en kamerdetails, terwijl compacte tegels zich automatisch aanpassen zonder te krap te worden. Kaarten voor Klimaat, Beveiliging en Energie gebruiken op brede schermen een hoogtebewuste masonry-indeling, zodat onder kortere kaarten geen grote lege ruimtes meer ontstaan.",
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,"Statusgekleurde pictogrammen op entiteitsknoppen en kop-/statuspillen behouden hun herkenbare kleur, maar worden automatisch lichter of donkerder als ze anders wegvallen tegen het huidige thema.",
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*","Als je tijdens de onboarding een familiedashboard kiest, wordt deze installatie daarop geabonneerd. Wijzigingen van de eigenaar worden gepubliceerd bij Opslaan of Gereed, actieve clients worden direct bijgewerkt en offline clients worden bijgewerkt zodra ze weer openen. Niet-beheerders kunnen geen dashboards maken of dupliceren totdat de app volledig wordt gereset.*",
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*","Tijdens de dashboardconfiguratie in de onboarding kun je nu een lokale, Google Drive- of Home Assistant-back-up herstellen. Nieuwe back-ups in Google Drive en Home Assistant krijgen consistente, duidelijke namen met de appversie en aanmaakdatum.*","don't translate Home Assistant, Google Drive"
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,Verbonden,
 tidyshop_status_error,,The last sync did not go through.,De laatste synchronisatie is niet gelukt.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,De laatste synchronisatie is niet gelukt: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,Dit apparaat is verwijderd van de familieserver.,
-tidyshop_lists_found,,%1$d lists,%1$d lijsten,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,Vernieuwen,
 tidyshop_lists_title,,Lists,Lijsten,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",Wat dit apparaat kan bereiken en wat het met elk apparaat kan doen,
@@ -982,7 +963,6 @@ core_last_seen_days,one,Last seen %1$d day ago,Laatst gezien: %1$d dag geleden,a
 core_last_seen_days,other,Last seen %1$d days ago,Laatst gezien: %1$d dagen geleden,app fills in %1$d — keep them
 core_last_seen_weeks,one,Last seen %1$d week ago,Laatst gezien: %1$d week geleden,app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,Laatst gezien: %1$d weken geleden,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 geavanceerd stenoblok (ongewijzigd gehouden),
 dlg_24_hour_format,,24-Hour Format,24-uursformaat,
 dlg_action_count,,%1$s action,%1$s actie,app fills in %1$s — keep them
 dlg_action,,Action,Actie,
@@ -999,9 +979,7 @@ dlg_add_button,,Add button,Knop toevoegen,
 dlg_add_custom_buttons,,Add Custom Buttons,Aangepaste knoppen toevoegen,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Voeg nog %1$s toe voor een volledige rij.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Toevoegen aan %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,Geavanceerd,
 dlg_advanced_action_data_json,,Advanced action data (JSON),Geavanceerde actiegegevens (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s geavanceerde stenoblokken (ongewijzigd gebleven),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,Alarmentiteiten,
 dlg_alarm_pending,,Alarm pending,Alarm wordt ingeschakeld,
 dlg_alignment,,Alignment,Uitlijning,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,Inschakelen annuleren,
 dlg_change,,Change,Wijzigen,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,Kies een kant wanneer de badgebalk gesplitst is,
 dlg_choose_a_state,,Choose a state,Kies een status,
-dlg_condition,,Condition,Voorwaarde,
 dlg_condition_is,,Is,Is,
 dlg_condition_is_not,,Is not,Is dat niet het geval?,
 dlg_condition_state,,State,Status,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,Zichtbaar,
 dlg_choose_person,,Choose person,Kies persoon,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,Komt overeen met de aangemelde Home Assistant-gebruiker. Deze regel gaat mee met een gedeeld dashboard.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,Zichtbaarheid per persoon vereist de HKI 7 Cloud-component. Installeer deze om hier Home Assistant-gebruikers te kiezen.,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,Overeenkomst,
-dlg_vis_match_all,,All rules,Alle regels,
-dlg_vis_match_any,,Any rule,Elke regel,
 dlg_vis_or,,OR,OF,
 dlg_vis_time_schedule,,Time schedule,Tijdschema,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,Kies voor een visueel Home Assistant-blok,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,Klimaatoverzicht,
 dlg_close,,Close,Sluiten,
 dlg_confirm,,Confirm,Bevestigen,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,Bestuurt %1$s light%2$s in dit profiel.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,Afteltimer,
 dlg_create_a_flow,,Create a flow,Flow maken,
 dlg_current,,Current %1$s%%,Huidig: %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,Aangepaste knoppen,
 dlg_custom_value,,Custom %1$s,Aangepast %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,Aangepaste naam,
 dlg_custom_seconds,,Custom seconds,Aangepaste seconden,
-dlg_custom_state,,Custom state...,Aangepaste status…,
+dlg_custom_state,,Custom state…,Aangepaste status…,
 dlg_date,,Date,Datum,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s dag%2$s tot %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,Automatisering verwijderen?,
 dlg_delete,,Delete,Verwijderen,
 dlg_description,,Description,Beschrijving,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,Vooruit,
 dlg_from,,From %1$s,Van %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,Van-status,
 dlg_full_day_name,,Full Day Name,Volledige dagnaam,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s groepslicht%2$s gepauzeerd voor handmatige bediening.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,Koptekst uiterlijk,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),Aangepaste kleur koptekst (#RRGGBB),
 dlg_header_pill,,Header pill,Hoofd pil,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Importeer alleen kamers die nog niet zijn bewerkt, of bouw alles opnieuw op. Bij het opnieuw opbouwen worden alle bewerkte kamers en verdiepingen verwijderd voordat ze helemaal opnieuw worden geïmporteerd.",
 dlg_import_unedited,,Import unedited,Onbewerkt importeren,
 dlg_interactions,,Interactions,Interacties,
-dlg_is,, is,is,keep the space at the start/end
-dlg_items,,%1$s items,%1$s artikelen,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,Laatste run %1$s,app fills in %1$s — keep them
 dlg_left,,Left,Links,
 dlg_left_side_overflows_right,,Left side overflows right,De linkerkant loopt over naar rechts,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,Kamerklimaat,
 dlg_room_name,,Room name,Naam kamer,
 dlg_run_mode,,Run mode,Uitvoermodus,
 dlg_running_state_entity,,Running-state entity,Entiteit met actieve status,
-dlg_s_are,,s are,s zijn,
 dlg_save,,Save,Opslaan,
 dlg_save_in_home_assistant,,Save in Home Assistant,Opslaan in Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,Direct opgeslagen in de native automatisering,
-dlg_scheduled,,Scheduled,Gepland,
 dlg_search_actions,,Search actions,Zoekacties,
 dlg_search_automations,,Search automations,Zoekautomatiseringen,
 dlg_season,,Season,Seizoen,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,Water: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,Water,
 dlg_weather_details,,Weather details,Weerdetails,
 dlg_weather_entities,,Weather entities,Weerentiteiten,
-dlg_when,,When,Wanneer,
 dlg_when_and_if_then,,When · And if · Then,Wanneer · En als · Dan,
 dlg_widget_width,,Widget width,Widgetbreedte,
 dlg_wind,,Wind,Wind,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,Live brontegels,
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,Elektriciteitstotalen en verbruik,
 energy_extra_card_home_battery,,Home battery,Thuisaccu,
 energy_extra_card_gas_usage,,Gas usage,Gasverbruik,
-energy_extra_card_city_heating_usage,,City-heating usage,Gebruik van stadsverwarming,
 energy_extra_card_water_usage,,Water usage,Waterverbruik,
 energy_extra_card_device_energy_bars,,Device energy bars,Energie per apparaat,
 energy_extra_select_energy_cards,,Select energy cards,Energiekaarten kiezen,
@@ -1581,7 +1546,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,Er worden geen gebeurtenissen bijgehouden,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,Kies welke entiteiten hier verschijnen in Instellingen ›Delen met gezin › Evenementen.,
 events_not_configured_member,,Your family admin decides which entities appear here.,Uw gezinsbeheerder bepaalt welke entiteiten hier verschijnen.,
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,De gebeurtenistijdlijn heeft HKI 7 Cloud %1$s nodig.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,Kies entiteiten,
 events_no_matches,,No matching events,Geen overeenkomende evenementen,
 events_loading,,Loading events…,Gebeurtenissen laden…,
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,begon te spelen,
 event_verb_paused,,was paused,werd gepauzeerd,
 event_verb_stopped,,stopped,gestopt,
 event_verb_generic,,changed to %1$s,gewijzigd in %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 geavanceerd stenoblok (ongewijzigd gehouden),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f kWh eigen verbruik (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f van %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24-uursformaat,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.","Een snel, automatisch opgebouwd dashboard voor Home Assistant\nLaten we verbinding maken met je server.",don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.","Een modern, touch-first Android-dashboard en aanvulling voor Home Assistant.",don't translate Home Assistant
 ui_about_6b21fb7,,About,Over,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,Bescherming tegen accidentele aanraking,
 ui_account_85dfa32,,Account,Account,
-ui_action_49924bc,,%1$s action,%1$s actie,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,Actie,
-ui_action_data_e5a7704,,Action data,Actiegegevens,
-ui_action_data_object_8850c05,,Action data object,Actiegegevensobject,
-ui_action_details_d623b1c,,Action details,Actiedetails,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s actief,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s actief,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,Actief,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • ACTIEF,app fills in %1$s — kee
 ui_active_connection_54db7a1,,Active connection,Actieve verbinding,
 ui_activity_81c0d91,,Activity,Activiteit,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,Activiteitsindicatie en inklappen,
-ui_adapt_now_c30eb08,,Adapt now,Nu aanpassen,
 ui_adaptive_lighting_7587880,,Adaptive lighting,Adaptieve verlichting,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Adaptive Lighting,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Adaptieve verlichting is niet beschikbaar,
 ui_add_016df71,,Add (%1$s),Toevoegen (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,Voeg 4 tot 10 entiteitsknoppen toe aan de navigatiebalk van dit dialoogvenster.,
 ui_add_61cc55a,,Add,Toevoegen,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,Voeg elk diagram in deze stapel toe en bewerk het,
-ui_add_at_least_one_step_3620909,,Add at least one step,Voeg minimaal één stap toe,
-ui_add_button_3d7db43,,Add button,Knop toevoegen,
 ui_add_camera_cf03528,,Add Camera,Camera toevoegen,
 ui_add_carrier_device_7945283,,Add carrier device,Vervoerdersaccount toevoegen,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","Huidig netwerk ""%1$s"" toevoegen",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,Aangepaste knoppen toevoegen,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,Aangepaste camera-URL toevoegen,
 ui_add_entities_333152e,,Add entities,Voeg entiteiten toe,
 ui_add_entity_f99dc1d,,Add entity,Voeg entiteit toe,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Voeg Home Assistant toe,don't 
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Home Assistant-instantie toevoegen,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,Voeg individuele watermeters toe om hun verbruik te vergelijken.,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,Voeg nog %1$s toe voor een volledige rij.,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,Voeg één gerichte kaart toe,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,Entiteiten toevoegen of bewerken,
 ui_add_parcel_82c0bf8,,Add parcel,Pakket toevoegen,
 ui_add_parcel_bde8afb,,Add Parcel,Pakket toevoegen,
 ui_add_room_5a95991,,Add Room,Kamer toevoegen,
 ui_add_sensors_d6df16f,,Add sensors,Voeg sensoren toe,
-ui_add_to_cd52e85,,Add to %1$s,Toevoegen aan %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,Widget toevoegen,
 ui_add_widget_dd4416e,,Add widget,Widget toevoegen,
 ui_adding_ffb2e62,,Adding…,Toevoegen…,
 ui_admin_b38222e,,%1$s (admin),%1$s (beheerder),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Beheerfuncties voor je Home Assistant-server,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,Geavanceerd,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),Geavanceerde actiegegevens (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s geavanceerde stenoblokken (ongewijzigd gebleven),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,Alleen esthetische veranderingen,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,Accounts per vervoerder samenvoegen,
 ui_agree_ee68d34,,Agree,Akkoord,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,Luchtreinigers,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.",Luchtreinigers zijn ventilatorentiteiten in Home Assistant en kunnen dus niet automatisch worden gedetecteerd. Selecteer de jouwe hier.,don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,luchtfase,
 ui_alarm_25f8c55,,Alarm,Alarm,
-ui_alarm_entities_b462ba5,,Alarm entities,Alarmentiteiten,
 ui_alarm_pending_e2c04aa,,Alarm pending,Alarm wordt ingeschakeld,
 ui_alarm_triggered_641ff6f,,Alarm triggered,Alarm geactiveerd,
 ui_alarm_unavailable_867909b,,Alarm unavailable,Alarm niet beschikbaar,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Android-loca
 ui_animated_icons_aa39cfe,,Animated icons,Geanimeerde pictogrammen,
 ui_animation_62afd21,,Animation,Animatie,
 ui_announced_letter_3a7ac05,,Announced letter,Aangekondigde brief,
-ui_any_state_c7274cb,,Any state,Elke status,
 ui_appearance_41def7a,,Appearance,Weergave,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","Geldt voor alle dashboardknoppen, widgets, stapels, kamers en kaarten.",
-ui_apply_cfea419,,Apply,Toepassen,
 ui_archived_eddc813,,Archived,Gearchiveerd,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,Weet je zeker dat je de batterijconfiguratie wilt wissen?,
 ui_armed_32caa31,,Armed,Ingeschakeld,
 ui_armed_away_6834abf,,Armed away,Ingeschakeld: afwezig,
 ui_armed_home_c8d0b44,,Armed home,Ingeschakeld: thuis,
 ui_armed_night_80659bd,,Armed night,Ingeschakeld: nacht,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,Inschakelen over %1$s seconden,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,Beeldverhouding,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,Beeldverhouding gebruikt door elke stream,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,Astronomisch · tik of veeg,
 ui_at_target_6a8dbb5,,At target,Op doel,
 ui_auto_c614ba7,,Auto,Automatisch,
 ui_auto_dashboard_c7a509a,,Auto dashboard,Automatisch dashboard,
 ui_auto_discovered_e0643da,,Auto-discovered,Automatisch ontdekt,
-ui_auto_generate_0f86c24,,Auto Generate,Automatisch genereren,
 ui_auto_generate_1502534,,Auto generate,Automatisch genereren,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.",Automatisch genereren is een eenmalig startpunt. De startpagina begint in beide modi leeg en je kunt Home Assistant-gegevens later opnieuw importeren vanuit afzonderlijke weergaven.,don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,Automatisch + %1$s handmatig,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,Automatisch / geen,
-ui_auto_scan_150eb4b,,Auto-scan,Automatische scan,
 ui_auto_unavailable_33737ba,,Auto / unavailable,Automatisch / niet beschikbaar,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,Automatische cloudback-up,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,Automatische configuratie: alleen percentagesensoren van batterijklasse zijn inbegrepen.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,Automatische lokale cloudback-up,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,Automatische pagina- en overgangsstijl,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","Maakt dagelijks automatisch een back-up van je dashboard- en weergave-instellingen naar je eigen Home Assistant, zodat je ze op elk moment kunt herstellen. Vereist de aangepaste component HKI 7 Cloud (installeer deze via HACS).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,Automatisering,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n","automatiseringen, zelfs wanneer de app gesloten is of niet wordt gebruikt.\n\n",\n = line break
 ui_autoplay_95619b5,,Autoplay,Automatisch afspelen,
 ui_average_93a8018,,average,gemiddeld,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,Achtergrondlocatie,
 ui_background_notifications_563a463,,Background notifications,Achtergrondmeldingen,
 ui_background_usage_fd8ed73,,Background Usage,Achtergrondgebruik,
 ui_backing_up_f600558,,Backing up…,Een back-up maken…,
-ui_backspace_88d130a,,Backspace,Backspace,
 ui_backup_and_restore_a593246,,Backup and Restore,Back-up maken en herstellen,
 ui_backup_dd96994,,Backup,Back-up,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","Back-ups bevatten dashboard, uiterlijk, screensaver, camera-pop-up en apparaat-camera-configuratie. Verbindingsgegevens, app-machtigingen, locatiestatus en meldingsgeschiedenis zijn niet inbegrepen.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,Indeling van de badgebalk,
 ui_bars_ad5fb3b,,Bars,Staven,
-ui_batt_679d0aa,,Batt,Batterij,
 ui_batteries_0970f9d,,Batteries,Batterijen,
 ui_battery_4a9be04,,Battery,Batterij,
-ui_battery_74dff99,,Battery: %1$s,Batterij: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,batterij-aandacht,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Alleen Battery+ / Battery Notes,
-ui_battery_energy_25638f8,,battery-energy,batterij-energie,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s batterij-entiteiten zichtbaar,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,batterij vullen,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,BATTERIJSTATUS,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,BATTERY+-STATUS,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,Het batterijniveau is gezond,
 ui_battery_levels_7c61b65,,Battery Levels,Batterijniveaus,
 ui_battery_optimization_7676ca5,,Battery Optimization,Batterijoptimalisatie,
-ui_battery_orbit_9aa5d8c,,battery-orbit,batterij-baan,
 ui_battery_rules_be75b3c,,Battery rules,Batterijregels,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),Batterijsensor (optioneel),
 ui_behavior_70cb647,,Behavior,Gedrag,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,Camera,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,Beeldverhouding camera,
 ui_camera_display_20a9c82,,Camera display,Cameraweergave,
 ui_camera_feed_cc1f19e,,Camera Feed,Camerafeed,
-ui_camera_page_6b1987b,,camera_page,camera_pagina,
 ui_camera_stack_645ea0f,,Camera Stack,Camerastapel,
 ui_camera_url_0eebe87,,Camera URL,Camera-URL,
 ui_cameras_d3daff3,,Cameras,Camera’s,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,Kan de server niet bereiken,
 ui_cancel_77dfd21,,Cancel,Annuleren,
-ui_cancel_arming_5d383c8,,Cancel arming,Inschakelen annuleren,
 ui_card_4d4ce73,,Card,Kaart,
 ui_card_data_4a42176,,Card & data,Kaart & gegevens,
 ui_card_entities_e548a55,,Card & entities,Kaart en entiteiten,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,Con
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,Controleren op de HKI 7 Cloud-component...,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,Kiezen,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,Kies een andere server,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,Kies een kant wanneer de badgebalk gesplitst is,
-ui_choose_a_state_7ab7191,,Choose a state,Kies een status,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,Kies voor een visueel Home Assistant-blok,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,Kies actie,
-ui_choose_an_action_e82323b,,Choose an action,Kies een actie,
-ui_choose_an_entity_00fd1cc,,Choose an entity,Kies een entiteit,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,Kies eerst een entiteit,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,Kies een uitgebreide of compacte dashboardkop,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,Kies avatarafbeelding,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,Kies tussen de volledige koptekst en een compacte navigatiebalk,
-ui_choose_entity_31b0424,,Choose entity,Kies entiteit,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,Kies hoe deze telefoon of tablet wordt weergegeven in Home Assistant,don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,Kies icoon,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,Kies inbegrepen kaarten en gedeelde entiteitsoverschrijvingen,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,Kies persoonsentiteit,
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,Kies de klimaatweergave en optionele entiteitsoverschrijvingen,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,Kies de energieweergave en overschrijf indien nodig de entiteiten ervan,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,Kies de entiteit en kaartinhoud,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,Kies de Home Assistant-entiteiten die de live-indicatoren van deze kamer aansturen. Indicatoren verschijnen alleen als ze actief zijn.,don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,Kies de Home Assistant zoals weergegeven in HKI 7,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,Kies het speler- en dashboardlabel,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,Kies het profiel voor deze lamp,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,Kies de sensoren samen uitgezet,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,Kies de bron en wanneer een batterij als bijna leeg wordt beschouwd,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","Kies wat tikken, dubbeltikken en vasthouden moet doen",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,Kies wat deze actie moet controleren,
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,Kies wat deze badge samenvat,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,Kies wat deze headerpil laat zien,
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,Kies waar je de dashboardconfiguratie wilt herstellen.,
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,Kies of deze persoon in de Home-header verschijnt,
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,Kies welke profielen deze widget kan beheren,
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,Selectie wissen,
 ui_climate_4857860,,Climate,Klimaat,
 ui_climate_cards_f4996fd,,Climate Cards,Klimaatkaarten,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,Klimaatapparaten worden automatisch gevonden; voeg hier extra entiteiten toe als deze ontbreken.,
-ui_climate_dialog_control_add9f2b,,Climate dialog control,Bediening in klimaatdialoog,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,Klimaatbronnen hebben voorrang en gebruiken de kenmerken current_temperature en current_humidity.,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,Klimaatkaarten in stapel,
-ui_climate_summary_4686577,,Climate summary,Klimaatoverzicht,
 ui_climatedooropen_026f1c8,,climateDoorOpen,klimaatDeurOpen,
 ui_climatehouse_9c0637a,,climateHouse,klimaatHuis,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,klimaatVensterOpen,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,Kolommen,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,Combineer meerdere accounts van dezelfde vervoerder in één tabblad en pakketlijst.,
 ui_comfortpulse_100b63b,,comfortPulse,comfortPulse,
 ui_community_source_716abd9,,Community source,Communitybron,
-ui_compact_1df39aa,,Compact,Compact,
 ui_compact_header_50275e8,,Compact header,Compacte koptekst,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","De compacte modus verbergt de linkerkopbal, personen, ondertitel-/statusinformatie en kamertellers. Veeg omlaag op de compacte balk om Zoeken, Stromen, Bewerken en Instellingen te openen.",
 ui_compact_tile_height_78b57a3,,Compact tile height,Compacte tegelhoogte,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s geconfigureerd licht%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,Bevestigen,
 ui_connect_b65463c,,Connect,Verbinden,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,Verbonden via Home Assistant Cloud,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,Verbonden via je externe Home Assistant-adres,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,Bediening,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,Bepaal hoe accounts tabbladen en lijsten worden,
 ui_control_layout_4c3b047,,Control layout,Bedieningsindeling,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,Bedieningselementen en geschiedenissensoren die door het dialoogvenster worden gebruikt,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,Bestuurt %1$s light%2$s in dit profiel.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,Koelen,
 ui_copy_af74f7c,,Copy,Kopiëren,
 ui_copy_dashboard_2ea354e,,Copy dashboard,Dashboard kopiëren,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,Kan %1$s niet bereiken,app fills 
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Je Home Assistant-server is niet bereikbaar.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,Afteltimer,
 ui_create_6e157c5,,Create,Maken,
-ui_create_a_flow_11b4415,,Create a flow,Flow maken,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,Maak een apart dashboard. Automatisch genereren wordt één keer geïmporteerd en wordt vervolgens bewerkbaar; Start Leeg houdt alleen personen beschikbaar.,
 ui_create_custom_page_d1f53e7,,Create custom page,Aangepaste pagina maken,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Gemaakt door Jimz011 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Gemaakt door Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","Gemaakt door Jimz011 met behulp van AI-ondersteunde ontwikkelingstools. Productsturing, ontwerpkeuzes, testen en verantwoordelijkheid voor de uitgebrachte app blijven bij de maker van het project.",
 ui_created_openly_1cc16d4,,Created openly,Openlijk gemaakt,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","Maakt een volledige kopie van ""%1$s"", inclusief alle kamers, widgets en pagina-instellingen. De kopie wordt aan je dashboards toegevoegd zonder ernaartoe te schakelen.",app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,Cruciaal – binnenk
 ui_current_4fc0e2b,,Current,Huidig,
 ui_current_88a0a02,,%1$s° current,Huidig: %1$s°,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,Huidige lading,
-ui_current_e4ef83d,,Current %1$s%%,Huidig: %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,Actueel weer,
 ui_currently_loaded_69ef6fb,,Currently loaded,Momenteel geladen,
 ui_custom_081ae3f,,Custom,Aangepast,
-ui_custom_buttons_c580449,,Custom buttons,Aangepaste knoppen,
 ui_custom_camera_ada9096,,Custom Camera,Aangepaste camera,
 ui_custom_camera_url_8191b15,,Custom camera URL,Aangepaste camera-URL,
-ui_custom_ed17691,,Custom %1$s,Aangepast %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,Aangepaste entiteiten,
-ui_custom_name_6af17c2,,Custom name,Aangepaste naam,
 ui_custom_order_a7a5984,,Custom order,Eigen volgorde,
-ui_custom_seconds_7467e28,,Custom seconds,Aangepaste seconden,
-ui_custom_state_378153b,,Custom state...,Aangepaste status…,
 ui_custom_url_9c155e9,,Custom URL,Aangepaste URL,
 ui_customize_device_energy_b754bb5,,Customize device energy,Pas de energie van het apparaat aan,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,Pas topconsumenten aan,
 ui_customize_water_devices_81ce5f6,,Customize water devices,Pas waterapparaten aan,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,Dagelijkse back-up is actief,
 ui_dashboard_d87f47b,,Dashboard,Dashboard,
 ui_dashboard_header_36d8656,,Dashboard header,Dashboardkop,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","Dashboards, visuele stijl en dagelijkse navigatie",
 ui_data_series_e5977fb,,Data series,Gegevensreeksen,
 ui_data_sources_dadd6ac,,Data sources,Gegevensbronnen,
-ui_date_eb9a4bc,,Date,Datum,
-ui_datetime_f1e5baf,,DateTime,DatumTijd,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s dag%2$s tot %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,Verlagen,
 ui_default_808d7dc,,Default,Standaard,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,Standaardeffect per type,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,Standaardweerentiteit,
 ui_defrosting_c3b2817,,Defrosting,Ontdooien,
 ui_delete_0c6013a,,"Delete ""%1$s""?","""%1$s"" verwijderen?",app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,%1$s verwijderen?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,Automatisering verwijderen?,
 ui_delete_f6fdbe4,,Delete,Verwijderen,
 ui_delete_floor_07c4a91,,Delete floor,Verdieping verwijderen,
 ui_delivered_eea956c,,Delivered,Bezorgd,
 ui_demo_mode_a85b728,,Demo mode,Demomodus,
-ui_description_55f8ebc,,Description,Beschrijving,
 ui_details_dc3decb,,Details,Details,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,Gedetecteerde koolstofintensiteit,
-ui_device_8c01559,,Device: %1$s,Apparaat: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,Apparaat,
 ui_device_details_39c277d,,Device details,Apparaatgegevens,
 ui_device_details_eb36018,,DEVICE DETAILS,DETAILS VAN HET APPARAAT,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,Energie per apparaat,
 ui_device_helpers_6a8b199,,Device & helpers,Apparaat en helpers,
 ui_device_name_79d7a15,,Device name,Apparaatnaam,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,Apparaattracker en geocodeerde locatie,
-ui_devices_728190e,,devices,apparaten,
 ui_devices_df485c8,,Devices,Apparaten,
 ui_dialog_control_63e18cf,,Dialog control,Dialoogbesturing,
-ui_direction_5a47d4d,,Direction —,Richting —,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,Batterijoptimalisatie uitschakelen,
 ui_disarmed_aaa4d9e,,Disarmed,Uitgeschakeld,
 ui_discovered_acbb9e0,,Discovered,Ontdekt,
 ui_dismiss_70afe9e,,Dismiss,Sluiten,
-ui_display_574ff9b,,Display,Weergave,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Weergave, gekoppelde entiteiten en dialoogindeling",
-ui_display_mode_627bc30,,Display mode,Weergavemodus,
-ui_display_order_5f1293a,,Display order,Weergavevolgorde,
 ui_done_e9b450d,,Done,Klaar,
 ui_door_locked_4b46012,,Door\nLocked,Deur\nVergrendeld,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Deur\nOpen,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Deursensor (kleurt de vergrendelingskaart rood wanneer de deur open is),
-ui_door_sensors_a7bb309,,Door sensors,Deursensoren,
 ui_double_tap_a268e89,,Double tap,Dubbeltikken,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,Sleep horizontaal over de volledige knop,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,Sleep om de volgorde te wijzigen. Gebruik de oogknop om een item te verbergen of in te plannen wanneer het wordt weergegeven.,
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,Sleep om de volgorde in te stellen waarin de kaarten onder het huis verschijnen in de Energieweergave.,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,Sleep om de volgorde te bepalen waarin thermostaten en airco’s op de klimaatpagina verschijnen.,
 ui_drying_7ea61a9,,Drying,Aan het ontvochtigen,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,Elke groep beheert een deel van deze pagina,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","Elke woning behoudt zijn eigen login, dashboard, notificatieverbinding en locatieregistratie",
 ui_edit_5301648,,Edit,Bewerken,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,Totaal elektriciteit,
 ui_elevation_a514da1,,Elevation,Hoogte,
 ui_empty_3159fe4,,Empty,Leeg,
 ui_empty_bin_0cbe2d7,,Empty bin,Lege bak,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,Lege bak: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),Lege bak (optionele fallback),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,Leeg iFrame — open de instellingen in de bewerkingsmodus en voer een webadres in.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,Lege markdown-widget: open de instellingen in de bewerkingsmodus om inhoud te schrijven.,
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,Energie,
 ui_energy_cards_c84abda,,Energy Cards,Energiekaarten,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Energietellers geïmporteerd uit het Energiedashboard van Home Assistant.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,Energiestapelkaarten,
-ui_energyscene_374cbbb,,energyScene,energieScène,
 ui_enter_a_pin_4e6a960,,Enter a PIN,Voer een pincode in,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,Voer een geldig JSON-object in,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,Voer handmatig een adres in,
-ui_enter_code_ab45ae5,,Enter code,Voer code in,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","Voer de HTTP-URL, het relatieve pad of de WebRTC-ID in (bijvoorbeeld poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","Voer de HTTP-URL, het relatieve pad of het WebRTC-pad in (bijvoorbeeld URL: poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,"Voer hetzelfde dataobject in dat Home Assistant toont in YAML. JSON wordt hier gebruikt, zodat waarden hun exacte type behouden.",don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,Entiteiten · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),Entiteiten (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,entiteiten,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","Entiteiten, uiterlijk en interacties",
 ui_entities_f7638a2,,Entities,Entiteiten,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,Entiteiten die activiteit of veiligheidstoestanden signaleren,
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","Entiteitspictogrammen gloeien zachtjes, draaien of pulseren terwijl het apparaat is ingeschakeld. Alleen actieve apparaten animeren.",
 ui_entity_integrations_852a3e0,,Entity integrations,Entiteitsintegraties,
-ui_entity_name_9543eb8,,Entity name,Naam van de entiteit,
 ui_entity_picture_0569c68,,Entity picture,Entiteitsfoto,
 ui_entity_unavailable_3974ddb,,Entity unavailable,Entiteit niet beschikbaar,
-ui_event_ad8919a,,Event,Evenement,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required",Elke bijdrage helpt en er is nooit betaling nodig,
 ui_everyday_navigation_e2f1711,,Everyday navigation,Dagelijkse navigatie,
 ui_everyone_c756f6a,,Everyone,Iedereen,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Exacte tekst of nummer gerapporteerd door Home Assistant,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,voorbeeld.com of https://…,
 ui_existing_camera_5fb3653,,Existing Camera,Bestaande camera,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,Demomodus afsluiten,
-ui_exit_full_screen_3d9afda,,Exit full screen,Volledig scherm sluiten,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","Bij afsluiten wordt de voorbeeldwoning verwijderd en keer je terug naar het welkomstscherm, waar je verbinding kunt maken met een echte Home Assistant-server.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,Verwachte bezorging,
 ui_expected_today_4af5600,,Expected today,Vandaag verwacht,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,Externe URL of Nabu Casa-URL,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,Delen met gezin,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,De instellingen voor 'Delen met gezin' worden beheerd door een Home Assistant-beheerder. Je kunt hieronder een dashboard gebruiken dat met je wordt gedeeld.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,Ventilator,
 ui_fan_modes_fbaa3df,,Fan & modes,Ventilator en modi,
 ui_fans_73d38db,,Fans,Ventilatoren,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,Haal klimaatentiteiten opnieuw op uit Home Assistant.,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,Firmware %1$s,app fills in %1$s — keep them
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,Vijf eenvoudige gebaren zijn alles wat je nodig hebt om HKI 7 te omzeilen.,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,Vast tabblad,
 ui_floor_7db82f7,,Floor,Verdieping,
-ui_floor_assignment_288a740,,Floor assignment,Verdiepingstoewijzing,
 ui_floor_name_e9d98d6,,Floor name,Verdiepingsnaam,
 ui_floor_settings_640cb8e,,Floor settings,Verdiepingsinstellingen,
-ui_flowphase_101d9f0,,flowPhase,stroomfase,
 ui_flows_1242655,,Flows,Flows,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,Gerichte groepen zorgen ervoor dat geavanceerde opties gemakkelijk te vinden zijn,
 ui_font_family_54a1848,,Font family,Lettertypefamilie,
 ui_font_size_ef89fc7,,Font size · %1$s%%,Lettergrootte · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,Lettertypen,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,Forceer een hoge vernieuwingsfrequentie,
-ui_forecast_528bc4b,,Forecast,Voorspelling,
 ui_forecast_entities_c950412,,Forecast entities,Prognose-entiteiten,
-ui_forget_selection_7864f34,,Forget selection,Vergeet selectie,
-ui_forward_ba4e722,,Forward,Vooruit,
-ui_from_ad3b521,,From %1$s,Van %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,Van-status,
 ui_full_changelog_ae838e7,,Full changelog,Volledige changelog,
 ui_full_controls_68749a5,,Full controls,Volledige controles,
-ui_full_day_name_25ab7ee,,Full Day Name,Volledige dagnaam,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),Volledige URL of een pad op je Home Assistant-server (bijvoorbeeld /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,Gas,
 ui_generating_your_rooms_01654a1,,Generating your rooms,Je kamers worden gegenereerd,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,Aan de slag,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.","Geef een luchtbevochtiger een ventilator / select / input_select om de snelheid ervan te regelen; de opties vervangen de moduschips van de luchtbevochtiger, en de modi verplaatsen zich naar de navigatiebalk van het dialoogvenster.",
 ui_glow_6ae5a62,,glow,gloed,
 ui_glowphase_748e6d6,,glowPhase,gloedfase,
-ui_glowpulse_9269294,,glowPulse,gloedPuls,
 ui_good_61dedcf,,Good,Goed,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,Ik heb het,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,"Oké, laten we het verkennen",
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,Grafiek %1$s · %2$s sensor%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,Grafiekstijl,
 ui_graphs_7839947,,Graphs,Grafieken,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,Rasterdichtheid en knoppresentatie,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","Rasterdichtheid, breedte en tegelvorm",
 ui_grid_phases_0a5eae5,,Grid & phases,Raster & fasen,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s groepslicht%2$s gepauzeerd voor handmatige bediening.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,Groepeer gerelateerde kaarten in één sectie,
 ui_guide_motion_579dcaf,,guide_motion,geleide_beweging,
 ui_guide_progress_6138614,,guide_progress,gids_vooruitgang,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$su,app fills in %1$s — keep them
 ui_header_31341c6,,Header,Dashboardkop,
 ui_header_appearance_40327c9,,Header appearance,Koptekst uiterlijk,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),Aangepaste kleur koptekst (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,Hoofd pil,
 ui_header_text_7f71314,,Header text,Koptekst,
 ui_header_text_f7593e7,,Header Text,Koptekst,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,Kopachtergrond-URL of pad,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s verborgen,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,Verborgen,
 ui_hidden_during_c0afbbc,,Hidden during,Verborgen tijdens,
 ui_hidden_rooms_f621ba4,,Hidden rooms,Verborgen kamers,
-ui_hidden_items_advanced_title,,Hidden items (advanced),Verborgen items (geavanceerd),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,Door komma's gescheiden lijst met knopentiteits-ID's of badge-/widget-ID's die specifiek voor deze persoon moeten worden verborgen. De ID van een knop is de entiteits-ID; de ID van een badge of widget wordt weergegeven in zijn eigen weergave-instellingen.,
 ui_hidden_views_3e16d85,,Hidden views,Verborgen uitzichten,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,Verberg bepaalde weergaven of kamers voor specifieke mensen om hun dashboard eenvoudig te houden. Dit is verbergen op UX-niveau – het beperkt niet wat ze in Home Assistant zelf kunnen doen.,don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,Verbindingsmelding verbergen,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears",Verberg deze badge of plan wanneer deze verschijnt,
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears",Verberg deze knop of plan wanneer deze verschijnt,
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,Hoge nauwkeurigheidsmodus,
 ui_history_90ccd64,,History,Geschiedenis,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","Hoe dit pictogram beweegt terwijl het apparaat actief is. ""Auto"" volgt de algemene instelling; de rest overschrijft het voor dit pictogram.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","HTTP-URL, relatief pad of WebRTC-naam (bijvoorbeeld URL: poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://voorbeeld.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,Luchtbevochtigers,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,Luchtbevochtigers worden automatisch gevonden vanuit het luchtbevochtigerdomein; voeg hier extra entiteiten toe als deze ontbreken.,
 ui_humidifying_5d5f6c5,,Humidifying,Aan het bevochtigen,
-ui_humidity_65adb9c,,Humidity,Luchtvochtigheid,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,Apparaten voor vochtregulering,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),Vochtigheidssensor (grafiek in Activiteit),
 ui_icon_716f63b,,Icon,Pictogram,
 ui_icon_animation_5b1faae,,Icon animation,Pictogramanimatie,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,Pictogramanimaties en effecten,
-ui_icon_eeaa97d,,Icon: %1$s,Pictogram: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,Pictogram en feedback,
 ui_icons_edb8f6c,,Icons,Pictogrammen,
 ui_identity_7e5a975,,Identity,Naam en pictogram,
 ui_identity_and_connection_bee53f8,,Identity and connection,Identiteit en verbinding,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","Identiteit, presentatie, indicatoren en onderhoud",
-ui_idle_cc1ebdd,,Idle,Inactief,
 ui_image_50e19fd,,Image,Afbeelding,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","Afbeeldingsstijl, grootte, vorm en achtergrond",
 ui_image_url_or_path_ddd8d74,,Image URL or path,Afbeeldings-URL of pad,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.","Importeer entiteiten die niet zijn bewerkt, of verwijder alle beveiligingsbewerkingen en importeer helemaal opnieuw.",
 ui_import_from_family_f9eb88d,,Import from family,Importeren uit familie,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.","Importeer alleen kamers en entiteiten die niet zijn bewerkt, of verwijder alle bewerkte kamers en verdiepingen en importeer alles helemaal opnieuw.",
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Importeer alleen kamers die nog niet zijn bewerkt, of bouw alles opnieuw op. Bij het opnieuw opbouwen worden alle bewerkte kamers en verdiepingen verwijderd voordat ze helemaal opnieuw worden geïmporteerd.",
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,Importeer sensoren met device_class batterij en unit_of_measurement %.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.","Importeer instellingen die niet zijn bewerkt, of verwijder alle energiebewerkingen en importeer helemaal opnieuw.",
 ui_import_unedited_4a58143,,Import unedited,Onbewerkt importeren,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.","Geïmporteerde stapels kunnen in de automatische modus niet worden verwijderd. Verberg in plaats daarvan de stapel, of neem het over/schakel over naar de handmatige modus om deze permanent te verwijderen.",
 ui_importing_820599d,,Importing…,Importeren…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Gebieden en entiteiten importeren vanuit Home Assistant…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s inkomend · %2$s uitgaand%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s inkomend · %2$s uitgaand,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,Onjuiste pincode,
 ui_increase_5a7fecf,,Increase,Verhogen,
 ui_individual_water_usage_21dd78c,,Individual water usage,Waterverbruik per apparaat,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,Instantienaam,
 ui_interactions_0b3583e,,Interactions,Interacties,
 ui_internal_url_acab9b2,,Internal URL,Interne URL,
 ui_interval_seconds_eaeeb46,,Interval seconds,Interval seconden,
-ui_is_c24d775,, is,is,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,Ronding van de hoeken van het artikel,
-ui_items_cabff0b,,%1$s items,%1$s artikelen,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.","Behoud bestaande bewerkingen, of verwijder alle batterijbewerkingen en importeer helemaal opnieuw.",
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","Behoud alleen de titel, de rechterkopbal en de Terug-knop als een pagina er een heeft.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,Houdt een verbinding met Home Assistant voor directe meldingen,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,Zorgt ervoor dat aanwezigheidsdetectie en zone-automatiseringen blijven werken. Android zou 'Altijd toestaan' moeten weergeven.,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Houdt de locatie van je apparaat bijgewerkt in Home Assistant,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/u,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Talen en raamwerken die door de Android-app worden gebruikt,
 ui_last_backup_05509f8,,Last backup %1$s,Laatste back-up %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,Laatste %1$su,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,Laatste run %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,Indeling,
 ui_leave_a_tip_5f90f10,,Leave a tip,Laat een fooi achter,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,Laat dit leeg om de Home Assistant-naam te gebruiken,don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,Koppel een snelheidsregelaar,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),Gekoppelde snelheidsregeling (optioneel),
 ui_live_65c821a,,Live,Live,
-ui_live_6990f01,,LIVE,LIVE,
-ui_live_indicators_11ef687,,Live indicators,Live-indicatoren,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,Live-stroomsensoren geïmporteerd uit de geconfigureerde Energy-apparaten van Home Assistant.,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,Acties laden…,
-ui_loading_actions_877bfd9,,Loading actions...,Acties laden...,
 ui_loading_camera_50a8065,,Loading camera…,Camera laden…,
-ui_loading_device_a3fda88,,Loading device...,Apparaat laden...,
+ui_loading_device_a3fda88,,Loading device…,Apparaat laden…,
 ui_local_file_576d5ac,,Local file,Lokaal bestand,
 ui_local_network_optional_42aba01,,Local network (optional),Lokaal netwerk (optioneel),
 ui_local_only_05ed059,,Local Only,Alleen lokaal,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),Uitloggen (Config behouden),
 ui_low_a124947,,Low,Laag,
 ui_low_ba7cae2,,%1$s low,%1$s laag,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s batterijen bijna leeg,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,Laag: plan een vervanging,
 ui_low_threshold_1ecfd8b,,Low threshold (%),Lage drempel (%),
-ui_lunar_phase_301b75e,,Lunar phase,Maanfase,
 ui_mail_92379cb,,Mail,Post,
 ui_maintenance_94de303,,Maintenance,Onderhoud,
 ui_manage_items_d854c4b,,Manage items,Beheer artikelen,
 ui_manage_order_411f2d9,,Manage order,Bestelling beheren,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,Beheerd door een beheerder,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,Handmatige configuratie: alleen geselecteerde entiteiten en apparaten worden weergegeven.,
-ui_map_ab478f3,,Map,Kaart,
-ui_map_c5cc79f,,Map: %1$s,Kaart: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),Kaartcamera (voor dialoog),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","Kaart-, statussensoren en besturingsbindingen",
 ui_map_unavailable_0ccd149,,Map unavailable,Kaart niet beschikbaar,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,Overeenkomende entiteiten worden automatisch toegevoegd per Home Assistant-apparaatklasse. Voeg hier eventuele ontbrekende of aangepaste entiteiten toe.,don't translate Home Assistant
-ui_media_0c77aee,,Media,Media,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,Media browsen is niet beschikbaar voor deze speler.,
-ui_media_library_b9c5845,,Media library,Mediabibliotheek,
-ui_media_players_a4b8cf2,,Media players,Mediaspelers,
 ui_media_players_ec25525,,Media Players,Mediaspelers,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","Berichten, veiligheid en draagbaarheid",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,Berichten verzonden naar dit apparaat via\nDe meldingsservice van Home Assistant wordt hier weergegeven.,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,Meteorologisch · tik of veeg,
 ui_meter_readings_a3c12c4,,Meter readings,Meterstanden,
 ui_mixed_climate_5d22eb9,,Mixed climate,Gemengd klimaat,
-ui_mm_ce9b88b,,%1$s mm,%1$s mm,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM d",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,Modus,
 ui_modes_6fc3ca8,,MODES,MODI,
 ui_modes_79f5b22,,Modes,Modi,
 ui_monitoring_a814345,,Monitoring,Bewaking,
-ui_moon_846b902,,Moon,Maan,
 ui_move_down_260ff8a,,Move down,Ga naar beneden,
 ui_move_up_b4f57cd,,Move up,Ga omhoog,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla Publieke Licentie 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,Er wordt een gemiddelde van meerdere klimaatwaarden berekend. Afzonderlijke sensorwaarden worden alleen gemiddeld als er geen klimaatbron is geselecteerd.,
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MijnWiFi, MijnWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,Naam,
 ui_name_a_z_257c1c4,,Name A-Z,Naam A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,Naam en pictogram weergegeven boven deze container,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,Naam en pictogram boven deze verdieping,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,Naam en pictogram gebruikt in de hele app,
-ui_name_optional_9c9f03a,,Name (optional),Naam (optioneel),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","Naam, subtitel en navigatiepictogram",
 ui_name_this_device_4d603e2,,Name this device,Geef dit apparaat een naam,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","Naam, breedte en pictogram",
 ui_name_z_a_daabfb6,,Name Z-A,Naam Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync","Native Home Assistant-automatiseringen, altijd gesynchroniseerd",don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,Navigatiebalk,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,Netwerkroutes voor %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ",nooit naar de ontwikkelaar of derden verzonden. Je kunt dit ,keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,Nooit geactiveerd,
 ui_new_dashboard_4d3c071,,New Dashboard,Nieuw dashboard,
 ui_new_floor_1389094,,New floor,Nieuwe verdieping,
-ui_new_flow_d4cef94,,New flow,Nieuwe flow,
-ui_next_camera_14994be,,Next camera,Volgende camera,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,Geen actieve pakketten of post.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,Geen activiteit in deze periode,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,Er zijn momenteel geen Adaptive Lighting-profielen beschikbaar.,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,Nog geen kaarten: open de stapelinstellingen om klimaatkaarten te kiezen.,
 ui_no_climate_data_37d45e0,,No climate data,Geen klimaatgegevens,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,Geen klimaatapparaten gevonden. Thermostaten en airco’s uit Home Assistant verschijnen hier automatisch.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,Geen ophalingen de komende 7 dagen.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,Geen voorwaarden — deze flow gaat altijd door,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.","Er zijn nog geen dashboards met je gedeeld. Vraag een beheerder om er een te delen, of kies hierboven een andere optie.",
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,Er zijn nog geen dashboards met je gedeeld. Vraag een beheerder om er een te delen.,
 ui_no_data_d802d23,,No data,Geen gegevens,
-ui_no_door_sensor_f6b60c8,,No door sensor,Geen deursensor,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,Geen energiesensoren gevonden.,
 ui_no_events_e339ba7,,No events,Geen evenementen,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,Geen ventilatoren gevonden. Ventilatorentiteiten uit Home Assistant verschijnen hier automatisch.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,Geen voorspelling beschikbaar,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,Nog geen grafieken: open de stapelinstellingen om sensorgrafieken toe te voegen.,
 ui_no_heading_162947f,,No heading,Geen kop,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,Geen uurvoorspelling beschikbaar,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,Geen afbeelding 
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,Geen kaartcamera\ngeconfigureerd,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,Geen kaartcamera ingesteld.\nConfigureer in knopinstellingen.,\n = line break
 ui_no_matches_cd0af6c,,No matches,Geen overeenkomsten,
-ui_no_matching_automations_4489522,,No matching automations,Geen bijpassende automatiseringen,
 ui_no_media_players_found_1248a89,,No media players found.,Geen mediaspelers gevonden.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,Geen ingebouwde Home Assistant-automatiseringen gevonden,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,Er zijn geen niet-admin-gebruikers gevonden op deze Home Assistant.,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,Geen meldingen,
 ui_no_notifications_b08626f,,No notifications,Geen meldingen,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,Geen opties beschikbaar,
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,Geen andere entiteiten op dit apparaat.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,Er zijn geen andere gebruikers gevonden op deze Home Assistant.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,Geen pakket geselecteerd,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,Geen %1$s pakketten.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,Geen fasesensoren geconfigureerd in Energie-instellingen.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,Geen vermogenssensoren gevonden.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,Er zijn nog geen vermogenssensoren gevonden op dit apparaat (of de subapparaten ervan).,
-ui_no_profile_available_98d6e00,,No profile available,Geen profiel beschikbaar,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,Geen sensoren voor %1$s gevonden.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,Geen sensoren geselecteerd: open de widgetinstellingen in de bewerkingsmodus.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.","Nog geen servers gevonden. Zorg ervoor dat je hetzelfde wifi-netwerk gebruikt, of voer het onderstaande adres in.",
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,Geen snelheidsregeling gekoppeld,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),Geen statusgeschiedenis (schakel pakketgeschiedenis in de integratieopties in),
 ui_no_stream_available_0535c4e,,No stream available,Geen stream beschikbaar,
 ui_no_stream_available_6bfd14a,,No Stream Available,Geen stream beschikbaar,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,Deze entiteit meldt geen ondersteunde alarmmodi,
-ui_no_target_f919b89,,No target,Geen doel,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,Geen tariefsensoren geconfigureerd in Energie-instellingen.,
 ui_no_thanks_6d745b3,,No thanks,Nee bedankt,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,Geen aankomende ophaalmomenten,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,Niets geselecteerd,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,Geen: de timer volgt alleen de voltooiingstijd,
 ui_not_enough_data_cdb9d58,,Not enough data,Niet genoeg gegevens,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,Onvoldoende gegevens in deze periode,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Niet geladen door Home Assistant,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,Niet ingesteld,
-ui_nothing_here_7f42022,,Nothing here.,Niets hier.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,Niets verborgen,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,Er is nog niets gedeeld.,
 ui_nothing_removed_d67902f,,Nothing removed.,Niets verwijderd.,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,Melding,
 ui_notifications_753a22b,,Notifications,Meldingen,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,Meldingen worden geleverd via de liveverbinding van de app wanneer deze open is. Stuur ze vanuit Home Assistant met de meldingsservice voor dit apparaat. Veeg vanaf de linkerrand naar binnen om de geschiedenis te bekijken.,don't translate Home Assistant
 ui_now_e3b8204,,Now,Nu,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s van 3 ingeschakeld,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,%1$s%% van huis,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,UIT,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,op elk moment uitschakelen via de Android-instellingen.,
 ui_off_e3de5ab,,Off,Uit,
 ui_ok_9ce3bd4,,OK,In orde,
 ui_on_12469c7,,On - %1$s%%,Aan - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,AAN,
 ui_on_e0049a6,,On,Aan,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • AAN,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,Op deze Wi-Fi-netwerken maakt de app verbinding via de interne URL; overal elders wordt de bovenstaande hoofdserver-URL gebruikt.,
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,"Alleen percentagesensoren die door Home Assistant als batterijen zijn geclassificeerd, worden geïmporteerd.",don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,Toon alleen Batterij+-entiteiten en neem details over het batterijtype op,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Toon alleen Batterij+-entiteiten en vermeld het type, aantal en gerelateerde batterij-informatie.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,Camera op volledig scherm openen,
 ui_open_cf9b770,,Open,Openen,
 ui_open_history_for_graph_ae801d5,,Open history for graph,Geschiedenis voor grafiek openen,
 ui_open_link_d2de1a2,,Open link,Link openen,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,Open de component op GitHub,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,Open dit paneel door vanaf de rechterbovenhoek van een paginakop naar links te vegen.,
 ui_opening_dashboard_8e99930,,Opening dashboard…,Dashboard openen…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,Optionele context weergegeven door de slotkaart,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,Optionele bedieningselementen en sensoren voor rijkere dialogen,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,Optionele weergavenaam en pictogramoverschrijving,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,Optionele velden doorgegeven aan Home Assistant,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above",Optioneel label dat wordt weergegeven wanneer 'Naam' hierboven is ingeschakeld,
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,Optionele naam- en pictogramoverschrijvingen,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,Optionele naam en pictogram weergegeven boven deze stapel,
 ui_optional_premium_5ae8183,,Optional Premium,Optioneel Premium,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","Optionele titel, breedte en ondersteunde vorm",
 ui_options_6bf5da9,,Options,Opties,
 ui_organization_519255a,,Organization,Indeling,
-ui_oscillate_3d3c9bd,,Oscillate,Oscilleren,
 ui_outside_cbbef8c,,OUTSIDE,BUITEN,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","Buiten wordt nooit automatisch gedetecteerd. Koppel een weerentiteit, die meestal temperatuur, luchtvochtigheid en luchtdruk bevat, of kies hieronder losse buitensensoren. De temperatuur wordt gebruikt voor de tegel Buiten en de buitenwaarde bovenaan.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,Weerentiteit voor buiten,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,Paginanaam,
 ui_page_settings_0a44afc,,Page settings,Pagina-instellingen,
 ui_page_subtitle_8a04084,,Page subtitle,Ondertitel van pagina,
 ui_parcel_9ddaaee,,Parcel,Pakket,
-ui_parcels_16129ec,,Parcels,Pakketten,
 ui_parental_controls_c4f61d0,,Parental controls,Ouderlijk toezicht,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","Ouderlijk toezicht, delen van dashboards en machtigingen",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,Ouderlijk toezicht en delen: vereist de HKI 7 Cloud-component,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,Pauzeren,
-ui_pause_adaptation_821b33e,,Pause adaptation,Aanpassing pauzeren,
-ui_pending_timer_dbf15fa,,Pending timer,Timer in behandeling,
 ui_people_b37554f,,People,Personen,
 ui_permission_needed_7c7a8e5,,Permission needed,Toestemming nodig,
 ui_permissions_d06d555,,Permissions,Machtigingen,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,Volgorde van personen,
 ui_phase_17619b8,,Phase %1$s,Fase %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,Kies een apparaat voor de CO2-voetafdruk,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,Kies een apparaat om de onderstaande sensoren automatisch te vullen,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,Kies een bronapparaat of verfijn individuele rollen,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,Kies een startpunt; alles blijft bewerkbaar,
 ui_pickup_b6da461,,Pickup: %1$s,Afhaalpunt: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,Plaats deze kamer in de juiste verdiepingsgroep,
-ui_placement_ab89d05,,Placement,Plaatsing,
 ui_playback_c8e3087,,Playback,Afspelen,
 ui_player_e53407c,,Player,Speler,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,Spelers samengevat op basis van de kamerkop en kaart,
-ui_please_wait_5afeca7,,Please wait…,Even geduld…,
 ui_position_d0b0314,,POSITION,POSITIE,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),Postcode (optioneel),
 ui_power_c2b6b52,,POWER,VERMOGEN,
 ui_power_overview_a204dd7,,Power overview,Vermogensoverzicht,
 ui_power_per_phase_1f38fb0,,Power per phase,Vermogen per fase,
-ui_precipitation_60d5e73,,Precipitation,Neerslag,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","Premium-pictogrampakketten, geanimeerde pictogrammen en illustraties, premium-thema's, rechtenservices en afzonderlijk gemarkeerde premium-modules vallen niet onder MPL-2.0. Ze blijven eigendom en zijn gelicentieerd voor persoonlijk gebruik via een geldig Premium-recht.",
-ui_presets_6891289,,PRESETS,VOORINSTELLINGEN,
-ui_presets_e709e76,,Presets,Voorinstellingen,
 ui_press_ea683ad,,Press,Druk op,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","Voorkomt dat Android batterij-, oplaad- en aanwezigheidsupdates vertraagt terwijl het apparaat inactief is.",
-ui_previous_camera_5014da7,,Previous camera,Vorige camera,
 ui_produced_5028c07,,Produced %1$s,Opgewekt %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,Productieoverzicht,
 ui_profile_ff4fc02,,Profile,Profiel,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,Profielschakelaars zijn van invloed op elke lamp die aan %1$s is toegewezen.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,Profielen,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","Projectinformatie, licenties en gemeenschapsondersteuning",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,Publiceer een van je dashboards voor je gezin. Ontvangers importeren het via Instellingen › Dashboard en kunnen later updates ophalen. Stel onder Machtigingen in wat ze mogen wijzigen.,
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,Mijn wijzigingen nu versture
 ui_pushing_3c52088,,Pushing…,Duwen…,
 ui_quick_actions_e47e804,,Quick actions,Snelle acties,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,snelle_start_gebaar,
-ui_rain_0a858c9,,Rain,Regen,
 ui_rain_map_7c1862a,,Rain map,Regenkaart,
 ui_rain_map_image_url_0c47012,,Rain map image URL,URL van regenkaartafbeelding,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),Regenkaart-URL (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,Batterijen opnieuw importeren,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,Batterijen opnieuw importeren,
 ui_re_import_climate_3ed098c,,Re-import climate,Klimaat opnieuw importeren,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,Kamers opnieuw importeren,
 ui_re_import_rooms_b49077d,,Re-import Rooms,Kamers opnieuw importeren,
 ui_re_import_security_411e76d,,Re-import Security,Beveiliging opnieuw importeren,
 ui_re_import_security_fcf0ad8,,Re-import security,Beveiliging opnieuw importeren,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,Alleen-lezen Home Assistant-automatisering,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,Lees de volledige MPL 2.0,
 ui_ready_20c7c55,,Ready,Klaar,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,Ontvang Home Assistant-waarschuwingen en actiegerichte meldingen op dit apparaat.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,Recepten creëren reguliere Home Assistant-automatiseringen. Je kunt ze blijven bewerken in HKI7 of Home Assistant.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,AANBEVOLEN,
 ui_recording_09b5b61,,Recording · ,Opnemen ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,Vernieuwen,
@@ -2653,8 +2428,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,Wordt elke week herhaald — alleen de weekdag en de tijd worden gebruikt.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","Wordt elk jaar herhaald — het jaartal wordt genegeerd, dus b.v. 24–26 december komt elke kerst terug.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,Een extra gebaar of pincode vereisen voordat acties worden uitgevoerd,
-ui_required_9100e2e,, (required),(vereist),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,Vereiste status,
 ui_reset_44c57ab,,Reset,Opnieuw instellen,
 ui_reset_everything_2d6cd07,,Reset Everything,Alles opnieuw instellen,
 ui_restart_b134bd5,,Restart,Opnieuw opstarten,
@@ -2665,13 +2438,9 @@ ui_restore_3cbe6d6,,Restore,Herstellen,
 ui_restore_backup_a65eaa8,,Restore backup,Back-up herstellen,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Herstellen vanuit de cloud,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Herstellen vanuit Home Assistant,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,Hervat de aanpassing,
-ui_resume_b3bd0b5,,Resume,Hervatten,
 ui_reverse_57f9933,,Reverse,Achteruit,
 ui_right_954daa8,,Right,Rechts,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,De rechterkant loopt over naar links,
-ui_room_areas_584c8ee,,Room areas,Kamergebieden,
-ui_room_climate_c57811d,,Room climate,Kamerklimaat,
 ui_room_name_8605e33,,Room name,Naam kamer,
 ui_room_scale_6602c22,,room-scale,op kamerschaal,
 ui_rooms_3a28d6f,,Rooms,Kamers,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,rotatie,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","Rondheid van knoppen, kaarten en widgets",
 ui_run_b1b3926,,Run,Uitvoeren,
-ui_run_mode_12ce660,,Run mode,Uitvoermodus,
 ui_running_state_entity_3c8ffde,,Running-state entity,Entiteit met actieve status,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,s zijn,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$ss vernieuwen,app fills in %1$s — keep them
 ui_save_efc007a,,Save,Opslaan,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Opslaan in Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,Lokaal netwerk opslaan,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,Dashboardconfiguratie opslaan of herstellen,
 ui_save_profile_f597c0e,,Save profile,Profiel opslaan,
 ui_save_remote_access_05740bc,,Save Remote Access,Externe toegang opslaan,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,Direct opgeslagen in de native automatisering,
 ui_saving_56a2285,,Saving…,Besparing…,
 ui_scanning_36c4a06,,Scanning…,Scannen…,
 ui_scheduled_1cd1bda,,Scheduled,Gepland,
-ui_search_actions_9313854,,Search actions,Zoekacties,
-ui_search_automations_9172ba9,,Search automations,Zoekautomatiseringen,
 ui_search_batteries_a63e58b,,Search batteries,Zoek batterijen,
 ui_search_bce0641,,Search,Zoeken,
 ui_search_by_name_28abc03,,Search by name,Zoek op naam,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,Zoeken en filteren,
 ui_search_sort_9fe6cb4,,Search & sort,Zoek & sorteer,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Zoek in de Material Design-pictogrambibliotheek,
 ui_search_widgets_9525879,,Search widgets,Widgets zoeken,
-ui_season_62255f5,,Season,Seizoen,
-ui_season_card_flip_6683142,,season-card-flip,seizoenskaart-flip,
 ui_secondary_line_ca81690,,Secondary line,Secundaire lijn,
 ui_seconds_5fb1db5,,Seconds,Seconden,
-ui_securitydoor_929c4fc,,securityDoor,beveiligingDeur,
-ui_securitygarage_499e9f7,,securityGarage,beveiligingGarage,
-ui_securitygate_0743480,,securityGate,beveiligingPoort,
-ui_securityhouse_08bd121,,securityHouse,beveiligingHuis,
-ui_securityphase_f4739f6,,securityPhase,beveiligingFase,
-ui_securitypulse_5340cf8,,securityPulse,beveiligingPulse,
-ui_securitywindow_4619bf3,,securityWindow,beveiligingVenster,
 ui_select_0fc8ec5,,Select %1$s,%1$s kiezen,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,Selecteer een modus om door te gaan,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,Selecteer een effect om het in te schakelen,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,Selecteer een omvormerapparaat in Energie-instellingen → Zonne-energie om de omvormers hier weer te geven.,
 ui_select_an_option_08d7aa3,,Select an option,Selecteer een optie,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,Selecteer Deursensor,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,Selecteer Controle lege bak,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,Selecteer Energiekaart,
 ui_select_entities_affed45,,Select Entities,Selecteer Entiteiten,
-ui_select_entity_4b3713e,,Select Entity,Selecteer Entiteit,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,Selecteer Prognose-entiteiten,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,Vochtigheidssensor selecteren,
 ui_select_map_camera_d5ae262,,Select Map Camera,Selecteer Kaartcamera,
 ui_select_media_player_73f4f5b,,Select Media Player,Selecteer Mediaspeler,
-ui_select_media_players_e0da90e,,Select Media Players,Selecteer Mediaspelers,
-ui_select_outside_3593063,,Select outside %1$s,Selecteer buiten %1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,Selecteer een entiteit met actieve status,
 ui_select_sensor_2564e1a,,Select Sensor,Selecteer Sensor,
 ui_select_sensors_5141d75,,Select Sensors,Selecteer Sensoren,
 ui_select_speed_control_20f7efa,,Select speed control,Selecteer snelheidsregeling,
-ui_select_target_entity_654e6ac,,Select Target Entity,Selecteer Doelentiteit,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,Temperatuursensor selecteren,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,Selecteer de alarmpanelen samengevat door deze pil,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","Selecteer deze optie om kaart, batterij en bedieningselementen automatisch te detecteren",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,Selecteer hieronder om helper-entiteiten automatisch in te vullen,
 ui_select_vacuum_4663021,,Select Vacuum,Robotstofzuiger selecteren,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,Robotstofzuigerentiteit selecteren,
 ui_select_vacuums_7c2d22a,,Select Vacuums,Robotstofzuigers selecteren,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,Selecteer Afvalsensoren,
 ui_select_water_level_562845a,,Select Water Level,Selecteer Waterniveau,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,Weer selecteren,
 ui_select_weather_entity_d489986,,Select Weather Entity,Weerentiteit selecteren,
 ui_select_week_calendar_640f382,,Select Week Calendar,Selecteer Weekkalender,
 ui_selected_61ed328,,%1$s selected,%1$s geselecteerd,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · Geselecteerd,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,%1$s geselecteerd voor deze kaart,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s sensor%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,SENSOR,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,Sensorgrafieken,
 ui_sensor_picture_c3a0ed2,,Sensor picture,Sensorbeeld,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,Aparte comme
 ui_server_url_1d5d1ef,,Server URL,Server-URL,
 ui_services_data_7864c0a,,Services & data,Diensten & gegevens,
 ui_session_f7f1997,,Session,Sessie,
-ui_set_448ab73,,Set,Instellen,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,Stel een URL voor een regenkaartafbeelding in de instellingen van deze widget in,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,Stel de bedieningsstijl in voor alle thermostaten op deze klimaatpagina. Losse klimaatwidgets behouden hun eigen indeling.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","Stel per gebruiker in wat elke persoon mag doen, zoals bij de verborgen weergaven hierboven. Dit geldt wanneer diegene een dashboard gebruikt dat je hebt gedeeld.",
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,Instelling gewijzigd,
 ui_setup_progress_1a8adef,,Setup progress,Voortgang van het instellen,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,Vorm en breedte op het dashboard,
 ui_shape_ea5c1a2,,Shape,Vorm,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","Vorm, zichtbare informatie en pictogramgedrag",
 ui_share_09ca55c,,Share,Delen,
 ui_share_b300e5f,,"Share ""%1$s""","Deel ""%1$s""",app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,Deel dashboards,
 ui_shared_dashboard_86876c0,,Shared dashboard,Gedeeld dashboard,
 ui_shared_with_me_f40ca84,,Shared with me,Gedeeld met mij,
 ui_sharing_ad00590,,Sharing…,Delen…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","Toon een aflopende timer als de waarde een voltooiingstijd is (bijvoorbeeld de eindtijd van een wasmachine/droger). Actief tijdens het tellen, uit bij nul.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),Toon een live radar-/regenkaartkaart - een camera-entiteit of een ingebedde webpagina (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,Activiteitsbadge tonen,
 ui_show_badge_bar_827499b,,Show badge bar,Badgebalk tonen,
 ui_show_flows_button_9e888be,,Show flows button,Flows-knop tonen,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,Toon in koptekst,
 ui_show_persons_c4e81a0,,Show persons,Toon personen,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,Knop voor automatiseringen (flows) tonen,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",Toon de status van de entiteit of een van de kenmerken,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",Toon de status van de entiteit of een van de kenmerken.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,Toon de globale zoekknop,
 ui_show_widget_name_5ad7fc9,,Show widget name,Toon widgetnaam,
 ui_shown_b1015a1,,%1$s shown,%1$s getoond,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","Toont een icoon dat overeenkomt met het afvaltype (GFT, PMD, papier, …).",
-ui_side_split_alignment_b9c5399,,Side (split alignment),Zijkant (gesplitste uitlijning),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,Veilig afmelden of deze installatie opnieuw instellen,
 ui_signing_you_in_10d0636,,Signing you in…,Je wordt aangemeld…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","Grootte, vorm en artwork",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","Grootte, vorm en achtergrond",
-ui_snapshot_b08ae37,,Snapshot,Momentopname,
 ui_solar_0e26539,,Solar,Zonne-energie,
 ui_solar_noon_599372c,,Solar noon %1$s,Zonnemiddag %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,Sorteren: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,Vernieuwingsgedrag van bron en kaart,
 ui_source_device_4ddad2a,,Source device,Bronapparaat,
 ui_span_badges_58c73f2,,Span badges,Span-badges,
-ui_speed_265ffc5,,SPEED,SNELHEID,
 ui_speed_control_89a2786,,Speed control,Snelheidscontrole,
 ui_spin_a801301,,spin,draaien,
 ui_square_82810cb,,Square,Vierkant,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,Stapels,
 ui_standard_2dfa660,,Standard,Standaard,
 ui_start_24758a5,,Start: %1$s,Begin: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,Leeg beginnen,
-ui_start_empty_888db50,,Start Empty,Leeg beginnen,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,Nieuw dashboard starten?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step",Begin met een nuttig recept en pas vervolgens elke stap aan,
 ui_state_a725020,,State,Status,
 ui_state_bef84bb,,STATE,STATUS,
-ui_state_text_6749c0a,,State text,Statustekst,
 ui_stream_df06386,,Stream,Stream,
 ui_style_99a0efc,,Style,Stijl,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,Gegevens over zonsopgang en zonsondergang niet beschikbaar,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,Steunen via 
 ui_support_via_paypal_7184a5d,,Support via PayPal,Steunen via PayPal,
 ui_support_without_premium_0a4aebd,,Support without Premium,Ondersteuning zonder Premium,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","Ondersteunt # koppen, lijsten, > aanhalingstekens, ``` code, **vet**, *cursief*, `code`, ~~strike~~ en [links](https://...).",
-ui_swing_65d8d45,,Swing,Zwenken,
-ui_swing_horizontal_c166cda,,Swing (horizontal),Schommel (horizontaal),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,Veeg naar links vanaf de rechterbovenhoek van een paginakop om op elk gewenst moment naar een andere startpagina te gaan.,
 ui_switch_b02cbd9,,SWITCH,SCHAKELAAR,
 ui_switch_home_e6ceda2,,Switch home,Schakel naar huis,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,Donker systeemthema,
 ui_system_light_theme_5bc7623,,System Light Theme,Licht systeemthema,
 ui_systems_idle_584a6f0,,Systems idle,Systemen inactief,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,Tabbladen en mediabedieningen die overal in de app worden weergegeven,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,Tik hier of gebruik de knop + terwijl de bewerkingsmodus actief is om widgets aan deze stapel toe te voegen.,
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,Tik hier of gebruik de knop + terwijl de bewerkingsmodus actief is om entiteiten aan deze stapel toe te voegen.,
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","Snelle acties voor tikken, lang indrukken en dialoogvensters",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,Tik op Delen om te publiceren of bij te werken,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,Tik op + om een weerkaart toe te voegen,
 ui_tap_to_load_0c49cab,,Tap to load,Tik om te laden,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,Tik op X om een entiteit terug te zetten op de batterijpagina.,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),DOEL (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,Doel,
-ui_target_entity_optional_cdb68af,,Target entity (optional),Doelentiteit (optioneel),
 ui_target_f762108,,TARGET,DOEL,
 ui_technology_d018b08,,Technology,Technologie,
-ui_temperature_0a9062a,,Temperature,Temperatuur,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,Temperatuur- en vochtigheidsbronnen voor de kamer,
 ui_temperature_cc6906a,,TEMPERATURE,TEMPERATUUR,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),Temperatuursensor (grafiek in Activiteit),
 ui_text_c3328c3,,Text,Tekst,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","Tekstgrootte, vetheid en lettertypefamilie",
-ui_that_profile_35adbf0,,that profile,dat profiel,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.",Het effect dat wordt gebruikt wanneer de animatie van een knop op 'Auto' staat. Je kunt elke knop nog steeds afzonderlijk aanpassen.,
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.",De exacte datums die je kiest. Laat een grens op 'Elke' staan voor een bereik met een open einde.,
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,De kop die wordt weergegeven tussen dashboardsecties,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,De open-source communitykern blijft bruikbaar zonder Premium. Premiumaankopen financieren extra visuele inhoud en voortdurende ontwikkeling; ze verwijderen niet de vrijheden die zijn verleend voor bestanden die onder MPL vallen.,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","De pagina begint leeg met zijn eigen koptekst- en pagina-instellingen, terwijl de Home-widgetcatalogus behouden blijft.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,De snelle bruine vos springt over de luie hond – 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.","De koptekst en kaart van de kamer tonen de media van één speler, of het aantal actieve spelers als er meerdere spelers zijn geselecteerd.",
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,De tekst die op het dashboard wordt weergegeven,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,De webpagina die op deze kaart wordt weergegeven,
 ui_theme_a797e30,,Theme,Thema,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,Thema en navigatiebalk,
 ui_thermostat_dial_e6af91b,,Thermostat dial,Thermostaatknop,
 ui_thermostats_601da0c,,Thermostats,Thermostaten,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,Thermostaten en airco’s,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.","Deze worden opgeslagen in de cloud. Importeer er een om deze te bewerken of opnieuw te delen, of verwijder deze voor iedereen. Je bewerkingen worden automatisch verstuurd wanneer je de app opent.",
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,Deze links worden in je browser geopend. Fooien ontgrendelen geen Premium-functies en geven geen recht op individuele ondersteuning.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,Deze machtigingen zijn optioneel en kunnen later worden gewijzigd in de Android-instellingen.,
 ui_thin_100_9e7a443,,Thin (-100),Dun (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),Dunner (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,Deze actie maakt geen gebruik van een entiteitsdoel.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,Deze actie heeft geen verplicht doel of aanvullende velden.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","Deze automatisering wordt beheerd buiten de gebruikersinterface van Home Assistant (meestal YAML). HKI7 kan het weergeven, maar zal het niet overschrijven.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,Deze kaart gebruikt zijn eigen entiteiten,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,Dit dashboard wordt momenteel gegenereerd vanuit Home Assistant. Je kunt kamers bewerken zodra het eenmalige importeren is voltooid.,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,Deze entiteit,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,Deze entiteit heeft geen kenmerken om weer te geven.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,Deze lamp is gepauzeerd voor handmatige bediening.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,Deze naam wordt gebruikt wanneer het apparaat zich registreert bij Home Assistant.,don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,Hierdoor worden dit dashboard en de kamer- en paginaconfiguratie permanent verwijderd.,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,Hierdoor worden alle geïmporteerde batterij-entiteiten uit deze weergave verwijderd.,
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,Hierdoor worden alle geïmporteerde kamers en verdiepingen uit deze weergave verwijderd.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,Hierdoor worden alle geïmporteerde beveiligingsentiteiten uit deze weergave verwijderd.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","Hierdoor worden de inloggegevens, de registratiegegevens van de mobiele app en de HKI-dashboards van dit apparaat verwijderd. De Home Assistant-server zelf wordt niet gewijzigd.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,Hiermee wordt de native automatisering van Home Assistant verwijderd. Dit kan niet ongedaan worden gemaakt vanuit HKI7.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,"Hiermee wordt het gedeelde dashboard voor iedereen uit de cloud verwijderd. Mensen die het momenteel gebruiken, vallen terug op een automatisch gegenereerd dashboard. Hun lokale kopieën worden pas aangeraakt als ze de app de volgende keer openen.",
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","Op deze broncode zijn de voorwaarden van de Mozilla Public License 2.0 van toepassing. Als er geen kopie van de MPL met dit bestand is verspreid, kun je die vinden op mozilla.org/MPL/2.0/.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,Deze stapel bevat geen items.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","Dit reist met het dashboard mee, dus cloudback-ups en delen met gezinnen blijven behouden.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,Tegel,
 ui_tilt_aceae6f,,TILT,KANTELEN,
-ui_time_6c82e6d,,Time,Tijd,
 ui_time_range_9257117,,Time Range,Tijdbereik,
 ui_title_768e0c1,,Title,Titel,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","Titel, samenvouwgedrag en dashboardbreedte",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","Titel, samenvouwgedrag en breedte",
 ui_title_optional_932fc13,,Title (optional),Titel (optioneel),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","Titel, breedte en pictogram",
-ui_to_state_2a995a1,,To state,Naar-status,
 ui_today_24345a1,,Today,Vandaag,
 ui_tomorrow_1948bf2,,Tomorrow,Morgen,
 ui_top_consumers_0199dbf,,Top consumers,Grootste verbruikers,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,Ontgrendelingsknop,
 ui_unlock_method_dff380e,,Unlock method,Ontgrendelingsmethode,
 ui_unlocked_b3da702,,Unlocked,Ontgrendeld,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,Onbeperkte achtergrond,
-ui_untitled_621521f,,Untitled,Zonder titel,
 ui_untitled_event_ef8d264,,Untitled event,Naamloze gebeurtenis,
 ui_upcoming_523baab,,Upcoming,Aankomend,
 ui_update_fb91e24,,Update,Update,
 ui_update_location_now_d338c2c,,Update Location Now,Locatie nu bijwerken,
 ui_updated_62d2331,,Updated %1$s,Bijgewerkt %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,Gebruiksoverzicht,
 ui_use_1d4d43c,,Use,Gebruik,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,Gebruik een dashboard dat een beheerder met je heeft gedeeld.,
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,De entiteiten van de Energieweergave gebruiken,
 ui_vacuum_5fe15df,,Vacuum,Robotstofzuiger,
 ui_vacuum_device_3deae52,,Vacuum device,Robotstofzuiger,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,Robotstofzuigerentiteiten,
 ui_vacuum_map_8236541,,Vacuum map,Stofzuigerkaart,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,Robotstofzuigerstapel,
 ui_vertical_slider_e09cef1,,Vertical slider,Verticale schuifregelaar,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,Zichtbaar tijdens,
 ui_visible_persons_4b7ae6c,,Visible persons,Zichtbare personen,
 ui_visual_style_bc567f3,,Visual style,Visuele stijl,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Wachten op Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,Behang en een optionele aangepaste kleur,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,Behang en optionele aangepaste kleur,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,Achtergrond-URL of pad,
 ui_waste_collection_7cdf205,,Waste Collection,Afvalinzameling,
 ui_waste_sensors_8bfd3ec,,Waste sensors,Afvalsensoren,
 ui_watch_d91ebf5,,Watch,Let op,
-ui_water_5480538,,Water: %1$s,Water: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,Water,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),Waterpeil (optioneel terugval),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,Watermeters geïmporteerd uit het Energiedashboard van Home Assistant.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,We controleren eerst je thuisnetwerk; je kunt ook een adres invoeren,
 ui_weather_284af3e,,Weather,Weer,
 ui_weather_card_0c6594c,,Weather Card,Weerkaart,
-ui_weather_details_bc94175,,Weather details,Weerdetails,
-ui_weather_entities_0a2c547,,Weather entities,Weerentiteiten,
 ui_weather_entity_402cbd9,,Weather entity,Weerentiteit,
 ui_weather_source_778baeb,,Weather source,Weerbron,
 ui_weather_stack_4d4f763,,Weather Stack,Weerstapel,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,Wat het doet,
 ui_what_s_new_4d8dc5f,,What's new,Wat is er nieuw,
 ui_when_769bb19,,When,Wanneer,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,Wanneer · En als · Dan,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","Vermeld bij een probleem je Android-versie, Home Assistant-versie, de getroffen entiteit of integratie en duidelijke stappen om het probleem te reproduceren. Verwijder eerst privé-URL's, tokens, namen en locatiegegevens.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","Als de waarde een voltooiingstijd is (bijvoorbeeld de eindtijd van een wasmachine/droger), wordt er een aflopende timer weergegeven. De knop leest actief tijdens het tellen en gaat uit bij nul.",
 ui_widget_height_b26de24,,Widget height,Widgethoogte,
 ui_widget_name_55e5340,,Widget name,Widgetnaam,
 ui_widget_presentation_a3a8cdc,,Widget presentation,Widgetpresentatie,
-ui_widget_width_1d89599,,Widget width,Widgetbreedte,
 ui_width_a58ddf5,,Width,Breedte,
 ui_width_and_height_6ed6746,,Width and height,Breedte en hoogte,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,Breedte en optioneel pictogram,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","Integraties, uit
 homelab_sources_title,,Sources,Bronnen,
 homelab_sources_subtitle,,Integrations this card reads,Integraties die deze kaart leest,
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,"Alles wat gevonden wordt, wordt getoond. Schakel een integratie uit om deze buiten deze kaart te laten.",
-homelab_source_found,,%1$d found,%1$d gevonden,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,Niet geïnstalleerd,
 homelab_downloads_title,,Downloads,Downloads,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent en Transmission: snelheden, wachtrij en pauze",
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd heeft waarschuwingen,
 homelab_tab_clients,,Clients,Klanten,
 homelab_tab_queue,,Queue,Wachtrij,
 homelab_queue_empty,,Nothing in the queue,Er staat niets in de wachtrij,
+homelab_tab_history,,History,Geschiedenis,
+homelab_history_empty,,Nothing has finished yet,Er is nog niets afgerond,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,Verbind SABnzbd rechtstreeks om hier de voltooide NZB's weer te geven,
+homelab_calibre_web_title,,Calibre-Web,Kaliber-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Uw Calibre-Web-bibliotheek: nieuwe, willekeurige en best beoordeelde boeken, zoeken en downloaden",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Sluit eerst Calibre-Web aan,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Boeken, zoeken en downloaden uit uw Calibre-Web-bibliotheek",
+settings_title_calibre_web,,Calibre-Web,Kaliber-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,Uw Calibre-Web-adres en de login van een account waarmee u door boeken kunt bladeren en deze kunt downloaden.,
+calibre_web_settings_key,,Username:password,Gebruikersnaam:wachtwoord,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.","De gebruikersnaam en het wachtwoord van het account, gescheiden door een dubbele punt. Alleen op deze telefoon opgeslagen.",
+calibre_web_tab_new,,New,Nieuw,
+calibre_web_tab_random,,Random,Willekeurig,
+calibre_web_tab_top,,Top rated,Hoogst gewaardeerd,
+calibre_web_tab_popular,,Popular,Populair,
+calibre_web_search_hint,,Search your library,Zoek in uw bibliotheek,
+calibre_web_empty,,No books here yet,Er zijn hier nog geen boeken,
+calibre_web_download,,Download,Downloaden,
+calibre_web_download_started,,Downloading %1$s,%1$s downloaden,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,Ook op OpenBooks,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,Zoek in OpenBooks naar een titel die niet in de bibliotheek staat,
+calibre_web_openbooks_search,,Search OpenBooks,Zoek OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,Verbinding maken met OpenBooks...,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s opgeslagen,app fills in %1$s — keep them
+calibre_web_card_books,,books,boeken,
+calibre_web_demo_download,,Demo mode: books are not downloaded,Demomodus: boeken worden niet gedownload,
+calibre_web_page_settings,,Calibre-Web page settings,Calibre-webpagina-instellingen,
 homelab_alt_speed,,Alternative speed limits,Alternatieve snelheidslimieten,
 homelab_alt_speed_hint,,The slower limits set in the client,De langzamere limieten die in de client zijn ingesteld,
 homelab_speed_limit,,Speed limit,Snelheidslimiet,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,Aankomende media,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr- en Radarr-releases en wat Plex onlangs heeft toegevoegd,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Geen Sonarr, Radarr of Plex gevonden in Home Assistant",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,Er gebeurt niets de komende twee weken,
-homelab_media_recent,,Recently added,Recent toegevoegd,
 homelab_media_recent_none,,Nothing added recently,Er is recentelijk niets toegevoegd,
 homelab_media_downloaded,,Downloaded,Gedownload,
 homelab_media_this_week,,This week: %1$d,Deze week: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,Nu aan het kijken: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,Aankomend,
-homelab_media_tab_recent,,Recent,Recent,
-homelab_media_tab_playing,,Now playing,Nu aan het spelen,
 homelab_adguard_title,,AdGuard Home,AdGuard Thuis,
 homelab_adguard_description,,"Blocked queries, protection and filters","Geblokkeerde zoekopdrachten, bescherming en filters",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,AdGuard Home is niet gevonden in Home Assistant,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,Nieuw wachtwoord,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,Elk apparaat op %1$s moet opnieuw verbinding maken met het nieuwe wachtwoord.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","Zoek op naam, IP of MAC",
 unifi_clients_none,,No clients match,Er komen geen klanten overeen,
-unifi_clients_online,,%1$d of %2$d online,%1$d van %2$d online,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,Toon alle %1$d klanten,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,Er zijn geen regels blootgesteld aan Home Assistant,don't translate Home Assistant
 unifi_rules_networks,,Networks,Netwerken,
 unifi_rules_vpn,,VPN,VPN,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,Details,
 unraid_temperature,,Temperature,Temperatuur,
 unraid_health,,Health,Gezondheid,
 unraid_spin,,Spin state,Draai staat,
-unraid_running,,%1$d of %2$d running,%1$d van %2$d actief,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,Toon alles %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,Temperaturen en ventilatoren,
 unraid_ups,,UPS,UPS,
@@ -3334,9 +3053,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,Typ een titel om uw in
 nzbhydra_searching,,Searching your indexers…,Uw indexeerders doorzoeken...,
 nzbhydra_no_results,,No results. Try fewer words or another category.,Geen resultaten. Probeer minder woorden of een andere categorie.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra antwoordde niet: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,%1$d resultaten voor “%2$s”,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,Toont %1$d van %2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),Meer laden (%1$d over),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,Recente zoekopdrachten,
 nzbhydra_setup_title,,Connect NZBHydra,Sluit NZBHydra aan,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,Voeg uw NZBHydra-adres en API-sleutel toe in Instellingen om vanaf hier te zoeken.,
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,Opnieuw verzenden,
 nzbhydra_send_failed,,Could not send: %1$s,Kon niet verzenden: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Stel SABnzbd of NZBGet in Instellingen in om resultaten te verzenden.,
 homelab_adguard_partly,,Protected on %1$d of %2$d,Beschermd op %1$d van %2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d clienttrackers zijn uitgeschakeld,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,Door de UniFi-integratie worden clienttrackers uitgeschakeld. Zorg ervoor dat ze kunnen zien wie zich in uw netwerk bevindt.,
 unifi_uplink_via,,via %1$s,via %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,Open Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,Open NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,Plex onlangs toegevoegd,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","De nieuwste films en afleveringen op uw Plex-server, met hun posters",
-homelab_plex_recent_today,,%1$d added today,%1$d vandaag toegevoegd,app fills in %1$d — keep them
 homelab_plex_all,,All,Alle,
 homelab_plex_movies,,Movies,Films,
 homelab_plex_episodes,,Episodes,Afleveringen,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,Ander,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Vereist de Plex- of Plex-recent toegevoegde integratie in Home Assistant.,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi-netwerk,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Uw UniFi-apparaten, clients en internetverkeer in één oogopslag",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d klanten,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,%1$d update,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d updates,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Vereist de UniFi Network-integratie in Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Ongeplunderd,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Arraygebruik, CPU, geheugen, schijven en containers van uw Unraid-server",
-homelab_unraid_status,,Array %1$s · %2$d containers,Array %1$s · %2$d containers,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d schijven hebben aandacht nodig,app fills in %1$d — keep them
 homelab_unraid_array,,Array,Array,
 homelab_unraid_containers,,Containers,Containers,
 homelab_unraid_hottest,,Hottest disk,Heetste schijf,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,Geen genoemde personen,
 immich_nothing_to_pick,,Nothing to choose from,Niets om uit te kiezen,
 immich_stat_photos,,Photos,Foto's,
 immich_stat_videos,,Videos,Video's,
-immich_stat_items,,"%1$,d items","%1$,d artikelen","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s van %2$s gebruikt (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Een fotolijst, een raster met miniaturen of bibliotheekstatistieken",
 immich_display_slideshow,,Photo frame,Fotolijst,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,Periode,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Downloadwachtrij, recente downloads en een snelle manier om een link toe te voegen",
-metube_downloading,,%1$d downloading,%1$d downloaden,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,downloaden,
 metube_nothing_queued,,Nothing in the queue,Er staat niets in de wachtrij,
 metube_nothing_done,,No finished downloads,Geen voltooide downloads,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,Recente downloads,
 metube_default_preset,,Default format,Standaardformaat,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Wie kijkt wat op Plex, geschiedenis en meest bekeken",
-tautulli_streams,,%1$d streaming,%1$d streamen,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,Er speelt niets,
 tautulli_tab_now,,Now,Nu,
 tautulli_tab_history,,History,Geschiedenis,
@@ -3585,7 +3294,6 @@ tautulli_tab_popular,,Popular,Populair,
 tautulli_tab_users,,Users,Gebruikers,
 tautulli_display_subtitle,,Show on the widget,Toon op de widget,
 tautulli_display_history,,Recently watched,Onlangs bekeken,
-tautulli_last_days,,Last %1$d days,Afgelopen %1$d dagen,app fills in %1$d — keep them
 tautulli_direct,,Direct play,Direct afspelen,
 tautulli_direct_stream,,Direct stream,Directe stroom,
 tautulli_transcode,,Transcode,Transcoderen,
@@ -3596,7 +3304,6 @@ tautulli_plays,other,%1$d plays,%1$d keer afgespeeld,app fills in %1$d — keep 
 homelab_duplicacy_title,,Duplicacy,Dubbelhartigheid,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Back-upstatus, opslaggroei en starten van een back-up",
 duplicacy_all_ok,,All backups OK,Alle back-ups in orde,
-duplicacy_failed,,%1$d failed,%1$d is mislukt,app fills in %1$d — keep them
 duplicacy_running,,Running,Rennen,
 duplicacy_never_run,,Not run yet,Nog niet uitgevoerd,
 duplicacy_no_backups,,No backups set up,Geen back-ups ingesteld,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,Starten,
 duplicacy_stop,,Stop,Stoppen,
 homelab_spotify_title,,your_spotify,jouw_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","Topartiesten, nummers en albums en wat je het laatst hebt gespeeld",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d wordt afgespeeld,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,Artiesten,
 spotify_tab_songs,,Songs,Liedjes,
 spotify_tab_albums,,Albums,Albums,
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,Scènes,
 stash_duration,,Total length,Totale lengte,
 stash_plays,,Plays,Speelt,
 stash_no_scenes,,Nothing found,Niets gevonden,
-stash_scene_count,,%1$d scenes,%1$d scènes,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,gespeeld %1$d×,app fills in %1$d — keep them
 stash_play,,Play,Afspelen,
 stash_open_web,,Open in Stash,Openen in Stash,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,Gebruik biometrie,
 app_lock_backspace,,Delete digit,Cijfer verwijderen,
 app_lock_ok,,OK,In orde,
 app_lock_set_pin,,Set a PIN,Stel een pincode in,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Kies een pincode van %1$d tot %2$d cijfers.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,Nieuwe pincode,
 app_lock_repeat_pin,,Repeat PIN,Herhaal pincode,
 app_lock_pin_mismatch,,The PINs do not match,De pincodes komen niet overeen,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,Daarna weer vergrendelen,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Hoe lang HKI 7 op de achtergrond mag blijven voordat er opnieuw wordt gevraagd,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,Onmiddellijk,
-app_lock_delay_seconds,,%1$d seconds,%1$d seconden,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Er zijn geen pagina's vergrendeld. Vergrendel een pagina via de pagina-instellingen.,
 app_lock_pages_locked,,Locked pages: %1$d,Vergrendelde pagina's: %1$d,app fills in %1$d — keep them
@@ -3778,6 +3481,86 @@ nfc_write_error_lost,,The tag was moved away before the write finished. Try agai
 nfc_write_error_generic,,Could not write the tag. Try again.,Kon de tag niet schrijven. Probeer het opnieuw.,
 parcel_letter_count,one,%1$d letter,%1$d brief,app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d brieven,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,,needs translation; app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,,needs translation; app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,,needs translation; app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,,needs translation; app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,,needs translation; app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,,needs translation; app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,,needs translation; app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,,needs translation; app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,,needs translation; app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,,needs translation; app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item",,"needs translation; app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items",,"needs translation; app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,,needs translation; app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,,needs translation; app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,,needs translation; app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,,needs translation; app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,,needs translation; app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,,needs translation; app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,,needs translation; app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,,needs translation; app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,,needs translation; app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
 spacer_empty_button,,Empty button,Lege knop,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,Transparante plaatshouder die alleen ruimte reserveert,
 spacer_add_empty_button,,Add empty button,Lege knop toevoegen,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,Deze pop-up is leeg. 
 popup_settings_title,,Popups,Pop-ups,
 popup_settings_subtitle_section,,Build and edit your custom popups,Bouw en bewerk je aangepaste pop-ups,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","Pop-ups openen vanaf een knop, badge of dialoogknop met de actie Aangepaste pop-up. Inhoud bewerken opent de pop-up zelf, zodat je de widgets kunt indelen.",
-button_icon_only,,Icon only,Alleen pictogram,
 button_icon_size,,Icon size,Pictogramgrootte,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","Automatisch verkleint het pictogram naarmate de stapel meer kolommen krijgt, zodat het op een smalle knop past.",
 button_icon_size_auto,,Auto,Automatisch,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,Alleen pictogram voor elke knop,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","Geldt voor alle knoppen in deze stapel, zodat je het niet per knop hoeft in te stellen.",
 stack_child_icon_size,,Icon size for every button,Pictogramgrootte voor elke knop,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button",Verberg de naam en status en centreer het pictogram op de knop,
 action_button,,Action button,Actieknop,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","Een knop zonder entiteit: geef hem een naam, een pictogram en een actie",
 action_button_add,,Add action button,Actieknop toevoegen,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,Opnieuw ordenen,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,Sleep om de volgorde in te stellen waarin ze verschijnen.,
 quick_actions_show_in_car,,Show in Android Auto,Weergeven in Android Auto,
 quick_actions_show_on_watch,,Show on Wear OS,Weergeven op Wear OS,
-quick_actions_surfaces,,Show on,Toon aan,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,Verborgen voor de auto en je horloge.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,Loopt niet in de auto of op uw horloge. Kies Wisselen of een Home Assistant actie.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,Snelle actie,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,Pictogram,
 quick_actions_remove,,Remove,Verwijderen,
 quick_actions_when_tapped,,When tapped,Wanneer erop wordt getikt,
 quick_actions_pick_entity,,Choose an entity,Kies een entiteit,
-quick_actions_already_added,,Already a quick action,Al een snelle actie,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Android Auto werkt alleen op exemplaren die zijn geïnstalleerd via Google Play. Google laat niet toe dat apps die op een andere manier zijn geïnstalleerd in de auto verschijnen, dus op deze kopie bereiken snelle acties je horloge maar niet de auto.",
 quick_actions_watch_thermostat,,Watch thermostat,Thermostaat bekijken,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,De thermostaten die je horlogetegel aanpast,
 quick_actions_watch_thermostat_none,,No thermostat chosen,Geen thermostaat gekozen,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,Tik op de naam op de horlogetegel om ertussen te bewegen,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d thermostaten,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,Je horloge praat rechtstreeks met Home Assistant. Het wordt vanaf deze telefoon ingesteld: er is niets om op het horloge in te loggen.,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,Snelle acties,
-car_loading,,Loading,Laden,
 car_action_sent,,Sent,Verstuurd,
 car_action_failed,,Couldn't reach Home Assistant,Kan Home Assistant niet bereiken,don't translate Home Assistant
 car_action_unavailable,,Not available,Niet beschikbaar,
-car_refresh,,Refresh,Vernieuwen,
 car_not_connected,,Not connected to Home Assistant,Niet verbonden met Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Nog geen snelle acties,
 parcel_edit_contents,,Edit parcel contents,Pakketinhoud bewerken,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,Al toegevoegd,
 settings_extra_dashboard_shared_badge,,Shared,Gedeeld,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,Met u gedeeld door uw familie. Tik om te laden,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,Met u gedeeld door uw familie. Momenteel geladen,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,Je nieuwe dashboard wordt automatisch samengesteld.,
 settings_extra_dashboard_mode_auto,,Automatic,Automatisch,
 settings_extra_dashboard_mode_manual,,Manual,Handmatig,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,Dashboardconfiguratie hersteld.,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,Al het overige,
 settings_extra_effect_none,,None,Geen,
 settings_extra_effect_pulse,,Pulse,Pulseren,
 settings_extra_effect_spin,,Spin,Draaien,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,Er is een leeg dashboard gemaakt.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson Hyperlegible,
 settings_extra_font_bree_serif,,Bree Serif,Bree Serif,
 settings_extra_font_comfortaa,,Comfortaa,Comfortaa,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,Alles op de pagina Beveiliging staat al in de lijst.,
 settings_extra_events_pick_title,,Entities to show events for,Entiteiten waarvoor evenementen moeten worden weergegeven,
 settings_extra_events_save_failed,,Could not save the event roster.,Kan het evenementenrooster niet opslaan.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d entiteiten en %2$d domeinen opgeslagen. Het tijdlijnrooster is beperkt.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),Alle %1$s (%2$d entiteiten),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Deze lijst omvat %2$d entiteiten, maar een tijdlijn abonneert zich op maximaal %1$d. Verwijder een domein of voeg in plaats daarvan entiteiten op naam toe.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,Wie ziet wat,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,"Iedereen ziet de hele tijdlijn, tenzij je er iets voor hen uit haalt.",
 settings_extra_events_sees_everything,,Sees the whole timeline,Ziet de hele tijdlijn,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d verborgen,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,Beheren,
 settings_extra_events_hidden_title,,Hide from this person,Verberg je voor deze persoon,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","Op het tabblad Gebeurtenissen in de meldingenlade worden recente activiteiten weergegeven voor de entiteiten die uw gezinsbeheerder heeft gekozen. Het is ingesteld voor het hele gezin in Family Sharing, niet per apparaat.",
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,Kiezen…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,Kies een bewegings- of persoonstrigger,
 settings_camera_popup_pick_camera,,Choose a camera,Kies een camera,
 settings_camera_popup_pick_helper,,Choose an enable helper,Kies een inschakelhulp,
-settings_camera_popup_timeout,,Closes after %1$d seconds,Sluit na %1$d seconden,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,Alleen als deze helper aan staat,
 settings_camera_popup_helper_none,,Always allowed,Altijd toegestaan,
 settings_camera_popup_helper_clear,,Clear helper,Duidelijke hulp,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.",Na de time-out zonder aanrakingen toont HKI 7 een klok op volledig scherm. Een camerapop-up sluit deze altijd eerst zodat de live video zichtbaar is.,don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,Schakel schermbeveiliging in,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,Toon de wandklok nadat dit apparaat inactief is,
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,Time-out bij inactiviteit: %1$d seconden,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,Indeling,
 settings_screensaver_layout_panel,,Clock and info bar,Klok en infobalk,
 settings_screensaver_layout_clock,,Clock only,Alleen klok,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,Agenda,
 settings_screensaver_show_calendar,,Show calendar,Kalender tonen,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Aankomende evenementen uit Home Assistant agenda's,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,Kies kalenders,
-settings_screensaver_calendars_count,,%1$d calendars selected,%1$d agenda's geselecteerd,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,Kies weer,
 settings_screensaver_pick_temperature,,Choose temperature sensor,Kies temperatuursensor,
 settings_screensaver_pick_humidity,,Choose humidity sensor,Kies vochtigheidssensor,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,Intensiteit,
 settings_active_buttons_theme,,Theme colour,Thema kleur,
 settings_notification_retention,,Keep notifications for,Houd meldingen bij,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Oudere meldingen worden automatisch uit het meldingenpaneel verwijderd en kunnen maximaal 200 meldingen bevatten. Gearchiveerde meldingen worden niet op leeftijd verwijderd.,
-settings_notification_retention_hours,,%1$d hours,%1$d uur,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d dagen,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Totdat ik ze verwijder,
 settings_extra_theme_dark,,Dark,Donker,
 settings_extra_theme_green,,Green,Groen,
@@ -4479,7 +4242,6 @@ uif_open,,Open,Openen,
 uif_open_doors,,Open doors,Open deuren,
 uif_open_settings,,Open settings,Instellingen openen,
 uif_open_windows,,Open windows,Open ramen,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d van %2$d ingeschakeld,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,Pauzeren,
 uif_percentage,,Percentage,Percentage,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,U kunt deze machtigingen later wijzigen in de Android-instellingen.,
@@ -4742,7 +4504,6 @@ widgets_todo_shopping_title,,Shopping List,Boodschappenlijstje,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,Een gedeelde checklist die uw gezin kan aanvullen en afvinken,
 widgets_todo_empty,,No items yet,Nog geen artikelen,
 widgets_todo_all_done,,All done,Alles gedaan,
-widgets_todo_remaining,,%1$d of %2$d left,%1$d van %2$d over,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,Voeg een artikel toe…,
 widgets_todo_read_only,,You don't have permission to edit this list.,U heeft geen toestemming om deze lijst te bewerken.,
 widgets_todo_filter_active,,To do,Te doen,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,Gecontroleerd door %1$s,app fills in %1
 widgets_todo_added_by,,Added by %1$s,Toegevoegd door %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,Algemeen,
 widgets_todo_tab_permissions,,Permissions,Machtigingen,
-widgets_todo_list_type,,List type,Lijsttype,
-widgets_todo_type_todo,,To-do,Te doen,
-widgets_todo_type_shopping,,Shopping,Winkelen,
 widgets_todo_sort_mode,,Sort order,Sorteervolgorde,
 widgets_todo_sort_manual,,Manual,Handmatig,
 widgets_todo_sort_alphabetical,,A–Z,A-Z,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,Apparaten,
 widgets_find_select_devices,,Select devices,Selecteer apparaten,
 widgets_find_sources_subtitle,,Trackers to show on the map,Trackers om op de kaart weer te geven,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,"Elke device_tracker of persoonsentiteit kan worden toegevoegd. Degenen die GPS-coördinaten rapporteren, verschijnen op de kaart; de rest staat nog steeds vermeld met hun staat.",
-widgets_find_my_devices,,My devices,Mijn apparaten,
 widgets_find_filter_all,,All,Alle,
 widgets_find_filter_devices,,Devices,Apparaten,
 widgets_find_filter_persons,,People,Personen,
-widgets_find_showing_selected,,Showing %1$d selected,Toont %1$d geselecteerd,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,Alles tonen,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Niets van dit soort in deze widget,
 widgets_find_refresh,,Refresh,Vernieuwen,
-widgets_find_summary,,%1$d of %2$d home,%1$d van %2$d thuis,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,Geen apparaten geselecteerd,
 widgets_find_no_location,,None of these devices report a location yet,Geen van deze apparaten rapporteert nog een locatie,
 widgets_find_no_gps,,No location,Geen locatie,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,Onbekend,
 cr_widget_find_devices,,Find my devices,Vind mijn apparaten,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","Kaart van uw telefoons, tags en trackers",
 widgets_waste_calendar_range,,Calendar range,Kalenderbereik,
-widgets_waste_calendar_days,,%1$d days,%1$d dagen,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.","Hoe ver vooruit de kalender van het dialoogvenster kijkt. Het wordt weergegeven als een weekraster, afgerond op hele weken.",
 widgets_waste_no_collection_on,,No collection on %1$s,Geen incasso op %1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,GFT,

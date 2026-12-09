@@ -18,7 +18,6 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -106,7 +105,6 @@ private const val MP_VOLUME_SET = 4
 private const val MP_VOLUME_MUTE = 8
 private const val MP_PREVIOUS = 16
 private const val MP_NEXT = 32
-private const val MP_SELECT_SOURCE = 2048
 private const val MP_PLAY = 16384
 private const val MP_SHUFFLE = 32768
 private const val MP_BROWSE_MEDIA = 131072

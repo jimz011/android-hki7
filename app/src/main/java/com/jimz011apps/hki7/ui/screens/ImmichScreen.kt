@@ -80,7 +80,7 @@ fun ImmichScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             val failures = androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateMapOf<Any, String>() }
-            ServiceFailureBanner(failures, com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH)
+            ServiceFailureBanner(failures, SETTINGS_ROUTE_IMMICH)
             androidx.compose.runtime.CompositionLocalProvider(LocalServiceFailures provides failures) {
                 ImmichLibraryBody(client, state)
             }

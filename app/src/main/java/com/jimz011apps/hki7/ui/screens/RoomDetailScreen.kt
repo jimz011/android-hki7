@@ -9,6 +9,8 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.material.icons.automirrored.filled.MenuBook
 import com.jimz011apps.hki7.R
 
 import androidx.annotation.StringRes
@@ -65,7 +67,6 @@ import androidx.compose.material.icons.automirrored.filled.ShortText
 import androidx.compose.material.icons.automirrored.filled.ShowChart
 import androidx.compose.material.icons.automirrored.filled.ViewQuilt
 import androidx.compose.material.icons.filled.PhotoLibrary
-import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.LibraryMusic
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Insights
@@ -238,7 +239,6 @@ import com.jimz011apps.hki7.ui.localizedText
 import com.jimz011apps.hki7.ui.resolveRoomStatus
 import com.jimz011apps.hki7.ui.displayedRoomControlEntityIds
 import com.jimz011apps.hki7.ui.roomMediaPlayerIds
-import com.jimz011apps.hki7.ui.Screen
 import com.jimz011apps.hki7.ui.components.AdvancedEntitySearchDialog
 import com.jimz011apps.hki7.ui.components.AdaptiveLightingWidget
 import com.jimz011apps.hki7.ui.components.rememberAdaptiveLightingProfiles
@@ -3026,7 +3026,7 @@ fun RoomDetailScreen(
     }
 }
 
-/** One entry in the Add-Widget picker; [keywords] add extra terms that the search field matches on. */
+/** One entry in the Add-Widget picker; `keywords` add extra terms that the search field matches on. */
 /** The widget picker's last view ("category" or "name"), so it opens the way it was left. */
 private var lastWidgetPickerView = "category"
 
@@ -3207,9 +3207,10 @@ fun AddRoomWidgetDialog(
     homelabPlatforms: Set<String> = emptySet(),
     allEntities: List<HAEntity> = emptyList()
 ) {
+    val resources = LocalResources.current
     val appColors = LocalHKIAppColors.current
     val context = LocalContext.current
-    val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     val buttonsDefault = stringResource(R.string.cr_widget_buttons)
     val camerasDefault = stringResource(R.string.cr_widget_cameras)
     val vacuumDefault = stringResource(R.string.cr_widget_vacuum)
@@ -3306,6 +3307,7 @@ fun AddRoomWidgetDialog(
     val spotifyReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY)) null else R.string.homelab_requires_spotify
     val stashReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.STASH)) null else R.string.homelab_requires_stash
     val openBooksReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS)) null else R.string.homelab_requires_openbooks
+    val calibreWebReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.CALIBRE_WEB)) null else R.string.homelab_requires_calibre_web
     val nzbhydraUnavailableReason = if (hydraConfigured || "nzbhydra" in homelabPlatforms) null else R.string.homelab_requires_nzbhydra
     val topWidgets = buildList {
         if (onAddHomelabWidget != null) {
@@ -3323,7 +3325,8 @@ fun AddRoomWidgetDialog(
             add(PickerWidget(Icons.Default.Backup, R.string.homelab_duplicacy_title, R.string.homelab_duplicacy_description, "duplicacy backup storage schedule restore", WidgetPickerCategory.HOMELAB, unavailableReason = duplicacyReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY); onDismiss() })
             add(PickerWidget(Icons.Default.LibraryMusic, R.string.homelab_spotify_title, R.string.homelab_spotify_description, "your_spotify spotify music statistics top artists songs albums listening history", WidgetPickerCategory.HOMELAB, unavailableReason = spotifyReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY); onDismiss() })
             add(PickerWidget(Icons.Default.Movie, R.string.homelab_stash_title, R.string.homelab_stash_description, "stash video library scenes performers studios media", WidgetPickerCategory.HOMELAB, unavailableReason = stashReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_STASH); onDismiss() })
-            add(PickerWidget(Icons.Default.MenuBook, R.string.homelab_openbooks_title, R.string.homelab_openbooks_description, "openbooks ebook epub irc books download reader", WidgetPickerCategory.HOMELAB, unavailableReason = openBooksReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS); onDismiss() })
+            add(PickerWidget(Icons.AutoMirrored.Filled.MenuBook, R.string.homelab_openbooks_title, R.string.homelab_openbooks_description, "openbooks ebook epub irc books download reader", WidgetPickerCategory.HOMELAB, unavailableReason = openBooksReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS); onDismiss() })
+            add(PickerWidget(Icons.AutoMirrored.Filled.MenuBook, R.string.homelab_calibre_web_title, R.string.homelab_calibre_web_description, "calibre calibre-web books library ebook opds epub download reader", WidgetPickerCategory.HOMELAB, unavailableReason = calibreWebReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_CALIBRE_WEB); onDismiss() })
         }
         if (onAddAdaptiveLightingWidget != null) add(
             PickerWidget(
@@ -3355,7 +3358,7 @@ fun AddRoomWidgetDialog(
         if (onAddSensorGraphWidget != null) add(PickerWidget(Icons.AutoMirrored.Filled.ShowChart, R.string.cr_widget_sensor_graph, R.string.cr_widget_sensor_graph_description, "graph chart history sensor temperature humidity line bar plot statistics", WidgetPickerCategory.INFORMATION) { onAddSensorGraphWidget.invoke(); onDismiss() })
         add(PickerWidget(Icons.Default.CleaningServices, R.string.cr_widget_vacuum, R.string.cr_widget_vacuum_description, "robot cleaner mop hoover", WidgetPickerCategory.CONTROLS) { onAddVacuumWidget?.invoke() ?: run { vacuumTitle = ""; vacuumIcon = "None"; configureWidget = "vacuum" } })
         add(PickerWidget(Icons.Default.WbSunny, R.string.cr_widget_weather, R.string.cr_widget_weather_description, "forecast temperature conditions rain sun", WidgetPickerCategory.CLIMATE) { onAddWeatherWidget?.invoke() ?: run { weatherTitle = ""; weatherIcon = "None"; configureWidget = "weather" } })
-    }.sortedBy { context.getString(it.titleRes).lowercase(locale) }
+    }.sortedBy { resources.getString(it.titleRes).lowercase(locale) }
     val stackWidgets = buildList {
         if (onAddEmptyStack != null) add(PickerWidget(Icons.AutoMirrored.Filled.ViewQuilt, R.string.cr_widget_empty_stack, R.string.cr_widget_empty_stack_description, "container group blank custom", WidgetPickerCategory.LAYOUT, isStack = true) { onAddEmptyStack.invoke(); onDismiss() })
         add(PickerWidget(Icons.AutoMirrored.Filled.ViewQuilt, R.string.cr_widget_button_stack, R.string.cr_widget_button_stack_description, "buttons group entities controls", WidgetPickerCategory.CONTROLS, isStack = true) { stackTitle = buttonsDefault; stackIcon = "Lightbulb"; configureWidget = "button_stack" })
@@ -3366,7 +3369,7 @@ fun AddRoomWidgetDialog(
         if (onAddSwipingStack != null) add(PickerWidget(Icons.AutoMirrored.Filled.ViewQuilt, R.string.cr_widget_swiping_stack, R.string.cr_widget_swiping_stack_description, "carousel swipe pager horizontal nested", WidgetPickerCategory.LAYOUT, isStack = true) { onAddSwipingStack.invoke(); onDismiss() })
         add(PickerWidget(Icons.Default.CleaningServices, R.string.cr_widget_vacuum_stack, R.string.cr_widget_vacuum_stack_description, "robot cleaner group map", WidgetPickerCategory.CONTROLS, isStack = true) { vacuumTitle = vacuumDefault; vacuumIcon = "CleaningServices"; configureWidget = "vacuum_stack" })
         add(PickerWidget(Icons.Default.WbSunny, R.string.cr_widget_weather_stack, R.string.cr_widget_weather_stack_description, "forecast group wind rain conditions", WidgetPickerCategory.CLIMATE, isStack = true) { weatherTitle = weatherDefault; weatherIcon = "weather-partly-cloudy"; configureWidget = "weather_stack" })
-    }.sortedBy { context.getString(it.titleRes).lowercase(locale) }
+    }.sortedBy { resources.getString(it.titleRes).lowercase(locale) }
 
     if (showIconPicker) {
         val currentForPicker = when (configureWidget) {
@@ -3416,7 +3419,8 @@ fun AddRoomWidgetDialog(
             // Most of the screen: at a fixed 560 dp the picker showed a few rows on tall phones
             // and grew or shrank as you moved between categories. Capped so short (landscape)
             // screens still fit the dialog.
-            val pickerHeight = (androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp * 0.85f).dp
+            val windowHeight = androidx.compose.ui.platform.LocalWindowInfo.current.containerSize.height
+            val pickerHeight = with(androidx.compose.ui.platform.LocalDensity.current) { (windowHeight * 0.85f).toDp() }
             Column(
                 modifier = Modifier
                     .height(pickerHeight.coerceAtMost(900.dp))
@@ -3517,7 +3521,7 @@ fun AddRoomWidgetDialog(
                         }
                         if (pickerView == "name") {
                             WidgetNameGrid(
-                                widgets = availableWidgets.sortedBy { context.getString(it.titleRes).lowercase(locale) }
+                                widgets = availableWidgets.sortedBy { resources.getString(it.titleRes).lowercase(locale) }
                             )
                         } else WidgetPickerCategory.entries.forEach { category ->
                             val count = availableWidgets.count { it.category == category }
@@ -3539,11 +3543,11 @@ fun AddRoomWidgetDialog(
                             .filter {
                                 it.matches(
                                     query,
-                                    context.getString(it.titleRes),
-                                    context.getString(it.subtitleRes)
+                                    resources.getString(it.titleRes),
+                                    resources.getString(it.subtitleRes)
                                 )
                             }
-                            .sortedBy { context.getString(it.titleRes).lowercase(locale) }
+                            .sortedBy { resources.getString(it.titleRes).lowercase(locale) }
                         if (results.isEmpty()) {
                             Text(
                                 stringResource(R.string.ui_no_widgets_match_73a3c20, query),
@@ -4693,17 +4697,17 @@ fun PagedRoleDialog(
         titleOverride = headerConfig?.name,
         iconName = headerConfig?.icon?.takeUnless { it.isBlank() } ?: defaultEntityIconSlug(entity),
         statusText = if (role == "climate") {
-            val optimisticState = localizedClimateModeLabel(selectedClimateMode).uppercase(LocalConfiguration.current.locales[0] ?: Locale.getDefault())
+            val optimisticState = localizedClimateModeLabel(selectedClimateMode).uppercase(LocalConfiguration.current.locales[0])
             if (entities.size > 1) "${page + 1}/${entities.size} - $optimisticState" else optimisticState
         } else if (entities.size > 1) {
             stringResource(
                 R.string.cr_paged_status,
                 page + 1,
                 entities.size,
-                localizedEntityState(entity).uppercase(LocalConfiguration.current.locales[0] ?: Locale.getDefault())
+                localizedEntityState(entity).uppercase(LocalConfiguration.current.locales[0])
             )
         } else {
-            localizedEntityState(entity).uppercase(LocalConfiguration.current.locales[0] ?: Locale.getDefault())
+            localizedEntityState(entity).uppercase(LocalConfiguration.current.locales[0])
         },
         extraGraphEntityIds = extraGraphEntityIds,
         tabs = when (role) {
@@ -5127,7 +5131,7 @@ fun StackSettingsDialog(
                             isSquare = if (stack.stackType == "weather") false else isSquare,
                             buttonStyle = if (stack.stackType in listOf("weather", "camera", "vacuum")) stack.buttonStyle else buttonStyle,
                             cornerRadius = cornerRadius,
-                            isHidden = if (isAdaptiveLighting) false else visSpec.hidden,
+                            isHidden = !isAdaptiveLighting && visSpec.hidden,
                             visibilityStart = if (isAdaptiveLighting) null else visSpec.start,
                             visibilityEnd = if (isAdaptiveLighting) null else visSpec.end,
                             visibilityRangeMode = if (isAdaptiveLighting) "show" else visSpec.rangeMode,
@@ -6271,7 +6275,6 @@ internal fun shouldRenderContainerHeader(
     isHidden: Boolean
 ): Boolean = !title.isNullOrBlank() || !icon.isNullOrBlank() || isEditMode || isCollapsed || isHidden
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun SwipingStackItem(
     stack: HKISwipingStack,
@@ -7266,7 +7269,7 @@ private fun ClimateControlContent(entity: HAEntity, viewModel: MainViewModel, sh
         localTarget = snapped.coerceIn(minTemp.toFloat(), maxTemp.toFloat())
         pendingSend?.cancel()
         pendingSend = nudgeScope.launch {
-            delay(600)
+            delay(600.milliseconds)
             viewModel.setClimateTemp(entity.entity_id, localTarget)
         }
     }
@@ -7326,7 +7329,7 @@ private fun ClimateControlContent(entity: HAEntity, viewModel: MainViewModel, sh
 }
 
 @Composable
-private fun ClimateStepButton(icon: androidx.compose.ui.graphics.vector.ImageVector, description: String, size: androidx.compose.ui.unit.Dp = 56.dp, onClick: () -> Unit) {
+private fun ClimateStepButton(icon: ImageVector, description: String, size: androidx.compose.ui.unit.Dp = 56.dp, onClick: () -> Unit) {
     val appColors = LocalHKIAppColors.current
     Surface(
         onClick = onClick,
@@ -7571,7 +7574,7 @@ fun AggregatedCoverDialog(
         Triple(stopLabel, Icons.Default.Stop, { selectedAction = stopLabel; viewModel.controlCover(entity.entity_id, "stop_cover") }),
         Triple(closeLabel, Icons.Default.ArrowDownward, { selectedAction = closeLabel; viewModel.controlCover(entity.entity_id, "close_cover") })
     )
-    val localizedState = localizedEntityState(entity).uppercase(LocalConfiguration.current.locales[0] ?: Locale.getDefault())
+    val localizedState = localizedEntityState(entity).uppercase(LocalConfiguration.current.locales[0])
     val status = if (entities.size > 1) {
         stringResource(R.string.cr_paged_cover_status, page + 1, entities.size, pos, localizedState)
     } else {

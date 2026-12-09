@@ -123,7 +123,6 @@
     <string name="cr_climate_humidifiers">Luchtbevochtigers</string>
     <string name="cr_temperature_sensors">Temperatuursensoren</string>
     <string name="cr_devices_active">Actieve apparaten</string>
-    <string name="cr_active_of_total">%1$d van %2$d actief</string>
     <string name="cr_no_search_active">Geen zoekopdracht · %1$s</string>
     <string name="cr_collapse_search">Zoeken inklappen</string>
     <string name="cr_expand_search">Zoeken uitklappen</string>
@@ -608,6 +607,12 @@
         <item>HKI 7 verschijnt nu op Android Auto. Het autoscherm toont een raster van uw snelle acties met hun huidige status, en een tik voert ze uit. Android Auto tekent de eigen sjablonen van Google en verbergt alles voorbij de limiet die het stelt terwijl de auto rijdt, zodat het een korte lijst toont die u beheert in plaats van uw dashboard.</item>
         <item>Er is nu een Wear OS-app. Het toont uw snelle acties met de livestatus en uw onderliggende kamers, en praat rechtstreeks met Home Assistant, zodat het blijft werken als uw telefoon zich in een andere kamer bevindt.</item>
         <item>Het instellen van het horloge kost niets. Uw telefoon geeft het serveradres, een token, uw snelle acties en uw kamers door, zodat u helemaal niet hoeft in te loggen op het horloge.</item>
+        <item>Het horloge kan ook zelfstandig inloggen, bijvoorbeeld als HKI 7 niet aan de telefoon is. Alleen het Home Assistant-adres wordt op het horloge getypt. De inlogpagina wordt geopend in de browser van uw telefoon, dus uw wachtwoord blijft daar staan.</item>
+        <item>Je snelle acties bestaan ook uit een horlogetegel, één veegbeweging vanaf de wijzerplaat zonder dat je een app hoeft te openen, en een wijzerplaatcomplicatie die de status van de eerste in één oogopslag laat zien.</item>
+        <item>De horloge-app volgt Home Assistant live terwijl een scherm aanstaat, zodat iets dat aan de muur wordt geschakeld, op je pols beweegt terwijl je ernaar kijkt.</item>
+        <item>Een tweede horlogetegel regelt één thermostaat vanaf je pols. Kies welke onder Instellingen, Android Auto en Wear OS.</item>
+        <item>Je horloge kan zijn eigen batterij melden aan Home Assistant, zodat het daar een apparaat wordt en de batterij automatiseringen kan aansturen. Uit totdat u hem inschakelt en de batterij het enige is dat wordt verzonden.</item>
+        <item>Als u van Home Assistant-server op uw telefoon wisselt, beweegt het horloge nu mee.</item>
         <item>Nieuw: Instellingen › Android Auto &amp; Wear OS. Kies het handjevol spullen dat je binnen handbereik wilt hebben vanuit de auto en vanaf je pols, elk met een eigen naam, icoontje en tikactie, weergegeven of verborgen per oppervlak. De lijst is van u en niet van een dashboard, dus u kunt niet van dashboard wisselen.</item>
         <item>Familietoestemmingen zijn van toepassing op de auto en het horloge. Een beperkte entiteit verschijnt nooit in de picker, bereikt nooit het horloge en stopt met werken in de auto zodra de toegang wordt ingetrokken.</item>
         <item>Instellingen waarschuwt u wanneer een snelle actie niets zou doen buiten het dashboard. Apparaten zonder eenduidige \'one-tap\'-betekenis, zoals een slot of een alarmpaneel, vragen je om Toggle of een Home Assistant-actie te kiezen in plaats van een richting te raden terwijl je rijdt.</item>

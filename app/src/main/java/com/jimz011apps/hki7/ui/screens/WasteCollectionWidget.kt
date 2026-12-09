@@ -4,6 +4,7 @@ package com.jimz011apps.hki7.ui.screens
 
 import com.jimz011apps.hki7.R
 
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 
 import androidx.compose.foundation.background
@@ -18,7 +19,6 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -90,7 +90,6 @@ import java.time.OffsetDateTime
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.time.temporal.ChronoUnit
-import java.util.Locale
 
 private data class WasteCategory(
     val entity: HAEntity,
@@ -182,7 +181,7 @@ private fun wasteCategoryColor(name: String): Color {
 
 @Composable
 private fun wasteDateLabel(date: LocalDate, zone: ZoneId): String {
-    val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     return when (date) {
         LocalDate.now(zone) -> stringResource(R.string.widgets_today)
         LocalDate.now(zone).plusDays(1) -> stringResource(R.string.widgets_tomorrow)
@@ -522,7 +521,7 @@ private fun WasteWeekCalendar(
     val byDay = remember(events, calendarEntityId, gridStart, gridEndExclusive) {
         events.asSequence().filter { it.entityId == calendarEntityId }
             .mapNotNull { event -> wasteEventDate(event, zone)?.let { it to event } }
-            .filter { (date, _) -> date >= gridStart && date < gridEndExclusive }
+            .filter { (date, _) -> date in gridStart..<gridEndExclusive }
             .groupBy({ it.first }, { it.second })
     }
 
@@ -550,7 +549,7 @@ private fun WasteWeekCalendar(
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 (0 until 7).forEach { dayIndex ->
                     val day = gridStart.plusDays(week * 7L + dayIndex)
-                    val inRange = day >= today && day <= lastDay
+                    val inRange = day in today..lastDay
                     val dayEvents = byDay[day].orEmpty()
                     val isSelected = day == selected
                     Surface(
@@ -794,7 +793,7 @@ fun WasteCollectionSettingsDialog(
                             FilterChip(
                                 selected = calendarDaysAhead == days,
                                 onClick = { calendarDaysAhead = days },
-                                label = { Text(stringResource(R.string.widgets_waste_calendar_days, days)) }
+                                label = { Text(pluralStringResource(R.plurals.widgets_waste_calendar_days, days, days)) }
                             )
                         }
                     }

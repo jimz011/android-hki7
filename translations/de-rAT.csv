@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","Das Projekt, die Technologie und die Menschen hinter HKI 7",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,Open-Source-Community-Kern und optionale Premium-Materialien,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,"Möglichkeiten, das Wachstum von HKI 7 zu unterstützen, ohne Premium kaufen zu müssen",don't translate HKI 7
-notification_channel_general,,General,Allgemein,
-location_channel_name,,Location sharing,Standortfreigabe,
-location_notification_title,,Home Assistant location,Home-Assistant-Standort,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Standort wird mit Home Assistant geteilt,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,Benachrichtigungsverbindung,
-push_connection_notification_title,,Connected to Home Assistant,Mit Home Assistant verbunden,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,Benachrichtigungen werden empfangen,
 parcel_title,,Parcels,Pakete,
 parcel_generic_carrier,,Carrier,Paketdienst,
 parcel_incoming,,Incoming,Eingehend,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,Zugestellt,
 parcel_outgoing,,Outgoing,Ausgehend,
 parcel_letters,,Letters,Briefe,
 parcel_mail,,Mail,Post,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d eingehend · %2$d ausgehend,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d eingehend · %2$d ausgehend · %3$d Briefe,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d eingehend · %2$d ausgehend · %3$d Briefe,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d eingehend · %2$d ausgehend · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,Sendungsverlauf,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,Sendungsverlauf und Statusaktualisierungen,
 parcel_choose_carrier_account,,Choose a carrier account,Konto eines Paketdienstes auswählen,
-parcel_empty_tab,,No %1$s parcels.,Keine %1$s Pakete.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,Keine eingehenden Pakete.,
 parcel_no_delivered,,No delivered parcels.,Keine zugestellten Pakete.,
 parcel_no_outgoing,,No outgoing parcels.,Keine ausgehenden Pakete.,
@@ -117,7 +105,6 @@ security_title,,Security,Sicherheit,
 security_subtitle,,Home status and activity,Status und Aktivitäten im Zuhause,
 security_settings,,Security settings,Sicherheitseinstellungen,
 security_entities,,Security entities,Sicherheitsentitäten,
-security_reimport,,Re-import,Erneut importieren,
 security_group_doors,,Doors,Türen,
 security_group_doors_subtitle,,Door contacts,Türkontakte,
 security_group_appliance_doors,,Appliance doors,Gerätetüren,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,Markisen,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,Sonnenmarkisen über Fenstern und Terrassen,
 security_group_dampers,,Vent dampers,Lüftungsklappen,
 security_group_dampers_subtitle,,Ventilation dampers and vents,Lüftungsklappen und Entlüftungsöffnungen,
-security_group_covers,,Covers,Abdeckungen,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","Jalousien, Rollläden und Tore",
 security_group_locks,,Locks,Schlösser,
 security_group_locks_subtitle,,Door and gate locks,Tür- und Torschlösser,
 security_group_motion,,Motion,Bewegung,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,Tür öffnen,
 universal_vacuum_dock,,Dock,Ladestation,
 universal_start,,Start,Starten,
 universal_pause,,Pause,Pause,
-universal_stop,,Stop,Stoppen,
 universal_locate,,Locate,Orten,
 universal_room_number,,Room %1$d,Raum %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,Optionaler benutzerdefinierter Anzeigename,
 core_media_paused_track,,Paused: %1$s,Pausiert: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d Prozent,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,Aktuelle Luftfeuchtigkeit,
 core_tank_water_level,,Tank / water level,Tank-/Wasserstand,
 core_pm25,,PM2.5,PM2.5,
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,Luftreiniger,
 cr_climate_humidifiers,,Humidifiers,Luftbefeuchter,
 cr_temperature_sensors,,Temperature sensors,Temperatursensoren,
 cr_devices_active,,Devices active,Aktive Geräte,
-cr_active_of_total,,%1$d of %2$d active,%1$d von %2$d aktiv,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,Keine aktive Suche · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,Suche einklappen,
 cr_expand_search,,Expand search,Suche ausklappen,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","HKI 7 erscheint jetzt auf Android Auto. Auf dem Autobildschirm wird ein Raster Ihrer Schnellaktionen mit ihrem aktuellen Status angezeigt, und durch Antippen werden sie ausgeführt. Android Auto zeichnet Googles eigene Vorlagen und verbirgt alles, was über einen von ihm festgelegten Grenzwert hinausgeht, während das Auto fährt, sodass eine kurze Liste angezeigt wird, die Sie kuratieren, und nicht Ihr Dashboard.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","Es gibt jetzt eine Wear OS-App. Es zeigt Ihre schnellen Aktionen im Live-Status und Ihre Räume darunter an und kommuniziert direkt mit Home Assistant, sodass es weiter funktioniert, wenn sich Ihr Telefon in einem anderen Raum befindet.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","Das Einrichten der Uhr erfordert nichts. Ihr Telefon übergibt ihm die Serveradresse, einen Token, Ihre Schnellaktionen und Ihre Räume, sodass eine Anmeldung auf der Uhr überhaupt nicht erfolgt.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Neu: Einstellungen › Android Auto & Wear OS. Wählen Sie die wenigen Dinge aus, die Sie vom Auto und vom Handgelenk aus erreichen möchten, jedes mit eigenem Namen, Symbol und eigener Tippaktion, die pro Oberfläche angezeigt oder ausgeblendet werden kann. Die Liste gehört Ihnen und nicht einem Dashboard. Wenn Sie also das Dashboard wechseln, bleibt sie in Ruhe.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Für das Auto und die Uhr gelten Familiengenehmigungen. Eine eingeschränkte Entität erscheint nie im Picker, erreicht nie die Uhr und hört im Auto auf zu arbeiten, sobald der Zugriff widerrufen wird.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Die Einstellungen warnen Sie, wenn eine schnelle Aktion außerhalb des Dashboards nichts bewirken würde. Geräte ohne eindeutige One-Tap-Bedeutung, wie z. B. ein Schloss oder eine Alarmzentrale, fordern Sie auf, „Umschalten“ oder eine Home Assistant-Aktion zu wählen, anstatt während der Fahrt eine Richtung zu erraten.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Die Uhr kann sich auch selbstständig anmelden, wenn HKI 7 nicht am Telefon ist. Auf der Uhr wird nur die Adresse Home Assistant eingegeben – die Anmeldeseite wird im Browser Ihres Telefons geöffnet, sodass Ihr Passwort dort verbleibt.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Zu Ihren Schnellaktionen gehören auch eine Uhrkachel, ein Wischen vom Zifferblatt ohne Öffnen einer App und eine Komplikation auf dem Zifferblatt, die den Status des ersten auf einen Blick anzeigt.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Die Uhren-App verfolgt Home Assistant live, während ein Bildschirm eingeschaltet ist, sodass sich etwas an der Wand an Ihrem Handgelenk bewegt, während Sie es betrachten.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","Eine zweite Uhrenkachel reguliert einen Thermostat von Ihrem Handgelenk aus. Wählen Sie unter „Einstellungen“, „Android Auto“ und „Wear OS“ die Option aus.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","Ihre Uhr kann ihre eigene Batterie an Home Assistant melden, sodass sie dort zu einem Gerät wird und ihre Batterie Automatisierungen antreiben kann. Aus, bis Sie es einschalten, und nur der Akku wird gesendet.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,"Wenn Sie Home Assistant-Server auf Ihrem Telefon wechseln, wird jetzt auch die Uhr mitbewegt.",don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","Neu: Einstellungen › Android Auto & Wear OS. Wählen Sie die wenigen Dinge aus, die Sie vom Auto und vom Handgelenk aus erreichen möchten, jedes mit eigenem Namen, Symbol und eigener Tippaktion, die pro Oberfläche angezeigt oder ausgeblendet werden kann. Die Liste gehört Ihnen und nicht einem Dashboard. Wenn Sie also das Dashboard wechseln, bleibt sie in Ruhe.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","Für das Auto und die Uhr gelten Familiengenehmigungen. Eine eingeschränkte Entität erscheint nie im Picker, erreicht nie die Uhr und hört im Auto auf zu arbeiten, sobald der Zugriff widerrufen wird.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","Die Einstellungen warnen Sie, wenn eine schnelle Aktion außerhalb des Dashboards nichts bewirken würde. Geräte ohne eindeutige One-Tap-Bedeutung, wie z. B. ein Schloss oder eine Alarmzentrale, fordern Sie auf, „Umschalten“ oder eine Home Assistant-Aktion zu wählen, anstatt während der Fahrt eine Richtung zu erraten.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7 überprüft jetzt eine gespeicherte Home Assistant-Sitzung, bevor seine REST-, WebSocket- und Push-Verbindungen gestartet werden. Abgelehnte Anmeldeinformationen werden einmal auf koordinierte Weise aktualisiert oder Sie kehren zur Anmeldung zurück, anstatt dass gleichzeitig genügend Authentifizierungsfehler auftreten, um die IP-Sperre von Home Assistant auszulösen.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.","Eine 403-Antwort „Verboten“ unterbricht jetzt Verbindungs- und Telemetrieversuche, ohne dass Ihr gespeicherter Login gelöscht wird, und verweist Sie auf die IP-Sperr- oder Reverse-Proxy-Einstellungen von Home Assistant, anstatt einen JSON-Fehler anzuzeigen.",don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,"Lange Begrüßungen und Seitentitel schrumpfen jetzt auf den Platz neben Personen und Statusanzeigen, bleiben aber in einer Zeile. Dadurch wird verhindert, dass die letzten Buchstaben auf schmalen Bildschirmen in eine zweite Reihe verschoben werden.",
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.","Behoben, dass die Energie-Detailansichten (Solar, Strom, Gas, Wasser, Fernwärme, Batterie) ihre Karten ohne Überschriften direkt aneinander zeichneten. „Produktion“, „Prognose“, „Wechselrichter“ und die übrigen lagen hinter der Karte darunter; die Karten behalten jetzt ihre Überschriften und den gewohnten Abstand.",
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*","Behoben, dass die Kindersicherung nicht mehr speicherte. Eine veraltete HKI-7-Cloud-Component lehnt die Listen „Sichtbar“ und „Unsichtbar“ ab, was zuvor die gesamte Richtlinie scheitern ließ; die Berechtigungen werden jetzt trotzdem gespeichert und die Meldung weist auf das nötige Component-Update hin. Diese Listen filtern nur Entitätslisten wie die globale Suche — eine Schaltfläche auf einem Familien-Dashboard bleibt sichtbar, solange sie für diese Person nicht ausdrücklich ausgeblendet wurde.*",don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,* HKI-7-Cloud-Component-Integration erforderlich.,don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.","Die Dashboards für Räume, Klima, Sicherheit, Energie und Batterie nutzen Tablets und Foldables jetzt besser aus. Große Karten folgen dem Ein-, Zwei- oder Drei-Spalten-Layout von Startseite und Raumdetails, während kompakte Kacheln automatisch passen, ohne zu eng zu werden. Klima-, Sicherheits- und Energiekarten verwenden auf breiten Displays ein höhenabhängiges Masonry-Layout, sodass unter kürzeren Karten keine großen Lücken mehr entstehen.",
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.","Die Dashboards für Räume, Klima, Sicherheit, Energie und Batterie nutzen Tablets und Foldables jetzt besser aus. Große Karten folgen dem Ein-, Zwei- oder Drei-Spalten-Layout von Startseite und Raumdetails, während kompakte Kacheln automatisch passen, ohne zu eng zu werden. Klima-, Sicherheits- und Energiekarten verwenden auf breiten Displays ein höhenabhängiges Masonry-Layout, sodass unter kürzeren Karten keine großen Lücken mehr entstehen.",
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,"Statusfarbene Symbole auf Entitätsschaltflächen und Kopf-/Statusfeldern behalten ihren erkennbaren Farbton, werden aber automatisch heller oder dunkler, wenn sie sonst mit dem aktuellen Design verschmelzen würden.",
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*","Wird während der Einrichtung ein Familien-Dashboard gewählt, abonniert diese Installation es jetzt. Änderungen des Eigentümers werden bei Speichern oder Fertig veröffentlicht, aktive Clients sofort aktualisiert und Offline-Clients beim nächsten Öffnen abgeglichen. Nicht-Administratoren können bis zu einem vollständigen App-Reset keine Dashboards erstellen oder duplizieren.*",
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*","Bei der Dashboard-Einrichtung kann jetzt ein lokales, Google-Drive- oder Home-Assistant-Backup wiederhergestellt werden. Neue Backups in Google Drive und Home Assistant erhalten einheitliche, aussagekräftige Namen mit App-Version und Erstellungsdatum.*","don't translate Home Assistant, Google Drive"
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,Verbunden,
 tidyshop_status_error,,The last sync did not go through.,Die letzte Synchronisierung wurde nicht durchgeführt.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,Die letzte Synchronisierung wurde nicht durchgeführt: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,Dieses Gerät wurde von seinem Familienserver entfernt.,
-tidyshop_lists_found,,%1$d lists,%1$d Listen,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,Aktualisieren,
 tidyshop_lists_title,,Lists,Listen,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",Was dieses Gerät erreichen kann und was es damit machen kann,
@@ -982,7 +963,6 @@ core_last_seen_days,one,Last seen %1$d day ago,Zuletzt gesehen vor %1$d Tag,app 
 core_last_seen_days,other,Last seen %1$d days ago,Zuletzt gesehen vor %1$d Tagen,app fills in %1$d — keep them
 core_last_seen_weeks,one,Last seen %1$d week ago,Zuletzt gesehen vor %1$d Woche,app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,Zuletzt gesehen vor %1$d Wochen,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 erweiterter Kurzschriftblock (unverändert beibehalten),
 dlg_24_hour_format,,24-Hour Format,24-Stunden-Format,
 dlg_action_count,,%1$s action,%1$s Aktion,app fills in %1$s — keep them
 dlg_action,,Action,Aktion,
@@ -999,9 +979,7 @@ dlg_add_button,,Add button,Schaltfläche „Hinzufügen“.,
 dlg_add_custom_buttons,,Add Custom Buttons,Fügen Sie benutzerdefinierte Schaltflächen hinzu,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,"Fügen Sie %1$s weitere hinzu, um eine vollständige Zeile zu erhalten.",app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Zu %1$s hinzufügen,app fills in %1$s — keep them
-dlg_advanced,,Advanced,Fortschrittlich,
 dlg_advanced_action_data_json,,Advanced action data (JSON),Erweiterte Aktionsdaten (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s erweiterte Kurzschriftblöcke (unverändert beibehalten),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,Alarmeinheiten,
 dlg_alarm_pending,,Alarm pending,Alarm steht an,
 dlg_alignment,,Alignment,Ausrichtung,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,Scharfschaltung abbrechen,
 dlg_change,,Change,Ändern,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,"Wählen Sie eine Seite, wenn die Badge-Leiste geteilt ist",
 dlg_choose_a_state,,Choose a state,Wählen Sie einen Staat,
-dlg_condition,,Condition,Zustand,
 dlg_condition_is,,Is,Ist,
 dlg_condition_is_not,,Is not,Ist nicht,
 dlg_condition_state,,State,Zustand,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,Sichtbar,
 dlg_choose_person,,Choose person,Person auswählen,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,Vergleicht den angemeldeten Home-Assistant-Benutzer. Diese Regel wird mit einem geteilten Dashboard übertragen.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,"Sichtbarkeit nach Person erfordert die HKI-7-Cloud-Komponente. Installiere sie, um hier Home-Assistant-Benutzer auszuwählen.","don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,Übereinstimmen,
-dlg_vis_match_all,,All rules,Alle Regeln,
-dlg_vis_match_any,,Any rule,Irgendeine Regel,
 dlg_vis_or,,OR,ODER,
 dlg_vis_time_schedule,,Time schedule,Zeitplan,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,Wählen Sie einen visuellen Home Assistant-Block,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,Klimazusammenfassung,
 dlg_close,,Close,Schließen,
 dlg_confirm,,Confirm,Bestätigen,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,Steuert %1$s light%2$s in diesem Profil.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,Countdown-Timer,
 dlg_create_a_flow,,Create a flow,Erstellen Sie einen Fluss,
 dlg_current,,Current %1$s%%,Aktuell %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,Benutzerdefinierte Schaltflächen,
 dlg_custom_value,,Custom %1$s,Benutzerdefiniert %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,Benutzerdefinierter Name,
 dlg_custom_seconds,,Custom seconds,Benutzerdefinierte Sekunden,
-dlg_custom_state,,Custom state...,Benutzerdefinierter Status...,
+dlg_custom_state,,Custom state…,Benutzerdefinierter Status…,
 dlg_date,,Date,Datum,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s Tag%2$s bis %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,Automatisierung löschen?,
 dlg_delete,,Delete,Löschen,
 dlg_description,,Description,Beschreibung,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,Nach vorne,
 dlg_from,,From %1$s,Von %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,Vom Staat,
 dlg_full_day_name,,Full Day Name,Vollständiger Name,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s Gruppenlicht%2$s zur manuellen Steuerung angehalten.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,Erscheinungsbild der Kopfzeile,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),Benutzerdefinierte Kopfzeilenfarbe (#RRGGBB),
 dlg_header_pill,,Header pill,Kopfpille,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Importieren Sie nur Räume, die nicht bearbeitet wurden, oder erstellen Sie alles neu. Beim Neuaufbau werden alle bearbeiteten Räume und Etagen entfernt, bevor sie von Grund auf importiert werden.",
 dlg_import_unedited,,Import unedited,Unbearbeitet importieren,
 dlg_interactions,,Interactions,Interaktionen,
-dlg_is,, is,Ist,keep the space at the start/end
-dlg_items,,%1$s items,%1$s Artikel,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,Letzter Lauf %1$s,app fills in %1$s — keep them
 dlg_left,,Left,Links,
 dlg_left_side_overflows_right,,Left side overflows right,Die linke Seite läuft nach rechts über,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,Raumklima,
 dlg_room_name,,Room name,Raumname,
 dlg_run_mode,,Run mode,Run-Modus,
 dlg_running_state_entity,,Running-state entity,Laufende Entität,
-dlg_s_are,,s are,s sind,
 dlg_save,,Save,Speichern,
 dlg_save_in_home_assistant,,Save in Home Assistant,Speichern Sie im Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,Direkt in der nativen Automatisierung gespeichert,
-dlg_scheduled,,Scheduled,Geplant,
 dlg_search_actions,,Search actions,Suchaktionen,
 dlg_search_automations,,Search automations,Suchautomatisierungen,
 dlg_season,,Season,Jahreszeit,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,Wasser: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,Wasser,
 dlg_weather_details,,Weather details,Wetterdetails,
 dlg_weather_entities,,Weather entities,Wetterentitäten,
-dlg_when,,When,Wann,
 dlg_when_and_if_then,,When · And if · Then,Wann · Und wenn · Dann,
 dlg_widget_width,,Widget width,Widget-Breite,
 dlg_wind,,Wind,Wind,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,Live-Quellkacheln,
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,Stromsummen und Verbrauch,
 energy_extra_card_home_battery,,Home battery,Heimbatterie,
 energy_extra_card_gas_usage,,Gas usage,Gasverbrauch,
-energy_extra_card_city_heating_usage,,City-heating usage,Nutzung der Stadtwärme,
 energy_extra_card_water_usage,,Water usage,Wasserverbrauch,
 energy_extra_card_device_energy_bars,,Device energy bars,Energie je Gerät,
 energy_extra_select_energy_cards,,Select energy cards,Energiekarten auswählen,
@@ -1581,7 +1546,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,Es werden keine Ereignisse verfolgt,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,"Wählen Sie aus, welche Entitäten hier unter „Einstellungen“ > „Familienfreigabe“ > „Ereignisse“ angezeigt werden.",
 events_not_configured_member,,Your family admin decides which entities appear here.,"Ihr Familienadministrator entscheidet, welche Entitäten hier angezeigt werden.",
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,Für die Ereigniszeitleiste ist HKI 7 Cloud %1$s erforderlich.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,Wählen Sie Entitäten aus,
 events_no_matches,,No matching events,Keine passenden Ereignisse,
 events_loading,,Loading events…,Ereignisse werden geladen…,
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,begann zu spielen,
 event_verb_paused,,was paused,wurde pausiert,
 event_verb_stopped,,stopped,gestoppt,
 event_verb_generic,,changed to %1$s,geändert zu %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 erweiterter Kurzschriftblock (unverändert beibehalten),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f kWh selbst genutzt (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f von %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24-Stunden-Format,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.","Ein schnelles, automatisch generiertes Dashboard für Home Assistant\nLassen Sie uns eine Verbindung zu Ihrem Server herstellen.",don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.","Ein modernes, berührungsempfindliches Android-Dashboard und Begleiter für Home Assistant.",don't translate Home Assistant
 ui_about_6b21fb7,,About,Um,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,Schutz vor unbeabsichtigter Berührung,
 ui_account_85dfa32,,Account,Konto,
-ui_action_49924bc,,%1$s action,%1$s Aktion,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,Aktion,
-ui_action_data_e5a7704,,Action data,Aktionsdaten,
-ui_action_data_object_8850c05,,Action data object,Aktionsdatenobjekt,
-ui_action_details_d623b1c,,Action details,Aktionsdetails,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s aktiv,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s aktiv,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,Aktiv,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • AKTIV,app fills in %1$s — keep
 ui_active_connection_54db7a1,,Active connection,Aktive Verbindung,
 ui_activity_81c0d91,,Activity,Aktivität,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,Aktivitätsanzeige und Zusammenklappen,
-ui_adapt_now_c30eb08,,Adapt now,Passen Sie sich jetzt an,
 ui_adaptive_lighting_7587880,,Adaptive lighting,Adaptive Beleuchtung,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Adaptive Lighting,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Adaptive Beleuchtung ist nicht verfügbar,
 ui_add_016df71,,Add (%1$s),Hinzufügen (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,Fügen Sie der Navigationsleiste dieses Dialogfelds 4–10 Entitätsschaltflächen hinzu.,
 ui_add_61cc55a,,Add,Hinzufügen,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,Fügen Sie jedes Diagramm in diesem Stapel hinzu und bearbeiten Sie es,
-ui_add_at_least_one_step_3620909,,Add at least one step,Fügen Sie mindestens einen Schritt hinzu,
-ui_add_button_3d7db43,,Add button,Schaltfläche „Hinzufügen“.,
 ui_add_camera_cf03528,,Add Camera,Kamera hinzufügen,
 ui_add_carrier_device_7945283,,Add carrier device,Trägergerät hinzufügen,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""",Aktuelles Netzwerk „%1$s“ hinzufügen,app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,Fügen Sie benutzerdefinierte Schaltflächen hinzu,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,Fügen Sie eine benutzerdefinierte Kamera-URL hinzu,
 ui_add_entities_333152e,,Add entities,Entitäten hinzufügen,
 ui_add_entity_f99dc1d,,Add entity,Entität hinzufügen,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Home Assistant hinzufügen,don
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Home Assistant-Instanz hinzufügen,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,"Fügen Sie einzelne Wasserzähler hinzu, um deren Nutzung zu vergleichen.",
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,"Fügen Sie %1$s weitere hinzu, um eine vollständige Zeile zu erhalten.",app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,Fügen Sie eine fokussierte Karte hinzu,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,Entitäten hinzufügen oder bearbeiten,
 ui_add_parcel_82c0bf8,,Add parcel,Paket hinzufügen,
 ui_add_parcel_bde8afb,,Add Parcel,Paket hinzufügen,
 ui_add_room_5a95991,,Add Room,Raum hinzufügen,
 ui_add_sensors_d6df16f,,Add sensors,Sensoren hinzufügen,
-ui_add_to_cd52e85,,Add to %1$s,Zu %1$s hinzufügen,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,Widget hinzufügen,
 ui_add_widget_dd4416e,,Add widget,Widget hinzufügen,
 ui_adding_ffb2e62,,Adding…,Hinzufügen…,
 ui_admin_b38222e,,%1$s (admin),%1$s (Administrator),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Administrative Kontrollen für Ihren Home Assistant-Server,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,Fortschrittlich,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),Erweiterte Aktionsdaten (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s erweiterte Kurzschriftblöcke (unverändert beibehalten),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,Nur ästhetische Veränderungen,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,Zuschlagstoffträger,
 ui_agree_ee68d34,,Agree,Zustimmen,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,Luftreiniger,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.",Luftreiniger sind Lüftereinheiten in Home Assistant und können daher nicht automatisch erkannt werden. Wählen Sie hier Ihre aus.,don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,Luftphase,
 ui_alarm_25f8c55,,Alarm,Alarm,
-ui_alarm_entities_b462ba5,,Alarm entities,Alarmeinheiten,
 ui_alarm_pending_e2c04aa,,Alarm pending,Alarm wird aktiviert,
 ui_alarm_triggered_641ff6f,,Alarm triggered,Alarm ausgelöst,
 ui_alarm_unavailable_867909b,,Alarm unavailable,Alarm nicht verfügbar,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Android-Stan
 ui_animated_icons_aa39cfe,,Animated icons,Animierte Symbole,
 ui_animation_62afd21,,Animation,Animation,
 ui_announced_letter_3a7ac05,,Announced letter,Angekündigter Brief,
-ui_any_state_c7274cb,,Any state,Jeder Staat,
 ui_appearance_41def7a,,Appearance,Aussehen,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","Gilt für alle Dashboard-Schaltflächen, Widgets, Stapel, Räume und Karten.",
-ui_apply_cfea419,,Apply,Anwenden,
 ui_archived_eddc813,,Archived,Archiviert,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,"Sind Sie sicher, dass Sie die Batteriekonfiguration löschen möchten?",
 ui_armed_32caa31,,Armed,Bewaffnet,
 ui_armed_away_6834abf,,Armed away,Scharf: Abwesend,
 ui_armed_home_c8d0b44,,Armed home,Scharf: Zuhause,
 ui_armed_night_80659bd,,Armed night,Scharf: Nacht,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,Scharfschaltung in %1$s Sekunden,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,Seitenverhältnis,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,Von jedem Stream verwendetes Seitenverhältnis,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,Astronomisch · tippen oder wischen,
 ui_at_target_6a8dbb5,,At target,Am Ziel,
 ui_auto_c614ba7,,Auto,Automatisch,
 ui_auto_dashboard_c7a509a,,Auto dashboard,Automatisches Dashboard,
 ui_auto_discovered_e0643da,,Auto-discovered,Automatisch entdeckt,
-ui_auto_generate_0f86c24,,Auto Generate,Automatisch generieren,
 ui_auto_generate_1502534,,Auto generate,Automatisch generieren,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.",Die automatische Generierung ist ein einmaliger Ausgangspunkt. Die Startseite ist in beiden Modi zu Beginn leer und Sie können Home Assistant-Daten später aus einzelnen Ansichten erneut importieren.,don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,Auto + %1$s manuell,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,Automatisch / keine,
-ui_auto_scan_150eb4b,,Auto-scan,Automatischer Scan,
 ui_auto_unavailable_33737ba,,Auto / unavailable,Automatisch / nicht verfügbar,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,Automatisches Cloud-Backup,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,Automatische Konfiguration: Es sind nur Prozentsensoren der Batterieklasse enthalten.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,Automatische lokale Cloud-Sicherung,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,Automatischer Paging- und Übergangsstil,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","Sichert Ihr Dashboard und Ihre Darstellungseinstellungen jeden Tag automatisch in Ihrem eigenen Home Assistant, sodass Sie sie jederzeit wiederherstellen können. Erfordert die benutzerdefinierte HKI 7 Cloud-Komponente (installieren Sie sie über HACS).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,Automatisierung,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n","Automatisierungen, auch wenn die App geschlossen ist oder nicht verwendet wird.",\n = line break
 ui_autoplay_95619b5,,Autoplay,Autoplay,
 ui_average_93a8018,,average,Durchschnitt,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,Hintergrundstandort,
 ui_background_notifications_563a463,,Background notifications,Hintergrundbenachrichtigungen,
 ui_background_usage_fd8ed73,,Background Usage,Hintergrundnutzung,
 ui_backing_up_f600558,,Backing up…,Sichern…,
-ui_backspace_88d130a,,Backspace,Rücktaste,
 ui_backup_and_restore_a593246,,Backup and Restore,Sichern und Wiederherstellen,
 ui_backup_dd96994,,Backup,Sicherung,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","Backups umfassen Dashboard, Erscheinungsbild, Bildschirmschoner, Kamera-Popup und Geräte-Kamera-Konfiguration. Verbindungsdetails, App-Berechtigungen, Standortstatus und Benachrichtigungsverlauf sind nicht enthalten.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,Layout der Abzeichenleiste,
 ui_bars_ad5fb3b,,Bars,Barren,
-ui_batt_679d0aa,,Batt,Batt,
 ui_batteries_0970f9d,,Batteries,Batterien,
 ui_battery_4a9be04,,Battery,Batterie,
-ui_battery_74dff99,,Battery: %1$s,Batterie: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,Batterie-Achtung,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Nur Batterie+/Batteriehinweise,
-ui_battery_energy_25638f8,,battery-energy,Batterie-Energie,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s Batterieeinheiten sichtbar,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,Batterie auffüllen,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,BATTERIEGESUNDHEIT,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,BATTERIE + GESUNDHEIT,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,Der Batteriestand ist in Ordnung,
 ui_battery_levels_7c61b65,,Battery Levels,Batteriestände,
 ui_battery_optimization_7676ca5,,Battery Optimization,Batterieoptimierung,
-ui_battery_orbit_9aa5d8c,,battery-orbit,Batterie-Orbit,
 ui_battery_rules_be75b3c,,Battery rules,Batterieregeln,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),Batteriesensor (optional),
 ui_behavior_70cb647,,Behavior,Verhalten,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,Kamera,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,Seitenverhältnis der Kamera,
 ui_camera_display_20a9c82,,Camera display,Kameraanzeige,
 ui_camera_feed_cc1f19e,,Camera Feed,Kamera-Feed,
-ui_camera_page_6b1987b,,camera_page,camera_page,
 ui_camera_stack_645ea0f,,Camera Stack,Kamerastapel,
 ui_camera_url_0eebe87,,Camera URL,Kamera-URL,
 ui_cameras_d3daff3,,Cameras,Kameras,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,Der Server kann nicht erreicht werden,
 ui_cancel_77dfd21,,Cancel,Stornieren,
-ui_cancel_arming_5d383c8,,Cancel arming,Scharfschaltung abbrechen,
 ui_card_4d4ce73,,Card,Karte,
 ui_card_data_4a42176,,Card & data,Karte & Daten,
 ui_card_entities_e548a55,,Card & entities,Karte und Einheiten,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,Suc
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,Suche nach der HKI 7 Cloud-Komponente…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,Wählen,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,Wählen Sie einen anderen Server,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,"Wählen Sie eine Seite, wenn die Badge-Leiste geteilt ist",
-ui_choose_a_state_7ab7191,,Choose a state,Wählen Sie einen Staat,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,Wählen Sie einen visuellen Home Assistant-Block,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,Aktion auswählen,
-ui_choose_an_action_e82323b,,Choose an action,Wählen Sie eine Aktion,
-ui_choose_an_entity_00fd1cc,,Choose an entity,Wählen Sie eine Entität,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,Wählen Sie zunächst eine Entität aus,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,Wählen Sie eine erweiterte oder kompakte Dashboard-Kopfzeile,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,Wählen Sie ein Avatarbild,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,Wählen Sie zwischen der vollständigen Kopfzeile und einer kompakten Navigationsleiste,
-ui_choose_entity_31b0424,,Choose entity,Wählen Sie eine Entität,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,"Wählen Sie aus, wie dieses Telefon oder Tablet in Home Assistant angezeigt wird",don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,Symbol auswählen,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,Wählen Sie eingeschlossene Karten und Überschreibungen gemeinsamer Entitäten aus,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,Wählen Sie eine Personene
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,Wählen Sie die Klimaansicht und optionale Entitätsüberschreibungen,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,Wählen Sie die Energieansicht und überschreiben Sie bei Bedarf deren Entitäten,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,Wählen Sie die Entität und den Karteninhalt,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,"Wählen Sie die Home Assistant-Entitäten aus, die die Live-Anzeigen dieses Raums steuern. Indikatoren erscheinen nur, solange sie aktiv sind.",don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,Wählen Sie den in HKI 7 gezeigten Home Assistant,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,Wählen Sie die Player- und Dashboard-Beschriftung,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,Wählen Sie das Profil für diese Leuchte,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,Wählen Sie die gemeinsam dargestellten Sensoren aus,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,Wählen Sie die Quelle und wann eine Batterie als schwach gilt,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","Wählen Sie aus, was durch Tippen, Doppeltippen und Halten bewirkt werden soll",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,"Wählen Sie aus, was diese Aktion steuern soll",
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,"Wählen Sie aus, was dieses Abzeichen zusammenfasst",
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,"Wählen Sie aus, was in dieser Kopfzeile angezeigt wird",
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,"Wählen Sie aus, von wo aus die Dashboard-Konfiguration wiederhergestellt werden soll.",
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,"Wählen Sie aus, ob diese Person im Home-Header angezeigt wird",
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,"Wählen Sie aus, welche Profile dieses Widget steuern kann",
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,Klare Auswahl,
 ui_climate_4857860,,Climate,Klima,
 ui_climate_cards_f4996fd,,Climate Cards,Klimakarten,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,"Klimageräte werden automatisch gefunden; Fügen Sie hier zusätzliche Entitäten hinzu, falls welche fehlen.",
-ui_climate_dialog_control_add9f2b,,Climate dialog control,Klimadialogsteuerung,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,Klimaquellen haben Priorität und verwenden ihre aktuellen Temperatur- und aktuellen Feuchtigkeitswerte.,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,Klima-Stack-Karten,
-ui_climate_summary_4686577,,Climate summary,Klimazusammenfassung,
 ui_climatedooropen_026f1c8,,climateDoorOpen,KlimaTürÖffnen,
 ui_climatehouse_9c0637a,,climateHouse,KlimaHaus,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,KlimaFensterÖffnen,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,Spalten,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,Kombinieren Sie mehrere Konten desselben Spediteurs in einer Registerkarte und Paketliste.,
 ui_comfortpulse_100b63b,,comfortPulse,ComfortPulse,
 ui_community_source_716abd9,,Community source,Community-Quelle,
-ui_compact_1df39aa,,Compact,Kompakt,
 ui_compact_header_50275e8,,Compact header,Kompakter Header,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","Im Kompaktmodus werden die linke Kopfzeile, Personen, Untertitel-/Statusinformationen und Raumzähler ausgeblendet. Wischen Sie auf der Kompaktleiste nach unten, um „Suche“, „Flows“, „Bearbeiten“ und „Einstellungen“ zu öffnen.",
 ui_compact_tile_height_78b57a3,,Compact tile height,Kompakte Fliesenhöhe,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s konfiguriertes Licht%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,Bestätigen,
 ui_connect_b65463c,,Connect,Verbinden,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,Verbunden über die Home Assistant Cloud,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,Verbunden über Ihre externe Home Assistant-Adresse,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,Kontrolle,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,"Steuern Sie, wie Konten zu Registerkarten und Listen werden",
 ui_control_layout_4c3b047,,Control layout,Steuerungslayout,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,Vom Dialog verwendete Steuerelemente und Verlaufssensoren,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,Steuert %1$s light%2$s in diesem Profil.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,Kühlung,
 ui_copy_af74f7c,,Copy,Kopie,
 ui_copy_dashboard_2ea354e,,Copy dashboard,Dashboard kopieren,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,%1$s konnte nicht erreicht werden
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Ihr Home Assistant-Server konnte nicht erreicht werden.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,Countdown-Timer,
 ui_create_6e157c5,,Create,Erstellen,
-ui_create_a_flow_11b4415,,Create a flow,Erstellen Sie einen Fluss,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,Erstellen Sie ein separates Dashboard. Die Funktion „Automatisch generieren“ wird einmal importiert und kann dann bearbeitet werden. Start Empty hält nur Personen verfügbar.,
 ui_create_custom_page_d1f53e7,,Create custom page,Erstellen Sie eine benutzerdefinierte Seite,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Erstellt von Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Erstellt von Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","Erstellt von Jimz011 mit Hilfe von KI-gestützten Entwicklungstools. Produktrichtung, Designentscheidungen, Tests und Verantwortung für die veröffentlichte App verbleiben beim Projektersteller.",
 ui_created_openly_1cc16d4,,Created openly,Offen angelegt,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","Erstellt ein vollständiges Duplikat von „%1$s“, einschließlich aller Räume, Widgets und Seiteneinstellungen. Die Kopie wird Ihren Dashboards hinzugefügt, ohne dass Sie dorthin wechseln müssen.",app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,Kritisch – bald er
 ui_current_4fc0e2b,,Current,Aktuell,
 ui_current_88a0a02,,%1$s° current,%1$s° aktuell,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,Aktuelle Ladung,
-ui_current_e4ef83d,,Current %1$s%%,Aktuell %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,Aktuelles Wetter,
 ui_currently_loaded_69ef6fb,,Currently loaded,Derzeit geladen,
 ui_custom_081ae3f,,Custom,Brauch,
-ui_custom_buttons_c580449,,Custom buttons,Benutzerdefinierte Schaltflächen,
 ui_custom_camera_ada9096,,Custom Camera,Benutzerdefinierte Kamera,
 ui_custom_camera_url_8191b15,,Custom camera URL,Benutzerdefinierte Kamera-URL,
-ui_custom_ed17691,,Custom %1$s,Benutzerdefiniert %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,Benutzerdefinierte Entitäten,
-ui_custom_name_6af17c2,,Custom name,Benutzerdefinierter Name,
 ui_custom_order_a7a5984,,Custom order,Eigene Reihenfolge,
-ui_custom_seconds_7467e28,,Custom seconds,Benutzerdefinierte Sekunden,
-ui_custom_state_378153b,,Custom state...,Benutzerdefinierter Status...,
 ui_custom_url_9c155e9,,Custom URL,Benutzerdefinierte URL,
 ui_customize_device_energy_b754bb5,,Customize device energy,Passen Sie die Geräteenergie an,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,Passen Sie Top-Konsumenten individuell an,
 ui_customize_water_devices_81ce5f6,,Customize water devices,Passen Sie Wassergeräte an,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,Die tägliche Sicherung ist aktiv,
 ui_dashboard_d87f47b,,Dashboard,Dashboard,
 ui_dashboard_header_36d8656,,Dashboard header,Dashboard-Kopfzeile,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","Dashboards, visueller Stil und alltägliche Navigation",
 ui_data_series_e5977fb,,Data series,Datenreihe,
 ui_data_sources_dadd6ac,,Data sources,Datenquellen,
-ui_date_eb9a4bc,,Date,Datum,
-ui_datetime_f1e5baf,,DateTime,DatumUhrzeit,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s Tag%2$s bis %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,Verringern,
 ui_default_808d7dc,,Default,Standard,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,Standardeffekt pro Typ,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,Standard-Wetterentitä
 ui_defrosting_c3b2817,,Defrosting,Auftauen,
 ui_delete_0c6013a,,"Delete ""%1$s""?",„%1$s“ löschen?,app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,%1$s löschen?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,Automatisierung löschen?,
 ui_delete_f6fdbe4,,Delete,Löschen,
 ui_delete_floor_07c4a91,,Delete floor,Etage löschen,
 ui_delivered_eea956c,,Delivered,Zugestellt,
 ui_demo_mode_a85b728,,Demo mode,Demo-Modus,
-ui_description_55f8ebc,,Description,Beschreibung,
 ui_details_dc3decb,,Details,Details,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,Kohlenstoffintensität erkannt,
-ui_device_8c01559,,Device: %1$s,Gerät: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,Gerät,
 ui_device_details_39c277d,,Device details,Gerätedetails,
 ui_device_details_eb36018,,DEVICE DETAILS,GERÄTEDETAILS,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,Energie je Gerät,
 ui_device_helpers_6a8b199,,Device & helpers,Gerät & Helfer,
 ui_device_name_79d7a15,,Device name,Gerätename,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,Geräte-Tracker und geokodierter Standort,
-ui_devices_728190e,,devices,Geräte,
 ui_devices_df485c8,,Devices,Geräte,
 ui_dialog_control_63e18cf,,Dialog control,Dialogsteuerung,
-ui_direction_5a47d4d,,Direction —,Richtung —,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,Deaktivieren Sie die Batterieoptimierung,
 ui_disarmed_aaa4d9e,,Disarmed,Unscharf,
 ui_discovered_acbb9e0,,Discovered,Entdeckt,
 ui_dismiss_70afe9e,,Dismiss,Zurückweisen,
-ui_display_574ff9b,,Display,Anzeige,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Anzeige, verknüpfte Elemente und Dialoglayout",
-ui_display_mode_627bc30,,Display mode,Anzeigemodus,
-ui_display_order_5f1293a,,Display order,Reihenfolge anzeigen,
 ui_done_e9b450d,,Done,Erledigt,
 ui_door_locked_4b46012,,Door\nLocked,Tür\nGesperrt,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Tür\nOffen,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),"Türsensor (schaltet die Schlosskarte rot, wenn sie geöffnet ist)",
-ui_door_sensors_a7bb309,,Door sensors,Türsensoren,
 ui_double_tap_a268e89,,Double tap,Doppeltippen,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,Ziehen Sie horizontal über die gesamte Schaltfläche,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,"Zum Neuanordnen ziehen. Verwenden Sie die Augentaste, um ein Element oder einen Zeitplan auszublenden, wenn er angezeigt wird.",
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,"Ziehen Sie, um die Reihenfolge festzulegen, in der die Karten in der Energieansicht unter dem Haus angezeigt werden.",
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,"Ziehen Sie, um die Reihenfolge festzulegen, in der Thermostate und AC-Einheiten in der Klimaansicht angezeigt werden.",
 ui_drying_7ea61a9,,Drying,Entfeuchtet,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,Jede Gruppe kontrolliert einen Teil dieser Seite,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","Jedes Zuhause verfügt über ein eigenes Login, ein eigenes Dashboard, eine eigene Benachrichtigungsverbindung und eine eigene Standortregistrierung",
 ui_edit_5301648,,Edit,Bearbeiten,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,Strom insgesamt,
 ui_elevation_a514da1,,Elevation,Elevation,
 ui_empty_3159fe4,,Empty,Leer,
 ui_empty_bin_0cbe2d7,,Empty bin,Leerer Behälter,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,Leerer Behälter: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),Behälter leeren (optionaler Fallback),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,Leerer iFrame – öffnen Sie seine Einstellungen im Bearbeitungsmodus und geben Sie eine Webadresse ein.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,"Leeres Markdown-Widget – öffnen Sie seine Einstellungen im Bearbeitungsmodus, um Inhalte zu schreiben.",
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,Energie,
 ui_energy_cards_c84abda,,Energy Cards,Energiekarten,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Aus dem Energie-Dashboard von Home Assistant importierte Energiezähler.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,Energiestapelkarten,
-ui_energyscene_374cbbb,,energyScene,Energieszene,
 ui_enter_a_pin_4e6a960,,Enter a PIN,Geben Sie eine PIN ein,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,Geben Sie ein gültiges JSON-Objekt ein,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,Geben Sie manuell eine Adresse ein,
-ui_enter_code_ab45ae5,,Enter code,Code eingeben,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","Geben Sie die HTTP-URL, den relativen Pfad oder die WebRTC-ID ein (z. B. „poort_hd“).",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","Geben Sie die HTTP-URL, den relativen Pfad oder den WebRTC-Pfad ein (z. B. URL:poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,"Geben Sie dasselbe Datenobjekt ein, das Home Assistant in YAML anzeigt. Hier wird JSON verwendet, sodass die Werte ihren genauen Typ behalten.",don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,Entitäten · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),Entitäten (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,Entitäten,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","Entitäten, Aussehen und Interaktionen",
 ui_entities_f7638a2,,Entities,Entitäten,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,"Entitäten, die Aktivitäts- oder Sicherheitszustände signalisieren",
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","Entitätssymbole leuchten, drehen oder pulsieren sanft, während das Gerät eingeschaltet ist. Nur aktive Geräte werden animiert.",
 ui_entity_integrations_852a3e0,,Entity integrations,Entitätsintegrationen,
-ui_entity_name_9543eb8,,Entity name,Entitätsname,
 ui_entity_picture_0569c68,,Entity picture,Entitätsbild,
 ui_entity_unavailable_3974ddb,,Entity unavailable,Entität nicht verfügbar,
-ui_event_ad8919a,,Event,Ereignis,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required",Jeder Beitrag hilft und es ist nie eine Zahlung erforderlich,
 ui_everyday_navigation_e2f1711,,Everyday navigation,Alltagsnavigation,
 ui_everyone_c756f6a,,Everyone,Alle,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,"Genauer Text oder genaue Nummer, die von Home Assistant gemeldet wird",don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com oder https://…,
 ui_existing_camera_5fb3653,,Existing Camera,Vorhandene Kamera,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,Verlassen Sie den Demo-Modus,
-ui_exit_full_screen_3d9afda,,Exit full screen,Verlassen Sie den Vollbildmodus,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","Durch das Beenden wird das Beispielhaus entfernt und zum Begrüßungsbildschirm zurückgekehrt, auf dem Sie eine Verbindung zu einem echten Home Assistant-Server herstellen können.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,Lieferung voraussichtlich,
 ui_expected_today_4af5600,,Expected today,Wird heute erwartet,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,Externe URL oder Nabu Casa-URL,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,Familienfreigabe,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,Die Einstellungen für die Familienfreigabe werden von einem Home Assistant-Administrator gesteuert. Sie können ein unten für Sie freigegebenes Dashboard verwenden.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,Lüfter,
 ui_fan_modes_fbaa3df,,Fan & modes,Lüfter und Modi,
 ui_fans_73d38db,,Fans,Lüfter,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,Rufen Sie die Klimaelemente erneut vom Home Assistant ab.,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,Firmware %1$s,app fills in %1$s — keep them
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,"Fünf einfache Gesten genügen, um sich in HKI 7 zurechtzufinden.",don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,Feste Registerkarte,
 ui_floor_7db82f7,,Floor,Etage,
-ui_floor_assignment_288a740,,Floor assignment,Etagenzuweisung,
 ui_floor_name_e9d98d6,,Floor name,Etagenname,
 ui_floor_settings_640cb8e,,Floor settings,Bodeneinstellungen,
-ui_flowphase_101d9f0,,flowPhase,flowPhase,
 ui_flows_1242655,,Flows,Fließt,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,"Fokussierte Gruppen sorgen dafür, dass erweiterte Optionen leicht zu finden sind",
 ui_font_family_54a1848,,Font family,Schriftfamilie,
 ui_font_size_ef89fc7,,Font size · %1$s%%,Schriftgröße · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,Schriftarten,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,Erzwingen Sie eine hohe Bildwiederholfrequenz,
-ui_forecast_528bc4b,,Forecast,Vorhersage,
 ui_forecast_entities_c950412,,Forecast entities,Prognoseentitäten,
-ui_forget_selection_7864f34,,Forget selection,Vergessen Sie die Auswahl,
-ui_forward_ba4e722,,Forward,Nach vorne,
-ui_from_ad3b521,,From %1$s,Von %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,Vom Staat,
 ui_full_changelog_ae838e7,,Full changelog,Vollständiges Änderungsprotokoll,
 ui_full_controls_68749a5,,Full controls,Volle Kontrolle,
-ui_full_day_name_25ab7ee,,Full Day Name,Vollständiger Name,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),Vollständige URL oder ein Pfad auf Ihrem Home Assistant-Server (z. B. /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,Gas,
 ui_generating_your_rooms_01654a1,,Generating your rooms,Generierung Ihrer Räume,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,Legen Sie los,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.","Geben Sie einem Luftbefeuchter einen Ventilator / select / input_select, um seine Geschwindigkeit zu steuern; Seine Optionen ersetzen die Moduschips des Luftbefeuchters und die Modi werden in die Navigationsleiste des Dialogs verschoben.",
 ui_glow_6ae5a62,,glow,glühen,
 ui_glowphase_748e6d6,,glowPhase,GlowPhase,
-ui_glowpulse_9269294,,glowPulse,GlowPulse,
 ui_good_61dedcf,,Good,Gut,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,Habe es,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,Verstanden – erkunden wir es,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,Diagramm %1$s · %2$s sensor%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,Diagrammstil,
 ui_graphs_7839947,,Graphs,Grafiken,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,Rasterdichte und Schaltflächendarstellung,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","Rasterdichte, Breite und Kachelform",
 ui_grid_phases_0a5eae5,,Grid & phases,Gitter und Phasen,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s Gruppenlicht%2$s zur manuellen Steuerung angehalten.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,Gruppieren Sie verwandte Karten in einem Abschnitt,
 ui_guide_motion_579dcaf,,guide_motion,guide_motion,
 ui_guide_progress_6138614,,guide_progress,guide_progress,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$sh,app fills in %1$s — keep them
 ui_header_31341c6,,Header,Kopfzeile,
 ui_header_appearance_40327c9,,Header appearance,Erscheinungsbild der Kopfzeile,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),Benutzerdefinierte Kopfzeilenfarbe (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,Kopfpille,
 ui_header_text_7f71314,,Header text,Überschrift,
 ui_header_text_f7593e7,,Header Text,Kopfzeilentext,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,URL oder Pfad des Header-Hintergrundbilds,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s ausgeblendet,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,Versteckt,
 ui_hidden_during_c0afbbc,,Hidden during,Versteckt während,
 ui_hidden_rooms_f621ba4,,Hidden rooms,Versteckte Räume,
-ui_hidden_items_advanced_title,,Hidden items (advanced),Versteckte Gegenstände (erweitert),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,"Durch Kommas getrennte Liste von Schaltflächen-Entitäts-IDs oder Abzeichen-/Widget-IDs, die speziell vor dieser Person verborgen werden sollen. Die ID einer Schaltfläche ist ihre Entitäts-ID. Die ID eines Abzeichens oder Widgets wird in den eigenen Darstellungseinstellungen angezeigt.",
 ui_hidden_views_3e16d85,,Hidden views,Versteckte Ansichten,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,"Verstecken Sie bestimmte Ansichten oder Räume vor bestimmten Personen, um deren Dashboard übersichtlich zu halten. Dies ist ein Verstecken auf UX-Ebene – es schränkt nicht ein, was sie im Home Assistant selbst tun können.",don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,Verbindungsbenachrichtigung ausblenden,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears","Blenden Sie dieses Abzeichen aus oder planen Sie, wann es angezeigt wird",
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears","Blenden Sie diese Schaltfläche aus oder planen Sie, wann sie angezeigt wird",
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,Hochpräzisionsmodus,
 ui_history_90ccd64,,History,Verlauf,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","Wie dieses Symbol animiert wird, während das Gerät aktiv ist. „Auto“ folgt der globalen Einstellung; Der Rest überschreibt es für dieses Symbol.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","HTTP-URL, relativer Pfad oder WebRTC-Name (z. B. URL:poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,Luftbefeuchter,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,"Luftbefeuchter werden automatisch aus der Luftbefeuchterdomäne gefunden; Fügen Sie hier zusätzliche Entitäten hinzu, falls welche fehlen.",
 ui_humidifying_5d5f6c5,,Humidifying,Befeuchtet,
-ui_humidity_65adb9c,,Humidity,Luftfeuchtigkeit,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,Geräte zur Feuchtigkeitskontrolle,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),Feuchtigkeitssensor (grafisch dargestellt in Aktivität),
 ui_icon_716f63b,,Icon,Symbol,
 ui_icon_animation_5b1faae,,Icon animation,Symbolanimation,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,Symbolanimationen und -effekte,
-ui_icon_eeaa97d,,Icon: %1$s,Symbol: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,Symbol und Feedback,
 ui_icons_edb8f6c,,Icons,Symbole,
 ui_identity_7e5a975,,Identity,Identität,
 ui_identity_and_connection_bee53f8,,Identity and connection,Identität und Verbindung,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","Identität, Präsentation, Indikatoren und Wartung",
-ui_idle_cc1ebdd,,Idle,Inaktiv,
 ui_image_50e19fd,,Image,Bild,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","Bildstil, Größe, Form und Hintergrund",
 ui_image_url_or_path_ddd8d74,,Image URL or path,Bild-URL oder Pfad,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.","Importieren Sie Entitäten, die nicht bearbeitet wurden, oder entfernen Sie alle Sicherheitsänderungen und importieren Sie sie von Grund auf.",
 ui_import_from_family_f9eb88d,,Import from family,Aus Familie importieren,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.","Importieren Sie nur Räume und Objekte, die nicht bearbeitet wurden, oder entfernen Sie alle bearbeiteten Räume und Etagen und importieren Sie alles von Grund auf.",
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Importieren Sie nur Räume, die nicht bearbeitet wurden, oder erstellen Sie alles neu. Beim Neuaufbau werden alle bearbeiteten Räume und Etagen entfernt, bevor sie von Grund auf importiert werden.",
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,Importieren Sie Sensoren mit Geräteklasse-Batterie und Maßeinheit %.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.","Importieren Sie Einstellungen, die nicht bearbeitet wurden, oder entfernen Sie alle Energieänderungen und importieren Sie sie von Grund auf.",
 ui_import_unedited_4a58143,,Import unedited,Unbearbeitet importieren,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.","Importierte Stapel können im automatischen Modus nicht entfernt werden. Blenden Sie stattdessen den Stapel aus oder übernehmen Sie den manuellen Modus bzw. wechseln Sie in den manuellen Modus, um ihn dauerhaft zu löschen.",
 ui_importing_820599d,,Importing…,Importieren…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Importieren von Bereichen und Objekten aus Home Assistant…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s eingehend · %2$s ausgehend%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s eingehend · %2$s ausgehend,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,Falsche PIN,
 ui_increase_5a7fecf,,Increase,Zunahme,
 ui_individual_water_usage_21dd78c,,Individual water usage,Wasserverbrauch je Gerät,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,Instanzname,
 ui_interactions_0b3583e,,Interactions,Interaktionen,
 ui_internal_url_acab9b2,,Internal URL,Interne URL,
 ui_interval_seconds_eaeeb46,,Interval seconds,Intervallsekunden,
-ui_is_c24d775,, is,Ist,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,Rundung der Artikelecken,
-ui_items_cabff0b,,%1$s items,%1$s Artikel,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",Behalten Sie vorhandene Änderungen bei oder entfernen Sie alle Batterieänderungen und importieren Sie sie von Grund auf.,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","Behalten Sie nur den Titel, das rechte Kopfzeilenfeld und die Zurück-Schaltfläche bei, wenn eine Seite über eine verfügt.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,Hält eine Verbindung zum Home Assistant für sofortige Benachrichtigungen aufrecht,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,Hält die Anwesenheitserkennung und Zonenautomatisierung am Laufen. Android sollte „Immer zulassen“ anzeigen.,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Hält den Standort Ihres Geräts in Home Assistant auf dem neuesten Stand,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/h,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Von der Android-App verwendete Sprachen und Frameworks,
 ui_last_backup_05509f8,,Last backup %1$s,Letzte Sicherung %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,Letzte %1$sh,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,Letzter Lauf %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,Layout,
 ui_leave_a_tip_5f90f10,,Leave a tip,Geben Sie ein Trinkgeld,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,"Lassen Sie das Feld leer, um den Namen „Home Assistant“ zu verwenden",don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,Verknüpfen Sie einen Geschwindigkeitsregler,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),Verknüpfte Geschwindigkeitsregelung (optional),
 ui_live_65c821a,,Live,Live,
-ui_live_6990f01,,LIVE,LIVE,
-ui_live_indicators_11ef687,,Live indicators,Live-Indikatoren,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,"Live-Leistungssensoren, die von den konfigurierten Energiegeräten von Home Assistant importiert wurden.",don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,Aktionen werden geladen…,
-ui_loading_actions_877bfd9,,Loading actions...,Aktionen werden geladen...,
 ui_loading_camera_50a8065,,Loading camera…,Kamera wird geladen…,
-ui_loading_device_a3fda88,,Loading device...,Gerät wird geladen...,
+ui_loading_device_a3fda88,,Loading device…,Gerät wird geladen…,
 ui_local_file_576d5ac,,Local file,Lokale Datei,
 ui_local_network_optional_42aba01,,Local network (optional),Lokales Netzwerk (optional),
 ui_local_only_05ed059,,Local Only,Nur lokal,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),Abmelden (Konfiguration beibehalten),
 ui_low_a124947,,Low,Niedrig,
 ui_low_ba7cae2,,%1$s low,%1$s niedrig,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s schwache Batterien,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,Niedrig – planen Sie einen Ersatz,
 ui_low_threshold_1ecfd8b,,Low threshold (%),Unterer Schwellenwert (%),
-ui_lunar_phase_301b75e,,Lunar phase,Mondphase,
 ui_mail_92379cb,,Mail,Post,
 ui_maintenance_94de303,,Maintenance,Wartung,
 ui_manage_items_d854c4b,,Manage items,Artikel verwalten,
 ui_manage_order_411f2d9,,Manage order,Bestellung verwalten,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,Verwaltet von einem Administrator,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,Manuelle Konfiguration: Es werden nur ausgewählte Einheiten und Geräte angezeigt.,
-ui_map_ab478f3,,Map,Karte,
-ui_map_c5cc79f,,Map: %1$s,Karte: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),Kartenkamera (für Dialog),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","Karte, Statussensoren und Steuerungsbindungen",
 ui_map_unavailable_0ccd149,,Map unavailable,Karte nicht verfügbar,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,Passende Entitäten werden automatisch von der Home Assistant-Geräteklasse hinzugefügt. Fügen Sie hier alle fehlenden oder benutzerdefinierten Entitäten hinzu.,don't translate Home Assistant
-ui_media_0c77aee,,Media,Medien,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,Das Durchsuchen von Medien ist für diesen Player nicht verfügbar.,
-ui_media_library_b9c5845,,Media library,Medienbibliothek,
-ui_media_players_a4b8cf2,,Media players,Mediaplayer,
 ui_media_players_ec25525,,Media Players,Medienplayer,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","Nachrichten, Sicherheit und Portabilität",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,An dieses Gerät gesendete Nachrichten über\nDer Benachrichtigungsdienst von Home Assistant wird hier angezeigt.,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,Meteorologisch · Tippen oder Wischen,
 ui_meter_readings_a3c12c4,,Meter readings,Zählerstände,
 ui_mixed_climate_5d22eb9,,Mixed climate,Gemischtes Klima,
-ui_mm_ce9b88b,,%1$s mm,%1$s mm,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM d",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,Modus,
 ui_modes_6fc3ca8,,MODES,MODI,
 ui_modes_79f5b22,,Modes,Modi,
 ui_monitoring_a814345,,Monitoring,Überwachung,
-ui_moon_846b902,,Moon,Mond,
 ui_move_down_260ff8a,,Move down,Bewegen Sie sich nach unten,
 ui_move_up_b4f57cd,,Move up,Bewegen Sie sich nach oben,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla Public License 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,"Mehrere Klimawerte werden gemittelt. Separate Sensorwerte werden nur dann gemittelt, wenn keine Klimaquelle ausgewählt ist.",
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,Name,
 ui_name_a_z_257c1c4,,Name A-Z,Nennen Sie A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,Name und Symbol werden über diesem Container angezeigt,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,Name und Symbol werden über dieser Etage angezeigt,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,"Name und Symbol, die in der gesamten App verwendet werden",
-ui_name_optional_9c9f03a,,Name (optional),Name (optional),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","Name, Untertitel und Navigationssymbol",
 ui_name_this_device_4d603e2,,Name this device,Benennen Sie dieses Gerät,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","Name, Breite und Symbol",
 ui_name_z_a_daabfb6,,Name Z-A,Nennen Sie Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync","Native Home Assistant-Automatisierungen, immer synchron",don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,Navigationsleiste,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,Netzwerkrouten für %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ","niemals an den Entwickler oder an Dritte gesendet, und Sie können dies ändern",keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,Nie ausgelöst,
 ui_new_dashboard_4d3c071,,New Dashboard,Neues Dashboard,
 ui_new_floor_1389094,,New floor,Neuer Boden,
-ui_new_flow_d4cef94,,New flow,Neuer Fluss,
-ui_next_camera_14994be,,Next camera,Nächste Kamera,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,Keine aktiven Pakete oder Post.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,Keine Aktivität in diesem Zeitraum,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,Derzeit sind keine adaptiven Beleuchtungsprofile verfügbar.,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,"Noch keine Karten – öffnen Sie die Stapeleinstellungen, um Klimakarten auszuwählen.",
 ui_no_climate_data_37d45e0,,No climate data,Keine Klimadaten,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,Keine Klimageräte gefunden. Thermostate und Klimaanlagen aus Home Assistant erscheinen hier automatisch.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,Keine Abholungen in den nächsten 7 Tagen.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,Keine Bedingungen – dieser Fluss geht immer weiter,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.","Es wurden noch keine Dashboards mit Ihnen geteilt. Bitten Sie einen Administrator, eines zu teilen, oder wählen Sie oben eine andere Option aus.",
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,"Es wurden noch keine Dashboards mit Ihnen geteilt. Bitten Sie einen Administrator, eines zu teilen.",
 ui_no_data_d802d23,,No data,Keine Daten,
-ui_no_door_sensor_f6b60c8,,No door sensor,Kein Türsensor,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,Keine Energiesensoren gefunden.,
 ui_no_events_e339ba7,,No events,Keine Veranstaltungen,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,Keine Lüfter gefunden. Lüfter-Entitäten aus Home Assistant erscheinen hier automatisch.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,Keine Prognose verfügbar,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,"Noch keine Diagramme – öffnen Sie die Stapeleinstellungen, um Sensordiagramme hinzuzufügen.",
 ui_no_heading_162947f,,No heading,Keine Überschrift,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,Keine stündliche Vorhersage verfügbar,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,Kein Buchstabenb
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,Keine Kartenkamera\nkonfiguriert,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,Keine Kartenkamera eingestellt.\nKonfigurieren Sie in den Schaltflächeneinstellungen.,\n = line break
 ui_no_matches_cd0af6c,,No matches,Keine Übereinstimmungen,
-ui_no_matching_automations_4489522,,No matching automations,Keine passenden Automatisierungen,
 ui_no_media_players_found_1248a89,,No media players found.,Keine Mediaplayer gefunden.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,Keine nativen Home Assistant-Automatisierungen gefunden,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,Für diesen Home Assistant wurden keine Benutzer ohne Administratorrechte gefunden.,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,Keine Benachrichtigungen,
 ui_no_notifications_b08626f,,No notifications,Keine Benachrichtigungen,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,Keine Optionen verfügbar,
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,Keine anderen Entitäten auf diesem Gerät.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,Keine anderen Benutzer für diesen Home Assistant gefunden.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,Kein Paket ausgewählt,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,Keine %1$s Pakete.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,In den Energieeinstellungen sind keine Phasensensoren konfiguriert.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,Keine Leistungssensoren gefunden.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,Auf diesem Gerät (oder seinen Untergeräten) wurden noch keine Leistungssensoren gefunden.,
-ui_no_profile_available_98d6e00,,No profile available,Kein Profil verfügbar,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,Keine Sensoren für %1$s gefunden.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,Keine Sensoren ausgewählt – öffnen Sie die Widget-Einstellungen im Bearbeitungsmodus.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.","Noch keine Server gefunden. Stellen Sie sicher, dass Sie sich im selben WLAN befinden, oder geben Sie die Adresse unten ein.",
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,Keine Geschwindigkeitsregelung angeschlossen,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),Kein Statusverlauf (Paketverlauf in den Integrationsoptionen aktivieren),
 ui_no_stream_available_0535c4e,,No stream available,Kein Stream verfügbar,
 ui_no_stream_available_6bfd14a,,No Stream Available,Kein Stream verfügbar,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,Von dieser Entität wurden keine unterstützten Alarmmodi gemeldet,
-ui_no_target_f919b89,,No target,Kein Ziel,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,In den Energieeinstellungen sind keine Tarifsensoren konfiguriert.,
 ui_no_thanks_6d745b3,,No thanks,Nein danke,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,Keine bevorstehenden Kollektionen,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,Keine ausgewählt,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,Keine – der Timer folgt nur der Abschlusszeit,
 ui_not_enough_data_cdb9d58,,Not enough data,Nicht genügend Daten,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,Nicht genügend Daten in diesem Zeitraum,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Wird nicht von Home Assistant geladen,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,Nicht festgelegt,
-ui_nothing_here_7f42022,,Nothing here.,Nichts hier.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,Nichts versteckt,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,Es wurde noch nichts geteilt.,
 ui_nothing_removed_d67902f,,Nothing removed.,Nichts entfernt.,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,Benachrichtigung,
 ui_notifications_753a22b,,Notifications,Benachrichtigungen,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,"Benachrichtigungen werden über die Live-Verbindung der App übermittelt, wann immer diese geöffnet ist – senden Sie sie von Home Assistant mit dem Benachrichtigungsdienst für dieses Gerät. Wischen Sie vom linken Rand nach innen, um den Verlauf anzuzeigen.",don't translate Home Assistant
 ui_now_e3b8204,,Now,Jetzt,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s von 3 aktiviert,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,%1$s%% des Zuhauses,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,AUS,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,Sie können die Funktion jederzeit in den Android-Einstellungen deaktivieren.,
 ui_off_e3de5ab,,Off,Aus,
 ui_ok_9ce3bd4,,OK,OK,
 ui_on_12469c7,,On - %1$s%%,Ein – %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,AN,
 ui_on_e0049a6,,On,Ein,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • EIN,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,In diesen Wi-Fi-Netzwerken stellt die App eine Verbindung über die interne URL her; Überall sonst wird die oben genannte Hauptserver-URL verwendet.,
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,Es werden nur von Home Assistant als Batterien klassifizierte Prozentsensoren importiert.,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,Zeigen Sie nur Batterie+-Entitäten an und geben Sie Details zum Batterietyp an,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Zeigt nur Batterie+-Entitäten an und enthält Typ, Menge und zugehörige Batterieinformationen.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,Kamera im Vollbildmodus öffnen,
 ui_open_cf9b770,,Open,Öffnen,
 ui_open_history_for_graph_ae801d5,,Open history for graph,Verlauf für Grafik öffnen,
 ui_open_link_d2de1a2,,Open link,Link öffnen,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,Öffnen Sie die Komponente auf GitHub,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,"Öffnen Sie dieses Bedienfeld, indem Sie vom oberen rechten Rand einer beliebigen Seitenkopfzeile nach links wischen.",
 ui_opening_dashboard_8e99930,,Opening dashboard…,Dashboard wird geöffnet…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,"Optionaler Kontext, der von der Sperrkarte angezeigt wird",
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,Optionale Bedienelemente und Sensoren für umfangreichere Dialoge,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,Optionale Überschreibung von Anzeigename und Symbol,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,An Home Assistant übergebene optionale Felder,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above","Optionale Beschriftung, die angezeigt wird, wenn „Name“ oben aktiviert ist",
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,Optionale Namens- und Symbolüberschreibungen,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,"Optionaler Name und Symbol, das über diesem Stapel angezeigt wird",
 ui_optional_premium_5ae8183,,Optional Premium,Optionale Prämie,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","Optionaler Titel, Breite und unterstützte Form",
 ui_options_6bf5da9,,Options,Optionen,
 ui_organization_519255a,,Organization,Organisation,
-ui_oscillate_3d3c9bd,,Oscillate,Oszillieren,
 ui_outside_cbbef8c,,OUTSIDE,DRAUSSEN,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","„Außen“ wird nie automatisch erkannt. Verknüpfen Sie entweder eine Wettereinheit (sie trägt normalerweise Temperatur, Luftfeuchtigkeit und Druck) oder wählen Sie unten einzelne Außensensoren aus. Die Temperatur speist das Außenplättchen und die Außenanzeige des Helden.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,Außerhalb des Wetters,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,Seitenname,
 ui_page_settings_0a44afc,,Page settings,Seiteneinstellungen,
 ui_page_subtitle_8a04084,,Page subtitle,Untertitel der Seite,
 ui_parcel_9ddaaee,,Parcel,Paket,
-ui_parcels_16129ec,,Parcels,Pakete,
 ui_parental_controls_c4f61d0,,Parental controls,Kindersicherung,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","Kindersicherung, Dashboard-Freigabe und Berechtigungen",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,Kindersicherung und Freigabe – erfordert die HKI 7 Cloud-Komponente,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,Pause,
-ui_pause_adaptation_821b33e,,Pause adaptation,Anpassung pausieren,
-ui_pending_timer_dbf15fa,,Pending timer,Ausstehender Timer,
 ui_people_b37554f,,People,Personen,
 ui_permission_needed_7c7a8e5,,Permission needed,Erlaubnis erforderlich,
 ui_permissions_d06d555,,Permissions,Berechtigungen,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,Personenordnung,
 ui_phase_17619b8,,Phase %1$s,Phase %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,Wählen Sie ein Gerät mit CO2-Fußabdruck,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,"Wählen Sie unten ein Gerät aus, um die Sensoren automatisch zu füllen",
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,Wählen Sie ein Quellgerät aus oder passen Sie einzelne Rollen an,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,Wählen Sie einen Ausgangspunkt; alles bleibt editierbar,
 ui_pickup_b6da461,,Pickup: %1$s,Abholung: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,STIFT,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,Platzieren Sie diesen Raum in der richtigen Etagengruppe,
-ui_placement_ab89d05,,Placement,Platzierung,
 ui_playback_c8e3087,,Playback,Wiedergabe,
 ui_player_e53407c,,Player,Spieler,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,"Spieler, zusammengefasst nach Raumkopfzeile und Karte",
-ui_please_wait_5afeca7,,Please wait…,Bitte warten…,
 ui_position_d0b0314,,POSITION,POSITION,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),Postleitzahl (optional),
 ui_power_c2b6b52,,POWER,LEISTUNG,
 ui_power_overview_a204dd7,,Power overview,Leistungsübersicht,
 ui_power_per_phase_1f38fb0,,Power per phase,Leistung je Phase,
-ui_precipitation_60d5e73,,Precipitation,Fällung,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","Premium-Symbolpakete, animierte Symbole und Grafiken, Premium-Themen, Berechtigungsdienste und alle separat gekennzeichneten Premium-Module werden nicht von MPL-2.0 abgedeckt. Sie bleiben urheberrechtlich geschützt und werden für den persönlichen Gebrauch durch eine gültige Premium-Berechtigung lizenziert.",
-ui_presets_6891289,,PRESETS,VOREINSTELLUNGEN,
-ui_presets_e709e76,,Presets,Voreinstellungen,
 ui_press_ea683ad,,Press,Drücken,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","Verhindert, dass Android Akku-, Lade- und Anwesenheitsaktualisierungen verzögert, während das Gerät inaktiv ist.",
-ui_previous_camera_5014da7,,Previous camera,Vorherige Kamera,
 ui_produced_5028c07,,Produced %1$s,Erzeugt: %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,Produktionsübersicht,
 ui_profile_ff4fc02,,Profile,Profil,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,"Profilschalter wirken sich auf jedes Licht aus, das %1$s zugewiesen ist.",app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,Profile,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","Projektinformationen, Lizenzierung und Community-Unterstützung",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,"Veröffentlichen Sie eines Ihrer Dashboards für Ihre Familie. Empfänger importieren es über Einstellungen > Dashboard und können Aktualisierungen später abrufen. Legen Sie unter Berechtigungen fest, was sie ändern dürfen.",
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,Pushe jetzt meine Änderunge
 ui_pushing_3c52088,,Pushing…,Schieben…,
 ui_quick_actions_e47e804,,Quick actions,Schnellaktionen,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,quick_start_geste,
-ui_rain_0a858c9,,Rain,Regen,
 ui_rain_map_7c1862a,,Rain map,Regenkarte,
 ui_rain_map_image_url_0c47012,,Rain map image URL,URL des Regenkartenbildes,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),Regenkarten-URL (Iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,Batterien erneut importieren,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,Batterien erneut importieren,
 ui_re_import_climate_3ed098c,,Re-import climate,Klima wieder importieren,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,Räume erneut importieren,
 ui_re_import_rooms_b49077d,,Re-import Rooms,Räume erneut importieren,
 ui_re_import_security_411e76d,,Re-import Security,Sicherheit erneut importieren,
 ui_re_import_security_fcf0ad8,,Re-import security,Sicherheit erneut importieren,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,Schreibgeschützte Home Assistant-Automatisierung,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,Lesen Sie die vollständige MPL 2.0,
 ui_ready_20c7c55,,Ready,Bereit,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,Erhalten Sie Home Assistant-Benachrichtigungen und umsetzbare Benachrichtigungen auf diesem Gerät.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,Rezepte erstellen regelmäßige Home Assistant-Automatisierungen. Sie können sie entweder in HKI7 oder Home Assistant weiter bearbeiten.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,EMPFOHLEN,
 ui_recording_09b5b61,,Recording · ,Aufnahme ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,Aktualisieren,
@@ -2653,25 +2428,19 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,Wird jede Woche wiederholt – es werden nur der Wochentag und die Uhrzeit verwendet.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","Wird jedes Jahr wiederholt – das Jahr wird ignoriert, also z.B. Der 24.–26. Dezember findet jedes Jahr zu Weihnachten statt.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,"Erfordern Sie eine zusätzliche Geste oder PIN, bevor Aktionen ausgeführt werden",
-ui_required_9100e2e,, (required),(erforderlich),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,Erforderlicher Zustand,
 ui_reset_44c57ab,,Reset,Zurücksetzen,
 ui_reset_everything_2d6cd07,,Reset Everything,Alles zurücksetzen,
 ui_restart_b134bd5,,Restart,Neustart,
 ui_restart_home_assistant_0206bf0,,Restart Home Assistant?,Home Assistant neu starten?,don't translate Home Assistant
 ui_restart_home_assistant_551322c,,Restart Home Assistant,Starten Sie Home Assistant neu,don't translate Home Assistant
-ui_restarting_b86eee1,,Restarting…,Neustart...,
+ui_restarting_b86eee1,,Restarting…,Neustart…,
 ui_restore_3cbe6d6,,Restore,Wiederherstellen,
 ui_restore_backup_a65eaa8,,Restore backup,Sicherung wiederherstellen,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Aus der Cloud wiederherstellen,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Wiederherstellung über Home Assistant,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,Anpassung fortsetzen,
-ui_resume_b3bd0b5,,Resume,Wieder aufnehmen,
 ui_reverse_57f9933,,Reverse,Umkehren,
 ui_right_954daa8,,Right,Rechts,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,Die rechte Seite läuft nach links über,
-ui_room_areas_584c8ee,,Room areas,Raumbereiche,
-ui_room_climate_c57811d,,Room climate,Raumklima,
 ui_room_name_8605e33,,Room name,Raumname,
 ui_room_scale_6602c22,,room-scale,Raummaßstab,
 ui_rooms_3a28d6f,,Rooms,Zimmer,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,Drehung,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","Rundheit von Schaltflächen, Karten und Widgets",
 ui_run_b1b3926,,Run,Laufen,
-ui_run_mode_12ce660,,Run mode,Run-Modus,
 ui_running_state_entity_3c8ffde,,Running-state entity,Laufende Entität,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,s sind,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$ss Aktualisierung,app fills in %1$s — keep them
 ui_save_efc007a,,Save,Speichern,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Speichern Sie im Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,Lokales Netzwerk speichern,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,Dashboard-Konfiguration speichern oder wiederherstellen,
 ui_save_profile_f597c0e,,Save profile,Profil speichern,
 ui_save_remote_access_05740bc,,Save Remote Access,Fernzugriff speichern,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,Direkt in der nativen Automatisierung gespeichert,
 ui_saving_56a2285,,Saving…,Sparen…,
 ui_scanning_36c4a06,,Scanning…,Scannen…,
 ui_scheduled_1cd1bda,,Scheduled,Geplant,
-ui_search_actions_9313854,,Search actions,Suchaktionen,
-ui_search_automations_9172ba9,,Search automations,Suchautomatisierungen,
 ui_search_batteries_a63e58b,,Search batteries,Batterien suchen,
 ui_search_bce0641,,Search,Suche,
 ui_search_by_name_28abc03,,Search by name,Suche nach Namen,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,Suche und Filter,
 ui_search_sort_9fe6cb4,,Search & sort,Suchen und sortieren,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Durchsuchen Sie die Material Design-Symbolbibliothek,
 ui_search_widgets_9525879,,Search widgets,Such-Widgets,
-ui_season_62255f5,,Season,Jahreszeit,
-ui_season_card_flip_6683142,,season-card-flip,Saisonkarten-Flip,
 ui_secondary_line_ca81690,,Secondary line,Sekundärleitung,
 ui_seconds_5fb1db5,,Seconds,Sekunden,
-ui_securitydoor_929c4fc,,securityDoor,Sicherheitstür,
-ui_securitygarage_499e9f7,,securityGarage,SicherheitGarage,
-ui_securitygate_0743480,,securityGate,securityGate,
-ui_securityhouse_08bd121,,securityHouse,securityHouse,
-ui_securityphase_f4739f6,,securityPhase,Sicherheitsphase,
-ui_securitypulse_5340cf8,,securityPulse,securityPulse,
-ui_securitywindow_4619bf3,,securityWindow,securityWindow,
 ui_select_0fc8ec5,,Select %1$s,%1$s auswählen,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,"Wählen Sie einen Modus aus, um fortzufahren",
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,"Wählen Sie einen Effekt aus, um ihn zu aktivieren",
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,"Wählen Sie unter Energieeinstellungen → Solar ein Wechselrichtergerät aus, um seine Wechselrichter hier aufzulisten.",
 ui_select_an_option_08d7aa3,,Select an option,Wählen Sie eine Option,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,Wählen Sie Türsensor,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,Wählen Sie „Bin-leeren-Steuerung“ aus,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,Wählen Sie Energiekarte,
 ui_select_entities_affed45,,Select Entities,Wählen Sie Entitäten aus,
-ui_select_entity_4b3713e,,Select Entity,Wählen Sie Entität aus,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,Wählen Sie Prognoseentitäten aus,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,Wählen Sie Feuchtigkeitssensor,
 ui_select_map_camera_d5ae262,,Select Map Camera,Wählen Sie Kartenkamera,
 ui_select_media_player_73f4f5b,,Select Media Player,Wählen Sie Mediaplayer,
-ui_select_media_players_e0da90e,,Select Media Players,Wählen Sie Mediaplayer,
-ui_select_outside_3593063,,Select outside %1$s,Außerhalb von %1$s auswählen,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,Wählen Sie die Entität „Laufstatus“ aus,
 ui_select_sensor_2564e1a,,Select Sensor,Wählen Sie Sensor,
 ui_select_sensors_5141d75,,Select Sensors,Wählen Sie Sensoren,
 ui_select_speed_control_20f7efa,,Select speed control,Wählen Sie Geschwindigkeitsregelung,
-ui_select_target_entity_654e6ac,,Select Target Entity,Wählen Sie Zielentität aus,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,Wählen Sie Temperatursensor,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,Wählen Sie die in dieser Pille zusammengefassten Alarmzentralen aus,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","Wählen Sie diese Option, um Karte, Akku und Bedienelemente automatisch zu erkennen",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,"Wählen Sie unten aus, ob die Hilfsentitäten automatisch ausgefüllt werden sollen",
 ui_select_vacuum_4663021,,Select Vacuum,Wählen Sie Vakuum,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,Wählen Sie Vakuumobjekt,
 ui_select_vacuums_7c2d22a,,Select Vacuums,Wählen Sie Staubsauger,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,Wählen Sie Abfallsensoren,
 ui_select_water_level_562845a,,Select Water Level,Wählen Sie Wasserstand,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,Wählen Sie Wetter,
 ui_select_weather_entity_d489986,,Select Weather Entity,Wählen Sie Wetterentität aus,
 ui_select_week_calendar_640f382,,Select Week Calendar,Wählen Sie Wochenkalender,
 ui_selected_61ed328,,%1$s selected,%1$s ausgewählt,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · Ausgewählt,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,%1$s für diese Karte ausgewählt,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s Sensor%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,SENSOR,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,Sensordiagramme,
 ui_sensor_picture_c3a0ed2,,Sensor picture,Sensorbild,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,Separater ko
 ui_server_url_1d5d1ef,,Server URL,Server-URL,
 ui_services_data_7864c0a,,Services & data,Dienste & Daten,
 ui_session_f7f1997,,Session,Sitzung,
-ui_set_448ab73,,Set,Satz,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,Legen Sie in den Einstellungen dieses Widgets eine Regenkartenbild-URL fest,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,Legen Sie den Steuerungsstil für jeden Thermostat auf dieser Klimaseite fest. Eigenständige Klima-Widgets behalten ihre eigenen Layouteinstellungen.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","Legen Sie fest, was jede Person tun darf – pro Benutzer, wie bei den ausgeblendeten Ansichten oben. Diese gelten, wenn sie ein von Ihnen freigegebenes Dashboard verwenden.",
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,Setup geändert,
 ui_setup_progress_1a8adef,,Setup progress,Einrichtungsfortschritt,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,Form und Breite auf dem Dashboard,
 ui_shape_ea5c1a2,,Shape,Form,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","Form, sichtbare Informationen und Symbolverhalten",
 ui_share_09ca55c,,Share,Aktie,
 ui_share_b300e5f,,"Share ""%1$s""",Teilen Sie „%1$s“,app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,Teilen Sie Dashboards,
 ui_shared_dashboard_86876c0,,Shared dashboard,Geteiltes Dashboard,
 ui_shared_with_me_f40ca84,,Shared with me,Mit mir geteilt,
 ui_sharing_ad00590,,Sharing…,Teilen…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","Zeigt einen absteigenden Timer an, wenn es sich bei dem Wert um eine Abschlusszeit handelt (z. B. die Abschlusszeit einer Waschmaschine/eines Trockners). Aktiv beim Zählen, ausgeschaltet bei Null.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),Zeigen Sie eine Live-Radar-/Regenkartenkarte an – eine Kameraeinheit oder eine eingebettete Webseite (Iframe).,
 ui_show_activity_badge_f5d56bb,,Show activity badge,Aktivitätsabzeichen anzeigen,
 ui_show_badge_bar_827499b,,Show badge bar,Abzeichenleiste anzeigen,
 ui_show_flows_button_9e888be,,Show flows button,Schaltfläche „Flows anzeigen“.,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,Im Header anzeigen,
 ui_show_persons_c4e81a0,,Show persons,Personen anzeigen,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,Zeigt die Schaltfläche „Automatisierungen“ (Flows) an,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",Zeigen Sie stattdessen den Status der Entität oder eines ihrer Attribute an,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",Zeigen Sie stattdessen den Status der Entität oder eines ihrer Attribute an.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,Zeigt die globale Suchschaltfläche an,
 ui_show_widget_name_5ad7fc9,,Show widget name,Widget-Namen anzeigen,
 ui_shown_b1015a1,,%1$s shown,%1$s angezeigt,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","Zeigt ein Symbol an, das der Abfallart entspricht (GFT, PMD, Papier, …).",
-ui_side_split_alignment_b9c5399,,Side (split alignment),Seite (geteilte Ausrichtung),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,Melden Sie sich sicher ab oder setzen Sie diese Installation zurück,
 ui_signing_you_in_10d0636,,Signing you in…,Ich melde mich an…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","Größe, Form und Kunstwerk",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","Größe, Form und Hintergrund",
-ui_snapshot_b08ae37,,Snapshot,Schnappschuss,
 ui_solar_0e26539,,Solar,Solarenergie,
 ui_solar_noon_599372c,,Solar noon %1$s,Sonnenmittag %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,Sortieren: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,Verhalten bei Quell- und Kartenaktualisierung,
 ui_source_device_4ddad2a,,Source device,Quellgerät,
 ui_span_badges_58c73f2,,Span badges,Span-Abzeichen,
-ui_speed_265ffc5,,SPEED,GESCHWINDIGKEIT,
 ui_speed_control_89a2786,,Speed control,Geschwindigkeitskontrolle,
 ui_spin_a801301,,spin,drehen,
 ui_square_82810cb,,Square,Quadrat,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,Stapel,
 ui_standard_2dfa660,,Standard,Standard,
 ui_start_24758a5,,Start: %1$s,Beginn: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,Beginnen Sie leer,
-ui_start_empty_888db50,,Start Empty,Beginnen Sie leer,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,Neues Dashboard starten?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step",Beginnen Sie mit einem nützlichen Rezept und passen Sie dann jeden Schritt an,
 ui_state_a725020,,State,Zustand,
 ui_state_bef84bb,,STATE,ZUSTAND,
-ui_state_text_6749c0a,,State text,Staatstext,
 ui_stream_df06386,,Stream,Strom,
 ui_style_99a0efc,,Style,Stil,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,Daten zu Sonnenaufgang und Sonnenuntergang sind nicht verfügbar,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,Unterstützu
 ui_support_via_paypal_7184a5d,,Support via PayPal,Support über PayPal,
 ui_support_without_premium_0a4aebd,,Support without Premium,Support ohne Premium,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","Unterstützt # Überschriften, Listen, > Anführungszeichen, „Code“, **Fett**, *Kursiv*, „Code“, ~~strike~~ und [Links](https://…).",
-ui_swing_65d8d45,,Swing,Swing,
-ui_swing_horizontal_c166cda,,Swing (horizontal),Schaukel (horizontal),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,"Wischen Sie vom oberen rechten Rand einer Seitenkopfzeile nach links, um jederzeit die Startseite zu wechseln.",
 ui_switch_b02cbd9,,SWITCH,SCHALTEN,
 ui_switch_home_e6ceda2,,Switch home,Wechseln Sie nach Hause,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,Dunkles Systemthema,
 ui_system_light_theme_5bc7623,,System Light Theme,Systemlicht-Thema,
 ui_systems_idle_584a6f0,,Systems idle,Systeme im Leerlauf,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,In der gesamten App angezeigte Registerkarten und Mediensteuerelemente,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,"Tippen Sie hier oder verwenden Sie die Schaltfläche „+“, während der Bearbeitungsmodus aktiv ist, um Widgets zu diesem Stapel hinzuzufügen.",
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,"Tippen Sie hier oder verwenden Sie die Schaltfläche „+“, während der Bearbeitungsmodus aktiv ist, um Elemente zu diesem Stapel hinzuzufügen.",
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","Tippen, halten und führen Sie Schnellaktionen durch",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,Tippen Sie zum Veröffentlichen oder Aktualisieren auf „Teilen“.,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,"Tippen Sie auf +, um eine Wetterkarte hinzuzufügen",
 ui_tap_to_load_0c49cab,,Tap to load,Zum Laden tippen,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,"Tippen Sie auf X, um eine Entität auf der Batterieseite wiederherzustellen.",
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),ZIEL (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,Ziel,
-ui_target_entity_optional_cdb68af,,Target entity (optional),Zielentität (optional),
 ui_target_f762108,,TARGET,ZIEL,
 ui_technology_d018b08,,Technology,Technologie,
-ui_temperature_0a9062a,,Temperature,Temperatur,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,Temperatur- und Feuchtigkeitsquellen für den Raum,
 ui_temperature_cc6906a,,TEMPERATURE,TEMPERATUR,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),Temperatursensor (grafisch dargestellt in Aktivität),
 ui_text_c3328c3,,Text,Text,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","Textgröße, Fettschrift und Schriftfamilie",
-ui_that_profile_35adbf0,,that profile,dieses Profil,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","Der Effekt, der verwendet wird, wenn die Animation einer Schaltfläche auf „Auto“ eingestellt ist. Sie können weiterhin jede einzelne Schaltfläche überschreiben.",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.","Die genauen Daten wählen Sie aus. Behalten Sie als Grenze „Beliebig“ bei, um einen Bereich mit offenem Ende zu erhalten.",
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,Die zwischen den Dashboard-Abschnitten angezeigte Überschrift,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,"Der Open-Source-Community-Kern bleibt auch ohne Premium nutzbar. Premium-Käufe finanzieren zusätzliche visuelle Inhalte und die weitere Entwicklung; Sie entfernen nicht die Freiheiten, die MPL-gedeckten Dateien gewährt werden.",
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","Die Seite beginnt leer mit einer eigenen Kopfzeile und eigenen Seiteneinstellungen, während der Home-Widget-Katalog beibehalten wird.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,Der schnelle Braunfuchs springt über den faulen Hund – 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.","Der Raumkopf und die Karte zeigen die Medien eines einzelnen Spielers oder die Anzahl der aktiven Spieler, wenn mehrere Spieler ausgewählt sind.",
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,Der auf dem Dashboard angezeigte Text,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,Die auf dieser Karte angezeigte Webseite,
 ui_theme_a797e30,,Theme,Thema,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,Theme und Navigationsleiste,
 ui_thermostat_dial_e6af91b,,Thermostat dial,Thermostatregler,
 ui_thermostats_601da0c,,Thermostats,Thermostate,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,Thermostate und Klimaanlage,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.","Diese werden in der Cloud gespeichert. Importieren Sie eine, um sie zu bearbeiten oder erneut zu teilen, oder löschen Sie sie, um sie von allen zu entfernen. Ihre Änderungen werden auch automatisch übertragen, wenn Sie die App öffnen.",
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,Diese Links werden in Ihrem Browser geöffnet. Tipps schalten keine Premium-Funktionen frei und begründen keine Verpflichtung zur individuellen Betreuung.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,Diese Berechtigungen sind optional und können später in den Android-Einstellungen geändert werden.,
 ui_thin_100_9e7a443,,Thin (-100),Dünn (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),Verdünner (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,Diese Aktion verwendet kein Entitätsziel.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,Für diese Aktion gibt es kein erforderliches Ziel oder zusätzliche Felder.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","Diese Automatisierung wird außerhalb der Benutzeroberfläche von Home Assistant (normalerweise YAML) verwaltet. HKI7 kann es anzeigen, aber nicht überschreiben.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,Diese Karte verwendet ihre eigenen Entitäten,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,"Dieses Dashboard wird derzeit von Home Assistant generiert. Sie können Räume bearbeiten, sobald der einmalige Import abgeschlossen ist.",don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,Dieses Wesen,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,Diese Entität hat keine anzuzeigenden Attribute.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,Dieses Licht wird zur manuellen Steuerung angehalten.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,"Dieser Name wird verwendet, wenn sich das Gerät bei Home Assistant registriert.",don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,Dadurch werden dieses Dashboard und seine Raum- und Seitenkonfiguration dauerhaft entfernt.,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,Dadurch werden alle importierten Batterieelemente aus dieser Ansicht entfernt.,
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,Dadurch werden alle importierten Räume und Etagen aus dieser Ansicht entfernt.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,Dadurch werden alle importierten Sicherheitsentitäten aus dieser Ansicht entfernt.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","Dadurch werden die Anmeldedaten, die Registrierungsdaten für mobile Apps und die HKI-Dashboards von diesem Gerät entfernt. Der Home Assistant-Server selbst wird nicht verändert.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,Dadurch wird die native Automatisierung von Home Assistant entfernt. Dies kann von HKI7 aus nicht rückgängig gemacht werden.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,"Dadurch wird das gemeinsame Dashboard für alle aus der Cloud entfernt. Benutzer, die es derzeit verwenden, greifen auf ein automatisch generiertes Dashboard zurück. Ihre lokalen Kopien werden nicht berührt, bis sie die App das nächste Mal öffnen.",
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","Dieses Quellcodeformular unterliegt den Bedingungen der Mozilla Public License, Version 2.0. Wenn mit dieser Datei keine Kopie der MPL verteilt wurde, können Sie eine unter mozilla.org/MPL/2.0/ erhalten.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,Dieser Stapel enthält keine Gegenstände.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","Dies wird mit dem Dashboard übertragen, sodass Cloud-Backups und Familienfreigaben es behalten.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,Fliese,
 ui_tilt_aceae6f,,TILT,NEIGUNG,
-ui_time_6c82e6d,,Time,Zeit,
 ui_time_range_9257117,,Time Range,Zeitbereich,
 ui_title_768e0c1,,Title,Titel,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","Titel, Minimierungsverhalten und Dashboard-Breite",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","Titel, Einblendverhalten und Breite",
 ui_title_optional_932fc13,,Title (optional),Titel (optional),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","Titel, Breite und Symbol",
-ui_to_state_2a995a1,,To state,Zu sagen,
 ui_today_24345a1,,Today,Heute,
 ui_tomorrow_1948bf2,,Tomorrow,Morgen,
 ui_top_consumers_0199dbf,,Top consumers,Größte Verbraucher,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,Entriegelungstaste,
 ui_unlock_method_dff380e,,Unlock method,Entsperrmethode,
 ui_unlocked_b3da702,,Unlocked,Entriegelt,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,Uneingeschränkter Hintergrund,
-ui_untitled_621521f,,Untitled,Ohne Titel,
 ui_untitled_event_ef8d264,,Untitled event,Veranstaltung ohne Titel,
 ui_upcoming_523baab,,Upcoming,Demnächst,
 ui_update_fb91e24,,Update,Aktualisieren,
 ui_update_location_now_d338c2c,,Update Location Now,Jetzt Standort aktualisieren,
 ui_updated_62d2331,,Updated %1$s,Aktualisiert %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,Nutzungsübersicht,
 ui_use_1d4d43c,,Use,Verwenden,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,"Verwenden Sie ein Dashboard, das ein Administrator mit Ihnen geteilt hat.",
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,Verwenden der Entitäten der Energieansicht,
 ui_vacuum_5fe15df,,Vacuum,Saugroboter,
 ui_vacuum_device_3deae52,,Vacuum device,Vakuumgerät,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,Vakuumwesen,
 ui_vacuum_map_8236541,,Vacuum map,Vakuumkarte,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,Vakuumstapel,
 ui_vertical_slider_e09cef1,,Vertical slider,Vertikaler Schieberegler,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,Sichtbar während,
 ui_visible_persons_4b7ae6c,,Visible persons,Sichtbare Personen,
 ui_visual_style_bc567f3,,Visual style,Visueller Stil,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Warten auf den Heimassistenten,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,Hintergrundbild und eine optionale benutzerdefinierte Farbe,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,Hintergrundbild und optionale benutzerdefinierte Farbe,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,Hintergrundbild-URL oder -Pfad,
 ui_waste_collection_7cdf205,,Waste Collection,Abfallsammlung,
 ui_waste_sensors_8bfd3ec,,Waste sensors,Abfallsensoren,
 ui_watch_d91ebf5,,Watch,Betrachten,
-ui_water_5480538,,Water: %1$s,Wasser: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,Wasser,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),Wasserstand (optionaler Fallback),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,Aus dem Energie-Dashboard von Home Assistant importierte Wasserzähler.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,Wir prüfen zunächst Ihr Heimnetzwerk; Sie können auch eine Adresse eingeben,
 ui_weather_284af3e,,Weather,Wetter,
 ui_weather_card_0c6594c,,Weather Card,Wetterkarte,
-ui_weather_details_bc94175,,Weather details,Wetterdetails,
-ui_weather_entities_0a2c547,,Weather entities,Wetterentitäten,
 ui_weather_entity_402cbd9,,Weather entity,Wettereinheit,
 ui_weather_source_778baeb,,Weather source,Wetterquelle,
 ui_weather_stack_4d4f763,,Weather Stack,Wetterstapel,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,Was es bewirkt,
 ui_what_s_new_4d8dc5f,,What's new,Was ist neu,
 ui_when_769bb19,,When,Wann,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,Wann · Und wenn · Dann,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","Wenn Sie ein Problem melden, geben Sie Ihre Android-Version, die Home Assistant-Version, die betroffene Entität oder Integration sowie klare Schritte zur Reproduktion an. Das Entfernen privater URLs, Token, Namen und Standortdaten trägt zunächst zur Sicherheit des Supports bei.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","Wenn es sich bei dem Wert um eine Abschlusszeit handelt (z. B. die Abschlusszeit einer Waschmaschine/eines Trockners), wird ein absteigender Timer angezeigt. Die Taste zeigt während des Zählens „Aktiv“ an und schaltet sich bei Null aus.",
 ui_widget_height_b26de24,,Widget height,Widget-Höhe,
 ui_widget_name_55e5340,,Widget name,Widget-Name,
 ui_widget_presentation_a3a8cdc,,Widget presentation,Widget-Präsentation,
-ui_widget_width_1d89599,,Widget width,Widget-Breite,
 ui_width_a58ddf5,,Width,Breite,
 ui_width_and_height_6ed6746,,Width and height,Breite und Höhe,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,Breite und optionales Symbol,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","Integrationen, A
 homelab_sources_title,,Sources,Quellen,
 homelab_sources_subtitle,,Integrations this card reads,"Integrationen, die diese Karte liest",
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,"Alles Gefundene wird angezeigt. Schalten Sie eine Integration aus, um sie aus dieser Karte herauszulassen.",
-homelab_source_found,,%1$d found,%1$d gefunden,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,Nicht installiert,
 homelab_downloads_title,,Downloads,Downloads,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent und Transmission: Geschwindigkeiten, Warteschlange und Pause",
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd hat Warnungen,
 homelab_tab_clients,,Clients,Kunden,
 homelab_tab_queue,,Queue,Warteschlange,
 homelab_queue_empty,,Nothing in the queue,Nichts in der Warteschlange,
+homelab_tab_history,,History,,needs translation
+homelab_history_empty,,Nothing has finished yet,,needs translation
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,,needs translation
+homelab_calibre_web_title,,Calibre-Web,,needs translation
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads",,needs translation
+homelab_requires_calibre_web,,Connect Calibre-Web first,,needs translation
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library",,needs translation
+settings_title_calibre_web,,Calibre-Web,,needs translation
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,,needs translation
+calibre_web_settings_key,,Username:password,,needs translation
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.",,needs translation
+calibre_web_tab_new,,New,,needs translation
+calibre_web_tab_random,,Random,,needs translation
+calibre_web_tab_top,,Top rated,,needs translation
+calibre_web_tab_popular,,Popular,,needs translation
+calibre_web_search_hint,,Search your library,,needs translation
+calibre_web_empty,,No books here yet,,needs translation
+calibre_web_download,,Download,,needs translation
+calibre_web_download_started,,Downloading %1$s,,needs translation; app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,,needs translation
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,,needs translation
+calibre_web_openbooks_search,,Search OpenBooks,,needs translation
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,,needs translation
+calibre_web_openbooks_saved,,Saved %1$s,,needs translation; app fills in %1$s — keep them
+calibre_web_card_books,,books,,needs translation
+calibre_web_demo_download,,Demo mode: books are not downloaded,,needs translation
+calibre_web_page_settings,,Calibre-Web page settings,,needs translation
 homelab_alt_speed,,Alternative speed limits,Alternative Geschwindigkeitsbegrenzungen,
 homelab_alt_speed_hint,,The slower limits set in the client,Die im Client festgelegten langsameren Grenzwerte,
 homelab_speed_limit,,Speed limit,Geschwindigkeitsbegrenzung,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,Kommende Medien,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr- und Radarr-Veröffentlichungen und was Plex kürzlich hinzugefügt hat,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Kein Sonarr, Radarr oder Plex in Home Assistant gefunden",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,In den nächsten zwei Wochen passiert nichts,
-homelab_media_recent,,Recently added,Kürzlich hinzugefügt,
 homelab_media_recent_none,,Nothing added recently,Kürzlich wurde nichts hinzugefügt,
 homelab_media_downloaded,,Downloaded,Heruntergeladen,
 homelab_media_this_week,,This week: %1$d,Diese Woche: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,Jetzt ansehen: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,Demnächst,
-homelab_media_tab_recent,,Recent,Jüngste,
-homelab_media_tab_playing,,Now playing,Jetzt spielen,
 homelab_adguard_title,,AdGuard Home,AdGuard-Startseite,
 homelab_adguard_description,,"Blocked queries, protection and filters","Blockierte Abfragen, Schutz und Filter",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,AdGuard Home wurde in Home Assistant nicht gefunden,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,Neues Passwort,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,Jedes Gerät auf %1$s muss sich erneut mit dem neuen Passwort anmelden.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","Suchen Sie nach Name, IP oder MAC",
 unifi_clients_none,,No clients match,Es stimmen keine Kunden überein,
-unifi_clients_online,,%1$d of %2$d online,%1$d von %2$d online,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,Alle %1$d-Clients anzeigen,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,Für Home Assistant sind keine Regeln verfügbar.,don't translate Home Assistant
 unifi_rules_networks,,Networks,Netzwerke,
 unifi_rules_vpn,,VPN,VPN,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,Details,
 unraid_temperature,,Temperature,Temperatur,
 unraid_health,,Health,Gesundheit,
 unraid_spin,,Spin state,Spin-Zustand,
-unraid_running,,%1$d of %2$d running,%1$d von %2$d läuft,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,Alle anzeigen %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,Temperaturen und Ventilatoren,
 unraid_ups,,UPS,UPS,
@@ -3328,15 +3047,13 @@ nzbhydra_downloader_none,,None,Keine,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Durchsuchen Sie jeden Indexer gleichzeitig,
 nzbhydra_page_settings,,NZBHydra settings,NZBHydra-Einstellungen,
-nzbhydra_search_hint,,"Search movies, shows, music…","Suchen Sie nach Filmen, Shows, Musik ...",
+nzbhydra_search_hint,,"Search movies, shows, music…","Suchen Sie nach Filmen, Shows, Musik …",
 nzbhydra_search_open,,Search NZBHydra,Suchen Sie nach NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,"Geben Sie einen Titel ein, um Ihre Indexer zu durchsuchen",
 nzbhydra_searching,,Searching your indexers…,Durchsuchen Sie Ihre Indexierer…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,Keine Ergebnisse. Versuchen Sie es mit weniger Wörtern oder einer anderen Kategorie.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra hat nicht geantwortet: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,%1$d Ergebnisse für „%2$s“,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,Zeigt %1$d von %2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),Mehr laden (%1$d übrig),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,Aktuelle Suchanfragen,
 nzbhydra_setup_title,,Connect NZBHydra,Verbinden Sie NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,"Fügen Sie Ihre NZBHydra-Adresse und Ihren API-Schlüssel in den Einstellungen hinzu, um von hier aus zu suchen.",
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,Nochmals senden,
 nzbhydra_send_failed,,Could not send: %1$s,Konnte nicht gesendet werden: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,"Richten Sie SABnzbd oder NZBGet in den Einstellungen ein, um Ergebnisse zu senden.",
 homelab_adguard_partly,,Protected on %1$d of %2$d,Geschützt am %1$d von %2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d Client-Tracker sind deaktiviert,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"Durch die UniFi-Integration werden Client-Tracker deaktiviert. Ermöglichen Sie ihnen, zu sehen, wer sich in Ihrem Netzwerk befindet.",
 unifi_uplink_via,,via %1$s,über %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,Öffne Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,Öffnen Sie NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,Plex Kürzlich hinzugefügt,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","Die neuesten Filme und Episoden auf Ihrem Plex-Server, mit ihren Postern",
-homelab_plex_recent_today,,%1$d added today,%1$d heute hinzugefügt,app fills in %1$d — keep them
 homelab_plex_all,,All,Alle,
 homelab_plex_movies,,Movies,Filme,
 homelab_plex_episodes,,Episodes,Episoden,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,Andere,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Benötigt die Plex- oder Plex-zuletzt hinzugefügte Integration in Home Assistant.,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi-Netzwerk,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Ihre UniFi-Geräte, Clients und Internetverkehr auf einen Blick",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d Kunden,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,%1$d Update,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d Updates,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Benötigt die UniFi-Netzwerkintegration in Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Array-Nutzung, CPU, Speicher, Festplatten und Container Ihres Unraid-Servers",
-homelab_unraid_status,,Array %1$s · %2$d containers,Array %1$s · %2$d Container,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d Festplatten erfordern Aufmerksamkeit,app fills in %1$d — keep them
 homelab_unraid_array,,Array,Array,
 homelab_unraid_containers,,Containers,Container,
 homelab_unraid_hottest,,Hottest disk,Heißeste Festplatte,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,Keine namentlich genannten Personen,
 immich_nothing_to_pick,,Nothing to choose from,Nichts zur Auswahl,
 immich_stat_photos,,Photos,Fotos,
 immich_stat_videos,,Videos,Videos,
-immich_stat_items,,"%1$,d items","%1$,d Artikel","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s von %2$s verwendet (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Ein Fotorahmen, ein Raster mit Miniaturansichten oder Bibliotheksstatistiken",
 immich_display_slideshow,,Photo frame,Fotorahmen,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,Zeitraum,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Download-Warteschlange, aktuelle Downloads und eine schnelle Möglichkeit, einen Link hinzuzufügen",
-metube_downloading,,%1$d downloading,%1$d wird heruntergeladen,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,Herunterladen,
 metube_nothing_queued,,Nothing in the queue,Nichts in der Warteschlange,
 metube_nothing_done,,No finished downloads,Keine fertigen Downloads,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,Aktuelle Downloads,
 metube_default_preset,,Default format,Standardformat,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Wer schaut sich was auf Plex an, Geschichte und meistgesehene Videos",
-tautulli_streams,,%1$d streaming,%1$d Streaming,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,Nichts spielt,
 tautulli_tab_now,,Now,Jetzt,
 tautulli_tab_history,,History,Verlauf,
@@ -3585,7 +3294,6 @@ tautulli_tab_popular,,Popular,Beliebt,
 tautulli_tab_users,,Users,Benutzer,
 tautulli_display_subtitle,,Show on the widget,Im Widget anzeigen,
 tautulli_display_history,,Recently watched,Kürzlich gesehen,
-tautulli_last_days,,Last %1$d days,Letzte %1$d Tage,app fills in %1$d — keep them
 tautulli_direct,,Direct play,Direktes Spielen,
 tautulli_direct_stream,,Direct stream,Direkter Stream,
 tautulli_transcode,,Transcode,Transkodieren,
@@ -3596,7 +3304,6 @@ tautulli_plays,other,%1$d plays,%1$d Wiedergaben,app fills in %1$d — keep them
 homelab_duplicacy_title,,Duplicacy,Duplikat,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Backup-Status, Speicherwachstum und Starten eines Backups",
 duplicacy_all_ok,,All backups OK,Alle Backups in Ordnung,
-duplicacy_failed,,%1$d failed,%1$d fehlgeschlagen,app fills in %1$d — keep them
 duplicacy_running,,Running,Läuft,
 duplicacy_never_run,,Not run yet,Noch nicht ausgeführt,
 duplicacy_no_backups,,No backups set up,Keine Backups eingerichtet,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,Starten,
 duplicacy_stop,,Stop,Stoppen,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","Top-Künstler, Songs und Alben und was Sie zuletzt gespielt haben",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d wird abgespielt,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,Künstler,
 spotify_tab_songs,,Songs,Lieder,
 spotify_tab_albums,,Albums,Alben,
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,Szenen,
 stash_duration,,Total length,Gesamtlänge,
 stash_plays,,Plays,Spielt,
 stash_no_scenes,,Nothing found,Nichts gefunden,
-stash_scene_count,,%1$d scenes,%1$d Szenen,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,gespielt %1$d×,app fills in %1$d — keep them
 stash_play,,Play,Abspielen,
 stash_open_web,,Open in Stash,Im Stash öffnen,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,Verwenden Sie Biometrie,
 app_lock_backspace,,Delete digit,Ziffer löschen,
 app_lock_ok,,OK,OK,
 app_lock_set_pin,,Set a PIN,Legen Sie eine PIN fest,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Wählen Sie eine PIN mit %1$d bis %2$d Ziffern.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,Neue PIN,
 app_lock_repeat_pin,,Repeat PIN,PIN wiederholen,
 app_lock_pin_mismatch,,The PINs do not match,Die PINs stimmen nicht überein,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,Danach wieder sperren,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,"Wie lange darf HKI 7 im Hintergrund sein, bevor erneut nachgefragt wird?",don't translate HKI 7
 app_lock_delay_immediately,,Immediately,Sofort,
-app_lock_delay_seconds,,%1$d seconds,%1$d Sekunden,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Es sind keine Seiten gesperrt. Sperren Sie eine Seite über ihre Seiteneinstellungen.,
 app_lock_pages_locked,,Locked pages: %1$d,Gesperrte Seiten: %1$d,app fills in %1$d — keep them
@@ -3769,7 +3472,7 @@ nfc_write_opens_app_title,,Read tags while HKI 7 is closed,"Tags lesen, während
 nfc_write_opens_app_on,,"HKI 7 reports the tag even while it is closed, without opening. Android phones without HKI 7 are sent to the Play Store instead of the official Home Assistant app.","HKI 7 meldet das Tag, auch wenn es geschlossen ist, ohne es zu öffnen. Android-Telefone ohne HKI 7 werden anstelle der offiziellen Home Assistant-App an den Play Store gesendet.","don't translate Home Assistant, HKI 7"
 nfc_write_opens_app_off,,Tags work with the official Home Assistant app. HKI 7 only reports them while it is open.,"Tags funktionieren mit der offiziellen Home Assistant-App. HKI 7 meldet sie nur, solange es geöffnet ist.","don't translate Home Assistant, HKI 7"
 nfc_write_start,,Tap a tag to write,Tippen Sie zum Schreiben auf ein Tag,
-nfc_write_waiting,,Hold a tag near your phone…,Halten Sie einen Anhänger in die Nähe Ihres Telefons ...,
+nfc_write_waiting,,Hold a tag near your phone…,Halten Sie einen Anhänger in die Nähe Ihres Telefons …,
 nfc_write_success,,Tag written,Tag geschrieben,
 nfc_write_error_read_only,,This tag is read-only and cannot be written,Dieses Tag ist schreibgeschützt und kann nicht geschrieben werden,
 nfc_write_error_too_small,,This tag does not have enough storage for the link,Dieses Tag verfügt nicht über genügend Speicherplatz für den Link,
@@ -3778,6 +3481,86 @@ nfc_write_error_lost,,The tag was moved away before the write finished. Try agai
 nfc_write_error_generic,,Could not write the tag. Try again.,Das Tag konnte nicht geschrieben werden. Versuchen Sie es erneut.,
 parcel_letter_count,one,%1$d letter,%1$d Brief,app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d Briefe,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,,needs translation; app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,,needs translation; app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,,needs translation; app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,,needs translation; app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,,needs translation; app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,,needs translation; app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,,needs translation; app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,,needs translation; app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,,needs translation; app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,,needs translation; app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item",,"needs translation; app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items",,"needs translation; app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,,needs translation; app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,,needs translation; app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,,needs translation; app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,,needs translation; app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,,needs translation; app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,,needs translation; app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,,needs translation; app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,,needs translation; app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,,needs translation; app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
 spacer_empty_button,,Empty button,Leere Schaltfläche,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,"Transparenter Platzhalter, der nur Platz reserviert",
 spacer_add_empty_button,,Add empty button,Leere Schaltfläche hinzufügen,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,"Dieses Pop-up ist le
 popup_settings_title,,Popups,Pop-ups,
 popup_settings_subtitle_section,,Build and edit your custom popups,Eigene Pop-ups erstellen und bearbeiten,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","Pop-ups werden über eine Schaltfläche, ein Badge oder eine Dialogschaltfläche mit der Aktion „Eigenes Pop-up“ geöffnet. „Inhalt bearbeiten“ öffnet das Pop-up selbst, um seine Widgets anzuordnen.",
-button_icon_only,,Icon only,Nur Symbol,
 button_icon_size,,Icon size,Symbolgröße,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","Automatisch verkleinert das Symbol, wenn der Stapel mehr Spalten hat, damit es auf eine schmale Schaltfläche passt.",
 button_icon_size_auto,,Auto,Automatisch,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,Nur Symbol für alle Schaltflächen,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","Gilt für alle Schaltflächen in diesem Stapel, damit du es nicht einzeln einstellen musst.",
 stack_child_icon_size,,Icon size for every button,Symbolgröße für alle Schaltflächen,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button",Name und Status ausblenden und das Symbol auf der Schaltfläche zentrieren,
 action_button,,Action button,Aktionsschaltfläche,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","Eine Schaltfläche ohne Entität: Name, Symbol und beliebige Aktion",
 action_button_add,,Add action button,Aktionsschaltfläche hinzufügen,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,Neu anordnen,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,"Ziehen Sie, um die Reihenfolge festzulegen, in der sie angezeigt werden.",
 quick_actions_show_in_car,,Show in Android Auto,In Android Auto anzeigen,
 quick_actions_show_on_watch,,Show on Wear OS,Auf Wear OS anzeigen,
-quick_actions_surfaces,,Show on,Zeigen Sie auf,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,Versteckt vor dem Auto und Ihrer Uhr.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,Läuft nicht im Auto oder auf Ihrer Uhr. Wählen Sie „Umschalten“ oder eine Home Assistant-Aktion.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,Schnelle Aktion,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,Symbol,
 quick_actions_remove,,Remove,Entfernen,
 quick_actions_when_tapped,,When tapped,Beim Antippen,
 quick_actions_pick_entity,,Choose an entity,Wählen Sie eine Entität,
-quick_actions_already_added,,Already a quick action,Schon eine schnelle Aktion,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Android Auto funktioniert nur auf Kopien, die von Google Play installiert wurden. Google lässt nicht zu, dass Apps, die auf andere Weise installiert wurden, im Auto angezeigt werden. Daher erreichen bei dieser Kopie schnelle Aktionen zwar Ihre Uhr, aber nicht das Auto.",
 quick_actions_watch_thermostat,,Watch thermostat,Beobachten Sie den Thermostat,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,"Die Thermostate, die Ihre Uhrenkachel anpasst",
 quick_actions_watch_thermostat_none,,No thermostat chosen,Kein Thermostat ausgewählt,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,"Tippen Sie auf den Namen auf der Uhrenkachel, um zwischen ihnen zu wechseln",
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d Thermostate,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,"Ihre Uhr kommuniziert direkt mit Home Assistant. Die Einrichtung erfolgt über dieses Telefon – auf der Uhr gibt es nichts, wo man sich anmelden kann.",don't translate Home Assistant
 car_quick_actions_title,,Quick actions,Schnellaktionen,
-car_loading,,Loading,Laden,
 car_action_sent,,Sent,Gesendet,
 car_action_failed,,Couldn't reach Home Assistant,Home Assistant konnte nicht erreicht werden,don't translate Home Assistant
 car_action_unavailable,,Not available,Nicht verfügbar,
-car_refresh,,Refresh,Aktualisieren,
 car_not_connected,,Not connected to Home Assistant,Nicht mit Home Assistant verbunden,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Noch keine schnellen Maßnahmen,
 parcel_edit_contents,,Edit parcel contents,Paketinhalte bearbeiten,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,Bereits hinzugefügt,
 settings_extra_dashboard_shared_badge,,Shared,Geteilt,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,Von Ihrer Familie mit Ihnen geteilt. Zum Laden tippen,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,Von Ihrer Familie mit Ihnen geteilt. Derzeit geladen,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,Dein neues Dashboard wird automatisch erstellt.,
 settings_extra_dashboard_mode_auto,,Automatic,Automatisch,
 settings_extra_dashboard_mode_manual,,Manual,Manuell,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,Dashboard-Konfiguration wiederhergestellt.,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,Alles andere,
 settings_extra_effect_none,,None,Keiner,
 settings_extra_effect_pulse,,Pulse,Pulsieren,
 settings_extra_effect_spin,,Spin,Drehen,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,Ein leeres Dashboard wurde erstellt.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson Hyperlegible,
 settings_extra_font_bree_serif,,Bree Serif,Bree Serif,
 settings_extra_font_comfortaa,,Comfortaa,Comfortaa,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,Alles auf der Seite „Sicherheit“ ist bereits in der Liste enthalten.,
 settings_extra_events_pick_title,,Entities to show events for,"Entitäten, für die Ereignisse angezeigt werden sollen",
 settings_extra_events_save_failed,,Could not save the event roster.,Die Veranstaltungsliste konnte nicht gespeichert werden.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d-Entitäten und %2$d-Domänen wurden gespeichert. Die Zeitleiste ist begrenzt.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),Alle %1$s (%2$d Entitäten),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Diese Liste deckt %2$d Entitäten ab, aber eine Zeitleiste abonniert höchstens %1$d. Entfernen Sie eine Domäne oder fügen Sie stattdessen Entitäten nach Namen hinzu.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,Wer sieht was,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,"Jeder sieht die gesamte Zeitleiste, es sei denn, Sie nehmen etwas für ihn heraus.",
 settings_extra_events_sees_everything,,Sees the whole timeline,Sieht die gesamte Zeitleiste,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d ausgeblendet,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,Verwalten,
 settings_extra_events_hidden_title,,Hide from this person,Verstecke dich vor dieser Person,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","Auf der Registerkarte „Ereignisse“ in der Benachrichtigungsleiste werden die letzten Aktivitäten für die von Ihrem Familienadministrator ausgewählten Entitäten angezeigt. Es ist in der Familienfreigabe für die ganze Familie festgelegt, nicht pro Gerät.",
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,Wählen…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,Wählen Sie einen Bewegungs- oder Personenauslöser,
 settings_camera_popup_pick_camera,,Choose a camera,Wählen Sie eine Kamera,
 settings_camera_popup_pick_helper,,Choose an enable helper,Wählen Sie einen Aktivierungshelfer,
-settings_camera_popup_timeout,,Closes after %1$d seconds,Schließt nach %1$d Sekunden,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,Nur wenn dieser Helfer eingeschaltet ist,
 settings_camera_popup_helper_none,,Always allowed,Immer erlaubt,
 settings_camera_popup_helper_clear,,Clear helper,Klarer Helfer,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.","Nach dem Timeout ohne Berührungen zeigt HKI 7 eine Uhr im Vollbildmodus an. Ein Kamera-Popup wird immer zuerst geschlossen, damit das Live-Video sichtbar ist.",don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,Bildschirmschoner aktivieren,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,"Zeigt die Wanduhr an, wenn dieses Gerät inaktiv ist",
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,Leerlauf-Timeout: %1$d Sekunden,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,Layout,
 settings_screensaver_layout_panel,,Clock and info bar,Uhr und Infoleiste,
 settings_screensaver_layout_clock,,Clock only,Nur Uhr,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,Kalender,
 settings_screensaver_show_calendar,,Show calendar,Kalender anzeigen,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Kommende Ereignisse aus Home Assistant-Kalendern,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,Wählen Sie Kalender,
-settings_screensaver_calendars_count,,%1$d calendars selected,%1$d Kalender ausgewählt,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,Wählen Sie Wetter,
 settings_screensaver_pick_temperature,,Choose temperature sensor,Wählen Sie einen Temperatursensor,
 settings_screensaver_pick_humidity,,Choose humidity sensor,Wählen Sie einen Feuchtigkeitssensor,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,Intensität,
 settings_active_buttons_theme,,Theme colour,Themenfarbe,
 settings_notification_retention,,Keep notifications for,Behalten Sie Benachrichtigungen für,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Ältere Benachrichtigungen werden automatisch aus dem Benachrichtigungsfeld entfernt und es enthält maximal 200. Archivierte Benachrichtigungen werden nicht nach Alter entfernt.,
-settings_notification_retention_hours,,%1$d hours,%1$d Stunden,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d Tage,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Bis ich sie lösche,
 settings_extra_theme_dark,,Dark,Dunkel,
 settings_extra_theme_green,,Green,Grün,
@@ -4479,7 +4242,6 @@ uif_open,,Open,Öffnen,
 uif_open_doors,,Open doors,Offene Türen,
 uif_open_settings,,Open settings,Einstellungen öffnen,
 uif_open_windows,,Open windows,Offene Fenster,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d von %2$d aktiviert,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,Pause,
 uif_percentage,,Percentage,Prozentwert,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,Sie können diese Berechtigungen später in den Android-Einstellungen ändern.,
@@ -4742,7 +4504,6 @@ widgets_todo_shopping_title,,Shopping List,Einkaufsliste,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,"Eine gemeinsame Checkliste, die Ihre Familie ergänzen und abhaken kann",
 widgets_todo_empty,,No items yet,Noch keine Artikel,
 widgets_todo_all_done,,All done,Alles erledigt,
-widgets_todo_remaining,,%1$d of %2$d left,%1$d von %2$d übrig,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,Einen Artikel hinzufügen…,
 widgets_todo_read_only,,You don't have permission to edit this list.,"Sie sind nicht berechtigt, diese Liste zu bearbeiten.",
 widgets_todo_filter_active,,To do,Zu tun,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,Geprüft von %1$s,app fills in %1$s —
 widgets_todo_added_by,,Added by %1$s,Hinzugefügt von %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,Allgemein,
 widgets_todo_tab_permissions,,Permissions,Berechtigungen,
-widgets_todo_list_type,,List type,Listentyp,
-widgets_todo_type_todo,,To-do,Zu erledigen,
-widgets_todo_type_shopping,,Shopping,Einkaufen,
 widgets_todo_sort_mode,,Sort order,Sortierreihenfolge,
 widgets_todo_sort_manual,,Manual,Manuell,
 widgets_todo_sort_alphabetical,,A–Z,A–Z,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,Geräte,
 widgets_find_select_devices,,Select devices,Wählen Sie Geräte aus,
 widgets_find_sources_subtitle,,Trackers to show on the map,Tracker zur Anzeige auf der Karte,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,"Jeder Gerätetracker oder jede Personenentität kann hinzugefügt werden. Diejenigen, die GPS-Koordinaten melden, werden auf der Karte angezeigt. der Rest wird weiterhin mit seinem Bundesland aufgeführt.",
-widgets_find_my_devices,,My devices,Meine Geräte,
 widgets_find_filter_all,,All,Alle,
 widgets_find_filter_devices,,Devices,Geräte,
 widgets_find_filter_persons,,People,Personen,
-widgets_find_showing_selected,,Showing %1$d selected,Zeigt %1$d ausgewählt an,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,Alle anzeigen,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Nichts dergleichen in diesem Widget,
 widgets_find_refresh,,Refresh,Aktualisieren,
-widgets_find_summary,,%1$d of %2$d home,%1$d von %2$d Zuhause,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,Keine Geräte ausgewählt,
 widgets_find_no_location,,None of these devices report a location yet,Keines dieser Geräte meldet bisher einen Standort,
 widgets_find_no_gps,,No location,Kein Standort,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,Unbekannt,
 cr_widget_find_devices,,Find my devices,Finden Sie meine Geräte,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","Karte Ihrer Telefone, Tags und Tracker",
 widgets_waste_calendar_range,,Calendar range,Kalenderbereich,
-widgets_waste_calendar_days,,%1$d days,%1$d Tage,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.","Wie weit voraus der Kalender des Dialogs aussieht. Es wird als Wochenraster dargestellt, abgerundet auf ganze Wochen.",
 widgets_waste_no_collection_on,,No collection on %1$s,Keine Sammlung auf %1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,Bioabfall,

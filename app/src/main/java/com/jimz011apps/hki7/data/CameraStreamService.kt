@@ -280,11 +280,6 @@ class CameraStreamService : Service(), LifecycleOwner {
             if (settings.cameraStreamEnabled) start(context) else stop(context)
         }
 
-        suspend fun syncFromPrefs(context: Context) {
-            val prefs = PreferencesManager(context.applicationContext)
-            prefs.ensureHomeAssistantInstanceStore()
-            sync(context, prefs.devicePanelSettings.first())
-        }
     }
 }
 

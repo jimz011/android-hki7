@@ -1,7 +1,9 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.core.net.toUri
 import android.content.Intent
-import android.net.Uri
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -50,6 +52,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -83,7 +86,6 @@ import com.jimz011apps.hki7.data.parseUpcomingMediaCard
 import com.jimz011apps.hki7.data.plexRecentlyAdded
 import com.jimz011apps.hki7.data.rateOrNull
 import com.jimz011apps.hki7.data.unifiDeviceOnline
-import com.jimz011apps.hki7.data.unit
 import com.jimz011apps.hki7.data.unraidUsagePercent
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.Screen
@@ -114,7 +116,7 @@ private val PlexGold = Color(0xFFE5A00D)
 @Composable
 private fun rememberOpenPage(route: String): () -> Unit {
     val open = LocalOpenTopLevelRoute.current
-    return remember(open, route) { { open?.invoke(route); Unit } }
+    return remember(open, route) { { open?.invoke(route) } }
 }
 
 /** A ring gauge with its value in the middle, for half-width heroes. */
@@ -188,7 +190,7 @@ internal fun UnifiHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
             title = stringResource(R.string.homelab_unifi_title),
             status = when {
                 model.isEmpty -> stringResource(R.string.homelab_not_found)
-                else -> stringResource(R.string.homelab_unifi_status, online, model.devices.size, clients)
+                else -> pluralStringResource(R.plurals.homelab_unifi_status, online, online, model.devices.size, clients)
             },
             statusColor = if (model.isEmpty) appColors.onMuted else if (allUp) GoodGreen else WarnAmber,
             onClick = if (isEditMode || model.isEmpty) null else ({ showDialog = true }),
@@ -281,7 +283,7 @@ private fun UnifiFocusedCard(
             val bytes = viewModel.fetchImageEntity(qrId)
             val bitmap = bytes?.let { runCatching { android.graphics.BitmapFactory.decodeByteArray(it, 0, it.size) }.getOrNull() }
             if (bitmap != null) { value = bitmap.asImageBitmap(); return@produceState }
-            kotlinx.coroutines.delay(5_000)
+            kotlinx.coroutines.delay(5_000.milliseconds)
         }
     }
     val onlineClients = remember(model, states) {
@@ -326,7 +328,7 @@ private fun UnifiFocusedCard(
                 UNIFI_DISPLAY_WIFI -> {
                     val bitmap = qr
                     if (bitmap != null) {
-                        androidx.compose.material3.Surface(color = Color.White, shape = RoundedCornerShape(12.dp)) {
+                        Surface(color = Color.White, shape = RoundedCornerShape(12.dp)) {
                             androidx.compose.foundation.Image(bitmap, null, Modifier.size(if (square) 120.dp else 84.dp).padding(6.dp))
                         }
                     } else MdiIcon(if (wlanOn == false) "mdi:wifi-off" else "mdi:wifi", tint = UnifiBlue, size = 48.dp)
@@ -341,7 +343,7 @@ private fun UnifiFocusedCard(
             UNIFI_DISPLAY_WIFI -> Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
                 val bitmap = qr
                 if (bitmap != null) {
-                    androidx.compose.material3.Surface(color = Color.White, shape = RoundedCornerShape(12.dp)) {
+                    Surface(color = Color.White, shape = RoundedCornerShape(12.dp)) {
                         androidx.compose.foundation.Image(bitmap, null, Modifier.fillMaxHeight().aspectRatio(1f).padding(6.dp))
                     }
                 } else {
@@ -411,7 +413,7 @@ internal fun UnifiDisplayPicker(
             UNIFI_DISPLAY_CLIENTS to R.string.unifi_display_clients,
             UNIFI_DISPLAY_TRAFFIC to R.string.unifi_display_traffic,
         ).forEach { (key, label) ->
-            androidx.compose.material3.FilterChip(
+            FilterChip(
                 selected = current == key,
                 onClick = { onChange(key.takeUnless { it == UNIFI_DISPLAY_OVERVIEW }, target) },
                 label = { Text(stringResource(label)) }
@@ -423,7 +425,7 @@ internal fun UnifiDisplayPicker(
         androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             val selected = target?.takeIf { it in wlans } ?: wlans.first()
             wlans.forEach { name ->
-                androidx.compose.material3.FilterChip(selected = selected == name, onClick = { onChange(mode, name) }, label = { Text(name) })
+                FilterChip(selected = selected == name, onClick = { onChange(mode, name) }, label = { Text(name) })
             }
         }
     }
@@ -487,8 +489,8 @@ internal fun UnraidHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         title = stringResource(R.string.homelab_unraid_title),
         status = when {
             server.isEmpty -> stringResource(R.string.homelab_not_found)
-            unhealthy > 0 -> stringResource(R.string.homelab_unraid_disk_problems, unhealthy)
-            else -> stringResource(R.string.homelab_unraid_status, pct(usage), running)
+            unhealthy > 0 -> pluralStringResource(R.plurals.homelab_unraid_disk_problems, unhealthy, unhealthy)
+            else -> pluralStringResource(R.plurals.homelab_unraid_status, running, pct(usage), running)
         },
         statusColor = when {
             server.isEmpty -> appColors.onMuted
@@ -547,7 +549,7 @@ internal fun UnraidHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
                             listOfNotNull(
                                 pct(diskUsage),
                                 unraidSpace(disk.metrics, states).let { s -> s.used?.let { u -> s.total?.let { "$u / $it" } } ?: s.free?.let { stringResource(R.string.unraid_free, it) } },
-                                states[disk.metrics["temperature"]]?.numberValue?.let { String.format(Locale.getDefault(), "%.0f°", it) }
+                                states[disk.metrics["temperature"]]?.numberValue?.let { String.format(LocalConfiguration.current.locales[0], "%.0f°", it) }
                             ).joinToString(" · "),
                             color = appColors.onMuted, style = MaterialTheme.typography.labelSmall
                         )
@@ -633,7 +635,7 @@ internal fun plexRecentSensorKind(entityId: String): com.jimz011apps.hki7.data.M
 }
 
 /** An upcoming-media-card sensor (a `data` list headed by its `title_default` templates) fed by Plex. */
-internal fun isPlexUpcomingMediaSensor(e: com.jimz011apps.hki7.data.HAEntity): Boolean {
+internal fun isPlexUpcomingMediaSensor(e: HAEntity): Boolean {
     val raw = e.attributes?.get("data") ?: return false
     val text = (raw as? kotlinx.serialization.json.JsonPrimitive)?.takeIf { it.isString }?.content
     val list = raw as? kotlinx.serialization.json.JsonArray
@@ -662,7 +664,7 @@ internal fun PlexRecentHomelabCard(widget: HKIHomelabWidget, viewModel: MainView
             !available -> stringResource(R.string.homelab_not_found)
             latest == null -> stringResource(R.string.homelab_media_recent_none)
             widget.width != "full" -> listOfNotNull(latest.title, latest.subtitle?.takeIf { latest.kind == com.jimz011apps.hki7.data.MediaKind.EPISODE }).joinToString(" · ")
-            today > 0 -> stringResource(R.string.homelab_plex_recent_today, today)
+            today > 0 -> pluralStringResource(R.plurals.homelab_plex_recent_today, today, today)
             else -> latest.at?.let { recentAge(it) } ?: latest.title
         },
         statusColor = PlexGold,
@@ -692,8 +694,8 @@ private fun recentAge(at: ZonedDateTime): String {
     return when (days) {
         0L -> stringResource(R.string.homelab_today)
         1L -> stringResource(R.string.homelab_yesterday)
-        in 2..6 -> at.format(DateTimeFormatter.ofPattern("EEEE", Locale.getDefault()))
-        else -> at.format(DateTimeFormatter.ofPattern("d MMM", Locale.getDefault()))
+        in 2..6 -> at.format(DateTimeFormatter.ofPattern("EEEE", LocalConfiguration.current.locales[0]))
+        else -> at.format(DateTimeFormatter.ofPattern("d MMM", LocalConfiguration.current.locales[0]))
     }
 }
 
@@ -756,14 +758,14 @@ private fun PlexRecentDialog(widget: HKIHomelabWidget, items: List<MediaItem>, o
         }
         if (items.isEmpty()) HomelabEmptyState("si:plex", stringResource(R.string.homelab_media_recent_none))
         items.filter { filter == null || it.kind == filter }.forEach { item ->
-            HomelabRow(onClick = item.link?.let { link -> { runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(link)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } } }) {
+            HomelabRow(onClick = item.link?.let { link -> { runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, link.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } } }) {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     PlexPoster(item.copy(at = null), Modifier.width(56.dp), onClick = (item.posterUrl ?: item.fanartUrl)?.let { url -> { zoomed = url } })
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                         Text(item.title, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         item.subtitle?.let { Text(it, color = appColors.onSurface.copy(alpha = 0.8f), style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis) }
                         val meta = listOfNotNull(
-                            item.at?.format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withLocale(Locale.getDefault())),
+                            item.at?.format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withLocale(LocalConfiguration.current.locales[0])),
                             item.rating,
                             item.genres
                         ).joinToString("  ·  ")

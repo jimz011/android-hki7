@@ -13,7 +13,7 @@ import kotlinx.coroutines.flow.first
  * phone-side plumbing — preferences, credentials, the household policy cache — is here.
  *
  * Every call builds a short-lived client and disposes it, matching how [GeofenceManager] and
- * [TelemetryReporting] already reach Home Assistant from outside the UI.
+ * `TelemetryReporting` already reach Home Assistant from outside the UI.
  */
 object QuickActions {
     sealed interface Result {

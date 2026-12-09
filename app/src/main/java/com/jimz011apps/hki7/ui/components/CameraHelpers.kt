@@ -2,6 +2,7 @@
 
 package com.jimz011apps.hki7.ui.components
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.webkit.WebView
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -29,7 +30,7 @@ fun rememberCameraRefreshTick(sourceKey: String?, intervalSeconds: Int, enabled:
             owner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
                 tick++
                 while (true) {
-                    delay(intervalSeconds * 1_000L)
+                    delay((intervalSeconds * 1_000L).milliseconds)
                     tick++
                 }
             }

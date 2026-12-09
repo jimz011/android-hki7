@@ -38,7 +38,6 @@
     <string name="homelab_sources_title">Sources</string>
     <string name="homelab_sources_subtitle">Integrations this card reads</string>
     <string name="homelab_sources_help">Everything found is shown. Switch an integration off to leave it out of this card.</string>
-    <string name="homelab_source_found">%1$d found</string>
     <string name="homelab_source_missing">Not installed</string>
 
     <!-- Downloads -->
@@ -58,6 +57,33 @@
     <string name="homelab_tab_clients">Clients</string>
     <string name="homelab_tab_queue">Queue</string>
     <string name="homelab_queue_empty">Nothing in the queue</string>
+    <string name="homelab_tab_history">History</string>
+    <string name="homelab_history_empty">Nothing has finished yet</string>
+    <string name="homelab_history_sab_hint">Connect SABnzbd directly to list finished NZBs here</string>
+    <string name="homelab_calibre_web_title">Calibre-Web</string>
+    <string name="homelab_calibre_web_description">Your Calibre-Web library: new, random and top-rated books, search and downloads</string>
+    <string name="homelab_requires_calibre_web">Connect Calibre-Web first</string>
+    <string name="connected_apps_calibre_web_subtitle">Books, search and downloads from your Calibre-Web library</string>
+    <string name="settings_title_calibre_web">Calibre-Web</string>
+    <string name="calibre_web_settings_intro">Your Calibre-Web address and the login of an account that can browse and download books.</string>
+    <string name="calibre_web_settings_key">Username:password</string>
+    <string name="calibre_web_settings_key_hint">The account\'s username and password, separated by a colon. Stored on this phone only.</string>
+    <string name="calibre_web_tab_new">New</string>
+    <string name="calibre_web_tab_random">Random</string>
+    <string name="calibre_web_tab_top">Top rated</string>
+    <string name="calibre_web_tab_popular">Popular</string>
+    <string name="calibre_web_search_hint">Search your library</string>
+    <string name="calibre_web_empty">No books here yet</string>
+    <string name="calibre_web_download">Download</string>
+    <string name="calibre_web_download_started">Downloading %1$s</string>
+    <string name="calibre_web_openbooks_title">Also on OpenBooks</string>
+    <string name="calibre_web_openbooks_hint">Search OpenBooks for a title that is not in the library</string>
+    <string name="calibre_web_openbooks_search">Search OpenBooks</string>
+    <string name="calibre_web_openbooks_connecting">Connecting to OpenBooks…</string>
+    <string name="calibre_web_openbooks_saved">Saved %1$s</string>
+    <string name="calibre_web_card_books">books</string>
+    <string name="calibre_web_demo_download">Demo mode: books are not downloaded</string>
+    <string name="calibre_web_page_settings">Calibre-Web page settings</string>
     <string name="homelab_alt_speed">Alternative speed limits</string>
     <string name="homelab_alt_speed_hint">The slower limits set in the client</string>
     <string name="homelab_speed_limit">Speed limit</string>
@@ -75,14 +101,9 @@
     <string name="homelab_media_description">What Sonarr, Radarr and Lidarr have coming, as TV, movies and music</string>
     <string name="homelab_media_none">No Sonarr, Radarr or Plex found in Home Assistant</string>
     <string name="homelab_media_nothing">Nothing coming up in the next two weeks</string>
-    <string name="homelab_media_recent">Recently added</string>
     <string name="homelab_media_recent_none">Nothing added recently</string>
     <string name="homelab_media_downloaded">Downloaded</string>
     <string name="homelab_media_this_week">This week: %1$d</string>
-    <string name="homelab_media_watching">Watching now: %1$d</string>
-    <string name="homelab_media_tab_upcoming">Upcoming</string>
-    <string name="homelab_media_tab_recent">Recent</string>
-    <string name="homelab_media_tab_playing">Now playing</string>
 
     <!-- AdGuard Home -->
     <string name="homelab_adguard_title">AdGuard Home</string>
@@ -218,8 +239,6 @@
     <string name="unifi_wlan_regenerate_body">Every device on %1$s will have to join again with the new password.</string>
     <string name="unifi_client_search">Search name, IP or MAC</string>
     <string name="unifi_clients_none">No clients match</string>
-    <string name="unifi_clients_online">%1$d of %2$d online</string>
-    <string name="unifi_show_clients">Show all %1$d clients</string>
     <string name="unifi_rules_none">No rules are exposed to Home Assistant</string>
     <string name="unifi_rules_networks">Networks</string>
     <string name="unifi_rules_vpn">VPN</string>
@@ -276,7 +295,6 @@
     <string name="unraid_temperature">Temperature</string>
     <string name="unraid_health">Health</string>
     <string name="unraid_spin">Spin state</string>
-    <string name="unraid_running">%1$d of %2$d running</string>
     <string name="unraid_show_all">Show all %1$d</string>
     <string name="unraid_temperatures">Temperatures and fans</string>
     <string name="unraid_ups">UPS</string>
@@ -323,9 +341,7 @@
     <string name="nzbhydra_searching">Searching your indexers…</string>
     <string name="nzbhydra_no_results">No results. Try fewer words or another category.</string>
     <string name="nzbhydra_error">NZBHydra did not answer: %1$s</string>
-    <string name="nzbhydra_results_for">%1$d results for “%2$s”</string>
     <string name="nzbhydra_showing">Showing %1$d of %2$d</string>
-    <string name="nzbhydra_load_more">Load more (%1$d left)</string>
     <string name="nzbhydra_recent">Recent searches</string>
     <string name="nzbhydra_setup_title">Connect NZBHydra</string>
     <string name="nzbhydra_setup_body">Add your NZBHydra address and API key in Settings to search from here.</string>
@@ -366,7 +382,6 @@
     <string name="nzbhydra_send_failed">Could not send: %1$s</string>
     <string name="nzbhydra_no_downloader">Set up SABnzbd or NZBGet in Settings to send results.</string>
     <string name="homelab_adguard_partly">Protected on %1$d of %2$d</string>
-    <string name="unifi_trackers_disabled_title">%1$d client trackers are disabled</string>
     <string name="unifi_trackers_disabled_body">The UniFi integration creates client trackers disabled. Enable them to see who is on your network.</string>
     <string name="unifi_uplink_via">via %1$s</string>
     <string name="unifi_poe_summary">PoE %1$d/%2$d</string>
@@ -393,7 +408,6 @@
     <string name="homelab_open_nzbhydra">Open NZBHydra</string>
     <string name="homelab_plex_recent_title">Plex Recently Added</string>
     <string name="homelab_plex_recent_description">The newest movies and episodes on your Plex server, with their posters</string>
-    <string name="homelab_plex_recent_today">%1$d added today</string>
     <string name="homelab_plex_all">All</string>
     <string name="homelab_plex_movies">Movies</string>
     <string name="homelab_plex_episodes">Episodes</string>
@@ -402,7 +416,6 @@
     <string name="homelab_requires_plex">Needs the Plex or Plex Recently Added integration in Home Assistant.</string>
     <string name="homelab_unifi_title">UniFi Network</string>
     <string name="homelab_unifi_description">Your UniFi devices, clients and internet traffic at a glance</string>
-    <string name="homelab_unifi_status">%1$d/%2$d online · %3$d clients</string>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d update</item>
         <item quantity="other">%1$d updates</item>
@@ -410,8 +423,6 @@
     <string name="homelab_requires_unifi">Needs the UniFi Network integration in Home Assistant.</string>
     <string name="homelab_unraid_title">Unraid</string>
     <string name="homelab_unraid_description">Array usage, CPU, memory, disks and containers of your Unraid server</string>
-    <string name="homelab_unraid_status">Array %1$s · %2$d containers</string>
-    <string name="homelab_unraid_disk_problems">%1$d disks need attention</string>
     <string name="homelab_unraid_array">Array</string>
     <string name="homelab_unraid_containers">Containers</string>
     <string name="homelab_unraid_hottest">Hottest disk</string>
@@ -494,7 +505,6 @@
     <string name="immich_nothing_to_pick">Nothing to choose from</string>
     <string name="immich_stat_photos">Photos</string>
     <string name="immich_stat_videos">Videos</string>
-    <string name="immich_stat_items">%1$,d items</string>
     <string name="immich_stat_storage">%1$s of %2$s used (%3$s)</string>
     <string name="immich_display_subtitle">A photo frame, a grid of thumbnails, or library statistics</string>
     <string name="immich_display_slideshow">Photo frame</string>
@@ -545,7 +555,6 @@
 
     <string name="homelab_metube_title">MeTube</string>
     <string name="homelab_metube_description">Download queue, recent downloads and a quick way to add a link</string>
-    <string name="metube_downloading">%1$d downloading</string>
     <string name="metube_downloading_caption">downloading</string>
     <string name="metube_nothing_queued">Nothing in the queue</string>
     <string name="metube_nothing_done">No finished downloads</string>
@@ -577,7 +586,6 @@
 
     <string name="homelab_tautulli_title">Tautulli</string>
     <string name="homelab_tautulli_description">Who is watching what on Plex, history and most watched</string>
-    <string name="tautulli_streams">%1$d streaming</string>
     <string name="tautulli_nothing_playing">Nothing playing</string>
     <string name="tautulli_tab_now">Now</string>
     <string name="tautulli_tab_history">History</string>
@@ -585,7 +593,6 @@
     <string name="tautulli_tab_users">Users</string>
     <string name="tautulli_display_subtitle">Show on the widget</string>
     <string name="tautulli_display_history">Recently watched</string>
-    <string name="tautulli_last_days">Last %1$d days</string>
     <string name="tautulli_direct">Direct play</string>
     <string name="tautulli_direct_stream">Direct stream</string>
     <string name="tautulli_transcode">Transcode</string>
@@ -599,7 +606,6 @@
     <string name="homelab_duplicacy_title">Duplicacy</string>
     <string name="homelab_duplicacy_description">Backup status, storage growth and starting a backup</string>
     <string name="duplicacy_all_ok">All backups OK</string>
-    <string name="duplicacy_failed">%1$d failed</string>
     <string name="duplicacy_running">Running</string>
     <string name="duplicacy_never_run">Not run yet</string>
     <string name="duplicacy_no_backups">No backups set up</string>
@@ -614,7 +620,6 @@
 
     <string name="homelab_spotify_title">your_spotify</string>
     <string name="homelab_spotify_description">Top artists, songs and albums and what you played last</string>
-    <string name="spotify_plays_period">%2$s: %1$d plays</string>
     <string name="spotify_tab_artists">Artists</string>
     <string name="spotify_tab_songs">Songs</string>
     <string name="spotify_tab_albums">Albums</string>
@@ -661,7 +666,6 @@
     <string name="stash_duration">Total length</string>
     <string name="stash_plays">Plays</string>
     <string name="stash_no_scenes">Nothing found</string>
-    <string name="stash_scene_count">%1$d scenes</string>
     <string name="stash_played_times">played %1$d×</string>
     <string name="stash_play">Play</string>
     <string name="stash_open_web">Open in Stash</string>
@@ -702,7 +706,6 @@
     <string name="app_lock_backspace">Delete digit</string>
     <string name="app_lock_ok">OK</string>
     <string name="app_lock_set_pin">Set a PIN</string>
-    <string name="app_lock_set_pin_body">Choose a PIN of %1$d to %2$d digits.</string>
     <string name="app_lock_new_pin">New PIN</string>
     <string name="app_lock_repeat_pin">Repeat PIN</string>
     <string name="app_lock_pin_mismatch">The PINs do not match</string>
@@ -716,7 +719,6 @@
     <string name="app_lock_delay">Lock again after</string>
     <string name="app_lock_delay_body">How long HKI 7 may be in the background before it asks again</string>
     <string name="app_lock_delay_immediately">Immediately</string>
-    <string name="app_lock_delay_seconds">%1$d seconds</string>
     <string name="app_lock_delay_minutes">%1$d min</string>
     <string name="app_lock_no_pages">No pages are locked. Lock a page from its page settings.</string>
     <string name="app_lock_pages_locked">Locked pages: %1$d</string>

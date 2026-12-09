@@ -102,10 +102,13 @@ class SabnzbdDirectClient(private val config: SabnzbdDirectConfig) {
     /** Pause or resume the whole queue. */
     suspend fun setPaused(paused: Boolean) { call(if (paused) "mode=pause" else "mode=resume") }
 
-    /** Pause, resume or remove ([delete]) one queue item by its nzo_id. */
+    /** Pause, resume or remove (`delete`) one queue item by its nzo_id. */
     suspend fun pauseItem(nzoId: String) { call("mode=queue&name=pause&value=${enc(nzoId)}") }
     suspend fun resumeItem(nzoId: String) { call("mode=queue&name=resume&value=${enc(nzoId)}") }
     suspend fun deleteItem(nzoId: String) { call("mode=queue&name=delete&value=${enc(nzoId)}") }
+
+    /** Finished and failed downloads, newest first. */
+    suspend fun history(source: String, limit: Int = 60): List<DownloadItem> = parseSabnzbdHistory(call("mode=history&limit=$limit"), source)
 
     private fun enc(v: String) = URLEncoder.encode(v, "UTF-8")
 
@@ -160,6 +163,31 @@ internal fun sabnzbdTimeLeft(text: String?): Long? {
     return parts.fold(0L) { acc, v -> acc * 60 + v }.let { total ->
         // A four-part value is d:h:m:s; the fold above treated days as hours×60.
         if (parts.size == 4) parts[0] * 86_400 + parts[1] * 3_600 + parts[2] * 60 + parts[3] else total
+    }
+}
+
+/**
+ * SABnzbd's `mode=history&output=json` answer. `addedAt` holds when the download finished. Items
+ * carry no id, so they cannot be controlled from the app.
+ */
+internal fun parseSabnzbdHistory(json: JsonObject, source: String): List<DownloadItem> {
+    val history = json["history"] as? JsonObject ?: json
+    return (history["slots"] as? JsonArray).orEmpty().mapNotNull { it as? JsonObject }.map { slot ->
+        val status = slot.text("status")
+        DownloadItem(
+            name = slot.text("name") ?: slot.text("nzb_name") ?: "?",
+            percent = if (status.equals("Failed", ignoreCase = true)) null else 100.0,
+            status = status,
+            etaSeconds = null,
+            sizeBytes = slot.num("bytes"),
+            leftBytes = null,
+            ratio = null,
+            source = source,
+            extra = slot.text("category")?.takeUnless { it == "*" },
+            addedAt = slot.num("completed")?.toLong()?.let {
+                java.time.OffsetDateTime.ofInstant(java.time.Instant.ofEpochSecond(it), java.time.ZoneId.systemDefault())
+            },
+        )
     }
 }
 

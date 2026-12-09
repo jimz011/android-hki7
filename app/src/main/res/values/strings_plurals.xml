@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d incoming · %2$d outgoing</item>
+        <item quantity="other">%1$d incoming · %2$d outgoing</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d incoming · %2$d outgoing · %3$s</item>
+        <item quantity="other">%1$d incoming · %2$d outgoing · %3$s</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d percent</item>
+        <item quantity="other">%1$d percent</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d of %2$d active</item>
+        <item quantity="other">%1$d of %2$d active</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d list</item>
+        <item quantity="other">%1$d lists</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d found</item>
+        <item quantity="other">%1$d found</item>
+    </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d of %2$d online</item>
+        <item quantity="other">%1$d of %2$d online</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Show all %1$d client</item>
+        <item quantity="other">Show all %1$d clients</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d of %2$d running</item>
+        <item quantity="other">%1$d of %2$d running</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d results for “%2$s”</item>
+        <item quantity="other">%1$d results for “%2$s”</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Load more (%1$d left)</item>
+        <item quantity="other">Load more (%1$d left)</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d client tracker is disabled</item>
+        <item quantity="other">%1$d client trackers are disabled</item>
+    </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d added today</item>
+        <item quantity="other">%1$d added today</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d online · %3$d clients</item>
+        <item quantity="other">%1$d/%2$d online · %3$d clients</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Array %1$s · %2$d container</item>
+        <item quantity="other">Array %1$s · %2$d containers</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d disk needs attention</item>
+        <item quantity="other">%1$d disks need attention</item>
+    </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d item</item>
+        <item quantity="other">%1$,d items</item>
+    </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d downloading</item>
+        <item quantity="other">%1$d downloading</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d streaming</item>
+        <item quantity="other">%1$d streaming</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Last %1$d day</item>
+        <item quantity="other">Last %1$d days</item>
+    </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d failed</item>
+        <item quantity="other">%1$d failed</item>
+    </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d play</item>
+        <item quantity="other">%2$s: %1$d plays</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d scene</item>
+        <item quantity="other">%1$d scenes</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Choose a PIN of %1$d to %2$d digits.</item>
+        <item quantity="other">Choose a PIN of %1$d to %2$d digits.</item>
+    </plurals>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d second</item>
+        <item quantity="other">%1$d seconds</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d thermostat</item>
+        <item quantity="other">%1$d thermostats</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">Saved %1$d entities and %2$d domains. The timeline roster is capped.</item>
+        <item quantity="other">Saved %1$d entities and %2$d domains. The timeline roster is capped.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">All %1$s (%2$d entity)</item>
+        <item quantity="other">All %1$s (%2$d entities)</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.</item>
+        <item quantity="other">This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d hidden</item>
+        <item quantity="other">%1$d hidden</item>
+    </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Closes after %1$d second</item>
+        <item quantity="other">Closes after %1$d seconds</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Idle timeout: %1$d second</item>
+        <item quantity="other">Idle timeout: %1$d seconds</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d calendar selected</item>
+        <item quantity="other">%1$d calendars selected</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d hour</item>
+        <item quantity="other">%1$d hours</item>
+    </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d of %2$d enabled</item>
+        <item quantity="other">%1$d of %2$d enabled</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%1$d of %2$d left</item>
+        <item quantity="other">%1$d of %2$d left</item>
+    </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Showing %1$d selected</item>
+        <item quantity="other">Showing %1$d selected</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d of %2$d home</item>
+        <item quantity="other">%1$d of %2$d home</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+</resources>

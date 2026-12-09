@@ -51,7 +51,6 @@ import kotlin.time.Duration.Companion.seconds
  * Shows ALL entities in the stack with animated horizontal swiping.
  * Each entity renders its domain-appropriate controls.
  */
-@OptIn(ExperimentalAnimationApi::class)
 @Composable
 fun UniversalStackDialog(
     entities: List<HAEntity>,
@@ -372,7 +371,7 @@ private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
     LaunchedEffect(entity.entity_id, entity.tiltPosition, draggingTilt) { if (!draggingTilt) localTilt = (entity.tiltPosition ?: 0) / 100f }
     val accent = coverAccentColor(entity)
     val showPresets = entity.coverSupportsPosition
-    androidx.compose.foundation.layout.BoxWithConstraints(Modifier.fillMaxSize()) {
+    BoxWithConstraints(Modifier.fillMaxSize()) {
     // The sliders give up height before the preset buttons get pushed off the bottom.
     val sliderHeight = if (showPresets) minOf(VerticalControlHeight, (maxHeight - 200.dp).coerceAtLeast(140.dp)) else VerticalControlHeight
     Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
@@ -408,7 +407,7 @@ private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
         }
         if (showPresets) {
             Spacer(Modifier.height(16.dp))
-            com.jimz011apps.hki7.ui.components.CoverPresetRow(current = (local * 100).toInt(), accent = accent) { preset ->
+            CoverPresetRow(current = (local * 100).toInt(), accent = accent) { preset ->
                 local = preset / 100f
                 viewModel.setOptimisticCoverPosition(entity.entity_id, preset)
                 viewModel.setCoverPosition(entity.entity_id, preset)

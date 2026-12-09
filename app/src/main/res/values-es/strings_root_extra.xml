@@ -63,7 +63,6 @@
     <string name="core_ionizer">Ionizador</string>
     <string name="core_media_paused_track">En pausa: %1$s</string>
     <string name="core_optional_display_name">Nombre para mostrar alternativo (opcional)</string>
-    <string name="core_percent_value">%1$d por ciento</string>
     <string name="core_pm25">PM2.5</string>
     <string name="core_pump">Bomba</string>
     <string name="core_solar_noon">Mediodía solar</string>
@@ -114,12 +113,10 @@
     <string name="page_settings_persons">Personas</string>
     <string name="page_settings_persons_description">Visibilidad y orden</string>
 
-    <string name="parcel_carrier_summary_with_letters">%1$d entrantes · %2$d enviados · %3$d cartas</string>
     <string name="parcel_carriers">Transportistas</string>
     <string name="parcel_choose_carrier">Elegir transportista</string>
     <string name="parcel_choose_carrier_account">Elegir cuenta del transportista</string>
     <string name="parcel_delivered">Entregados</string>
-    <string name="parcel_empty_tab">No hay paquetes %1$s.</string>
     <string name="parcel_generic_carrier">Transportista</string>
     <string name="parcel_incoming">Entrantes</string>
     <string name="parcel_letter_preview">Vista previa de la carta</string>
@@ -140,9 +137,6 @@
     <string name="parcel_status_in_transit">En tránsito</string>
     <string name="parcel_status_out_for_delivery">En reparto</string>
     <string name="parcel_status_ready_to_send">Listo para enviar</string>
-    <string name="parcel_summary">%1$d entrantes · %2$d enviados</string>
-    <string name="parcel_summary_with_letter_count">%1$d entrantes · %2$d enviados · %3$s</string>
-    <string name="parcel_summary_with_letters">%1$d entrantes · %2$d enviados · %3$d cartas</string>
     <string name="parcel_tab_count">%1$s (%2$d)</string>
     <string name="parcel_title">Paquetes</string>
     <string name="parcel_track_new">Seguir un nuevo paquete de %1$s por número</string>
@@ -167,8 +161,6 @@
     <string name="security_group_cameras_subtitle">Vídeo de las cámaras</string>
     <string name="security_group_co2">CO / CO₂</string>
     <string name="security_group_co2_subtitle">Sensores de monóxido y dióxido de carbono</string>
-    <string name="security_group_covers">Persianas</string>
-    <string name="security_group_covers_subtitle">Persianas, contraventanas y portones</string>
     <string name="security_group_doors">Puertas</string>
     <string name="security_group_doors_subtitle">Contactos de puertas</string>
     <string name="security_group_fire">Incendio y temperatura</string>
@@ -199,7 +191,6 @@
     <string name="security_metric_locked">Cerradas</string>
     <string name="security_metric_openings">Aberturas</string>
     <string name="security_no_search_active">Sin búsqueda activa · %1$s</string>
-    <string name="security_reimport">Volver a importar</string>
     <string name="security_restore">Restaurar</string>
     <string name="security_settings">Ajustes de seguridad</string>
     <string name="security_stat_active">Activos</string>
@@ -240,7 +231,6 @@
     <string name="universal_pause">Pausar</string>
     <string name="universal_room_number">Habitación %1$d</string>
     <string name="universal_start">Iniciar</string>
-    <string name="universal_stop">Detener</string>
     <string name="universal_vacuum_dock">Base</string>
     <string name="weather_cloudy">Nublado</string>
 </resources>

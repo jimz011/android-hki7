@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","Projekts, tehnoloģija un cilvēki aiz HKI 7",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,Atvērtā pirmkoda kopienas kodols un papildu augstākās kvalitātes materiāli,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,"Veidi, kā palīdzēt HKI 7 augt, nepērkot Premium",don't translate HKI 7
-notification_channel_general,,General,Ģenerālis,
-location_channel_name,,Location sharing,Atrašanās vietas kopīgošana,
-location_notification_title,,Home Assistant location,Home Assistant atrašanās vieta,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Jūsu atrašanās vietas kopīgošana ar Home Assistant,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,Paziņojumu savienojums,
-push_connection_notification_title,,Connected to Home Assistant,Savienots ar Home Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,Paziņojumu uzklausīšana,
 parcel_title,,Parcels,Pakas,
 parcel_generic_carrier,,Carrier,Pārvadātājs,
 parcel_incoming,,Incoming,Ienākošie,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,Piegādāts,
 parcel_outgoing,,Outgoing,Izejošais,
 parcel_letters,,Letters,Vēstules,
 parcel_mail,,Mail,Pasts,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d ienākošais · %2$d izejošais,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d ienākošais · %2$d izejošais · %3$d burti,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d ienākošais · %2$d izejošais · %3$d burti,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d ienākošais · %2$d izejošais · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,Izsekošanas vēsture,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,Pakas ceļojums un statusa atjauninājumi,
 parcel_choose_carrier_account,,Choose a carrier account,Izvēlieties mobilo sakaru operatora kontu,
-parcel_empty_tab,,No %1$s parcels.,Nav %1$s paku.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,Nav ienākošu paku.,
 parcel_no_delivered,,No delivered parcels.,Nav piegādātu paku.,
 parcel_no_outgoing,,No outgoing parcels.,Nav izejošo paku.,
@@ -117,7 +105,6 @@ security_title,,Security,Drošība,
 security_subtitle,,Home status and activity,Mājas statuss un darbība,
 security_settings,,Security settings,Drošības iestatījumi,
 security_entities,,Security entities,Drošības vienības,
-security_reimport,,Re-import,Atkārtoti importēt,
 security_group_doors,,Doors,Durvis,
 security_group_doors_subtitle,,Door contacts,Durvju kontakti,
 security_group_appliance_doors,,Appliance doors,Ierīču durvis,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,Markīzes,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,Saules nojumes virs logiem un terasēm,
 security_group_dampers,,Vent dampers,Ventilācijas aizbīdņi,
 security_group_dampers_subtitle,,Ventilation dampers and vents,Ventilācijas aizbīdņi un ventilācijas atveres,
-security_group_covers,,Covers,Vāki,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","Žalūzijas, žalūzijas un vārti",
 security_group_locks,,Locks,Slēdzenes,
 security_group_locks_subtitle,,Door and gate locks,Durvju un vārtu slēdzenes,
 security_group_motion,,Motion,Kustība,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,Atvērt durvis,
 universal_vacuum_dock,,Dock,Doks,
 universal_start,,Start,Sākt,
 universal_pause,,Pause,Pauze,
-universal_stop,,Stop,Stop,
 universal_locate,,Locate,Atrodiet,
 universal_room_number,,Room %1$d,Telpa %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,Izvēles parādāmā nosaukuma ignorēšana,
 core_media_paused_track,,Paused: %1$s,Pauzēts: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d procenti,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,Pašreizējais mitrums,
 core_tank_water_level,,Tank / water level,Tvertne / ūdens līmenis,
 core_pm25,,PM2.5,"PM2,5",
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,Gaisa attīrītāji,
 cr_climate_humidifiers,,Humidifiers,Mitrinātāji,
 cr_temperature_sensors,,Temperature sensors,Temperatūras sensori,
 cr_devices_active,,Devices active,Ierīces ir aktīvas,
-cr_active_of_total,,%1$d of %2$d active,%1$d no %2$d aktīva,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,Nav aktīvas meklēšanas · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,Sakļaut meklēšanu,
 cr_expand_search,,Expand search,Izvērst meklēšanu,
@@ -702,15 +684,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","HKI 7 tagad tiek rādīts operētājsistēmā Android Auto. Automašīnas ekrānā tiek parādīts jūsu ātro darbību režģis ar to pašreizējo stāvokli, un ar pieskārienu tās tiek palaistas. Android Auto zīmē paša Google veidnes un slēpj visu, kas pārsniedz noteikto ierobežojumu, kamēr automašīna pārvietojas, tāpēc tiek rādīts īss jūsu atlasītais saraksts, nevis informācijas panelis.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","Tagad ir pieejama Wear OS lietotne. Tas parāda jūsu ātrās darbības ar reāllaika stāvokli un jūsu telpām zem tā, kā arī tieši sarunājas ar Home Assistant, tāpēc tas turpina darboties, kad tālrunis atrodas citā telpā.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","Pulksteņa iestatīšana neko neaizņem. Tālrunis nodod tam servera adresi, marķieri, jūsu ātrās darbības un telpas, tāpēc pulkstenī vispār nav iespējams pierakstīties.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Jaunums: Iestatījumi › Android Auto un Wear OS. Izvēlieties dažas lietas, ko vēlaties sasniegt no automašīnas un no plaukstas locītavas, katrai no tām ir savs nosaukums, ikona un pieskāriena darbība, kas tiek parādīta vai paslēpta katrai virsmai. Saraksts pieder jums, nevis informācijas panelim, tāpēc, pārslēdzot informācijas paneļus, tas paliek viens.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Ģimenes atļaujas attiecas uz automašīnu un pulksteni. Ierobežota vienība nekad neparādās atlasītājā, nekad nesasniedz pulksteni un pārstāj darboties automašīnā, tiklīdz piekļuve tiek atsaukta.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Iestatījumi brīdina jūs, ja ātra darbība neko nedarīs ārpus informācijas paneļa. Ierīcēs, kurām nav nepārprotamas viena pieskāriena nozīmes, piemēram, slēdzene vai trauksmes panelis, tiek lūgts izvēlēties Pārslēgt vai Home Assistant darbību, nevis uzminēt virzienu braukšanas laikā.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Pulkstenis var arī pierakstīties atsevišķi, ja HKI 7 nav tālrunī. Pulkstenī tiek ierakstīta tikai adrese Home Assistant — tālruņa pārlūkprogrammā tiek atvērta pieteikšanās lapa, tāpēc parole paliek tajā.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Jūsu ātrās darbības ir arī pulksteņa elements, viens vilkšana no pulksteņa ciparnīcas, neatverot nevienu lietotni, un pulksteņa ciparnīcas komplikācija, kas vienā mirklī parāda pirmā cipara stāvokli.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Pulksteņa lietotne seko Home Assistant tiešraidē, kamēr ekrāns ir ieslēgts, tāpēc kaut kas, kas ir ieslēgts pie sienas, pārvietojas uz jūsu plaukstas locītavas, kamēr jūs uz to skatāties.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","Otrā pulksteņa flīze regulē vienu termostatu no plaukstas locītavas. Izvēlieties, kuru no tiem sadaļā Iestatījumi, Android Auto un Wear OS.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","Jūsu pulkstenis var ziņot par savu akumulatoru Home Assistant, tādējādi tas kļūst par ierīci un tā akumulators var vadīt automatizāciju. Izslēdziet, līdz to ieslēdzat, un tiek nosūtīts tikai akumulators.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,"Pārslēdzot Home Assistant serverus savā tālrunī, pulkstenis tiek pārvietots līdzi.",don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","Jaunums: Iestatījumi › Android Auto un Wear OS. Izvēlieties dažas lietas, ko vēlaties sasniegt no automašīnas un no plaukstas locītavas, katrai no tām ir savs nosaukums, ikona un pieskāriena darbība, kas tiek parādīta vai paslēpta katrai virsmai. Saraksts pieder jums, nevis informācijas panelim, tāpēc, pārslēdzot informācijas paneļus, tas paliek viens.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","Ģimenes atļaujas attiecas uz automašīnu un pulksteni. Ierobežota vienība nekad neparādās atlasītājā, nekad nesasniedz pulksteni un pārstāj darboties automašīnā, tiklīdz piekļuve tiek atsaukta.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","Iestatījumi brīdina jūs, ja ātra darbība neko nedarīs ārpus informācijas paneļa. Ierīcēs, kurām nav nepārprotamas viena pieskāriena nozīmes, piemēram, slēdzene vai trauksmes panelis, tiek lūgts izvēlēties Pārslēgt vai Home Assistant darbību, nevis uzminēt virzienu braukšanas laikā.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7 tagad pārbauda saglabāto Home Assistant sesiju pirms tās REST, WebSocket un push savienojumu palaišanas. Noraidītie akreditācijas dati tiek saskaņoti vienu reizi atsvaidzināti vai arī tiek atgriezta pieteikšanās, tā vietā, lai radītu pietiekami daudz vienlaicīgas autentifikācijas kļūmju, lai aktivizētu Home Assistant IP aizliegumu.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.","Atbilde 403 Aizliegta tagad aptur savienojuma un telemetrijas mēģinājumus, neizdzēšot saglabāto pieteikuminformāciju, un norāda uz Home Assistant IP aizliegumu vai apgrieztā starpniekservera iestatījumiem, nevis parāda JSON kļūdu.",don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,"Garie sveicieni un lapu nosaukumi tagad samazinās līdz vietai blakus cilvēkiem un statusa indikatoriem, vienlaikus paliekot vienā rindā. Šauros ekrānos tiek fiksēti pēdējie burti, kas tiek ietīti otrajā rindā.",
@@ -830,7 +812,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",,needs translation
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",,needs translation; don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,,needs translation; don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,,needs translation
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",,needs translation
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",,"needs translation; don't translate Home Assistant, Google Drive"
@@ -964,7 +946,6 @@ tidyshop_status_ready,,Connected,Savienots,
 tidyshop_status_error,,The last sync did not go through.,Pēdējā sinhronizācija nenotika.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,Pēdējā sinhronizācija nenotika: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,Šī ierīce tika noņemta no ģimenes servera.,
-tidyshop_lists_found,,%1$d lists,%1$d sarakstus,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,Atsvaidzināt,
 tidyshop_lists_title,,Lists,Saraksti,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",Ko šī ierīce var sasniegt un ko tā var darīt ar katru,
@@ -998,7 +979,6 @@ core_last_seen_days,zero,,Pēdējoreiz redzēts pirms %1$d dienām,
 core_last_seen_weeks,one,Last seen %1$d week ago,Pēdējoreiz redzēts pirms %1$d nedēļas,app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,Pēdējoreiz redzēts pirms %1$d nedēļām,app fills in %1$d — keep them
 core_last_seen_weeks,zero,,Pēdējoreiz redzēts pirms %1$d nedēļām,
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 uzlabots stenogrāfijas bloks (saglabāts nemainīgs),
 dlg_24_hour_format,,24-Hour Format,24 stundu formāts,
 dlg_action_count,,%1$s action,%1$s darbība,app fills in %1$s — keep them
 dlg_action,,Action,Darbība,
@@ -1015,9 +995,7 @@ dlg_add_button,,Add button,Pievienošanas poga,
 dlg_add_custom_buttons,,Add Custom Buttons,Pievienojiet pielāgotas pogas,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,"Pievienojiet vēl %1$s, lai iegūtu pilnu rindu.",app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Pievienot %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,Papildu,
 dlg_advanced_action_data_json,,Advanced action data (JSON),Papildu darbību dati (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s uzlaboti stenogrāfijas bloki (nemainīti),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,Trauksmes entītijas,
 dlg_alarm_pending,,Alarm pending,Gaidāma trauksme,
 dlg_alignment,,Alignment,Izlīdzināšana,
@@ -1042,7 +1020,6 @@ dlg_cancel_arming,,Cancel arming,Atcelt bruņojumu,
 dlg_change,,Change,Mainīt,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,"Izvēlieties malu, kad emblēmas josla ir sadalīta",
 dlg_choose_a_state,,Choose a state,Izvēlieties valsti,
-dlg_condition,,Condition,Stāvoklis,
 dlg_condition_is,,Is,Ir,
 dlg_condition_is_not,,Is not,Vai nav,
 dlg_condition_state,,State,valsts,
@@ -1054,9 +1031,6 @@ dlg_visible,,Visible,Redzams,
 dlg_choose_person,,Choose person,Izvēlieties personu,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,"Atbilst lietotājam, kas ir pierakstījies Home Assistant. Šis noteikums tiek izmantots koplietotā informācijas panelī.",don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,"Personas redzamībai ir nepieciešams komponents HKI 7 Cloud. Instalējiet to, lai šeit atlasītu Home Assistant lietotājus.","don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,Match,
-dlg_vis_match_all,,All rules,Visi noteikumi,
-dlg_vis_match_any,,Any rule,Jebkurš noteikums,
 dlg_vis_or,,OR,VAI,
 dlg_vis_time_schedule,,Time schedule,Laika grafiks,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,Izvēlieties vizuālu Home Assistant bloku,don't translate Home Assistant
@@ -1077,7 +1051,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,Klimata kopsavilkums,
 dlg_close,,Close,Aizvērt,
 dlg_confirm,,Confirm,Apstiprināt,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,Vada %1$s light%2$s šajā profilā.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,Atpakaļskaitīšanas taimeris,
 dlg_create_a_flow,,Create a flow,Izveidojiet plūsmu,
 dlg_current,,Current %1$s%%,Pašreizējais %1$s%%,app fills in %1$s — keep them
@@ -1087,9 +1060,8 @@ dlg_custom_buttons,,Custom buttons,Pielāgotas pogas,
 dlg_custom_value,,Custom %1$s,Pielāgots %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,Pielāgots nosaukums,
 dlg_custom_seconds,,Custom seconds,Pielāgotas sekundes,
-dlg_custom_state,,Custom state...,Pielāgots stāvoklis...,
+dlg_custom_state,,Custom state…,Pielāgots stāvoklis…,
 dlg_date,,Date,Datums,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s diena%2$s līdz %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,Vai dzēst automatizāciju?,
 dlg_delete,,Delete,Dzēst,
 dlg_description,,Description,Apraksts,
@@ -1128,7 +1100,6 @@ dlg_forward,,Forward,Uz priekšu,
 dlg_from,,From %1$s,No %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,No valsts,
 dlg_full_day_name,,Full Day Name,Pilnas dienas nosaukums,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s grupas indikators%2$s ir apturēts manuālai vadībai.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,Virsraksta izskats,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),Pielāgota galvenes krāsa (#RRGGBB),
 dlg_header_pill,,Header pill,Galvenes tablete,
@@ -1145,8 +1116,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Importējiet tikai telpas, kas nav rediģētas, vai pārbūvējiet visu. Veicot pārbūvi, tiek noņemtas visas rediģētās telpas un stāvi, pirms tie tiek importēti no jauna.",
 dlg_import_unedited,,Import unedited,Importēt nerediģētu,
 dlg_interactions,,Interactions,Mijiedarbība,
-dlg_is,, is,ir,keep the space at the start/end
-dlg_items,,%1$s items,%1$s vienumi,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,Pēdējais skrējiens %1$s,app fills in %1$s — keep them
 dlg_left,,Left,Pa kreisi,
 dlg_left_side_overflows_right,,Left side overflows right,Kreisā puse pārplūst pa labi,
@@ -1238,11 +1207,9 @@ dlg_room_climate,,Room climate,Telpas klimats,
 dlg_room_name,,Room name,Telpas nosaukums,
 dlg_run_mode,,Run mode,Darbības režīms,
 dlg_running_state_entity,,Running-state entity,Darbības stāvokļa vienība,
-dlg_s_are,,s are,s ir,
 dlg_save,,Save,Saglabāt,
 dlg_save_in_home_assistant,,Save in Home Assistant,Saglabāt Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,Saglabāts tieši vietējā automatizācijā,
-dlg_scheduled,,Scheduled,Plānots,
 dlg_search_actions,,Search actions,Meklēšanas darbības,
 dlg_search_automations,,Search automations,Meklēšanas automatizācija,
 dlg_season,,Season,Sezona,
@@ -1312,7 +1279,6 @@ dlg_water_value,,Water: %1$s,Ūdens: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,Ūdens,
 dlg_weather_details,,Weather details,Laika ziņas,
 dlg_weather_entities,,Weather entities,Laikapstākļu entītijas,
-dlg_when,,When,Kad,
 dlg_when_and_if_then,,When · And if · Then,Kad · Un ja · Tad,
 dlg_widget_width,,Widget width,Logrīka platums,
 dlg_wind,,Wind,Vējš,
@@ -1502,7 +1468,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,Tiešā avota flīzes,
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,Elektrības kopsumma un patēriņš,
 energy_extra_card_home_battery,,Home battery,Mājas akumulators,
 energy_extra_card_gas_usage,,Gas usage,Gāzes patēriņš,
-energy_extra_card_city_heating_usage,,City-heating usage,Pilsētas apkures izmantošana,
 energy_extra_card_water_usage,,Water usage,Ūdens patēriņš,
 energy_extra_card_device_energy_bars,,Device energy bars,Ierīces enerģijas stieņi,
 energy_extra_select_energy_cards,,Select energy cards,Izvēlieties enerģijas kartes,
@@ -1601,7 +1566,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,Notikumi netiek izsekoti,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,"Izvēlieties, kuras entītijas šeit ir redzamas sadaļā Iestatījumi › Ģimenes koplietošana › Notikumi.",
 events_not_configured_member,,Your family admin decides which entities appear here.,"Jūsu ģimenes administrators izlemj, kuras entītijas tiek rādītas šeit.",
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,Pasākuma laika skalai ir nepieciešams HKI 7 Cloud %1$s.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,Izvēlieties entītijas,
 events_no_matches,,No matching events,Nav atbilstošu notikumu,
 events_loading,,Loading events…,Notiek notikumu ielāde…,
@@ -1701,20 +1665,13 @@ event_verb_started_playing,,started playing,sāka spēlēt,
 event_verb_paused,,was paused,tika apturēta,
 event_verb_stopped,,stopped,apstājās,
 event_verb_generic,,changed to %1$s,mainīts uz %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 uzlabots stenogrāfijas bloks (saglabāts nemainīgs),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f kWh pašu lietots (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f no %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24 stundu formāts,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.","Ātrs, automātiski ģenerējošs informācijas panelis priekš Home Assistant\nIzveidosim savienojumu ar jūsu serveri.",don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.","Mūsdienīgs, skārienjutīgs Android informācijas panelis un palīgs Home Assistant.",don't translate Home Assistant
 ui_about_6b21fb7,,About,Par,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,Aizsardzība pret nejaušu pieskārienu,
 ui_account_85dfa32,,Account,Konts,
-ui_action_49924bc,,%1$s action,%1$s darbība,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,Darbība,
-ui_action_data_e5a7704,,Action data,Darbības dati,
-ui_action_data_object_8850c05,,Action data object,Darbības datu objekts,
-ui_action_details_d623b1c,,Action details,Informācija par darbību,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s ir aktīvs,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s aktīvs,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,Aktīvs,
@@ -1722,20 +1679,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • AKTĪVS,app fills in %1$s — ke
 ui_active_connection_54db7a1,,Active connection,Aktīvs savienojums,
 ui_activity_81c0d91,,Activity,Aktivitāte,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,Aktivitātes indikācija un sabrukšana,
-ui_adapt_now_c30eb08,,Adapt now,Pielāgojiet tagad,
 ui_adaptive_lighting_7587880,,Adaptive lighting,Adaptīvs apgaismojums,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Adaptīvais apgaismojums,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Adaptīvais apgaismojums nav pieejams,
 ui_add_016df71,,Add (%1$s),Pievienot (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,Pievienojiet 4–10 entītiju pogas šī dialoga navigācijas joslai.,
 ui_add_61cc55a,,Add,Pievienot,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,Pievienojiet un rediģējiet katru diagrammu šajā kaudzē,
-ui_add_at_least_one_step_3620909,,Add at least one step,Pievienojiet vismaz vienu soli,
-ui_add_button_3d7db43,,Add button,Pievienošanas poga,
 ui_add_camera_cf03528,,Add Camera,Pievienot kameru,
 ui_add_carrier_device_7945283,,Add carrier device,Pievienojiet mobilo sakaru operatora ierīci,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","Pievienot pašreizējo tīklu ""%1$s""",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,Pievienojiet pielāgotas pogas,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,Pievienojiet pielāgotas kameras URL,
 ui_add_entities_333152e,,Add entities,Pievienojiet entītijas,
 ui_add_entity_f99dc1d,,Add entity,Pievienot entītiju,
@@ -1746,22 +1697,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Pievienot Home Assistant,don't
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Pievienojiet Home Assistant gadījumu,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,"Pievienojiet atsevišķus ūdens skaitītājus, lai salīdzinātu to lietojumu.",
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,"Pievienojiet vēl %1$s, lai iegūtu pilnu rindu.",app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,Pievienojiet vienu fokusētu karti,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,Pievienojiet vai rediģējiet entītijas,
 ui_add_parcel_82c0bf8,,Add parcel,Pievienot paku,
 ui_add_parcel_bde8afb,,Add Parcel,Pievienot paku,
 ui_add_room_5a95991,,Add Room,Pievienot istabu,
 ui_add_sensors_d6df16f,,Add sensors,Pievienojiet sensorus,
-ui_add_to_cd52e85,,Add to %1$s,Pievienot %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,Pievienot logrīku,
 ui_add_widget_dd4416e,,Add widget,Pievienojiet logrīku,
 ui_adding_ffb2e62,,Adding…,Notiek pievienošana…,
 ui_admin_b38222e,,%1$s (admin),%1$s (administrators),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Administratīvās vadīklas jūsu Home Assistant serverim,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,Papildu,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),Papildu darbību dati (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s uzlaboti stenogrāfijas bloki (nemainīti),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,Tikai estētiskas izmaiņas,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,Agregātu nesēji,
 ui_agree_ee68d34,,Agree,Piekrītu,
@@ -1772,7 +1718,6 @@ ui_air_purifiers_476147b,,Air purifiers,Gaisa attīrītāji,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.","Gaisa attīrītāji ir ventilatora vienības Home Assistant, tāpēc tos nevar automātiski noteikt. Izvēlieties savu šeit.",don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,Signalizācija,
-ui_alarm_entities_b462ba5,,Alarm entities,Trauksmes entītijas,
 ui_alarm_pending_e2c04aa,,Alarm pending,Gaidāma trauksme,
 ui_alarm_triggered_641ff6f,,Alarm triggered,Signalizācija tika aktivizēta,
 ui_alarm_unavailable_867909b,,Alarm unavailable,Signalizācija nav pieejama,
@@ -1794,37 +1739,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Android atra
 ui_animated_icons_aa39cfe,,Animated icons,Animētas ikonas,
 ui_animation_62afd21,,Animation,Animācija,
 ui_announced_letter_3a7ac05,,Announced letter,Izziņota vēstule,
-ui_any_state_c7274cb,,Any state,Jebkura valsts,
 ui_appearance_41def7a,,Appearance,Izskats,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","Attiecas uz visām informācijas paneļa pogām, logrīkiem, kaudzēm, telpām un kartēm.",
-ui_apply_cfea419,,Apply,Pieteikties,
 ui_archived_eddc813,,Archived,Arhivēts,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,Vai tiešām vēlaties notīrīt akumulatora konfigurāciju?,
 ui_armed_32caa31,,Armed,Bruņots,
 ui_armed_away_6834abf,,Armed away,Bruņots prom,
 ui_armed_home_c8d0b44,,Armed home,Bruņota māja,
 ui_armed_night_80659bd,,Armed night,Bruņota nakts,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,Ieslēgšanās notiek pēc %1$s sekundēm,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,Malu attiecība,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,Katrai straumei izmantotā malu attiecība,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,Astronomiski · pieskarieties vai velciet,
 ui_at_target_6a8dbb5,,At target,Pie mērķa,
 ui_auto_c614ba7,,Auto,Auto,
 ui_auto_dashboard_c7a509a,,Auto dashboard,Automātiskais informācijas panelis,
 ui_auto_discovered_e0643da,,Auto-discovered,Automātiski atklāts,
-ui_auto_generate_0f86c24,,Auto Generate,Automātiski ģenerēt,
 ui_auto_generate_1502534,,Auto generate,Automātiski ģenerēt,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.","Automātiskā ģenerēšana ir vienreizējs sākumpunkts. Sākumlapa abos režīmos sākas tukša, un vēlāk varat atkārtoti importēt Home Assistant datus no atsevišķiem skatiem.",don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,Auto + %1$s rokasgrāmata,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,Automātiski / nav,
-ui_auto_scan_150eb4b,,Auto-scan,Automātiskā skenēšana,
 ui_auto_unavailable_33737ba,,Auto / unavailable,Automātisks / nav pieejams,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,Automātiska mākoņa dublēšana,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,Automātiskā konfigurācija: ir iekļauti tikai akumulatora klases procentuālie sensori.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,Automātiska vietējā mākoņa dublēšana,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,Automātiska lapošana un pārejas stils,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","Katru dienu automātiski dublē jūsu informācijas paneļa un izskata iestatījumus jūsu Home Assistant, lai jūs varētu tos atjaunot jebkurā laikā. Nepieciešams pielāgotais komponents HKI 7 Cloud (instalējiet to, izmantojot HACS).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,Automatizācija,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n","automatizācija, pat ja lietotne ir aizvērta vai netiek izmantota.",\n = line break
 ui_autoplay_95619b5,,Autoplay,Automātiskā atskaņošana,
 ui_average_93a8018,,average,vidēji,
@@ -1836,27 +1772,20 @@ ui_background_location_5f56f21,,Background location,Fona atrašanās vieta,
 ui_background_notifications_563a463,,Background notifications,Fona paziņojumi,
 ui_background_usage_fd8ed73,,Background Usage,Fona lietošana,
 ui_backing_up_f600558,,Backing up…,Notiek dublēšana…,
-ui_backspace_88d130a,,Backspace,Backspace,
 ui_backup_and_restore_a593246,,Backup and Restore,Dublēšana un atjaunošana,
 ui_backup_dd96994,,Backup,Dublējums,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","Dublējumkopijās ir informācijas panelis, izskats, ekrānsaudzētājs, kameras uznirstošais logs un ierīces kameras konfigurācija. Savienojuma informācija, lietotņu atļaujas, atrašanās vietas stāvoklis un paziņojumu vēsture nav iekļauta.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,Žetonu joslas izkārtojums,
 ui_bars_ad5fb3b,,Bars,Bāri,
-ui_batt_679d0aa,,Batt,Batt,
 ui_batteries_0970f9d,,Batteries,Baterijas,
 ui_battery_4a9be04,,Battery,Akumulators,
-ui_battery_74dff99,,Battery: %1$s,Akumulators: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,akumulatora uzmanība,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Battery+ / Battery Piezīmes tikai,
-ui_battery_energy_25638f8,,battery-energy,akumulatora enerģija,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,Ir redzamas %1$s akumulatora vienības,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,akumulatora uzpilde,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,AKUMULATORA VESELĪBA,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,AKUMULATORS+ VESELĪBA,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,Akumulatora līmenis ir veselīgs,
 ui_battery_levels_7c61b65,,Battery Levels,Akumulatora līmenis,
 ui_battery_optimization_7676ca5,,Battery Optimization,Akumulatora optimizācija,
-ui_battery_orbit_9aa5d8c,,battery-orbit,akumulators-orbīta,
 ui_battery_rules_be75b3c,,Battery rules,Akumulatora noteikumi,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),Akumulatora sensors (pēc izvēles),
 ui_behavior_70cb647,,Behavior,Uzvedība,
@@ -1884,14 +1813,11 @@ ui_camera_4da9c9a,,Camera,Kamera,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,Kameras malu attiecība,
 ui_camera_display_20a9c82,,Camera display,Kameras displejs,
 ui_camera_feed_cc1f19e,,Camera Feed,Kameras plūsma,
-ui_camera_page_6b1987b,,camera_page,kameras_lapa,
 ui_camera_stack_645ea0f,,Camera Stack,Kameras kaudze,
 ui_camera_url_0eebe87,,Camera URL,Kameras URL,
 ui_cameras_d3daff3,,Cameras,Kameras,
-ui_camerascan_00bd2cb,,cameraScan,kameras skenēšana,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,Nevar sasniegt serveri,
 ui_cancel_77dfd21,,Cancel,Atcelt,
-ui_cancel_arming_5d383c8,,Cancel arming,Atcelt bruņojumu,
 ui_card_4d4ce73,,Card,Kart,
 ui_card_data_4a42176,,Card & data,Karte un dati,
 ui_card_entities_e548a55,,Card & entities,Karte un entītijas,
@@ -1918,17 +1844,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,Not
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,Notiek komponenta HKI 7 Cloud pārbaude…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,Izvēlieties,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,Izvēlieties citu serveri,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,"Izvēlieties malu, kad emblēmas josla ir sadalīta",
-ui_choose_a_state_7ab7191,,Choose a state,Izvēlieties valsti,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,Izvēlieties vizuālu Home Assistant bloku,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,Izvēlieties darbību,
-ui_choose_an_action_e82323b,,Choose an action,Izvēlieties darbību,
-ui_choose_an_entity_00fd1cc,,Choose an entity,Izvēlieties entītiju,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,Vispirms izvēlieties entītiju,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,Izvēlieties izvērstu vai kompaktu informācijas paneļa galveni,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,Izvēlieties iemiesojuma attēlu,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,Izvēlieties pilnu galveni vai kompakto navigācijas joslu,
-ui_choose_entity_31b0424,,Choose entity,Izvēlieties entītiju,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,"Izvēlieties, kā šis tālrunis vai planšetdators tiek rādīts Home Assistant",don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,Izvēlieties ikonu,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,Izvēlieties iekļautās kartes un koplietojamo entītiju ignorēšanu,
@@ -1938,16 +1856,11 @@ ui_choose_person_entity_977db64,,Choose person entity,Izvēlieties personas ent�
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,Izvēlieties klimata skatu un izvēles entītiju ignorēšanu,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,"Izvēlieties enerģijas skatu un, ja nepieciešams, ignorējiet tā entītijas",
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,Izvēlieties entītiju un kartes saturu,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,"Izvēlieties Home Assistant entītijas, kas nosaka šīs telpas reāllaika rādītājus. Indikatori parādās tikai tad, kad tie ir aktīvi.",don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,"Izvēlieties Home Assistant, kas parādīta HKI 7","don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,Izvēlieties atskaņotāja un informācijas paneļa iezīmi,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,Izvēlieties profilu šim apgaismojumam,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,Izvēlieties kopā attēlotos sensorus,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,"Izvēlieties avotu un laiku, kad tiek uzskatīts, ka akumulators ir zems",
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","Izvēlieties pieskārienu, dubultskārienu un turiet, kas jādara",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,"Izvēlieties, kas ar šo darbību jākontrolē",
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,Izvēlieties šīs emblēmas kopsavilkumu,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,"Izvēlieties, kas tiek rādīts šajā galvenes tabletē",
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,"Izvēlieties, no kurienes atjaunot informācijas paneļa konfigurāciju.",
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,"Izvēlieties, vai šī persona tiek rādīta sākumlapas galvenē",
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,"Izvēlieties, kurus profilus var kontrolēt šis logrīks",
@@ -1974,10 +1887,7 @@ ui_clear_selection_247fd63,,Clear selection,Notīrīt atlasi,
 ui_climate_4857860,,Climate,Klimats,
 ui_climate_cards_f4996fd,,Climate Cards,Klimata kartes,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,"Klimata ierīces tiek atrastas automātiski; pievienojiet šeit papildu entītijas, ja tādu trūkst.",
-ui_climate_dialog_control_add9f2b,,Climate dialog control,Klimata dialoga kontrole,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,Klimata avotiem ir prioritāte un tiek izmantotas to pašreizējās_temperatūras un pašreizējā_mitruma vērtības.,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,Klimata kaudzes kartes,
-ui_climate_summary_4686577,,Climate summary,Klimata kopsavilkums,
 ui_climatedooropen_026f1c8,,climateDoorOpen,klimatsDurvisAtvērt,
 ui_climatehouse_9c0637a,,climateHouse,klimatsMāja,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,klimatsWindowOpen,
@@ -1993,12 +1903,9 @@ ui_columns_cf723c5,,Columns,Kolonnas,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,Apvienojiet vairākus viena pārvadātāja kontus vienā cilnē un paku sarakstā.,
 ui_comfortpulse_100b63b,,comfortPulse,komfortsPulss,
 ui_community_source_716abd9,,Community source,Kopienas avots,
-ui_compact_1df39aa,,Compact,Kompakts,
 ui_compact_header_50275e8,,Compact header,Kompakta galvene,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","Kompaktajā režīmā tiek paslēpta kreisā galvene, personas, subtitru/statusa informācija un telpu skaitītāji. Pavelciet uz leju kompaktajā joslā, lai atvērtu Meklēšana, Plūsmas, Rediģēt un Iestatījumi.",
 ui_compact_tile_height_78b57a3,,Compact tile height,Kompakts flīžu augstums,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s konfigurēta gaisma%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,Apstiprināt,
 ui_connect_b65463c,,Connect,Savienot,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,"Savienots, izmantojot Home Assistant Cloud",don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,"Savienots, izmantojot jūsu ārējo Home Assistant adresi",don't translate Home Assistant
@@ -2014,7 +1921,6 @@ ui_control_ea1d3df,,Control,Kontrole,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,"Kontrolējiet, kā konti kļūst par cilnēm un sarakstiem",
 ui_control_layout_4c3b047,,Control layout,Vadības izkārtojums,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,Dialoglodziņā izmantotās vadīklas un vēstures sensori,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,Vada %1$s light%2$s šajā profilā.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,Dzesēšana,
 ui_copy_af74f7c,,Copy,Kopēt,
 ui_copy_dashboard_2ea354e,,Copy dashboard,Kopēt informācijas paneli,
@@ -2025,10 +1931,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,Nevarēja sasniegt %1$s,app fills
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Nevarēja sasniegt jūsu Home Assistant serveri.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,Atpakaļskaitīšanas taimeris,
 ui_create_6e157c5,,Create,Izveidot,
-ui_create_a_flow_11b4415,,Create a flow,Izveidojiet plūsmu,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,"Izveidojiet atsevišķu informācijas paneli. Automātiski ģenerēt importēšanu vienreiz un pēc tam kļūst rediģējams; Sākt tukšu nodrošina tikai personas, kas ir pieejamas.",
 ui_create_custom_page_d1f53e7,,Create custom page,Izveidojiet pielāgotu lapu,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Izveidoja Jimz011 — 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Izveidoja Jimz011 — 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","Izveidoja Jimz011, izmantojot AI atbalstītus izstrādes rīkus. Produkta virziens, dizaina izvēle, testēšana un atbildība par izlaisto lietotni paliek projekta veidotāja ziņā.",
 ui_created_openly_1cc16d4,,Created openly,Radīts atklāti,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","Izveido pilnu ""%1$s"" dublikātu, tostarp visas telpas, logrīkus un lapu iestatījumus. Kopija tiek pievienota jūsu informācijas paneļiem, nepārslēdzoties uz to.",app fills in %1$s — keep them
@@ -2038,24 +1942,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,Kritiski — drīzu
 ui_current_4fc0e2b,,Current,Pašreizējais,
 ui_current_88a0a02,,%1$s° current,%1$s° strāva,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,Pašreizējā maksa,
-ui_current_e4ef83d,,Current %1$s%%,Pašreizējais %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,Pašreizējie laikapstākļi,
 ui_currently_loaded_69ef6fb,,Currently loaded,Pašlaik ielādēts,
 ui_custom_081ae3f,,Custom,Pielāgots,
-ui_custom_buttons_c580449,,Custom buttons,Pielāgotas pogas,
 ui_custom_camera_ada9096,,Custom Camera,Pielāgota kamera,
 ui_custom_camera_url_8191b15,,Custom camera URL,Pielāgots kameras URL,
-ui_custom_ed17691,,Custom %1$s,Pielāgots %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,Pielāgotas entītijas,
-ui_custom_name_6af17c2,,Custom name,Pielāgots nosaukums,
 ui_custom_order_a7a5984,,Custom order,Pielāgots pasūtījums,
-ui_custom_seconds_7467e28,,Custom seconds,Pielāgotas sekundes,
-ui_custom_state_378153b,,Custom state...,Pielāgots stāvoklis...,
 ui_custom_url_9c155e9,,Custom URL,Pielāgots URL,
 ui_customize_device_energy_b754bb5,,Customize device energy,Pielāgojiet ierīces enerģiju,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,Pielāgojiet labākos patērētājus,
 ui_customize_water_devices_81ce5f6,,Customize water devices,Pielāgojiet ūdens ierīces,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,Ikdienas dublēšana ir aktīva,
 ui_dashboard_d87f47b,,Dashboard,Informācijas panelis,
 ui_dashboard_header_36d8656,,Dashboard header,Informācijas paneļa galvene,
@@ -2066,9 +1962,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","Informācijas paneļi, vizuālais stils un ikdienas navigācija",
 ui_data_series_e5977fb,,Data series,Datu sērijas,
 ui_data_sources_dadd6ac,,Data sources,Datu avoti,
-ui_date_eb9a4bc,,Date,Datums,
-ui_datetime_f1e5baf,,DateTime,Datums un laiks,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s diena%2$s līdz %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,Samazināt,
 ui_default_808d7dc,,Default,Noklusējums,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,Noklusējuma efekts katram veidam,
@@ -2077,15 +1970,12 @@ ui_default_weather_entity_588d455,,Default weather entity,Noklusējuma laikapst�
 ui_defrosting_c3b2817,,Defrosting,Atkausēšana,
 ui_delete_0c6013a,,"Delete ""%1$s""?","Vai dzēst ""%1$s""?",app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,Vai dzēst %1$s?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,Vai dzēst automatizāciju?,
 ui_delete_f6fdbe4,,Delete,Dzēst,
 ui_delete_floor_07c4a91,,Delete floor,Dzēst stāvu,
 ui_delivered_eea956c,,Delivered,Piegādāts,
 ui_demo_mode_a85b728,,Demo mode,Demo režīms,
-ui_description_55f8ebc,,Description,Apraksts,
 ui_details_dc3decb,,Details,Sīkāka informācija,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,Noteiktā oglekļa intensitāte,
-ui_device_8c01559,,Device: %1$s,Ierīce: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,Ierīce,
 ui_device_details_39c277d,,Device details,Detaļas par ierīci,
 ui_device_details_eb36018,,DEVICE DETAILS,IERĪCES INFORMĀCIJA,
@@ -2093,23 +1983,16 @@ ui_device_energy_79de3d8,,Device energy,Ierīces enerģija,
 ui_device_helpers_6a8b199,,Device & helpers,Ierīce un palīgi,
 ui_device_name_79d7a15,,Device name,Ierīces nosaukums,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,Ierīces izsekotājs un ģeokodēta atrašanās vieta,
-ui_devices_728190e,,devices,ierīces,
 ui_devices_df485c8,,Devices,Ierīces,
 ui_dialog_control_63e18cf,,Dialog control,Dialoga vadība,
-ui_direction_5a47d4d,,Direction —,Virziens —,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,Atspējot akumulatora optimizāciju,
 ui_disarmed_aaa4d9e,,Disarmed,Atbruņots,
 ui_discovered_acbb9e0,,Discovered,Atklāts,
 ui_dismiss_70afe9e,,Dismiss,Atlaist,
-ui_display_574ff9b,,Display,Displejs,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Displejs, saistītās entītijas un dialoga izkārtojums",
-ui_display_mode_627bc30,,Display mode,Displeja režīms,
-ui_display_order_5f1293a,,Display order,Displeja secība,
 ui_done_e9b450d,,Done,Gatavs,
 ui_door_locked_4b46012,,Door\nLocked,Durvis\nBloķēts,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Durvis\nAtvērt,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Durvju sensors (atverot slēdzenes karti kļūst sarkana),
-ui_door_sensors_a7bb309,,Door sensors,Durvju sensori,
 ui_double_tap_a268e89,,Double tap,Veiciet dubultskārienu,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,Velciet horizontāli pāri pilnas pogas pogai,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,"Velciet, lai pārkārtotu. Izmantojiet acu pogu, lai paslēptu vienumu vai grafiku, kad tas tiek parādīts.",
@@ -2117,7 +2000,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,"Velciet, lai iestatītu secību, kādā kartītes tiek rādītas zem mājas Enerģijas skatā.",
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,"Velciet, lai iestatītu secību, kādā termostati un maiņstrāvas vienības tiek parādītas skatā Klimats.",
 ui_drying_7ea61a9,,Drying,Žāvēšana,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,Katra grupa kontrolē vienu šīs lapas daļu,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","Katrai mājai ir savs pieteikumvārds, informācijas panelis, paziņojumu savienojums un atrašanās vietas reģistrācija",
 ui_edit_5301648,,Edit,Rediģēt,
@@ -2130,7 +2012,6 @@ ui_electricity_total_c81c63f,,Electricity Total,Elektrība Kopā,
 ui_elevation_a514da1,,Elevation,Pacēlums,
 ui_empty_3159fe4,,Empty,Tukšs,
 ui_empty_bin_0cbe2d7,,Empty bin,Tukša tvertne,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,Tukša tvertne: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),Tukša tvertne (pēc izvēles rezerves),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,Tukšs iFrame — atveriet tā iestatījumus rediģēšanas režīmā un ievadiet tīmekļa adresi.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,"Tukšs iezīmēšanas logrīks — atveriet tā iestatījumus rediģēšanas režīmā, lai rakstītu saturu.",
@@ -2144,41 +2025,27 @@ ui_energy_437bcb1,,Energy,Enerģija,
 ui_energy_cards_c84abda,,Energy Cards,Enerģijas kartes,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Enerģijas skaitītāji importēti no Home Assistant enerģijas informācijas paneļa.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,Energy Stack kartes,
-ui_energyscene_374cbbb,,energyScene,enerģijaAina,
 ui_enter_a_pin_4e6a960,,Enter a PIN,Ievadiet PIN,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,Ievadiet derīgu JSON objektu,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,Ievadiet adresi manuāli,
-ui_enter_code_ab45ae5,,Enter code,Ievadiet kodu,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","Ievadiet HTTP URL, relatīvo ceļu vai WebRTC ID (piem., poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","Ievadiet HTTP URL, relatīvo ceļu vai WebRTC ceļu (piemēram, URL: poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,"Ievadiet to pašu datu objektu Home Assistant, kas tiek rādīts YAML. Šeit tiek izmantots JSON, tāpēc vērtībām tiek saglabāts precīzs veids.",don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,Vienības · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),Entītijas (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,entītijām,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","Entītijas, izskats un mijiedarbība",
 ui_entities_f7638a2,,Entities,Entītijas,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,"Objekti, kas signalizē par darbību vai drošības stāvokli",
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","Objektu ikonas maigi spīd, griežas vai pulsē, kamēr ierīce ir ieslēgta. Animē tikai aktīvās ierīces.",
 ui_entity_integrations_852a3e0,,Entity integrations,Entītiju integrācijas,
-ui_entity_name_9543eb8,,Entity name,Entītijas nosaukums,
 ui_entity_picture_0569c68,,Entity picture,Vienības attēls,
 ui_entity_unavailable_3974ddb,,Entity unavailable,Entītija nav pieejama,
-ui_event_ad8919a,,Event,Pasākums,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required","Katrs ieguldījums palīdz, un maksājums nekad nav vajadzīgs",
 ui_everyday_navigation_e2f1711,,Everyday navigation,Ikdienas navigācija,
 ui_everyone_c756f6a,,Everyone,Visi,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Precīzu tekstu vai numuru ziņoja Home Assistant,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com vai https://…,
 ui_existing_camera_5fb3653,,Existing Camera,Esošā kamera,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,Iziet no demonstrācijas režīma,
-ui_exit_full_screen_3d9afda,,Exit full screen,Iziet pilnekrāna režīmā,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","Izejot, parauga sākumlapa tiek noņemta un tiek atvērts sveiciena ekrāns, kurā varat izveidot savienojumu ar īstu Home Assistant serveri.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,Paredzamā piegāde,
 ui_expected_today_4af5600,,Expected today,Paredzams šodien,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,Ārējais URL vai Nabu Casa URL,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,Ģimenes koplietošana,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,Ģimenes koplietošanas iestatījumus kontrolē Home Assistant administrators. Tālāk varat izmantot ar jums kopīgotu informācijas paneli.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,Ventilators,
 ui_fan_modes_fbaa3df,,Fan & modes,Ventilators un režīmi,
 ui_fans_73d38db,,Fans,Fani,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,Vēlreiz ienesiet klimata entītijas no Home Assistant.,don't translate Home Assistant
@@ -2190,25 +2057,17 @@ ui_firmware_94fe490,,Firmware %1$s,Programmaparatūra %1$s,app fills in %1$s —
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,"Pieci vienkārši žesti ir viss, kas jums nepieciešams, lai apietu HKI 7.",don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,Fiksēta cilne,
 ui_floor_7db82f7,,Floor,Stāvs,
-ui_floor_assignment_288a740,,Floor assignment,Stāvu uzdevums,
 ui_floor_name_e9d98d6,,Floor name,Stāvu nosaukums,
 ui_floor_settings_640cb8e,,Floor settings,Grīdas iestatījumi,
-ui_flowphase_101d9f0,,flowPhase,plūsmasPāze,
 ui_flows_1242655,,Flows,Plūsmas,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,Fokusētās grupas ļauj viegli atrast papildu opcijas,
 ui_font_family_54a1848,,Font family,Fontu saime,
 ui_font_size_ef89fc7,,Font size · %1$s%%,Fonta lielums · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,Fonti,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,Piespiediet lielu atsvaidzes intensitāti,
-ui_forecast_528bc4b,,Forecast,Prognoze,
 ui_forecast_entities_c950412,,Forecast entities,Prognozes entītijas,
-ui_forget_selection_7864f34,,Forget selection,Aizmirstiet atlasi,
-ui_forward_ba4e722,,Forward,Uz priekšu,
-ui_from_ad3b521,,From %1$s,No %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,No valsts,
 ui_full_changelog_ae838e7,,Full changelog,Pilns izmaiņu žurnāls,
 ui_full_controls_68749a5,,Full controls,Pilnas vadības ierīces,
-ui_full_day_name_25ab7ee,,Full Day Name,Pilnas dienas nosaukums,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),"Pilns URL vai ceļš jūsu Home Assistant serverī (piem., /local/vacuum.png)",don't translate Home Assistant
 ui_gas_ead9650,,Gas,Gāze,
 ui_generating_your_rooms_01654a1,,Generating your rooms,Jūsu istabu ģenerēšana,
@@ -2216,18 +2075,15 @@ ui_get_started_bd2cb05,,Get Started,Sāciet darbu,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.","Piešķiriet gaisa mitrinātājam ventilatoru / izvēlieties / input_select, lai kontrolētu tā ātrumu; tā opcijas aizstāj mitrinātāja režīma mikroshēmas, un režīmi tiek pārvietoti uz dialoga navigācijas joslu.",
 ui_glow_6ae5a62,,glow,spīdēt,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,glowPulse,
 ui_good_61dedcf,,Good,Labi,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,Sapratu,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,Sapratu — izpētīsim,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,Diagramma %1$s · %2$s sensors%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,Grafika stils,
 ui_graphs_7839947,,Graphs,Grafiki,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,Režģa blīvums un pogu prezentācija,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","Režģa blīvums, platums un flīžu forma",
 ui_grid_phases_0a5eae5,,Grid & phases,Režģis un fāzes,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s grupas indikators%2$s ir apturēts manuālai vadībai.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,Sagrupējiet saistītās kartes vienā sadaļā,
 ui_guide_motion_579dcaf,,guide_motion,guide_motion,
 ui_guide_progress_6138614,,guide_progress,guide_progress,
@@ -2236,7 +2092,6 @@ ui_h_0be1674,,%1$sh,%1$sh,app fills in %1$s — keep them
 ui_header_31341c6,,Header,Virsraksts,
 ui_header_appearance_40327c9,,Header appearance,Virsraksta izskats,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),Pielāgota galvenes krāsa (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,Galvenes tablete,
 ui_header_text_7f71314,,Header text,Virsraksta teksts,
 ui_header_text_f7593e7,,Header Text,Virsraksta teksts,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,Galvenes tapetes URL vai ceļš,
@@ -2249,12 +2104,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s paslēpts,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,Slēpts,
 ui_hidden_during_c0afbbc,,Hidden during,Slēpts laikā,
 ui_hidden_rooms_f621ba4,,Hidden rooms,Slēptās telpas,
-ui_hidden_items_advanced_title,,Hidden items (advanced),Slēptie vienumi (papildu),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,"Komatatdalīts saraksts ar pogas entītiju ID vai emblēmu/logrīku ID, ko īpaši paslēpt no šīs personas. Pogas id ir tās entītijas ID; emblēmas vai logrīka ID tiek parādīts tā izskata iestatījumos.",
 ui_hidden_views_3e16d85,,Hidden views,Slēptie skati,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,"Paslēpiet noteiktus skatus vai telpas no konkrētiem cilvēkiem, lai viņu informācijas panelis būtu vienkāršs. Šī ir UX līmeņa slēpšana — tas neierobežo to, ko viņi var darīt pašā Home Assistant.",don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,Slēpt savienojuma paziņojumu,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears","Paslēpiet šo emblēmu vai ieplānojiet, kad tā parādās",
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears","Paslēpiet šo pogu vai ieplānojiet, kad tā parādās",
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,Augstas precizitātes režīms,
 ui_history_90ccd64,,History,Vēsture,
@@ -2275,24 +2127,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","Kā šī ikona tiek animēta, kamēr ierīce ir aktīva. ""Auto"" seko globālajam iestatījumam; pārējais ignorē to šai ikonai.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","HTTP URL, relatīvais ceļš vai WebRTC nosaukums (piemēram, URL: poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,Mitrinātāji,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,"Mitrinātāji tiek automātiski atrasti no mitrinātāju domēna; pievienojiet šeit papildu entītijas, ja tādu trūkst.",
 ui_humidifying_5d5f6c5,,Humidifying,Mitrinošs,
-ui_humidity_65adb9c,,Humidity,Mitrums,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,Mitruma kontroles ierīces,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),Mitruma sensors (grafiski attēlots sadaļā Darbība),
 ui_icon_716f63b,,Icon,Ikona,
 ui_icon_animation_5b1faae,,Icon animation,Ikonu animācija,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,Ikonu animācijas un efekti,
-ui_icon_eeaa97d,,Icon: %1$s,Ikona: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,Ikona un atsauksmes,
 ui_icons_edb8f6c,,Icons,Ikonas,
 ui_identity_7e5a975,,Identity,Identitāte,
 ui_identity_and_connection_bee53f8,,Identity and connection,Identitāte un savienojums,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","Identitāte, prezentācija, rādītāji un uzturēšana",
-ui_idle_cc1ebdd,,Idle,Dīkstāvē,
 ui_image_50e19fd,,Image,Attēls,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","Attēla stils, izmērs, forma un fons",
 ui_image_url_or_path_ddd8d74,,Image URL or path,Attēla URL vai ceļš,
@@ -2301,15 +2148,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.","Importējiet entītijas, kas nav rediģētas, vai noņemiet visus drošības labojumus un importējiet no jauna.",
 ui_import_from_family_f9eb88d,,Import from family,Imports no ģimenes,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.","Importējiet tikai telpas un entītijas, kas nav rediģētas, vai noņemiet visas rediģētās telpas un stāvus un importējiet visu no jauna.",
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Importējiet tikai telpas, kas nav rediģētas, vai pārbūvējiet visu. Veicot pārbūvi, tiek noņemtas visas rediģētās telpas un stāvi, pirms tie tiek importēti no jauna.",
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,Importējiet sensorus ar ierīces_klases akumulatoru un mērvienību %.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.","Importējiet iestatījumus, kas nav rediģēti, vai noņemiet visus enerģijas labojumus un importējiet no jauna.",
 ui_import_unedited_4a58143,,Import unedited,Importēt nerediģētu,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.","Importētās kopas nevar noņemt automātiskajā režīmā. Tā vietā paslēpiet kopu vai pārņemiet/pārslēdzieties uz manuālo režīmu, lai to neatgriezeniski izdzēstu.",
 ui_importing_820599d,,Importing…,Notiek importēšana…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Notiek apgabalu un entītiju importēšana no Home Assistant…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s ienākošais · %2$s izejošais%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s ienākošais · %2$s izejošais,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,Nepareizs PIN,
 ui_increase_5a7fecf,,Increase,Palielināt,
 ui_individual_water_usage_21dd78c,,Individual water usage,Individuāls ūdens patēriņš,
@@ -2320,20 +2164,15 @@ ui_instance_name_e98a2eb,,Instance name,Gadījuma nosaukums,
 ui_interactions_0b3583e,,Interactions,Mijiedarbība,
 ui_internal_url_acab9b2,,Internal URL,Iekšējais URL,
 ui_interval_seconds_eaeeb46,,Interval seconds,Intervāls sekundes,
-ui_is_c24d775,, is,ir,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,Priekšmeta stūra apaļums,
-ui_items_cabff0b,,%1$s items,%1$s vienumi,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",Saglabājiet esošos labojumus vai noņemiet visus akumulatora labojumus un importējiet no jauna.,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","Saglabājiet tikai virsrakstu, labās puses galvenes tableti un pogu Atpakaļ, ja lapai tāda ir.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,Saglabā savienojumu ar Home Assistant tūlītējiem paziņojumiem,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,Uztur klātbūtnes noteikšanas un zonu automatizācijas darbību. Android ierīcē ir jāparāda “Atļaut visu laiku”.,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Jūsu ierīces atrašanās vieta tiek atjaunināta Home Assistant,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/h,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Android lietotnē izmantotās valodas un ietvari,
 ui_last_backup_05509f8,,Last backup %1$s,Pēdējā dublēšana %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,Pēdējās %1$sh,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,Pēdējais skrējiens %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,Izkārtojums,
 ui_leave_a_tip_5f90f10,,Leave a tip,Atstājiet dzeramnaudu,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,"Atstājiet tukšu, lai izmantotu Home Assistant nosaukumu",don't translate Home Assistant
@@ -2352,13 +2191,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,Saistiet ātruma kontroli,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),Saistītā ātruma kontrole (pēc izvēles),
 ui_live_65c821a,,Live,Tiešraidē,
-ui_live_6990f01,,LIVE,LIVE,
-ui_live_indicators_11ef687,,Live indicators,Dzīvie indikatori,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,"Strāvas jaudas sensori, kas importēti no Home Assistant konfigurētajām enerģijas ierīcēm.",don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,Notiek darbību ielāde…,
-ui_loading_actions_877bfd9,,Loading actions...,Notiek darbību ielāde...,
 ui_loading_camera_50a8065,,Loading camera…,Notiek kameras ielāde…,
-ui_loading_device_a3fda88,,Loading device...,Notiek ierīces ielāde...,
+ui_loading_device_a3fda88,,Loading device…,Notiek ierīces ielāde…,
 ui_local_file_576d5ac,,Local file,Vietējais fails,
 ui_local_network_optional_42aba01,,Local network (optional),Vietējais tīkls (pēc izvēles),
 ui_local_only_05ed059,,Local Only,Tikai vietējais,
@@ -2375,65 +2210,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),Atteikties (Keep Config),
 ui_low_a124947,,Low,Zems,
 ui_low_ba7cae2,,%1$s low,%1$s zems,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s zems bateriju līmenis,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,Zems — plānojiet nomaiņu,
 ui_low_threshold_1ecfd8b,,Low threshold (%),Zemais slieksnis (%),
-ui_lunar_phase_301b75e,,Lunar phase,Mēness fāze,
 ui_mail_92379cb,,Mail,Pasts,
 ui_maintenance_94de303,,Maintenance,Apkope,
 ui_manage_items_d854c4b,,Manage items,Pārvaldīt vienumus,
 ui_manage_order_411f2d9,,Manage order,Pārvaldīt pasūtījumu,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,Pārvalda administrators,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,Manuāla konfigurācija: tiek rādītas tikai atlasītās entītijas un ierīces.,
-ui_map_ab478f3,,Map,Karte,
-ui_map_c5cc79f,,Map: %1$s,Karte: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),Kartes kamera (dialogam),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","Karte, statusa sensori un vadības saites",
 ui_map_unavailable_0ccd149,,Map unavailable,Karte nav pieejama,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,Atbilstošās entītijas automātiski pievieno Home Assistant ierīču klasei. Šeit pievienojiet visas trūkstošās vai pielāgotās entītijas.,don't translate Home Assistant
-ui_media_0c77aee,,Media,Plašsaziņas līdzekļi,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,Multivides pārlūkošana šim atskaņotājam nav pieejama.,
-ui_media_library_b9c5845,,Media library,Multivides bibliotēka,
-ui_media_players_a4b8cf2,,Media players,Multivides atskaņotāji,
 ui_media_players_ec25525,,Media Players,Multivides atskaņotāji,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","Ziņojumi, drošība un pārnesamība",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,"Ziņojumi, kas nosūtīti uz šo ierīci, izmantojot\nŠeit parādās Home Assistant paziņojumu pakalpojums.",don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,Meteoroloģiskie · pieskarieties vai velciet,
 ui_meter_readings_a3c12c4,,Meter readings,Skaitītāju rādījumi,
 ui_mixed_climate_5d22eb9,,Mixed climate,Jaukts klimats,
-ui_mm_ce9b88b,,%1$s mm,%1$s mm,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM d",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,Režīms,
 ui_modes_6fc3ca8,,MODES,REŽĪMI,
 ui_modes_79f5b22,,Modes,Režīmi,
 ui_monitoring_a814345,,Monitoring,Uzraudzība,
-ui_moon_846b902,,Moon,Mēness,
 ui_move_down_260ff8a,,Move down,Pārvietojieties uz leju,
 ui_move_up_b4f57cd,,Move up,Pārvietojieties uz augšu,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla publiskā licence 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,"Tiek aprēķinātas vairākas klimata vērtības. Atsevišķu sensoru vērtības tiek aprēķinātas vidējās tikai tad, ja nav atlasīts neviens klimata avots.",
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,Vārds,
 ui_name_a_z_257c1c4,,Name A-Z,Vārds A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,Virs šī konteinera redzamais nosaukums un ikona,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,Virs šī stāva parādīts nosaukums un ikona,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,Visā lietotnē izmantotais nosaukums un ikona,
-ui_name_optional_9c9f03a,,Name (optional),Vārds (neobligāti),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","Nosaukums, subtitri un navigācijas ikona",
 ui_name_this_device_4d603e2,,Name this device,Nosauciet šo ierīci,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","Nosaukums, platums un ikona",
 ui_name_z_a_daabfb6,,Name Z-A,Vārds Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync","Vietējā Home Assistant automatizācija, vienmēr sinhronizēta",don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,Navigācijas josla,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,Tīkla maršruti %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ","nekad nav nosūtīts izstrādātājam vai kādai trešajai pusei, un jūs varat to pārvērst",keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,Nekad nav aktivizēts,
 ui_new_dashboard_4d3c071,,New Dashboard,Jauns informācijas panelis,
 ui_new_floor_1389094,,New floor,Jauna grīda,
-ui_new_flow_d4cef94,,New flow,Jauna plūsma,
-ui_next_camera_14994be,,Next camera,Nākamā kamera,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,Nav aktīvu paku vai pasta.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,Šajā periodā nav aktivitāšu,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,Pašlaik nav pieejams neviens adaptīvā apgaismojuma profils.,
@@ -2449,16 +2264,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,"Vēl nav karšu — atveriet kaudzes iestatījumus, lai izvēlētos klimata kartes.",
 ui_no_climate_data_37d45e0,,No climate data,Nav datu par klimatu,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,Nav atrasta neviena klimata ierīce. Šeit automātiski tiek parādīti termostati un maiņstrāvas ierīces no Home Assistant.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,Nākamo 7 dienu laikā nav nevienas kolekcijas.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,Bez nosacījumiem — šī plūsma vienmēr turpinās,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.",Ar jums vēl nav kopīgots neviens informācijas panelis. Lūdziet administratoram kopīgot vienu vai izvēlieties citu opciju iepriekš.,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,Ar jums vēl nav kopīgots neviens informācijas panelis. Palūdziet administratoram kopīgot to.,
 ui_no_data_d802d23,,No data,Nav datu,
-ui_no_door_sensor_f6b60c8,,No door sensor,Nav durvju sensora,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,Netika atrasts neviens enerģijas sensors.,
 ui_no_events_e339ba7,,No events,Nav notikumu,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,Nav atrasts neviens fans. Fanu entītijas no Home Assistant šeit parādās automātiski.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,Prognoze nav pieejama,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,"Vēl nav diagrammu — atveriet steka iestatījumus, lai pievienotu sensoru diagrammas.",
 ui_no_heading_162947f,,No heading,Nav virsraksta,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,Stundu prognoze nav pieejama,
@@ -2468,9 +2279,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,Nav pieejams bur
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,Nav kartes kameras\nkonfigurēts,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,Nav iestatīta kartes kamera.\nKonfigurējiet pogu iestatījumos.,\n = line break
 ui_no_matches_cd0af6c,,No matches,Nav nevienas spēles,
-ui_no_matching_automations_4489522,,No matching automations,Nav atbilstošas automatizācijas,
 ui_no_media_players_found_1248a89,,No media players found.,Nav atrasts neviens multivides atskaņotājs.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,Nav atrasta neviena vietējā Home Assistant automatizācija,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,"Šajā Home Assistant nav atrasts neviens lietotājs, kas nav administrators.",don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,Nav paziņojumu,
 ui_no_notifications_b08626f,,No notifications,Nav paziņojumu,
@@ -2478,20 +2287,15 @@ ui_no_options_available_7a19b6d,,No options available,Nav pieejamas nekādas opc
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,Šajā ierīcē nav citu entītiju.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,Šajā Home Assistant nav atrasts neviens cits lietotājs.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,Nav izvēlēta neviena pakotne,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,Nav %1$s paku.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,Enerģijas iestatījumos nav konfigurēts neviens fāzes sensors.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,Nav atrasts neviens jaudas sensors.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,Šajā ierīcē (vai tās apakšierīcēs) vēl nav atrasts neviens jaudas sensors.,
-ui_no_profile_available_98d6e00,,No profile available,Profils nav pieejams,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,Nav atrasts neviens %1$s sensors.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,Nav atlasīts neviens sensors — atveriet logrīka iestatījumus rediģēšanas režīmā.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.","Vēl nav atrasts neviens serveris. Pārliecinieties, vai izmantojat to pašu Wi-Fi, vai ievadiet tālāk norādīto adresi.",
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,Nav pievienota ātruma kontrole,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),Nav statusa vēstures (integrācijas opcijās iespējojiet paku vēsturi),
 ui_no_stream_available_0535c4e,,No stream available,Nav pieejama neviena straume,
 ui_no_stream_available_6bfd14a,,No Stream Available,Straume nav pieejama,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,Šī entītija nav ziņojusi par atbalstītiem trauksmes režīmiem,
-ui_no_target_f919b89,,No target,Nav mērķa,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,Enerģijas iestatījumos nav konfigurēts neviens tarifu sensors.,
 ui_no_thanks_6d745b3,,No thanks,"Nē, paldies",
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,Nav gaidāmo kolekciju,
@@ -2508,9 +2312,7 @@ ui_none_selected_5798946,,None selected,Nav atlasīts neviens,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,Nav — taimeris seko tikai pabeigšanas laikam,
 ui_not_enough_data_cdb9d58,,Not enough data,Nav pietiekami daudz datu,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,Šajā periodā nav pietiekami daudz datu,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Nav ielādējis Home Assistant,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,Nav iestatīts,
-ui_nothing_here_7f42022,,Nothing here.,Šeit nekas.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,Nekas nav slēpts,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,Pagaidām nekas nav kopīgots.,
 ui_nothing_removed_d67902f,,Nothing removed.,Nekas nav noņemts.,
@@ -2520,14 +2322,12 @@ ui_notification_c18f8f2,,Notification,Paziņojums,
 ui_notifications_753a22b,,Notifications,Paziņojumi,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,"Paziņojumi tiek piegādāti, izmantojot lietotnes tiešraides savienojumu, kad tā ir atvērta — nosūtiet tos no Home Assistant, izmantojot šīs ierīces paziņojumu pakalpojumu. Velciet uz iekšu no kreisās malas, lai skatītu vēsturi.",don't translate Home Assistant
 ui_now_e3b8204,,Now,Tagad,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s no 3 ir iespējots,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,%1$s%% mājas,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,IZSLĒGTS,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,jebkurā laikā izslēdziet Android iestatījumos.,
 ui_off_e3de5ab,,Off,Izslēgts,
 ui_ok_9ce3bd4,,OK,Labi,
 ui_on_12469c7,,On - %1$s%%,Ieslēgts — %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,IESL,
 ui_on_e0049a6,,On,Ieslēgts,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • IESL,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,"Šajos Wi-Fi tīklos lietotne izveido savienojumu, izmantojot iekšējo URL; visur citur tas izmanto iepriekš norādīto galvenā servera URL.",
@@ -2536,7 +2336,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,"Tiek importēti tikai tie procentuālie sensori, kas Home Assistant klasificēti kā akumulatori.",don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,Rādīt tikai Battery+ entītijas un iekļaut informāciju par akumulatora tipu,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Rādīt tikai Battery+ entītijas un iekļaut veidu, daudzumu un saistīto akumulatora informāciju.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,Atveriet kameru pilnekrāna režīmā,
 ui_open_cf9b770,,Open,Atvērt,
 ui_open_history_for_graph_ae801d5,,Open history for graph,Atvērt grafiku diagrammai,
 ui_open_link_d2de1a2,,Open link,Atvērt saiti,
@@ -2544,12 +2343,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,Atveriet komponentu vietnē GitHub,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,"Atveriet šo paneli, velkot pa kreisi no jebkuras lapas galvenes augšējās labās malas.",
 ui_opening_dashboard_8e99930,,Opening dashboard…,Tiek atvērts informācijas panelis…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,"Izvēles konteksts, ko parāda bloķēšanas karte",
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,Papildu vadīklas un sensori bagātākiem dialogiem,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,Izvēles parādāmā nosaukuma un ikonas ignorēšana,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,Neobligātie lauki nodoti Home Assistant,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above","Ja iepriekš ir iespējota opcija “Vārds”, tiek rādīta izvēles iezīme",
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,Izvēles nosaukuma un ikonas ignorēšana,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,"Neobligāts nosaukums un ikona, kas parādīta virs šīs kaudzes",
 ui_optional_premium_5ae8183,,Optional Premium,Izvēles Premium,
@@ -2558,7 +2353,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","Neobligāts nosaukums, platums un atbalstītā forma",
 ui_options_6bf5da9,,Options,Iespējas,
 ui_organization_519255a,,Organization,Organizācija,
-ui_oscillate_3d3c9bd,,Oscillate,Svārstīties,
 ui_outside_cbbef8c,,OUTSIDE,ĀRĀ,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","Ārpuse nekad netiek automātiski noteikta. Saistiet laikapstākļu objektu (tā parasti nodrošina temperatūru, mitrumu un spiedienu) vai tālāk izvēlieties atsevišķus āra sensorus. Temperatūra nodrošina Ārpuses elementu un varoņa ārējo rādījumu.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,Ārpus laikapstākļu vienība,
@@ -2569,13 +2363,9 @@ ui_page_name_c99f51a,,Page name,Lapas nosaukums,
 ui_page_settings_0a44afc,,Page settings,Lapas iestatījumi,
 ui_page_subtitle_8a04084,,Page subtitle,Lapas apakšvirsraksts,
 ui_parcel_9ddaaee,,Parcel,Paciņa,
-ui_parcels_16129ec,,Parcels,Pakas,
 ui_parental_controls_c4f61d0,,Parental controls,Vecāku kontrole,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","Vecāku kontrole, informācijas paneļa kopīgošana un atļaujas",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,Vecāku kontrole un koplietošana — nepieciešams komponents HKI 7 Cloud,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,Pauze,
-ui_pause_adaptation_821b33e,,Pause adaptation,Pārtraukt adaptāciju,
-ui_pending_timer_dbf15fa,,Pending timer,Gaidošais taimeris,
 ui_people_b37554f,,People,Cilvēki,
 ui_permission_needed_7c7a8e5,,Permission needed,Nepieciešama atļauja,
 ui_permissions_d06d555,,Permissions,Atļaujas,
@@ -2586,32 +2376,21 @@ ui_persons_order_9fe91dc,,Persons order,Personu pasūtījums,
 ui_phase_17619b8,,Phase %1$s,%1$s fāze,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,Izvēlieties oglekļa pēdas nospieduma ierīci,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,"Izvēlieties ierīci, lai automātiski aizpildītu tālāk norādītos sensorus",
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,Izvēlieties avota ierīci vai precizējiet atsevišķas lomas,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,Izvēlieties sākuma punktu; viss paliek rediģējams,
 ui_pickup_b6da461,,Pickup: %1$s,Saņemšana: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,Novietojiet šo telpu pareizajā stāvu grupā,
-ui_placement_ab89d05,,Placement,Izvietojums,
 ui_playback_c8e3087,,Playback,Atskaņošana,
 ui_player_e53407c,,Player,Spēlētājs,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,Spēlētāji apkopoti pēc telpas galvenes un kartītes,
-ui_please_wait_5afeca7,,Please wait…,"Lūdzu, uzgaidiet…",
 ui_position_d0b0314,,POSITION,POZĪCIJA,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),Pasta indekss (pēc izvēles),
 ui_power_c2b6b52,,POWER,SPĒKS,
 ui_power_overview_a204dd7,,Power overview,Jaudas pārskats,
 ui_power_per_phase_1f38fb0,,Power per phase,Jauda uz fāzi,
-ui_precipitation_60d5e73,,Precipitation,Nokrišņi,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","MPL-2.0 neattiecas uz Premium ikonu pakotnēm, animētām ikonām un mākslas darbiem, augstākās kvalitātes motīviem, tiesību pakalpojumiem un jebkuriem atsevišķi marķētiem premium moduļiem. Tie paliek īpašumā un ir licencēti personiskai lietošanai, izmantojot derīgas Premium tiesības.",
-ui_presets_6891289,,PRESETS,IEPRIEKŠIESTATĪJUMI,
-ui_presets_e709e76,,Presets,Sākotnējie iestatījumi,
 ui_press_ea683ad,,Press,Nospiediet,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","Neļauj Android aizkavēt akumulatora, uzlādes un klātbūtnes atjauninājumus, kamēr ierīce ir dīkstāvē.",
-ui_previous_camera_5014da7,,Previous camera,Iepriekšējā kamera,
 ui_produced_5028c07,,Produced %1$s,Ražots %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,Ražošanas pārskats,
 ui_profile_ff4fc02,,Profile,Profils,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,Profila slēdži ietekmē katru %1$s piešķirto gaismu.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,Profili,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","Informācija par projektu, licencēšana un kopienas atbalsts",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,"Publicējiet kādu no saviem informācijas paneļiem savai ģimenei. Adresāti to importē no Iestatījumi › Informācijas panelis un var iegūt atjauninājumus vēlāk. Sadaļā Atļaujas iestatiet, ko viņi var mainīt.",
@@ -2623,10 +2402,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,Nospiediet manas izmaiņas t
 ui_pushing_3c52088,,Pushing…,Notiek stumšana…,
 ui_quick_actions_e47e804,,Quick actions,Ātras darbības,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,quick_start_žestu,
-ui_rain_0a858c9,,Rain,Lietus,
 ui_rain_map_7c1862a,,Rain map,Lietus karte,
 ui_rain_map_image_url_0c47012,,Rain map image URL,Lietus kartes attēla URL,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),Lietus kartes URL (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,Atkārtoti importējiet akumulatorus,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,Atkārtoti importējiet akumulatorus,
 ui_re_import_climate_3ed098c,,Re-import climate,Reimportēt klimatu,
@@ -2637,11 +2414,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,Reimportēt telpas,
 ui_re_import_rooms_b49077d,,Re-import Rooms,Reimportēt telpas,
 ui_re_import_security_411e76d,,Re-import Security,Atkārtoti importēt drošību,
 ui_re_import_security_fcf0ad8,,Re-import security,Reimporta drošība,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,Tikai lasāma Home Assistant automatizācija,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,Izlasiet visu MPL 2.0,
 ui_ready_20c7c55,,Ready,Gatavs,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,Saņemiet Home Assistant brīdinājumus un paziņojumus par darbībām šajā ierīcē.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,Receptes rada regulāras Home Assistant automatizācijas. Varat turpināt to rediģēšanu HKI7 vai Home Assistant.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,IETEICAMS,
 ui_recording_09b5b61,,Recording · ,Ierakstīšana ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,Atsvaidzināt,
@@ -2673,8 +2448,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,Atkārtojas katru nedēļu — tiek izmantota tikai nedēļas diena un laiks.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","Atkārtojas katru gadu — gads tiek ignorēts, tāpēc piem. 24.–26. decembris atkārtojas katros Ziemassvētkos.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,Pirms darbību veikšanas pieprasiet papildu žestu vai PIN,
-ui_required_9100e2e,, (required),(obligāti),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,Nepieciešamais stāvoklis,
 ui_reset_44c57ab,,Reset,Atiestatīt,
 ui_reset_everything_2d6cd07,,Reset Everything,Atiestatīt visu,
 ui_restart_b134bd5,,Restart,Restartēt,
@@ -2685,13 +2458,9 @@ ui_restore_3cbe6d6,,Restore,Atjaunot,
 ui_restore_backup_a65eaa8,,Restore backup,Atjaunot dublējumu,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Atjaunot no mākoņa,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Atjaunot no Home Assistant,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,Atsākt adaptāciju,
-ui_resume_b3bd0b5,,Resume,Atsākt,
 ui_reverse_57f9933,,Reverse,Reverss,
 ui_right_954daa8,,Right,Pareizi,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,Labā puse pārplūst pa kreisi,
-ui_room_areas_584c8ee,,Room areas,Telpu zonas,
-ui_room_climate_c57811d,,Room climate,Telpas klimats,
 ui_room_name_8605e33,,Room name,Telpas nosaukums,
 ui_room_scale_6602c22,,room-scale,telpas mērogā,
 ui_rooms_3a28d6f,,Rooms,Istabas,
@@ -2700,23 +2469,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,rotācija,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","Pogu, karšu un logrīku apaļums",
 ui_run_b1b3926,,Run,Skrien,
-ui_run_mode_12ce660,,Run mode,Darbības režīms,
 ui_running_state_entity_3c8ffde,,Running-state entity,Darbības stāvokļa vienība,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,s ir,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$ss atsvaidzināšana,app fills in %1$s — keep them
 ui_save_efc007a,,Save,Saglabāt,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Saglabāt Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,Saglabājiet vietējo tīklu,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,Saglabājiet vai atjaunojiet informācijas paneļa konfigurāciju,
 ui_save_profile_f597c0e,,Save profile,Saglabāt profilu,
 ui_save_remote_access_05740bc,,Save Remote Access,Saglabājiet attālo piekļuvi,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,Saglabāts tieši vietējā automatizācijā,
 ui_saving_56a2285,,Saving…,Notiek saglabāšana…,
 ui_scanning_36c4a06,,Scanning…,Notiek skenēšana…,
 ui_scheduled_1cd1bda,,Scheduled,Plānots,
-ui_search_actions_9313854,,Search actions,Meklēšanas darbības,
-ui_search_automations_9172ba9,,Search automations,Meklēšanas automatizācija,
 ui_search_batteries_a63e58b,,Search batteries,Meklēt baterijas,
 ui_search_bce0641,,Search,Meklēt,
 ui_search_by_name_28abc03,,Search by name,Meklēt pēc nosaukuma,
@@ -2727,19 +2489,9 @@ ui_search_filters_3d10e32,,Search & filters,Meklēšana un filtri,
 ui_search_sort_9fe6cb4,,Search & sort,Meklēt un kārtot,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Meklējiet materiālu dizaina ikonu bibliotēkā,
 ui_search_widgets_9525879,,Search widgets,Meklēt logrīkus,
-ui_season_62255f5,,Season,Sezona,
-ui_season_card_flip_6683142,,season-card-flip,sezona-karte-uzsist,
 ui_secondary_line_ca81690,,Secondary line,Sekundārā līnija,
 ui_seconds_5fb1db5,,Seconds,Sekundes,
-ui_securitydoor_929c4fc,,securityDoor,drošībasDurvis,
-ui_securitygarage_499e9f7,,securityGarage,drošībaGarāža,
-ui_securitygate_0743480,,securityGate,drošības vārti,
-ui_securityhouse_08bd121,,securityHouse,drošības māja,
-ui_securityphase_f4739f6,,securityPhase,drošības posms,
-ui_securitypulse_5340cf8,,securityPulse,drošībaPulss,
-ui_securitywindow_4619bf3,,securityWindow,drošības logs,
 ui_select_0fc8ec5,,Select %1$s,Atlasiet %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,"Izvēlieties režīmu, lai turpinātu",
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,"Izvēlieties efektu, lai to ieslēgtu",
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,"Izvēlieties invertora ierīci sadaļā Enerģijas iestatījumi → Saule, lai šeit uzskaitītu tās invertorus.",
 ui_select_an_option_08d7aa3,,Select an option,Izvēlieties opciju,
@@ -2755,24 +2507,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,Izvēlieties Durvju sensors,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,Atlasiet Empty Bin Control,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,Izvēlieties Enerģijas karti,
 ui_select_entities_affed45,,Select Entities,Atlasiet Entītijas,
-ui_select_entity_4b3713e,,Select Entity,Atlasiet entītija,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,Atlasiet Prognozes entītijas,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,Izvēlieties Mitruma sensoru,
 ui_select_map_camera_d5ae262,,Select Map Camera,Atlasiet Kartes kamera,
 ui_select_media_player_73f4f5b,,Select Media Player,Izvēlieties Media Player,
-ui_select_media_players_e0da90e,,Select Media Players,Atlasiet Multivides atskaņotāji,
-ui_select_outside_3593063,,Select outside %1$s,Atlasiet ārpus %1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,Atlasiet darbības stāvokļa entītiju,
 ui_select_sensor_2564e1a,,Select Sensor,Atlasiet Sensors,
 ui_select_sensors_5141d75,,Select Sensors,Atlasiet Sensori,
 ui_select_speed_control_20f7efa,,Select speed control,Izvēlieties ātruma kontroli,
-ui_select_target_entity_654e6ac,,Select Target Entity,Atlasiet Mērķa entītija,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,Izvēlieties Temperatūras sensoru,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,"Atlasiet trauksmes paneļus, ko apkopo šī tablete",
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","Izvēlieties, lai automātiski noteiktu karti, akumulatoru un vadīklas",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,"Tālāk atlasiet, lai automātiski aizpildītu palīga entītijas",
 ui_select_vacuum_4663021,,Select Vacuum,Izvēlieties Vakuums,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,Atlasiet Vakuuma entītija,
 ui_select_vacuums_7c2d22a,,Select Vacuums,Izvēlieties Vakuumi,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,Atlasiet Atkritumu sensori,
 ui_select_water_level_562845a,,Select Water Level,Izvēlieties Ūdens līmenis,
@@ -2780,9 +2526,7 @@ ui_select_weather_2357e9d,,Select Weather,Atlasiet Laikapstākļi,
 ui_select_weather_entity_d489986,,Select Weather Entity,Atlasiet laikapstākļu entītiju,
 ui_select_week_calendar_640f382,,Select Week Calendar,Atlasiet Nedēļas kalendārs,
 ui_selected_61ed328,,%1$s selected,%1$s atlasīts,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · Atlasīts,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,Šai kartei atlasīts %1$s,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s sensors%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,SENSORS,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,Sensoru grafiki,
 ui_sensor_picture_c3a0ed2,,Sensor picture,Sensora attēls,
@@ -2793,7 +2537,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,Atsevišķs 
 ui_server_url_1d5d1ef,,Server URL,Servera URL,
 ui_services_data_7864c0a,,Services & data,Pakalpojumi un dati,
 ui_session_f7f1997,,Session,Sesija,
-ui_set_448ab73,,Set,Iestatīt,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,Šī logrīka iestatījumos iestatiet lietus kartes attēla URL,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,Iestatiet vadības stilu katram termostatam šajā klimata lapā. Atsevišķi klimata logrīki saglabā savus izkārtojuma iestatījumus.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","Iestatiet, ko katra persona drīkst darīt — katram lietotājam, piemēram, iepriekš norādītajos slēptos skatos. Tie attiecas uz gadījumiem, kad viņi izmanto jūsu kopīgotu informācijas paneli.",
@@ -2802,15 +2545,12 @@ ui_setup_changed_b184bf0,,Setup changed,Iestatījums mainīts,
 ui_setup_progress_1a8adef,,Setup progress,Iestatīšanas gaita,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,Forma un platums uz paneļa,
 ui_shape_ea5c1a2,,Shape,Forma,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","Forma, redzamā informācija un ikonu darbība",
 ui_share_09ca55c,,Share,Dalīties,
 ui_share_b300e5f,,"Share ""%1$s""","Kopīgot ""%1$s""",app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,Kopīgojiet informācijas paneļus,
 ui_shared_dashboard_86876c0,,Shared dashboard,Koplietots informācijas panelis,
 ui_shared_with_me_f40ca84,,Shared with me,Kopīgots ar mani,
 ui_sharing_ad00590,,Sharing…,Kopīgošana…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","Rādīt dilstošu taimeri, ja vērtība ir pabeigšanas laiks (piem., veļas mazgājamās mašīnas/žāvētāja pabeigšanas laiks). Aktīvs skaitīšanas laikā, izslēgts uz nulles.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),Rādīt tiešās radara/lietus kartes karti — kameras entītiju vai iegultu tīmekļa lapu (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,Rādīt aktivitātes emblēmu,
 ui_show_badge_bar_827499b,,Show badge bar,Rādīt emblēmu joslu,
 ui_show_flows_button_9e888be,,Show flows button,Rādīt plūsmas pogu,
@@ -2820,24 +2560,20 @@ ui_show_in_header_43f0dfd,,Show in header,Rādīt galvenē,
 ui_show_persons_c4e81a0,,Show persons,Rādīt personas,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,Parādiet automatizācijas (plūsmu) pogu,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",Parādiet entītijas stāvokli vai tā vietā kādu no tās atribūtiem,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",Parādiet entītijas stāvokli vai tā vietā kādu no tās atribūtiem.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,Rādīt globālās meklēšanas pogu,
 ui_show_widget_name_5ad7fc9,,Show widget name,Rādīt logrīka nosaukumu,
 ui_shown_b1015a1,,%1$s shown,%1$s parādīts,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","Parāda ikonu, kas atbilst atkritumu veidam (GFT, PMD, papīrs utt.).",
-ui_side_split_alignment_b9c5399,,Side (split alignment),Sānos (dalīts līdzinājums),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,Droši izrakstieties vai atiestatiet šo instalāciju,
 ui_signing_you_in_10d0636,,Signing you in…,Notiek pierakstīšanās…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","Izmērs, forma un mākslas darbi",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","Izmērs, forma un fons",
-ui_snapshot_b08ae37,,Snapshot,Momentuzņēmums,
 ui_solar_0e26539,,Solar,Saules enerģija,
 ui_solar_noon_599372c,,Solar noon %1$s,Saules pusdienlaiks %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,Kārtot: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,Avota un kartes atsvaidzināšanas darbība,
 ui_source_device_4ddad2a,,Source device,Avota ierīce,
 ui_span_badges_58c73f2,,Span badges,Spin emblēmas,
-ui_speed_265ffc5,,SPEED,ĀTRUMS,
 ui_speed_control_89a2786,,Speed control,Ātruma kontrole,
 ui_spin_a801301,,spin,spin,
 ui_square_82810cb,,Square,Kvadrāts,
@@ -2851,12 +2587,9 @@ ui_stacks_249f056,,Stacks,Stacks,
 ui_standard_2dfa660,,Standard,Standarta,
 ui_start_24758a5,,Start: %1$s,Sākums: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,Sāciet tukšu,
-ui_start_empty_888db50,,Start Empty,Sāciet tukšu,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,Vai sākt jaunu informācijas paneli?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step","Sāciet ar noderīgu recepti, pēc tam pielāgojiet katru soli",
 ui_state_a725020,,State,valsts,
 ui_state_bef84bb,,STATE,VALSTS,
-ui_state_text_6749c0a,,State text,Valsts teksts,
 ui_stream_df06386,,Stream,Straume,
 ui_style_99a0efc,,Style,Stils,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,Saullēkta un saulrieta dati nav pieejami,
@@ -2867,35 +2600,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,"Atbalsts, i
 ui_support_via_paypal_7184a5d,,Support via PayPal,Atbalsts caur PayPal,
 ui_support_without_premium_0a4aebd,,Support without Premium,Atbalsts bez Premium,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","Atbalsta # virsrakstus, sarakstus, > pēdiņas, ``` kodu, **treknrakstu**, *slīpu*, kodu, ~~svītrojumu~~ un [saites] (https://…).",
-ui_swing_65d8d45,,Swing,Šūpoles,
-ui_swing_horizontal_c166cda,,Swing (horizontal),Šūpoles (horizontālās),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,"Velciet pa kreisi no lapas galvenes augšējās labās malas, lai jebkurā laikā pārslēgtos uz mājām.",
 ui_switch_b02cbd9,,SWITCH,SLĒDZI,
 ui_switch_home_e6ceda2,,Switch home,Pārslēdzieties uz mājām,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,Sistēmas tumšā tēma,
 ui_system_light_theme_5bc7623,,System Light Theme,Sistēmas gaismas tēma,
 ui_systems_idle_584a6f0,,Systems idle,Sistēmas dīkstāvē,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,Visā lietotnē tiek rādītas cilnes un multivides vadīklas,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,"Pieskarieties šeit vai izmantojiet pogu +, kamēr ir aktīvs rediģēšanas režīms, lai pievienotu logrīkus šai kaudzei.",
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,"Pieskarieties šeit vai izmantojiet pogu +, kamēr ir aktīvs rediģēšanas režīms, lai pievienotu entītijas šai kaudzei.",
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","Pieskarieties, turiet un dialoglodzējiet ātrās darbības",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,"Pieskarieties Kopīgot, lai publicētu vai atjauninātu",
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,"Pieskarieties +, lai pievienotu laikapstākļu karti",
 ui_tap_to_load_0c49cab,,Tap to load,"Pieskarieties, lai ielādētu",
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,"Pieskarieties X, lai atjaunotu entītiju akumulatora lapā.",
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),MĒRĶIS (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,Mērķis,
-ui_target_entity_optional_cdb68af,,Target entity (optional),Mērķa entītija (neobligāti),
 ui_target_f762108,,TARGET,MĒRĶIS,
 ui_technology_d018b08,,Technology,Tehnoloģija,
-ui_temperature_0a9062a,,Temperature,Temperatūra,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,Temperatūras un mitruma avoti telpai,
 ui_temperature_cc6906a,,TEMPERATURE,TEMPERATŪRA,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),Temperatūras sensors (grafiski attēlots sadaļā Darbība),
 ui_text_c3328c3,,Text,Teksts,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","Teksta lielums, treknraksts un fontu saime",
-ui_that_profile_35adbf0,,that profile,tas profils,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","Efekts, ko izmanto, ja pogas animācija ir iestatīta uz ""Auto"". Jūs joprojām varat ignorēt jebkuru atsevišķu pogu.",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.","Precīzi jūsu izvēlētie datumi. Atstājiet ierobežojumu kā ""Jebkurš"", lai atvērtu diapazonu.",
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,"Virsraksts, kas parādīts starp informācijas paneļa sadaļām",
@@ -2905,27 +2629,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,"Atvērtā pirmkoda kopienas kodols joprojām ir lietojams bez Premium. Premium pirkumi finansē papildu vizuālo saturu un nepārtrauktu attīstību; tie neatceļ brīvības, kas piešķirtas failiem, uz kuriem attiecas MPL.",
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","Lapa sākas tukša ar tās galvenes un lapas iestatījumiem, vienlaikus saglabājot logrīku katalogu Sākums.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,Ātrā brūnā lapsa lec pāri slinkajam sunim — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.","Telpas galvenē un kartītē tiek rādīts viena spēlētāja multivide vai aktīvo spēlētāju skaits, ja ir atlasīti vairāki spēlētāji.",
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,Informācijas panelī parādītais teksts,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,Šajā kartītē redzamā tīmekļa lapa,
 ui_theme_a797e30,,Theme,Tēma,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,Motīvs un navigācijas josla,
 ui_thermostat_dial_e6af91b,,Thermostat dial,Termostata ciparnīca,
 ui_thermostats_601da0c,,Thermostats,Termostati,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,Termostati un maiņstrāva,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.","Tie tiek glabāti mākonī. Importējiet to, lai to rediģētu vai atkārtoti kopīgotu, vai izdzēsiet to, lai noņemtu to no visiem. Jūsu labojumi tiek arī automātiski nospiesti, atverot lietotni.",
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,Šīs saites tiek atvērtas jūsu pārlūkprogrammā. Padomi neatbloķē Premium funkcijas un nerada pienākumu sniegt individuālu atbalstu.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,"Šīs atļaujas nav obligātas, un tās vēlāk var mainīt Android iestatījumos.",
 ui_thin_100_9e7a443,,Thin (-100),Plāns (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),Šķīdinātājs (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,Šajā darbībā netiek izmantots entītijas mērķis.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,Šai darbībai nav obligāta mērķa vai papildu lauku.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","Šī automatizācija tiek pārvaldīta ārpus Home Assistant lietotāja saskarnes (parasti YAML). HKI7 var to parādīt, bet nepārrakstīs.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,Šī karte izmanto savas entītijas,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,"Šis informācijas panelis pašlaik tiek ģenerēts no Home Assistant. Varat rediģēt telpas, tiklīdz vienreizējā importēšana ir pabeigta.",don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,Šī vienība,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,"Šai entītijai nav atribūtu, ko parādīt.",
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,Šis indikators ir apturēts manuālai vadībai.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,"Šis nosaukums tiek izmantots, kad ierīce reģistrējas ar Home Assistant.",don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,Tādējādi šis informācijas panelis un tā telpas un lapas konfigurācija tiek neatgriezeniski noņemta.,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,Tādējādi no šī skata tiek noņemtas visas importētās akumulatora vienības.,
@@ -2934,21 +2650,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,Tādējādi no šī skata tiek noņemtas visas importētās telpas un stāvi.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,Tādējādi no šī skata tiek noņemtas visas importētās drošības entītijas.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","Tādējādi no šīs ierīces tiek noņemta pieteikšanās, mobilās lietotnes reģistrācijas informācija un HKI informācijas paneļi. Pats Home Assistant serveris nav mainīts.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,Tādējādi tiek noņemta vietējā automatizācija no Home Assistant. Šo darbību nevar atsaukt no HKI7.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,"Tādējādi visiem tiek noņemts koplietotais informācijas panelis no mākoņa. Cilvēki, kas to pašlaik izmanto, atgriežas pie automātiski ģenerētā informācijas paneļa. Viņu vietējās kopijas netiek aizskartas, līdz tās nākamreiz atver lietotni.",
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","Uz šo avota koda veidlapu attiecas Mozilla publiskās licences (v. 2.0) noteikumi. Ja MPL kopija netika izplatīta kopā ar šo failu, varat to iegūt vietnē mozilla.org/MPL/2.0/.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,Šajā kaudzē nav vienumu.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","Tas tiek pārvietots kopā ar informācijas paneli, tāpēc mākoņa dublējumkopijas un ģimenes koplietošana to saglabā.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,Flīze,
 ui_tilt_aceae6f,,TILT,SAGRIEZT,
-ui_time_6c82e6d,,Time,Laiks,
 ui_time_range_9257117,,Time Range,Laika diapazons,
 ui_title_768e0c1,,Title,Nosaukums,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","Virsraksts, sakukšanas darbība un informācijas paneļa platums",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","Virsraksts, sakļautības darbība un platums",
 ui_title_optional_932fc13,,Title (optional),Nosaukums (neobligāti),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","Virsraksts, platums un ikona",
-ui_to_state_2a995a1,,To state,Lai paziņotu,
 ui_today_24345a1,,Today,Šodien,
 ui_tomorrow_1948bf2,,Tomorrow,rīt,
 ui_top_consumers_0199dbf,,Top consumers,Labākie patērētāji,
@@ -2971,13 +2684,11 @@ ui_unlock_button_ad521c4,,Unlock button,Atbloķēšanas poga,
 ui_unlock_method_dff380e,,Unlock method,Atbloķēšanas metode,
 ui_unlocked_b3da702,,Unlocked,Atbloķēts,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,Neierobežots fons,
-ui_untitled_621521f,,Untitled,Bez nosaukuma,
 ui_untitled_event_ef8d264,,Untitled event,Pasākums bez nosaukuma,
 ui_upcoming_523baab,,Upcoming,Gaidāms,
 ui_update_fb91e24,,Update,Atjaunināt,
 ui_update_location_now_d338c2c,,Update Location Now,Atjauniniet atrašanās vietu tūlīt,
 ui_updated_62d2331,,Updated %1$s,Atjaunināts %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,Lietošanas pārskats,
 ui_use_1d4d43c,,Use,Izmantot,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,"Izmantojiet informācijas paneli, ko ar jums ir kopīgojis administrators.",
@@ -2992,7 +2703,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,Enerģijas skata entītiju izmantošana,
 ui_vacuum_5fe15df,,Vacuum,Vakuums,
 ui_vacuum_device_3deae52,,Vacuum device,Vakuuma iekārta,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,Vakuuma entītijas,
 ui_vacuum_map_8236541,,Vacuum map,Vakuuma karte,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,Vakuuma kaudze,
 ui_vertical_slider_e09cef1,,Vertical slider,Vertikālais slīdnis,
@@ -3003,23 +2713,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,Redzams laikā,
 ui_visible_persons_4b7ae6c,,Visible persons,Redzamās personas,
 ui_visual_style_bc567f3,,Visual style,Vizuālais stils,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Gaida Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,Tapetes un pēc izvēles pielāgota krāsa,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,Tapetes un pēc izvēles pielāgota krāsa,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,Tapetes URL vai ceļš,
 ui_waste_collection_7cdf205,,Waste Collection,Atkritumu savākšana,
 ui_waste_sensors_8bfd3ec,,Waste sensors,Atkritumu sensori,
 ui_watch_d91ebf5,,Watch,Skatīties,
-ui_water_5480538,,Water: %1$s,Ūdens: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,Ūdens,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),Ūdens līmenis (pēc izvēles rezerves),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,"Ūdens skaitītāji, kas importēti no uzņēmuma Home Assistant Enerģijas informācijas paneļa.",don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,Vispirms mēs pārbaudīsim jūsu mājas tīklu; varat arī ievadīt adresi,
 ui_weather_284af3e,,Weather,Laikapstākļi,
 ui_weather_card_0c6594c,,Weather Card,Laikapstākļu karte,
-ui_weather_details_bc94175,,Weather details,Laika ziņas,
-ui_weather_entities_0a2c547,,Weather entities,Laikapstākļu entītijas,
 ui_weather_entity_402cbd9,,Weather entity,Laikapstākļu vienība,
 ui_weather_source_778baeb,,Weather source,Laikapstākļu avots,
 ui_weather_stack_4d4f763,,Weather Stack,Laikapstākļi,
@@ -3031,13 +2734,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,Ko tas dara,
 ui_what_s_new_4d8dc5f,,What's new,Kas jauns,
 ui_when_769bb19,,When,Kad,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,Kad · Un ja · Tad,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","Ziņojot par problēmu, iekļaujiet savu Android versiju, Home Assistant versiju, ietekmēto entītiju vai integrāciju un skaidri norādiet darbības, lai to reproducētu. Privāto vietrāžu URL, pilnvaru, nosaukumu un atrašanās vietas datu noņemšana vispirms palīdz nodrošināt atbalsta drošību.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","Ja vērtība ir pabeigšanas laiks (piem., veļas mazgājamās mašīnas/žāvētāja pabeigšanas laiks), rādiet dilstošu taimeri. Skaitīšanas laikā poga ir aktīva un izslēdzas pie nulles.",
 ui_widget_height_b26de24,,Widget height,Logrīka augstums,
 ui_widget_name_55e5340,,Widget name,Logrīka nosaukums,
 ui_widget_presentation_a3a8cdc,,Widget presentation,Logrīku prezentācija,
-ui_widget_width_1d89599,,Widget width,Logrīka platums,
 ui_width_a58ddf5,,Width,Platums,
 ui_width_and_height_6ed6746,,Width and height,Platums un augstums,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,Platums un izvēles ikona,
@@ -3085,7 +2786,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","Integrācijas, i
 homelab_sources_title,,Sources,Avoti,
 homelab_sources_subtitle,,Integrations this card reads,"Integrācijas, ko lasa šī kartīte",
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,"Tiek rādīts viss atrastais. Izslēdziet integrāciju, lai to neiekļautu šajā kartītē.",
-homelab_source_found,,%1$d found,Atrasti: %1$d,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,Nav instalēts,
 homelab_downloads_title,,Downloads,Lejupielādes,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent un Transmission: ātrumi, rinda un pauze",
@@ -3103,6 +2803,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd ir brīdinājumi,
 homelab_tab_clients,,Clients,Klienti,
 homelab_tab_queue,,Queue,Rinda,
 homelab_queue_empty,,Nothing in the queue,Rinda ir tukša,
+homelab_tab_history,,History,Vēsture,
+homelab_history_empty,,Nothing has finished yet,Nekas vēl nav beidzies,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,"Savienojiet SABnzbd tieši, lai šeit uzskaitītu pabeigtos NZB",
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Jūsu Calibre-Web bibliotēka: jaunas, nejaušas un visaugstāk novērtētās grāmatas, meklēšana un lejupielādes",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Vispirms pievienojiet Calibre-Web,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Grāmatas, meklēšana un lejupielādes no jūsu Calibre-Web bibliotēkas",
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,"Jūsu Calibre-Web adrese un pieteikšanās kontam, kurā var pārlūkot un lejupielādēt grāmatas.",
+calibre_web_settings_key,,Username:password,Lietotājvārds: parole,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.","Konta lietotājvārds un parole, atdalīti ar kolu. Saglabāts tikai šajā tālrunī.",
+calibre_web_tab_new,,New,Jauns,
+calibre_web_tab_random,,Random,Nejauši,
+calibre_web_tab_top,,Top rated,Visaugstāk novērtēts,
+calibre_web_tab_popular,,Popular,Populārs,
+calibre_web_search_hint,,Search your library,Meklējiet savā bibliotēkā,
+calibre_web_empty,,No books here yet,Šeit vēl nav nevienas grāmatas,
+calibre_web_download,,Download,Lejupielāde,
+calibre_web_download_started,,Downloading %1$s,Notiek %1$s lejupielāde,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,Arī OpenBooks,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,"Meklējiet pakalpojumā OpenBook nosaukumu, kas nav bibliotēkā",
+calibre_web_openbooks_search,,Search OpenBooks,Meklēt OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,Notiek savienojuma izveide ar OpenBooks…,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s saglabāts,app fills in %1$s — keep them
+calibre_web_card_books,,books,grāmatas,
+calibre_web_demo_download,,Demo mode: books are not downloaded,Demonstrācijas režīms: grāmatas netiek lejupielādētas,
+calibre_web_page_settings,,Calibre-Web page settings,Calibre-Web lapas iestatījumi,
 homelab_alt_speed,,Alternative speed limits,Alternatīvie ātruma ierobežojumi,
 homelab_alt_speed_hint,,The slower limits set in the client,Klientā iestatītie lēnākie ierobežojumi,
 homelab_speed_limit,,Speed limit,Ātruma ierobežojums,
@@ -3118,14 +2845,9 @@ homelab_media_title,,Upcoming Media,Gaidāmie mediji,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr un Radarr izlaidumi un nesen Plex pievienotais,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Home Assistant netika atrasts ne Sonarr, ne Radarr, ne Plex",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,Nākamajās divās nedēļās nekas nav gaidāms,
-homelab_media_recent,,Recently added,Nesen pievienots,
 homelab_media_recent_none,,Nothing added recently,Nesen nekas nav pievienots,
 homelab_media_downloaded,,Downloaded,Lejupielādēts,
 homelab_media_this_week,,This week: %1$d,Šonedēļ: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,Pašlaik skatās: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,Gaidāms,
-homelab_media_tab_recent,,Recent,Nesenie,
-homelab_media_tab_playing,,Now playing,Pašlaik atskaņo,
 homelab_adguard_title,,AdGuard Home,AdGuard Home,
 homelab_adguard_description,,"Blocked queries, protection and filters","Bloķētie vaicājumi, aizsardzība un filtri",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,Home Assistant netika atrasts AdGuard Home,don't translate Home Assistant
@@ -3255,8 +2977,6 @@ unifi_wlan_regenerate,,New password,Jauna parole,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,Visām ierīcēm tīklā %1$s būs jāpievienojas atkārtoti ar jauno paroli.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","Meklēt nosaukumu, IP vai MAC",
 unifi_clients_none,,No clients match,Neviens klients neatbilst,
-unifi_clients_online,,%1$d of %2$d online,%1$d no %2$d tiešsaistē,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,Rādīt visus klientus (%1$d),app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,Home Assistant nav pieejama neviena kārtula,don't translate Home Assistant
 unifi_rules_networks,,Networks,Tīkli,
 unifi_rules_vpn,,VPN,VPN,
@@ -3311,7 +3031,6 @@ unraid_disk_details,,Details,Sīkāka informācija,
 unraid_temperature,,Temperature,Temperatūra,
 unraid_health,,Health,Veselība,
 unraid_spin,,Spin state,Griešanās stāvoklis,
-unraid_running,,%1$d of %2$d running,Darbojas %1$d no %2$d,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,Rādīt visu %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,Temperatūras un ventilatori,
 unraid_ups,,UPS,UPS,
@@ -3354,9 +3073,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,"Ievadiet nosaukumu, l
 nzbhydra_searching,,Searching your indexers…,Meklē indeksētājos…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,Nav rezultātu. Izmēģiniet mazāk vārdu vai citu kategoriju.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra neatbildēja: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,Rezultāti vaicājumam „%2$s”: %1$d,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,Rāda %1$d no %2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),Ielādēt vairāk (atlikuši %1$d),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,Nesenie meklējumi,
 nzbhydra_setup_title,,Connect NZBHydra,Savienot NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,"Pievienojiet savu NZBHydra adresi un API atslēgu iestatījumos, lai meklētu šeit.",
@@ -3397,7 +3114,6 @@ nzbhydra_send_again,,Send again,Nosūtīt vēlreiz,
 nzbhydra_send_failed,,Could not send: %1$s,Neizdevās nosūtīt: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,"Lai sūtītu rezultātus, iestatījumos iestatiet SABnzbd vai NZBGet.",
 homelab_adguard_partly,,Protected on %1$d of %2$d,Aizsargāts %1$d no %2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d klientu izsekotāji ir atspējoti,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"UniFi integrācija izveido klientu izsekotāju atspējošanu. Ļaujiet viņiem redzēt, kas ir jūsu tīklā.",
 unifi_uplink_via,,via %1$s,caur %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3424,7 +3140,6 @@ homelab_open_unraid,,Open Unraid,Atveriet Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,Atveriet NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,Plex Nesen pievienots,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Jaunākās filmas un sērijas jūsu Plex serverī ar to plakātiem,
-homelab_plex_recent_today,,%1$d added today,%1$d pievienots šodien,app fills in %1$d — keep them
 homelab_plex_all,,All,Visi,
 homelab_plex_movies,,Movies,Filmas,
 homelab_plex_episodes,,Episodes,Epizodes,
@@ -3433,15 +3148,12 @@ homelab_plex_other,,Other,Cits,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Nepieciešama Plex vai Plex nesen pievienotā integrācija Home Assistant.,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi Network,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Jūsu UniFi ierīces, klienti un interneta trafika īsumā",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d tiešsaistē · %3$d klienti,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,%1$d atjauninājums,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d atjauninājumi,app fills in %1$d — keep them
 homelab_unifi_updates,zero,,%1$d atjauninājumi,
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Nepieciešama UniFi tīkla integrācija Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Jūsu Unraid servera masīva lietojums, centrālais procesors, atmiņa, diski un konteineri",
-homelab_unraid_status,,Array %1$s · %2$d containers,Masīvs %1$s · %2$d konteineri,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d diskiem jāpievērš uzmanība,app fills in %1$d — keep them
 homelab_unraid_array,,Array,Masīvs,
 homelab_unraid_containers,,Containers,Konteineri,
 homelab_unraid_hottest,,Hottest disk,Karstākais disks,
@@ -3523,7 +3235,6 @@ immich_no_people,,No named people,Nav nosauktu personu,
 immich_nothing_to_pick,,Nothing to choose from,Nav ko izvēlēties,
 immich_stat_photos,,Photos,Fotogrāfijas,
 immich_stat_videos,,Videos,Videoklipi,
-immich_stat_items,,"%1$,d items","%1$,d vienumi","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s no %2$s izmantots (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Fotoattēlu rāmis, sīktēlu režģis vai bibliotēkas statistika",
 immich_display_slideshow,,Photo frame,Foto rāmis,
@@ -3569,7 +3280,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,Periods,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Lejupielādes rinda, jaunākās lejupielādes un ātrs veids, kā pievienot saiti",
-metube_downloading,,%1$d downloading,%1$d lejupielāde,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,lejupielāde,
 metube_nothing_queued,,Nothing in the queue,Rinda ir tukša,
 metube_nothing_done,,No finished downloads,Nav pabeigtu lejupielāžu,
@@ -3600,7 +3310,6 @@ metube_display_recent,,Recent downloads,Jaunākās lejupielādes,
 metube_default_preset,,Default format,Noklusējuma formāts,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Kurš ko skatās vietnē Plex, vēsture un visvairāk skatītais",
-tautulli_streams,,%1$d streaming,%1$d straumēšana,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,Nekas nespēlējas,
 tautulli_tab_now,,Now,Tagad,
 tautulli_tab_history,,History,Vēsture,
@@ -3608,7 +3317,6 @@ tautulli_tab_popular,,Popular,Populārs,
 tautulli_tab_users,,Users,Lietotāji,
 tautulli_display_subtitle,,Show on the widget,Rādīt logrīkā,
 tautulli_display_history,,Recently watched,Nesen skatīts,
-tautulli_last_days,,Last %1$d days,Pēdējās %1$d dienas,app fills in %1$d — keep them
 tautulli_direct,,Direct play,Tiešā spēle,
 tautulli_direct_stream,,Direct stream,Tiešā straume,
 tautulli_transcode,,Transcode,Pārkodēt,
@@ -3620,7 +3328,6 @@ tautulli_plays,zero,,%1$d atskaņojumi,
 homelab_duplicacy_title,,Duplicacy,Dublēšanās,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Dublējuma statuss, krātuves palielināšana un dublēšanas sākšana",
 duplicacy_all_ok,,All backups OK,Visas dublējumkopijas ir kārtībā,
-duplicacy_failed,,%1$d failed,%1$d neizdevās,app fills in %1$d — keep them
 duplicacy_running,,Running,Skriešana,
 duplicacy_never_run,,Not run yet,Vēl neskrēja,
 duplicacy_no_backups,,No backups set up,Dublējumkopijas nav iestatītas,
@@ -3634,7 +3341,6 @@ duplicacy_start,,Start,Sākt,
 duplicacy_stop,,Stop,Stop,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","Populārākie izpildītāji, dziesmas un albumi, kā arī tas, ko pēdējo reizi atskaņojāt",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d atskaņo,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,Mākslinieki,
 spotify_tab_songs,,Songs,Dziesmas,
 spotify_tab_albums,,Albums,Albumi,
@@ -3678,7 +3384,6 @@ stash_scenes,,Scenes,Ainas,
 stash_duration,,Total length,Kopējais garums,
 stash_plays,,Plays,Lugas,
 stash_no_scenes,,Nothing found,Nekas netika atrasts,
-stash_scene_count,,%1$d scenes,%1$d ainas,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,spēlēja %1$d×,app fills in %1$d — keep them
 stash_play,,Play,Spēlēt,
 stash_open_web,,Open in Stash,Atvērt Stash,
@@ -3719,7 +3424,6 @@ app_lock_use_biometrics,,Use biometrics,Izmantojiet biometriskos datus,
 app_lock_backspace,,Delete digit,Dzēst ciparu,
 app_lock_ok,,OK,Labi,
 app_lock_set_pin,,Set a PIN,Iestatiet PIN,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Izvēlieties PIN kodu no %1$d līdz %2$d cipariem.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,Jauns PIN,
 app_lock_repeat_pin,,Repeat PIN,Atkārtojiet PIN,
 app_lock_pin_mismatch,,The PINs do not match,PIN kodi nesakrīt,
@@ -3733,7 +3437,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,Pēc tam atkal bloķējiet,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,"Cik ilgi HKI 7 var būt fonā, pirms tas atkal jautā",don't translate HKI 7
 app_lock_delay_immediately,,Immediately,Tūlīt,
-app_lock_delay_seconds,,%1$d seconds,%1$d sekundes,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Neviena lapa nav bloķēta. Bloķējiet lapu tās lapas iestatījumos.,
 app_lock_pages_locked,,Locked pages: %1$d,Slēgtās lapas: %1$d,app fills in %1$d — keep them
@@ -3804,6 +3507,126 @@ nfc_write_error_generic,,Could not write the tag. Try again.,Nevarēja uzrakstī
 parcel_letter_count,one,%1$d letter,%1$d burtu,app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d burti,app fills in %1$d — keep them
 parcel_letter_count,zero,,%1$d burti,
+parcel_summary,one,%1$d incoming · %2$d outgoing,%1$d ienākošais · %2$d izejošais,app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d ienākošais · %2$d izejošais,app fills in %1$d %2$d — keep them
+parcel_summary,zero,,%1$d ienākošais · %2$d izejošais,
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,%1$d ienākošais · %2$d izejošais · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d ienākošais · %2$d izejošais · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,zero,,%1$d ienākošais · %2$d izejošais · %3$s,
+core_percent_value,one,%1$d percent,%1$d procenti,app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d procenti,app fills in %1$d — keep them
+core_percent_value,zero,,%1$d procenti,
+cr_active_of_total,one,%1$d of %2$d active,%1$d no %2$d aktīva,app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d no %2$d aktīva,app fills in %1$d %2$d — keep them
+cr_active_of_total,zero,,%1$d no %2$d aktīva,
+tidyshop_lists_found,one,%1$d list,%1$d sarakstu,app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,%1$d sarakstus,app fills in %1$d — keep them
+tidyshop_lists_found,zero,,%1$d sarakstus,
+homelab_source_found,one,%1$d found,%1$d atrasts,app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,%1$d atrasts,app fills in %1$d — keep them
+homelab_source_found,zero,,%1$d atrasts,
+unifi_clients_online,one,%1$d of %2$d online,%1$d no %2$d tiešsaistē,app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d no %2$d tiešsaistē,app fills in %1$d %2$d — keep them
+unifi_clients_online,zero,,%1$d no %2$d tiešsaistē,
+unifi_show_clients,one,Show all %1$d client,Rādīt visu %1$d klientu,app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,Rādīt visus %1$d klientus,app fills in %1$d — keep them
+unifi_show_clients,zero,,Rādīt visus %1$d klientus,
+unraid_running,one,%1$d of %2$d running,%1$d no %2$d darbojas,app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,%1$d no %2$d darbojas,app fills in %1$d %2$d — keep them
+unraid_running,zero,,%1$d no %2$d darbojas,
+nzbhydra_results_for,one,%1$d results for “%2$s”,%1$d rezultāti vaicājumam “%2$s”,app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,%1$d rezultāti vaicājumam “%2$s”,app fills in %1$d %2$s — keep them
+nzbhydra_results_for,zero,,%1$d rezultāti vaicājumam “%2$s”,
+nzbhydra_load_more,one,Load more (%1$d left),Ielādēt vairāk (%1$d palicis),app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),Ielādēt vairāk (%1$d palicis),app fills in %1$d — keep them
+nzbhydra_load_more,zero,,Ielādēt vairāk (%1$d palicis),
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,%1$d klienta izsekotājs ir atspējots,app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,%1$d klientu izsekotāji ir atspējoti,app fills in %1$d — keep them
+unifi_trackers_disabled_title,zero,,%1$d klientu izsekotāji ir atspējoti,
+homelab_plex_recent_today,one,%1$d added today,%1$d pievienots šodien,app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,%1$d pievienots šodien,app fills in %1$d — keep them
+homelab_plex_recent_today,zero,,%1$d pievienots šodien,
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,%1$d/%2$d tiešsaistē · %3$d klienti,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d tiešsaistē · %3$d klienti,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,zero,,%1$d/%2$d tiešsaistē · %3$d klienti,
+homelab_unraid_status,one,Array %1$s · %2$d container,Masīvs %1$s · %2$d konteiners,app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,Masīvs %1$s · %2$d konteineri,app fills in %1$s %2$d — keep them
+homelab_unraid_status,zero,,Masīvs %1$s · %2$d konteineri,
+homelab_unraid_disk_problems,one,%1$d disk needs attention,%1$d diskam jāpievērš uzmanība,app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,%1$d diskiem jāpievērš uzmanība,app fills in %1$d — keep them
+homelab_unraid_disk_problems,zero,,%1$d diskiem jāpievērš uzmanība,
+immich_stat_items,one,"%1$,d item","%1$,d vienums","app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d vienumi","app fills in %1$,d — keep them"
+immich_stat_items,zero,,"%1$,d vienumi",
+metube_downloading,one,%1$d downloading,%1$d lejupielāde,app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,%1$d lejupielāde,app fills in %1$d — keep them
+metube_downloading,zero,,%1$d lejupielāde,
+tautulli_streams,one,%1$d streaming,%1$d straumēšana,app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,%1$d straumēšana,app fills in %1$d — keep them
+tautulli_streams,zero,,%1$d straumēšana,
+tautulli_last_days,one,Last %1$d day,Pēdējā %1$d diena,app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,Pēdējās %1$d dienas,app fills in %1$d — keep them
+tautulli_last_days,zero,,Pēdējās %1$d dienas,
+duplicacy_failed,one,%1$d failed,%1$d neizdevās,app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d neizdevās,app fills in %1$d — keep them
+duplicacy_failed,zero,,%1$d neizdevās,
+spotify_plays_period,one,%2$s: %1$d play,%2$s: %1$d atskaņot,app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d atskaņo,app fills in %2$s %1$d — keep them
+spotify_plays_period,zero,,%2$s: %1$d atskaņo,
+stash_scene_count,one,%1$d scene,%1$d aina,app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d ainas,app fills in %1$d — keep them
+stash_scene_count,zero,,%1$d ainas,
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,Izvēlieties PIN kodu no %1$d līdz %2$d cipariem.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,Izvēlieties PIN kodu no %1$d līdz %2$d cipariem.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,zero,,Izvēlieties PIN kodu no %1$d līdz %2$d cipariem.,
+app_lock_delay_seconds,one,%1$d second,%1$d sekunde,app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d sekundes,app fills in %1$d — keep them
+app_lock_delay_seconds,zero,,%1$d sekundes,
+quick_actions_watch_thermostat_count,one,%1$d thermostat,%1$d termostats,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d termostati,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,zero,,%1$d termostati,
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Saglabātas %1$d entītijas un %2$d domēni. Laika skalas saraksts ir ierobežots.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Saglabātas %1$d entītijas un %2$d domēni. Laika skalas saraksts ir ierobežots.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,zero,,Saglabātas %1$d entītijas un %2$d domēni. Laika skalas saraksts ir ierobežots.,
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),Visas %1$s (%2$d entītija),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),Visas %1$s (%2$d entītijas),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,zero,,Visas %1$s (%2$d entītijas),
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Šis saraksts aptver %2$d entītijas, bet laika skala abonē ne vairāk kā %1$d. Noņemiet domēnu vai pievienojiet entītijas pēc nosaukuma.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Šis saraksts aptver %2$d entītijas, bet laika skala abonē ne vairāk kā %1$d. Noņemiet domēnu vai pievienojiet entītijas pēc nosaukuma.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,zero,,"Šis saraksts aptver %2$d entītijas, bet laika skala abonē ne vairāk kā %1$d. Noņemiet domēnu vai pievienojiet entītijas pēc nosaukuma.",
+settings_extra_events_hidden_count,one,%1$d hidden,%1$d paslēpts,app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d paslēpts,app fills in %1$d — keep them
+settings_extra_events_hidden_count,zero,,%1$d paslēpts,
+settings_camera_popup_timeout,one,Closes after %1$d second,Aizveras pēc %1$d sekundes,app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,Aizveras pēc %1$d sekundēm,app fills in %1$d — keep them
+settings_camera_popup_timeout,zero,,Aizveras pēc %1$d sekundēm,
+settings_screensaver_timeout,one,Idle timeout: %1$d second,Dīkstāves taimauts: %1$d sekunde,app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,Dīkstāves taimauts: %1$d sekundes,app fills in %1$d — keep them
+settings_screensaver_timeout,zero,,Dīkstāves taimauts: %1$d sekundes,
+settings_screensaver_calendars_count,one,%1$d calendar selected,Atlasīts %1$d kalendārs,app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,Atlasīti %1$d kalendāri,app fills in %1$d — keep them
+settings_screensaver_calendars_count,zero,,Atlasīti %1$d kalendāri,
+settings_notification_retention_hours,one,%1$d hour,%1$d stundu,app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d stundas,app fills in %1$d — keep them
+settings_notification_retention_hours,zero,,%1$d stundas,
+settings_notification_retention_days,one,%1$d day,%1$d diena,app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d dienas,app fills in %1$d — keep them
+settings_notification_retention_days,zero,,%1$d dienas,
+uif_of_enabled,one,%1$d of %2$d enabled,%1$d no %2$d ir iespējots,app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,%1$d no %2$d ir iespējots,app fills in %1$d %2$d — keep them
+uif_of_enabled,zero,,%1$d no %2$d ir iespējots,
+widgets_todo_remaining,one,%1$d of %2$d left,Atlicis %1$d no %2$d,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,Atlicis %1$d no %2$d,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,zero,,Atlicis %1$d no %2$d,
+widgets_find_showing_selected,one,Showing %1$d selected,Tiek rādīts atlasītais %1$d,app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,Tiek rādīts atlasītais %1$d,app fills in %1$d — keep them
+widgets_find_showing_selected,zero,,Tiek rādīts atlasītais %1$d,
+widgets_find_summary,one,%1$d of %2$d home,%1$d no %2$d mājas,app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%1$d no %2$d mājas,app fills in %1$d %2$d — keep them
+widgets_find_summary,zero,,%1$d no %2$d mājas,
+widgets_waste_calendar_days,one,%1$d day,%1$d diena,app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d dienas,app fills in %1$d — keep them
+widgets_waste_calendar_days,zero,,%1$d dienas,
 spacer_empty_button,,Empty button,Tukša poga,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,"Caurspīdīgs vietturis, kas tikai rezervē vietu",
 spacer_add_empty_button,,Add empty button,Pievienot tukšu pogu,
@@ -3823,15 +3646,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,"Šis uznirstošais l
 popup_settings_title,,Popups,Uznirstošie logi,
 popup_settings_subtitle_section,,Build and edit your custom popups,Izveidojiet un rediģējiet savus pielāgotos uznirstošos logus,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","Uznirstošie logi tiek atvērti no pogas, emblēmas vai dialoga pogas, kas iestatīta uz Pielāgota uznirstošā loga darbību. Rediģēt saturu, tiek atvērts pats uznirstošais logs, lai jūs varētu sakārtot tā logrīkus.",
-button_icon_only,,Icon only,Tikai ikona,
 button_icon_size,,Icon size,Ikonas izmērs,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","Automātiski samazina ikonu, kad steks ir kolonnas, tāpēc tā joprojām atbilst šaurai pogai.",
 button_icon_size_auto,,Auto,Auto,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,Ikona tikai katrai pogai,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","Attiecas uz visām pogām šajā kaudzē, tāpēc jums tas nav jāiestata katrai no tām.",
 stack_child_icon_size,,Icon size for every button,Ikonas izmērs katrai pogai,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button","Paslēpiet nosaukumu un stāvokli, centrējot ikonu uz pogas",
 action_button,,Action button,Darbības poga,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","Poga bez entītijas: piešķiriet tai nosaukumu, ikonu un jebkuru darbību",
 action_button_add,,Add action button,Pievienot darbības poga,
@@ -3847,7 +3666,6 @@ quick_actions_reorder,,Reorder,Pārkārtot,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,"Velciet, lai iestatītu secību, kādā tie parādās.",
 quick_actions_show_in_car,,Show in Android Auto,Rādīt lietotnē Android Auto,
 quick_actions_show_on_watch,,Show on Wear OS,Rādīt Wear OS,
-quick_actions_surfaces,,Show on,Rādīt tālāk,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,Paslēpts no automašīnas un pulksteņa.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,Nedarbosies mašīnā vai pulkstenī. Izvēlieties Pārslēgt vai Home Assistant darbību.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,Ātra darbība,
@@ -3857,20 +3675,16 @@ quick_actions_icon,,Icon,Ikona,
 quick_actions_remove,,Remove,Noņemt,
 quick_actions_when_tapped,,When tapped,Pieskaroties,
 quick_actions_pick_entity,,Choose an entity,Izvēlieties entītiju,
-quick_actions_already_added,,Already a quick action,Jau ātra darbība,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Android Auto darbojas tikai kopijās, kas instalētas no pakalpojuma Google Play. Google neļauj automašīnā parādīties citā veidā instalētām lietotnēm, tāpēc šajā kopijā ātrās darbības sasniedz jūsu pulksteni, bet ne automašīnu.",
 quick_actions_watch_thermostat,,Watch thermostat,Pulksteņa termostats,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,Termostati tiek pielāgoti jūsu pulksteņa elementam,
 quick_actions_watch_thermostat_none,,No thermostat chosen,Termostats nav izvēlēts,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,"Pieskarieties nosaukumam uz pulksteņa elementa, lai pārvietotos starp tiem",
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d termostati,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,"Jūsu pulkstenis runā tieši ar Home Assistant. Tas ir iestatīts no šī tālruņa — pulkstenī nav nekā, kurā pierakstīties.",don't translate Home Assistant
 car_quick_actions_title,,Quick actions,Ātras darbības,
-car_loading,,Loading,Notiek ielāde,
 car_action_sent,,Sent,Nosūtīts,
 car_action_failed,,Couldn't reach Home Assistant,Nevarēja sasniegt Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,Nav pieejams,
-car_refresh,,Refresh,Atsvaidzināt,
 car_not_connected,,Not connected to Home Assistant,Nav savienots ar Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Ātru darbību vēl nav,
 parcel_edit_contents,,Edit parcel contents,Rediģēt pakas saturu,
@@ -4025,7 +3839,6 @@ uif_onboarding_shared_already_added,,Already added,Jau pievienots,
 settings_extra_dashboard_shared_badge,,Shared,Kopīgots,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,"Jūsu ģimene kopīgoja ar jums. Pieskarieties, lai ielādētu",
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,Jūsu ģimene kopīgoja ar jums. Pašlaik ielādēts,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,Jūsu jaunais informācijas panelis tiek ģenerēts automātiski.,
 settings_extra_dashboard_mode_auto,,Automatic,Automātiski,
 settings_extra_dashboard_mode_manual,,Manual,Rokasgrāmata,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,Informācijas paneļa konfigurācija ir atjaunota.,
@@ -4051,7 +3864,6 @@ settings_extra_effect_group_other,,Everything else,Viss pārējais,
 settings_extra_effect_none,,None,Nav,
 settings_extra_effect_pulse,,Pulse,Pulss,
 settings_extra_effect_spin,,Spin,Spin,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,Tika izveidots tukšs informācijas panelis.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinsons Hipersalajama,
 settings_extra_font_bree_serif,,Bree Serif,Brī Serifs,
 settings_extra_font_comfortaa,,Comfortaa,Komfortaaa,
@@ -4127,13 +3939,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,Viss drošības lapā jau ir sarakstā.,
 settings_extra_events_pick_title,,Entities to show events for,"Entītijas, kurām rādīt notikumus",
 settings_extra_events_save_failed,,Could not save the event roster.,Nevarēja saglabāt notikumu sarakstu.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Saglabātas %1$d entītijas un %2$d domēni. Laika skalas saraksts ir ierobežots.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),Visas %1$s (%2$d entītijas),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Šis saraksts aptver %2$d entītijas, bet laika skala abonē ne vairāk kā %1$d. Noņemiet domēnu vai pievienojiet entītijas pēc nosaukuma.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,Kurš ko redz,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,"Ikviens redz visu laika skalu, ja vien jūs kaut ko no tās neizņemat.",
 settings_extra_events_sees_everything,,Sees the whole timeline,Redz visu laika skalu,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d paslēpts,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,Pārvaldīt,
 settings_extra_events_hidden_title,,Hide from this person,Paslēpties no šīs personas,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","Paziņojumu atvilktnes cilnē Notikumi tiek rādītas nesenās darbības saistībā ar entītijām, kuras izvēlējās jūsu ģimenes administrators. Tas ir iestatīts visai ģimenei ģimenes koplietošanā, nevis katrai ierīcei.",
@@ -4151,7 +3959,6 @@ settings_camera_popup_choose,,Choose…,Izvēlieties…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,Izvēlieties kustības vai personas aktivizētāju,
 settings_camera_popup_pick_camera,,Choose a camera,Izvēlieties kameru,
 settings_camera_popup_pick_helper,,Choose an enable helper,Izvēlieties iespējošanas palīgu,
-settings_camera_popup_timeout,,Closes after %1$d seconds,Aizveras pēc %1$d sekundēm,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,"Tikai tad, kad šis palīgs ir ieslēgts",
 settings_camera_popup_helper_none,,Always allowed,Vienmēr atļauts,
 settings_camera_popup_helper_clear,,Clear helper,Skaidrs palīgs,
@@ -4165,7 +3972,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.","Pēc taimauta bez pieskārieniem HKI 7 parāda pilnekrāna pulksteni. Kameras uznirstošais logs vienmēr to aizver vispirms, lai būtu redzams tiešraides video.",don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,Iespējot ekrānsaudzētāju,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,"Parādiet sienas pulksteni, kad šī ierīce ir dīkstāvē",
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,Dīkstāves taimauts: %1$d sekundes,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,Izkārtojums,
 settings_screensaver_layout_panel,,Clock and info bar,Pulkstenis un informācijas josla,
 settings_screensaver_layout_clock,,Clock only,Tikai pulkstenis,
@@ -4187,7 +3993,6 @@ settings_screensaver_calendar,,Calendar,Kalendārs,
 settings_screensaver_show_calendar,,Show calendar,Rādīt kalendāru,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Gaidāmie pasākumi no Home Assistant kalendāriem,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,Izvēlieties kalendārus,
-settings_screensaver_calendars_count,,%1$d calendars selected,Atlasīti %1$d kalendāri,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,Izvēlieties laikapstākļus,
 settings_screensaver_pick_temperature,,Choose temperature sensor,Izvēlieties temperatūras sensoru,
 settings_screensaver_pick_humidity,,Choose humidity sensor,Izvēlieties mitruma sensoru,
@@ -4257,8 +4062,6 @@ settings_active_buttons_intensity,,Intensity,Intensitāte,
 settings_active_buttons_theme,,Theme colour,Tēmas krāsa,
 settings_notification_retention,,Keep notifications for,Saglabāt paziņojumus par,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","Vecāki paziņojumi tiek automātiski noņemti no paziņojumu paneļa, un tajā ir ne vairāk kā 200. Arhivētie paziņojumi netiek noņemti pēc vecuma.",
-settings_notification_retention_hours,,%1$d hours,%1$d stundas,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d dienas,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Kamēr es tos neizdzēsīšu,
 settings_extra_theme_dark,,Dark,Tumšs,
 settings_extra_theme_green,,Green,Zaļš,
@@ -4511,7 +4314,6 @@ uif_open,,Open,Atvērt,
 uif_open_doors,,Open doors,Atvērt durvis,
 uif_open_settings,,Open settings,Atveriet iestatījumus,
 uif_open_windows,,Open windows,Atveriet logus,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d no %2$d ir iespējots,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,Pauze,
 uif_percentage,,Percentage,Procenti,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,Šīs atļaujas vēlāk varēsiet mainīt Android iestatījumos.,
@@ -4790,7 +4592,6 @@ widgets_todo_shopping_title,,Shopping List,Iepirkumu saraksts,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,"Koplietots kontrolsaraksts, ko jūsu ģimene var pievienot un atzīmēt",
 widgets_todo_empty,,No items yet,Vēl nav nevienas preces,
 widgets_todo_all_done,,All done,Viss darīts,
-widgets_todo_remaining,,%1$d of %2$d left,Atlicis %1$d no %2$d,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,Pievienot vienumu…,
 widgets_todo_read_only,,You don't have permission to edit this list.,Jums nav atļaujas rediģēt šo sarakstu.,
 widgets_todo_filter_active,,To do,Izdarīt,
@@ -4816,9 +4617,6 @@ widgets_todo_checked_by,,Checked by %1$s,Pārbaudīja %1$s,app fills in %1$s —
 widgets_todo_added_by,,Added by %1$s,Pievienoja %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,Ģenerālis,
 widgets_todo_tab_permissions,,Permissions,Atļaujas,
-widgets_todo_list_type,,List type,Saraksta veids,
-widgets_todo_type_todo,,To-do,Uzdevumi,
-widgets_todo_type_shopping,,Shopping,Iepirkšanās,
 widgets_todo_sort_mode,,Sort order,Kārtošanas secība,
 widgets_todo_sort_manual,,Manual,Rokasgrāmata,
 widgets_todo_sort_alphabetical,,A–Z,A–Z,
@@ -4841,15 +4639,12 @@ widgets_find_devices_label,,Devices,Ierīces,
 widgets_find_select_devices,,Select devices,Izvēlieties ierīces,
 widgets_find_sources_subtitle,,Trackers to show on the map,"Izsekotāji, kas jāparāda kartē",
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,"Var pievienot jebkuru device_tracker vai personas entītiju. Tie, kas ziņo GPS koordinātas, parādās kartē; pārējie joprojām ir norādīti ar to stāvokli.",
-widgets_find_my_devices,,My devices,Manas ierīces,
 widgets_find_filter_all,,All,Visi,
 widgets_find_filter_devices,,Devices,Ierīces,
 widgets_find_filter_persons,,People,Cilvēki,
-widgets_find_showing_selected,,Showing %1$d selected,Tiek rādīts atlasītais %1$d,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,Rādīt visu,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Šajā logrīkā nav nekā tāda,
 widgets_find_refresh,,Refresh,Atsvaidzināt,
-widgets_find_summary,,%1$d of %2$d home,%1$d no %2$d mājas,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,Nav atlasīta neviena ierīce,
 widgets_find_no_location,,None of these devices report a location yet,Neviena no šīm ierīcēm vēl neziņo par atrašanās vietu,
 widgets_find_no_gps,,No location,Nav atrašanās vietas,
@@ -4859,7 +4654,6 @@ widgets_find_state_unknown,,Unknown,Nezināms,
 cr_widget_find_devices,,Find my devices,Atrast manas ierīces,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","Jūsu tālruņu, tagu un izsekotāju karte",
 widgets_waste_calendar_range,,Calendar range,Kalendāra diapazons,
-widgets_waste_calendar_days,,%1$d days,%1$d dienas,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.","Cik tālu uz priekšu izskatās dialoga kalendārs. Tas tiek parādīts kā nedēļu režģis, kas noapaļots līdz veselām nedēļām.",
 widgets_waste_no_collection_on,,No collection on %1$s,Nav kolekcijas uz %1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,Organiskie atkritumi,

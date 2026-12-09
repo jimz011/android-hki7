@@ -2,6 +2,7 @@
 <resources>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d actualización</item>
+        <item quantity="many">%1$d actualizaciones</item>
         <item quantity="other">%1$d actualizaciones</item>
     </plurals>
     <plurals name="immich_years_ago">
@@ -16,10 +17,12 @@
     </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d reproducción</item>
+        <item quantity="many">%1$d reproducciones</item>
         <item quantity="other">%1$d reproducciones</item>
     </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d reproducción</item>
+        <item quantity="many">%1$d reproducciones</item>
         <item quantity="other">%1$d reproducciones</item>
     </plurals>
 </resources>

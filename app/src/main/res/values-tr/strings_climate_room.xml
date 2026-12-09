@@ -123,7 +123,6 @@
     <string name="cr_climate_humidifiers">Nemlendiriciler</string>
     <string name="cr_temperature_sensors">Sıcaklık sensörleri</string>
     <string name="cr_devices_active">Etkin cihazlar</string>
-    <string name="cr_active_of_total">%2$d cihazdan %1$d tanesi etkin</string>
     <string name="cr_no_search_active">Etkin arama yok · %1$s</string>
     <string name="cr_collapse_search">Aramayı daralt</string>
     <string name="cr_expand_search">Aramayı genişlet</string>
@@ -607,6 +606,12 @@
         <item>HKI 7 artık Android Auto\'da görünüyor. Araba ekranı, hızlı eylemlerinizin mevcut durumlarıyla birlikte bir tablosunu gösterir ve bir dokunuşla bunları çalıştırır. Android Auto, Google\'ın kendi şablonlarını çizer ve araç hareket halindeyken belirlediği sınırı aşan her şeyi gizler, böylece kontrol paneliniz yerine sizin belirlediğiniz kısa bir listeyi gösterir.</item>
         <item>Artık bir Wear OS uygulaması var. Hızlı işlemlerinizi canlı olarak ve altındaki odalarınızı gösterir ve doğrudan Home Assistant ile konuşur, böylece telefonunuz başka bir odadayken çalışmaya devam eder.</item>
         <item>Saatin ayarlanması hiçbir şey gerektirmez. Telefonunuz ona sunucu adresini, bir jetonu, hızlı işlemlerinizi ve odalarınızı verir, böylece saatte hiçbir oturum açma işlemi gerçekleşmez.</item>
+        <item>Saat ayrıca HKI 7 telefonda olmadığında kendi başına da oturum açabilir. Saate yalnızca Home Assistant adresi yazılır; oturum açma sayfası telefonunuzun tarayıcısında açılır, böylece şifreniz orada kalır.</item>
+        <item>Hızlı eylemleriniz aynı zamanda bir saat kutucuğu, açılacak uygulama olmadan saat görünümünden tek bir kaydırma ve ilkinin durumunu bir bakışta gösteren bir saat görünümü komplikasyonundan oluşur.</item>
+        <item>Saat uygulaması, ekran açıkken Home Assistant canlı yayınını takip eder, böylece duvarda değiştirilen bir şey siz ona bakarken bileğinizde hareket eder.</item>
+        <item>İkinci bir saat kutucuğu, bir termostatı bileğinizden ayarlar. Ayarlar, Android Auto ve Wear OS altından hangisini seçin.</item>
+        <item>Saatiniz kendi pilini Home Assistant\'ye bildirebilir, böylece orada bir cihaz haline gelir ve pili otomasyonları yönlendirebilir. Siz açana kadar kapalıdır ve gönderilen tek şey pildir.</item>
+        <item>Telefonunuzdaki Home Assistant sunucularını değiştirmek artık saati de beraberinde hareket ettirecek.</item>
         <item>Yeni: Ayarlar › Android Auto ve Wear İşletim Sistemi. Arabanızdan ve bileğinizden ulaşabileceğiniz bir avuç şeyi seçin; her birinin kendi adı, simgesi ve dokunma eylemi vardır; her yüzeyde gösterilir veya gizlenir. Liste, bir kontrol panelinden ziyade size aittir, bu nedenle kontrol panellerini değiştirmek onu kendi haline bırakır.</item>
         <item>Aile izinleri araba ve saat için geçerlidir. Kısıtlanmış bir varlık hiçbir zaman toplayıcıda görünmez, asla nöbetçiye ulaşmaz ve erişim iptal edildiği anda arabada çalışmayı bırakır.</item>
         <item>Ayarlar, hızlı bir işlemin kontrol panelinden başka bir şey yapamayacağı durumlarda sizi uyarır. Kilit veya alarm paneli gibi tek dokunuşun açık bir anlamı olmayan cihazlar, sürüş sırasında yön tahmin etmek yerine Geçiş\'i veya Home Assistant eylemini seçmenizi ister.</item>

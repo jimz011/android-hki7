@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="other">%1$d 秒</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="other">%1$d ～ %2$d 桁の PIN を選択します。</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="other">最後に見たのは %1$d 日前です</item>
     </plurals>
@@ -14,6 +20,12 @@
     </plurals>
     <plurals name="core_media_players_playing">
         <item quantity="other">%1$d メディア プレーヤーが再生中です</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="other">%1$d パーセント</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="other">%1$d/%2$d がアクティブです</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="other">自動 + %d 手動</item>
@@ -51,23 +63,62 @@
     <plurals name="dlg_selected_entities_summary">
         <item quantity="other">%1$d が選択されました · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="other">%1$d が失敗しました</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="other">このデバイス上の %1$d エンティティを参照します</item>
     </plurals>
     <plurals name="global_search_entity_count">
         <item quantity="other">%1$d エンティティ</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="other">%1$d が今日追加されました</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="other">%1$d が見つかりました</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="other">%1$d/%2$d オンライン · %3$d クライアント</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="other">%1$d の更新</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="other">%1$d ディスクには注意が必要です</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="other">配列 %1$s · %2$d コンテナ</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="other">%1$d アイテム</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="other">%1$,d アイテム</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="other">%1$d年前</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="other">%1$d ダウンロード中</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="other">さらにロード (%1$d が残っています)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="other">「%2$s」の %1$d の結果</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="other">%1$d 文字</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="other">%1$d 受信 · %2$d 送信</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="other">%1$d 受信 · %2$d 送信 · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="other">%1$d サーモスタット</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="other">%1$d 部屋</item>
@@ -75,8 +126,23 @@
     <plurals name="security_entity_count">
         <item quantity="other">%1$d エンティティ</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="other">%1$d 秒後に閉じます</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="other">%1$d 日前</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="other">保存された %1$d エンティティと %2$d ドメイン。タイムラインの名簿には上限があります。</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="other">%1$d 非表示</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="other">この名簿は %2$d エンティティをカバーしますが、タイムラインは最大 %1$d をサブスクライブします。ドメインを削除するか、代わりに名前でエンティティを追加します。</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="other">すべての %1$s (%2$d エンティティ)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="other">%1$d 時間前</item>
@@ -87,11 +153,38 @@
     <plurals name="settings_extra_shared_dashboards_pushed">
         <item quantity="other">%1$d 共有ダッシュボードに変更をプッシュしました。</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="other">%1$d 日</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="other">%1$d 時間</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="other">%1$d カレンダーが選択されました</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="other">アイドル タイムアウト: %1$d 秒</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="other">%1$d 回再生</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="other">%2$s: %1$d が再生されます</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="other">%1$d シーン</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="other">過去 %1$d 日間</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="other">%1$d 回再生</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="other">%1$d ストリーミング</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="other">%1$d リスト</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="other">%1$d アクティブなデバイス</item>
@@ -129,6 +222,9 @@
     <plurals name="uif_motion_sensor_count">
         <item quantity="other">%1$d モーション センサーがアクティブです</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="other">%1$d/%2$d が有効になりました</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="other">%1$d ドアを開けます</item>
     </plurals>
@@ -141,6 +237,18 @@
     <plurals name="uif_smoke_detector_count">
         <item quantity="other">%1$d 煙感知器がアクティブです</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="other">%1$d / %2$d オンライン</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="other">すべての %1$d クライアントを表示</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="other">%1$d クライアント トラッカーが無効になっています</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="other">%1$d/%2$d が実行中</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="other">%1$d バッテリーには注意が必要です</item>
     </plurals>
@@ -150,7 +258,19 @@
     <plurals name="widgets_battery_low_count">
         <item quantity="other">%1$d バッテリー残量が少なくなっています</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="other">選択された %1$d を表示しています</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="other">%2$d ホームの %1$d</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="other">%1$d · %2$d センサーのグラフ</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="other">残り %1$d / %2$d</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="other">%1$d 日</item>
     </plurals>
 </resources>

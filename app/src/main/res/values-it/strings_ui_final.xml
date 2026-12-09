@@ -89,6 +89,7 @@
     <string name="uif_flow_group_back">Indietro</string>
     <plurals name="uif_flow_group_count">
         <item quantity="one">%1$d condizione dentro</item>
+        <item quantity="many">%1$d condizioni dentro</item>
         <item quantity="other">%1$d condizioni dentro</item>
     </plurals>
     <string name="uif_flow_within_time_window">In un intervallo orario</string>
@@ -251,62 +252,77 @@
 
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d dispositivo attivo</item>
+        <item quantity="many">%1$d dispositivi attivi</item>
         <item quantity="other">%1$d dispositivi attivi</item>
     </plurals>
     <plurals name="uif_adaptive_group_paused_count">
         <item quantity="one">%1$d luce del gruppo è in pausa per il controllo manuale.</item>
+        <item quantity="many">%1$d luci del gruppo sono in pausa per il controllo manuale.</item>
         <item quantity="other">%1$d luci del gruppo sono in pausa per il controllo manuale.</item>
     </plurals>
     <plurals name="uif_adaptive_profile_light_count">
         <item quantity="one">Controlla %1$d luce in questo profilo.</item>
+        <item quantity="many">Controlla %1$d luci in questo profilo.</item>
         <item quantity="other">Controlla %1$d luci in questo profilo.</item>
     </plurals>
     <plurals name="uif_days_to_season">
         <item quantity="one">Manca %1$d giorno a %2$s</item>
+        <item quantity="many">Mancano %1$d giorni a %2$s</item>
         <item quantity="other">Mancano %1$d giorni a %2$s</item>
     </plurals>
     <plurals name="uif_device_on_count">
         <item quantity="one">%1$d dispositivo acceso</item>
+        <item quantity="many">%1$d dispositivi accesi</item>
         <item quantity="other">%1$d dispositivi accesi</item>
     </plurals>
     <plurals name="uif_fire_detector_count">
         <item quantity="one">%1$d rilevatore di incendio attivo</item>
+        <item quantity="many">%1$d rilevatori di incendio attivi</item>
         <item quantity="other">%1$d rilevatori di incendio attivi</item>
     </plurals>
     <plurals name="uif_flow_advanced_block_count">
         <item quantity="one">%1$d blocco abbreviato avanzato (mantenuto invariato)</item>
+        <item quantity="many">%1$d blocchi abbreviati avanzati (mantenuti invariati)</item>
         <item quantity="other">%1$d blocchi abbreviati avanzati (mantenuti invariati)</item>
     </plurals>
     <plurals name="uif_gas_detector_count">
         <item quantity="one">%1$d rilevatore di gas attivo</item>
+        <item quantity="many">%1$d rilevatori di gas attivi</item>
         <item quantity="other">%1$d rilevatori di gas attivi</item>
     </plurals>
     <plurals name="uif_light_on_count">
         <item quantity="one">%1$d luce accesa</item>
+        <item quantity="many">%1$d luci accese</item>
         <item quantity="other">%1$d luci accese</item>
     </plurals>
     <plurals name="uif_media_item_count">
         <item quantity="one">%1$d elemento</item>
+        <item quantity="many">%1$d elementi</item>
         <item quantity="other">%1$d elementi</item>
     </plurals>
     <plurals name="uif_motion_sensor_count">
         <item quantity="one">%1$d sensore di movimento attivo</item>
+        <item quantity="many">%1$d sensori di movimento attivi</item>
         <item quantity="other">%1$d sensori di movimento attivi</item>
     </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d porta aperta</item>
+        <item quantity="many">%1$d porte aperte</item>
         <item quantity="other">%1$d porte aperte</item>
     </plurals>
     <plurals name="uif_open_window_count">
         <item quantity="one">%1$d finestra aperta</item>
+        <item quantity="many">%1$d finestre aperte</item>
         <item quantity="other">%1$d finestre aperte</item>
     </plurals>
     <plurals name="uif_presence_sensor_count">
         <item quantity="one">%1$d sensore di presenza attivo</item>
+        <item quantity="many">%1$d sensori di presenza attivi</item>
         <item quantity="other">%1$d sensori di presenza attivi</item>
     </plurals>
     <plurals name="uif_smoke_detector_count">
         <item quantity="one">%1$d rilevatore di fumo attivo</item>
+        <item quantity="many">%1$d rilevatori di fumo attivi</item>
         <item quantity="other">%1$d rilevatori di fumo attivi</item>
     </plurals>
 </resources>

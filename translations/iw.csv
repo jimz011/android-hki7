@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","הפרויקט, הטכנולוגיה והאנשים מאחורי HKI 7",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,קוד פתוח של ליבת קהילה וחומרי פרימיום אופציונליים,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,דרכים לעזור לHKI 7 לצמוח מבלי לקנות פרימיום,don't translate HKI 7
-notification_channel_general,,General,כְּלָלִי,
-location_channel_name,,Location sharing,שיתוף מיקום,
-location_notification_title,,Home Assistant location,מיקום Home Assistant,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,שיתוף המיקום שלך עם Home Assistant,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,חיבור הודעה,
-push_connection_notification_title,,Connected to Home Assistant,מחובר לHome Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,מאזין להתראות,
 parcel_title,,Parcels,חבילות,
 parcel_generic_carrier,,Carrier,חברת משלוחים,
 parcel_incoming,,Incoming,נִכנָס,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,נמסר,
 parcel_outgoing,,Outgoing,יוֹצֵא,
 parcel_letters,,Letters,אותיות,
 parcel_mail,,Mail,דוֹאַר,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d נכנס · %2$d יוצא,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d נכנסות · %2$d יוצאות · %3$d אותיות,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d נכנסות · %2$d יוצאות · %3$d אותיות,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d נכנס · %2$d יוצא · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,היסטוריית מעקב,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,מסע חבילות ועדכוני סטטוס,
 parcel_choose_carrier_account,,Choose a carrier account,בחר חשבון ספק,
-parcel_empty_tab,,No %1$s parcels.,אין חבילות %1$s.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,אין חבילות נכנסות.,
 parcel_no_delivered,,No delivered parcels.,אין משלוח מנות.,
 parcel_no_outgoing,,No outgoing parcels.,אין חבילות יוצאות.,
@@ -117,7 +105,6 @@ security_title,,Security,בִּטָחוֹן,
 security_subtitle,,Home status and activity,מצב בית ופעילות,
 security_settings,,Security settings,הגדרות אבטחה,
 security_entities,,Security entities,גופי אבטחה,
-security_reimport,,Re-import,ייבא מחדש,
 security_group_doors,,Doors,דלתות,
 security_group_doors_subtitle,,Door contacts,מגעים לדלת,
 security_group_appliance_doors,,Appliance doors,דלתות מכשירי חשמל,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,סוככים,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,סוככי שמש מעל חלונות וטרסות,
 security_group_dampers,,Vent dampers,בולמים אוורור,
 security_group_dampers_subtitle,,Ventilation dampers and vents,בולמי אוורור ופתחי אוורור,
-security_group_covers,,Covers,כריכות,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","תריסים, תריסים ושערים",
 security_group_locks,,Locks,מנעולים,
 security_group_locks_subtitle,,Door and gate locks,מנעולי דלת ושער,
 security_group_motion,,Motion,תְנוּעָה,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,פתח דלת,
 universal_vacuum_dock,,Dock,לַעֲגוֹן,
 universal_start,,Start,הַתחָלָה,
 universal_pause,,Pause,הַפסָקָה,
-universal_stop,,Stop,לְהַפְסִיק,
 universal_locate,,Locate,לְאַתֵר,
 universal_room_number,,Room %1$d,חדר %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,עקיפה אופציונלית של שם תצוגה,
 core_media_paused_track,,Paused: %1$s,מושהה: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d אחוזים,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,לחות נוכחית,
 core_tank_water_level,,Tank / water level,מיכל / מפלס מים,
 core_pm25,,PM2.5,PM2.5,
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,מטהרי אוויר,
 cr_climate_humidifiers,,Humidifiers,מכשירי אדים,
 cr_temperature_sensors,,Temperature sensors,חיישני טמפרטורה,
 cr_devices_active,,Devices active,מכשירים פעילים,
-cr_active_of_total,,%1$d of %2$d active,%1$d מתוך %2$d פעילים,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,אין חיפוש פעיל · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,כווץ החיפוש,
 cr_expand_search,,Expand search,הרחב את החיפוש,
@@ -710,15 +692,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","HKI 7 מופיע כעת ב-Android Auto. מסך המכונית מציג רשת של הפעולות המהירות שלך עם מצבן הנוכחי, והקשה מפעילה אותן. Android Auto מצייר את התבניות של גוגל ומסתיר כל דבר מעבר למגבלה שהיא מגדירה בזמן שהמכונית בתנועה, כך שהיא מציגה רשימה קצרה שאתה אוצר במקום לוח המחוונים שלך.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","יש עכשיו אפליקציית Wear OS. הוא מציג את הפעולות המהירות שלך עם מצב חי והחדרים שלך מתחת, ומדבר ישירות אל Home Assistant, כך שהוא ממשיך לעבוד כשהטלפון שלך בחדר אחר.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","הגדרת השעון לא דורשת כלום. הטלפון שלך מוסר לו את כתובת השרת, אסימון, הפעולות המהירות והחדרים שלך, כך שאין כניסה בשעון בכלל.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","חדש: הגדרות › Android Auto & Wear OS. בחר את קומץ הדברים שאתה רוצה בהישג יד מהמכונית ומפרק כף היד שלך, כל אחד עם השם שלו, הסמל ופעולת ההקשה שלו, מוצגים או מוסתרים לכל משטח. הרשימה היא שלך ולא של לוח מחוונים, כך שהחלפת לוחות מחוונים משאירה אותה לבד.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","אישורי משפחה חלים על המכונית והשעון. ישות מוגבלת לעולם אינה מופיעה בבורר, לעולם אינה מגיעה לשעון ומפסיקה לעבוד במכונית ברגע שהגישה נשללת.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","הגדרות מזהירות אותך כאשר פעולה מהירה לא תגרום לשום דבר מחוץ ללוח המחוונים. מכשירים ללא משמעות חד-משמעית בלחיצה אחת, כגון מנעול או פאנל אזעקה, מבקשים ממך לבחור ב-Twitgle או בפעולה Home Assistant במקום לנחש כיוון בזמן שאתה נוהג.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","השעון יכול גם להיכנס לבד, כאשר HKI 7 אינו בטלפון. רק הכתובת Home Assistant מוקלדת בשעון - דף הכניסה נפתח בדפדפן של הטלפון שלך, כך שהסיסמה שלך נשארת שם.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","הפעולות המהירות שלך הן גם אריח שעון, החלקה אחת מלוח השעון ללא אפליקציה לפתיחה, וסיבוך של פני שעון שמראה את מצבו של הראשון במבט חטוף.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","אפליקציית השעון עוקבת אחרי Home Assistant בשידור חי בזמן שהמסך פועל, כך שמשהו מופעל בקיר זז על פרק כף היד שלך בזמן שאתה מסתכל עליו.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","אריח שעון שני מכוון תרמוסטט אחד מפרק כף היד שלך. בחר איזה מהם תחת הגדרות, Android Auto ו-Wear OS.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","השעון שלך יכול לדווח על הסוללה שלו לHome Assistant, כך שהוא הופך למכשיר שם והסוללה שלו יכולה להניע אוטומציות. כבה עד שתדליק אותו, והסוללה היא כל מה שנשלח.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,החלפת שרתי Home Assistant בטלפון שלך מעבירה כעת את השעון איתו.,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","חדש: הגדרות › Android Auto & Wear OS. בחר את קומץ הדברים שאתה רוצה בהישג יד מהמכונית ומפרק כף היד שלך, כל אחד עם השם שלו, הסמל ופעולת ההקשה שלו, מוצגים או מוסתרים לכל משטח. הרשימה היא שלך ולא של לוח מחוונים, כך שהחלפת לוחות מחוונים משאירה אותה לבד.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","אישורי משפחה חלים על המכונית והשעון. ישות מוגבלת לעולם אינה מופיעה בבורר, לעולם אינה מגיעה לשעון ומפסיקה לעבוד במכונית ברגע שהגישה נשללת.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","הגדרות מזהירות אותך כאשר פעולה מהירה לא תגרום לשום דבר מחוץ ללוח המחוונים. מכשירים ללא משמעות חד-משמעית בלחיצה אחת, כגון מנעול או פאנל אזעקה, מבקשים ממך לבחור ב-Twitgle או בפעולה Home Assistant במקום לנחש כיוון בזמן שאתה נוהג.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7 בודק כעת סשן Home Assistant שנשמר לפני שמתחיל את חיבורי ה-REST, WebSocket והדחיפה שלו. אישורים שנדחו מתרעננים פעם אחת בצורה מתואמת או מחזירים אותך לכניסה, במקום לייצר מספיק כשלי אימות סימולטניים כדי להפעיל את איסור ה-IP של Home Assistant.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.","תגובת 403 אסורה מעכבת כעת נסיונות חוזרים של חיבור וטלמטריה מבלי למחוק את פרטי הכניסה השמורים שלך, ומפנה אותך להגדרות איסור ה-IP או פרוקסי ההפוך של Home Assistant במקום להציג שגיאת JSON.",don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,ברכות ארוכות וכותרות עמודים מתכווצות כעת למרחב שליד אנשים ומחווני סטטוס בזמן שהות על שורה אחת. זה מתקן את האותיות הסופיות העוטפות על שורה שנייה במסכים צרים.,
@@ -838,7 +820,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",,needs translation
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",,needs translation; don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,,needs translation; don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,,needs translation
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",,needs translation
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",,"needs translation; don't translate Home Assistant, Google Drive"
@@ -975,7 +957,6 @@ tidyshop_status_ready,,Connected,מְחוּבָּר,
 tidyshop_status_error,,The last sync did not go through.,הסנכרון האחרון לא עבר.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,הסנכרון האחרון לא עבר: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,המכשיר הזה הוסר מהשרת המשפחתי שלו.,
-tidyshop_lists_found,,%1$d lists,%1$d רשימות,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,לְרַעֲנֵן,
 tidyshop_lists_title,,Lists,רשימות,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each","למה המכשיר הזה יכול להגיע, ומה הוא עשוי לעשות עם כל אחד מהם",
@@ -1014,7 +995,6 @@ core_last_seen_weeks,one,Last seen %1$d week ago,נראה לאחרונה %1$d ל
 core_last_seen_weeks,other,Last seen %1$d weeks ago,נראה לאחרונה %1$d לפני שבועות,app fills in %1$d — keep them
 core_last_seen_weeks,two,,נראה לאחרונה %1$d לפני שבועות,
 core_last_seen_weeks,many,,נראה לאחרונה %1$d לפני שבועות,
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),גוש קיצור מתקדם אחד (נשמר ללא שינוי),
 dlg_24_hour_format,,24-Hour Format,פורמט 24 שעות,
 dlg_action_count,,%1$s action,%1$s פעולה,app fills in %1$s — keep them
 dlg_action,,Action,פְּעוּלָה,
@@ -1031,9 +1011,7 @@ dlg_add_button,,Add button,כפתור הוסף,
 dlg_add_custom_buttons,,Add Custom Buttons,הוסף לחצנים מותאמים אישית,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,הוסף עוד %1$s לשורה מלאה.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,הוסף ל-%1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,מִתקַדֵם,
 dlg_advanced_action_data_json,,Advanced action data (JSON),נתוני פעולות מתקדמות (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s בלוקים קצרים מתקדמים (נשמר ללא שינוי),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,גופי אזעקה,
 dlg_alarm_pending,,Alarm pending,אזעקה בהמתנה,
 dlg_alignment,,Alignment,מַעֲרָך,
@@ -1058,7 +1036,6 @@ dlg_cancel_arming,,Cancel arming,בטל את ההפעלה,
 dlg_change,,Change,לְשַׁנוֹת,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,בחר צד כאשר סרגל התגים מפוצל,
 dlg_choose_a_state,,Choose a state,בחר מדינה,
-dlg_condition,,Condition,מַצָב,
 dlg_condition_is,,Is,האם,
 dlg_condition_is_not,,Is not,לא,
 dlg_condition_state,,State,מְדִינָה,
@@ -1070,9 +1047,6 @@ dlg_visible,,Visible,נִרְאֶה,
 dlg_choose_person,,Choose person,בחר אדם,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,מתאים למשתמש המחובר Home Assistant. כלל זה נוסע עם לוח מחוונים משותף.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,נראות אדם מחייבת את הרכיב HKI 7 Cloud. התקן אותו כדי לבחור Home Assistant משתמשים כאן.,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,לְהַתְאִים,
-dlg_vis_match_all,,All rules,כל הכללים,
-dlg_vis_match_any,,Any rule,כל כלל,
 dlg_vis_or,,OR,אוֹ,
 dlg_vis_time_schedule,,Time schedule,לוח זמנים,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,בחר בלוק Home Assistant ויזואלי,don't translate Home Assistant
@@ -1093,7 +1067,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,סיכום אקלים,
 dlg_close,,Close,לִסְגוֹר,
 dlg_confirm,,Confirm,לְאַשֵׁר,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,שולט על %1$s light%2$s בפרופיל זה.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,טיימר ספירה לאחור,
 dlg_create_a_flow,,Create a flow,צור זרימה,
 dlg_current,,Current %1$s%%,נוכחי %1$s%%,app fills in %1$s — keep them
@@ -1103,9 +1076,8 @@ dlg_custom_buttons,,Custom buttons,כפתורים מותאמים אישית,
 dlg_custom_value,,Custom %1$s,%1$s מותאם אישית,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,שם מותאם אישית,
 dlg_custom_seconds,,Custom seconds,שניות מותאמות אישית,
-dlg_custom_state,,Custom state...,מצב מותאם אישית...,
+dlg_custom_state,,Custom state…,מצב מותאם אישית…,
 dlg_date,,Date,תַאֲרִיך,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s יום%2$s עד %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,למחוק אוטומציה?,
 dlg_delete,,Delete,לִמְחוֹק,
 dlg_description,,Description,תֵאוּר,
@@ -1144,7 +1116,6 @@ dlg_forward,,Forward,קָדִימָה,
 dlg_from,,From %1$s,מאת %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,מהמדינה,
 dlg_full_day_name,,Full Day Name,שם יום מלא,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s נורית קבוצה%2$s מושהית לשליטה ידנית.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,הופעת כותרת,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),צבע כותרת מותאם אישית (#RRGGBB),
 dlg_header_pill,,Header pill,גלולת כותרת,
@@ -1161,8 +1132,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","ייבא רק חדרים שלא נערכו, או בנה הכל מחדש. בנייה מחדש מסירה את כל החדרים והקומות הערוכים לפני ייבואם מאפס.",
 dlg_import_unedited,,Import unedited,ייבוא ללא עריכה,
 dlg_interactions,,Interactions,אינטראקציות,
-dlg_is,, is,הוא,keep the space at the start/end
-dlg_items,,%1$s items,%1$s פריטים,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,ריצה אחרונה %1$s,app fills in %1$s — keep them
 dlg_left,,Left,שְׁמֹאל,
 dlg_left_side_overflows_right,,Left side overflows right,צד שמאל עולה על גדותיו ימין,
@@ -1254,11 +1223,9 @@ dlg_room_climate,,Room climate,אקלים בחדר,
 dlg_room_name,,Room name,שם החדר,
 dlg_run_mode,,Run mode,מצב הפעלה,
 dlg_running_state_entity,,Running-state entity,ישות מדינה פועלת,
-dlg_s_are,,s are,s הם,
 dlg_save,,Save,לְהַצִיל,
 dlg_save_in_home_assistant,,Save in Home Assistant,שמור ב-Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,נשמר ישירות באוטומציה המקורית,
-dlg_scheduled,,Scheduled,מתוזמן,
 dlg_search_actions,,Search actions,פעולות חיפוש,
 dlg_search_automations,,Search automations,אוטומציות חיפוש,
 dlg_season,,Season,עוֹנָה,
@@ -1328,7 +1295,6 @@ dlg_water_value,,Water: %1$s,מים: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,מַיִם,
 dlg_weather_details,,Weather details,פרטי מזג האוויר,
 dlg_weather_entities,,Weather entities,גופי מזג אוויר,
-dlg_when,,When,כַּאֲשֵׁר,
 dlg_when_and_if_then,,When · And if · Then,מתי · ואם · אז,
 dlg_widget_width,,Widget width,רוחב יישומון,
 dlg_wind,,Wind,רוּחַ,
@@ -1522,7 +1488,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,אריחי מקור חי�
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,סכומי חשמל ושימוש,
 energy_extra_card_home_battery,,Home battery,סוללה ביתית,
 energy_extra_card_gas_usage,,Gas usage,שימוש בגז,
-energy_extra_card_city_heating_usage,,City-heating usage,שימוש בחימום עיר,
 energy_extra_card_water_usage,,Water usage,שימוש במים,
 energy_extra_card_device_energy_bars,,Device energy bars,חטיפי אנרגיה של מכשיר,
 energy_extra_select_energy_cards,,Select energy cards,בחר כרטיסי אנרגיה,
@@ -1621,7 +1586,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,אין מעקב אחר אירועים,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,בחר אילו ישויות יופיעו כאן בהגדרות › שיתוף משפחתי › אירועים.,
 events_not_configured_member,,Your family admin decides which entities appear here.,מנהל המשפחה שלך מחליט אילו ישויות יופיעו כאן.,
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,ציר הזמן של האירוע צריך HKI 7 Cloud %1$s.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,בחר ישויות,
 events_no_matches,,No matching events,אין אירועים תואמים,
 events_loading,,Loading events…,טוען אירועים...,
@@ -1721,20 +1685,13 @@ event_verb_started_playing,,started playing,התחיל לשחק,
 event_verb_paused,,was paused,הושהה,
 event_verb_stopped,,stopped,נֶעצָר,
 event_verb_generic,,changed to %1$s,השתנה ל-%1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),גוש קיצור מתקדם אחד (נשמר ללא שינוי),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f קילוואט בשימוש עצמי (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,"%.1f מתוך %.1f קוט""ש · %d%%",app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,פורמט 24 שעות,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.",לוח מחוונים מהיר ויוצר אוטומטי עבור Home Assistant\nבוא נתחבר לשרת שלך.,don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.",לוח מחוונים אנדרואיד מודרני עם מגע ראשון ומלווה עבור Home Assistant.,don't translate Home Assistant
 ui_about_6b21fb7,,About,אוֹדוֹת,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,הגנה מפני מגע בשוגג,
 ui_account_85dfa32,,Account,חֶשְׁבּוֹן,
-ui_action_49924bc,,%1$s action,%1$s פעולה,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,פְּעוּלָה,
-ui_action_data_e5a7704,,Action data,נתוני פעולה,
-ui_action_data_object_8850c05,,Action data object,אובייקט נתוני פעולה,
-ui_action_details_d623b1c,,Action details,פרטי פעולה,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s פעיל,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s פעיל,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,פָּעִיל,
@@ -1742,20 +1699,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • פעיל,app fills in %1$s — k
 ui_active_connection_54db7a1,,Active connection,חיבור פעיל,
 ui_activity_81c0d91,,Activity,פְּעִילוּת,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,חיווי פעילות וקריסה,
-ui_adapt_now_c30eb08,,Adapt now,הסתגלו עכשיו,
 ui_adaptive_lighting_7587880,,Adaptive lighting,תאורה אדפטיבית,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,תאורה אדפטיבית,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,תאורה אדפטיבית אינה זמינה,
 ui_add_016df71,,Add (%1$s),הוסף (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,הוסף 4-10 לחצני ישויות לסרגל הניווט של דו-שיח זה.,
 ui_add_61cc55a,,Add,לְהוֹסִיף,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,הוסף וערוך כל תרשים בערימה זו,
-ui_add_at_least_one_step_3620909,,Add at least one step,הוסף לפחות שלב אחד,
-ui_add_button_3d7db43,,Add button,כפתור הוסף,
 ui_add_camera_cf03528,,Add Camera,הוסף מצלמה,
 ui_add_carrier_device_7945283,,Add carrier device,הוסף מכשיר ספק,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","הוסף את הרשת הנוכחית ""%1$s""",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,הוסף לחצנים מותאמים אישית,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,הוסף כתובת אתר של מצלמה מותאמת אישית,
 ui_add_entities_333152e,,Add entities,הוסף ישויות,
 ui_add_entity_f99dc1d,,Add entity,הוסף ישות,
@@ -1766,22 +1717,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,הוסף Home Assistant,don't 
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,הוסף מופע Home Assistant,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,הוסף מדי מים בודדים כדי להשוות את השימוש בהם.,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,הוסף עוד %1$s לשורה מלאה.,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,הוסף כרטיס אחד ממוקד,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,הוסף או ערוך ישויות,
 ui_add_parcel_82c0bf8,,Add parcel,הוסף חבילה,
 ui_add_parcel_bde8afb,,Add Parcel,הוסף חבילה,
 ui_add_room_5a95991,,Add Room,הוסף חדר,
 ui_add_sensors_d6df16f,,Add sensors,הוסף חיישנים,
-ui_add_to_cd52e85,,Add to %1$s,הוסף ל-%1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,הוסף ווידג'ט,
 ui_add_widget_dd4416e,,Add widget,הוסף ווידג'ט,
 ui_adding_ffb2e62,,Adding…,מוֹסִיף…,
 ui_admin_b38222e,,%1$s (admin),%1$s (אדמין),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,בקרות ניהול עבור שרת Home Assistant שלך,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,מִתקַדֵם,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),נתוני פעולות מתקדמות (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s בלוקים קצרים מתקדמים (נשמר ללא שינוי),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,שינויים אסתטיים בלבד,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,מובילים מצטברים,
 ui_agree_ee68d34,,Agree,לְהַסכִּים,
@@ -1792,7 +1738,6 @@ ui_air_purifiers_476147b,,Air purifiers,מטהרי אוויר,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.","מטהרי אוויר הם ישויות מאווררות ב-Home Assistant, כך שלא ניתן לזהות אותם אוטומטית. בחר את שלך כאן.",don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,אַזעָקָה,
-ui_alarm_entities_b462ba5,,Alarm entities,גופי אזעקה,
 ui_alarm_pending_e2c04aa,,Alarm pending,אזעקה בהמתנה,
 ui_alarm_triggered_641ff6f,,Alarm triggered,אזעקה הופעלה,
 ui_alarm_unavailable_867909b,,Alarm unavailable,התראה לא זמינה,
@@ -1814,37 +1759,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,הרשאת �
 ui_animated_icons_aa39cfe,,Animated icons,אייקונים מונפשים,
 ui_animation_62afd21,,Animation,הַנפָּשָׁה,
 ui_announced_letter_3a7ac05,,Announced letter,מכתב הוכרז,
-ui_any_state_c7274cb,,Any state,מדינה כלשהי,
 ui_appearance_41def7a,,Appearance,הוֹפָעָה,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","חל על כל הלחצנים, הווידג'טים, הערימות, החדרים והכרטיסים של לוח המחוונים.",
-ui_apply_cfea419,,Apply,לִפְנוֹת,
 ui_archived_eddc813,,Archived,בארכיון,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,האם אתה בטוח שברצונך לנקות את תצורת הסוללה?,
 ui_armed_32caa31,,Armed,חָמוּשׁ,
 ui_armed_away_6834abf,,Armed away,חמוש משם,
 ui_armed_home_c8d0b44,,Armed home,חמוש הביתה,
 ui_armed_night_80659bd,,Armed night,לילה חמוש,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,הפעלה תוך %1$s שניות,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,יחס גובה-רוחב,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,יחס גובה-רוחב בשימוש בכל זרם,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,אסטרונומי · הקש או החלק,
 ui_at_target_6a8dbb5,,At target,במטרה,
 ui_auto_c614ba7,,Auto,אוטומטי,
 ui_auto_dashboard_c7a509a,,Auto dashboard,לוח מחוונים אוטומטי,
 ui_auto_discovered_e0643da,,Auto-discovered,התגלה אוטומטית,
-ui_auto_generate_0f86c24,,Auto Generate,יצירה אוטומטית,
 ui_auto_generate_1502534,,Auto generate,יצירה אוטומטית,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.","ייצור אוטומטי הוא נקודת התחלה חד פעמית. דף הבית מתחיל ריק בכל אחד מהמצבים, ותוכל לייבא מחדש נתונים של Home Assistant מאוחר יותר מתצוגות בודדות.",don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,אוטומטי + %1$s ידני,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,אוטומטי / אין,
-ui_auto_scan_150eb4b,,Auto-scan,סריקה אוטומטית,
 ui_auto_unavailable_33737ba,,Auto / unavailable,אוטומטי / לא זמין,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,גיבוי ענן אוטומטי,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,תצורה אוטומטית: רק חיישני אחוזי סוללה כלולים.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,גיבוי ענן מקומי אוטומטי,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,סגנון החלפה ומעבר אוטומטיים,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","מגבה אוטומטית את לוח המחוונים ואת הגדרות המראה שלך ל-Home Assistant שלך בכל יום, כך שתוכל לשחזר אותן בכל עת. דורש את הרכיב המותאם אישית HKI 7 Cloud (התקן אותו באמצעות HACS).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,אוטומציה,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n","אוטומציות, גם כשהאפליקציה סגורה או לא בשימוש.",\n = line break
 ui_autoplay_95619b5,,Autoplay,הפעלה אוטומטית,
 ui_average_93a8018,,average,מְמוּצָע,
@@ -1856,27 +1792,20 @@ ui_background_location_5f56f21,,Background location,מיקום ברקע,
 ui_background_notifications_563a463,,Background notifications,הודעות רקע,
 ui_background_usage_fd8ed73,,Background Usage,שימוש ברקע,
 ui_backing_up_f600558,,Backing up…,מגבה...,
-ui_backspace_88d130a,,Backspace,Backspace,
 ui_backup_and_restore_a593246,,Backup and Restore,גיבוי ושחזור,
 ui_backup_dd96994,,Backup,גיבוי,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","גיבויים מכילים לוח מחוונים, מראה, שומר מסך, מצלמה-קופץ ותצורת מכשיר-מצלמה. פרטי חיבור, הרשאות אפליקציה, מצב מיקום והיסטוריית הודעות אינם כלולים.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,פריסת סרגל התגים,
 ui_bars_ad5fb3b,,Bars,סורגים,
-ui_batt_679d0aa,,Batt,באט,
 ui_batteries_0970f9d,,Batteries,סוללות,
 ui_battery_4a9be04,,Battery,סוֹלְלָה,
-ui_battery_74dff99,,Battery: %1$s,סוללה: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,תשומת לב לסוללה,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,סוללה+ / הערות סוללה בלבד,
-ui_battery_energy_25638f8,,battery-energy,סוללה-אנרגיה,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s ישויות סוללה גלויות,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,מילוי סוללה,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,בריאות הסוללה,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,מצבר + בריאות,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,רמת הסוללה בריאה,
 ui_battery_levels_7c61b65,,Battery Levels,רמות סוללה,
 ui_battery_optimization_7676ca5,,Battery Optimization,אופטימיזציה של סוללה,
-ui_battery_orbit_9aa5d8c,,battery-orbit,מסלול סוללה,
 ui_battery_rules_be75b3c,,Battery rules,חוקי הסוללה,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),חיישן סוללה (אופציונלי),
 ui_behavior_70cb647,,Behavior,הִתְנַהֲגוּת,
@@ -1904,14 +1833,11 @@ ui_camera_4da9c9a,,Camera,מַצלֵמָה,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,יחס רוחב-גובה של המצלמה,
 ui_camera_display_20a9c82,,Camera display,תצוגת מצלמה,
 ui_camera_feed_cc1f19e,,Camera Feed,הזנת מצלמה,
-ui_camera_page_6b1987b,,camera_page,דף_מצלמה,
 ui_camera_stack_645ea0f,,Camera Stack,ערימת מצלמה,
 ui_camera_url_0eebe87,,Camera URL,כתובת האתר של המצלמה,
 ui_cameras_d3daff3,,Cameras,מצלמות,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,לא מצליח להגיע לשרת,
 ui_cancel_77dfd21,,Cancel,לְבַטֵל,
-ui_cancel_arming_5d383c8,,Cancel arming,בטל את ההפעלה,
 ui_card_4d4ce73,,Card,כַּרְטִיס,
 ui_card_data_4a42176,,Card & data,כרטיס ונתונים,
 ui_card_entities_e548a55,,Card & entities,כרטיס וישויות,
@@ -1938,17 +1864,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,מ�
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,מחפש את הרכיב HKI 7 Cloud...,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,לִבחוֹר,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,בחר שרת אחר,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,בחר צד כאשר סרגל התגים מפוצל,
-ui_choose_a_state_7ab7191,,Choose a state,בחר מדינה,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,בחר בלוק Home Assistant ויזואלי,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,בחר פעולה,
-ui_choose_an_action_e82323b,,Choose an action,בחר פעולה,
-ui_choose_an_entity_00fd1cc,,Choose an entity,בחר ישות,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,תחילה בחר ישות,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,בחר כותרת מורחבת או קומפקטית של לוח המחוונים,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,בחר תמונת אווטר,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,בחר בין הכותרת המלאה לבין סרגל ניווט קומפקטי,
-ui_choose_entity_31b0424,,Choose entity,בחר ישות,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,בחר כיצד הטלפון או הטאבלט הזה יופיעו ב-Home Assistant,don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,בחר סמל,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,בחר כרטיסים כלולים ועקיפות ישויות משותפות,
@@ -1958,16 +1876,11 @@ ui_choose_person_entity_977db64,,Choose person entity,בחר ישות אדם,
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,בחר את תצוגת האקלים ועקיפות אופציונליות של הישות,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,בחר את תצוגת האנרגיה ועקוף את הישויות שלה במידת הצורך,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,בחר את הישות ואת תוכן הכרטיס,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,בחר את הישויות Home Assistant המניעות את האינדיקטורים החיים של החדר הזה. מחוונים מופיעים רק כשהם פעילים.,don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,בחר את Home Assistant המוצג ב-HKI 7,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,בחר את התווית של הנגן ושל לוח המחוונים,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,בחר את הפרופיל עבור האור הזה,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,בחר את החיישנים המתוכננים יחד,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,בחר את המקור ומתי הסוללה נחשבת חלשה,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","בחר מה הקשה, הקשה כפולה והחזק אמורה לעשות",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,בחר מה הפעולה הזו צריכה לשלוט,
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,בחר מה התג הזה מסכם,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,בחר מה גלולת הכותרת הזו מציגה,
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,בחר מאיפה לשחזר את תצורת לוח המחוונים.,
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,בחר אם אדם זה יופיע בכותרת הבית,
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,בחר באילו פרופילים יישומון זה יכול לשלוט,
@@ -1994,10 +1907,7 @@ ui_clear_selection_247fd63,,Clear selection,נקה בחירה,
 ui_climate_4857860,,Climate,אַקלִים,
 ui_climate_cards_f4996fd,,Climate Cards,כרטיסי אקלים,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,מכשירי אקלים נמצאים באופן אוטומטי; הוסף כאן ישויות נוספות אם חסרות כאלה.,
-ui_climate_dialog_control_add9f2b,,Climate dialog control,בקרת דו-שיח אקלים,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,מקורות אקלים מקבלים עדיפות ומשתמשים בערכי הנוכחי_טמפרטורה והנוכחי_לחות שלהם.,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,קלפי ערימת אקלים,
-ui_climate_summary_4686577,,Climate summary,סיכום אקלים,
 ui_climatedooropen_026f1c8,,climateDoorOpen,דלת פתוחה,
 ui_climatehouse_9c0637a,,climateHouse,בית אקלים,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,חלון אקלים פתוח,
@@ -2013,12 +1923,9 @@ ui_columns_cf723c5,,Columns,עמודות,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,שלב מספר חשבונות מאותו ספק ללשונית אחת ולרשימת חבילות אחת.,
 ui_comfortpulse_100b63b,,comfortPulse,comfortPulse,
 ui_community_source_716abd9,,Community source,מקור קהילתי,
-ui_compact_1df39aa,,Compact,קוֹמפָּקטִי,
 ui_compact_header_50275e8,,Compact header,כותרת קומפקטית,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","מצב קומפקטי מסתיר את גלולת הכותרת השמאלית, אנשים, מידע על כתוביות/סטטוס ומוני חדרים. החלק מטה בסרגל הקומפקטי כדי לפתוח את החיפוש, זרימות, עריכה והגדרות.",
 ui_compact_tile_height_78b57a3,,Compact tile height,גובה אריח קומפקטי,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s אור מוגדר%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,לְאַשֵׁר,
 ui_connect_b65463c,,Connect,לְחַבֵּר,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,מחובר דרך Home Assistant ענן,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,מחובר דרך כתובת ה-Home Assistant החיצונית שלך,don't translate Home Assistant
@@ -2034,7 +1941,6 @@ ui_control_ea1d3df,,Control,לִשְׁלוֹט,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,שליטה כיצד חשבונות הופכים לכרטיסיות ורשימות,
 ui_control_layout_4c3b047,,Control layout,פריסת שליטה,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,פקדים וחיישני היסטוריה המשמשים את הדו-שיח,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,שולט על %1$s light%2$s בפרופיל זה.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,הִתקָרְרוּת,
 ui_copy_af74f7c,,Copy,לְהַעְתִיק,
 ui_copy_dashboard_2ea354e,,Copy dashboard,העתק את לוח המחוונים,
@@ -2045,10 +1951,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,לא ניתן להגיע ל-%1$s,
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,לא ניתן היה להגיע לשרת Home Assistant שלך.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,טיימר ספירה לאחור,
 ui_create_6e157c5,,Create,לִיצוֹר,
-ui_create_a_flow_11b4415,,Create a flow,צור זרימה,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,צור לוח מחוונים נפרד. Auto Generate ייבוא פעם אחת ואז הופך לניתן לעריכה; התחל ריק שומר רק אנשים זמינים.,
 ui_create_custom_page_d1f53e7,,Create custom page,צור עמוד מותאם אישית,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,נוצר על ידי Jimz011 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,נוצר על ידי Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","נוצר על ידי Jimz011 בעזרת כלי פיתוח בעזרת AI. כיוון המוצר, בחירות העיצוב, הבדיקות והאחריות לאפליקציה שפורסמה נשארים אצל יוצר הפרויקט.",
 ui_created_openly_1cc16d4,,Created openly,נוצר בגלוי,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","יוצר כפיל מלא של ""%1$s"", כולל כל החדרים, הווידג'טים והגדרות העמוד. העותק מתווסף למרכזי המחוונים שלך מבלי לעבור אליו.",app fills in %1$s — keep them
@@ -2058,24 +1962,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,קריטי - החל�
 ui_current_4fc0e2b,,Current,נוֹכְחִי,
 ui_current_88a0a02,,%1$s° current,זרם %1$s°,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,תשלום נוכחי,
-ui_current_e4ef83d,,Current %1$s%%,נוכחי %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,מזג האוויר הנוכחי,
 ui_currently_loaded_69ef6fb,,Currently loaded,נטען כרגע,
 ui_custom_081ae3f,,Custom,מִנְהָג,
-ui_custom_buttons_c580449,,Custom buttons,כפתורים מותאמים אישית,
 ui_custom_camera_ada9096,,Custom Camera,מצלמה מותאמת אישית,
 ui_custom_camera_url_8191b15,,Custom camera URL,כתובת אתר של מצלמה מותאמת אישית,
-ui_custom_ed17691,,Custom %1$s,%1$s מותאם אישית,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,ישויות מותאמות אישית,
-ui_custom_name_6af17c2,,Custom name,שם מותאם אישית,
 ui_custom_order_a7a5984,,Custom order,הזמנה אישית,
-ui_custom_seconds_7467e28,,Custom seconds,שניות מותאמות אישית,
-ui_custom_state_378153b,,Custom state...,מצב מותאם אישית...,
 ui_custom_url_9c155e9,,Custom URL,כתובת אתר מותאמת אישית,
 ui_customize_device_energy_b754bb5,,Customize device energy,התאם אישית את אנרגיית המכשיר,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,התאם אישית את הצרכנים המובילים,
 ui_customize_water_devices_81ce5f6,,Customize water devices,התאמה אישית של התקני מים,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,גיבוי יומי פעיל,
 ui_dashboard_d87f47b,,Dashboard,לוּחַ מַחווָנִים,
 ui_dashboard_header_36d8656,,Dashboard header,כותרת לוח המחוונים,
@@ -2086,9 +1982,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","לוחות מחוונים, סגנון ויזואלי וניווט יומיומי",
 ui_data_series_e5977fb,,Data series,סדרת נתונים,
 ui_data_sources_dadd6ac,,Data sources,מקורות נתונים,
-ui_date_eb9a4bc,,Date,תַאֲרִיך,
-ui_datetime_f1e5baf,,DateTime,DateTime,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s יום%2$s עד %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,לְהַקְטִין,
 ui_default_808d7dc,,Default,בְּרִירַת מֶחדָל,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,אפקט ברירת מחדל לכל סוג,
@@ -2097,15 +1990,12 @@ ui_default_weather_entity_588d455,,Default weather entity,ישות מזג האו
 ui_defrosting_c3b2817,,Defrosting,הַפשָׁרָה,
 ui_delete_0c6013a,,"Delete ""%1$s""?","למחוק את ""%1$s""?",app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,למחוק את %1$s?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,למחוק אוטומציה?,
 ui_delete_f6fdbe4,,Delete,לִמְחוֹק,
 ui_delete_floor_07c4a91,,Delete floor,מחק קומה,
 ui_delivered_eea956c,,Delivered,נמסר,
 ui_demo_mode_a85b728,,Demo mode,מצב הדגמה,
-ui_description_55f8ebc,,Description,תֵאוּר,
 ui_details_dc3decb,,Details,פרטים,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,זוהתה עוצמת פחמן,
-ui_device_8c01559,,Device: %1$s,מכשיר: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,הֶתקֵן,
 ui_device_details_39c277d,,Device details,פרטי המכשיר,
 ui_device_details_eb36018,,DEVICE DETAILS,פרטי המכשיר,
@@ -2113,23 +2003,16 @@ ui_device_energy_79de3d8,,Device energy,אנרגיית המכשיר,
 ui_device_helpers_6a8b199,,Device & helpers,מכשיר ועוזרים,
 ui_device_name_79d7a15,,Device name,שם המכשיר,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,מעקב אחר מכשיר ומיקום מקודד גיאוגרפי,
-ui_devices_728190e,,devices,מכשירים,
 ui_devices_df485c8,,Devices,התקנים,
 ui_dialog_control_63e18cf,,Dialog control,בקרת דיאלוג,
-ui_direction_5a47d4d,,Direction —,כיוון -,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,השבת את אופטימיזציית הסוללה,
 ui_disarmed_aaa4d9e,,Disarmed,מנוטרל מנשק,
 ui_discovered_acbb9e0,,Discovered,התגלה,
 ui_dismiss_70afe9e,,Dismiss,לְפַטֵר,
-ui_display_574ff9b,,Display,לְהַצִיג,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","תצוגה, ישויות מקושרות ופריסה של דו-שיח",
-ui_display_mode_627bc30,,Display mode,מצב תצוגה,
-ui_display_order_5f1293a,,Display order,הצג סדר,
 ui_done_e9b450d,,Done,נַעֲשָׂה,
 ui_door_locked_4b46012,,Door\nLocked,דלת\nנעול,\n = line break
 ui_door_open_74899a4,,Door\nOpen,דלת\nפתוח,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),חיישן דלת (הופך את כרטיס הנעילה לאדום כאשר הוא פתוח),
-ui_door_sensors_a7bb309,,Door sensors,חיישני דלת,
 ui_double_tap_a268e89,,Double tap,הקש פעמיים,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,גרור אופקית על הלחצן המלא,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,גרור כדי לסדר מחדש. השתמש בלחצן העין כדי להסתיר פריט או לתזמן מתי הוא מופיע.,
@@ -2137,7 +2020,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,גרור כדי לקבוע את סדר הופעת הקלפים מתחת לבית בתצוגת האנרגיה.,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,גרור כדי להגדיר את סדר התרמוסטטים ויחידות AC שיופיעו בתצוגת האקלים.,
 ui_drying_7ea61a9,,Drying,יִבּוּשׁ,
-ui_e_e0184ad,,E,ה,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,כל קבוצה שולטת בחלק אחד של דף זה,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","כל בית שומר על כניסה משלו, לוח מחוונים, חיבור הודעות ורישום מיקום משלו",
 ui_edit_5301648,,Edit,לַעֲרוֹך,
@@ -2150,7 +2032,6 @@ ui_electricity_total_c81c63f,,Electricity Total,חשמל סך הכל,
 ui_elevation_a514da1,,Elevation,גוֹבַה,
 ui_empty_3159fe4,,Empty,רֵיק,
 ui_empty_bin_0cbe2d7,,Empty bin,פח ריק,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,סל ריק: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),פח ריק (חזרה אופציונלית),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,Empty iFrame - פתח את ההגדרות שלו במצב עריכה והזן כתובת אינטרנט.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,ווידג'ט סימון ריק - פתח את ההגדרות שלו במצב עריכה כדי לכתוב תוכן.,
@@ -2164,41 +2045,27 @@ ui_energy_437bcb1,,Energy,אנרגיה,
 ui_energy_cards_c84abda,,Energy Cards,כרטיסי אנרגיה,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,מוני אנרגיה מיובאים מלוח המחוונים האנרגיה של Home Assistant.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,כרטיסי מחסנית אנרגיה,
-ui_energyscene_374cbbb,,energyScene,סצנת אנרגיה,
 ui_enter_a_pin_4e6a960,,Enter a PIN,הזן PIN,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,הזן אובייקט JSON חוקי,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,הזן כתובת באופן ידני,
-ui_enter_code_ab45ae5,,Enter code,הזן קוד,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","הזן כתובת URL של HTTP, נתיב יחסי או מזהה WebRTC (לדוגמה, poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","הזן כתובת URL של HTTP, נתיב יחסי או נתיב WebRTC (לדוגמה, url: poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,הזן את אותו אובייקט נתונים שHome Assistant מציג ב-YAML. כאן נעשה שימוש ב-JSON כך שהערכים ישמרו על הסוג המדויק שלהם.,don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,ישויות · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),ישויות (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,ישויות,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","ישויות, מראה ואינטראקציות",
 ui_entities_f7638a2,,Entities,ישויות,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,ישויות שמאותתות על פעילות או מצבי בטיחות,
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","סמלי ישות זוהרים בעדינות, מסתובבים או דופקים כשהמכשיר פועל. רק מכשירים פעילים מפעילים הנפשה.",
 ui_entity_integrations_852a3e0,,Entity integrations,שילובי ישויות,
-ui_entity_name_9543eb8,,Entity name,שם הישות,
 ui_entity_picture_0569c68,,Entity picture,תמונת ישות,
 ui_entity_unavailable_3974ddb,,Entity unavailable,ישות לא זמינה,
-ui_event_ad8919a,,Event,מִקרֶה,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required","כל תרומה עוזרת, ואף פעם לא נדרש תשלום",
 ui_everyday_navigation_e2f1711,,Everyday navigation,ניווט יומיומי,
 ui_everyone_c756f6a,,Everyone,כֹּל אֶחָד,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,טקסט או מספר מדויקים שדווחו על ידי Home Assistant,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com או https://…,
 ui_existing_camera_5fb3653,,Existing Camera,מצלמה קיימת,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,צא ממצב הדגמה,
-ui_exit_full_screen_3d9afda,,Exit full screen,צא ממסך מלא,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","יציאה מסירה את בית הדוגמה וחוזרת למסך הפתיחה, שבו ניתן לחבר שרת Home Assistant אמיתי.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,משלוח צפוי,
 ui_expected_today_4af5600,,Expected today,צפוי היום,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,כתובת אתר חיצונית או כתובת URL Nabu Casa,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,שיתוף משפחה,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,הגדרות שיתוף המשפחה נשלטות על ידי מנהל מערכת Home Assistant. אתה יכול להשתמש בלוח מחוונים משותף איתך למטה.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,מְנִיפָה,
 ui_fan_modes_fbaa3df,,Fan & modes,מאוורר ומצבים,
 ui_fans_73d38db,,Fans,מעריצים,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,אחזר שוב ישויות אקלים מ-Home Assistant.,don't translate Home Assistant
@@ -2210,25 +2077,17 @@ ui_firmware_94fe490,,Firmware %1$s,קושחה %1$s,app fills in %1$s — keep th
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,חמש מחוות פשוטות הן כל מה שאתה צריך כדי לעקוף את HKI 7.,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,כרטיסייה מתוקנת,
 ui_floor_7db82f7,,Floor,קוֹמָה,
-ui_floor_assignment_288a740,,Floor assignment,הקצאת קומה,
 ui_floor_name_e9d98d6,,Floor name,שם קומה,
 ui_floor_settings_640cb8e,,Floor settings,הגדרות רצפה,
-ui_flowphase_101d9f0,,flowPhase,flowPhase,
 ui_flows_1242655,,Flows,זורם,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,קבוצות ממוקדות מאפשרות למצוא אפשרויות מתקדמות בקלות,
 ui_font_family_54a1848,,Font family,משפחת גופנים,
 ui_font_size_ef89fc7,,Font size · %1$s%%,גודל גופן · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,גופנים,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,כפה על קצב רענון גבוה,
-ui_forecast_528bc4b,,Forecast,תַחֲזִית,
 ui_forecast_entities_c950412,,Forecast entities,ישויות תחזית,
-ui_forget_selection_7864f34,,Forget selection,תשכח מבחירה,
-ui_forward_ba4e722,,Forward,קָדִימָה,
-ui_from_ad3b521,,From %1$s,מאת %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,מהמדינה,
 ui_full_changelog_ae838e7,,Full changelog,יומן שינויים מלא,
 ui_full_controls_68749a5,,Full controls,בקרות מלאות,
-ui_full_day_name_25ab7ee,,Full Day Name,שם יום מלא,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),כתובת URL מלאה או נתיב בשרת Home Assistant שלך (למשל /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,גַז,
 ui_generating_your_rooms_01654a1,,Generating your rooms,יצירת החדרים שלך,
@@ -2236,18 +2095,15 @@ ui_get_started_bd2cb05,,Get Started,התחל,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.","תן למכשיר אדים מאוורר / select / input_select כדי לשלוט במהירות שלו; האפשרויות שלו מחליפות את שבבי המצב של מכשיר האדים, והמצבים עוברים לסרגל הניווט של הדו-שיח.",
 ui_glow_6ae5a62,,glow,לַהַט,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,glowPulse,
 ui_good_61dedcf,,Good,טוֹב,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,הבנתי,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,הבנתי - בוא נחקור,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,גרף %1$s · %2$s חיישן%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,סגנון גרף,
 ui_graphs_7839947,,Graphs,גרפים,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,צפיפות רשת והצגת כפתורים,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","צפיפות רשת, רוחב וצורת אריח",
 ui_grid_phases_0a5eae5,,Grid & phases,רשת ופאזות,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s נורית קבוצה%2$s מושהית לשליטה ידנית.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,קבץ כרטיסים קשורים בחלק אחד,
 ui_guide_motion_579dcaf,,guide_motion,תנועה_מדריך,
 ui_guide_progress_6138614,,guide_progress,מדריך_התקדמות,
@@ -2256,7 +2112,6 @@ ui_h_0be1674,,%1$sh,%1$sh,app fills in %1$s — keep them
 ui_header_31341c6,,Header,כּוֹתֶרֶת,
 ui_header_appearance_40327c9,,Header appearance,הופעת כותרת,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),צבע כותרת מותאם אישית (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,גלולת כותרת,
 ui_header_text_7f71314,,Header text,טקסט כותרת,
 ui_header_text_f7593e7,,Header Text,טקסט כותרת,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,כתובת אתר או נתיב של טפט כותרת,
@@ -2269,12 +2124,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s מוסתר,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,מוּסתָר,
 ui_hidden_during_c0afbbc,,Hidden during,מוסתר במהלך,
 ui_hidden_rooms_f621ba4,,Hidden rooms,חדרים נסתרים,
-ui_hidden_items_advanced_title,,Hidden items (advanced),פריטים מוסתרים (מתקדם),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,רשימה מופרדת בפסיקים של מזהי ישויות לחצנים או מזהי תג/ווידג'ט להסתרה מאדם זה באופן ספציפי. מזהה כפתור הוא מזהה הישות שלו; המזהה של תג או ווידג'ט מוצג בהגדרות המראה שלו.,
 ui_hidden_views_3e16d85,,Hidden views,נופים נסתרים,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,הסתר תצוגות מסוימות או חדרים מאנשים ספציפיים כדי לשמור על לוח המחוונים שלהם פשוט. זוהי הסתרה ברמת UX - זה לא מגביל את מה שהם יכולים לעשות ב-Home Assistant עצמו.,don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,הסתר הודעת חיבור,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears","הסתר את התג הזה, או תזמן מתי הוא יופיע",
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears","הסתר כפתור זה, או תזמן מתי הוא יופיע",
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,מצב דיוק גבוה,
 ui_history_90ccd64,,History,הִיסטוֹרִיָה,
@@ -2295,24 +2147,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","כיצד הסמל הזה מונפש כשהמכשיר פעיל. ""אוטומטי"" עוקב אחר ההגדרה הגלובלית; השאר יעקפו אותו עבור הסמל הזה.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","כתובת URL של HTTP, נתיב יחסי או שם WebRTC (לדוגמה, url: poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,מכשירי אדים,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,מכשירי האדים נמצאים אוטומטית מתחום מכשיר האדים; הוסף כאן ישויות נוספות אם חסרות כאלה.,
 ui_humidifying_5d5f6c5,,Humidifying,לחות,
-ui_humidity_65adb9c,,Humidity,לַחוּת,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,מכשירי בקרת לחות,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),חיישן לחות (מתואר בפעילות),
 ui_icon_716f63b,,Icon,סמל,
 ui_icon_animation_5b1faae,,Icon animation,אנימציית אייקונים,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,אנימציות ואפקטים של אייקונים,
-ui_icon_eeaa97d,,Icon: %1$s,סמל: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,סמל ומשוב,
 ui_icons_edb8f6c,,Icons,אייקונים,
 ui_identity_7e5a975,,Identity,זֶהוּת,
 ui_identity_and_connection_bee53f8,,Identity and connection,זהות וחיבור,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","זהות, מצגת, אינדיקטורים ותחזוקה",
-ui_idle_cc1ebdd,,Idle,לְהִתְבַּטֵל,
 ui_image_50e19fd,,Image,תְמוּנָה,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","סגנון תמונה, גודל, צורה ורקע",
 ui_image_url_or_path_ddd8d74,,Image URL or path,כתובת האתר או הנתיב של התמונה,
@@ -2321,15 +2168,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.","ייבא ישויות שלא נערכו, או הסר את כל עריכות האבטחה וייבא מאפס.",
 ui_import_from_family_f9eb88d,,Import from family,ייבוא ממשפחה,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.","ייבא רק חדרים וישויות שלא נערכו, או הסר את כל החדרים והקומות הערוכים וייבא הכל מאפס.",
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","ייבא רק חדרים שלא נערכו, או בנה הכל מחדש. בנייה מחדש מסירה את כל החדרים והקומות הערוכים לפני ייבואם מאפס.",
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,ייבוא חיישנים עם סוללת_סיווג_מכשיר ויחידת_מדידה %.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.","ייבא הגדרות שלא נערכו, או הסר את כל עריכות האנרגיה וייבא מאפס.",
 ui_import_unedited_4a58143,,Import unedited,ייבוא ללא עריכה,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.","לא ניתן להסיר ערימות מיובאות במצב אוטומטי. הסתר את הערימה במקום זאת, או השתלט / עבר למצב ידני כדי למחוק אותה לצמיתות.",
 ui_importing_820599d,,Importing…,מייבא...,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,מייבא אזורים וישויות מ-Home Assistant...,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s נכנס · %2$s יוצא%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s נכנס · %2$s יוצא,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,PIN שגוי,
 ui_increase_5a7fecf,,Increase,לְהַגדִיל,
 ui_individual_water_usage_21dd78c,,Individual water usage,שימוש פרטני במים,
@@ -2340,20 +2184,15 @@ ui_instance_name_e98a2eb,,Instance name,שם מופע,
 ui_interactions_0b3583e,,Interactions,אינטראקציות,
 ui_internal_url_acab9b2,,Internal URL,כתובת אתר פנימית,
 ui_interval_seconds_eaeeb46,,Interval seconds,שניות מרווח,
-ui_is_c24d775,, is,הוא,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,עגול פינת פריט,
-ui_items_cabff0b,,%1$s items,%1$s פריטים,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.","שמור על עריכות קיימות, או הסר את כל עריכות הסוללה וייבא מאפס.",
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","שמור רק את הכותרת, גלולת הכותרת הימנית וכפתור החזרה כאשר לדף יש אחד.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,שומר על קשר אל Home Assistant לקבלת התראות מיידיות,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,שומר על זיהוי נוכחות ואוטומציות אזורים פועלות. אנדרואיד צריך להציג את 'אפשר כל הזמן'.,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,שומר את מיקום המכשיר שלך מעודכן ב-Home Assistant,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,"%1$s קמ""ש",app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,שפות ומסגרות המשמשות את אפליקציית Android,
 ui_last_backup_05509f8,,Last backup %1$s,גיבוי אחרון %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,%1$sh אחרונות,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,ריצה אחרונה %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,מַעֲרָך,
 ui_leave_a_tip_5f90f10,,Leave a tip,השאירו טיפ,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,השאר ריק כדי להשתמש בשם Home Assistant,don't translate Home Assistant
@@ -2372,13 +2211,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,קשר בקרת מהירות,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),בקרת מהירות מקושרת (אופציונלי),
 ui_live_65c821a,,Live,לִחיוֹת,
-ui_live_6990f01,,LIVE,לִחיוֹת,
-ui_live_indicators_11ef687,,Live indicators,אינדיקטורים חיים,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,חיישני כוח חיים מיובאים ממכשירי האנרגיה המוגדרים של Home Assistant.,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,טוען פעולות...,
-ui_loading_actions_877bfd9,,Loading actions...,טוען פעולות...,
 ui_loading_camera_50a8065,,Loading camera…,טוען מצלמה...,
-ui_loading_device_a3fda88,,Loading device...,טוען מכשיר...,
+ui_loading_device_a3fda88,,Loading device…,טוען מכשיר…,
 ui_local_file_576d5ac,,Local file,קובץ מקומי,
 ui_local_network_optional_42aba01,,Local network (optional),רשת מקומית (אופציונלי),
 ui_local_only_05ed059,,Local Only,מקומי בלבד,
@@ -2395,65 +2230,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),התנתק (שמור על תצורה),
 ui_low_a124947,,Low,נָמוּך,
 ui_low_ba7cae2,,%1$s low,%1$s נמוך,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s סוללות חלשות,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,נמוך - תכנן תחליף,
 ui_low_threshold_1ecfd8b,,Low threshold (%),סף נמוך (%),
-ui_lunar_phase_301b75e,,Lunar phase,שלב הירח,
 ui_mail_92379cb,,Mail,דוֹאַר,
 ui_maintenance_94de303,,Maintenance,תַחזוּקָה,
 ui_manage_items_d854c4b,,Manage items,נהל פריטים,
 ui_manage_order_411f2d9,,Manage order,ניהול סדר,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,מנוהל על ידי מנהל מערכת,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,תצורה ידנית: רק ישויות והתקנים נבחרים מוצגים.,
-ui_map_ab478f3,,Map,מַפָּה,
-ui_map_c5cc79f,,Map: %1$s,מפה: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),מצלמת מפה (לדיאלוג),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","מפה, חיישני מצב וקשרי בקרה",
 ui_map_unavailable_0ccd149,,Map unavailable,המפה לא זמינה,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,ישויות תואמות מתווספות אוטומטית לפי מחלקת מכשיר Home Assistant. הוסף כאן ישויות חסרות או מותאמות אישית.,don't translate Home Assistant
-ui_media_0c77aee,,Media,כְּלֵי תִקְשׁוֹרֶת,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,גלישה במדיה אינה זמינה עבור הנגן הזה.,
-ui_media_library_b9c5845,,Media library,ספריית מדיה,
-ui_media_players_a4b8cf2,,Media players,נגני מדיה,
 ui_media_players_ec25525,,Media Players,נגני מדיה,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","הודעות, בטיחות וניידות",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,הודעות שנשלחו למכשיר זה באמצעות\nשירות ההתראות של Home Assistant מופיע כאן.,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,מטאורולוגי · הקש או החלק,
 ui_meter_readings_a3c12c4,,Meter readings,קריאת מונים,
 ui_mixed_climate_5d22eb9,,Mixed climate,אקלים מעורב,
-ui_mm_ce9b88b,,%1$s mm,"%1$s מ""מ",app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM ד",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,מצב,
 ui_modes_6fc3ca8,,MODES,מצבים,
 ui_modes_79f5b22,,Modes,מצבים,
 ui_monitoring_a814345,,Monitoring,ניטור,
-ui_moon_846b902,,Moon,יָרֵחַ,
 ui_move_down_260ff8a,,Move down,לזוז למטה,
 ui_move_up_b4f57cd,,Move up,לזוז למעלה,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla Public License 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,ערכי אקלים מרובים ממוצעים. ערכי חיישן נפרדים ממוצעים רק כאשר לא נבחר מקור אקלים.,
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,נ,
 ui_name_709a232,,Name,שֵׁם,
 ui_name_a_z_257c1c4,,Name A-Z,שם א-ז,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,השם והסמל מוצגים מעל מיכל זה,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,השם והסמל מוצגים מעל קומה זו,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,שם וסמל בשימוש בכל האפליקציה,
-ui_name_optional_9c9f03a,,Name (optional),שם (אופציונלי),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","שם, כתובית וסמל ניווט",
 ui_name_this_device_4d603e2,,Name this device,תן שם למכשיר הזה,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","שם, רוחב וסמל",
 ui_name_z_a_daabfb6,,Name Z-A,שם Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync","אוטומציות מקוריות של Home Assistant, תמיד מסונכרנות",don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,סרגל ניווט,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,מסלולי רשת עבור %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ","מעולם לא נשלח למפתח או לצד שלישי כלשהו, ואתה יכול להפוך את זה",keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,מעולם לא הופעל,
 ui_new_dashboard_4d3c071,,New Dashboard,לוח מחוונים חדש,
 ui_new_floor_1389094,,New floor,קומה חדשה,
-ui_new_flow_d4cef94,,New flow,זרימה חדשה,
-ui_next_camera_14994be,,Next camera,המצלמה הבאה,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,אין חבילות או דואר פעילות.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,אין פעילות בתקופה זו,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,אין כרגע פרופילי תאורה אדפטיבית זמינים.,
@@ -2469,16 +2284,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,עדיין אין קלפים - פתח את הגדרות הערימה כדי לבחור קלפי אקלים.,
 ui_no_climate_data_37d45e0,,No climate data,אין נתוני אקלים,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,לא נמצאו מכשירי אקלים. תרמוסטטים ויחידות AC מ-Home Assistant מופיעים כאן באופן אוטומטי.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,אין אוספים ב-7 הימים הקרובים.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,אין תנאים - הזרימה הזו תמיד נמשכת,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.","עדיין לא שותפו איתך לוחות מחוונים. בקש ממנהל מערכת לשתף אחד, או בחר באפשרות אחרת למעלה.",
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,עדיין לא שותפו איתך לוחות מחוונים. בקש מאדמין לשתף אחד.,
 ui_no_data_d802d23,,No data,אין נתונים,
-ui_no_door_sensor_f6b60c8,,No door sensor,אין חיישן דלת,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,לא נמצאו חיישני אנרגיה.,
 ui_no_events_e339ba7,,No events,אין אירועים,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,לא נמצאו מעריצים. ישויות מעריצים מ-Home Assistant מופיעות כאן באופן אוטומטי.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,אין תחזית זמינה,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,עדיין אין גרפים - פתח את הגדרות הערימה כדי להוסיף גרפי חיישן.,
 ui_no_heading_162947f,,No heading,אין כותרת,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,אין תחזית שעתית זמינה,
@@ -2488,9 +2299,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,אין תמונ�
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,אין מצלמת מפה\nמוגדר,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,לא הוגדרה מצלמת מפה.\nהגדר בהגדרות הכפתורים.,\n = line break
 ui_no_matches_cd0af6c,,No matches,אין התאמות,
-ui_no_matching_automations_4489522,,No matching automations,אין אוטומציות תואמות,
 ui_no_media_players_found_1248a89,,No media players found.,לא נמצאו נגני מדיה.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,לא נמצאו אוטומציות מקוריות של Home Assistant,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,לא נמצאו משתמשים שאינם מנהלי מערכת ב-Home Assistant זה.,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,אין הודעות,
 ui_no_notifications_b08626f,,No notifications,אין הודעות,
@@ -2498,20 +2307,15 @@ ui_no_options_available_7a19b6d,,No options available,אין אפשרויות ז
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,אין ישויות אחרות במכשיר הזה.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,לא נמצאו משתמשים אחרים ב-Home Assistant זה.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,לא נבחרה חבילה,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,אין חבילות %1$s.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,לא מוגדרים חיישני פאזה בהגדרות אנרגיה.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,לא נמצאו חיישני כוח.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,עדיין לא נמצאו חיישני כוח במכשיר זה (או במכשירי המשנה שלו).,
-ui_no_profile_available_98d6e00,,No profile available,אין פרופיל זמין,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,לא נמצאו חיישני %1$s.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,לא נבחרו חיישנים - פתח את הגדרות הווידג'ט במצב עריכה.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.","עדיין לא נמצאו שרתים. ודא שאתה מחובר לאותו Wi-Fi, או הזן את הכתובת למטה.",
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,לא מקושרת בקרת מהירות,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),אין היסטוריית סטטוס (הפעל היסטוריית חבילות באפשרויות האינטגרציה),
 ui_no_stream_available_0535c4e,,No stream available,אין זרם זמין,
 ui_no_stream_available_6bfd14a,,No Stream Available,אין זרם זמין,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,אין מצבי אזעקה נתמכים שדווחו על ידי ישות זו,
-ui_no_target_f919b89,,No target,אין מטרה,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,אין חיישני תעריף מוגדרים בהגדרות אנרגיה.,
 ui_no_thanks_6d745b3,,No thanks,לא תודה,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,אין אוספים קרובים,
@@ -2528,9 +2332,7 @@ ui_none_selected_5798946,,None selected,אף אחד לא נבחר,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,ללא - טיימר עוקב רק אחרי זמן ההשלמה,
 ui_not_enough_data_cdb9d58,,Not enough data,אין מספיק נתונים,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,אין מספיק נתונים בתקופה זו,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,לא נטען על ידי Home Assistant,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,לא מוגדר,
-ui_nothing_here_7f42022,,Nothing here.,שום דבר כאן.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,שום דבר לא מוסתר,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,שום דבר עדיין לא משותף.,
 ui_nothing_removed_d67902f,,Nothing removed.,שום דבר לא הוסר.,
@@ -2540,14 +2342,12 @@ ui_notification_c18f8f2,,Notification,הוֹדָעָה,
 ui_notifications_753a22b,,Notifications,התראות,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,התראות מועברות דרך החיבור החי של האפליקציה בכל פעם שהיא פתוחה - שלח אותן מ-Home Assistant עם שירות ההתראות עבור מכשיר זה. החלק פנימה מהקצה השמאלי כדי לראות את ההיסטוריה.,don't translate Home Assistant
 ui_now_e3b8204,,Now,עַכשָׁיו,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s מתוך 3 מופעלים,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,%1$s%% מהבית,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,כבוי,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,כבוי בכל עת בהגדרות אנדרואיד.,
 ui_off_e3de5ab,,Off,כבוי,
 ui_ok_9ce3bd4,,OK,בְּסֵדֶר,
 ui_on_12469c7,,On - %1$s%%,פועל - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,עַל,
 ui_on_e0049a6,,On,עַל,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • מופעל,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,ברשתות Wi-Fi אלו האפליקציה מתחברת דרך כתובת האתר הפנימית; בכל מקום אחר הוא משתמש בכתובת ה-URL של השרת הראשי למעלה.,
@@ -2556,7 +2356,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,רק אחוז חיישנים המסווגים על ידי Home Assistant כסוללות מיובאים.,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,הצג רק ישויות סוללה+וכלול פרטי סוג סוללה,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","הצג רק ישויות סוללה+ וכלול סוג, כמות ופרטי סוללה קשורים.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,פתח את מסך מלא של המצלמה,
 ui_open_cf9b770,,Open,לִפְתוֹחַ,
 ui_open_history_for_graph_ae801d5,,Open history for graph,פתח היסטוריה עבור גרף,
 ui_open_link_d2de1a2,,Open link,פתח קישור,
@@ -2564,12 +2363,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,פתח את הרכיב ב- GitHub,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,פתח את החלונית הזו על ידי החלקה שמאלה מהקצה הימני העליון של כל כותרת עמוד.,
 ui_opening_dashboard_8e99930,,Opening dashboard…,פותח את לוח המחוונים...,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,הקשר אופציונלי המוצג על ידי כרטיס הנעילה,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,פקדים וחיישנים אופציונליים לדיאלוגים עשירים יותר,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,ביטול שם תצוגה וסמל אופציונלי,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,שדות אופציונליים הועברו אל Home Assistant,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above","תווית אופציונלית מוצגת כאשר ""שם"" מופעל למעלה",
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,שם וסמל אופציונלי עוקפים,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,שם וסמל אופציונליים המוצגים מעל מחסנית זו,
 ui_optional_premium_5ae8183,,Optional Premium,פרימיום אופציונלי,
@@ -2578,7 +2373,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","כותרת, רוחב וצורה נתמכת אופציונליים",
 ui_options_6bf5da9,,Options,אפשרויות,
 ui_organization_519255a,,Organization,אִרגוּן,
-ui_oscillate_3d3c9bd,,Oscillate,לְהִתְנַדְנֵד,
 ui_outside_cbbef8c,,OUTSIDE,בָּחוּץ,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","בחוץ לעולם לא מזוהה אוטומטית. או לקשר ישות מזג אוויר (היא בדרך כלל נושאת טמפרטורה, לחות ולחץ) או לבחור חיישנים חיצוניים בודדים למטה. הטמפרטורה מזינה את אריח החוץ ואת הקריאה החיצונית של הגיבור.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,ישות מזג אוויר חיצונית,
@@ -2589,13 +2383,9 @@ ui_page_name_c99f51a,,Page name,שם העמוד,
 ui_page_settings_0a44afc,,Page settings,הגדרות עמוד,
 ui_page_subtitle_8a04084,,Page subtitle,כתובית עמוד,
 ui_parcel_9ddaaee,,Parcel,חֲבִילָה,
-ui_parcels_16129ec,,Parcels,חבילות,
 ui_parental_controls_c4f61d0,,Parental controls,בקרת הורים,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","בקרת הורים, שיתוף לוח המחוונים והרשאות",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,בקרת הורים ושיתוף - צריך את הרכיב HKI 7 Cloud,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,הַפסָקָה,
-ui_pause_adaptation_821b33e,,Pause adaptation,השהה את ההסתגלות,
-ui_pending_timer_dbf15fa,,Pending timer,טיימר בהמתנה,
 ui_people_b37554f,,People,אֲנָשִׁים,
 ui_permission_needed_7c7a8e5,,Permission needed,צריך רשות,
 ui_permissions_d06d555,,Permissions,הרשאות,
@@ -2606,32 +2396,21 @@ ui_persons_order_9fe91dc,,Persons order,אנשים סדר,
 ui_phase_17619b8,,Phase %1$s,שלב %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,בחר מכשיר טביעת רגל פחמנית,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,בחר מכשיר למילוי אוטומטי של החיישנים למטה,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,בחר מכשיר מקור או כוונן תפקידים בודדים,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,בחר נקודת התחלה; הכל נשאר ניתן לעריכה,
 ui_pickup_b6da461,,Pickup: %1$s,איסוף: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,פִּין,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,מקם את החדר הזה בקבוצת הרצפה הנכונה,
-ui_placement_ab89d05,,Placement,מיקום,
 ui_playback_c8e3087,,Playback,השמעה,
 ui_player_e53407c,,Player,נַגָן,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,שחקנים מסוכמים לפי כותרת החדר והכרטיס,
-ui_please_wait_5afeca7,,Please wait…,אנא המתן...,
 ui_position_d0b0314,,POSITION,מַצָב,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),מיקוד (אופציונלי),
 ui_power_c2b6b52,,POWER,כּוֹחַ,
 ui_power_overview_a204dd7,,Power overview,סקירת כוח,
 ui_power_per_phase_1f38fb0,,Power per phase,כוח לכל שלב,
-ui_precipitation_60d5e73,,Precipitation,מִשׁקָע,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","חבילות אייקונים פרימיום, אייקונים ויצירות אמנות מונפשות, ערכות נושא מובחרות, שירותי זכאות וכל מודולי פרימיום מסומנים בנפרד אינם מכוסים על ידי MPL-2.0. הם נשארים קנייניים ומורשים לשימוש אישי באמצעות זכאות פרימיום תקפה.",
-ui_presets_6891289,,PRESETS,הגדרות קבועות מראש,
-ui_presets_e709e76,,Presets,הגדרות קבועות מראש,
 ui_press_ea683ad,,Press,לִלְחוֹץ,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","מונע מאנדרואיד לעכב עדכוני סוללה, טעינה ונוכחות בזמן שהמכשיר לא פעיל.",
-ui_previous_camera_5014da7,,Previous camera,מצלמה קודמת,
 ui_produced_5028c07,,Produced %1$s,הופק %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,סקירת ייצור,
 ui_profile_ff4fc02,,Profile,פּרוֹפִיל,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,מתגי פרופיל משפיעים על כל אור המוקצה ל-%1$s.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,פרופילים,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","מידע על הפרויקט, רישוי ותמיכה בקהילה",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,פרסם אחד ממרכזי המחוונים שלך למשפחה שלך. הנמענים מייבאים אותו מהגדרות › לוח מחוונים ויכולים למשוך עדכונים מאוחר יותר. הגדר מה הם עשויים לשנות תחת הרשאות.,
@@ -2643,10 +2422,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,דחף את השינויים
 ui_pushing_3c52088,,Pushing…,דוחף...,
 ui_quick_actions_e47e804,,Quick actions,פעולות מהירות,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,תנועה_מהירה,
-ui_rain_0a858c9,,Rain,גֶשֶׁם,
 ui_rain_map_7c1862a,,Rain map,מפת גשם,
 ui_rain_map_image_url_0c47012,,Rain map image URL,כתובת האתר של תמונת מפת הגשם,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),כתובת אתר של מפת גשם (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,ייבא מחדש סוללות,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,ייבא מחדש סוללות,
 ui_re_import_climate_3ed098c,,Re-import climate,יבוא אקלים מחדש,
@@ -2657,11 +2434,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,ייבא מחדש חדרים,
 ui_re_import_rooms_b49077d,,Re-import Rooms,ייבא מחדש חדרים,
 ui_re_import_security_411e76d,,Re-import Security,ייבא מחדש אבטחה,
 ui_re_import_security_fcf0ad8,,Re-import security,ייבא מחדש אבטחה,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,אוטומציה לקריאה בלבד Home Assistant,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,קרא את ה-MPL 2.0 המלא,
 ui_ready_20c7c55,,Ready,מוּכָן,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,קבל התראות Home Assistant והתראות ניתנות לפעולה במכשיר זה.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,מתכונים יוצרים אוטומציות רגילות של Home Assistant. אתה יכול להמשיך לערוך אותם ב-HKI7 או ב-Home Assistant.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,מוּמלָץ,
 ui_recording_09b5b61,,Recording · ,הקלטה ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,לְרַעֲנֵן,
@@ -2693,8 +2468,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,חוזר כל שבוע - רק יום השבוע והשעה משמשים.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","חוזר כל שנה - מתעלמים מהשנה, כך למשל. 24-26 בדצמבר חוזר בכל חג המולד.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,דרוש מחווה נוספת או PIN לפני הפעלת הפעולות,
-ui_required_9100e2e,, (required),(דָרוּשׁ),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,מצב נדרש,
 ui_reset_44c57ab,,Reset,אִתחוּל,
 ui_reset_everything_2d6cd07,,Reset Everything,אפס הכל,
 ui_restart_b134bd5,,Restart,הפעל מחדש,
@@ -2705,13 +2478,9 @@ ui_restore_3cbe6d6,,Restore,לְשַׁחְזֵר,
 ui_restore_backup_a65eaa8,,Restore backup,שחזר גיבוי,
 ui_restore_from_cloud_52b6663,,Restore from cloud,שחזר מענן,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,שחזר מHome Assistant,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,המשך הסתגלות,
-ui_resume_b3bd0b5,,Resume,קוֹרוֹת חַיִים,
 ui_reverse_57f9933,,Reverse,לַהֲפוֹך,
 ui_right_954daa8,,Right,יָמִינָה,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,צד ימין עולה על גדותיו שמאלה,
-ui_room_areas_584c8ee,,Room areas,אזורי חדרים,
-ui_room_climate_c57811d,,Room climate,אקלים בחדר,
 ui_room_name_8605e33,,Room name,שם החדר,
 ui_room_scale_6602c22,,room-scale,בקנה מידה חדר,
 ui_rooms_3a28d6f,,Rooms,חדרים,
@@ -2720,23 +2489,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,רוֹטַציָה,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","עגולות של כפתורים, קלפים ווידג'טים",
 ui_run_b1b3926,,Run,לָרוּץ,
-ui_run_mode_12ce660,,Run mode,מצב הפעלה,
 ui_running_state_entity_3c8ffde,,Running-state entity,ישות מדינה פועלת,
-ui_s_02aa629,,S,ס,
-ui_s_are_81c69ca,,s are,s הם,
 ui_s_refresh_10a9b0b,,%1$ss refresh,רענון של %1$s,app fills in %1$s — keep them
 ui_save_efc007a,,Save,לְהַצִיל,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,שמור ב-Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,שמור רשת מקומית,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,שמור או שחזר את תצורת לוח המחוונים,
 ui_save_profile_f597c0e,,Save profile,שמור פרופיל,
 ui_save_remote_access_05740bc,,Save Remote Access,שמור גישה מרחוק,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,נשמר ישירות באוטומציה המקורית,
 ui_saving_56a2285,,Saving…,חִסָכוֹן…,
 ui_scanning_36c4a06,,Scanning…,סורק...,
 ui_scheduled_1cd1bda,,Scheduled,מתוזמן,
-ui_search_actions_9313854,,Search actions,פעולות חיפוש,
-ui_search_automations_9172ba9,,Search automations,אוטומציות חיפוש,
 ui_search_batteries_a63e58b,,Search batteries,חפש סוללות,
 ui_search_bce0641,,Search,לְחַפֵּשׂ,
 ui_search_by_name_28abc03,,Search by name,חפש לפי שם,
@@ -2747,19 +2509,9 @@ ui_search_filters_3d10e32,,Search & filters,חיפוש ומסננים,
 ui_search_sort_9fe6cb4,,Search & sort,חפש ומיון,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,חפש בספריית הסמלים של עיצוב חומרי,
 ui_search_widgets_9525879,,Search widgets,חיפוש ווידג'טים,
-ui_season_62255f5,,Season,עוֹנָה,
-ui_season_card_flip_6683142,,season-card-flip,עונת-כרטיס-היפוך,
 ui_secondary_line_ca81690,,Secondary line,קו משני,
 ui_seconds_5fb1db5,,Seconds,שניות,
-ui_securitydoor_929c4fc,,securityDoor,דלת אבטחה,
-ui_securitygarage_499e9f7,,securityGarage,אבטחה מוסך,
-ui_securitygate_0743480,,securityGate,securityGate,
-ui_securityhouse_08bd121,,securityHouse,בית הביטחון,
-ui_securityphase_f4739f6,,securityPhase,שלב האבטחה,
-ui_securitypulse_5340cf8,,securityPulse,securityPulse,
-ui_securitywindow_4619bf3,,securityWindow,חלון אבטחה,
 ui_select_0fc8ec5,,Select %1$s,בחר %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,בחר מצב כדי להמשיך,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,בחר אפקט כדי להפעיל אותו,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,בחר התקן מהפך בהגדרות אנרגיה ← שמש כדי לרשום את הממירים שלו כאן.,
 ui_select_an_option_08d7aa3,,Select an option,בחר אפשרות,
@@ -2775,24 +2527,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,בחר חיישן דלת,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,בחר בקרת סל ריקון,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,בחר כרטיס אנרגיה,
 ui_select_entities_affed45,,Select Entities,בחר ישויות,
-ui_select_entity_4b3713e,,Select Entity,בחר ישות,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,בחר ישויות תחזית,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,בחר חיישן לחות,
 ui_select_map_camera_d5ae262,,Select Map Camera,בחר מצלמת מפה,
 ui_select_media_player_73f4f5b,,Select Media Player,בחר נגן מדיה,
-ui_select_media_players_e0da90e,,Select Media Players,בחר נגני מדיה,
-ui_select_outside_3593063,,Select outside %1$s,בחר מחוץ ל-%1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,בחר ישות במצב פועל,
 ui_select_sensor_2564e1a,,Select Sensor,בחר חיישן,
 ui_select_sensors_5141d75,,Select Sensors,בחר חיישנים,
 ui_select_speed_control_20f7efa,,Select speed control,בחר בקרת מהירות,
-ui_select_target_entity_654e6ac,,Select Target Entity,בחר ישות יעד,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,בחר חיישן טמפרטורה,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,בחר את לוחות האזעקה המסוכמים בגלולה זו,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","בחר כדי לזהות אוטומטית מפה, סוללה ופקדים",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,בחר למילוי אוטומטי של ישויות מסייעות למטה,
 ui_select_vacuum_4663021,,Select Vacuum,בחר ואקום,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,בחר ישות ואקום,
 ui_select_vacuums_7c2d22a,,Select Vacuums,בחר שואבי אבק,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,בחר חיישני פסולת,
 ui_select_water_level_562845a,,Select Water Level,בחר מפלס מים,
@@ -2800,9 +2546,7 @@ ui_select_weather_2357e9d,,Select Weather,בחר מזג אוויר,
 ui_select_weather_entity_d489986,,Select Weather Entity,בחר ישות מזג אוויר,
 ui_select_week_calendar_640f382,,Select Week Calendar,בחר יומן שבוע,
 ui_selected_61ed328,,%1$s selected,%1$s נבחר,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · נבחר,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,%1$s נבחר עבור כרטיס זה,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s חיישן%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,חיישן,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,גרפי חיישן,
 ui_sensor_picture_c3a0ed2,,Sensor picture,תמונת חיישן,
@@ -2813,7 +2557,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,תוכן מ�
 ui_server_url_1d5d1ef,,Server URL,כתובת האתר של השרת,
 ui_services_data_7864c0a,,Services & data,שירותים ונתונים,
 ui_session_f7f1997,,Session,מוֹשָׁב,
-ui_set_448ab73,,Set,מַעֲרֶכֶת,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,הגדר כתובת אתר של תמונת מפת גשם בהגדרות של ווידג'ט זה,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,הגדר את סגנון הבקרה עבור כל תרמוסטט בדף האקלים הזה. ווידג'טים לאקלים עצמאיים שומרים על הגדרות פריסה משלהם.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","הגדר מה כל אדם יכול לעשות - לכל משתמש, כמו התצוגות הנסתרות למעלה. אלה חלים כאשר הם משתמשים במרכז מחוונים ששיתפת.",
@@ -2822,15 +2565,12 @@ ui_setup_changed_b184bf0,,Setup changed,ההגדרה השתנתה,
 ui_setup_progress_1a8adef,,Setup progress,התקדמות ההגדרה,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,צורה ורוחב על לוח המחוונים,
 ui_shape_ea5c1a2,,Shape,צוּרָה,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","צורה, מידע גלוי והתנהגות אייקונים",
 ui_share_09ca55c,,Share,לַחֲלוֹק,
 ui_share_b300e5f,,"Share ""%1$s""","שתף את ""%1$s""",app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,שתף לוחות מחוונים,
 ui_shared_dashboard_86876c0,,Shared dashboard,לוח מחוונים משותף,
 ui_shared_with_me_f40ca84,,Shared with me,שיתף אותי,
 ui_sharing_ad00590,,Sharing…,משתף...,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","הצג טיימר יורד כאשר הערך הוא זמן סיום (למשל זמן סיום של מכונת כביסה/מייבש). פעיל תוך כדי ספירה, כבוי באפס.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),"הצג כרטיס מכ""ם חי/מפת גשם - ישות מצלמה או דף אינטרנט מוטבע (iframe)",
 ui_show_activity_badge_f5d56bb,,Show activity badge,הצג תג פעילות,
 ui_show_badge_bar_827499b,,Show badge bar,הצג את סרגל התגים,
 ui_show_flows_button_9e888be,,Show flows button,כפתור הצג זרימות,
@@ -2840,24 +2580,20 @@ ui_show_in_header_43f0dfd,,Show in header,הצג בכותרת,
 ui_show_persons_c4e81a0,,Show persons,הצג אנשים,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,הצג את כפתור האוטומציות (זרימות).,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead","הצג את מצב הישות, או אחת מהתכונות שלה במקום זאת",
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.","הצג את מצב הישות, או אחת מהתכונות שלה במקום זאת.",
 ui_show_the_global_search_button_0517d8b,,Show the global search button,הצג את לחצן החיפוש הגלובלי,
 ui_show_widget_name_5ad7fc9,,Show widget name,הצג את שם הווידג'ט,
 ui_shown_b1015a1,,%1$s shown,%1$s מוצג,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","מציג סמל התואם לסוג הפסולת (GFT, PMD, נייר, ...).",
-ui_side_split_alignment_b9c5399,,Side (split alignment),צד (יישור מפוצל),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,צא בבטחה או אפס את ההתקנה הזו,
 ui_signing_you_in_10d0636,,Signing you in…,מכניס אותך לחשבון...,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","גודל, צורה ויצירות אמנות",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","גודל, צורה ורקע",
-ui_snapshot_b08ae37,,Snapshot,תמונת מצב,
 ui_solar_0e26539,,Solar,סוֹלָרִי,
 ui_solar_noon_599372c,,Solar noon %1$s,צהריים סולארית %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,מיין: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,התנהגות רענון מקור וכרטיס,
 ui_source_device_4ddad2a,,Source device,מכשיר מקור,
 ui_span_badges_58c73f2,,Span badges,תגי טווח,
-ui_speed_265ffc5,,SPEED,מְהִירוּת,
 ui_speed_control_89a2786,,Speed control,בקרת מהירות,
 ui_spin_a801301,,spin,לְסוֹבֵב,
 ui_square_82810cb,,Square,מְרוּבָּע,
@@ -2871,12 +2607,9 @@ ui_stacks_249f056,,Stacks,ערימות,
 ui_standard_2dfa660,,Standard,תֶקֶן,
 ui_start_24758a5,,Start: %1$s,התחלה: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,התחל ריק,
-ui_start_empty_888db50,,Start Empty,התחל ריק,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,להתחיל לוח מחוונים חדש?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step","התחל עם מתכון שימושי, ולאחר מכן התאם כל שלב",
 ui_state_a725020,,State,מְדִינָה,
 ui_state_bef84bb,,STATE,מְדִינָה,
-ui_state_text_6749c0a,,State text,טקסט מדינה,
 ui_stream_df06386,,Stream,זֶרֶם,
 ui_style_99a0efc,,Style,סִגְנוֹן,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,נתוני זריחה ושקיעה אינם זמינים,
@@ -2887,35 +2620,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,תמיכה �
 ui_support_via_paypal_7184a5d,,Support via PayPal,תמיכה באמצעות PayPal,
 ui_support_without_premium_0a4aebd,,Support without Premium,תמיכה ללא פרימיום,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","תומך ב-# כותרות, רשימות, > מרכאות, קוד ```, **בולט**, *מודגש*, `קוד`, ~~strike~~ ו-[קישורים](https://...).",
-ui_swing_65d8d45,,Swing,נַדְנֵדָה,
-ui_swing_horizontal_c166cda,,Swing (horizontal),נדנדה (אופקי),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,החלק שמאלה מהקצה הימני העליון של כותרת עמוד כדי להחליף בית בכל עת.,
 ui_switch_b02cbd9,,SWITCH,מֶתֶג,
 ui_switch_home_e6ceda2,,Switch home,תחליף בית,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,ערכת נושא כהה של המערכת,
 ui_system_light_theme_5bc7623,,System Light Theme,ערכת נושא האור של המערכת,
 ui_systems_idle_584a6f0,,Systems idle,מערכות סרק,
-ui_t_c2c53d6,,T,ט,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,כרטיסיות ופקדי מדיה מוצגים בכל האפליקציה,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,הקש כאן או השתמש בלחצן + כאשר מצב העריכה פעיל כדי להוסיף ווידג'טים לערימה הזו.,
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,הקש כאן או השתמש בלחצן + כאשר מצב העריכה פעיל כדי להוסיף ישויות למחסנית זו.,
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","הקשה, החזק ופעולות מהירות תיבת דו-שיח",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,הקש על שתף כדי לפרסם או לעדכן,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,הקש על + כדי להוסיף כרטיס מזג אוויר,
 ui_tap_to_load_0c49cab,,Tap to load,הקש כדי לטעון,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,הקש על X כדי לשחזר ישות לדף הסוללה.,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),TARGET (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,יַעַד,
-ui_target_entity_optional_cdb68af,,Target entity (optional),ישות יעד (אופציונלי),
 ui_target_f762108,,TARGET,יַעַד,
 ui_technology_d018b08,,Technology,טֶכנוֹלוֹגִיָה,
-ui_temperature_0a9062a,,Temperature,טֶמפֶּרָטוּרָה,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,מקורות טמפרטורה ולחות לחדר,
 ui_temperature_cc6906a,,TEMPERATURE,טֶמפֶּרָטוּרָה,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),חיישן טמפרטורה (מתואר בפעילות),
 ui_text_c3328c3,,Text,טֶקסט,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","גודל טקסט, נועזות ומשפחת גופנים",
-ui_that_profile_35adbf0,,that profile,הפרופיל הזה,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","האפקט המשמש כאשר אנימציה של כפתור מוגדרת ל""אוטומטי"". אתה עדיין יכול לעקוף כל כפתור בודד.",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.","התאריכים המדויקים שאתה בוחר. השאר גבול בתור ""כל"" עבור טווח פתוח.",
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,הכותרת המוצגת בין חלקי לוח המחוונים,
@@ -2925,27 +2649,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,ליבת הקהילה בקוד פתוח נשארת שמישה ללא Premium. רכישות פרימיום מממנות תוכן ויזואלי נוסף והמשך פיתוח; הם אינם מסירים את החירויות המוענקות לקבצים המכוסים ב-MPL.,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","הדף מתחיל ריק עם הגדרות כותרת ועמוד משלו, תוך שמירה על קטלוג הווידג'טים של הבית.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,השועל החום המהיר קופץ מעל הכלב העצלן - 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.","כותרת החדר והכרטיס מציגים מדיה של שחקן בודד, או ספירת שחקנים פעילים כאשר נבחרים מספר שחקנים.",
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,הטקסט המוצג בלוח המחוונים,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,דף האינטרנט המוצג בכרטיס זה,
 ui_theme_a797e30,,Theme,נוֹשֵׂא,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,ערכת נושא וסרגל ניווט,
 ui_thermostat_dial_e6af91b,,Thermostat dial,חוגת תרמוסטט,
 ui_thermostats_601da0c,,Thermostats,תרמוסטטים,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,תרמוסטטים ו-AC,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.","אלה מאוחסנים בענן. ייבא אחד כדי לערוך או לשתף אותו מחדש, או למחוק אותו כדי להסיר אותו מכולם. גם העריכות שלך נדחפות אוטומטית בעת פתיחת האפליקציה.",
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,קישורים אלו נפתחים בדפדפן שלך. טיפים אינם פותחים את תכונות הפרימיום ואינם יוצרים חובה לספק תמיכה אישית.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,הרשאות אלו הן אופציונליות וניתן לשנות אותן מאוחר יותר בהגדרות אנדרואיד.,
 ui_thin_100_9e7a443,,Thin (-100),דק (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),דק יותר (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,פעולה זו אינה משתמשת ביעד ישות.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,לפעולה זו אין יעד חובה או שדות נוספים.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","אוטומציה זו מנוהלת מחוץ לממשק המשתמש של Home Assistant (בדרך כלל YAML). HKI7 יכול להציג אותו, אך לא יחליף אותו.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,כרטיס זה משתמש בישויות משלו,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,לוח המחוונים הזה נוצר כעת מHome Assistant. אתה יכול לערוך חדרים ברגע שהייבוא החד-פעמי מסתיים.,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,הישות הזו,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,לישות הזו אין תכונות להראות.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,נורית זו מושהית לשליטה ידנית.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,שם זה משמש כאשר המכשיר נרשם עם Home Assistant.,don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,פעולה זו מסירה לצמיתות את לוח המחוונים ואת תצורת החדר והדף שלו.,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,פעולה זו מסירה את כל ישויות הסוללה המיובאות מתצוגה זו.,
@@ -2954,21 +2670,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,פעולה זו תסיר את כל החדרים והקומות המיובאים מהנוף הזה.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,פעולה זו מסירה את כל ישויות האבטחה המיובאות מתצוגה זו.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","פעולה זו מסירה את פרטי הכניסה שלו, את פרטי הרישום לאפליקציה לנייד ואת לוחות המחוונים של HKI מהמכשיר הזה. שרת Home Assistant עצמו אינו משתנה.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,פעולה זו מסירה את האוטומציה המקורית מ-Home Assistant. לא ניתן לבטל זאת מ-HKI7.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,זה מסיר את לוח המחוונים המשותף מהענן עבור כולם. אנשים שמשתמשים בו כרגע חוזרים ללוח מחוונים שנוצר אוטומטית. לא נוגעים בעותקים המקומיים שלהם עד שהם פותחים את האפליקציה בפעם הבאה.,
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","טופס קוד מקור זה כפוף לתנאי הרישיון הציבורי של Mozilla, v. 2.0. אם עותק של ה-MPL לא הופץ עם קובץ זה, תוכל להשיג אחד בכתובת mozilla.org/MPL/2.0/.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,בערימה הזו אין פריטים.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","זה נוסע עם לוח המחוונים, כך שגיבויי ענן ושיתוף משפחתי שומרים על זה.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,אָרִיחַ,
 ui_tilt_aceae6f,,TILT,לְהַטוֹת,
-ui_time_6c82e6d,,Time,זְמַן,
 ui_time_range_9257117,,Time Range,טווח זמן,
 ui_title_768e0c1,,Title,כּוֹתֶרֶת,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","כותרת, התנהגות כיווץ ורוחב לוח המחוונים",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","כותרת, התנהגות כיווץ ורוחב",
 ui_title_optional_932fc13,,Title (optional),כותרת (אופציונלי),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","כותרת, רוחב וסמל",
-ui_to_state_2a995a1,,To state,להצהיר,
 ui_today_24345a1,,Today,הַיוֹם,
 ui_tomorrow_1948bf2,,Tomorrow,מָחָר,
 ui_top_consumers_0199dbf,,Top consumers,צרכנים מובילים,
@@ -2991,13 +2704,11 @@ ui_unlock_button_ad521c4,,Unlock button,כפתור ביטול נעילה,
 ui_unlock_method_dff380e,,Unlock method,שיטת ביטול הנעילה,
 ui_unlocked_b3da702,,Unlocked,לא נעול,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,רקע ללא הגבלה,
-ui_untitled_621521f,,Untitled,ללא כותרת,
 ui_untitled_event_ef8d264,,Untitled event,אירוע ללא כותרת,
 ui_upcoming_523baab,,Upcoming,בקרוב,
 ui_update_fb91e24,,Update,לְעַדְכֵּן,
 ui_update_location_now_d338c2c,,Update Location Now,עדכן מיקום עכשיו,
 ui_updated_62d2331,,Updated %1$s,עודכן %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),כתובת אתר (https://...),
 ui_usage_overview_fc2eefc,,Usage overview,סקירת שימוש,
 ui_use_1d4d43c,,Use,לְהִשְׁתַמֵשׁ,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,השתמש בלוח מחוונים שמנהל שיתף איתך.,
@@ -3012,7 +2723,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,שימוש בישויות של תצוגת האנרגיה,
 ui_vacuum_5fe15df,,Vacuum,לִשְׁאוֹב,
 ui_vacuum_device_3deae52,,Vacuum device,מכשיר ואקום,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,גופי ואקום,
 ui_vacuum_map_8236541,,Vacuum map,מפת ואקום,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,מחסנית ואקום,
 ui_vertical_slider_e09cef1,,Vertical slider,מחוון אנכי,
@@ -3023,23 +2733,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,גלוי במהלך,
 ui_visible_persons_4b7ae6c,,Visible persons,אנשים גלויים,
 ui_visual_style_bc567f3,,Visual style,סגנון ויזואלי,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,מחכה לHome Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,טפט וצבע מותאם אישית אופציונלי,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,טפט וצבע מותאם אישית אופציונלי,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,כתובת אתר או נתיב של טפט,
 ui_waste_collection_7cdf205,,Waste Collection,איסוף פסולת,
 ui_waste_sensors_8bfd3ec,,Waste sensors,חיישני פסולת,
 ui_watch_d91ebf5,,Watch,לִצְפּוֹת,
-ui_water_5480538,,Water: %1$s,מים: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,מַיִם,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),מפלס מים (חזרה אופציונלית),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,מדי מים מיובאים מלוח המחוונים האנרגיה של Home Assistant.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,תחילה נבדוק את הרשת הביתית שלך; אתה יכול גם להזין כתובת,
 ui_weather_284af3e,,Weather,מֶזֶג אֲוִיר,
 ui_weather_card_0c6594c,,Weather Card,כרטיס מזג אוויר,
-ui_weather_details_bc94175,,Weather details,פרטי מזג האוויר,
-ui_weather_entities_0a2c547,,Weather entities,גופי מזג אוויר,
 ui_weather_entity_402cbd9,,Weather entity,ישות מזג אוויר,
 ui_weather_source_778baeb,,Weather source,מקור מזג האוויר,
 ui_weather_stack_4d4f763,,Weather Stack,מחסנית מזג האוויר,
@@ -3051,13 +2754,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,מה זה עושה,
 ui_what_s_new_4d8dc5f,,What's new,מה חדש,
 ui_when_769bb19,,When,כַּאֲשֵׁר,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,מתי · ואם · אז,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","בעת דיווח על בעיה, כלול את גרסת האנדרואיד שלך, גרסת Home Assistant, הישות או השילוב המושפעים, ושלבים ברורים לשחזורם. הסרת כתובות URL פרטיות, אסימונים, שמות ונתוני מיקום תחילה עוזרת לשמור על בטיחות התמיכה.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","כאשר הערך הוא זמן סיום (למשל זמן סיום של מכונת כביסה/מייבש), הצג טיימר יורד. הכפתור קורא פעיל תוך כדי ספירה ונכבה באפס.",
 ui_widget_height_b26de24,,Widget height,גובה יישומון,
 ui_widget_name_55e5340,,Widget name,שם ווידג'ט,
 ui_widget_presentation_a3a8cdc,,Widget presentation,מצגת ווידג'ט,
-ui_widget_width_1d89599,,Widget width,רוחב יישומון,
 ui_width_a58ddf5,,Width,רוֹחַב,
 ui_width_and_height_6ed6746,,Width and height,רוחב וגובה,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,סמל רוחב ואופציונלי,
@@ -3105,7 +2806,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","אינטגרצי
 homelab_sources_title,,Sources,מקורות,
 homelab_sources_subtitle,,Integrations this card reads,אינטגרציות הכרטיס הזה קורא,
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,כל מה שנמצא מוצג. כבה שילוב כדי להשאיר אותו מחוץ לכרטיס הזה.,
-homelab_source_found,,%1$d found,%1$d נמצא,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,לא מותקן,
 homelab_downloads_title,,Downloads,הורדות,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent ושידור: מהירויות, תור והשהייה",
@@ -3123,6 +2823,33 @@ homelab_sab_warnings,,SABnzbd has warnings,ל-SABnzbd יש אזהרות,
 homelab_tab_clients,,Clients,לקוחות,
 homelab_tab_queue,,Queue,תוֹר,
 homelab_queue_empty,,Nothing in the queue,שום דבר בתור,
+homelab_tab_history,,History,הִיסטוֹרִיָה,
+homelab_history_empty,,Nothing has finished yet,שום דבר עדיין לא הסתיים,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,חבר את SABnzbd ישירות לרשימה של NZB סיים כאן,
+homelab_calibre_web_title,,Calibre-Web,קליבר-ווב,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","ספריית ה-Calibre-Web שלך: ספרים חדשים, אקראיים ובעלי דירוג גבוה, חיפוש והורדות",
+homelab_requires_calibre_web,,Connect Calibre-Web first,חבר קודם את Calibre-Web,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","ספרים, חיפוש והורדות מספריית Calibre-Web שלך",
+settings_title_calibre_web,,Calibre-Web,קליבר-ווב,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,כתובת ה-Calibre-Web שלך והכניסה של חשבון שיכול לגלוש ולהוריד ספרים.,
+calibre_web_settings_key,,Username:password,שם משתמש:סיסמה,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.","שם המשתמש והסיסמה של החשבון, מופרדים באמצעות נקודתיים. מאוחסן בטלפון זה בלבד.",
+calibre_web_tab_new,,New,חָדָשׁ,
+calibre_web_tab_random,,Random,אַקרַאִי,
+calibre_web_tab_top,,Top rated,בדירוג הגבוה ביותר,
+calibre_web_tab_popular,,Popular,פּוֹפּוּלָרִי,
+calibre_web_search_hint,,Search your library,חפש בספרייה שלך,
+calibre_web_empty,,No books here yet,אין כאן עדיין ספרים,
+calibre_web_download,,Download,הורד,
+calibre_web_download_started,,Downloading %1$s,מוריד את %1$s,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,גם ב-OpenBooks,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,חפש ב-OpenBooks כותר שאינו בספרייה,
+calibre_web_openbooks_search,,Search OpenBooks,חפש ב-OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,מתחבר ל-OpenBooks...,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s נשמר,app fills in %1$s — keep them
+calibre_web_card_books,,books,ספרים,
+calibre_web_demo_download,,Demo mode: books are not downloaded,מצב הדגמה: לא מורידים ספרים,
+calibre_web_page_settings,,Calibre-Web page settings,הגדרות דף אינטרנט בקליבר,
 homelab_alt_speed,,Alternative speed limits,מגבלות מהירות חלופיות,
 homelab_alt_speed_hint,,The slower limits set in the client,הגבולות האיטיים יותר שנקבעו בלקוח,
 homelab_speed_limit,,Speed limit,הַגבָּלַת מְהִירוּת,
@@ -3138,14 +2865,9 @@ homelab_media_title,,Upcoming Media,התקשורת הקרובה,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonar ו-Radarr מהדורות ומה Plex הוסיפה לאחרונה,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","לא נמצאו Sonar, Radarr או Plex ב-Home Assistant",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,שום דבר לא יקרה בשבועיים הקרובים,
-homelab_media_recent,,Recently added,נוספה לאחרונה,
 homelab_media_recent_none,,Nothing added recently,שום דבר לא נוסף לאחרונה,
 homelab_media_downloaded,,Downloaded,הורד,
 homelab_media_this_week,,This week: %1$d,השבוע: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,צופה עכשיו: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,בקרוב,
-homelab_media_tab_recent,,Recent,לאחרונה,
-homelab_media_tab_playing,,Now playing,עכשיו משחק,
 homelab_adguard_title,,AdGuard Home,דף הבית של AdGuard,
 homelab_adguard_description,,"Blocked queries, protection and filters","שאילתות חסומות, הגנה ומסננים",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,AdGuard Home לא נמצא ב-Home Assistant,don't translate Home Assistant
@@ -3275,8 +2997,6 @@ unifi_wlan_regenerate,,New password,סיסמה חדשה,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,כל מכשיר ב-%1$s יצטרך להצטרף שוב עם הסיסמה החדשה.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","חיפוש שם, IP או MAC",
 unifi_clients_none,,No clients match,אין לקוחות תואמים,
-unifi_clients_online,,%1$d of %2$d online,%1$d מתוך %2$d באינטרנט,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,הצג את כל לקוחות %1$d,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,אין כללים חשופים ל-Home Assistant,don't translate Home Assistant
 unifi_rules_networks,,Networks,רשתות,
 unifi_rules_vpn,,VPN,VPN,
@@ -3331,7 +3051,6 @@ unraid_disk_details,,Details,פרטים,
 unraid_temperature,,Temperature,טֶמפֶּרָטוּרָה,
 unraid_health,,Health,בְּרִיאוּת,
 unraid_spin,,Spin state,מצב ספין,
-unraid_running,,%1$d of %2$d running,%1$d מתוך %2$d פועל,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,הצג את כל %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,טמפרטורות ומאווררים,
 unraid_ups,,UPS,UPS,
@@ -3374,9 +3093,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,הקלד כותרת כ
 nzbhydra_searching,,Searching your indexers…,מחפש את מכשירי האינדקס שלך...,
 nzbhydra_no_results,,No results. Try fewer words or another category.,אין תוצאות. נסה פחות מילים או קטגוריה אחרת.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra לא ענה: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,"%1$d תוצאות עבור ""%2$s""",app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,מציג %1$d מתוך %2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),טען עוד (%1$d נותרו),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,חיפושים אחרונים,
 nzbhydra_setup_title,,Connect NZBHydra,חבר את NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,הוסף את כתובת ה-NZBHydra ומפתח ה-API שלך בהגדרות כדי לחפש מכאן.,
@@ -3417,7 +3134,6 @@ nzbhydra_send_again,,Send again,שלח שוב,
 nzbhydra_send_failed,,Could not send: %1$s,לא ניתן לשלוח: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,הגדר את SABnzbd או NZBGet בהגדרות כדי לשלוח תוצאות.,
 homelab_adguard_partly,,Protected on %1$d of %2$d,מוגן על %1$d מתוך %2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d עוקבי לקוחות מושבתים,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,שילוב ה-UniFi יוצר עוקבי לקוחות מושבתים. אפשר להם לראות מי נמצא ברשת שלך.,
 unifi_uplink_via,,via %1$s,דרך %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3444,7 +3160,6 @@ homelab_open_unraid,,Open Unraid,פתח את Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,פתח את NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,Plex נוסף לאחרונה,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","הסרטים והפרקים החדשים ביותר בשרת Plex שלך, עם הפוסטרים שלהם",
-homelab_plex_recent_today,,%1$d added today,%1$d נוסף היום,app fills in %1$d — keep them
 homelab_plex_all,,All,כֹּל,
 homelab_plex_movies,,Movies,סרטים,
 homelab_plex_episodes,,Episodes,פרקים,
@@ -3453,7 +3168,6 @@ homelab_plex_other,,Other,אַחֵר,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,זקוק לשילוב של Plex או Plex שנוספו לאחרונה ב-Home Assistant.,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,רשת יוניפי,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","מכשירי ה-UniFi, הלקוחות ותעבורת האינטרנט שלך במבט חטוף",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d באינטרנט · %3$d לקוחות,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,עדכון %1$d,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d עדכונים,app fills in %1$d — keep them
 homelab_unifi_updates,two,,%1$d עדכונים,
@@ -3461,8 +3175,6 @@ homelab_unifi_updates,many,,%1$d עדכונים,
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,זקוק לשילוב רשת UniFi ב-Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,ללא פשיטה,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","שימוש במערך, מעבד, זיכרון, דיסקים ומכולות של שרת ה-Unraid שלך",
-homelab_unraid_status,,Array %1$s · %2$d containers,מערך %1$s · %2$d מכולות,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d דיסקים זקוקים לתשומת לב,app fills in %1$d — keep them
 homelab_unraid_array,,Array,מַעֲרָך,
 homelab_unraid_containers,,Containers,מיכלים,
 homelab_unraid_hottest,,Hottest disk,הדיסק הכי חם,
@@ -3544,7 +3256,6 @@ immich_no_people,,No named people,אין אנשים בשם,
 immich_nothing_to_pick,,Nothing to choose from,אין מה לבחור,
 immich_stat_photos,,Photos,תמונות,
 immich_stat_videos,,Videos,סרטונים,
-immich_stat_items,,"%1$,d items","%1$,d פריטים","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s מתוך %2$s בשימוש (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","מסגרת תמונה, רשת של תמונות ממוזערות או סטטיסטיקות של ספרייה",
 immich_display_slideshow,,Photo frame,מסגרת תמונה,
@@ -3592,7 +3303,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,תְקוּפָה,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","תור הורדות, הורדות אחרונות ודרך מהירה להוסיף קישור",
-metube_downloading,,%1$d downloading,%1$d מוריד,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,מוריד,
 metube_nothing_queued,,Nothing in the queue,שום דבר בתור,
 metube_nothing_done,,No finished downloads,אין הורדות שהושלמו,
@@ -3623,7 +3333,6 @@ metube_display_recent,,Recent downloads,הורדות אחרונות,
 metube_default_preset,,Default format,פורמט ברירת מחדל,
 homelab_tautulli_title,,Tautulli,טאוטולי,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","מי צופה במה ב-Plex, היסטוריה והכי נצפים",
-tautulli_streams,,%1$d streaming,%1$d סטרימינג,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,שום דבר לא משחק,
 tautulli_tab_now,,Now,עַכשָׁיו,
 tautulli_tab_history,,History,הִיסטוֹרִיָה,
@@ -3631,7 +3340,6 @@ tautulli_tab_popular,,Popular,פּוֹפּוּלָרִי,
 tautulli_tab_users,,Users,משתמשים,
 tautulli_display_subtitle,,Show on the widget,הצג בווידג'ט,
 tautulli_display_history,,Recently watched,צפו לאחרונה,
-tautulli_last_days,,Last %1$d days,%1$d הימים האחרונים,app fills in %1$d — keep them
 tautulli_direct,,Direct play,משחק ישיר,
 tautulli_direct_stream,,Direct stream,זרם ישיר,
 tautulli_transcode,,Transcode,המרת קוד,
@@ -3644,7 +3352,6 @@ tautulli_plays,many,,%1$d השמעות,
 homelab_duplicacy_title,,Duplicacy,כפילות,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","מצב גיבוי, גידול אחסון והתחלת גיבוי",
 duplicacy_all_ok,,All backups OK,כל הגיבויים בסדר,
-duplicacy_failed,,%1$d failed,%1$d נכשל,app fills in %1$d — keep them
 duplicacy_running,,Running,רִיצָה,
 duplicacy_never_run,,Not run yet,עדיין לא רץ,
 duplicacy_no_backups,,No backups set up,לא הוגדרו גיבויים,
@@ -3658,7 +3365,6 @@ duplicacy_start,,Start,הַתחָלָה,
 duplicacy_stop,,Stop,לְהַפְסִיק,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","אמנים, שירים ואלבומים מובילים ומה שניגנתם לאחרונה",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d משחק,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,אמנים,
 spotify_tab_songs,,Songs,שירים,
 spotify_tab_albums,,Albums,אלבומים,
@@ -3703,7 +3409,6 @@ stash_scenes,,Scenes,סצנות,
 stash_duration,,Total length,אורך כולל,
 stash_plays,,Plays,מחזות,
 stash_no_scenes,,Nothing found,שום דבר לא נמצא,
-stash_scene_count,,%1$d scenes,%1$d סצנות,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,שיחק %1$d×,app fills in %1$d — keep them
 stash_play,,Play,לְשַׂחֵק,
 stash_open_web,,Open in Stash,פתוח בסטאש,
@@ -3744,7 +3449,6 @@ app_lock_use_biometrics,,Use biometrics,השתמש ביומטריה,
 app_lock_backspace,,Delete digit,מחק ספרה,
 app_lock_ok,,OK,בְּסֵדֶר,
 app_lock_set_pin,,Set a PIN,הגדר PIN,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,בחר PIN של %1$d עד %2$d ספרות.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,PIN חדש,
 app_lock_repeat_pin,,Repeat PIN,חזור על PIN,
 app_lock_pin_mismatch,,The PINs do not match,מספרי ה-PIN אינם תואמים,
@@ -3758,7 +3462,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,ננעל שוב אחרי,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,כמה זמן HKI 7 עשוי להיות ברקע לפני שהוא ישאל שוב,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,מִיָד,
-app_lock_delay_seconds,,%1$d seconds,%1$d שניות,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d דקות,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,אין דפים נעולים. נעל דף מהגדרות הדף שלו.,
 app_lock_pages_locked,,Locked pages: %1$d,דפים נעולים: %1$d,app fills in %1$d — keep them
@@ -3830,6 +3533,166 @@ parcel_letter_count,one,%1$d letter,%1$d מכתב,app fills in %1$d — keep the
 parcel_letter_count,other,%1$d letters,%1$d אותיות,app fills in %1$d — keep them
 parcel_letter_count,two,,%1$d אותיות,
 parcel_letter_count,many,,%1$d אותיות,
+parcel_summary,one,%1$d incoming · %2$d outgoing,%1$d נכנס · %2$d יוצא,app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d נכנס · %2$d יוצא,app fills in %1$d %2$d — keep them
+parcel_summary,two,,%1$d נכנס · %2$d יוצא,
+parcel_summary,many,,%1$d נכנס · %2$d יוצא,
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,%1$d נכנס · %2$d יוצא · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d נכנס · %2$d יוצא · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,two,,%1$d נכנס · %2$d יוצא · %3$s,
+parcel_summary_with_letter_count,many,,%1$d נכנס · %2$d יוצא · %3$s,
+core_percent_value,one,%1$d percent,%1$d אחוזים,app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d אחוזים,app fills in %1$d — keep them
+core_percent_value,two,,%1$d אחוזים,
+core_percent_value,many,,%1$d אחוזים,
+cr_active_of_total,one,%1$d of %2$d active,%1$d מתוך %2$d פעילים,app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d מתוך %2$d פעילים,app fills in %1$d %2$d — keep them
+cr_active_of_total,two,,%1$d מתוך %2$d פעילים,
+cr_active_of_total,many,,%1$d מתוך %2$d פעילים,
+tidyshop_lists_found,one,%1$d list,%1$d רשימה,app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,רשימות %1$d,app fills in %1$d — keep them
+tidyshop_lists_found,two,,רשימות %1$d,
+tidyshop_lists_found,many,,רשימות %1$d,
+homelab_source_found,one,%1$d found,%1$d נמצא,app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,%1$d נמצא,app fills in %1$d — keep them
+homelab_source_found,two,,%1$d נמצא,
+homelab_source_found,many,,%1$d נמצא,
+unifi_clients_online,one,%1$d of %2$d online,%1$d מתוך %2$d באינטרנט,app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d מתוך %2$d באינטרנט,app fills in %1$d %2$d — keep them
+unifi_clients_online,two,,%1$d מתוך %2$d באינטרנט,
+unifi_clients_online,many,,%1$d מתוך %2$d באינטרנט,
+unifi_show_clients,one,Show all %1$d client,הצג את כל %1$d לקוח,app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,הצג את כל לקוחות %1$d,app fills in %1$d — keep them
+unifi_show_clients,two,,הצג את כל לקוחות %1$d,
+unifi_show_clients,many,,הצג את כל לקוחות %1$d,
+unraid_running,one,%1$d of %2$d running,%1$d מתוך %2$d פועל,app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,%1$d מתוך %2$d פועל,app fills in %1$d %2$d — keep them
+unraid_running,two,,%1$d מתוך %2$d פועל,
+unraid_running,many,,%1$d מתוך %2$d פועל,
+nzbhydra_results_for,one,%1$d results for “%2$s”,"%1$d תוצאות עבור ""%2$s""",app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,"%1$d תוצאות עבור ""%2$s""",app fills in %1$d %2$s — keep them
+nzbhydra_results_for,two,,"%1$d תוצאות עבור ""%2$s""",
+nzbhydra_results_for,many,,"%1$d תוצאות עבור ""%2$s""",
+nzbhydra_load_more,one,Load more (%1$d left),טען עוד (%1$d נותרו),app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),טען עוד (%1$d נותרו),app fills in %1$d — keep them
+nzbhydra_load_more,two,,טען עוד (%1$d נותרו),
+nzbhydra_load_more,many,,טען עוד (%1$d נותרו),
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,%1$d עוקב לקוח מושבת,app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,%1$d עוקבי לקוחות מושבתים,app fills in %1$d — keep them
+unifi_trackers_disabled_title,two,,%1$d עוקבי לקוחות מושבתים,
+unifi_trackers_disabled_title,many,,%1$d עוקבי לקוחות מושבתים,
+homelab_plex_recent_today,one,%1$d added today,%1$d נוסף היום,app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,%1$d נוסף היום,app fills in %1$d — keep them
+homelab_plex_recent_today,two,,%1$d נוסף היום,
+homelab_plex_recent_today,many,,%1$d נוסף היום,
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,%1$d/%2$d באינטרנט · %3$d לקוחות,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d באינטרנט · %3$d לקוחות,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,two,,%1$d/%2$d באינטרנט · %3$d לקוחות,
+homelab_unifi_status,many,,%1$d/%2$d באינטרנט · %3$d לקוחות,
+homelab_unraid_status,one,Array %1$s · %2$d container,מערך %1$s · מיכל %2$d,app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,מערך %1$s · %2$d מכולות,app fills in %1$s %2$d — keep them
+homelab_unraid_status,two,,מערך %1$s · %2$d מכולות,
+homelab_unraid_status,many,,מערך %1$s · %2$d מכולות,
+homelab_unraid_disk_problems,one,%1$d disk needs attention,דיסק %1$d זקוק לטיפול,app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,%1$d דיסקים זקוקים לתשומת לב,app fills in %1$d — keep them
+homelab_unraid_disk_problems,two,,%1$d דיסקים זקוקים לתשומת לב,
+homelab_unraid_disk_problems,many,,%1$d דיסקים זקוקים לתשומת לב,
+immich_stat_items,one,"%1$,d item","%1$,d פריט","app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d פריטים","app fills in %1$,d — keep them"
+immich_stat_items,two,,"%1$,d פריטים",
+immich_stat_items,many,,"%1$,d פריטים",
+metube_downloading,one,%1$d downloading,%1$d מוריד,app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,%1$d מוריד,app fills in %1$d — keep them
+metube_downloading,two,,%1$d מוריד,
+metube_downloading,many,,%1$d מוריד,
+tautulli_streams,one,%1$d streaming,%1$d סטרימינג,app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,%1$d סטרימינג,app fills in %1$d — keep them
+tautulli_streams,two,,%1$d סטרימינג,
+tautulli_streams,many,,%1$d סטרימינג,
+tautulli_last_days,one,Last %1$d day,%1$d היום האחרון,app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,%1$d הימים האחרונים,app fills in %1$d — keep them
+tautulli_last_days,two,,%1$d הימים האחרונים,
+tautulli_last_days,many,,%1$d הימים האחרונים,
+duplicacy_failed,one,%1$d failed,%1$d נכשל,app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d נכשל,app fills in %1$d — keep them
+duplicacy_failed,two,,%1$d נכשל,
+duplicacy_failed,many,,%1$d נכשל,
+spotify_plays_period,one,%2$s: %1$d play,%2$s: %1$d לשחק,app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d משחק,app fills in %2$s %1$d — keep them
+spotify_plays_period,two,,%2$s: %1$d משחק,
+spotify_plays_period,many,,%2$s: %1$d משחק,
+stash_scene_count,one,%1$d scene,%1$d סצנה,app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d סצנות,app fills in %1$d — keep them
+stash_scene_count,two,,%1$d סצנות,
+stash_scene_count,many,,%1$d סצנות,
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,בחר PIN של %1$d עד %2$d ספרות.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,בחר PIN של %1$d עד %2$d ספרות.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,two,,בחר PIN של %1$d עד %2$d ספרות.,
+app_lock_set_pin_body,many,,בחר PIN של %1$d עד %2$d ספרות.,
+app_lock_delay_seconds,one,%1$d second,%1$d שנייה,app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d שניות,app fills in %1$d — keep them
+app_lock_delay_seconds,two,,%1$d שניות,
+app_lock_delay_seconds,many,,%1$d שניות,
+quick_actions_watch_thermostat_count,one,%1$d thermostat,%1$d תרמוסטט,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d תרמוסטטים,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,two,,%1$d תרמוסטטים,
+quick_actions_watch_thermostat_count,many,,%1$d תרמוסטטים,
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d ישויות ו-%2$d שמורות. סגל ציר הזמן מוגבל.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d ישויות ו-%2$d שמורות. סגל ציר הזמן מוגבל.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,two,,%1$d ישויות ו-%2$d שמורות. סגל ציר הזמן מוגבל.,
+settings_extra_events_capped,many,,%1$d ישויות ו-%2$d שמורות. סגל ציר הזמן מוגבל.,
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),כל %1$s (ישות %2$d),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),כל הישויות %1$s (%2$d),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,two,,כל הישויות %1$s (%2$d),
+settings_extra_events_whole_domain,many,,כל הישויות %1$s (%2$d),
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","הסגל הזה מכסה ישויות של %2$d, אבל ציר זמן מנוי לכל היותר על %1$d. הסר דומיין, או הוסף במקום ישויות לפי שם.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","הסגל הזה מכסה ישויות של %2$d, אבל ציר זמן מנוי לכל היותר על %1$d. הסר דומיין, או הוסף במקום ישויות לפי שם.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,two,,"הסגל הזה מכסה ישויות של %2$d, אבל ציר זמן מנוי לכל היותר על %1$d. הסר דומיין, או הוסף במקום ישויות לפי שם.",
+settings_extra_events_resolved_capped,many,,"הסגל הזה מכסה ישויות של %2$d, אבל ציר זמן מנוי לכל היותר על %1$d. הסר דומיין, או הוסף במקום ישויות לפי שם.",
+settings_extra_events_hidden_count,one,%1$d hidden,%1$d מוסתר,app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d מוסתר,app fills in %1$d — keep them
+settings_extra_events_hidden_count,two,,%1$d מוסתר,
+settings_extra_events_hidden_count,many,,%1$d מוסתר,
+settings_camera_popup_timeout,one,Closes after %1$d second,נסגר לאחר %1$d שנייה,app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,נסגר לאחר %1$d שניות,app fills in %1$d — keep them
+settings_camera_popup_timeout,two,,נסגר לאחר %1$d שניות,
+settings_camera_popup_timeout,many,,נסגר לאחר %1$d שניות,
+settings_screensaver_timeout,one,Idle timeout: %1$d second,פסק זמן סרק: %1$d שנייה,app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,פסק זמן סרק: %1$d שניות,app fills in %1$d — keep them
+settings_screensaver_timeout,two,,פסק זמן סרק: %1$d שניות,
+settings_screensaver_timeout,many,,פסק זמן סרק: %1$d שניות,
+settings_screensaver_calendars_count,one,%1$d calendar selected,%1$d לוח שנה נבחר,app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,%1$d לוחות שנה נבחרו,app fills in %1$d — keep them
+settings_screensaver_calendars_count,two,,%1$d לוחות שנה נבחרו,
+settings_screensaver_calendars_count,many,,%1$d לוחות שנה נבחרו,
+settings_notification_retention_hours,one,%1$d hour,%1$d שעה,app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d שעות,app fills in %1$d — keep them
+settings_notification_retention_hours,two,,%1$d שעות,
+settings_notification_retention_hours,many,,%1$d שעות,
+settings_notification_retention_days,one,%1$d day,%1$d יום,app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d ימים,app fills in %1$d — keep them
+settings_notification_retention_days,two,,%1$d ימים,
+settings_notification_retention_days,many,,%1$d ימים,
+uif_of_enabled,one,%1$d of %2$d enabled,%1$d מתוך %2$d מופעלים,app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,%1$d מתוך %2$d מופעלים,app fills in %1$d %2$d — keep them
+uif_of_enabled,two,,%1$d מתוך %2$d מופעלים,
+uif_of_enabled,many,,%1$d מתוך %2$d מופעלים,
+widgets_todo_remaining,one,%1$d of %2$d left,נותרו %1$d מתוך %2$d,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,נותרו %1$d מתוך %2$d,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,two,,נותרו %1$d מתוך %2$d,
+widgets_todo_remaining,many,,נותרו %1$d מתוך %2$d,
+widgets_find_showing_selected,one,Showing %1$d selected,מציג את %1$d שנבחר,app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,מציג את %1$d שנבחר,app fills in %1$d — keep them
+widgets_find_showing_selected,two,,מציג את %1$d שנבחר,
+widgets_find_showing_selected,many,,מציג את %1$d שנבחר,
+widgets_find_summary,one,%1$d of %2$d home,%1$d מבית %2$d,app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%1$d מבית %2$d,app fills in %1$d %2$d — keep them
+widgets_find_summary,two,,%1$d מבית %2$d,
+widgets_find_summary,many,,%1$d מבית %2$d,
+widgets_waste_calendar_days,one,%1$d day,%1$d יום,app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d ימים,app fills in %1$d — keep them
+widgets_waste_calendar_days,two,,%1$d ימים,
+widgets_waste_calendar_days,many,,%1$d ימים,
 spacer_empty_button,,Empty button,כפתור ריק,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,מציין מיקום שקוף ששומר רק מקום,
 spacer_add_empty_button,,Add empty button,הוסף כפתור ריק,
@@ -3849,15 +3712,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,קופץ זה ריק.
 popup_settings_title,,Popups,חלונות קופצים,
 popup_settings_subtitle_section,,Build and edit your custom popups,בנה וערוך את החלונות הקופצים המותאמים אישית שלך,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","חלונות קופצים נפתחים מכפתור, תג או כפתור דו-שיח שהוגדר לפעולת הקופץ מותאם אישית. עריכת תוכן פותחת את החלון הקופץ עצמו כדי שתוכל לסדר את הווידג'טים שלו.",
-button_icon_only,,Icon only,סמל בלבד,
 button_icon_size,,Icon size,גודל סמל,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","אוטומטית מכווצת את הסמל כאשר הערימה צוברת עמודות, כך שהיא עדיין מתאימה לכפתור צר.",
 button_icon_size_auto,,Auto,אוטומטי,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,סמל רק עבור כל כפתור,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","חל על כל הכפתורים בערימה הזו, כך שלא תצטרך להגדיר אותו בכל אחד מהם.",
 stack_child_icon_size,,Icon size for every button,גודל סמל עבור כל כפתור,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button","הסתר את השם והמדינה, מרכז את הסמל על הכפתור",
 action_button,,Action button,כפתור פעולה,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","כפתור ללא ישות: תן לו שם, אייקון וכל פעולה",
 action_button_add,,Add action button,כפתור הוסף פעולה,
@@ -3873,7 +3732,6 @@ quick_actions_reorder,,Reorder,סדר מחדש,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,גרור כדי להגדיר את הסדר שבו הם מופיעים.,
 quick_actions_show_in_car,,Show in Android Auto,הצג ב-Android Auto,
 quick_actions_show_on_watch,,Show on Wear OS,הצג ב-Wear OS,
-quick_actions_surfaces,,Show on,הצג,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,מוסתר מהמכונית ומהשעון שלך.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,לא ירוץ במכונית או בשעון שלך. בחר באפשרות החלפת מצב או בפעולה Home Assistant.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,פעולה מהירה,
@@ -3883,20 +3741,16 @@ quick_actions_icon,,Icon,סמל,
 quick_actions_remove,,Remove,לְהַסִיר,
 quick_actions_when_tapped,,When tapped,כאשר הקישו,
 quick_actions_pick_entity,,Choose an entity,בחר ישות,
-quick_actions_already_added,,Already a quick action,כבר פעולה מהירה,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Android Auto פועל רק על עותקים המותקנים מ-Google Play. גוגל לא נותנת לאפליקציות שהותקנו בכל דרך אחרת להופיע ברכב, כך שבעותק זה פעולות מהירות מגיעות לשעון שלך אך לא לרכב.",
 quick_actions_watch_thermostat,,Watch thermostat,צפה בתרמוסטט,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,התרמוסטטים שאריחי השעון שלך מתאימים,
 quick_actions_watch_thermostat_none,,No thermostat chosen,לא נבחר תרמוסטט,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,הקש על השם על אריח השעון כדי לעבור ביניהם,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d תרמוסטטים,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,השעון שלך מדבר ישירות אל Home Assistant. הוא מוגדר מהטלפון הזה - אין מה להיכנס אליו בשעון.,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,פעולות מהירות,
-car_loading,,Loading,טְעִינָה,
 car_action_sent,,Sent,נשלח,
 car_action_failed,,Couldn't reach Home Assistant,לא ניתן להגיע ל-Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,לא זמין,
-car_refresh,,Refresh,לְרַעֲנֵן,
 car_not_connected,,Not connected to Home Assistant,לא מחובר לHome Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,עדיין אין פעולות מהירות,
 parcel_edit_contents,,Edit parcel contents,ערוך את תוכן החבילה,
@@ -4052,7 +3906,6 @@ uif_onboarding_shared_already_added,,Already added,כבר נוסף,
 settings_extra_dashboard_shared_badge,,Shared,מְשׁוּתָף,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,משותף איתך על ידי המשפחה שלך. הקש כדי לטעון,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,משותף איתך על ידי המשפחה שלך. נטען כרגע,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,לוח המחוונים החדש שלך נוצר באופן אוטומטי.,
 settings_extra_dashboard_mode_auto,,Automatic,אוֹטוֹמָטִי,
 settings_extra_dashboard_mode_manual,,Manual,יָדָנִי,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,שוחזרה תצורת לוח המחוונים.,
@@ -4078,7 +3931,6 @@ settings_extra_effect_group_other,,Everything else,כל השאר,
 settings_extra_effect_none,,None,אַף לֹא אֶחָד,
 settings_extra_effect_pulse,,Pulse,דוֹפֶק,
 settings_extra_effect_spin,,Spin,לְסוֹבֵב,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,נוצר לוח מחוונים ריק.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,אטקינסון היפר קריא,
 settings_extra_font_bree_serif,,Bree Serif,ברי סריף,
 settings_extra_font_comfortaa,,Comfortaa,Comfortaa,
@@ -4154,13 +4006,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,הכל בדף האבטחה כבר ברשימה.,
 settings_extra_events_pick_title,,Entities to show events for,ישויות להצגה עבורן אירועים,
 settings_extra_events_save_failed,,Could not save the event roster.,לא ניתן לשמור את רשימת האירועים.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d ישויות ו-%2$d שמורות. סגל ציר הזמן מוגבל.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),כל הישויות %1$s (%2$d),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","הסגל הזה מכסה ישויות של %2$d, אבל ציר זמן מנוי לכל היותר על %1$d. הסר דומיין, או הוסף במקום ישויות לפי שם.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,מי רואה מה,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,כולם רואים את כל ציר הזמן אלא אם כן אתה מוציא ממנו משהו עבורם.,
 settings_extra_events_sees_everything,,Sees the whole timeline,רואה את כל ציר הזמן,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d מוסתר,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,לְנַהֵל,
 settings_extra_events_hidden_title,,Hide from this person,הסתר מהאדם הזה,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","הכרטיסייה אירועים במגירת ההודעות מציגה את הפעילות האחרונה עבור הישויות שמנהל המשפחה שלך בחר. זה מוגדר לכל המשפחה בשיתוף משפחתי, לא לכל מכשיר.",
@@ -4178,7 +4026,6 @@ settings_camera_popup_choose,,Choose…,לִבחוֹר…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,בחר טריגר תנועה או אדם,
 settings_camera_popup_pick_camera,,Choose a camera,בחר מצלמה,
 settings_camera_popup_pick_helper,,Choose an enable helper,בחר עוזר לאפשר,
-settings_camera_popup_timeout,,Closes after %1$d seconds,נסגר לאחר %1$d שניות,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,רק כשהעוזר הזה פועל,
 settings_camera_popup_helper_none,,Always allowed,תמיד מותר,
 settings_camera_popup_helper_clear,,Clear helper,עוזר ברור,
@@ -4192,7 +4039,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.","לאחר פסק הזמן ללא נגיעות, HKI 7 מציג שעון במסך מלא. חלון קופץ של מצלמה תמיד סוגר אותה קודם כדי שהסרטון החי יהיה גלוי.",don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,הפעל שומר מסך,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,הצג את שעון הקיר לאחר שמכשיר זה אינו פעיל,
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,פסק זמן סרק: %1$d שניות,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,מַעֲרָך,
 settings_screensaver_layout_panel,,Clock and info bar,שעון וסרגל מידע,
 settings_screensaver_layout_clock,,Clock only,שעון בלבד,
@@ -4214,7 +4060,6 @@ settings_screensaver_calendar,,Calendar,לוּחַ שָׁנָה,
 settings_screensaver_show_calendar,,Show calendar,הצג לוח שנה,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,אירועים קרובים מלוחות השנה Home Assistant,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,בחר לוחות שנה,
-settings_screensaver_calendars_count,,%1$d calendars selected,%1$d לוחות שנה נבחרו,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,בחר מזג אוויר,
 settings_screensaver_pick_temperature,,Choose temperature sensor,בחר חיישן טמפרטורה,
 settings_screensaver_pick_humidity,,Choose humidity sensor,בחר חיישן לחות,
@@ -4284,8 +4129,6 @@ settings_active_buttons_intensity,,Intensity,עָצמָה,
 settings_active_buttons_theme,,Theme colour,צבע נושא,
 settings_notification_retention,,Keep notifications for,שמור התראות עבור,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","התראות ישנות יותר מוסרות מלוח ההתראות באופן אוטומטי, והיא מכילה לכל היותר 200. התראות בארכיון אינן מוסרות לפי גיל.",
-settings_notification_retention_hours,,%1$d hours,%1$d שעות,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d ימים,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,עד שאמחק אותם,
 settings_extra_theme_dark,,Dark,כֵּהֶה,
 settings_extra_theme_green,,Green,יָרוֹק,
@@ -4543,7 +4386,6 @@ uif_open,,Open,לִפְתוֹחַ,
 uif_open_doors,,Open doors,פתחו דלתות,
 uif_open_settings,,Open settings,פתח את ההגדרות,
 uif_open_windows,,Open windows,פתח חלונות,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d מתוך %2$d מופעלים,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,הַפסָקָה,
 uif_percentage,,Percentage,אֲחוּזִים,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,תוכל לשנות את ההרשאות האלה מאוחר יותר בהגדרות אנדרואיד.,
@@ -4838,7 +4680,6 @@ widgets_todo_shopping_title,,Shopping List,רשימת קניות,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,רשימת בדיקה משותפת שהמשפחה שלך יכולה להוסיף אליה ולסמן,
 widgets_todo_empty,,No items yet,עדיין אין פריטים,
 widgets_todo_all_done,,All done,הכל נעשה,
-widgets_todo_remaining,,%1$d of %2$d left,נותרו %1$d מתוך %2$d,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,הוסף פריט...,
 widgets_todo_read_only,,You don't have permission to edit this list.,אין לך הרשאה לערוך רשימה זו.,
 widgets_todo_filter_active,,To do,לעשות,
@@ -4864,9 +4705,6 @@ widgets_todo_checked_by,,Checked by %1$s,נבדק על ידי %1$s,app fills in 
 widgets_todo_added_by,,Added by %1$s,נוסף על ידי %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,כְּלָלִי,
 widgets_todo_tab_permissions,,Permissions,הרשאות,
-widgets_todo_list_type,,List type,סוג רשימה,
-widgets_todo_type_todo,,To-do,מטלות,
-widgets_todo_type_shopping,,Shopping,קניות,
 widgets_todo_sort_mode,,Sort order,סדר מיון,
 widgets_todo_sort_manual,,Manual,יָדָנִי,
 widgets_todo_sort_alphabetical,,A–Z,א–ז,
@@ -4889,15 +4727,12 @@ widgets_find_devices_label,,Devices,התקנים,
 widgets_find_select_devices,,Select devices,בחר מכשירים,
 widgets_find_sources_subtitle,,Trackers to show on the map,עוקבים להצגה על המפה,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,ניתן להוסיף כל device_tracker או ישות אדם. אלו המדווחים על קואורדינטות GPS מופיעות על המפה; השאר עדיין רשומים עם מדינתם.,
-widgets_find_my_devices,,My devices,המכשירים שלי,
 widgets_find_filter_all,,All,כֹּל,
 widgets_find_filter_devices,,Devices,התקנים,
 widgets_find_filter_persons,,People,אֲנָשִׁים,
-widgets_find_showing_selected,,Showing %1$d selected,מציג את %1$d שנבחר,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,הצג הכל,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,שום דבר מהסוג הזה בווידג'ט הזה,
 widgets_find_refresh,,Refresh,לְרַעֲנֵן,
-widgets_find_summary,,%1$d of %2$d home,%1$d מבית %2$d,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,לא נבחרו מכשירים,
 widgets_find_no_location,,None of these devices report a location yet,אף אחד מהמכשירים האלה לא מדווח עדיין על מיקום,
 widgets_find_no_gps,,No location,אין מיקום,
@@ -4907,7 +4742,6 @@ widgets_find_state_unknown,,Unknown,לֹא יְדוּעַ,
 cr_widget_find_devices,,Find my devices,מצא את המכשירים שלי,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","מפה של הטלפונים, התגים והעוקבים שלך",
 widgets_waste_calendar_range,,Calendar range,טווח לוח שנה,
-widgets_waste_calendar_days,,%1$d days,%1$d ימים,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.","כמה רחוק נראה לוח השנה של הדו-שיח. הוא מוצג כרשת שבוע, מעוגל לשבועות שלמים.",
 widgets_waste_no_collection_on,,No collection on %1$s,אין איסוף ב-%1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,פסולת אורגנית,

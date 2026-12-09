@@ -2,6 +2,7 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.annotation.StringRes
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -1008,14 +1009,9 @@ fun ParcelsWidgetItem(
                     Column(Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
                         Text(widget.title ?: stringResource(R.string.parcel_title), color = Color.White, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.SemiBold)
                         val summary = if (supportsLetters) {
-                            stringResource(
-                                R.string.parcel_summary_with_letter_count,
-                                incoming,
-                                outgoing,
-                                pluralStringResource(R.plurals.parcel_letter_count, letters, letters)
-                            )
+                            pluralStringResource(R.plurals.parcel_summary_with_letter_count, incoming, incoming, outgoing, pluralStringResource(R.plurals.parcel_letter_count, letters, letters))
                         } else {
-                            stringResource(R.string.parcel_summary, incoming, outgoing)
+                            pluralStringResource(R.plurals.parcel_summary, incoming, incoming, outgoing)
                         }
                         Text(summary, color = Color.White.copy(.7f), style = MaterialTheme.typography.labelSmall, fontSize = 10.sp)
                     }
@@ -1110,7 +1106,7 @@ private fun ParcelDialog(carriers: List<ParcelCarrier>, viewModel: MainViewModel
         subtitle = when {
             parcelDetail -> stringResource(R.string.parcel_tracking_history_subtitle)
             carrier == null -> stringResource(R.string.parcel_choose_carrier_account)
-            else -> stringResource(R.string.parcel_summary, carrier.incomingCount, carrier.outgoingCount)
+            else -> pluralStringResource(R.plurals.parcel_summary, carrier.incomingCount, carrier.incomingCount, carrier.outgoingCount)
         },
         icon = Icons.Default.LocalShipping,
         onDismiss = onDismiss,
@@ -1159,18 +1155,13 @@ private fun ParcelDialog(carriers: List<ParcelCarrier>, viewModel: MainViewModel
                                             Text(item.name, fontWeight = FontWeight.Bold)
                                             Text(
                                                 if (item.supportsLetters) {
-                                                    stringResource(
-                                                        R.string.parcel_summary_with_letter_count,
-                                                        item.incomingCount,
-                                                        item.outgoingCount,
-                                                        pluralStringResource(
+                                                    pluralStringResource(R.plurals.parcel_summary_with_letter_count, item.incomingCount, item.incomingCount, item.outgoingCount, pluralStringResource(
                                                             R.plurals.parcel_letter_count,
                                                             item.currentLetterCount,
                                                             item.currentLetterCount
-                                                        )
-                                                    )
+                                                        ))
                                                 } else {
-                                                    stringResource(R.string.parcel_summary, item.incomingCount, item.outgoingCount)
+                                                    pluralStringResource(R.plurals.parcel_summary, item.incomingCount, item.incomingCount, item.outgoingCount)
                                                 },
                                                 color = appColors.onMuted,
                                                 style = MaterialTheme.typography.bodySmall
@@ -1554,14 +1545,14 @@ private fun parcelFieldLabel(field: HAActionFieldDefinition): String = when (fie
     "direction" -> stringResource(R.string.parcel_field_direction)
     "country" -> stringResource(R.string.parcel_field_country)
     else -> field.name.takeIf { it.isNotBlank() && it != field.key }
-        ?: field.key.replace('_', ' ').replaceFirstChar { it.titlecase(Locale.getDefault()) }
+        ?: field.key.replace('_', ' ').replaceFirstChar { it.titlecase(LocalConfiguration.current.locales[0]) }
 }
 
 @Composable
 private fun parcelOptionLabel(option: String): String = when (option) {
     "incoming" -> stringResource(R.string.parcel_incoming)
     "outgoing" -> stringResource(R.string.parcel_outgoing)
-    else -> option.replace('_', ' ').replaceFirstChar { it.titlecase(Locale.getDefault()) }
+    else -> option.replace('_', ' ').replaceFirstChar { it.titlecase(LocalConfiguration.current.locales[0]) }
 }
 
 @Composable
@@ -1712,7 +1703,7 @@ private fun ParcelDialogLegacy(carriers: List<ParcelCarrier>, onDismiss: () -> U
                             CarrierLogo(item, 48)
                             Column(Modifier.weight(1f)) {
                                 Text(item.name, fontWeight = FontWeight.Bold, color = appColors.onSurface)
-                                Text(stringResource(R.string.parcel_summary, item.incomingCount, item.outgoingCount), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+                                Text(pluralStringResource(R.plurals.parcel_summary, item.incomingCount, item.incomingCount, item.outgoingCount), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
                             }
                         }
                     }
@@ -1806,7 +1797,7 @@ private fun parseParcelMoment(value: String): ZonedDateTime? =
  */
 @Composable
 private fun formatParcelDatePart(moment: ZonedDateTime): String {
-    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     val daysAhead = ChronoUnit.DAYS.between(LocalDate.now(), moment.toLocalDate())
     // "Today" beats "Wednesday" when it is Wednesday — the whole question a delivery date answers
     // is how soon, and a weekday name makes the reader work that out for themselves.
@@ -1824,7 +1815,7 @@ private fun formatParcelDatePart(moment: ZonedDateTime): String {
 /** Time portion, honoring the device's 12/24-hour clock setting rather than only the locale default. */
 @Composable
 private fun formatParcelTimePart(moment: ZonedDateTime): String {
-    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     val is24Hour = android.text.format.DateFormat.is24HourFormat(LocalContext.current)
     val pattern = android.text.format.DateFormat.getBestDateTimePattern(
         locale, if (is24Hour) "Hm" else "hm"

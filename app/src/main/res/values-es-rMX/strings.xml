@@ -65,7 +65,6 @@
     <string name="core_ionizer">Ionizador</string>
     <string name="core_media_paused_track">En pausa: %1$s</string>
     <string name="core_optional_display_name">Nombre de visualización personalizado (opcional)</string>
-    <string name="core_percent_value">%1$d por ciento</string>
     <string name="core_pm25">PM2.5</string>
     <string name="core_pump">Bomba</string>
     <string name="core_solar_noon">Mediodía solar</string>
@@ -95,9 +94,6 @@
     <string name="language_selected">Seleccionado</string>
     <string name="language_system">Predeterminado del sistema</string>
     <string name="language_title">Idioma</string>
-    <string name="location_channel_name">Compartir ubicación</string>
-    <string name="location_notification_text">Compartiendo tu ubicación con Home Assistant</string>
-    <string name="location_notification_title">Ubicación de Home Assistant</string>
     <string name="nav_battery">Batería</string>
     <string name="nav_climate">Clima</string>
     <string name="nav_energy">Energía</string>
@@ -107,7 +103,6 @@
     <string name="nav_security">Seguridad</string>
     <string name="nav_settings">Ajustes</string>
     <string name="notification_archive">Archivar</string>
-    <string name="notification_channel_general">General</string>
     <string name="notification_delete">Eliminar notificación</string>
     <string name="notification_delete_action">Eliminar</string>
     <string name="notification_delete_all">Eliminar todas</string>
@@ -129,12 +124,10 @@
     <string name="page_settings_header_description">Fondo de pantalla y color de encabezado personalizado</string>
     <string name="page_settings_persons">Personas</string>
     <string name="page_settings_persons_description">Visibilidad y orden</string>
-    <string name="parcel_carrier_summary_with_letters">%1$d entrando · %2$d saliendo · %3$d cartas</string>
     <string name="parcel_carriers">Transportistas</string>
     <string name="parcel_choose_carrier">Elige un transportista</string>
     <string name="parcel_choose_carrier_account">Elige una cuenta de transportista</string>
     <string name="parcel_delivered">Entregado</string>
-    <string name="parcel_empty_tab">No hay paquetes %1$s.</string>
     <string name="parcel_generic_carrier">Transportista</string>
     <string name="parcel_incoming">Entrantes</string>
     <string name="parcel_letter_preview">Vista previa de la carta</string>
@@ -155,18 +148,12 @@
     <string name="parcel_status_in_transit">En tránsito</string>
     <string name="parcel_status_out_for_delivery">En reparto</string>
     <string name="parcel_status_ready_to_send">Listo para enviar</string>
-    <string name="parcel_summary">%1$d entrando · %2$d saliendo</string>
-    <string name="parcel_summary_with_letter_count">%1$d entrando · %2$d saliendo · %3$s</string>
-    <string name="parcel_summary_with_letters">%1$d entrando · %2$d saliendo · %3$d cartas</string>
     <string name="parcel_tab_count">%1$s (%2$d)</string>
     <string name="parcel_title">Paquetes</string>
     <string name="parcel_track_new">Rastrear un nuevo paquete de %1$s por número</string>
     <string name="parcel_tracking_history">Historial de rastreo</string>
     <string name="parcel_tracking_history_subtitle">Trayecto del paquete y actualizaciones de estado</string>
     <string name="parcel_unknown_status">Estado desconocido</string>
-    <string name="push_connection_channel_name">Conexión de notificaciones</string>
-    <string name="push_connection_notification_text">Escuchando notificaciones</string>
-    <string name="push_connection_notification_title">Conectado a Home Assistant</string>
     <string name="room_config_title">Configuración de la habitación</string>
     <string name="rooms_empty">La vista de habitaciones está vacía. Desliza hacia abajo en el encabezado y activa el modo de edición para agregar pisos y habitaciones.</string>
     <string name="rooms_settings_title">Ajustes de habitaciones</string>
@@ -183,8 +170,6 @@
     <string name="security_group_cameras_subtitle">Transmisiones de cámaras</string>
     <string name="security_group_co2">CO / CO₂</string>
     <string name="security_group_co2_subtitle">Sensores de monóxido y dióxido de carbono</string>
-    <string name="security_group_covers">Cubiertas</string>
-    <string name="security_group_covers_subtitle">Persianas, cortinas y portones</string>
     <string name="security_group_doors">Puertas</string>
     <string name="security_group_doors_subtitle">Sensores de contacto de puertas</string>
     <string name="security_group_fire">Fuego y temperatura</string>
@@ -215,7 +200,6 @@
     <string name="security_metric_locked">Bloqueado</string>
     <string name="security_metric_openings">Aberturas</string>
     <string name="security_no_search_active">Sin búsqueda activa · %1$s</string>
-    <string name="security_reimport">Reimportar</string>
     <string name="security_restore">Restaurar</string>
     <string name="security_settings">Ajustes de seguridad</string>
     <string name="security_stat_active">Activo</string>
@@ -286,7 +270,6 @@
     <string name="settings_title_theme">Tema</string>
     <string name="settings_wifi_unavailable">No hay conexión o falta el permiso de ubicación</string>
     <string name="ui_0f_s_788ca6f" formatted="false">%.0f %s</string>
-    <string name="ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7">1 bloque abreviado avanzado (sin cambios)</string>
     <string name="ui_1f_16b5d7d" formatted="false">%.1f</string>
     <string name="ui_1f_b07a377" formatted="false">%.1f°</string>
     <string name="ui_1f_c_5b83308" formatted="false">%.1f °C</string>
@@ -294,18 +277,12 @@
     <string name="ui_1f_kwh_self_used_b4798a5" formatted="false"> · %%.1f kWh autoconsumidos (%1$s%%%%)</string>
     <string name="ui_1f_of_1f_kwh_d_00c25f6" formatted="false">%.1f de %.1f kWh · %d%%</string>
     <string name="ui_1f_s_0cafc63" formatted="false">%.1f %s</string>
-    <string name="ui_24_hour_format_b195a8f">Formato de 24 horas</string>
     <string name="ui_2f_kwh_76c1688" formatted="false">%.2f kWh</string>
     <string name="ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9">Un panel rápido y de generación automática para Home Assistant\nConectemos con tu servidor.</string>
     <string name="ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb">Un panel de Android moderno, diseñado para pantalla táctil, y complemento para Home Assistant.</string>
     <string name="ui_about_6b21fb7">Acerca de</string>
     <string name="ui_accidental_touch_protection_e2683f4">Protección contra toques accidentales</string>
     <string name="ui_account_85dfa32">Cuenta</string>
-    <string name="ui_action_49924bc">Acción de %1$s</string>
-    <string name="ui_action_97c89a4">Acción</string>
-    <string name="ui_action_data_e5a7704">Datos de la acción</string>
-    <string name="ui_action_data_object_8850c05">Objeto de datos de la acción</string>
-    <string name="ui_action_details_d623b1c">Detalles de la acción</string>
     <string name="ui_active_0af2854">%1$s · %2$s activos</string>
     <string name="ui_active_25ff32f">%1$s/%2$s activos</string>
     <string name="ui_active_a733b80">Activo</string>
@@ -313,20 +290,14 @@
     <string name="ui_active_connection_54db7a1">Conexión activa</string>
     <string name="ui_activity_81c0d91">Actividad</string>
     <string name="ui_activity_indication_and_collapsing_0764a94">Indicación de actividad y contracción</string>
-    <string name="ui_adapt_now_c30eb08">Adaptar ahora</string>
     <string name="ui_adaptive_lighting_7587880">Iluminación adaptativa</string>
     <string name="ui_adaptive_lighting_e2cffbd">Iluminación adaptativa</string>
-    <string name="ui_adaptive_lighting_is_unavailable_6b9ada3">La iluminación adaptativa no está disponible</string>
     <string name="ui_add_016df71">Agregar (%1$s)</string>
-    <string name="ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23">Agrega de 4 a 10 botones de entidad a la barra de navegación de este cuadro de diálogo.</string>
     <string name="ui_add_61cc55a">Agregar</string>
     <string name="ui_add_and_edit_each_chart_in_this_stack_0c0cb11">Agrega y edita cada gráfico en esta pila</string>
-    <string name="ui_add_at_least_one_step_3620909">Agrega al menos un paso</string>
-    <string name="ui_add_button_3d7db43">Agregar botón</string>
     <string name="ui_add_camera_cf03528">Agregar cámara</string>
     <string name="ui_add_carrier_device_7945283">Agregar dispositivo de transportista</string>
     <string name="ui_add_current_network_64cabf3">Agregar red actual "%1$s"</string>
-    <string name="ui_add_custom_buttons_83a0768">Agregar botones personalizados</string>
     <string name="ui_add_custom_camera_url_aab29ef">Agregar URL de cámara personalizada</string>
     <string name="ui_add_entities_333152e">Agregar entidades</string>
     <string name="ui_add_entity_f99dc1d">Agregar entidad</string>
@@ -337,22 +308,17 @@
     <string name="ui_add_home_assistant_instance_625838a">Agregar instancia de Home Assistant</string>
     <string name="ui_add_individual_water_meters_to_compare_their_usage_daec0de">Agrega medidores de agua individuales para comparar su consumo.</string>
     <string name="ui_add_instance_step_df337b3">add_instance_step</string>
-    <string name="ui_add_more_for_a_full_row_ed977e3">Agrega %1$s más para completar una fila.</string>
     <string name="ui_add_one_focused_card_c2f2ed8">Agrega una tarjeta enfocada</string>
     <string name="ui_add_or_edit_entities_b59919b">Agregar o editar entidades</string>
     <string name="ui_add_parcel_82c0bf8">Agregar paquete</string>
     <string name="ui_add_parcel_bde8afb">Agregar paquete</string>
     <string name="ui_add_room_5a95991">Agregar habitación</string>
     <string name="ui_add_sensors_d6df16f">Agregar sensores</string>
-    <string name="ui_add_to_cd52e85">Agregar a %1$s</string>
     <string name="ui_add_widget_a9df350">Agregar widget</string>
     <string name="ui_add_widget_dd4416e">Agregar widget</string>
     <string name="ui_adding_ffb2e62">Agregando…</string>
     <string name="ui_admin_b38222e">%1$s (administrador)</string>
     <string name="ui_administrative_controls_for_your_home_assistant_server_e56ebd9">Controles administrativos para tu servidor de Home Assistant</string>
-    <string name="ui_advanced_4d06472">Avanzado</string>
-    <string name="ui_advanced_action_data_json_622e363">Datos de acción avanzados (JSON)</string>
-    <string name="ui_advanced_shorthand_blocks_kept_unchanged_aa253ae">%1$s bloques abreviados avanzados (sin cambios)</string>
     <string name="ui_aesthetic_changes_only_f31f444">Solo cambios estéticos</string>
     <string name="ui_aggregate_carriers_eae26c7">Agrupar transportistas</string>
     <string name="ui_agree_ee68d34">Aceptar</string>
@@ -363,7 +329,6 @@
     <string name="ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb">Los purificadores de aire son entidades de tipo ventilador en Home Assistant, así que no se pueden detectar automáticamente. Selecciona los tuyos aquí.</string>
     <string name="ui_airphase_1f2d2b6">airPhase</string>
     <string name="ui_alarm_25f8c55">Alarma</string>
-    <string name="ui_alarm_entities_b462ba5">Entidades de alarma</string>
     <string name="ui_alarm_pending_e2c04aa">Alarma pendiente</string>
     <string name="ui_alarm_triggered_641ff6f">Alarma activada</string>
     <string name="ui_alarm_unavailable_867909b">Alarma no disponible</string>
@@ -385,37 +350,28 @@
     <string name="ui_animated_icons_aa39cfe">Íconos animados</string>
     <string name="ui_animation_62afd21">Animación</string>
     <string name="ui_announced_letter_3a7ac05">Carta anunciada</string>
-    <string name="ui_any_state_c7274cb">Cualquier estado</string>
     <string name="ui_appearance_41def7a">Apariencia</string>
     <string name="ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb">Se aplica a todos los botones, widgets, pilas, habitaciones y tarjetas del panel.</string>
-    <string name="ui_apply_cfea419">Aplicar</string>
     <string name="ui_archived_eddc813">Archivada</string>
     <string name="ui_are_you_sure_you_want_to_clear_battery_config_3e19f24">¿Seguro que deseas borrar la configuración de batería?</string>
     <string name="ui_armed_32caa31">Armada</string>
     <string name="ui_armed_away_6834abf">Armada fuera de casa</string>
     <string name="ui_armed_home_c8d0b44">Armada en casa</string>
     <string name="ui_armed_night_80659bd">Armada de noche</string>
-    <string name="ui_arming_in_seconds_b9e07a8">Armando en %1$s segundos</string>
-    <string name="ui_aspect_ratio_4e077cf">Relación de aspecto</string>
     <string name="ui_aspect_ratio_used_by_every_stream_275bb52">Relación de aspecto usada por cada transmisión</string>
-    <string name="ui_astronomical_tap_or_swipe_683fe28">Astronómico · toca o desliza</string>
     <string name="ui_at_target_6a8dbb5">En el objetivo</string>
     <string name="ui_auto_c614ba7">Auto</string>
     <string name="ui_auto_dashboard_c7a509a">Panel automático</string>
     <string name="ui_auto_discovered_e0643da">Descubierto automáticamente</string>
-    <string name="ui_auto_generate_0f86c24">Generar automáticamente</string>
     <string name="ui_auto_generate_1502534">Generar automáticamente</string>
     <string name="ui_auto_generation_is_a_one_time_starting_point_the_6b317fe">La generación automática es un punto de partida único. La página de Inicio empieza vacía en ambos modos, y puedes reimportar datos de Home Assistant más adelante desde cada vista.</string>
     <string name="ui_auto_manual_342b68e">Auto + %1$s manual</string>
-    <string name="ui_auto_none_f606e9b">Auto / ninguno</string>
-    <string name="ui_auto_scan_150eb4b">Escaneo automático</string>
     <string name="ui_auto_unavailable_33737ba">Auto / no disponible</string>
     <string name="ui_automatic_cloud_backup_494d882">Copia de seguridad automática en la nube</string>
     <string name="ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03">Configuración automática: solo se incluyen sensores de porcentaje de clase batería.</string>
     <string name="ui_automatic_local_cloud_backup_7aef407">Copia de seguridad local en la nube automática</string>
     <string name="ui_automatic_paging_and_transition_style_792709a">Paginación automática y estilo de transición</string>
     <string name="ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812">Respalda automáticamente tu panel y tus ajustes de apariencia en tu propio Home Assistant todos los días, para que puedas restaurarlos en cualquier momento. Requiere el componente personalizado HKI 7 Cloud (instálalo mediante HACS).</string>
-    <string name="ui_automation_a15fde5">Automatización</string>
     <string name="ui_automations_even_when_the_app_is_closed_or_not_d27e5b1">automatizaciones, incluso cuando la aplicación está cerrada o no se está usando.\n\n</string>
     <string name="ui_autoplay_95619b5">Reproducción automática</string>
     <string name="ui_average_93a8018">promedio</string>
@@ -427,26 +383,19 @@
     <string name="ui_background_notifications_563a463">Notificaciones en segundo plano</string>
     <string name="ui_background_usage_fd8ed73">Uso en segundo plano</string>
     <string name="ui_backing_up_f600558">Respaldando…</string>
-    <string name="ui_backspace_88d130a">Retroceso</string>
     <string name="ui_backup_and_restore_a593246">Copia de seguridad y restauración</string>
     <string name="ui_backup_dd96994">Copia de seguridad</string>
     <string name="ui_badge_bar_layout_4b4dfdd">Diseño de la barra de insignias</string>
     <string name="ui_bars_ad5fb3b">Barras</string>
-    <string name="ui_batt_679d0aa">Bat.</string>
     <string name="ui_batteries_0970f9d">Baterías</string>
     <string name="ui_battery_4a9be04">Batería</string>
-    <string name="ui_battery_74dff99">Batería: %1$s</string>
-    <string name="ui_battery_attention_0feaa08">battery-attention</string>
     <string name="ui_battery_battery_notes_only_14e5936">Solo Batería+ / Notas de batería</string>
-    <string name="ui_battery_energy_25638f8">battery-energy</string>
     <string name="ui_battery_entities_visible_9299588">%1$s entidades de batería visibles</string>
-    <string name="ui_battery_fill_8b6793e">battery-fill</string>
     <string name="ui_battery_health_12c0ce4">ESTADO DE LA BATERÍA</string>
     <string name="ui_battery_health_8cc8e64">ESTADO DE BATERÍA+</string>
     <string name="ui_battery_level_is_healthy_1de4c4f">El nivel de la batería es saludable</string>
     <string name="ui_battery_levels_7c61b65">Niveles de batería</string>
     <string name="ui_battery_optimization_7676ca5">Optimización de batería</string>
-    <string name="ui_battery_orbit_9aa5d8c">battery-orbit</string>
     <string name="ui_battery_rules_be75b3c">Reglas de batería</string>
     <string name="ui_battery_sensor_optional_0e261e6">Sensor de batería (opcional)</string>
     <string name="ui_behavior_70cb647">Comportamiento</string>
@@ -477,14 +426,11 @@
     <string name="ui_camera_aspect_ratio_928bf09">Relación de aspecto de la cámara</string>
     <string name="ui_camera_display_20a9c82">Pantalla de la cámara</string>
     <string name="ui_camera_feed_cc1f19e">Transmisión de la cámara</string>
-    <string name="ui_camera_page_6b1987b">camera_page</string>
     <string name="ui_camera_stack_645ea0f">Pila de cámaras</string>
     <string name="ui_camera_url_0eebe87">URL de la cámara</string>
     <string name="ui_cameras_d3daff3">Cámaras</string>
-    <string name="ui_camerascan_00bd2cb">cameraScan</string>
     <string name="ui_can_t_reach_the_server_73079bd">No se pudo llegar al servidor</string>
     <string name="ui_cancel_77dfd21">Cancelar</string>
-    <string name="ui_cancel_arming_5d383c8">Cancelar armado</string>
     <string name="ui_card_4d4ce73">Tarjeta</string>
     <string name="ui_card_data_4a42176">Tarjeta y datos</string>
     <string name="ui_card_entities_e548a55">Tarjeta y entidades</string>
@@ -511,17 +457,9 @@
     <string name="ui_checking_for_the_hki_7_cloud_component_c76112a">Buscando el componente HKI 7 Cloud…</string>
     <string name="ui_choose_78b7c9f">Elegir</string>
     <string name="ui_choose_a_different_server_47e6ce6">Elegir un servidor diferente</string>
-    <string name="ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d">Elige un lado cuando la barra de insignias esté dividida</string>
-    <string name="ui_choose_a_state_7ab7191">Elige un estado</string>
-    <string name="ui_choose_a_visual_home_assistant_block_e7c8652">Elige un bloque visual de Home Assistant</string>
-    <string name="ui_choose_action_cf9c80e">Elegir acción</string>
-    <string name="ui_choose_an_action_e82323b">Elige una acción</string>
-    <string name="ui_choose_an_entity_00fd1cc">Elige una entidad</string>
-    <string name="ui_choose_an_entity_first_d59e681">Elige primero una entidad</string>
     <string name="ui_choose_an_expanded_or_compact_dashboard_header_815902d">Elige un encabezado de panel expandido o compacto</string>
     <string name="ui_choose_avatar_image_bcd5b00">Elegir imagen de avatar</string>
     <string name="ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e">Elige entre el encabezado completo y una barra de navegación compacta</string>
-    <string name="ui_choose_entity_31b0424">Elegir entidad</string>
     <string name="ui_choose_how_this_phone_or_tablet_appears_in_home_419da67">Elige cómo aparece este teléfono o tableta en Home Assistant</string>
     <string name="ui_choose_icon_b0047ce">Elegir ícono</string>
     <string name="ui_choose_included_cards_and_shared_entity_overrides_a507343">Elige las tarjetas incluidas y las anulaciones de entidades compartidas</string>
@@ -531,16 +469,11 @@
     <string name="ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc">Elige la vista de Clima y las anulaciones de entidades opcionales</string>
     <string name="ui_choose_the_energy_view_and_override_its_entities_if_523c3be">Elige la vista de Energía y anula sus entidades si es necesario</string>
     <string name="ui_choose_the_entity_and_card_content_8bde89a">Elige la entidad y el contenido de la tarjeta</string>
-    <string name="ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061">Elige las entidades de Home Assistant que activan los indicadores en vivo de esta habitación. Los indicadores solo aparecen mientras están activos.</string>
     <string name="ui_choose_the_home_assistant_shown_in_hki_7_b29bc26">Elige el Home Assistant que se muestra en HKI 7</string>
     <string name="ui_choose_the_player_and_dashboard_label_7fa88ba">Elige el reproductor y la etiqueta del panel</string>
-    <string name="ui_choose_the_profile_for_this_light_d8c7bae">Elige el perfil para esta luz</string>
     <string name="ui_choose_the_sensors_plotted_together_3bc1663">Elige los sensores que se grafican juntos</string>
     <string name="ui_choose_the_source_and_when_a_battery_is_considered_0b993df">Elige la fuente y cuándo se considera baja una batería</string>
     <string name="ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8">Elige qué deben hacer el toque, el doble toque y la pulsación larga</string>
-    <string name="ui_choose_what_this_action_should_control_7ebe4ab">Elige qué debe controlar esta acción</string>
-    <string name="ui_choose_what_this_badge_summarizes_a7af7e6">Elige qué resume esta insignia</string>
-    <string name="ui_choose_what_this_header_pill_shows_0bbdbc2">Elige qué muestra esta píldora del encabezado</string>
     <string name="ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34">Elige desde dónde restaurar la configuración del panel.</string>
     <string name="ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2">Elige si esta persona aparece en el encabezado de Inicio</string>
     <string name="ui_choose_which_profiles_this_widget_can_control_2cd9b2b">Elige qué perfiles puede controlar este widget</string>
@@ -567,10 +500,7 @@
     <string name="ui_climate_4857860">Clima</string>
     <string name="ui_climate_cards_f4996fd">Tarjetas de clima</string>
     <string name="ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7">Los dispositivos de clima se detectan automáticamente; agrega aquí entidades adicionales si falta alguna.</string>
-    <string name="ui_climate_dialog_control_add9f2b">Control del cuadro de diálogo de clima</string>
-    <string name="ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3">Las fuentes de clima tienen prioridad y usan sus valores de current_temperature y current_humidity. </string>
     <string name="ui_climate_stack_cards_dcff178">Tarjetas de pila de clima</string>
-    <string name="ui_climate_summary_4686577">Resumen de clima</string>
     <string name="ui_climatedooropen_026f1c8">climateDoorOpen</string>
     <string name="ui_climatehouse_9c0637a">climateHouse</string>
     <string name="ui_climatewindowopen_9b0794a">climateWindowOpen</string>
@@ -586,12 +516,9 @@
     <string name="ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49">Combina varias cuentas del mismo transportista en una sola pestaña y lista de paquetes.</string>
     <string name="ui_comfortpulse_100b63b">comfortPulse</string>
     <string name="ui_community_source_716abd9">Fuente comunitaria</string>
-    <string name="ui_compact_1df39aa">Compacto</string>
     <string name="ui_compact_header_50275e8">Encabezado compacto</string>
     <string name="ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968">El modo compacto oculta la píldora izquierda del encabezado, las personas, el subtítulo/información de estado y los contadores de habitaciones. Desliza hacia abajo en la barra compacta para abrir Búsqueda, Flujos, Edición y Ajustes.</string>
     <string name="ui_compact_tile_height_78b57a3">Altura de mosaico compacto</string>
-    <string name="ui_configured_light_65a3aad">%1$s luz%2$s configurada</string>
-    <string name="ui_confirm_04a2122">Confirmar</string>
     <string name="ui_connect_b65463c">Conectar</string>
     <string name="ui_connected_through_home_assistant_cloud_47a54c0">Conectado a través de Home Assistant Cloud</string>
     <string name="ui_connected_through_your_external_home_assistant_address_966b0e6">Conectado a través de tu dirección externa de Home Assistant</string>
@@ -607,7 +534,6 @@
     <string name="ui_control_how_accounts_become_tabs_and_lists_f100249">Controla cómo las cuentas se convierten en pestañas y listas</string>
     <string name="ui_control_layout_4c3b047">Diseño de control</string>
     <string name="ui_controls_and_history_sensors_used_by_the_dialog_f71675d">Controles y sensores de historial usados por el cuadro de diálogo</string>
-    <string name="ui_controls_light_in_this_profile_cd11089">Controla %1$s luz%2$s en este perfil.</string>
     <string name="ui_cooling_5569ac4">Enfriando</string>
     <string name="ui_copy_af74f7c">Copiar</string>
     <string name="ui_copy_dashboard_2ea354e">Copiar panel</string>
@@ -618,10 +544,8 @@
     <string name="ui_couldn_t_reach_your_home_assistant_server_2a17c09">No se pudo contactar con tu servidor de Home Assistant.</string>
     <string name="ui_countdown_timer_282cb17">Temporizador de cuenta regresiva</string>
     <string name="ui_create_6e157c5">Crear</string>
-    <string name="ui_create_a_flow_11b4415">Crear un flujo</string>
-    <string name="ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1">Crea un panel independiente. Generar automáticamente importa una vez y luego se vuelve editable; Empezar vacío solo mantiene disponibles a las personas.</string>
     <string name="ui_create_custom_page_d1f53e7">Crear página personalizada</string>
-    <string name="ui_created_by_jimz011_2026_hki_7_v_20cbca0">Creado por Jimz011 - 2026 • HKI 7 v%1$s</string>
+    <string name="ui_created_by_jimz011_2026_hki_7_v_20cbca0">Creado por Jimz011 – 2026 • HKI 7 v%1$s</string>
     <string name="ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41">Creado por Jimz011 con ayuda de herramientas de desarrollo asistidas por IA. La dirección del producto, las decisiones de diseño, las pruebas y la responsabilidad de la aplicación publicada siguen siendo del creador del proyecto.</string>
     <string name="ui_created_openly_1cc16d4">Creado de forma abierta</string>
     <string name="ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1">Crea un duplicado completo de "%1$s", incluidas todas las habitaciones, widgets y ajustes de página. La copia se agrega a tus paneles sin cambiar a ella.</string>
@@ -631,24 +555,16 @@
     <string name="ui_current_4fc0e2b">Actual</string>
     <string name="ui_current_88a0a02">%1$s° actual</string>
     <string name="ui_current_charge_b6b0b3d">Carga actual</string>
-    <string name="ui_current_e4ef83d">Actual %1$s%%</string>
-    <string name="ui_current_weather_0fc6239">Clima actual</string>
     <string name="ui_currently_loaded_69ef6fb">Cargado actualmente</string>
     <string name="ui_custom_081ae3f">Personalizado</string>
-    <string name="ui_custom_buttons_c580449">Botones personalizados</string>
     <string name="ui_custom_camera_ada9096">Cámara personalizada</string>
     <string name="ui_custom_camera_url_8191b15">URL de cámara personalizada</string>
-    <string name="ui_custom_ed17691">%1$s personalizado</string>
     <string name="ui_custom_entities_d6e76ae">Entidades personalizadas</string>
-    <string name="ui_custom_name_6af17c2">Nombre personalizado</string>
     <string name="ui_custom_order_a7a5984">Orden personalizado</string>
-    <string name="ui_custom_seconds_7467e28">Segundos personalizados</string>
-    <string name="ui_custom_state_378153b">Estado personalizado...</string>
     <string name="ui_custom_url_9c155e9">URL personalizada</string>
     <string name="ui_customize_device_energy_b754bb5">Personalizar energía del dispositivo</string>
     <string name="ui_customize_top_consumers_eb249c5">Personalizar principales consumidores</string>
     <string name="ui_customize_water_devices_81ce5f6">Personalizar dispositivos de agua</string>
-    <string name="ui_d_6388bb3">%1$s d, %2$s</string>
     <string name="ui_daily_backup_is_active_111a631">La copia de seguridad diaria está activa</string>
     <string name="ui_dashboard_d87f47b">Panel</string>
     <string name="ui_dashboard_header_36d8656">Encabezado del panel</string>
@@ -659,9 +575,6 @@
     <string name="ui_dashboards_visual_style_and_everyday_navigation_17f3ac2">Paneles, estilo visual y navegación cotidiana</string>
     <string name="ui_data_series_e5977fb">Series de datos</string>
     <string name="ui_data_sources_dadd6ac">Fuentes de datos</string>
-    <string name="ui_date_eb9a4bc">Fecha</string>
-    <string name="ui_datetime_f1e5baf">Fecha y hora</string>
-    <string name="ui_day_to_839bf92">%1$s día%2$s a %3$s</string>
     <string name="ui_decrease_67e19d8">Disminuir</string>
     <string name="ui_default_808d7dc">Predeterminado</string>
     <string name="ui_default_effect_per_type_a4ce3c4">Efecto predeterminado por tipo</string>
@@ -670,15 +583,12 @@
     <string name="ui_defrosting_c3b2817">Descongelando</string>
     <string name="ui_delete_0c6013a">¿Eliminar "%1$s"?</string>
     <string name="ui_delete_137cdc2">¿Eliminar %1$s?</string>
-    <string name="ui_delete_automation_442d61c">¿Eliminar automatización?</string>
     <string name="ui_delete_f6fdbe4">Eliminar</string>
     <string name="ui_delete_floor_07c4a91">Eliminar piso</string>
     <string name="ui_delivered_eea956c">Entregado</string>
     <string name="ui_demo_mode_a85b728">Modo de demostración</string>
-    <string name="ui_description_55f8ebc">Descripción</string>
     <string name="ui_details_dc3decb">Detalles</string>
     <string name="ui_detected_carbon_intensity_9983458">Intensidad de carbono detectada</string>
-    <string name="ui_device_8c01559">Dispositivo: %1$s</string>
     <string name="ui_device_a5a74a6">Dispositivo</string>
     <string name="ui_device_details_39c277d">Detalles del dispositivo</string>
     <string name="ui_device_details_eb36018">DETALLES DEL DISPOSITIVO</string>
@@ -686,23 +596,16 @@
     <string name="ui_device_helpers_6a8b199">Dispositivo y ayudantes</string>
     <string name="ui_device_name_79d7a15">Nombre del dispositivo</string>
     <string name="ui_device_tracker_and_geocoded_location_f9e2d34">Rastreador de dispositivo y ubicación geocodificada</string>
-    <string name="ui_devices_728190e">dispositivos</string>
     <string name="ui_devices_df485c8">Dispositivos</string>
     <string name="ui_dialog_control_63e18cf">Control del cuadro de diálogo</string>
-    <string name="ui_direction_5a47d4d">Dirección —</string>
     <string name="ui_disable_battery_optimization_d3201bf">Desactivar optimización de batería</string>
     <string name="ui_disarmed_aaa4d9e">Desactivada</string>
     <string name="ui_discovered_acbb9e0">Descubierto</string>
     <string name="ui_dismiss_70afe9e">Descartar</string>
-    <string name="ui_display_574ff9b">Pantalla</string>
-    <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">Pantalla, entidades vinculadas y diseño del cuadro de diálogo</string>
-    <string name="ui_display_mode_627bc30">Modo de visualización</string>
-    <string name="ui_display_order_5f1293a">Orden de visualización</string>
     <string name="ui_done_e9b450d">Listo</string>
     <string name="ui_door_locked_4b46012">Puerta\nBloqueada</string>
     <string name="ui_door_open_74899a4">Puerta\nAbierta</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">Sensor de puerta (pone en rojo la tarjeta de cerradura cuando está abierta)</string>
-    <string name="ui_door_sensors_a7bb309">Sensores de puerta</string>
     <string name="ui_double_tap_a268e89">Doble toque</string>
     <string name="ui_drag_horizontally_across_the_full_button_547ea8c">Arrastra horizontalmente por todo el botón</string>
     <string name="ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c">Arrastra para reordenar. Usa el botón de ojo para ocultar un elemento o programar cuándo se muestra.</string>
@@ -710,7 +613,6 @@
     <string name="ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4">Arrastra para establecer el orden en que aparecen las tarjetas debajo de la casa en la vista de Energía.</string>
     <string name="ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7">Arrastra para establecer el orden en que aparecen los termostatos y aires acondicionados en la vista de Clima.</string>
     <string name="ui_drying_7ea61a9">Secando</string>
-    <string name="ui_e_e0184ad">E</string>
     <string name="ui_each_group_controls_one_part_of_this_page_286a40b">Cada grupo controla una parte de esta página</string>
     <string name="ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94">Cada hogar mantiene su propio inicio de sesión, panel, conexión de notificaciones y registro de ubicación</string>
     <string name="ui_edit_5301648">Editar</string>
@@ -723,7 +625,6 @@
     <string name="ui_elevation_a514da1">Elevación</string>
     <string name="ui_empty_3159fe4">Vacío</string>
     <string name="ui_empty_bin_0cbe2d7">Vaciar contenedor</string>
-    <string name="ui_empty_bin_bcf05c4">Vaciar contenedor: %1$s</string>
     <string name="ui_empty_bin_optional_fallback_e40b857">Vaciar contenedor (alternativa opcional)</string>
     <string name="ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f">iFrame vacío: abre sus ajustes en modo de edición e ingresa una dirección web.</string>
     <string name="ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d">Widget de Markdown vacío: abre sus ajustes en modo de edición para escribir contenido.</string>
@@ -737,41 +638,27 @@
     <string name="ui_energy_cards_c84abda">Tarjetas de energía</string>
     <string name="ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9">Contadores de energía importados del panel de Energía de Home Assistant.</string>
     <string name="ui_energy_stack_cards_5ac4b4c">Tarjetas de pila de energía</string>
-    <string name="ui_energyscene_374cbbb">energyScene</string>
     <string name="ui_enter_a_pin_4e6a960">Ingresa un PIN</string>
-    <string name="ui_enter_a_valid_json_object_00d1e89">Ingresa un objeto JSON válido</string>
     <string name="ui_enter_an_address_manually_5eda99d">Ingresar una dirección manualmente</string>
-    <string name="ui_enter_code_ab45ae5">Ingresar código</string>
     <string name="ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb">Ingresa una URL HTTP, ruta relativa o ID de WebRTC (por ejemplo, poort_hd)</string>
     <string name="ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2">Ingresa una URL HTTP, ruta relativa o ruta de WebRTC (por ejemplo, url: poort_hd)</string>
-    <string name="ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af">Ingresa el mismo objeto de datos que Home Assistant muestra en YAML. Aquí se usa JSON para que los valores conserven su tipo exacto.</string>
-    <string name="ui_entities_390082d">Entidades · %1$s</string>
-    <string name="ui_entities_6510c2f">Entidades (%1$s)</string>
-    <string name="ui_entities_9d88f3c">entidades</string>
-    <string name="ui_entities_appearance_and_interactions_b90b013">Entidades, apariencia e interacciones</string>
     <string name="ui_entities_f7638a2">Entidades</string>
-    <string name="ui_entities_that_signal_activity_or_safety_states_769b862">Entidades que indican actividad o estados de seguridad</string>
     <string name="ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910">Los íconos de entidad brillan, giran o laten suavemente mientras el dispositivo está encendido. Solo se animan los dispositivos activos.</string>
     <string name="ui_entity_integrations_852a3e0">Integraciones de entidades</string>
-    <string name="ui_entity_name_9543eb8">Nombre de la entidad</string>
     <string name="ui_entity_picture_0569c68">Imagen de la entidad</string>
     <string name="ui_entity_unavailable_3974ddb">Entidad no disponible</string>
-    <string name="ui_event_ad8919a">Evento</string>
     <string name="ui_every_contribution_helps_and_payment_is_never_required_1bc44f2">Cada contribución ayuda, y el pago nunca es obligatorio</string>
     <string name="ui_everyday_navigation_e2f1711">Navegación cotidiana</string>
     <string name="ui_everyone_c756f6a">Todos</string>
-    <string name="ui_exact_text_or_number_reported_by_home_assistant_00e5cc6">Texto o número exacto reportado por Home Assistant</string>
     <string name="ui_example_com_or_https_8381ca6">ejemplo.com o https://…</string>
     <string name="ui_existing_camera_5fb3653">Cámara existente</string>
     <string name="ui_exit_demo_mode_ab94122">Salir del modo de demostración</string>
-    <string name="ui_exit_full_screen_3d9afda">Salir de pantalla completa</string>
     <string name="ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1">Salir elimina el hogar de muestra y vuelve a la pantalla de bienvenida, donde puedes conectar un servidor de Home Assistant real.</string>
     <string name="ui_expected_delivery_78d54b2">Entrega estimada</string>
     <string name="ui_expected_today_4af5600">Se espera hoy</string>
     <string name="ui_external_url_or_nabu_casa_url_d2e1eed">URL externa o URL de Nabu Casa</string>
     <string name="ui_family_sharing_160fddb">Uso compartido familiar</string>
     <string name="ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2">Los ajustes de uso compartido familiar los controla un administrador de Home Assistant. Puedes usar un panel compartido contigo a continuación.</string>
-    <string name="ui_fan_ec38406">Ventilador</string>
     <string name="ui_fan_modes_fbaa3df">Ventilador y modos</string>
     <string name="ui_fans_73d38db">Ventiladores</string>
     <string name="ui_fetch_climate_entities_from_home_assistant_again_a65f837">Obtener nuevamente las entidades de clima desde Home Assistant.</string>
@@ -783,25 +670,17 @@
     <string name="ui_five_simple_gestures_are_all_you_need_to_get_d4c2675">Cinco gestos simples son todo lo que necesitas para moverte por HKI 7.</string>
     <string name="ui_fixed_tab_10fe998">Pestaña fija</string>
     <string name="ui_floor_7db82f7">Piso</string>
-    <string name="ui_floor_assignment_288a740">Asignación de piso</string>
     <string name="ui_floor_name_e9d98d6">Nombre del piso</string>
     <string name="ui_floor_settings_640cb8e">Ajustes del piso</string>
-    <string name="ui_flowphase_101d9f0">flowPhase</string>
     <string name="ui_flows_1242655">Flujos</string>
     <string name="ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e">Los grupos enfocados mantienen las opciones avanzadas fáciles de encontrar</string>
     <string name="ui_font_family_54a1848">Familia de fuente</string>
     <string name="ui_font_size_ef89fc7">Tamaño de fuente · %1$s%%</string>
     <string name="ui_fonts_ffe688a">Fuentes</string>
     <string name="ui_force_high_refresh_rate_214de79">Forzar tasa de refresco alta</string>
-    <string name="ui_forecast_528bc4b">Pronóstico</string>
     <string name="ui_forecast_entities_c950412">Entidades de pronóstico</string>
-    <string name="ui_forget_selection_7864f34">Olvidar selección</string>
-    <string name="ui_forward_ba4e722">Adelante</string>
-    <string name="ui_from_ad3b521">Desde %1$s</string>
-    <string name="ui_from_state_6c7eaef">Desde el estado</string>
     <string name="ui_full_changelog_ae838e7">Registro de cambios completo</string>
     <string name="ui_full_controls_68749a5">Controles completos</string>
-    <string name="ui_full_day_name_25ab7ee">Nombre completo del día</string>
     <string name="ui_full_url_or_a_path_on_your_home_assistant_66f9c59">URL completa o una ruta en tu servidor de Home Assistant (por ejemplo, /local/vacuum.png)</string>
     <string name="ui_gas_ead9650">Gas</string>
     <string name="ui_generating_your_rooms_01654a1">Generando tus habitaciones</string>
@@ -809,18 +688,15 @@
     <string name="ui_give_a_humidifier_a_fan_select_input_select_to_860be4d">Asigna a un humidificador un ventilador / select / input_select para controlar su velocidad; sus opciones reemplazan los chips de modo del humidificador, y los modos pasan a la barra de navegación del cuadro de diálogo.</string>
     <string name="ui_glow_6ae5a62">glow</string>
     <string name="ui_glowphase_748e6d6">glowPhase</string>
-    <string name="ui_glowpulse_9269294">glowPulse</string>
     <string name="ui_good_61dedcf">Bueno</string>
     <string name="ui_google_drive_07c2964">Google Drive</string>
     <string name="ui_got_it_5b8027f">Entendido</string>
     <string name="ui_got_it_let_s_explore_107038f">Entendido, exploremos</string>
-    <string name="ui_graph_sensor_c63cbb6">Gráfico %1$s · %2$s sensor%3$s</string>
     <string name="ui_graph_style_6acd980">Estilo de gráfico</string>
     <string name="ui_graphs_7839947">Gráficos</string>
     <string name="ui_grid_density_and_button_presentation_b7907e5">Densidad de la cuadrícula y presentación de botones</string>
     <string name="ui_grid_density_width_and_tile_shape_267ad9a">Densidad de la cuadrícula, ancho y forma de los mosaicos</string>
     <string name="ui_grid_phases_0a5eae5">Red y fases</string>
-    <string name="ui_group_light_paused_for_manual_control_78d6b74">%1$s luz%2$s de grupo en pausa para control manual.</string>
     <string name="ui_group_related_cards_in_one_section_f978d2b">Agrupa tarjetas relacionadas en una sola sección</string>
     <string name="ui_guide_motion_579dcaf">guide_motion</string>
     <string name="ui_guide_progress_6138614">guide_progress</string>
@@ -829,7 +705,6 @@
     <string name="ui_header_31341c6">Encabezado</string>
     <string name="ui_header_appearance_40327c9">Apariencia del encabezado</string>
     <string name="ui_header_custom_color_rrggbb_1887d0a">Color personalizado del encabezado (#RRGGBB)</string>
-    <string name="ui_header_pill_d7520cf">Píldora del encabezado</string>
     <string name="ui_header_text_7f71314">Texto del encabezado</string>
     <string name="ui_header_text_f7593e7">Texto del encabezado</string>
     <string name="ui_header_wallpaper_url_or_path_25cf2b6">URL o ruta del fondo de pantalla del encabezado</string>
@@ -845,7 +720,6 @@
     <string name="ui_hidden_views_3e16d85">Vistas ocultas</string>
     <string name="ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c">Oculta ciertas vistas o habitaciones a personas específicas para mantener su panel sencillo. Esto es una ocultación a nivel de interfaz; no restringe lo que pueden hacer en Home Assistant.</string>
     <string name="ui_hide_connection_notification_dcee06a">Ocultar notificación de conexión</string>
-    <string name="ui_hide_this_badge_or_schedule_when_it_appears_e149fbf">Oculta esta insignia o programa cuándo aparece</string>
     <string name="ui_hide_this_button_or_schedule_when_it_appears_a28bf66">Oculta este botón o programa cuándo aparece</string>
     <string name="ui_high_accuracy_mode_954d2c5">Modo de alta precisión</string>
     <string name="ui_history_90ccd64">Historial</string>
@@ -866,24 +740,19 @@
     <string name="ui_how_this_icon_animates_while_the_device_is_active_dffdaf5">Cómo se anima este ícono mientras el dispositivo está activo. "Auto" sigue el ajuste global; el resto lo anula para este ícono.</string>
     <string name="ui_http_homeassistant_local_8123_67b2235">http://homeassistant.local:8123</string>
     <string name="ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4">URL HTTP, ruta relativa o nombre de WebRTC (por ejemplo, url: poort_hd)</string>
-    <string name="ui_https_1a66279">https://…</string>
     <string name="ui_https_example_ui_nabu_casa_4d97501">https://example.ui.nabu.casa</string>
     <string name="ui_humidifiers_aa38e2a">Humidificadores</string>
     <string name="ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429">Los humidificadores se detectan automáticamente en el dominio humidifier; agrega aquí entidades adicionales si falta alguna.</string>
     <string name="ui_humidifying_5d5f6c5">Humidificando</string>
-    <string name="ui_humidity_65adb9c">Humedad</string>
     <string name="ui_humidity_control_devices_c7e4846">Dispositivos de control de humedad</string>
     <string name="ui_humidity_sensor_graphed_in_activity_5b792e1">Sensor de humedad (graficado en Actividad)</string>
     <string name="ui_icon_716f63b">Ícono</string>
     <string name="ui_icon_animation_5b1faae">Animación de ícono</string>
     <string name="ui_icon_animations_and_effects_db0dea4">Animaciones y efectos de íconos</string>
-    <string name="ui_icon_eeaa97d">Ícono: %1$s</string>
     <string name="ui_icon_feedback_180b871">Ícono y retroalimentación</string>
     <string name="ui_icons_edb8f6c">Íconos</string>
     <string name="ui_identity_7e5a975">Identidad</string>
     <string name="ui_identity_and_connection_bee53f8">Identidad y conexión</string>
-    <string name="ui_identity_presentation_indicators_and_maintenance_d46fbf4">Identidad, presentación, indicadores y mantenimiento</string>
-    <string name="ui_idle_cc1ebdd">Inactivo</string>
     <string name="ui_image_50e19fd">Imagen</string>
     <string name="ui_image_style_size_shape_and_background_40c17b6">Estilo, tamaño, forma y fondo de la imagen</string>
     <string name="ui_image_url_or_path_ddd8d74">URL o ruta de la imagen</string>
@@ -892,15 +761,12 @@
     <string name="ui_import_entities_that_have_not_been_edited_or_remove_9851b28">Importa las entidades que no se han editado, o elimina todas las ediciones de seguridad e importa desde cero.</string>
     <string name="ui_import_from_family_f9eb88d">Importar desde la familia</string>
     <string name="ui_import_only_rooms_and_entities_that_have_not_been_478d449">Importa solo las habitaciones y entidades que no se han editado, o elimina todos los pisos y habitaciones editados e importa todo desde cero.</string>
-    <string name="ui_import_only_rooms_that_have_not_been_edited_or_d59bee5">Importa solo las habitaciones que no se han editado, o reconstruye todo. Reconstruir elimina todas las habitaciones y pisos editados antes de importarlos desde cero.</string>
     <string name="ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9">Importa sensores con device_class battery y unit_of_measurement %.</string>
     <string name="ui_import_settings_that_have_not_been_edited_or_remove_2fc3850">Importa los ajustes que no se han editado, o elimina todas las ediciones de energía e importa desde cero.</string>
     <string name="ui_import_unedited_4a58143">Importar sin editar</string>
     <string name="ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed">Las pilas importadas no se pueden eliminar en modo automático. Oculta la pila en su lugar, o toma el control / cambia al modo manual para eliminarla permanentemente.</string>
     <string name="ui_importing_820599d">Importando…</string>
     <string name="ui_importing_areas_and_entities_from_home_assistant_0e50b82">Importando áreas y entidades desde Home Assistant…</string>
-    <string name="ui_incoming_outgoing_1815915">%1$s entrando · %2$s saliendo%3$s</string>
-    <string name="ui_incoming_outgoing_49b9c0b">%1$s entrando · %2$s saliendo</string>
     <string name="ui_incorrect_pin_2de1d18">PIN incorrecto</string>
     <string name="ui_increase_5a7fecf">Aumentar</string>
     <string name="ui_individual_water_usage_21dd78c">Consumo individual de agua</string>
@@ -911,21 +777,16 @@
     <string name="ui_interactions_0b3583e">Interacciones</string>
     <string name="ui_internal_url_acab9b2">URL interna</string>
     <string name="ui_interval_seconds_eaeeb46">Intervalo en segundos</string>
-    <string name="ui_is_c24d775"> es</string>
     <string name="ui_item_corner_roundness_5032003">Redondez de esquinas del elemento</string>
-    <string name="ui_items_cabff0b">%1$s elementos</string>
     <string name="ui_k_df46805">%1$sK</string>
     <string name="ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236">Conserva las ediciones existentes, o elimina todas las ediciones de batería e importa desde cero.</string>
     <string name="ui_keep_only_the_title_right_header_pill_and_back_7777651">Conserva solo el título, la píldora derecha del encabezado y el botón atrás cuando una página lo tenga.</string>
-    <string name="ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d">Mantiene una conexión con Home Assistant para notificaciones instantáneas</string>
     <string name="ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a">Mantiene funcionando la detección de presencia y las automatizaciones de zona. Android debería mostrar "Permitir todo el tiempo".</string>
-    <string name="ui_keeps_your_device_location_updated_in_home_assistant_e295875">Mantiene actualizada la ubicación de tu dispositivo en Home Assistant</string>
     <string name="ui_km_h_ede7178">%1$s km/h</string>
     <string name="ui_kwh_72c28e9">kWh</string>
     <string name="ui_languages_and_frameworks_used_by_the_android_app_fb4ac97">Lenguajes y frameworks usados por la aplicación de Android</string>
     <string name="ui_last_backup_05509f8">Última copia de seguridad %1$s</string>
     <string name="ui_last_h_3faaee1">Últimas %1$sh</string>
-    <string name="ui_last_run_b27f32a">Última ejecución %1$s</string>
     <string name="ui_layout_972ad8d">Diseño</string>
     <string name="ui_leave_a_tip_5f90f10">Dejar una propina</string>
     <string name="ui_leave_empty_to_use_the_home_assistant_name_f769e92">Deja vacío para usar el nombre de Home Assistant</string>
@@ -944,13 +805,9 @@
     <string name="ui_link_a_speed_control_197d75a">Vincular un control de velocidad</string>
     <string name="ui_linked_speed_control_optional_95fd680">Control de velocidad vinculado (opcional)</string>
     <string name="ui_live_65c821a">En vivo</string>
-    <string name="ui_live_6990f01">EN VIVO</string>
-    <string name="ui_live_indicators_11ef687">Indicadores en vivo</string>
     <string name="ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2">Sensores de potencia en vivo importados de los dispositivos de Energía configurados en Home Assistant.</string>
-    <string name="ui_loading_actions_260b0c0">Cargando acciones…</string>
-    <string name="ui_loading_actions_877bfd9">Cargando acciones...</string>
     <string name="ui_loading_camera_50a8065">Cargando cámara…</string>
-    <string name="ui_loading_device_a3fda88">Cargando dispositivo...</string>
+    <string name="ui_loading_device_a3fda88">Cargando dispositivo…</string>
     <string name="ui_local_file_576d5ac">Archivo local</string>
     <string name="ui_local_network_optional_42aba01">Red local (opcional)</string>
     <string name="ui_local_only_05ed059">Solo local</string>
@@ -967,65 +824,45 @@
     <string name="ui_logout_keep_config_32a0cfb">Cerrar sesión (conservar configuración)</string>
     <string name="ui_low_a124947">Bajo</string>
     <string name="ui_low_ba7cae2">%1$s bajo</string>
-    <string name="ui_low_batteries_41d22d9">%1$s baterías bajas</string>
     <string name="ui_low_plan_a_replacement_34435da">Bajo: planea un reemplazo</string>
     <string name="ui_low_threshold_1ecfd8b">Umbral bajo (%)</string>
-    <string name="ui_lunar_phase_301b75e">Fase lunar</string>
     <string name="ui_mail_92379cb">Correo</string>
     <string name="ui_maintenance_94de303">Mantenimiento</string>
     <string name="ui_manage_items_d854c4b">Administrar elementos</string>
     <string name="ui_manage_order_411f2d9">Administrar orden</string>
     <string name="ui_managed_by_an_admin_805ae65">Administrado por un administrador</string>
     <string name="ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b">Configuración manual: solo se muestran las entidades y dispositivos seleccionados.</string>
-    <string name="ui_map_ab478f3">Mapa</string>
-    <string name="ui_map_c5cc79f">Mapa: %1$s</string>
     <string name="ui_map_camera_for_dialog_2bc4344">Cámara de mapa (para el cuadro de diálogo)</string>
     <string name="ui_map_status_sensors_and_control_bindings_8cc2dbd">Mapa, sensores de estado y enlaces de control</string>
     <string name="ui_map_unavailable_0ccd149">Mapa no disponible</string>
     <string name="ui_markdown_23e67fc">Markdown</string>
     <string name="ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac">Las entidades coincidentes se agregan automáticamente según la clase de dispositivo de Home Assistant. Agrega aquí cualquier entidad faltante o personalizada.</string>
-    <string name="ui_media_0c77aee">Multimedia</string>
-    <string name="ui_media_browsing_isn_t_available_for_this_player_e068417">La exploración de contenido multimedia no está disponible para este reproductor.</string>
-    <string name="ui_media_library_b9c5845">Biblioteca multimedia</string>
-    <string name="ui_media_players_a4b8cf2">Reproductores multimedia</string>
     <string name="ui_media_players_ec25525">Reproductores multimedia</string>
     <string name="ui_messages_safety_and_portability_ee58dfe">Mensajes, seguridad y portabilidad</string>
     <string name="ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32">Los mensajes enviados a este dispositivo mediante\nel servicio notify de Home Assistant aparecen aquí.</string>
-    <string name="ui_meteorological_tap_or_swipe_3f3d67e">Meteorológico · toca o desliza</string>
     <string name="ui_meter_readings_a3c12c4">Lecturas del medidor</string>
     <string name="ui_mixed_climate_5d22eb9">Clima mixto</string>
-    <string name="ui_mm_ce9b88b">%1$s mm</string>
-    <string name="ui_mmm_d_9367bcf">%1$s, MMM d</string>
     <string name="ui_mode_a7b93d2">Modo</string>
     <string name="ui_modes_6fc3ca8">MODOS</string>
     <string name="ui_modes_79f5b22">Modos</string>
     <string name="ui_monitoring_a814345">Monitoreo</string>
-    <string name="ui_moon_846b902">Luna</string>
     <string name="ui_move_down_260ff8a">Mover hacia abajo</string>
     <string name="ui_move_up_b4f57cd">Mover hacia arriba</string>
     <string name="ui_mozilla_public_license_2_0_mpl_2_0_4ec8335">Licencia Pública de Mozilla 2.0 (MPL-2.0)</string>
-    <string name="ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4">Los valores de clima múltiples se promedian. Los valores de sensores separados solo se promedian cuando no hay ninguna fuente de clima seleccionada.</string>
     <string name="ui_mywifi_mywifi_5g_2a163c1">MiWiFi, MiWiFi-5G</string>
-    <string name="ui_n_b51a607">N</string>
     <string name="ui_name_709a232">Nombre</string>
     <string name="ui_name_a_z_257c1c4">Nombre A-Z</string>
     <string name="ui_name_and_icon_shown_above_this_container_9076bde">Nombre e ícono mostrados sobre este contenedor</string>
     <string name="ui_name_and_icon_shown_above_this_floor_3755eda">Nombre e ícono mostrados sobre este piso</string>
-    <string name="ui_name_and_icon_used_throughout_the_app_bed8e83">Nombre e ícono usados en toda la aplicación</string>
-    <string name="ui_name_optional_9c9f03a">Nombre (opcional)</string>
     <string name="ui_name_subtitle_and_navigation_icon_3f2e8c4">Nombre, subtítulo e ícono de navegación</string>
     <string name="ui_name_this_device_4d603e2">Nombra este dispositivo</string>
     <string name="ui_name_width_and_icon_a4d694b">Nombre, ancho e ícono</string>
     <string name="ui_name_z_a_daabfb6">Nombre Z-A</string>
-    <string name="ui_native_home_assistant_automations_always_in_sync_ae8941e">Automatizaciones nativas de Home Assistant, siempre sincronizadas</string>
     <string name="ui_navigation_bar_e90e3de">Barra de navegación</string>
     <string name="ui_network_routes_for_1d18efd">Rutas de red para %1$s</string>
     <string name="ui_never_sent_to_the_developer_or_to_any_third_f0479e9">nunca se envía al desarrollador ni a terceros, y puedes desactivar esto </string>
-    <string name="ui_never_triggered_c91b347">Nunca activada</string>
     <string name="ui_new_dashboard_4d3c071">Panel nuevo</string>
     <string name="ui_new_floor_1389094">Piso nuevo</string>
-    <string name="ui_new_flow_d4cef94">Flujo nuevo</string>
-    <string name="ui_next_camera_14994be">Cámara siguiente</string>
     <string name="ui_no_active_parcels_or_mail_6c9d49c">No hay paquetes o correo activos.</string>
     <string name="ui_no_activity_in_this_period_5cb3978">Sin actividad en este período</string>
     <string name="ui_no_adaptive_lighting_profiles_are_currently_available_6d29642">Actualmente no hay perfiles de iluminación adaptativa disponibles.</string>
@@ -1041,16 +878,12 @@
     <string name="ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f">Aún no hay tarjetas: abre los ajustes de la pila para elegir tarjetas de clima.</string>
     <string name="ui_no_climate_data_37d45e0">Sin datos de clima</string>
     <string name="ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541">No se encontraron dispositivos de clima. Los termostatos y aires acondicionados de Home Assistant aparecen aquí automáticamente.</string>
-    <string name="ui_no_collections_in_the_next_7_days_6d48bf4">No hay recolecciones en los próximos 7 días.</string>
-    <string name="ui_no_conditions_this_flow_always_continues_c95e76f">Sin condiciones: este flujo siempre continúa</string>
     <string name="ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d">Aún no se ha compartido ningún panel contigo. Pide a un administrador que comparta uno, o elige otra opción arriba.</string>
     <string name="ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a">Aún no se ha compartido ningún panel contigo. Pide a un administrador que comparta uno.</string>
     <string name="ui_no_data_d802d23">Sin datos</string>
-    <string name="ui_no_door_sensor_f6b60c8">Sin sensor de puerta</string>
     <string name="ui_no_energy_sensors_found_eeecdec">No se encontraron sensores de energía.</string>
     <string name="ui_no_events_e339ba7">No hay eventos</string>
     <string name="ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7">No se encontraron ventiladores. Las entidades de ventilador de Home Assistant aparecen aquí automáticamente.</string>
-    <string name="ui_no_forecast_available_ed48809">No hay pronóstico disponible</string>
     <string name="ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f">Aún no hay gráficos: abre los ajustes de la pila para agregar gráficos de sensores.</string>
     <string name="ui_no_heading_162947f">Sin encabezado</string>
     <string name="ui_no_hourly_forecast_available_9ef5a5f">No hay pronóstico por hora disponible</string>
@@ -1060,9 +893,7 @@
     <string name="ui_no_map_camera_configured_d72057b">No hay cámara de mapa\nconfigurada</string>
     <string name="ui_no_map_camera_set_configure_in_button_settings_b54466c">No hay cámara de mapa establecida.\nConfigura en los ajustes del botón.</string>
     <string name="ui_no_matches_cd0af6c">Sin coincidencias</string>
-    <string name="ui_no_matching_automations_4489522">No hay automatizaciones coincidentes</string>
     <string name="ui_no_media_players_found_1248a89">No se encontraron reproductores multimedia.</string>
-    <string name="ui_no_native_home_assistant_automations_found_725a043">No se encontraron automatizaciones nativas de Home Assistant</string>
     <string name="ui_no_non_admin_users_found_on_this_home_assistant_e9e665d">No se encontraron usuarios no administradores en este Home Assistant.</string>
     <string name="ui_no_notifications_a72159d">Sin notificaciones</string>
     <string name="ui_no_notifications_b08626f">Sin notificaciones</string>
@@ -1070,20 +901,15 @@
     <string name="ui_no_other_entities_on_this_device_fbc481b">No hay otras entidades en este dispositivo.</string>
     <string name="ui_no_other_users_found_on_this_home_assistant_cb89d3d">No se encontraron otros usuarios en este Home Assistant.</string>
     <string name="ui_no_parcel_selected_922a402">No hay paquete seleccionado</string>
-    <string name="ui_no_parcels_cf4c0a0">No hay paquetes %1$s.</string>
     <string name="ui_no_phase_sensors_configured_in_energy_settings_b88c1dc">No hay sensores de fase configurados en Ajustes de Energía.</string>
     <string name="ui_no_power_sensors_found_caf2e07">No se encontraron sensores de potencia.</string>
     <string name="ui_no_power_sensors_found_on_this_device_or_its_942e9be">Aún no se encontraron sensores de potencia en este dispositivo (ni en sus subdispositivos).</string>
-    <string name="ui_no_profile_available_98d6e00">No hay perfil disponible</string>
-    <string name="ui_no_sensors_found_edacf22">No se encontraron sensores de %1$s.</string>
     <string name="ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e">No hay sensores seleccionados: abre los ajustes del widget en modo de edición.</string>
     <string name="ui_no_servers_found_yet_make_sure_you_re_on_7e6832d">Aún no se encontraron servidores. Asegúrate de estar en la misma Wi-Fi, o ingresa la dirección abajo.</string>
     <string name="ui_no_speed_control_linked_cb0e9ad">No hay control de velocidad vinculado</string>
     <string name="ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a">No hay historial de estado (activa el historial de paquetes en las opciones de la integración)</string>
     <string name="ui_no_stream_available_0535c4e">No hay transmisión disponible</string>
     <string name="ui_no_stream_available_6bfd14a">No hay transmisión disponible</string>
-    <string name="ui_no_supported_alarm_modes_reported_by_this_entity_588b22a">Esta entidad no reporta modos de alarma compatibles</string>
-    <string name="ui_no_target_f919b89">Sin objetivo</string>
     <string name="ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c">No hay sensores de tarifa configurados en Ajustes de Energía.</string>
     <string name="ui_no_thanks_6d745b3">No, gracias</string>
     <string name="ui_no_upcoming_collections_feff2a6">No hay próximas recolecciones</string>
@@ -1100,9 +926,7 @@
     <string name="ui_none_timer_follows_the_completion_time_only_09d470a">Ninguno: el temporizador solo sigue la hora de finalización</string>
     <string name="ui_not_enough_data_cdb9d58">No hay suficientes datos</string>
     <string name="ui_not_enough_data_in_this_period_48188c4">No hay suficientes datos en este período</string>
-    <string name="ui_not_loaded_by_home_assistant_95f811a">No cargado por Home Assistant</string>
     <string name="ui_not_set_93039e6">No establecido</string>
-    <string name="ui_nothing_here_7f42022">Nada aquí.</string>
     <string name="ui_nothing_hidden_fd1cdd3">Nada oculto</string>
     <string name="ui_nothing_is_shared_yet_fca61d0">Aún no hay nada compartido.</string>
     <string name="ui_nothing_removed_d67902f">No se eliminó nada.</string>
@@ -1112,14 +936,12 @@
     <string name="ui_notifications_753a22b">Notificaciones</string>
     <string name="ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965">Las notificaciones se entregan mediante la conexión en vivo de la aplicación mientras está abierta; envíalas desde Home Assistant con el servicio notify para este dispositivo. Desliza desde el borde izquierdo para ver el historial.</string>
     <string name="ui_now_e3b8204">Ahora</string>
-    <string name="ui_of_3_enabled_5cdedd4">%1$s de 3 activados</string>
     <string name="ui_of_home_fdfd824">%1$s%% de la casa</string>
     <string name="ui_off_ad50489">APAGADO</string>
     <string name="ui_off_at_any_time_in_android_settings_4607e2c">en cualquier momento en los ajustes de Android.</string>
     <string name="ui_off_e3de5ab">Apagado</string>
     <string name="ui_ok_9ce3bd4">Aceptar</string>
     <string name="ui_on_12469c7">Encendido - %1$s%%</string>
-    <string name="ui_on_387d7a5">ENCENDIDO</string>
     <string name="ui_on_e0049a6">Encendido</string>
     <string name="ui_on_f9ca2fe">%1$s%% • ENCENDIDO</string>
     <string name="ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f">En estas redes Wi-Fi la aplicación se conecta mediante la URL interna; en cualquier otro lugar usa la URL principal del servidor de arriba.</string>
@@ -1128,7 +950,6 @@
     <string name="ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a">Solo se importan los sensores de porcentaje clasificados por Home Assistant como baterías. </string>
     <string name="ui_only_show_battery_entities_and_include_battery_type_detail_b216867">Mostrar solo entidades de Batería+ e incluir detalles del tipo de batería</string>
     <string name="ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40">Muestra solo entidades de Batería+ e incluye tipo, cantidad e información relacionada de la batería.</string>
-    <string name="ui_open_camera_full_screen_afc186b">Abrir cámara en pantalla completa</string>
     <string name="ui_open_cf9b770">Abrir</string>
     <string name="ui_open_history_for_graph_ae801d5">Abrir historial para el gráfico</string>
     <string name="ui_open_link_d2de1a2">Abrir enlace</string>
@@ -1136,12 +957,8 @@
     <string name="ui_open_the_component_on_github_c1e5ee5">Abrir el componente en GitHub</string>
     <string name="ui_open_this_panel_by_swiping_left_from_the_upper_671e63c">Abre este panel deslizando hacia la izquierda desde el borde superior derecho del encabezado de cualquier página.</string>
     <string name="ui_opening_dashboard_8e99930">Abriendo panel…</string>
-    <string name="ui_openstreetmap_fa78a33">OpenStreetMap</string>
     <string name="ui_optional_context_shown_by_the_lock_card_03f6814">Contexto opcional mostrado por la tarjeta de cerradura</string>
-    <string name="ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b">Controles y sensores opcionales para diálogos más completos</string>
     <string name="ui_optional_display_name_and_icon_override_f7a6cda">Nombre de visualización e ícono personalizados opcionales</string>
-    <string name="ui_optional_fields_passed_to_home_assistant_54dffc6">Campos opcionales enviados a Home Assistant</string>
-    <string name="ui_optional_label_shown_when_name_is_enabled_above_8229e92">Etiqueta opcional mostrada cuando "Nombre" está activado arriba</string>
     <string name="ui_optional_name_and_icon_overrides_5dfd062">Anulaciones opcionales de nombre e ícono</string>
     <string name="ui_optional_name_and_icon_shown_above_this_stack_272f237">Nombre e ícono opcionales mostrados sobre esta pila</string>
     <string name="ui_optional_premium_5ae8183">Premium opcional</string>
@@ -1150,7 +967,6 @@
     <string name="ui_optional_title_width_and_supported_shape_8b2e456">Título, ancho y forma admitida opcionales</string>
     <string name="ui_options_6bf5da9">Opciones</string>
     <string name="ui_organization_519255a">Organización</string>
-    <string name="ui_oscillate_3d3c9bd">Oscilar</string>
     <string name="ui_outside_cbbef8c">EXTERIOR</string>
     <string name="ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14">El exterior nunca se detecta automáticamente. Vincula una entidad de clima (normalmente incluye temperatura, humedad y presión) o elige sensores exteriores individuales abajo. La temperatura alimenta el mosaico Exterior y la lectura exterior del panel principal.</string>
     <string name="ui_outside_weather_entity_98e8465">Entidad de clima exterior</string>
@@ -1161,13 +977,9 @@
     <string name="ui_page_settings_0a44afc">Ajustes de la página</string>
     <string name="ui_page_subtitle_8a04084">Subtítulo de la página</string>
     <string name="ui_parcel_9ddaaee">Paquete</string>
-    <string name="ui_parcels_16129ec">Paquetes</string>
     <string name="ui_parental_controls_c4f61d0">Controles parentales</string>
     <string name="ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0">Controles parentales, uso compartido de paneles y permisos</string>
     <string name="ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459">Controles parentales y uso compartido: requiere el componente HKI 7 Cloud</string>
-    <string name="ui_pause_781961b">Pausar</string>
-    <string name="ui_pause_adaptation_821b33e">Pausar adaptación</string>
-    <string name="ui_pending_timer_dbf15fa">Temporizador pendiente</string>
     <string name="ui_people_b37554f">Personas</string>
     <string name="ui_permission_needed_7c7a8e5">Se necesita permiso</string>
     <string name="ui_permissions_d06d555">Permisos</string>
@@ -1178,32 +990,21 @@
     <string name="ui_phase_17619b8">Fase %1$s</string>
     <string name="ui_pick_a_carbon_footprint_device_ea1fe94">Elige un dispositivo de huella de carbono</string>
     <string name="ui_pick_a_device_to_auto_fill_the_sensors_below_f396326">Elige un dispositivo para autocompletar los sensores de abajo</string>
-    <string name="ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5">Elige un dispositivo de origen o ajusta roles individuales</string>
     <string name="ui_pick_a_starting_point_everything_remains_editable_340924e">Elige un punto de partida; todo sigue siendo editable</string>
     <string name="ui_pickup_b6da461">Recogida: %1$s</string>
     <string name="ui_pin_3adadd3">PIN</string>
-    <string name="ui_place_this_room_in_the_correct_floor_group_52c044a">Coloca esta habitación en el grupo de piso correcto</string>
-    <string name="ui_placement_ab89d05">Ubicación</string>
     <string name="ui_playback_c8e3087">Reproducción</string>
     <string name="ui_player_e53407c">Reproductor</string>
-    <string name="ui_players_summarized_by_the_room_header_and_card_729ea70">Reproductores resumidos por el encabezado y la tarjeta de la habitación</string>
-    <string name="ui_please_wait_5afeca7">Espera un momento…</string>
     <string name="ui_position_d0b0314">POSICIÓN</string>
-    <string name="ui_postal_code_optional_b86b6a2">Código postal (opcional)</string>
     <string name="ui_power_c2b6b52">POTENCIA</string>
     <string name="ui_power_overview_a204dd7">Resumen de potencia</string>
     <string name="ui_power_per_phase_1f38fb0">Potencia por fase</string>
-    <string name="ui_precipitation_60d5e73">Precipitación</string>
     <string name="ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef">Los paquetes de íconos premium, íconos animados y obras de arte, temas premium, servicios de derechos y cualquier módulo premium marcado por separado no están cubiertos por MPL-2.0. Siguen siendo propietarios y se licencian para uso personal mediante un derecho Premium válido.</string>
-    <string name="ui_presets_6891289">AJUSTES PREDETERMINADOS</string>
-    <string name="ui_presets_e709e76">Preajustes</string>
     <string name="ui_press_ea683ad">Presionar</string>
     <string name="ui_prevents_android_from_delaying_battery_charging_and_presen_623b898">Evita que Android retrase las actualizaciones de batería, carga y presencia mientras el dispositivo está inactivo.</string>
-    <string name="ui_previous_camera_5014da7">Cámara anterior</string>
     <string name="ui_produced_5028c07">Producido %1$s</string>
     <string name="ui_production_overview_fbbfc38">Resumen de producción</string>
     <string name="ui_profile_ff4fc02">Perfil</string>
-    <string name="ui_profile_switches_affect_every_light_assigned_to_19ba9ec">Los interruptores de perfil afectan a todas las luces asignadas a %1$s.</string>
     <string name="ui_profiles_0c2a930">Perfiles</string>
     <string name="ui_project_information_licensing_and_community_support_9fc47d6">Información del proyecto, licencias y soporte comunitario</string>
     <string name="ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49">Publica uno de tus paneles para tu familia. Los destinatarios lo importan desde Ajustes › Panel y pueden obtener actualizaciones más tarde. Define lo que pueden cambiar en Permisos.</string>
@@ -1215,10 +1016,8 @@
     <string name="ui_pushing_3c52088">Enviando…</string>
     <string name="ui_quick_actions_e47e804">Acciones rápidas</string>
     <string name="ui_quick_start_gesture_23ee6fe">quick_start_gesture</string>
-    <string name="ui_rain_0a858c9">Lluvia</string>
     <string name="ui_rain_map_7c1862a">Mapa de lluvia</string>
     <string name="ui_rain_map_image_url_0c47012">URL de imagen del mapa de lluvia</string>
-    <string name="ui_rain_map_url_iframe_3f22653">URL del mapa de lluvia (iframe)</string>
     <string name="ui_re_import_batteries_9473d07">Reimportar baterías</string>
     <string name="ui_re_import_batteries_f3b8458">Reimportar baterías</string>
     <string name="ui_re_import_climate_3ed098c">Reimportar clima</string>
@@ -1229,11 +1028,9 @@
     <string name="ui_re_import_rooms_b49077d">Reimportar habitaciones</string>
     <string name="ui_re_import_security_411e76d">Reimportar seguridad</string>
     <string name="ui_re_import_security_fcf0ad8">Reimportar seguridad</string>
-    <string name="ui_read_only_home_assistant_automation_46d25b7">Automatización de Home Assistant de solo lectura</string>
     <string name="ui_read_the_full_mpl_2_0_4d68c7d">Leer la MPL 2.0 completa</string>
     <string name="ui_ready_20c7c55">Listo</string>
     <string name="ui_receive_home_assistant_alerts_and_actionable_notifications_386435f">Recibe alertas de Home Assistant y notificaciones interactivas en este dispositivo.</string>
-    <string name="ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72">Las recetas crean automatizaciones normales de Home Assistant. Puedes seguir editándolas en HKI7 o en Home Assistant.</string>
     <string name="ui_recommended_e37d21e">RECOMENDADO</string>
     <string name="ui_recording_09b5b61">Grabando · </string>
     <string name="ui_refresh_56e3bad">Actualizar</string>
@@ -1265,8 +1062,6 @@
     <string name="ui_repeats_every_week_only_the_weekday_and_time_are_8f36757">Se repite todas las semanas; solo se usan el día de la semana y la hora.</string>
     <string name="ui_repeats_every_year_the_year_is_ignored_so_e_a661f32">Se repite todos los años; el año se ignora, así que, por ejemplo, del 24 al 26 de diciembre se repite cada Navidad.</string>
     <string name="ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393">Requerir un gesto adicional o PIN antes de ejecutar acciones</string>
-    <string name="ui_required_9100e2e"> (obligatorio)</string>
-    <string name="ui_required_state_bdc9c95">Estado requerido</string>
     <string name="ui_reset_44c57ab">Restablecer</string>
     <string name="ui_reset_everything_2d6cd07">Restablecer todo</string>
     <string name="ui_restart_b134bd5">Reiniciar</string>
@@ -1277,13 +1072,9 @@
     <string name="ui_restore_backup_a65eaa8">Restaurar copia de seguridad</string>
     <string name="ui_restore_from_cloud_52b6663">Restaurar desde la nube</string>
     <string name="ui_restore_from_home_assistant_13aec1d">Restaurar desde Home Assistant</string>
-    <string name="ui_resume_adaptation_ac73b12">Reanudar adaptación</string>
-    <string name="ui_resume_b3bd0b5">Reanudar</string>
     <string name="ui_reverse_57f9933">Invertir</string>
     <string name="ui_right_954daa8">Derecha</string>
     <string name="ui_right_side_overflows_left_d75893d">El lado derecho se desborda hacia la izquierda</string>
-    <string name="ui_room_areas_584c8ee">Áreas de la habitación</string>
-    <string name="ui_room_climate_c57811d">Clima de la habitación</string>
     <string name="ui_room_name_8605e33">Nombre de la habitación</string>
     <string name="ui_room_scale_6602c22">room-scale</string>
     <string name="ui_rooms_3a28d6f">Habitaciones</string>
@@ -1292,23 +1083,16 @@
     <string name="ui_rotation_acaf322">rotation</string>
     <string name="ui_roundness_of_buttons_cards_and_widgets_3573fff">Redondez de botones, tarjetas y widgets</string>
     <string name="ui_run_b1b3926">Ejecutar</string>
-    <string name="ui_run_mode_12ce660">Modo de ejecución</string>
     <string name="ui_running_state_entity_3c8ffde">Entidad de estado de ejecución</string>
-    <string name="ui_s_02aa629">S</string>
-    <string name="ui_s_are_81c69ca">s son</string>
     <string name="ui_s_refresh_10a9b0b">Actualización cada %1$ss</string>
     <string name="ui_save_efc007a">Guardar</string>
-    <string name="ui_save_in_home_assistant_eacb2ce">Guardar en Home Assistant</string>
     <string name="ui_save_local_network_7f0247d">Guardar red local</string>
     <string name="ui_save_or_restore_dashboard_configuration_be8f39f">Guardar o restaurar la configuración del panel</string>
     <string name="ui_save_profile_f597c0e">Guardar perfil</string>
     <string name="ui_save_remote_access_05740bc">Guardar acceso remoto</string>
-    <string name="ui_saved_directly_in_the_native_automation_734f9ba">Guardado directamente en la automatización nativa</string>
     <string name="ui_saving_56a2285">Guardando…</string>
     <string name="ui_scanning_36c4a06">Escaneando…</string>
     <string name="ui_scheduled_1cd1bda">Programado</string>
-    <string name="ui_search_actions_9313854">Buscar acciones</string>
-    <string name="ui_search_automations_9172ba9">Buscar automatizaciones</string>
     <string name="ui_search_batteries_a63e58b">Buscar baterías</string>
     <string name="ui_search_bce0641">Buscar</string>
     <string name="ui_search_by_name_28abc03">Buscar por nombre</string>
@@ -1319,19 +1103,9 @@
     <string name="ui_search_sort_9fe6cb4">Búsqueda y orden</string>
     <string name="ui_search_the_material_design_icon_library_2a2aa8d">Busca en la biblioteca de íconos Material Design</string>
     <string name="ui_search_widgets_9525879">Buscar widgets</string>
-    <string name="ui_season_62255f5">Estación</string>
-    <string name="ui_season_card_flip_6683142">season-card-flip</string>
     <string name="ui_secondary_line_ca81690">Línea secundaria</string>
     <string name="ui_seconds_5fb1db5">Segundos</string>
-    <string name="ui_securitydoor_929c4fc">securityDoor</string>
-    <string name="ui_securitygarage_499e9f7">securityGarage</string>
-    <string name="ui_securitygate_0743480">securityGate</string>
-    <string name="ui_securityhouse_08bd121">securityHouse</string>
-    <string name="ui_securityphase_f4739f6">securityPhase</string>
-    <string name="ui_securitypulse_5340cf8">securityPulse</string>
-    <string name="ui_securitywindow_4619bf3">securityWindow</string>
     <string name="ui_select_0fc8ec5">Seleccionar %1$s</string>
-    <string name="ui_select_a_mode_to_continue_0426fc8">Selecciona un modo para continuar</string>
     <string name="ui_select_an_effect_to_turn_it_on_75d9bec">Selecciona un efecto para activarlo</string>
     <string name="ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade">Selecciona un dispositivo inversor en Ajustes de Energía → Solar para listar sus inversores aquí.</string>
     <string name="ui_select_an_option_08d7aa3">Selecciona una opción</string>
@@ -1347,24 +1121,18 @@
     <string name="ui_select_empty_bin_control_d992252">Seleccionar control de vaciado de contenedor</string>
     <string name="ui_select_energy_card_9b5bf0c">Seleccionar tarjeta de energía</string>
     <string name="ui_select_entities_affed45">Seleccionar entidades</string>
-    <string name="ui_select_entity_4b3713e">Seleccionar entidad</string>
     <string name="ui_select_forecast_entities_f0ec511">Seleccionar entidades de pronóstico</string>
     <string name="ui_select_humidity_sensor_8192d0e">Seleccionar sensor de humedad</string>
     <string name="ui_select_map_camera_d5ae262">Seleccionar cámara de mapa</string>
     <string name="ui_select_media_player_73f4f5b">Seleccionar reproductor multimedia</string>
-    <string name="ui_select_media_players_e0da90e">Seleccionar reproductores multimedia</string>
-    <string name="ui_select_outside_3593063">Seleccionar exterior %1$s</string>
     <string name="ui_select_running_state_entity_136482a">Seleccionar entidad de estado de ejecución</string>
     <string name="ui_select_sensor_2564e1a">Seleccionar sensor</string>
     <string name="ui_select_sensors_5141d75">Seleccionar sensores</string>
     <string name="ui_select_speed_control_20f7efa">Seleccionar control de velocidad</string>
-    <string name="ui_select_target_entity_654e6ac">Seleccionar entidad objetivo</string>
     <string name="ui_select_temperature_sensor_821f54c">Seleccionar sensor de temperatura</string>
-    <string name="ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6">Selecciona los paneles de alarma resumidos por esta píldora</string>
     <string name="ui_select_to_auto_detect_map_battery_and_controls_72bc9d7">Selecciona para detectar automáticamente el mapa, la batería y los controles</string>
     <string name="ui_select_to_auto_fill_helper_entities_below_84a8833">Selecciona para autocompletar las entidades auxiliares de abajo</string>
     <string name="ui_select_vacuum_4663021">Seleccionar aspiradora</string>
-    <string name="ui_select_vacuum_entity_dbda6f4">Seleccionar entidad de aspiradora</string>
     <string name="ui_select_vacuums_7c2d22a">Seleccionar aspiradoras</string>
     <string name="ui_select_waste_sensors_6006d5f">Seleccionar sensores de residuos</string>
     <string name="ui_select_water_level_562845a">Seleccionar nivel de agua</string>
@@ -1372,9 +1140,7 @@
     <string name="ui_select_weather_entity_d489986">Seleccionar entidad de clima</string>
     <string name="ui_select_week_calendar_640f382">Seleccionar calendario semanal</string>
     <string name="ui_selected_61ed328">%1$s seleccionados</string>
-    <string name="ui_selected_b82aaa5">%1$s · Seleccionado</string>
     <string name="ui_selected_for_this_card_3c4a588">%1$s seleccionados para esta tarjeta</string>
-    <string name="ui_sensor_620ec21">%1$s sensor%2$s</string>
     <string name="ui_sensor_efb9fbf">SENSOR</string>
     <string name="ui_sensor_graphs_5eb3573">Gráficos de sensores</string>
     <string name="ui_sensor_picture_c3a0ed2">Imagen del sensor</string>
@@ -1385,7 +1151,6 @@
     <string name="ui_server_url_1d5d1ef">URL del servidor</string>
     <string name="ui_services_data_7864c0a">Servicios y datos</string>
     <string name="ui_session_f7f1997">Sesión</string>
-    <string name="ui_set_448ab73">Establecer</string>
     <string name="ui_set_a_rain_map_image_url_in_this_widget_03729b8">Establece una URL de imagen del mapa de lluvia en los ajustes de este widget</string>
     <string name="ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e">Establece el estilo de control para cada termostato en esta página de Clima. Los widgets de clima independientes mantienen su propia configuración de diseño.</string>
     <string name="ui_set_what_each_person_may_do_per_user_like_aa86ea2">Define lo que cada persona puede hacer, por usuario, como las vistas ocultas de arriba. Esto se aplica cuando usan un panel que compartiste.</string>
@@ -1394,15 +1159,12 @@
     <string name="ui_setup_progress_1a8adef">Progreso de configuración</string>
     <string name="ui_shape_and_width_on_the_dashboard_c89fefa">Forma y ancho en el panel</string>
     <string name="ui_shape_ea5c1a2">Forma</string>
-    <string name="ui_shape_visible_information_and_icon_behavior_63dec1c">Forma, información visible y comportamiento del ícono</string>
     <string name="ui_share_09ca55c">Compartir</string>
     <string name="ui_share_b300e5f">Compartir "%1$s"</string>
     <string name="ui_share_dashboards_0917ff1">Compartir paneles</string>
     <string name="ui_shared_dashboard_86876c0">Panel compartido</string>
     <string name="ui_shared_with_me_f40ca84">Compartido conmigo</string>
     <string name="ui_sharing_ad00590">Compartiendo…</string>
-    <string name="ui_show_a_descending_timer_when_the_value_is_a_1ae7350">Muestra un temporizador descendente cuando el valor es una hora de finalización (por ejemplo, la hora de fin de una lavadora/secadora). Activo mientras cuenta, apagado en cero.</string>
-    <string name="ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8">Muestra una tarjeta de radar/mapa de lluvia en vivo: una entidad de cámara o una página web integrada (iframe)</string>
     <string name="ui_show_activity_badge_f5d56bb">Mostrar insignia de actividad</string>
     <string name="ui_show_badge_bar_827499b">Mostrar barra de insignias</string>
     <string name="ui_show_flows_button_9e888be">Mostrar botón de flujos</string>
@@ -1412,24 +1174,20 @@
     <string name="ui_show_persons_c4e81a0">Mostrar personas</string>
     <string name="ui_show_the_automations_flows_button_16254ce">Mostrar el botón de automatizaciones (flujos)</string>
     <string name="ui_show_the_entity_s_state_or_one_of_its_1008a4d">Muestra el estado de la entidad, o uno de sus atributos en su lugar</string>
-    <string name="ui_show_the_entity_s_state_or_one_of_its_e721168">Muestra el estado de la entidad, o uno de sus atributos en su lugar.</string>
     <string name="ui_show_the_global_search_button_0517d8b">Mostrar el botón de búsqueda global</string>
     <string name="ui_show_widget_name_5ad7fc9">Mostrar nombre del widget</string>
     <string name="ui_shown_b1015a1">%1$s mostrado</string>
     <string name="ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0">Muestra un ícono que coincide con el tipo de residuo (orgánico, reciclable, papel, …).</string>
-    <string name="ui_side_split_alignment_b9c5399">Lado (alineación dividida)</string>
     <string name="ui_sign_out_safely_or_reset_this_installation_681fac2">Cierra sesión de forma segura o restablece esta instalación</string>
     <string name="ui_signing_you_in_10d0636">Iniciando tu sesión…</string>
     <string name="ui_size_shape_and_artwork_4bb38bb">Tamaño, forma y diseño gráfico</string>
     <string name="ui_size_shape_and_background_24dd9b6">Tamaño, forma y fondo</string>
-    <string name="ui_snapshot_b08ae37">Instantánea</string>
     <string name="ui_solar_0e26539">Solar</string>
     <string name="ui_solar_noon_599372c">Mediodía solar %1$s</string>
     <string name="ui_sort_d5f73d6">Ordenar: %1$s</string>
     <string name="ui_source_and_card_refresh_behavior_0a26324">Fuente y comportamiento de actualización de la tarjeta</string>
     <string name="ui_source_device_4ddad2a">Dispositivo de origen</string>
     <string name="ui_span_badges_58c73f2">Insignias de extensión</string>
-    <string name="ui_speed_265ffc5">VELOCIDAD</string>
     <string name="ui_speed_control_89a2786">Control de velocidad</string>
     <string name="ui_spin_a801301">spin</string>
     <string name="ui_square_82810cb">Cuadrado</string>
@@ -1443,12 +1201,9 @@
     <string name="ui_standard_2dfa660">Estándar</string>
     <string name="ui_start_24758a5">Inicio: %1$s</string>
     <string name="ui_start_empty_25336ee">Empezar vacío</string>
-    <string name="ui_start_empty_888db50">Empezar vacío</string>
     <string name="ui_start_new_dashboard_8c71127">¿Iniciar panel nuevo?</string>
-    <string name="ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a">Empieza con una receta útil y luego ajusta cada paso</string>
     <string name="ui_state_a725020">Estado</string>
     <string name="ui_state_bef84bb">ESTADO</string>
-    <string name="ui_state_text_6749c0a">Texto de estado</string>
     <string name="ui_stream_df06386">Transmisión</string>
     <string name="ui_style_99a0efc">Estilo</string>
     <string name="ui_sunrise_and_sunset_data_unavailable_3295324">Datos de amanecer y atardecer no disponibles</string>
@@ -1459,39 +1214,28 @@
     <string name="ui_support_via_paypal_7184a5d">Apoyar mediante PayPal</string>
     <string name="ui_support_without_premium_0a4aebd">Apoyar sin Premium</string>
     <string name="ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744">Admite # encabezados, listas, &gt; citas, ``` código, **negrita**, *cursiva*, `código`, ~~tachado~~ y [enlaces](https://…).</string>
-    <string name="ui_swing_65d8d45">Oscilación</string>
-    <string name="ui_swing_horizontal_c166cda">Oscilación (horizontal)</string>
     <string name="ui_swipe_left_from_the_upper_right_edge_of_a_416c467">Desliza hacia la izquierda desde el borde superior derecho de un encabezado de página para cambiar de hogar en cualquier momento.</string>
     <string name="ui_switch_b02cbd9">INTERRUPTOR</string>
     <string name="ui_switch_home_e6ceda2">Cambiar de hogar</string>
     <string name="ui_system_dark_theme_c7e4ff9">Tema oscuro del sistema</string>
     <string name="ui_system_light_theme_5bc7623">Tema claro del sistema</string>
     <string name="ui_systems_idle_584a6f0">Sistemas inactivos</string>
-    <string name="ui_t_c2c53d6">T</string>
     <string name="ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff">Pestañas y controles multimedia mostrados en toda la aplicación</string>
     <string name="ui_tap_here_or_use_the_button_while_edit_mode_8baf490">Toca aquí o usa el botón + mientras el modo de edición está activo para agregar widgets a esta pila.</string>
     <string name="ui_tap_here_or_use_the_button_while_edit_mode_b06aac5">Toca aquí o usa el botón + mientras el modo de edición está activo para agregar entidades a esta pila.</string>
-    <string name="ui_tap_hold_and_dialog_quick_actions_2052817">Acciones rápidas de toque, pulsación larga y cuadro de diálogo</string>
     <string name="ui_tap_share_to_publish_or_update_d185341">Toca Compartir para publicar o actualizar</string>
     <string name="ui_tap_to_add_a_weather_card_a3508a9">Toca + para agregar una tarjeta de clima</string>
     <string name="ui_tap_to_load_0c49cab">Toca para cargar</string>
     <string name="ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75">Toca X para restaurar una entidad a la página de batería.</string>
-    <string name="ui_target_49d76ad">OBJETIVO (%1$s–%2$s%%)</string>
     <string name="ui_target_61ad50a">Objetivo</string>
-    <string name="ui_target_entity_optional_cdb68af">Entidad objetivo (opcional)</string>
     <string name="ui_target_f762108">OBJETIVO</string>
     <string name="ui_technology_d018b08">Tecnología</string>
-    <string name="ui_temperature_0a9062a">Temperatura</string>
-    <string name="ui_temperature_and_humidity_sources_for_the_room_8960580">Fuentes de temperatura y humedad para la habitación</string>
     <string name="ui_temperature_cc6906a">TEMPERATURA</string>
     <string name="ui_temperature_sensor_graphed_in_activity_1088c3d">Sensor de temperatura (graficado en Actividad)</string>
     <string name="ui_text_054812c">%1$s +%2$s</string>
-    <string name="ui_text_0726b05">%1$s%2$s</string>
     <string name="ui_text_16b6ffd">-%1$s</string>
-    <string name="ui_text_2cd9114">%1$s (%2$s)</string>
     <string name="ui_text_2fb8748">%1$s · </string>
     <string name="ui_text_33e0751">.%1$s</string>
-    <string name="ui_text_42cae2b">  %1$s°</string>
     <string name="ui_text_4ad598c"> · %1$s%%</string>
     <string name="ui_text_5256c76">↑ %1$s</string>
     <string name="ui_text_59f6071">%1$s - %2$s</string>
@@ -1499,23 +1243,14 @@
     <string name="ui_text_78c505f">%1$s %2$s</string>
     <string name="ui_text_7c73907">↓ %1$s</string>
     <string name="ui_text_7f1f581">%1$s°</string>
-    <string name="ui_text_89a38e4">%1$s…</string>
-    <string name="ui_text_8f71dfd">%1$s. %2$s</string>
-    <string name="ui_text_96dfbd3">%1$s: %2$s%3$s</string>
     <string name="ui_text_9704d5c">%1$s/%2$s - </string>
-    <string name="ui_text_98d3f75">✓ %1$s</string>
-    <string name="ui_text_9e5a283">%1$s×</string>
-    <string name="ui_text_a105b80">%1$s/%2$s</string>
     <string name="ui_text_be10035"> · %1$s</string>
     <string name="ui_text_c1aacd9">%1$s · %2$s</string>
     <string name="ui_text_c3328c3">Texto</string>
     <string name="ui_text_c79f712">%1$s</string>
-    <string name="ui_text_cc9d930">%1$s — %2$s %3$s</string>
-    <string name="ui_text_df0282e">%1$s: %2$s</string>
     <string name="ui_text_f168b71">+%1$s</string>
     <string name="ui_text_fc9db15">%1$s%%</string>
     <string name="ui_text_size_boldness_and_font_family_365f489">Tamaño de texto, grosor y familia de fuente</string>
-    <string name="ui_that_profile_35adbf0">ese perfil</string>
     <string name="ui_the_effect_used_when_a_button_s_animation_is_7cce891">El efecto usado cuando la animación de un botón está en "Auto". Aún puedes anular cualquier botón individual.</string>
     <string name="ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8">Las fechas exactas que elijas. Deja un límite como "Cualquiera" para un rango abierto.</string>
     <string name="ui_the_heading_shown_between_dashboard_sections_b03805f">El encabezado mostrado entre secciones del panel</string>
@@ -1525,27 +1260,19 @@
     <string name="ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a">El núcleo comunitario de código abierto sigue siendo usable sin Premium. Las compras de Premium financian contenido visual adicional y desarrollo continuo; no eliminan las libertades otorgadas para los archivos cubiertos por MPL.</string>
     <string name="ui_the_page_starts_empty_with_its_own_header_and_5a325c0">La página empieza vacía con su propio encabezado y ajustes de página, conservando el catálogo de widgets de Inicio.</string>
     <string name="ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2">El veloz murciélago hindú comía feliz cardillo y kiwi — 0123456789</string>
-    <string name="ui_the_room_header_and_card_show_a_single_player_3e24a17">El encabezado y la tarjeta de la habitación muestran el contenido de un solo reproductor, o un contador de reproductores activos cuando hay varios seleccionados.</string>
     <string name="ui_the_text_shown_on_the_dashboard_fff5c98">El texto mostrado en el panel</string>
     <string name="ui_the_web_page_shown_on_this_card_ce97bfd">La página web mostrada en esta tarjeta</string>
     <string name="ui_theme_a797e30">Tema</string>
     <string name="ui_theme_and_navigation_bar_474ee6b">Tema y barra de navegación</string>
     <string name="ui_thermostat_dial_e6af91b">Dial de termostato</string>
     <string name="ui_thermostats_601da0c">Termostatos</string>
-    <string name="ui_thermostats_ac_7d2ace4">Termostatos y aire acondicionado</string>
     <string name="ui_these_are_stored_in_the_cloud_import_one_to_558c62d">Estos se almacenan en la nube. Impórtalos para editarlos o volver a compartirlos, o elimínalos para quitarlos de todos. Tus ediciones también se envían automáticamente al abrir la aplicación.</string>
     <string name="ui_these_links_open_in_your_browser_tips_do_not_049b881">Estos enlaces se abren en tu navegador. Las propinas no desbloquean funciones Premium ni crean una obligación de brindar soporte individual.</string>
-    <string name="ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106">Estos permisos son opcionales y se pueden cambiar más tarde en los Ajustes de Android.</string>
     <string name="ui_thin_100_9e7a443">Fina (-100)</string>
     <string name="ui_thinner_200_6ae7a6f">Más fina (-200)</string>
-    <string name="ui_this_action_does_not_use_an_entity_target_5952444">Esta acción no usa una entidad objetivo.</string>
-    <string name="ui_this_action_has_no_required_target_or_additional_fields_987a410">Esta acción no tiene objetivo requerido ni campos adicionales.</string>
-    <string name="ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5">Esta automatización se administra fuera de la interfaz de Home Assistant (normalmente en YAML). HKI7 puede mostrarla, pero no la sobrescribirá.</string>
     <string name="ui_this_card_uses_its_own_entities_e572388">Esta tarjeta usa sus propias entidades</string>
     <string name="ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d">Este panel se está generando actualmente desde Home Assistant. Podrás editar las habitaciones en cuanto finalice la importación única.</string>
-    <string name="ui_this_entity_2ddd36d">Esta entidad</string>
     <string name="ui_this_entity_has_no_attributes_to_show_b09f4c9">Esta entidad no tiene atributos para mostrar.</string>
-    <string name="ui_this_light_is_paused_for_manual_control_706bffa">Esta luz está en pausa para control manual.</string>
     <string name="ui_this_name_is_used_when_the_device_registers_with_8aba2f2">Este nombre se usa cuando el dispositivo se registra en Home Assistant.</string>
     <string name="ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734">Esto elimina permanentemente este panel y su configuración de habitaciones y páginas.</string>
     <string name="ui_this_removes_all_imported_battery_entities_from_this_view_7a74283">Esto elimina todas las entidades de batería importadas de esta vista.</string>
@@ -1554,21 +1281,18 @@
     <string name="ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff">Esto elimina todas las habitaciones y pisos importados de esta vista.</string>
     <string name="ui_this_removes_all_imported_security_entities_from_this_view_6443e5c">Esto elimina todas las entidades de seguridad importadas de esta vista.</string>
     <string name="ui_this_removes_its_login_mobile_app_registration_details_and_69afc19">Esto elimina su inicio de sesión, los datos de registro de la aplicación móvil y los paneles HKI de este dispositivo. El servidor de Home Assistant en sí no se modifica.</string>
-    <string name="ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a">Esto elimina la automatización nativa de Home Assistant. No se puede deshacer desde HKI7.</string>
     <string name="ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c">Esto elimina el panel compartido de la nube para todos. Las personas que lo usan actualmente vuelven a un panel generado automáticamente. Sus copias locales no se modifican hasta que vuelvan a abrir la aplicación.</string>
     <string name="ui_this_source_code_form_is_subject_to_the_terms_c8e4e24">Este formulario de código fuente está sujeto a los términos de la Licencia Pública de Mozilla, v. 2.0. Si no se distribuyó una copia de la MPL con este archivo, puedes obtener una en mozilla.org/MPL/2.0/.</string>
     <string name="ui_this_stack_has_no_items_0f92c8d">Esta pila no tiene elementos.</string>
     <string name="ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d"> Esto viaja con el panel, así que las copias de seguridad en la nube y el uso compartido familiar lo conservan.</string>
     <string name="ui_tile_2dd2c66">Mosaico</string>
     <string name="ui_tilt_aceae6f">INCLINACIÓN</string>
-    <string name="ui_time_6c82e6d">Hora</string>
     <string name="ui_time_range_9257117">Rango de tiempo</string>
     <string name="ui_title_768e0c1">Título</string>
     <string name="ui_title_collapse_behavior_and_dashboard_width_a64a590">Título, comportamiento de contracción y ancho del panel</string>
     <string name="ui_title_collapse_behavior_and_width_dd2b475">Título, comportamiento de contracción y ancho</string>
     <string name="ui_title_optional_932fc13">Título (opcional)</string>
     <string name="ui_title_width_and_icon_41ec073">Título, ancho e ícono</string>
-    <string name="ui_to_state_2a995a1">Al estado</string>
     <string name="ui_today_24345a1">Hoy</string>
     <string name="ui_tomorrow_1948bf2">Mañana</string>
     <string name="ui_top_consumers_0199dbf">Principales consumidores</string>
@@ -1591,13 +1315,11 @@
     <string name="ui_unlock_method_dff380e">Método de desbloqueo</string>
     <string name="ui_unlocked_b3da702">Desbloqueado</string>
     <string name="ui_unrestricted_background_cebdb1e">Sin restricciones en segundo plano</string>
-    <string name="ui_untitled_621521f">Sin título</string>
     <string name="ui_untitled_event_ef8d264">Evento sin título</string>
     <string name="ui_upcoming_523baab">Próximo</string>
     <string name="ui_update_fb91e24">Actualizar</string>
     <string name="ui_update_location_now_d338c2c">Actualizar ubicación ahora</string>
     <string name="ui_updated_62d2331">Actualizado %1$s</string>
-    <string name="ui_url_https_a1a19ec">URL (https://…)</string>
     <string name="ui_usage_overview_fc2eefc">Resumen de consumo</string>
     <string name="ui_use_1d4d43c">Usar</string>
     <string name="ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb">Usa un panel que un administrador haya compartido contigo.</string>
@@ -1612,7 +1334,6 @@
     <string name="ui_using_the_energy_view_s_entities_7ca9bed">Usando las entidades de la vista de Energía</string>
     <string name="ui_vacuum_5fe15df">Aspiradora</string>
     <string name="ui_vacuum_device_3deae52">Dispositivo aspiradora</string>
-    <string name="ui_vacuum_entities_c7da1d7">Entidades de aspiradora</string>
     <string name="ui_vacuum_map_8236541">Mapa de la aspiradora</string>
     <string name="ui_vacuum_stack_b93d3b7">Pila de aspiradora</string>
     <string name="ui_vertical_slider_e09cef1">Control deslizante vertical</string>
@@ -1623,23 +1344,16 @@
     <string name="ui_visible_during_791f42c">Visible durante</string>
     <string name="ui_visible_persons_4b7ae6c">Personas visibles</string>
     <string name="ui_visual_style_bc567f3">Estilo visual</string>
-    <string name="ui_w_e2415cb">O</string>
-    <string name="ui_waiting_for_home_assistant_af224aa">Esperando a Home Assistant</string>
     <string name="ui_wallpaper_and_an_optional_custom_color_f4f12f1">Fondo de pantalla y un color personalizado opcional</string>
-    <string name="ui_wallpaper_and_optional_custom_color_0dc6738">Fondo de pantalla y color personalizado opcional</string>
-    <string name="ui_wallpaper_url_or_path_e208631">URL o ruta del fondo de pantalla</string>
     <string name="ui_waste_collection_7cdf205">Recolección de residuos</string>
     <string name="ui_waste_sensors_8bfd3ec">Sensores de residuos</string>
     <string name="ui_watch_d91ebf5">Reloj</string>
-    <string name="ui_water_5480538">Agua: %1$s</string>
     <string name="ui_water_de9b1be">Agua</string>
     <string name="ui_water_level_optional_fallback_61b2be5">Nivel de agua (alternativa opcional)</string>
     <string name="ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157">Medidores de agua importados del panel de Energía de Home Assistant.</string>
     <string name="ui_we_ll_check_your_home_network_first_you_can_c7ca0f0">Primero revisaremos tu red doméstica; también puedes ingresar una dirección</string>
     <string name="ui_weather_284af3e">Clima</string>
     <string name="ui_weather_card_0c6594c">Tarjeta de clima</string>
-    <string name="ui_weather_details_bc94175">Detalles del clima</string>
-    <string name="ui_weather_entities_0a2c547">Entidades de clima</string>
     <string name="ui_weather_entity_402cbd9">Entidad de clima</string>
     <string name="ui_weather_source_778baeb">Fuente de clima</string>
     <string name="ui_weather_stack_4d4f763">Pila de clima</string>
@@ -1651,13 +1365,11 @@
     <string name="ui_what_it_does_ca032b5">Qué hace</string>
     <string name="ui_what_s_new_4d8dc5f">Novedades</string>
     <string name="ui_when_769bb19">Cuándo</string>
-    <string name="ui_when_and_if_then_dd86ebe">Cuándo · Y si · Entonces</string>
     <string name="ui_when_reporting_a_problem_include_your_android_version_home_784a4e6">Al reportar un problema, incluye tu versión de Android, la versión de Home Assistant, la entidad o integración afectada y pasos claros para reproducirlo. Quitar primero las URL privadas, tokens, nombres y datos de ubicación ayuda a mantener seguro el soporte.</string>
     <string name="ui_when_the_value_is_a_completion_time_e_g_7dce367">Cuando el valor es una hora de finalización (por ejemplo, la hora de fin de una lavadora/secadora), muestra un temporizador descendente. El botón se marca como activo mientras cuenta y se apaga en cero.</string>
     <string name="ui_widget_height_b26de24">Altura del widget</string>
     <string name="ui_widget_name_55e5340">Nombre del widget</string>
     <string name="ui_widget_presentation_a3a8cdc">Presentación del widget</string>
-    <string name="ui_widget_width_1d89599">Ancho del widget</string>
     <string name="ui_width_a58ddf5">Ancho</string>
     <string name="ui_width_and_height_6ed6746">Ancho y alto</string>
     <string name="ui_width_and_optional_icon_671e2ef">Ancho e ícono opcional</string>
@@ -1680,7 +1392,6 @@
     <string name="universal_pause">Pausar</string>
     <string name="universal_room_number">Habitación %1$d</string>
     <string name="universal_start">Iniciar</string>
-    <string name="universal_stop">Detener</string>
     <string name="universal_vacuum_dock">Base</string>
     <string name="weather_cloudy">Nublado</string>
     <string name="background_location_channel_description">Mantiene actualizada la ubicación de tu dispositivo en Home Assistant</string>
@@ -1695,23 +1406,28 @@
     <string name="background_push_notification_title">Conectado a Home Assistant</string>
     <plurals name="core_last_seen_days">
         <item quantity="one">Visto por última vez hace %1$d día</item>
+        <item quantity="many">Visto por última vez hace %1$d días</item>
         <item quantity="other">Visto por última vez hace %1$d días</item>
     </plurals>
     <plurals name="core_last_seen_hours">
         <item quantity="one">Visto por última vez hace %1$d hora</item>
+        <item quantity="many">Visto por última vez hace %1$d horas</item>
         <item quantity="other">Visto por última vez hace %1$d horas</item>
     </plurals>
     <string name="core_last_seen_just_now">Visto por última vez justo ahora</string>
     <plurals name="core_last_seen_minutes">
         <item quantity="one">Visto por última vez hace %1$d minuto</item>
+        <item quantity="many">Visto por última vez hace %1$d minutos</item>
         <item quantity="other">Visto por última vez hace %1$d minutos</item>
     </plurals>
     <plurals name="core_last_seen_weeks">
         <item quantity="one">Visto por última vez hace %1$d semana</item>
+        <item quantity="many">Visto por última vez hace %1$d semanas</item>
         <item quantity="other">Visto por última vez hace %1$d semanas</item>
     </plurals>
     <plurals name="core_media_players_playing">
         <item quantity="one">%1$d reproductor multimedia está reproduciendo</item>
+        <item quantity="many">%1$d reproductores multimedia están reproduciendo</item>
         <item quantity="other">%1$d reproductores multimedia están reproduciendo</item>
     </plurals>
     <string name="core_no_media_playing">No hay nada reproduciéndose</string>
@@ -1720,7 +1436,6 @@
     <string name="cr_action_hold">Mantener presionado</string>
     <string name="cr_action_tap">Tocar</string>
     <string name="cr_actions">Acciones</string>
-    <string name="cr_active_of_total">%1$d de %2$d activos</string>
     <string name="cr_adaptive_lighting_widget">Widget de iluminación adaptable</string>
     <string name="cr_adaptive_lighting_widget_subtitle">Perfiles, tamaño y apariencia</string>
     <string name="cr_add_widget">Agregar widget</string>
@@ -1741,6 +1456,7 @@
     <string name="cr_auto_discovered_humidifier_devices">Dispositivos humidificadores detectados automáticamente</string>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automático + %d manual</item>
+        <item quantity="many">Automático + %d manuales</item>
         <item quantity="other">Automático + %d manuales</item>
     </plurals>
     <string name="cr_average">Promedio</string>
@@ -1806,6 +1522,7 @@
     <string name="cr_configure_widget_subtitle">Define lo esencial antes de agregarlo</string>
     <plurals name="cr_configured_lights">
         <item quantity="one">%d luz configurada</item>
+        <item quantity="many">%d luces configuradas</item>
         <item quantity="other">%d luces configuradas</item>
     </plurals>
     <string name="cr_connected">Conectado</string>
@@ -1819,6 +1536,7 @@
     <string name="cr_detected">Detectado</string>
     <plurals name="cr_device_count_on">
         <item quantity="one">%1$d dispositivo · %2$d encendido</item>
+        <item quantity="many">%1$d dispositivos · %2$d encendidos</item>
         <item quantity="other">%1$d dispositivos · %2$d encendidos</item>
     </plurals>
     <string name="cr_devices_active">Dispositivos activos</string>
@@ -1900,6 +1618,7 @@
     <string name="cr_outside_pressure">Presión exterior</string>
     <plurals name="cr_outside_sensors_set">
         <item quantity="one">%d sensor exterior configurado</item>
+        <item quantity="many">%d sensores exteriores configurados</item>
         <item quantity="other">%d sensores exteriores configurados</item>
     </plurals>
     <string name="cr_outside_temperature">Temperatura exterior</string>
@@ -1928,6 +1647,7 @@
     <string name="cr_remove">Eliminar</string>
     <plurals name="cr_removed_count">
         <item quantity="one">%d eliminado</item>
+        <item quantity="many">%d eliminados</item>
         <item quantity="other">%d eliminados</item>
     </plurals>
     <string name="cr_removed_entities">Entidades eliminadas</string>
@@ -1942,10 +1662,12 @@
     <string name="cr_select_item">Seleccionar %1$s</string>
     <plurals name="cr_selected_count">
         <item quantity="one">%d seleccionado</item>
+        <item quantity="many">%d seleccionados</item>
         <item quantity="other">%d seleccionados</item>
     </plurals>
     <plurals name="cr_sensor_count">
         <item quantity="one">%d sensor</item>
+        <item quantity="many">%d sensores</item>
         <item quantity="other">%d sensores</item>
     </plurals>
     <string name="cr_set_outdoor_sensors">Configurar temperatura, humedad y presión exteriores</string>
@@ -2252,6 +1974,7 @@
     <string name="cr_widget_media_player_description">Bloque de reproducción con la carátula del álbum como fondo</string>
     <plurals name="cr_widget_option_count">
         <item quantity="one">%d opción</item>
+        <item quantity="many">%d opciones</item>
         <item quantity="other">%d opciones</item>
     </plurals>
     <string name="cr_widget_options">Opciones del widget</string>
@@ -2278,7 +2001,6 @@
     <string name="cr_width_half">Mitad</string>
     <string name="cr_width_third">Tercio</string>
     <string name="cr_yearly">Anual</string>
-    <string name="dlg_1_advanced_shorthand_block_kept_unchanged">1 bloque abreviado avanzado (sin cambios)</string>
     <string name="dlg_24_hour_format">Formato de 24 horas</string>
     <string name="dlg_action">Acción</string>
     <string name="dlg_action_count">%1$s acción</string>
@@ -2286,6 +2008,7 @@
     <string name="dlg_action_data_object">Objeto de datos de la acción</string>
     <plurals name="dlg_action_data_value_summary">
         <item quantity="one">%1$s · %2$d valor de datos</item>
+        <item quantity="many">%1$s · %2$d valores de datos</item>
         <item quantity="other">%1$s · %2$d valores de datos</item>
     </plurals>
     <string name="dlg_action_details">Detalles de la acción</string>
@@ -2299,9 +2022,7 @@
     <string name="dlg_add_custom_buttons">Agregar botones personalizados</string>
     <string name="dlg_add_more_for_a_full_row">Agrega %1$s más para completar una fila.</string>
     <string name="dlg_add_to">Agregar a %1$s</string>
-    <string name="dlg_advanced">Avanzado</string>
     <string name="dlg_advanced_action_data_json">Datos avanzados de la acción (JSON)</string>
-    <string name="dlg_advanced_shorthand_blocks_kept_unchanged">%1$s bloques abreviados avanzados (sin cambios)</string>
     <string name="dlg_alarm_arm_away">Armar fuera</string>
     <string name="dlg_alarm_arm_custom">Armar personalizado</string>
     <string name="dlg_alarm_arm_home">Armar en casa</string>
@@ -2334,6 +2055,7 @@
     <string name="dlg_apply">Aplicar</string>
     <plurals name="dlg_arming_in_seconds">
         <item quantity="one">Armando en %d segundo</item>
+        <item quantity="many">Armando en %d segundos</item>
         <item quantity="other">Armando en %d segundos</item>
     </plurals>
     <string name="dlg_aspect_ratio">Relación de aspecto</string>
@@ -2381,7 +2103,6 @@
     <string name="dlg_climate_summary">Resumen de clima</string>
     <string name="dlg_close">Cerrar</string>
     <string name="dlg_confirm">Confirmar</string>
-    <string name="dlg_controls_light_in_this_profile">Controla %1$s luz%2$s en este perfil.</string>
     <string name="dlg_could_not_load_home_assistant_actions">No se pudieron cargar las acciones de Home Assistant</string>
     <string name="dlg_countdown_timer">Temporizador de cuenta regresiva</string>
     <string name="dlg_create_a_flow">Crear un flujo</string>
@@ -2391,11 +2112,10 @@
     <string name="dlg_custom_buttons">Botones personalizados</string>
     <string name="dlg_custom_name">Nombre personalizado</string>
     <string name="dlg_custom_seconds">Segundos personalizados</string>
-    <string name="dlg_custom_state">Estado personalizado...</string>
+    <string name="dlg_custom_state">Estado personalizado…</string>
     <string name="dlg_custom_value">%1$s personalizado</string>
     <string name="dlg_daily">Diario</string>
     <string name="dlg_date">Fecha</string>
-    <string name="dlg_day_to">%1$s día%2$s a %3$s</string>
     <string name="dlg_default">Predeterminado</string>
     <string name="dlg_delete">Eliminar</string>
     <string name="dlg_delete_automation">¿Eliminar automatización?</string>
@@ -2444,7 +2164,6 @@
     <string name="dlg_full_day_name">Nombre completo del día</string>
     <string name="dlg_gas">Gas</string>
     <string name="dlg_general">General</string>
-    <string name="dlg_group_light_paused_for_manual_control">%1$s luz%2$s del grupo en pausa para control manual.</string>
     <string name="dlg_half">Mitad</string>
     <string name="dlg_header">Encabezado</string>
     <string name="dlg_header_appearance">Apariencia del encabezado</string>
@@ -2466,8 +2185,6 @@
     <string name="dlg_import_or_rebuild_rooms">Importar habitaciones nuevas o reconstruir todas</string>
     <string name="dlg_import_unedited">Importar sin editar</string>
     <string name="dlg_interactions">Interacciones</string>
-    <string name="dlg_is"> es</string>
-    <string name="dlg_items">%1$s elementos</string>
     <string name="dlg_labeled_value">%1$s: %2$s</string>
     <string name="dlg_labeled_value_unit">%1$s: %2$s%3$s</string>
     <string name="dlg_last_run">Última ejecución %1$s</string>
@@ -2580,16 +2297,15 @@
     <string name="dlg_rooms">Habitaciones</string>
     <string name="dlg_run_mode">Modo de ejecución</string>
     <string name="dlg_running_state_entity">Entidad de estado de ejecución</string>
-    <string name="dlg_s_are">s son</string>
     <string name="dlg_save">Guardar</string>
     <string name="dlg_save_in_home_assistant">Guardar en Home Assistant</string>
     <string name="dlg_saved_directly_in_the_native_automation">Guardado directamente en la automatización nativa</string>
-    <string name="dlg_scheduled">Programado</string>
     <string name="dlg_search_actions">Buscar acciones</string>
     <string name="dlg_search_automations">Buscar automatizaciones</string>
     <string name="dlg_season">Estación</string>
     <plurals name="dlg_seconds_short">
         <item quantity="one">%d seg</item>
+        <item quantity="many">%d seg</item>
         <item quantity="other">%d seg</item>
     </plurals>
     <string name="dlg_security">Seguridad</string>
@@ -2611,6 +2327,7 @@
     <string name="dlg_selected">%1$s · Seleccionado</string>
     <plurals name="dlg_selected_entities_summary">
         <item quantity="one">%1$d seleccionada · %2$s</item>
+        <item quantity="many">%1$d seleccionadas · %2$s</item>
         <item quantity="other">%1$d seleccionadas · %2$s</item>
     </plurals>
     <string name="dlg_selected_value">✓ %1$s</string>
@@ -2700,7 +2417,6 @@
     <string name="dlg_weather_state_windy">Ventoso</string>
     <string name="dlg_weather_state_windy_variant">Ventoso y nublado</string>
     <string name="dlg_weekly">Semanal</string>
-    <string name="dlg_when">Cuando</string>
     <string name="dlg_when_and_if_then">Cuando · Y si · Entonces</string>
     <string name="dlg_widget_width">Ancho del widget</string>
     <string name="dlg_wind">Viento</string>
@@ -2846,22 +2562,27 @@
     <string name="energy_extra_water">Agua</string>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Explorar %1$d entidad en este dispositivo</item>
+        <item quantity="many">Explorar %1$d entidades en este dispositivo</item>
         <item quantity="other">Explorar %1$d entidades en este dispositivo</item>
     </plurals>
     <plurals name="global_search_entity_count">
         <item quantity="one">%1$d entidad</item>
+        <item quantity="many">%1$d entidades</item>
         <item quantity="other">%1$d entidades</item>
     </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d carta</item>
+        <item quantity="many">%1$d cartas</item>
         <item quantity="other">%1$d cartas</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d habitación</item>
+        <item quantity="many">%1$d habitaciones</item>
         <item quantity="other">%1$d habitaciones</item>
     </plurals>
     <plurals name="security_entity_count">
         <item quantity="one">%1$d entidad</item>
+        <item quantity="many">%1$d entidades</item>
         <item quantity="other">%1$d entidades</item>
     </plurals>
     <string name="settings_extra_active_instance">Instancia activa</string>
@@ -2882,7 +2603,6 @@
     <string name="settings_extra_dashboard_backup_saved">Copia de seguridad del panel guardada.</string>
     <string name="settings_extra_dashboard_copy_name">Copia de %1$s</string>
     <string name="settings_extra_dashboard_default_name">Panel %1$d</string>
-    <string name="settings_extra_dashboard_generating">Tu nuevo panel se está generando automáticamente.</string>
     <string name="settings_extra_dashboard_mode_auto">Automático</string>
     <string name="settings_extra_dashboard_mode_manual">Manual</string>
     <string name="settings_extra_dashboard_restored">Configuración del panel restaurada.</string>
@@ -2890,6 +2610,7 @@
     <string name="settings_extra_dashboard_sharing_failed">No se pudo compartir el panel.</string>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">Hace %1$d día</item>
+        <item quantity="many">Hace %1$d días</item>
         <item quantity="other">Hace %1$d días</item>
     </plurals>
     <string name="settings_extra_default_user_name">Usuario</string>
@@ -2912,7 +2633,6 @@
     <string name="settings_extra_effect_none">Ninguno</string>
     <string name="settings_extra_effect_pulse">Pulso</string>
     <string name="settings_extra_effect_spin">Girar</string>
-    <string name="settings_extra_empty_dashboard_created">Se creó un panel vacío.</string>
     <string name="settings_extra_font_atkinson">Atkinson Hyperlegible</string>
     <string name="settings_extra_font_bree_serif">Bree Serif</string>
     <string name="settings_extra_font_comfortaa">Comfortaa</string>
@@ -2933,6 +2653,7 @@
     <string name="settings_extra_hki_cloud_step_reopen">Vuelve a abrir esta pantalla. Las funciones aparecerán automáticamente.</string>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">Hace %1$d hora</item>
+        <item quantity="many">Hace %1$d horas</item>
         <item quantity="other">Hace %1$d horas</item>
     </plurals>
     <string name="settings_extra_language_dutch">Nederlands</string>
@@ -2954,6 +2675,7 @@
     <string name="settings_extra_location_not_allowed">No permitido</string>
     <plurals name="settings_extra_minutes_ago">
         <item quantity="one">Hace %1$d minuto</item>
+        <item quantity="many">Hace %1$d minutos</item>
         <item quantity="other">Hace %1$d minutos</item>
     </plurals>
     <string name="settings_extra_no_drive_backups">No se encontraron copias de seguridad en Google Drive.</string>
@@ -2998,6 +2720,7 @@
     <string name="settings_extra_shared_dashboard_use_failed">No se pudo usar “%1$s.”</string>
     <plurals name="settings_extra_shared_dashboards_pushed">
         <item quantity="one">Cambios enviados a %1$d panel compartido.</item>
+        <item quantity="many">Cambios enviados a %1$d paneles compartidos.</item>
         <item quantity="other">Cambios enviados a %1$d paneles compartidos.</item>
     </plurals>
     <string name="settings_extra_shared_dashboards_up_to_date">Los paneles compartidos ya están actualizados.</string>
@@ -3029,15 +2752,18 @@
     <string name="uif_active">Activo</string>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d dispositivo activo</item>
+        <item quantity="many">%1$d dispositivos activos</item>
         <item quantity="other">%1$d dispositivos activos</item>
     </plurals>
     <string name="uif_adaptive">Adaptable</string>
     <plurals name="uif_adaptive_group_paused_count">
         <item quantity="one">%1$d luz del grupo está en pausa para control manual.</item>
+        <item quantity="many">%1$d luces del grupo están en pausa para control manual.</item>
         <item quantity="other">%1$d luces del grupo están en pausa para control manual.</item>
     </plurals>
     <plurals name="uif_adaptive_profile_light_count">
         <item quantity="one">Controla %1$d luz en este perfil.</item>
+        <item quantity="many">Controla %1$d luces en este perfil.</item>
         <item quantity="other">Controla %1$d luces en este perfil.</item>
     </plurals>
     <string name="uif_advanced">Avanzado</string>
@@ -3063,11 +2789,13 @@
     <string name="uif_date_and_time">Fecha y hora</string>
     <plurals name="uif_days_to_season">
         <item quantity="one">%1$d día para %2$s</item>
+        <item quantity="many">%1$d días para %2$s</item>
         <item quantity="other">%1$d días para %2$s</item>
     </plurals>
     <string name="uif_defrost">Descongelar</string>
     <plurals name="uif_device_on_count">
         <item quantity="one">%1$d dispositivo encendido</item>
+        <item quantity="many">%1$d dispositivos encendidos</item>
         <item quantity="other">%1$d dispositivos encendidos</item>
     </plurals>
     <string name="uif_devices_on">Dispositivos encendidos</string>
@@ -3092,12 +2820,14 @@
     <string name="uif_fire">Fuego</string>
     <plurals name="uif_fire_detector_count">
         <item quantity="one">%1$d detector de incendios activo</item>
+        <item quantity="many">%1$d detectores de incendios activos</item>
         <item quantity="other">%1$d detectores de incendios activos</item>
     </plurals>
     <string name="uif_flow_actions_available">Acciones disponibles en Home Assistant</string>
     <string name="uif_flow_actions_load_failed">No se pudieron cargar las acciones de Home Assistant</string>
     <plurals name="uif_flow_advanced_block_count">
         <item quantity="one">%1$d bloque abreviado avanzado (sin cambios)</item>
+        <item quantity="many">%1$d bloques abreviados avanzados (sin cambios)</item>
         <item quantity="other">%1$d bloques abreviados avanzados (sin cambios)</item>
     </plurals>
     <string name="uif_flow_advanced_block_unchanged">Bloque avanzado (sin cambios)</string>
@@ -3140,6 +2870,7 @@
     <string name="uif_flow_group_back">Atrás</string>
     <plurals name="uif_flow_group_count">
         <item quantity="one">%1$d condición dentro</item>
+        <item quantity="many">%1$d condiciones dentro</item>
         <item quantity="other">%1$d condiciones dentro</item>
     </plurals>
     <string name="uif_flow_within_time_window">Dentro de una ventana de tiempo</string>
@@ -3147,6 +2878,7 @@
     <string name="uif_gas">Gas</string>
     <plurals name="uif_gas_detector_count">
         <item quantity="one">%1$d detector de gas activo</item>
+        <item quantity="many">%1$d detectores de gas activos</item>
         <item quantity="other">%1$d detectores de gas activos</item>
     </plurals>
     <string name="uif_glow">Resplandor</string>
@@ -3157,11 +2889,13 @@
     <string name="uif_ionizer">Ionizador</string>
     <plurals name="uif_light_on_count">
         <item quantity="one">%1$d luz encendida</item>
+        <item quantity="many">%1$d luces encendidas</item>
         <item quantity="other">%1$d luces encendidas</item>
     </plurals>
     <string name="uif_lights_on">Luces encendidas</string>
     <plurals name="uif_media_item_count">
         <item quantity="one">%1$d elemento</item>
+        <item quantity="many">%1$d elementos</item>
         <item quantity="other">%1$d elementos</item>
     </plurals>
     <string name="uif_mode_auto">Automático</string>
@@ -3195,6 +2929,7 @@
     <string name="uif_motion">Movimiento</string>
     <plurals name="uif_motion_sensor_count">
         <item quantity="one">%1$d sensor de movimiento activo</item>
+        <item quantity="many">%1$d sensores de movimiento activos</item>
         <item quantity="other">%1$d sensores de movimiento activos</item>
     </plurals>
     <string name="uif_mute">Silenciar</string>
@@ -3223,12 +2958,14 @@
     <string name="uif_open">Abierto</string>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d puerta abierta</item>
+        <item quantity="many">%1$d puertas abiertas</item>
         <item quantity="other">%1$d puertas abiertas</item>
     </plurals>
     <string name="uif_open_doors">Puertas abiertas</string>
     <string name="uif_open_settings">Abrir configuración</string>
     <plurals name="uif_open_window_count">
         <item quantity="one">%1$d ventana abierta</item>
+        <item quantity="many">%1$d ventanas abiertas</item>
         <item quantity="other">%1$d ventanas abiertas</item>
     </plurals>
     <string name="uif_open_windows">Ventanas abiertas</string>
@@ -3243,6 +2980,7 @@
     <string name="uif_presence">Presencia</string>
     <plurals name="uif_presence_sensor_count">
         <item quantity="one">%1$d sensor de presencia activo</item>
+        <item quantity="many">%1$d sensores de presencia activos</item>
         <item quantity="other">%1$d sensores de presencia activos</item>
     </plurals>
     <string name="uif_pressure">Presión</string>
@@ -3292,6 +3030,7 @@
     <string name="uif_smoke">Humo</string>
     <plurals name="uif_smoke_detector_count">
         <item quantity="one">%1$d detector de humo activo</item>
+        <item quantity="many">%1$d detectores de humo activos</item>
         <item quantity="other">%1$d detectores de humo activos</item>
     </plurals>
     <string name="uif_source">Fuente</string>
@@ -3335,12 +3074,14 @@
     <string name="widgets_battery_attention">Atención</string>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">%1$d batería necesita atención</item>
+        <item quantity="many">%1$d baterías necesitan atención</item>
         <item quantity="other">%1$d baterías necesitan atención</item>
     </plurals>
     <string name="widgets_battery_collapse_filters">Contraer filtros</string>
     <string name="widgets_battery_critical">Crítica</string>
     <plurals name="widgets_battery_critical_count">
         <item quantity="one">%1$d batería crítica</item>
+        <item quantity="many">%1$d baterías críticas</item>
         <item quantity="other">%1$d baterías críticas</item>
     </plurals>
     <string name="widgets_battery_device_id">ID del dispositivo</string>
@@ -3357,6 +3098,7 @@
     <string name="widgets_battery_low">Baja</string>
     <plurals name="widgets_battery_low_count">
         <item quantity="one">%1$d batería baja</item>
+        <item quantity="many">%1$d baterías bajas</item>
         <item quantity="other">%1$d baterías bajas</item>
     </plurals>
     <string name="widgets_battery_lowest">Más baja</string>
@@ -3418,6 +3160,7 @@
     <string name="widgets_energy_yesterday_lower">ayer</string>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">Gráfico %1$d · %2$d sensor</item>
+        <item quantity="many">Gráfico %1$d · %2$d sensores</item>
         <item quantity="other">Gráfico %1$d · %2$d sensores</item>
     </plurals>
     <string name="widgets_iframe_subtitle">Incorpora una página web en tu panel</string>
@@ -3491,12 +3234,9 @@
     <string name="widgets_weather_subtitle">Entidad, tipo de tarjeta y apariencia</string>
     <string name="widgets_weather_title">Clima</string>
     <string name="widgets_yesterday">Ayer</string>
-    <string name="dlg_condition">Condición</string>
     <string name="dlg_condition_is">Es</string>
     <string name="dlg_condition_is_not">No es</string>
     <string name="dlg_condition_state">Estado</string>
-    <string name="ui_hidden_items_advanced_title">Elementos ocultos (avanzado)</string>
-    <string name="ui_hidden_items_advanced_hint">Lista separada por comas de identificadores de entidades de botones o identificadores de insignias/widgets para ocultarlos específicamente a esta persona. La identificación de un botón es su identificación de entidad; La identificación de una insignia o widget se muestra en su propia configuración de Apariencia.</string>
     <string name="dlg_vis_conditional">Condicional</string>
     <string name="dlg_vis_entity_state">Estado de la entidad</string>
     <string name="dlg_vis_person">Persona</string>
@@ -3506,9 +3246,6 @@
     <string name="dlg_person_requires_hki7_cloud">La visibilidad por persona requiere el componente HKI 7 Cloud. Instálalo para elegir aquí usuarios de Home Assistant.</string>
     <string name="dlg_vis_time_schedule">Horario</string>
     <string name="dlg_vis_and">Y</string>
-    <string name="dlg_vis_match">Fósforo</string>
-    <string name="dlg_vis_match_all">Todas las reglas</string>
-    <string name="dlg_vis_match_any">cualquier regla</string>
     <string name="dlg_vis_or">O</string>
     <string name="family_permission_switch_dashboards">Permitir cambiar de panel</string>
     <string name="family_permission_switch_dashboards_subtitle">Permite que esta persona cargue otro panel existente</string>
@@ -3525,7 +3262,6 @@
     <string name="family_aesthetics_only_explanation">El acceso solo estético permite nombres, íconos, colores, fondos, estilos de tarjetas, formas, tamaños y diseño locales. Las entidades, acciones, reglas de visibilidad, contenido, controles y demás comportamiento siguen bajo la gestión del propietario del tablero.</string>
     <string name="energy_extra_city_heating">Calefacción urbana</string>
     <string name="energy_extra_category_city_heating_subtitle">Energía térmica, producción actual y costo.</string>
-    <string name="energy_extra_card_city_heating_usage">Uso de calefacción urbana</string>
     <string name="energy_extra_sensor_city_heating_total">Energía térmica total (J/MJ/GJ/kWh)</string>
     <string name="energy_extra_sensor_city_heating_current">Potencia calorífica actual (opcional)</string>
     <string name="energy_extra_sensor_city_heating_cost">Costo de calefacción de la ciudad</string>
@@ -3597,9 +3333,8 @@
     <string name="widgets_todo_subtitle">Una lista de verificación compartida que su familia puede agregar y marcar</string>
     <string name="widgets_todo_empty">Aún no hay artículos</string>
     <string name="widgets_todo_all_done">todo hecho</string>
-    <string name="widgets_todo_remaining">%1$d de %2$d queda</string>
     <string name="widgets_todo_remaining_short">%1$d/%2$d</string>
-    <string name="widgets_todo_add_placeholder">Añadir un artículo...</string>
+    <string name="widgets_todo_add_placeholder">Añadir un artículo…</string>
     <string name="widgets_todo_read_only">No tienes permiso para editar esta lista.</string>
     <string name="widgets_todo_filter_active">Hacer</string>
     <string name="widgets_todo_filter_all">Todo</string>
@@ -3621,9 +3356,6 @@
     <string name="widgets_todo_added_by">Añadido por %1$s</string>
     <string name="widgets_todo_tab_general">General</string>
     <string name="widgets_todo_tab_permissions">Permisos</string>
-    <string name="widgets_todo_list_type">Tipo de lista</string>
-    <string name="widgets_todo_type_todo">Hacer</string>
-    <string name="widgets_todo_type_shopping">Compras</string>
     <string name="widgets_todo_sort_mode">orden de clasificación</string>
     <string name="widgets_todo_sort_manual">Manual</string>
     <string name="widgets_todo_sort_alphabetical">ARIZONA</string>
@@ -3646,15 +3378,12 @@
     <string name="widgets_find_select_devices">Seleccionar dispositivos</string>
     <string name="widgets_find_sources_subtitle">Rastreadores para mostrar en el mapa</string>
     <string name="widgets_find_gps_help">Se puede agregar cualquier dispositivo_tracker o entidad personal. Las coordenadas GPS que informan aparecen en el mapa; el resto todavía figura en la lista con su estado.</string>
-    <string name="widgets_find_my_devices">Mis dispositivos</string>
     <string name="widgets_find_filter_all">Todo</string>
     <string name="widgets_find_filter_devices">Dispositivos</string>
     <string name="widgets_find_filter_persons">Gente</string>
-    <string name="widgets_find_showing_selected">Mostrando %1$d seleccionado</string>
     <string name="widgets_find_show_all">Mostrar todo</string>
     <string name="widgets_find_none_in_filter">Nada de este tipo en este widget</string>
     <string name="widgets_find_refresh">Refrescar</string>
-    <string name="widgets_find_summary">%1$d de %2$d casa</string>
     <string name="widgets_find_no_devices_selected">No hay dispositivos seleccionados</string>
     <string name="widgets_find_no_location">Ninguno de estos dispositivos informa una ubicación todavía</string>
     <string name="widgets_find_no_gps">Sin ubicación</string>
@@ -3664,7 +3393,6 @@
     <string name="cr_widget_find_devices">encontrar mis dispositivos</string>
     <string name="cr_widget_find_devices_description">Mapa de sus teléfonos, etiquetas y rastreadores</string>
     <string name="widgets_waste_calendar_range">Rango de calendario</string>
-    <string name="widgets_waste_calendar_days">%1$d días</string>
     <string name="widgets_waste_calendar_range_help">Qué tan adelantado se ve el calendario del diálogo. Se muestra como una cuadrícula semanal, redondeada a semanas enteras.</string>
     <string name="widgets_waste_no_collection_on">No hay recogida el %1$s</string>
     <string name="settings_extra_room_follow_continue_after_launch">Sigue siguiendo mientras la aplicación esté abierta.</string>
@@ -3697,7 +3425,7 @@
     <string name="settings_extra_shared_dashboard_access_failed">No se pudo cambiar quién puede ver "%1$s".</string>
     <string name="settings_extra_shared_dashboard_access_updated">Se actualizó quién puede ver "%1$s".</string>
     <string name="settings_extra_tab_devices">Dispositivos</string>
-    <string name="family_versions_loading">Cargando dispositivos familiares...</string>
+    <string name="family_versions_loading">Cargando dispositivos familiares…</string>
     <string name="family_versions_unavailable">Home Assistant no pudo devolver la lista de dispositivos familiares. Compruebe que HKI 7 Cloud esté actualizado.</string>
     <string name="family_versions_forget">Olvídate de este dispositivo</string>
     <string name="family_versions_forget_hint">Olvidar un dispositivo solo lo borra de esta lista. Uno que todavía está en uso reaparece la próxima vez que se abre su aplicación.</string>
@@ -3772,15 +3500,13 @@
     <string name="events_not_configured_member">El administrador de su familia decide qué entidades aparecen aquí.</string>
     <string name="events_tab">Eventos</string>
     <string name="events_today">Hoy</string>
-    <string name="events_unavailable">La línea de tiempo del evento necesita HKI 7 Cloud %1$s.</string>
     <string name="events_yesterday">Ayer</string>
     <string name="settings_extra_events_choose">Elija entidades</string>
     <string name="settings_extra_events_description">Elija para qué entidades ve la familia la actividad reciente, en la pestaña Eventos del cajón de notificaciones. Configúrelo una vez aquí en lugar de en cada teléfono. Esto oculta la línea de tiempo, no las entidades; cualquiera que haya iniciado sesión en Home Assistant aún puede leerlas allí.</string>
     <string name="settings_extra_events_edit">Editar entidades</string>
     <string name="settings_extra_events_empty">Aún no se está rastreando ninguna entidad.</string>
-    <string name="settings_extra_events_hidden_count">%1$d oculto</string>
     <string name="settings_extra_events_hidden_title">Esconderse de esta persona</string>
-    <string name="settings_extra_events_loading">Cargando la lista...</string>
+    <string name="settings_extra_events_loading">Cargando la lista…</string>
     <string name="settings_extra_events_manage">Administrar</string>
     <string name="settings_extra_events_notifications_hint">La pestaña Eventos en el cajón de notificaciones muestra la actividad reciente de las entidades que eligió el administrador de su familia. Está configurado para toda la familia en Family Sharing, no para cada dispositivo.</string>
     <string name="settings_extra_events_open_family_sharing">Compartir en familia abierto</string>
@@ -3814,8 +3540,6 @@
     <string name="event_category_vacuum">Aspirador</string>
     <string name="event_category_window">Ventanas</string>
     <string name="events_filter_all">Todo</string>
-    <string name="settings_extra_events_resolved_capped">Esta lista cubre %2$d entidades, pero una línea de tiempo se suscribe como máximo a %1$d. Elimine un dominio o agregue entidades por nombre.</string>
-    <string name="settings_extra_events_whole_domain">Todas las %1$s (%2$d entidades)</string>
     <string name="weather_animate_applies_everywhere">Estos se aplican a este dispositivo en todos los lugares donde se muestra el clima, no solo a esta píldora. Los mismos interruptores están en Configuración&gt;Apariencia&gt;Iconos.</string>
     <string name="weather_animate_description">Donde juega el arte meteorológico a todo color. En su lugar, apague una superficie para mostrar su obra de arte fija: las franjas de pronóstico son las que cuestan más, ya que animan una docena de íconos uno al lado del otro.</string>
     <string name="weather_animate_dialog">Diálogo meteorológico</string>
@@ -3841,7 +3565,6 @@
     <string name="stack_show_icon_description">El ícono al lado del encabezado.</string>
     <string name="stack_show_title">Mostrar nombre</string>
     <string name="stack_show_title_description">Apague para ver una pila sin ningún título.</string>
-    <string name="settings_extra_events_capped">Se guardaron %1$d entidades y %2$d dominios. La lista de la línea de tiempo está limitada.</string>
     <string name="settings_subtitle_dashboard">Paneles de control, pestañas, reproductores multimedia y ventanas emergentes</string>
     <string name="stack_center_title">Centrar el rumbo</string>
     <string name="button_element_icon">Icono</string>
@@ -3868,7 +3591,7 @@
     <string name="cr_button_exclude_counters">Salir de los mostradores</string>
     <string name="cr_button_exclude_counters_hint">Mantenga el botón, pero deje de contar para los totales de luces y dispositivos de esta sala.</string>
     <string name="cr_people_here_empty">No se está rastreando a nadie en esta sala en este momento.</string>
-    <string name="cr_people_here_title">quien esta aqui</string>
+    <string name="cr_people_here_title">Quién está aquí</string>
     <string name="cr_people_here_unknown_room">Habitación desconocida</string>
     <string name="cr_widget_requires_f1">Necesita la integración del sensor F1, que no se encontró en su Home Assistant</string>
     <string name="cr_widget_requires_parcels">Necesita una integración de paquete y no se encontró ninguno en su Home Assistant</string>
@@ -3931,7 +3654,7 @@
     <string name="update_check_now">Buscar actualizaciones</string>
     <string name="update_now">Actualizar ahora</string>
     <string name="update_subtitle_available">La versión %1$s está disponible</string>
-    <string name="update_subtitle_checking">Buscando una versión más nueva...</string>
+    <string name="update_subtitle_checking">Buscando una versión más nueva…</string>
     <string name="update_subtitle_current">Estás en la última versión.</string>
     <string name="update_title">Actualizaciones de aplicaciones</string>
     <string name="update_watch_releases">Cuéntame sobre nuevos lanzamientos.</string>
@@ -3956,7 +3679,6 @@
     </string-array>
     <string name="uif_local_network_access">Acceso a la red local</string>
     <string name="uif_local_network_access_description">Permite que HKI 7 encuentre y se conecte directamente a Home Assistant en su red Wi-Fi.</string>
-    <string name="uif_of_enabled">%1$d de %2$d habilitado</string>
     <string name="uif_permissions_can_be_changed_later">Puede cambiar estos permisos más adelante en la Configuración de Android.</string>
     <string name="settings_local_network_allowed">Permitido</string>
     <string name="settings_local_network_not_allowed">No permitido: no se puede acceder a Home Assistant directamente desde tu Wi-Fi</string>
@@ -3991,6 +3713,12 @@
         <item>HKI 7 ahora aparece en Android Auto. La pantalla del automóvil muestra una cuadrícula de sus acciones rápidas con su estado actual y un toque las ejecuta. Android Auto dibuja las propias plantillas de Google y oculta todo lo que supera un límite que establece mientras el automóvil está en movimiento, por lo que muestra una lista breve que usted selecciona en lugar de su tablero.</item>
         <item>Ahora hay una aplicación Wear OS. Muestra sus acciones rápidas con el estado en vivo y sus habitaciones debajo, y habla directamente con Home Assistant, por lo que sigue funcionando cuando su teléfono está en otra habitación.</item>
         <item>Configurar el reloj no requiere nada. Su teléfono le entrega la dirección del servidor, un token, sus acciones rápidas y sus salas, por lo que no es necesario iniciar sesión en el reloj.</item>
+        <item>El reloj también puede iniciar sesión por sí solo, cuando HKI 7 no está hablando por teléfono. Solo se escribe la dirección Home Assistant en el reloj; la página de inicio de sesión se abre en el navegador de su teléfono, por lo que su contraseña permanece allí.</item>
+        <item>Tus acciones rápidas también son un mosaico de reloj, un deslizamiento desde la esfera del reloj sin ninguna aplicación para abrir y una complicación de la esfera del reloj que muestra el estado de la primera de un vistazo.</item>
+        <item>La aplicación del reloj sigue a Home Assistant en vivo mientras la pantalla está encendida, por lo que algo que se activa en la pared se mueve en tu muñeca mientras lo miras.</item>
+        <item>Un segundo mosaico de reloj ajusta un termostato desde su muñeca. Elija cuál en Configuración, Android Auto y Wear OS.</item>
+        <item>Su reloj puede informar su propia batería a Home Assistant, por lo que allí se convierte en un dispositivo y su batería puede impulsar automatizaciones. Apagado hasta que lo enciendas y la batería es todo lo que se envía.</item>
+        <item>Al cambiar los servidores Home Assistant en su teléfono ahora el reloj se mueve con él.</item>
         <item>Nuevo: Configuración › Android Auto y Wear OS. Elige el puñado de cosas que quieras que estén al alcance desde el auto y desde tu muñeca, cada una con su propio nombre, ícono y acción de toque, mostradas u ocultas por superficie. La lista es suya y no de un panel, por lo que al cambiar de panel la deja en paz.</item>
         <item>Los permisos familiares se aplican al coche y al reloj. Una entidad restringida nunca aparece en el selector, nunca llega al reloj y deja de funcionar en el automóvil tan pronto como se revoca el acceso.</item>
         <item>La configuración le advierte cuando una acción rápida no haría nada fuera del tablero. Los dispositivos sin un significado inequívoco de un solo toque, como una cerradura o un panel de alarma, le piden que elija Alternar o una acción Home Assistant en lugar de adivinar una dirección mientras conduce.</item>
@@ -4027,11 +3755,8 @@
     <string name="car_action_failed">No se pudo comunicar con Home Assistant</string>
     <string name="car_action_sent">Enviado</string>
     <string name="car_action_unavailable">No disponible</string>
-    <string name="car_loading">Cargando</string>
     <string name="car_quick_actions_title">Acciones rápidas</string>
-    <string name="car_refresh">Refrescar</string>
     <string name="quick_actions_add">Agregar acción rápida</string>
-    <string name="quick_actions_already_added">Ya es una acción rápida</string>
     <string name="quick_actions_edit_title">acción rápida</string>
     <string name="quick_actions_icon">Icono</string>
     <string name="quick_actions_limit_note">Mientras conduce, Android Auto muestra solo los primeros y oculta el resto; mantenga los importantes en la parte superior.</string>
@@ -4049,7 +3774,6 @@
     <string name="quick_actions_intro">Ni Android Auto ni un reloj pueden mostrar su tablero. Elige el puñado de cosas que quieras que estén al alcance del coche y de tu muñeca.</string>
     <string name="quick_actions_menu_subtitle">Elige lo que aparece en el coche y en tu reloj</string>
     <string name="quick_actions_show_on_watch">Mostrar en Wear OS</string>
-    <string name="quick_actions_surfaces">Mostrar en</string>
     <string name="quick_actions_unsupported">No funcionará en el coche ni en el reloj. Elija Alternar o una acción Home Assistant.</string>
     <string name="quick_actions_watch_note">Tu reloj habla directamente con Home Assistant. Se configura desde este teléfono; no hay nada a lo que iniciar sesión en el reloj.</string>
     <string name="settings_subtitle_quick_actions">Acciones rápidas para el coche y tu reloj</string>
@@ -4058,7 +3782,6 @@
     <string name="quick_actions_watch_thermostat_cycle">Toca el nombre en el mosaico del reloj para moverte entre ellos.</string>
     <string name="quick_actions_watch_thermostat_none">No se ha elegido ningún termostato</string>
     <string name="quick_actions_watch_thermostat_subtitle">Los termostatos que ajusta el mosaico de tu reloj</string>
-    <string name="quick_actions_watch_thermostat_count">%1$d termostatos</string>
     <string name="connected_apps_summary_connected">%1$s está conectado</string>
     <string name="connected_apps_tidyshop">Tienda ordenada</string>
     <string name="connected_apps_tidyshop_connected">Conectado a %1$s</string>
@@ -4077,7 +3800,6 @@
     <string name="tidyshop_disconnect_confirm_title">¿Dejar esta familia?</string>
     <string name="tidyshop_display_name_label">Su nombre</string>
     <string name="tidyshop_household_unknown">tu familia</string>
-    <string name="tidyshop_lists_found">%1$d listas</string>
     <string name="tidyshop_lists_subtitle">Qué puede alcanzar este dispositivo y qué puede hacer con cada uno</string>
     <string name="tidyshop_lists_title">Liza</string>
     <string name="tidyshop_member_unknown">este dispositivo</string>
@@ -4137,7 +3859,7 @@
     <string name="nfc_write_mode_generate">Generar nueva identificación</string>
     <string name="nfc_write_start">Toca una etiqueta para escribir</string>
     <string name="nfc_write_success">Etiqueta escrita</string>
-    <string name="nfc_write_waiting">Mantenga una etiqueta cerca de su teléfono...</string>
+    <string name="nfc_write_waiting">Mantenga una etiqueta cerca de su teléfono…</string>
     <string name="settings_subtitle_nfc_tags">Leer y escribir etiquetas que activan Home Assistant</string>
     <string name="settings_title_nfc_tags">Etiquetas NFC</string>
     <string name="nfc_write_opens_app_off">Las etiquetas funcionan con la aplicación oficial Home Assistant. HKI 7 solo los reporta mientras está abierto.</string>
@@ -4200,7 +3922,6 @@
     <string name="settings_camera_popup_time_example_after">06:00</string>
     <string name="settings_camera_popup_time_example_before">00:00</string>
     <string name="settings_camera_popup_time_hint">Opcional. Utilice horarios de 24 horas. De 06:00 a 00:00 coincide con la mañana hasta la medianoche, igual que Home Assistant.</string>
-    <string name="settings_camera_popup_timeout">Se cierra después de %1$d segundos</string>
     <string name="settings_camera_popup_title">Ventana emergente de cámara</string>
     <string name="settings_camera_popup_trigger">Desencadenar</string>
     <string name="settings_device_camera">Transmisión de cámara en vivo</string>
@@ -4215,7 +3936,7 @@
     <string name="settings_device_camera_subtitle">Comparte la cámara de esta tableta en la red local (sin MQTT)</string>
     <string name="settings_device_camera_token_hint">La URL incluye un token secreto. Las solicitudes sin él se rechazan. Cualquiera en la LAN que tenga esta URL puede ver la cámara.</string>
     <string name="settings_device_camera_url">URL de transmisión: %1$s</string>
-    <string name="settings_device_camera_url_waiting">Esperando una IP local...</string>
+    <string name="settings_device_camera_url_waiting">Esperando una IP local…</string>
     <string name="settings_device_extra_sensors">Sensores de dispositivo adicionales</string>
     <string name="settings_device_extra_sensors_subtitle">Pantalla encendida, brillo, nombre de Wi-Fi e IP local</string>
     <string name="settings_device_hint">Aparecen sensores adicionales en el dispositivo de aplicación móvil de esta tableta en Home Assistant. El video en vivo es una transmisión MJPEG en su LAN: agregue una cámara genérica/MJPEG en HA que apunte a la URL a continuación.</string>
@@ -4231,7 +3952,6 @@
     <string name="settings_screensaver_background_dark">Oscuro</string>
     <string name="settings_screensaver_background_photo">Foto</string>
     <string name="settings_screensaver_calendar">Calendario</string>
-    <string name="settings_screensaver_calendars_count">%1$d calendarios seleccionados</string>
     <string name="settings_screensaver_choose">Elegir…</string>
     <string name="settings_screensaver_clear">Sin incidencias</string>
     <string name="settings_screensaver_delete_action">Eliminar acceso directo</string>
@@ -4260,7 +3980,6 @@
     <string name="settings_screensaver_show_weather_subtitle">Condiciones actuales y próximos días.</string>
     <string name="settings_screensaver_subtitle">Reloj inactivo, clima y calendario para tabletas de pared</string>
     <string name="settings_screensaver_temperature">Temperatura</string>
-    <string name="settings_screensaver_timeout">Tiempo de espera de inactividad: %1$d segundos</string>
     <string name="settings_screensaver_title">Protector de pantalla</string>
     <string name="settings_screensaver_use_header_weather">Utilice el clima del tablero</string>
     <string name="settings_screensaver_weather">Tiempo</string>
@@ -4288,9 +4007,7 @@
     <string name="events_sort_latest">Lo último primero</string>
     <string name="events_sort_type">Por tipo</string>
     <string name="settings_notification_retention">Mantener notificaciones para</string>
-    <string name="settings_notification_retention_days">%1$d días</string>
     <string name="settings_notification_retention_forever">Hasta que los borre</string>
-    <string name="settings_notification_retention_hours">%1$d horas</string>
     <string name="settings_notification_retention_subtitle">Las notificaciones más antiguas se eliminan automáticamente del panel de notificaciones y tiene capacidad para 200 como máximo. Las notificaciones archivadas no se eliminan por antigüedad.</string>
     <string name="events_filters">Filtros de eventos</string>
     <string name="events_filters_description">Elija por tipo qué cambios aparecen en la línea de tiempo, por ejemplo, solo cuando se detecta movimiento y no cuando se detiene. Se aplica a este dispositivo.</string>
@@ -4407,14 +4124,9 @@
     <string name="homelab_media_downloaded">Descargado</string>
     <string name="homelab_media_none">No se encontraron Sonarr, Radarr o Plex en Home Assistant</string>
     <string name="homelab_media_nothing">No habrá nada en las próximas dos semanas.</string>
-    <string name="homelab_media_recent">Agregado recientemente</string>
     <string name="homelab_media_recent_none">No se agregó nada recientemente</string>
-    <string name="homelab_media_tab_playing">Ahora jugando</string>
-    <string name="homelab_media_tab_recent">Reciente</string>
-    <string name="homelab_media_tab_upcoming">Próximo</string>
     <string name="homelab_media_this_week">Esta semana: %1$d</string>
     <string name="homelab_media_title">Próximos medios</string>
-    <string name="homelab_media_watching">Viendo ahora: %1$d</string>
     <string name="homelab_not_found">Extraviado</string>
     <string name="homelab_ombi_all_handled">Todas las solicitudes manejadas</string>
     <string name="homelab_ombi_approved">Aprobado</string>
@@ -4458,7 +4170,6 @@
     <string name="homelab_sending">Envío…</string>
     <string name="homelab_settings_subtitle">Integraciones, apariencia y visibilidad.</string>
     <string name="homelab_software">Software</string>
-    <string name="homelab_source_found">%1$d encontrado</string>
     <string name="homelab_source_missing">No instalado</string>
     <string name="homelab_sources_help">Se muestra todo lo encontrado. Desactiva una integración para dejarla fuera de esta tarjeta.</string>
     <string name="homelab_sources_subtitle">Integraciones que lee esta tarjeta</string>
@@ -4515,17 +4226,15 @@
     <string name="nzbhydra_grabs">Agarra</string>
     <string name="nzbhydra_hide_passworded">Ocultar contraseña</string>
     <string name="nzbhydra_indexer_value">vía %1$s</string>
-    <string name="nzbhydra_load_more">Cargar más (%1$d izquierda)</string>
     <string name="nzbhydra_no_downloader">Configure SABnzbd o NZBGet en Configuración para enviar resultados.</string>
     <string name="nzbhydra_no_results">Sin resultados. Pruebe con menos palabras u otra categoría.</string>
     <string name="nzbhydra_open_settings">Abrir ajustes</string>
     <string name="nzbhydra_page_settings">Ajustes de NZBHydra</string>
     <string name="nzbhydra_passworded">Con contraseña</string>
     <string name="nzbhydra_recent">Búsquedas recientes</string>
-    <string name="nzbhydra_results_for">%1$d resultados para “%2$s”</string>
     <string name="nzbhydra_search_hint">Busca películas, programas, música…</string>
     <string name="nzbhydra_search_open">Buscar NZBHydra</string>
-    <string name="nzbhydra_searching">Buscando en sus indexadores...</string>
+    <string name="nzbhydra_searching">Buscando en sus indexadores…</string>
     <string name="nzbhydra_send_again">Enviar de nuevo</string>
     <string name="nzbhydra_send_failed">No se pudo enviar: %1$s</string>
     <string name="nzbhydra_send_note">%1$s obtiene el NZB de la propia NZBHydra. No se descarga nada en este teléfono.</string>
@@ -4567,7 +4276,6 @@
     <string name="settings_title_nzbhydra">NZBHydra</string>
     <string name="unifi_client_search">Buscar nombre, IP o MAC</string>
     <string name="unifi_clients_none">Ningún cliente coincide</string>
-    <string name="unifi_clients_online">%1$d de %2$d en línea</string>
     <string name="unifi_confirm_body">%1$s estará desconectado por un momento.</string>
     <string name="unifi_confirm_ok">Continuar</string>
     <string name="unifi_confirm_title">¿Está seguro?</string>
@@ -4599,13 +4307,12 @@
     <string name="unifi_section_overview">Resumen</string>
     <string name="unifi_section_rules">Normas</string>
     <string name="unifi_section_wifi">wifi</string>
-    <string name="unifi_show_clients">Mostrar todos los clientes %1$d</string>
     <string name="unifi_stat_clients">Clientela</string>
     <string name="unifi_stat_devices">Dispositivos</string>
     <string name="unifi_stat_networks">Redes</string>
     <string name="unifi_stat_wifi_clients">En wifi</string>
     <string name="unifi_state">Estado</string>
-    <string name="unifi_status_healthy">todo esta en linea</string>
+    <string name="unifi_status_healthy">Todo está en línea</string>
     <string name="unifi_status_offline">Dispositivos sin conexión: %1$d</string>
     <string name="unifi_status_updates">Actualizaciones de firmware: %1$d</string>
     <string name="unifi_subtitle">Dispositivos en línea: %1$d/%2$d · Clientes: %3$d</string>
@@ -4665,7 +4372,6 @@
     <string name="unraid_role_other">Otros discos</string>
     <string name="unraid_role_parity">Paridad</string>
     <string name="unraid_role_pool">Quinielas</string>
-    <string name="unraid_running">%1$d de %2$d en ejecución</string>
     <string name="unraid_section_disks">Discos</string>
     <string name="unraid_section_docker">Estibador</string>
     <string name="unraid_section_overview">Resumen</string>
@@ -4702,21 +4408,17 @@
     <string name="homelab_plex_other">Otro</string>
     <string name="homelab_plex_recent_description">Las películas y episodios más recientes en tu servidor Plex, con sus carteles</string>
     <string name="homelab_plex_recent_title">Plex añadido recientemente</string>
-    <string name="homelab_plex_recent_today">%1$d agregado hoy</string>
     <string name="homelab_requires_nzbhydra">Configure NZBHydra en Configuración&gt; Aplicaciones conectadas primero.</string>
     <string name="homelab_requires_plex">Necesita la integración de Plex o Plex recientemente agregado en Home Assistant.</string>
     <string name="homelab_requires_unifi">Necesita la integración de la red UniFi en Home Assistant.</string>
     <string name="homelab_requires_unraid">Necesita una integración Unraid en Home Assistant.</string>
     <string name="homelab_unifi_description">Tus dispositivos UniFi, clientes y tráfico de Internet de un vistazo</string>
-    <string name="homelab_unifi_status">%1$d/%2$d en línea · %3$d clientes</string>
     <string name="homelab_unifi_title">Red UniFi</string>
     <string name="homelab_unraid_array">Formación</string>
     <string name="homelab_unraid_containers">Contenedores</string>
     <string name="homelab_unraid_description">Uso de matriz, CPU, memoria, discos y contenedores de su servidor Unraid</string>
-    <string name="homelab_unraid_disk_problems">Los discos %1$d necesitan atención</string>
     <string name="homelab_unraid_disks">Discos</string>
     <string name="homelab_unraid_hottest">disco más caliente</string>
-    <string name="homelab_unraid_status">Matriz %1$s · %2$d contenedores</string>
     <string name="homelab_unraid_title">sin asaltar</string>
     <string name="nzbhydra_downloader_hydra">Descargador de NZBHydra</string>
     <string name="nzbhydra_downloader_hydra_hint">Los resultados van al descargador con el que está configurado NZBHydra (el principal), y Hydra aplica su propio mapeo de categorías. Complete el inicio de sesión de Hydra solo si Hydra tiene la autenticación activada.</string>
@@ -4727,7 +4429,6 @@
     <string name="unifi_enable_in_ha">Habilitar en Home Assistant</string>
     <string name="unifi_poe_summary">PoE %1$d/%2$d</string>
     <string name="unifi_trackers_disabled_body">La integración UniFi desactiva los rastreadores de clientes. Permítales ver quién está en su red.</string>
-    <string name="unifi_trackers_disabled_title">%1$d los rastreadores de clientes están deshabilitados</string>
     <string name="unifi_uplink_via">vía %1$s</string>
     <string name="unifi_wlan_copy_name">Copiar nombre</string>
     <string name="unifi_wlan_enabling">Activado. Home Assistant recarga UniFi en unos 30 segundos.</string>
@@ -4737,6 +4438,7 @@
     <string name="unifi_wlan_qr_enable_title">Únete con un código QR</string>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d actualización</item>
+        <item quantity="many">%1$d actualizaciones</item>
         <item quantity="other">%1$d actualizaciones</item>
     </plurals>
     <string name="nzbhydra_sign_in">Iniciar sesión en NZBHydra</string>
@@ -4830,12 +4532,11 @@
     <string name="immich_sign_in_hint">Solo es necesario cuando una página de inicio de sesión (como Authentik u otro proxy OIDC) se encuentra frente a Immich. Inicie sesión en la página aquí una vez y luego toque Listo. La sesión sólo se envía a Immich.</string>
     <string name="immich_source_album">Álbum</string>
     <string name="immich_source_favorites">Favoritos</string>
-    <string name="immich_source_memories">en este dia</string>
+    <string name="immich_source_memories">En este día</string>
     <string name="immich_source_person">Persona</string>
     <string name="immich_source_random">Aleatorio</string>
     <string name="immich_source_recent">Reciente</string>
     <string name="immich_source_title">Fotos de</string>
-    <string name="immich_stat_items">%1$,d elementos</string>
     <string name="immich_stat_photos">Fotos</string>
     <string name="immich_stat_storage">%1$s de %2$s usado (%3$s)</string>
     <string name="immich_stat_videos">Vídeos</string>
@@ -4863,7 +4564,6 @@
     <string name="duplicacy_backups">Copias de seguridad</string>
     <string name="duplicacy_display_storage">Almacenamiento</string>
     <string name="duplicacy_display_subtitle">Mostrar en el widget</string>
-    <string name="duplicacy_failed">%1$d falló</string>
     <string name="duplicacy_never_run">Aún no se ha ejecutado</string>
     <string name="duplicacy_no_backups">No hay copias de seguridad configuradas</string>
     <string name="duplicacy_running">Correr</string>
@@ -4894,7 +4594,6 @@
     <string name="metube_display_queue">Cola</string>
     <string name="metube_display_recent">Descargas recientes</string>
     <string name="metube_display_subtitle">Mostrar en el widget</string>
-    <string name="metube_downloading">%1$d descargando</string>
     <string name="metube_downloading_caption">descargando</string>
     <string name="metube_link_hint">Enlace de vídeo o lista de reproducción</string>
     <string name="metube_nothing_done">No hay descargas finalizadas</string>
@@ -4934,7 +4633,6 @@
     <string name="spotify_period_today">Hoy</string>
     <string name="spotify_period_week">Esta semana</string>
     <string name="spotify_period_year">Este año</string>
-    <string name="spotify_plays_period">%2$s: %1$d juega</string>
     <string name="spotify_settings_intro">HKI 7 lee tus estadísticas de escucha desde la API your_spotify con un token público. Crea uno en your_spotify en Configuración, Cuenta, Token público.</string>
     <string name="spotify_settings_token">Ficha pública</string>
     <string name="spotify_settings_token_hint">Configuración, Cuenta, Generar token público en your_spotify</string>
@@ -4947,13 +4645,11 @@
     <string name="tautulli_direct_stream">Transmisión directa</string>
     <string name="tautulli_display_history">visto recientemente</string>
     <string name="tautulli_display_subtitle">Mostrar en el widget</string>
-    <string name="tautulli_last_days">Últimos %1$d días</string>
     <string name="tautulli_mbps">mbps</string>
     <string name="tautulli_no_stats">Aún no hay estadísticas</string>
     <string name="tautulli_nothing_playing">Nada jugando</string>
     <string name="tautulli_settings_intro">HKI 7 habla con Tautulli directamente con su clave API. Funciona dondequiera que se pueda acceder a esa dirección: en casa, a través de una VPN o mediante su proxy inverso.</string>
     <string name="tautulli_settings_key_hint">Configuración de Tautulli, interfaz web, clave API</string>
-    <string name="tautulli_streams">%1$d transmisión</string>
     <string name="tautulli_tab_history">Historial</string>
     <string name="tautulli_tab_now">Ahora</string>
     <string name="tautulli_tab_popular">Popular</string>
@@ -4961,10 +4657,12 @@
     <string name="tautulli_transcode">Transcodificar</string>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d reproducción</item>
+        <item quantity="many">%1$d reproducciones</item>
         <item quantity="other">%1$d reproducciones</item>
     </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d reproducción</item>
+        <item quantity="many">%1$d reproducciones</item>
         <item quantity="other">%1$d reproducciones</item>
     </plurals>
     <string name="app_lock_backspace">Eliminar dígito</string>
@@ -4978,7 +4676,6 @@
     <string name="app_lock_delay_body">¿Cuánto tiempo puede estar HKI 7 en segundo plano antes de que vuelva a preguntar?</string>
     <string name="app_lock_delay_immediately">Inmediatamente</string>
     <string name="app_lock_delay_minutes">%1$d min</string>
-    <string name="app_lock_delay_seconds">%1$d segundos</string>
     <string name="app_lock_enter_pin">Introduce tu PIN</string>
     <string name="app_lock_forgot_pin">Olvidé mi PIN</string>
     <string name="app_lock_intro">Su PIN y sus bloqueos se conservan únicamente en este dispositivo, para su propia cuenta. No se realiza una copia de seguridad de ellos, no se comparten con su familia y no se envían a Home Assistant.</string>
@@ -4994,7 +4691,6 @@
     <string name="app_lock_reset_prompt">Quitar el PIN HKI 7</string>
     <string name="app_lock_save">Ahorrar</string>
     <string name="app_lock_set_pin">Establecer un PIN</string>
-    <string name="app_lock_set_pin_body">Elija un PIN de %1$d a %2$d dígitos.</string>
     <string name="app_lock_settings_subtitle">PIN, biometría y páginas bloqueadas</string>
     <string name="app_lock_settings_title">Bloqueo de aplicaciones</string>
     <string name="app_lock_title">HKI 7 está bloqueado</string>
@@ -5023,7 +4719,7 @@
     <string name="openbooks_connected">Conectado</string>
     <string name="openbooks_connecting">Conectando</string>
     <string name="openbooks_disconnected">No conectado</string>
-    <string name="openbooks_joining">Unirse al canal de libros, esto lleva unos segundos...</string>
+    <string name="openbooks_joining">Unirse al canal de libros, esto lleva unos segundos…</string>
     <string name="openbooks_no_reader">Ninguna aplicación en este teléfono puede abrir este archivo.</string>
     <string name="openbooks_no_results">No se encontraron libros</string>
     <string name="openbooks_on_phone">en este teléfono</string>
@@ -5031,7 +4727,7 @@
     <string name="openbooks_requested">Solicitado %1$s. Se guarda en este teléfono tan pronto como llega.</string>
     <string name="openbooks_results">Resultados</string>
     <string name="openbooks_search_hint">Título o autor</string>
-    <string name="openbooks_searching">Buscando, los resultados pueden tardar hasta un minuto...</string>
+    <string name="openbooks_searching">Buscando, los resultados pueden tardar hasta un minuto…</string>
     <string name="openbooks_settings_intro">HKI 7 habla con OpenBooks directamente y guarda los libros que descarga en Descargas, OpenBooks en este teléfono. OpenBooks permite una conexión a la vez, así que cierre su página web mientras busca aquí.</string>
     <string name="openbooks_tap_to_search">Toca para buscar</string>
     <string name="page_lock_intro">Una página bloqueada solicita su PIN o datos biométricos antes de mostrarse. El bloqueo es personal: sólo se aplica en este dispositivo, para tu cuenta.</string>
@@ -5053,7 +4749,6 @@
     <string name="stash_play">Reproducir</string>
     <string name="stash_played_times">jugado %1$d×</string>
     <string name="stash_plays">juega</string>
-    <string name="stash_scene_count">%1$d escenas</string>
     <string name="stash_scenes">Escenas</string>
     <string name="stash_search_hint">Buscar escenas</string>
     <string name="stash_settings_intro">HKI 7 habla con Stash directamente a través de su API. Si configura un nombre de usuario y contraseña en Stash, pegue también su clave API.</string>

@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.data
 
+import androidx.core.net.toUri
 import android.Manifest
 import android.app.Notification
 import android.app.NotificationChannel
@@ -11,7 +12,6 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.pm.ServiceInfo
 import android.graphics.BitmapFactory
-import android.net.Uri
 import android.os.Build
 import android.os.IBinder
 import android.provider.Settings
@@ -287,7 +287,7 @@ class PushNotificationHandler(
         val target = uri?.takeIf {
             it.startsWith("http://", ignoreCase = true) || it.startsWith("https://", ignoreCase = true)
         } ?: return null
-        return Intent(Intent.ACTION_VIEW, Uri.parse(target)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        return Intent(Intent.ACTION_VIEW, target.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
     }
 
 
@@ -360,8 +360,7 @@ internal fun notificationImageUrl(image: String, serverUrl: String?): String? = 
 }
 
 private fun sameOrigin(url: String, serverUrl: String?): Boolean {
-    if (serverUrl.isNullOrBlank()) return false
-    return runCatching {
+    return !serverUrl.isNullOrBlank() && runCatching {
         val left = URL(url)
         val right = URL(serverUrl)
         left.protocol.equals(right.protocol, ignoreCase = true) &&
@@ -696,7 +695,7 @@ class PushForegroundService : Service() {
          * the user opens the app. Pre-15 devices restore the persistent connection immediately.
          */
         fun startFromBoot(context: Context) {
-            if (android.os.Build.VERSION.SDK_INT >= 35) return
+            if (Build.VERSION.SDK_INT >= 35) return
             start(context)
         }
 

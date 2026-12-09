@@ -371,14 +371,3 @@ fun entityMdiIcon(entity: HAEntity): String {
         else -> "gauge"
     }
 }
-
-/** Human state: numbers keep their unit, on/off & friends get capitalized words. */
-fun entityStateDisplay(entity: HAEntity): String {
-    val unit = entity.attributes?.get("unit_of_measurement")?.jsonPrimitiveOrNull?.contentOrNull
-    val num = entity.state.toFloatOrNull()
-    if (num != null) {
-        val v = if (num % 1f == 0f) "%.0f".format(num) else "%.1f".format(num)
-        return if (unit.isNullOrBlank()) v else "$v $unit"
-    }
-    return entity.state.replace("_", " ").replaceFirstChar { it.uppercase() }
-}

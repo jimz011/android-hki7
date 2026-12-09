@@ -34,6 +34,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
@@ -117,7 +118,7 @@ internal fun MeTubeHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         failure = data.error.takeIf { queue == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.METUBE),
         status = when {
             queue == null && data.error != null -> data.error
-            active.isNotEmpty() -> stringResource(R.string.metube_downloading, active.size)
+            active.isNotEmpty() -> pluralStringResource(R.plurals.metube_downloading, active.size, active.size)
             else -> stringResource(R.string.metube_nothing_queued)
         },
         statusColor = if (active.isNotEmpty()) primary else appColors.onMuted,
@@ -125,7 +126,7 @@ internal fun MeTubeHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         hero = { square ->
             val first = active.firstOrNull()
             if (first?.percent != null) {
-                HomelabRing((first.percent / 100).toFloat(), primary, "%.0f%%".format(first.percent), stringResource(R.string.metube_downloading, active.size), if (square) 110.dp else 84.dp)
+                HomelabRing((first.percent / 100).toFloat(), primary, "%.0f%%".format(first.percent), pluralStringResource(R.plurals.metube_downloading, active.size, active.size), if (square) 110.dp else 84.dp)
             } else {
                 HomelabHeroValue(active.size.toString(), stringResource(R.string.metube_downloading_caption), "mdi:download-circle", square = square)
             }
@@ -197,7 +198,7 @@ private fun MeTubeDialog(
         }
     }
     HomelabDialog(
-        settingsRoute = connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.METUBE),
+        settingsRoute = connectedServiceSettingsRoute(ConnectedService.METUBE),
         title = widget.title ?: stringResource(R.string.homelab_metube_title),
         icon = "mdi:youtube",
         tabs = listOf(

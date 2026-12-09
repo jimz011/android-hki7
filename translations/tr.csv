@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","HKI 7'nin arkasındaki proje, teknoloji ve kişiler",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,Açık kaynak topluluk çekirdeği ve isteğe bağlı premium materyaller,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,HKI 7'nin Premium satın almadan büyümesine yardımcı olmanın yolları,don't translate HKI 7
-notification_channel_general,,General,Genel,
-location_channel_name,,Location sharing,Konum paylaşımı,
-location_notification_title,,Home Assistant location,Home Assistant konumu,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Konumunuz Home Assistant ile paylaşılıyor,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,Bildirim bağlantısı,
-push_connection_notification_title,,Connected to Home Assistant,Home Assistant'a bağlandı,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,Bildirimler bekleniyor,
 parcel_title,,Parcels,Paketler,
 parcel_generic_carrier,,Carrier,Taşıyıcı,
 parcel_incoming,,Incoming,Gelen,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,Teslim edildi,
 parcel_outgoing,,Outgoing,Giden,
 parcel_letters,,Letters,Mektuplar,
 parcel_mail,,Mail,Posta,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d gelen · %2$d giden,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d gelen · %2$d giden · %3$d mektup,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d gelen · %2$d giden · %3$d mektup,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d gelen · %2$d giden · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,Takip geçmişi,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,Gönderi geçmişi ve durum güncellemeleri,
 parcel_choose_carrier_account,,Choose a carrier account,Taşıyıcı hesabı seç,
-parcel_empty_tab,,No %1$s parcels.,%1$s paket yok.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,Gelen paket yok.,
 parcel_no_delivered,,No delivered parcels.,Teslim edilmiş paket yok.,
 parcel_no_outgoing,,No outgoing parcels.,Giden paket yok.,
@@ -117,7 +105,6 @@ security_title,,Security,Güvenlik,
 security_subtitle,,Home status and activity,Ev durumu ve etkinlikleri,
 security_settings,,Security settings,Güvenlik ayarları,
 security_entities,,Security entities,Güvenlik varlıkları,
-security_reimport,,Re-import,Yeniden içe aktar,
 security_group_doors,,Doors,Kapılar,
 security_group_doors_subtitle,,Door contacts,Kapı sensörleri,
 security_group_appliance_doors,,Appliance doors,Cihaz kapıları,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,Tenteler,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,Pencere ve teraslarda güneş tenteleri,
 security_group_dampers,,Vent dampers,Havalandırma damperleri,
 security_group_dampers_subtitle,,Ventilation dampers and vents,Havalandırma damperleri ve havalandırma delikleri,
-security_group_covers,,Covers,Panjurlar,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","Panjurlar, kepenkler ve geçitler",
 security_group_locks,,Locks,Kilitler,
 security_group_locks_subtitle,,Door and gate locks,Kapı ve geçit kilitleri,
 security_group_motion,,Motion,Hareket,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,Kapıyı aç,
 universal_vacuum_dock,,Dock,İstasyona dön,
 universal_start,,Start,Başlat,
 universal_pause,,Pause,Duraklat,
-universal_stop,,Stop,Durdur,
 universal_locate,,Locate,Bul,
 universal_room_number,,Room %1$d,Oda %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,İsteğe bağlı özel görünen ad,
 core_media_paused_track,,Paused: %1$s,Duraklatıldı: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,Yüzde %1$d,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,Mevcut nem,
 core_tank_water_level,,Tank / water level,Depo/su seviyesi,
 core_pm25,,PM2.5,PM2.5,
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,Hava temizleyiciler,
 cr_climate_humidifiers,,Humidifiers,Nemlendiriciler,
 cr_temperature_sensors,,Temperature sensors,Sıcaklık sensörleri,
 cr_devices_active,,Devices active,Etkin cihazlar,
-cr_active_of_total,,%1$d of %2$d active,%2$d cihazdan %1$d tanesi etkin,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,Etkin arama yok · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,Aramayı daralt,
 cr_expand_search,,Expand search,Aramayı genişlet,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","HKI 7 artık Android Auto'da görünüyor. Araba ekranı, hızlı eylemlerinizin mevcut durumlarıyla birlikte bir tablosunu gösterir ve bir dokunuşla bunları çalıştırır. Android Auto, Google'ın kendi şablonlarını çizer ve araç hareket halindeyken belirlediği sınırı aşan her şeyi gizler, böylece kontrol paneliniz yerine sizin belirlediğiniz kısa bir listeyi gösterir.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","Artık bir Wear OS uygulaması var. Hızlı işlemlerinizi canlı olarak ve altındaki odalarınızı gösterir ve doğrudan Home Assistant ile konuşur, böylece telefonunuz başka bir odadayken çalışmaya devam eder.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","Saatin ayarlanması hiçbir şey gerektirmez. Telefonunuz ona sunucu adresini, bir jetonu, hızlı işlemlerinizi ve odalarınızı verir, böylece saatte hiçbir oturum açma işlemi gerçekleşmez.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Yeni: Ayarlar › Android Auto ve Wear İşletim Sistemi. Arabanızdan ve bileğinizden ulaşabileceğiniz bir avuç şeyi seçin; her birinin kendi adı, simgesi ve dokunma eylemi vardır; her yüzeyde gösterilir veya gizlenir. Liste, bir kontrol panelinden ziyade size aittir, bu nedenle kontrol panellerini değiştirmek onu kendi haline bırakır.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Aile izinleri araba ve saat için geçerlidir. Kısıtlanmış bir varlık hiçbir zaman toplayıcıda görünmez, asla nöbetçiye ulaşmaz ve erişim iptal edildiği anda arabada çalışmayı bırakır.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Ayarlar, hızlı bir işlemin kontrol panelinden başka bir şey yapamayacağı durumlarda sizi uyarır. Kilit veya alarm paneli gibi tek dokunuşun açık bir anlamı olmayan cihazlar, sürüş sırasında yön tahmin etmek yerine Geçiş'i veya Home Assistant eylemini seçmenizi ister.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Saat ayrıca HKI 7 telefonda olmadığında kendi başına da oturum açabilir. Saate yalnızca Home Assistant adresi yazılır; oturum açma sayfası telefonunuzun tarayıcısında açılır, böylece şifreniz orada kalır.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Hızlı eylemleriniz aynı zamanda bir saat kutucuğu, açılacak uygulama olmadan saat görünümünden tek bir kaydırma ve ilkinin durumunu bir bakışta gösteren bir saat görünümü komplikasyonundan oluşur.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Saat uygulaması, ekran açıkken Home Assistant canlı yayınını takip eder, böylece duvarda değiştirilen bir şey siz ona bakarken bileğinizde hareket eder.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","İkinci bir saat kutucuğu, bir termostatı bileğinizden ayarlar. Ayarlar, Android Auto ve Wear OS altından hangisini seçin.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","Saatiniz kendi pilini Home Assistant'ye bildirebilir, böylece orada bir cihaz haline gelir ve pili otomasyonları yönlendirebilir. Siz açana kadar kapalıdır ve gönderilen tek şey pildir.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,Telefonunuzdaki Home Assistant sunucularını değiştirmek artık saati de beraberinde hareket ettirecek.,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","Yeni: Ayarlar › Android Auto ve Wear İşletim Sistemi. Arabanızdan ve bileğinizden ulaşabileceğiniz bir avuç şeyi seçin; her birinin kendi adı, simgesi ve dokunma eylemi vardır; her yüzeyde gösterilir veya gizlenir. Liste, bir kontrol panelinden ziyade size aittir, bu nedenle kontrol panellerini değiştirmek onu kendi haline bırakır.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","Aile izinleri araba ve saat için geçerlidir. Kısıtlanmış bir varlık hiçbir zaman toplayıcıda görünmez, asla nöbetçiye ulaşmaz ve erişim iptal edildiği anda arabada çalışmayı bırakır.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","Ayarlar, hızlı bir işlemin kontrol panelinden başka bir şey yapamayacağı durumlarda sizi uyarır. Kilit veya alarm paneli gibi tek dokunuşun açık bir anlamı olmayan cihazlar, sürüş sırasında yön tahmin etmek yerine Geçiş'i veya Home Assistant eylemini seçmenizi ister.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7 artık REST, WebSocket ve push bağlantılarını başlatmadan önce kayıtlı bir Home Assistant oturumunu kontrol ediyor. Reddedilen kimlik bilgileri, Home Assistant'nin IP yasağını tetiklemeye yetecek kadar eşzamanlı kimlik doğrulama hatası üretmek yerine, koordineli bir şekilde bir kez yenilenir veya oturum açmanıza geri döner.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.",403 Yasak yanıtı artık kayıtlı oturum açma bilgilerinizi silmeden bağlantı ve telemetri yeniden denemelerini duraklatıyor ve JSON hatası göstermek yerine sizi Home Assistant'nin IP yasağı veya ters proxy ayarlarına yönlendiriyor.,don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,"Uzun selamlaşmalar ve sayfa başlıkları artık tek satırda kalarak kişilerin ve durum göstergelerinin yanındaki alana sığıyor. Bu, son harflerin dar ekranlarda ikinci bir satıra sarılmasını düzeltir.",
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.","Enerji ayrıntı görünümlerinin (Güneş, Elektrik, Gaz, Su, Bölgesel ısıtma, Batarya) kartları başlıksız ve bitişik çizmesi düzeltildi. «Üretim», «Tahmin», «Invertörler» ve diğerleri alttaki kartın arkasında kalıyordu; kartlar artık başlıklarını ve her zamanki boşluğu koruyor.",
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*","Ebeveyn Denetimleri’nin kaydetmemesi düzeltildi. Güncel olmayan bir HKI 7 Cloud bileşeni Görünür ve Görünmez listelerini reddediyor ve bu, önceden tüm ilkeyi başarısız kılıyordu; artık izinler yine de kaydediliyor ve mesaj bileşenin güncellenmesi gerektiğini söylüyor. Bu listeler yalnızca genel arama gibi varlık listelerini süzer — aile panosundaki bir düğme, o kişi için açıkça gizlenmedikçe görünür kalır.*",don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,* HKI 7 Cloud Component entegrasyonu gerekir.,don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.","Odalar, İklim, Güvenlik, Enerji ve Pil panoları artık tablet ve katlanabilir cihazları daha iyi kullanıyor. Büyük kartlar Ana Sayfa ve oda ayrıntılarındaki bir, iki veya üç sütunlu düzeni izlerken kompakt kutucuklar sıkışmadan otomatik olarak yerleşiyor. İklim, Güvenlik ve Enerji kartları geniş ekranlarda yüksekliği dikkate alan bir masonry düzeni kullanarak kısa kartların altındaki büyük boşlukları kaldırıyor.",
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.","Odalar, İklim, Güvenlik, Enerji ve Pil panoları artık tablet ve katlanabilir cihazları daha iyi kullanıyor. Büyük kartlar Ana Sayfa ve oda ayrıntılarındaki bir, iki veya üç sütunlu düzeni izlerken kompakt kutucuklar sıkışmadan otomatik olarak yerleşiyor. İklim, Güvenlik ve Enerji kartları geniş ekranlarda yüksekliği dikkate alan bir masonry düzeni kullanarak kısa kartların altındaki büyük boşlukları kaldırıyor.",
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,Varlık düğmeleri ile başlık/durum rozetlerindeki durum renkli simgeler anlamlı renk tonunu korur; mevcut temayla karışacaksa otomatik olarak daha açık veya koyu hale gelir.,
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*","İlk kurulum sırasında bir aile panosu seçildiğinde bu kurulum artık ona abone olur. Sahibin değişiklikleri Kaydet veya Bitti seçildiğinde yayımlanır, etkin istemciler hemen yenilenir ve çevrimdışı istemciler yeniden açıldığında eşitlenir. Yönetici olmayan aboneler uygulama tamamen sıfırlanana kadar pano oluşturamaz veya çoğaltamaz.*",
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*","İlk kurulumdaki pano ayarı artık yerel, Google Drive veya Home Assistant yedeğini geri yükleyebilir. Yeni Google Drive ve Home Assistant yedekleri uygulama sürümünü ve oluşturma tarihini içeren tutarlı, açıklayıcı adlar kullanır.*","don't translate Home Assistant, Google Drive"
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,Bağlı,
 tidyshop_status_error,,The last sync did not go through.,Son senkronizasyon gerçekleşmedi.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,Son senkronizasyon gerçekleşmedi: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,Bu cihaz aile sunucusundan kaldırıldı.,
-tidyshop_lists_found,,%1$d lists,%1$d listeleri,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,Yenile,
 tidyshop_lists_title,,Lists,Listeler,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",Bu cihazın ulaşabildiği ve her biriyle neler yapabileceği,
@@ -982,7 +963,6 @@ core_last_seen_days,one,Last seen %1$d day ago,Son görülme: %1$d gün önce,ap
 core_last_seen_days,other,Last seen %1$d days ago,Son görülme: %1$d gün önce,app fills in %1$d — keep them
 core_last_seen_weeks,one,Last seen %1$d week ago,Son görülme: %1$d hafta önce,app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,Son görülme: %1$d hafta önce,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 gelişmiş kısayol bloğu (değişmeden tutulur),
 dlg_24_hour_format,,24-Hour Format,24 Saat Formatı,
 dlg_action_count,,%1$s action,%1$s eylemi,app fills in %1$s — keep them
 dlg_action,,Action,Aksiyon,
@@ -992,16 +972,14 @@ dlg_action_details,,Action details,Eylem ayrıntıları,
 dlg_adapt_now,,Adapt now,Şimdi uyum sağlayın,
 dlg_adaptive_lighting,,Adaptive Lighting,Uyarlanabilir Aydınlatma,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Uyarlanabilir Aydınlatma kullanılamıyor,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Bu iletişim kutusunun gezinme çubuğuna 4-10 varlık düğmesi ekleyin.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Bu iletişim kutusunun gezinme çubuğuna 4–10 varlık düğmesi ekleyin.,
 dlg_add,,Add,Eklemek,
 dlg_add_at_least_one_step,,Add at least one step,En az bir adım ekleyin,
 dlg_add_button,,Add button,Ekle düğmesi,
 dlg_add_custom_buttons,,Add Custom Buttons,Özel Düğmeler Ekle,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Tam satır için %1$s daha ekleyin.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,%1$s'ye ekle,app fills in %1$s — keep them
-dlg_advanced,,Advanced,Gelişmiş,
 dlg_advanced_action_data_json,,Advanced action data (JSON),Gelişmiş eylem verileri (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s gelişmiş kısayol blokları (değişmeden tutuldu),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,Alarm varlıkları,
 dlg_alarm_pending,,Alarm pending,Alarm bekleniyor,
 dlg_alignment,,Alignment,Hizalama,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,Kurmayı iptal et,
 dlg_change,,Change,Değiştirmek,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,Rozet çubuğu bölündüğünde bir taraf seçin,
 dlg_choose_a_state,,Choose a state,Bir eyalet seçin,
-dlg_condition,,Condition,Durum,
 dlg_condition_is,,Is,öyle mi,
 dlg_condition_is_not,,Is not,değil mi,
 dlg_condition_state,,State,Durum,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,Görünür,
 dlg_choose_person,,Choose person,Kişi seç,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,Oturum açmış Home Assistant kullanıcısıyla eşleşir. Bu kural paylaşılan pano ile birlikte taşınır.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,Kişiye göre görünürlük için HKI 7 Cloud bileşeni gerekir. Home Assistant kullanıcılarını burada seçmek için bileşeni yükleyin.,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,Kibrit,
-dlg_vis_match_all,,All rules,Tüm kurallar,
-dlg_vis_match_any,,Any rule,Herhangi bir kural,
 dlg_vis_or,,OR,VEYA,
 dlg_vis_time_schedule,,Time schedule,Zaman çizelgesi,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,Görsel bir Ev Asistanı bloğu seçin,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,İklim özeti,
 dlg_close,,Close,Kapalı,
 dlg_confirm,,Confirm,Onaylamak,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,Bu profildeki %1$s light%2$s öğesini kontrol eder.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,Geri sayım sayacı,
 dlg_create_a_flow,,Create a flow,Bir akış oluşturun,
 dlg_current,,Current %1$s%%,Mevcut %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,Özel düğmeler,
 dlg_custom_value,,Custom %1$s,Özel %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,Özel ad,
 dlg_custom_seconds,,Custom seconds,Özel saniyeler,
-dlg_custom_state,,Custom state...,Özel durum...,
+dlg_custom_state,,Custom state…,Özel durum…,
 dlg_date,,Date,Tarih,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s gün%2$s - %3$s arası,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,Otomasyon silinsin mi?,
 dlg_delete,,Delete,Silmek,
 dlg_description,,Description,Tanım,
@@ -1082,7 +1054,7 @@ dlg_device_value,,Device: %1$s,Cihaz: %1$s,app fills in %1$s — keep them
 dlg_device,,Device,Cihaz,
 dlg_direction,,Direction —,Yön -,
 dlg_display,,Display,Görüntülemek,
-dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout","Görüntüleme, bağlantılı varlıklar ve iletişim düzeni düzeni",
+dlg_display_linked_entities_and_dialog_layout,,"Display, linked entities, and dialog layout","Görüntüleme, bağlantılı varlıklar ve iletişim düzeni",
 dlg_display_mode,,Display mode,Ekran modu,
 dlg_display_order,,Display order,Görüntüleme sırası,
 dlg_done,,Done,Tamamlamak,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,İleri,
 dlg_from,,From %1$s,%1$s'den,app fills in %1$s — keep them
 dlg_from_state,,From state,Eyaletten,
 dlg_full_day_name,,Full Day Name,Tam Gün Adı,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s grup ışığı%2$s manuel kontrol için duraklatıldı.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,Başlık görünümü,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),Başlık özel rengi (#RRGGBB),
 dlg_header_pill,,Header pill,Başlık hapı,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Yalnızca düzenlenmemiş odaları içe aktarın veya her şeyi yeniden oluşturun. Yeniden oluşturma, düzenlenen tüm odaları ve katları sıfırdan içe aktarmadan önce kaldırır.",
 dlg_import_unedited,,Import unedited,Düzenlenmeden içe aktar,
 dlg_interactions,,Interactions,Etkileşimler,
-dlg_is,, is,öyle,keep the space at the start/end
-dlg_items,,%1$s items,%1$s öğe,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,Son çalıştırma %1$s,app fills in %1$s — keep them
 dlg_left,,Left,Sol,
 dlg_left_side_overflows_right,,Left side overflows right,Sol taraf sağa taşar,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,Oda iklimi,
 dlg_room_name,,Room name,Oda adı,
 dlg_run_mode,,Run mode,Çalıştırma modu,
 dlg_running_state_entity,,Running-state entity,Çalışan durum varlığı,
-dlg_s_are,,s are,bunlar,
 dlg_save,,Save,Kaydetmek,
 dlg_save_in_home_assistant,,Save in Home Assistant,Ev Asistanında Kaydet,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,Doğrudan yerel otomasyona kaydedildi,
-dlg_scheduled,,Scheduled,planlanmış,
 dlg_search_actions,,Search actions,Arama işlemleri,
 dlg_search_automations,,Search automations,Arama otomasyonları,
 dlg_season,,Season,Mevsim,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,Su: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,su,
 dlg_weather_details,,Weather details,Hava durumu ayrıntıları,
 dlg_weather_entities,,Weather entities,Hava durumu varlıkları,
-dlg_when,,When,Ne zaman,
 dlg_when_and_if_then,,When · And if · Then,Ne zaman · Ve eğer · O zaman,
 dlg_widget_width,,Widget width,Widget genişliği,
 dlg_wind,,Wind,Rüzgâr,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,Canlı kaynak kutucuklar�
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,Elektrik toplamları ve tüketim,
 energy_extra_card_home_battery,,Home battery,Ev bataryası,
 energy_extra_card_gas_usage,,Gas usage,Gaz tüketimi,
-energy_extra_card_city_heating_usage,,City-heating usage,Şehir ısıtma kullanımı,
 energy_extra_card_water_usage,,Water usage,Su tüketimi,
 energy_extra_card_device_energy_bars,,Device energy bars,Cihaza göre enerji,
 energy_extra_select_energy_cards,,Select energy cards,Enerji kartlarını seç,
@@ -1581,7 +1546,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,Hiçbir etkinlik takip edilmiyor,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,Ayarlar › Aile Paylaşımı › Etkinlikler'de hangi varlıkların görüneceğini seçin.,
 events_not_configured_member,,Your family admin decides which entities appear here.,Burada hangi varlıkların görüneceğine aile yöneticiniz karar verir.,
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,Etkinlik zaman çizelgesinde HKI 7 Cloud %1$s gerekiyor.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,Varlıkları seçin,
 events_no_matches,,No matching events,Eşleşen etkinlik yok,
 events_loading,,Loading events…,Etkinlikler yükleniyor…,
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,oynamaya başladım,
 event_verb_paused,,was paused,duraklatıldı,
 event_verb_stopped,,stopped,durduruldu,
 event_verb_generic,,changed to %1$s,%1$s olarak değiştirildi,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 gelişmiş kısayol bloğu (değişmeden tutulur),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· Kendi kendine kullanılan %%.1f kWh (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f / %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24 Saat Formatı,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.","Ev Asistanı için hızlı, otomatik olarak oluşturulan bir kontrol paneli\nSunucunuza bağlanalım.",don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.","Modern, dokunmaya duyarlı bir Android kontrol paneli ve Ev Asistanı için tamamlayıcı.",don't translate Home Assistant
 ui_about_6b21fb7,,About,Hakkında,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,Kazara dokunma koruması,
 ui_account_85dfa32,,Account,Hesap,
-ui_action_49924bc,,%1$s action,%1$s eylemi,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,Aksiyon,
-ui_action_data_e5a7704,,Action data,Eylem verileri,
-ui_action_data_object_8850c05,,Action data object,Eylem veri nesnesi,
-ui_action_details_d623b1c,,Action details,Eylem ayrıntıları,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s etkin,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s etkin,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,Etkin,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • AKTİF,app fills in %1$s — kee
 ui_active_connection_54db7a1,,Active connection,Aktif bağlantı,
 ui_activity_81c0d91,,Activity,Etkinlik,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,Etkinlik göstergesi ve çökme,
-ui_adapt_now_c30eb08,,Adapt now,Şimdi uyum sağlayın,
 ui_adaptive_lighting_7587880,,Adaptive lighting,Uyarlanabilir aydınlatma,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Uyarlanabilir Aydınlatma,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Uyarlanabilir Aydınlatma kullanılamıyor,
 ui_add_016df71,,Add (%1$s),Ekle (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,Bu iletişim kutusunun gezinme çubuğuna 4-10 varlık düğmesi ekleyin.,
 ui_add_61cc55a,,Add,Eklemek,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,Bu yığındaki her grafiği ekleyin ve düzenleyin,
-ui_add_at_least_one_step_3620909,,Add at least one step,En az bir adım ekleyin,
-ui_add_button_3d7db43,,Add button,Ekle düğmesi,
 ui_add_camera_cf03528,,Add Camera,Kamera Ekle,
 ui_add_carrier_device_7945283,,Add carrier device,Taşıyıcı cihaz ekle,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","Mevcut ağı ""%1$s"" ekle",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,Özel Düğmeler Ekle,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,Özel Kamera URL'si Ekle,
 ui_add_entities_333152e,,Add entities,Varlık ekle,
 ui_add_entity_f99dc1d,,Add entity,Varlık ekle,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Ev Asistanı Ekle,don't transl
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Ev Asistanı örneği ekle,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,Kullanımlarını karşılaştırmak için ayrı su sayaçları ekleyin.,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,Tam satır için %1$s daha ekleyin.,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,Odaklanmış bir kart ekleyin,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,Varlık ekleme veya düzenleme,
 ui_add_parcel_82c0bf8,,Add parcel,Parsel ekle,
 ui_add_parcel_bde8afb,,Add Parcel,Parsel Ekle,
 ui_add_room_5a95991,,Add Room,Oda Ekle,
 ui_add_sensors_d6df16f,,Add sensors,Sensör ekle,
-ui_add_to_cd52e85,,Add to %1$s,%1$s'ye ekle,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,Widget Ekle,
 ui_add_widget_dd4416e,,Add widget,Widget ekle,
 ui_adding_ffb2e62,,Adding…,Ekleniyor…,
 ui_admin_b38222e,,%1$s (admin),%1$s (yönetici),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Home Assistant sunucunuz için yönetim kontrolleri,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,Gelişmiş,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),Gelişmiş eylem verileri (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s gelişmiş kısayol blokları (değişmeden tutuldu),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,Yalnızca estetik değişiklikler,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,Agrega taşıyıcıları,
 ui_agree_ee68d34,,Agree,Kabul etmek,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,Hava temizleyiciler,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.","Hava temizleyicileri, Home Assistant'taki fan öğeleridir, dolayısıyla otomatik olarak algılanamazlar. Burada sizinkini seçin.",don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,hava fazı,
 ui_alarm_25f8c55,,Alarm,Alarm,
-ui_alarm_entities_b462ba5,,Alarm entities,Alarm varlıkları,
 ui_alarm_pending_e2c04aa,,Alarm pending,Alarm devreye alınıyor,
 ui_alarm_triggered_641ff6f,,Alarm triggered,Alarm tetiklendi,
 ui_alarm_unavailable_867909b,,Alarm unavailable,Alarm kullanılamıyor,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Android Konu
 ui_animated_icons_aa39cfe,,Animated icons,Animasyonlu simgeler,
 ui_animation_62afd21,,Animation,Animasyon,
 ui_announced_letter_3a7ac05,,Announced letter,Duyurulan mektup,
-ui_any_state_c7274cb,,Any state,Herhangi bir eyalet,
 ui_appearance_41def7a,,Appearance,Dış görünüş,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","Tüm kontrol paneli düğmeleri, widget'lar, yığınlar, odalar ve kartlar için geçerlidir.",
-ui_apply_cfea419,,Apply,Uygula,
 ui_archived_eddc813,,Archived,Arşivlendi,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,Pil yapılandırmasını temizlemek istediğinizden emin misiniz?,
 ui_armed_32caa31,,Armed,Silahlı,
 ui_armed_away_6834abf,,Armed away,Etkin: dışarıda,
 ui_armed_home_c8d0b44,,Armed home,Etkin: evde,
 ui_armed_night_80659bd,,Armed night,Etkin: gece,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,%1$s saniye içinde devreye alınıyor,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,En boy oranı,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,Her akış tarafından kullanılan en boy oranı,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,Astronomik · dokunun veya kaydırın,
 ui_at_target_6a8dbb5,,At target,Hedefte,
 ui_auto_c614ba7,,Auto,Otomatik,
 ui_auto_dashboard_c7a509a,,Auto dashboard,Otomatik kontrol paneli,
 ui_auto_discovered_e0643da,,Auto-discovered,Otomatik keşfedildi,
-ui_auto_generate_0f86c24,,Auto Generate,Otomatik Oluştur,
 ui_auto_generate_1502534,,Auto generate,Otomatik oluştur,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.",Otomatik oluşturma tek seferlik bir başlangıç noktasıdır. Her iki modda da Ana sayfa boş başlar ve Home Assistant verilerini daha sonra ayrı görünümlerden yeniden içe aktarabilirsiniz.,don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,Otomatik + %1$s manuel,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,Otomatik / yok,
-ui_auto_scan_150eb4b,,Auto-scan,Otomatik tarama,
 ui_auto_unavailable_33737ba,,Auto / unavailable,Otomatik / kullanılamıyor,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,Otomatik bulut yedekleme,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,Otomatik yapılandırma: yalnızca pil sınıfı yüzde sensörleri dahildir.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,Otomatik yerel bulut yedekleme,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,Otomatik sayfalama ve geçiş stili,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","Kontrol panelinizi ve görünüm ayarlarınızı her gün otomatik olarak Ev Asistanınıza yedekler, böylece bunları istediğiniz zaman geri yükleyebilirsiniz. HKI 7 Cloud özel bileşenini gerektirir (HACS aracılığıyla yükleyin).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,Otomasyon,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n",Uygulama kapalıyken veya kullanılmadığında bile otomasyonlar.,\n = line break
 ui_autoplay_95619b5,,Autoplay,Otomatik oynatma,
 ui_average_93a8018,,average,ortalama,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,Arka plan konumu,
 ui_background_notifications_563a463,,Background notifications,Arka plan bildirimleri,
 ui_background_usage_fd8ed73,,Background Usage,Arka Plan Kullanımı,
 ui_backing_up_f600558,,Backing up…,Yedekleniyor…,
-ui_backspace_88d130a,,Backspace,Geri tuşu,
 ui_backup_and_restore_a593246,,Backup and Restore,Yedekleme ve Geri Yükleme,
 ui_backup_dd96994,,Backup,Yedekleme,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","Yedeklemeler; kontrol paneli, görünüm, ekran koruyucu, açılır kamera penceresi ve cihaz-kamera yapılandırmasını içerir. Bağlantı ayrıntıları, uygulama izinleri, konum durumu ve bildirim geçmişi dahil değildir.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,Rozet çubuğu düzeni,
 ui_bars_ad5fb3b,,Bars,Barlar,
-ui_batt_679d0aa,,Batt,Vuruş,
 ui_batteries_0970f9d,,Batteries,Piller,
 ui_battery_4a9be04,,Battery,Pil,
-ui_battery_74dff99,,Battery: %1$s,Pil: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,pil dikkat,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Pil+ / Yalnızca Pil Notları,
-ui_battery_energy_25638f8,,battery-energy,pil enerjisi,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s pil varlıkları görünür,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,pil doldurma,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,PİL SAĞLIĞI,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,PİL + SAĞLIK,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,Pil seviyesi sağlıklı,
 ui_battery_levels_7c61b65,,Battery Levels,Pil Seviyeleri,
 ui_battery_optimization_7676ca5,,Battery Optimization,Pil Optimizasyonu,
-ui_battery_orbit_9aa5d8c,,battery-orbit,pil yörüngesi,
 ui_battery_rules_be75b3c,,Battery rules,Pil kuralları,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),Pil sensörü (isteğe bağlı),
 ui_behavior_70cb647,,Behavior,Davranış,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,Kamera,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,Kamera en boy oranı,
 ui_camera_display_20a9c82,,Camera display,Kamera ekranı,
 ui_camera_feed_cc1f19e,,Camera Feed,Kamera Akışı,
-ui_camera_page_6b1987b,,camera_page,kamera_sayfası,
 ui_camera_stack_645ea0f,,Camera Stack,Kamera Yığını,
 ui_camera_url_0eebe87,,Camera URL,Kamera URL'si,
 ui_cameras_d3daff3,,Cameras,Kameralar,
-ui_camerascan_00bd2cb,,cameraScan,kameraTaraması,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,Sunucuya ulaşılamıyor,
 ui_cancel_77dfd21,,Cancel,İptal etmek,
-ui_cancel_arming_5d383c8,,Cancel arming,Kurmayı iptal et,
 ui_card_4d4ce73,,Card,Kart,
 ui_card_data_4a42176,,Card & data,Kart ve veriler,
 ui_card_entities_e548a55,,Card & entities,Kart ve varlıklar,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,Pay
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,HKI 7 Bulut bileşeni kontrol ediliyor…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,Seçmek,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,Farklı bir sunucu seçin,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,Rozet çubuğu bölündüğünde bir taraf seçin,
-ui_choose_a_state_7ab7191,,Choose a state,Bir eyalet seçin,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,Görsel bir Ev Asistanı bloğu seçin,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,Eylem seçin,
-ui_choose_an_action_e82323b,,Choose an action,Bir eylem seçin,
-ui_choose_an_entity_00fd1cc,,Choose an entity,Bir varlık seçin,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,Önce bir varlık seçin,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,Genişletilmiş veya kompakt bir kontrol paneli başlığı seçin,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,Avatar resmini seç,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,Tam başlık ve kompakt gezinme çubuğu arasında seçim yapın,
-ui_choose_entity_31b0424,,Choose entity,Varlık seçin,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,Bu telefonun veya tabletin Ev Asistanı'nda nasıl görüneceğini seçin,don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,Simge seç,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,Dahil edilen kartları ve paylaşılan varlık geçersiz kılmalarını seçin,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,Kişi varlığını seçin
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,İklim görünümünü ve isteğe bağlı varlık geçersiz kılmalarını seçin,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,Enerji görünümünü seçin ve gerekirse varlıklarını geçersiz kılın,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,Varlık ve kart içeriğini seçin,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,Bu odanın canlı göstergelerini yönlendiren Ev Asistanı varlıklarını seçin. Göstergeler yalnızca etkin olduklarında görünür.,don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,HKI 7'de gösterilen Ev Asistanını seçin,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,Oynatıcı ve kontrol paneli etiketini seçin,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,Bu ışık için profili seçin,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,Birlikte çizilen sensörleri seçin,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,Kaynağı seçin ve pilin zayıf olduğu düşünüldüğünde,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","Dokunma, çift dokunma ve basılı tutmanın ne yapacağını seçin",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,Bu eylemin neyi kontrol etmesi gerektiğini seçin,
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,Bu rozetin neyi özetlediğini seçin,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,Bu başlık hapının neyi göstereceğini seçin,
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,Kontrol paneli yapılandırmasının nereden geri yükleneceğini seçin.,
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,Bu kişinin Ana Sayfa başlığında görünüp görünmeyeceğini seçin,
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,Bu widget'ın hangi profilleri kontrol edebileceğini seçin,
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,Seçimi temizle,
 ui_climate_4857860,,Climate,İklim,
 ui_climate_cards_f4996fd,,Climate Cards,İklim Kartları,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,İklim cihazları otomatik olarak bulunur; Eksik olanlar varsa buraya fazladan varlıklar ekleyin.,
-ui_climate_dialog_control_add9f2b,,Climate dialog control,İklim diyalog kontrolü,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,İklim kaynakları öncelik alır ve kendi current_temperature ve current_humidity değerlerini kullanır.,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,İklim Yığını Kartları,
-ui_climate_summary_4686577,,Climate summary,İklim özeti,
 ui_climatedooropen_026f1c8,,climateDoorOpen,iklimKapıAçık,
 ui_climatehouse_9c0637a,,climateHouse,İklim evi,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,iklimPencereAçık,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,Sütunlar,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,Aynı operatördeki birden fazla hesabı tek bir sekmede ve paket listesinde birleştirin.,
 ui_comfortpulse_100b63b,,comfortPulse,konforNabız,
 ui_community_source_716abd9,,Community source,Topluluk kaynağı,
-ui_compact_1df39aa,,Compact,Kompakt,
 ui_compact_header_50275e8,,Compact header,Kompakt başlık,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","Kompakt mod, sol başlık hapını, kişileri, altyazı/durum bilgilerini ve oda sayaçlarını gizler. Arama, Akışlar, Düzenleme ve Ayarlar'ı açmak için kompakt çubuğu aşağı kaydırın.",
 ui_compact_tile_height_78b57a3,,Compact tile height,Kompakt karo yüksekliği,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s yapılandırılmış ışık%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,Onaylamak,
 ui_connect_b65463c,,Connect,Bağlamak,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,Home Assistant Cloud aracılığıyla bağlanıldı,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,Harici Ev Asistanı adresiniz aracılığıyla bağlanıldı,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,Kontrol,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,Hesapların nasıl sekmelere ve listelere dönüştüğünü kontrol edin,
 ui_control_layout_4c3b047,,Control layout,Kontrol düzeni,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,İletişim kutusunun kullandığı kontroller ve geçmiş sensörleri,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,Bu profildeki %1$s light%2$s öğesini kontrol eder.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,Soğutma,
 ui_copy_af74f7c,,Copy,Kopyala,
 ui_copy_dashboard_2ea354e,,Copy dashboard,Gösterge tablosunu kopyala,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,%1$s'ye ulaşılamadı,app fills 
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Ev Asistanı sunucunuza ulaşılamadı.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,Geri sayım sayacı,
 ui_create_6e157c5,,Create,Yaratmak,
-ui_create_a_flow_11b4415,,Create a flow,Bir akış oluşturun,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,Ayrı bir kontrol paneli oluşturun. Otomatik Oluştur bir kez içe aktarılır ve ardından düzenlenebilir hale gelir; Boş Başlat yalnızca kişileri kullanılabilir durumda tutar.,
 ui_create_custom_page_d1f53e7,,Create custom page,Özel sayfa oluştur,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Jimz011 - 2026 tarafından oluşturuldu • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Jimz011 – 2026 tarafından oluşturuldu • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","Yapay zeka destekli geliştirme araçlarının yardımıyla Jimz011 tarafından oluşturulmuştur. Yayınlanan uygulamanın ürün yönetimi, tasarım seçimleri, testleri ve sorumluluğu projeyi oluşturan kişiye aittir.",
 ui_created_openly_1cc16d4,,Created openly,Açıkça oluşturuldu,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","Tüm odalar, widget'lar ve sayfa ayarları dahil olmak üzere ""%1$s"" dosyasının tam bir kopyasını oluşturur. Kopya, geçiş yapılmadan kontrol panellerinize eklenir.",app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,Kritik — yakında 
 ui_current_4fc0e2b,,Current,Akım,
 ui_current_88a0a02,,%1$s° current,%1$s° akım,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,Mevcut ücret,
-ui_current_e4ef83d,,Current %1$s%%,Mevcut %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,Güncel hava durumu,
 ui_currently_loaded_69ef6fb,,Currently loaded,Şu anda yüklü,
 ui_custom_081ae3f,,Custom,Gelenek,
-ui_custom_buttons_c580449,,Custom buttons,Özel düğmeler,
 ui_custom_camera_ada9096,,Custom Camera,Özel Kamera,
 ui_custom_camera_url_8191b15,,Custom camera URL,Özel kamera URL'si,
-ui_custom_ed17691,,Custom %1$s,Özel %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,Özel varlıklar,
-ui_custom_name_6af17c2,,Custom name,Özel ad,
 ui_custom_order_a7a5984,,Custom order,Özel sıralama,
-ui_custom_seconds_7467e28,,Custom seconds,Özel saniyeler,
-ui_custom_state_378153b,,Custom state...,Özel durum...,
 ui_custom_url_9c155e9,,Custom URL,Özel URL,
 ui_customize_device_energy_b754bb5,,Customize device energy,Cihaz enerjisini özelleştirin,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,En iyi tüketicileri özelleştirin,
 ui_customize_water_devices_81ce5f6,,Customize water devices,Su cihazlarını özelleştirin,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,Günlük yedekleme etkin,
 ui_dashboard_d87f47b,,Dashboard,Kontrol Paneli,
 ui_dashboard_header_36d8656,,Dashboard header,Kontrol paneli başlığı,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","Kontrol panelleri, görsel stil ve günlük gezinme",
 ui_data_series_e5977fb,,Data series,Veri serisi,
 ui_data_sources_dadd6ac,,Data sources,Veri kaynakları,
-ui_date_eb9a4bc,,Date,Tarih,
-ui_datetime_f1e5baf,,DateTime,TarihSaat,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s gün%2$s - %3$s arası,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,Azaltmak,
 ui_default_808d7dc,,Default,Varsayılan,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,Tür başına varsayılan efekt,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,Varsayılan hava durum
 ui_defrosting_c3b2817,,Defrosting,Buz çözme,
 ui_delete_0c6013a,,"Delete ""%1$s""?","""%1$s"" silinsin mi?",app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,%1$s silinsin mi?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,Otomasyon silinsin mi?,
 ui_delete_f6fdbe4,,Delete,Sil,
 ui_delete_floor_07c4a91,,Delete floor,Katı sil,
 ui_delivered_eea956c,,Delivered,Teslim edildi,
 ui_demo_mode_a85b728,,Demo mode,Demo modu,
-ui_description_55f8ebc,,Description,Tanım,
 ui_details_dc3decb,,Details,Detaylar,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,Tespit edilen karbon yoğunluğu,
-ui_device_8c01559,,Device: %1$s,Cihaz: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,Cihaz,
 ui_device_details_39c277d,,Device details,Cihaz ayrıntıları,
 ui_device_details_eb36018,,DEVICE DETAILS,CİHAZ DETAYLARI,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,Cihaza göre enerji,
 ui_device_helpers_6a8b199,,Device & helpers,Cihaz ve yardımcılar,
 ui_device_name_79d7a15,,Device name,Cihaz adı,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,Cihaz izleyici ve coğrafi kodlanmış konum,
-ui_devices_728190e,,devices,cihazlar,
 ui_devices_df485c8,,Devices,Cihazlar,
 ui_dialog_control_63e18cf,,Dialog control,Diyalog kontrolü,
-ui_direction_5a47d4d,,Direction —,Yön -,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,Pil Optimizasyonunu Devre Dışı Bırak,
 ui_disarmed_aaa4d9e,,Disarmed,Devre dışı,
 ui_discovered_acbb9e0,,Discovered,Keşfedildi,
 ui_dismiss_70afe9e,,Dismiss,Azletmek,
-ui_display_574ff9b,,Display,Görüntülemek,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Görüntüleme, bağlantılı varlıklar ve iletişim düzeni düzeni",
-ui_display_mode_627bc30,,Display mode,Ekran modu,
-ui_display_order_5f1293a,,Display order,Görüntüleme sırası,
 ui_done_e9b450d,,Done,Tamamlamak,
 ui_door_locked_4b46012,,Door\nLocked,Kapı\nKilitli,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Kapı\nAçık,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Kapı sensörü (açıldığında kilit kartını kırmızıya çevirir),
-ui_door_sensors_a7bb309,,Door sensors,Kapı sensörleri,
 ui_double_tap_a268e89,,Double tap,Çift dokunma,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,Tam düğme boyunca yatay olarak sürükleyin,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,Yeniden sıralamak için sürükleyin. Bir öğeyi veya programı gösterildiğinde gizlemek için göz düğmesini kullanın.,
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,Enerji görünümünde kartların evin altında görüneceği sırayı ayarlamak için sürükleyin.,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,Termostatların ve AC ünitelerinin İklim görünümünde görünme sırasını ayarlamak için sürükleyin.,
 ui_drying_7ea61a9,,Drying,Kurutuyor,
-ui_e_e0184ad,,E,e,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,Her grup bu sayfanın bir bölümünü kontrol eder,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","Her evin kendi oturum açma bilgisi, kontrol paneli, bildirim bağlantısı ve konum kaydı bulunur",
 ui_edit_5301648,,Edit,Düzenlemek,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,Elektrik Toplamı,
 ui_elevation_a514da1,,Elevation,Yükseklik,
 ui_empty_3159fe4,,Empty,Boş,
 ui_empty_bin_0cbe2d7,,Empty bin,Boş kutu,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,Boş kutu: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),Boş kutu (isteğe bağlı geri dönüş),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,iFrame'i boşaltın — düzenleme modunda ayarlarını açın ve bir web adresi girin.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,Boş işaretleme widget'ı — içerik yazmak için düzenleme modunda ayarlarını açın.,
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,Enerji,
 ui_energy_cards_c84abda,,Energy Cards,Enerji Kartları,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Ev Asistanının Enerji panosundan aktarılan enerji sayaçları.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,Enerji Yığını Kartları,
-ui_energyscene_374cbbb,,energyScene,enerjiSahne,
 ui_enter_a_pin_4e6a960,,Enter a PIN,Bir PIN girin,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,Geçerli bir JSON nesnesi girin,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,Manuel olarak bir adres girin,
-ui_enter_code_ab45ae5,,Enter code,Kodu girin,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","HTTP URL'sini, göreli yolu veya WebRTC kimliğini girin (ör., Poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","HTTP URL'sini, göreli yolu veya WebRTC yolunu girin (ör. url: Poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,Home Assistant'ın YAML'de gösterdiği veri nesnesinin aynısını girin. Burada JSON kullanıldığı için değerler tam türlerini korur.,don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,Varlıklar · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),Varlıklar (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,varlıklar,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","Varlıklar, görünüm ve etkileşimler",
 ui_entities_f7638a2,,Entities,Varlıklar,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,Faaliyet veya güvenlik durumlarını işaret eden varlıklar,
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","Varlık simgeleri, cihaz açıkken hafifçe parlıyor, dönüyor veya yanıp sönüyor. Yalnızca etkin cihazlar animasyon uygular.",
 ui_entity_integrations_852a3e0,,Entity integrations,Varlık entegrasyonları,
-ui_entity_name_9543eb8,,Entity name,Varlık adı,
 ui_entity_picture_0569c68,,Entity picture,Varlık resmi,
 ui_entity_unavailable_3974ddb,,Entity unavailable,Varlık kullanılamıyor,
-ui_event_ad8919a,,Event,Etkinlik,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required",Her katkı yardımcı olur ve hiçbir zaman ödeme gerekmez,
 ui_everyday_navigation_e2f1711,,Everyday navigation,Günlük navigasyon,
 ui_everyone_c756f6a,,Everyone,Herkes,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Ev Asistanı tarafından bildirilen tam metin veya sayı,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com veya https://…,
 ui_existing_camera_5fb3653,,Existing Camera,Mevcut Kamera,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,Demo Modundan Çık,
-ui_exit_full_screen_3d9afda,,Exit full screen,Tam ekrandan çık,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","Çıkış, örnek evi kaldırır ve gerçek bir Ev Asistanı sunucusuna bağlanabileceğiniz karşılama ekranına geri döner.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,Beklenen teslimat,
 ui_expected_today_4af5600,,Expected today,Bugün bekleniyor,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,Harici URL veya Nabu Casa URL'si,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,Aile Paylaşımı,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,Aile Paylaşımı ayarları Ev Asistanı yöneticisi tarafından kontrol edilir. Aşağıda sizinle paylaşılan kontrol panelini kullanabilirsiniz.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,Fan,
 ui_fan_modes_fbaa3df,,Fan & modes,Fan ve modlar,
 ui_fans_73d38db,,Fans,Fanlar,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,İklim varlıklarını Home Assistant'tan tekrar alın.,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,Firmware %1$s,app fills in %1$s — keep them
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,HKI 7'yi aşmak için ihtiyacınız olan tek şey beş basit harekettir.,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,Sabit sekme,
 ui_floor_7db82f7,,Floor,Kat,
-ui_floor_assignment_288a740,,Floor assignment,Kat ataması,
 ui_floor_name_e9d98d6,,Floor name,Kat adı,
 ui_floor_settings_640cb8e,,Floor settings,Zemin ayarları,
-ui_flowphase_101d9f0,,flowPhase,akış Aşaması,
 ui_flows_1242655,,Flows,Akışlar,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,Odaklanmış gruplar gelişmiş seçeneklerin bulunmasını kolaylaştırır,
 ui_font_family_54a1848,,Font family,Yazı tipi ailesi,
 ui_font_size_ef89fc7,,Font size · %1$s%%,Yazı tipi boyutu · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,Yazı tipleri,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,Yüksek yenileme hızını zorla,
-ui_forecast_528bc4b,,Forecast,Tahmin etmek,
 ui_forecast_entities_c950412,,Forecast entities,Tahmin varlıkları,
-ui_forget_selection_7864f34,,Forget selection,Seçimi unut,
-ui_forward_ba4e722,,Forward,İleri,
-ui_from_ad3b521,,From %1$s,%1$s'den,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,Eyaletten,
 ui_full_changelog_ae838e7,,Full changelog,Tam değişiklik günlüğü,
 ui_full_controls_68749a5,,Full controls,Tam kontroller,
-ui_full_day_name_25ab7ee,,Full Day Name,Tam Gün Adı,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),Home Assistant sunucunuzdaki tam URL veya yol (ör. /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,Gaz,
 ui_generating_your_rooms_01654a1,,Generating your rooms,Odalarınız oluşturuluyor,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,Başlayın,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.",Hızını kontrol etmek için nemlendiriciye bir fan / select / input_select verin; seçenekleri nemlendiricinin mod çiplerinin yerini alır ve modlar iletişim kutusunun gezinme çubuğuna taşınır.,
 ui_glow_6ae5a62,,glow,parıltı,
 ui_glowphase_748e6d6,,glowPhase,kızdırma fazı,
-ui_glowpulse_9269294,,glowPulse,parıltıNabız,
 ui_good_61dedcf,,Good,İyi,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,Anladım,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,Anladım — hadi keşfedelim,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,Grafik %1$s · %2$s sensör%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,Grafik Stili,
 ui_graphs_7839947,,Graphs,Grafikler,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,Izgara yoğunluğu ve düğme sunumu,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","Izgara yoğunluğu, genişliği ve döşeme şekli",
 ui_grid_phases_0a5eae5,,Grid & phases,Izgara ve aşamalar,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s grup ışığı%2$s manuel kontrol için duraklatıldı.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,İlgili kartları tek bir bölümde gruplayın,
 ui_guide_motion_579dcaf,,guide_motion,kılavuz_hareket,
 ui_guide_progress_6138614,,guide_progress,rehber_progress,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$sh,app fills in %1$s — keep them
 ui_header_31341c6,,Header,Başlık,
 ui_header_appearance_40327c9,,Header appearance,Başlık görünümü,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),Başlık özel rengi (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,Başlık hapı,
 ui_header_text_7f71314,,Header text,Başlık metni,
 ui_header_text_f7593e7,,Header Text,Başlık Metni,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,Başlık duvar kağıdı URL'si veya yolu,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s gizlendi,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,Gizlenmiş,
 ui_hidden_during_c0afbbc,,Hidden during,sırasında gizli,
 ui_hidden_rooms_f621ba4,,Hidden rooms,Gizli odalar,
-ui_hidden_items_advanced_title,,Hidden items (advanced),Gizli öğeler (gelişmiş),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,Bu kişiden özel olarak gizlenecek düğme varlık kimliklerinin veya rozet/widget kimliklerinin virgülle ayrılmış listesi. Bir düğmenin kimliği onun varlık kimliğidir; bir rozetin veya widget'ın kimliği kendi Görünüm ayarlarında gösterilir.,
 ui_hidden_views_3e16d85,,Hidden views,Gizli görünümler,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,"Kontrol panelini basit tutmak için belirli görünümleri veya odaları belirli kişilerden gizleyin. Bu, UX düzeyinde gizlemedir; Home Assistant'ta yapabileceklerini kısıtlamaz.",don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,Bağlantı Bildirimini Gizle,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears",Bu rozeti gizleyin veya ne zaman görüneceğini planlayın,
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears",Bu düğmeyi gizleyin veya ne zaman görüneceğini planlayın,
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,Yüksek doğruluk modu,
 ui_history_90ccd64,,History,Geçmiş,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","Cihaz etkinken bu simgenin nasıl canlandırıldığı. ""Otomatik"" genel ayarı takip eder; geri kalanı bu simge için onu geçersiz kılar.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","HTTP URL'si, göreli yol veya WebRTC adı (ör. url: Poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,Nemlendiriciler,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,"Nemlendiriciler, nemlendirici alanından otomatik olarak bulunur; Eksik olanlar varsa buraya fazladan varlıklar ekleyin.",
 ui_humidifying_5d5f6c5,,Humidifying,Nemlendiriyor,
-ui_humidity_65adb9c,,Humidity,Nem,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,Nem kontrol cihazları,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),Nem sensörü (Etkinlik'te grafikle gösterilmiştir),
 ui_icon_716f63b,,Icon,Simge,
 ui_icon_animation_5b1faae,,Icon animation,Simge animasyonu,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,Simge animasyonları ve efektleri,
-ui_icon_eeaa97d,,Icon: %1$s,Simge: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,Simge ve geri bildirim,
 ui_icons_edb8f6c,,Icons,Simgeler,
 ui_identity_7e5a975,,Identity,Kimlik,
 ui_identity_and_connection_bee53f8,,Identity and connection,Kimlik ve bağlantı,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","Kimlik, sunum, göstergeler ve bakım",
-ui_idle_cc1ebdd,,Idle,Boşta,
 ui_image_50e19fd,,Image,Resim,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","Resim stili, boyutu, şekli ve arka planı",
 ui_image_url_or_path_ddd8d74,,Image URL or path,Resim URL'si veya yolu,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.",Düzenlenmemiş varlıkları içe aktarın veya tüm güvenlik düzenlemelerini kaldırın ve sıfırdan içe aktarın.,
 ui_import_from_family_f9eb88d,,Import from family,Aileden içe aktar,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.",Yalnızca düzenlenmemiş oda ve varlıkları içe aktarın veya düzenlenen tüm oda ve katları kaldırıp her şeyi sıfırdan içe aktarın.,
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Yalnızca düzenlenmemiş odaları içe aktarın veya her şeyi yeniden oluşturun. Yeniden oluşturma, düzenlenen tüm odaları ve katları sıfırdan içe aktarmadan önce kaldırır.",
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,Device_class pil ve birim_of_measurement %'sine sahip sensörleri içe aktarın.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.",Düzenlenmemiş ayarları içe aktarın veya tüm enerji düzenlemelerini kaldırın ve sıfırdan içe aktarın.,
 ui_import_unedited_4a58143,,Import unedited,Düzenlenmeden içe aktar,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.",İçe aktarılan yığınlar otomatik modda kaldırılamaz. Bunun yerine yığını gizleyin veya kalıcı olarak silmek için devralın / manuel moda geçin.,
 ui_importing_820599d,,Importing…,İçe aktarılıyor…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Alanlar ve varlıklar Home Assistant'tan içe aktarılıyor…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s gelen · %2$s giden%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s gelen · %2$s giden,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,Yanlış PIN,
 ui_increase_5a7fecf,,Increase,Arttırmak,
 ui_individual_water_usage_21dd78c,,Individual water usage,Cihaza göre su tüketimi,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,Örnek adı,
 ui_interactions_0b3583e,,Interactions,Etkileşimler,
 ui_internal_url_acab9b2,,Internal URL,Dahili URL,
 ui_interval_seconds_eaeeb46,,Interval seconds,Aralık saniyesi,
-ui_is_c24d775,, is,öyle,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,Öğe köşe yuvarlaklığı,
-ui_items_cabff0b,,%1$s items,%1$s öğe,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",Mevcut düzenlemeleri koruyun veya tüm pil düzenlemelerini kaldırın ve sıfırdan içe aktarın.,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","Sayfada bir tane varsa yalnızca başlığı, sağ başlık alanını ve geri düğmesini saklayın.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,Anlık bildirimler için Ev Asistanı ile bağlantıyı sürdürür,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,Varlık algılama ve bölge otomasyonlarının çalışır durumda kalmasını sağlar. Android 'Her zaman izin ver' seçeneğini göstermelidir.,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Cihazınızın konumunu Ev Asistanında güncel tutar,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/sa,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Android uygulamasının kullandığı diller ve çerçeveler,
 ui_last_backup_05509f8,,Last backup %1$s,Son yedekleme %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,Son %1$sh,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,Son çalıştırma %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,Düzen,
 ui_leave_a_tip_5f90f10,,Leave a tip,Bir ipucu bırakın,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,Ev Asistanı adını kullanmak için boş bırakın,don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,Hız kontrolünü bağlayın,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),Bağlantılı hız kontrolü (isteğe bağlı),
 ui_live_65c821a,,Live,Canlı,
-ui_live_6990f01,,LIVE,CANLI,
-ui_live_indicators_11ef687,,Live indicators,Canlı göstergeler,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,Home Assistant'ın yapılandırılmış Enerji cihazlarından içe aktarılan canlı güç sensörleri.,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,Eylemler yükleniyor…,
-ui_loading_actions_877bfd9,,Loading actions...,Eylemler yükleniyor...,
 ui_loading_camera_50a8065,,Loading camera…,Kamera yükleniyor…,
-ui_loading_device_a3fda88,,Loading device...,Cihaz yükleniyor...,
+ui_loading_device_a3fda88,,Loading device…,Cihaz yükleniyor…,
 ui_local_file_576d5ac,,Local file,Yerel dosya,
 ui_local_network_optional_42aba01,,Local network (optional),Yerel ağ (isteğe bağlı),
 ui_local_only_05ed059,,Local Only,Yalnızca Yerel,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),Oturumu Kapat (Yapılandırmayı Koru),
 ui_low_a124947,,Low,Düşük,
 ui_low_ba7cae2,,%1$s low,%1$s düşük,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s zayıf piller,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,Düşük — değiştirmeyi planlayın,
 ui_low_threshold_1ecfd8b,,Low threshold (%),Düşük eşik (%),
-ui_lunar_phase_301b75e,,Lunar phase,Ay evresi,
 ui_mail_92379cb,,Mail,Posta,
 ui_maintenance_94de303,,Maintenance,Bakım,
 ui_manage_items_d854c4b,,Manage items,Öğeleri yönet,
 ui_manage_order_411f2d9,,Manage order,Siparişi yönet,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,Bir yönetici tarafından yönetiliyor,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,Manuel konfigürasyon: yalnızca seçilen varlıklar ve cihazlar gösterilir.,
-ui_map_ab478f3,,Map,Harita,
-ui_map_c5cc79f,,Map: %1$s,Harita: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),Harita kamerası (diyalog için),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","Harita, durum sensörleri ve kontrol bağlantıları",
 ui_map_unavailable_0ccd149,,Map unavailable,Harita kullanılamıyor,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,Eşleşen varlıklar Home Assistant cihaz sınıfı tarafından otomatik olarak eklenir. Eksik veya özel varlıkları buraya ekleyin.,don't translate Home Assistant
-ui_media_0c77aee,,Media,Medya,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,Bu oynatıcıda medyaya göz atma özelliği mevcut değil.,
-ui_media_library_b9c5845,,Media library,Medya kitaplığı,
-ui_media_players_a4b8cf2,,Media players,Medya oynatıcıları,
 ui_media_players_ec25525,,Media Players,Medya Oynatıcıları,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","Mesajlar, güvenlik ve taşınabilirlik",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,Bu cihaza şu yolla gönderilen mesajlar:\nEv Asistanının bildirim hizmeti burada görünür.,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,Meteorolojik · dokunun veya kaydırın,
 ui_meter_readings_a3c12c4,,Meter readings,Sayaç okumaları,
 ui_mixed_climate_5d22eb9,,Mixed climate,Karışık iklim,
-ui_mm_ce9b88b,,%1$s mm,%1$s mm,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM d",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,Mod,
 ui_modes_6fc3ca8,,MODES,MODLAR,
 ui_modes_79f5b22,,Modes,Modlar,
 ui_monitoring_a814345,,Monitoring,İzleme,
-ui_moon_846b902,,Moon,Ay,
 ui_move_down_260ff8a,,Move down,Aşağı taşı,
 ui_move_up_b4f57cd,,Move up,Yukarı taşı,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla Kamu Lisansı 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,Çoklu iklim değerlerinin ortalaması alınır. Ayrı sensör değerlerinin ortalaması yalnızca hiçbir iklim kaynağı seçilmediğinde alınır.,
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,İsim,
 ui_name_a_z_257c1c4,,Name A-Z,A'dan Z'ye İsim,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,Bu kapsayıcının üzerinde gösterilen ad ve simge,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,Bu katın üzerinde gösterilen ad ve simge,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,Uygulama genelinde kullanılan ad ve simge,
-ui_name_optional_9c9f03a,,Name (optional),Ad (isteğe bağlı),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","Ad, alt başlık ve gezinme simgesi",
 ui_name_this_device_4d603e2,,Name this device,Bu cihazı adlandırın,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","Ad, genişlik ve simge",
 ui_name_z_a_daabfb6,,Name Z-A,İsim Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync",Yerel Ev Asistanı otomasyonları her zaman senkronize,don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,Gezinme Çubuğu,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,%1$s için ağ yolları,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ",hiçbir zaman geliştiriciye veya herhangi bir üçüncü tarafa gönderilmez; bunu,keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,Asla tetiklenmedi,
 ui_new_dashboard_4d3c071,,New Dashboard,Yeni Kontrol Paneli,
 ui_new_floor_1389094,,New floor,Yeni kat,
-ui_new_flow_d4cef94,,New flow,Yeni akış,
-ui_next_camera_14994be,,Next camera,Sonraki kamera,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,Aktif paket veya posta yok.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,Bu dönemde faaliyet yok,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,Şu anda Uyarlanabilir Aydınlatma profili mevcut değil.,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,Henüz kart yok; iklim kartlarını seçmek için yığın ayarlarını açın.,
 ui_no_climate_data_37d45e0,,No climate data,İklim verisi yok,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,İklim cihazı bulunamadı. Home Assistant’taki termostatlar ve klimalar burada otomatik olarak görünür.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,Önümüzdeki 7 gün içinde tahsilat yapılmayacaktır.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,Koşul yok — bu akış her zaman devam eder,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.",Henüz sizinle hiçbir kontrol paneli paylaşılmadı. Bir yöneticiden bir tanesini paylaşmasını isteyin veya yukarıdan başka bir seçeneği seçin.,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,Henüz sizinle hiçbir kontrol paneli paylaşılmadı. Bir yöneticiden bir tane paylaşmasını isteyin.,
 ui_no_data_d802d23,,No data,Veri yok,
-ui_no_door_sensor_f6b60c8,,No door sensor,Kapı sensörü yok,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,Enerji sensörü bulunamadı.,
 ui_no_events_e339ba7,,No events,Etkinlik yok,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,Fan bulunamadı. Home Assistant’taki fan varlıkları burada otomatik olarak görünür.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,Tahmin mevcut değil,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,Henüz grafik yok — sensör grafikleri eklemek için yığın ayarlarını açın.,
 ui_no_heading_162947f,,No heading,Başlık yok,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,Saatlik tahmin yok,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,Mektup görseli 
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,Harita kamerası yok\nyapılandırılmış,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,Harita kamerası seti yok.\nDüğme ayarlarında yapılandırın.,\n = line break
 ui_no_matches_cd0af6c,,No matches,Eşleşme yok,
-ui_no_matching_automations_4489522,,No matching automations,Eşleşen otomasyon yok,
 ui_no_media_players_found_1248a89,,No media players found.,Medya oynatıcı bulunamadı.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,Yerel Ev Asistanı otomasyonu bulunamadı,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,Bu Ev Asistanında yönetici olmayan kullanıcı bulunamadı.,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,Bildirim Yok,
 ui_no_notifications_b08626f,,No notifications,Bildirim yok,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,Seçenek yok,
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,Bu cihazda başka varlık yok.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,Bu Ev Asistanında başka kullanıcı bulunamadı.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,Parsel seçilmedi,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,%1$s paket yok.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,Enerji Ayarlarında yapılandırılmış faz sensörü yok.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,Güç sensörü bulunamadı.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,Bu cihazda (veya alt cihazlarında) henüz güç sensörü bulunamadı.,
-ui_no_profile_available_98d6e00,,No profile available,Profil mevcut değil,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,%1$s sensörü bulunamadı.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,Hiçbir sensör seçilmedi — widget ayarlarını düzenleme modunda açın.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.",Henüz sunucu bulunamadı. Aynı kablosuz ağa bağlı olduğunuzdan emin olun veya adresi aşağıya girin.,
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,Hız kontrolü bağlı değil,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),Durum geçmişi yok (entegrasyon seçeneklerinde parsel geçmişini etkinleştirin),
 ui_no_stream_available_0535c4e,,No stream available,Akış mevcut değil,
 ui_no_stream_available_6bfd14a,,No Stream Available,Yayın Yok,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,Bu varlık tarafından desteklenen alarm modu bildirilmedi,
-ui_no_target_f919b89,,No target,Hedef yok,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,Enerji Ayarlarında yapılandırılmış tarife sensörü yok.,
 ui_no_thanks_6d745b3,,No thanks,"Hayır, teşekkürler",
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,Yaklaşan koleksiyon yok,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,Hiçbiri seçilmedi,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,Yok — zamanlayıcı yalnızca tamamlanma süresini takip eder,
 ui_not_enough_data_cdb9d58,,Not enough data,Yeterli veri yok,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,Bu dönemde yeterli veri yok,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Ev Asistanı tarafından yüklenmedi,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,Ayarlanmadı,
-ui_nothing_here_7f42022,,Nothing here.,Burada hiçbir şey yok.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,Gizli hiçbir şey yok,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,Henüz hiçbir şey paylaşılmadı.,
 ui_nothing_removed_d67902f,,Nothing removed.,Hiçbir şey kaldırılmadı.,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,Bildiri,
 ui_notifications_753a22b,,Notifications,Bildirimler,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,"Bildirimler, uygulama açık olduğunda uygulamanın canlı bağlantısı üzerinden iletilir; bildirimleri bu cihazın bildirim hizmetiyle Ev Asistanı'ndan gönderin. Geçmişi görmek için sol kenardan içeri doğru kaydırın.",don't translate Home Assistant
 ui_now_e3b8204,,Now,Şimdi,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s / 3 etkin,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,Evin %%%1$s,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,KAPALI,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,Android ayarlarında istediğiniz zaman kapatabilirsiniz.,
 ui_off_e3de5ab,,Off,Kapalı,
 ui_ok_9ce3bd4,,OK,Tamam,
 ui_on_12469c7,,On - %1$s%%,Açık - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,AÇIK,
 ui_on_e0049a6,,On,Açık,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • AÇIK,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,Bu Wi-Fi ağlarında uygulama dahili URL aracılığıyla bağlanır; diğer her yerde yukarıdaki ana sunucu URL'sini kullanır.,
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,Yalnızca Ev Asistanı tarafından pil olarak sınıflandırılan yüzde sensörleri içe aktarılır.,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,Yalnızca Battery+ varlıklarını gösterin ve pil türü ayrıntılarını ekleyin,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Yalnızca Pil+ varlıklarını gösterin ve türü, miktarı ve ilgili pil bilgilerini ekleyin.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,Kamerayı tam ekran aç,
 ui_open_cf9b770,,Open,Aç,
 ui_open_history_for_graph_ae801d5,,Open history for graph,Grafik için geçmişi aç,
 ui_open_link_d2de1a2,,Open link,Bağlantıyı aç,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,Bileşeni GitHub'da açın,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,Herhangi bir sayfa başlığının sağ üst kenarından sola kaydırarak bu paneli açın.,
 ui_opening_dashboard_8e99930,,Opening dashboard…,Kontrol paneli açılıyor…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,Kilit kartıyla gösterilen isteğe bağlı içerik,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,Daha zengin diyaloglar için isteğe bağlı kontroller ve sensörler,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,İsteğe bağlı görünen ad ve simge geçersiz kılma,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,Ev Asistanı'na aktarılan isteğe bağlı alanlar,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above","Yukarıda ""Ad"" etkinleştirildiğinde gösterilen isteğe bağlı etiket",
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,İsteğe bağlı ad ve simge geçersiz kılmaları,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,Bu yığının üzerinde gösterilen isteğe bağlı ad ve simge,
 ui_optional_premium_5ae8183,,Optional Premium,İsteğe Bağlı Prim,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","İsteğe bağlı başlık, genişlik ve desteklenen şekil",
 ui_options_6bf5da9,,Options,Seçenekler,
 ui_organization_519255a,,Organization,Düzen,
-ui_oscillate_3d3c9bd,,Oscillate,Salınım,
 ui_outside_cbbef8c,,OUTSIDE,DIŞTAN,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","Dışarısı hiçbir zaman otomatik olarak algılanmaz. Ya bir hava durumu birimini bağlayın (genellikle sıcaklık, nem ve basıncı taşır) ya da aşağıdan bireysel dış mekan sensörlerini seçin. Sıcaklık, Dış kutucuğu ve kahramanın dışarıdaki okumasını besler.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,Dış hava durumu varlığı,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,Sayfa adı,
 ui_page_settings_0a44afc,,Page settings,Sayfa ayarları,
 ui_page_subtitle_8a04084,,Page subtitle,Sayfa alt başlığı,
 ui_parcel_9ddaaee,,Parcel,Parsel,
-ui_parcels_16129ec,,Parcels,Paketler,
 ui_parental_controls_c4f61d0,,Parental controls,Ebeveyn denetimleri,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","Ebeveyn denetimleri, kontrol paneli paylaşımı ve izinler",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,Ebeveyn denetimleri ve paylaşım — HKI 7 Bulut bileşenine ihtiyaç duyar,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,Duraklat,
-ui_pause_adaptation_821b33e,,Pause adaptation,Uyarlamayı duraklat,
-ui_pending_timer_dbf15fa,,Pending timer,Bekleme zamanlayıcısı,
 ui_people_b37554f,,People,Kişiler,
 ui_permission_needed_7c7a8e5,,Permission needed,İzin gerekli,
 ui_permissions_d06d555,,Permissions,İzinler,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,Kişi siparişi,
 ui_phase_17619b8,,Phase %1$s,Aşama %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,Bir karbon ayak izi cihazı seçin,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,Aşağıdaki sensörleri otomatik olarak dolduracak bir cihaz seçin,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,Bir kaynak cihaz seçin veya rollere ayrı ayrı ince ayar yapın,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,Bir başlangıç noktası seçin; her şeyi daha sonra düzenleyebilirsiniz,
 ui_pickup_b6da461,,Pickup: %1$s,Teslim alma: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,Bu odayı doğru kat grubuna yerleştirin,
-ui_placement_ab89d05,,Placement,Atama,
 ui_playback_c8e3087,,Playback,Oynatma,
 ui_player_e53407c,,Player,Oyuncu,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,Oda başlığına ve karta göre özetlenen oyuncular,
-ui_please_wait_5afeca7,,Please wait…,Lütfen bekleyin…,
 ui_position_d0b0314,,POSITION,KONUM,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),Posta kodu (isteğe bağlı),
 ui_power_c2b6b52,,POWER,GÜÇ,
 ui_power_overview_a204dd7,,Power overview,Güce genel bakış,
 ui_power_per_phase_1f38fb0,,Power per phase,Faz başına güç,
-ui_precipitation_60d5e73,,Precipitation,Yağış,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","Premium simge paketleri, animasyonlu simgeler ve resimler, premium temalar, yetkilendirme hizmetleri ve ayrı olarak işaretlenmiş premium modüller MPL-2.0 kapsamında değildir. Bunlar tescilli kalır ve geçerli bir Premium yetkisi aracılığıyla kişisel kullanım için lisanslanırlar.",
-ui_presets_6891289,,PRESETS,ÖN AYARLAR,
-ui_presets_e709e76,,Presets,Ön ayarlar,
 ui_press_ea683ad,,Press,Basmak,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","Cihaz boştayken Android'in pil, şarj ve durum güncellemelerini geciktirmesini önler.",
-ui_previous_camera_5014da7,,Previous camera,Önceki kamera,
 ui_produced_5028c07,,Produced %1$s,Üretim: %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,Üretime genel bakış,
 ui_profile_ff4fc02,,Profile,Profil,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,Profil anahtarları %1$s'ye atanan her ışığı etkiler.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,Profiller,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","Proje bilgileri, lisanslama ve topluluk desteği",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,Kontrol panellerinizden birini ailenize yayınlayın. Alıcılar bunu Ayarlar › Kontrol Paneli'nden içe aktarır ve güncellemeleri daha sonra alabilir. İzinler altında neleri değiştirebileceklerini ayarlayın.,
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,Değişikliklerimi şimdi ak
 ui_pushing_3c52088,,Pushing…,İtiliyor…,
 ui_quick_actions_e47e804,,Quick actions,Hızlı eylemler,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,quick_start_gesture,
-ui_rain_0a858c9,,Rain,Yağmur,
 ui_rain_map_7c1862a,,Rain map,Yağmur haritası,
 ui_rain_map_image_url_0c47012,,Rain map image URL,Yağmur haritası resim URL'si,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),Yağmur haritası URL'si (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,Pilleri yeniden içe aktarın,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,Pilleri Yeniden İçe Aktarın,
 ui_re_import_climate_3ed098c,,Re-import climate,İklimi yeniden içe aktar,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,Odaları yeniden içe aktar,
 ui_re_import_rooms_b49077d,,Re-import Rooms,Odaları Yeniden İçe Aktar,
 ui_re_import_security_411e76d,,Re-import Security,Güvenliği Yeniden İçe Aktarma,
 ui_re_import_security_fcf0ad8,,Re-import security,Güvenliği yeniden içe aktar,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,Salt okunur Ev Asistanı otomasyonu,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,MPL 2.0'ın tamamını okuyun,
 ui_ready_20c7c55,,Ready,Hazır,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,Bu cihazda Ev Asistanı uyarılarını ve uygulanabilir bildirimleri alın.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,Tarifler düzenli Ev Asistanı otomasyonları oluşturur. Bunları HKI7 veya Ev Asistanı'nda düzenlemeye devam edebilirsiniz.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,TAVSİYE EDİLEN,
 ui_recording_09b5b61,,Recording · ,Kayıt ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,Yenile,
@@ -2653,8 +2428,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,Her hafta tekrarlanır; yalnızca haftanın günü ve saati kullanılır.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","Her yıl tekrarlanır — yıl göz ardı edilir, yani ör. 24–26 Aralık her Noel'de tekrarlanır.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,İşlemler çalıştırılmadan önce ekstra bir hareket veya PIN iste,
-ui_required_9100e2e,, (required),(gerekli),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,Gerekli durum,
 ui_reset_44c57ab,,Reset,Sıfırla,
 ui_reset_everything_2d6cd07,,Reset Everything,Herşeyi Sıfırla,
 ui_restart_b134bd5,,Restart,Tekrar başlat,
@@ -2665,13 +2438,9 @@ ui_restore_3cbe6d6,,Restore,Geri yükle,
 ui_restore_backup_a65eaa8,,Restore backup,Yedeği geri yükle,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Buluttan geri yükle,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Ev Asistanından Geri Yükle,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,Uyarlamayı sürdür,
-ui_resume_b3bd0b5,,Resume,Sürdürmek,
 ui_reverse_57f9933,,Reverse,Tersi,
 ui_right_954daa8,,Right,Sağ,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,Sağ taraf sola taşıyor,
-ui_room_areas_584c8ee,,Room areas,Oda alanları,
-ui_room_climate_c57811d,,Room climate,Oda iklimi,
 ui_room_name_8605e33,,Room name,Oda adı,
 ui_room_scale_6602c22,,room-scale,oda ölçeğinde,
 ui_rooms_3a28d6f,,Rooms,Odalar,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,rotasyon,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","Düğmelerin, kartların ve widget'ların yuvarlaklığı",
 ui_run_b1b3926,,Run,Koşmak,
-ui_run_mode_12ce660,,Run mode,Çalıştırma modu,
 ui_running_state_entity_3c8ffde,,Running-state entity,Çalışan durum varlığı,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,bunlar,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$ss yenileme,app fills in %1$s — keep them
 ui_save_efc007a,,Save,Kaydetmek,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Ev Asistanında Kaydet,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,Yerel Ağı Kaydet,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,Kontrol paneli yapılandırmasını kaydedin veya geri yükleyin,
 ui_save_profile_f597c0e,,Save profile,Profili kaydet,
 ui_save_remote_access_05740bc,,Save Remote Access,Uzaktan Erişimi Kaydet,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,Doğrudan yerel otomasyona kaydedildi,
 ui_saving_56a2285,,Saving…,Kaydediliyor…,
 ui_scanning_36c4a06,,Scanning…,Tarama…,
 ui_scheduled_1cd1bda,,Scheduled,planlanmış,
-ui_search_actions_9313854,,Search actions,Arama işlemleri,
-ui_search_automations_9172ba9,,Search automations,Arama otomasyonları,
 ui_search_batteries_a63e58b,,Search batteries,Pilleri arayın,
 ui_search_bce0641,,Search,Ara,
 ui_search_by_name_28abc03,,Search by name,İsme göre ara,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,Arama ve filtreler,
 ui_search_sort_9fe6cb4,,Search & sort,Ara ve sırala,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Materyal Tasarımı simge kütüphanesinde arama yapın,
 ui_search_widgets_9525879,,Search widgets,Widget'ları arayın,
-ui_season_62255f5,,Season,Mevsim,
-ui_season_card_flip_6683142,,season-card-flip,sezon kartı çevirme,
 ui_secondary_line_ca81690,,Secondary line,İkincil hat,
 ui_seconds_5fb1db5,,Seconds,Saniye,
-ui_securitydoor_929c4fc,,securityDoor,güvenlikKapı,
-ui_securitygarage_499e9f7,,securityGarage,güvenlikGaraj,
-ui_securitygate_0743480,,securityGate,güvenlikKapısı,
-ui_securityhouse_08bd121,,securityHouse,güvenlik evi,
-ui_securityphase_f4739f6,,securityPhase,güvenlik Aşaması,
-ui_securitypulse_5340cf8,,securityPulse,güvenlikNabız,
-ui_securitywindow_4619bf3,,securityWindow,güvenlik penceresi,
 ui_select_0fc8ec5,,Select %1$s,%1$s seç,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,Devam etmek için bir mod seçin,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,Açmak için bir efekt seçin,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,İnverterlerini burada listelemek için Enerji Ayarları → Solar bölümünden bir invertör cihazı seçin.,
 ui_select_an_option_08d7aa3,,Select an option,Bir seçenek seçin,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,Kapı Sensörünü Seçin,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,Boş Depo Denetimini Seçin,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,Enerji Kartını Seçin,
 ui_select_entities_affed45,,Select Entities,Varlıkları Seçin,
-ui_select_entity_4b3713e,,Select Entity,Varlık Seçin,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,Tahmin Varlıklarını Seçin,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,Nem Sensörünü Seçin,
 ui_select_map_camera_d5ae262,,Select Map Camera,Harita Kamerasını Seçin,
 ui_select_media_player_73f4f5b,,Select Media Player,Medya Oynatıcıyı Seçin,
-ui_select_media_players_e0da90e,,Select Media Players,Medya Oynatıcıları Seçin,
-ui_select_outside_3593063,,Select outside %1$s,%1$s dışını seçin,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,Çalışan durum varlığını seç,
 ui_select_sensor_2564e1a,,Select Sensor,Sensörü Seçin,
 ui_select_sensors_5141d75,,Select Sensors,Sensörleri Seçin,
 ui_select_speed_control_20f7efa,,Select speed control,Hız kontrolünü seçin,
-ui_select_target_entity_654e6ac,,Select Target Entity,Hedef Varlığı Seçin,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,Sıcaklık Sensörünü Seçin,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,Bu hapta özetlenen alarm panellerini seçin,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","Haritayı, pili ve kontrolleri otomatik olarak algılamak için seçin",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,Aşağıdaki yardımcı varlıkları otomatik doldurmak için seçin,
 ui_select_vacuum_4663021,,Select Vacuum,Vakum Seçin,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,Vakum Varlığını Seçin,
 ui_select_vacuums_7c2d22a,,Select Vacuums,Elektrikli Süpürgeleri Seçin,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,Atık Sensörlerini Seçin,
 ui_select_water_level_562845a,,Select Water Level,Su Seviyesini Seçin,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,Hava Durumu Seçin,
 ui_select_weather_entity_d489986,,Select Weather Entity,Hava Durumu Varlığını Seçin,
 ui_select_week_calendar_640f382,,Select Week Calendar,Hafta Takvimini Seçin,
 ui_selected_61ed328,,%1$s selected,%1$s seçildi,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · Seçildi,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,Bu kart için %1$s seçildi,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s sensör%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,SENSÖR,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,Sensör Grafikleri,
 ui_sensor_picture_c3a0ed2,,Sensor picture,Sensör resmi,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,Ayrı ticari
 ui_server_url_1d5d1ef,,Server URL,Sunucu URL'si,
 ui_services_data_7864c0a,,Services & data,Hizmetler ve veriler,
 ui_session_f7f1997,,Session,Oturum,
-ui_set_448ab73,,Set,Ayarlamak,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,Bu widget'ın ayarlarında bir yağmur haritası resmi URL'si ayarlayın,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,Bu İklim sayfasında her termostat için kontrol stilini ayarlayın. Bağımsız iklim widget'ları kendi düzen ayarlarını korur.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","Yukarıdaki gizli görünümler gibi, her bir kişinin kullanıcı başına ne yapabileceğini ayarlayın. Bunlar, paylaştığınız bir kontrol panelini kullandıklarında geçerlidir.",
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,Kurulum değiştirildi,
 ui_setup_progress_1a8adef,,Setup progress,Kurulum ilerlemesi,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,Gösterge tablosunun şekli ve genişliği,
 ui_shape_ea5c1a2,,Shape,Şekil,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","Şekil, görünür bilgiler ve simge davranışı",
 ui_share_09ca55c,,Share,Paylaşmak,
 ui_share_b300e5f,,"Share ""%1$s""","""%1$s"" paylaş",app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,Kontrol panellerini paylaşın,
 ui_shared_dashboard_86876c0,,Shared dashboard,Paylaşılan kontrol paneli,
 ui_shared_with_me_f40ca84,,Shared with me,Benimle paylaştı,
 ui_sharing_ad00590,,Sharing…,Paylaşılıyor…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","Değer bir tamamlanma süresi olduğunda (örneğin, yıkayıcı/kurutucunun bitiş zamanı) azalan bir zamanlayıcı gösterin. Sayarken aktif, sıfırda kapalı.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),Canlı bir radar/yağmur haritası kartını gösterin — bir kamera varlığı veya yerleşik bir web sayfası (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,Etkinlik rozetini göster,
 ui_show_badge_bar_827499b,,Show badge bar,Rozet çubuğunu göster,
 ui_show_flows_button_9e888be,,Show flows button,Akışları göster düğmesi,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,Başlıkta göster,
 ui_show_persons_c4e81a0,,Show persons,Kişileri göster,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,Otomasyonlar (akışlar) düğmesini göster,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",Bunun yerine varlığın durumunu veya özelliklerinden birini gösterin,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",Bunun yerine varlığın durumunu veya özelliklerinden birini gösterin.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,Genel arama düğmesini göster,
 ui_show_widget_name_5ad7fc9,,Show widget name,Widget adını göster,
 ui_shown_b1015a1,,%1$s shown,%1$s gösteriliyor,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","Atık türüne (GFT, PMD, kağıt,…) uygun bir simge gösterir.",
-ui_side_split_alignment_b9c5399,,Side (split alignment),Yan (bölünmüş hizalama),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,Güvenli bir şekilde çıkış yapın veya bu kurulumu sıfırlayın,
 ui_signing_you_in_10d0636,,Signing you in…,Oturumunuz açılıyor…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","Boyut, şekil ve sanat eseri",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","Boyut, şekil ve arka plan",
-ui_snapshot_b08ae37,,Snapshot,Anlık Görüntü,
 ui_solar_0e26539,,Solar,Güneş enerjisi,
 ui_solar_noon_599372c,,Solar noon %1$s,Güneşli öğle vakti %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,Sırala: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,Kaynak ve kart yenileme davranışı,
 ui_source_device_4ddad2a,,Source device,Kaynak cihazı,
 ui_span_badges_58c73f2,,Span badges,Aralık rozetleri,
-ui_speed_265ffc5,,SPEED,HIZ,
 ui_speed_control_89a2786,,Speed control,Hız kontrolü,
 ui_spin_a801301,,spin,döndürmek,
 ui_square_82810cb,,Square,Kare,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,Yığınlar,
 ui_standard_2dfa660,,Standard,Standart,
 ui_start_24758a5,,Start: %1$s,Başlangıç: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,Boş başla,
-ui_start_empty_888db50,,Start Empty,Boş Başlat,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,Yeni kontrol paneli başlatılsın mı?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step","Yararlı bir tarifle başlayın, ardından her adımı ayarlayın",
 ui_state_a725020,,State,Durum,
 ui_state_bef84bb,,STATE,DURUM,
-ui_state_text_6749c0a,,State text,Durum metni,
 ui_stream_df06386,,Stream,Aktarım,
 ui_style_99a0efc,,Style,Stil,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,Gün doğumu ve gün batımı verileri mevcut değil,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,Bana Bir Kah
 ui_support_via_paypal_7184a5d,,Support via PayPal,PayPal aracılığıyla destek,
 ui_support_without_premium_0a4aebd,,Support without Premium,Premium olmadan destek,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","# başlık, liste, > tırnak işareti, ``` kod, **kalın**, *italik*, `kod`, ~~strike~~ ve [bağlantılar](https://…) destekler.",
-ui_swing_65d8d45,,Swing,Sallanmak,
-ui_swing_horizontal_c166cda,,Swing (horizontal),Salıncak (yatay),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,İstediğiniz zaman ana sayfalar arasında geçiş yapmak için sayfa başlığının sağ üst kenarından sola kaydırın.,
 ui_switch_b02cbd9,,SWITCH,ANAHTAR,
 ui_switch_home_e6ceda2,,Switch home,Eve geçiş yap,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,Sistem Koyu Teması,
 ui_system_light_theme_5bc7623,,System Light Theme,Sistem Işık Teması,
 ui_systems_idle_584a6f0,,Systems idle,Sistemler boşta,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,Uygulama genelinde gösterilen sekmeler ve medya kontrolleri,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,Bu yığına widget eklemek için buraya dokunun veya düzenleme modu etkinken + düğmesini kullanın.,
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,Bu yığına varlık eklemek için buraya dokunun veya düzenleme modu etkinken + düğmesini kullanın.,
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","Hızlı eylemlere dokunun, basılı tutun ve diyalog kurun",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,Yayınlamak veya güncellemek için Paylaş'a dokunun,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,Hava durumu kartı eklemek için +'ya dokunun,
 ui_tap_to_load_0c49cab,,Tap to load,Yüklemek için dokunun,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,Bir varlığı pil sayfasına geri yüklemek için X'e dokunun.,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),HEDEF (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,Hedef,
-ui_target_entity_optional_cdb68af,,Target entity (optional),Hedef varlık (isteğe bağlı),
 ui_target_f762108,,TARGET,HEDEF,
 ui_technology_d018b08,,Technology,Teknoloji,
-ui_temperature_0a9062a,,Temperature,Sıcaklık,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,Odanın sıcaklık ve nem kaynakları,
 ui_temperature_cc6906a,,TEMPERATURE,SICAKLIK,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),Sıcaklık sensörü (Etkinlik bölümünde grafikle gösterilmiştir),
 ui_text_c3328c3,,Text,Metin,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","Metin boyutu, kalınlık ve yazı tipi ailesi",
-ui_that_profile_35adbf0,,that profile,o profil,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","Bir düğmenin animasyonu ""Otomatik"" olarak ayarlandığında kullanılan efekt. Yine de herhangi bir düğmeyi geçersiz kılabilirsiniz.",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.","Seçtiğiniz kesin tarihler. Açık uçlu bir aralık için sınırı ""Herhangi biri"" olarak bırakın.",
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,Kontrol paneli bölümleri arasında gösterilen başlık,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,Açık kaynak topluluk çekirdeği Premium olmadan da kullanılabilir. Premium satın alımlar ekstra görsel içeriğe ve sürekli gelişime fon sağlar; MPL kapsamındaki dosyalar için verilen özgürlükleri kaldırmazlar.,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","Sayfa, Ana pencere öğesi kataloğunu korurken, kendi başlığı ve sayfa ayarlarıyla boş başlar.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,Hızlı kahverengi tilki tembel köpeğin üzerinden atlıyor — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.","Oda başlığı ve kart, tek bir oyuncunun medyasını veya birden fazla oyuncu seçildiğinde aktif oyuncu sayısını gösterir.",
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,Kontrol panelinde gösterilen metin,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,Bu kartta gösterilen web sayfası,
 ui_theme_a797e30,,Theme,Tema,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,Tema ve gezinme çubuğu,
 ui_thermostat_dial_e6af91b,,Thermostat dial,Termostat kadranı,
 ui_thermostats_601da0c,,Thermostats,Termostatlar,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,Termostatlar ve Klima,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.",Bunlar bulutta depolanır. Düzenlemek veya yeniden paylaşmak için bir tanesini içe aktarın ya da herkesten kaldırmak için silin. Uygulamayı açtığınızda düzenlemeleriniz de otomatik olarak aktarılır.,
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,Bu bağlantılar tarayıcınızda açılır. İpuçları Premium özelliklerin kilidini açmaz ve bireysel destek sağlama zorunluluğu yaratmaz.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,Bu izinler isteğe bağlıdır ve daha sonra Android Ayarları'ndan değiştirilebilir.,
 ui_thin_100_9e7a443,,Thin (-100),İnce (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),Daha İnce (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,Bu eylem bir varlık hedefi kullanmaz.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,Bu eylemin gerekli hedefi veya ek alanları yok.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","Bu otomasyon, Home Assistant'ın kullanıcı arayüzünün (genellikle YAML) dışında yönetilir. HKI7 bunu gösterebilir ancak üzerine yazmaz.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,Bu kart kendi varlıklarını kullanıyor,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,Bu kontrol paneli şu anda Home Assistant'tan oluşturuluyor. Tek seferlik içe aktarma işlemi biter bitmez odaları düzenleyebilirsiniz.,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,Bu varlık,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,Bu varlığın gösterilecek özelliği yok.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,Bu ışık manuel kontrol için duraklatılır.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,"Bu ad, cihaz Ev Asistanı'na kaydolduğunda kullanılır.",don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,"Bu işlem, bu kontrol panelini ve oda ve sayfa yapılandırmasını kalıcı olarak kaldırır.",
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,"Bu, içe aktarılan tüm pil varlıklarını bu görünümden kaldırır.",
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,"Bu, içe aktarılan tüm odaları ve katları bu görünümden kaldırır.",
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,"Bu, içe aktarılan tüm güvenlik varlıklarını bu görünümden kaldırır.",
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","Bu, giriş bilgilerini, mobil uygulama kayıt ayrıntılarını ve HKI kontrol panellerini bu cihazdan kaldırır. Home Assistant sunucusunun kendisi değişmedi.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,"Bu, yerel otomasyonu Home Assistant'tan kaldırır. Bu HKI7'den geri alınamaz.","don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,"Bu, paylaşılan kontrol panelini herkes için buluttan kaldırır. Şu anda onu kullanan kişiler otomatik olarak oluşturulan bir kontrol paneline geri dönüyor. Uygulamayı bir sonraki açana kadar yerel kopyalarına dokunulmaz.",
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","Bu Kaynak Kodu Formu, Mozilla Kamu Lisansı v. 2.0'ın şartlarına tabidir. MPL'nin bir kopyası bu dosyayla birlikte dağıtılmadıysa mozilla.org/MPL/2.0/ adresinden bir tane edinebilirsiniz.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,Bu yığında öğe yok.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","Bu, kontrol paneliyle birlikte seyahat eder, böylece bulut yedeklemeleri ve aile paylaşımı onu korur.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,Fayans,
 ui_tilt_aceae6f,,TILT,EĞİM,
-ui_time_6c82e6d,,Time,Zaman,
 ui_time_range_9257117,,Time Range,Zaman Aralığı,
 ui_title_768e0c1,,Title,Başlık,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","Başlık, daraltma davranışı ve kontrol paneli genişliği",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","Başlık, daraltma davranışı ve genişlik",
 ui_title_optional_932fc13,,Title (optional),Başlık (isteğe bağlı),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","Başlık, genişlik ve simge",
-ui_to_state_2a995a1,,To state,belirtmek,
 ui_today_24345a1,,Today,Bugün,
 ui_tomorrow_1948bf2,,Tomorrow,Yarın,
 ui_top_consumers_0199dbf,,Top consumers,En çok tüketenler,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,Kilit açma düğmesi,
 ui_unlock_method_dff380e,,Unlock method,Kilit açma yöntemi,
 ui_unlocked_b3da702,,Unlocked,Kilidi açık,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,Sınırsız arka plan,
-ui_untitled_621521f,,Untitled,İsimsiz,
 ui_untitled_event_ef8d264,,Untitled event,Başlıksız etkinlik,
 ui_upcoming_523baab,,Upcoming,Yaklaşan,
 ui_update_fb91e24,,Update,Güncelleme,
 ui_update_location_now_d338c2c,,Update Location Now,Konumu Şimdi Güncelle,
 ui_updated_62d2331,,Updated %1$s,Güncellendi %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL'si (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,Kullanıma genel bakış,
 ui_use_1d4d43c,,Use,Kullanmak,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,Bir yöneticinin sizinle paylaştığı kontrol panelini kullanın.,
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,Enerji görünümünün varlıklarını kullanma,
 ui_vacuum_5fe15df,,Vacuum,Robot süpürge,
 ui_vacuum_device_3deae52,,Vacuum device,Vakum cihazı,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,Vakum varlıkları,
 ui_vacuum_map_8236541,,Vacuum map,Vakum haritası,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,Vakum Yığını,
 ui_vertical_slider_e09cef1,,Vertical slider,Dikey kaydırıcı,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,Şu süre boyunca görünür:,
 ui_visible_persons_4b7ae6c,,Visible persons,Görünür kişiler,
 ui_visual_style_bc567f3,,Visual style,Görsel stil,
-ui_w_e2415cb,,W,K,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Ev Asistanını Bekliyorum,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,Duvar kağıdı ve isteğe bağlı özel renk,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,Duvar kağıdı ve isteğe bağlı özel renk,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,Duvar kağıdı URL'si veya yolu,
 ui_waste_collection_7cdf205,,Waste Collection,Atık Toplama,
 ui_waste_sensors_8bfd3ec,,Waste sensors,Atık sensörleri,
 ui_watch_d91ebf5,,Watch,Kol saati,
-ui_water_5480538,,Water: %1$s,Su: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,su,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),Su seviyesi (isteğe bağlı geri dönüş),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,Ev Asistanının Enerji panosundan içe aktarılan su sayaçları.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,Önce ev ağınızı kontrol edeceğiz; ayrıca bir adres de girebilirsiniz,
 ui_weather_284af3e,,Weather,Hava durumu,
 ui_weather_card_0c6594c,,Weather Card,Hava Durumu Kartı,
-ui_weather_details_bc94175,,Weather details,Hava durumu ayrıntıları,
-ui_weather_entities_0a2c547,,Weather entities,Hava durumu varlıkları,
 ui_weather_entity_402cbd9,,Weather entity,Hava durumu varlığı,
 ui_weather_source_778baeb,,Weather source,Hava durumu kaynağı,
 ui_weather_stack_4d4f763,,Weather Stack,Hava Yığını,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,Ne işe yarar,
 ui_what_s_new_4d8dc5f,,What's new,Ne var ne yok,
 ui_when_769bb19,,When,Ne zaman,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,Ne zaman · Ve eğer · O zaman,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","Bir sorunu bildirirken Android sürümünüzü, Home Assistant sürümünüzü, etkilenen varlığı veya entegrasyonu ekleyin ve sorunu yeniden oluşturmaya yönelik net adımları belirtin. Öncelikle özel URL'lerin, belirteçlerin, adların ve konum verilerinin kaldırılması, desteğin güvende kalmasına yardımcı olur.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","Değer bir tamamlanma süresi olduğunda (örneğin, yıkayıcı/kurutucunun bitiş süresi), azalan bir zamanlayıcı gösterin. Buton sayarken aktif okur ve sıfırda kapanır.",
 ui_widget_height_b26de24,,Widget height,Widget yüksekliği,
 ui_widget_name_55e5340,,Widget name,Widget adı,
 ui_widget_presentation_a3a8cdc,,Widget presentation,Widget sunumu,
-ui_widget_width_1d89599,,Widget width,Widget genişliği,
 ui_width_a58ddf5,,Width,Genişlik,
 ui_width_and_height_6ed6746,,Width and height,Genişlik ve yükseklik,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,Genişlik ve isteğe bağlı simge,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","Entegrasyonlar, 
 homelab_sources_title,,Sources,Kaynaklar,
 homelab_sources_subtitle,,Integrations this card reads,Bu kartın okuduğu entegrasyonlar,
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,Bulunan her şey gösterilir. Bir entegrasyonu bu kartın dışında bırakmak için kapatın.,
-homelab_source_found,,%1$d found,%1$d bulundu,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,Kurulu değil,
 homelab_downloads_title,,Downloads,İndirilenler,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent ve İletim: hızlar, kuyruk ve duraklatma",
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd'de uyarılar var,
 homelab_tab_clients,,Clients,Müşteriler,
 homelab_tab_queue,,Queue,Sıra,
 homelab_queue_empty,,Nothing in the queue,Sırada hiçbir şey yok,
+homelab_tab_history,,History,Geçmiş,
+homelab_history_empty,,Nothing has finished yet,Henüz hiçbir şey bitmedi,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,Bitmiş NZB'leri burada listelemek için SABnzbd'yi doğrudan bağlayın,
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Calibre-Web kitaplığınız: yeni, rastgele ve en çok beğenilen kitaplar, arama ve indirmeler",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Önce Calibre-Web'i bağlayın,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Calibre-Web kitaplığınızdaki kitaplar, aramalar ve indirmeler",
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,Calibre-Web adresiniz ve kitaplara göz atabilen ve indirebilen bir hesapta oturum açma bilgileri.,
+calibre_web_settings_key,,Username:password,Kullanıcı adı:şifre,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.",Hesabın iki nokta üst üste işaretiyle ayrılmış kullanıcı adı ve şifresi. Yalnızca bu telefonda depolanıyor.,
+calibre_web_tab_new,,New,Yeni,
+calibre_web_tab_random,,Random,Rastgele,
+calibre_web_tab_top,,Top rated,En çok oy alan,
+calibre_web_tab_popular,,Popular,Popüler,
+calibre_web_search_hint,,Search your library,Kütüphanenizde arama yapın,
+calibre_web_empty,,No books here yet,Burada henüz kitap yok,
+calibre_web_download,,Download,İndirmek,
+calibre_web_download_started,,Downloading %1$s,%1$s indiriliyor,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,Ayrıca OpenBooks'ta,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,Kütüphanede olmayan bir kitabı OpenBooks'ta arayın,
+calibre_web_openbooks_search,,Search OpenBooks,OpenBooks'ta Ara,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,OpenBooks'a bağlanılıyor…,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s kaydedildi,app fills in %1$s — keep them
+calibre_web_card_books,,books,kitaplar,
+calibre_web_demo_download,,Demo mode: books are not downloaded,Demo modu: kitaplar indirilmez,
+calibre_web_page_settings,,Calibre-Web page settings,Calibre-Web sayfası ayarları,
 homelab_alt_speed,,Alternative speed limits,Alternatif hız sınırları,
 homelab_alt_speed_hint,,The slower limits set in the client,İstemcide belirlenen daha yavaş sınırlar,
 homelab_speed_limit,,Speed limit,Hız Limiti,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,Yaklaşan Medya,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr ve Radarr sürümleri ve Plex'in yakın zamanda eklediği şeyler,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Home Assistant'da Sonarr, Radarr veya Plex bulunamadı",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,Önümüzdeki iki hafta içinde hiçbir şey olmayacak,
-homelab_media_recent,,Recently added,Son eklenen,
 homelab_media_recent_none,,Nothing added recently,Yakın zamanda hiçbir şey eklenmedi,
 homelab_media_downloaded,,Downloaded,İndirildi,
 homelab_media_this_week,,This week: %1$d,Bu hafta: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,Şimdi izliyorum: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,Yaklaşan,
-homelab_media_tab_recent,,Recent,Son,
-homelab_media_tab_playing,,Now playing,Şimdi oynatılıyor,
 homelab_adguard_title,,AdGuard Home,AdGuard Ana Sayfası,
 homelab_adguard_description,,"Blocked queries, protection and filters","Engellenen sorgular, koruma ve filtreler",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,AdGuard Home Home Assistant konumunda bulunamadı,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,Yeni Şifre,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,%1$s üzerindeki her cihazın yeni şifreyle tekrar katılması gerekecek.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","Ad, IP veya MAC arayın",
 unifi_clients_none,,No clients match,Hiçbir müşteri eşleşmiyor,
-unifi_clients_online,,%1$d of %2$d online,%1$d / %2$d çevrimiçi,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,Tüm %1$d istemcilerini göster,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,Home Assistant'ye hiçbir kural maruz kalmıyor,don't translate Home Assistant
 unifi_rules_networks,,Networks,Ağlar,
 unifi_rules_vpn,,VPN,VPN,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,Detaylar,
 unraid_temperature,,Temperature,Sıcaklık,
 unraid_health,,Health,Sağlık,
 unraid_spin,,Spin state,Döndürme durumu,
-unraid_running,,%1$d of %2$d running,%1$d / %2$d çalışıyor,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,Tümünü göster %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,Sıcaklıklar ve fanlar,
 unraid_ups,,UPS,GÜÇ KAYNAĞI,
@@ -3334,9 +3053,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,Dizin oluşturucuları
 nzbhydra_searching,,Searching your indexers…,Dizin oluşturucularınız aranıyor…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,Sonuç yok. Daha az kelime veya başka bir kategori deneyin.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra yanıt vermedi: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,“%2$s” için %1$d sonuçları,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,%2$d / %1$d gösteriliyor,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),Daha fazlasını yükle (%1$d kaldı),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,Son aramalar,
 nzbhydra_setup_title,,Connect NZBHydra,NZBHydra'yı bağlayın,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,Buradan arama yapmak için NZBHydra adresinizi ve API anahtarınızı Ayarlar'a ekleyin.,
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,Tekrar gönder,
 nzbhydra_send_failed,,Could not send: %1$s,Gönderilemedi: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Sonuçları göndermek için Ayarlar'da SABnzbd veya NZBGet'i ayarlayın.,
 homelab_adguard_partly,,Protected on %1$d of %2$d,%2$d / %1$d tarihinde korunuyor,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d istemci izleyicileri devre dışı bırakıldı,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"UniFi entegrasyonu, istemci izleyicilerini devre dışı bırakır. Ağınızda kimlerin olduğunu görmelerini sağlayın.",
 unifi_uplink_via,,via %1$s,%1$s aracılığıyla,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,Unraid'i aç,
 homelab_open_nzbhydra,,Open NZBHydra,NZBHydra'yı açın,
 homelab_plex_recent_title,,Plex Recently Added,Plex Son Eklenenler,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Posterleriyle Plex sunucunuzdaki en yeni filmler ve bölümler,
-homelab_plex_recent_today,,%1$d added today,%1$d bugün eklendi,app fills in %1$d — keep them
 homelab_plex_all,,All,Tüm,
 homelab_plex_movies,,Movies,Filmler,
 homelab_plex_episodes,,Episodes,Bölümler,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,Diğer,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Home Assistant'da Plex veya Son Eklenen Plex entegrasyonu gerekiyor.,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi Ağı,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Bir bakışta UniFi cihazlarınız, müşterileriniz ve internet trafiğiniz",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d çevrimiçi · %3$d istemciler,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,%1$d güncelleme,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d güncelleme,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Home Assistant'da UniFi Ağı entegrasyonu gerekiyor.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Baskını geri al,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Unraid sunucunuzun dizi kullanımı, CPU'su, belleği, diskleri ve konteynerleri",
-homelab_unraid_status,,Array %1$s · %2$d containers,Dizi %1$s · %2$d kapsayıcılar,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d disklerle ilgilenilmesi gerekiyor,app fills in %1$d — keep them
 homelab_unraid_array,,Array,Sıralamak,
 homelab_unraid_containers,,Containers,Konteynerler,
 homelab_unraid_hottest,,Hottest disk,En sıcak disk,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,Adlandırılmış kişi yok,
 immich_nothing_to_pick,,Nothing to choose from,Aralarından seçim yapabileceğiniz hiçbir şey yok,
 immich_stat_photos,,Photos,Fotoğraflar,
 immich_stat_videos,,Videos,Videolar,
-immich_stat_items,,"%1$,d items","%1$,d öğe","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s / %2$s kullanıldı (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Bir fotoğraf çerçevesi, küçük resimlerden oluşan bir tablo veya kitaplık istatistikleri",
 immich_display_slideshow,,Photo frame,Fotoğraf çerçevesi,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,Dönem,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","İndirme kuyruğu, son indirmeler ve bağlantı eklemenin hızlı yolu",
-metube_downloading,,%1$d downloading,%1$d indiriliyor,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,indiriliyor,
 metube_nothing_queued,,Nothing in the queue,Sırada hiçbir şey yok,
 metube_nothing_done,,No finished downloads,Biten indirme yok,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,Son indirilenler,
 metube_default_preset,,Default format,Varsayılan format,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Plex'te kimler ne izliyor, tarih ve en çok izlenenler",
-tautulli_streams,,%1$d streaming,%1$d akışı,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,Hiçbir şey oynatılmıyor,
 tautulli_tab_now,,Now,Şimdi,
 tautulli_tab_history,,History,Geçmiş,
@@ -3585,7 +3294,6 @@ tautulli_tab_popular,,Popular,Popüler,
 tautulli_tab_users,,Users,Kullanıcılar,
 tautulli_display_subtitle,,Show on the widget,Widget'ta göster,
 tautulli_display_history,,Recently watched,Son zamanlarda izlendi,
-tautulli_last_days,,Last %1$d days,Son %1$d gün,app fills in %1$d — keep them
 tautulli_direct,,Direct play,Doğrudan oyun,
 tautulli_direct_stream,,Direct stream,Doğrudan akış,
 tautulli_transcode,,Transcode,Kod dönüştürme,
@@ -3596,7 +3304,6 @@ tautulli_plays,other,%1$d plays,%1$d oynatma,app fills in %1$d — keep them
 homelab_duplicacy_title,,Duplicacy,yineleme,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Yedekleme durumu, depolama alanı büyümesi ve yedeklemenin başlatılması",
 duplicacy_all_ok,,All backups OK,Tüm yedeklemeler tamam,
-duplicacy_failed,,%1$d failed,%1$d başarısız oldu,app fills in %1$d — keep them
 duplicacy_running,,Running,Koşma,
 duplicacy_never_run,,Not run yet,Henüz çalıştırılmadı,
 duplicacy_no_backups,,No backups set up,Hiçbir yedekleme ayarlanmadı,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,Başlat,
 duplicacy_stop,,Stop,Durdur,
 homelab_spotify_title,,your_spotify,senin_spotify'ın,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","En iyi sanatçılar, şarkılar, albümler ve en son dinlediğiniz şarkılar",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d oynatılıyor,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,Sanatçılar,
 spotify_tab_songs,,Songs,Şarkılar,
 spotify_tab_albums,,Albums,Albümler,
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,Sahneler,
 stash_duration,,Total length,Toplam uzunluk,
 stash_plays,,Plays,Oynatmalar,
 stash_no_scenes,,Nothing found,Hiçbir şey bulunamadı,
-stash_scene_count,,%1$d scenes,%1$d sahneler,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,%1$d× oynandı,app fills in %1$d — keep them
 stash_play,,Play,Oynat,
 stash_open_web,,Open in Stash,Stash'te aç,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,Biyometri kullan,
 app_lock_backspace,,Delete digit,Rakamı sil,
 app_lock_ok,,OK,Tamam,
 app_lock_set_pin,,Set a PIN,Bir PIN belirleyin,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,%1$d ila %2$d haneli bir PIN seçin.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,Yeni PIN,
 app_lock_repeat_pin,,Repeat PIN,PIN'i tekrarla,
 app_lock_pin_mismatch,,The PINs do not match,PIN'ler eşleşmiyor,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,Daha sonra tekrar kilitle,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Tekrar sormadan önce HKI 7 arka planda ne kadar süre kalabilir?,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,Hemen,
-app_lock_delay_seconds,,%1$d seconds,%1$d saniye,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d dk.,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Hiçbir sayfa kilitli değildir. Bir sayfayı sayfa ayarlarından kilitleyin.,
 app_lock_pages_locked,,Locked pages: %1$d,Kilitli sayfalar: %1$d,app fills in %1$d — keep them
@@ -3778,6 +3481,86 @@ nfc_write_error_lost,,The tag was moved away before the write finished. Try agai
 nfc_write_error_generic,,Could not write the tag. Try again.,Etiket yazılamadı. Tekrar deneyin.,
 parcel_letter_count,one,%1$d letter,%1$d mektup,app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d mektup,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,,needs translation; app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,,needs translation; app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,,needs translation; app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,,needs translation; app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,,needs translation; app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,,needs translation; app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,,needs translation; app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,,needs translation; app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,,needs translation; app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,,needs translation; app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item",,"needs translation; app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items",,"needs translation; app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,,needs translation; app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,,needs translation; app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,,needs translation; app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,,needs translation; app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,,needs translation; app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,,needs translation; app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,,needs translation; app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,,needs translation; app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,,needs translation; app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
 spacer_empty_button,,Empty button,Boş düğme,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,Yalnızca yer kaplayan saydam yer tutucu,
 spacer_add_empty_button,,Add empty button,Boş düğme ekle,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,Bu açılır pencere 
 popup_settings_title,,Popups,Açılır pencereler,
 popup_settings_subtitle_section,,Build and edit your custom popups,Özel açılır pencerelerinizi oluşturun ve düzenleyin,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","Açılır pencereler, Özel açılır pencere eylemine ayarlanmış bir düğme, rozet veya iletişim kutusu düğmesinden açılır. «İçeriği düzenle», widget’ları yerleştirebilmeniz için pencerenin kendisini açar.",
-button_icon_only,,Icon only,Yalnızca simge,
 button_icon_size,,Icon size,Simge boyutu,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","Otomatik, yığın sütun kazandıkça simgeyi küçültür; böylece dar bir düğmeye sığar.",
 button_icon_size_auto,,Auto,Otomatik,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,Her düğme için yalnızca simge,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","Bu yığındaki tüm düğmelere uygulanır, böylece tek tek ayarlamanız gerekmez.",
 stack_child_icon_size,,Icon size for every button,Her düğme için simge boyutu,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button","Adı ve durumu gizler, simgeyi düğmenin ortasına yerleştirir",
 action_button,,Action button,Eylem düğmesi,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","Varlığı olmayan bir düğme: ad, simge ve istediğiniz eylemi verin",
 action_button_add,,Add action button,Eylem düğmesi ekle,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,Yeniden sırala,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,Görünecekleri sırayı ayarlamak için sürükleyin.,
 quick_actions_show_in_car,,Show in Android Auto,Android Auto'da göster,
 quick_actions_show_on_watch,,Show on Wear OS,Wear OS'de göster,
-quick_actions_surfaces,,Show on,Göster,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,Arabadan ve saatinizden gizlenmiş.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,Arabada ya da nöbetinizde koşmayacaksınız. Geçiş'i veya bir Home Assistant eylemini seçin.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,Hızlı eylem,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,Simge,
 quick_actions_remove,,Remove,Kaldır,
 quick_actions_when_tapped,,When tapped,Dokunulduğunda,
 quick_actions_pick_entity,,Choose an entity,Bir varlık seçin,
-quick_actions_already_added,,Already a quick action,Zaten hızlı bir işlem,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Android Auto yalnızca Google Play'den yüklenen kopyalarda çalışır. Google, başka bir şekilde yüklenen uygulamaların arabada görünmesine izin vermez; bu nedenle bu kopyadaki hızlı işlemler saatinize ulaşır ancak arabaya ulaşmaz.",
 quick_actions_watch_thermostat,,Watch thermostat,Termostatı izle,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,Saat kutucuğunuzun ayarladığı termostatlar,
 quick_actions_watch_thermostat_none,,No thermostat chosen,Termostat seçilmedi,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,Aralarında geçiş yapmak için saat döşemesindeki ada dokunun,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d termostatlar,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,Saatiniz doğrudan Home Assistant ile konuşuyor. Bu telefondan kuruldu; saatte oturum açacak hiçbir şey yok.,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,Hızlı eylemler,
-car_loading,,Loading,Yükleniyor,
 car_action_sent,,Sent,Gönderilmiş,
 car_action_failed,,Couldn't reach Home Assistant,Home Assistant'ye ulaşılamadı,don't translate Home Assistant
 car_action_unavailable,,Not available,Müsait değil,
-car_refresh,,Refresh,Yenile,
 car_not_connected,,Not connected to Home Assistant,Home Assistant'ye bağlı değil,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Henüz hızlı işlem yok,
 parcel_edit_contents,,Edit parcel contents,Parsel içeriğini düzenle,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,Zaten eklendi,
 settings_extra_dashboard_shared_badge,,Shared,Paylaşıldı,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,Aileniz tarafından sizinle paylaşıldı. Yüklemek için dokunun,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,Aileniz tarafından sizinle paylaşıldı. Şu anda yüklü,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,Yeni panonuz otomatik olarak oluşturuluyor.,
 settings_extra_dashboard_mode_auto,,Automatic,Otomatik,
 settings_extra_dashboard_mode_manual,,Manual,El ile,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,Pano yapılandırması geri yüklendi.,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,Diğer her şey,
 settings_extra_effect_none,,None,Yok,
 settings_extra_effect_pulse,,Pulse,Nabız,
 settings_extra_effect_spin,,Spin,Dönme,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,Boş bir pano oluşturuldu.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson Hyperlegible,
 settings_extra_font_bree_serif,,Bree Serif,Bree Serif,
 settings_extra_font_comfortaa,,Comfortaa,Comfortaa,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,Güvenlik sayfasındaki her şey zaten listede.,
 settings_extra_events_pick_title,,Entities to show events for,Etkinliklerin gösterileceği varlıklar,
 settings_extra_events_save_failed,,Could not save the event roster.,Etkinlik listesi kaydedilemedi.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d varlıkları ve %2$d alanları kaydedildi. Zaman çizelgesi listesi sınırlıdır.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),Tüm %1$s (%2$d varlıklar),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Bu liste %2$d varlığı kapsar, ancak bir zaman çizelgesi en fazla %1$d'ye abone olur. Bir alanı kaldırın veya bunun yerine varlıkları ada göre ekleyin.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,Kim neyi görüyor,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,Siz onlar için bir şeyler çıkarmadığınız sürece herkes zaman çizelgesinin tamamını görür.,
 settings_extra_events_sees_everything,,Sees the whole timeline,Tüm zaman çizelgesini görür,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d gizlendi,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,Üstesinden gelmek,
 settings_extra_events_hidden_title,,Hide from this person,Bu kişiden gizle,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","Bildirim çekmecesindeki Etkinlikler sekmesi, aile yöneticinizin seçtiği varlıklara ilişkin son etkinlikleri gösterir. Aile Paylaşımı'nda bu, cihaz başına değil tüm aile için ayarlanır.",
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,Seçmek…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,Bir hareket veya kişi tetikleyicisi seçin,
 settings_camera_popup_pick_camera,,Choose a camera,Bir kamera seçin,
 settings_camera_popup_pick_helper,,Choose an enable helper,Bir etkinleştirme yardımcısını seçin,
-settings_camera_popup_timeout,,Closes after %1$d seconds,%1$d saniye sonra kapanır,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,Yalnızca bu yardımcı açık olduğunda,
 settings_camera_popup_helper_none,,Always allowed,Her zaman izin verilir,
 settings_camera_popup_helper_clear,,Clear helper,Yardımcıyı temizle,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.",Hiçbir dokunuşun olmadığı zaman aşımından sonra HKI 7 tam ekran saatini gösterir. Canlı videonun görülebilmesi için her zaman önce bir kamera açılır penceresi onu kapatır.,don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,Ekran koruyucuyu etkinleştir,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,Bu cihaz boşta kaldıktan sonra duvar saatini göster,
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,Boşta kalma zaman aşımı: %1$d saniye,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,Düzen,
 settings_screensaver_layout_panel,,Clock and info bar,Saat ve bilgi çubuğu,
 settings_screensaver_layout_clock,,Clock only,Yalnızca saat,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,Takvim,
 settings_screensaver_show_calendar,,Show calendar,Takvimi göster,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Home Assistant takvimlerinden yaklaşan etkinlikler,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,Takvimleri seç,
-settings_screensaver_calendars_count,,%1$d calendars selected,%1$d takvim seçildi,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,Hava durumunu seçin,
 settings_screensaver_pick_temperature,,Choose temperature sensor,Sıcaklık sensörünü seçin,
 settings_screensaver_pick_humidity,,Choose humidity sensor,Nem sensörünü seçin,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,Yoğunluk,
 settings_active_buttons_theme,,Theme colour,Tema rengi,
 settings_notification_retention,,Keep notifications for,Şunun için bildirimleri sakla:,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Daha eski bildirimler bildirim panelinden otomatik olarak kaldırılır ve en fazla 200 bildirim tutar. Arşivlenen bildirimler yaşa göre kaldırılmaz.,
-settings_notification_retention_hours,,%1$d hours,%1$d saat,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d gün,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Ben onları silene kadar,
 settings_extra_theme_dark,,Dark,Koyu,
 settings_extra_theme_green,,Green,Yeşil,
@@ -4479,7 +4242,6 @@ uif_open,,Open,Aç,
 uif_open_doors,,Open doors,Açık kapılar,
 uif_open_settings,,Open settings,Ayarları aç,
 uif_open_windows,,Open windows,Açık pencereler,
-uif_of_enabled,,%1$d of %2$d enabled,%2$d / %1$d etkin,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,Duraklat,
 uif_percentage,,Percentage,Yüzde,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,Bu izinleri daha sonra Android Ayarları'ndan değiştirebilirsiniz.,
@@ -4742,7 +4504,6 @@ widgets_todo_shopping_title,,Shopping List,Alışveriş listesi,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,Ailenizin ekleyip işaretleyebileceği paylaşılan bir kontrol listesi,
 widgets_todo_empty,,No items yet,Henüz öğe yok,
 widgets_todo_all_done,,All done,Hepsi bitti,
-widgets_todo_remaining,,%1$d of %2$d left,%2$d / %1$d kaldı,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,Bir öğe ekleyin…,
 widgets_todo_read_only,,You don't have permission to edit this list.,Bu listeyi düzenleme izniniz yok.,
 widgets_todo_filter_active,,To do,yapmak,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,%1$s tarafından kontrol edildi,app fil
 widgets_todo_added_by,,Added by %1$s,%1$s tarafından eklendi,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,Genel,
 widgets_todo_tab_permissions,,Permissions,İzinler,
-widgets_todo_list_type,,List type,Liste türü,
-widgets_todo_type_todo,,To-do,Yapılacaklar,
-widgets_todo_type_shopping,,Shopping,Alışveriş,
 widgets_todo_sort_mode,,Sort order,Sıralama düzeni,
 widgets_todo_sort_manual,,Manual,Manuel,
 widgets_todo_sort_alphabetical,,A–Z,A'dan Z'ye,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,Cihazlar,
 widgets_find_select_devices,,Select devices,Cihazları seçin,
 widgets_find_sources_subtitle,,Trackers to show on the map,Haritada gösterilecek izleyiciler,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,Herhangi bir cihaz_izleyici veya kişi varlığı eklenebilir. GPS koordinatlarını bildirenlerin haritada görünmesi; geri kalanı hala durumlarıyla birlikte listeleniyor.,
-widgets_find_my_devices,,My devices,Cihazlarım,
 widgets_find_filter_all,,All,Tüm,
 widgets_find_filter_devices,,Devices,Cihazlar,
 widgets_find_filter_persons,,People,Kişiler,
-widgets_find_showing_selected,,Showing %1$d selected,%1$d seçili olarak gösteriliyor,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,Tümünü göster,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Bu widget'ta bu türden hiçbir şey yok,
 widgets_find_refresh,,Refresh,Yenile,
-widgets_find_summary,,%1$d of %2$d home,%2$d evinden %1$d,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,Hiçbir cihaz seçilmedi,
 widgets_find_no_location,,None of these devices report a location yet,Bu cihazların hiçbiri henüz konum bildirmiyor,
 widgets_find_no_gps,,No location,Konum yok,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,Bilinmiyor,
 cr_widget_find_devices,,Find my devices,Cihazlarımı bul,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","Telefonlarınızın, etiketlerinizin ve izleyicilerinizin haritası",
 widgets_waste_calendar_range,,Calendar range,Takvim aralığı,
-widgets_waste_calendar_days,,%1$d days,%1$d gün,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.",Diyaloğun takviminin ne kadar ileride göründüğü. Tam haftalara yuvarlanmış bir hafta tablosu olarak gösterilir.,
 widgets_waste_no_collection_on,,No collection on %1$s,%1$s üzerinde tahsilat yok,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,Organik atık,

@@ -2,7 +2,6 @@
 
 package com.jimz011apps.hki7
 
-import com.jimz011apps.hki7.R
 
 import androidx.compose.ui.res.stringResource
 
@@ -31,7 +30,6 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectVerticalDragGestures
-import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.snapshotFlow
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -66,14 +64,11 @@ import kotlinx.coroutines.delay
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
-import kotlin.coroutines.cancellation.CancellationException
 import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
 import kotlinx.coroutines.launch
-import kotlin.math.abs
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -195,7 +190,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         applyPreferredRefreshRate()
         nfcAdapter = NfcAdapter.getDefaultAdapter(this)
-        val prefs = PreferencesManager(this)
+        // Outlives the Activity (view model, TidyShopSync), so it must not hold one.
+        val prefs = PreferencesManager(applicationContext)
         lifecycleScope.launch {
             prefs.ensureHomeAssistantInstanceStore()
             intent?.getStringExtra(EXTRA_HA_INSTANCE_ID)?.let { prefs.switchHomeAssistantInstance(it) }
@@ -520,6 +516,7 @@ private val topLevelRedirectRoutes: List<String> = listOf(
     Screen.NzbHydra.route,
     Screen.Immich.route,
     Screen.Stash.route,
+    Screen.CalibreWeb.route,
 )
 
 /** The single notification grabber drawn over the tab pager, at the spot the current page reported.
@@ -527,19 +524,19 @@ private val topLevelRedirectRoutes: List<String> = listOf(
  *  Its own composable so that reading `currentPage` — which changes on every swipe — recomposes
  *  only this small tab, not the pager host around it. */
 @Composable
-private fun androidx.compose.foundation.layout.BoxScope.PagerNotificationGrabber(
+private fun BoxScope.PagerNotificationGrabber(
     grabberTops: Map<Int, androidx.compose.ui.unit.Dp>,
     pagerState: androidx.compose.foundation.pager.PagerState,
 ) {
     val top = grabberTops[pagerState.currentPage] ?: return
-    val openNotifications = com.jimz011apps.hki7.ui.components.LocalOpenNotifications.current
+    val openNotifications = LocalOpenNotifications.current
     Box(
         modifier = Modifier
             .align(Alignment.TopStart)
             .offset(y = top)
             .width(8.dp)
             .height(64.dp)
-            .clip(androidx.compose.foundation.shape.RoundedCornerShape(topEnd = 8.dp, bottomEnd = 8.dp))
+            .clip(RoundedCornerShape(topEnd = 8.dp, bottomEnd = 8.dp))
             .background(MaterialTheme.colorScheme.primary)
             .clickable { openNotifications?.invoke() }
     )
@@ -746,6 +743,7 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
     val nzbHydraConfigured by remember(appCtx) { com.jimz011apps.hki7.data.NzbHydraStore.configuredFlow(appCtx) }.collectAsState(initial = false)
     val immichConfigured by remember(appCtx) { com.jimz011apps.hki7.data.ImmichStore.configuredFlow(appCtx) }.collectAsState(initial = false)
     val stashConfigured by remember(appCtx) { com.jimz011apps.hki7.data.ConnectedServiceStore.configuredFlow(appCtx, com.jimz011apps.hki7.data.ConnectedService.STASH) }.collectAsState(initial = false)
+    val calibreWebConfigured by remember(appCtx) { com.jimz011apps.hki7.data.ConnectedServiceStore.configuredFlow(appCtx, com.jimz011apps.hki7.data.ConnectedService.CALIBRE_WEB) }.collectAsState(initial = false)
     val integrationTabsHolder = remember { arrayOf(emptySet<String>()) }
     val integrationTabs = remember(tabRegistry) {
         if (tabRegistry.isNotEmpty()) {
@@ -757,12 +755,13 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
         }
         integrationTabsHolder[0]
     }
-    val availableGatedTabs = remember(integrationTabs, nzbHydraConfigured, immichConfigured, stashConfigured, tabCurrentUrl) {
+    val availableGatedTabs = remember(integrationTabs, nzbHydraConfigured, immichConfigured, stashConfigured, calibreWebConfigured, tabCurrentUrl) {
         buildSet {
             addAll(integrationTabs)
-            if (nzbHydraConfigured || com.jimz011apps.hki7.data.isDemoServerUrl(tabCurrentUrl)) add(Screen.NzbHydra.route)
+            if (nzbHydraConfigured || isDemoServerUrl(tabCurrentUrl)) add(Screen.NzbHydra.route)
             if (immichConfigured) add(Screen.Immich.route)
             if (stashConfigured) add(Screen.Stash.route)
+            if (calibreWebConfigured) add(Screen.CalibreWeb.route)
         }
     }
     val screens = remember(navBarOrder, navBarHidden, customPages, parentalHiddenViews, availableGatedTabs) {
@@ -1021,13 +1020,13 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
     // route-level swipe any more. What is left is the ordinary push/pop into a room or the battery
     // widget, which slides in from the trailing edge like any detail screen.
     val context = LocalContext.current
-    val permissionLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
+    val permissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
     ) { permissions ->
         if (permissions.values.any { it }) viewModel.startLocationReporting(context)
     }
 
-    val notificationPermissionLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
+    val notificationPermissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission()
     ) { }
 
@@ -1251,6 +1250,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 navController.navigate(Screen.Immich.STANDALONE_ROUTE)
             } else if (route == Screen.Stash.route) {
                 navController.navigate(Screen.Stash.STANDALONE_ROUTE)
+            } else if (route == Screen.CalibreWeb.route) {
+                navController.navigate(Screen.CalibreWeb.STANDALONE_ROUTE)
             }
             true
         }
@@ -1373,8 +1374,9 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                                 Screen.Unifi -> UnifiScreen(viewModel)
                                 Screen.Unraid -> UnraidScreen(viewModel)
                                 Screen.NzbHydra -> NzbHydraScreen(viewModel)
-                                Screen.Immich -> com.jimz011apps.hki7.ui.screens.ImmichScreen(viewModel)
-                                Screen.Stash -> com.jimz011apps.hki7.ui.screens.StashScreen(viewModel)
+                                Screen.Immich -> ImmichScreen(viewModel)
+                                Screen.Stash -> StashScreen(viewModel)
+                                Screen.CalibreWeb -> CalibreWebScreen(viewModel)
                                 is Screen.Custom -> HAHomeScreen(
                                     viewModel,
                                     navController,
@@ -1412,8 +1414,9 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 composable(Screen.NzbHydra.STANDALONE_ROUTE) { NzbHydraScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(Screen.Unifi.STANDALONE_ROUTE) { UnifiScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(Screen.Unraid.STANDALONE_ROUTE) { UnraidScreen(viewModel, onBack = { navController.popBackStack() }) }
-                composable(Screen.Immich.STANDALONE_ROUTE) { com.jimz011apps.hki7.ui.screens.ImmichScreen(viewModel, onBack = { navController.popBackStack() }) }
-                composable(Screen.Stash.STANDALONE_ROUTE) { com.jimz011apps.hki7.ui.screens.StashScreen(viewModel, onBack = { navController.popBackStack() }) }
+                composable(Screen.Immich.STANDALONE_ROUTE) { ImmichScreen(viewModel, onBack = { navController.popBackStack() }) }
+                composable(Screen.Stash.STANDALONE_ROUTE) { StashScreen(viewModel, onBack = { navController.popBackStack() }) }
+                composable(Screen.CalibreWeb.STANDALONE_ROUTE) { CalibreWebScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(
                     route = Screen.CUSTOM_PAGE_ROUTE,
                     arguments = listOf(navArgument("pageId") { type = NavType.StringType })
@@ -1832,96 +1835,96 @@ private fun InstanceSwitcherContent(
     onAdd: () -> Unit
 ) {
     val appColors = LocalHKIAppColors.current
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .windowInsetsPadding(WindowInsets.safeDrawing)
-                .padding(horizontal = 20.dp, vertical = 18.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
-        ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Surface(
-                    modifier = Modifier.size(46.dp),
-                    shape = RoundedCornerShape(16.dp),
-                    color = MaterialTheme.colorScheme.primary.copy(alpha = 0.16f)
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Icon(Icons.Default.Home, null, tint = MaterialTheme.colorScheme.primary)
-                    }
-                }
-                Spacer(Modifier.width(12.dp))
-                Column(Modifier.weight(1f)) {
-                    Text(stringResource(R.string.ui_switch_home_e6ceda2), style = MaterialTheme.typography.titleLarge, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
-                    Text(stringResource(R.string.ui_choose_the_home_assistant_shown_in_hki_7_b29bc26), style = MaterialTheme.typography.bodySmall, color = appColors.onMuted)
-                }
-                IconButton(onClick = onDismiss) {
-                    Icon(Icons.Default.Close, stringResource(R.string.ui_close_bbfa773))
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .windowInsetsPadding(WindowInsets.safeDrawing)
+            .padding(horizontal = 20.dp, vertical = 18.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Surface(
+                modifier = Modifier.size(46.dp),
+                shape = RoundedCornerShape(16.dp),
+                color = MaterialTheme.colorScheme.primary.copy(alpha = 0.16f)
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Icon(Icons.Default.Home, null, tint = MaterialTheme.colorScheme.primary)
                 }
             }
-            HorizontalDivider(color = appColors.onMuted.copy(alpha = 0.20f))
-            Column(
-                modifier = Modifier.weight(1f).verticalScroll(androidx.compose.foundation.rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                instances.forEach { instance ->
-                    val selected = instance.id == activeInstanceId
-                    Surface(
-                        modifier = Modifier.fillMaxWidth().clickable { if (!selected) onSelect(instance.id) },
-                        shape = RoundedCornerShape(20.dp),
-                        color = if (selected) MaterialTheme.colorScheme.primary.copy(alpha = 0.14f) else appColors.elevated,
-                        border = if (selected) androidx.compose.foundation.BorderStroke(
-                            1.dp,
-                            MaterialTheme.colorScheme.primary.copy(alpha = 0.42f)
-                        ) else null
+            Spacer(Modifier.width(12.dp))
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.ui_switch_home_e6ceda2), style = MaterialTheme.typography.titleLarge, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
+                Text(stringResource(R.string.ui_choose_the_home_assistant_shown_in_hki_7_b29bc26), style = MaterialTheme.typography.bodySmall, color = appColors.onMuted)
+            }
+            IconButton(onClick = onDismiss) {
+                Icon(Icons.Default.Close, stringResource(R.string.ui_close_bbfa773))
+            }
+        }
+        HorizontalDivider(color = appColors.onMuted.copy(alpha = 0.20f))
+        Column(
+            modifier = Modifier.weight(1f).verticalScroll(androidx.compose.foundation.rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            instances.forEach { instance ->
+                val selected = instance.id == activeInstanceId
+                Surface(
+                    modifier = Modifier.fillMaxWidth().clickable { if (!selected) onSelect(instance.id) },
+                    shape = RoundedCornerShape(20.dp),
+                    color = if (selected) MaterialTheme.colorScheme.primary.copy(alpha = 0.14f) else appColors.elevated,
+                    border = if (selected) androidx.compose.foundation.BorderStroke(
+                        1.dp,
+                        MaterialTheme.colorScheme.primary.copy(alpha = 0.42f)
+                    ) else null
+                ) {
+                    Row(
+                        modifier = Modifier.padding(15.dp),
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Row(
-                            modifier = Modifier.padding(15.dp),
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Icon(
-                                Icons.Default.Home,
-                                null,
-                                tint = if (selected) MaterialTheme.colorScheme.primary else appColors.onMuted
+                        Icon(
+                            Icons.Default.Home,
+                            null,
+                            tint = if (selected) MaterialTheme.colorScheme.primary else appColors.onMuted
+                        )
+                        Spacer(Modifier.width(12.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text(instance.name, style = MaterialTheme.typography.titleSmall, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
+                            Text(
+                                instance.primaryUrl.orEmpty(),
+                                style = MaterialTheme.typography.labelSmall,
+                                color = appColors.onMuted,
+                                maxLines = 1,
+                                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
                             )
-                            Spacer(Modifier.width(12.dp))
-                            Column(Modifier.weight(1f)) {
-                                Text(instance.name, style = MaterialTheme.typography.titleSmall, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
-                                Text(
-                                    instance.primaryUrl.orEmpty(),
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = appColors.onMuted,
-                                    maxLines = 1,
-                                    overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
-                                )
-                            }
-                            if (selected) {
-                                Icon(
-                                    Icons.Default.CheckCircle,
-                                    stringResource(R.string.ui_active_a733b80),
-                                    tint = MaterialTheme.colorScheme.primary
-                                )
-                            }
+                        }
+                        if (selected) {
+                            Icon(
+                                Icons.Default.CheckCircle,
+                                stringResource(R.string.ui_active_a733b80),
+                                tint = MaterialTheme.colorScheme.primary
+                            )
                         }
                     }
                 }
             }
-            Button(
-                onClick = onAdd,
-                modifier = Modifier.fillMaxWidth().height(54.dp),
-                shape = RoundedCornerShape(18.dp)
-            ) {
-                Icon(Icons.Default.Add, null)
-                Spacer(Modifier.width(8.dp))
-                Text(stringResource(R.string.ui_add_home_assistant_a6ccea8))
-            }
-            Text(
-                stringResource(R.string.ui_open_this_panel_by_swiping_left_from_the_upper_671e63c),
-                modifier = Modifier.fillMaxWidth(),
-                style = MaterialTheme.typography.labelSmall,
-                color = appColors.onMuted,
-                textAlign = androidx.compose.ui.text.style.TextAlign.Center
-            )
         }
+        Button(
+            onClick = onAdd,
+            modifier = Modifier.fillMaxWidth().height(54.dp),
+            shape = RoundedCornerShape(18.dp)
+        ) {
+            Icon(Icons.Default.Add, null)
+            Spacer(Modifier.width(8.dp))
+            Text(stringResource(R.string.ui_add_home_assistant_a6ccea8))
+        }
+        Text(
+            stringResource(R.string.ui_open_this_panel_by_swiping_left_from_the_upper_671e63c),
+            modifier = Modifier.fillMaxWidth(),
+            style = MaterialTheme.typography.labelSmall,
+            color = appColors.onMuted,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center
+        )
+    }
 }
 
 @Composable

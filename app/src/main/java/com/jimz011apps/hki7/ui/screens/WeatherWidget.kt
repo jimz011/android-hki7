@@ -28,7 +28,6 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
@@ -67,7 +66,6 @@ import kotlinx.serialization.json.doubleOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
-import java.util.Locale
 import kotlin.math.cos
 import kotlin.math.sin
 
@@ -231,7 +229,7 @@ fun HourlyForecastCard(forecasts: List<HAWeatherForecast>, cornerRadius: Int = 2
 private fun HourlyForecastItem(forecast: HAWeatherForecast) {
     val appColors = LocalHKIAppColors.current
     val context = LocalContext.current
-    val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     val timePattern = android.text.format.DateFormat.getBestDateTimePattern(
         locale,
         if (android.text.format.DateFormat.is24HourFormat(context)) "Hm" else "hm"

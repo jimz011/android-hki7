@@ -123,7 +123,6 @@
     <string name="cr_climate_humidifiers">Umidificatori</string>
     <string name="cr_temperature_sensors">Sensori di temperatura</string>
     <string name="cr_devices_active">Dispositivi attivi</string>
-    <string name="cr_active_of_total">%1$d di %2$d attivi</string>
     <string name="cr_no_search_active">Nessuna ricerca attiva · %1$s</string>
     <string name="cr_collapse_search">Comprimi ricerca</string>
     <string name="cr_expand_search">Espandi ricerca</string>
@@ -179,26 +178,32 @@
 
     <plurals name="cr_sensor_count">
         <item quantity="one">%d sensore</item>
+        <item quantity="many">%d sensori</item>
         <item quantity="other">%d sensori</item>
     </plurals>
     <plurals name="cr_device_count_on">
         <item quantity="one">%1$d dispositivo · %2$d acceso</item>
+        <item quantity="many">%1$d dispositivi · %2$d accesi</item>
         <item quantity="other">%1$d dispositivi · %2$d accesi</item>
     </plurals>
     <plurals name="cr_outside_sensors_set">
         <item quantity="one">%d sensore esterno impostato</item>
+        <item quantity="many">%d sensori esterni impostati</item>
         <item quantity="other">%d sensori esterni impostati</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automatico + %d manuale</item>
+        <item quantity="many">Automatico + %d manuali</item>
         <item quantity="other">Automatico + %d manuali</item>
     </plurals>
     <plurals name="cr_selected_count">
         <item quantity="one">%d selezionato</item>
+        <item quantity="many">%d selezionati</item>
         <item quantity="other">%d selezionati</item>
     </plurals>
     <plurals name="cr_removed_count">
         <item quantity="one">%d rimosso</item>
+        <item quantity="many">%d rimossi</item>
         <item quantity="other">%d rimossi</item>
     </plurals>
 
@@ -314,10 +319,12 @@
 
     <plurals name="cr_widget_option_count">
         <item quantity="one">%d opzione</item>
+        <item quantity="many">%d opzioni</item>
         <item quantity="other">%d opzioni</item>
     </plurals>
     <plurals name="cr_configured_lights">
         <item quantity="one">%d luce configurata</item>
+        <item quantity="many">%d luci configurate</item>
         <item quantity="other">%d luci configurate</item>
     </plurals>
 
@@ -608,6 +615,12 @@
         <item>HKI 7 ora appare su Android Auto. Lo schermo dell\'auto mostra una griglia delle tue azioni rapide con il loro stato attuale e un tocco le esegue. Android Auto disegna i modelli di Google e nasconde tutto ciò che supera un limite impostato mentre l\'auto è in movimento, quindi mostra un breve elenco che curi anziché la dashboard.</item>
         <item>Ora è disponibile un\'app Wear OS. Mostra le tue azioni rapide con lo stato live e le tue stanze sottostanti e comunica direttamente con Home Assistant, quindi continua a funzionare quando il tuo telefono è in un\'altra stanza.</item>
         <item>La configurazione dell\'orologio non richiede nulla. Il tuo telefono gli trasmette l\'indirizzo del server, un token, le tue azioni rapide e le tue stanze, quindi non c\'è alcun accesso sull\'orologio.</item>
+        <item>L\'orologio può anche accedere autonomamente, quando HKI 7 non è al telefono. Sull\'orologio viene digitato solo l\'indirizzo Home Assistant: la pagina di accesso si apre nel browser del tuo telefono, quindi la tua password rimane lì.</item>
+        <item>Le tue azioni rapide sono anche un riquadro dell\'orologio, uno scorrimento dal quadrante senza app da aprire e una complicazione del quadrante che mostra a colpo d\'occhio lo stato del primo.</item>
+        <item>L\'app dell\'orologio segue Home Assistant in diretta mentre lo schermo è acceso, quindi qualcosa acceso sul muro si muove sul tuo polso mentre lo guardi.</item>
+        <item>Un secondo riquadro dell\'orologio regola un termostato dal polso. Scegli quale in Impostazioni, Android Auto e Wear OS.</item>
+        <item>Il tuo orologio può segnalare la propria batteria a Home Assistant, quindi diventa un dispositivo lì e la sua batteria può azionare le automazioni. Spento finché non lo accendi e la batteria è tutto ciò che viene inviato.</item>
+        <item>Il cambio di server Home Assistant sul telefono ora sposta anche l\'orologio.</item>
         <item>Novità: Impostazioni › Sistema operativo Android Auto e Wear. Scegli le poche cose che desideri siano a portata di mano dall\'auto e dal polso, ognuna con il proprio nome, icona e azione di tocco, mostrata o nascosta per superficie. L\'elenco è tuo e non di quello di una dashboard, quindi cambiare dashboard non fa altro.</item>
         <item>I permessi familiari si applicano all\'auto e all\'orologio. Un\'entità limitata non appare mai nel picker, non raggiunge mai l\'orologio e smette di funzionare nell\'auto non appena l\'accesso viene revocato.</item>
         <item>Le impostazioni ti avvisano quando un\'azione rapida non farebbe nulla lontano dalla dashboard. I dispositivi senza un significato univoco con un solo tocco, come una serratura o un pannello di allarme, ti chiedono di scegliere Attiva/disattiva o un\'azione Home Assistant anziché indovinare una direzione mentre stai guidando.</item>

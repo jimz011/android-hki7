@@ -58,7 +58,7 @@ internal fun ServiceSetupCard(widget: HKIHomelabWidget, service: ConnectedServic
     HomelabCardFrame(
         widget = widget, icon = connectedServiceIcon(service), title = title,
         status = message, statusColor = appColors.onMuted,
-        onClick = if (isEditMode) null else ({ openSettings?.invoke(connectedServiceSettingsRoute(service)); Unit }),
+        onClick = if (isEditMode) null else ({ openSettings?.invoke(connectedServiceSettingsRoute(service)) }),
         hero = { square -> MdiIcon(connectedServiceIcon(service), tint = appColors.onMuted, size = if (square) 48.dp else 36.dp) }
     ) {
         HomelabEmptyState(connectedServiceIcon(service), message, Modifier.weight(1f))

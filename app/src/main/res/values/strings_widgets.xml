@@ -144,7 +144,6 @@
     <string name="widgets_todo_subtitle">A shared checklist your family can add to and check off</string>
     <string name="widgets_todo_empty">No items yet</string>
     <string name="widgets_todo_all_done">All done</string>
-    <string name="widgets_todo_remaining">%1$d of %2$d left</string>
     <string name="widgets_todo_remaining_short">%1$d/%2$d</string>
     <string name="widgets_todo_add_placeholder">Add an item…</string>
     <string name="widgets_todo_read_only">You don\'t have permission to edit this list.</string>
@@ -171,9 +170,6 @@
     <string name="widgets_todo_added_by">Added by %1$s</string>
     <string name="widgets_todo_tab_general">General</string>
     <string name="widgets_todo_tab_permissions">Permissions</string>
-    <string name="widgets_todo_list_type">List type</string>
-    <string name="widgets_todo_type_todo">To-do</string>
-    <string name="widgets_todo_type_shopping">Shopping</string>
     <string name="widgets_todo_sort_mode">Sort order</string>
     <string name="widgets_todo_sort_manual">Manual</string>
     <string name="widgets_todo_sort_alphabetical">A–Z</string>
@@ -197,15 +193,12 @@
     <string name="widgets_find_select_devices">Select devices</string>
     <string name="widgets_find_sources_subtitle">Trackers to show on the map</string>
     <string name="widgets_find_gps_help">Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.</string>
-    <string name="widgets_find_my_devices">My devices</string>
     <string name="widgets_find_filter_all">All</string>
     <string name="widgets_find_filter_devices">Devices</string>
     <string name="widgets_find_filter_persons">People</string>
-    <string name="widgets_find_showing_selected">Showing %1$d selected</string>
     <string name="widgets_find_show_all">Show all</string>
     <string name="widgets_find_none_in_filter">Nothing of this kind in this widget</string>
     <string name="widgets_find_refresh">Refresh</string>
-    <string name="widgets_find_summary">%1$d of %2$d home</string>
     <string name="widgets_find_no_devices_selected">No devices selected</string>
     <string name="widgets_find_no_location">None of these devices report a location yet</string>
     <string name="widgets_find_no_gps">No location</string>
@@ -215,7 +208,6 @@
     <string name="cr_widget_find_devices">Find my devices</string>
     <string name="cr_widget_find_devices_description">Map of your phones, tags, and trackers</string>
     <string name="widgets_waste_calendar_range">Calendar range</string>
-    <string name="widgets_waste_calendar_days">%1$d days</string>
     <string name="widgets_waste_calendar_range_help">How far ahead the dialog\'s calendar looks. It is shown as a week grid, rounded out to whole weeks.</string>
     <string name="widgets_waste_no_collection_on">No collection on %1$s</string>
     <string name="widgets_waste_organic">Organic waste</string>

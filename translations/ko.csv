@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","HKI 7의 프로젝트, 기술, 그리고 참여자",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,오픈소스 커뮤니티 코어 및 선택적 프리미엄 자료,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,프리미엄 구매 없이 HKI 7의 성장을 돕는 방법,don't translate HKI 7
-notification_channel_general,,General,일반,
-location_channel_name,,Location sharing,위치 공유,
-location_notification_title,,Home Assistant location,Home Assistant 위치,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Home Assistant와 위치를 공유하는 중,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,알림 연결,
-push_connection_notification_title,,Connected to Home Assistant,Home Assistant에 연결됨,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,알림을 수신하는 중,
 parcel_title,,Parcels,택배,
 parcel_generic_carrier,,Carrier,택배사,
 parcel_incoming,,Incoming,수신,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,배송 완료,
 parcel_outgoing,,Outgoing,발신,
 parcel_letters,,Letters,우편,
 parcel_mail,,Mail,우편함,
-parcel_summary,,%1$d incoming · %2$d outgoing,수신 %1$d · 발신 %2$d,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,수신 %1$d · 발신 %2$d · 우편 %3$d,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,수신 %1$d · 발신 %2$d · 우편 %3$d,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,수신 %1$d · 발신 %2$d · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,배송 조회 기록,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,택배 이동 경로 및 상태 업데이트,
 parcel_choose_carrier_account,,Choose a carrier account,택배사 계정 선택,
-parcel_empty_tab,,No %1$s parcels.,%1$s 택배가 없습니다.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,수신 중인 택배가 없습니다.,
 parcel_no_delivered,,No delivered parcels.,배송 완료된 택배가 없습니다.,
 parcel_no_outgoing,,No outgoing parcels.,발신 중인 택배가 없습니다.,
@@ -117,7 +105,6 @@ security_title,,Security,보안,
 security_subtitle,,Home status and activity,홈 상태 및 활동,
 security_settings,,Security settings,보안 설정,
 security_entities,,Security entities,보안 엔티티,
-security_reimport,,Re-import,다시 가져오기,
 security_group_doors,,Doors,문,
 security_group_doors_subtitle,,Door contacts,문 접점 센서,
 security_group_appliance_doors,,Appliance doors,가전제품 도어,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,차양,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,창문과 테라스 위의 차양,
 security_group_dampers,,Vent dampers,벤트 댐퍼,
 security_group_dampers_subtitle,,Ventilation dampers and vents,환기 댐퍼 및 통풍구,
-security_group_covers,,Covers,커버,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","블라인드, 셔터, 게이트",
 security_group_locks,,Locks,잠금장치,
 security_group_locks_subtitle,,Door and gate locks,문 및 게이트 잠금장치,
 security_group_motion,,Motion,움직임,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,문 열기,
 universal_vacuum_dock,,Dock,도킹,
 universal_start,,Start,시작,
 universal_pause,,Pause,일시 중지,
-universal_stop,,Stop,정지,
 universal_locate,,Locate,위치 찾기,
 universal_room_number,,Room %1$d,방 %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,표시 이름 재정의 (선택),
 core_media_paused_track,,Paused: %1$s,일시 정지됨: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d퍼센트,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,현재 습도,
 core_tank_water_level,,Tank / water level,탱크 / 수위,
 core_pm25,,PM2.5,PM2.5,
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,공기청정기,
 cr_climate_humidifiers,,Humidifiers,가습기,
 cr_temperature_sensors,,Temperature sensors,온도 센서,
 cr_devices_active,,Devices active,활성 기기,
-cr_active_of_total,,%1$d of %2$d active,%2$d개 중 %1$d개 활성,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,활성 검색 없음 · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,검색 접기,
 cr_expand_search,,Expand search,검색 펼치기,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.",이제 HKI 7이(가) Android Auto에 표시됩니다. 자동차 화면에는 현재 상태와 함께 빠른 작업이 그리드로 표시되며 탭하면 실행됩니다. Android Auto는 Google의 자체 템플릿을 그리고 자동차가 움직이는 동안 설정된 한도를 초과하는 모든 항목을 숨기므로 대시보드가 아닌 사용자가 선별한 짧은 목록을 표시합니다.,don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.",이제 Wear OS 앱이 있습니다. 실시간 상태와 아래에 있는 방을 통해 빠른 작업을 보여주고 Home Assistant과 직접 대화하므로 전화기가 다른 방에 있어도 계속 작동합니다.,don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","시계를 설정하는 데는 아무것도 필요하지 않습니다. 휴대폰은 서버 주소, 토큰, 빠른 작업 및 방을 전달하므로 시계에 로그인할 필요가 전혀 없습니다.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","새로운 기능: 설정 › Android Auto 및 Wear OS. 자동차와 손목에서 원하는 몇 가지 항목을 선택하세요. 각각 고유한 이름, 아이콘, 탭 동작이 표면별로 표시되거나 숨겨집니다. 목록은 대시보드의 목록이 아니라 사용자의 것이므로 대시보드를 전환하면 목록은 그대로 유지됩니다.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","자동차와 시계에는 가족 권한이 적용됩니다. 제한된 개체는 선택기에 절대 나타나지 않고, 시계에 도달하지도 않으며, 접근이 취소되자마자 차량 내 작동을 멈춥니다.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.",대시보드에서 빠른 작업을 수행해도 아무 작업도 수행되지 않는 경우 설정에서 경고를 표시합니다. 자물쇠나 알람 패널과 같이 명확한 원터치 의미가 없는 장치는 운전 중에 방향을 추측하는 대신 토글 또는 Home Assistant 작업을 선택하도록 요청합니다.,don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.",HKI 7이(가) 통화 중이 아닐 때 시계가 자체적으로 로그인할 수도 있습니다. 시계에는 Home Assistant 주소만 입력됩니다. 로그인 페이지는 휴대폰의 브라우저에서 열리므로 비밀번호는 그대로 유지됩니다.,"don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","빠른 작업은 시계 타일, 열 수 있는 앱 없이 시계 모드에서 한 번 스와이프하는 기능, 첫 번째 상태를 한눈에 보여주는 시계 모드 정보 표시 기능이기도 합니다.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.",시계 앱은 화면이 켜져 있는 동안 Home Assistant을(를) 실시간으로 따라가기 때문에 벽에 스위치가 달린 무언가가 보고 있는 동안 손목 위에서 움직입니다.,don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","두 번째 시계 타일은 손목에서 하나의 온도 조절 장치를 조정합니다. 설정, Android Auto, Wear OS에서 어느 것을 선택하세요.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","시계는 자체 배터리를 Home Assistant에 보고할 수 있으므로 시계는 그곳에서 장치가 되고 배터리는 자동화를 구동할 수 있습니다. 켤 때까지 끄고, 배터리만 보내면 됩니다.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,이제 휴대폰에서 Home Assistant 서버를 전환하면 시계도 함께 이동됩니다.,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","새로운 기능: 설정 › Android Auto 및 Wear OS. 자동차와 손목에서 원하는 몇 가지 항목을 선택하세요. 각각 고유한 이름, 아이콘, 탭 동작이 표면별로 표시되거나 숨겨집니다. 목록은 대시보드의 목록이 아니라 사용자의 것이므로 대시보드를 전환하면 목록은 그대로 유지됩니다.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","자동차와 시계에는 가족 권한이 적용됩니다. 제한된 개체는 선택기에 절대 나타나지 않고, 시계에 도달하지도 않으며, 접근이 취소되자마자 차량 내 작동을 멈춥니다.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",대시보드에서 빠른 작업을 수행해도 아무 작업도 수행되지 않는 경우 설정에서 경고를 표시합니다. 자물쇠나 알람 패널과 같이 명확한 원터치 의미가 없는 장치는 운전 중에 방향을 추측하는 대신 토글 또는 Home Assistant 작업을 선택하도록 요청합니다.,don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7은 이제 REST, WebSocket 및 푸시 연결을 시작하기 전에 저장된 Home Assistant 세션을 확인합니다. 거부된 자격 증명은 Home Assistant의 IP 금지를 트리거하기에 충분한 동시 인증 실패를 생성하는 대신 조정된 방식으로 한 번 새로 고쳐지거나 로그인으로 돌아갑니다.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.",403 Forbidden 응답은 이제 저장된 로그인을 삭제하지 않고 연결 및 원격 측정 재시도를 일시 중지하고 JSON 오류를 표시하는 대신 Home Assistant의 IP 금지 또는 역방향 프록시 설정을 가리킵니다.,don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,이제 긴 인사말과 페이지 제목이 한 줄에 유지되면서 사람과 상태 표시기 옆의 공간으로 축소됩니다. 이렇게 하면 좁은 화면에서 마지막 문자가 두 번째 행에 배치되는 문제가 해결됩니다.,
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.","에너지 세부 화면(태양광, 전기, 가스, 수도, 지역난방, 배터리)에서 카드가 제목 없이 서로 붙어 표시되던 문제를 수정했습니다. ‘생산’, ‘예보’, ‘인버터’ 등의 제목이 아래 카드 뒤에 가려져 있었습니다. 이제 카드가 제목과 평소의 간격을 유지합니다。",
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*","자녀 보호 기능이 저장되지 않던 문제를 수정했습니다. 오래된 HKI 7 Cloud 구성 요소는 표시 및 숨김 목록을 거부하여 이전에는 정책 전체가 실패했습니다. 이제 권한은 그대로 저장되고 구성 요소를 업데이트해야 한다는 메시지가 표시됩니다. 이 목록은 전체 검색 같은 엔티티 목록만 필터링하며, 가족 대시보드의 버튼은 해당 사용자에게 명시적으로 숨기지 않는 한 계속 표시됩니다.*",don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,* HKI 7 Cloud Component 통합이 필요합니다.,don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.","방, 공조, 보안, 에너지 및 배터리 대시보드가 이제 태블릿과 폴더블 화면을 더 효율적으로 활용합니다. 큰 카드는 홈 화면과 개별 방처럼 1~3열 레이아웃을 사용하고, 작은 타일은 비좁아지지 않도록 자동으로 맞춰집니다. 넓은 화면에서는 공조, 보안 및 에너지 카드가 높이를 고려한 메이슨리 레이아웃을 사용하여 짧은 카드 아래의 큰 빈 공간을 없앱니다.",
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.","방, 공조, 보안, 에너지 및 배터리 대시보드가 이제 태블릿과 폴더블 화면을 더 효율적으로 활용합니다. 큰 카드는 홈 화면과 개별 방처럼 1~3열 레이아웃을 사용하고, 작은 타일은 비좁아지지 않도록 자동으로 맞춰집니다. 넓은 화면에서는 공조, 보안 및 에너지 카드가 높이를 고려한 메이슨리 레이아웃을 사용하여 짧은 카드 아래의 큰 빈 공간을 없앱니다.",
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,엔터티 버튼과 헤더/상태 배지의 상태 색상 아이콘은 의미 있는 색조를 유지하면서 현재 테마와 겹쳐 보일 때 자동으로 더 밝거나 어둡게 조정됩니다.,
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*","초기 설정에서 가족 대시보드를 선택하면 해당 설치가 이제 대시보드를 구독합니다. 소유자가 저장 또는 완료를 누르면 변경 사항이 게시되고, 활성 클라이언트는 즉시 새로 고쳐지며 오프라인 클라이언트는 다시 열 때 동기화됩니다. 관리자가 아닌 구독자는 앱을 완전히 초기화하기 전까지 대시보드를 만들거나 복제할 수 없습니다.*",
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*","초기 설정의 대시보드 구성 화면에서 이제 로컬, Google Drive 또는 Home Assistant 백업을 복원할 수 있습니다. 새 Google Drive 및 Home Assistant 백업은 앱 버전과 생성 날짜가 포함된 일관되고 알아보기 쉬운 이름을 사용합니다.*","don't translate Home Assistant, Google Drive"
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,연결됨,
 tidyshop_status_error,,The last sync did not go through.,마지막 동기화가 완료되지 않았습니다.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,마지막 동기화가 진행되지 않았습니다: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,이 장치는 가족 서버에서 제거되었습니다.,
-tidyshop_lists_found,,%1$d lists,%1$d 목록,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,새로고침,
 tidyshop_lists_title,,Lists,기울기,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",이 장치가 도달할 수 있는 대상 및 각 장치로 수행할 수 있는 작업,
@@ -982,7 +963,6 @@ core_last_seen_days,one,Last seen %1$d day ago,,needs translation; app fills in 
 core_last_seen_days,other,Last seen %1$d days ago,%1$d일 전에 마지막으로 확인되었습니다.,app fills in %1$d — keep them
 core_last_seen_weeks,one,Last seen %1$d week ago,,needs translation; app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,마지막으로 확인된 날짜: %1$d주 전,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),고급 축약 블록 1개(변경되지 않음),
 dlg_24_hour_format,,24-Hour Format,24시간 형식,
 dlg_action_count,,%1$s action,작업 %1$s개,app fills in %1$s — keep them
 dlg_action,,Action,작업,
@@ -999,9 +979,7 @@ dlg_add_button,,Add button,버튼 추가,
 dlg_add_custom_buttons,,Add Custom Buttons,사용자 지정 버튼 추가,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,한 줄을 채우려면 %1$s개를 더 추가하세요.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,%1$s에 추가,app fills in %1$s — keep them
-dlg_advanced,,Advanced,고급,
 dlg_advanced_action_data_json,,Advanced action data (JSON),고급 작업 데이터(JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),고급 축약 블록 %1$s개(변경되지 않음),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,경보 엔티티,
 dlg_alarm_pending,,Alarm pending,경보 대기 중,
 dlg_alignment,,Alignment,정렬,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,설정 취소,
 dlg_change,,Change,변경,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,배지 바가 분할될 때의 방향 선택,
 dlg_choose_a_state,,Choose a state,상태 선택,
-dlg_condition,,Condition,상태,
 dlg_condition_is,,Is,~이다,
 dlg_condition_is_not,,Is not,아니다,
 dlg_condition_state,,State,상태,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,표시,
 dlg_choose_person,,Choose person,사용자 선택,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,로그인한 Home Assistant 사용자와 일치시킵니다. 이 규칙은 공유 대시보드에 함께 전달됩니다.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,사용자별 표시에는 HKI 7 Cloud 구성 요소가 필요합니다. 여기에서 Home Assistant 사용자를 선택하려면 설치하세요.,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,성냥,
-dlg_vis_match_all,,All rules,모든 규칙,
-dlg_vis_match_any,,Any rule,모든 규칙,
 dlg_vis_or,,OR,또는,
 dlg_vis_time_schedule,,Time schedule,시간표,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,시각적 Home Assistant 블록 선택,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,냉난방 요약,
 dlg_close,,Close,닫기,
 dlg_confirm,,Confirm,확인,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,이 프로필에서 조명 %1$s개%2$s를 제어합니다.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,카운트다운 타이머,
 dlg_create_a_flow,,Create a flow,흐름 만들기,
 dlg_current,,Current %1$s%%,현재 %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,사용자 지정 버튼,
 dlg_custom_value,,Custom %1$s,사용자 지정 %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,사용자 지정 이름,
 dlg_custom_seconds,,Custom seconds,사용자 지정 초,
-dlg_custom_state,,Custom state...,사용자 지정 상태...,
+dlg_custom_state,,Custom state…,사용자 지정 상태…,
 dlg_date,,Date,날짜,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s일%2$s ~ %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,자동화를 삭제할까요?,
 dlg_delete,,Delete,삭제,
 dlg_description,,Description,설명,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,앞으로,
 dlg_from,,From %1$s,%1$s부터,app fills in %1$s — keep them
 dlg_from_state,,From state,이전 상태,
 dlg_full_day_name,,Full Day Name,요일 전체 이름,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,그룹 조명 %1$s개%2$s가 수동 제어를 위해 일시 중지되었습니다.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,헤더 모양,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),헤더 사용자 지정 색상(#RRGGBB),
 dlg_header_pill,,Header pill,헤더 필,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",편집되지 않은 방만 가져오거나 전체를 다시 빌드합니다. 다시 빌드하면 처음부터 가져오기 전에 편집된 모든 방과 층이 제거됩니다.,
 dlg_import_unedited,,Import unedited,편집되지 않은 항목 가져오기,
 dlg_interactions,,Interactions,상호작용,
-dlg_is,, is, 상태,keep the space at the start/end
-dlg_items,,%1$s items,%1$s개 항목,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,마지막 실행 %1$s,app fills in %1$s — keep them
 dlg_left,,Left,왼쪽,
 dlg_left_side_overflows_right,,Left side overflows right,왼쪽이 오른쪽으로 넘침,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,방 냉난방,
 dlg_room_name,,Room name,방 이름,
 dlg_run_mode,,Run mode,실행 모드,
 dlg_running_state_entity,,Running-state entity,실행 상태 엔티티,
-dlg_s_are,,s are,개가 있습니다,
 dlg_save,,Save,저장,
 dlg_save_in_home_assistant,,Save in Home Assistant,Home Assistant에 저장,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,네이티브 자동화에 직접 저장됨,
-dlg_scheduled,,Scheduled,예약됨,
 dlg_search_actions,,Search actions,작업 검색,
 dlg_search_automations,,Search automations,자동화 검색,
 dlg_season,,Season,계절,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,물: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,물,
 dlg_weather_details,,Weather details,날씨 세부 정보,
 dlg_weather_entities,,Weather entities,날씨 엔티티,
-dlg_when,,When,시기,
 dlg_when_and_if_then,,When · And if · Then,시점 · 조건 · 실행,
 dlg_widget_width,,Widget width,위젯 너비,
 dlg_wind,,Wind,바람,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,라이브 소스 타일,
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,전기 총량 및 사용량,
 energy_extra_card_home_battery,,Home battery,가정용 배터리,
 energy_extra_card_gas_usage,,Gas usage,가스 사용량,
-energy_extra_card_city_heating_usage,,City-heating usage,도시난방 사용량,
 energy_extra_card_water_usage,,Water usage,물 사용량,
 energy_extra_card_device_energy_bars,,Device energy bars,장치 에너지 바,
 energy_extra_select_energy_cards,,Select energy cards,에너지 카드 선택,
@@ -1581,7 +1546,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,추적 중인 이벤트가 없습니다.,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,설정 > 가족 공유 > 이벤트에서 여기에 표시할 엔터티를 선택하세요.,
 events_not_configured_member,,Your family admin decides which entities appear here.,가족 관리자가 여기에 표시할 엔터티를 결정합니다.,
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,이벤트 타임라인에는 HKI 7 Cloud %1$s이 필요합니다.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,엔터티 선택,
 events_no_matches,,No matching events,일치하는 이벤트가 없습니다.,
 events_loading,,Loading events…,이벤트 로드 중…,
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,연주를 시작했다,
 event_verb_paused,,was paused,일시중지되었습니다,
 event_verb_stopped,,stopped,중지됨,
 event_verb_generic,,changed to %1$s,%1$s로 변경됨,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),고급 축약 블록 1개(변경되지 않음),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%), · %%.1f kWh 자가 사용 (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f / %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24시간 형식,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.",Home Assistant를 위한 빠르고 자동 생성되는 대시보드\n서버에 연결해 보세요.,don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.",Home Assistant를 위한 현대적인 터치 우선 Android 대시보드 겸 컴패니언 앱입니다.,don't translate Home Assistant
 ui_about_6b21fb7,,About,정보,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,오터치 방지,
 ui_account_85dfa32,,Account,계정,
-ui_action_49924bc,,%1$s action,작업 %1$s개,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,작업,
-ui_action_data_e5a7704,,Action data,작업 데이터,
-ui_action_data_object_8850c05,,Action data object,작업 데이터 객체,
-ui_action_details_d623b1c,,Action details,작업 세부 정보,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s 활성,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s 활성,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,활성,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • 활성,app fills in %1$s — kee
 ui_active_connection_54db7a1,,Active connection,활성 연결,
 ui_activity_81c0d91,,Activity,활동,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,활동 표시 및 접기,
-ui_adapt_now_c30eb08,,Adapt now,지금 적용,
 ui_adaptive_lighting_7587880,,Adaptive lighting,적응형 조명,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Adaptive Lighting,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Adaptive Lighting를 사용할 수 없습니다,
 ui_add_016df71,,Add (%1$s),추가 (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,이 대화상자의 탐색 바에 엔티티 버튼 4~10개를 추가하세요.,
 ui_add_61cc55a,,Add,추가,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,이 스택의 각 차트를 추가하고 편집하세요,
-ui_add_at_least_one_step_3620909,,Add at least one step,최소 하나 이상의 단계를 추가하세요,
-ui_add_button_3d7db43,,Add button,버튼 추가,
 ui_add_camera_cf03528,,Add Camera,카메라 추가,
 ui_add_carrier_device_7945283,,Add carrier device,택배사 기기 추가,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","현재 네트워크 ""%1$s"" 추가",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,사용자 지정 버튼 추가,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,사용자 지정 카메라 URL 추가,
 ui_add_entities_333152e,,Add entities,엔티티 추가,
 ui_add_entity_f99dc1d,,Add entity,엔티티 추가,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Home Assistant 추가,don't tr
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Home Assistant 인스턴스 추가,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,개별 수도 계량기를 추가하여 사용량을 비교하세요.,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,한 줄을 채우려면 %1$s개를 더 추가하세요.,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,집중 카드 하나 추가,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,엔티티 추가 또는 편집,
 ui_add_parcel_82c0bf8,,Add parcel,택배 추가,
 ui_add_parcel_bde8afb,,Add Parcel,택배 추가,
 ui_add_room_5a95991,,Add Room,방 추가,
 ui_add_sensors_d6df16f,,Add sensors,센서 추가,
-ui_add_to_cd52e85,,Add to %1$s,%1$s에 추가,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,위젯 추가,
 ui_add_widget_dd4416e,,Add widget,위젯 추가,
 ui_adding_ffb2e62,,Adding…,추가하는 중…,
 ui_admin_b38222e,,%1$s (admin),%1$s (관리자),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Home Assistant 서버에 대한 관리 제어,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,고급,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),고급 작업 데이터(JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),고급 축약 블록 %1$s개(변경되지 않음),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,외관 변경만,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,택배사 통합,
 ui_agree_ee68d34,,Agree,동의,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,공기청정기,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.",공기청정기는 Home Assistant에서 팬 엔티티이므로 자동으로 감지할 수 없습니다. 여기서 직접 선택하세요.,don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,경보,
-ui_alarm_entities_b462ba5,,Alarm entities,경보 엔티티,
 ui_alarm_pending_e2c04aa,,Alarm pending,경보 대기 중,
 ui_alarm_triggered_641ff6f,,Alarm triggered,경보 작동됨,
 ui_alarm_unavailable_867909b,,Alarm unavailable,경보 사용 불가,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Android 위�
 ui_animated_icons_aa39cfe,,Animated icons,애니메이션 아이콘,
 ui_animation_62afd21,,Animation,애니메이션,
 ui_announced_letter_3a7ac05,,Announced letter,발송 예고 우편,
-ui_any_state_c7274cb,,Any state,모든 상태,
 ui_appearance_41def7a,,Appearance,모양,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","모든 대시보드 버튼, 위젯, 스택, 방, 카드에 적용됩니다.",
-ui_apply_cfea419,,Apply,적용,
 ui_archived_eddc813,,Archived,보관됨,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,배터리 구성을 지우시겠습니까?,
 ui_armed_32caa31,,Armed,경계 중,
 ui_armed_away_6834abf,,Armed away,외출 모드 설정됨,
 ui_armed_home_c8d0b44,,Armed home,재실 모드 설정됨,
 ui_armed_night_80659bd,,Armed night,야간 모드 설정됨,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,%1$s초 후 경계 설정,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,가로세로 비율,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,모든 스트림에 사용되는 화면 비율,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,천문 · 탭 또는 스와이프,
 ui_at_target_6a8dbb5,,At target,목표 도달,
 ui_auto_c614ba7,,Auto,자동,
 ui_auto_dashboard_c7a509a,,Auto dashboard,자동 대시보드,
 ui_auto_discovered_e0643da,,Auto-discovered,자동 발견됨,
-ui_auto_generate_0f86c24,,Auto Generate,자동 생성,
 ui_auto_generate_1502534,,Auto generate,자동 생성,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.","자동 생성은 일회성 시작점입니다. 홈 페이지는 어느 모드에서든 비어 있는 상태로 시작하며, 나중에 각 화면에서 Home Assistant 데이터를 다시 가져올 수 있습니다.",don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,자동 + 수동 %1$s개,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,자동 / 없음,
-ui_auto_scan_150eb4b,,Auto-scan,자동 스캔,
 ui_auto_unavailable_33737ba,,Auto / unavailable,자동 / 사용 불가,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,자동 클라우드 백업,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,자동 구성: 배터리 클래스 백분율 센서만 포함됩니다.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,자동 로컬 클라우드 백업,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,자동 페이징 및 전환 스타일,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).",매일 대시보드와 모양 설정을 자신의 Home Assistant에 자동으로 백업하여 언제든지 복원할 수 있게 합니다. HKI 7 Cloud 사용자 지정 컴포넌트가 필요합니다 (HACS로 설치).,"don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,자동화,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n",앱이 닫혀 있거나 사용 중이 아니어도 자동화가 동작합니다.\n\n,\n = line break
 ui_autoplay_95619b5,,Autoplay,자동 재생,
 ui_average_93a8018,,average,평균,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,백그라운드 위치,
 ui_background_notifications_563a463,,Background notifications,백그라운드 알림,
 ui_background_usage_fd8ed73,,Background Usage,백그라운드 사용,
 ui_backing_up_f600558,,Backing up…,백업하는 중…,
-ui_backspace_88d130a,,Backspace,백스페이스,
 ui_backup_and_restore_a593246,,Backup and Restore,백업 및 복원,
 ui_backup_dd96994,,Backup,백업,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","백업에는 대시보드, 모양, 화면 보호기, 카메라 팝업 및 장치-카메라 구성이 포함됩니다. 연결 세부정보, 앱 권한, 위치 상태, 알림 기록은 포함되지 않습니다.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,배지 바 레이아웃,
 ui_bars_ad5fb3b,,Bars,막대,
-ui_batt_679d0aa,,Batt,배터리,
 ui_batteries_0970f9d,,Batteries,배터리,
 ui_battery_4a9be04,,Battery,배터리,
-ui_battery_74dff99,,Battery: %1$s,배터리: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,battery-attention,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Battery+ / 배터리 메모만,
-ui_battery_energy_25638f8,,battery-energy,battery-energy,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,배터리 엔티티 %1$s개 표시됨,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,battery-fill,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,배터리 상태,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,BATTERY+ 상태,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,배터리 수준이 양호합니다,
 ui_battery_levels_7c61b65,,Battery Levels,배터리 수준,
 ui_battery_optimization_7676ca5,,Battery Optimization,배터리 최적화,
-ui_battery_orbit_9aa5d8c,,battery-orbit,battery-orbit,
 ui_battery_rules_be75b3c,,Battery rules,배터리 규칙,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),배터리 센서 (선택),
 ui_behavior_70cb647,,Behavior,동작,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,카메라,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,카메라 화면 비율,
 ui_camera_display_20a9c82,,Camera display,카메라 표시,
 ui_camera_feed_cc1f19e,,Camera Feed,카메라 피드,
-ui_camera_page_6b1987b,,camera_page,camera_page,
 ui_camera_stack_645ea0f,,Camera Stack,카메라 스택,
 ui_camera_url_0eebe87,,Camera URL,카메라 URL,
 ui_cameras_d3daff3,,Cameras,카메라,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,서버에 연결할 수 없습니다,
 ui_cancel_77dfd21,,Cancel,취소,
-ui_cancel_arming_5d383c8,,Cancel arming,설정 취소,
 ui_card_4d4ce73,,Card,카드,
 ui_card_data_4a42176,,Card & data,카드 및 데이터,
 ui_card_entities_e548a55,,Card & entities,카드 및 엔티티,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,공
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,HKI 7 Cloud 컴포넌트 확인 중…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,선택,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,다른 서버 선택,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,배지 바가 분할될 때의 방향 선택,
-ui_choose_a_state_7ab7191,,Choose a state,상태 선택,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,시각적 Home Assistant 블록 선택,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,작업 선택,
-ui_choose_an_action_e82323b,,Choose an action,작업 선택,
-ui_choose_an_entity_00fd1cc,,Choose an entity,엔티티 선택,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,먼저 엔티티를 선택하세요,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,확장형 또는 축소형 대시보드 헤더를 선택하세요,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,아바타 이미지 선택,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,전체 헤더와 축소형 탐색 바 중에서 선택하세요,
-ui_choose_entity_31b0424,,Choose entity,엔티티 선택,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,이 휴대전화 또는 태블릿이 Home Assistant에 표시되는 방식을 선택하세요,don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,아이콘 선택,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,포함할 카드 및 공유 엔티티 재정의 선택,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,구성원 엔티티 선택
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,공조 화면과 선택적 엔티티 재정의를 선택하세요,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,에너지 화면을 선택하고 필요하면 엔티티를 재정의하세요,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,엔티티와 카드 콘텐츠를 선택하세요,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,이 방의 실시간 표시기를 구동하는 Home Assistant 엔티티를 선택하세요. 표시기는 활성 상태일 때만 나타납니다.,don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,HKI 7에 표시할 Home Assistant를 선택하세요,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,플레이어와 대시보드 레이블을 선택하세요,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,이 조명의 프로필 선택,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,함께 표시할 센서를 선택하세요,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,배터리 부족으로 간주하는 시점과 소스를 선택하세요,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","탭, 더블 탭, 길게 누르기가 수행할 동작을 선택하세요",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,이 작업이 제어할 대상 선택,
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,이 배지가 요약할 내용 선택,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,이 헤더 필이 표시할 내용 선택,
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,대시보드 구성을 복원할 위치를 선택하세요.,
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,이 구성원을 홈 헤더에 표시할지 선택하세요,
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,이 위젯이 제어할 수 있는 프로필을 선택하세요,
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,선택 지우기,
 ui_climate_4857860,,Climate,공조,
 ui_climate_cards_f4996fd,,Climate Cards,공조 카드,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,공조 기기는 자동으로 감지됩니다. 누락된 경우 여기에 추가 엔티티를 등록하세요.,
-ui_climate_dialog_control_add9f2b,,Climate dialog control,냉난방 대화상자 제어,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,냉난방 소스가 우선 적용되며 해당 current_temperature 및 current_humidity 값을 사용합니다. ,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,공조 스택 카드,
-ui_climate_summary_4686577,,Climate summary,냉난방 요약,
 ui_climatedooropen_026f1c8,,climateDoorOpen,climateDoorOpen,
 ui_climatehouse_9c0637a,,climateHouse,climateHouse,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,climateWindowOpen,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,열,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,같은 택배사의 여러 계정을 하나의 탭과 택배 목록으로 통합합니다.,
 ui_comfortpulse_100b63b,,comfortPulse,comfortPulse,
 ui_community_source_716abd9,,Community source,커뮤니티 소스,
-ui_compact_1df39aa,,Compact,축소형,
 ui_compact_header_50275e8,,Compact header,축소형 헤더,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","축소형 모드에서는 왼쪽 헤더 필, 구성원, 부제목/상태 정보, 방 카운터가 숨겨집니다. 축소형 바를 아래로 스와이프하면 검색, 플로우, 편집, 설정을 열 수 있습니다.",
 ui_compact_tile_height_78b57a3,,Compact tile height,축소형 타일 높이,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,구성된 조명 %1$s개%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,확인,
 ui_connect_b65463c,,Connect,연결,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,Home Assistant Cloud를 통해 연결됨,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,외부 Home Assistant 주소를 통해 연결됨,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,제어,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,계정이 탭과 목록으로 표시되는 방식을 제어하세요,
 ui_control_layout_4c3b047,,Control layout,제어 레이아웃,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,대화상자에서 사용하는 제어 및 기록 센서,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,이 프로필에서 조명 %1$s개%2$s를 제어합니다.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,냉방,
 ui_copy_af74f7c,,Copy,복사,
 ui_copy_dashboard_2ea354e,,Copy dashboard,대시보드 복사,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,%1$s에 연결할 수 없습니�
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Home Assistant 서버에 연결할 수 없습니다.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,카운트다운 타이머,
 ui_create_6e157c5,,Create,만들기,
-ui_create_a_flow_11b4415,,Create a flow,흐름 만들기,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,"별도의 대시보드를 만듭니다. 자동 생성은 한 번 가져온 뒤 편집 가능해지며, 비어 있는 상태로 시작하면 구성원만 사용할 수 있습니다.",
 ui_create_custom_page_d1f53e7,,Create custom page,사용자 지정 페이지 만들기,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Jimz011 제작 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Jimz011 제작 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","AI 지원 개발 도구의 도움을 받아 Jimz011이 제작했습니다. 제품 방향, 디자인 선택, 테스트, 출시된 앱에 대한 책임은 프로젝트 제작자에게 있습니다.",
 ui_created_openly_1cc16d4,,Created openly,공개적으로 제작됨,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","모든 방, 위젯, 페이지 설정을 포함하여 ""%1$s""의 전체 복제본을 만듭니다. 복사본은 전환 없이 대시보드 목록에 추가됩니다.",app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,위험 — 곧 교�
 ui_current_4fc0e2b,,Current,현재,
 ui_current_88a0a02,,%1$s° current,현재 %1$s°,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,현재 충전량,
-ui_current_e4ef83d,,Current %1$s%%,현재 %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,현재 날씨,
 ui_currently_loaded_69ef6fb,,Currently loaded,현재 로드됨,
 ui_custom_081ae3f,,Custom,사용자 지정,
-ui_custom_buttons_c580449,,Custom buttons,사용자 지정 버튼,
 ui_custom_camera_ada9096,,Custom Camera,사용자 지정 카메라,
 ui_custom_camera_url_8191b15,,Custom camera URL,사용자 지정 카메라 URL,
-ui_custom_ed17691,,Custom %1$s,사용자 지정 %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,사용자 지정 엔티티,
-ui_custom_name_6af17c2,,Custom name,사용자 지정 이름,
 ui_custom_order_a7a5984,,Custom order,사용자 지정 순서,
-ui_custom_seconds_7467e28,,Custom seconds,사용자 지정 초,
-ui_custom_state_378153b,,Custom state...,사용자 지정 상태...,
 ui_custom_url_9c155e9,,Custom URL,사용자 지정 URL,
 ui_customize_device_energy_b754bb5,,Customize device energy,기기 에너지 사용자 지정,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,상위 소비 기기 사용자 지정,
 ui_customize_water_devices_81ce5f6,,Customize water devices,수도 기기 사용자 지정,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s일, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,매일 백업이 활성화되어 있습니다,
 ui_dashboard_d87f47b,,Dashboard,대시보드,
 ui_dashboard_header_36d8656,,Dashboard header,대시보드 헤더,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","대시보드, 시각적 스타일, 일상적인 탐색",
 ui_data_series_e5977fb,,Data series,데이터 계열,
 ui_data_sources_dadd6ac,,Data sources,데이터 소스,
-ui_date_eb9a4bc,,Date,날짜,
-ui_datetime_f1e5baf,,DateTime,날짜/시간,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s일%2$s ~ %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,감소,
 ui_default_808d7dc,,Default,기본값,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,유형별 기본 효과,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,기본 날씨 엔티�
 ui_defrosting_c3b2817,,Defrosting,서리 제거 중,
 ui_delete_0c6013a,,"Delete ""%1$s""?","""%1$s""을(를) 삭제할까요?",app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,%1$s을(를) 삭제할까요?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,자동화를 삭제할까요?,
 ui_delete_f6fdbe4,,Delete,삭제,
 ui_delete_floor_07c4a91,,Delete floor,층 삭제,
 ui_delivered_eea956c,,Delivered,배송 완료,
 ui_demo_mode_a85b728,,Demo mode,데모 모드,
-ui_description_55f8ebc,,Description,설명,
 ui_details_dc3decb,,Details,세부 정보,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,감지된 탄소 강도,
-ui_device_8c01559,,Device: %1$s,기기: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,기기,
 ui_device_details_39c277d,,Device details,기기 세부 정보,
 ui_device_details_eb36018,,DEVICE DETAILS,기기 세부 정보,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,기기 에너지,
 ui_device_helpers_6a8b199,,Device & helpers,기기 및 헬퍼,
 ui_device_name_79d7a15,,Device name,기기 이름,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,기기 추적기 및 지오코딩된 위치,
-ui_devices_728190e,,devices,기기,
 ui_devices_df485c8,,Devices,기기,
 ui_dialog_control_63e18cf,,Dialog control,대화상자 제어,
-ui_direction_5a47d4d,,Direction —,방향 —,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,배터리 최적화 해제,
 ui_disarmed_aaa4d9e,,Disarmed,해제됨,
 ui_discovered_acbb9e0,,Discovered,발견됨,
 ui_dismiss_70afe9e,,Dismiss,닫기,
-ui_display_574ff9b,,Display,표시,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","표시, 연결된 엔티티, 대화상자 레이아웃",
-ui_display_mode_627bc30,,Display mode,표시 모드,
-ui_display_order_5f1293a,,Display order,표시 순서,
 ui_done_e9b450d,,Done,완료,
 ui_door_locked_4b46012,,Door\nLocked,문\n잠김,\n = line break
 ui_door_open_74899a4,,Door\nOpen,문\n열림,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),문 센서 (열리면 잠금장치 카드가 빨간색으로 표시됨),
-ui_door_sensors_a7bb309,,Door sensors,문 센서,
 ui_double_tap_a268e89,,Double tap,두 번 탭,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,버튼 전체를 가로로 드래그,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,드래그하여 순서를 바꾸세요. 눈 버튼을 사용해 항목을 숨기거나 표시 시점을 예약할 수 있습니다.,
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,드래그하여 에너지 화면에서 집 아래에 표시될 카드 순서를 지정하세요.,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,드래그하여 공조 화면에 표시될 온도조절기 및 에어컨 순서를 지정하세요.,
 ui_drying_7ea61a9,,Drying,건조 중,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,각 그룹은 이 페이지의 한 부분을 제어합니다,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","각 홈은 자체 로그인, 대시보드, 알림 연결, 위치 등록 정보를 유지합니다",
 ui_edit_5301648,,Edit,편집,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,전체 전력,
 ui_elevation_a514da1,,Elevation,고도각,
 ui_empty_3159fe4,,Empty,비어 있음,
 ui_empty_bin_0cbe2d7,,Empty bin,쓰레기통 비우기,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,빈 통: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),쓰레기통 비우기 (선택적 대체),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,비어 있는 iFrame — 편집 모드에서 설정을 열고 웹 주소를 입력하세요.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,비어 있는 마크다운 위젯 — 편집 모드에서 설정을 열어 내용을 작성하세요.,
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,에너지,
 ui_energy_cards_c84abda,,Energy Cards,에너지 카드,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Home Assistant 에너지 대시보드에서 가져온 에너지 카운터입니다.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,에너지 스택 카드,
-ui_energyscene_374cbbb,,energyScene,energyScene,
 ui_enter_a_pin_4e6a960,,Enter a PIN,PIN 입력,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,유효한 JSON 객체를 입력하세요,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,주소를 직접 입력,
-ui_enter_code_ab45ae5,,Enter code,코드 입력,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","HTTP URL, 상대 경로 또는 WebRTC ID 입력 (예: poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","HTTP URL, 상대 경로 또는 WebRTC 경로 입력 (예: url: poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,Home Assistant가 YAML에 표시하는 것과 동일한 데이터 객체를 입력하세요. 값이 정확한 형식을 유지하도록 여기서는 JSON을 사용합니다.,don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,엔티티 · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),엔티티(%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,엔티티,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","엔티티, 모양, 상호작용",
 ui_entities_f7638a2,,Entities,엔티티,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,활동 또는 안전 상태를 나타내는 엔티티,
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","기기가 켜져 있는 동안 엔티티 아이콘이 부드럽게 빛나거나, 회전하거나, 맥동합니다. 활성 상태인 기기만 애니메이션됩니다.",
 ui_entity_integrations_852a3e0,,Entity integrations,엔티티 통합,
-ui_entity_name_9543eb8,,Entity name,엔티티 이름,
 ui_entity_picture_0569c68,,Entity picture,엔티티 사진,
 ui_entity_unavailable_3974ddb,,Entity unavailable,엔티티 사용 불가,
-ui_event_ad8919a,,Event,이벤트,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required","모든 기여가 도움이 되며, 결제는 절대 필수가 아닙니다",
 ui_everyday_navigation_e2f1711,,Everyday navigation,일상적인 탐색,
 ui_everyone_c756f6a,,Everyone,모두,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Home Assistant가 보고하는 정확한 텍스트 또는 숫자,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com 또는 https://…,
 ui_existing_camera_5fb3653,,Existing Camera,기존 카메라,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,데모 모드 종료,
-ui_exit_full_screen_3d9afda,,Exit full screen,전체 화면 종료,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.",종료하면 샘플 홈이 제거되고 실제 Home Assistant 서버에 연결할 수 있는 시작 화면으로 돌아갑니다.,don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,예상 배송,
 ui_expected_today_4af5600,,Expected today,오늘 도착 예정,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,외부 URL 또는 Nabu Casa URL,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,가족 공유,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,가족 공유 설정은 Home Assistant 관리자가 제어합니다. 아래에서 공유받은 대시보드를 사용할 수 있습니다.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,선풍기,
 ui_fan_modes_fbaa3df,,Fan & modes,팬 및 모드,
 ui_fans_73d38db,,Fans,선풍기,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,Home Assistant에서 공조 엔티티를 다시 가져옵니다.,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,펌웨어 %1$s,app fills in %1$s — keep the
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,HKI 7을 사용하는 데 필요한 것은 다섯 가지 간단한 제스처뿐입니다.,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,고정 탭,
 ui_floor_7db82f7,,Floor,층,
-ui_floor_assignment_288a740,,Floor assignment,층 할당,
 ui_floor_name_e9d98d6,,Floor name,층 이름,
 ui_floor_settings_640cb8e,,Floor settings,층 설정,
-ui_flowphase_101d9f0,,flowPhase,flowPhase,
 ui_flows_1242655,,Flows,흐름,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,집중 그룹으로 고급 옵션을 쉽게 찾을 수 있습니다,
 ui_font_family_54a1848,,Font family,글꼴,
 ui_font_size_ef89fc7,,Font size · %1$s%%,글꼴 크기 · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,글꼴,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,높은 주사율 강제 사용,
-ui_forecast_528bc4b,,Forecast,예보,
 ui_forecast_entities_c950412,,Forecast entities,예보 엔티티,
-ui_forget_selection_7864f34,,Forget selection,선택 해제,
-ui_forward_ba4e722,,Forward,앞으로,
-ui_from_ad3b521,,From %1$s,%1$s부터,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,이전 상태,
 ui_full_changelog_ae838e7,,Full changelog,전체 변경 내역,
 ui_full_controls_68749a5,,Full controls,전체 제어,
-ui_full_day_name_25ab7ee,,Full Day Name,요일 전체 이름,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),Home Assistant 서버의 전체 URL 또는 경로 (예: /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,가스,
 ui_generating_your_rooms_01654a1,,Generating your rooms,방을 생성하는 중,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,시작하기,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.","가습기에 fan / select / input_select를 연결하여 속도를 제어하세요. 해당 옵션이 가습기 모드 칩을 대체하고, 모드는 대화상자 탐색 바로 이동합니다.",
 ui_glow_6ae5a62,,glow,glow,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,glowPulse,
 ui_good_61dedcf,,Good,양호,
 ui_google_drive_07c2964,,Google Drive,Google 드라이브,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,확인,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,확인 — 둘러보기,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,그래프 %1$s · 센서 %2$s개%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,그래프 스타일,
 ui_graphs_7839947,,Graphs,그래프,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,그리드 밀도 및 버튼 표시 방식,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","그리드 밀도, 너비, 타일 모양",
 ui_grid_phases_0a5eae5,,Grid & phases,그리드 및 상(相),
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,그룹 조명 %1$s개%2$s가 수동 제어를 위해 일시 중지되었습니다.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,관련 카드를 하나의 섹션으로 그룹화하세요,
 ui_guide_motion_579dcaf,,guide_motion,guide_motion,
 ui_guide_progress_6138614,,guide_progress,guide_progress,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$s시간,app fills in %1$s — keep them
 ui_header_31341c6,,Header,헤더,
 ui_header_appearance_40327c9,,Header appearance,헤더 모양,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),헤더 사용자 지정 색상(#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,헤더 필,
 ui_header_text_7f71314,,Header text,헤더 텍스트,
 ui_header_text_f7593e7,,Header Text,헤더 텍스트,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,헤더 배경 화면 URL 또는 경로,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s개 숨김,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,숨김,
 ui_hidden_during_c0afbbc,,Hidden during,숨김 기간,
 ui_hidden_rooms_f621ba4,,Hidden rooms,숨겨진 방,
-ui_hidden_items_advanced_title,,Hidden items (advanced),숨겨진 항목(고급),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,이 사람에게 구체적으로 숨길 버튼 엔터티 ID 또는 배지/위젯 ID의 쉼표로 구분된 목록입니다. 버튼의 ID는 해당 엔터티 ID입니다. 배지나 위젯의 ID는 자체 모양 설정에 표시됩니다.,
 ui_hidden_views_3e16d85,,Hidden views,숨겨진 화면,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,"특정 사용자에게서 특정 화면 또는 방을 숨겨 대시보드를 간단하게 유지하세요. 이는 UX 수준의 숨김이며, Home Assistant 자체에서 할 수 있는 작업을 제한하지 않습니다.",don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,연결 알림 숨기기,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears",이 배지를 숨기거나 표시 시점을 예약하세요,
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears",이 버튼을 숨기거나 표시 시점을 예약하세요,
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,고정밀 모드,
 ui_history_90ccd64,,History,기록,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","기기가 활성 상태일 때 이 아이콘이 애니메이션되는 방식입니다. ""자동""은 전역 설정을 따르며, 나머지는 이 아이콘에 대해 재정의합니다.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","HTTP URL, 상대 경로 또는 WebRTC 이름 (예: url: poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,가습기,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,가습기는 humidifier 도메인에서 자동으로 감지됩니다. 누락된 경우 여기에 추가 엔티티를 등록하세요.,
 ui_humidifying_5d5f6c5,,Humidifying,가습 중,
-ui_humidity_65adb9c,,Humidity,습도,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,습도 제어 기기,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),습도 센서 (활동에 그래프로 표시됨),
 ui_icon_716f63b,,Icon,아이콘,
 ui_icon_animation_5b1faae,,Icon animation,아이콘 애니메이션,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,아이콘 애니메이션 및 효과,
-ui_icon_eeaa97d,,Icon: %1$s,아이콘: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,아이콘 및 피드백,
 ui_icons_edb8f6c,,Icons,아이콘,
 ui_identity_7e5a975,,Identity,식별,
 ui_identity_and_connection_bee53f8,,Identity and connection,신원 및 연결,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","식별, 표시, 지표, 유지 관리",
-ui_idle_cc1ebdd,,Idle,대기 중,
 ui_image_50e19fd,,Image,이미지,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","이미지 스타일, 크기, 모양, 배경",
 ui_image_url_or_path_ddd8d74,,Image URL or path,이미지 URL 또는 경로,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.","편집되지 않은 엔티티를 가져오거나, 모든 보안 편집 내용을 제거하고 처음부터 다시 가져오세요.",
 ui_import_from_family_f9eb88d,,Import from family,가족으로부터 가져오기,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.","편집되지 않은 방과 엔티티만 가져오거나, 편집된 모든 방과 층을 제거하고 처음부터 모두 가져오세요.",
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",편집되지 않은 방만 가져오거나 전체를 다시 빌드합니다. 다시 빌드하면 처음부터 가져오기 전에 편집된 모든 방과 층이 제거됩니다.,
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,device_class가 battery이고 unit_of_measurement가 %인 센서를 가져옵니다.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.","편집되지 않은 설정을 가져오거나, 모든 에너지 편집 내용을 제거하고 처음부터 다시 가져오세요.",
 ui_import_unedited_4a58143,,Import unedited,편집되지 않은 항목 가져오기,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.","자동 모드에서는 가져온 스택을 제거할 수 없습니다. 스택을 숨기거나, 수동 모드로 전환/전용하여 영구적으로 삭제하세요.",
 ui_importing_820599d,,Importing…,가져오는 중…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Home Assistant에서 영역 및 엔티티를 가져오는 중…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,수신 %1$s · 발신 %2$s%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,수신 %1$s · 발신 %2$s,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,PIN이 올바르지 않습니다,
 ui_increase_5a7fecf,,Increase,증가,
 ui_individual_water_usage_21dd78c,,Individual water usage,개별 수도 사용량,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,인스턴스 이름,
 ui_interactions_0b3583e,,Interactions,상호작용,
 ui_internal_url_acab9b2,,Internal URL,내부 URL,
 ui_interval_seconds_eaeeb46,,Interval seconds,간격 (초),
-ui_is_c24d775,, is, 상태,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,항목 모서리 둥글기,
-ui_items_cabff0b,,%1$s items,%1$s개 항목,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.","기존 편집 내용을 유지하거나, 모든 배터리 편집 내용을 제거하고 처음부터 다시 가져오세요.",
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","페이지에 있는 경우 제목, 오른쪽 헤더 필, 뒤로 버튼만 유지하세요.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,즉시 알림을 위해 Home Assistant와의 연결을 유지합니다,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,재실 감지 및 구역 자동화가 계속 동작하도록 유지합니다. Android에서 '항상 허용'으로 표시되어야 합니다.,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Home Assistant에서 기기 위치를 계속 최신 상태로 유지합니다,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/h,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Android 앱에 사용된 언어 및 프레임워크,
 ui_last_backup_05509f8,,Last backup %1$s,마지막 백업 %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,최근 %1$s시간,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,마지막 실행 %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,레이아웃,
 ui_leave_a_tip_5f90f10,,Leave a tip,팁 남기기,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,Home Assistant 이름을 사용하려면 비워두세요,don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,속도 제어 연결,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),연결된 속도 제어 (선택),
 ui_live_65c821a,,Live,실시간,
-ui_live_6990f01,,LIVE,LIVE,
-ui_live_indicators_11ef687,,Live indicators,실시간 표시기,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,Home Assistant에 구성된 에너지 기기에서 가져온 실시간 전력 센서입니다.,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,작업 불러오는 중…,
-ui_loading_actions_877bfd9,,Loading actions...,동작 불러오는 중...,
 ui_loading_camera_50a8065,,Loading camera…,카메라 불러오는 중…,
-ui_loading_device_a3fda88,,Loading device...,기기 불러오는 중...,
+ui_loading_device_a3fda88,,Loading device…,기기 불러오는 중…,
 ui_local_file_576d5ac,,Local file,로컬 파일,
 ui_local_network_optional_42aba01,,Local network (optional),로컬 네트워크 (선택),
 ui_local_only_05ed059,,Local Only,로컬 전용,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),로그아웃 (구성 유지),
 ui_low_a124947,,Low,낮음,
 ui_low_ba7cae2,,%1$s low,%1$s 부족,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,배터리 부족 %1$s개,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,부족 — 교체를 계획하세요,
 ui_low_threshold_1ecfd8b,,Low threshold (%),부족 임계값 (%),
-ui_lunar_phase_301b75e,,Lunar phase,달의 위상,
 ui_mail_92379cb,,Mail,우편함,
 ui_maintenance_94de303,,Maintenance,유지 관리,
 ui_manage_items_d854c4b,,Manage items,항목 관리,
 ui_manage_order_411f2d9,,Manage order,순서 관리,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,관리자가 관리함,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,수동 구성: 선택한 엔티티와 기기만 표시됩니다.,
-ui_map_ab478f3,,Map,지도,
-ui_map_c5cc79f,,Map: %1$s,지도: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),지도 카메라 (대화상자용),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","지도, 상태 센서, 제어 바인딩",
 ui_map_unavailable_0ccd149,,Map unavailable,지도를 사용할 수 없습니다,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,일치하는 엔티티는 Home Assistant 기기 클래스에 따라 자동으로 추가됩니다. 누락되었거나 사용자 지정 엔티티가 있으면 여기에 추가하세요.,don't translate Home Assistant
-ui_media_0c77aee,,Media,미디어,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,이 플레이어에서는 미디어 찾아보기를 사용할 수 없습니다.,
-ui_media_library_b9c5845,,Media library,미디어 라이브러리,
-ui_media_players_a4b8cf2,,Media players,미디어 플레이어,
 ui_media_players_ec25525,,Media Players,미디어 플레이어,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","메시지, 안전, 이식성",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,Home Assistant의 notify 서비스를 통해\n이 기기로 전송된 메시지가 여기에 표시됩니다.,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,기상 · 탭 또는 스와이프,
 ui_meter_readings_a3c12c4,,Meter readings,계량기 검침값,
 ui_mixed_climate_5d22eb9,,Mixed climate,혼합 공조,
-ui_mm_ce9b88b,,%1$s mm,%1$s mm,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM d",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,모드,
 ui_modes_6fc3ca8,,MODES,모드,
 ui_modes_79f5b22,,Modes,모드,
 ui_monitoring_a814345,,Monitoring,모니터링,
-ui_moon_846b902,,Moon,달,
 ui_move_down_260ff8a,,Move down,아래로 이동,
 ui_move_up_b4f57cd,,Move up,위로 이동,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla Public License 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,여러 냉난방 값은 평균으로 계산됩니다. 별도 센서 값은 냉난방 소스가 선택되지 않은 경우에만 평균으로 계산됩니다.,
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,이름,
 ui_name_a_z_257c1c4,,Name A-Z,이름 A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,이 컨테이너 위에 표시되는 이름과 아이콘,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,이 층 위에 표시되는 이름과 아이콘,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,앱 전체에서 사용되는 이름 및 아이콘,
-ui_name_optional_9c9f03a,,Name (optional),이름(선택 사항),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","이름, 부제목, 탐색 아이콘",
 ui_name_this_device_4d603e2,,Name this device,이 기기의 이름 지정,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","이름, 너비, 아이콘",
 ui_name_z_a_daabfb6,,Name Z-A,이름 Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync",항상 동기화되는 네이티브 Home Assistant 자동화,don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,탐색 바,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,%1$s의 네트워크 경로,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ","개발자 또는 제3자에게 절대 전송되지 않으며, ",keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,작동한 적 없음,
 ui_new_dashboard_4d3c071,,New Dashboard,새 대시보드,
 ui_new_floor_1389094,,New floor,새 층,
-ui_new_flow_d4cef94,,New flow,새 흐름,
-ui_next_camera_14994be,,Next camera,다음 카메라,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,활성 택배나 우편이 없습니다.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,이 기간 동안 활동이 없습니다,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,현재 사용 가능한 적응형 조명 프로필이 없습니다.,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,카드가 아직 없습니다 — 스택 설정을 열어 공조 카드를 선택하세요.,
 ui_no_climate_data_37d45e0,,No climate data,공조 데이터 없음,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,냉난방 기기를 찾을 수 없습니다. Home Assistant의 온도 조절기 및 에어컨이 여기에 자동으로 표시됩니다.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,향후 7일 동안 예정된 수거가 없습니다.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,조건 없음 — 이 흐름은 항상 계속됩니다,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.",아직 공유받은 대시보드가 없습니다. 관리자에게 공유를 요청하거나 위의 다른 옵션을 선택하세요.,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,아직 공유받은 대시보드가 없습니다. 관리자에게 공유를 요청하세요.,
 ui_no_data_d802d23,,No data,데이터 없음,
-ui_no_door_sensor_f6b60c8,,No door sensor,문 센서 없음,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,에너지 센서를 찾을 수 없습니다.,
 ui_no_events_e339ba7,,No events,이벤트 없음,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,선풍기를 찾을 수 없습니다. Home Assistant의 팬 엔티티가 여기에 자동으로 표시됩니다.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,사용할 수 있는 예보가 없습니다,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,그래프가 아직 없습니다 — 스택 설정을 열어 센서 그래프를 추가하세요.,
 ui_no_heading_162947f,,No heading,제목 없음,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,사용 가능한 시간별 예보가 없습니다,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,사용 가능한
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,구성된 지도\n카메라가 없습니다,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,설정된 지도 카메라가 없습니다.\n버튼 설정에서 구성하세요.,\n = line break
 ui_no_matches_cd0af6c,,No matches,일치하는 항목 없음,
-ui_no_matching_automations_4489522,,No matching automations,일치하는 자동화가 없습니다,
 ui_no_media_players_found_1248a89,,No media players found.,미디어 플레이어를 찾을 수 없습니다.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,네이티브 Home Assistant 자동화를 찾을 수 없습니다,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,이 Home Assistant에서 비관리자 사용자를 찾을 수 없습니다.,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,알림 없음,
 ui_no_notifications_b08626f,,No notifications,알림 없음,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,사용 가능한 옵션이
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,이 기기에 다른 엔티티가 없습니다.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,이 Home Assistant에서 다른 사용자를 찾을 수 없습니다.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,선택된 택배가 없습니다,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,%1$s 택배가 없습니다.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,에너지 설정에 구성된 상(相) 센서가 없습니다.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,전력 센서를 찾을 수 없습니다.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,이 기기(또는 하위 기기)에서 아직 전력 센서를 찾을 수 없습니다.,
-ui_no_profile_available_98d6e00,,No profile available,사용할 수 있는 프로필이 없습니다,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,%1$s 센서를 찾을 수 없습니다.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,선택된 센서가 없습니다 — 편집 모드에서 위젯 설정을 여세요.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.",아직 서버를 찾을 수 없습니다. 같은 Wi-Fi에 연결되어 있는지 확인하거나 아래에 주소를 입력하세요.,
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,연결된 속도 제어가 없습니다,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),상태 기록이 없습니다 (통합 옵션에서 택배 기록을 활성화하세요),
 ui_no_stream_available_0535c4e,,No stream available,사용할 수 있는 스트림이 없습니다,
 ui_no_stream_available_6bfd14a,,No Stream Available,사용 가능한 스트림이 없습니다,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,이 엔티티가 보고하는 지원되는 경보 모드가 없습니다,
-ui_no_target_f919b89,,No target,대상 없음,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,에너지 설정에 구성된 요금제 센서가 없습니다.,
 ui_no_thanks_6d745b3,,No thanks,괜찮습니다,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,예정된 수거가 없습니다,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,선택 없음,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,없음 — 타이머는 완료 시간만 따릅니다,
 ui_not_enough_data_cdb9d58,,Not enough data,데이터가 충분하지 않습니다,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,이 기간의 데이터가 충분하지 않습니다,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Home Assistant에서 불러오지 않음,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,설정 안 됨,
-ui_nothing_here_7f42022,,Nothing here.,여기에 아무것도 없습니다.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,숨겨진 항목 없음,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,아직 공유된 것이 없습니다.,
 ui_nothing_removed_d67902f,,Nothing removed.,제거된 항목이 없습니다.,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,알림,
 ui_notifications_753a22b,,Notifications,알림,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,알림은 앱이 열려 있을 때 실시간 연결을 통해 전달됩니다. 이 기기용 notify 서비스로 Home Assistant에서 전송하세요. 왼쪽 가장자리에서 스와이프하면 기록을 볼 수 있습니다.,don't translate Home Assistant
 ui_now_e3b8204,,Now,지금,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,3개 중 %1$s개 사용 중,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,집의 %1$s%%,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,OFF,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,Android 설정에서 언제든지 끌 수 있습니다.,
 ui_off_e3de5ab,,Off,꺼짐,
 ui_ok_9ce3bd4,,OK,확인,
 ui_on_12469c7,,On - %1$s%%,켜짐 - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,ON,
 ui_on_e0049a6,,On,켜짐,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • 켜짐,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,"이 Wi-Fi 네트워크에서는 앱이 내부 URL을 통해 연결하며, 그 외에는 위의 기본 서버 URL을 사용합니다.",
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,Home Assistant에서 배터리로 분류된 백분율 센서만 가져옵니다. ,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,Battery+ 엔티티만 표시하고 배터리 유형 세부 정보를 포함,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Battery+ 엔티티만 표시하고 유형, 수량, 관련 배터리 정보를 포함합니다.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,카메라를 전체 화면으로 열기,
 ui_open_cf9b770,,Open,열기,
 ui_open_history_for_graph_ae801d5,,Open history for graph,그래프 기록 열기,
 ui_open_link_d2de1a2,,Open link,링크 열기,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,GitHub에서 컴포넌트 열기,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,페이지 헤더의 오른쪽 상단 가장자리에서 왼쪽으로 스와이프하면 이 패널이 열립니다.,
 ui_opening_dashboard_8e99930,,Opening dashboard…,대시보드 여는 중…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,잠금장치 카드가 표시하는 선택적 정보,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,더 풍부한 대화상자를 위한 선택적 컨트롤 및 센서,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,선택적 표시 이름 및 아이콘 재정의,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,Home Assistant에 전달되는 선택적 필드,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above",위에서 「이름」이 활성화된 경우 표시되는 선택적 레이블,
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,선택적 이름 및 아이콘 재정의,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,이 스택 위에 표시되는 선택적 이름과 아이콘,
 ui_optional_premium_5ae8183,,Optional Premium,선택적 프리미엄,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","선택적 제목, 너비, 지원되는 모양",
 ui_options_6bf5da9,,Options,옵션,
 ui_organization_519255a,,Organization,구성,
-ui_oscillate_3d3c9bd,,Oscillate,회전,
 ui_outside_cbbef8c,,OUTSIDE,실외,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","실외는 자동으로 감지되지 않습니다. 날씨 엔티티를 연결하거나(보통 온도, 습도, 기압을 포함) 아래에서 개별 실외 센서를 선택하세요. 온도는 실외 타일과 히어로의 실외 값에 사용됩니다.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,실외 날씨 엔티티,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,페이지 이름,
 ui_page_settings_0a44afc,,Page settings,페이지 설정,
 ui_page_subtitle_8a04084,,Page subtitle,페이지 부제목,
 ui_parcel_9ddaaee,,Parcel,택배,
-ui_parcels_16129ec,,Parcels,택배,
 ui_parental_controls_c4f61d0,,Parental controls,자녀 보호,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","자녀 보호, 대시보드 공유, 권한",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,자녀 보호 및 공유 — HKI 7 Cloud 컴포넌트가 필요합니다,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,일시 중지,
-ui_pause_adaptation_821b33e,,Pause adaptation,적응 일시 중지,
-ui_pending_timer_dbf15fa,,Pending timer,대기 타이머,
 ui_people_b37554f,,People,사람,
 ui_permission_needed_7c7a8e5,,Permission needed,권한이 필요합니다,
 ui_permissions_d06d555,,Permissions,권한,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,구성원 순서,
 ui_phase_17619b8,,Phase %1$s,상 %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,탄소 발자국 기기 선택,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,기기를 선택하여 아래 센서를 자동으로 채우세요,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,소스 기기를 선택하거나 개별 역할을 세부 조정하세요,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,시작점을 선택하세요. 모든 것은 계속 편집할 수 있습니다,
 ui_pickup_b6da461,,Pickup: %1$s,수령: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,이 방을 올바른 층 그룹에 배치하세요,
-ui_placement_ab89d05,,Placement,배치,
 ui_playback_c8e3087,,Playback,재생,
 ui_player_e53407c,,Player,플레이어,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,방 헤더 및 카드에 요약되는 플레이어,
-ui_please_wait_5afeca7,,Please wait…,잠시만 기다려 주세요…,
 ui_position_d0b0314,,POSITION,위치,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),우편번호 (선택),
 ui_power_c2b6b52,,POWER,전력,
 ui_power_overview_a204dd7,,Power overview,전력 개요,
 ui_power_per_phase_1f38fb0,,Power per phase,상(相)별 전력,
-ui_precipitation_60d5e73,,Precipitation,강수량,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","프리미엄 아이콘 팩, 애니메이션 아이콘 및 아트워크, 프리미엄 테마, 자격 부여 서비스, 별도로 표시된 프리미엄 모듈은 MPL-2.0의 적용을 받지 않습니다. 이들은 독점적으로 유지되며 유효한 프리미엄 자격을 통해 개인 사용에 한해 라이선스가 부여됩니다.",
-ui_presets_6891289,,PRESETS,PRESETS,
-ui_presets_e709e76,,Presets,프리셋,
 ui_press_ea683ad,,Press,누르기,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","기기가 유휴 상태일 때 Android가 배터리, 충전, 재실 업데이트를 지연시키지 않도록 합니다.",
-ui_previous_camera_5014da7,,Previous camera,이전 카메라,
 ui_produced_5028c07,,Produced %1$s,생산됨 %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,생산 개요,
 ui_profile_ff4fc02,,Profile,프로필,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,프로필 전환은 %1$s에 할당된 모든 조명에 영향을 줍니다.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,프로필,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","프로젝트 정보, 라이선스, 커뮤니티 지원",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,대시보드 중 하나를 가족에게 게시하세요. 수신자는 설정 › 대시보드에서 가져오며 나중에 업데이트를 받을 수 있습니다. 권한에서 변경 가능한 항목을 설정하세요.,
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,지금 변경 내용 푸시,
 ui_pushing_3c52088,,Pushing…,푸시하는 중…,
 ui_quick_actions_e47e804,,Quick actions,빠른 작업,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,quick_start_gesture,
-ui_rain_0a858c9,,Rain,비,
 ui_rain_map_7c1862a,,Rain map,강수 지도,
 ui_rain_map_image_url_0c47012,,Rain map image URL,강수 지도 이미지 URL,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),강수 지도 URL(iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,배터리 다시 가져오기,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,배터리 다시 가져오기,
 ui_re_import_climate_3ed098c,,Re-import climate,공조 다시 가져오기,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,방 다시 가져오기,
 ui_re_import_rooms_b49077d,,Re-import Rooms,방 다시 가져오기,
 ui_re_import_security_411e76d,,Re-import Security,보안 다시 가져오기,
 ui_re_import_security_fcf0ad8,,Re-import security,보안 다시 가져오기,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,읽기 전용 Home Assistant 자동화,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,MPL 2.0 전문 읽기,
 ui_ready_20c7c55,,Ready,준비됨,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,이 기기에서 Home Assistant 경고 및 실행 가능한 알림을 받습니다.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,레시피는 일반 Home Assistant 자동화를 생성합니다. HKI7 또는 Home Assistant에서 계속 편집할 수 있습니다.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,권장,
 ui_recording_09b5b61,,Recording · ,녹화 중 · ,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,새로고침,
@@ -2653,8 +2428,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,매주 반복됩니다 — 요일과 시각만 사용됩니다.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.",매년 반복됩니다 — 연도는 무시되므로 예를 들어 12월 24~26일은 매년 크리스마스마다 반복됩니다.,
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,동작 실행 전 추가 제스처 또는 PIN 필요,
-ui_required_9100e2e,, (required), (필수),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,필수 상태,
 ui_reset_44c57ab,,Reset,초기화,
 ui_reset_everything_2d6cd07,,Reset Everything,모두 초기화,
 ui_restart_b134bd5,,Restart,재시작,
@@ -2665,13 +2438,9 @@ ui_restore_3cbe6d6,,Restore,복원,
 ui_restore_backup_a65eaa8,,Restore backup,백업 복원,
 ui_restore_from_cloud_52b6663,,Restore from cloud,클라우드에서 복원,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Home Assistant에서 복원,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,적응 재개,
-ui_resume_b3bd0b5,,Resume,재개,
 ui_reverse_57f9933,,Reverse,역방향,
 ui_right_954daa8,,Right,오른쪽,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,오른쪽이 왼쪽으로 넘침,
-ui_room_areas_584c8ee,,Room areas,방 영역,
-ui_room_climate_c57811d,,Room climate,방 냉난방,
 ui_room_name_8605e33,,Room name,방 이름,
 ui_room_scale_6602c22,,room-scale,room-scale,
 ui_rooms_3a28d6f,,Rooms,방,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,rotation,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","버튼, 카드, 위젯의 모서리 둥글기",
 ui_run_b1b3926,,Run,실행,
-ui_run_mode_12ce660,,Run mode,실행 모드,
 ui_running_state_entity_3c8ffde,,Running-state entity,실행 상태 엔티티,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,개가 있습니다,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$s초 새로고침,app fills in %1$s — keep them
 ui_save_efc007a,,Save,저장,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Home Assistant에 저장,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,로컬 네트워크 저장,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,대시보드 구성 저장 또는 복원,
 ui_save_profile_f597c0e,,Save profile,프로필 저장,
 ui_save_remote_access_05740bc,,Save Remote Access,원격 접근 저장,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,네이티브 자동화에 직접 저장됨,
 ui_saving_56a2285,,Saving…,저장하는 중…,
 ui_scanning_36c4a06,,Scanning…,스캔하는 중…,
 ui_scheduled_1cd1bda,,Scheduled,예약됨,
-ui_search_actions_9313854,,Search actions,작업 검색,
-ui_search_automations_9172ba9,,Search automations,자동화 검색,
 ui_search_batteries_a63e58b,,Search batteries,배터리 검색,
 ui_search_bce0641,,Search,검색,
 ui_search_by_name_28abc03,,Search by name,이름으로 검색,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,검색 및 필터,
 ui_search_sort_9fe6cb4,,Search & sort,검색 및 정렬,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Material Design 아이콘 라이브러리 검색,
 ui_search_widgets_9525879,,Search widgets,위젯 검색,
-ui_season_62255f5,,Season,계절,
-ui_season_card_flip_6683142,,season-card-flip,season-card-flip,
 ui_secondary_line_ca81690,,Secondary line,보조 텍스트,
 ui_seconds_5fb1db5,,Seconds,초,
-ui_securitydoor_929c4fc,,securityDoor,securityDoor,
-ui_securitygarage_499e9f7,,securityGarage,securityGarage,
-ui_securitygate_0743480,,securityGate,securityGate,
-ui_securityhouse_08bd121,,securityHouse,securityHouse,
-ui_securityphase_f4739f6,,securityPhase,securityPhase,
-ui_securitypulse_5340cf8,,securityPulse,securityPulse,
-ui_securitywindow_4619bf3,,securityWindow,securityWindow,
 ui_select_0fc8ec5,,Select %1$s,%1$s 선택,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,계속하려면 모드를 선택하세요,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,효과를 선택하여 켜세요,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,에너지 설정 → 태양광에서 인버터 기기를 선택하면 여기에 인버터가 나열됩니다.,
 ui_select_an_option_08d7aa3,,Select an option,옵션 선택,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,문 센서 선택,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,빈 통 컨트롤 선택,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,에너지 카드 선택,
 ui_select_entities_affed45,,Select Entities,엔티티 선택,
-ui_select_entity_4b3713e,,Select Entity,엔티티 선택,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,예보 엔티티 선택,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,습도 센서 선택,
 ui_select_map_camera_d5ae262,,Select Map Camera,지도 카메라 선택,
 ui_select_media_player_73f4f5b,,Select Media Player,미디어 플레이어 선택,
-ui_select_media_players_e0da90e,,Select Media Players,미디어 플레이어 선택,
-ui_select_outside_3593063,,Select outside %1$s,실외 %1$s 선택,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,실행 상태 엔티티 선택,
 ui_select_sensor_2564e1a,,Select Sensor,센서 선택,
 ui_select_sensors_5141d75,,Select Sensors,센서 선택,
 ui_select_speed_control_20f7efa,,Select speed control,속도 제어 선택,
-ui_select_target_entity_654e6ac,,Select Target Entity,대상 엔티티 선택,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,온도 센서 선택,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,이 필에 요약되는 경보 패널 선택,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","선택하면 지도, 배터리, 제어를 자동으로 감지합니다",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,선택하면 아래 헬퍼 엔티티를 자동으로 채웁니다,
 ui_select_vacuum_4663021,,Select Vacuum,로봇청소기 선택,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,청소기 엔티티 선택,
 ui_select_vacuums_7c2d22a,,Select Vacuums,로봇청소기 선택,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,폐기물 센서 선택,
 ui_select_water_level_562845a,,Select Water Level,수위 선택,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,날씨 선택,
 ui_select_weather_entity_d489986,,Select Weather Entity,날씨 엔티티 선택,
 ui_select_week_calendar_640f382,,Select Week Calendar,주간 캘린더 선택,
 ui_selected_61ed328,,%1$s selected,%1$s개 선택됨,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · 선택됨,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,이 카드에 %1$s개 선택됨,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,센서 %1$s개%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,센서,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,센서 그래프,
 ui_sensor_picture_c3a0ed2,,Sensor picture,센서 사진,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,별도의 �
 ui_server_url_1d5d1ef,,Server URL,서버 URL,
 ui_services_data_7864c0a,,Services & data,서비스 및 데이터,
 ui_session_f7f1997,,Session,세션,
-ui_set_448ab73,,Set,설정,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,이 위젯 설정에서 강수 지도 이미지 URL을 설정하세요,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,이 공조 페이지의 모든 온도조절기에 대한 제어 스타일을 설정하세요. 독립형 공조 위젯은 자체 레이아웃 설정을 유지합니다.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.",각 구성원이 할 수 있는 작업을 사용자별로 설정하세요 (위의 숨겨진 화면과 동일). 이는 공유한 대시보드를 사용할 때 적용됩니다.,
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,설정이 변경되었습니다,
 ui_setup_progress_1a8adef,,Setup progress,설정 진행 상황,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,대시보드의 모양 및 너비,
 ui_shape_ea5c1a2,,Shape,모양,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","모양, 표시 정보, 아이콘 동작",
 ui_share_09ca55c,,Share,공유,
 ui_share_b300e5f,,"Share ""%1$s""","""%1$s"" 공유",app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,대시보드 공유,
 ui_shared_dashboard_86876c0,,Shared dashboard,공유된 대시보드,
 ui_shared_with_me_f40ca84,,Shared with me,나와 공유됨,
 ui_sharing_ad00590,,Sharing…,공유하는 중…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.",값이 완료 시간(예: 세탁기/건조기 종료 시간)일 때 카운트다운 타이머를 표시합니다. 카운트 중에는 활성화되고 0이 되면 꺼집니다.,
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),실시간 레이더/강수 지도 카드를 표시하세요 — 카메라 엔티티 또는 삽입된 웹 페이지(iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,활동 배지 표시,
 ui_show_badge_bar_827499b,,Show badge bar,배지 바 표시,
 ui_show_flows_button_9e888be,,Show flows button,플로우 버튼 표시,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,헤더에 표시,
 ui_show_persons_c4e81a0,,Show persons,구성원 표시,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,자동화(플로우) 버튼 표시,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",엔티티의 상태 또는 속성 중 하나를 대신 표시,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",엔티티의 상태 또는 속성 중 하나를 대신 표시합니다.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,전역 검색 버튼 표시,
 ui_show_widget_name_5ad7fc9,,Show widget name,위젯 이름 표시,
 ui_shown_b1015a1,,%1$s shown,%1$s개 표시됨,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","폐기물 종류(음식물, 재활용, 종이 등)에 맞는 아이콘을 표시합니다.",
-ui_side_split_alignment_b9c5399,,Side (split alignment),방향(분할 정렬),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,안전하게 로그아웃하거나 이 설치를 초기화하세요,
 ui_signing_you_in_10d0636,,Signing you in…,로그인하는 중…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","크기, 모양, 아트워크",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","크기, 모양, 배경",
-ui_snapshot_b08ae37,,Snapshot,스냅샷,
 ui_solar_0e26539,,Solar,태양광,
 ui_solar_noon_599372c,,Solar noon %1$s,태양 정오 %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,정렬: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,소스 및 카드 새로고침 동작,
 ui_source_device_4ddad2a,,Source device,소스 기기,
 ui_span_badges_58c73f2,,Span badges,배지 확장,
-ui_speed_265ffc5,,SPEED,속도,
 ui_speed_control_89a2786,,Speed control,속도 제어,
 ui_spin_a801301,,spin,spin,
 ui_square_82810cb,,Square,정사각형,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,스택,
 ui_standard_2dfa660,,Standard,표준,
 ui_start_24758a5,,Start: %1$s,시작: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,비어 있는 상태로 시작,
-ui_start_empty_888db50,,Start Empty,비어 있는 상태로 시작,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,새 대시보드를 시작할까요?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step",유용한 레시피로 시작한 다음 각 단계를 조정하세요,
 ui_state_a725020,,State,상태,
 ui_state_bef84bb,,STATE,상태,
-ui_state_text_6749c0a,,State text,상태 텍스트,
 ui_stream_df06386,,Stream,스트림,
 ui_style_99a0efc,,Style,스타일,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,일출 및 일몰 데이터를 사용할 수 없습니다,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,Buy Me a Cof
 ui_support_via_paypal_7184a5d,,Support via PayPal,PayPal로 지원,
 ui_support_without_premium_0a4aebd,,Support without Premium,프리미엄 없이 지원,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","# 제목, 목록, > 인용, ``` 코드, **굵게**, *기울임*, `코드`, ~~취소선~~ 및 [링크](https://…)를 지원합니다.",
-ui_swing_65d8d45,,Swing,스윙,
-ui_swing_horizontal_c166cda,,Swing (horizontal),스윙 (가로),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,언제든지 페이지 헤더의 오른쪽 상단 가장자리에서 왼쪽으로 스와이프하면 홈을 전환할 수 있습니다.,
 ui_switch_b02cbd9,,SWITCH,전환,
 ui_switch_home_e6ceda2,,Switch home,홈 전환,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,시스템 다크 테마,
 ui_system_light_theme_5bc7623,,System Light Theme,시스템 라이트 테마,
 ui_systems_idle_584a6f0,,Systems idle,시스템 대기 중,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,앱 전체에 표시되는 탭 및 미디어 제어,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,편집 모드가 활성화된 동안 여기를 탭하거나 + 버튼을 사용하여 이 스택에 위젯을 추가하세요.,
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,편집 모드가 활성화된 동안 여기를 탭하거나 + 버튼을 사용하여 이 스택에 엔티티를 추가하세요.,
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","탭, 길게 누르기, 대화상자 빠른 작업",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,공유를 탭하여 게시하거나 업데이트하세요,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,+를 탭하여 날씨 카드 추가,
 ui_tap_to_load_0c49cab,,Tap to load,탭하여 불러오기,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,X를 탭하면 엔티티가 배터리 페이지로 복원됩니다.,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),목표(%1$s~%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,대상,
-ui_target_entity_optional_cdb68af,,Target entity (optional),대상 엔티티(선택 사항),
 ui_target_f762108,,TARGET,목표,
 ui_technology_d018b08,,Technology,기술,
-ui_temperature_0a9062a,,Temperature,온도,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,방의 온도 및 습도 소스,
 ui_temperature_cc6906a,,TEMPERATURE,온도,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),온도 센서 (활동에 그래프로 표시됨),
 ui_text_c3328c3,,Text,텍스트,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","글꼴 크기, 굵기, 글꼴",
-ui_that_profile_35adbf0,,that profile,해당 프로필,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","버튼의 애니메이션이 ""자동""으로 설정되었을 때 사용되는 효과입니다. 개별 버튼은 여전히 재정의할 수 있습니다.",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.",선택한 정확한 날짜입니다. 개방형 범위로 두려면 경계를 「모두」로 남겨두세요.,
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,대시보드 섹션 사이에 표시되는 제목,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,"오픈소스 커뮤니티 코어는 프리미엄 없이도 계속 사용할 수 있습니다. 프리미엄 구매는 추가 시각적 콘텐츠와 지속적인 개발 자금으로 사용되며, MPL이 적용된 파일에 부여된 자유를 제거하지 않습니다.",
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","이 페이지는 자체 헤더와 페이지 설정을 가진 채 비어 있는 상태로 시작하며, 홈 위젯 카탈로그는 유지됩니다.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,다람쥐 헌 쳇바퀴에 타고파 — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.","방 헤더 및 카드는 단일 플레이어의 미디어를 표시하거나, 여러 플레이어가 선택된 경우 활성 플레이어 수를 표시합니다.",
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,대시보드에 표시되는 텍스트,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,이 카드에 표시되는 웹 페이지,
 ui_theme_a797e30,,Theme,테마,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,테마 및 탐색 바,
 ui_thermostat_dial_e6af91b,,Thermostat dial,온도 조절 다이얼,
 ui_thermostats_601da0c,,Thermostats,온도조절기,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,온도조절기 및 에어컨,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.","이 항목들은 클라우드에 저장됩니다. 편집하거나 다시 공유하려면 가져오고, 모든 사람에게서 제거하려면 삭제하세요. 편집 내용은 앱을 열 때 자동으로 푸시됩니다.",
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,이 링크는 브라우저에서 열립니다. 팁은 프리미엄 기능을 해제하지 않으며 개별 지원을 제공할 의무를 발생시키지 않습니다.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,이 권한들은 선택 사항이며 나중에 Android 설정에서 변경할 수 있습니다.,
 ui_thin_100_9e7a443,,Thin (-100),얇게 (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),더 얇게 (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,이 작업은 엔티티 대상을 사용하지 않습니다.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,이 작업에는 필수 대상이나 추가 필드가 없습니다.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.",이 자동화는 Home Assistant UI 외부(주로 YAML)에서 관리됩니다. HKI7에서 표시할 수는 있지만 덮어쓰지는 않습니다.,"don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,이 카드는 자체 엔티티를 사용합니다,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,현재 Home Assistant에서 이 대시보드를 생성하는 중입니다. 일회성 가져오기가 완료되는 대로 방을 편집할 수 있습니다.,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,이 엔티티,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,이 엔티티에는 표시할 속성이 없습니다.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,이 조명은 수동 제어를 위해 일시 중지되었습니다.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,이 이름은 기기가 Home Assistant에 등록될 때 사용됩니다.,don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,이 작업은 이 대시보드와 방 및 페이지 구성을 영구적으로 제거합니다.,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,이 화면에서 가져온 모든 배터리 엔티티가 제거됩니다.,
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,이렇게 하면 이 화면에서 가져온 모든 방과 층이 제거됩니다.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,이 화면에서 가져온 모든 보안 엔티티가 제거됩니다.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","이 기기의 로그인, 모바일 앱 등록 정보, HKI 대시보드가 제거됩니다. Home Assistant 서버 자체는 변경되지 않습니다.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,이렇게 하면 Home Assistant에서 네이티브 자동화가 제거됩니다. HKI7에서는 이 작업을 실행 취소할 수 없습니다.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,이 작업은 모든 사람의 클라우드에서 공유 대시보드를 제거합니다. 현재 사용 중인 사람은 자동 생성된 대시보드로 대체됩니다. 다음에 앱을 열기 전까지 로컬 복사본은 변경되지 않습니다.,
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.",이 소스 코드 형식은 Mozilla Public License v. 2.0의 조건이 적용됩니다. 이 파일과 함께 MPL 사본이 배포되지 않은 경우 mozilla.org/MPL/2.0/에서 확인할 수 있습니다.,
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,이 스택에는 항목이 없습니다.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.", 이는 대시보드와 함께 이동하므로 클라우드 백업 및 가족 공유에도 유지됩니다.,keep the space at the start/end
 ui_tile_2dd2c66,,Tile,타일,
 ui_tilt_aceae6f,,TILT,기울기,
-ui_time_6c82e6d,,Time,시간,
 ui_time_range_9257117,,Time Range,시간 범위,
 ui_title_768e0c1,,Title,제목,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","제목, 접기 동작, 대시보드 너비",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","제목, 접기 동작, 너비",
 ui_title_optional_932fc13,,Title (optional),제목 (선택),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","제목, 너비, 아이콘",
-ui_to_state_2a995a1,,To state,다음 상태,
 ui_today_24345a1,,Today,오늘,
 ui_tomorrow_1948bf2,,Tomorrow,내일,
 ui_top_consumers_0199dbf,,Top consumers,상위 소비 기기,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,잠금 해제 버튼,
 ui_unlock_method_dff380e,,Unlock method,잠금 해제 방법,
 ui_unlocked_b3da702,,Unlocked,잠금 해제됨,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,백그라운드 제한 없음,
-ui_untitled_621521f,,Untitled,제목 없음,
 ui_untitled_event_ef8d264,,Untitled event,제목 없는 이벤트,
 ui_upcoming_523baab,,Upcoming,예정,
 ui_update_fb91e24,,Update,업데이트,
 ui_update_location_now_d338c2c,,Update Location Now,지금 위치 업데이트,
 ui_updated_62d2331,,Updated %1$s,업데이트됨 %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL(https://…),
 ui_usage_overview_fc2eefc,,Usage overview,사용량 개요,
 ui_use_1d4d43c,,Use,사용,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,관리자가 공유한 대시보드를 사용하세요.,
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,에너지 화면의 엔티티 사용,
 ui_vacuum_5fe15df,,Vacuum,청소기,
 ui_vacuum_device_3deae52,,Vacuum device,로봇청소기 기기,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,청소기 엔티티,
 ui_vacuum_map_8236541,,Vacuum map,로봇청소기 지도,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,로봇청소기 스택,
 ui_vertical_slider_e09cef1,,Vertical slider,세로 슬라이더,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,표시 기간,
 ui_visible_persons_4b7ae6c,,Visible persons,표시되는 구성원,
 ui_visual_style_bc567f3,,Visual style,시각적 스타일,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Home Assistant 대기 중,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,배경 화면 및 선택적 사용자 지정 색상,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,배경화면 및 선택적 사용자 지정 색상,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,배경화면 URL 또는 경로,
 ui_waste_collection_7cdf205,,Waste Collection,폐기물 수거,
 ui_waste_sensors_8bfd3ec,,Waste sensors,폐기물 센서,
 ui_watch_d91ebf5,,Watch,시청,
-ui_water_5480538,,Water: %1$s,물: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,물,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),수위 (선택적 대체),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,Home Assistant 에너지 대시보드에서 가져온 수도 계량기입니다.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,먼저 홈 네트워크를 확인합니다. 직접 주소를 입력할 수도 있습니다,
 ui_weather_284af3e,,Weather,날씨,
 ui_weather_card_0c6594c,,Weather Card,날씨 카드,
-ui_weather_details_bc94175,,Weather details,날씨 세부 정보,
-ui_weather_entities_0a2c547,,Weather entities,날씨 엔티티,
 ui_weather_entity_402cbd9,,Weather entity,날씨 엔티티,
 ui_weather_source_778baeb,,Weather source,날씨 소스,
 ui_weather_stack_4d4f763,,Weather Stack,날씨 스택,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,주요 기능,
 ui_what_s_new_4d8dc5f,,What's new,새로운 기능,
 ui_when_769bb19,,When,시기,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,시점 · 조건 · 실행,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","문제를 신고할 때는 Android 버전, Home Assistant 버전, 영향받은 엔티티 또는 통합, 재현 방법을 명확히 포함하세요. 개인 URL, 토큰, 이름, 위치 데이터를 먼저 제거하면 지원을 안전하게 유지하는 데 도움이 됩니다.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.",값이 완료 시간(예: 세탁기/건조기 완료 시간)일 때 카운트다운 타이머를 표시합니다. 버튼은 카운트하는 동안 활성으로 표시되고 0이 되면 꺼집니다.,
 ui_widget_height_b26de24,,Widget height,위젯 높이,
 ui_widget_name_55e5340,,Widget name,위젯 이름,
 ui_widget_presentation_a3a8cdc,,Widget presentation,위젯 표시 방식,
-ui_widget_width_1d89599,,Widget width,위젯 너비,
 ui_width_a58ddf5,,Width,너비,
 ui_width_and_height_6ed6746,,Width and height,너비 및 높이,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,너비 및 선택적 아이콘,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","통합, 모양 �
 homelab_sources_title,,Sources,출처,
 homelab_sources_subtitle,,Integrations this card reads,이 카드가 읽는 통합,
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,발견된 모든 내용이 표시됩니다. 이 카드에서 제외하려면 통합을 끄세요.,
-homelab_source_found,,%1$d found,%1$d 발견됨,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,설치되지 않음,
 homelab_downloads_title,,Downloads,다운로드,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent 및 전송: 속도, 대기열 및 일시 중지",
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd에 경고가 있습니다,
 homelab_tab_clients,,Clients,클라이언트,
 homelab_tab_queue,,Queue,대기줄,
 homelab_queue_empty,,Nothing in the queue,대기열에 아무것도 없습니다,
+homelab_tab_history,,History,기록,
+homelab_history_empty,,Nothing has finished yet,아직 아무것도 끝나지 않았습니다,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,완성된 NZB를 여기에 나열하려면 SABnzbd를 직접 연결하세요.,
+homelab_calibre_web_title,,Calibre-Web,Calibre-웹,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Calibre-Web 라이브러리: 신규 도서, 무작위 도서, 최고 평점 도서, 검색 및 다운로드",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Calibre-Web을 먼저 연결하세요,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Calibre-Web 라이브러리에서 책, 검색 및 다운로드",
+settings_title_calibre_web,,Calibre-Web,Calibre-웹,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,귀하의 Calibre-Web 주소와 책을 탐색하고 다운로드할 수 있는 계정의 로그인.,
+calibre_web_settings_key,,Username:password,사용자 이름:비밀번호,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.",콜론으로 구분된 계정의 사용자 이름과 비밀번호입니다. 이 휴대전화에만 저장됩니다.,
+calibre_web_tab_new,,New,새로운,
+calibre_web_tab_random,,Random,무작위의,
+calibre_web_tab_top,,Top rated,최고 평점,
+calibre_web_tab_popular,,Popular,인기 있는,
+calibre_web_search_hint,,Search your library,라이브러리 검색,
+calibre_web_empty,,No books here yet,아직 책이 없습니다.,
+calibre_web_download,,Download,다운로드,
+calibre_web_download_started,,Downloading %1$s,%1$s 다운로드 중,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,오픈북스에서도,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,도서관에 없는 책을 OpenBook에서 검색하세요.,
+calibre_web_openbooks_search,,Search OpenBooks,오픈북 검색,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,OpenBook에 연결하는 중…,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s 저장됨,app fills in %1$s — keep them
+calibre_web_card_books,,books,서적,
+calibre_web_demo_download,,Demo mode: books are not downloaded,데모 모드: 책이 다운로드되지 않습니다.,
+calibre_web_page_settings,,Calibre-Web page settings,Calibre-웹 페이지 설정,
 homelab_alt_speed,,Alternative speed limits,대체 속도 제한,
 homelab_alt_speed_hint,,The slower limits set in the client,클라이언트에 설정된 느린 제한,
 homelab_speed_limit,,Speed limit,속도 제한,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,다가오는 미디어,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr 및 Radarr 릴리스와 Plex가 최근에 추가한 기능,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Home Assistant에서 Sonarr, Radarr 또는 Plex를 찾을 수 없습니다.",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,앞으로 2주 동안 아무 일도 일어나지 않을 거예요,
-homelab_media_recent,,Recently added,최근 추가됨,
 homelab_media_recent_none,,Nothing added recently,최근에 추가된 내용이 없습니다.,
 homelab_media_downloaded,,Downloaded,다운로드됨,
 homelab_media_this_week,,This week: %1$d,이번 주: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,지금 시청 중: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,예정,
-homelab_media_tab_recent,,Recent,최근의,
-homelab_media_tab_playing,,Now playing,지금 재생 중,
 homelab_adguard_title,,AdGuard Home,AdGuard 홈,
 homelab_adguard_description,,"Blocked queries, protection and filters","차단된 쿼리, 보호 및 필터",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,Home Assistant에서 AdGuard 홈을 찾을 수 없습니다.,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,새 비밀번호,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,%1$s의 모든 장치는 새 비밀번호를 사용하여 다시 연결해야 합니다.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","이름, IP 또는 MAC 검색",
 unifi_clients_none,,No clients match,일치하는 클라이언트가 없습니다.,
-unifi_clients_online,,%1$d of %2$d online,%1$d/%2$d 온라인,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,모든 %1$d 클라이언트 표시,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,Home Assistant에는 규칙이 노출되지 않습니다.,don't translate Home Assistant
 unifi_rules_networks,,Networks,네트워크,
 unifi_rules_vpn,,VPN,VPN,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,세부 정보,
 unraid_temperature,,Temperature,온도,
 unraid_health,,Health,건강,
 unraid_spin,,Spin state,스핀 상태,
-unraid_running,,%1$d of %2$d running,%1$d 중 %2$d 실행 중,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,%1$d 모두 표시,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,온도와 팬,
 unraid_ups,,UPS,UPS,
@@ -3334,9 +3053,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,인덱서를 검색하
 nzbhydra_searching,,Searching your indexers…,인덱서를 검색하는 중…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,결과가 없습니다. 단어 수를 줄이거나 다른 카테고리를 시도해 보세요.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra가 답변하지 않았습니다: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,“%2$s”에 대한 %1$d 결과,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,%2$d 중 %1$d 표시 중,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),더 로드하세요(%1$d 남음),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,최근 검색어,
 nzbhydra_setup_title,,Connect NZBHydra,NZBHydra 연결,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,여기에서 검색하려면 설정에 NZBHydra 주소와 API 키를 추가하세요.,
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,다시 보내기,
 nzbhydra_send_failed,,Could not send: %1$s,보낼 수 없습니다: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,결과를 보내려면 설정에서 SABnzbd 또는 NZBGet을 설정하세요.,
 homelab_adguard_partly,,Protected on %1$d of %2$d,%2$d의 %1$d에서 보호됨,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d 클라이언트 추적기가 비활성화되었습니다.,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,UniFi 통합으로 인해 클라이언트 트래커가 비활성화됩니다. 네트워크에 누가 있는지 확인할 수 있습니다.,
 unifi_uplink_via,,via %1$s,%1$s을 통해,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,오픈 언레이드,
 homelab_open_nzbhydra,,Open NZBHydra,NZBHydra 열기,
 homelab_plex_recent_title,,Plex Recently Added,최근 추가된 Plex,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",포스터와 함께 Plex 서버의 최신 영화 및 에피소드,
-homelab_plex_recent_today,,%1$d added today,%1$d 오늘 추가됨,app fills in %1$d — keep them
 homelab_plex_all,,All,전체,
 homelab_plex_movies,,Movies,영화 산업,
 homelab_plex_episodes,,Episodes,에피소드,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,다른,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Home Assistant에 Plex 또는 Plex 최근 추가 통합이 필요합니다.,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi 네트워크,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","UniFi 장치, 클라이언트, 인터넷 트래픽을 한눈에 살펴보세요",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d 온라인 · %3$d 클라이언트,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d 업데이트,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Home Assistant에 UniFi 네트워크 통합이 필요합니다.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,미습,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Unraid 서버의 어레이 사용량, CPU, 메모리, 디스크 및 컨테이너",
-homelab_unraid_status,,Array %1$s · %2$d containers,배열 %1$s · %2$d 컨테이너,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d 디스크에 주의가 필요함,app fills in %1$d — keep them
 homelab_unraid_array,,Array,정렬,
 homelab_unraid_containers,,Containers,컨테이너,
 homelab_unraid_hottest,,Hottest disk,가장 인기 있는 디스크,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,이름이 지정된 사용자 없음,
 immich_nothing_to_pick,,Nothing to choose from,선택할 수 있는 것이 없습니다.,
 immich_stat_photos,,Photos,사진,
 immich_stat_videos,,Videos,비디오,
-immich_stat_items,,"%1$,d items","%1$,d 항목","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s/%2$s 사용됨(%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","사진 프레임, 축소판 그리드 또는 라이브러리 통계",
 immich_display_slideshow,,Photo frame,액자,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,기간,
 homelab_metube_title,,MeTube,미튜브,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","다운로드 대기열, 최근 다운로드 및 링크를 추가하는 빠른 방법",
-metube_downloading,,%1$d downloading,%1$d 다운로드 중,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,다운로드 중,
 metube_nothing_queued,,Nothing in the queue,대기열에 아무것도 없습니다,
 metube_nothing_done,,No finished downloads,완료된 다운로드가 없습니다.,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,최근 다운로드,
 metube_default_preset,,Default format,기본 형식,
 homelab_tautulli_title,,Tautulli,타우툴리,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Plex에서 무엇을 시청하고 있는지, 기록 및 가장 많이 시청한 사람",
-tautulli_streams,,%1$d streaming,%1$d 스트리밍,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,재생 중인 항목이 없습니다.,
 tautulli_tab_now,,Now,지금,
 tautulli_tab_history,,History,기록,
@@ -3585,7 +3294,6 @@ tautulli_tab_popular,,Popular,인기 있는,
 tautulli_tab_users,,Users,사용자,
 tautulli_display_subtitle,,Show on the widget,위젯에 표시,
 tautulli_display_history,,Recently watched,최근 시청함,
-tautulli_last_days,,Last %1$d days,지난 %1$d일,app fills in %1$d — keep them
 tautulli_direct,,Direct play,직접 플레이,
 tautulli_direct_stream,,Direct stream,다이렉트 스트림,
 tautulli_transcode,,Transcode,트랜스코드,
@@ -3596,7 +3304,6 @@ tautulli_plays,other,%1$d plays,%1$d회 재생,app fills in %1$d — keep them
 homelab_duplicacy_title,,Duplicacy,중복,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","백업 상태, 스토리지 증가 및 백업 시작",
 duplicacy_all_ok,,All backups OK,모든 백업 OK,
-duplicacy_failed,,%1$d failed,%1$d 실패,app fills in %1$d — keep them
 duplicacy_running,,Running,달리기,
 duplicacy_never_run,,Not run yet,아직 실행되지 않음,
 duplicacy_no_backups,,No backups set up,백업이 설정되지 않았습니다.,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,시작,
 duplicacy_stop,,Stop,정지,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","인기 아티스트, 노래, 앨범, 마지막으로 연주한 곡",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d 재생,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,아티스트,
 spotify_tab_songs,,Songs,노래,
 spotify_tab_albums,,Albums,앨범,
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,장면,
 stash_duration,,Total length,총 길이,
 stash_plays,,Plays,연극,
 stash_no_scenes,,Nothing found,아무것도 발견되지 않았습니다,
-stash_scene_count,,%1$d scenes,%1$d 장면,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,%1$d× 플레이함,app fills in %1$d — keep them
 stash_play,,Play,놀다,
 stash_open_web,,Open in Stash,보관함에서 열기,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,생체 인식 사용,
 app_lock_backspace,,Delete digit,숫자 삭제,
 app_lock_ok,,OK,확인,
 app_lock_set_pin,,Set a PIN,PIN을 설정하세요,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,%1$d~%2$d 자리의 PIN을 선택하세요.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,새 PIN,
 app_lock_repeat_pin,,Repeat PIN,PIN 반복,
 app_lock_pin_mismatch,,The PINs do not match,PIN이 일치하지 않습니다.,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,다음 시간 이후에 다시 잠그세요,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,다시 요청하기 전에 HKI 7이 백그라운드에 있을 수 있는 시간,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,즉시,
-app_lock_delay_seconds,,%1$d seconds,%1$d초,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d분,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,잠긴 페이지가 없습니다. 페이지 설정에서 페이지를 잠급니다.,
 app_lock_pages_locked,,Locked pages: %1$d,잠긴 페이지: %1$d,app fills in %1$d — keep them
@@ -3778,6 +3481,86 @@ nfc_write_error_lost,,The tag was moved away before the write finished. Try agai
 nfc_write_error_generic,,Could not write the tag. Try again.,태그를 쓸 수 없습니다. 다시 시도해 보세요.,
 parcel_letter_count,one,%1$d letter,,needs translation; app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d 글자,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d 수신 · %2$d 발신,app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d 수신 · %2$d 발신 · %3$s,app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,,needs translation; app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d퍼센트,app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d/%2$d 활성,app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,,needs translation; app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,%1$d 목록,app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,,needs translation; app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,%1$d 발견됨,app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d/%2$d 온라인,app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,,needs translation; app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,모든 %1$d 클라이언트 표시,app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,%1$d 중 %2$d 실행 중,app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,“%2$s”에 대한 %1$d 결과,app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),더 로드하세요(%1$d 남음),app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,%1$d 클라이언트 추적기가 비활성화되었습니다.,app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,%1$d 오늘 추가됨,app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d 온라인 · %3$d 클라이언트,app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,배열 %1$s · %2$d 컨테이너,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,,needs translation; app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,%1$d 디스크에 주의가 필요함,app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item",,"needs translation; app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d 항목","app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,,needs translation; app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,%1$d 다운로드 중,app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,%1$d 스트리밍,app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,지난 %1$d일,app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d 실패,app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,,needs translation; app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d 재생,app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,,needs translation; app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d 장면,app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,%1$d~%2$d 자리의 PIN을 선택하세요.,app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,,needs translation; app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d초,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d 온도 조절기,app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d 엔터티와 %2$d 도메인을 저장했습니다. 타임라인 명단이 제한되어 있습니다.,app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),모든 %1$s(%2$d 엔터티),app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",이 명단에는 %2$d 엔터티가 포함되지만 타임라인은 최대 %1$d을(를) 구독합니다. 도메인을 제거하거나 대신 이름으로 엔터티를 추가하세요.,app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d 숨김,app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,%1$d초 후에 닫힙니다.,app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,유휴 시간 초과: %1$d초,app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,%1$d 캘린더가 선택됨,app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d시간,app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d일,app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,%1$d 중 %2$d 활성화됨,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,%1$d/%2$d 남음,app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,%1$d 선택됨 표시,app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%2$d 집 중 %1$d,app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d일,app fills in %1$d — keep them
 spacer_empty_button,,Empty button,빈 버튼,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,자리만 차지하는 투명한 자리 표시자,
 spacer_add_empty_button,,Add empty button,빈 버튼 추가,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,이 팝업은 비어 
 popup_settings_title,,Popups,팝업,
 popup_settings_subtitle_section,,Build and edit your custom popups,사용자 지정 팝업 만들기 및 편집,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","팝업은 사용자 지정 팝업 동작이 설정된 버튼, 배지 또는 대화상자 버튼에서 열립니다. ‘내용 편집’은 팝업 자체를 열어 위젯을 배치할 수 있게 합니다.",
-button_icon_only,,Icon only,아이콘만,
 button_icon_size,,Icon size,아이콘 크기,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.",자동은 스택의 열이 늘어날수록 아이콘을 줄여 좁은 버튼에도 들어가게 합니다.,
 button_icon_size_auto,,Auto,자동,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,모든 버튼을 아이콘만 표시,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.",이 스택의 모든 버튼에 적용되므로 하나씩 설정할 필요가 없습니다.,
 stack_child_icon_size,,Icon size for every button,모든 버튼의 아이콘 크기,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button",이름과 상태를 숨기고 아이콘을 버튼 가운데에 배치합니다,
 action_button,,Action button,액션 버튼,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","엔티티가 없는 버튼입니다. 이름과 아이콘, 원하는 동작을 지정하세요",
 action_button_add,,Add action button,액션 버튼 추가,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,재정렬,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,드래그하여 표시되는 순서를 설정하세요.,
 quick_actions_show_in_car,,Show in Android Auto,Android Auto에 표시,
 quick_actions_show_on_watch,,Show on Wear OS,Wear OS에 표시,
-quick_actions_surfaces,,Show on,표시 대상,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,차와 시계에서 숨겨져 있습니다.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,차 안이나 시계에서는 작동하지 않습니다. 토글 또는 Home Assistant 작업을 선택합니다.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,빠른 조치,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,아이콘,
 quick_actions_remove,,Remove,제거,
 quick_actions_when_tapped,,When tapped,탭했을 때,
 quick_actions_pick_entity,,Choose an entity,엔티티 선택,
-quick_actions_already_added,,Already a quick action,이미 빠른 조치,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.",Android Auto는 Google Play에서 설치된 사본에서만 작동합니다. Google은 다른 방식으로 설치된 앱이 자동차에 표시되는 것을 허용하지 않습니다. 따라서 이 사본에서는 빠른 작업이 시계에 도달하지만 자동차에는 도달하지 않습니다.,
 quick_actions_watch_thermostat,,Watch thermostat,온도 조절기 시청,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,시계 타일이 조정하는 온도 조절기,
 quick_actions_watch_thermostat_none,,No thermostat chosen,온도 조절기를 선택하지 않았습니다.,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,시계 타일에서 이름을 탭하여 시계 타일 사이를 이동하세요.,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d 온도 조절기,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,시계는 Home Assistant과 직접 통신합니다. 이 휴대전화에서 설정되었습니다. 시계에 로그인할 항목이 없습니다.,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,빠른 작업,
-car_loading,,Loading,로드 중,
 car_action_sent,,Sent,전송된,
 car_action_failed,,Couldn't reach Home Assistant,Home Assistant에 연결할 수 없습니다.,don't translate Home Assistant
 car_action_unavailable,,Not available,사용할 수 없음,
-car_refresh,,Refresh,새로고침,
 car_not_connected,,Not connected to Home Assistant,Home Assistant에 연결되지 않음,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,아직 빠른 작업이 없습니다.,
 parcel_edit_contents,,Edit parcel contents,구획 내용 편집,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,이미 추가됨,
 settings_extra_dashboard_shared_badge,,Shared,공유됨,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,가족이 나와 공유했습니다. 탭하여 로드,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,가족이 나와 공유했습니다. 현재 로드됨,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,새 대시보드가 자동으로 생성됩니다.,
 settings_extra_dashboard_mode_auto,,Automatic,오토매틱,
 settings_extra_dashboard_mode_manual,,Manual,수동,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,대시보드 구성이 복원되었습니다.,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,그 밖의 모든 것,
 settings_extra_effect_none,,None,없음,
 settings_extra_effect_pulse,,Pulse,펄스,
 settings_extra_effect_spin,,Spin,회전,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,빈 대시보드가 생성되었습니다.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,앳킨슨 하이퍼레저블,
 settings_extra_font_bree_serif,,Bree Serif,브리 세리프,
 settings_extra_font_comfortaa,,Comfortaa,컴포타,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,보안 페이지의 모든 내용은 이미 목록에 있습니다.,
 settings_extra_events_pick_title,,Entities to show events for,이벤트를 표시할 엔터티,
 settings_extra_events_save_failed,,Could not save the event roster.,이벤트 명단을 저장할 수 없습니다.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d 엔터티와 %2$d 도메인을 저장했습니다. 타임라인 명단이 제한되어 있습니다.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),모든 %1$s(%2$d 엔터티),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",이 명단에는 %2$d 엔터티가 포함되지만 타임라인은 최대 %1$d을(를) 구독합니다. 도메인을 제거하거나 대신 이름으로 엔터티를 추가하세요.,app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,누가 무엇을 보는가,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,여러분이 타임라인에서 무언가를 꺼내지 않는 한 모든 사람은 전체 타임라인을 볼 수 있습니다.,
 settings_extra_events_sees_everything,,Sees the whole timeline,전체 타임라인 보기,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d 숨김,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,관리하다,
 settings_extra_events_hidden_title,,Hide from this person,이 사람에게서 숨기기,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.",알림 창의 이벤트 탭에는 가족 관리자가 선택한 항목에 대한 최근 활동이 표시됩니다. 가족 공유에서는 기기별로 설정되지 않고 온 가족을 대상으로 설정됩니다.,
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,선택하다…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,모션 또는 사람 트리거 선택,
 settings_camera_popup_pick_camera,,Choose a camera,카메라를 선택하세요,
 settings_camera_popup_pick_helper,,Choose an enable helper,활성화 도우미 선택,
-settings_camera_popup_timeout,,Closes after %1$d seconds,%1$d초 후에 닫힙니다.,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,이 도우미가 켜져 있을 때만,
 settings_camera_popup_helper_none,,Always allowed,항상 허용됨,
 settings_camera_popup_helper_clear,,Clear helper,도우미 지우기,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.",터치 없이 시간 초과된 후 HKI 7은 전체 화면 시계를 표시합니다. 카메라 팝업은 항상 먼저 닫혀 라이브 비디오가 표시됩니다.,don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,화면 보호기 활성화,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,이 기기가 유휴 상태가 되면 벽시계를 표시합니다.,
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,유휴 시간 초과: %1$d초,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,레이아웃,
 settings_screensaver_layout_panel,,Clock and info bar,시계 및 정보 표시줄,
 settings_screensaver_layout_clock,,Clock only,시계만,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,캘린더,
 settings_screensaver_show_calendar,,Show calendar,캘린더 표시,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Home Assistant 캘린더의 예정된 이벤트,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,캘린더 선택,
-settings_screensaver_calendars_count,,%1$d calendars selected,%1$d 캘린더가 선택됨,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,날씨 선택,
 settings_screensaver_pick_temperature,,Choose temperature sensor,온도 센서 선택,
 settings_screensaver_pick_humidity,,Choose humidity sensor,습도 센서 선택,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,강함,
 settings_active_buttons_theme,,Theme colour,테마 색상,
 settings_notification_retention,,Keep notifications for,다음에 대한 알림 유지,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",오래된 알림은 알림 패널에서 자동으로 제거되며 최대 200개까지 보관됩니다. 보관된 알림은 연령에 따라 제거되지 않습니다.,
-settings_notification_retention_hours,,%1$d hours,%1$d시간,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d일,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,내가 삭제할 때까지,
 settings_extra_theme_dark,,Dark,어두운,
 settings_extra_theme_green,,Green,녹색,
@@ -4479,7 +4242,6 @@ uif_open,,Open,열기,
 uif_open_doors,,Open doors,열린 문,
 uif_open_settings,,Open settings,설정 열기,
 uif_open_windows,,Open windows,창문 열기,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d 중 %2$d 활성화됨,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,일시 중지,
 uif_percentage,,Percentage,백분율,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,나중에 Android 설정에서 이러한 권한을 변경할 수 있습니다.,
@@ -4742,7 +4504,6 @@ widgets_todo_shopping_title,,Shopping List,쇼핑 목록,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,가족이 추가하고 확인할 수 있는 공유 체크리스트,
 widgets_todo_empty,,No items yet,아직 항목이 없습니다,
 widgets_todo_all_done,,All done,모두 완료,
-widgets_todo_remaining,,%1$d of %2$d left,%1$d/%2$d 남음,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,항목 추가…,
 widgets_todo_read_only,,You don't have permission to edit this list.,이 목록을 편집할 권한이 없습니다.,
 widgets_todo_filter_active,,To do,해야 할 일,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,%1$s에 의해 확인됨,app fills in %
 widgets_todo_added_by,,Added by %1$s,%1$s에 의해 추가됨,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,일반,
 widgets_todo_tab_permissions,,Permissions,권한,
-widgets_todo_list_type,,List type,목록 유형,
-widgets_todo_type_todo,,To-do,할 일,
-widgets_todo_type_shopping,,Shopping,쇼핑,
 widgets_todo_sort_mode,,Sort order,정렬 순서,
 widgets_todo_sort_manual,,Manual,수동,
 widgets_todo_sort_alphabetical,,A–Z,A~Z,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,기기,
 widgets_find_select_devices,,Select devices,기기 선택,
 widgets_find_sources_subtitle,,Trackers to show on the map,지도에 표시할 추적기,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,모든 device_tracker 또는 person 엔터티를 추가할 수 있습니다. 보고된 GPS 좌표가 지도에 표시됩니다. 나머지는 여전히 상태와 함께 나열됩니다.,
-widgets_find_my_devices,,My devices,내 장치,
 widgets_find_filter_all,,All,전체,
 widgets_find_filter_devices,,Devices,기기,
 widgets_find_filter_persons,,People,사람,
-widgets_find_showing_selected,,Showing %1$d selected,%1$d 선택됨 표시,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,모두 표시,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,이 위젯에는 이런 종류의 것이 없습니다,
 widgets_find_refresh,,Refresh,새로고침,
-widgets_find_summary,,%1$d of %2$d home,%2$d 집 중 %1$d,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,선택한 기기가 없습니다.,
 widgets_find_no_location,,None of these devices report a location yet,아직 위치를 보고하는 기기가 없습니다.,
 widgets_find_no_gps,,No location,위치 없음,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,알 수 없음,
 cr_widget_find_devices,,Find my devices,내 장치 찾기,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","휴대폰, 태그, 추적기 지도",
 widgets_waste_calendar_range,,Calendar range,달력 범위,
-widgets_waste_calendar_days,,%1$d days,%1$d일,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.",대화상자의 달력이 얼마나 앞서 보이는지입니다. 전체 주로 반올림되어 주 그리드로 표시됩니다.,
 widgets_waste_no_collection_on,,No collection on %1$s,%1$s에 대한 수집이 없습니다.,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,유기 폐기물,

@@ -123,7 +123,6 @@
     <string name="cr_climate_humidifiers">Luftbefeuchter</string>
     <string name="cr_temperature_sensors">Temperatursensoren</string>
     <string name="cr_devices_active">Aktive Geräte</string>
-    <string name="cr_active_of_total">%1$d von %2$d aktiv</string>
     <string name="cr_no_search_active">Keine aktive Suche · %1$s</string>
     <string name="cr_collapse_search">Suche einklappen</string>
     <string name="cr_expand_search">Suche ausklappen</string>
@@ -608,6 +607,12 @@
         <item>HKI 7 erscheint jetzt auf Android Auto. Auf dem Autobildschirm wird ein Raster Ihrer Schnellaktionen mit ihrem aktuellen Status angezeigt, und durch Antippen werden sie ausgeführt. Android Auto zeichnet Googles eigene Vorlagen und verbirgt alles, was über einen von ihm festgelegten Grenzwert hinausgeht, während das Auto fährt, sodass eine kurze Liste angezeigt wird, die Sie kuratieren, und nicht Ihr Dashboard.</item>
         <item>Es gibt jetzt eine Wear OS-App. Es zeigt Ihre schnellen Aktionen im Live-Status und Ihre Räume darunter an und kommuniziert direkt mit Home Assistant, sodass es weiter funktioniert, wenn sich Ihr Telefon in einem anderen Raum befindet.</item>
         <item>Das Einrichten der Uhr erfordert nichts. Ihr Telefon übergibt ihm die Serveradresse, einen Token, Ihre Schnellaktionen und Ihre Räume, sodass eine Anmeldung auf der Uhr überhaupt nicht erfolgt.</item>
+        <item>Die Uhr kann sich auch selbstständig anmelden, wenn HKI 7 nicht am Telefon ist. Auf der Uhr wird nur die Adresse Home Assistant eingegeben – die Anmeldeseite wird im Browser Ihres Telefons geöffnet, sodass Ihr Passwort dort verbleibt.</item>
+        <item>Zu Ihren Schnellaktionen gehören auch eine Uhrkachel, ein Wischen vom Zifferblatt ohne Öffnen einer App und eine Komplikation auf dem Zifferblatt, die den Status des ersten auf einen Blick anzeigt.</item>
+        <item>Die Uhren-App verfolgt Home Assistant live, während ein Bildschirm eingeschaltet ist, sodass sich etwas an der Wand an Ihrem Handgelenk bewegt, während Sie es betrachten.</item>
+        <item>Eine zweite Uhrenkachel reguliert einen Thermostat von Ihrem Handgelenk aus. Wählen Sie unter „Einstellungen“, „Android Auto“ und „Wear OS“ die Option aus.</item>
+        <item>Ihre Uhr kann ihre eigene Batterie an Home Assistant melden, sodass sie dort zu einem Gerät wird und ihre Batterie Automatisierungen antreiben kann. Aus, bis Sie es einschalten, und nur der Akku wird gesendet.</item>
+        <item>Wenn Sie Home Assistant-Server auf Ihrem Telefon wechseln, wird jetzt auch die Uhr mitbewegt.</item>
         <item>Neu: Einstellungen › Android Auto &amp; Wear OS. Wählen Sie die wenigen Dinge aus, die Sie vom Auto und vom Handgelenk aus erreichen möchten, jedes mit eigenem Namen, Symbol und eigener Tippaktion, die pro Oberfläche angezeigt oder ausgeblendet werden kann. Die Liste gehört Ihnen und nicht einem Dashboard. Wenn Sie also das Dashboard wechseln, bleibt sie in Ruhe.</item>
         <item>Für das Auto und die Uhr gelten Familiengenehmigungen. Eine eingeschränkte Entität erscheint nie im Picker, erreicht nie die Uhr und hört im Auto auf zu arbeiten, sobald der Zugriff widerrufen wird.</item>
         <item>Die Einstellungen warnen Sie, wenn eine schnelle Aktion außerhalb des Dashboards nichts bewirken würde. Geräte ohne eindeutige One-Tap-Bedeutung, wie z. B. ein Schloss oder eine Alarmzentrale, fordern Sie auf, „Umschalten“ oder eine Home Assistant-Aktion zu wählen, anstatt während der Fahrt eine Richtung zu erraten.</item>

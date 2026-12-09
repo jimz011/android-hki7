@@ -246,11 +246,11 @@ fun buildUnifiModel(
                 ) + ports.flatMap { it.entityIds } + outlets.flatMap { listOfNotNull(it.first, it.second) }
                 val tracker = entries.firstOrNull { it.entity_id.startsWith("device_tracker.") }?.entity_id
                 networkDevices += UnifiDevice(
-                    deviceId = deviceId!!,
+                    deviceId = deviceId,
                     name = deviceName(deviceId) ?: "UniFi device",
-                    model = device?.model,
-                    firmware = device?.sw_version,
-                    type = unifiDeviceType(device?.model, deviceName(deviceId)),
+                    model = device.model,
+                    firmware = device.sw_version,
+                    type = unifiDeviceType(device.model, deviceName(deviceId)),
                     stateId = k("device_state"),
                     uptimeId = k("device_uptime", "uptime"),
                     cpuId = k("cpu_utilization", "device_cpu_utilization"),

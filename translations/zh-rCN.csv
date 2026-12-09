@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7",HKI 7 背后的项目、技术和团队,don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,开源社区核心和可选的高级素材,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,无需购买高级版即可帮助 HKI 7 成长的方式,don't translate HKI 7
-notification_channel_general,,General,常规,
-location_channel_name,,Location sharing,位置共享,
-location_notification_title,,Home Assistant location,Home Assistant 位置,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,正在与 Home Assistant 共享您的位置,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,通知连接,
-push_connection_notification_title,,Connected to Home Assistant,已连接到 Home Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,正在监听通知,
 parcel_title,,Parcels,包裹,
 parcel_generic_carrier,,Carrier,快递公司,
 parcel_incoming,,Incoming,到件,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,已送达,
 parcel_outgoing,,Outgoing,寄出,
 parcel_letters,,Letters,信件,
 parcel_mail,,Mail,邮件,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d 件到件 · %2$d 件寄出,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d 件到件 · %2$d 件寄出 · %3$d 封信件,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d 件到件 · %2$d 件寄出 · %3$d 封信件,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d 件到件 · %2$d 件寄出 · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,追踪历史,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,包裹动态和状态更新,
 parcel_choose_carrier_account,,Choose a carrier account,选择快递账户,
-parcel_empty_tab,,No %1$s parcels.,没有%1$s包裹。,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,没有到件包裹。,
 parcel_no_delivered,,No delivered parcels.,没有已送达的包裹。,
 parcel_no_outgoing,,No outgoing parcels.,没有寄出包裹。,
@@ -117,7 +105,6 @@ security_title,,Security,安防,
 security_subtitle,,Home status and activity,家庭状态与活动,
 security_settings,,Security settings,安防设置,
 security_entities,,Security entities,安防实体,
-security_reimport,,Re-import,重新导入,
 security_group_doors,,Doors,门,
 security_group_doors_subtitle,,Door contacts,门磁传感器,
 security_group_appliance_doors,,Appliance doors,电器门,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,遮阳篷,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,窗户和露台上的遮阳篷,
 security_group_dampers,,Vent dampers,通风阻尼器,
 security_group_dampers_subtitle,,Ventilation dampers and vents,通风阻尼器和通风口,
-security_group_covers,,Covers,遮蔽设备,
-security_group_covers_subtitle,,"Blinds, shutters, and gates",百叶窗、卷帘和大门,
 security_group_locks,,Locks,门锁,
 security_group_locks_subtitle,,Door and gate locks,门锁和大门锁,
 security_group_motion,,Motion,移动,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,开门,
 universal_vacuum_dock,,Dock,回充,
 universal_start,,Start,开始,
 universal_pause,,Pause,暂停,
-universal_stop,,Stop,停止,
 universal_locate,,Locate,定位,
 universal_room_number,,Room %1$d,房间 %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,可选的显示名称覆盖,
 core_media_paused_track,,Paused: %1$s,已暂停：%1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,百分之 %1$d,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,当前湿度,
 core_tank_water_level,,Tank / water level,水箱/水位,
 core_pm25,,PM2.5,PM2.5,
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,空气净化器,
 cr_climate_humidifiers,,Humidifiers,加湿器,
 cr_temperature_sensors,,Temperature sensors,温度传感器,
 cr_devices_active,,Devices active,活跃设备,
-cr_active_of_total,,%1$d of %2$d active,%2$d 个中的 %1$d 个已激活,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,无活跃搜索 · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,收起搜索,
 cr_expand_search,,Expand search,展开搜索,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.",HKI 7 现在出现在 Android Auto 上。汽车屏幕会显示您的快速操作及其当前状态的网格，只需点击即可运行它们。 Android Auto 会绘制 Google 自己的模板，并隐藏汽车行驶时超出其设置限制的所有内容，因此它会显示您整理的简短列表，而不是仪表板。,don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.",现在有一个 Wear OS 应用程序。它会显示您的实时状态和下面的房间的快速操作，并直接与 Home Assistant 对话，因此当您的手机位于另一个房间时它仍然可以工作。,don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.",设置手表无需任何操作。您的手机会将服务器地址、令牌、您的快速操作和您的房间传递给它，因此手表上根本不需要登录。,
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.",新功能：设置 › Android Auto 和 Wear 操作系统。从汽车和手腕上挑选一些您想要的东西，每个东西都有自己的名称、图标和点击操作，在每个表面上显示或隐藏。该列表是您的而不是仪表板的，因此切换仪表板不会影响它。,"don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.",家庭权限适用于汽车和手表。受限制的实体永远不会出现在选择器中，永远不会到达手表，并且一旦访问权限被撤销，就会停止在汽车中工作。,
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.",当快速操作无法在仪表板之外执行任何操作时，设置会向您发出警告。没有明确的一键式含义的设备（例如锁或报警面板）会要求您选择“切换”或 Home Assistant 操作，而不是在驾驶时猜测方向。,don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.",当 HKI 7 不在手机上时，手表还可以自行登录。仅在手表上输入 Home Assistant 地址 - 登录页面会在手机浏览器上打开，因此您的密码会保留在那里。,"don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.",您的快速操作也是一个手表图块，从表盘上滑动一次而无需打开应用程序，以及一目了然地显示第一个表盘状态的表盘复杂功能。,
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.",当屏幕打开时，手表应用程序会实时跟踪Home Assistant，因此当您查看时，墙上切换的某些东西会在您的手腕上移动。,don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",第二个手表块可以调节手腕上的一个恒温器。在“设置”、“Android Auto”和“Wear OS”下选择哪一项。,
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",您的手表可以向 Home Assistant 报告自己的电池，因此它成为那里的一个设备，并且其电池可以驱动自动化。关闭直到您打开它，发送的只是电池。,don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,现在，在手机上切换 Home Assistant 服务器即可移动手表。,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",新功能：设置 › Android Auto 和 Wear 操作系统。从汽车和手腕上挑选一些您想要的东西，每个东西都有自己的名称、图标和点击操作，在每个表面上显示或隐藏。该列表是您的而不是仪表板的，因此切换仪表板不会影响它。,
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",家庭权限适用于汽车和手表。受限制的实体永远不会出现在选择器中，永远不会到达手表，并且一旦访问权限被撤销，就会停止在汽车中工作。,
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",当快速操作无法在仪表板之外执行任何操作时，设置会向您发出警告。没有明确的一键式含义的设备（例如锁或报警面板）会要求您选择“切换”或 Home Assistant 操作，而不是在驾驶时猜测方向。,don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.",HKI 7 现在在启动 REST、WebSocket 和推送连接之前检查已保存的 Home Assistant 会话。被拒绝的凭据将以协调的方式刷新一次或让您返回登录状态，而不是产生足够多的同时身份验证失败来触发 Home Assistant 的 IP 禁令。,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.",403 Forbidden 响应现在会暂停连接和遥测重试，而不会删除已保存的登录信息，并指向 Home Assistant 的 IP 禁止或反向代理设置，而不是显示 JSON 错误。,don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,长问候语和页面标题现在会缩小到人员和状态指示器旁边的空间，同时保持在一行上。这修复了窄屏幕上最后的字母换行到第二行的问题。,
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",修复了能源详情页面（太阳能、电力、燃气、水、区域供热、电池）中卡片紧挨在一起且缺少标题的问题。“发电”“预测”“逆变器”等标题被下方卡片遮住；卡片现在会保留标题和一贯的间距。,
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",修复了家长控制无法保存的问题。较旧的 HKI 7 Cloud 组件会拒绝“可见”和“不可见”列表，此前会导致整个策略保存失败；现在权限仍会保存，并提示需要更新组件。这些列表只会筛选全局搜索等实体列表——家庭仪表板上的按钮除非针对该用户明确隐藏，否则仍会显示。*,don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,* 需要 HKI 7 Cloud 组件集成。,don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",房间、气候、安全、能源和电池仪表板现在能更充分地利用平板电脑和折叠屏设备。大型卡片采用与主页和单个房间相同的一至三列布局，紧凑磁贴会自动排列且不会过于拥挤。在宽屏设备上，气候、安全和能源卡片会使用考虑高度的瀑布流布局，避免较短卡片下方留下大片空白。,
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",房间、气候、安全、能源和电池仪表板现在能更充分地利用平板电脑和折叠屏设备。大型卡片采用与主页和单个房间相同的一至三列布局，紧凑磁贴会自动排列且不会过于拥挤。在宽屏设备上，气候、安全和能源卡片会使用考虑高度的瀑布流布局，避免较短卡片下方留下大片空白。,
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,实体按钮及标题栏／状态标签中的状态色图标会保留其语义色调；如果与当前主题过于接近，则会自动变亮或变暗以保持清晰。,
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",在初始设置中选择家庭仪表板后，此设备会订阅该仪表板。所有者点击“保存”或“完成”时会发布更改，在线客户端会立即刷新，离线客户端会在再次打开时同步。非管理员订阅者在完全重置应用之前无法创建或复制仪表板。*,
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",初始设置的仪表板配置现在可以从本地、Google Drive 或 Home Assistant 备份恢复。新的 Google Drive 和 Home Assistant 备份会使用包含应用版本和创建日期的统一且清晰的名称。*,"don't translate Home Assistant, Google Drive"
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,已连接,
 tidyshop_status_error,,The last sync did not go through.,上次同步未完成。,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,上次同步未完成：%1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,该设备已从其家庭服务器中删除。,
-tidyshop_lists_found,,%1$d lists,%1$d 列表,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,刷新,
 tidyshop_lists_title,,Lists,列表,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",该设备可以达到什么目的，以及它可以对每个设备执行什么操作,
@@ -982,7 +963,6 @@ core_last_seen_days,one,Last seen %1$d day ago,,needs translation; app fills in 
 core_last_seen_days,other,Last seen %1$d days ago,%1$d 天前最后出现,app fills in %1$d — keep them
 core_last_seen_weeks,one,Last seen %1$d week ago,,needs translation; app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,%1$d 周前最后出现,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 个高级简写块（保持不变）,
 dlg_24_hour_format,,24-Hour Format,24 小时制,
 dlg_action_count,,%1$s action,%1$s 个操作,app fills in %1$s — keep them
 dlg_action,,Action,操作,
@@ -999,9 +979,7 @@ dlg_add_button,,Add button,添加按钮,
 dlg_add_custom_buttons,,Add Custom Buttons,添加自定义按钮,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,再添加 %1$s 个即可填满一行。,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,添加到 %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,高级,
 dlg_advanced_action_data_json,,Advanced action data (JSON),高级操作数据（JSON）,
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s 个高级简写块（保持不变）,app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,警报实体,
 dlg_alarm_pending,,Alarm pending,警报待处理,
 dlg_alignment,,Alignment,对齐方式,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,取消布防,
 dlg_change,,Change,更改,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,在徽章栏分栏时选择一侧,
 dlg_choose_a_state,,Choose a state,选择一个状态,
-dlg_condition,,Condition,条件,
 dlg_condition_is,,Is,是,
 dlg_condition_is_not,,Is not,不是,
 dlg_condition_state,,State,状态,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,可见,
 dlg_choose_person,,Choose person,选择人员,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,与当前登录的 Home Assistant 用户匹配。此规则会随共享仪表板一起传递。,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,按人员设置可见性需要 HKI 7 Cloud 组件。安装后即可在此选择 Home Assistant 用户。,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,匹配,
-dlg_vis_match_all,,All rules,所有规则,
-dlg_vis_match_any,,Any rule,任何规则,
 dlg_vis_or,,OR,或者,
 dlg_vis_time_schedule,,Time schedule,时间表,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,选择一个可视化 Home Assistant 模块,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,空调摘要,
 dlg_close,,Close,关闭,
 dlg_confirm,,Confirm,确认,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,控制此配置文件中的 %1$s 盏灯%2$s。,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,倒计时器,
 dlg_create_a_flow,,Create a flow,创建流程,
 dlg_current,,Current %1$s%%,当前 %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,自定义按钮,
 dlg_custom_value,,Custom %1$s,自定义 %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,自定义名称,
 dlg_custom_seconds,,Custom seconds,自定义秒数,
-dlg_custom_state,,Custom state...,自定义状态…,
+dlg_custom_state,,Custom state…,自定义状态…,
 dlg_date,,Date,日期,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s 天%2$s 至 %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,删除自动化？,
 dlg_delete,,Delete,删除,
 dlg_description,,Description,描述,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,前进,
 dlg_from,,From %1$s,从 %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,起始状态,
 dlg_full_day_name,,Full Day Name,完整星期名称,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s 组灯%2$s因手动控制而暂停。,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,标题外观,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),标题自定义颜色（#RRGGBB）,
 dlg_header_pill,,Header pill,标题药丸标签,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",仅导入未被编辑过的房间，或重建全部房间。重建将在从头导入前移除所有已编辑的房间和楼层。,
 dlg_import_unedited,,Import unedited,导入未编辑项,
 dlg_interactions,,Interactions,交互,
-dlg_is,, is, 是,keep the space at the start/end
-dlg_items,,%1$s items,%1$s 项,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,上次运行 %1$s,app fills in %1$s — keep them
 dlg_left,,Left,左,
 dlg_left_side_overflows_right,,Left side overflows right,左侧溢出到右侧,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,房间空调,
 dlg_room_name,,Room name,房间名称,
 dlg_run_mode,,Run mode,运行模式,
 dlg_running_state_entity,,Running-state entity,运行状态实体,
-dlg_s_are,,s are,是,
 dlg_save,,Save,保存,
 dlg_save_in_home_assistant,,Save in Home Assistant,保存到 Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,直接保存在原生自动化中,
-dlg_scheduled,,Scheduled,已计划,
 dlg_search_actions,,Search actions,搜索操作,
 dlg_search_automations,,Search automations,搜索自动化,
 dlg_season,,Season,季节,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,水：%1$s,app fills in %1$s — keep them
 dlg_water,,Water,水,
 dlg_weather_details,,Weather details,天气详情,
 dlg_weather_entities,,Weather entities,天气实体,
-dlg_when,,When,当,
 dlg_when_and_if_then,,When · And if · Then,当 · 并且如果 · 则,
 dlg_widget_width,,Widget width,小组件宽度,
 dlg_wind,,Wind,风,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,实时来源图块,
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,电力总量与用量,
 energy_extra_card_home_battery,,Home battery,家庭电池,
 energy_extra_card_gas_usage,,Gas usage,燃气用量,
-energy_extra_card_city_heating_usage,,City-heating usage,城市供热利用,
 energy_extra_card_water_usage,,Water usage,用水量,
 energy_extra_card_device_energy_bars,,Device energy bars,设备能耗条形图,
 energy_extra_select_energy_cards,,Select energy cards,选择能源卡片,
@@ -1581,10 +1546,9 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,没有跟踪任何事件,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,选择在“设置”>“家庭共享”>“事件”中显示的实体。,
 events_not_configured_member,,Your family admin decides which entities appear here.,您的家庭管理员决定此处显示哪些实体。,
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,事件时间线需要 HKI 7 Cloud %1$s。,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,选择实体,
 events_no_matches,,No matching events,没有匹配的事件,
-events_loading,,Loading events…,正在加载事件...,
+events_loading,,Loading events…,正在加载事件…,
 events_today,,Today,今天,
 events_yesterday,,Yesterday,昨天,
 events_by,,by %1$s,通过 %1$s,app fills in %1$s — keep them
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,开始玩,
 event_verb_paused,,was paused,被暂停,
 event_verb_stopped,,stopped,停止了,
 event_verb_generic,,changed to %1$s,更改为 %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 个高级简写块（保持不变）,
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%), · %%.1f kWh 自用（%1$s%%%%）,app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f / %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24 小时制,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.",面向 Home Assistant 的快速自动生成仪表盘\n让我们连接到您的服务器。,don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.",面向 Home Assistant 的现代化触屏优先 Android 仪表盘和伴侣应用。,don't translate Home Assistant
 ui_about_6b21fb7,,About,关于,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,误触保护,
 ui_account_85dfa32,,Account,账户,
-ui_action_49924bc,,%1$s action,%1$s 操作,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,操作,
-ui_action_data_e5a7704,,Action data,操作数据,
-ui_action_data_object_8850c05,,Action data object,操作数据对象,
-ui_action_details_d623b1c,,Action details,操作详情,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s 活动中,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s 活动中,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,活动中,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • 活动中,app fills in %1$s — 
 ui_active_connection_54db7a1,,Active connection,活动连接,
 ui_activity_81c0d91,,Activity,活动,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,活动指示和折叠方式,
-ui_adapt_now_c30eb08,,Adapt now,立即调整,
 ui_adaptive_lighting_7587880,,Adaptive lighting,自适应照明,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,自适应照明,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,自适应照明不可用,
 ui_add_016df71,,Add (%1$s),添加（%1$s）,app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,为此对话框的导航栏添加 4–10 个实体按钮。,
 ui_add_61cc55a,,Add,添加,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,添加并编辑此堆栈中的每个图表,
-ui_add_at_least_one_step_3620909,,Add at least one step,至少添加一个步骤,
-ui_add_button_3d7db43,,Add button,添加按钮,
 ui_add_camera_cf03528,,Add Camera,添加摄像头,
 ui_add_carrier_device_7945283,,Add carrier device,添加快递设备,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","添加当前网络 ""%1$s""",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,添加自定义按钮,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,添加自定义摄像头网址,
 ui_add_entities_333152e,,Add entities,添加实体,
 ui_add_entity_f99dc1d,,Add entity,添加实体,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,添加 Home Assistant,don't tr
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,添加 Home Assistant 实例,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,添加各个水表以比较其用水量。,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,再添加 %1$s 个即可填满一行。,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,添加一张专属卡片,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,添加或编辑实体,
 ui_add_parcel_82c0bf8,,Add parcel,添加包裹,
 ui_add_parcel_bde8afb,,Add Parcel,添加包裹,
 ui_add_room_5a95991,,Add Room,添加房间,
 ui_add_sensors_d6df16f,,Add sensors,添加传感器,
-ui_add_to_cd52e85,,Add to %1$s,添加到 %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,添加小组件,
 ui_add_widget_dd4416e,,Add widget,添加小组件,
 ui_adding_ffb2e62,,Adding…,正在添加…,
 ui_admin_b38222e,,%1$s (admin),%1$s（管理员）,app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,您的 Home Assistant 服务器的管理控制项,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,高级,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),高级操作数据 (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s 个高级简写块（保持不变）,app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,仅外观更改,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,合并快递公司,
 ui_agree_ee68d34,,Agree,同意,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,空气净化器,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.",空气净化器在 Home Assistant 中属于风扇实体，因此无法自动检测，请在此处手动选择。,don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,报警,
-ui_alarm_entities_b462ba5,,Alarm entities,报警实体,
 ui_alarm_pending_e2c04aa,,Alarm pending,报警等待中,
 ui_alarm_triggered_641ff6f,,Alarm triggered,报警已触发,
 ui_alarm_unavailable_867909b,,Alarm unavailable,报警系统不可用,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Android 位�
 ui_animated_icons_aa39cfe,,Animated icons,动态图标,
 ui_animation_62afd21,,Animation,动画,
 ui_announced_letter_3a7ac05,,Announced letter,预告信件,
-ui_any_state_c7274cb,,Any state,任意状态,
 ui_appearance_41def7a,,Appearance,外观,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.",适用于所有仪表盘按钮、小组件、堆栈、房间和卡片。,
-ui_apply_cfea419,,Apply,应用,
 ui_archived_eddc813,,Archived,已归档,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,确定要清除电池配置吗？,
 ui_armed_32caa31,,Armed,已布防,
 ui_armed_away_6834abf,,Armed away,离家布防,
 ui_armed_home_c8d0b44,,Armed home,在家布防,
 ui_armed_night_80659bd,,Armed night,夜间布防,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,%1$s 秒后布防,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,宽高比,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,每个视频流使用的宽高比,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,天文 · 点按或滑动,
 ui_at_target_6a8dbb5,,At target,已达目标,
 ui_auto_c614ba7,,Auto,自动,
 ui_auto_dashboard_c7a509a,,Auto dashboard,自动仪表盘,
 ui_auto_discovered_e0643da,,Auto-discovered,自动发现,
-ui_auto_generate_0f86c24,,Auto Generate,自动生成,
 ui_auto_generate_1502534,,Auto generate,自动生成,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.",自动生成只是一次性的起点。无论哪种模式，主页最初都是空的，之后你可以从各个视图中重新导入 Home Assistant 数据。,don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,自动 + %1$s 手动,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,自动 / 无,
-ui_auto_scan_150eb4b,,Auto-scan,自动扫描,
 ui_auto_unavailable_33737ba,,Auto / unavailable,自动 / 不可用,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,自动云备份,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,自动配置：仅包含电池类百分比传感器。,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,自动本地云备份,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,自动翻页和过渡样式,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).",每天自动将仪表盘和外观设置备份到你自己的 Home Assistant，以便随时恢复。需要安装 HKI 7 Cloud 自定义组件（可通过 HACS 安装）。,"don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,自动化,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n",自动化，即使应用已关闭或未在使用。\n\n,\n = line break
 ui_autoplay_95619b5,,Autoplay,自动播放,
 ui_average_93a8018,,average,平均,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,后台位置,
 ui_background_notifications_563a463,,Background notifications,后台通知,
 ui_background_usage_fd8ed73,,Background Usage,后台使用情况,
 ui_backing_up_f600558,,Backing up…,正在备份…,
-ui_backspace_88d130a,,Backspace,退格,
 ui_backup_and_restore_a593246,,Backup and Restore,备份与恢复,
 ui_backup_dd96994,,Backup,备份,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.",备份包含仪表板、外观、屏幕保护、摄像头弹窗和设备摄像头配置。不包括连接详情、应用权限、位置状态和通知历史记录。,
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,徽章栏布局,
 ui_bars_ad5fb3b,,Bars,条形,
-ui_batt_679d0aa,,Batt,电量,
 ui_batteries_0970f9d,,Batteries,电池,
 ui_battery_4a9be04,,Battery,电池,
-ui_battery_74dff99,,Battery: %1$s,电池：%1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,battery-attention,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,仅 Battery+ / Battery Notes,
-ui_battery_energy_25638f8,,battery-energy,battery-energy,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,显示 %1$s 个电池实体,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,battery-fill,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,电池健康状况,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,BATTERY+ 健康状况,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,电池电量状况良好,
 ui_battery_levels_7c61b65,,Battery Levels,电池电量,
 ui_battery_optimization_7676ca5,,Battery Optimization,电池优化,
-ui_battery_orbit_9aa5d8c,,battery-orbit,battery-orbit,
 ui_battery_rules_be75b3c,,Battery rules,电池规则,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),电池传感器（可选）,
 ui_behavior_70cb647,,Behavior,行为,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,摄像头,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,摄像头画面比例,
 ui_camera_display_20a9c82,,Camera display,摄像头显示,
 ui_camera_feed_cc1f19e,,Camera Feed,摄像头画面,
-ui_camera_page_6b1987b,,camera_page,camera_page,
 ui_camera_stack_645ea0f,,Camera Stack,摄像头堆叠,
 ui_camera_url_0eebe87,,Camera URL,摄像头 URL,
 ui_cameras_d3daff3,,Cameras,摄像头,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,无法连接到服务器,
 ui_cancel_77dfd21,,Cancel,取消,
-ui_cancel_arming_5d383c8,,Cancel arming,取消布防,
 ui_card_4d4ce73,,Card,卡片,
 ui_card_data_4a42176,,Card & data,卡片和数据,
 ui_card_entities_e548a55,,Card & entities,卡片和实体,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,正
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,正在检查 HKI 7 Cloud 组件…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,选择,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,选择其他服务器,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,徽章栏拆分时选择一侧,
-ui_choose_a_state_7ab7191,,Choose a state,选择状态,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,选择一个可视化 Home Assistant 组件,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,选择操作,
-ui_choose_an_action_e82323b,,Choose an action,选择一个操作,
-ui_choose_an_entity_00fd1cc,,Choose an entity,选择一个实体,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,请先选择实体,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,选择展开式或紧凑式仪表盘标题栏,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,选择头像图片,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,在完整标题栏和紧凑导航栏之间选择,
-ui_choose_entity_31b0424,,Choose entity,选择实体,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,选择此手机或平板电脑在 Home Assistant 中的显示方式,don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,选择图标,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,选择包含的卡片和共享实体覆盖,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,选择成员实体,
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,选择空调视图和可选的实体覆盖,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,选择能源视图，并在需要时覆盖其实体,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,选择实体和卡片内容,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,选择驱动此房间实时指示器的 Home Assistant 实体。指示器仅在处于活动状态时显示。,don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,选择在 HKI 7 中显示的 Home Assistant,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,选择播放器和仪表盘标签,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,为此灯光选择配置文件,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,选择要一起绘制的传感器,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,选择来源以及电池电量过低的判定条件,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do",选择点按、双击和长按的操作,
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,选择此操作要控制的内容,
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,选择此徽章汇总的内容,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,选择此标题栏胶囊显示的内容,
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,选择要从哪里恢复仪表盘配置。,
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,选择此成员是否显示在主页标题栏中,
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,选择此小组件可以控制的配置文件,
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,清除所选,
 ui_climate_4857860,,Climate,空调,
 ui_climate_cards_f4996fd,,Climate Cards,空调卡片,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,空调设备会自动发现；如有遗漏，可在此处添加额外实体。,
-ui_climate_dialog_control_add9f2b,,Climate dialog control,空调对话框控制,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,空调来源优先，并使用其 current_temperature 和 current_humidity 值。,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,空调堆叠卡片,
-ui_climate_summary_4686577,,Climate summary,空调概览,
 ui_climatedooropen_026f1c8,,climateDoorOpen,climateDoorOpen,
 ui_climatehouse_9c0637a,,climateHouse,climateHouse,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,climateWindowOpen,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,列数,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,将同一承运商的多个账户合并为一个标签页和包裹列表。,
 ui_comfortpulse_100b63b,,comfortPulse,comfortPulse,
 ui_community_source_716abd9,,Community source,社区来源,
-ui_compact_1df39aa,,Compact,紧凑,
 ui_compact_header_50275e8,,Compact header,紧凑标题栏,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.",紧凑模式会隐藏左侧标题胶囊、成员、副标题/状态信息和房间计数。在紧凑栏上下滑可打开搜索、流程、编辑和设置。,
 ui_compact_tile_height_78b57a3,,Compact tile height,紧凑磁贴高度,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,已配置 %1$s 个灯光%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,确认,
 ui_connect_b65463c,,Connect,连接,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,通过 Home Assistant Cloud 连接,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,通过你的外部 Home Assistant 地址连接,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,控制,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,控制账户如何转换为标签页和列表,
 ui_control_layout_4c3b047,,Control layout,控件布局,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,对话框使用的控件和历史记录传感器,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,在此配置文件中控制 %1$s 个灯光%2$s。,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,制冷,
 ui_copy_af74f7c,,Copy,复制,
 ui_copy_dashboard_2ea354e,,Copy dashboard,复制仪表盘,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,无法连接到 %1$s,app fills in
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,无法连接到你的 Home Assistant 服务器。,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,倒计时器,
 ui_create_6e157c5,,Create,创建,
-ui_create_a_flow_11b4415,,Create a flow,创建流程,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,创建一个独立的仪表盘。自动生成会导入一次数据后即可编辑；从空白开始则仅保留成员信息。,
 ui_create_custom_page_d1f53e7,,Create custom page,创建自定义页面,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,由 Jimz011 创建 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,由 Jimz011 创建 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.",由 Jimz011 创建，并借助 AI 辅助开发工具完成。产品方向、设计决策、测试以及发布版本的责任均由项目创建者承担。,
 ui_created_openly_1cc16d4,,Created openly,开放创建,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.",创建“%1$s”的完整副本，包括所有房间、小组件和页面设置。副本会添加到你的仪表盘列表中，但不会自动切换到该副本。,app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,严重 — 请尽快
 ui_current_4fc0e2b,,Current,当前,
 ui_current_88a0a02,,%1$s° current,当前 %1$s°,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,当前电量,
-ui_current_e4ef83d,,Current %1$s%%,当前 %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,当前天气,
 ui_currently_loaded_69ef6fb,,Currently loaded,当前已加载,
 ui_custom_081ae3f,,Custom,自定义,
-ui_custom_buttons_c580449,,Custom buttons,自定义按钮,
 ui_custom_camera_ada9096,,Custom Camera,自定义摄像头,
 ui_custom_camera_url_8191b15,,Custom camera URL,自定义摄像头 URL,
-ui_custom_ed17691,,Custom %1$s,自定义 %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,自定义实体,
-ui_custom_name_6af17c2,,Custom name,自定义名称,
 ui_custom_order_a7a5984,,Custom order,自定义顺序,
-ui_custom_seconds_7467e28,,Custom seconds,自定义秒数,
-ui_custom_state_378153b,,Custom state...,自定义状态...,
 ui_custom_url_9c155e9,,Custom URL,自定义 URL,
 ui_customize_device_energy_b754bb5,,Customize device energy,自定义设备能耗,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,自定义主要能耗设备,
 ui_customize_water_devices_81ce5f6,,Customize water devices,自定义用水设备,
-ui_d_6388bb3,,"%1$s d, %2$s",%1$s 天，%2$s,app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,每日备份已启用,
 ui_dashboard_d87f47b,,Dashboard,仪表盘,
 ui_dashboard_header_36d8656,,Dashboard header,仪表盘标题栏,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation",仪表盘、视觉样式和日常导航,
 ui_data_series_e5977fb,,Data series,数据系列,
 ui_data_sources_dadd6ac,,Data sources,数据来源,
-ui_date_eb9a4bc,,Date,日期,
-ui_datetime_f1e5baf,,DateTime,日期时间,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s 天%2$s至 %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,减少,
 ui_default_808d7dc,,Default,默认,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,各类型的默认效果,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,默认天气实体,
 ui_defrosting_c3b2817,,Defrosting,除霜中,
 ui_delete_0c6013a,,"Delete ""%1$s""?",删除“%1$s”？,app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,删除 %1$s？,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,删除自动化？,
 ui_delete_f6fdbe4,,Delete,删除,
 ui_delete_floor_07c4a91,,Delete floor,删除楼层,
 ui_delivered_eea956c,,Delivered,已送达,
 ui_demo_mode_a85b728,,Demo mode,演示模式,
-ui_description_55f8ebc,,Description,描述,
 ui_details_dc3decb,,Details,详情,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,检测到的碳强度,
-ui_device_8c01559,,Device: %1$s,设备：%1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,设备,
 ui_device_details_39c277d,,Device details,设备详情,
 ui_device_details_eb36018,,DEVICE DETAILS,设备详情,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,设备能耗,
 ui_device_helpers_6a8b199,,Device & helpers,设备和助手,
 ui_device_name_79d7a15,,Device name,设备名称,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,设备追踪器和地理编码位置,
-ui_devices_728190e,,devices,设备,
 ui_devices_df485c8,,Devices,设备,
 ui_dialog_control_63e18cf,,Dialog control,对话框控制,
-ui_direction_5a47d4d,,Direction —,方向 —,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,关闭电池优化,
 ui_disarmed_aaa4d9e,,Disarmed,已撤防,
 ui_discovered_acbb9e0,,Discovered,已发现,
 ui_dismiss_70afe9e,,Dismiss,关闭,
-ui_display_574ff9b,,Display,显示,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout",显示、关联实体和对话框布局,
-ui_display_mode_627bc30,,Display mode,显示模式,
-ui_display_order_5f1293a,,Display order,显示顺序,
 ui_done_e9b450d,,Done,完成,
 ui_door_locked_4b46012,,Door\nLocked,门\n已锁,\n = line break
 ui_door_open_74899a4,,Door\nOpen,门\n已打开,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),门传感器（打开时锁卡片变红）,
-ui_door_sensors_a7bb309,,Door sensors,门传感器,
 ui_double_tap_a268e89,,Double tap,双击,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,在整个按钮范围内水平拖动,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,拖动以重新排序。使用眼睛按钮隐藏某项，或安排其显示时间。,
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,拖动以设置卡片在能源视图房屋下方的显示顺序。,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,拖动以设置恒温器和空调设备在空调视图中的显示顺序。,
 ui_drying_7ea61a9,,Drying,干燥中,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,每个分组控制此页面的一部分,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration",每个家庭都保留各自独立的登录、仪表盘、通知连接和位置注册信息,
 ui_edit_5301648,,Edit,编辑,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,电力总计,
 ui_elevation_a514da1,,Elevation,海拔,
 ui_empty_3159fe4,,Empty,空,
 ui_empty_bin_0cbe2d7,,Empty bin,清空垃圾桶,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,清空垃圾桶：%1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),清空垃圾桶（可选回退）,
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,空 iFrame — 请在编辑模式下打开其设置并输入网址。,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,空 Markdown 小组件 — 请在编辑模式下打开其设置以编写内容。,
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,能源,
 ui_energy_cards_c84abda,,Energy Cards,能源卡片,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,从 Home Assistant 的能源仪表盘导入的能源计数器。,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,能源堆叠卡片,
-ui_energyscene_374cbbb,,energyScene,energyScene,
 ui_enter_a_pin_4e6a960,,Enter a PIN,输入 PIN 码,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,请输入有效的 JSON 对象,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,手动输入地址,
-ui_enter_code_ab45ae5,,Enter code,输入代码,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)",输入 HTTP URL、相对路径或 WebRTC ID（例如 poort_hd）,
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)",输入 HTTP URL、相对路径或 WebRTC 路径（例如 url: poort_hd）,
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,输入与 Home Assistant 在 YAML 中显示的相同数据对象。此处使用 JSON 以保留值的确切类型。,don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,实体 · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),实体 (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,实体,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions",实体、外观和交互,
 ui_entities_f7638a2,,Entities,实体,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,表示活动或安全状态的实体,
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.",设备开启时，实体图标会轻微发光、旋转或脉动。只有活动设备才会有动画效果。,
 ui_entity_integrations_852a3e0,,Entity integrations,实体集成,
-ui_entity_name_9543eb8,,Entity name,实体名称,
 ui_entity_picture_0569c68,,Entity picture,实体图片,
 ui_entity_unavailable_3974ddb,,Entity unavailable,实体不可用,
-ui_event_ad8919a,,Event,事件,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required",每一份贡献都有帮助，且从不强制付费,
 ui_everyday_navigation_e2f1711,,Everyday navigation,日常导航,
 ui_everyone_c756f6a,,Everyone,所有人,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Home Assistant 报告的确切文本或数字,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com 或 https://…,
 ui_existing_camera_5fb3653,,Existing Camera,现有摄像头,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,退出演示模式,
-ui_exit_full_screen_3d9afda,,Exit full screen,退出全屏,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.",退出将删除示例家庭并返回欢迎页面，你可以在该页面连接真实的 Home Assistant 服务器。,don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,预计送达,
 ui_expected_today_4af5600,,Expected today,预计今天送达,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,外部 URL 或 Nabu Casa URL,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,家庭共享,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,家庭共享设置由 Home Assistant 管理员控制。你可以使用下方与你共享的仪表盘。,don't translate Home Assistant
-ui_fan_ec38406,,Fan,风扇,
 ui_fan_modes_fbaa3df,,Fan & modes,风扇和模式,
 ui_fans_73d38db,,Fans,风扇,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,重新从 Home Assistant 获取空调实体。,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,固件 %1$s,app fills in %1$s — keep them
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,只需五个简单手势，即可轻松使用 HKI 7。,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,固定标签页,
 ui_floor_7db82f7,,Floor,楼层,
-ui_floor_assignment_288a740,,Floor assignment,楼层分配,
 ui_floor_name_e9d98d6,,Floor name,楼层名称,
 ui_floor_settings_640cb8e,,Floor settings,楼层设置,
-ui_flowphase_101d9f0,,flowPhase,flowPhase,
 ui_flows_1242655,,Flows,流程,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,分组聚焦可让高级选项更易查找,
 ui_font_family_54a1848,,Font family,字体,
 ui_font_size_ef89fc7,,Font size · %1$s%%,字号 · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,字体,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,强制高刷新率,
-ui_forecast_528bc4b,,Forecast,预报,
 ui_forecast_entities_c950412,,Forecast entities,预报实体,
-ui_forget_selection_7864f34,,Forget selection,忘记所选,
-ui_forward_ba4e722,,Forward,前进,
-ui_from_ad3b521,,From %1$s,来自 %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,起始状态,
 ui_full_changelog_ae838e7,,Full changelog,完整更新日志,
 ui_full_controls_68749a5,,Full controls,完整控件,
-ui_full_day_name_25ab7ee,,Full Day Name,完整星期名称,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),完整 URL 或你的 Home Assistant 服务器上的路径（例如 /local/vacuum.png）,don't translate Home Assistant
 ui_gas_ead9650,,Gas,燃气,
 ui_generating_your_rooms_01654a1,,Generating your rooms,正在生成你的房间,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,开始使用,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.",为加湿器指定 fan / select / input_select 实体以控制其速度；其选项会替换加湿器的模式芯片，模式将移至对话框的导航栏。,
 ui_glow_6ae5a62,,glow,glow,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,glowPulse,
 ui_good_61dedcf,,Good,良好,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,知道了,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,知道了 — 开始探索,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,图表 %1$s · %2$s 个传感器%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,图表样式,
 ui_graphs_7839947,,Graphs,图表,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,网格密度和按钮呈现方式,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape",网格密度、宽度和磁贴形状,
 ui_grid_phases_0a5eae5,,Grid & phases,电网与相位,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s 个组灯光%2$s已暂停以进行手动控制。,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,将相关卡片归为一组,
 ui_guide_motion_579dcaf,,guide_motion,guide_motion,
 ui_guide_progress_6138614,,guide_progress,guide_progress,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$s 小时,app fills in %1$s — keep them
 ui_header_31341c6,,Header,标题栏,
 ui_header_appearance_40327c9,,Header appearance,标题栏外观,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),标题栏自定义颜色 (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,标题栏胶囊,
 ui_header_text_7f71314,,Header text,标题栏文字,
 ui_header_text_f7593e7,,Header Text,标题栏文字,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,标题栏壁纸 URL 或路径,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,已隐藏 %1$s 个,app fills in %1$s — keep the
 ui_hidden_d4c2792,,Hidden,已隐藏,
 ui_hidden_during_c0afbbc,,Hidden during,隐藏时段,
 ui_hidden_rooms_f621ba4,,Hidden rooms,隐藏的房间,
-ui_hidden_items_advanced_title,,Hidden items (advanced),隐藏物品（高级）,
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,以逗号分隔的按钮实体 ID 或徽章/小部件 ID 列表，专门向此人隐藏。按钮的 id 是其实体 id；徽章或小部件的 ID 显示在其自己的外观设置中。,
 ui_hidden_views_3e16d85,,Hidden views,隐藏的视图,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,对特定成员隐藏某些视图或房间，以保持其仪表盘简洁。这仅是界面层面的隐藏 — 并不会限制其在 Home Assistant 本身中的操作权限。,don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,隐藏连接通知,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears",隐藏此徽章，或安排其显示时间,
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears",隐藏此按钮，或安排其显示时间,
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,高精度模式,
 ui_history_90ccd64,,History,历史记录,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.",设备处于活动状态时此图标的动画方式。“自动”遵循全局设置；其余选项将针对此图标覆盖全局设置。,
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)",HTTP URL、相对路径或 WebRTC 名称（例如 url: poort_hd）,
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,加湿器,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,加湿器会从 humidifier 域自动发现；如有遗漏，可在此处添加额外实体。,
 ui_humidifying_5d5f6c5,,Humidifying,加湿中,
-ui_humidity_65adb9c,,Humidity,湿度,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,湿度控制设备,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),湿度传感器（在活动中绘制图表）,
 ui_icon_716f63b,,Icon,图标,
 ui_icon_animation_5b1faae,,Icon animation,图标动画,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,图标动画和效果,
-ui_icon_eeaa97d,,Icon: %1$s,图标：%1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,图标和反馈,
 ui_icons_edb8f6c,,Icons,图标,
 ui_identity_7e5a975,,Identity,身份,
 ui_identity_and_connection_bee53f8,,Identity and connection,身份和连接,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance",身份、展示、指示器和维护,
-ui_idle_cc1ebdd,,Idle,空闲,
 ui_image_50e19fd,,Image,图片,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background",图片样式、大小、形状和背景,
 ui_image_url_or_path_ddd8d74,,Image URL or path,图片 URL 或路径,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.",导入尚未编辑的实体，或移除所有安防相关编辑并从头导入。,
 ui_import_from_family_f9eb88d,,Import from family,从家庭导入,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.",仅导入尚未编辑的房间和实体，或移除所有已编辑的房间和楼层并从头导入全部内容。,
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",仅导入尚未编辑的房间，或重建全部内容。重建会先移除所有已编辑的房间和楼层，然后从头导入。,
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,导入 device_class 为 battery 且 unit_of_measurement 为 % 的传感器。,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.",导入尚未编辑的设置，或移除所有能源相关编辑并从头导入。,
 ui_import_unedited_4a58143,,Import unedited,导入未编辑项,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.",自动模式下无法移除已导入的堆叠。请改为隐藏该堆叠，或接管/切换为手动模式以永久删除。,
 ui_importing_820599d,,Importing…,正在导入…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,正在从 Home Assistant 导入区域和实体…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s 个进入 · %2$s 个离开%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s 个进入 · %2$s 个离开,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,PIN 码错误,
 ui_increase_5a7fecf,,Increase,增加,
 ui_individual_water_usage_21dd78c,,Individual water usage,单独用水量,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,实例名称,
 ui_interactions_0b3583e,,Interactions,交互,
 ui_internal_url_acab9b2,,Internal URL,内部 URL,
 ui_interval_seconds_eaeeb46,,Interval seconds,间隔秒数,
-ui_is_c24d775,, is, 为,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,项目圆角,
-ui_items_cabff0b,,%1$s items,%1$s 项,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",保留现有编辑，或移除所有电池相关编辑并从头导入。,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.",页面有返回按钮时，仅保留标题、右侧标题胶囊和返回按钮。,
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,保持与 Home Assistant 的连接以实现即时通知,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,使存在检测和区域自动化保持正常工作。Android 应显示“始终允许”。,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,在 Home Assistant 中持续更新你的设备位置,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s 公里/小时,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Android 应用使用的语言和框架,
 ui_last_backup_05509f8,,Last backup %1$s,上次备份 %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,最近 %1$s 小时,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,上次运行 %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,布局,
 ui_leave_a_tip_5f90f10,,Leave a tip,留下小费,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,留空以使用 Home Assistant 名称,don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,关联一个速度控制,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),关联的速度控制（可选）,
 ui_live_65c821a,,Live,实时,
-ui_live_6990f01,,LIVE,实时,
-ui_live_indicators_11ef687,,Live indicators,实时指示器,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,从 Home Assistant 配置的能源设备导入的实时功率传感器。,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,正在加载操作…,
-ui_loading_actions_877bfd9,,Loading actions...,正在加载操作...,
 ui_loading_camera_50a8065,,Loading camera…,正在加载摄像头…,
-ui_loading_device_a3fda88,,Loading device...,正在加载设备...,
+ui_loading_device_a3fda88,,Loading device…,正在加载设备…,
 ui_local_file_576d5ac,,Local file,本地文件,
 ui_local_network_optional_42aba01,,Local network (optional),本地网络（可选）,
 ui_local_only_05ed059,,Local Only,仅本地,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),注销（保留配置）,
 ui_low_a124947,,Low,低,
 ui_low_ba7cae2,,%1$s low,%1$s 个偏低,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s 个电量偏低的电池,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,低 — 请计划更换,
 ui_low_threshold_1ecfd8b,,Low threshold (%),低电量阈值 (%),
-ui_lunar_phase_301b75e,,Lunar phase,月相,
 ui_mail_92379cb,,Mail,邮件,
 ui_maintenance_94de303,,Maintenance,维护,
 ui_manage_items_d854c4b,,Manage items,管理项目,
 ui_manage_order_411f2d9,,Manage order,管理顺序,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,由管理员管理,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,手动配置：仅显示所选实体和设备。,
-ui_map_ab478f3,,Map,地图,
-ui_map_c5cc79f,,Map: %1$s,地图：%1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),地图摄像头（用于对话框）,
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings",地图、状态传感器和控件绑定,
 ui_map_unavailable_0ccd149,,Map unavailable,地图不可用,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,匹配的实体会根据 Home Assistant 的设备类别自动添加。如有遗漏或自定义实体，可在此处添加。,don't translate Home Assistant
-ui_media_0c77aee,,Media,媒体,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,此播放器不支持媒体浏览。,
-ui_media_library_b9c5845,,Media library,媒体库,
-ui_media_players_a4b8cf2,,Media players,媒体播放器,
 ui_media_players_ec25525,,Media Players,媒体播放器,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability",消息、安全性和可移植性,
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,通过 Home Assistant 的通知服务发送到此设备的\n消息会显示在这里。,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,气象 · 点按或滑动,
 ui_meter_readings_a3c12c4,,Meter readings,仪表读数,
 ui_mixed_climate_5d22eb9,,Mixed climate,混合空调模式,
-ui_mm_ce9b88b,,%1$s mm,%1$s 毫米,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d",%1$s，MMM d,app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,模式,
 ui_modes_6fc3ca8,,MODES,模式,
 ui_modes_79f5b22,,Modes,模式,
 ui_monitoring_a814345,,Monitoring,监控,
-ui_moon_846b902,,Moon,月亮,
 ui_move_down_260ff8a,,Move down,下移,
 ui_move_up_b4f57cd,,Move up,上移,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla Public License 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,多个空调数值会取平均。仅在未选择空调来源时，才会对单独的传感器数值取平均。,
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,名称,
 ui_name_a_z_257c1c4,,Name A-Z,名称 A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,显示在此容器上方的名称和图标,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,显示在此楼层上方的名称和图标,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,在整个应用中使用的名称和图标,
-ui_name_optional_9c9f03a,,Name (optional),名称（可选）,
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon",名称、副标题和导航图标,
 ui_name_this_device_4d603e2,,Name this device,为此设备命名,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon",名称、宽度和图标,
 ui_name_z_a_daabfb6,,Name Z-A,名称 Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync",原生 Home Assistant 自动化，始终保持同步,don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,导航栏,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,%1$s 的网络路由,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ",绝不会发送给开发者或任何第三方，你可以随时在 Android 设置中将其,keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,从未触发,
 ui_new_dashboard_4d3c071,,New Dashboard,新建仪表盘,
 ui_new_floor_1389094,,New floor,新建楼层,
-ui_new_flow_d4cef94,,New flow,新建流程,
-ui_next_camera_14994be,,Next camera,下一个摄像头,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,没有正在处理的包裹或邮件。,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,此时间段内无活动,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,目前没有可用的自适应照明配置文件。,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,尚无卡片 — 打开堆叠设置以选择空调卡片。,
 ui_no_climate_data_37d45e0,,No climate data,无空调数据,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,未找到空调设备。Home Assistant 中的恒温器和空调设备会自动显示在此处。,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,未来 7 天内没有收集安排。,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,无条件 — 此流程始终继续执行,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.",目前还没有仪表盘与你共享。请让管理员共享一个，或在上方选择其他选项。,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,目前还没有仪表盘与你共享。请让管理员共享一个。,
 ui_no_data_d802d23,,No data,无数据,
-ui_no_door_sensor_f6b60c8,,No door sensor,无门传感器,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,未找到能源传感器。,
 ui_no_events_e339ba7,,No events,无事件,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,未找到风扇。Home Assistant 中的风扇实体会自动显示在此处。,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,无可用预报,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,尚无图表 — 打开堆叠设置以添加传感器图表。,
 ui_no_heading_162947f,,No heading,无标题,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,无可用的每小时预报,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,无可用的信�
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,未配置\n地图摄像头,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,未设置地图摄像头。\n请在按钮设置中配置。,\n = line break
 ui_no_matches_cd0af6c,,No matches,无匹配项,
-ui_no_matching_automations_4489522,,No matching automations,无匹配的自动化,
 ui_no_media_players_found_1248a89,,No media players found.,未找到媒体播放器。,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,未找到原生 Home Assistant 自动化,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,此 Home Assistant 上未找到非管理员用户。,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,无通知,
 ui_no_notifications_b08626f,,No notifications,无通知,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,无可用选项,
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,此设备上没有其他实体。,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,此 Home Assistant 上未找到其他用户。,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,未选择包裹,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,没有%1$s包裹。,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,能源设置中未配置相位传感器。,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,未找到功率传感器。,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,此设备（或其子设备）上尚未找到功率传感器。,
-ui_no_profile_available_98d6e00,,No profile available,无可用配置文件,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,未找到%1$s传感器。,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,未选择传感器 — 请在编辑模式下打开小组件设置。,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.",尚未找到服务器。请确保处于同一 Wi-Fi 网络，或在下方输入地址。,
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,未关联速度控制,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),无状态历史（请在集成选项中启用包裹历史记录）,
 ui_no_stream_available_0535c4e,,No stream available,无可用视频流,
 ui_no_stream_available_6bfd14a,,No Stream Available,无可用视频流,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,此实体未报告支持的警报模式,
-ui_no_target_f919b89,,No target,无目标,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,能源设置中未配置电价传感器。,
 ui_no_thanks_6d745b3,,No thanks,不用了，谢谢,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,没有即将到来的收集安排,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,未选择任何项,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,无 — 计时器仅遵循完成时间,
 ui_not_enough_data_cdb9d58,,Not enough data,数据不足,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,此时间段内数据不足,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Home Assistant 未加载,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,未设置,
-ui_nothing_here_7f42022,,Nothing here.,这里空空如也。,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,没有隐藏项,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,尚未共享任何内容。,
 ui_nothing_removed_d67902f,,Nothing removed.,未移除任何内容。,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,通知,
 ui_notifications_753a22b,,Notifications,通知,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,通知会在应用打开时通过应用的实时连接送达 — 请从 Home Assistant 使用此设备的通知服务发送。从左侧边缘滑入即可查看历史记录。,don't translate Home Assistant
 ui_now_e3b8204,,Now,现在,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,已启用 %1$s / 3,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,占家庭用量 %1$s%%,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,关闭,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,关闭。,
 ui_off_e3de5ab,,Off,关闭,
 ui_ok_9ce3bd4,,OK,确定,
 ui_on_12469c7,,On - %1$s%%,开启 - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,开启,
 ui_on_e0049a6,,On,开启,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% · 开启,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,在这些 Wi-Fi 网络下，应用会通过内部 URL 连接；在其他任何地方则使用上方的主服务器 URL。,
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,仅导入被 Home Assistant 分类为电池的百分比传感器。,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,仅显示 Battery+ 实体，并包含电池类型详情,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.",仅显示 Battery+ 实体，并包含类型、数量和相关电池信息。,
-ui_open_camera_full_screen_afc186b,,Open camera full screen,全屏打开摄像头,
 ui_open_cf9b770,,Open,打开,
 ui_open_history_for_graph_ae801d5,,Open history for graph,打开图表历史记录,
 ui_open_link_d2de1a2,,Open link,打开链接,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,在 GitHub 上打开该组件,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,从任意页面标题栏右上角向左滑动即可打开此面板。,
 ui_opening_dashboard_8e99930,,Opening dashboard…,正在打开仪表盘…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,锁卡片显示的可选背景信息,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,用于丰富对话框内容的可选控件和传感器,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,可选的显示名称和图标覆盖,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,传递给 Home Assistant 的可选字段,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above",启用上方“名称”时显示的可选标签,
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,可选的名称和图标覆盖,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,显示在此堆叠上方的可选名称和图标,
 ui_optional_premium_5ae8183,,Optional Premium,可选高级版,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape",可选的标题、宽度和支持的形状,
 ui_options_6bf5da9,,Options,选项,
 ui_organization_519255a,,Organization,组织,
-ui_oscillate_3d3c9bd,,Oscillate,摆动,
 ui_outside_cbbef8c,,OUTSIDE,室外,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.",室外数据不会自动检测。请关联一个天气实体（通常带有温度、湿度和气压），或在下方选择单独的室外传感器。该温度将用于室外磁贴和主界面的室外读数。,
 ui_outside_weather_entity_98e8465,,Outside weather entity,室外天气实体,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,页面名称,
 ui_page_settings_0a44afc,,Page settings,页面设置,
 ui_page_subtitle_8a04084,,Page subtitle,页面副标题,
 ui_parcel_9ddaaee,,Parcel,包裹,
-ui_parcels_16129ec,,Parcels,包裹,
 ui_parental_controls_c4f61d0,,Parental controls,家长控制,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions",家长控制、仪表盘共享和权限,
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,家长控制和共享 — 需要 HKI 7 Cloud 组件,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,暂停,
-ui_pause_adaptation_821b33e,,Pause adaptation,暂停自适应,
-ui_pending_timer_dbf15fa,,Pending timer,待处理计时器,
 ui_people_b37554f,,People,成员,
 ui_permission_needed_7c7a8e5,,Permission needed,需要权限,
 ui_permissions_d06d555,,Permissions,权限,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,成员顺序,
 ui_phase_17619b8,,Phase %1$s,相位 %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,选择碳足迹设备,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,选择一个设备以自动填充下方传感器,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,选择一个来源设备或微调各个角色,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,选择一个起点；所有内容都可编辑,
 ui_pickup_b6da461,,Pickup: %1$s,取件：%1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN 码,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,将此房间放置在正确的楼层分组中,
-ui_placement_ab89d05,,Placement,位置,
 ui_playback_c8e3087,,Playback,播放,
 ui_player_e53407c,,Player,播放器,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,房间标题和卡片汇总的播放器,
-ui_please_wait_5afeca7,,Please wait…,请稍候…,
 ui_position_d0b0314,,POSITION,位置,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),邮政编码（可选）,
 ui_power_c2b6b52,,POWER,功率,
 ui_power_overview_a204dd7,,Power overview,功率概览,
 ui_power_per_phase_1f38fb0,,Power per phase,各相位功率,
-ui_precipitation_60d5e73,,Precipitation,降水量,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.",高级图标包、动态图标与美术素材、高级主题、权益服务，以及任何单独标注的高级模块均不受 MPL-2.0 覆盖。它们仍为专有内容，仅在拥有有效高级版权益时授权个人使用。,
-ui_presets_6891289,,PRESETS,预设,
-ui_presets_e709e76,,Presets,预设,
 ui_press_ea683ad,,Press,按下,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.",防止 Android 在设备空闲时延迟电池、充电和存在状态更新。,
-ui_previous_camera_5014da7,,Previous camera,上一个摄像头,
 ui_produced_5028c07,,Produced %1$s,已产生 %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,产出概览,
 ui_profile_ff4fc02,,Profile,配置文件,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,配置文件切换会影响分配给 %1$s 的所有灯光。,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,配置文件,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support",项目信息、许可和社区支持,
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,将你的某个仪表盘发布给家庭成员。接收者可从设置 › 仪表盘导入，之后还可以获取更新。可在“权限”中设置他们可修改的内容。,
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,立即推送我的更改,
 ui_pushing_3c52088,,Pushing…,正在推送…,
 ui_quick_actions_e47e804,,Quick actions,快捷操作,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,quick_start_gesture,
-ui_rain_0a858c9,,Rain,降雨,
 ui_rain_map_7c1862a,,Rain map,降雨地图,
 ui_rain_map_image_url_0c47012,,Rain map image URL,降雨地图图片 URL,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),降雨地图 URL（iframe）,
 ui_re_import_batteries_9473d07,,Re-import batteries,重新导入电池,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,重新导入电池,
 ui_re_import_climate_3ed098c,,Re-import climate,重新导入空调,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,重新导入房间,
 ui_re_import_rooms_b49077d,,Re-import Rooms,重新导入房间,
 ui_re_import_security_411e76d,,Re-import Security,重新导入安防,
 ui_re_import_security_fcf0ad8,,Re-import security,重新导入安防,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,只读 Home Assistant 自动化,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,阅读完整的 MPL 2.0,
 ui_ready_20c7c55,,Ready,就绪,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,在此设备上接收 Home Assistant 警报和可操作通知。,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,配方会创建常规的 Home Assistant 自动化。你可以在 HKI7 或 Home Assistant 中继续编辑它们。,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,推荐,
 ui_recording_09b5b61,,Recording · ,录制中 · ,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,刷新,
@@ -2651,10 +2426,8 @@ ui_repeat_659eba1,,Repeat,重复,
 ui_repeats_every_day_only_the_time_of_day_is_a71f502,,Repeats every day — only the time of day is used.,每天重复 — 仅使用当天的时间。,
 ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month — only the day of the month and time are used.,每月重复 — 仅使用当月日期和时间。,
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,每周重复 — 仅使用星期几和时间。,
-ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.",每年重复 — 忽略年份，例如 12 月 24-26 日会在每年圣诞节重复。,
+ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.",每年重复 — 忽略年份，例如 12 月 24–26 日会在每年圣诞节重复。,
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,执行操作前需要额外的手势或 PIN 码,
-ui_required_9100e2e,, (required),（必填）,keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,所需状态,
 ui_reset_44c57ab,,Reset,重置,
 ui_reset_everything_2d6cd07,,Reset Everything,重置所有内容,
 ui_restart_b134bd5,,Restart,重启,
@@ -2665,13 +2438,9 @@ ui_restore_3cbe6d6,,Restore,恢复,
 ui_restore_backup_a65eaa8,,Restore backup,恢复备份,
 ui_restore_from_cloud_52b6663,,Restore from cloud,从云端恢复,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,从 Home Assistant 恢复,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,恢复自适应,
-ui_resume_b3bd0b5,,Resume,恢复,
 ui_reverse_57f9933,,Reverse,反转,
 ui_right_954daa8,,Right,右,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,右侧内容溢出到左侧,
-ui_room_areas_584c8ee,,Room areas,房间区域,
-ui_room_climate_c57811d,,Room climate,房间空调,
 ui_room_name_8605e33,,Room name,房间名称,
 ui_room_scale_6602c22,,room-scale,room-scale,
 ui_rooms_3a28d6f,,Rooms,房间,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,rotation,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets",按钮、卡片和小组件的圆角程度,
 ui_run_b1b3926,,Run,运行,
-ui_run_mode_12ce660,,Run mode,运行模式,
 ui_running_state_entity_3c8ffde,,Running-state entity,运行状态实体,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,个,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$s 秒刷新,app fills in %1$s — keep them
 ui_save_efc007a,,Save,保存,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,保存到 Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,保存本地网络,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,保存或恢复仪表盘配置,
 ui_save_profile_f597c0e,,Save profile,保存配置文件,
 ui_save_remote_access_05740bc,,Save Remote Access,保存远程访问,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,直接保存在原生自动化中,
 ui_saving_56a2285,,Saving…,正在保存…,
 ui_scanning_36c4a06,,Scanning…,正在扫描…,
 ui_scheduled_1cd1bda,,Scheduled,已安排,
-ui_search_actions_9313854,,Search actions,搜索操作,
-ui_search_automations_9172ba9,,Search automations,搜索自动化,
 ui_search_batteries_a63e58b,,Search batteries,搜索电池,
 ui_search_bce0641,,Search,搜索,
 ui_search_by_name_28abc03,,Search by name,按名称搜索,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,搜索和筛选,
 ui_search_sort_9fe6cb4,,Search & sort,搜索和排序,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,搜索 Material Design 图标库,
 ui_search_widgets_9525879,,Search widgets,搜索小组件,
-ui_season_62255f5,,Season,季节,
-ui_season_card_flip_6683142,,season-card-flip,season-card-flip,
 ui_secondary_line_ca81690,,Secondary line,副行,
 ui_seconds_5fb1db5,,Seconds,秒,
-ui_securitydoor_929c4fc,,securityDoor,securityDoor,
-ui_securitygarage_499e9f7,,securityGarage,securityGarage,
-ui_securitygate_0743480,,securityGate,securityGate,
-ui_securityhouse_08bd121,,securityHouse,securityHouse,
-ui_securityphase_f4739f6,,securityPhase,securityPhase,
-ui_securitypulse_5340cf8,,securityPulse,securityPulse,
-ui_securitywindow_4619bf3,,securityWindow,securityWindow,
 ui_select_0fc8ec5,,Select %1$s,选择 %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,选择一个模式以继续,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,选择一个效果以将其开启,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,在能源设置 → 太阳能中选择一个逆变器设备，以在此处列出其逆变器。,
 ui_select_an_option_08d7aa3,,Select an option,选择一个选项,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,选择门传感器,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,选择清空垃圾桶控件,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,选择能源卡片,
 ui_select_entities_affed45,,Select Entities,选择实体,
-ui_select_entity_4b3713e,,Select Entity,选择实体,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,选择预报实体,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,选择湿度传感器,
 ui_select_map_camera_d5ae262,,Select Map Camera,选择地图摄像头,
 ui_select_media_player_73f4f5b,,Select Media Player,选择媒体播放器,
-ui_select_media_players_e0da90e,,Select Media Players,选择媒体播放器,
-ui_select_outside_3593063,,Select outside %1$s,选择室外 %1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,选择运行状态实体,
 ui_select_sensor_2564e1a,,Select Sensor,选择传感器,
 ui_select_sensors_5141d75,,Select Sensors,选择传感器,
 ui_select_speed_control_20f7efa,,Select speed control,选择速度控制,
-ui_select_target_entity_654e6ac,,Select Target Entity,选择目标实体,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,选择温度传感器,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,选择此胶囊汇总的警报面板,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls",选择以自动检测地图、电池和控件,
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,选择以自动填充下方的辅助实体,
 ui_select_vacuum_4663021,,Select Vacuum,选择扫地机器人,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,选择扫地机器人实体,
 ui_select_vacuums_7c2d22a,,Select Vacuums,选择扫地机器人,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,选择垃圾传感器,
 ui_select_water_level_562845a,,Select Water Level,选择水位,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,选择天气,
 ui_select_weather_entity_d489986,,Select Weather Entity,选择天气实体,
 ui_select_week_calendar_640f382,,Select Week Calendar,选择周历,
 ui_selected_61ed328,,%1$s selected,已选择 %1$s,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · 已选择,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,已为此卡片选择 %1$s,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s 个传感器%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,传感器,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,传感器图表,
 ui_sensor_picture_c3a0ed2,,Sensor picture,传感器图片,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,独立的商
 ui_server_url_1d5d1ef,,Server URL,服务器 URL,
 ui_services_data_7864c0a,,Services & data,服务和数据,
 ui_session_f7f1997,,Session,会话,
-ui_set_448ab73,,Set,设置,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,在此小组件的设置中设置降雨地图图片 URL,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,为此空调页面上的所有恒温器设置控制样式。独立的空调小组件会保留各自的布局设置。,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.",设置每位成员可以执行的操作 — 按用户设置，类似于上方的隐藏视图。这些设置会在他们使用你共享的仪表盘时生效。,
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,设置已更改,
 ui_setup_progress_1a8adef,,Setup progress,设置进度,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,仪表盘上的形状和宽度,
 ui_shape_ea5c1a2,,Shape,形状,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior",形状、可见信息和图标行为,
 ui_share_09ca55c,,Share,共享,
 ui_share_b300e5f,,"Share ""%1$s""",共享“%1$s”,app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,共享仪表盘,
 ui_shared_dashboard_86876c0,,Shared dashboard,已共享的仪表盘,
 ui_shared_with_me_f40ca84,,Shared with me,与我共享,
 ui_sharing_ad00590,,Sharing…,正在共享…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.",当值为完成时间（例如洗衣机/干衣机的完成时间）时，显示倒计时。计时期间处于活动状态，归零时关闭。,
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),显示实时雷达/降雨地图卡片 — 摄像头实体或嵌入式网页（iframe）,
 ui_show_activity_badge_f5d56bb,,Show activity badge,显示活动徽章,
 ui_show_badge_bar_827499b,,Show badge bar,显示徽章栏,
 ui_show_flows_button_9e888be,,Show flows button,显示流程按钮,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,在标题栏中显示,
 ui_show_persons_c4e81a0,,Show persons,显示成员,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,显示自动化（流程）按钮,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",显示实体的状态，或改为显示其某个属性,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",显示实体的状态，或改为显示其某个属性。,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,显示全局搜索按钮,
 ui_show_widget_name_5ad7fc9,,Show widget name,显示小组件名称,
 ui_shown_b1015a1,,%1$s shown,显示 %1$s 个,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).",显示与垃圾类型（GFT、PMD、纸类等）匹配的图标。,
-ui_side_split_alignment_b9c5399,,Side (split alignment),一侧（拆分对齐）,
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,安全注销或重置此安装,
 ui_signing_you_in_10d0636,,Signing you in…,正在为你登录…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork",大小、形状和美术素材,
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background",大小、形状和背景,
-ui_snapshot_b08ae37,,Snapshot,快照,
 ui_solar_0e26539,,Solar,太阳能,
 ui_solar_noon_599372c,,Solar noon %1$s,太阳正午 %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,排序：%1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,来源和卡片刷新行为,
 ui_source_device_4ddad2a,,Source device,来源设备,
 ui_span_badges_58c73f2,,Span badges,跨列徽章,
-ui_speed_265ffc5,,SPEED,速度,
 ui_speed_control_89a2786,,Speed control,速度控制,
 ui_spin_a801301,,spin,spin,
 ui_square_82810cb,,Square,正方形,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,堆叠,
 ui_standard_2dfa660,,Standard,标准,
 ui_start_24758a5,,Start: %1$s,开始：%1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,从空白开始,
-ui_start_empty_888db50,,Start Empty,从空白开始,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,新建仪表盘？,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step",从实用的配方开始，然后逐步调整,
 ui_state_a725020,,State,状态,
 ui_state_bef84bb,,STATE,状态,
-ui_state_text_6749c0a,,State text,状态文字,
 ui_stream_df06386,,Stream,视频流,
 ui_style_99a0efc,,Style,样式,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,日出日落数据不可用,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,通过 Buy M
 ui_support_via_paypal_7184a5d,,Support via PayPal,通过 PayPal 支持,
 ui_support_without_premium_0a4aebd,,Support without Premium,无需购买高级版即可支持,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).",支持 # 标题、列表、> 引用、``` 代码块、**加粗**、*斜体*、`代码`、~~删除线~~ 和 [链接](https://…)。,
-ui_swing_65d8d45,,Swing,摆动,
-ui_swing_horizontal_c166cda,,Swing (horizontal),摆动（水平）,
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,随时可从页面标题栏右上角向左滑动以切换家庭。,
 ui_switch_b02cbd9,,SWITCH,开关,
 ui_switch_home_e6ceda2,,Switch home,切换家庭,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,系统深色主题,
 ui_system_light_theme_5bc7623,,System Light Theme,系统浅色主题,
 ui_systems_idle_584a6f0,,Systems idle,系统空闲,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,在整个应用中显示的标签页和媒体控件,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,点按此处，或在编辑模式激活时使用 + 按钮向此堆叠添加小组件。,
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,点按此处，或在编辑模式激活时使用 + 按钮向此堆叠添加实体。,
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions",点按、长按和对话框快捷操作,
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,点按“共享”以发布或更新,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,点按 + 以添加天气卡片,
 ui_tap_to_load_0c49cab,,Tap to load,点按以加载,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,点按 X 可将实体恢复到电池页面。,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),目标 (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,目标,
-ui_target_entity_optional_cdb68af,,Target entity (optional),目标实体（可选）,
 ui_target_f762108,,TARGET,目标,
 ui_technology_d018b08,,Technology,技术,
-ui_temperature_0a9062a,,Temperature,温度,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,房间的温度和湿度来源,
 ui_temperature_cc6906a,,TEMPERATURE,温度,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),温度传感器（在活动中绘制图表）,
 ui_text_c3328c3,,Text,文本,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family",文字大小、粗细和字体,
-ui_that_profile_35adbf0,,that profile,该配置文件,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.",当按钮的动画设置为“自动”时使用的效果。你仍可以针对单个按钮进行覆盖设置。,
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.",你选择的确切日期。将某一端保留为“任意”即可表示开放式区间。,
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,显示在仪表盘各区块之间的标题,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,开源社区核心版无需高级版即可使用。购买高级版可资助额外的视觉内容和持续开发；这不会移除 MPL 覆盖文件所授予的自由权限。,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.",该页面以空白状态开始，拥有自己的标题栏和页面设置，同时保留主页小组件目录。,
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,The quick brown fox jumps over the lazy dog — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.",房间标题栏和卡片会显示单个播放器的媒体信息；当选择了多个播放器时，则显示活动播放器数量。,
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,仪表盘上显示的文字,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,此卡片上显示的网页,
 ui_theme_a797e30,,Theme,主题,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,主题和导航栏,
 ui_thermostat_dial_e6af91b,,Thermostat dial,恒温器拨盘,
 ui_thermostats_601da0c,,Thermostats,恒温器,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,恒温器和空调,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.",这些内容存储在云端。导入其中一个即可编辑或重新共享，或删除以将其从所有人处移除。你的编辑内容也会在打开应用时自动推送。,
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,这些链接会在你的浏览器中打开。打赏不会解锁高级版功能，也不构成提供个别支持的义务。,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,这些权限为可选项，之后可在 Android 设置中更改。,
 ui_thin_100_9e7a443,,Thin (-100),细体 (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),更细 (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,此操作不使用实体目标。,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,此操作没有必需的目标或附加字段。,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.",此自动化是在 Home Assistant 界面之外管理的（通常为 YAML）。HKI7 可以显示它，但不会覆盖它。,"don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,此卡片使用自己的实体,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,此仪表盘目前正在从 Home Assistant 生成中。一次性导入完成后，你即可编辑房间。,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,此实体,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,此实体没有可显示的属性。,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,此灯光已暂停以进行手动控制。,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,此名称将在设备向 Home Assistant 注册时使用。,don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,这将永久删除此仪表盘及其房间和页面配置。,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,这将从此视图中移除所有已导入的电池实体。,
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,这将从此视图中移除所有已导入的房间和楼层。,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,这将从此视图中移除所有已导入的安防实体。,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.",这将从此设备中移除其登录信息、移动应用注册详情和 HKI 仪表盘。Home Assistant 服务器本身不会受到影响。,don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,这将从 Home Assistant 中移除该原生自动化。此操作无法在 HKI7 中撤销。,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,这将为所有人从云端移除此共享仪表盘。当前正在使用它的用户将回退到自动生成的仪表盘。他们的本地副本在下次打开应用前不会受到影响。,
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.",本源代码形式受 Mozilla Public License 2.0 版条款约束。如果本文件未随附 MPL 副本，你可以在 mozilla.org/MPL/2.0/ 获取。,
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,此堆叠中没有项目。,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.",这会随仪表盘一起保留，因此云备份和家庭共享会保留它。,keep the space at the start/end
 ui_tile_2dd2c66,,Tile,磁贴,
 ui_tilt_aceae6f,,TILT,倾斜,
-ui_time_6c82e6d,,Time,时间,
 ui_time_range_9257117,,Time Range,时间范围,
 ui_title_768e0c1,,Title,标题,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width",标题、折叠行为和仪表盘宽度,
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width",标题、折叠行为和宽度,
 ui_title_optional_932fc13,,Title (optional),标题（可选）,
 ui_title_width_and_icon_41ec073,,"Title, width, and icon",标题、宽度和图标,
-ui_to_state_2a995a1,,To state,目标状态,
 ui_today_24345a1,,Today,今天,
 ui_tomorrow_1948bf2,,Tomorrow,明天,
 ui_top_consumers_0199dbf,,Top consumers,主要能耗设备,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,解锁按钮,
 ui_unlock_method_dff380e,,Unlock method,解锁方式,
 ui_unlocked_b3da702,,Unlocked,已解锁,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,不受限的后台运行,
-ui_untitled_621521f,,Untitled,无标题,
 ui_untitled_event_ef8d264,,Untitled event,无标题事件,
 ui_upcoming_523baab,,Upcoming,即将到来,
 ui_update_fb91e24,,Update,更新,
 ui_update_location_now_d338c2c,,Update Location Now,立即更新位置,
 ui_updated_62d2331,,Updated %1$s,已更新 %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,用量概览,
 ui_use_1d4d43c,,Use,使用,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,使用管理员与你共享的仪表盘。,
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,使用能源视图的实体,
 ui_vacuum_5fe15df,,Vacuum,扫地机器人,
 ui_vacuum_device_3deae52,,Vacuum device,扫地机器人设备,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,扫地机器人实体,
 ui_vacuum_map_8236541,,Vacuum map,扫地机器人地图,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,扫地机器人堆叠,
 ui_vertical_slider_e09cef1,,Vertical slider,垂直滑块,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,可见时段,
 ui_visible_persons_4b7ae6c,,Visible persons,可见成员,
 ui_visual_style_bc567f3,,Visual style,视觉样式,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,正在等待 Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,壁纸和可选的自定义颜色,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,壁纸和可选的自定义颜色,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,壁纸 URL 或路径,
 ui_waste_collection_7cdf205,,Waste Collection,垃圾收集,
 ui_waste_sensors_8bfd3ec,,Waste sensors,垃圾传感器,
 ui_watch_d91ebf5,,Watch,观看,
-ui_water_5480538,,Water: %1$s,用水：%1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,用水,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),水位（可选回退）,
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,从 Home Assistant 的能源仪表盘导入的水表。,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,我们会先检查你的家庭网络；你也可以输入一个地址,
 ui_weather_284af3e,,Weather,天气,
 ui_weather_card_0c6594c,,Weather Card,天气卡片,
-ui_weather_details_bc94175,,Weather details,天气详情,
-ui_weather_entities_0a2c547,,Weather entities,天气实体,
 ui_weather_entity_402cbd9,,Weather entity,天气实体,
 ui_weather_source_778baeb,,Weather source,天气来源,
 ui_weather_stack_4d4f763,,Weather Stack,天气堆叠,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,它的功能,
 ui_what_s_new_4d8dc5f,,What's new,新增内容,
 ui_when_769bb19,,When,当,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,当 · 且如果 · 则,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.",报告问题时，请附上你的 Android 版本、Home Assistant 版本、受影响的实体或集成，以及清晰的复现步骤。请先移除私有 URL、令牌、姓名和位置数据，以确保支持过程安全。,don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.",当值为完成时间（例如洗衣机/干衣机的完成时间）时，显示倒计时。按钮在计时期间显示为活动状态，归零时关闭。,
 ui_widget_height_b26de24,,Widget height,小组件高度,
 ui_widget_name_55e5340,,Widget name,小组件名称,
 ui_widget_presentation_a3a8cdc,,Widget presentation,小组件呈现方式,
-ui_widget_width_1d89599,,Widget width,小组件宽度,
 ui_width_a58ddf5,,Width,宽度,
 ui_width_and_height_6ed6746,,Width and height,宽度和高度,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,宽度和可选图标,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility",集成、外观�
 homelab_sources_title,,Sources,来源,
 homelab_sources_subtitle,,Integrations this card reads,此卡片读取的集成,
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,找到的内容都会显示。关闭某个集成即可将其从此卡片中排除。,
-homelab_source_found,,%1$d found,找到 %1$d 个,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,未安装,
 homelab_downloads_title,,Downloads,下载,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause",SABnzbd、NZBGet、qBittorrent 和 Transmission：速度、队列和暂停,
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd 有警告,
 homelab_tab_clients,,Clients,客户端,
 homelab_tab_queue,,Queue,队列,
 homelab_queue_empty,,Nothing in the queue,队列为空,
+homelab_tab_history,,History,历史,
+homelab_history_empty,,Nothing has finished yet,一切还没有结束,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,直接连接 SABnzbd 以在此处列出已完成的 NZB,
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads",您的 Calibre-Web 图书馆：新的、随机的、评分最高的书籍、搜索和下载,
+homelab_requires_calibre_web,,Connect Calibre-Web first,首先连接 Calibre-Web,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library",从 Calibre-Web 图书馆中搜索和下载书籍,
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,您的 Calibre-Web 地址以及可以浏览和下载书籍的帐户的登录名。,
+calibre_web_settings_key,,Username:password,用户名：密码,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.",帐户的用户名和密码，以冒号分隔。仅存储在本手机上。,
+calibre_web_tab_new,,New,新的,
+calibre_web_tab_random,,Random,随机的,
+calibre_web_tab_top,,Top rated,评价最高,
+calibre_web_tab_popular,,Popular,热门,
+calibre_web_search_hint,,Search your library,搜索您的图书馆,
+calibre_web_empty,,No books here yet,这里还没有书,
+calibre_web_download,,Download,下载,
+calibre_web_download_started,,Downloading %1$s,正在下载 %1$s,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,也在 OpenBooks 上,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,在 OpenBooks 中搜索图书馆中没有的书名,
+calibre_web_openbooks_search,,Search OpenBooks,搜索 OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,正在连接到 OpenBooks...,
+calibre_web_openbooks_saved,,Saved %1$s,已保存 %1$s,app fills in %1$s — keep them
+calibre_web_card_books,,books,图书,
+calibre_web_demo_download,,Demo mode: books are not downloaded,演示模式：书籍不下载,
+calibre_web_page_settings,,Calibre-Web page settings,Calibre-网页设置,
 homelab_alt_speed,,Alternative speed limits,备用速度限制,
 homelab_alt_speed_hint,,The slower limits set in the client,客户端中设置的较慢限制,
 homelab_speed_limit,,Speed limit,速度限制,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,即将推出的媒体,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr 和 Radarr 的新发布以及 Plex 最近添加的内容,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant",在 Home Assistant 中未找到 Sonarr、Radarr 或 Plex,don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,未来两周没有即将推出的内容,
-homelab_media_recent,,Recently added,最近添加,
 homelab_media_recent_none,,Nothing added recently,最近没有添加任何内容,
 homelab_media_downloaded,,Downloaded,已下载,
 homelab_media_this_week,,This week: %1$d,本周：%1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,正在观看：%1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,即将推出,
-homelab_media_tab_recent,,Recent,最近,
-homelab_media_tab_playing,,Now playing,正在播放,
 homelab_adguard_title,,AdGuard Home,AdGuard Home,
 homelab_adguard_description,,"Blocked queries, protection and filters",已拦截的查询、保护和过滤器,
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,在 Home Assistant 中未找到 AdGuard Home,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,新密码,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,%1$s 上的所有设备都需要使用新密码重新加入。,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC",搜索名称、IP 或 MAC,
 unifi_clients_none,,No clients match,没有匹配的客户端,
-unifi_clients_online,,%1$d of %2$d online,%1$d/%2$d 在线,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,显示全部 %1$d 个客户端,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,没有向 Home Assistant 公开任何规则,don't translate Home Assistant
 unifi_rules_networks,,Networks,网络,
 unifi_rules_vpn,,VPN,VPN,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,详情,
 unraid_temperature,,Temperature,温度,
 unraid_health,,Health,健康状况,
 unraid_spin,,Spin state,转动状态,
-unraid_running,,%1$d of %2$d running,%1$d/%2$d 运行中,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,显示全部 %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,温度和风扇,
 unraid_ups,,UPS,UPS,
@@ -3334,9 +3053,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,输入标题以搜索�
 nzbhydra_searching,,Searching your indexers…,正在搜索你的索引器…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,没有结果。请尝试减少关键词或换一个类别。,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra 未响应：%1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,“%2$s”的 %1$d 个结果,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,显示 %1$d/%2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),加载更多（剩余 %1$d）,app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,最近搜索,
 nzbhydra_setup_title,,Connect NZBHydra,连接 NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,在设置中添加你的 NZBHydra 地址和 API 密钥，即可从这里搜索。,
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,再次发送,
 nzbhydra_send_failed,,Could not send: %1$s,无法发送：%1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,在设置中配置 SABnzbd 或 NZBGet 以发送结果。,
 homelab_adguard_partly,,Protected on %1$d of %2$d,受 %2$d 的 %1$d 保护,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d 客户端跟踪器已禁用,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,UniFi 集成会禁用客户端跟踪器。使他们能够看到谁在您的网络上。,
 unifi_uplink_via,,via %1$s,来自 %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,打开Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,打开 NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,最近添加的 Plex,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Plex 服务器上的最新电影和剧集及其海报,
-homelab_plex_recent_today,,%1$d added today,%1$d 今天添加,app fills in %1$d — keep them
 homelab_plex_all,,All,全部,
 homelab_plex_movies,,Movies,电影,
 homelab_plex_episodes,,Episodes,剧集数,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,其他,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,需要 Home Assistant 中的 Plex 或最近添加的 Plex 集成。,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi Network,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance",您的 UniFi 设备、客户端和互联网流量一目了然,
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d 在线 · %3$d 客户,app fills in %1$d %2$d %3$d — keep them
-homelab_unifi_updates,one,%1$d update,%1$d 个更新,app fills in %1$d — keep them
+homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d 个更新,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,需要在 Home Assistant 中集成 UniFi 网络。,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server",Unraid 服务器的阵列使用情况、CPU、内存、磁盘和容器,
-homelab_unraid_status,,Array %1$s · %2$d containers,数组 %1$s · %2$d 容器,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d 磁盘需要注意,app fills in %1$d — keep them
 homelab_unraid_array,,Array,阵列,
 homelab_unraid_containers,,Containers,集装箱,
 homelab_unraid_hottest,,Hottest disk,最热盘,
@@ -3440,7 +3152,7 @@ protect_detected,,Detected,检测到,
 protect_clear,,Clear,清除,
 protect_controls_none,,This device has no controls in Home Assistant.,该设备在 Home Assistant 中没有控件。,don't translate Home Assistant
 protect_events_none,,No events in the last 24 hours.,过去 24 小时内没有事件。,
-protect_events_loading,,Loading events…,正在加载事件...,
+protect_events_loading,,Loading events…,正在加载事件…,
 protect_press,,Press,按,
 protect_confirm_press,,Press %1$s?,按%1$s？,app fills in %1$s — keep them
 protect_cameras,,Cameras,相机,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,没有指名道姓的人,
 immich_nothing_to_pick,,Nothing to choose from,没有什么可以选择的,
 immich_stat_photos,,Photos,照片,
 immich_stat_videos,,Videos,视频,
-immich_stat_items,,"%1$,d items","%1$,d 项","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),使用了 %2$s 的 %1$s (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics",相框、缩略图网格或图书馆统计数据,
 immich_display_slideshow,,Photo frame,相框,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,时间段,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link",下载队列、最近下载以及快速添加链接,
-metube_downloading,,%1$d downloading,%1$d 个正在下载,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,正在下载,
 metube_nothing_queued,,Nothing in the queue,队列为空,
 metube_nothing_done,,No finished downloads,没有已完成的下载,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,最近下载,
 metube_default_preset,,Default format,默认格式,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched",谁在 Plex 上看什么、历史记录和最常观看,
-tautulli_streams,,%1$d streaming,%1$d 个正在播放,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,没有正在播放的内容,
 tautulli_tab_now,,Now,当前,
 tautulli_tab_history,,History,历史,
@@ -3585,18 +3294,16 @@ tautulli_tab_popular,,Popular,热门,
 tautulli_tab_users,,Users,用户,
 tautulli_display_subtitle,,Show on the widget,在小部件上显示,
 tautulli_display_history,,Recently watched,最近观看,
-tautulli_last_days,,Last %1$d days,最近 %1$d 天,app fills in %1$d — keep them
 tautulli_direct,,Direct play,直接播放,
 tautulli_direct_stream,,Direct stream,直接串流,
 tautulli_transcode,,Transcode,转码,
 tautulli_mbps,,Mbps,Mbps,
 tautulli_no_stats,,No statistics yet,暂无统计,
-tautulli_plays,one,%1$d play,%1$d 次播放,app fills in %1$d — keep them
+tautulli_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
 tautulli_plays,other,%1$d plays,%1$d 次播放,app fills in %1$d — keep them
 homelab_duplicacy_title,,Duplicacy,Duplicacy,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup",备份状态、存储增长以及启动备份,
 duplicacy_all_ok,,All backups OK,所有备份正常,
-duplicacy_failed,,%1$d failed,%1$d 个失败,app fills in %1$d — keep them
 duplicacy_running,,Running,运行中,
 duplicacy_never_run,,Not run yet,尚未运行,
 duplicacy_no_backups,,No backups set up,未设置备份,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,开始,
 duplicacy_stop,,Stop,停止,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last",热门艺人、歌曲和专辑以及你最近播放的内容,
-spotify_plays_period,,%2$s: %1$d plays,%2$s：%1$d 次播放,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,艺人,
 spotify_tab_songs,,Songs,歌曲,
 spotify_tab_albums,,Albums,专辑,
@@ -3622,7 +3328,7 @@ spotify_period_year,,This year,今年,
 spotify_period_all,,All time,全部时间,
 spotify_nothing,,Nothing played in this period,此时间段内没有播放,
 spotify_display_subtitle,,Show on the widget,在小部件上显示,
-spotify_plays,one,%1$d play,%1$d 次播放,app fills in %1$d — keep them
+spotify_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d 次播放,app fills in %1$d — keep them
 homelab_delete_item_title,,Delete download?,删除下载？,
 homelab_delete_item_body,,%1$s is removed from the queue.,%1$s 已从队列中删除。,app fills in %1$s — keep them
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,场景,
 stash_duration,,Total length,总时长,
 stash_plays,,Plays,播放次数,
 stash_no_scenes,,Nothing found,未找到内容,
-stash_scene_count,,%1$d scenes,%1$d 个场景,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,已播放 %1$d 次,app fills in %1$d — keep them
 stash_play,,Play,播放,
 stash_open_web,,Open in Stash,在 Stash 中打开,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,使用生物识别,
 app_lock_backspace,,Delete digit,删除数字,
 app_lock_ok,,OK,好的,
 app_lock_set_pin,,Set a PIN,设置 PIN,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,选择 %1$d 到 %2$d 位数字的 PIN。,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,新 PIN,
 app_lock_repeat_pin,,Repeat PIN,再次输入 PIN,
 app_lock_pin_mismatch,,The PINs do not match,两次输入的 PIN 不一致,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,多久后重新锁定,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,HKI 7 在后台多久后需要再次验证,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,立即,
-app_lock_delay_seconds,,%1$d seconds,%1$d 秒,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d 分钟,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,没有锁定的页面。可在页面设置中锁定页面。,
 app_lock_pages_locked,,Locked pages: %1$d,已锁定页面：%1$d,app fills in %1$d — keep them
@@ -3769,7 +3472,7 @@ nfc_write_opens_app_title,,Read tags while HKI 7 is closed,在 HKI 7 关闭时�
 nfc_write_opens_app_on,,"HKI 7 reports the tag even while it is closed, without opening. Android phones without HKI 7 are sent to the Play Store instead of the official Home Assistant app.",HKI 7 即使在关闭时也会报告标签，而无需打开。没有 HKI 7 的 Android 手机将被发送到 Play 商店，而不是官方 Home Assistant 应用程序。,"don't translate Home Assistant, HKI 7"
 nfc_write_opens_app_off,,Tags work with the official Home Assistant app. HKI 7 only reports them while it is open.,标签可与官方 Home Assistant 应用程序配合使用。 HKI 7 仅在打开时报告它们。,"don't translate Home Assistant, HKI 7"
 nfc_write_start,,Tap a tag to write,点击标签即可写入,
-nfc_write_waiting,,Hold a tag near your phone…,将标签放在手机附近...,
+nfc_write_waiting,,Hold a tag near your phone…,将标签放在手机附近…,
 nfc_write_success,,Tag written,标签已写,
 nfc_write_error_read_only,,This tag is read-only and cannot be written,该标签是只读的，不能写入,
 nfc_write_error_too_small,,This tag does not have enough storage for the link,该标签没有足够的存储空间来容纳链接,
@@ -3778,6 +3481,86 @@ nfc_write_error_lost,,The tag was moved away before the write finished. Try agai
 nfc_write_error_generic,,Could not write the tag. Try again.,无法写入标签。再试一次。,
 parcel_letter_count,one,%1$d letter,,needs translation; app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d 封信件,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,,needs translation; app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,,needs translation; app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,,needs translation; app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,,needs translation; app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,,needs translation; app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,,needs translation; app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,,needs translation; app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,,needs translation; app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,,needs translation; app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,,needs translation; app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item",,"needs translation; app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items",,"needs translation; app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,,needs translation; app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,,needs translation; app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,,needs translation; app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,,needs translation; app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,,needs translation; app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,,needs translation; app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,,needs translation; app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,,needs translation; app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,,needs translation; app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
 spacer_empty_button,,Empty button,空按钮,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,仅占位的透明占位符,
 spacer_add_empty_button,,Add empty button,添加空按钮,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,此弹窗为空。点
 popup_settings_title,,Popups,弹窗,
 popup_settings_subtitle_section,,Build and edit your custom popups,创建并编辑自定义弹窗,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.",弹窗可从设置为“自定义弹窗”操作的按钮、徽章或对话框按钮打开。“编辑内容”会打开弹窗本身，以便排列其中的微件。,
-button_icon_only,,Icon only,仅图标,
 button_icon_size,,Icon size,图标大小,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.",自动会随着堆叠列数增加而缩小图标，使其能放进较窄的按钮。,
 button_icon_size_auto,,Auto,自动,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,所有按钮仅显示图标,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.",适用于此堆叠中的所有按钮，无需逐个设置。,
 stack_child_icon_size,,Icon size for every button,所有按钮的图标大小,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button",隐藏名称和状态，并将图标居中显示在按钮上,
 action_button,,Action button,操作按钮,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action",无需实体的按钮：为它设置名称、图标和任意操作,
 action_button_add,,Add action button,添加操作按钮,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,重新排序,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,拖动以设置它们出现的顺序。,
 quick_actions_show_in_car,,Show in Android Auto,在 Android Auto 中显示,
 quick_actions_show_on_watch,,Show on Wear OS,在 Wear OS 上显示,
-quick_actions_surfaces,,Show on,显示于,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,隐藏在汽车和手表之外。,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,不会在车里或手表上跑步。选择切换或 Home Assistant 操作。,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,快速行动,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,图标,
 quick_actions_remove,,Remove,消除,
 quick_actions_when_tapped,,When tapped,轻按时,
 quick_actions_pick_entity,,Choose an entity,选择一个实体,
-quick_actions_already_added,,Already a quick action,已经是快速行动,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.",Android Auto 仅适用于从 Google Play 安装的副本。谷歌不允许以任何其他方式安装的应用程序出现在汽车中，因此在此副本中，快速操作可以到达您的手表，但不能到达汽车。,
 quick_actions_watch_thermostat,,Watch thermostat,手表恒温器,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,您的手表调整的恒温器,
 quick_actions_watch_thermostat_none,,No thermostat chosen,未选择恒温器,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,点击手表图块上的名称即可在它们之间移动,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d 恒温器,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,您的手表直接与 Home Assistant 通信。它是通过这部手机设置的 - 手表上没有任何可登录的内容。,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,快速行动,
-car_loading,,Loading,加载中,
 car_action_sent,,Sent,发送,
 car_action_failed,,Couldn't reach Home Assistant,无法联系 Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,无法使用,
-car_refresh,,Refresh,刷新,
 car_not_connected,,Not connected to Home Assistant,未连接到 Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,尚无快速行动,
 parcel_edit_contents,,Edit parcel contents,编辑包裹内容,
@@ -3945,7 +3719,7 @@ family_access_revoke_warning,,"Losing access deletes their copy of this dashboar
 family_versions_title,,HKI versions,HKI 版本,
 family_versions_description,,Which HKI build each family device is running. This device is on %1$s. A device appears once it has opened HKI 7 1.0.0-beta.18 or newer at least once.,每个家庭设备正在运行哪个 HKI 构建。该设备位于 %1$s 上。一旦设备至少打开一次 HKI 7 1.0.0-beta.18 或更高版本，就会出现。,app fills in %1$s — keep them; don't translate HKI 7
 family_versions_empty,,No family devices have reported a version yet.,尚未有家庭设备报告版本。,
-family_versions_loading,,Loading family devices…,正在加载家庭设备...,
+family_versions_loading,,Loading family devices…,正在加载家庭设备…,
 family_versions_unavailable,,Home Assistant could not return the family device list. Check that HKI 7 Cloud is up to date.,Home Assistant 无法返回家庭设备列表。检查 HKI 7 Cloud 是否是最新的。,"don't translate HKI 7 Cloud, Home Assistant"
 family_versions_outdated,,Older than yours,比你年纪大,
 family_versions_android,,Android %1$s,安卓 %1$s,app fills in %1$s — keep them
@@ -3966,7 +3740,7 @@ settings_extra_family_nudge_failed,,Could not ask “%1$s” to update.,无法�
 app_update_required_title,,Time to update HKI,是时候更新HKI了,
 app_update_required_title_device,,This device needs an HKI update,此设备需要 HKI 更新,
 app_update_required_message,,Your family is on HKI %1$s. This device is on %2$s.,您的家人在 HKI %1$s 上。该设备位于 %2$s 上。,app fills in %1$s %2$s — keep them
-app_update_required_checking,,Checking Google Play…,正在检查 Google Play...,
+app_update_required_checking,,Checking Google Play…,正在检查 Google Play…,
 app_update_required_update,,Update now,立即更新,
 app_update_required_open_store,,Open HKI in the Play Store,在 Play 商店中打开 HKI,
 app_update_required_opened_store,,"Google Play could not take over here, so its store page was opened instead.",Google Play 无法接管此处，因此改为打开其商店页面。,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,已添加,
 settings_extra_dashboard_shared_badge,,Shared,共享,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,您的家人与您分享。点击加载,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,您的家人与您分享。目前已加载,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,正在自动生成您的新仪表盘。,
 settings_extra_dashboard_mode_auto,,Automatic,自动,
 settings_extra_dashboard_mode_manual,,Manual,手动,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,仪表盘配置已恢复。,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,其他所有项,
 settings_extra_effect_none,,None,无,
 settings_extra_effect_pulse,,Pulse,脉动,
 settings_extra_effect_spin,,Spin,旋转,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,已创建一个空白仪表盘。,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson Hyperlegible,
 settings_extra_font_bree_serif,,Bree Serif,Bree Serif,
 settings_extra_font_comfortaa,,Comfortaa,Comfortaa,
@@ -4090,7 +3862,7 @@ settings_extra_tab_presence,,Presence,在室,
 settings_extra_tab_events,,Events,活动,
 settings_extra_events_title,,Event timeline,事件时间表,
 settings_extra_events_description,,"Choose which entities the family sees recent activity for, in the Events tab of the notification drawer. Set once here rather than on each phone. This hides the timeline, not the entities — anyone signed in to Home Assistant can still read them there.",在通知抽屉的“事件”选项卡中选择家庭查看哪些实体的最近活动。在这里设置一次，而不是在每部手机上设置一次。这隐藏了时间线，而不是实体——任何登录 Home Assistant 的人仍然可以在那里阅读它们。,don't translate Home Assistant
-settings_extra_events_loading,,Loading the roster…,正在加载名单...,
+settings_extra_events_loading,,Loading the roster…,正在加载名单…,
 settings_extra_events_unavailable,,Could not read the roster from HKI 7 Cloud.,无法从 HKI 7 Cloud 读取名册。,don't translate HKI 7 Cloud
 settings_extra_events_empty,,No entities are being tracked yet.,尚未追踪任何实体。,
 settings_extra_events_choose,,Choose entities,选择实体,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,安全页面上的所有内容都已在列表中。,
 settings_extra_events_pick_title,,Entities to show events for,显示事件的实体,
 settings_extra_events_save_failed,,Could not save the event roster.,无法保存活动名册。,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,已保存 %1$d 实体和 %2$d 域。时间线名单已上限。,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),所有 %1$s（%2$d 实体）,app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",该名册涵盖 %2$d 个实体，但时间线最多订阅 %1$d 个。删除域，或按名称添加实体。,app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,谁看到什么,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,每个人都会看到整个时间线，除非你为他们从中取出一些东西。,
 settings_extra_events_sees_everything,,Sees the whole timeline,查看整个时间线,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d 隐藏,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,管理,
 settings_extra_events_hidden_title,,Hide from this person,躲开这个人,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.",通知抽屉中的“事件”选项卡显示家庭管理员选择的实体的最近活动。它是在“家庭共享”中为整个家庭设置的，而不是为每个设备设置的。,
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,选择…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,选择运动或人员触发器,
 settings_camera_popup_pick_camera,,Choose a camera,选择摄像头,
 settings_camera_popup_pick_helper,,Choose an enable helper,选择启用辅助元素,
-settings_camera_popup_timeout,,Closes after %1$d seconds,%1$d 秒后关闭,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,仅当此辅助元素开启时,
 settings_camera_popup_helper_none,,Always allowed,始终允许,
 settings_camera_popup_helper_clear,,Clear helper,清除辅助元素,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.",在超时时间内没有触摸后，HKI 7 会显示全屏时钟。摄像头弹窗总会先将其关闭，以便看到实时视频。,don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,启用屏幕保护,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,此设备闲置时显示挂钟,
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,闲置超时：%1$d 秒,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,布局,
 settings_screensaver_layout_panel,,Clock and info bar,时钟和信息栏,
 settings_screensaver_layout_clock,,Clock only,仅时钟,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,日历,
 settings_screensaver_show_calendar,,Show calendar,显示日历,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,来自 Home Assistant 日历的即将发生的事件,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,选择日历,
-settings_screensaver_calendars_count,,%1$d calendars selected,已选择 %1$d 个日历,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,选择天气,
 settings_screensaver_pick_temperature,,Choose temperature sensor,选择温度传感器,
 settings_screensaver_pick_humidity,,Choose humidity sensor,选择湿度传感器,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,强度,
 settings_active_buttons_theme,,Theme colour,主题色,
 settings_notification_retention,,Keep notifications for,保留通知,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",较旧的通知会自动从通知面板中删除，最多保留 200 条。存档的通知不会按时间删除。,
-settings_notification_retention_hours,,%1$d hours,%1$d 小时,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d 天,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,直到我删除它们,
 settings_extra_theme_dark,,Dark,深色,
 settings_extra_theme_green,,Green,绿色,
@@ -4286,7 +4049,7 @@ update_channel_description,,Tells you when a newer version of HKI 7 has been rel
 update_available_title,,HKI 7 %1$s is available,HKI 7 %1$s 可用,app fills in %1$s — keep them; don't translate HKI 7
 update_available_body,,Tap to see what changed and update,点击查看更改和更新内容,
 update_title,,App updates,应用程序更新,
-update_subtitle_checking,,Checking for a newer version…,正在检查更新版本...,
+update_subtitle_checking,,Checking for a newer version…,正在检查更新版本…,
 update_subtitle_current,,You are on the latest version,您使用的是最新版本,
 update_subtitle_available,,Version %1$s is available,版本 %1$s 可用,app fills in %1$s — keep them
 update_check_now,,Check for updates,检查更新,
@@ -4409,7 +4172,7 @@ uif_flow_group_none,,None of these,全部都不满足,
 uif_flow_group_empty,,Empty — open it to add conditions,空 — 打开分组以添加条件,
 uif_flow_group_open,,Open group,打开分组,
 uif_flow_group_back,,Back,返回,
-uif_flow_group_count,one,%1$d condition inside,包含 %1$d 个条件,app fills in %1$d — keep them
+uif_flow_group_count,one,%1$d condition inside,,needs translation; app fills in %1$d — keep them
 uif_flow_group_count,other,%1$d conditions inside,包含 %1$d 个条件,app fills in %1$d — keep them
 uif_flow_within_time_window,,Within a time window,在时间窗口内,
 uif_full,,Full,全宽,
@@ -4479,7 +4242,6 @@ uif_open,,Open,打开,
 uif_open_doors,,Open doors,已打开的门,
 uif_open_settings,,Open settings,打开设置,
 uif_open_windows,,Open windows,已打开的窗户,
-uif_of_enabled,,%1$d of %2$d enabled,已启用 %2$d 的 %1$d,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,暂停,
 uif_percentage,,Percentage,百分比,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,您可以稍后在 Android 设置中更改这些权限。,
@@ -4742,8 +4504,7 @@ widgets_todo_shopping_title,,Shopping List,购物清单,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,您的家人可以添加和核对的共享清单,
 widgets_todo_empty,,No items yet,还没有商品,
 widgets_todo_all_done,,All done,全部完成,
-widgets_todo_remaining,,%1$d of %2$d left,剩余 %2$d 中的 %1$d,app fills in %1$d %2$d — keep them
-widgets_todo_add_placeholder,,Add an item…,添加一个项目...,
+widgets_todo_add_placeholder,,Add an item…,添加一个项目…,
 widgets_todo_read_only,,You don't have permission to edit this list.,您无权编辑此列表。,
 widgets_todo_filter_active,,To do,要做的事,
 widgets_todo_filter_all,,All,全部,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,由 %1$s 检查,app fills in %1$s — k
 widgets_todo_added_by,,Added by %1$s,由 %1$s 添加,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,一般的,
 widgets_todo_tab_permissions,,Permissions,权限,
-widgets_todo_list_type,,List type,列表类型,
-widgets_todo_type_todo,,To-do,待办事项,
-widgets_todo_type_shopping,,Shopping,购物,
 widgets_todo_sort_mode,,Sort order,排序顺序,
 widgets_todo_sort_manual,,Manual,手动的,
 widgets_todo_sort_alphabetical,,A–Z,A-Z,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,设备,
 widgets_find_select_devices,,Select devices,选择设备,
 widgets_find_sources_subtitle,,Trackers to show on the map,在地图上显示的追踪器,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,可以添加任何 device_tracker 或 person 实体。报告的 GPS 坐标出现在地图上；其余的仍以其状态列出。,
-widgets_find_my_devices,,My devices,我的设备,
 widgets_find_filter_all,,All,全部,
 widgets_find_filter_devices,,Devices,设备,
 widgets_find_filter_persons,,People,人们,
-widgets_find_showing_selected,,Showing %1$d selected,显示已选择 %1$d,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,显示全部,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,此小部件中没有此类内容,
 widgets_find_refresh,,Refresh,刷新,
-widgets_find_summary,,%1$d of %2$d home,%2$d 家的 %1$d,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,未选择设备,
 widgets_find_no_location,,None of these devices report a location yet,这些设备尚未报告位置,
 widgets_find_no_gps,,No location,没有位置,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,未知,
 cr_widget_find_devices,,Find my devices,查找我的设备,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers",您的手机、标签和跟踪器的地图,
 widgets_waste_calendar_range,,Calendar range,日历范围,
-widgets_waste_calendar_days,,%1$d days,%1$d 天,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.",对话框的日历看起来有多远。它显示为周网格，四舍五入为整周。,
 widgets_waste_no_collection_on,,No collection on %1$s,%1$s 上没有收藏,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,厨余垃圾,

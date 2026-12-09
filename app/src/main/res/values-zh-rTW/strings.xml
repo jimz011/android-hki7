@@ -65,7 +65,6 @@
     <string name="core_ionizer">離子產生器</string>
     <string name="core_media_paused_track">已暫停：%1$s</string>
     <string name="core_optional_display_name">選填的顯示名稱覆寫</string>
-    <string name="core_percent_value">%1$d 百分比</string>
     <string name="core_pm25">PM2.5</string>
     <string name="core_pump">幫浦</string>
     <string name="core_solar_noon">太陽正午</string>
@@ -95,9 +94,6 @@
     <string name="language_selected">已選取</string>
     <string name="language_system">系統預設</string>
     <string name="language_title">語言</string>
-    <string name="location_channel_name">位置分享</string>
-    <string name="location_notification_text">正在與 Home Assistant 分享您的位置</string>
-    <string name="location_notification_title">Home Assistant 位置</string>
     <string name="nav_battery">電池</string>
     <string name="nav_climate">空調</string>
     <string name="nav_energy">能源</string>
@@ -107,7 +103,6 @@
     <string name="nav_security">安全</string>
     <string name="nav_settings">設定</string>
     <string name="notification_archive">封存</string>
-    <string name="notification_channel_general">一般</string>
     <string name="notification_delete">刪除通知</string>
     <string name="notification_delete_action">刪除</string>
     <string name="notification_delete_all">全部刪除</string>
@@ -129,12 +124,10 @@
     <string name="page_settings_header_description">桌布與自訂標題顏色</string>
     <string name="page_settings_persons">成員</string>
     <string name="page_settings_persons_description">顯示狀態與排序</string>
-    <string name="parcel_carrier_summary_with_letters">%1$d 件寄送中・%2$d 件寄出・%3$d 封信件</string>
     <string name="parcel_carriers">物流業者</string>
     <string name="parcel_choose_carrier">選擇物流業者</string>
     <string name="parcel_choose_carrier_account">選擇物流業者帳號</string>
     <string name="parcel_delivered">已送達</string>
-    <string name="parcel_empty_tab">沒有%1$s包裹。</string>
     <string name="parcel_generic_carrier">物流業者</string>
     <string name="parcel_incoming">寄送中</string>
     <string name="parcel_letter_preview">信件預覽</string>
@@ -155,18 +148,12 @@
     <string name="parcel_status_in_transit">運送中</string>
     <string name="parcel_status_out_for_delivery">配送中</string>
     <string name="parcel_status_ready_to_send">待寄出</string>
-    <string name="parcel_summary">%1$d 件寄送中・%2$d 件寄出</string>
-    <string name="parcel_summary_with_letter_count">%1$d 件寄送中・%2$d 件寄出・%3$s</string>
-    <string name="parcel_summary_with_letters">%1$d 件寄送中・%2$d 件寄出・%3$d 封信件</string>
     <string name="parcel_tab_count">%1$s (%2$d)</string>
     <string name="parcel_title">包裹</string>
     <string name="parcel_track_new">依號碼追蹤新的%1$s包裹</string>
     <string name="parcel_tracking_history">追蹤紀錄</string>
     <string name="parcel_tracking_history_subtitle">包裹運送過程與狀態更新</string>
     <string name="parcel_unknown_status">未知狀態</string>
-    <string name="push_connection_channel_name">通知連線</string>
-    <string name="push_connection_notification_text">正在接收通知</string>
-    <string name="push_connection_notification_title">已連線至 Home Assistant</string>
     <string name="room_config_title">房間設定</string>
     <string name="rooms_empty">房間檢視畫面是空的。在標題處向下滑動並啟用編輯模式，即可新增樓層與房間。</string>
     <string name="rooms_settings_title">房間設定</string>
@@ -183,8 +170,6 @@
     <string name="security_group_cameras_subtitle">攝影機畫面</string>
     <string name="security_group_co2">CO／CO₂</string>
     <string name="security_group_co2_subtitle">一氧化碳與二氧化碳感測器</string>
-    <string name="security_group_covers">遮罩</string>
-    <string name="security_group_covers_subtitle">窗簾、百葉窗與閘門</string>
     <string name="security_group_doors">門</string>
     <string name="security_group_doors_subtitle">門感測器</string>
     <string name="security_group_fire">火警與溫度</string>
@@ -215,7 +200,6 @@
     <string name="security_metric_locked">已上鎖</string>
     <string name="security_metric_openings">開口</string>
     <string name="security_no_search_active">未啟用搜尋・%1$s</string>
-    <string name="security_reimport">重新匯入</string>
     <string name="security_restore">還原</string>
     <string name="security_settings">安全設定</string>
     <string name="security_stat_active">啟用中</string>
@@ -286,7 +270,6 @@
     <string name="settings_title_theme">主題</string>
     <string name="settings_wifi_unavailable">未連線或缺少位置權限</string>
     <string name="ui_0f_s_788ca6f" formatted="false">%.0f %s</string>
-    <string name="ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7">1 個進階簡寫區塊（保持不變）</string>
     <string name="ui_1f_16b5d7d" formatted="false">%.1f</string>
     <string name="ui_1f_b07a377" formatted="false">%.1f°</string>
     <string name="ui_1f_c_5b83308" formatted="false">%.1f °C</string>
@@ -294,18 +277,12 @@
     <string name="ui_1f_kwh_self_used_b4798a5" formatted="false"> ・%%.1f kWh 自用（%1$s%%%%）</string>
     <string name="ui_1f_of_1f_kwh_d_00c25f6" formatted="false">%.1f／%.1f kWh・%d%%</string>
     <string name="ui_1f_s_0cafc63" formatted="false">%.1f %s</string>
-    <string name="ui_24_hour_format_b195a8f">24 小時制</string>
     <string name="ui_2f_kwh_76c1688" formatted="false">%.2f kWh</string>
     <string name="ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9">快速自動產生的 Home Assistant 儀表板\n讓我們連接到您的伺服器。</string>
     <string name="ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb">為 Home Assistant 打造的現代化觸控優先 Android 儀表板與夥伴應用程式。</string>
     <string name="ui_about_6b21fb7">關於</string>
     <string name="ui_accidental_touch_protection_e2683f4">防誤觸保護</string>
     <string name="ui_account_85dfa32">帳號</string>
-    <string name="ui_action_49924bc">%1$s 動作</string>
-    <string name="ui_action_97c89a4">動作</string>
-    <string name="ui_action_data_e5a7704">動作資料</string>
-    <string name="ui_action_data_object_8850c05">動作資料物件</string>
-    <string name="ui_action_details_d623b1c">動作詳細資料</string>
     <string name="ui_active_0af2854">%1$s・%2$s 個啟用中</string>
     <string name="ui_active_25ff32f">%1$s／%2$s 個啟用中</string>
     <string name="ui_active_a733b80">啟用中</string>
@@ -313,20 +290,14 @@
     <string name="ui_active_connection_54db7a1">目前連線</string>
     <string name="ui_activity_81c0d91">活動</string>
     <string name="ui_activity_indication_and_collapsing_0764a94">活動指示與收合方式</string>
-    <string name="ui_adapt_now_c30eb08">立即調整</string>
     <string name="ui_adaptive_lighting_7587880">自適應照明</string>
     <string name="ui_adaptive_lighting_e2cffbd">自適應照明</string>
-    <string name="ui_adaptive_lighting_is_unavailable_6b9ada3">自適應照明無法使用</string>
     <string name="ui_add_016df71">新增 (%1$s)</string>
-    <string name="ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23">在這個對話框的導覽列中新增 4 至 10 個實體按鈕。</string>
     <string name="ui_add_61cc55a">新增</string>
     <string name="ui_add_and_edit_each_chart_in_this_stack_0c0cb11">在此堆疊中新增並編輯各個圖表</string>
-    <string name="ui_add_at_least_one_step_3620909">至少新增一個步驟</string>
-    <string name="ui_add_button_3d7db43">新增按鈕</string>
     <string name="ui_add_camera_cf03528">新增攝影機</string>
     <string name="ui_add_carrier_device_7945283">新增物流業者裝置</string>
     <string name="ui_add_current_network_64cabf3">新增目前的網路「%1$s」</string>
-    <string name="ui_add_custom_buttons_83a0768">新增自訂按鈕</string>
     <string name="ui_add_custom_camera_url_aab29ef">新增自訂攝影機網址</string>
     <string name="ui_add_entities_333152e">新增實體</string>
     <string name="ui_add_entity_f99dc1d">新增實體</string>
@@ -337,22 +308,17 @@
     <string name="ui_add_home_assistant_instance_625838a">新增 Home Assistant 執行個體</string>
     <string name="ui_add_individual_water_meters_to_compare_their_usage_daec0de">新增個別水錶以比較其用量。</string>
     <string name="ui_add_instance_step_df337b3">add_instance_step</string>
-    <string name="ui_add_more_for_a_full_row_ed977e3">再新增 %1$s 個即可填滿整列。</string>
     <string name="ui_add_one_focused_card_c2f2ed8">新增一張焦點卡片</string>
     <string name="ui_add_or_edit_entities_b59919b">新增或編輯實體</string>
     <string name="ui_add_parcel_82c0bf8">新增包裹</string>
     <string name="ui_add_parcel_bde8afb">新增包裹</string>
     <string name="ui_add_room_5a95991">新增房間</string>
     <string name="ui_add_sensors_d6df16f">新增感測器</string>
-    <string name="ui_add_to_cd52e85">新增至 %1$s</string>
     <string name="ui_add_widget_a9df350">新增小工具</string>
     <string name="ui_add_widget_dd4416e">新增小工具</string>
     <string name="ui_adding_ffb2e62">正在新增…</string>
     <string name="ui_admin_b38222e">%1$s（管理員）</string>
     <string name="ui_administrative_controls_for_your_home_assistant_server_e56ebd9">您 Home Assistant 伺服器的管理控制項</string>
-    <string name="ui_advanced_4d06472">進階</string>
-    <string name="ui_advanced_action_data_json_622e363">進階動作資料 (JSON)</string>
-    <string name="ui_advanced_shorthand_blocks_kept_unchanged_aa253ae">%1$s 個進階簡寫區塊（保持不變）</string>
     <string name="ui_aesthetic_changes_only_f31f444">僅限外觀變更</string>
     <string name="ui_aggregate_carriers_eae26c7">合併物流業者</string>
     <string name="ui_agree_ee68d34">同意</string>
@@ -363,7 +329,6 @@
     <string name="ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb">空氣清淨機在 Home Assistant 中屬於風扇實體，因此無法自動偵測。請在此選取您的裝置。</string>
     <string name="ui_airphase_1f2d2b6">airPhase</string>
     <string name="ui_alarm_25f8c55">警報</string>
-    <string name="ui_alarm_entities_b462ba5">警報實體</string>
     <string name="ui_alarm_pending_e2c04aa">警報啟動中</string>
     <string name="ui_alarm_triggered_641ff6f">警報已觸發</string>
     <string name="ui_alarm_unavailable_867909b">警報無法使用</string>
@@ -385,37 +350,28 @@
     <string name="ui_animated_icons_aa39cfe">動態圖示</string>
     <string name="ui_animation_62afd21">動畫</string>
     <string name="ui_announced_letter_3a7ac05">已通知信件</string>
-    <string name="ui_any_state_c7274cb">任何狀態</string>
     <string name="ui_appearance_41def7a">外觀</string>
     <string name="ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb">套用至所有儀表板按鈕、小工具、堆疊、房間與卡片。</string>
-    <string name="ui_apply_cfea419">套用</string>
     <string name="ui_archived_eddc813">已封存</string>
     <string name="ui_are_you_sure_you_want_to_clear_battery_config_3e19f24">確定要清除電池設定嗎？</string>
     <string name="ui_armed_32caa31">已設防</string>
     <string name="ui_armed_away_6834abf">外出設防</string>
     <string name="ui_armed_home_c8d0b44">在家設防</string>
     <string name="ui_armed_night_80659bd">夜間設防</string>
-    <string name="ui_arming_in_seconds_b9e07a8">將於 %1$s 秒後設防</string>
-    <string name="ui_aspect_ratio_4e077cf">長寬比</string>
     <string name="ui_aspect_ratio_used_by_every_stream_275bb52">每個串流使用的長寬比</string>
-    <string name="ui_astronomical_tap_or_swipe_683fe28">天文・輕觸或滑動</string>
     <string name="ui_at_target_6a8dbb5">已達目標</string>
     <string name="ui_auto_c614ba7">自動</string>
     <string name="ui_auto_dashboard_c7a509a">自動儀表板</string>
     <string name="ui_auto_discovered_e0643da">自動探索</string>
-    <string name="ui_auto_generate_0f86c24">自動產生</string>
     <string name="ui_auto_generate_1502534">自動產生</string>
     <string name="ui_auto_generation_is_a_one_time_starting_point_the_6b317fe">自動產生只是一次性的起始設定。無論哪種模式，首頁一開始都是空的，您稍後可以從個別檢視畫面重新匯入 Home Assistant 資料。</string>
     <string name="ui_auto_manual_342b68e">自動 + %1$s 個手動</string>
-    <string name="ui_auto_none_f606e9b">自動／無</string>
-    <string name="ui_auto_scan_150eb4b">自動掃描</string>
     <string name="ui_auto_unavailable_33737ba">自動／無法使用</string>
     <string name="ui_automatic_cloud_backup_494d882">自動雲端備份</string>
     <string name="ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03">自動設定：僅包含電池類百分比感測器。</string>
     <string name="ui_automatic_local_cloud_backup_7aef407">自動本機雲端備份</string>
     <string name="ui_automatic_paging_and_transition_style_792709a">自動分頁與轉場樣式</string>
     <string name="ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812">每天自動將您的儀表板與外觀設定備份至您自己的 Home Assistant，讓您隨時可以還原。需要 HKI 7 Cloud 自訂元件（透過 HACS 安裝）。</string>
-    <string name="ui_automation_a15fde5">自動化</string>
     <string name="ui_automations_even_when_the_app_is_closed_or_not_d27e5b1">自動化，即使應用程式已關閉或未在使用中。\n\n</string>
     <string name="ui_autoplay_95619b5">自動播放</string>
     <string name="ui_average_93a8018">平均</string>
@@ -427,26 +383,19 @@
     <string name="ui_background_notifications_563a463">背景通知</string>
     <string name="ui_background_usage_fd8ed73">背景使用</string>
     <string name="ui_backing_up_f600558">備份中…</string>
-    <string name="ui_backspace_88d130a">退格鍵</string>
     <string name="ui_backup_and_restore_a593246">備份與還原</string>
     <string name="ui_backup_dd96994">備份</string>
     <string name="ui_badge_bar_layout_4b4dfdd">徽章列版面配置</string>
     <string name="ui_bars_ad5fb3b">長條</string>
-    <string name="ui_batt_679d0aa">電量</string>
     <string name="ui_batteries_0970f9d">電池</string>
     <string name="ui_battery_4a9be04">電池</string>
-    <string name="ui_battery_74dff99">電池：%1$s</string>
-    <string name="ui_battery_attention_0feaa08">battery-attention</string>
     <string name="ui_battery_battery_notes_only_14e5936">僅限電池+／電池備註</string>
-    <string name="ui_battery_energy_25638f8">battery-energy</string>
     <string name="ui_battery_entities_visible_9299588">%1$s 個電池實體可見</string>
-    <string name="ui_battery_fill_8b6793e">battery-fill</string>
     <string name="ui_battery_health_12c0ce4">電池健康度</string>
     <string name="ui_battery_health_8cc8e64">電池+ 健康度</string>
     <string name="ui_battery_level_is_healthy_1de4c4f">電池電量健康</string>
     <string name="ui_battery_levels_7c61b65">電池電量</string>
     <string name="ui_battery_optimization_7676ca5">電池最佳化</string>
-    <string name="ui_battery_orbit_9aa5d8c">battery-orbit</string>
     <string name="ui_battery_rules_be75b3c">電池規則</string>
     <string name="ui_battery_sensor_optional_0e261e6">電池感測器（選填）</string>
     <string name="ui_behavior_70cb647">行為</string>
@@ -477,14 +426,11 @@
     <string name="ui_camera_aspect_ratio_928bf09">攝影機長寬比</string>
     <string name="ui_camera_display_20a9c82">攝影機顯示</string>
     <string name="ui_camera_feed_cc1f19e">攝影機畫面</string>
-    <string name="ui_camera_page_6b1987b">camera_page</string>
     <string name="ui_camera_stack_645ea0f">攝影機堆疊</string>
     <string name="ui_camera_url_0eebe87">攝影機網址</string>
     <string name="ui_cameras_d3daff3">攝影機</string>
-    <string name="ui_camerascan_00bd2cb">cameraScan</string>
     <string name="ui_can_t_reach_the_server_73079bd">無法連上伺服器</string>
     <string name="ui_cancel_77dfd21">取消</string>
-    <string name="ui_cancel_arming_5d383c8">取消設防</string>
     <string name="ui_card_4d4ce73">卡片</string>
     <string name="ui_card_data_4a42176">卡片與資料</string>
     <string name="ui_card_entities_e548a55">卡片與實體</string>
@@ -511,17 +457,9 @@
     <string name="ui_checking_for_the_hki_7_cloud_component_c76112a">正在檢查 HKI 7 Cloud 元件…</string>
     <string name="ui_choose_78b7c9f">選擇</string>
     <string name="ui_choose_a_different_server_47e6ce6">選擇其他伺服器</string>
-    <string name="ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d">徽章列分割時選擇顯示的一側</string>
-    <string name="ui_choose_a_state_7ab7191">選擇狀態</string>
-    <string name="ui_choose_a_visual_home_assistant_block_e7c8652">選擇一個視覺化的 Home Assistant 區塊</string>
-    <string name="ui_choose_action_cf9c80e">選擇動作</string>
-    <string name="ui_choose_an_action_e82323b">選擇動作</string>
-    <string name="ui_choose_an_entity_00fd1cc">選擇實體</string>
-    <string name="ui_choose_an_entity_first_d59e681">請先選擇實體</string>
     <string name="ui_choose_an_expanded_or_compact_dashboard_header_815902d">選擇展開或精簡的儀表板標題列</string>
     <string name="ui_choose_avatar_image_bcd5b00">選擇頭像圖片</string>
     <string name="ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e">在完整標題列與精簡導覽列之間選擇</string>
-    <string name="ui_choose_entity_31b0424">選擇實體</string>
     <string name="ui_choose_how_this_phone_or_tablet_appears_in_home_419da67">選擇此手機或平板在 Home Assistant 中顯示的方式</string>
     <string name="ui_choose_icon_b0047ce">選擇圖示</string>
     <string name="ui_choose_included_cards_and_shared_entity_overrides_a507343">選擇包含的卡片與共用實體覆寫項目</string>
@@ -531,16 +469,11 @@
     <string name="ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc">選擇空調檢視畫面與選用的實體覆寫項目</string>
     <string name="ui_choose_the_energy_view_and_override_its_entities_if_523c3be">選擇能源檢視畫面，並視需要覆寫其實體</string>
     <string name="ui_choose_the_entity_and_card_content_8bde89a">選擇實體與卡片內容</string>
-    <string name="ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061">選擇驅動此房間即時指示器的 Home Assistant 實體。指示器僅在啟用時顯示。</string>
     <string name="ui_choose_the_home_assistant_shown_in_hki_7_b29bc26">選擇在 HKI 7 中顯示的 Home Assistant</string>
     <string name="ui_choose_the_player_and_dashboard_label_7fa88ba">選擇播放器與儀表板標籤</string>
-    <string name="ui_choose_the_profile_for_this_light_d8c7bae">選擇此燈光的設定檔</string>
     <string name="ui_choose_the_sensors_plotted_together_3bc1663">選擇要一起繪製的感測器</string>
     <string name="ui_choose_the_source_and_when_a_battery_is_considered_0b993df">選擇來源，以及電量在何時視為過低</string>
     <string name="ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8">選擇輕觸、輕觸兩下與按住要執行的動作</string>
-    <string name="ui_choose_what_this_action_should_control_7ebe4ab">選擇此動作要控制的項目</string>
-    <string name="ui_choose_what_this_badge_summarizes_a7af7e6">選擇此徽章要摘要的內容</string>
-    <string name="ui_choose_what_this_header_pill_shows_0bbdbc2">選擇此標題膠囊要顯示的內容</string>
     <string name="ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34">選擇要從何處還原儀表板設定。</string>
     <string name="ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2">選擇此成員是否顯示在首頁標題列中</string>
     <string name="ui_choose_which_profiles_this_widget_can_control_2cd9b2b">選擇此小工具可控制的設定檔</string>
@@ -567,10 +500,7 @@
     <string name="ui_climate_4857860">空調</string>
     <string name="ui_climate_cards_f4996fd">空調卡片</string>
     <string name="ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7">系統會自動找到空調裝置；如有缺漏，可在此新增額外的實體。</string>
-    <string name="ui_climate_dialog_control_add9f2b">空調對話框控制項</string>
-    <string name="ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3">空調來源具有優先權，並使用其 current_temperature 與 current_humidity 數值。</string>
     <string name="ui_climate_stack_cards_dcff178">空調堆疊卡片</string>
-    <string name="ui_climate_summary_4686577">空調摘要</string>
     <string name="ui_climatedooropen_026f1c8">climateDoorOpen</string>
     <string name="ui_climatehouse_9c0637a">climateHouse</string>
     <string name="ui_climatewindowopen_9b0794a">climateWindowOpen</string>
@@ -586,12 +516,9 @@
     <string name="ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49">將同一物流業者的多個帳號合併為單一分頁與包裹清單。</string>
     <string name="ui_comfortpulse_100b63b">comfortPulse</string>
     <string name="ui_community_source_716abd9">社群原始碼</string>
-    <string name="ui_compact_1df39aa">精簡</string>
     <string name="ui_compact_header_50275e8">精簡標題列</string>
     <string name="ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968">精簡模式會隱藏左側標題膠囊、成員、副標題／狀態資訊與房間計數器。在精簡列上向下滑動即可開啟搜尋、流程、編輯與設定。</string>
     <string name="ui_compact_tile_height_78b57a3">精簡磚塊高度</string>
-    <string name="ui_configured_light_65a3aad">%1$s 個已設定燈光%2$s</string>
-    <string name="ui_confirm_04a2122">確認</string>
     <string name="ui_connect_b65463c">連線</string>
     <string name="ui_connected_through_home_assistant_cloud_47a54c0">透過 Home Assistant Cloud 連線</string>
     <string name="ui_connected_through_your_external_home_assistant_address_966b0e6">透過您的外部 Home Assistant 位址連線</string>
@@ -607,7 +534,6 @@
     <string name="ui_control_how_accounts_become_tabs_and_lists_f100249">控制帳號如何轉換為分頁與清單</string>
     <string name="ui_control_layout_4c3b047">控制版面配置</string>
     <string name="ui_controls_and_history_sensors_used_by_the_dialog_f71675d">對話框所使用的控制項與歷史感測器</string>
-    <string name="ui_controls_light_in_this_profile_cd11089">在此設定檔中控制 %1$s 個燈光%2$s。</string>
     <string name="ui_cooling_5569ac4">冷氣運轉中</string>
     <string name="ui_copy_af74f7c">複製</string>
     <string name="ui_copy_dashboard_2ea354e">複製儀表板</string>
@@ -618,8 +544,6 @@
     <string name="ui_couldn_t_reach_your_home_assistant_server_2a17c09">無法連上您的 Home Assistant 伺服器。</string>
     <string name="ui_countdown_timer_282cb17">倒數計時器</string>
     <string name="ui_create_6e157c5">建立</string>
-    <string name="ui_create_a_flow_11b4415">建立流程</string>
-    <string name="ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1">建立獨立的儀表板。自動產生會匯入一次後即可編輯；從空白開始則僅保留成員可用。</string>
     <string name="ui_create_custom_page_d1f53e7">建立自訂頁面</string>
     <string name="ui_created_by_jimz011_2026_hki_7_v_20cbca0">由 Jimz011 打造 - 2026 • HKI 7 v%1$s</string>
     <string name="ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41">由 Jimz011 在 AI 輔助開發工具的協助下打造。產品方向、設計選擇、測試與已發佈應用程式的責任皆由專案創作者承擔。</string>
@@ -631,24 +555,16 @@
     <string name="ui_current_4fc0e2b">目前</string>
     <string name="ui_current_88a0a02">目前 %1$s°</string>
     <string name="ui_current_charge_b6b0b3d">目前電量</string>
-    <string name="ui_current_e4ef83d">目前 %1$s%%</string>
-    <string name="ui_current_weather_0fc6239">目前天氣</string>
     <string name="ui_currently_loaded_69ef6fb">目前已載入</string>
     <string name="ui_custom_081ae3f">自訂</string>
-    <string name="ui_custom_buttons_c580449">自訂按鈕</string>
     <string name="ui_custom_camera_ada9096">自訂攝影機</string>
     <string name="ui_custom_camera_url_8191b15">自訂攝影機網址</string>
-    <string name="ui_custom_ed17691">自訂 %1$s</string>
     <string name="ui_custom_entities_d6e76ae">自訂實體</string>
-    <string name="ui_custom_name_6af17c2">自訂名稱</string>
     <string name="ui_custom_order_a7a5984">自訂順序</string>
-    <string name="ui_custom_seconds_7467e28">自訂秒數</string>
-    <string name="ui_custom_state_378153b">自訂狀態…</string>
     <string name="ui_custom_url_9c155e9">自訂網址</string>
     <string name="ui_customize_device_energy_b754bb5">自訂裝置能源</string>
     <string name="ui_customize_top_consumers_eb249c5">自訂主要耗能項目</string>
     <string name="ui_customize_water_devices_81ce5f6">自訂水量裝置</string>
-    <string name="ui_d_6388bb3">%1$s 天 %2$s</string>
     <string name="ui_daily_backup_is_active_111a631">每日備份已啟用</string>
     <string name="ui_dashboard_d87f47b">儀表板</string>
     <string name="ui_dashboard_header_36d8656">儀表板標題列</string>
@@ -659,9 +575,6 @@
     <string name="ui_dashboards_visual_style_and_everyday_navigation_17f3ac2">儀表板、視覺樣式與日常導覽</string>
     <string name="ui_data_series_e5977fb">資料序列</string>
     <string name="ui_data_sources_dadd6ac">資料來源</string>
-    <string name="ui_date_eb9a4bc">日期</string>
-    <string name="ui_datetime_f1e5baf">日期時間</string>
-    <string name="ui_day_to_839bf92">%1$s 天%2$s 至 %3$s</string>
     <string name="ui_decrease_67e19d8">降低</string>
     <string name="ui_default_808d7dc">預設</string>
     <string name="ui_default_effect_per_type_a4ce3c4">各類型的預設效果</string>
@@ -670,15 +583,12 @@
     <string name="ui_defrosting_c3b2817">除霜中</string>
     <string name="ui_delete_0c6013a">要刪除「%1$s」嗎？</string>
     <string name="ui_delete_137cdc2">要刪除 %1$s 嗎？</string>
-    <string name="ui_delete_automation_442d61c">要刪除此自動化嗎？</string>
     <string name="ui_delete_f6fdbe4">刪除</string>
     <string name="ui_delete_floor_07c4a91">刪除樓層</string>
     <string name="ui_delivered_eea956c">已送達</string>
     <string name="ui_demo_mode_a85b728">示範模式</string>
-    <string name="ui_description_55f8ebc">說明</string>
     <string name="ui_details_dc3decb">詳細資料</string>
     <string name="ui_detected_carbon_intensity_9983458">偵測到的碳排強度</string>
-    <string name="ui_device_8c01559">裝置：%1$s</string>
     <string name="ui_device_a5a74a6">裝置</string>
     <string name="ui_device_details_39c277d">裝置詳細資料</string>
     <string name="ui_device_details_eb36018">裝置詳細資料</string>
@@ -686,23 +596,16 @@
     <string name="ui_device_helpers_6a8b199">裝置與輔助實體</string>
     <string name="ui_device_name_79d7a15">裝置名稱</string>
     <string name="ui_device_tracker_and_geocoded_location_f9e2d34">裝置追蹤器與地理編碼位置</string>
-    <string name="ui_devices_728190e">裝置</string>
     <string name="ui_devices_df485c8">裝置</string>
     <string name="ui_dialog_control_63e18cf">對話框控制項</string>
-    <string name="ui_direction_5a47d4d">方向 —</string>
     <string name="ui_disable_battery_optimization_d3201bf">停用電池最佳化</string>
     <string name="ui_disarmed_aaa4d9e">已解除設防</string>
     <string name="ui_discovered_acbb9e0">已探索到</string>
     <string name="ui_dismiss_70afe9e">關閉</string>
-    <string name="ui_display_574ff9b">顯示</string>
-    <string name="ui_display_linked_entities_and_dialog_layout_e6987f9">顯示方式、連結的實體與對話框版面配置</string>
-    <string name="ui_display_mode_627bc30">顯示模式</string>
-    <string name="ui_display_order_5f1293a">顯示順序</string>
     <string name="ui_done_e9b450d">完成</string>
     <string name="ui_door_locked_4b46012">門\n已上鎖</string>
     <string name="ui_door_open_74899a4">門\n已開啟</string>
     <string name="ui_door_sensor_turns_lock_card_red_when_open_9bc1372">門感測器（開啟時將門鎖卡片轉為紅色）</string>
-    <string name="ui_door_sensors_a7bb309">門感測器</string>
     <string name="ui_double_tap_a268e89">輕觸兩下</string>
     <string name="ui_drag_horizontally_across_the_full_button_547ea8c">在整個按鈕上水平拖曳</string>
     <string name="ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c">拖曳以重新排序。使用眼睛按鈕可隱藏項目或設定顯示時間。</string>
@@ -710,7 +613,6 @@
     <string name="ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4">拖曳以設定卡片在能源檢視畫面房屋下方的顯示順序。</string>
     <string name="ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7">拖曳以設定恆溫器與冷氣機在空調檢視畫面中的顯示順序。</string>
     <string name="ui_drying_7ea61a9">除濕中</string>
-    <string name="ui_e_e0184ad">E</string>
     <string name="ui_each_group_controls_one_part_of_this_page_286a40b">每個群組控制此頁面的一個部分</string>
     <string name="ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94">每個住家都保有各自的登入資訊、儀表板、通知連線與位置註冊</string>
     <string name="ui_edit_5301648">編輯</string>
@@ -723,7 +625,6 @@
     <string name="ui_elevation_a514da1">仰角</string>
     <string name="ui_empty_3159fe4">空</string>
     <string name="ui_empty_bin_0cbe2d7">清空垃圾桶</string>
-    <string name="ui_empty_bin_bcf05c4">清空垃圾桶：%1$s</string>
     <string name="ui_empty_bin_optional_fallback_e40b857">清空垃圾桶（選填備用）</string>
     <string name="ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f">空白 iFrame——在編輯模式中開啟其設定並輸入網址。</string>
     <string name="ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d">空白 Markdown 小工具——在編輯模式中開啟其設定以撰寫內容。</string>
@@ -737,41 +638,27 @@
     <string name="ui_energy_cards_c84abda">能源卡片</string>
     <string name="ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9">從 Home Assistant 的能源儀表板匯入的能源計數器。</string>
     <string name="ui_energy_stack_cards_5ac4b4c">能源堆疊卡片</string>
-    <string name="ui_energyscene_374cbbb">energyScene</string>
     <string name="ui_enter_a_pin_4e6a960">輸入 PIN 碼</string>
-    <string name="ui_enter_a_valid_json_object_00d1e89">請輸入有效的 JSON 物件</string>
     <string name="ui_enter_an_address_manually_5eda99d">手動輸入位址</string>
-    <string name="ui_enter_code_ab45ae5">輸入代碼</string>
     <string name="ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb">輸入 HTTP 網址、相對路徑或 WebRTC ID（例如 poort_hd）</string>
     <string name="ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2">輸入 HTTP 網址、相對路徑或 WebRTC 路徑（例如 url: poort_hd）</string>
-    <string name="ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af">輸入與 Home Assistant 在 YAML 中顯示相同的資料物件。此處使用 JSON 是為了保留數值的精確類型。</string>
-    <string name="ui_entities_390082d">實體・%1$s</string>
-    <string name="ui_entities_6510c2f">實體 (%1$s)</string>
-    <string name="ui_entities_9d88f3c">實體</string>
-    <string name="ui_entities_appearance_and_interactions_b90b013">實體、外觀與互動方式</string>
     <string name="ui_entities_f7638a2">實體</string>
-    <string name="ui_entities_that_signal_activity_or_safety_states_769b862">顯示活動或安全狀態的實體</string>
     <string name="ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910">裝置開啟時，實體圖示會輕輕發光、旋轉或脈動。僅啟用中的裝置才會顯示動畫。</string>
     <string name="ui_entity_integrations_852a3e0">實體整合</string>
-    <string name="ui_entity_name_9543eb8">實體名稱</string>
     <string name="ui_entity_picture_0569c68">實體圖片</string>
     <string name="ui_entity_unavailable_3974ddb">實體無法使用</string>
-    <string name="ui_event_ad8919a">事件</string>
     <string name="ui_every_contribution_helps_and_payment_is_never_required_1bc44f2">每一份貢獻都有幫助，且永遠不需要付費</string>
     <string name="ui_everyday_navigation_e2f1711">日常導覽</string>
     <string name="ui_everyone_c756f6a">所有人</string>
-    <string name="ui_exact_text_or_number_reported_by_home_assistant_00e5cc6">Home Assistant 回報的確切文字或數值</string>
     <string name="ui_example_com_or_https_8381ca6">example.com 或 https://…</string>
     <string name="ui_existing_camera_5fb3653">現有攝影機</string>
     <string name="ui_exit_demo_mode_ab94122">結束示範模式</string>
-    <string name="ui_exit_full_screen_3d9afda">結束全螢幕</string>
     <string name="ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1">結束示範模式將移除範例住家，並返回歡迎畫面，您可在此連接真實的 Home Assistant 伺服器。</string>
     <string name="ui_expected_delivery_78d54b2">預計送達</string>
     <string name="ui_expected_today_4af5600">預計今天送達</string>
     <string name="ui_external_url_or_nabu_casa_url_d2e1eed">外部網址或 Nabu Casa 網址</string>
     <string name="ui_family_sharing_160fddb">家庭共享</string>
     <string name="ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2">家庭共享設定由 Home Assistant 管理員控管。您可以在下方使用與您分享的儀表板。</string>
-    <string name="ui_fan_ec38406">風扇</string>
     <string name="ui_fan_modes_fbaa3df">風扇與模式</string>
     <string name="ui_fans_73d38db">風扇</string>
     <string name="ui_fetch_climate_entities_from_home_assistant_again_a65f837">重新從 Home Assistant 擷取空調實體。</string>
@@ -783,25 +670,17 @@
     <string name="ui_five_simple_gestures_are_all_you_need_to_get_d4c2675">只要五個簡單手勢，即可在 HKI 7 中輕鬆操作。</string>
     <string name="ui_fixed_tab_10fe998">固定分頁</string>
     <string name="ui_floor_7db82f7">樓層</string>
-    <string name="ui_floor_assignment_288a740">樓層指派</string>
     <string name="ui_floor_name_e9d98d6">樓層名稱</string>
     <string name="ui_floor_settings_640cb8e">樓層設定</string>
-    <string name="ui_flowphase_101d9f0">flowPhase</string>
     <string name="ui_flows_1242655">流程</string>
     <string name="ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e">焦點群組讓進階選項更容易找到</string>
     <string name="ui_font_family_54a1848">字型</string>
     <string name="ui_font_size_ef89fc7">字型大小・%1$s%%</string>
     <string name="ui_fonts_ffe688a">字型</string>
     <string name="ui_force_high_refresh_rate_214de79">強制使用高螢幕更新率</string>
-    <string name="ui_forecast_528bc4b">預報</string>
     <string name="ui_forecast_entities_c950412">預報實體</string>
-    <string name="ui_forget_selection_7864f34">忘記選取項目</string>
-    <string name="ui_forward_ba4e722">前進</string>
-    <string name="ui_from_ad3b521">從 %1$s</string>
-    <string name="ui_from_state_6c7eaef">起始狀態</string>
     <string name="ui_full_changelog_ae838e7">完整版本記錄</string>
     <string name="ui_full_controls_68749a5">完整控制項</string>
-    <string name="ui_full_day_name_25ab7ee">完整星期名稱</string>
     <string name="ui_full_url_or_a_path_on_your_home_assistant_66f9c59">完整網址，或 Home Assistant 伺服器上的路徑（例如 /local/vacuum.png）</string>
     <string name="ui_gas_ead9650">瓦斯</string>
     <string name="ui_generating_your_rooms_01654a1">正在產生您的房間</string>
@@ -809,18 +688,15 @@
     <string name="ui_give_a_humidifier_a_fan_select_input_select_to_860be4d">為除濕機／加濕機指派 fan／select／input_select 以控制其速度；其選項會取代加濕機的模式選單，模式則會移至對話框的導覽列。</string>
     <string name="ui_glow_6ae5a62">發光</string>
     <string name="ui_glowphase_748e6d6">glowPhase</string>
-    <string name="ui_glowpulse_9269294">glowPulse</string>
     <string name="ui_good_61dedcf">良好</string>
     <string name="ui_google_drive_07c2964">Google 雲端硬碟</string>
     <string name="ui_got_it_5b8027f">了解</string>
     <string name="ui_got_it_let_s_explore_107038f">了解——開始探索</string>
-    <string name="ui_graph_sensor_c63cbb6">圖表 %1$s・%2$s 個感測器%3$s</string>
     <string name="ui_graph_style_6acd980">圖表樣式</string>
     <string name="ui_graphs_7839947">圖表</string>
     <string name="ui_grid_density_and_button_presentation_b7907e5">格線密度與按鈕呈現方式</string>
     <string name="ui_grid_density_width_and_tile_shape_267ad9a">格線密度、寬度與磚塊形狀</string>
     <string name="ui_grid_phases_0a5eae5">電網與相位</string>
-    <string name="ui_group_light_paused_for_manual_control_78d6b74">%1$s 個群組燈光%2$s已暫停以便手動控制。</string>
     <string name="ui_group_related_cards_in_one_section_f978d2b">將相關卡片群組於同一區段</string>
     <string name="ui_guide_motion_579dcaf">guide_motion</string>
     <string name="ui_guide_progress_6138614">guide_progress</string>
@@ -829,7 +705,6 @@
     <string name="ui_header_31341c6">標題列</string>
     <string name="ui_header_appearance_40327c9">標題列外觀</string>
     <string name="ui_header_custom_color_rrggbb_1887d0a">標題列自訂顏色 (#RRGGBB)</string>
-    <string name="ui_header_pill_d7520cf">標題膠囊</string>
     <string name="ui_header_text_7f71314">標題文字</string>
     <string name="ui_header_text_f7593e7">標題文字</string>
     <string name="ui_header_wallpaper_url_or_path_25cf2b6">標題列桌布網址或路徑</string>
@@ -845,7 +720,6 @@
     <string name="ui_hidden_views_3e16d85">已隱藏檢視畫面</string>
     <string name="ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c">對特定成員隱藏部分檢視畫面或房間，讓其儀表板保持簡潔。這僅為介面層級的隱藏——不會限制他們在 Home Assistant 本身的操作權限。</string>
     <string name="ui_hide_connection_notification_dcee06a">隱藏連線通知</string>
-    <string name="ui_hide_this_badge_or_schedule_when_it_appears_e149fbf">隱藏此徽章，或設定其出現時間</string>
     <string name="ui_hide_this_button_or_schedule_when_it_appears_a28bf66">隱藏此按鈕，或設定其出現時間</string>
     <string name="ui_high_accuracy_mode_954d2c5">高精確度模式</string>
     <string name="ui_history_90ccd64">歷史紀錄</string>
@@ -866,24 +740,19 @@
     <string name="ui_how_this_icon_animates_while_the_device_is_active_dffdaf5">裝置啟用時此圖示的動畫方式。「自動」會依循全域設定；其餘選項則會覆寫此圖示的設定。</string>
     <string name="ui_http_homeassistant_local_8123_67b2235">http://homeassistant.local:8123</string>
     <string name="ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4">HTTP 網址、相對路徑或 WebRTC 名稱（例如 url: poort_hd）</string>
-    <string name="ui_https_1a66279">https://…</string>
     <string name="ui_https_example_ui_nabu_casa_4d97501">https://example.ui.nabu.casa</string>
     <string name="ui_humidifiers_aa38e2a">加濕機</string>
     <string name="ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429">加濕機會自動從 humidifier 領域中找到；如有缺漏，可在此新增額外的實體。</string>
     <string name="ui_humidifying_5d5f6c5">加濕中</string>
-    <string name="ui_humidity_65adb9c">濕度</string>
     <string name="ui_humidity_control_devices_c7e4846">濕度控制裝置</string>
     <string name="ui_humidity_sensor_graphed_in_activity_5b792e1">濕度感測器（於活動中繪製圖表）</string>
     <string name="ui_icon_716f63b">圖示</string>
     <string name="ui_icon_animation_5b1faae">圖示動畫</string>
     <string name="ui_icon_animations_and_effects_db0dea4">圖示動畫與效果</string>
-    <string name="ui_icon_eeaa97d">圖示：%1$s</string>
     <string name="ui_icon_feedback_180b871">圖示與回饋</string>
     <string name="ui_icons_edb8f6c">圖示</string>
     <string name="ui_identity_7e5a975">識別資訊</string>
     <string name="ui_identity_and_connection_bee53f8">識別資訊與連線</string>
-    <string name="ui_identity_presentation_indicators_and_maintenance_d46fbf4">識別資訊、呈現方式、指示器與維護</string>
-    <string name="ui_idle_cc1ebdd">閒置</string>
     <string name="ui_image_50e19fd">圖片</string>
     <string name="ui_image_style_size_shape_and_background_40c17b6">圖片樣式、大小、形狀與背景</string>
     <string name="ui_image_url_or_path_ddd8d74">圖片網址或路徑</string>
@@ -892,15 +761,12 @@
     <string name="ui_import_entities_that_have_not_been_edited_or_remove_9851b28">匯入尚未編輯過的實體，或移除所有安全編輯內容並從頭匯入。</string>
     <string name="ui_import_from_family_f9eb88d">從家人匯入</string>
     <string name="ui_import_only_rooms_and_entities_that_have_not_been_478d449">僅匯入尚未編輯過的房間與實體，或移除所有已編輯的房間與樓層並從頭匯入所有項目。</string>
-    <string name="ui_import_only_rooms_that_have_not_been_edited_or_d59bee5">僅匯入尚未編輯過的房間，或重建所有項目。重建會先移除所有已編輯的房間與樓層，再從頭匯入。</string>
     <string name="ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9">匯入 device_class 為 battery 且 unit_of_measurement 為 % 的感測器。</string>
     <string name="ui_import_settings_that_have_not_been_edited_or_remove_2fc3850">匯入尚未編輯過的設定，或移除所有能源編輯內容並從頭匯入。</string>
     <string name="ui_import_unedited_4a58143">匯入未編輯項目</string>
     <string name="ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed">在自動模式下無法移除已匯入的堆疊。請改為隱藏該堆疊，或切換至手動模式／接管以永久刪除。</string>
     <string name="ui_importing_820599d">匯入中…</string>
     <string name="ui_importing_areas_and_entities_from_home_assistant_0e50b82">正在從 Home Assistant 匯入區域與實體…</string>
-    <string name="ui_incoming_outgoing_1815915">%1$s 件寄送中・%2$s 件寄出%3$s</string>
-    <string name="ui_incoming_outgoing_49b9c0b">%1$s 件寄送中・%2$s 件寄出</string>
     <string name="ui_incorrect_pin_2de1d18">PIN 碼錯誤</string>
     <string name="ui_increase_5a7fecf">提高</string>
     <string name="ui_individual_water_usage_21dd78c">個別用水量</string>
@@ -911,21 +777,16 @@
     <string name="ui_interactions_0b3583e">互動</string>
     <string name="ui_internal_url_acab9b2">內部網址</string>
     <string name="ui_interval_seconds_eaeeb46">間隔秒數</string>
-    <string name="ui_is_c24d775"> 為</string>
     <string name="ui_item_corner_roundness_5032003">項目圓角程度</string>
-    <string name="ui_items_cabff0b">%1$s 個項目</string>
     <string name="ui_k_df46805">%1$sK</string>
     <string name="ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236">保留現有編輯內容，或移除所有電池編輯內容並從頭匯入。</string>
     <string name="ui_keep_only_the_title_right_header_pill_and_back_7777651">僅保留標題、右側標題膠囊與返回按鈕（若該頁面有的話）。</string>
-    <string name="ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d">保持與 Home Assistant 的連線以即時接收通知</string>
     <string name="ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a">維持在家狀態偵測與區域自動化正常運作。Android 應顯示「一律允許」。</string>
-    <string name="ui_keeps_your_device_location_updated_in_home_assistant_e295875">在 Home Assistant 中保持您裝置位置的更新</string>
     <string name="ui_km_h_ede7178">%1$s 公里/小時</string>
     <string name="ui_kwh_72c28e9">kWh</string>
     <string name="ui_languages_and_frameworks_used_by_the_android_app_fb4ac97">Android 應用程式使用的程式語言與框架</string>
     <string name="ui_last_backup_05509f8">上次備份時間 %1$s</string>
     <string name="ui_last_h_3faaee1">過去 %1$s 小時</string>
-    <string name="ui_last_run_b27f32a">上次執行時間 %1$s</string>
     <string name="ui_layout_972ad8d">版面配置</string>
     <string name="ui_leave_a_tip_5f90f10">留下小費</string>
     <string name="ui_leave_empty_to_use_the_home_assistant_name_f769e92">留空以使用 Home Assistant 名稱</string>
@@ -944,11 +805,7 @@
     <string name="ui_link_a_speed_control_197d75a">連結速度控制項</string>
     <string name="ui_linked_speed_control_optional_95fd680">已連結的速度控制項（選填）</string>
     <string name="ui_live_65c821a">即時</string>
-    <string name="ui_live_6990f01">即時</string>
-    <string name="ui_live_indicators_11ef687">即時指示器</string>
     <string name="ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2">從 Home Assistant 設定的能源裝置匯入的即時功率感測器。</string>
-    <string name="ui_loading_actions_260b0c0">正在載入動作…</string>
-    <string name="ui_loading_actions_877bfd9">正在載入動作…</string>
     <string name="ui_loading_camera_50a8065">正在載入攝影機…</string>
     <string name="ui_loading_device_a3fda88">正在載入裝置…</string>
     <string name="ui_local_file_576d5ac">本機檔案</string>
@@ -967,65 +824,45 @@
     <string name="ui_logout_keep_config_32a0cfb">登出（保留設定）</string>
     <string name="ui_low_a124947">過低</string>
     <string name="ui_low_ba7cae2">%1$s 個過低</string>
-    <string name="ui_low_batteries_41d22d9">%1$s 個電量過低</string>
     <string name="ui_low_plan_a_replacement_34435da">偏低——請規劃更換</string>
     <string name="ui_low_threshold_1ecfd8b">過低門檻值 (%)</string>
-    <string name="ui_lunar_phase_301b75e">月相</string>
     <string name="ui_mail_92379cb">郵件</string>
     <string name="ui_maintenance_94de303">維護</string>
     <string name="ui_manage_items_d854c4b">管理項目</string>
     <string name="ui_manage_order_411f2d9">管理順序</string>
     <string name="ui_managed_by_an_admin_805ae65">由管理員管理</string>
     <string name="ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b">手動設定：僅顯示選取的實體與裝置。</string>
-    <string name="ui_map_ab478f3">地圖</string>
-    <string name="ui_map_c5cc79f">地圖：%1$s</string>
     <string name="ui_map_camera_for_dialog_2bc4344">地圖攝影機（用於對話框）</string>
     <string name="ui_map_status_sensors_and_control_bindings_8cc2dbd">地圖、狀態感測器與控制項綁定</string>
     <string name="ui_map_unavailable_0ccd149">地圖無法使用</string>
     <string name="ui_markdown_23e67fc">Markdown</string>
     <string name="ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac">符合的實體會由 Home Assistant 依裝置類別自動新增。在此新增缺漏或自訂的實體。</string>
-    <string name="ui_media_0c77aee">媒體</string>
-    <string name="ui_media_browsing_isn_t_available_for_this_player_e068417">此播放器不支援媒體瀏覽。</string>
-    <string name="ui_media_library_b9c5845">媒體庫</string>
-    <string name="ui_media_players_a4b8cf2">媒體播放器</string>
     <string name="ui_media_players_ec25525">媒體播放器</string>
     <string name="ui_messages_safety_and_portability_ee58dfe">訊息、安全性與可攜性</string>
     <string name="ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32">透過 Home Assistant 的 notify 服務\n傳送到此裝置的訊息會顯示於此。</string>
-    <string name="ui_meteorological_tap_or_swipe_3f3d67e">氣象・輕觸或滑動</string>
     <string name="ui_meter_readings_a3c12c4">儀表讀數</string>
     <string name="ui_mixed_climate_5d22eb9">混合空調</string>
-    <string name="ui_mm_ce9b88b">%1$s 公釐</string>
-    <string name="ui_mmm_d_9367bcf">%1$s，MMM d</string>
     <string name="ui_mode_a7b93d2">模式</string>
     <string name="ui_modes_6fc3ca8">模式</string>
     <string name="ui_modes_79f5b22">模式</string>
     <string name="ui_monitoring_a814345">監控中</string>
-    <string name="ui_moon_846b902">月亮</string>
     <string name="ui_move_down_260ff8a">下移</string>
     <string name="ui_move_up_b4f57cd">上移</string>
     <string name="ui_mozilla_public_license_2_0_mpl_2_0_4ec8335">Mozilla 公共授權條款 2.0 (MPL-2.0)</string>
-    <string name="ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4">多個空調數值會取平均。僅在未選取空調來源時，才會對個別感測器數值取平均。</string>
     <string name="ui_mywifi_mywifi_5g_2a163c1">MyWiFi, MyWiFi-5G</string>
-    <string name="ui_n_b51a607">N</string>
     <string name="ui_name_709a232">名稱</string>
     <string name="ui_name_a_z_257c1c4">名稱 A-Z</string>
     <string name="ui_name_and_icon_shown_above_this_container_9076bde">顯示於此容器上方的名稱與圖示</string>
     <string name="ui_name_and_icon_shown_above_this_floor_3755eda">顯示於此樓層上方的名稱與圖示</string>
-    <string name="ui_name_and_icon_used_throughout_the_app_bed8e83">貫穿整個應用程式使用的名稱與圖示</string>
-    <string name="ui_name_optional_9c9f03a">名稱（選填）</string>
     <string name="ui_name_subtitle_and_navigation_icon_3f2e8c4">名稱、副標題與導覽圖示</string>
     <string name="ui_name_this_device_4d603e2">為此裝置命名</string>
     <string name="ui_name_width_and_icon_a4d694b">名稱、寬度與圖示</string>
     <string name="ui_name_z_a_daabfb6">名稱 Z-A</string>
-    <string name="ui_native_home_assistant_automations_always_in_sync_ae8941e">原生 Home Assistant 自動化，永遠保持同步</string>
     <string name="ui_navigation_bar_e90e3de">導覽列</string>
     <string name="ui_network_routes_for_1d18efd">%1$s 的網路路由</string>
     <string name="ui_never_sent_to_the_developer_or_to_any_third_f0479e9">絕不會傳送給開發者或任何第三方，您可以隨時在 Android 設定中關閉</string>
-    <string name="ui_never_triggered_c91b347">從未觸發</string>
     <string name="ui_new_dashboard_4d3c071">新儀表板</string>
     <string name="ui_new_floor_1389094">新樓層</string>
-    <string name="ui_new_flow_d4cef94">新流程</string>
-    <string name="ui_next_camera_14994be">下一個攝影機</string>
     <string name="ui_no_active_parcels_or_mail_6c9d49c">沒有進行中的包裹或郵件。</string>
     <string name="ui_no_activity_in_this_period_5cb3978">此期間無活動</string>
     <string name="ui_no_adaptive_lighting_profiles_are_currently_available_6d29642">目前沒有可用的自適應照明設定檔。</string>
@@ -1041,16 +878,12 @@
     <string name="ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f">尚無卡片——開啟堆疊設定以選取空調卡片。</string>
     <string name="ui_no_climate_data_37d45e0">沒有空調資料</string>
     <string name="ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541">找不到空調裝置。Home Assistant 中的恆溫器與冷氣機會自動顯示於此。</string>
-    <string name="ui_no_collections_in_the_next_7_days_6d48bf4">未來 7 天內沒有收運。</string>
-    <string name="ui_no_conditions_this_flow_always_continues_c95e76f">沒有條件——此流程一律會繼續執行</string>
     <string name="ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d">目前還沒有人與您分享儀表板。請詢問管理員分享一個，或在上方選擇其他選項。</string>
     <string name="ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a">目前還沒有人與您分享儀表板。請詢問管理員分享一個。</string>
     <string name="ui_no_data_d802d23">沒有資料</string>
-    <string name="ui_no_door_sensor_f6b60c8">無門感測器</string>
     <string name="ui_no_energy_sensors_found_eeecdec">找不到能源感測器。</string>
     <string name="ui_no_events_e339ba7">沒有事件</string>
     <string name="ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7">找不到風扇。Home Assistant 中的風扇實體會自動顯示於此。</string>
-    <string name="ui_no_forecast_available_ed48809">沒有可用的預報</string>
     <string name="ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f">尚無圖表——開啟堆疊設定以新增感測器圖表。</string>
     <string name="ui_no_heading_162947f">無標題</string>
     <string name="ui_no_hourly_forecast_available_9ef5a5f">沒有可用的每小時預報</string>
@@ -1060,9 +893,7 @@
     <string name="ui_no_map_camera_configured_d72057b">未設定地圖攝影機</string>
     <string name="ui_no_map_camera_set_configure_in_button_settings_b54466c">未設定地圖攝影機。\n請於按鈕設定中設定。</string>
     <string name="ui_no_matches_cd0af6c">沒有符合項目</string>
-    <string name="ui_no_matching_automations_4489522">沒有符合的自動化</string>
     <string name="ui_no_media_players_found_1248a89">找不到媒體播放器。</string>
-    <string name="ui_no_native_home_assistant_automations_found_725a043">找不到原生 Home Assistant 自動化</string>
     <string name="ui_no_non_admin_users_found_on_this_home_assistant_e9e665d">此 Home Assistant 上找不到非管理員使用者。</string>
     <string name="ui_no_notifications_a72159d">沒有通知</string>
     <string name="ui_no_notifications_b08626f">沒有通知</string>
@@ -1070,20 +901,15 @@
     <string name="ui_no_other_entities_on_this_device_fbc481b">此裝置上沒有其他實體。</string>
     <string name="ui_no_other_users_found_on_this_home_assistant_cb89d3d">此 Home Assistant 上找不到其他使用者。</string>
     <string name="ui_no_parcel_selected_922a402">未選擇包裹</string>
-    <string name="ui_no_parcels_cf4c0a0">沒有%1$s包裹。</string>
     <string name="ui_no_phase_sensors_configured_in_energy_settings_b88c1dc">「能源設定」中未設定相位感測器。</string>
     <string name="ui_no_power_sensors_found_caf2e07">找不到功率感測器。</string>
     <string name="ui_no_power_sensors_found_on_this_device_or_its_942e9be">此裝置（或其子裝置）目前找不到功率感測器。</string>
-    <string name="ui_no_profile_available_98d6e00">沒有可用的設定檔</string>
-    <string name="ui_no_sensors_found_edacf22">找不到%1$s感測器。</string>
     <string name="ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e">未選取感測器——請在編輯模式中開啟小工具設定。</string>
     <string name="ui_no_servers_found_yet_make_sure_you_re_on_7e6832d">目前尚未找到伺服器。請確認您已連上相同的 Wi-Fi，或於下方輸入位址。</string>
     <string name="ui_no_speed_control_linked_cb0e9ad">未連結速度控制項</string>
     <string name="ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a">沒有狀態歷史紀錄（請於整合選項中啟用包裹歷史紀錄）</string>
     <string name="ui_no_stream_available_0535c4e">沒有可用的串流</string>
     <string name="ui_no_stream_available_6bfd14a">沒有可用的串流</string>
-    <string name="ui_no_supported_alarm_modes_reported_by_this_entity_588b22a">此實體未回報任何支援的警報模式</string>
-    <string name="ui_no_target_f919b89">無目標</string>
     <string name="ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c">「能源設定」中未設定電價感測器。</string>
     <string name="ui_no_thanks_6d745b3">不用了，謝謝</string>
     <string name="ui_no_upcoming_collections_feff2a6">沒有即將到來的收運</string>
@@ -1100,9 +926,7 @@
     <string name="ui_none_timer_follows_the_completion_time_only_09d470a">無——計時器僅依循完成時間</string>
     <string name="ui_not_enough_data_cdb9d58">資料不足</string>
     <string name="ui_not_enough_data_in_this_period_48188c4">此期間資料不足</string>
-    <string name="ui_not_loaded_by_home_assistant_95f811a">Home Assistant 未載入</string>
     <string name="ui_not_set_93039e6">未設定</string>
-    <string name="ui_nothing_here_7f42022">這裡什麼都沒有。</string>
     <string name="ui_nothing_hidden_fd1cdd3">沒有隱藏項目</string>
     <string name="ui_nothing_is_shared_yet_fca61d0">目前尚未分享任何項目。</string>
     <string name="ui_nothing_removed_d67902f">未移除任何項目。</string>
@@ -1112,14 +936,12 @@
     <string name="ui_notifications_753a22b">通知</string>
     <string name="ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965">應用程式開啟時，通知會透過即時連線傳遞——請使用 Home Assistant 中此裝置的 notify 服務傳送。從左側邊緣向內滑動即可查看歷史紀錄。</string>
     <string name="ui_now_e3b8204">現在</string>
-    <string name="ui_of_3_enabled_5cdedd4">3 項中已啟用 %1$s 項</string>
     <string name="ui_of_home_fdfd824">住家的 %1$s%%</string>
     <string name="ui_off_ad50489">關閉</string>
     <string name="ui_off_at_any_time_in_android_settings_4607e2c">在 Android 設定中隨時關閉。</string>
     <string name="ui_off_e3de5ab">關閉</string>
     <string name="ui_ok_9ce3bd4">確定</string>
     <string name="ui_on_12469c7">開啟 - %1$s%%</string>
-    <string name="ui_on_387d7a5">開啟</string>
     <string name="ui_on_e0049a6">開啟</string>
     <string name="ui_on_f9ca2fe">%1$s%% • 開啟</string>
     <string name="ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f">在這些 Wi-Fi 網路下，應用程式會透過內部網址連線；其他情況則使用上方的主要伺服器網址。</string>
@@ -1128,7 +950,6 @@
     <string name="ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a">僅匯入 Home Assistant 歸類為電池的百分比感測器。</string>
     <string name="ui_only_show_battery_entities_and_include_battery_type_detail_b216867">僅顯示電池+ 實體，並包含電池類型詳細資訊</string>
     <string name="ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40">僅顯示電池+ 實體，並包含類型、數量與相關電池資訊。</string>
-    <string name="ui_open_camera_full_screen_afc186b">以全螢幕開啟攝影機</string>
     <string name="ui_open_cf9b770">開啟</string>
     <string name="ui_open_history_for_graph_ae801d5">開啟圖表歷史紀錄</string>
     <string name="ui_open_link_d2de1a2">開啟連結</string>
@@ -1136,12 +957,8 @@
     <string name="ui_open_the_component_on_github_c1e5ee5">在 GitHub 上開啟此元件</string>
     <string name="ui_open_this_panel_by_swiping_left_from_the_upper_671e63c">從任一頁面標題右上角向左滑動即可開啟此面板。</string>
     <string name="ui_opening_dashboard_8e99930">正在開啟儀表板…</string>
-    <string name="ui_openstreetmap_fa78a33">OpenStreetMap</string>
     <string name="ui_optional_context_shown_by_the_lock_card_03f6814">門鎖卡片顯示的選填內容</string>
-    <string name="ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b">為更豐富的對話框提供的選用控制項與感測器</string>
     <string name="ui_optional_display_name_and_icon_override_f7a6cda">選填的顯示名稱與圖示覆寫</string>
-    <string name="ui_optional_fields_passed_to_home_assistant_54dffc6">傳送給 Home Assistant 的選填欄位</string>
-    <string name="ui_optional_label_shown_when_name_is_enabled_above_8229e92">啟用上方「名稱」時顯示的選填標籤</string>
     <string name="ui_optional_name_and_icon_overrides_5dfd062">選填的名稱與圖示覆寫</string>
     <string name="ui_optional_name_and_icon_shown_above_this_stack_272f237">顯示於此堆疊上方的選填名稱與圖示</string>
     <string name="ui_optional_premium_5ae8183">選用進階版</string>
@@ -1150,7 +967,6 @@
     <string name="ui_optional_title_width_and_supported_shape_8b2e456">選填的標題、寬度與支援的形狀</string>
     <string name="ui_options_6bf5da9">選項</string>
     <string name="ui_organization_519255a">整理方式</string>
-    <string name="ui_oscillate_3d3c9bd">擺動</string>
     <string name="ui_outside_cbbef8c">室外</string>
     <string name="ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14">「室外」永遠不會自動偵測。請連結天氣實體（通常包含溫度、濕度與氣壓），或於下方選擇個別室外感測器。溫度數值會提供給「室外」磚塊與主要區塊的室外讀數使用。</string>
     <string name="ui_outside_weather_entity_98e8465">室外天氣實體</string>
@@ -1161,13 +977,9 @@
     <string name="ui_page_settings_0a44afc">頁面設定</string>
     <string name="ui_page_subtitle_8a04084">頁面副標題</string>
     <string name="ui_parcel_9ddaaee">包裹</string>
-    <string name="ui_parcels_16129ec">包裹</string>
     <string name="ui_parental_controls_c4f61d0">家長監護</string>
     <string name="ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0">家長監護、儀表板分享與權限</string>
     <string name="ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459">家長監護與分享——需要 HKI 7 Cloud 元件</string>
-    <string name="ui_pause_781961b">暫停</string>
-    <string name="ui_pause_adaptation_821b33e">暫停調整</string>
-    <string name="ui_pending_timer_dbf15fa">計時進行中</string>
     <string name="ui_people_b37554f">成員</string>
     <string name="ui_permission_needed_7c7a8e5">需要權限</string>
     <string name="ui_permissions_d06d555">權限</string>
@@ -1178,32 +990,21 @@
     <string name="ui_phase_17619b8">相位 %1$s</string>
     <string name="ui_pick_a_carbon_footprint_device_ea1fe94">選擇碳足跡裝置</string>
     <string name="ui_pick_a_device_to_auto_fill_the_sensors_below_f396326">選擇裝置以自動填入下方感測器</string>
-    <string name="ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5">選擇來源裝置，或個別微調各角色</string>
     <string name="ui_pick_a_starting_point_everything_remains_editable_340924e">選擇起始點；所有項目仍可編輯</string>
     <string name="ui_pickup_b6da461">取件：%1$s</string>
     <string name="ui_pin_3adadd3">PIN 碼</string>
-    <string name="ui_place_this_room_in_the_correct_floor_group_52c044a">將此房間放置於正確的樓層群組中</string>
-    <string name="ui_placement_ab89d05">放置位置</string>
     <string name="ui_playback_c8e3087">播放</string>
     <string name="ui_player_e53407c">播放器</string>
-    <string name="ui_players_summarized_by_the_room_header_and_card_729ea70">由房間標題與卡片摘要的播放器</string>
-    <string name="ui_please_wait_5afeca7">請稍候…</string>
     <string name="ui_position_d0b0314">位置</string>
-    <string name="ui_postal_code_optional_b86b6a2">郵遞區號（選填）</string>
     <string name="ui_power_c2b6b52">功率</string>
     <string name="ui_power_overview_a204dd7">功率概覽</string>
     <string name="ui_power_per_phase_1f38fb0">各相位功率</string>
-    <string name="ui_precipitation_60d5e73">降水量</string>
     <string name="ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef">進階圖示包、動態圖示與美術資源、進階主題、權益服務，以及其他另行標示為進階版的模組，均不屬於 MPL-2.0 授權範圍。這些內容仍屬專有財產，僅授權具有效進階版權益者供個人使用。</string>
-    <string name="ui_presets_6891289">預設模式</string>
-    <string name="ui_presets_e709e76">預設模式</string>
     <string name="ui_press_ea683ad">按下</string>
     <string name="ui_prevents_android_from_delaying_battery_charging_and_presen_623b898">防止 Android 在裝置閒置時延遲電池、充電與在家狀態更新。</string>
-    <string name="ui_previous_camera_5014da7">上一個攝影機</string>
     <string name="ui_produced_5028c07">已產生 %1$s</string>
     <string name="ui_production_overview_fbbfc38">發電概覽</string>
     <string name="ui_profile_ff4fc02">設定檔</string>
-    <string name="ui_profile_switches_affect_every_light_assigned_to_19ba9ec">設定檔開關會影響指派給 %1$s 的所有燈光。</string>
     <string name="ui_profiles_0c2a930">設定檔</string>
     <string name="ui_project_information_licensing_and_community_support_9fc47d6">專案資訊、授權條款與社群支援</string>
     <string name="ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49">將您的其中一個儀表板發佈給家人。接收者可從「設定」›「儀表板」匯入，之後也能取得更新。可於「權限」中設定他們可變更的內容。</string>
@@ -1215,10 +1016,8 @@
     <string name="ui_pushing_3c52088">推送中…</string>
     <string name="ui_quick_actions_e47e804">快速動作</string>
     <string name="ui_quick_start_gesture_23ee6fe">quick_start_gesture</string>
-    <string name="ui_rain_0a858c9">降雨</string>
     <string name="ui_rain_map_7c1862a">雨量地圖</string>
     <string name="ui_rain_map_image_url_0c47012">雨量地圖圖片網址</string>
-    <string name="ui_rain_map_url_iframe_3f22653">雨量地圖網址 (iframe)</string>
     <string name="ui_re_import_batteries_9473d07">重新匯入電池</string>
     <string name="ui_re_import_batteries_f3b8458">重新匯入電池</string>
     <string name="ui_re_import_climate_3ed098c">重新匯入空調</string>
@@ -1229,11 +1028,9 @@
     <string name="ui_re_import_rooms_b49077d">重新匯入房間</string>
     <string name="ui_re_import_security_411e76d">重新匯入安全</string>
     <string name="ui_re_import_security_fcf0ad8">重新匯入安全</string>
-    <string name="ui_read_only_home_assistant_automation_46d25b7">唯讀的 Home Assistant 自動化</string>
     <string name="ui_read_the_full_mpl_2_0_4d68c7d">閱讀完整的 MPL 2.0</string>
     <string name="ui_ready_20c7c55">就緒</string>
     <string name="ui_receive_home_assistant_alerts_and_actionable_notifications_386435f">在此裝置上接收 Home Assistant 警示與可互動通知。</string>
-    <string name="ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72">配方會建立標準的 Home Assistant 自動化。您可以繼續在 HKI7 或 Home Assistant 中編輯它們。</string>
     <string name="ui_recommended_e37d21e">建議</string>
     <string name="ui_recording_09b5b61">錄影中・</string>
     <string name="ui_refresh_56e3bad">重新整理</string>
@@ -1265,8 +1062,6 @@
     <string name="ui_repeats_every_week_only_the_weekday_and_time_are_8f36757">每週重複——僅使用星期與時間。</string>
     <string name="ui_repeats_every_year_the_year_is_ignored_so_e_a661f32">每年重複——年份會被忽略，例如每年聖誕節的 12 月 24 至 26 日都會重複。</string>
     <string name="ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393">執行動作前需要額外手勢或 PIN 碼</string>
-    <string name="ui_required_9100e2e"> （必填）</string>
-    <string name="ui_required_state_bdc9c95">必要狀態</string>
     <string name="ui_reset_44c57ab">重設</string>
     <string name="ui_reset_everything_2d6cd07">重設所有項目</string>
     <string name="ui_restart_b134bd5">重新啟動</string>
@@ -1277,13 +1072,9 @@
     <string name="ui_restore_backup_a65eaa8">還原備份</string>
     <string name="ui_restore_from_cloud_52b6663">從雲端還原</string>
     <string name="ui_restore_from_home_assistant_13aec1d">從 Home Assistant 還原</string>
-    <string name="ui_resume_adaptation_ac73b12">恢復調整</string>
-    <string name="ui_resume_b3bd0b5">恢復</string>
     <string name="ui_reverse_57f9933">反轉</string>
     <string name="ui_right_954daa8">右側</string>
     <string name="ui_right_side_overflows_left_d75893d">右側超出時延伸至左側</string>
-    <string name="ui_room_areas_584c8ee">房間區域</string>
-    <string name="ui_room_climate_c57811d">房間空調</string>
     <string name="ui_room_name_8605e33">房間名稱</string>
     <string name="ui_room_scale_6602c22">room-scale</string>
     <string name="ui_rooms_3a28d6f">房間</string>
@@ -1292,23 +1083,16 @@
     <string name="ui_rotation_acaf322">rotation</string>
     <string name="ui_roundness_of_buttons_cards_and_widgets_3573fff">按鈕、卡片與小工具的圓角程度</string>
     <string name="ui_run_b1b3926">執行</string>
-    <string name="ui_run_mode_12ce660">執行模式</string>
     <string name="ui_running_state_entity_3c8ffde">運轉狀態實體</string>
-    <string name="ui_s_02aa629">S</string>
-    <string name="ui_s_are_81c69ca">個</string>
     <string name="ui_s_refresh_10a9b0b">%1$s 秒重新整理一次</string>
     <string name="ui_save_efc007a">儲存</string>
-    <string name="ui_save_in_home_assistant_eacb2ce">儲存於 Home Assistant</string>
     <string name="ui_save_local_network_7f0247d">儲存本機網路</string>
     <string name="ui_save_or_restore_dashboard_configuration_be8f39f">儲存或還原儀表板設定</string>
     <string name="ui_save_profile_f597c0e">儲存設定檔</string>
     <string name="ui_save_remote_access_05740bc">儲存遠端存取</string>
-    <string name="ui_saved_directly_in_the_native_automation_734f9ba">直接儲存於原生自動化中</string>
     <string name="ui_saving_56a2285">儲存中…</string>
     <string name="ui_scanning_36c4a06">掃描中…</string>
     <string name="ui_scheduled_1cd1bda">已排程</string>
-    <string name="ui_search_actions_9313854">搜尋動作</string>
-    <string name="ui_search_automations_9172ba9">搜尋自動化</string>
     <string name="ui_search_batteries_a63e58b">搜尋電池</string>
     <string name="ui_search_bce0641">搜尋</string>
     <string name="ui_search_by_name_28abc03">依名稱搜尋</string>
@@ -1319,19 +1103,9 @@
     <string name="ui_search_sort_9fe6cb4">搜尋與排序</string>
     <string name="ui_search_the_material_design_icon_library_2a2aa8d">搜尋 Material Design 圖示庫</string>
     <string name="ui_search_widgets_9525879">搜尋小工具</string>
-    <string name="ui_season_62255f5">季節</string>
-    <string name="ui_season_card_flip_6683142">season-card-flip</string>
     <string name="ui_secondary_line_ca81690">次要文字行</string>
     <string name="ui_seconds_5fb1db5">秒</string>
-    <string name="ui_securitydoor_929c4fc">securityDoor</string>
-    <string name="ui_securitygarage_499e9f7">securityGarage</string>
-    <string name="ui_securitygate_0743480">securityGate</string>
-    <string name="ui_securityhouse_08bd121">securityHouse</string>
-    <string name="ui_securityphase_f4739f6">securityPhase</string>
-    <string name="ui_securitypulse_5340cf8">securityPulse</string>
-    <string name="ui_securitywindow_4619bf3">securityWindow</string>
     <string name="ui_select_0fc8ec5">選擇 %1$s</string>
-    <string name="ui_select_a_mode_to_continue_0426fc8">選擇模式以繼續</string>
     <string name="ui_select_an_effect_to_turn_it_on_75d9bec">選擇效果以將其開啟</string>
     <string name="ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade">在「能源設定」→「太陽能」中選擇變流器裝置，以列出其變流器。</string>
     <string name="ui_select_an_option_08d7aa3">選擇選項</string>
@@ -1347,24 +1121,18 @@
     <string name="ui_select_empty_bin_control_d992252">選擇清空垃圾桶控制項</string>
     <string name="ui_select_energy_card_9b5bf0c">選擇能源卡片</string>
     <string name="ui_select_entities_affed45">選擇實體</string>
-    <string name="ui_select_entity_4b3713e">選擇實體</string>
     <string name="ui_select_forecast_entities_f0ec511">選擇預報實體</string>
     <string name="ui_select_humidity_sensor_8192d0e">選擇濕度感測器</string>
     <string name="ui_select_map_camera_d5ae262">選擇地圖攝影機</string>
     <string name="ui_select_media_player_73f4f5b">選擇媒體播放器</string>
-    <string name="ui_select_media_players_e0da90e">選擇媒體播放器</string>
-    <string name="ui_select_outside_3593063">選擇室外%1$s</string>
     <string name="ui_select_running_state_entity_136482a">選擇運轉狀態實體</string>
     <string name="ui_select_sensor_2564e1a">選擇感測器</string>
     <string name="ui_select_sensors_5141d75">選擇感測器</string>
     <string name="ui_select_speed_control_20f7efa">選擇速度控制項</string>
-    <string name="ui_select_target_entity_654e6ac">選擇目標實體</string>
     <string name="ui_select_temperature_sensor_821f54c">選擇溫度感測器</string>
-    <string name="ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6">選擇此膠囊要摘要的警報面板</string>
     <string name="ui_select_to_auto_detect_map_battery_and_controls_72bc9d7">選取即可自動偵測地圖、電池與控制項</string>
     <string name="ui_select_to_auto_fill_helper_entities_below_84a8833">選取即可自動填入下方的輔助實體</string>
     <string name="ui_select_vacuum_4663021">選擇掃地機器人</string>
-    <string name="ui_select_vacuum_entity_dbda6f4">選擇掃地機器人實體</string>
     <string name="ui_select_vacuums_7c2d22a">選擇掃地機器人</string>
     <string name="ui_select_waste_sensors_6006d5f">選擇垃圾感測器</string>
     <string name="ui_select_water_level_562845a">選擇水位</string>
@@ -1372,9 +1140,7 @@
     <string name="ui_select_weather_entity_d489986">選擇天氣實體</string>
     <string name="ui_select_week_calendar_640f382">選擇週行事曆</string>
     <string name="ui_selected_61ed328">已選取 %1$s 個</string>
-    <string name="ui_selected_b82aaa5">%1$s・已選取</string>
     <string name="ui_selected_for_this_card_3c4a588">已為此卡片選取 %1$s 個</string>
-    <string name="ui_sensor_620ec21">%1$s 個感測器%2$s</string>
     <string name="ui_sensor_efb9fbf">感測器</string>
     <string name="ui_sensor_graphs_5eb3573">感測器圖表</string>
     <string name="ui_sensor_picture_c3a0ed2">感測器圖片</string>
@@ -1385,7 +1151,6 @@
     <string name="ui_server_url_1d5d1ef">伺服器網址</string>
     <string name="ui_services_data_7864c0a">服務與資料</string>
     <string name="ui_session_f7f1997">工作階段</string>
-    <string name="ui_set_448ab73">設定</string>
     <string name="ui_set_a_rain_map_image_url_in_this_widget_03729b8">在此小工具的設定中設定雨量地圖圖片網址</string>
     <string name="ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e">設定此空調頁面上每個恆溫器的控制樣式。獨立的空調小工具會保留其自己的版面配置設定。</string>
     <string name="ui_set_what_each_person_may_do_per_user_like_aa86ea2">依每位使用者設定其可執行的動作，例如上方的隱藏檢視畫面。這些設定適用於他們使用您分享的儀表板時。</string>
@@ -1394,15 +1159,12 @@
     <string name="ui_setup_progress_1a8adef">設定進度</string>
     <string name="ui_shape_and_width_on_the_dashboard_c89fefa">儀表板上的形狀與寬度</string>
     <string name="ui_shape_ea5c1a2">形狀</string>
-    <string name="ui_shape_visible_information_and_icon_behavior_63dec1c">形狀、顯示資訊與圖示行為</string>
     <string name="ui_share_09ca55c">分享</string>
     <string name="ui_share_b300e5f">分享「%1$s」</string>
     <string name="ui_share_dashboards_0917ff1">分享儀表板</string>
     <string name="ui_shared_dashboard_86876c0">已分享的儀表板</string>
     <string name="ui_shared_with_me_f40ca84">與我分享</string>
     <string name="ui_sharing_ad00590">分享中…</string>
-    <string name="ui_show_a_descending_timer_when_the_value_is_a_1ae7350">當數值為完成時間時（例如洗衣機／烘衣機的完成時間），顯示倒數計時器。計時期間為啟用中，歸零時關閉。</string>
-    <string name="ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8">顯示即時雷達／雨量地圖卡片——可為攝影機實體或嵌入式網頁 (iframe)</string>
     <string name="ui_show_activity_badge_f5d56bb">顯示活動徽章</string>
     <string name="ui_show_badge_bar_827499b">顯示徽章列</string>
     <string name="ui_show_flows_button_9e888be">顯示流程按鈕</string>
@@ -1412,24 +1174,20 @@
     <string name="ui_show_persons_c4e81a0">顯示成員</string>
     <string name="ui_show_the_automations_flows_button_16254ce">顯示自動化（流程）按鈕</string>
     <string name="ui_show_the_entity_s_state_or_one_of_its_1008a4d">改為顯示實體的狀態，或其中一項屬性</string>
-    <string name="ui_show_the_entity_s_state_or_one_of_its_e721168">改為顯示實體的狀態，或其中一項屬性。</string>
     <string name="ui_show_the_global_search_button_0517d8b">顯示全域搜尋按鈕</string>
     <string name="ui_show_widget_name_5ad7fc9">顯示小工具名稱</string>
     <string name="ui_shown_b1015a1">顯示 %1$s 個</string>
     <string name="ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0">顯示符合垃圾類型的圖示（廚餘、資源回收、紙類…等）。</string>
-    <string name="ui_side_split_alignment_b9c5399">一側（分割對齊方式）</string>
     <string name="ui_sign_out_safely_or_reset_this_installation_681fac2">安全登出或重設此安裝</string>
     <string name="ui_signing_you_in_10d0636">正在為您登入…</string>
     <string name="ui_size_shape_and_artwork_4bb38bb">大小、形狀與美術資源</string>
     <string name="ui_size_shape_and_background_24dd9b6">大小、形狀與背景</string>
-    <string name="ui_snapshot_b08ae37">快照</string>
     <string name="ui_solar_0e26539">太陽能</string>
     <string name="ui_solar_noon_599372c">太陽正午 %1$s</string>
     <string name="ui_sort_d5f73d6">排序：%1$s</string>
     <string name="ui_source_and_card_refresh_behavior_0a26324">來源與卡片重新整理行為</string>
     <string name="ui_source_device_4ddad2a">來源裝置</string>
     <string name="ui_span_badges_58c73f2">跨欄徽章</string>
-    <string name="ui_speed_265ffc5">速度</string>
     <string name="ui_speed_control_89a2786">速度控制項</string>
     <string name="ui_spin_a801301">旋轉</string>
     <string name="ui_square_82810cb">正方形</string>
@@ -1443,12 +1201,9 @@
     <string name="ui_standard_2dfa660">標準</string>
     <string name="ui_start_24758a5">開始：%1$s</string>
     <string name="ui_start_empty_25336ee">從空白開始</string>
-    <string name="ui_start_empty_888db50">從空白開始</string>
     <string name="ui_start_new_dashboard_8c71127">要開始新的儀表板嗎？</string>
-    <string name="ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a">從實用的配方開始，再調整每個步驟</string>
     <string name="ui_state_a725020">狀態</string>
     <string name="ui_state_bef84bb">狀態</string>
-    <string name="ui_state_text_6749c0a">狀態文字</string>
     <string name="ui_stream_df06386">串流</string>
     <string name="ui_style_99a0efc">樣式</string>
     <string name="ui_sunrise_and_sunset_data_unavailable_3295324">日出日落資料無法使用</string>
@@ -1459,39 +1214,28 @@
     <string name="ui_support_via_paypal_7184a5d">透過 PayPal 支持我們</string>
     <string name="ui_support_without_premium_0a4aebd">不購買進階版也能支持我們</string>
     <string name="ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744">支援 # 標題、清單、&gt; 引言、``` 程式碼、**粗體**、*斜體*、`程式碼`、~~刪除線~~ 與 [連結](https://…)。</string>
-    <string name="ui_swing_65d8d45">擺風</string>
-    <string name="ui_swing_horizontal_c166cda">擺風（水平）</string>
     <string name="ui_swipe_left_from_the_upper_right_edge_of_a_416c467">隨時從頁面標題右上角向左滑動即可切換住家。</string>
     <string name="ui_switch_b02cbd9">開關</string>
     <string name="ui_switch_home_e6ceda2">切換住家</string>
     <string name="ui_system_dark_theme_c7e4ff9">系統深色主題</string>
     <string name="ui_system_light_theme_5bc7623">系統淺色主題</string>
     <string name="ui_systems_idle_584a6f0">系統閒置中</string>
-    <string name="ui_t_c2c53d6">T</string>
     <string name="ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff">貫穿整個應用程式顯示的分頁與媒體控制項</string>
     <string name="ui_tap_here_or_use_the_button_while_edit_mode_8baf490">輕觸此處，或在編輯模式下使用 + 按鈕，即可將小工具新增至此堆疊。</string>
     <string name="ui_tap_here_or_use_the_button_while_edit_mode_b06aac5">輕觸此處，或在編輯模式下使用 + 按鈕，即可將實體新增至此堆疊。</string>
-    <string name="ui_tap_hold_and_dialog_quick_actions_2052817">輕觸、按住與對話框快速動作</string>
     <string name="ui_tap_share_to_publish_or_update_d185341">輕觸「分享」以發佈或更新</string>
     <string name="ui_tap_to_add_a_weather_card_a3508a9">輕觸 + 以新增天氣卡片</string>
     <string name="ui_tap_to_load_0c49cab">輕觸以載入</string>
     <string name="ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75">輕觸 X 即可將實體還原至電池頁面。</string>
-    <string name="ui_target_49d76ad">目標 (%1$s–%2$s%%)</string>
     <string name="ui_target_61ad50a">目標</string>
-    <string name="ui_target_entity_optional_cdb68af">目標實體（選填）</string>
     <string name="ui_target_f762108">目標</string>
     <string name="ui_technology_d018b08">技術</string>
-    <string name="ui_temperature_0a9062a">溫度</string>
-    <string name="ui_temperature_and_humidity_sources_for_the_room_8960580">此房間的溫度與濕度來源</string>
     <string name="ui_temperature_cc6906a">溫度</string>
     <string name="ui_temperature_sensor_graphed_in_activity_1088c3d">溫度感測器（於活動中繪製圖表）</string>
     <string name="ui_text_054812c">%1$s +%2$s</string>
-    <string name="ui_text_0726b05">%1$s%2$s</string>
     <string name="ui_text_16b6ffd">-%1$s</string>
-    <string name="ui_text_2cd9114">%1$s (%2$s)</string>
     <string name="ui_text_2fb8748">%1$s・</string>
     <string name="ui_text_33e0751">.%1$s</string>
-    <string name="ui_text_42cae2b">  %1$s°</string>
     <string name="ui_text_4ad598c"> ・%1$s%%</string>
     <string name="ui_text_5256c76">↑ %1$s</string>
     <string name="ui_text_59f6071">%1$s - %2$s</string>
@@ -1499,23 +1243,14 @@
     <string name="ui_text_78c505f">%1$s %2$s</string>
     <string name="ui_text_7c73907">↓ %1$s</string>
     <string name="ui_text_7f1f581">%1$s°</string>
-    <string name="ui_text_89a38e4">%1$s…</string>
-    <string name="ui_text_8f71dfd">%1$s。%2$s</string>
-    <string name="ui_text_96dfbd3">%1$s：%2$s%3$s</string>
     <string name="ui_text_9704d5c">%1$s／%2$s - </string>
-    <string name="ui_text_98d3f75">✓ %1$s</string>
-    <string name="ui_text_9e5a283">%1$s×</string>
-    <string name="ui_text_a105b80">%1$s／%2$s</string>
     <string name="ui_text_be10035"> ・%1$s</string>
     <string name="ui_text_c1aacd9">%1$s・%2$s</string>
     <string name="ui_text_c3328c3">文字</string>
     <string name="ui_text_c79f712">%1$s</string>
-    <string name="ui_text_cc9d930">%1$s — %2$s %3$s</string>
-    <string name="ui_text_df0282e">%1$s：%2$s</string>
     <string name="ui_text_f168b71">+%1$s</string>
     <string name="ui_text_fc9db15">%1$s%%</string>
     <string name="ui_text_size_boldness_and_font_family_365f489">文字大小、粗細與字型</string>
-    <string name="ui_that_profile_35adbf0">該設定檔</string>
     <string name="ui_the_effect_used_when_a_button_s_animation_is_7cce891">按鈕動畫設為「自動」時使用的效果。您仍可個別覆寫任何按鈕。</string>
     <string name="ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8">您所選擇的確切日期。將任一端保留為「任何」即為開放式範圍。</string>
     <string name="ui_the_heading_shown_between_dashboard_sections_b03805f">顯示於儀表板區段間的標題</string>
@@ -1525,27 +1260,19 @@
     <string name="ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a">開源社群核心即使不使用進階版也能繼續使用。進階版購買所得將資助額外的視覺內容與持續開發，但不會移除 MPL 涵蓋檔案所授予的自由。</string>
     <string name="ui_the_page_starts_empty_with_its_own_header_and_5a325c0">此頁面一開始為空白，擁有自己的標題列與頁面設定，同時保留首頁的小工具目錄。</string>
     <string name="ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2">The quick brown fox jumps over the lazy dog — 0123456789</string>
-    <string name="ui_the_room_header_and_card_show_a_single_player_3e24a17">房間標題與卡片會顯示單一播放器的媒體，若選取多個播放器，則顯示啟用中的播放器數量。</string>
     <string name="ui_the_text_shown_on_the_dashboard_fff5c98">儀表板上顯示的文字</string>
     <string name="ui_the_web_page_shown_on_this_card_ce97bfd">此卡片上顯示的網頁</string>
     <string name="ui_theme_a797e30">主題</string>
     <string name="ui_theme_and_navigation_bar_474ee6b">主題與導覽列</string>
     <string name="ui_thermostat_dial_e6af91b">恆溫器轉盤</string>
     <string name="ui_thermostats_601da0c">恆溫器</string>
-    <string name="ui_thermostats_ac_7d2ace4">恆溫器與冷氣機</string>
     <string name="ui_these_are_stored_in_the_cloud_import_one_to_558c62d">這些項目儲存於雲端。匯入即可編輯或重新分享，或將其刪除以移除給所有人。開啟應用程式時，您的編輯內容也會自動推送。</string>
     <string name="ui_these_links_open_in_your_browser_tips_do_not_049b881">這些連結會在您的瀏覽器中開啟。小費不會解鎖進階版功能，也不會產生提供個別支援的義務。</string>
-    <string name="ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106">這些權限為選填項目，之後可於 Android 設定中變更。</string>
     <string name="ui_thin_100_9e7a443">細體 (-100)</string>
     <string name="ui_thinner_200_6ae7a6f">更細體 (-200)</string>
-    <string name="ui_this_action_does_not_use_an_entity_target_5952444">此動作不使用實體目標。</string>
-    <string name="ui_this_action_has_no_required_target_or_additional_fields_987a410">此動作沒有必要目標或額外欄位。</string>
-    <string name="ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5">此自動化是在 Home Assistant 使用者介面之外管理的（通常為 YAML）。HKI7 可以顯示，但不會覆寫它。</string>
     <string name="ui_this_card_uses_its_own_entities_e572388">此卡片使用自己的實體</string>
     <string name="ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d">此儀表板目前正從 Home Assistant 產生中。一次性匯入完成後，您就能開始編輯房間。</string>
-    <string name="ui_this_entity_2ddd36d">此實體</string>
     <string name="ui_this_entity_has_no_attributes_to_show_b09f4c9">此實體沒有可顯示的屬性。</string>
-    <string name="ui_this_light_is_paused_for_manual_control_706bffa">此燈光已暫停以便手動控制。</string>
     <string name="ui_this_name_is_used_when_the_device_registers_with_8aba2f2">此名稱會在裝置向 Home Assistant 註冊時使用。</string>
     <string name="ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734">這將永久移除此儀表板及其房間與頁面設定。</string>
     <string name="ui_this_removes_all_imported_battery_entities_from_this_view_7a74283">這將從此檢視畫面中移除所有已匯入的電池實體。</string>
@@ -1554,21 +1281,18 @@
     <string name="ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff">這將從此檢視畫面中移除所有已匯入的房間與樓層。</string>
     <string name="ui_this_removes_all_imported_security_entities_from_this_view_6443e5c">這將從此檢視畫面中移除所有已匯入的安全實體。</string>
     <string name="ui_this_removes_its_login_mobile_app_registration_details_and_69afc19">這將從此裝置移除其登入資訊、行動應用程式註冊詳細資料與 HKI 儀表板。Home Assistant 伺服器本身不會受到影響。</string>
-    <string name="ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a">這將從 Home Assistant 中移除此原生自動化。此操作無法在 HKI7 中復原。</string>
     <string name="ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c">這將為所有人從雲端移除此已分享儀表板。目前使用此儀表板的成員將改用自動產生的儀表板。他們的本機複本在下次開啟應用程式前不會受到影響。</string>
     <string name="ui_this_source_code_form_is_subject_to_the_terms_c8e4e24">此原始碼表單受 Mozilla 公共授權條款 2.0 版之條款約束。若本檔案未隨附 MPL 副本，您可於 mozilla.org/MPL/2.0/ 取得。</string>
     <string name="ui_this_stack_has_no_items_0f92c8d">此堆疊沒有項目。</string>
     <string name="ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d"> 此設定會隨儀表板一起保存，因此雲端備份與家庭共享都會保留它。</string>
     <string name="ui_tile_2dd2c66">磚塊</string>
     <string name="ui_tilt_aceae6f">傾斜</string>
-    <string name="ui_time_6c82e6d">時間</string>
     <string name="ui_time_range_9257117">時間範圍</string>
     <string name="ui_title_768e0c1">標題</string>
     <string name="ui_title_collapse_behavior_and_dashboard_width_a64a590">標題、收合行為與儀表板寬度</string>
     <string name="ui_title_collapse_behavior_and_width_dd2b475">標題、收合行為與寬度</string>
     <string name="ui_title_optional_932fc13">標題（選填）</string>
     <string name="ui_title_width_and_icon_41ec073">標題、寬度與圖示</string>
-    <string name="ui_to_state_2a995a1">目標狀態</string>
     <string name="ui_today_24345a1">今天</string>
     <string name="ui_tomorrow_1948bf2">明天</string>
     <string name="ui_top_consumers_0199dbf">主要耗能項目</string>
@@ -1591,13 +1315,11 @@
     <string name="ui_unlock_method_dff380e">解鎖方式</string>
     <string name="ui_unlocked_b3da702">已解鎖</string>
     <string name="ui_unrestricted_background_cebdb1e">不受限制的背景執行</string>
-    <string name="ui_untitled_621521f">未命名</string>
     <string name="ui_untitled_event_ef8d264">未命名事件</string>
     <string name="ui_upcoming_523baab">即將到來</string>
     <string name="ui_update_fb91e24">更新</string>
     <string name="ui_update_location_now_d338c2c">立即更新位置</string>
     <string name="ui_updated_62d2331">已更新 %1$s</string>
-    <string name="ui_url_https_a1a19ec">網址 (https://…)</string>
     <string name="ui_usage_overview_fc2eefc">用量概覽</string>
     <string name="ui_use_1d4d43c">使用</string>
     <string name="ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb">使用管理員與您分享的儀表板。</string>
@@ -1612,7 +1334,6 @@
     <string name="ui_using_the_energy_view_s_entities_7ca9bed">使用能源檢視畫面的實體</string>
     <string name="ui_vacuum_5fe15df">掃地機器人</string>
     <string name="ui_vacuum_device_3deae52">掃地機器人裝置</string>
-    <string name="ui_vacuum_entities_c7da1d7">掃地機器人實體</string>
     <string name="ui_vacuum_map_8236541">掃地機器人地圖</string>
     <string name="ui_vacuum_stack_b93d3b7">掃地機器人堆疊</string>
     <string name="ui_vertical_slider_e09cef1">垂直滑桿</string>
@@ -1623,23 +1344,16 @@
     <string name="ui_visible_during_791f42c">顯示期間</string>
     <string name="ui_visible_persons_4b7ae6c">可見成員</string>
     <string name="ui_visual_style_bc567f3">視覺樣式</string>
-    <string name="ui_w_e2415cb">W</string>
-    <string name="ui_waiting_for_home_assistant_af224aa">正在等待 Home Assistant</string>
     <string name="ui_wallpaper_and_an_optional_custom_color_f4f12f1">桌布與選用的自訂顏色</string>
-    <string name="ui_wallpaper_and_optional_custom_color_0dc6738">桌布與選用的自訂顏色</string>
-    <string name="ui_wallpaper_url_or_path_e208631">桌布網址或路徑</string>
     <string name="ui_waste_collection_7cdf205">垃圾收運</string>
     <string name="ui_waste_sensors_8bfd3ec">垃圾感測器</string>
     <string name="ui_watch_d91ebf5">觀看</string>
-    <string name="ui_water_5480538">水量：%1$s</string>
     <string name="ui_water_de9b1be">水</string>
     <string name="ui_water_level_optional_fallback_61b2be5">水位（選填備用）</string>
     <string name="ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157">從 Home Assistant 能源儀表板匯入的水錶。</string>
     <string name="ui_we_ll_check_your_home_network_first_you_can_c7ca0f0">我們會先檢查您的家用網路；您也可以自行輸入位址</string>
     <string name="ui_weather_284af3e">天氣</string>
     <string name="ui_weather_card_0c6594c">天氣卡片</string>
-    <string name="ui_weather_details_bc94175">天氣詳細資訊</string>
-    <string name="ui_weather_entities_0a2c547">天氣實體</string>
     <string name="ui_weather_entity_402cbd9">天氣實體</string>
     <string name="ui_weather_source_778baeb">天氣來源</string>
     <string name="ui_weather_stack_4d4f763">天氣堆疊</string>
@@ -1651,13 +1365,11 @@
     <string name="ui_what_it_does_ca032b5">功能說明</string>
     <string name="ui_what_s_new_4d8dc5f">最新消息</string>
     <string name="ui_when_769bb19">當</string>
-    <string name="ui_when_and_if_then_dd86ebe">當・如果・則</string>
     <string name="ui_when_reporting_a_problem_include_your_android_version_home_784a4e6">回報問題時，請附上您的 Android 版本、Home Assistant 版本、受影響的實體或整合，以及清楚的重現步驟。先移除私人網址、權杖、名稱與位置資料，有助於支援作業的安全性。</string>
     <string name="ui_when_the_value_is_a_completion_time_e_g_7dce367">當數值為完成時間時（例如洗衣機／烘衣機的完成時間），會顯示倒數計時器。計時期間按鈕會顯示為啟用中，歸零時關閉。</string>
     <string name="ui_widget_height_b26de24">小工具高度</string>
     <string name="ui_widget_name_55e5340">小工具名稱</string>
     <string name="ui_widget_presentation_a3a8cdc">小工具呈現方式</string>
-    <string name="ui_widget_width_1d89599">小工具寬度</string>
     <string name="ui_width_a58ddf5">寬度</string>
     <string name="ui_width_and_height_6ed6746">寬度與高度</string>
     <string name="ui_width_and_optional_icon_671e2ef">寬度與選用圖示</string>
@@ -1680,187 +1392,141 @@
     <string name="universal_pause">暫停</string>
     <string name="universal_room_number">房間 %1$d</string>
     <string name="universal_start">開始</string>
-    <string name="universal_stop">停止</string>
     <string name="universal_vacuum_dock">回充</string>
     <string name="weather_cloudy">多雲</string>
     <plurals name="core_last_seen_days">
-        <item quantity="one">%1$d 天前上線</item>
         <item quantity="other">%1$d 天前上線</item>
     </plurals>
     <plurals name="core_last_seen_hours">
-        <item quantity="one">%1$d 小時前上線</item>
         <item quantity="other">%1$d 小時前上線</item>
     </plurals>
     <plurals name="core_last_seen_minutes">
-        <item quantity="one">%1$d 分鐘前上線</item>
         <item quantity="other">%1$d 分鐘前上線</item>
     </plurals>
     <plurals name="core_last_seen_weeks">
-        <item quantity="one">%1$d 週前上線</item>
         <item quantity="other">%1$d 週前上線</item>
     </plurals>
     <plurals name="core_media_players_playing">
-        <item quantity="one">%1$d 台媒體播放器正在播放</item>
         <item quantity="other">%1$d 台媒體播放器正在播放</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
-        <item quantity="one">自動 + %d 手動</item>
         <item quantity="other">自動 + %d 手動</item>
     </plurals>
     <plurals name="cr_configured_lights">
-        <item quantity="one">%d 個已設定燈具</item>
         <item quantity="other">%d 個已設定燈具</item>
     </plurals>
     <plurals name="cr_device_count_on">
-        <item quantity="one">%1$d 個裝置 · %2$d 個開啟</item>
         <item quantity="other">%1$d 個裝置 · %2$d 個開啟</item>
     </plurals>
     <plurals name="cr_outside_sensors_set">
-        <item quantity="one">已設定 %d 個室外感測器</item>
         <item quantity="other">已設定 %d 個室外感測器</item>
     </plurals>
     <plurals name="cr_removed_count">
-        <item quantity="one">已移除 %d 個</item>
         <item quantity="other">已移除 %d 個</item>
     </plurals>
     <plurals name="cr_selected_count">
-        <item quantity="one">已選取 %d 個</item>
         <item quantity="other">已選取 %d 個</item>
     </plurals>
     <plurals name="cr_sensor_count">
-        <item quantity="one">%d 個感測器</item>
         <item quantity="other">%d 個感測器</item>
     </plurals>
     <plurals name="cr_widget_option_count">
-        <item quantity="one">%d 個選項</item>
         <item quantity="other">%d 個選項</item>
     </plurals>
     <plurals name="dlg_action_data_value_summary">
-        <item quantity="one">%1$s · %2$d 個資料值</item>
         <item quantity="other">%1$s · %2$d 個資料值</item>
     </plurals>
     <plurals name="dlg_arming_in_seconds">
-        <item quantity="one">將於 %d 秒後設防</item>
         <item quantity="other">將於 %d 秒後設防</item>
     </plurals>
     <plurals name="dlg_seconds_short">
-        <item quantity="one">%d 秒</item>
         <item quantity="other">%d 秒</item>
     </plurals>
     <plurals name="dlg_selected_entities_summary">
-        <item quantity="one">已選取 %1$d 個 · %2$s</item>
         <item quantity="other">已選取 %1$d 個 · %2$s</item>
     </plurals>
     <plurals name="global_search_browse_entities">
-        <item quantity="one">瀏覽此裝置上的 %1$d 個實體</item>
         <item quantity="other">瀏覽此裝置上的 %1$d 個實體</item>
     </plurals>
     <plurals name="global_search_entity_count">
-        <item quantity="one">%1$d 個實體</item>
         <item quantity="other">%1$d 個實體</item>
     </plurals>
     <plurals name="parcel_letter_count">
-        <item quantity="one">%1$d 封信件</item>
         <item quantity="other">%1$d 封信件</item>
     </plurals>
     <plurals name="rooms_count">
-        <item quantity="one">%1$d 個房間</item>
         <item quantity="other">%1$d 個房間</item>
     </plurals>
     <plurals name="security_entity_count">
-        <item quantity="one">%1$d 個實體</item>
         <item quantity="other">%1$d 個實體</item>
     </plurals>
     <plurals name="settings_extra_days_ago">
-        <item quantity="one">%1$d 天前</item>
         <item quantity="other">%1$d 天前</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
-        <item quantity="one">%1$d 小時前</item>
         <item quantity="other">%1$d 小時前</item>
     </plurals>
     <plurals name="settings_extra_minutes_ago">
-        <item quantity="one">%1$d 分鐘前</item>
         <item quantity="other">%1$d 分鐘前</item>
     </plurals>
     <plurals name="settings_extra_shared_dashboards_pushed">
-        <item quantity="one">已將變更推送至 %1$d 個共用儀表板。</item>
         <item quantity="other">已將變更推送至 %1$d 個共用儀表板。</item>
     </plurals>
     <plurals name="uif_active_device_count">
-        <item quantity="one">%1$d 個裝置作用中</item>
         <item quantity="other">%1$d 個裝置作用中</item>
     </plurals>
     <plurals name="uif_adaptive_group_paused_count">
-        <item quantity="one">%1$d 個群組燈具已暫停，改為手動控制。</item>
         <item quantity="other">%1$d 個群組燈具已暫停，改為手動控制。</item>
     </plurals>
     <plurals name="uif_adaptive_profile_light_count">
-        <item quantity="one">此設定檔控制 %1$d 個燈具。</item>
         <item quantity="other">此設定檔控制 %1$d 個燈具。</item>
     </plurals>
     <plurals name="uif_days_to_season">
-        <item quantity="one">距離 %2$s 還有 %1$d 天</item>
         <item quantity="other">距離 %2$s 還有 %1$d 天</item>
     </plurals>
     <plurals name="uif_device_on_count">
-        <item quantity="one">%1$d 個裝置開啟</item>
         <item quantity="other">%1$d 個裝置開啟</item>
     </plurals>
     <plurals name="uif_fire_detector_count">
-        <item quantity="one">%1$d 個火災偵測器作用中</item>
         <item quantity="other">%1$d 個火災偵測器作用中</item>
     </plurals>
     <plurals name="uif_flow_advanced_block_count">
-        <item quantity="one">%1$d 個進階簡寫區塊（維持不變）</item>
         <item quantity="other">%1$d 個進階簡寫區塊（維持不變）</item>
     </plurals>
     <plurals name="uif_gas_detector_count">
-        <item quantity="one">%1$d 個瓦斯偵測器作用中</item>
         <item quantity="other">%1$d 個瓦斯偵測器作用中</item>
     </plurals>
     <plurals name="uif_light_on_count">
-        <item quantity="one">%1$d 個燈具開啟</item>
         <item quantity="other">%1$d 個燈具開啟</item>
     </plurals>
     <plurals name="uif_media_item_count">
-        <item quantity="one">%1$d 個項目</item>
         <item quantity="other">%1$d 個項目</item>
     </plurals>
     <plurals name="uif_motion_sensor_count">
-        <item quantity="one">%1$d 個動作感測器作用中</item>
         <item quantity="other">%1$d 個動作感測器作用中</item>
     </plurals>
     <plurals name="uif_open_door_count">
-        <item quantity="one">%1$d 扇門開啟</item>
         <item quantity="other">%1$d 扇門開啟</item>
     </plurals>
     <plurals name="uif_open_window_count">
-        <item quantity="one">%1$d 扇窗開啟</item>
         <item quantity="other">%1$d 扇窗開啟</item>
     </plurals>
     <plurals name="uif_presence_sensor_count">
-        <item quantity="one">%1$d 個在場感測器作用中</item>
         <item quantity="other">%1$d 個在場感測器作用中</item>
     </plurals>
     <plurals name="uif_smoke_detector_count">
-        <item quantity="one">%1$d 個煙霧偵測器作用中</item>
         <item quantity="other">%1$d 個煙霧偵測器作用中</item>
     </plurals>
     <plurals name="widgets_battery_attention_count">
-        <item quantity="one">%1$d 個電池需要注意</item>
         <item quantity="other">%1$d 個電池需要注意</item>
     </plurals>
     <plurals name="widgets_battery_critical_count">
-        <item quantity="one">%1$d 個電池電量嚴重不足</item>
         <item quantity="other">%1$d 個電池電量嚴重不足</item>
     </plurals>
     <plurals name="widgets_battery_low_count">
-        <item quantity="one">%1$d 個電池電量偏低</item>
         <item quantity="other">%1$d 個電池電量偏低</item>
     </plurals>
     <plurals name="widgets_graph_sensor_count">
-        <item quantity="one">圖表 %1$d · %2$d 個感測器</item>
         <item quantity="other">圖表 %1$d · %2$d 個感測器</item>
     </plurals>
 <string-array name="cr_whats_new_1_1_0">
@@ -2123,7 +1789,6 @@
     <string name="cr_action_hold">按住</string>
     <string name="cr_action_tap">點按</string>
     <string name="cr_actions">動作</string>
-    <string name="cr_active_of_total">%2$d 個中的 %1$d 個作用中</string>
     <string name="cr_adaptive_lighting_widget">自適應照明小工具</string>
     <string name="cr_adaptive_lighting_widget_subtitle">設定檔、大小與外觀</string>
     <string name="cr_add_widget">新增小工具</string>
@@ -2412,7 +2077,6 @@
     <string name="cr_width_half">半寬</string>
     <string name="cr_width_third">三分之一寬</string>
     <string name="cr_yearly">每年</string>
-    <string name="dlg_1_advanced_shorthand_block_kept_unchanged">1 個進階簡寫區塊（維持不變）</string>
     <string name="dlg_24_hour_format">24 小時制</string>
     <string name="dlg_action">動作</string>
     <string name="dlg_action_count">%1$s 個動作</string>
@@ -2429,9 +2093,7 @@
     <string name="dlg_add_custom_buttons">新增自訂按鈕</string>
     <string name="dlg_add_more_for_a_full_row">再新增 %1$s 個以填滿整列。</string>
     <string name="dlg_add_to">新增至 %1$s</string>
-    <string name="dlg_advanced">進階</string>
     <string name="dlg_advanced_action_data_json">進階動作資料（JSON）</string>
-    <string name="dlg_advanced_shorthand_blocks_kept_unchanged">%1$s 個進階簡寫區塊（維持不變）</string>
     <string name="dlg_alarm_arm_away">設防離家</string>
     <string name="dlg_alarm_arm_custom">設防自訂</string>
     <string name="dlg_alarm_arm_home">設防在家</string>
@@ -2507,7 +2169,6 @@
     <string name="dlg_climate_summary">空調摘要</string>
     <string name="dlg_close">關閉</string>
     <string name="dlg_confirm">確認</string>
-    <string name="dlg_controls_light_in_this_profile">此設定檔控制 %1$s 個燈具%2$s。</string>
     <string name="dlg_could_not_load_home_assistant_actions">無法載入 Home Assistant 動作</string>
     <string name="dlg_countdown_timer">倒數計時器</string>
     <string name="dlg_create_a_flow">建立流程</string>
@@ -2521,7 +2182,6 @@
     <string name="dlg_custom_value">自訂 %1$s</string>
     <string name="dlg_daily">每日</string>
     <string name="dlg_date">日期</string>
-    <string name="dlg_day_to">%1$s 天%2$s 至 %3$s</string>
     <string name="dlg_default">預設</string>
     <string name="dlg_delete">刪除</string>
     <string name="dlg_delete_automation">要刪除自動化嗎？</string>
@@ -2570,7 +2230,6 @@
     <string name="dlg_full_day_name">完整星期名稱</string>
     <string name="dlg_gas">瓦斯</string>
     <string name="dlg_general">一般</string>
-    <string name="dlg_group_light_paused_for_manual_control">%1$s 個群組燈具%2$s已暫停，改為手動控制。</string>
     <string name="dlg_half">半寬</string>
     <string name="dlg_header">標頭</string>
     <string name="dlg_header_appearance">標頭外觀</string>
@@ -2592,8 +2251,6 @@
     <string name="dlg_import_or_rebuild_rooms">匯入新房間或重建所有房間</string>
     <string name="dlg_import_unedited">匯入未編輯項目</string>
     <string name="dlg_interactions">互動</string>
-    <string name="dlg_is"> 為</string>
-    <string name="dlg_items">%1$s 個項目</string>
     <string name="dlg_labeled_value">%1$s：%2$s</string>
     <string name="dlg_labeled_value_unit">%1$s：%2$s%3$s</string>
     <string name="dlg_last_run">上次執行 %1$s</string>
@@ -2706,11 +2363,9 @@
     <string name="dlg_rooms">房間</string>
     <string name="dlg_run_mode">執行模式</string>
     <string name="dlg_running_state_entity">執行狀態實體</string>
-    <string name="dlg_s_are"></string>
     <string name="dlg_save">儲存</string>
     <string name="dlg_save_in_home_assistant">儲存於 Home Assistant</string>
     <string name="dlg_saved_directly_in_the_native_automation">直接儲存於原生自動化中</string>
-    <string name="dlg_scheduled">已排程</string>
     <string name="dlg_search_actions">搜尋動作</string>
     <string name="dlg_search_automations">搜尋自動化</string>
     <string name="dlg_season">季節</string>
@@ -2818,7 +2473,6 @@
     <string name="dlg_weather_state_windy">刮風</string>
     <string name="dlg_weather_state_windy_variant">刮風多雲</string>
     <string name="dlg_weekly">每週</string>
-    <string name="dlg_when">當</string>
     <string name="dlg_when_and_if_then">當 · 若 · 則</string>
     <string name="dlg_widget_width">小工具寬度</string>
     <string name="dlg_wind">風</string>
@@ -2980,7 +2634,6 @@
     <string name="settings_extra_dashboard_backup_saved">已儲存儀表板備份。</string>
     <string name="settings_extra_dashboard_copy_name">%1$s 複本</string>
     <string name="settings_extra_dashboard_default_name">儀表板 %1$d</string>
-    <string name="settings_extra_dashboard_generating">正在自動產生您的新儀表板。</string>
     <string name="settings_extra_dashboard_mode_auto">自動</string>
     <string name="settings_extra_dashboard_mode_manual">手動</string>
     <string name="settings_extra_dashboard_restored">已還原儀表板設定。</string>
@@ -3006,7 +2659,6 @@
     <string name="settings_extra_effect_none">無</string>
     <string name="settings_extra_effect_pulse">脈動</string>
     <string name="settings_extra_effect_spin">旋轉</string>
-    <string name="settings_extra_empty_dashboard_created">已建立空白儀表板。</string>
     <string name="settings_extra_font_atkinson">Atkinson Hyperlegible</string>
     <string name="settings_extra_font_bree_serif">Bree Serif</string>
     <string name="settings_extra_font_comfortaa">Comfortaa</string>
@@ -3193,7 +2845,6 @@
     <string name="uif_flow_group_open">開啟群組</string>
     <string name="uif_flow_group_back">返回</string>
     <plurals name="uif_flow_group_count">
-        <item quantity="one">包含 %1$d 個條件</item>
         <item quantity="other">包含 %1$d 個條件</item>
     </plurals>
     <string name="uif_flow_within_time_window">於時間範圍內</string>
@@ -3491,12 +3142,9 @@
     <string name="widgets_energy_phase_number">相位 %1$d</string>
     <string name="widgets_energy_forecast_number">預測 %1$d</string>
     <string name="widgets_energy_ha_forecast">Home Assistant 預測</string>
-    <string name="dlg_condition">條件</string>
     <string name="dlg_condition_is">是</string>
     <string name="dlg_condition_is_not">不是</string>
     <string name="dlg_condition_state">狀態</string>
-    <string name="ui_hidden_items_advanced_title">隱藏物品（高級）</string>
-    <string name="ui_hidden_items_advanced_hint">以逗號分隔的按鈕實體 ID 或徽章/小部件 ID 列表，專門向此人隱藏。按鈕的 id 是其實體 id；徽章或小部件的 ID 顯示在其自己的外觀設定中。</string>
     <string name="dlg_vis_conditional">按條件</string>
     <string name="dlg_vis_entity_state">實體狀態</string>
     <string name="dlg_vis_person">人員</string>
@@ -3506,9 +3154,6 @@
     <string name="dlg_person_requires_hki7_cloud">依人員設定可見性需要 HKI 7 Cloud 元件。安裝後即可在此選擇 Home Assistant 使用者。</string>
     <string name="dlg_vis_time_schedule">時間表</string>
     <string name="dlg_vis_and">和</string>
-    <string name="dlg_vis_match">匹配</string>
-    <string name="dlg_vis_match_all">所有規則</string>
-    <string name="dlg_vis_match_any">任何規則</string>
     <string name="dlg_vis_or">或者</string>
     <string name="family_permission_switch_dashboards">允許切換儀表板</string>
     <string name="family_permission_switch_dashboards_subtitle">允許此使用者載入其他現有儀表板</string>
@@ -3525,7 +3170,6 @@
     <string name="family_aesthetics_only_explanation">僅外觀權限允許修改本機名稱、圖示、顏色、背景、卡片樣式、形狀、尺寸與版面配置。實體、動作、可見性規則、內容、控制項及其他行為仍由儀表板擁有者管理。</string>
     <string name="energy_extra_city_heating">城市熱</string>
     <string name="energy_extra_category_city_heating_subtitle">熱能、電流輸出和成本</string>
-    <string name="energy_extra_card_city_heating_usage">城市供熱利用</string>
     <string name="energy_extra_sensor_city_heating_total">熱能總量（J/MJ/GJ/kWh）</string>
     <string name="energy_extra_sensor_city_heating_current">當前熱量輸出（可選）</string>
     <string name="energy_extra_sensor_city_heating_cost">城市暖氣費用</string>
@@ -3597,9 +3241,8 @@
     <string name="widgets_todo_subtitle">您的家人可以新增和核對的共享清單</string>
     <string name="widgets_todo_empty">還沒有商品</string>
     <string name="widgets_todo_all_done">全部完成</string>
-    <string name="widgets_todo_remaining">剩餘 %2$d 中的 %1$d</string>
     <string name="widgets_todo_remaining_short">%1$d/%2$d</string>
-    <string name="widgets_todo_add_placeholder">新增一個項目...</string>
+    <string name="widgets_todo_add_placeholder">新增一個項目…</string>
     <string name="widgets_todo_read_only">您無權編輯此清單。</string>
     <string name="widgets_todo_filter_active">要做的事</string>
     <string name="widgets_todo_filter_all">全部</string>
@@ -3621,9 +3264,6 @@
     <string name="widgets_todo_added_by">由 %1$s 添加</string>
     <string name="widgets_todo_tab_general">一般的</string>
     <string name="widgets_todo_tab_permissions">權限</string>
-    <string name="widgets_todo_list_type">清單類型</string>
-    <string name="widgets_todo_type_todo">待辦事項</string>
-    <string name="widgets_todo_type_shopping">購物</string>
     <string name="widgets_todo_sort_mode">排序順序</string>
     <string name="widgets_todo_sort_manual">手動的</string>
     <string name="widgets_todo_sort_alphabetical">A-Z</string>
@@ -3646,15 +3286,12 @@
     <string name="widgets_find_select_devices">選擇設備</string>
     <string name="widgets_find_sources_subtitle">地圖上顯示的追蹤器</string>
     <string name="widgets_find_gps_help">可以新增任何 device_tracker 或 person 實體。報告的 GPS 座標出現在地圖上；其餘的仍以其狀態列出。</string>
-    <string name="widgets_find_my_devices">我的設備</string>
     <string name="widgets_find_filter_all">全部</string>
     <string name="widgets_find_filter_devices">裝置</string>
     <string name="widgets_find_filter_persons">人們</string>
-    <string name="widgets_find_showing_selected">顯示已選擇 %1$d</string>
     <string name="widgets_find_show_all">顯示全部</string>
     <string name="widgets_find_none_in_filter">此小部件中沒有此類內容</string>
     <string name="widgets_find_refresh">重新整理</string>
-    <string name="widgets_find_summary">%2$d 家的 %1$d</string>
     <string name="widgets_find_no_devices_selected">未選擇設備</string>
     <string name="widgets_find_no_location">這些設備尚未報告位置</string>
     <string name="widgets_find_no_gps">沒有位置</string>
@@ -3664,7 +3301,6 @@
     <string name="cr_widget_find_devices">尋找我的設備</string>
     <string name="cr_widget_find_devices_description">您的手機、標籤和追蹤器的地圖</string>
     <string name="widgets_waste_calendar_range">日曆範圍</string>
-    <string name="widgets_waste_calendar_days">%1$d 天</string>
     <string name="widgets_waste_calendar_range_help">對話框的日曆看起來有多遠。它顯示為週網格，四捨五入為整週。</string>
     <string name="widgets_waste_no_collection_on">%1$s 上沒有收藏</string>
     <string name="settings_extra_room_follow_continue_after_launch">在應用程式開啟時繼續關注</string>
@@ -3697,7 +3333,7 @@
     <string name="settings_extra_shared_dashboard_access_failed">無法更改誰可以看到“%1$s”。</string>
     <string name="settings_extra_shared_dashboard_access_updated">更新了誰可以看到“%1$s”。</string>
     <string name="settings_extra_tab_devices">裝置</string>
-    <string name="family_versions_loading">正在載入家庭設備...</string>
+    <string name="family_versions_loading">正在載入家庭設備…</string>
     <string name="family_versions_unavailable">Home Assistant 無法返回家庭設備清單。檢查 HKI 7 Cloud 是否是最新的。</string>
     <string name="family_versions_forget">忘記這個設備</string>
     <string name="family_versions_forget_hint">忘記設備只會將其從此清單中清除。仍在使用的應用程式會在下次開啟其應用程式時重新出現。</string>
@@ -3717,7 +3353,7 @@
     <string name="app_update_required_title">是時候更新HKI了</string>
     <string name="app_update_required_title_device">此裝置需要 HKI 更新</string>
     <string name="app_update_required_message">您的家人在 HKI %1$s 上。該設備位於 %2$s 上。</string>
-    <string name="app_update_required_checking">正在檢查 Google Play...</string>
+    <string name="app_update_required_checking">正在檢查 Google Play…</string>
     <string name="app_update_required_update">立即更新</string>
     <string name="app_update_required_open_store">在 Play 商店中開啟 HKI</string>
     <string name="app_update_required_opened_store">Google Play 無法接管此處，因此改為開啟其商店頁面。</string>
@@ -3765,22 +3401,20 @@
     <string name="events_by">透過 %1$s</string>
     <string name="events_empty">還沒有活動</string>
     <string name="events_empty_hint">此處顯示您的家庭管理員新增至時間軸的實體的近期活動。</string>
-    <string name="events_loading">正在加載事件...</string>
+    <string name="events_loading">正在加載事件…</string>
     <string name="events_no_matches">沒有符合的事件</string>
     <string name="events_not_configured">沒有跟踪任何事件</string>
     <string name="events_not_configured_admin">選擇在「設定」&gt;「家庭共享」&gt;「事件」中顯示的實體。</string>
     <string name="events_not_configured_member">您的家庭管理員決定此處顯示哪些實體。</string>
     <string name="events_tab">活動</string>
     <string name="events_today">今天</string>
-    <string name="events_unavailable">事件時間軸需要 HKI 7 Cloud %1$s。</string>
     <string name="events_yesterday">昨天</string>
     <string name="settings_extra_events_choose">選擇實體</string>
     <string name="settings_extra_events_description">在通知抽屜的「事件」標籤中選擇家庭查看哪些實體的最近活動。在這裡設定一次，而不是在每支手機上設定一次。這隱藏了時間線，而不是實體——任何登入 Home Assistant 的人仍然可以在那裡閱讀它們。</string>
     <string name="settings_extra_events_edit">編輯實體</string>
     <string name="settings_extra_events_empty">尚未追蹤任何實體。</string>
-    <string name="settings_extra_events_hidden_count">%1$d 隱藏</string>
     <string name="settings_extra_events_hidden_title">躲開這個人</string>
-    <string name="settings_extra_events_loading">正在加載名單...</string>
+    <string name="settings_extra_events_loading">正在加載名單…</string>
     <string name="settings_extra_events_manage">管理</string>
     <string name="settings_extra_events_notifications_hint">通知抽屜中的「事件」標籤顯示家庭管理員選擇的實體的最近活動。它是在“家庭共享”中為整個家庭設置的，而不是為每個設備設置的。</string>
     <string name="settings_extra_events_open_family_sharing">開放家庭共享</string>
@@ -3814,8 +3448,6 @@
     <string name="event_category_vacuum">真空</string>
     <string name="event_category_window">視窗</string>
     <string name="events_filter_all">全部</string>
-    <string name="settings_extra_events_resolved_capped">此名冊涵蓋 %2$d 個實體，但時間軸最多訂閱 %1$d 個。刪除網域，或按名稱新增實體。</string>
-    <string name="settings_extra_events_whole_domain">所有 %1$s（%2$d 實體）</string>
     <string name="weather_animate_applies_everywhere">這些適用於顯示天氣的任何地方的該設備，而不僅僅是該藥丸。相同的開關位於“設定”&gt;“外觀”&gt;“圖示”中。</string>
     <string name="weather_animate_description">全彩天氣藝術作品播放的地方。關閉表面以顯示其靜止的藝術作品 - 預測條是成本最高的，因為它們並排動畫了十幾個圖示。</string>
     <string name="weather_animate_dialog">天氣對話框</string>
@@ -3841,7 +3473,6 @@
     <string name="stack_show_icon_description">標題旁邊的圖示。</string>
     <string name="stack_show_title">顯示名稱</string>
     <string name="stack_show_title_description">關閉根本沒有標題的堆疊。</string>
-    <string name="settings_extra_events_capped">已保存 %1$d 實體和 %2$d 域。時間軸名單已上限。</string>
     <string name="settings_subtitle_dashboard">儀表板、選項卡、媒體播放器和彈出窗口</string>
     <string name="stack_center_title">標題居中</string>
     <string name="button_element_icon">圖示</string>
@@ -3931,7 +3562,7 @@
     <string name="update_check_now">檢查更新</string>
     <string name="update_now">立即更新</string>
     <string name="update_subtitle_available">版本 %1$s 可用</string>
-    <string name="update_subtitle_checking">正在檢查更新版本...</string>
+    <string name="update_subtitle_checking">正在檢查更新版本…</string>
     <string name="update_subtitle_current">您使用的是最新版本</string>
     <string name="update_title">應用程式更新</string>
     <string name="update_watch_releases">告訴我有關新版本的信息</string>
@@ -3956,7 +3587,6 @@
     </string-array>
     <string name="uif_local_network_access">本地網路存取</string>
     <string name="uif_local_network_access_description">允許 HKI 7 尋找並直接連接到 Wi-Fi 網路上的 Home Assistant。</string>
-    <string name="uif_of_enabled">已啟用 %2$d 的 %1$d</string>
     <string name="uif_permissions_can_be_changed_later">您可以稍後在 Android 設定中變更這些權限。</string>
     <string name="settings_local_network_allowed">允許</string>
     <string name="settings_local_network_not_allowed">不允許 — 無法透過您的 Wi-Fi 直接存取 Home Assistant</string>
@@ -3991,6 +3621,12 @@
         <item>HKI 7 現在出現在 Android Auto 上。汽車螢幕會顯示您的快速操作及其當前狀態的網格，只需點擊即可運行它們。 Android Auto 會繪製 Google 自己的模板，並隱藏汽車行駛時超出其設定限制的所有內容，因此它會顯示您整理的簡短列表，而不是儀表板。</item>
         <item>現在有一個 Wear OS 應用程式。它會顯示您的即時狀態和下面的房間的快速操作，並直接與 Home Assistant 對話，因此當您的手機位於另一個房間時它仍然可以工作。</item>
         <item>設定手錶無需任何操作。您的手機會將伺服器位址、令牌、您的快速操作和您的房間傳遞給它，因此手錶上根本不需要登入。</item>
+        <item>當 HKI 7 不在手機上時，手錶還可以自行登入。僅在手錶上輸入 Home Assistant 地址 - 登入頁面會在手機瀏覽器上打開，因此您的密碼會保留在那裡。</item>
+        <item>您的快速操作也是一個手錶圖塊，從錶盤上滑動一次而無需打開應用程序，以及一目了然地顯示第一個錶盤狀態的錶盤複雜功能。</item>
+        <item>當螢幕打開時，手錶應用程式會即時追蹤Home Assistant，因此當您查看時，牆上切換的某些東西會在您的手腕上移動。</item>
+        <item>第二個手錶塊可以調整手腕上的一個恆溫器。在「設定」、「Android Auto」和「Wear OS」下選擇哪一項。</item>
+        <item>您的手錶可以向 Home Assistant 報告自己的電池，因此它成為那裡的一個設備，並且其電池可以驅動自動化。關閉直到您打開它，發送的只是電池。</item>
+        <item>現在，在手機上切換 Home Assistant 伺服器即可移動手錶。</item>
         <item>新功能：設定 › Android Auto 和 Wear 作業系統。從汽車和手腕上挑選一些您想要的東西，每個東西都有自己的名稱、圖標和點擊操作，在每個表面上顯示或隱藏。該清單是您的而不是儀表板的，因此切換儀表板不會影響它。</item>
         <item>家庭權限適用於汽車和手錶。受限制的實體永遠不會出現在選擇器中，永遠不會到達手錶，一旦存取權限被撤銷，就會停止在汽車中工作。</item>
         <item>當快速操作無法在儀表板之外執行任何操作時，設定會向您發出警告。沒有明確的一鍵式意義的裝置（例如鎖或警報面板）會要求您選擇「切換」或 Home Assistant 操作，而不是在駕駛時猜測方向。</item>
@@ -4027,11 +3663,8 @@
     <string name="car_action_failed">無法聯繫 Home Assistant</string>
     <string name="car_action_sent">傳送</string>
     <string name="car_action_unavailable">無法使用</string>
-    <string name="car_loading">載入中</string>
     <string name="car_quick_actions_title">快速行動</string>
-    <string name="car_refresh">重新整理</string>
     <string name="quick_actions_add">新增快速操作</string>
-    <string name="quick_actions_already_added">已經是快速行動</string>
     <string name="quick_actions_edit_title">快速行動</string>
     <string name="quick_actions_icon">圖示</string>
     <string name="quick_actions_limit_note">駕駛時，Android Auto 僅顯示前幾個內容並隱藏其餘內容 - 將重要的內容保留在頂部。</string>
@@ -4049,7 +3682,6 @@
     <string name="quick_actions_intro">Android Auto 和手錶都無法顯示您的儀表板。從汽車和手腕上挑選一些您想要的東西。</string>
     <string name="quick_actions_menu_subtitle">選擇汽車和手錶上顯示的內容</string>
     <string name="quick_actions_show_on_watch">在 Wear OS 上顯示</string>
-    <string name="quick_actions_surfaces">顯示於</string>
     <string name="quick_actions_unsupported">不會在車上或手錶上跑步。選擇切換或 Home Assistant 操作。</string>
     <string name="quick_actions_watch_note">您的手錶直接與 Home Assistant 通訊。它是透過這部手機設定的 - 手錶上沒有任何可登入的內容。</string>
     <string name="settings_subtitle_quick_actions">對汽車和手錶進行快速操作</string>
@@ -4058,7 +3690,6 @@
     <string name="quick_actions_watch_thermostat_cycle">點擊手錶圖塊上的名稱即可在它們之間移動</string>
     <string name="quick_actions_watch_thermostat_none">未選擇恆溫器</string>
     <string name="quick_actions_watch_thermostat_subtitle">您的手錶調整的恆溫器</string>
-    <string name="quick_actions_watch_thermostat_count">%1$d 恆溫器</string>
     <string name="connected_apps_summary_connected">%1$s 已連接</string>
     <string name="connected_apps_tidyshop">整潔店</string>
     <string name="connected_apps_tidyshop_connected">連接到 %1$s</string>
@@ -4077,7 +3708,6 @@
     <string name="tidyshop_disconnect_confirm_title">離開這個家庭？</string>
     <string name="tidyshop_display_name_label">你的名字</string>
     <string name="tidyshop_household_unknown">你的家人</string>
-    <string name="tidyshop_lists_found">%1$d 列表</string>
     <string name="tidyshop_lists_subtitle">該設備可以達到什麼目的，以及它可以對每個設備執行什麼操作</string>
     <string name="tidyshop_lists_title">清單</string>
     <string name="tidyshop_member_unknown">這個設備</string>
@@ -4137,7 +3767,7 @@
     <string name="nfc_write_mode_generate">產生新ID</string>
     <string name="nfc_write_start">點擊標籤即可寫入</string>
     <string name="nfc_write_success">標籤已寫</string>
-    <string name="nfc_write_waiting">將標籤放在手機附近...</string>
+    <string name="nfc_write_waiting">將標籤放在手機附近…</string>
     <string name="settings_subtitle_nfc_tags">讀寫觸發 Home Assistant 的標籤</string>
     <string name="settings_title_nfc_tags">NFC標籤</string>
     <string name="nfc_write_opens_app_off">標籤可與官方 Home Assistant 應用程式搭配使用。 HKI 7 僅在開啟時報告它們。</string>
@@ -4200,7 +3830,6 @@
     <string name="settings_camera_popup_time_example_after">06:00</string>
     <string name="settings_camera_popup_time_example_before">00:00</string>
     <string name="settings_camera_popup_time_hint">選填。使用 24 小時制時間。從 06:00 至 00:00 表示從早上到午夜，與 Home Assistant 相同。</string>
-    <string name="settings_camera_popup_timeout">%1$d 秒後關閉</string>
     <string name="settings_camera_popup_title">攝影機彈出視窗</string>
     <string name="settings_camera_popup_trigger">觸發條件</string>
     <string name="settings_device_camera">即時攝影機串流</string>
@@ -4231,7 +3860,6 @@
     <string name="settings_screensaver_background_dark">深色</string>
     <string name="settings_screensaver_background_photo">相片</string>
     <string name="settings_screensaver_calendar">行事曆</string>
-    <string name="settings_screensaver_calendars_count">已選取 %1$d 個行事曆</string>
     <string name="settings_screensaver_choose">選擇…</string>
     <string name="settings_screensaver_clear">清除</string>
     <string name="settings_screensaver_delete_action">刪除捷徑</string>
@@ -4260,7 +3888,6 @@
     <string name="settings_screensaver_show_weather_subtitle">目前天氣和未來幾天</string>
     <string name="settings_screensaver_subtitle">適用於壁掛平板的待機時鐘、天氣和行事曆</string>
     <string name="settings_screensaver_temperature">溫度</string>
-    <string name="settings_screensaver_timeout">閒置逾時：%1$d 秒</string>
     <string name="settings_screensaver_title">螢幕保護</string>
     <string name="settings_screensaver_use_header_weather">使用儀表板天氣</string>
     <string name="settings_screensaver_weather">天氣</string>
@@ -4288,9 +3915,7 @@
     <string name="events_sort_latest">最新優先</string>
     <string name="events_sort_type">按類型</string>
     <string name="settings_notification_retention">保留通知</string>
-    <string name="settings_notification_retention_days">%1$d 天</string>
     <string name="settings_notification_retention_forever">直到我刪除它們</string>
-    <string name="settings_notification_retention_hours">%1$d 小時</string>
     <string name="settings_notification_retention_subtitle">較舊的通知會自動從通知面板中刪除，最多保留 200 個。存檔的通知不會按時間刪除。</string>
     <string name="events_filters">事件過濾器</string>
     <string name="events_filters_description">選擇時間軸中顯示的每種類型的更改，例如僅在檢測到運動時而不是在運動停止時顯示。適用於本設備。</string>
@@ -4407,14 +4032,9 @@
     <string name="homelab_media_downloaded">已下載</string>
     <string name="homelab_media_none">在 Home Assistant 中找不到 Sonarr、Radarr 或 Plex</string>
     <string name="homelab_media_nothing">未來兩週沒有即將推出的內容</string>
-    <string name="homelab_media_recent">最近新增</string>
     <string name="homelab_media_recent_none">最近沒有新增任何內容</string>
-    <string name="homelab_media_tab_playing">正在播放</string>
-    <string name="homelab_media_tab_recent">最近</string>
-    <string name="homelab_media_tab_upcoming">即將推出</string>
     <string name="homelab_media_this_week">本週：%1$d</string>
     <string name="homelab_media_title">即將推出的媒體</string>
-    <string name="homelab_media_watching">正在觀看：%1$d</string>
     <string name="homelab_not_found">找不到</string>
     <string name="homelab_ombi_all_handled">所有請求皆已處理</string>
     <string name="homelab_ombi_approved">已核准</string>
@@ -4458,7 +4078,6 @@
     <string name="homelab_sending">傳送中…</string>
     <string name="homelab_settings_subtitle">整合、外觀和可見性</string>
     <string name="homelab_software">軟體</string>
-    <string name="homelab_source_found">找到 %1$d 個</string>
     <string name="homelab_source_missing">未安裝</string>
     <string name="homelab_sources_help">找到的內容都會顯示。關閉某個整合即可將其從此卡片中排除。</string>
     <string name="homelab_sources_subtitle">此卡片讀取的整合</string>
@@ -4515,14 +4134,12 @@
     <string name="nzbhydra_grabs">取得次數</string>
     <string name="nzbhydra_hide_passworded">隱藏有密碼的</string>
     <string name="nzbhydra_indexer_value">來自 %1$s</string>
-    <string name="nzbhydra_load_more">載入更多（剩餘 %1$d）</string>
     <string name="nzbhydra_no_downloader">在設定中設定 SABnzbd 或 NZBGet 以傳送結果。</string>
     <string name="nzbhydra_no_results">沒有結果。請嘗試減少關鍵字或換一個類別。</string>
     <string name="nzbhydra_open_settings">開啟設定</string>
     <string name="nzbhydra_page_settings">NZBHydra 設定</string>
     <string name="nzbhydra_passworded">有密碼</string>
     <string name="nzbhydra_recent">最近搜尋</string>
-    <string name="nzbhydra_results_for">「%2$s」的 %1$d 個結果</string>
     <string name="nzbhydra_search_hint">搜尋電影、影集、音樂…</string>
     <string name="nzbhydra_search_open">搜尋 NZBHydra</string>
     <string name="nzbhydra_searching">正在搜尋你的索引器…</string>
@@ -4567,7 +4184,6 @@
     <string name="settings_title_nzbhydra">NZBHydra</string>
     <string name="unifi_client_search">搜尋名稱、IP 或 MAC</string>
     <string name="unifi_clients_none">沒有相符的用戶端</string>
-    <string name="unifi_clients_online">%1$d/%2$d 連線中</string>
     <string name="unifi_confirm_body">%1$s 將短暫離線。</string>
     <string name="unifi_confirm_ok">繼續</string>
     <string name="unifi_confirm_title">確定嗎？</string>
@@ -4599,7 +4215,6 @@
     <string name="unifi_section_overview">總覽</string>
     <string name="unifi_section_rules">規則</string>
     <string name="unifi_section_wifi">Wi-Fi</string>
-    <string name="unifi_show_clients">顯示全部 %1$d 個用戶端</string>
     <string name="unifi_stat_clients">用戶端</string>
     <string name="unifi_stat_devices">裝置</string>
     <string name="unifi_stat_networks">網路</string>
@@ -4665,7 +4280,6 @@
     <string name="unraid_role_other">其他磁碟</string>
     <string name="unraid_role_parity">同位檢查</string>
     <string name="unraid_role_pool">儲存池</string>
-    <string name="unraid_running">%1$d/%2$d 執行中</string>
     <string name="unraid_section_disks">磁碟</string>
     <string name="unraid_section_docker">Docker</string>
     <string name="unraid_section_overview">總覽</string>
@@ -4702,21 +4316,17 @@
     <string name="homelab_plex_other">其他</string>
     <string name="homelab_plex_recent_description">Plex 伺服器上的最新電影和劇集及其海報</string>
     <string name="homelab_plex_recent_title">最近新增的 Plex</string>
-    <string name="homelab_plex_recent_today">%1$d 今天加入</string>
     <string name="homelab_requires_nzbhydra">首先在「設定」&gt;「連接的應用程式」中設定 NZBHydra。</string>
     <string name="homelab_requires_plex">需要 Home Assistant 中的 Plex 或最近新增的 Plex 整合。</string>
     <string name="homelab_requires_unifi">需要在 Home Assistant 中整合 UniFi 網路。</string>
     <string name="homelab_requires_unraid">需要在 Home Assistant 中進行 Unraid 整合。</string>
     <string name="homelab_unifi_description">您的 UniFi 裝置、用戶端和網路流量一目了然</string>
-    <string name="homelab_unifi_status">%1$d/%2$d 線上 · %3$d 客戶</string>
     <string name="homelab_unifi_title">UniFi Network</string>
     <string name="homelab_unraid_array">陣列</string>
     <string name="homelab_unraid_containers">貨櫃</string>
     <string name="homelab_unraid_description">Unraid 伺服器的陣列使用情況、CPU、記憶體、磁碟和容器</string>
-    <string name="homelab_unraid_disk_problems">%1$d 磁碟需要注意</string>
     <string name="homelab_unraid_disks">磁碟</string>
     <string name="homelab_unraid_hottest">最熱盤</string>
-    <string name="homelab_unraid_status">陣列 %1$s · %2$d 容器</string>
     <string name="homelab_unraid_title">Unraid</string>
     <string name="nzbhydra_downloader_hydra">NZBHydra 的下載器</string>
     <string name="nzbhydra_downloader_hydra_hint">結果將發送至 NZBHydra 本身設定的下載器（其主要下載器），並且 Hydra 應用其自己的類別映射。僅當 Hydra 啟用身份驗證時才填寫 Hydra 的登入名稱。</string>
@@ -4727,7 +4337,6 @@
     <string name="unifi_enable_in_ha">在 Home Assistant 中啟用</string>
     <string name="unifi_poe_summary">PoE %1$d/%2$d</string>
     <string name="unifi_trackers_disabled_body">UniFi 整合會停用客戶端追蹤器。使他們能夠看到誰在您的網路上。</string>
-    <string name="unifi_trackers_disabled_title">%1$d 用戶端追蹤器已停用</string>
     <string name="unifi_uplink_via">來自 %1$s</string>
     <string name="unifi_wlan_copy_name">複製姓名</string>
     <string name="unifi_wlan_enabling">已啟用。 Home Assistant 在大約 30 秒內重新載入 UniFi。</string>
@@ -4736,7 +4345,6 @@
     <string name="unifi_wlan_qr_enable_body">Home Assistant 已關閉該網路的 QR 碼。</string>
     <string name="unifi_wlan_qr_enable_title">使用 QR 碼加入</string>
     <plurals name="homelab_unifi_updates">
-        <item quantity="one">%1$d 個更新</item>
         <item quantity="other">%1$d 個更新</item>
     </plurals>
     <string name="nzbhydra_sign_in">登入 NZBHydra</string>
@@ -4770,7 +4378,7 @@
     <string name="protect_controls_none">該設備在 Home Assistant 中沒有控制項。</string>
     <string name="protect_detected">檢測到</string>
     <string name="protect_devices">其他設備</string>
-    <string name="protect_events_loading">正在加載事件...</string>
+    <string name="protect_events_loading">正在加載事件…</string>
     <string name="protect_events_none">過去 24 小時內沒有事件。</string>
     <string name="protect_kind_camera">攝影機</string>
     <string name="protect_kind_chime">編鐘</string>
@@ -4835,7 +4443,6 @@
     <string name="immich_source_random">隨機的</string>
     <string name="immich_source_recent">最近</string>
     <string name="immich_source_title">圖片來自</string>
-    <string name="immich_stat_items">%1$,d 項</string>
     <string name="immich_stat_photos">照片</string>
     <string name="immich_stat_storage">使用了 %2$s 的 %1$s (%3$s)</string>
     <string name="immich_stat_videos">影片</string>
@@ -4859,7 +4466,6 @@
     <string name="duplicacy_backups">備份</string>
     <string name="duplicacy_display_storage">儲存空間</string>
     <string name="duplicacy_display_subtitle">在小工具上顯示</string>
-    <string name="duplicacy_failed">%1$d 個失敗</string>
     <string name="duplicacy_never_run">尚未執行</string>
     <string name="duplicacy_no_backups">未設定備份</string>
     <string name="duplicacy_running">執行中</string>
@@ -4890,7 +4496,6 @@
     <string name="metube_display_queue">佇列</string>
     <string name="metube_display_recent">最近下載</string>
     <string name="metube_display_subtitle">在小工具上顯示</string>
-    <string name="metube_downloading">%1$d 個正在下載</string>
     <string name="metube_downloading_caption">正在下載</string>
     <string name="metube_link_hint">影片或播放清單連結</string>
     <string name="metube_nothing_done">沒有已完成的下載</string>
@@ -4930,7 +4535,6 @@
     <string name="spotify_period_today">今天</string>
     <string name="spotify_period_week">本週</string>
     <string name="spotify_period_year">今年</string>
-    <string name="spotify_plays_period">%2$s：%1$d 次播放</string>
     <string name="spotify_settings_intro">HKI 7 使用公開權杖透過 your_spotify API 讀取你的收聽統計。請在 your_spotify 的 Settings、Account、Public token 中建立一個。</string>
     <string name="spotify_settings_token">公開權杖</string>
     <string name="spotify_settings_token_hint">your_spotify 中的 Settings、Account、Generate public token</string>
@@ -4943,24 +4547,20 @@
     <string name="tautulli_direct_stream">直接串流</string>
     <string name="tautulli_display_history">最近觀看</string>
     <string name="tautulli_display_subtitle">在小工具上顯示</string>
-    <string name="tautulli_last_days">最近 %1$d 天</string>
     <string name="tautulli_mbps">Mbps</string>
     <string name="tautulli_no_stats">尚無統計</string>
     <string name="tautulli_nothing_playing">沒有正在播放的內容</string>
     <string name="tautulli_settings_intro">HKI 7 使用 Tautulli 的 API 金鑰直接與其通訊。只要該位址可連線即可使用：在家、透過 VPN 或透過你的反向代理。</string>
     <string name="tautulli_settings_key_hint">Tautulli Settings、Web Interface、API key</string>
-    <string name="tautulli_streams">%1$d 個正在播放</string>
     <string name="tautulli_tab_history">紀錄</string>
     <string name="tautulli_tab_now">目前</string>
     <string name="tautulli_tab_popular">熱門</string>
     <string name="tautulli_tab_users">使用者</string>
     <string name="tautulli_transcode">轉碼</string>
     <plurals name="tautulli_plays">
-        <item quantity="one">%1$d 次播放</item>
         <item quantity="other">%1$d 次播放</item>
     </plurals>
     <plurals name="spotify_plays">
-        <item quantity="one">%1$d 次播放</item>
         <item quantity="other">%1$d 次播放</item>
     </plurals>
     <string name="app_lock_backspace">刪除數字</string>
@@ -4974,7 +4574,6 @@
     <string name="app_lock_delay_body">HKI 7 在背景多久後需要再次驗證</string>
     <string name="app_lock_delay_immediately">立即</string>
     <string name="app_lock_delay_minutes">%1$d 分鐘</string>
-    <string name="app_lock_delay_seconds">%1$d 秒</string>
     <string name="app_lock_enter_pin">輸入你的 PIN 碼</string>
     <string name="app_lock_forgot_pin">忘記 PIN 碼</string>
     <string name="app_lock_intro">你的 PIN 碼和鎖定設定只儲存在這部裝置上，僅屬於你自己的帳戶。它們不會被備份、不會與家人分享，也不會傳送到 Home Assistant。</string>
@@ -4990,7 +4589,6 @@
     <string name="app_lock_reset_prompt">移除 HKI 7 的 PIN 碼</string>
     <string name="app_lock_save">節省</string>
     <string name="app_lock_set_pin">設定 PIN 碼</string>
-    <string name="app_lock_set_pin_body">選擇 %1$d 到 %2$d 位數的 PIN 碼。</string>
     <string name="app_lock_settings_subtitle">PIN 碼、生物辨識和已鎖定的頁面</string>
     <string name="app_lock_settings_title">應用程式鎖定</string>
     <string name="app_lock_title">HKI 7 已鎖定</string>
@@ -5049,7 +4647,6 @@
     <string name="stash_play">播放</string>
     <string name="stash_played_times">已播放 %1$d 次</string>
     <string name="stash_plays">播放次數</string>
-    <string name="stash_scene_count">%1$d 個場景</string>
     <string name="stash_scenes">場景</string>
     <string name="stash_search_hint">搜尋場景</string>
     <string name="stash_settings_intro">HKI 7 透過 Stash 的 API 直接與其通訊。如果你在 Stash 中設定了使用者名稱和密碼，也請貼上其 API 金鑰。</string>
@@ -5077,4 +4674,31 @@
     <string name="page_lock_toggle_summary">顯示此頁面前要求輸入 PIN 碼或使用生物辨識</string>
     <string name="page_lock_use_app_pin">應用程式 PIN 碼</string>
     <string name="stash_fullscreen">全螢幕</string>
+    <string name="calibre_web_card_books">圖書</string>
+    <string name="calibre_web_demo_download">示範模式：書籍不下載</string>
+    <string name="calibre_web_download">下載</string>
+    <string name="calibre_web_download_started">正在下載 %1$s</string>
+    <string name="calibre_web_empty">這裡還沒有書</string>
+    <string name="calibre_web_openbooks_connecting">正在連線到 OpenBooks...</string>
+    <string name="calibre_web_openbooks_hint">在 OpenBooks 中搜尋圖書館中沒有的書名</string>
+    <string name="calibre_web_openbooks_saved">已儲存 %1$s</string>
+    <string name="calibre_web_openbooks_search">搜尋 OpenBooks</string>
+    <string name="calibre_web_openbooks_title">也在 OpenBooks 上</string>
+    <string name="calibre_web_page_settings">Calibre-網頁設置</string>
+    <string name="calibre_web_search_hint">搜尋您的圖書館</string>
+    <string name="calibre_web_settings_intro">您的 Calibre-Web 位址以及可以瀏覽和下載書籍的帳戶的登入名稱。</string>
+    <string name="calibre_web_settings_key">使用者名稱：密碼</string>
+    <string name="calibre_web_settings_key_hint">帳戶的使用者名稱和密碼，以冒號分隔。僅儲存在本手機上。</string>
+    <string name="calibre_web_tab_new">新的</string>
+    <string name="calibre_web_tab_popular">熱門</string>
+    <string name="calibre_web_tab_random">隨機的</string>
+    <string name="calibre_web_tab_top">評價最高</string>
+    <string name="connected_apps_calibre_web_subtitle">從 Calibre-Web 圖書館搜尋和下載書籍</string>
+    <string name="homelab_calibre_web_description">您的 Calibre-Web 圖書館：新的、隨機的、評分最高的書籍、搜尋和下載</string>
+    <string name="homelab_calibre_web_title">Calibre-Web</string>
+    <string name="homelab_history_empty">一切還沒結束</string>
+    <string name="homelab_history_sab_hint">直接連接 SABnzbd 以在此列出已完成的 NZB</string>
+    <string name="homelab_requires_calibre_web">首先連接 Calibre-Web</string>
+    <string name="homelab_tab_history">紀錄</string>
+    <string name="settings_title_calibre_web">Calibre-Web</string>
 </resources>

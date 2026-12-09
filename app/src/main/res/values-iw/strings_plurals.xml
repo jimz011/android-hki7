@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d שנייה</item>
+        <item quantity="two">%1$d שניות</item>
+        <item quantity="many">%1$d שניות</item>
+        <item quantity="other">%1$d שניות</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">בחר PIN של %1$d עד %2$d ספרות.</item>
+        <item quantity="two">בחר PIN של %1$d עד %2$d ספרות.</item>
+        <item quantity="many">בחר PIN של %1$d עד %2$d ספרות.</item>
+        <item quantity="other">בחר PIN של %1$d עד %2$d ספרות.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">נראה לאחרונה %1$d לפני יום</item>
         <item quantity="two">נראה לאחרונה לפני %1$d ימים</item>
@@ -29,6 +41,18 @@
         <item quantity="two">%1$d נגני מדיה פועלים</item>
         <item quantity="many">%1$d נגני מדיה פועלים</item>
         <item quantity="other">%1$d נגני מדיה פועלים</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d אחוזים</item>
+        <item quantity="two">%1$d אחוזים</item>
+        <item quantity="many">%1$d אחוזים</item>
+        <item quantity="other">%1$d אחוזים</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d מתוך %2$d פעילים</item>
+        <item quantity="two">%1$d מתוך %2$d פעילים</item>
+        <item quantity="many">%1$d מתוך %2$d פעילים</item>
+        <item quantity="other">%1$d מתוך %2$d פעילים</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">אוטומטי + %d ידני</item>
@@ -102,6 +126,12 @@
         <item quantity="many">%1$d נבחר · %2$s</item>
         <item quantity="other">%1$d נבחר · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d נכשל</item>
+        <item quantity="two">%1$d נכשל</item>
+        <item quantity="many">%1$d נכשל</item>
+        <item quantity="other">%1$d נכשל</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">עיין בישות %1$d במכשיר זה</item>
         <item quantity="two">עיין בישויות %1$d במכשיר זה</item>
@@ -114,11 +144,41 @@
         <item quantity="many">%1$d ישויות</item>
         <item quantity="other">%1$d ישויות</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d נוסף היום</item>
+        <item quantity="two">%1$d נוסף היום</item>
+        <item quantity="many">%1$d נוסף היום</item>
+        <item quantity="other">%1$d נוסף היום</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d נמצא</item>
+        <item quantity="two">%1$d נמצא</item>
+        <item quantity="many">%1$d נמצא</item>
+        <item quantity="other">%1$d נמצא</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d באינטרנט · %3$d לקוחות</item>
+        <item quantity="two">%1$d/%2$d באינטרנט · %3$d לקוחות</item>
+        <item quantity="many">%1$d/%2$d באינטרנט · %3$d לקוחות</item>
+        <item quantity="other">%1$d/%2$d באינטרנט · %3$d לקוחות</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">עדכון %1$d</item>
         <item quantity="two">%1$d עדכונים</item>
         <item quantity="many">%1$d עדכונים</item>
         <item quantity="other">%1$d עדכונים</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">דיסק %1$d זקוק לטיפול</item>
+        <item quantity="two">%1$d דיסקים זקוקים לתשומת לב</item>
+        <item quantity="many">%1$d דיסקים זקוקים לתשומת לב</item>
+        <item quantity="other">%1$d דיסקים זקוקים לתשומת לב</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">מערך %1$s · מיכל %2$d</item>
+        <item quantity="two">מערך %1$s · %2$d מכולות</item>
+        <item quantity="many">מערך %1$s · %2$d מכולות</item>
+        <item quantity="other">מערך %1$s · %2$d מכולות</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d פריט</item>
@@ -126,17 +186,59 @@
         <item quantity="many">%1$d פריטים</item>
         <item quantity="other">%1$d פריטים</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d פריט</item>
+        <item quantity="two">%1$,d פריטים</item>
+        <item quantity="many">%1$,d פריטים</item>
+        <item quantity="other">%1$,d פריטים</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">%1$d לפני שנה</item>
         <item quantity="two">לפני %1$d שנים</item>
         <item quantity="many">לפני %1$d שנים</item>
         <item quantity="other">לפני %1$d שנים</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d מוריד</item>
+        <item quantity="two">%1$d מוריד</item>
+        <item quantity="many">%1$d מוריד</item>
+        <item quantity="other">%1$d מוריד</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">טען עוד (%1$d נותרו)</item>
+        <item quantity="two">טען עוד (%1$d נותרו)</item>
+        <item quantity="many">טען עוד (%1$d נותרו)</item>
+        <item quantity="other">טען עוד (%1$d נותרו)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d תוצאות עבור "%2$s"</item>
+        <item quantity="two">%1$d תוצאות עבור "%2$s"</item>
+        <item quantity="many">%1$d תוצאות עבור "%2$s"</item>
+        <item quantity="other">%1$d תוצאות עבור "%2$s"</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d מכתב</item>
         <item quantity="two">%1$d אותיות</item>
         <item quantity="many">%1$d אותיות</item>
         <item quantity="other">%1$d אותיות</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d נכנס · %2$d יוצא</item>
+        <item quantity="two">%1$d נכנס · %2$d יוצא</item>
+        <item quantity="many">%1$d נכנס · %2$d יוצא</item>
+        <item quantity="other">%1$d נכנס · %2$d יוצא</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d נכנס · %2$d יוצא · %3$s</item>
+        <item quantity="two">%1$d נכנס · %2$d יוצא · %3$s</item>
+        <item quantity="many">%1$d נכנס · %2$d יוצא · %3$s</item>
+        <item quantity="other">%1$d נכנס · %2$d יוצא · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d תרמוסטט</item>
+        <item quantity="two">%1$d תרמוסטטים</item>
+        <item quantity="many">%1$d תרמוסטטים</item>
+        <item quantity="other">%1$d תרמוסטטים</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">חדר %1$d</item>
@@ -150,11 +252,41 @@
         <item quantity="many">%1$d ישויות</item>
         <item quantity="other">%1$d ישויות</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">נסגר לאחר %1$d שנייה</item>
+        <item quantity="two">נסגר לאחר %1$d שניות</item>
+        <item quantity="many">נסגר לאחר %1$d שניות</item>
+        <item quantity="other">נסגר לאחר %1$d שניות</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">לפני %1$d יום</item>
         <item quantity="two">לפני %1$d ימים</item>
         <item quantity="many">לפני %1$d ימים</item>
         <item quantity="other">לפני %1$d ימים</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">%1$d ישויות ו-%2$d שמורות. סגל ציר הזמן מוגבל.</item>
+        <item quantity="two">%1$d ישויות ו-%2$d שמורות. סגל ציר הזמן מוגבל.</item>
+        <item quantity="many">%1$d ישויות ו-%2$d שמורות. סגל ציר הזמן מוגבל.</item>
+        <item quantity="other">%1$d ישויות ו-%2$d שמורות. סגל ציר הזמן מוגבל.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d מוסתר</item>
+        <item quantity="two">%1$d מוסתר</item>
+        <item quantity="many">%1$d מוסתר</item>
+        <item quantity="other">%1$d מוסתר</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">הסגל הזה מכסה ישויות של %2$d, אבל ציר זמן מנוי לכל היותר על %1$d. הסר דומיין, או הוסף במקום ישויות לפי שם.</item>
+        <item quantity="two">הסגל הזה מכסה ישויות של %2$d, אבל ציר זמן מנוי לכל היותר על %1$d. הסר דומיין, או הוסף במקום ישויות לפי שם.</item>
+        <item quantity="many">הסגל הזה מכסה ישויות של %2$d, אבל ציר זמן מנוי לכל היותר על %1$d. הסר דומיין, או הוסף במקום ישויות לפי שם.</item>
+        <item quantity="other">הסגל הזה מכסה ישויות של %2$d, אבל ציר זמן מנוי לכל היותר על %1$d. הסר דומיין, או הוסף במקום ישויות לפי שם.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">כל %1$s (ישות %2$d)</item>
+        <item quantity="two">כל הישויות %1$s (%2$d)</item>
+        <item quantity="many">כל הישויות %1$s (%2$d)</item>
+        <item quantity="other">כל הישויות %1$s (%2$d)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">לפני %1$d שעה</item>
@@ -174,17 +306,71 @@
         <item quantity="many">דחפו שינויים במרכזי המחוונים המשותפים %1$d.</item>
         <item quantity="other">דחפו שינויים במרכזי המחוונים המשותפים %1$d.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d יום</item>
+        <item quantity="two">%1$d ימים</item>
+        <item quantity="many">%1$d ימים</item>
+        <item quantity="other">%1$d ימים</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d שעה</item>
+        <item quantity="two">%1$d שעות</item>
+        <item quantity="many">%1$d שעות</item>
+        <item quantity="other">%1$d שעות</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d לוח שנה נבחר</item>
+        <item quantity="two">%1$d לוחות שנה נבחרו</item>
+        <item quantity="many">%1$d לוחות שנה נבחרו</item>
+        <item quantity="other">%1$d לוחות שנה נבחרו</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">פסק זמן סרק: %1$d שנייה</item>
+        <item quantity="two">פסק זמן סרק: %1$d שניות</item>
+        <item quantity="many">פסק זמן סרק: %1$d שניות</item>
+        <item quantity="other">פסק זמן סרק: %1$d שניות</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">השמעה אחת (%1$d)</item>
         <item quantity="two">%1$d השמעות</item>
         <item quantity="many">%1$d השמעות</item>
         <item quantity="other">%1$d השמעות</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d לשחק</item>
+        <item quantity="two">%2$s: %1$d משחק</item>
+        <item quantity="many">%2$s: %1$d משחק</item>
+        <item quantity="other">%2$s: %1$d משחק</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d סצנה</item>
+        <item quantity="two">%1$d סצנות</item>
+        <item quantity="many">%1$d סצנות</item>
+        <item quantity="other">%1$d סצנות</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">%1$d היום האחרון</item>
+        <item quantity="two">%1$d הימים האחרונים</item>
+        <item quantity="many">%1$d הימים האחרונים</item>
+        <item quantity="other">%1$d הימים האחרונים</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">השמעה אחת (%1$d)</item>
         <item quantity="two">%1$d השמעות</item>
         <item quantity="many">%1$d השמעות</item>
         <item quantity="other">%1$d השמעות</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d סטרימינג</item>
+        <item quantity="two">%1$d סטרימינג</item>
+        <item quantity="many">%1$d סטרימינג</item>
+        <item quantity="other">%1$d סטרימינג</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d רשימה</item>
+        <item quantity="two">רשימות %1$d</item>
+        <item quantity="many">רשימות %1$d</item>
+        <item quantity="other">רשימות %1$d</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d מכשיר פעיל</item>
@@ -258,6 +444,12 @@
         <item quantity="many">%1$d חיישני תנועה פעילים</item>
         <item quantity="other">%1$d חיישני תנועה פעילים</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d מתוך %2$d מופעלים</item>
+        <item quantity="two">%1$d מתוך %2$d מופעלים</item>
+        <item quantity="many">%1$d מתוך %2$d מופעלים</item>
+        <item quantity="other">%1$d מתוך %2$d מופעלים</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d דלת פתוחה</item>
         <item quantity="two">%1$d דלתות פתוחות</item>
@@ -282,6 +474,30 @@
         <item quantity="many">%1$d גלאי עשן פעילים</item>
         <item quantity="other">%1$d גלאי עשן פעילים</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d מתוך %2$d באינטרנט</item>
+        <item quantity="two">%1$d מתוך %2$d באינטרנט</item>
+        <item quantity="many">%1$d מתוך %2$d באינטרנט</item>
+        <item quantity="other">%1$d מתוך %2$d באינטרנט</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">הצג את כל %1$d לקוח</item>
+        <item quantity="two">הצג את כל לקוחות %1$d</item>
+        <item quantity="many">הצג את כל לקוחות %1$d</item>
+        <item quantity="other">הצג את כל לקוחות %1$d</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d עוקב לקוח מושבת</item>
+        <item quantity="two">%1$d עוקבי לקוחות מושבתים</item>
+        <item quantity="many">%1$d עוקבי לקוחות מושבתים</item>
+        <item quantity="other">%1$d עוקבי לקוחות מושבתים</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d מתוך %2$d פועל</item>
+        <item quantity="two">%1$d מתוך %2$d פועל</item>
+        <item quantity="many">%1$d מתוך %2$d פועל</item>
+        <item quantity="other">%1$d מתוך %2$d פועל</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">סוללה %1$d זקוקה לטיפול</item>
         <item quantity="two">סוללות %1$d זקוקות לטיפול</item>
@@ -300,10 +516,34 @@
         <item quantity="many">%1$d סוללות חלשות</item>
         <item quantity="other">%1$d סוללות חלשות</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">מציג את %1$d שנבחר</item>
+        <item quantity="two">מציג את %1$d שנבחר</item>
+        <item quantity="many">מציג את %1$d שנבחר</item>
+        <item quantity="other">מציג את %1$d שנבחר</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d מבית %2$d</item>
+        <item quantity="two">%1$d מבית %2$d</item>
+        <item quantity="many">%1$d מבית %2$d</item>
+        <item quantity="other">%1$d מבית %2$d</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">גרף %1$d · חיישן %2$d</item>
         <item quantity="two">גרף %1$d · חיישני %2$d</item>
         <item quantity="many">גרף %1$d · חיישני %2$d</item>
         <item quantity="other">גרף %1$d · חיישני %2$d</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">נותרו %1$d מתוך %2$d</item>
+        <item quantity="two">נותרו %1$d מתוך %2$d</item>
+        <item quantity="many">נותרו %1$d מתוך %2$d</item>
+        <item quantity="other">נותרו %1$d מתוך %2$d</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d יום</item>
+        <item quantity="two">%1$d ימים</item>
+        <item quantity="many">%1$d ימים</item>
+        <item quantity="other">%1$d ימים</item>
     </plurals>
 </resources>

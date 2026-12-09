@@ -61,7 +61,6 @@
     <string name="core_ionizer">İyonlaştırıcı</string>
     <string name="core_media_paused_track">Duraklatıldı: %1$s</string>
     <string name="core_optional_display_name">İsteğe bağlı özel görünen ad</string>
-    <string name="core_percent_value">Yüzde %1$d</string>
     <string name="core_pm25">PM2.5</string>
     <string name="core_pump">Pompa</string>
     <string name="core_solar_noon">Güneş öğlesi</string>
@@ -108,12 +107,10 @@
     <string name="page_settings_header_description">Arka plan resmi ve özel başlık rengi</string>
     <string name="page_settings_persons">Kişiler</string>
     <string name="page_settings_persons_description">Görünürlük ve sıralama</string>
-    <string name="parcel_carrier_summary_with_letters">%1$d gelen · %2$d giden · %3$d mektup</string>
     <string name="parcel_carriers">Taşıyıcılar</string>
     <string name="parcel_choose_carrier">Taşıyıcı seç</string>
     <string name="parcel_choose_carrier_account">Taşıyıcı hesabı seç</string>
     <string name="parcel_delivered">Teslim edildi</string>
-    <string name="parcel_empty_tab">%1$s paket yok.</string>
     <string name="parcel_generic_carrier">Taşıyıcı</string>
     <string name="parcel_incoming">Gelen</string>
     <string name="parcel_letter_preview">Mektup önizlemesi</string>
@@ -134,9 +131,6 @@
     <string name="parcel_status_in_transit">Yolda</string>
     <string name="parcel_status_out_for_delivery">Dağıtıma çıktı</string>
     <string name="parcel_status_ready_to_send">Gönderime hazır</string>
-    <string name="parcel_summary">%1$d gelen · %2$d giden</string>
-    <string name="parcel_summary_with_letter_count">%1$d gelen · %2$d giden · %3$s</string>
-    <string name="parcel_summary_with_letters">%1$d gelen · %2$d giden · %3$d mektup</string>
     <string name="parcel_tab_count">%1$s (%2$d)</string>
     <string name="parcel_title">Paketler</string>
     <string name="parcel_track_new">Takip numarasıyla yeni bir %1$s paketi takip et</string>
@@ -159,8 +153,6 @@
     <string name="security_group_cameras_subtitle">Kamera yayınları</string>
     <string name="security_group_co2">CO / CO₂</string>
     <string name="security_group_co2_subtitle">Karbonmonoksit ve karbondioksit sensörleri</string>
-    <string name="security_group_covers">Panjurlar</string>
-    <string name="security_group_covers_subtitle">Panjurlar, kepenkler ve geçitler</string>
     <string name="security_group_doors">Kapılar</string>
     <string name="security_group_doors_subtitle">Kapı sensörleri</string>
     <string name="security_group_fire">Yangın ve sıcaklık</string>
@@ -191,7 +183,6 @@
     <string name="security_metric_locked">Kilitli</string>
     <string name="security_metric_openings">Açıklıklar</string>
     <string name="security_no_search_active">Etkin arama yok · %1$s</string>
-    <string name="security_reimport">Yeniden içe aktar</string>
     <string name="security_restore">Geri yükle</string>
     <string name="security_settings">Güvenlik ayarları</string>
     <string name="security_stat_active">Etkin</string>
@@ -230,7 +221,6 @@
     <string name="universal_pause">Duraklat</string>
     <string name="universal_room_number">Oda %1$d</string>
     <string name="universal_start">Başlat</string>
-    <string name="universal_stop">Durdur</string>
     <string name="universal_vacuum_dock">İstasyona dön</string>
     <string name="weather_cloudy">Bulutlu</string>
 </resources>

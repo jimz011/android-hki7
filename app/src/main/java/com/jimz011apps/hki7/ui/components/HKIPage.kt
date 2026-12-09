@@ -64,7 +64,6 @@ import kotlin.math.abs
 import kotlin.time.Duration.Companion.seconds
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
-import java.util.Locale
 import coil3.compose.AsyncImage
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HKIAreaConfig
@@ -88,7 +87,6 @@ private fun alarmDisplayPriority(state: String): Int = when (state.lowercase()) 
     else -> 4
 }
 
-@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 private fun greetingText(period: GreetingPeriod): String = when (period) {
     GreetingPeriod.MORNING -> stringResource(R.string.core_greeting_morning)
@@ -192,7 +190,7 @@ fun HKIPage(
     val lockContext = androidx.compose.ui.platform.LocalContext.current
     val lockConfig by remember { com.jimz011apps.hki7.data.AppLockStore.configFlow(lockContext) }.collectAsState(initial = null)
     val unlockedPages by com.jimz011apps.hki7.data.AppLockSession.unlockedPages.collectAsState()
-    val pageLocked = lockKey != null && lockConfig?.pageLocked(lockKey) == true && lockKey !in unlockedPages
+    val pageLocked = lockKey != null && lockConfig?.let { pageLockedNow(it, lockKey, unlockedPages) } == true
     
     var showWeatherDialog by remember { mutableStateOf(false) }
     var showLeftPillSettings by remember { mutableStateOf(false) }
@@ -459,7 +457,8 @@ fun HKIPage(
                     closePull()
                 })
             }
-            if (pageKey != null && pageSettingsTitle != null) {
+            // A locked page's settings, PIN included, are out of reach until it is unlocked.
+            if (pageKey != null && pageSettingsTitle != null && !pageLocked) {
                 add(HeaderMenuAction(Icons.Default.Tune, pageSettingsTitle) {
                     showPageConfig = true
                     closePull()
@@ -1134,7 +1133,7 @@ fun HKIPage(
                 }
             )
         }
-        if (showPageConfig && pageKey != null) {
+        if (showPageConfig && pageKey != null && !pageLocked) {
             PageSettingsDialog(
                 title = pageSettingsTitle ?: stringResource(R.string.page_settings_default_title),
                 config = pageConfig,
@@ -1200,7 +1199,7 @@ private fun AllPeopleDialog(
         ColorFilter.colorMatrix(ColorMatrix().apply { setToSaturation(0f) })
     }
     val scroll = rememberScrollState()
-    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0] ?: java.util.Locale.getDefault()
+    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0]
     ModernAlertDialog(
         onDismissRequest = onDismiss,
         dismissOnTapOutside = true,
@@ -1840,7 +1839,7 @@ private fun HeaderStatusPill(
     ) {
         if (showPill) {
             val now = LocalDateTime.now()
-            val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0] ?: java.util.Locale.getDefault()
+            val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0]
             val timeSkeleton = if (use24hFormat) "Hm" else "hma"
             val daySkeleton = if (useFullDayName) "EEEE" else "EEE"
             fun pattern(skeleton: String) =

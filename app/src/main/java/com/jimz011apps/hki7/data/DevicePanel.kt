@@ -11,7 +11,6 @@ const val DEFAULT_DEVICE_CAMERA_STREAM_PORT = 2971
 const val MIN_DEVICE_CAMERA_STREAM_PORT = 1024
 const val MAX_DEVICE_CAMERA_STREAM_PORT = 65535
 
-@OptIn(ExperimentalSerializationApi::class)
 @Serializable
 data class DevicePanelSettings(
     /** Off on new installs since 1.4.0. Always written out, so a stored choice never depends on

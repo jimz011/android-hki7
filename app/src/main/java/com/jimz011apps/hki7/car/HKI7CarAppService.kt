@@ -23,6 +23,7 @@ class HKI7CarAppService : CarAppService() {
      * library's own allowlist, which is Google's signed hosts only — allowing all hosts in a
      * shipped build would let any app on the phone drive the car surface.
      */
+    @android.annotation.SuppressLint("PrivateResource") // the allow-list Google's car samples ship
     override fun createHostValidator(): HostValidator =
         if (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) {
             HostValidator.ALLOW_ALL_HOSTS_VALIDATOR

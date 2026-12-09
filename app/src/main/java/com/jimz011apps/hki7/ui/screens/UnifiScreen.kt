@@ -1,5 +1,9 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
+import android.content.ClipData
+import androidx.compose.ui.platform.toClipEntry
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -12,7 +16,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -54,9 +57,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.platform.LocalClipboard
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -242,12 +245,12 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                             .any { it.lowercase(Locale.getDefault()).contains(needle) }
                     }
                     .sortedWith(compareBy({ states[it.trackerId]?.state != "home" }, { it.name.lowercase() }))
-                item { HomelabSectionLabel(stringResource(R.string.unifi_section_clients), if (model.clients.isEmpty()) clientsOnline.toString() else stringResource(R.string.unifi_clients_online, clientsOnline, model.clients.size)) }
+                item { HomelabSectionLabel(stringResource(R.string.unifi_section_clients), if (model.clients.isEmpty()) clientsOnline.toString() else pluralStringResource(R.plurals.unifi_clients_online, clientsOnline, clientsOnline, model.clients.size)) }
                 if (model.disabledClientTrackerIds.isNotEmpty() && model.clients.isEmpty()) {
                     item {
                         UnifiEnableNote(
                             "mdi:account-off",
-                            stringResource(R.string.unifi_trackers_disabled_title, model.disabledClientTrackerIds.size),
+                            pluralStringResource(R.plurals.unifi_trackers_disabled_title, model.disabledClientTrackerIds.size, model.disabledClientTrackerIds.size),
                             stringResource(R.string.unifi_trackers_disabled_body),
                             model.disabledClientTrackerIds, viewModel
                         )
@@ -260,7 +263,7 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                     OutlinedButton(onClick = { section = "clients" }, modifier = Modifier.fillMaxWidth()) {
                         MdiIcon("mdi:devices", size = 16.dp)
                         Spacer(Modifier.width(8.dp))
-                        Text(stringResource(R.string.unifi_show_clients, model.clients.size))
+                        Text(pluralStringResource(R.plurals.unifi_show_clients, model.clients.size, model.clients.size))
                     }
                 }
             }
@@ -309,8 +312,8 @@ internal val LocalUnifiCatalog = androidx.compose.runtime.staticCompositionLocal
 
 @Composable
 internal fun rememberUnifiCatalog(): Map<String, com.jimz011apps.hki7.data.UnifiProduct> {
-    val context = androidx.compose.ui.platform.LocalContext.current
-    val catalog by androidx.compose.runtime.produceState(emptyMap<String, com.jimz011apps.hki7.data.UnifiProduct>()) {
+    val context = LocalContext.current
+    val catalog by androidx.compose.runtime.produceState(emptyMap()) {
         value = com.jimz011apps.hki7.data.UnifiProductCatalog.load(context)
     }
     return catalog
@@ -757,7 +760,7 @@ private fun UnifiDeviceDialog(device: UnifiDevice, model: UnifiModel, states: Un
                             Column(Modifier.weight(1f)) {
                                 Text(port.index?.let { stringResource(R.string.unifi_port_n, it) } ?: port.label, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                                 val details = listOfNotNull(
-                                    states[port.poePowerId]?.numberValue?.let { String.format(Locale.getDefault(), "%.1f W", it) },
+                                    states[port.poePowerId]?.numberValue?.let { String.format(LocalConfiguration.current.locales[0], "%.1f W", it) },
                                     states[port.linkSpeedId]?.numberValue?.let { "${it.toInt()} Mbps" },
                                     states[port.rxId]?.rateOrNull()?.let { "↓ " + formatRate(it) },
                                     states[port.txId]?.rateOrNull()?.let { "↑ " + formatRate(it) }
@@ -779,7 +782,7 @@ private fun UnifiDeviceDialog(device: UnifiDevice, model: UnifiModel, states: Un
                     val sw = states[switchId]
                     HomelabSwitchRow(
                         title = sw?.friendlyName ?: switchId,
-                        subtitle = states[powerId]?.numberValue?.let { String.format(Locale.getDefault(), "%.1f W", it) },
+                        subtitle = states[powerId]?.numberValue?.let { String.format(LocalConfiguration.current.locales[0], "%.1f W", it) },
                         icon = "mdi:power-socket-eu",
                         checked = sw?.state == "on",
                         enabled = sw?.isUnavailable == false
@@ -860,7 +863,7 @@ internal fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: Ma
     var enabling by remember(wlan.disabledQrImageId) { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
-    val clipboard = LocalClipboardManager.current
+    val clipboard = LocalClipboard.current
     HomelabDialog(
         title = wlan.name, icon = "mdi:wifi", tabs = emptyList(), selected = "", onSelect = {}, onDismiss = onDismiss
     ) {
@@ -875,7 +878,7 @@ internal fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: Ma
                     val bytes = viewModel.fetchImageEntity(qrId)
                     val bitmap = bytes?.let { runCatching { android.graphics.BitmapFactory.decodeByteArray(it, 0, it.size) }.getOrNull() }
                     if (bitmap != null) { value = bitmap.asImageBitmap(); return@produceState }
-                    kotlinx.coroutines.delay(5_000)
+                    kotlinx.coroutines.delay(5_000.milliseconds)
                 }
             }
             val fallback = qrEntity?.entityPicture?.let { if (it.startsWith("http")) it else currentUrl.trimEnd('/') + it }
@@ -913,7 +916,7 @@ internal fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: Ma
                 Spacer(Modifier.width(8.dp))
                 Text(stringResource(R.string.unifi_wlan_qr_disable))
             }
-        } else if (wlan.qrImageId == null && wlan.disabledQrImageId != null) {
+        } else if (wlan.disabledQrImageId != null) {
             // The integration ships the QR code entity disabled; enabling it reloads UniFi in HA (~30 s).
             HomelabRow {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -944,7 +947,7 @@ internal fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: Ma
                     Text(stringResource(R.string.unifi_wlan_qr_enable))
                 }
             }
-        } else if (wlan.qrImageId == null) {
+        } else {
             Text(stringResource(R.string.unifi_wlan_qr_disabled), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
         }
         HomelabRow {
@@ -967,7 +970,7 @@ internal fun UnifiWlanDialog(wlan: UnifiWlan, states: UnifiStates, viewModel: Ma
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-            OutlinedButton(onClick = { clipboard.setText(AnnotatedString(wlan.name)) }, modifier = Modifier.weight(1f)) {
+            OutlinedButton(onClick = { scope.launch { clipboard.setClipEntry(ClipData.newPlainText(wlan.name, wlan.name).toClipEntry()) } }, modifier = Modifier.weight(1f)) {
                 MdiIcon("mdi:content-copy", size = 16.dp)
                 Spacer(Modifier.width(8.dp))
                 Text(stringResource(R.string.unifi_wlan_copy_name), maxLines = 1, overflow = TextOverflow.Ellipsis)

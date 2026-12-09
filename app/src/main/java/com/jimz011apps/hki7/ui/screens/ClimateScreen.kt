@@ -71,7 +71,6 @@ import com.jimz011apps.hki7.ui.components.EditRemoveBadge
 import com.jimz011apps.hki7.ui.components.EditSettingsButton
 import com.jimz011apps.hki7.ui.components.MdiIconPickerDialog
 import com.jimz011apps.hki7.ui.components.EntitySensorGraphCard
-import com.jimz011apps.hki7.ui.components.HKIDialog
 import com.jimz011apps.hki7.ui.components.HKIPage
 import com.jimz011apps.hki7.ui.components.HKISlider
 import com.jimz011apps.hki7.ui.components.HistoryRangeChips
@@ -1156,9 +1155,9 @@ private fun ClimateHero(
     fanEntities: List<HAEntity>,
     humidifierEntities: List<HAEntity>,
     openingState: ClimateOpeningState,
+    modifier: Modifier = Modifier,
     outsideTemp: Float? = null,
-    outsideUnit: String = "°C",
-    modifier: Modifier = Modifier
+    outsideUnit: String = "°C"
 ) {
     val appColors = LocalHKIAppColors.current
     val locale = LocalConfiguration.current.locales[0]
@@ -1275,7 +1274,7 @@ private fun ClimateHero(
             HeroStat(Icons.Default.Thermostat, TempWarm,
                 "${tempSensors.size}", stringResource(R.string.cr_temperature_sensors))
             HeroStat(Icons.Default.HeatPump, Co2Teal,
-                stringResource(R.string.cr_active_of_total, activeCount, totalDeviceCount),
+                pluralStringResource(R.plurals.cr_active_of_total, activeCount, activeCount, totalDeviceCount),
                 stringResource(R.string.cr_devices_active))
         }
     }
@@ -2936,7 +2935,7 @@ private fun ClimateSensorDetailPage(
                     Text(
                         stringResource(
                             R.string.cr_no_sensors_found_for,
-                            stringResource(group.titleRes).lowercase(LocalConfiguration.current.locales[0] ?: Locale.getDefault())
+                            stringResource(group.titleRes).lowercase(LocalConfiguration.current.locales[0])
                         ),
                         style = MaterialTheme.typography.bodySmall, color = appColors.onMuted,
                         modifier = Modifier.padding(16.dp)
@@ -3788,7 +3787,7 @@ fun ClimateCardWidgetView(
                         Spacer(Modifier.height(8.dp))
                         Text(stringResource(
                             R.string.cr_no_sensors_found_for,
-                            stringResource(group.titleRes).lowercase(LocalConfiguration.current.locales[0] ?: Locale.getDefault())
+                            stringResource(group.titleRes).lowercase(LocalConfiguration.current.locales[0])
                         ),
                             style = MaterialTheme.typography.bodySmall, color = appColors.onMuted)
                     }

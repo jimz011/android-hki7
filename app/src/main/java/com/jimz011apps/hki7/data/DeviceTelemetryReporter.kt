@@ -344,8 +344,7 @@ class DeviceTelemetryReporter(
      *  Any success=false means HA doesn't know that sensor (restart, fresh webhook, etc.) and it must
      *  be re-registered — the official app does this; otherwise the entity is stuck at its initial value. */
     private fun sensorsNeedReRegistration(body: String): Boolean {
-        if (body.isBlank()) return false
-        return runCatching {
+        return body.isNotBlank() && runCatching {
             json.parseToJsonElement(body).jsonObject.values.any { entry ->
                 (entry as? JsonObject)?.get("success")?.jsonPrimitive?.booleanOrNull == false
             }

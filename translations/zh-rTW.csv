@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7",HKI 7 背後的專案、技術與團隊,don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,開源社群核心與選用的進階素材,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,不需購買進階版也能協助 HKI 7 成長的方式,don't translate HKI 7
-notification_channel_general,,General,一般,
-location_channel_name,,Location sharing,位置分享,
-location_notification_title,,Home Assistant location,Home Assistant 位置,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,正在與 Home Assistant 分享您的位置,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,通知連線,
-push_connection_notification_title,,Connected to Home Assistant,已連線至 Home Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,正在接收通知,
 parcel_title,,Parcels,包裹,
 parcel_generic_carrier,,Carrier,物流業者,
 parcel_incoming,,Incoming,寄送中,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,已送達,
 parcel_outgoing,,Outgoing,寄出,
 parcel_letters,,Letters,信件,
 parcel_mail,,Mail,郵件,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d 件寄送中・%2$d 件寄出,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d 件寄送中・%2$d 件寄出・%3$d 封信件,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d 件寄送中・%2$d 件寄出・%3$d 封信件,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d 件寄送中・%2$d 件寄出・%3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,追蹤紀錄,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,包裹運送過程與狀態更新,
 parcel_choose_carrier_account,,Choose a carrier account,選擇物流業者帳號,
-parcel_empty_tab,,No %1$s parcels.,沒有%1$s包裹。,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,沒有寄送中的包裹。,
 parcel_no_delivered,,No delivered parcels.,沒有已送達的包裹。,
 parcel_no_outgoing,,No outgoing parcels.,沒有寄出的包裹。,
@@ -117,7 +105,6 @@ security_title,,Security,安全,
 security_subtitle,,Home status and activity,居家狀態與活動,
 security_settings,,Security settings,安全設定,
 security_entities,,Security entities,安全實體,
-security_reimport,,Re-import,重新匯入,
 security_group_doors,,Doors,門,
 security_group_doors_subtitle,,Door contacts,門感測器,
 security_group_appliance_doors,,Appliance doors,電器門,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,遮陽篷,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,窗戶和露台上的遮陽篷,
 security_group_dampers,,Vent dampers,通風阻尼器,
 security_group_dampers_subtitle,,Ventilation dampers and vents,通風阻尼器和通風口,
-security_group_covers,,Covers,遮罩,
-security_group_covers_subtitle,,"Blinds, shutters, and gates",窗簾、百葉窗與閘門,
 security_group_locks,,Locks,門鎖,
 security_group_locks_subtitle,,Door and gate locks,門與閘門鎖,
 security_group_motion,,Motion,動作,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,開門,
 universal_vacuum_dock,,Dock,回充,
 universal_start,,Start,開始,
 universal_pause,,Pause,暫停,
-universal_stop,,Stop,停止,
 universal_locate,,Locate,定位,
 universal_room_number,,Room %1$d,房間 %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,選填的顯示名稱覆寫,
 core_media_paused_track,,Paused: %1$s,已暫停：%1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d 百分比,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,目前濕度,
 core_tank_water_level,,Tank / water level,水箱／水位,
 core_pm25,,PM2.5,PM2.5,
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,空氣清淨機,
 cr_climate_humidifiers,,Humidifiers,加濕器,
 cr_temperature_sensors,,Temperature sensors,溫度感測器,
 cr_devices_active,,Devices active,作用中裝置,
-cr_active_of_total,,%1$d of %2$d active,%2$d 個中的 %1$d 個作用中,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,沒有進行中的搜尋 · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,收合搜尋,
 cr_expand_search,,Expand search,展開搜尋,
@@ -523,17 +505,17 @@ cr_card_and_data,,Card and data,卡片與資料,
 cr_climate_stack,,Climate stack,空調堆疊,
 cr_climate_stack_dialog_subtitle,,"Cards, data sources, and layout",卡片、資料來源與版面配置,
 cr_cards_and_data,,Cards and data,卡片與資料,
-cr_sensor_count,one,%d sensor,%d 個感測器,app fills in %d — keep them
+cr_sensor_count,one,%d sensor,,needs translation; app fills in %d — keep them
 cr_sensor_count,other,%d sensors,%d 個感測器,app fills in %d — keep them
-cr_device_count_on,one,%1$d device · %2$d on,%1$d 個裝置 · %2$d 個開啟,app fills in %1$d %2$d — keep them
+cr_device_count_on,one,%1$d device · %2$d on,,needs translation; app fills in %1$d %2$d — keep them
 cr_device_count_on,other,%1$d devices · %2$d on,%1$d 個裝置 · %2$d 個開啟,app fills in %1$d %2$d — keep them
-cr_outside_sensors_set,one,%d outside sensor set,已設定 %d 個室外感測器,app fills in %d — keep them
+cr_outside_sensors_set,one,%d outside sensor set,,needs translation; app fills in %d — keep them
 cr_outside_sensors_set,other,%d outside sensors set,已設定 %d 個室外感測器,app fills in %d — keep them
-cr_auto_plus_manual,one,Automatic + %d manual,自動 + %d 手動,app fills in %d — keep them
+cr_auto_plus_manual,one,Automatic + %d manual,,needs translation; app fills in %d — keep them
 cr_auto_plus_manual,other,Automatic + %d manual,自動 + %d 手動,app fills in %d — keep them
-cr_selected_count,one,%d selected,已選取 %d 個,app fills in %d — keep them
+cr_selected_count,one,%d selected,,needs translation; app fills in %d — keep them
 cr_selected_count,other,%d selected,已選取 %d 個,app fills in %d — keep them
-cr_removed_count,one,%d removed,已移除 %d 個,app fills in %d — keep them
+cr_removed_count,one,%d removed,,needs translation; app fills in %d — keep them
 cr_removed_count,other,%d removed,已移除 %d 個,app fills in %d — keep them
 cr_room,,Room,房間,
 cr_room_details,,Room details,房間詳情,
@@ -640,9 +622,9 @@ cr_animation_zoom,,Zoom,縮放,
 cr_animation_slide_fade,,Slide + fade,滑動 + 淡出,
 cr_animation_cube,,Cube,立方體,
 cr_animation_instant,,Instant,立即,
-cr_widget_option_count,one,%d option,%d 個選項,app fills in %d — keep them
+cr_widget_option_count,one,%d option,,needs translation; app fills in %d — keep them
 cr_widget_option_count,other,%d options,%d 個選項,app fills in %d — keep them
-cr_configured_lights,one,%d configured light,%d 個已設定燈具,app fills in %d — keep them
+cr_configured_lights,one,%d configured light,,needs translation; app fills in %d — keep them
 cr_configured_lights,other,%d configured lights,%d 個已設定燈具,app fills in %d — keep them
 cr_quick_notifications,,Notifications,通知,
 cr_quick_notifications_instruction,,Swipe right from the upper-left edge.,從左上角邊緣向右滑動。,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.",HKI 7 現在出現在 Android Auto 上。汽車螢幕會顯示您的快速操作及其當前狀態的網格，只需點擊即可運行它們。 Android Auto 會繪製 Google 自己的模板，並隱藏汽車行駛時超出其設定限制的所有內容，因此它會顯示您整理的簡短列表，而不是儀表板。,don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.",現在有一個 Wear OS 應用程式。它會顯示您的即時狀態和下面的房間的快速操作，並直接與 Home Assistant 對話，因此當您的手機位於另一個房間時它仍然可以工作。,don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.",設定手錶無需任何操作。您的手機會將伺服器位址、令牌、您的快速操作和您的房間傳遞給它，因此手錶上根本不需要登入。,
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.",新功能：設定 › Android Auto 和 Wear 作業系統。從汽車和手腕上挑選一些您想要的東西，每個東西都有自己的名稱、圖標和點擊操作，在每個表面上顯示或隱藏。該清單是您的而不是儀表板的，因此切換儀表板不會影響它。,"don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.",家庭權限適用於汽車和手錶。受限制的實體永遠不會出現在選擇器中，永遠不會到達手錶，一旦存取權限被撤銷，就會停止在汽車中工作。,
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.",當快速操作無法在儀表板之外執行任何操作時，設定會向您發出警告。沒有明確的一鍵式意義的裝置（例如鎖或警報面板）會要求您選擇「切換」或 Home Assistant 操作，而不是在駕駛時猜測方向。,don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.",當 HKI 7 不在手機上時，手錶還可以自行登入。僅在手錶上輸入 Home Assistant 地址 - 登入頁面會在手機瀏覽器上打開，因此您的密碼會保留在那裡。,"don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.",您的快速操作也是一個手錶圖塊，從錶盤上滑動一次而無需打開應用程序，以及一目了然地顯示第一個錶盤狀態的錶盤複雜功能。,
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.",當螢幕打開時，手錶應用程式會即時追蹤Home Assistant，因此當您查看時，牆上切換的某些東西會在您的手腕上移動。,don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",第二個手錶塊可以調整手腕上的一個恆溫器。在「設定」、「Android Auto」和「Wear OS」下選擇哪一項。,
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",您的手錶可以向 Home Assistant 報告自己的電池，因此它成為那裡的一個設備，並且其電池可以驅動自動化。關閉直到您打開它，發送的只是電池。,don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,現在，在手機上切換 Home Assistant 伺服器即可移動手錶。,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",新功能：設定 › Android Auto 和 Wear 作業系統。從汽車和手腕上挑選一些您想要的東西，每個東西都有自己的名稱、圖標和點擊操作，在每個表面上顯示或隱藏。該清單是您的而不是儀表板的，因此切換儀表板不會影響它。,
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",家庭權限適用於汽車和手錶。受限制的實體永遠不會出現在選擇器中，永遠不會到達手錶，一旦存取權限被撤銷，就會停止在汽車中工作。,
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",當快速操作無法在儀表板之外執行任何操作時，設定會向您發出警告。沒有明確的一鍵式意義的裝置（例如鎖或警報面板）會要求您選擇「切換」或 Home Assistant 操作，而不是在駕駛時猜測方向。,don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.",HKI 7 現在在啟動 REST、WebSocket 和推送連線之前檢查已儲存的 Home Assistant 會話。被拒絕的憑證將以協調的方式刷新一次或讓您返回登入狀態，而不是產生足夠多的同時驗證失敗來觸發 Home Assistant 的 IP 禁令。,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.",403 Forbidden 回應現在會暫停連接和遙測重試，而不會刪除已儲存的登入訊息，並指向 Home Assistant 的 IP 禁止或反向代理設置，而不是顯示 JSON 錯誤。,don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,長問候語和頁面標題現在會縮小到人員和狀態指示器旁邊的空間，同時保持在一行上。這修復了窄螢幕上最後的字母換行到第二行的問題。,
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",修正了能源詳細頁面（太陽能、電力、瓦斯、水、區域供熱、電池）中卡片緊貼在一起且缺少標題的問題。「發電」「預測」「變流器」等標題被下方卡片遮住；卡片現在會保留標題與一貫的間距。,
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",修正了家長監護無法儲存的問題。較舊的 HKI 7 Cloud 元件會拒絕「可見」和「不可見」清單，先前會導致整個原則儲存失敗；現在權限仍會儲存，並提示需要更新元件。這些清單只會篩選全域搜尋等實體清單——家庭儀表板上的按鈕除非針對該使用者明確隱藏，否則仍會顯示。*,don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,* 需要 HKI 7 Cloud Component 整合。,don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",房間、空調、安全、能源和電池儀表板現在能更充分利用平板電腦與摺疊螢幕裝置。大型卡片採用與首頁和個別房間相同的一至三欄配置，緊湊方塊會自動排列且不會過於擁擠。在寬螢幕上，空調、安全和能源卡片會使用考量高度的瀑布流配置，避免較短卡片下方留下大片空白。,
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",房間、空調、安全、能源和電池儀表板現在能更充分利用平板電腦與摺疊螢幕裝置。大型卡片採用與首頁和個別房間相同的一至三欄配置，緊湊方塊會自動排列且不會過於擁擠。在寬螢幕上，空調、安全和能源卡片會使用考量高度的瀑布流配置，避免較短卡片下方留下大片空白。,
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,實體按鈕及標題列／狀態標籤中的狀態色圖示會保留其語意色調；若與目前主題過於接近，則會自動變亮或變暗以保持清晰。,
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",在初始設定中選擇家庭儀表板後，此裝置會訂閱該儀表板。擁有者點選「儲存」或「完成」時會發布變更，線上用戶端會立即更新，離線用戶端會在再次開啟時同步。非管理員訂閱者在完整重設應用程式之前無法建立或複製儀表板。*,
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",初始設定的儀表板配置現在可以從本機、Google Drive 或 Home Assistant 備份還原。新的 Google Drive 和 Home Assistant 備份會使用包含應用程式版本與建立日期的一致且清楚的名稱。*,"don't translate Home Assistant, Google Drive"
@@ -912,11 +894,11 @@ cr_whats_new_beta_2,5,Fixed cameras ignoring the screen-orientation lock.,修正
 cr_whats_new_beta_2,6,Fixed zoom in camera dialogs and fullscreen cameras.,修正攝影機對話方塊與全螢幕攝影機的縮放問題。,
 widget_picker_by_category,,By category,按類別,
 widget_picker_by_name,,By name,按名字,
-global_search_browse_entities,one,Browse %1$d entity on this device,瀏覽此裝置上的 %1$d 個實體,app fills in %1$d — keep them
+global_search_browse_entities,one,Browse %1$d entity on this device,,needs translation; app fills in %1$d — keep them
 global_search_browse_entities,other,Browse %1$d entities on this device,瀏覽此裝置上的 %1$d 個實體,app fills in %1$d — keep them
-global_search_entity_count,one,%1$d entity,%1$d 個實體,app fills in %1$d — keep them
+global_search_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 global_search_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
-rooms_count,one,%1$d room,%1$d 個房間,app fills in %1$d — keep them
+rooms_count,one,%1$d room,,needs translation; app fills in %1$d — keep them
 rooms_count,other,%1$d rooms,%1$d 個房間,app fills in %1$d — keep them
 settings_title_connected_apps,,Connected Apps,連接的應用程式,
 settings_subtitle_connected_apps,,Other apps this dashboard can show,此儀表板可以顯示的其他應用程式,
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,已連接,
 tidyshop_status_error,,The last sync did not go through.,上次同步未完成。,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,上次同步未完成：%1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,該設備已從其家庭伺服器中刪除。,
-tidyshop_lists_found,,%1$d lists,%1$d 列表,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,重新整理,
 tidyshop_lists_title,,Lists,清單,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",該設備可以達到什麼目的，以及它可以對每個設備執行什麼操作,
@@ -972,17 +953,16 @@ core_greeting_evening,,Good Evening,晚安,
 core_greeting_night,,Good Night,晚安,
 core_last_seen_just_now,,Last seen just now,剛剛上線,
 core_no_media_playing,,No media is playing,目前沒有媒體播放,
-core_media_players_playing,one,%1$d media player is playing,%1$d 台媒體播放器正在播放,app fills in %1$d — keep them
+core_media_players_playing,one,%1$d media player is playing,,needs translation; app fills in %1$d — keep them
 core_media_players_playing,other,%1$d media players are playing,%1$d 台媒體播放器正在播放,app fills in %1$d — keep them
-core_last_seen_minutes,one,Last seen %1$d minute ago,%1$d 分鐘前上線,app fills in %1$d — keep them
+core_last_seen_minutes,one,Last seen %1$d minute ago,,needs translation; app fills in %1$d — keep them
 core_last_seen_minutes,other,Last seen %1$d minutes ago,%1$d 分鐘前上線,app fills in %1$d — keep them
-core_last_seen_hours,one,Last seen %1$d hour ago,%1$d 小時前上線,app fills in %1$d — keep them
+core_last_seen_hours,one,Last seen %1$d hour ago,,needs translation; app fills in %1$d — keep them
 core_last_seen_hours,other,Last seen %1$d hours ago,%1$d 小時前上線,app fills in %1$d — keep them
-core_last_seen_days,one,Last seen %1$d day ago,%1$d 天前上線,app fills in %1$d — keep them
+core_last_seen_days,one,Last seen %1$d day ago,,needs translation; app fills in %1$d — keep them
 core_last_seen_days,other,Last seen %1$d days ago,%1$d 天前上線,app fills in %1$d — keep them
-core_last_seen_weeks,one,Last seen %1$d week ago,%1$d 週前上線,app fills in %1$d — keep them
+core_last_seen_weeks,one,Last seen %1$d week ago,,needs translation; app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,%1$d 週前上線,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 個進階簡寫區塊（維持不變）,
 dlg_24_hour_format,,24-Hour Format,24 小時制,
 dlg_action_count,,%1$s action,%1$s 個動作,app fills in %1$s — keep them
 dlg_action,,Action,動作,
@@ -999,9 +979,7 @@ dlg_add_button,,Add button,新增按鈕,
 dlg_add_custom_buttons,,Add Custom Buttons,新增自訂按鈕,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,再新增 %1$s 個以填滿整列。,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,新增至 %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,進階,
 dlg_advanced_action_data_json,,Advanced action data (JSON),進階動作資料（JSON）,
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s 個進階簡寫區塊（維持不變）,app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,警報實體,
 dlg_alarm_pending,,Alarm pending,警報等待中,
 dlg_alignment,,Alignment,對齊,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,取消設防,
 dlg_change,,Change,變更,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,徽章列分割時選擇一側,
 dlg_choose_a_state,,Choose a state,選擇狀態,
-dlg_condition,,Condition,條件,
 dlg_condition_is,,Is,是,
 dlg_condition_is_not,,Is not,不是,
 dlg_condition_state,,State,狀態,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,可見,
 dlg_choose_person,,Choose person,選擇人員,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,與目前登入的 Home Assistant 使用者比對。此規則會隨共用儀表板一併傳遞。,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,依人員設定可見性需要 HKI 7 Cloud 元件。安裝後即可在此選擇 Home Assistant 使用者。,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,匹配,
-dlg_vis_match_all,,All rules,所有規則,
-dlg_vis_match_any,,Any rule,任何規則,
 dlg_vis_or,,OR,或者,
 dlg_vis_time_schedule,,Time schedule,時間表,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,選擇視覺化 Home Assistant 區塊,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,空調摘要,
 dlg_close,,Close,關閉,
 dlg_confirm,,Confirm,確認,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,此設定檔控制 %1$s 個燈具%2$s。,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,倒數計時器,
 dlg_create_a_flow,,Create a flow,建立流程,
 dlg_current,,Current %1$s%%,目前 %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,自訂按鈕,
 dlg_custom_value,,Custom %1$s,自訂 %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,自訂名稱,
 dlg_custom_seconds,,Custom seconds,自訂秒數,
-dlg_custom_state,,Custom state...,自訂狀態…,
+dlg_custom_state,,Custom state…,自訂狀態…,
 dlg_date,,Date,日期,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s 天%2$s 至 %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,要刪除自動化嗎？,
 dlg_delete,,Delete,刪除,
 dlg_description,,Description,說明,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,前進,
 dlg_from,,From %1$s,來自 %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,來源狀態,
 dlg_full_day_name,,Full Day Name,完整星期名稱,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s 個群組燈具%2$s已暫停，改為手動控制。,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,標頭外觀,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),標頭自訂顏色 (#RRGGBB),
 dlg_header_pill,,Header pill,標頭圓標,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",僅匯入尚未編輯過的房間，或重建全部。重建會先移除所有已編輯的房間與樓層，再重新匯入。,
 dlg_import_unedited,,Import unedited,匯入未編輯項目,
 dlg_interactions,,Interactions,互動,
-dlg_is,, is, 為,keep the space at the start/end
-dlg_items,,%1$s items,%1$s 個項目,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,上次執行 %1$s,app fills in %1$s — keep them
 dlg_left,,Left,向左,
 dlg_left_side_overflows_right,,Left side overflows right,左側溢出至右側,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,房間空調,
 dlg_room_name,,Room name,房間名稱,
 dlg_run_mode,,Run mode,執行模式,
 dlg_running_state_entity,,Running-state entity,執行狀態實體,
-dlg_s_are,,s are,,needs translation
 dlg_save,,Save,儲存,
 dlg_save_in_home_assistant,,Save in Home Assistant,儲存於 Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,直接儲存於原生自動化中,
-dlg_scheduled,,Scheduled,已排程,
 dlg_search_actions,,Search actions,搜尋動作,
 dlg_search_automations,,Search automations,搜尋自動化,
 dlg_season,,Season,季節,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,水：%1$s,app fills in %1$s — keep them
 dlg_water,,Water,水,
 dlg_weather_details,,Weather details,天氣詳情,
 dlg_weather_entities,,Weather entities,天氣實體,
-dlg_when,,When,當,
 dlg_when_and_if_then,,When · And if · Then,當 · 若 · 則,
 dlg_widget_width,,Widget width,小工具寬度,
 dlg_wind,,Wind,風,
@@ -1398,13 +1364,13 @@ dlg_weather_state_snowy_rainy,,Sleet,雨夾雪,
 dlg_weather_state_sunny,,Sunny,晴天,
 dlg_weather_state_windy,,Windy,刮風,
 dlg_weather_state_windy_variant,,Windy and cloudy,刮風多雲,
-dlg_selected_entities_summary,one,%1$d selected · %2$s,已選取 %1$d 個 · %2$s,app fills in %1$d %2$s — keep them
+dlg_selected_entities_summary,one,%1$d selected · %2$s,,needs translation; app fills in %1$d %2$s — keep them
 dlg_selected_entities_summary,other,%1$d selected · %2$s,已選取 %1$d 個 · %2$s,app fills in %1$d %2$s — keep them
-dlg_action_data_value_summary,one,%1$s · %2$d data value,%1$s · %2$d 個資料值,app fills in %1$s %2$d — keep them
+dlg_action_data_value_summary,one,%1$s · %2$d data value,,needs translation; app fills in %1$s %2$d — keep them
 dlg_action_data_value_summary,other,%1$s · %2$d data values,%1$s · %2$d 個資料值,app fills in %1$s %2$d — keep them
-dlg_seconds_short,one,%d sec,%d 秒,app fills in %d — keep them
+dlg_seconds_short,one,%d sec,,needs translation; app fills in %d — keep them
 dlg_seconds_short,other,%d sec,%d 秒,app fills in %d — keep them
-dlg_arming_in_seconds,one,Arming in %d second,將於 %d 秒後設防,app fills in %d — keep them
+dlg_arming_in_seconds,one,Arming in %d second,,needs translation; app fills in %d — keep them
 dlg_arming_in_seconds,other,Arming in %d seconds,將於 %d 秒後設防,app fills in %d — keep them
 energy_extra_sensors,,Energy sensors,能源感測器,
 energy_extra_settings,,Energy settings,能源設定,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,即時來源磚塊,
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,電力總計與用量,
 energy_extra_card_home_battery,,Home battery,家庭電池,
 energy_extra_card_gas_usage,,Gas usage,瓦斯用量,
-energy_extra_card_city_heating_usage,,City-heating usage,城市供熱利用,
 energy_extra_card_water_usage,,Water usage,用水量,
 energy_extra_card_device_energy_bars,,Device energy bars,裝置能源長條圖,
 energy_extra_select_energy_cards,,Select energy cards,選擇能源卡片,
@@ -1581,10 +1546,9 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,沒有跟踪任何事件,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,選擇在「設定」>「家庭共享」>「事件」中顯示的實體。,
 events_not_configured_member,,Your family admin decides which entities appear here.,您的家庭管理員決定此處顯示哪些實體。,
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,事件時間軸需要 HKI 7 Cloud %1$s。,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,選擇實體,
 events_no_matches,,No matching events,沒有符合的事件,
-events_loading,,Loading events…,正在加載事件...,
+events_loading,,Loading events…,正在加載事件…,
 events_today,,Today,今天,
 events_yesterday,,Yesterday,昨天,
 events_by,,by %1$s,透過 %1$s,app fills in %1$s — keep them
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,開始玩,
 event_verb_paused,,was paused,被暫停,
 event_verb_stopped,,stopped,停止了,
 event_verb_generic,,changed to %1$s,改為 %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 個進階簡寫區塊（保持不變）,
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%), ・%%.1f kWh 自用（%1$s%%%%）,app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f／%.1f kWh・%d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24 小時制,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.",快速自動產生的 Home Assistant 儀表板\n讓我們連接到您的伺服器。,don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.",為 Home Assistant 打造的現代化觸控優先 Android 儀表板與夥伴應用程式。,don't translate Home Assistant
 ui_about_6b21fb7,,About,關於,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,防誤觸保護,
 ui_account_85dfa32,,Account,帳號,
-ui_action_49924bc,,%1$s action,%1$s 動作,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,動作,
-ui_action_data_e5a7704,,Action data,動作資料,
-ui_action_data_object_8850c05,,Action data object,動作資料物件,
-ui_action_details_d623b1c,,Action details,動作詳細資料,
 ui_active_0af2854,,%1$s · %2$s active,%1$s・%2$s 個啟用中,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s／%2$s 個啟用中,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,啟用中,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • 啟用中,app fills in %1$s — 
 ui_active_connection_54db7a1,,Active connection,目前連線,
 ui_activity_81c0d91,,Activity,活動,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,活動指示與收合方式,
-ui_adapt_now_c30eb08,,Adapt now,立即調整,
 ui_adaptive_lighting_7587880,,Adaptive lighting,自適應照明,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,自適應照明,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,自適應照明無法使用,
 ui_add_016df71,,Add (%1$s),新增 (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,在這個對話框的導覽列中新增 4 至 10 個實體按鈕。,
 ui_add_61cc55a,,Add,新增,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,在此堆疊中新增並編輯各個圖表,
-ui_add_at_least_one_step_3620909,,Add at least one step,至少新增一個步驟,
-ui_add_button_3d7db43,,Add button,新增按鈕,
 ui_add_camera_cf03528,,Add Camera,新增攝影機,
 ui_add_carrier_device_7945283,,Add carrier device,新增物流業者裝置,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""",新增目前的網路「%1$s」,app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,新增自訂按鈕,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,新增自訂攝影機網址,
 ui_add_entities_333152e,,Add entities,新增實體,
 ui_add_entity_f99dc1d,,Add entity,新增實體,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,新增 Home Assistant,don't tr
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,新增 Home Assistant 執行個體,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,新增個別水錶以比較其用量。,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,再新增 %1$s 個即可填滿整列。,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,新增一張焦點卡片,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,新增或編輯實體,
 ui_add_parcel_82c0bf8,,Add parcel,新增包裹,
 ui_add_parcel_bde8afb,,Add Parcel,新增包裹,
 ui_add_room_5a95991,,Add Room,新增房間,
 ui_add_sensors_d6df16f,,Add sensors,新增感測器,
-ui_add_to_cd52e85,,Add to %1$s,新增至 %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,新增小工具,
 ui_add_widget_dd4416e,,Add widget,新增小工具,
 ui_adding_ffb2e62,,Adding…,正在新增…,
 ui_admin_b38222e,,%1$s (admin),%1$s（管理員）,app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,您 Home Assistant 伺服器的管理控制項,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,進階,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),進階動作資料 (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s 個進階簡寫區塊（保持不變）,app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,僅限外觀變更,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,合併物流業者,
 ui_agree_ee68d34,,Agree,同意,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,空氣清淨機,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.",空氣清淨機在 Home Assistant 中屬於風扇實體，因此無法自動偵測。請在此選取您的裝置。,don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,警報,
-ui_alarm_entities_b462ba5,,Alarm entities,警報實體,
 ui_alarm_pending_e2c04aa,,Alarm pending,警報啟動中,
 ui_alarm_triggered_641ff6f,,Alarm triggered,警報已觸發,
 ui_alarm_unavailable_867909b,,Alarm unavailable,警報無法使用,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Android 位�
 ui_animated_icons_aa39cfe,,Animated icons,動態圖示,
 ui_animation_62afd21,,Animation,動畫,
 ui_announced_letter_3a7ac05,,Announced letter,已通知信件,
-ui_any_state_c7274cb,,Any state,任何狀態,
 ui_appearance_41def7a,,Appearance,外觀,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.",套用至所有儀表板按鈕、小工具、堆疊、房間與卡片。,
-ui_apply_cfea419,,Apply,套用,
 ui_archived_eddc813,,Archived,已封存,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,確定要清除電池設定嗎？,
 ui_armed_32caa31,,Armed,已設防,
 ui_armed_away_6834abf,,Armed away,外出設防,
 ui_armed_home_c8d0b44,,Armed home,在家設防,
 ui_armed_night_80659bd,,Armed night,夜間設防,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,將於 %1$s 秒後設防,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,長寬比,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,每個串流使用的長寬比,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,天文・輕觸或滑動,
 ui_at_target_6a8dbb5,,At target,已達目標,
 ui_auto_c614ba7,,Auto,自動,
 ui_auto_dashboard_c7a509a,,Auto dashboard,自動儀表板,
 ui_auto_discovered_e0643da,,Auto-discovered,自動探索,
-ui_auto_generate_0f86c24,,Auto Generate,自動產生,
 ui_auto_generate_1502534,,Auto generate,自動產生,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.",自動產生只是一次性的起始設定。無論哪種模式，首頁一開始都是空的，您稍後可以從個別檢視畫面重新匯入 Home Assistant 資料。,don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,自動 + %1$s 個手動,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,自動／無,
-ui_auto_scan_150eb4b,,Auto-scan,自動掃描,
 ui_auto_unavailable_33737ba,,Auto / unavailable,自動／無法使用,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,自動雲端備份,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,自動設定：僅包含電池類百分比感測器。,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,自動本機雲端備份,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,自動分頁與轉場樣式,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).",每天自動將您的儀表板與外觀設定備份至您自己的 Home Assistant，讓您隨時可以還原。需要 HKI 7 Cloud 自訂元件（透過 HACS 安裝）。,"don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,自動化,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n",自動化，即使應用程式已關閉或未在使用中。\n\n,\n = line break
 ui_autoplay_95619b5,,Autoplay,自動播放,
 ui_average_93a8018,,average,平均,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,背景位置,
 ui_background_notifications_563a463,,Background notifications,背景通知,
 ui_background_usage_fd8ed73,,Background Usage,背景使用,
 ui_backing_up_f600558,,Backing up…,備份中…,
-ui_backspace_88d130a,,Backspace,退格鍵,
 ui_backup_and_restore_a593246,,Backup and Restore,備份與還原,
 ui_backup_dd96994,,Backup,備份,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.",備份包含儀表板、外觀、螢幕保護、攝影機彈出視窗和裝置攝影機設定。不包括連線詳細資料、應用程式權限、位置狀態和通知記錄。,
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,徽章列版面配置,
 ui_bars_ad5fb3b,,Bars,長條,
-ui_batt_679d0aa,,Batt,電量,
 ui_batteries_0970f9d,,Batteries,電池,
 ui_battery_4a9be04,,Battery,電池,
-ui_battery_74dff99,,Battery: %1$s,電池：%1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,battery-attention,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,僅限電池+／電池備註,
-ui_battery_energy_25638f8,,battery-energy,battery-energy,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s 個電池實體可見,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,battery-fill,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,電池健康度,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,電池+ 健康度,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,電池電量健康,
 ui_battery_levels_7c61b65,,Battery Levels,電池電量,
 ui_battery_optimization_7676ca5,,Battery Optimization,電池最佳化,
-ui_battery_orbit_9aa5d8c,,battery-orbit,battery-orbit,
 ui_battery_rules_be75b3c,,Battery rules,電池規則,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),電池感測器（選填）,
 ui_behavior_70cb647,,Behavior,行為,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,攝影機,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,攝影機長寬比,
 ui_camera_display_20a9c82,,Camera display,攝影機顯示,
 ui_camera_feed_cc1f19e,,Camera Feed,攝影機畫面,
-ui_camera_page_6b1987b,,camera_page,camera_page,
 ui_camera_stack_645ea0f,,Camera Stack,攝影機堆疊,
 ui_camera_url_0eebe87,,Camera URL,攝影機網址,
 ui_cameras_d3daff3,,Cameras,攝影機,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,無法連上伺服器,
 ui_cancel_77dfd21,,Cancel,取消,
-ui_cancel_arming_5d383c8,,Cancel arming,取消設防,
 ui_card_4d4ce73,,Card,卡片,
 ui_card_data_4a42176,,Card & data,卡片與資料,
 ui_card_entities_e548a55,,Card & entities,卡片與實體,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,正
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,正在檢查 HKI 7 Cloud 元件…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,選擇,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,選擇其他伺服器,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,徽章列分割時選擇顯示的一側,
-ui_choose_a_state_7ab7191,,Choose a state,選擇狀態,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,選擇一個視覺化的 Home Assistant 區塊,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,選擇動作,
-ui_choose_an_action_e82323b,,Choose an action,選擇動作,
-ui_choose_an_entity_00fd1cc,,Choose an entity,選擇實體,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,請先選擇實體,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,選擇展開或精簡的儀表板標題列,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,選擇頭像圖片,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,在完整標題列與精簡導覽列之間選擇,
-ui_choose_entity_31b0424,,Choose entity,選擇實體,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,選擇此手機或平板在 Home Assistant 中顯示的方式,don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,選擇圖示,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,選擇包含的卡片與共用實體覆寫項目,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,選擇成員實體,
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,選擇空調檢視畫面與選用的實體覆寫項目,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,選擇能源檢視畫面，並視需要覆寫其實體,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,選擇實體與卡片內容,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,選擇驅動此房間即時指示器的 Home Assistant 實體。指示器僅在啟用時顯示。,don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,選擇在 HKI 7 中顯示的 Home Assistant,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,選擇播放器與儀表板標籤,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,選擇此燈光的設定檔,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,選擇要一起繪製的感測器,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,選擇來源，以及電量在何時視為過低,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do",選擇輕觸、輕觸兩下與按住要執行的動作,
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,選擇此動作要控制的項目,
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,選擇此徽章要摘要的內容,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,選擇此標題膠囊要顯示的內容,
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,選擇要從何處還原儀表板設定。,
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,選擇此成員是否顯示在首頁標題列中,
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,選擇此小工具可控制的設定檔,
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,清除選取項目,
 ui_climate_4857860,,Climate,空調,
 ui_climate_cards_f4996fd,,Climate Cards,空調卡片,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,系統會自動找到空調裝置；如有缺漏，可在此新增額外的實體。,
-ui_climate_dialog_control_add9f2b,,Climate dialog control,空調對話框控制項,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,空調來源具有優先權，並使用其 current_temperature 與 current_humidity 數值。,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,空調堆疊卡片,
-ui_climate_summary_4686577,,Climate summary,空調摘要,
 ui_climatedooropen_026f1c8,,climateDoorOpen,climateDoorOpen,
 ui_climatehouse_9c0637a,,climateHouse,climateHouse,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,climateWindowOpen,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,欄數,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,將同一物流業者的多個帳號合併為單一分頁與包裹清單。,
 ui_comfortpulse_100b63b,,comfortPulse,comfortPulse,
 ui_community_source_716abd9,,Community source,社群原始碼,
-ui_compact_1df39aa,,Compact,精簡,
 ui_compact_header_50275e8,,Compact header,精簡標題列,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.",精簡模式會隱藏左側標題膠囊、成員、副標題／狀態資訊與房間計數器。在精簡列上向下滑動即可開啟搜尋、流程、編輯與設定。,
 ui_compact_tile_height_78b57a3,,Compact tile height,精簡磚塊高度,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s 個已設定燈光%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,確認,
 ui_connect_b65463c,,Connect,連線,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,透過 Home Assistant Cloud 連線,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,透過您的外部 Home Assistant 位址連線,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,控制,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,控制帳號如何轉換為分頁與清單,
 ui_control_layout_4c3b047,,Control layout,控制版面配置,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,對話框所使用的控制項與歷史感測器,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,在此設定檔中控制 %1$s 個燈光%2$s。,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,冷氣運轉中,
 ui_copy_af74f7c,,Copy,複製,
 ui_copy_dashboard_2ea354e,,Copy dashboard,複製儀表板,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,無法連上 %1$s,app fills in %1
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,無法連上您的 Home Assistant 伺服器。,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,倒數計時器,
 ui_create_6e157c5,,Create,建立,
-ui_create_a_flow_11b4415,,Create a flow,建立流程,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,建立獨立的儀表板。自動產生會匯入一次後即可編輯；從空白開始則僅保留成員可用。,
 ui_create_custom_page_d1f53e7,,Create custom page,建立自訂頁面,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,由 Jimz011 打造 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,由 Jimz011 打造 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.",由 Jimz011 在 AI 輔助開發工具的協助下打造。產品方向、設計選擇、測試與已發佈應用程式的責任皆由專案創作者承擔。,
 ui_created_openly_1cc16d4,,Created openly,公開建立,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.",建立「%1$s」的完整複本，包含所有房間、小工具與頁面設定。複本會新增至您的儀表板清單，但不會自動切換過去。,app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,危急——請盡�
 ui_current_4fc0e2b,,Current,目前,
 ui_current_88a0a02,,%1$s° current,目前 %1$s°,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,目前電量,
-ui_current_e4ef83d,,Current %1$s%%,目前 %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,目前天氣,
 ui_currently_loaded_69ef6fb,,Currently loaded,目前已載入,
 ui_custom_081ae3f,,Custom,自訂,
-ui_custom_buttons_c580449,,Custom buttons,自訂按鈕,
 ui_custom_camera_ada9096,,Custom Camera,自訂攝影機,
 ui_custom_camera_url_8191b15,,Custom camera URL,自訂攝影機網址,
-ui_custom_ed17691,,Custom %1$s,自訂 %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,自訂實體,
-ui_custom_name_6af17c2,,Custom name,自訂名稱,
 ui_custom_order_a7a5984,,Custom order,自訂順序,
-ui_custom_seconds_7467e28,,Custom seconds,自訂秒數,
-ui_custom_state_378153b,,Custom state...,自訂狀態…,
 ui_custom_url_9c155e9,,Custom URL,自訂網址,
 ui_customize_device_energy_b754bb5,,Customize device energy,自訂裝置能源,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,自訂主要耗能項目,
 ui_customize_water_devices_81ce5f6,,Customize water devices,自訂水量裝置,
-ui_d_6388bb3,,"%1$s d, %2$s",%1$s 天 %2$s,app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,每日備份已啟用,
 ui_dashboard_d87f47b,,Dashboard,儀表板,
 ui_dashboard_header_36d8656,,Dashboard header,儀表板標題列,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation",儀表板、視覺樣式與日常導覽,
 ui_data_series_e5977fb,,Data series,資料序列,
 ui_data_sources_dadd6ac,,Data sources,資料來源,
-ui_date_eb9a4bc,,Date,日期,
-ui_datetime_f1e5baf,,DateTime,日期時間,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s 天%2$s 至 %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,降低,
 ui_default_808d7dc,,Default,預設,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,各類型的預設效果,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,預設天氣實體,
 ui_defrosting_c3b2817,,Defrosting,除霜中,
 ui_delete_0c6013a,,"Delete ""%1$s""?",要刪除「%1$s」嗎？,app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,要刪除 %1$s 嗎？,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,要刪除此自動化嗎？,
 ui_delete_f6fdbe4,,Delete,刪除,
 ui_delete_floor_07c4a91,,Delete floor,刪除樓層,
 ui_delivered_eea956c,,Delivered,已送達,
 ui_demo_mode_a85b728,,Demo mode,示範模式,
-ui_description_55f8ebc,,Description,說明,
 ui_details_dc3decb,,Details,詳細資料,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,偵測到的碳排強度,
-ui_device_8c01559,,Device: %1$s,裝置：%1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,裝置,
 ui_device_details_39c277d,,Device details,裝置詳細資料,
 ui_device_details_eb36018,,DEVICE DETAILS,裝置詳細資料,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,裝置能源,
 ui_device_helpers_6a8b199,,Device & helpers,裝置與輔助實體,
 ui_device_name_79d7a15,,Device name,裝置名稱,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,裝置追蹤器與地理編碼位置,
-ui_devices_728190e,,devices,裝置,
 ui_devices_df485c8,,Devices,裝置,
 ui_dialog_control_63e18cf,,Dialog control,對話框控制項,
-ui_direction_5a47d4d,,Direction —,方向 —,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,停用電池最佳化,
 ui_disarmed_aaa4d9e,,Disarmed,已解除設防,
 ui_discovered_acbb9e0,,Discovered,已探索到,
 ui_dismiss_70afe9e,,Dismiss,關閉,
-ui_display_574ff9b,,Display,顯示,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout",顯示方式、連結的實體與對話框版面配置,
-ui_display_mode_627bc30,,Display mode,顯示模式,
-ui_display_order_5f1293a,,Display order,顯示順序,
 ui_done_e9b450d,,Done,完成,
 ui_door_locked_4b46012,,Door\nLocked,門\n已上鎖,\n = line break
 ui_door_open_74899a4,,Door\nOpen,門\n已開啟,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),門感測器（開啟時將門鎖卡片轉為紅色）,
-ui_door_sensors_a7bb309,,Door sensors,門感測器,
 ui_double_tap_a268e89,,Double tap,輕觸兩下,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,在整個按鈕上水平拖曳,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,拖曳以重新排序。使用眼睛按鈕可隱藏項目或設定顯示時間。,
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,拖曳以設定卡片在能源檢視畫面房屋下方的顯示順序。,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,拖曳以設定恆溫器與冷氣機在空調檢視畫面中的顯示順序。,
 ui_drying_7ea61a9,,Drying,除濕中,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,每個群組控制此頁面的一個部分,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration",每個住家都保有各自的登入資訊、儀表板、通知連線與位置註冊,
 ui_edit_5301648,,Edit,編輯,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,電力總計,
 ui_elevation_a514da1,,Elevation,仰角,
 ui_empty_3159fe4,,Empty,空,
 ui_empty_bin_0cbe2d7,,Empty bin,清空垃圾桶,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,清空垃圾桶：%1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),清空垃圾桶（選填備用）,
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,空白 iFrame——在編輯模式中開啟其設定並輸入網址。,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,空白 Markdown 小工具——在編輯模式中開啟其設定以撰寫內容。,
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,能源,
 ui_energy_cards_c84abda,,Energy Cards,能源卡片,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,從 Home Assistant 的能源儀表板匯入的能源計數器。,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,能源堆疊卡片,
-ui_energyscene_374cbbb,,energyScene,energyScene,
 ui_enter_a_pin_4e6a960,,Enter a PIN,輸入 PIN 碼,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,請輸入有效的 JSON 物件,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,手動輸入位址,
-ui_enter_code_ab45ae5,,Enter code,輸入代碼,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)",輸入 HTTP 網址、相對路徑或 WebRTC ID（例如 poort_hd）,
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)",輸入 HTTP 網址、相對路徑或 WebRTC 路徑（例如 url: poort_hd）,
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,輸入與 Home Assistant 在 YAML 中顯示相同的資料物件。此處使用 JSON 是為了保留數值的精確類型。,don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,實體・%1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),實體 (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,實體,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions",實體、外觀與互動方式,
 ui_entities_f7638a2,,Entities,實體,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,顯示活動或安全狀態的實體,
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.",裝置開啟時，實體圖示會輕輕發光、旋轉或脈動。僅啟用中的裝置才會顯示動畫。,
 ui_entity_integrations_852a3e0,,Entity integrations,實體整合,
-ui_entity_name_9543eb8,,Entity name,實體名稱,
 ui_entity_picture_0569c68,,Entity picture,實體圖片,
 ui_entity_unavailable_3974ddb,,Entity unavailable,實體無法使用,
-ui_event_ad8919a,,Event,事件,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required",每一份貢獻都有幫助，且永遠不需要付費,
 ui_everyday_navigation_e2f1711,,Everyday navigation,日常導覽,
 ui_everyone_c756f6a,,Everyone,所有人,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Home Assistant 回報的確切文字或數值,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com 或 https://…,
 ui_existing_camera_5fb3653,,Existing Camera,現有攝影機,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,結束示範模式,
-ui_exit_full_screen_3d9afda,,Exit full screen,結束全螢幕,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.",結束示範模式將移除範例住家，並返回歡迎畫面，您可在此連接真實的 Home Assistant 伺服器。,don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,預計送達,
 ui_expected_today_4af5600,,Expected today,預計今天送達,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,外部網址或 Nabu Casa 網址,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,家庭共享,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,家庭共享設定由 Home Assistant 管理員控管。您可以在下方使用與您分享的儀表板。,don't translate Home Assistant
-ui_fan_ec38406,,Fan,風扇,
 ui_fan_modes_fbaa3df,,Fan & modes,風扇與模式,
 ui_fans_73d38db,,Fans,風扇,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,重新從 Home Assistant 擷取空調實體。,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,韌體 %1$s,app fills in %1$s — keep them
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,只要五個簡單手勢，即可在 HKI 7 中輕鬆操作。,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,固定分頁,
 ui_floor_7db82f7,,Floor,樓層,
-ui_floor_assignment_288a740,,Floor assignment,樓層指派,
 ui_floor_name_e9d98d6,,Floor name,樓層名稱,
 ui_floor_settings_640cb8e,,Floor settings,樓層設定,
-ui_flowphase_101d9f0,,flowPhase,flowPhase,
 ui_flows_1242655,,Flows,流程,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,焦點群組讓進階選項更容易找到,
 ui_font_family_54a1848,,Font family,字型,
 ui_font_size_ef89fc7,,Font size · %1$s%%,字型大小・%1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,字型,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,強制使用高螢幕更新率,
-ui_forecast_528bc4b,,Forecast,預報,
 ui_forecast_entities_c950412,,Forecast entities,預報實體,
-ui_forget_selection_7864f34,,Forget selection,忘記選取項目,
-ui_forward_ba4e722,,Forward,前進,
-ui_from_ad3b521,,From %1$s,從 %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,起始狀態,
 ui_full_changelog_ae838e7,,Full changelog,完整版本記錄,
 ui_full_controls_68749a5,,Full controls,完整控制項,
-ui_full_day_name_25ab7ee,,Full Day Name,完整星期名稱,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),完整網址，或 Home Assistant 伺服器上的路徑（例如 /local/vacuum.png）,don't translate Home Assistant
 ui_gas_ead9650,,Gas,瓦斯,
 ui_generating_your_rooms_01654a1,,Generating your rooms,正在產生您的房間,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,開始使用,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.",為除濕機／加濕機指派 fan／select／input_select 以控制其速度；其選項會取代加濕機的模式選單，模式則會移至對話框的導覽列。,
 ui_glow_6ae5a62,,glow,發光,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,glowPulse,
 ui_good_61dedcf,,Good,良好,
 ui_google_drive_07c2964,,Google Drive,Google 雲端硬碟,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,了解,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,了解——開始探索,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,圖表 %1$s・%2$s 個感測器%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,圖表樣式,
 ui_graphs_7839947,,Graphs,圖表,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,格線密度與按鈕呈現方式,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape",格線密度、寬度與磚塊形狀,
 ui_grid_phases_0a5eae5,,Grid & phases,電網與相位,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s 個群組燈光%2$s已暫停以便手動控制。,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,將相關卡片群組於同一區段,
 ui_guide_motion_579dcaf,,guide_motion,guide_motion,
 ui_guide_progress_6138614,,guide_progress,guide_progress,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$s小時,app fills in %1$s — keep them
 ui_header_31341c6,,Header,標題列,
 ui_header_appearance_40327c9,,Header appearance,標題列外觀,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),標題列自訂顏色 (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,標題膠囊,
 ui_header_text_7f71314,,Header text,標題文字,
 ui_header_text_f7593e7,,Header Text,標題文字,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,標題列桌布網址或路徑,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s 已隱藏,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,已隱藏,
 ui_hidden_during_c0afbbc,,Hidden during,隱藏期間,
 ui_hidden_rooms_f621ba4,,Hidden rooms,已隱藏房間,
-ui_hidden_items_advanced_title,,Hidden items (advanced),隱藏物品（高級）,
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,以逗號分隔的按鈕實體 ID 或徽章/小部件 ID 列表，專門向此人隱藏。按鈕的 id 是其實體 id；徽章或小部件的 ID 顯示在其自己的外觀設定中。,
 ui_hidden_views_3e16d85,,Hidden views,已隱藏檢視畫面,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,對特定成員隱藏部分檢視畫面或房間，讓其儀表板保持簡潔。這僅為介面層級的隱藏——不會限制他們在 Home Assistant 本身的操作權限。,don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,隱藏連線通知,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears",隱藏此徽章，或設定其出現時間,
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears",隱藏此按鈕，或設定其出現時間,
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,高精確度模式,
 ui_history_90ccd64,,History,歷史紀錄,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.",裝置啟用時此圖示的動畫方式。「自動」會依循全域設定；其餘選項則會覆寫此圖示的設定。,
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)",HTTP 網址、相對路徑或 WebRTC 名稱（例如 url: poort_hd）,
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,加濕機,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,加濕機會自動從 humidifier 領域中找到；如有缺漏，可在此新增額外的實體。,
 ui_humidifying_5d5f6c5,,Humidifying,加濕中,
-ui_humidity_65adb9c,,Humidity,濕度,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,濕度控制裝置,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),濕度感測器（於活動中繪製圖表）,
 ui_icon_716f63b,,Icon,圖示,
 ui_icon_animation_5b1faae,,Icon animation,圖示動畫,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,圖示動畫與效果,
-ui_icon_eeaa97d,,Icon: %1$s,圖示：%1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,圖示與回饋,
 ui_icons_edb8f6c,,Icons,圖示,
 ui_identity_7e5a975,,Identity,識別資訊,
 ui_identity_and_connection_bee53f8,,Identity and connection,識別資訊與連線,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance",識別資訊、呈現方式、指示器與維護,
-ui_idle_cc1ebdd,,Idle,閒置,
 ui_image_50e19fd,,Image,圖片,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background",圖片樣式、大小、形狀與背景,
 ui_image_url_or_path_ddd8d74,,Image URL or path,圖片網址或路徑,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.",匯入尚未編輯過的實體，或移除所有安全編輯內容並從頭匯入。,
 ui_import_from_family_f9eb88d,,Import from family,從家人匯入,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.",僅匯入尚未編輯過的房間與實體，或移除所有已編輯的房間與樓層並從頭匯入所有項目。,
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",僅匯入尚未編輯過的房間，或重建所有項目。重建會先移除所有已編輯的房間與樓層，再從頭匯入。,
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,匯入 device_class 為 battery 且 unit_of_measurement 為 % 的感測器。,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.",匯入尚未編輯過的設定，或移除所有能源編輯內容並從頭匯入。,
 ui_import_unedited_4a58143,,Import unedited,匯入未編輯項目,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.",在自動模式下無法移除已匯入的堆疊。請改為隱藏該堆疊，或切換至手動模式／接管以永久刪除。,
 ui_importing_820599d,,Importing…,匯入中…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,正在從 Home Assistant 匯入區域與實體…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s 件寄送中・%2$s 件寄出%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s 件寄送中・%2$s 件寄出,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,PIN 碼錯誤,
 ui_increase_5a7fecf,,Increase,提高,
 ui_individual_water_usage_21dd78c,,Individual water usage,個別用水量,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,執行個體名稱,
 ui_interactions_0b3583e,,Interactions,互動,
 ui_internal_url_acab9b2,,Internal URL,內部網址,
 ui_interval_seconds_eaeeb46,,Interval seconds,間隔秒數,
-ui_is_c24d775,, is, 為,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,項目圓角程度,
-ui_items_cabff0b,,%1$s items,%1$s 個項目,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",保留現有編輯內容，或移除所有電池編輯內容並從頭匯入。,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.",僅保留標題、右側標題膠囊與返回按鈕（若該頁面有的話）。,
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,保持與 Home Assistant 的連線以即時接收通知,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,維持在家狀態偵測與區域自動化正常運作。Android 應顯示「一律允許」。,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,在 Home Assistant 中保持您裝置位置的更新,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s 公里/小時,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Android 應用程式使用的程式語言與框架,
 ui_last_backup_05509f8,,Last backup %1$s,上次備份時間 %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,過去 %1$s 小時,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,上次執行時間 %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,版面配置,
 ui_leave_a_tip_5f90f10,,Leave a tip,留下小費,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,留空以使用 Home Assistant 名稱,don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,連結速度控制項,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),已連結的速度控制項（選填）,
 ui_live_65c821a,,Live,即時,
-ui_live_6990f01,,LIVE,即時,
-ui_live_indicators_11ef687,,Live indicators,即時指示器,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,從 Home Assistant 設定的能源裝置匯入的即時功率感測器。,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,正在載入動作…,
-ui_loading_actions_877bfd9,,Loading actions...,正在載入動作…,
 ui_loading_camera_50a8065,,Loading camera…,正在載入攝影機…,
-ui_loading_device_a3fda88,,Loading device...,正在載入裝置…,
+ui_loading_device_a3fda88,,Loading device…,正在載入裝置…,
 ui_local_file_576d5ac,,Local file,本機檔案,
 ui_local_network_optional_42aba01,,Local network (optional),本機網路（選填）,
 ui_local_only_05ed059,,Local Only,僅限本機,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),登出（保留設定）,
 ui_low_a124947,,Low,過低,
 ui_low_ba7cae2,,%1$s low,%1$s 個過低,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s 個電量過低,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,偏低——請規劃更換,
 ui_low_threshold_1ecfd8b,,Low threshold (%),過低門檻值 (%),
-ui_lunar_phase_301b75e,,Lunar phase,月相,
 ui_mail_92379cb,,Mail,郵件,
 ui_maintenance_94de303,,Maintenance,維護,
 ui_manage_items_d854c4b,,Manage items,管理項目,
 ui_manage_order_411f2d9,,Manage order,管理順序,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,由管理員管理,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,手動設定：僅顯示選取的實體與裝置。,
-ui_map_ab478f3,,Map,地圖,
-ui_map_c5cc79f,,Map: %1$s,地圖：%1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),地圖攝影機（用於對話框）,
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings",地圖、狀態感測器與控制項綁定,
 ui_map_unavailable_0ccd149,,Map unavailable,地圖無法使用,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,符合的實體會由 Home Assistant 依裝置類別自動新增。在此新增缺漏或自訂的實體。,don't translate Home Assistant
-ui_media_0c77aee,,Media,媒體,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,此播放器不支援媒體瀏覽。,
-ui_media_library_b9c5845,,Media library,媒體庫,
-ui_media_players_a4b8cf2,,Media players,媒體播放器,
 ui_media_players_ec25525,,Media Players,媒體播放器,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability",訊息、安全性與可攜性,
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,透過 Home Assistant 的 notify 服務\n傳送到此裝置的訊息會顯示於此。,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,氣象・輕觸或滑動,
 ui_meter_readings_a3c12c4,,Meter readings,儀表讀數,
 ui_mixed_climate_5d22eb9,,Mixed climate,混合空調,
-ui_mm_ce9b88b,,%1$s mm,%1$s 公釐,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d",%1$s，MMM d,app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,模式,
 ui_modes_6fc3ca8,,MODES,模式,
 ui_modes_79f5b22,,Modes,模式,
 ui_monitoring_a814345,,Monitoring,監控中,
-ui_moon_846b902,,Moon,月亮,
 ui_move_down_260ff8a,,Move down,下移,
 ui_move_up_b4f57cd,,Move up,上移,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla 公共授權條款 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,多個空調數值會取平均。僅在未選取空調來源時，才會對個別感測器數值取平均。,
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,名稱,
 ui_name_a_z_257c1c4,,Name A-Z,名稱 A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,顯示於此容器上方的名稱與圖示,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,顯示於此樓層上方的名稱與圖示,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,貫穿整個應用程式使用的名稱與圖示,
-ui_name_optional_9c9f03a,,Name (optional),名稱（選填）,
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon",名稱、副標題與導覽圖示,
 ui_name_this_device_4d603e2,,Name this device,為此裝置命名,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon",名稱、寬度與圖示,
 ui_name_z_a_daabfb6,,Name Z-A,名稱 Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync",原生 Home Assistant 自動化，永遠保持同步,don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,導覽列,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,%1$s 的網路路由,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ",絕不會傳送給開發者或任何第三方，您可以隨時在 Android 設定中關閉,keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,從未觸發,
 ui_new_dashboard_4d3c071,,New Dashboard,新儀表板,
 ui_new_floor_1389094,,New floor,新樓層,
-ui_new_flow_d4cef94,,New flow,新流程,
-ui_next_camera_14994be,,Next camera,下一個攝影機,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,沒有進行中的包裹或郵件。,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,此期間無活動,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,目前沒有可用的自適應照明設定檔。,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,尚無卡片——開啟堆疊設定以選取空調卡片。,
 ui_no_climate_data_37d45e0,,No climate data,沒有空調資料,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,找不到空調裝置。Home Assistant 中的恆溫器與冷氣機會自動顯示於此。,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,未來 7 天內沒有收運。,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,沒有條件——此流程一律會繼續執行,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.",目前還沒有人與您分享儀表板。請詢問管理員分享一個，或在上方選擇其他選項。,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,目前還沒有人與您分享儀表板。請詢問管理員分享一個。,
 ui_no_data_d802d23,,No data,沒有資料,
-ui_no_door_sensor_f6b60c8,,No door sensor,無門感測器,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,找不到能源感測器。,
 ui_no_events_e339ba7,,No events,沒有事件,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,找不到風扇。Home Assistant 中的風扇實體會自動顯示於此。,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,沒有可用的預報,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,尚無圖表——開啟堆疊設定以新增感測器圖表。,
 ui_no_heading_162947f,,No heading,無標題,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,沒有可用的每小時預報,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,沒有可用的�
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,未設定地圖攝影機,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,未設定地圖攝影機。\n請於按鈕設定中設定。,\n = line break
 ui_no_matches_cd0af6c,,No matches,沒有符合項目,
-ui_no_matching_automations_4489522,,No matching automations,沒有符合的自動化,
 ui_no_media_players_found_1248a89,,No media players found.,找不到媒體播放器。,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,找不到原生 Home Assistant 自動化,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,此 Home Assistant 上找不到非管理員使用者。,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,沒有通知,
 ui_no_notifications_b08626f,,No notifications,沒有通知,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,沒有可用的選項,
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,此裝置上沒有其他實體。,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,此 Home Assistant 上找不到其他使用者。,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,未選擇包裹,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,沒有%1$s包裹。,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,「能源設定」中未設定相位感測器。,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,找不到功率感測器。,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,此裝置（或其子裝置）目前找不到功率感測器。,
-ui_no_profile_available_98d6e00,,No profile available,沒有可用的設定檔,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,找不到%1$s感測器。,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,未選取感測器——請在編輯模式中開啟小工具設定。,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.",目前尚未找到伺服器。請確認您已連上相同的 Wi-Fi，或於下方輸入位址。,
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,未連結速度控制項,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),沒有狀態歷史紀錄（請於整合選項中啟用包裹歷史紀錄）,
 ui_no_stream_available_0535c4e,,No stream available,沒有可用的串流,
 ui_no_stream_available_6bfd14a,,No Stream Available,沒有可用的串流,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,此實體未回報任何支援的警報模式,
-ui_no_target_f919b89,,No target,無目標,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,「能源設定」中未設定電價感測器。,
 ui_no_thanks_6d745b3,,No thanks,不用了，謝謝,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,沒有即將到來的收運,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,未選取任何項目,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,無——計時器僅依循完成時間,
 ui_not_enough_data_cdb9d58,,Not enough data,資料不足,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,此期間資料不足,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Home Assistant 未載入,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,未設定,
-ui_nothing_here_7f42022,,Nothing here.,這裡什麼都沒有。,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,沒有隱藏項目,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,目前尚未分享任何項目。,
 ui_nothing_removed_d67902f,,Nothing removed.,未移除任何項目。,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,通知,
 ui_notifications_753a22b,,Notifications,通知,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,應用程式開啟時，通知會透過即時連線傳遞——請使用 Home Assistant 中此裝置的 notify 服務傳送。從左側邊緣向內滑動即可查看歷史紀錄。,don't translate Home Assistant
 ui_now_e3b8204,,Now,現在,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,3 項中已啟用 %1$s 項,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,住家的 %1$s%%,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,關閉,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,在 Android 設定中隨時關閉。,
 ui_off_e3de5ab,,Off,關閉,
 ui_ok_9ce3bd4,,OK,確定,
 ui_on_12469c7,,On - %1$s%%,開啟 - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,開啟,
 ui_on_e0049a6,,On,開啟,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • 開啟,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,在這些 Wi-Fi 網路下，應用程式會透過內部網址連線；其他情況則使用上方的主要伺服器網址。,
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,僅匯入 Home Assistant 歸類為電池的百分比感測器。,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,僅顯示電池+ 實體，並包含電池類型詳細資訊,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.",僅顯示電池+ 實體，並包含類型、數量與相關電池資訊。,
-ui_open_camera_full_screen_afc186b,,Open camera full screen,以全螢幕開啟攝影機,
 ui_open_cf9b770,,Open,開啟,
 ui_open_history_for_graph_ae801d5,,Open history for graph,開啟圖表歷史紀錄,
 ui_open_link_d2de1a2,,Open link,開啟連結,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,在 GitHub 上開啟此元件,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,從任一頁面標題右上角向左滑動即可開啟此面板。,
 ui_opening_dashboard_8e99930,,Opening dashboard…,正在開啟儀表板…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,門鎖卡片顯示的選填內容,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,為更豐富的對話框提供的選用控制項與感測器,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,選填的顯示名稱與圖示覆寫,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,傳送給 Home Assistant 的選填欄位,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above",啟用上方「名稱」時顯示的選填標籤,
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,選填的名稱與圖示覆寫,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,顯示於此堆疊上方的選填名稱與圖示,
 ui_optional_premium_5ae8183,,Optional Premium,選用進階版,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape",選填的標題、寬度與支援的形狀,
 ui_options_6bf5da9,,Options,選項,
 ui_organization_519255a,,Organization,整理方式,
-ui_oscillate_3d3c9bd,,Oscillate,擺動,
 ui_outside_cbbef8c,,OUTSIDE,室外,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.",「室外」永遠不會自動偵測。請連結天氣實體（通常包含溫度、濕度與氣壓），或於下方選擇個別室外感測器。溫度數值會提供給「室外」磚塊與主要區塊的室外讀數使用。,
 ui_outside_weather_entity_98e8465,,Outside weather entity,室外天氣實體,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,頁面名稱,
 ui_page_settings_0a44afc,,Page settings,頁面設定,
 ui_page_subtitle_8a04084,,Page subtitle,頁面副標題,
 ui_parcel_9ddaaee,,Parcel,包裹,
-ui_parcels_16129ec,,Parcels,包裹,
 ui_parental_controls_c4f61d0,,Parental controls,家長監護,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions",家長監護、儀表板分享與權限,
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,家長監護與分享——需要 HKI 7 Cloud 元件,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,暫停,
-ui_pause_adaptation_821b33e,,Pause adaptation,暫停調整,
-ui_pending_timer_dbf15fa,,Pending timer,計時進行中,
 ui_people_b37554f,,People,成員,
 ui_permission_needed_7c7a8e5,,Permission needed,需要權限,
 ui_permissions_d06d555,,Permissions,權限,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,成員順序,
 ui_phase_17619b8,,Phase %1$s,相位 %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,選擇碳足跡裝置,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,選擇裝置以自動填入下方感測器,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,選擇來源裝置，或個別微調各角色,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,選擇起始點；所有項目仍可編輯,
 ui_pickup_b6da461,,Pickup: %1$s,取件：%1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN 碼,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,將此房間放置於正確的樓層群組中,
-ui_placement_ab89d05,,Placement,放置位置,
 ui_playback_c8e3087,,Playback,播放,
 ui_player_e53407c,,Player,播放器,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,由房間標題與卡片摘要的播放器,
-ui_please_wait_5afeca7,,Please wait…,請稍候…,
 ui_position_d0b0314,,POSITION,位置,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),郵遞區號（選填）,
 ui_power_c2b6b52,,POWER,功率,
 ui_power_overview_a204dd7,,Power overview,功率概覽,
 ui_power_per_phase_1f38fb0,,Power per phase,各相位功率,
-ui_precipitation_60d5e73,,Precipitation,降水量,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.",進階圖示包、動態圖示與美術資源、進階主題、權益服務，以及其他另行標示為進階版的模組，均不屬於 MPL-2.0 授權範圍。這些內容仍屬專有財產，僅授權具有效進階版權益者供個人使用。,
-ui_presets_6891289,,PRESETS,預設模式,
-ui_presets_e709e76,,Presets,預設模式,
 ui_press_ea683ad,,Press,按下,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.",防止 Android 在裝置閒置時延遲電池、充電與在家狀態更新。,
-ui_previous_camera_5014da7,,Previous camera,上一個攝影機,
 ui_produced_5028c07,,Produced %1$s,已產生 %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,發電概覽,
 ui_profile_ff4fc02,,Profile,設定檔,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,設定檔開關會影響指派給 %1$s 的所有燈光。,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,設定檔,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support",專案資訊、授權條款與社群支援,
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,將您的其中一個儀表板發佈給家人。接收者可從「設定」›「儀表板」匯入，之後也能取得更新。可於「權限」中設定他們可變更的內容。,
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,立即推送我的變更,
 ui_pushing_3c52088,,Pushing…,推送中…,
 ui_quick_actions_e47e804,,Quick actions,快速動作,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,quick_start_gesture,
-ui_rain_0a858c9,,Rain,降雨,
 ui_rain_map_7c1862a,,Rain map,雨量地圖,
 ui_rain_map_image_url_0c47012,,Rain map image URL,雨量地圖圖片網址,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),雨量地圖網址 (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,重新匯入電池,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,重新匯入電池,
 ui_re_import_climate_3ed098c,,Re-import climate,重新匯入空調,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,重新匯入房間,
 ui_re_import_rooms_b49077d,,Re-import Rooms,重新匯入房間,
 ui_re_import_security_411e76d,,Re-import Security,重新匯入安全,
 ui_re_import_security_fcf0ad8,,Re-import security,重新匯入安全,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,唯讀的 Home Assistant 自動化,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,閱讀完整的 MPL 2.0,
 ui_ready_20c7c55,,Ready,就緒,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,在此裝置上接收 Home Assistant 警示與可互動通知。,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,配方會建立標準的 Home Assistant 自動化。您可以繼續在 HKI7 或 Home Assistant 中編輯它們。,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,建議,
 ui_recording_09b5b61,,Recording · ,錄影中・,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,重新整理,
@@ -2653,8 +2428,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,每週重複——僅使用星期與時間。,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.",每年重複——年份會被忽略，例如每年聖誕節的 12 月 24 至 26 日都會重複。,
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,執行動作前需要額外手勢或 PIN 碼,
-ui_required_9100e2e,, (required), （必填）,keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,必要狀態,
 ui_reset_44c57ab,,Reset,重設,
 ui_reset_everything_2d6cd07,,Reset Everything,重設所有項目,
 ui_restart_b134bd5,,Restart,重新啟動,
@@ -2665,13 +2438,9 @@ ui_restore_3cbe6d6,,Restore,還原,
 ui_restore_backup_a65eaa8,,Restore backup,還原備份,
 ui_restore_from_cloud_52b6663,,Restore from cloud,從雲端還原,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,從 Home Assistant 還原,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,恢復調整,
-ui_resume_b3bd0b5,,Resume,恢復,
 ui_reverse_57f9933,,Reverse,反轉,
 ui_right_954daa8,,Right,右側,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,右側超出時延伸至左側,
-ui_room_areas_584c8ee,,Room areas,房間區域,
-ui_room_climate_c57811d,,Room climate,房間空調,
 ui_room_name_8605e33,,Room name,房間名稱,
 ui_room_scale_6602c22,,room-scale,room-scale,
 ui_rooms_3a28d6f,,Rooms,房間,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,rotation,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets",按鈕、卡片與小工具的圓角程度,
 ui_run_b1b3926,,Run,執行,
-ui_run_mode_12ce660,,Run mode,執行模式,
 ui_running_state_entity_3c8ffde,,Running-state entity,運轉狀態實體,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,個,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$s 秒重新整理一次,app fills in %1$s — keep them
 ui_save_efc007a,,Save,儲存,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,儲存於 Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,儲存本機網路,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,儲存或還原儀表板設定,
 ui_save_profile_f597c0e,,Save profile,儲存設定檔,
 ui_save_remote_access_05740bc,,Save Remote Access,儲存遠端存取,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,直接儲存於原生自動化中,
 ui_saving_56a2285,,Saving…,儲存中…,
 ui_scanning_36c4a06,,Scanning…,掃描中…,
 ui_scheduled_1cd1bda,,Scheduled,已排程,
-ui_search_actions_9313854,,Search actions,搜尋動作,
-ui_search_automations_9172ba9,,Search automations,搜尋自動化,
 ui_search_batteries_a63e58b,,Search batteries,搜尋電池,
 ui_search_bce0641,,Search,搜尋,
 ui_search_by_name_28abc03,,Search by name,依名稱搜尋,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,搜尋與篩選,
 ui_search_sort_9fe6cb4,,Search & sort,搜尋與排序,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,搜尋 Material Design 圖示庫,
 ui_search_widgets_9525879,,Search widgets,搜尋小工具,
-ui_season_62255f5,,Season,季節,
-ui_season_card_flip_6683142,,season-card-flip,season-card-flip,
 ui_secondary_line_ca81690,,Secondary line,次要文字行,
 ui_seconds_5fb1db5,,Seconds,秒,
-ui_securitydoor_929c4fc,,securityDoor,securityDoor,
-ui_securitygarage_499e9f7,,securityGarage,securityGarage,
-ui_securitygate_0743480,,securityGate,securityGate,
-ui_securityhouse_08bd121,,securityHouse,securityHouse,
-ui_securityphase_f4739f6,,securityPhase,securityPhase,
-ui_securitypulse_5340cf8,,securityPulse,securityPulse,
-ui_securitywindow_4619bf3,,securityWindow,securityWindow,
 ui_select_0fc8ec5,,Select %1$s,選擇 %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,選擇模式以繼續,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,選擇效果以將其開啟,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,在「能源設定」→「太陽能」中選擇變流器裝置，以列出其變流器。,
 ui_select_an_option_08d7aa3,,Select an option,選擇選項,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,選擇門感測器,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,選擇清空垃圾桶控制項,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,選擇能源卡片,
 ui_select_entities_affed45,,Select Entities,選擇實體,
-ui_select_entity_4b3713e,,Select Entity,選擇實體,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,選擇預報實體,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,選擇濕度感測器,
 ui_select_map_camera_d5ae262,,Select Map Camera,選擇地圖攝影機,
 ui_select_media_player_73f4f5b,,Select Media Player,選擇媒體播放器,
-ui_select_media_players_e0da90e,,Select Media Players,選擇媒體播放器,
-ui_select_outside_3593063,,Select outside %1$s,選擇室外%1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,選擇運轉狀態實體,
 ui_select_sensor_2564e1a,,Select Sensor,選擇感測器,
 ui_select_sensors_5141d75,,Select Sensors,選擇感測器,
 ui_select_speed_control_20f7efa,,Select speed control,選擇速度控制項,
-ui_select_target_entity_654e6ac,,Select Target Entity,選擇目標實體,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,選擇溫度感測器,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,選擇此膠囊要摘要的警報面板,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls",選取即可自動偵測地圖、電池與控制項,
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,選取即可自動填入下方的輔助實體,
 ui_select_vacuum_4663021,,Select Vacuum,選擇掃地機器人,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,選擇掃地機器人實體,
 ui_select_vacuums_7c2d22a,,Select Vacuums,選擇掃地機器人,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,選擇垃圾感測器,
 ui_select_water_level_562845a,,Select Water Level,選擇水位,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,選擇天氣,
 ui_select_weather_entity_d489986,,Select Weather Entity,選擇天氣實體,
 ui_select_week_calendar_640f382,,Select Week Calendar,選擇週行事曆,
 ui_selected_61ed328,,%1$s selected,已選取 %1$s 個,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s・已選取,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,已為此卡片選取 %1$s 個,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s 個感測器%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,感測器,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,感測器圖表,
 ui_sensor_picture_c3a0ed2,,Sensor picture,感測器圖片,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,獨立的商
 ui_server_url_1d5d1ef,,Server URL,伺服器網址,
 ui_services_data_7864c0a,,Services & data,服務與資料,
 ui_session_f7f1997,,Session,工作階段,
-ui_set_448ab73,,Set,設定,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,在此小工具的設定中設定雨量地圖圖片網址,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,設定此空調頁面上每個恆溫器的控制樣式。獨立的空調小工具會保留其自己的版面配置設定。,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.",依每位使用者設定其可執行的動作，例如上方的隱藏檢視畫面。這些設定適用於他們使用您分享的儀表板時。,
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,設定已變更,
 ui_setup_progress_1a8adef,,Setup progress,設定進度,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,儀表板上的形狀與寬度,
 ui_shape_ea5c1a2,,Shape,形狀,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior",形狀、顯示資訊與圖示行為,
 ui_share_09ca55c,,Share,分享,
 ui_share_b300e5f,,"Share ""%1$s""",分享「%1$s」,app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,分享儀表板,
 ui_shared_dashboard_86876c0,,Shared dashboard,已分享的儀表板,
 ui_shared_with_me_f40ca84,,Shared with me,與我分享,
 ui_sharing_ad00590,,Sharing…,分享中…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.",當數值為完成時間時（例如洗衣機／烘衣機的完成時間），顯示倒數計時器。計時期間為啟用中，歸零時關閉。,
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),顯示即時雷達／雨量地圖卡片——可為攝影機實體或嵌入式網頁 (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,顯示活動徽章,
 ui_show_badge_bar_827499b,,Show badge bar,顯示徽章列,
 ui_show_flows_button_9e888be,,Show flows button,顯示流程按鈕,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,顯示於標題列,
 ui_show_persons_c4e81a0,,Show persons,顯示成員,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,顯示自動化（流程）按鈕,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",改為顯示實體的狀態，或其中一項屬性,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",改為顯示實體的狀態，或其中一項屬性。,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,顯示全域搜尋按鈕,
 ui_show_widget_name_5ad7fc9,,Show widget name,顯示小工具名稱,
 ui_shown_b1015a1,,%1$s shown,顯示 %1$s 個,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).",顯示符合垃圾類型的圖示（廚餘、資源回收、紙類…等）。,
-ui_side_split_alignment_b9c5399,,Side (split alignment),一側（分割對齊方式）,
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,安全登出或重設此安裝,
 ui_signing_you_in_10d0636,,Signing you in…,正在為您登入…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork",大小、形狀與美術資源,
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background",大小、形狀與背景,
-ui_snapshot_b08ae37,,Snapshot,快照,
 ui_solar_0e26539,,Solar,太陽能,
 ui_solar_noon_599372c,,Solar noon %1$s,太陽正午 %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,排序：%1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,來源與卡片重新整理行為,
 ui_source_device_4ddad2a,,Source device,來源裝置,
 ui_span_badges_58c73f2,,Span badges,跨欄徽章,
-ui_speed_265ffc5,,SPEED,速度,
 ui_speed_control_89a2786,,Speed control,速度控制項,
 ui_spin_a801301,,spin,旋轉,
 ui_square_82810cb,,Square,正方形,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,堆疊,
 ui_standard_2dfa660,,Standard,標準,
 ui_start_24758a5,,Start: %1$s,開始：%1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,從空白開始,
-ui_start_empty_888db50,,Start Empty,從空白開始,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,要開始新的儀表板嗎？,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step",從實用的配方開始，再調整每個步驟,
 ui_state_a725020,,State,狀態,
 ui_state_bef84bb,,STATE,狀態,
-ui_state_text_6749c0a,,State text,狀態文字,
 ui_stream_df06386,,Stream,串流,
 ui_style_99a0efc,,Style,樣式,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,日出日落資料無法使用,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,透過 Buy M
 ui_support_via_paypal_7184a5d,,Support via PayPal,透過 PayPal 支持我們,
 ui_support_without_premium_0a4aebd,,Support without Premium,不購買進階版也能支持我們,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).",支援 # 標題、清單、> 引言、``` 程式碼、**粗體**、*斜體*、`程式碼`、~~刪除線~~ 與 [連結](https://…)。,
-ui_swing_65d8d45,,Swing,擺風,
-ui_swing_horizontal_c166cda,,Swing (horizontal),擺風（水平）,
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,隨時從頁面標題右上角向左滑動即可切換住家。,
 ui_switch_b02cbd9,,SWITCH,開關,
 ui_switch_home_e6ceda2,,Switch home,切換住家,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,系統深色主題,
 ui_system_light_theme_5bc7623,,System Light Theme,系統淺色主題,
 ui_systems_idle_584a6f0,,Systems idle,系統閒置中,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,貫穿整個應用程式顯示的分頁與媒體控制項,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,輕觸此處，或在編輯模式下使用 + 按鈕，即可將小工具新增至此堆疊。,
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,輕觸此處，或在編輯模式下使用 + 按鈕，即可將實體新增至此堆疊。,
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions",輕觸、按住與對話框快速動作,
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,輕觸「分享」以發佈或更新,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,輕觸 + 以新增天氣卡片,
 ui_tap_to_load_0c49cab,,Tap to load,輕觸以載入,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,輕觸 X 即可將實體還原至電池頁面。,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),目標 (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,目標,
-ui_target_entity_optional_cdb68af,,Target entity (optional),目標實體（選填）,
 ui_target_f762108,,TARGET,目標,
 ui_technology_d018b08,,Technology,技術,
-ui_temperature_0a9062a,,Temperature,溫度,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,此房間的溫度與濕度來源,
 ui_temperature_cc6906a,,TEMPERATURE,溫度,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),溫度感測器（於活動中繪製圖表）,
 ui_text_c3328c3,,Text,文字,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family",文字大小、粗細與字型,
-ui_that_profile_35adbf0,,that profile,該設定檔,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.",按鈕動畫設為「自動」時使用的效果。您仍可個別覆寫任何按鈕。,
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.",您所選擇的確切日期。將任一端保留為「任何」即為開放式範圍。,
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,顯示於儀表板區段間的標題,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,開源社群核心即使不使用進階版也能繼續使用。進階版購買所得將資助額外的視覺內容與持續開發，但不會移除 MPL 涵蓋檔案所授予的自由。,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.",此頁面一開始為空白，擁有自己的標題列與頁面設定，同時保留首頁的小工具目錄。,
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,The quick brown fox jumps over the lazy dog — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.",房間標題與卡片會顯示單一播放器的媒體，若選取多個播放器，則顯示啟用中的播放器數量。,
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,儀表板上顯示的文字,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,此卡片上顯示的網頁,
 ui_theme_a797e30,,Theme,主題,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,主題與導覽列,
 ui_thermostat_dial_e6af91b,,Thermostat dial,恆溫器轉盤,
 ui_thermostats_601da0c,,Thermostats,恆溫器,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,恆溫器與冷氣機,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.",這些項目儲存於雲端。匯入即可編輯或重新分享，或將其刪除以移除給所有人。開啟應用程式時，您的編輯內容也會自動推送。,
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,這些連結會在您的瀏覽器中開啟。小費不會解鎖進階版功能，也不會產生提供個別支援的義務。,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,這些權限為選填項目，之後可於 Android 設定中變更。,
 ui_thin_100_9e7a443,,Thin (-100),細體 (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),更細體 (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,此動作不使用實體目標。,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,此動作沒有必要目標或額外欄位。,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.",此自動化是在 Home Assistant 使用者介面之外管理的（通常為 YAML）。HKI7 可以顯示，但不會覆寫它。,"don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,此卡片使用自己的實體,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,此儀表板目前正從 Home Assistant 產生中。一次性匯入完成後，您就能開始編輯房間。,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,此實體,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,此實體沒有可顯示的屬性。,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,此燈光已暫停以便手動控制。,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,此名稱會在裝置向 Home Assistant 註冊時使用。,don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,這將永久移除此儀表板及其房間與頁面設定。,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,這將從此檢視畫面中移除所有已匯入的電池實體。,
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,這將從此檢視畫面中移除所有已匯入的房間與樓層。,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,這將從此檢視畫面中移除所有已匯入的安全實體。,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.",這將從此裝置移除其登入資訊、行動應用程式註冊詳細資料與 HKI 儀表板。Home Assistant 伺服器本身不會受到影響。,don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,這將從 Home Assistant 中移除此原生自動化。此操作無法在 HKI7 中復原。,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,這將為所有人從雲端移除此已分享儀表板。目前使用此儀表板的成員將改用自動產生的儀表板。他們的本機複本在下次開啟應用程式前不會受到影響。,
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.",此原始碼表單受 Mozilla 公共授權條款 2.0 版之條款約束。若本檔案未隨附 MPL 副本，您可於 mozilla.org/MPL/2.0/ 取得。,
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,此堆疊沒有項目。,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.", 此設定會隨儀表板一起保存，因此雲端備份與家庭共享都會保留它。,keep the space at the start/end
 ui_tile_2dd2c66,,Tile,磚塊,
 ui_tilt_aceae6f,,TILT,傾斜,
-ui_time_6c82e6d,,Time,時間,
 ui_time_range_9257117,,Time Range,時間範圍,
 ui_title_768e0c1,,Title,標題,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width",標題、收合行為與儀表板寬度,
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width",標題、收合行為與寬度,
 ui_title_optional_932fc13,,Title (optional),標題（選填）,
 ui_title_width_and_icon_41ec073,,"Title, width, and icon",標題、寬度與圖示,
-ui_to_state_2a995a1,,To state,目標狀態,
 ui_today_24345a1,,Today,今天,
 ui_tomorrow_1948bf2,,Tomorrow,明天,
 ui_top_consumers_0199dbf,,Top consumers,主要耗能項目,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,解鎖按鈕,
 ui_unlock_method_dff380e,,Unlock method,解鎖方式,
 ui_unlocked_b3da702,,Unlocked,已解鎖,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,不受限制的背景執行,
-ui_untitled_621521f,,Untitled,未命名,
 ui_untitled_event_ef8d264,,Untitled event,未命名事件,
 ui_upcoming_523baab,,Upcoming,即將到來,
 ui_update_fb91e24,,Update,更新,
 ui_update_location_now_d338c2c,,Update Location Now,立即更新位置,
 ui_updated_62d2331,,Updated %1$s,已更新 %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),網址 (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,用量概覽,
 ui_use_1d4d43c,,Use,使用,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,使用管理員與您分享的儀表板。,
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,使用能源檢視畫面的實體,
 ui_vacuum_5fe15df,,Vacuum,掃地機器人,
 ui_vacuum_device_3deae52,,Vacuum device,掃地機器人裝置,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,掃地機器人實體,
 ui_vacuum_map_8236541,,Vacuum map,掃地機器人地圖,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,掃地機器人堆疊,
 ui_vertical_slider_e09cef1,,Vertical slider,垂直滑桿,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,顯示期間,
 ui_visible_persons_4b7ae6c,,Visible persons,可見成員,
 ui_visual_style_bc567f3,,Visual style,視覺樣式,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,正在等待 Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,桌布與選用的自訂顏色,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,桌布與選用的自訂顏色,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,桌布網址或路徑,
 ui_waste_collection_7cdf205,,Waste Collection,垃圾收運,
 ui_waste_sensors_8bfd3ec,,Waste sensors,垃圾感測器,
 ui_watch_d91ebf5,,Watch,觀看,
-ui_water_5480538,,Water: %1$s,水量：%1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,水,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),水位（選填備用）,
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,從 Home Assistant 能源儀表板匯入的水錶。,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,我們會先檢查您的家用網路；您也可以自行輸入位址,
 ui_weather_284af3e,,Weather,天氣,
 ui_weather_card_0c6594c,,Weather Card,天氣卡片,
-ui_weather_details_bc94175,,Weather details,天氣詳細資訊,
-ui_weather_entities_0a2c547,,Weather entities,天氣實體,
 ui_weather_entity_402cbd9,,Weather entity,天氣實體,
 ui_weather_source_778baeb,,Weather source,天氣來源,
 ui_weather_stack_4d4f763,,Weather Stack,天氣堆疊,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,功能說明,
 ui_what_s_new_4d8dc5f,,What's new,最新消息,
 ui_when_769bb19,,When,當,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,當・如果・則,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.",回報問題時，請附上您的 Android 版本、Home Assistant 版本、受影響的實體或整合，以及清楚的重現步驟。先移除私人網址、權杖、名稱與位置資料，有助於支援作業的安全性。,don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.",當數值為完成時間時（例如洗衣機／烘衣機的完成時間），會顯示倒數計時器。計時期間按鈕會顯示為啟用中，歸零時關閉。,
 ui_widget_height_b26de24,,Widget height,小工具高度,
 ui_widget_name_55e5340,,Widget name,小工具名稱,
 ui_widget_presentation_a3a8cdc,,Widget presentation,小工具呈現方式,
-ui_widget_width_1d89599,,Widget width,小工具寬度,
 ui_width_a58ddf5,,Width,寬度,
 ui_width_and_height_6ed6746,,Width and height,寬度與高度,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,寬度與選用圖示,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility",整合、外觀�
 homelab_sources_title,,Sources,來源,
 homelab_sources_subtitle,,Integrations this card reads,此卡片讀取的整合,
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,找到的內容都會顯示。關閉某個整合即可將其從此卡片中排除。,
-homelab_source_found,,%1$d found,找到 %1$d 個,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,未安裝,
 homelab_downloads_title,,Downloads,下載,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause",SABnzbd、NZBGet、qBittorrent 和 Transmission：速度、佇列和暫停,
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd 有警告,
 homelab_tab_clients,,Clients,用戶端,
 homelab_tab_queue,,Queue,佇列,
 homelab_queue_empty,,Nothing in the queue,佇列是空的,
+homelab_tab_history,,History,紀錄,
+homelab_history_empty,,Nothing has finished yet,一切還沒結束,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,直接連接 SABnzbd 以在此列出已完成的 NZB,
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads",您的 Calibre-Web 圖書館：新的、隨機的、評分最高的書籍、搜尋和下載,
+homelab_requires_calibre_web,,Connect Calibre-Web first,首先連接 Calibre-Web,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library",從 Calibre-Web 圖書館搜尋和下載書籍,
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,您的 Calibre-Web 位址以及可以瀏覽和下載書籍的帳戶的登入名稱。,
+calibre_web_settings_key,,Username:password,使用者名稱：密碼,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.",帳戶的使用者名稱和密碼，以冒號分隔。僅儲存在本手機上。,
+calibre_web_tab_new,,New,新的,
+calibre_web_tab_random,,Random,隨機的,
+calibre_web_tab_top,,Top rated,評價最高,
+calibre_web_tab_popular,,Popular,熱門,
+calibre_web_search_hint,,Search your library,搜尋您的圖書館,
+calibre_web_empty,,No books here yet,這裡還沒有書,
+calibre_web_download,,Download,下載,
+calibre_web_download_started,,Downloading %1$s,正在下載 %1$s,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,也在 OpenBooks 上,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,在 OpenBooks 中搜尋圖書館中沒有的書名,
+calibre_web_openbooks_search,,Search OpenBooks,搜尋 OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,正在連線到 OpenBooks...,
+calibre_web_openbooks_saved,,Saved %1$s,已儲存 %1$s,app fills in %1$s — keep them
+calibre_web_card_books,,books,圖書,
+calibre_web_demo_download,,Demo mode: books are not downloaded,示範模式：書籍不下載,
+calibre_web_page_settings,,Calibre-Web page settings,Calibre-網頁設置,
 homelab_alt_speed,,Alternative speed limits,替代速度限制,
 homelab_alt_speed_hint,,The slower limits set in the client,用戶端中設定的較慢限制,
 homelab_speed_limit,,Speed limit,速度限制,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,即將推出的媒體,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr 和 Radarr 的新發行以及 Plex 最近新增的內容,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant",在 Home Assistant 中找不到 Sonarr、Radarr 或 Plex,don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,未來兩週沒有即將推出的內容,
-homelab_media_recent,,Recently added,最近新增,
 homelab_media_recent_none,,Nothing added recently,最近沒有新增任何內容,
 homelab_media_downloaded,,Downloaded,已下載,
 homelab_media_this_week,,This week: %1$d,本週：%1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,正在觀看：%1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,即將推出,
-homelab_media_tab_recent,,Recent,最近,
-homelab_media_tab_playing,,Now playing,正在播放,
 homelab_adguard_title,,AdGuard Home,AdGuard Home,
 homelab_adguard_description,,"Blocked queries, protection and filters",已封鎖的查詢、保護和篩選器,
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,在 Home Assistant 中找不到 AdGuard Home,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,新密碼,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,%1$s 上的所有裝置都需要使用新密碼重新加入。,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC",搜尋名稱、IP 或 MAC,
 unifi_clients_none,,No clients match,沒有相符的用戶端,
-unifi_clients_online,,%1$d of %2$d online,%1$d/%2$d 連線中,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,顯示全部 %1$d 個用戶端,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,沒有向 Home Assistant 公開任何規則,don't translate Home Assistant
 unifi_rules_networks,,Networks,網路,
 unifi_rules_vpn,,VPN,VPN,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,詳細資料,
 unraid_temperature,,Temperature,溫度,
 unraid_health,,Health,健康狀態,
 unraid_spin,,Spin state,轉動狀態,
-unraid_running,,%1$d of %2$d running,%1$d/%2$d 執行中,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,顯示全部 %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,溫度與風扇,
 unraid_ups,,UPS,UPS,
@@ -3334,9 +3053,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,輸入標題以搜尋�
 nzbhydra_searching,,Searching your indexers…,正在搜尋你的索引器…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,沒有結果。請嘗試減少關鍵字或換一個類別。,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra 未回應：%1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,「%2$s」的 %1$d 個結果,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,顯示 %1$d/%2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),載入更多（剩餘 %1$d）,app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,最近搜尋,
 nzbhydra_setup_title,,Connect NZBHydra,連線 NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,在設定中新增你的 NZBHydra 位址和 API 金鑰，即可從這裡搜尋。,
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,再次傳送,
 nzbhydra_send_failed,,Could not send: %1$s,無法傳送：%1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,在設定中設定 SABnzbd 或 NZBGet 以傳送結果。,
 homelab_adguard_partly,,Protected on %1$d of %2$d,受 %2$d 的 %1$d 保護,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d 用戶端追蹤器已停用,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,UniFi 整合會停用客戶端追蹤器。使他們能夠看到誰在您的網路上。,
 unifi_uplink_via,,via %1$s,來自 %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,打開Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,開啟 NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,最近新增的 Plex,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Plex 伺服器上的最新電影和劇集及其海報,
-homelab_plex_recent_today,,%1$d added today,%1$d 今天加入,app fills in %1$d — keep them
 homelab_plex_all,,All,全部,
 homelab_plex_movies,,Movies,電影,
 homelab_plex_episodes,,Episodes,劇集數,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,其他,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,需要 Home Assistant 中的 Plex 或最近新增的 Plex 整合。,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi Network,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance",您的 UniFi 裝置、用戶端和網路流量一目了然,
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d 線上 · %3$d 客戶,app fills in %1$d %2$d %3$d — keep them
-homelab_unifi_updates,one,%1$d update,%1$d 個更新,app fills in %1$d — keep them
+homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d 個更新,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,需要在 Home Assistant 中整合 UniFi 網路。,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server",Unraid 伺服器的陣列使用情況、CPU、記憶體、磁碟和容器,
-homelab_unraid_status,,Array %1$s · %2$d containers,陣列 %1$s · %2$d 容器,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d 磁碟需要注意,app fills in %1$d — keep them
 homelab_unraid_array,,Array,陣列,
 homelab_unraid_containers,,Containers,貨櫃,
 homelab_unraid_hottest,,Hottest disk,最熱盤,
@@ -3440,7 +3152,7 @@ protect_detected,,Detected,檢測到,
 protect_clear,,Clear,清除,
 protect_controls_none,,This device has no controls in Home Assistant.,該設備在 Home Assistant 中沒有控制項。,don't translate Home Assistant
 protect_events_none,,No events in the last 24 hours.,過去 24 小時內沒有事件。,
-protect_events_loading,,Loading events…,正在加載事件...,
+protect_events_loading,,Loading events…,正在加載事件…,
 protect_press,,Press,按,
 protect_confirm_press,,Press %1$s?,按%1$s？,app fills in %1$s — keep them
 protect_cameras,,Cameras,相機,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,沒有指名道姓的人,
 immich_nothing_to_pick,,Nothing to choose from,沒有什麼可以選擇的,
 immich_stat_photos,,Photos,照片,
 immich_stat_videos,,Videos,影片,
-immich_stat_items,,"%1$,d items","%1$,d 項","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),使用了 %2$s 的 %1$s (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics",相框、縮圖網格或圖書館統計數據,
 immich_display_slideshow,,Photo frame,相框,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,期間,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link",下載佇列、最近下載以及快速新增連結,
-metube_downloading,,%1$d downloading,%1$d 個正在下載,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,正在下載,
 metube_nothing_queued,,Nothing in the queue,佇列是空的,
 metube_nothing_done,,No finished downloads,沒有已完成的下載,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,最近下載,
 metube_default_preset,,Default format,預設格式,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched",誰在 Plex 上看什麼、觀看紀錄和最常觀看,
-tautulli_streams,,%1$d streaming,%1$d 個正在播放,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,沒有正在播放的內容,
 tautulli_tab_now,,Now,目前,
 tautulli_tab_history,,History,紀錄,
@@ -3585,18 +3294,16 @@ tautulli_tab_popular,,Popular,熱門,
 tautulli_tab_users,,Users,使用者,
 tautulli_display_subtitle,,Show on the widget,在小工具上顯示,
 tautulli_display_history,,Recently watched,最近觀看,
-tautulli_last_days,,Last %1$d days,最近 %1$d 天,app fills in %1$d — keep them
 tautulli_direct,,Direct play,直接播放,
 tautulli_direct_stream,,Direct stream,直接串流,
 tautulli_transcode,,Transcode,轉碼,
 tautulli_mbps,,Mbps,Mbps,
 tautulli_no_stats,,No statistics yet,尚無統計,
-tautulli_plays,one,%1$d play,%1$d 次播放,app fills in %1$d — keep them
+tautulli_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
 tautulli_plays,other,%1$d plays,%1$d 次播放,app fills in %1$d — keep them
 homelab_duplicacy_title,,Duplicacy,Duplicacy,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup",備份狀態、儲存空間成長以及啟動備份,
 duplicacy_all_ok,,All backups OK,所有備份正常,
-duplicacy_failed,,%1$d failed,%1$d 個失敗,app fills in %1$d — keep them
 duplicacy_running,,Running,執行中,
 duplicacy_never_run,,Not run yet,尚未執行,
 duplicacy_no_backups,,No backups set up,未設定備份,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,開始,
 duplicacy_stop,,Stop,停止,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last",熱門藝人、歌曲和專輯以及你最近播放的內容,
-spotify_plays_period,,%2$s: %1$d plays,%2$s：%1$d 次播放,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,藝人,
 spotify_tab_songs,,Songs,歌曲,
 spotify_tab_albums,,Albums,專輯,
@@ -3622,7 +3328,7 @@ spotify_period_year,,This year,今年,
 spotify_period_all,,All time,全部時間,
 spotify_nothing,,Nothing played in this period,此期間內沒有播放,
 spotify_display_subtitle,,Show on the widget,在小工具上顯示,
-spotify_plays,one,%1$d play,%1$d 次播放,app fills in %1$d — keep them
+spotify_plays,one,%1$d play,,needs translation; app fills in %1$d — keep them
 spotify_plays,other,%1$d plays,%1$d 次播放,app fills in %1$d — keep them
 homelab_delete_item_title,,Delete download?,刪除下載？,
 homelab_delete_item_body,,%1$s is removed from the queue.,%1$s 已從佇列中刪除。,app fills in %1$s — keep them
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,場景,
 stash_duration,,Total length,總長度,
 stash_plays,,Plays,播放次數,
 stash_no_scenes,,Nothing found,找不到內容,
-stash_scene_count,,%1$d scenes,%1$d 個場景,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,已播放 %1$d 次,app fills in %1$d — keep them
 stash_play,,Play,播放,
 stash_open_web,,Open in Stash,在 Stash 中開啟,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,使用生物辨識,
 app_lock_backspace,,Delete digit,刪除數字,
 app_lock_ok,,OK,好的,
 app_lock_set_pin,,Set a PIN,設定 PIN 碼,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,選擇 %1$d 到 %2$d 位數的 PIN 碼。,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,新 PIN 碼,
 app_lock_repeat_pin,,Repeat PIN,再次輸入 PIN 碼,
 app_lock_pin_mismatch,,The PINs do not match,兩次輸入的 PIN 碼不一致,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,多久後重新鎖定,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,HKI 7 在背景多久後需要再次驗證,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,立即,
-app_lock_delay_seconds,,%1$d seconds,%1$d 秒,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d 分鐘,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,沒有鎖定的頁面。可在頁面設定中鎖定頁面。,
 app_lock_pages_locked,,Locked pages: %1$d,已鎖定的頁面：%1$d,app fills in %1$d — keep them
@@ -3769,15 +3472,95 @@ nfc_write_opens_app_title,,Read tags while HKI 7 is closed,在 HKI 7 關閉時�
 nfc_write_opens_app_on,,"HKI 7 reports the tag even while it is closed, without opening. Android phones without HKI 7 are sent to the Play Store instead of the official Home Assistant app.",HKI 7 即使在關閉時也會報告標籤，而無需開啟。沒有 HKI 7 的 Android 手機將被發送到 Play 商店，而不是官方 Home Assistant 應用程式。,"don't translate Home Assistant, HKI 7"
 nfc_write_opens_app_off,,Tags work with the official Home Assistant app. HKI 7 only reports them while it is open.,標籤可與官方 Home Assistant 應用程式搭配使用。 HKI 7 僅在開啟時報告它們。,"don't translate Home Assistant, HKI 7"
 nfc_write_start,,Tap a tag to write,點擊標籤即可寫入,
-nfc_write_waiting,,Hold a tag near your phone…,將標籤放在手機附近...,
+nfc_write_waiting,,Hold a tag near your phone…,將標籤放在手機附近…,
 nfc_write_success,,Tag written,標籤已寫,
 nfc_write_error_read_only,,This tag is read-only and cannot be written,該標籤是唯讀的，不能寫入,
 nfc_write_error_too_small,,This tag does not have enough storage for the link,該標籤沒有足夠的存儲空間來容納鏈接,
 nfc_write_error_unsupported,,This tag does not support NFC Data Exchange Format (NDEF),此標籤不支援 NFC 資料交換格式 (NDEF),
 nfc_write_error_lost,,The tag was moved away before the write finished. Try again.,在寫入完成之前，標籤已移除。再試一次。,
 nfc_write_error_generic,,Could not write the tag. Try again.,無法寫入標籤。再試一次。,
-parcel_letter_count,one,%1$d letter,%1$d 封信件,app fills in %1$d — keep them
+parcel_letter_count,one,%1$d letter,,needs translation; app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d 封信件,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,,needs translation; app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,,needs translation; app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,,needs translation; app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,,needs translation; app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,,needs translation; app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,,needs translation; app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,,needs translation; app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,,needs translation; app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,,needs translation; app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,,needs translation; app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item",,"needs translation; app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items",,"needs translation; app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,,needs translation; app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,,needs translation; app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,,needs translation; app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,,needs translation; app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,,needs translation; app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,,needs translation; app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,,needs translation; app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,,needs translation; app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,,needs translation; app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
 spacer_empty_button,,Empty button,空白按鈕,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,僅占位的透明版面配置預留位置,
 spacer_add_empty_button,,Add empty button,新增空白按鈕,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,此彈出視窗是空
 popup_settings_title,,Popups,彈出視窗,
 popup_settings_subtitle_section,,Build and edit your custom popups,建立與編輯自訂彈出視窗,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.",彈出視窗可從設定為「自訂彈出視窗」動作的按鈕、徽章或對話方塊按鈕開啟。「編輯內容」會開啟彈出視窗本身，以便排列其中的小工具。,
-button_icon_only,,Icon only,僅圖示,
 button_icon_size,,Icon size,圖示大小,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.",自動會隨著堆疊欄數增加而縮小圖示，使其能放進較窄的按鈕。,
 button_icon_size_auto,,Auto,自動,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,所有按鈕僅顯示圖示,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.",適用於此堆疊中的所有按鈕，不必逐一設定。,
 stack_child_icon_size,,Icon size for every button,所有按鈕的圖示大小,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button",隱藏名稱與狀態，並將圖示置中顯示在按鈕上,
 action_button,,Action button,動作按鈕,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action",不需要實體的按鈕：為它設定名稱、圖示與任何動作,
 action_button_add,,Add action button,新增動作按鈕,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,重新排序,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,拖曳以設定它們出現的順序。,
 quick_actions_show_in_car,,Show in Android Auto,在 Android Auto 中顯示,
 quick_actions_show_on_watch,,Show on Wear OS,在 Wear OS 上顯示,
-quick_actions_surfaces,,Show on,顯示於,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,隱藏在汽車和手錶之外。,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,不會在車上或手錶上跑步。選擇切換或 Home Assistant 操作。,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,快速行動,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,圖示,
 quick_actions_remove,,Remove,消除,
 quick_actions_when_tapped,,When tapped,輕按時,
 quick_actions_pick_entity,,Choose an entity,選擇一個實體,
-quick_actions_already_added,,Already a quick action,已經是快速行動,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.",Android Auto 僅適用於從 Google Play 安裝的副本。谷歌不允許以任何其他方式安裝的應用程式出現在汽車中，因此在此副本中，快速操作可以到達您的手錶，但不能到達汽車。,
 quick_actions_watch_thermostat,,Watch thermostat,手錶恆溫器,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,您的手錶調整的恆溫器,
 quick_actions_watch_thermostat_none,,No thermostat chosen,未選擇恆溫器,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,點擊手錶圖塊上的名稱即可在它們之間移動,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d 恆溫器,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,您的手錶直接與 Home Assistant 通訊。它是透過這部手機設定的 - 手錶上沒有任何可登入的內容。,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,快速行動,
-car_loading,,Loading,載入中,
 car_action_sent,,Sent,傳送,
 car_action_failed,,Couldn't reach Home Assistant,無法聯繫 Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,無法使用,
-car_refresh,,Refresh,重新整理,
 car_not_connected,,Not connected to Home Assistant,未連接到 Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,尚無快速行動,
 parcel_edit_contents,,Edit parcel contents,編輯包裹內容,
@@ -3925,7 +3699,7 @@ cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",新增四個附專屬小工具的已連結應用程式。MeTube：追蹤下載佇列，並可從任何應用程式的分享選單直接傳送連結。Tautulli：誰在 Plex 上看什麼、觀看紀錄和最常觀看。Duplicacy：備份狀態、儲存空間成長以及啟動備份。your_spotify：依期間顯示你的熱門藝人、歌曲和專輯以及最近播放。,
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.",使用 PIN 碼或生物辨識鎖定整個應用程式或個別頁面，只有你本人能設定，且只儲存在你的手機上。新功能：Stash 頁面和小工具、OpenBooks 直接下載到手機、完整的 Immich 頁面、失去連線的小工具上的設定按鈕、圓形溫控轉盤上的加減按鈕，以及每個 Unraid 容器的重新啟動。,
 cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.",每個鎖定的頁面都可以有自己的 PIN 碼，並在你離開後立即重新鎖定。單一登入（Authentik 等）現在會保持登入，Stash 在具備時間軸和全螢幕的完整播放器中播放，OpenBooks 儲存到你選擇的資料夾，失去連線的小工具在對話方塊中也會顯示設定按鈕。,
-security_entity_count,one,%1$d entity,%1$d 個實體,app fills in %1$d — keep them
+security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,
 family_permission_switch_dashboards_subtitle,,Let this person load another existing dashboard,允許此使用者載入其他現有儀表板,
@@ -3945,7 +3719,7 @@ family_access_revoke_warning,,"Losing access deletes their copy of this dashboar
 family_versions_title,,HKI versions,HKI 版本,
 family_versions_description,,Which HKI build each family device is running. This device is on %1$s. A device appears once it has opened HKI 7 1.0.0-beta.18 or newer at least once.,每個家庭設備正在運行哪個 HKI 建置。該設備位於 %1$s 上。一旦設備至少打開一次 HKI 7 1.0.0-beta.18 或更高版本，就會出現。,app fills in %1$s — keep them; don't translate HKI 7
 family_versions_empty,,No family devices have reported a version yet.,尚未有家庭設備報告版本。,
-family_versions_loading,,Loading family devices…,正在載入家庭設備...,
+family_versions_loading,,Loading family devices…,正在載入家庭設備…,
 family_versions_unavailable,,Home Assistant could not return the family device list. Check that HKI 7 Cloud is up to date.,Home Assistant 無法返回家庭設備清單。檢查 HKI 7 Cloud 是否是最新的。,"don't translate HKI 7 Cloud, Home Assistant"
 family_versions_outdated,,Older than yours,比你年紀大,
 family_versions_android,,Android %1$s,安卓 %1$s,app fills in %1$s — keep them
@@ -3966,7 +3740,7 @@ settings_extra_family_nudge_failed,,Could not ask “%1$s” to update.,無法�
 app_update_required_title,,Time to update HKI,是時候更新HKI了,
 app_update_required_title_device,,This device needs an HKI update,此裝置需要 HKI 更新,
 app_update_required_message,,Your family is on HKI %1$s. This device is on %2$s.,您的家人在 HKI %1$s 上。該設備位於 %2$s 上。,app fills in %1$s %2$s — keep them
-app_update_required_checking,,Checking Google Play…,正在檢查 Google Play...,
+app_update_required_checking,,Checking Google Play…,正在檢查 Google Play…,
 app_update_required_update,,Update now,立即更新,
 app_update_required_open_store,,Open HKI in the Play Store,在 Play 商店中開啟 HKI,
 app_update_required_opened_store,,"Google Play could not take over here, so its store page was opened instead.",Google Play 無法接管此處，因此改為開啟其商店頁面。,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,已新增,
 settings_extra_dashboard_shared_badge,,Shared,共享,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,您的家人與您分享。點擊加載,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,您的家人與您分享。目前已加載,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,正在自動產生您的新儀表板。,
 settings_extra_dashboard_mode_auto,,Automatic,自動,
 settings_extra_dashboard_mode_manual,,Manual,手動,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,已還原儀表板設定。,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,其他所有項目,
 settings_extra_effect_none,,None,無,
 settings_extra_effect_pulse,,Pulse,脈動,
 settings_extra_effect_spin,,Spin,旋轉,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,已建立空白儀表板。,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson Hyperlegible,
 settings_extra_font_bree_serif,,Bree Serif,Bree Serif,
 settings_extra_font_comfortaa,,Comfortaa,Comfortaa,
@@ -4090,7 +3862,7 @@ settings_extra_tab_presence,,Presence,在室,
 settings_extra_tab_events,,Events,活動,
 settings_extra_events_title,,Event timeline,事件時間表,
 settings_extra_events_description,,"Choose which entities the family sees recent activity for, in the Events tab of the notification drawer. Set once here rather than on each phone. This hides the timeline, not the entities — anyone signed in to Home Assistant can still read them there.",在通知抽屜的「事件」標籤中選擇家庭查看哪些實體的最近活動。在這裡設定一次，而不是在每支手機上設定一次。這隱藏了時間線，而不是實體——任何登入 Home Assistant 的人仍然可以在那裡閱讀它們。,don't translate Home Assistant
-settings_extra_events_loading,,Loading the roster…,正在加載名單...,
+settings_extra_events_loading,,Loading the roster…,正在加載名單…,
 settings_extra_events_unavailable,,Could not read the roster from HKI 7 Cloud.,無法從 HKI 7 Cloud 讀取名冊。,don't translate HKI 7 Cloud
 settings_extra_events_empty,,No entities are being tracked yet.,尚未追蹤任何實體。,
 settings_extra_events_choose,,Choose entities,選擇實體,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,安全頁面上的所有內容都已在清單中。,
 settings_extra_events_pick_title,,Entities to show events for,顯示事件的實體,
 settings_extra_events_save_failed,,Could not save the event roster.,無法儲存活動名冊。,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,已保存 %1$d 實體和 %2$d 域。時間軸名單已上限。,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),所有 %1$s（%2$d 實體）,app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",此名冊涵蓋 %2$d 個實體，但時間軸最多訂閱 %1$d 個。刪除網域，或按名稱新增實體。,app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,誰看到什麼,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,每個人都會看到整個時間線，除非你為他們從中取出一些東西。,
 settings_extra_events_sees_everything,,Sees the whole timeline,查看整個時間軸,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d 隱藏,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,管理,
 settings_extra_events_hidden_title,,Hide from this person,躲開這個人,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.",通知抽屜中的「事件」標籤顯示家庭管理員選擇的實體的最近活動。它是在“家庭共享”中為整個家庭設置的，而不是為每個設備設置的。,
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,選擇…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,選擇移動或人員觸發條件,
 settings_camera_popup_pick_camera,,Choose a camera,選擇攝影機,
 settings_camera_popup_pick_helper,,Choose an enable helper,選擇啟用輔助元件,
-settings_camera_popup_timeout,,Closes after %1$d seconds,%1$d 秒後關閉,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,僅在此輔助元件開啟時,
 settings_camera_popup_helper_none,,Always allowed,一律允許,
 settings_camera_popup_helper_clear,,Clear helper,清除輔助元件,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.",在逾時時間內沒有觸控後，HKI 7 會顯示全螢幕時鐘。攝影機彈出視窗一律會先將其關閉，讓即時影像可見。,don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,啟用螢幕保護,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,此裝置閒置時顯示掛鐘,
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,閒置逾時：%1$d 秒,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,版面配置,
 settings_screensaver_layout_panel,,Clock and info bar,時鐘和資訊列,
 settings_screensaver_layout_clock,,Clock only,僅時鐘,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,行事曆,
 settings_screensaver_show_calendar,,Show calendar,顯示行事曆,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,來自 Home Assistant 行事曆的近期活動,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,選擇行事曆,
-settings_screensaver_calendars_count,,%1$d calendars selected,已選取 %1$d 個行事曆,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,選擇天氣,
 settings_screensaver_pick_temperature,,Choose temperature sensor,選擇溫度感測器,
 settings_screensaver_pick_humidity,,Choose humidity sensor,選擇濕度感測器,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,強度,
 settings_active_buttons_theme,,Theme colour,主題色,
 settings_notification_retention,,Keep notifications for,保留通知,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",較舊的通知會自動從通知面板中刪除，最多保留 200 個。存檔的通知不會按時間刪除。,
-settings_notification_retention_hours,,%1$d hours,%1$d 小時,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d 天,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,直到我刪除它們,
 settings_extra_theme_dark,,Dark,深色,
 settings_extra_theme_green,,Green,綠色,
@@ -4245,13 +4008,13 @@ settings_extra_view_climate,,Climate,空調,
 settings_extra_view_energy,,Energy,能源,
 settings_extra_view_rooms,,Rooms,房間,
 settings_extra_view_security,,Security,安全,
-settings_extra_minutes_ago,one,%1$d minute ago,%1$d 分鐘前,app fills in %1$d — keep them
+settings_extra_minutes_ago,one,%1$d minute ago,,needs translation; app fills in %1$d — keep them
 settings_extra_minutes_ago,other,%1$d minutes ago,%1$d 分鐘前,app fills in %1$d — keep them
-settings_extra_hours_ago,one,%1$d hour ago,%1$d 小時前,app fills in %1$d — keep them
+settings_extra_hours_ago,one,%1$d hour ago,,needs translation; app fills in %1$d — keep them
 settings_extra_hours_ago,other,%1$d hours ago,%1$d 小時前,app fills in %1$d — keep them
-settings_extra_days_ago,one,%1$d day ago,%1$d 天前,app fills in %1$d — keep them
+settings_extra_days_ago,one,%1$d day ago,,needs translation; app fills in %1$d — keep them
 settings_extra_days_ago,other,%1$d days ago,%1$d 天前,app fills in %1$d — keep them
-settings_extra_shared_dashboards_pushed,one,Pushed changes to %1$d shared dashboard.,已將變更推送至 %1$d 個共用儀表板。,app fills in %1$d — keep them
+settings_extra_shared_dashboards_pushed,one,Pushed changes to %1$d shared dashboard.,,needs translation; app fills in %1$d — keep them
 settings_extra_shared_dashboards_pushed,other,Pushed changes to %1$d shared dashboards.,已將變更推送至 %1$d 個共用儀表板。,app fills in %1$d — keep them
 family_permission_reimport,,Allow re-importing,允許重新匯入,
 family_permission_reimport_subtitle,,"Let this person manually re-import or clear Rooms, Climate, Security, Energy, and Battery data",允許此使用者手動重新匯入或清除房間、氣候、安全、能源和電池資料,
@@ -4286,7 +4049,7 @@ update_channel_description,,Tells you when a newer version of HKI 7 has been rel
 update_available_title,,HKI 7 %1$s is available,HKI 7 %1$s 可用,app fills in %1$s — keep them; don't translate HKI 7
 update_available_body,,Tap to see what changed and update,點擊查看更改和更新內容,
 update_title,,App updates,應用程式更新,
-update_subtitle_checking,,Checking for a newer version…,正在檢查更新版本...,
+update_subtitle_checking,,Checking for a newer version…,正在檢查更新版本…,
 update_subtitle_current,,You are on the latest version,您使用的是最新版本,
 update_subtitle_available,,Version %1$s is available,版本 %1$s 可用,app fills in %1$s — keep them
 update_check_now,,Check for updates,檢查更新,
@@ -4409,7 +4172,7 @@ uif_flow_group_none,,None of these,全部都不滿足,
 uif_flow_group_empty,,Empty — open it to add conditions,空 — 開啟群組以新增條件,
 uif_flow_group_open,,Open group,開啟群組,
 uif_flow_group_back,,Back,返回,
-uif_flow_group_count,one,%1$d condition inside,包含 %1$d 個條件,app fills in %1$d — keep them
+uif_flow_group_count,one,%1$d condition inside,,needs translation; app fills in %1$d — keep them
 uif_flow_group_count,other,%1$d conditions inside,包含 %1$d 個條件,app fills in %1$d — keep them
 uif_flow_within_time_window,,Within a time window,於時間範圍內,
 uif_full,,Full,全寬,
@@ -4479,7 +4242,6 @@ uif_open,,Open,開啟,
 uif_open_doors,,Open doors,開啟的門,
 uif_open_settings,,Open settings,開啟設定,
 uif_open_windows,,Open windows,開啟的窗,
-uif_of_enabled,,%1$d of %2$d enabled,已啟用 %2$d 的 %1$d,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,暫停,
 uif_percentage,,Percentage,百分比,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,您可以稍後在 Android 設定中變更這些權限。,
@@ -4571,35 +4333,35 @@ uif_update_failed,,Could not update %1$s,無法更新 %1$s,app fills in %1$s —
 uif_updated,,%1$s updated,已更新 %1$s,app fills in %1$s — keep them
 uif_weather,,Weather,天氣,
 uif_wind,,Wind,風,
-uif_active_device_count,one,%1$d active device,%1$d 個裝置作用中,app fills in %1$d — keep them
+uif_active_device_count,one,%1$d active device,,needs translation; app fills in %1$d — keep them
 uif_active_device_count,other,%1$d active devices,%1$d 個裝置作用中,app fills in %1$d — keep them
-uif_adaptive_group_paused_count,one,%1$d group light is paused for manual control.,%1$d 個群組燈具已暫停，改為手動控制。,app fills in %1$d — keep them
+uif_adaptive_group_paused_count,one,%1$d group light is paused for manual control.,,needs translation; app fills in %1$d — keep them
 uif_adaptive_group_paused_count,other,%1$d group lights are paused for manual control.,%1$d 個群組燈具已暫停，改為手動控制。,app fills in %1$d — keep them
-uif_adaptive_profile_light_count,one,Controls %1$d light in this profile.,此設定檔控制 %1$d 個燈具。,app fills in %1$d — keep them
+uif_adaptive_profile_light_count,one,Controls %1$d light in this profile.,,needs translation; app fills in %1$d — keep them
 uif_adaptive_profile_light_count,other,Controls %1$d lights in this profile.,此設定檔控制 %1$d 個燈具。,app fills in %1$d — keep them
-uif_days_to_season,one,%1$d day to %2$s,距離 %2$s 還有 %1$d 天,app fills in %1$d %2$s — keep them
+uif_days_to_season,one,%1$d day to %2$s,,needs translation; app fills in %1$d %2$s — keep them
 uif_days_to_season,other,%1$d days to %2$s,距離 %2$s 還有 %1$d 天,app fills in %1$d %2$s — keep them
-uif_device_on_count,one,%1$d device on,%1$d 個裝置開啟,app fills in %1$d — keep them
+uif_device_on_count,one,%1$d device on,,needs translation; app fills in %1$d — keep them
 uif_device_on_count,other,%1$d devices on,%1$d 個裝置開啟,app fills in %1$d — keep them
-uif_fire_detector_count,one,%1$d fire detector active,%1$d 個火災偵測器作用中,app fills in %1$d — keep them
+uif_fire_detector_count,one,%1$d fire detector active,,needs translation; app fills in %1$d — keep them
 uif_fire_detector_count,other,%1$d fire detectors active,%1$d 個火災偵測器作用中,app fills in %1$d — keep them
-uif_flow_advanced_block_count,one,%1$d advanced shorthand block (kept unchanged),%1$d 個進階簡寫區塊（維持不變）,app fills in %1$d — keep them
+uif_flow_advanced_block_count,one,%1$d advanced shorthand block (kept unchanged),,needs translation; app fills in %1$d — keep them
 uif_flow_advanced_block_count,other,%1$d advanced shorthand blocks (kept unchanged),%1$d 個進階簡寫區塊（維持不變）,app fills in %1$d — keep them
-uif_gas_detector_count,one,%1$d gas detector active,%1$d 個瓦斯偵測器作用中,app fills in %1$d — keep them
+uif_gas_detector_count,one,%1$d gas detector active,,needs translation; app fills in %1$d — keep them
 uif_gas_detector_count,other,%1$d gas detectors active,%1$d 個瓦斯偵測器作用中,app fills in %1$d — keep them
-uif_light_on_count,one,%1$d light on,%1$d 個燈具開啟,app fills in %1$d — keep them
+uif_light_on_count,one,%1$d light on,,needs translation; app fills in %1$d — keep them
 uif_light_on_count,other,%1$d lights on,%1$d 個燈具開啟,app fills in %1$d — keep them
-uif_media_item_count,one,%1$d item,%1$d 個項目,app fills in %1$d — keep them
+uif_media_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
 uif_media_item_count,other,%1$d items,%1$d 個項目,app fills in %1$d — keep them
-uif_motion_sensor_count,one,%1$d motion sensor active,%1$d 個動作感測器作用中,app fills in %1$d — keep them
+uif_motion_sensor_count,one,%1$d motion sensor active,,needs translation; app fills in %1$d — keep them
 uif_motion_sensor_count,other,%1$d motion sensors active,%1$d 個動作感測器作用中,app fills in %1$d — keep them
-uif_open_door_count,one,%1$d open door,%1$d 扇門開啟,app fills in %1$d — keep them
+uif_open_door_count,one,%1$d open door,,needs translation; app fills in %1$d — keep them
 uif_open_door_count,other,%1$d open doors,%1$d 扇門開啟,app fills in %1$d — keep them
-uif_open_window_count,one,%1$d open window,%1$d 扇窗開啟,app fills in %1$d — keep them
+uif_open_window_count,one,%1$d open window,,needs translation; app fills in %1$d — keep them
 uif_open_window_count,other,%1$d open windows,%1$d 扇窗開啟,app fills in %1$d — keep them
-uif_presence_sensor_count,one,%1$d presence sensor active,%1$d 個在場感測器作用中,app fills in %1$d — keep them
+uif_presence_sensor_count,one,%1$d presence sensor active,,needs translation; app fills in %1$d — keep them
 uif_presence_sensor_count,other,%1$d presence sensors active,%1$d 個在場感測器作用中,app fills in %1$d — keep them
-uif_smoke_detector_count,one,%1$d smoke detector active,%1$d 個煙霧偵測器作用中,app fills in %1$d — keep them
+uif_smoke_detector_count,one,%1$d smoke detector active,,needs translation; app fills in %1$d — keep them
 uif_smoke_detector_count,other,%1$d smoke detectors active,%1$d 個煙霧偵測器作用中,app fills in %1$d — keep them
 weather_animate_title,,Animated weather,動畫天氣,
 weather_animate_description,,"Where the full-colour weather artwork plays. Turn a surface off to show its still artwork instead — the forecast strips are the ones that cost the most, since they animate a dozen icons side by side.",全彩天氣藝術作品播放的地方。關閉表面以顯示其靜止的藝術作品 - 預測條是成本最高的，因為它們並排動畫了十幾個圖示。,
@@ -4642,7 +4404,7 @@ widgets_sensor_graph_title,,Sensor graph,感測器圖表,
 widgets_sensor_graph_subtitle,,"Entities, chart style, and appearance",實體、圖表樣式與外觀,
 widgets_sensor_graph_stack_title,,Sensor graph stack,感測器圖表堆疊,
 widgets_sensor_graph_stack_subtitle,,Grouped charts and stack layout,分組圖表與堆疊版面配置,
-widgets_graph_sensor_count,one,Graph %1$d · %2$d sensor,圖表 %1$d · %2$d 個感測器,app fills in %1$d %2$d — keep them
+widgets_graph_sensor_count,one,Graph %1$d · %2$d sensor,,needs translation; app fills in %1$d %2$d — keep them
 widgets_graph_sensor_count,other,Graph %1$d · %2$d sensors,圖表 %1$d · %2$d 個感測器,app fills in %1$d %2$d — keep them
 widgets_calendar_title,,Calendar,行事曆,
 widgets_calendar_subtitle,,"Calendars, default view, and appearance",行事曆、預設檢視與外觀,
@@ -4742,8 +4504,7 @@ widgets_todo_shopping_title,,Shopping List,購物清單,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,您的家人可以新增和核對的共享清單,
 widgets_todo_empty,,No items yet,還沒有商品,
 widgets_todo_all_done,,All done,全部完成,
-widgets_todo_remaining,,%1$d of %2$d left,剩餘 %2$d 中的 %1$d,app fills in %1$d %2$d — keep them
-widgets_todo_add_placeholder,,Add an item…,新增一個項目...,
+widgets_todo_add_placeholder,,Add an item…,新增一個項目…,
 widgets_todo_read_only,,You don't have permission to edit this list.,您無權編輯此清單。,
 widgets_todo_filter_active,,To do,要做的事,
 widgets_todo_filter_all,,All,全部,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,由 %1$s 檢查,app fills in %1$s — k
 widgets_todo_added_by,,Added by %1$s,由 %1$s 添加,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,一般的,
 widgets_todo_tab_permissions,,Permissions,權限,
-widgets_todo_list_type,,List type,清單類型,
-widgets_todo_type_todo,,To-do,待辦事項,
-widgets_todo_type_shopping,,Shopping,購物,
 widgets_todo_sort_mode,,Sort order,排序順序,
 widgets_todo_sort_manual,,Manual,手動的,
 widgets_todo_sort_alphabetical,,A–Z,A-Z,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,裝置,
 widgets_find_select_devices,,Select devices,選擇設備,
 widgets_find_sources_subtitle,,Trackers to show on the map,地圖上顯示的追蹤器,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,可以新增任何 device_tracker 或 person 實體。報告的 GPS 座標出現在地圖上；其餘的仍以其狀態列出。,
-widgets_find_my_devices,,My devices,我的設備,
 widgets_find_filter_all,,All,全部,
 widgets_find_filter_devices,,Devices,裝置,
 widgets_find_filter_persons,,People,人們,
-widgets_find_showing_selected,,Showing %1$d selected,顯示已選擇 %1$d,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,顯示全部,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,此小部件中沒有此類內容,
 widgets_find_refresh,,Refresh,重新整理,
-widgets_find_summary,,%1$d of %2$d home,%2$d 家的 %1$d,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,未選擇設備,
 widgets_find_no_location,,None of these devices report a location yet,這些設備尚未報告位置,
 widgets_find_no_gps,,No location,沒有位置,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,未知,
 cr_widget_find_devices,,Find my devices,尋找我的設備,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers",您的手機、標籤和追蹤器的地圖,
 widgets_waste_calendar_range,,Calendar range,日曆範圍,
-widgets_waste_calendar_days,,%1$d days,%1$d 天,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.",對話框的日曆看起來有多遠。它顯示為週網格，四捨五入為整週。,
 widgets_waste_no_collection_on,,No collection on %1$s,%1$s 上沒有收藏,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,廚餘,
@@ -4883,11 +4637,11 @@ widgets_battery_sort_summary,,Sort: %1$s,排序：%1$s,app fills in %1$s — kee
 widgets_battery_no_filters,,No filters active,沒有作用中的篩選條件,
 widgets_battery_collapse_filters,,Collapse filters,收合篩選條件,
 widgets_battery_expand_filters,,Expand filters,展開篩選條件,
-widgets_battery_low_count,one,%1$d low battery,%1$d 個電池電量偏低,app fills in %1$d — keep them
+widgets_battery_low_count,one,%1$d low battery,,needs translation; app fills in %1$d — keep them
 widgets_battery_low_count,other,%1$d low batteries,%1$d 個電池電量偏低,app fills in %1$d — keep them
-widgets_battery_critical_count,one,%1$d critical battery,%1$d 個電池電量嚴重不足,app fills in %1$d — keep them
+widgets_battery_critical_count,one,%1$d critical battery,,needs translation; app fills in %1$d — keep them
 widgets_battery_critical_count,other,%1$d critical batteries,%1$d 個電池電量嚴重不足,app fills in %1$d — keep them
-widgets_battery_attention_count,one,%1$d battery needs attention,%1$d 個電池需要注意,app fills in %1$d — keep them
+widgets_battery_attention_count,one,%1$d battery needs attention,,needs translation; app fills in %1$d — keep them
 widgets_battery_attention_count,other,%1$d batteries need attention,%1$d 個電池需要注意,app fills in %1$d — keep them
 widgets_energy_day,,Day,日,
 widgets_energy_week,,Week,週,

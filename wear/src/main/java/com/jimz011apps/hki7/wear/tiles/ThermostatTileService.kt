@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.wear.tiles
 
+import kotlin.time.Duration.Companion.milliseconds
 import androidx.compose.ui.graphics.toArgb
 import androidx.wear.protolayout.ActionBuilders
 import androidx.wear.protolayout.ColorBuilders.argb
@@ -87,7 +88,7 @@ class ThermostatTileService : TileService() {
             if (clicked == CLICK_WARMER || clicked == CLICK_COOLER) {
                 // A thermostat takes a moment to report the new target back.
                 scope.launch {
-                    delay(SETTLE_MILLIS)
+                    delay((SETTLE_MILLIS).milliseconds)
                     TileRefresh.requestTiles(applicationContext)
                 }
             }
@@ -305,7 +306,7 @@ class ThermostatTileService : TileService() {
             .apply {
                 // A long room name is better trimmed than silently cut off mid-glyph.
                 if (ellipsize) {
-                    setOverflow(LayoutElementBuilders.TEXT_OVERFLOW_ELLIPSIZE_END)
+                    setOverflow(LayoutElementBuilders.TEXT_OVERFLOW_ELLIPSIZE)
                 }
             }
             .setFontStyle(
@@ -321,7 +322,7 @@ class ThermostatTileService : TileService() {
 
     /** Whole degrees read better at a glance; halves are kept because many devices step by 0.5. */
     private fun format(value: Double): String =
-        if (value == round(value)) "${value.toInt()}°" else String.format("%.1f°", value)
+        if (value == round(value)) "${value.toInt()}°" else String.format(java.util.Locale.getDefault(), "%.1f°", value)
 
     private companion object {
         const val RESOURCES_VERSION = "1"

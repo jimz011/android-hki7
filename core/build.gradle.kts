@@ -5,7 +5,11 @@ plugins {
 
 android {
     namespace = "com.jimz011apps.hki7.core"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         // Lower than the phone app's 31 so the Wear OS module, which reaches back to Wear OS 3,

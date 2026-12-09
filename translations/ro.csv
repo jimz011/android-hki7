@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","Proiectul, tehnologia și oamenii din spatele HKI 7",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,Nucleul comunității open-source și materiale premium opționale,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,Modalități de a ajuta HKI 7 să crească fără a cumpăra Premium,don't translate HKI 7
-notification_channel_general,,General,General,
-location_channel_name,,Location sharing,Partajarea locației,
-location_notification_title,,Home Assistant location,Home Assistant locație,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Afișarea locației dvs. cu Home Assistant,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,Conexiune de notificare,
-push_connection_notification_title,,Connected to Home Assistant,Conectat la Home Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,Ascultarea notificărilor,
 parcel_title,,Parcels,Colete,
 parcel_generic_carrier,,Carrier,Curier,
 parcel_incoming,,Incoming,Sosire,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,Livrat,
 parcel_outgoing,,Outgoing,Ieșire,
 parcel_letters,,Letters,Scrisori,
 parcel_mail,,Mail,Mail,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d de intrare · %2$d de ieșire,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d primit · %2$d trimis · %3$d litere,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d primit · %2$d trimis · %3$d litere,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d de intrare · %2$d de ieșire · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,Istoricul de urmărire,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,Călătoria coletului și actualizări de stare,
 parcel_choose_carrier_account,,Choose a carrier account,Alegeți un cont de operator,
-parcel_empty_tab,,No %1$s parcels.,Nu există pachete %1$s.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,Fără colete primite.,
 parcel_no_delivered,,No delivered parcels.,Niciun pachet livrat.,
 parcel_no_outgoing,,No outgoing parcels.,Fără pachete de ieșire.,
@@ -117,7 +105,6 @@ security_title,,Security,Securitate,
 security_subtitle,,Home status and activity,Starea domiciliului și activitatea,
 security_settings,,Security settings,Setări de securitate,
 security_entities,,Security entities,Entități de securitate,
-security_reimport,,Re-import,Reimporta,
 security_group_doors,,Doors,Ușile,
 security_group_doors_subtitle,,Door contacts,Contacte uși,
 security_group_appliance_doors,,Appliance doors,Ușile aparatului,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,Copertine,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,Copertine de soare peste ferestre si terase,
 security_group_dampers,,Vent dampers,Clapete de aerisire,
 security_group_dampers_subtitle,,Ventilation dampers and vents,Clapete de ventilație și orificii de ventilație,
-security_group_covers,,Covers,Acoperiri,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","Jaluzele, obloane și porți",
 security_group_locks,,Locks,Încuietori,
 security_group_locks_subtitle,,Door and gate locks,Încuietori uși și porți,
 security_group_motion,,Motion,Mişcare,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,Deschide ușa,
 universal_vacuum_dock,,Dock,Dock,
 universal_start,,Start,Început,
 universal_pause,,Pause,Pauză,
-universal_stop,,Stop,Stop,
 universal_locate,,Locate,Localiza,
 universal_room_number,,Room %1$d,Camera %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,Suprascriere opțională a numelui afișat,
 core_media_paused_track,,Paused: %1$s,Întrerupt: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d procente,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,Umiditatea curentă,
 core_tank_water_level,,Tank / water level,Nivelul rezervorului / apei,
 core_pm25,,PM2.5,PM2.5,
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,Purificatoare de aer,
 cr_climate_humidifiers,,Humidifiers,Umidificatoare,
 cr_temperature_sensors,,Temperature sensors,Senzori de temperatura,
 cr_devices_active,,Devices active,Dispozitive active,
-cr_active_of_total,,%1$d of %2$d active,%1$d din %2$d activ,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,Nicio căutare activă · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,Restrânge căutarea,
 cr_expand_search,,Expand search,Extinde căutarea,
@@ -702,15 +684,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","HKI 7 apare acum pe Android Auto. Ecranul mașinii afișează o grilă a acțiunilor tale rapide cu starea lor curentă, iar o atingere le rulează. Android Auto desenează propriile șabloane Google și ascunde orice depășește limita pe care o stabilește în timp ce mașina este în mișcare, așa că arată o listă scurtă pe care o îngrijești mai degrabă decât tabloul de bord.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","Acum există o aplicație Wear OS. Afișează acțiunile tale rapide cu starea live și camerele de dedesubt și vorbește direct cu Home Assistant, astfel încât să funcționeze în continuare atunci când telefonul tău se află într-o altă cameră.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","Configurarea ceasului nu necesită nimic. Telefonul îi înmânează adresa serverului, un token, acțiunile tale rapide și camerele tale, astfel încât să nu fie deloc conectat la ceas.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Nou: Setări › Android Auto & Wear OS. Alegeți câteva lucruri pe care le doriți la îndemână din mașină și de la încheietura mâinii, fiecare cu propriul nume, pictogramă și acțiune de atingere, afișate sau ascunse pe suprafață. Lista este a ta mai degrabă decât a unui tablou de bord, așa că schimbarea tablourilor de bord o lasă în pace.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Permisiunile familiei se aplică pentru mașină și ceas. O entitate restricționată nu apare niciodată în selector, nu ajunge niciodată la ceas și încetează să lucreze în mașină de îndată ce accesul este revocat.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Setările vă avertizează când o acțiune rapidă nu ar face nimic în afara tabloului de bord. Dispozitivele fără semnificație clară la o atingere, cum ar fi o încuietoare sau un panou de alarmă, vă solicită să alegeți Comutare sau o acțiune Home Assistant în loc să ghiciți o direcție în timp ce conduceți.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Ceasul se poate conecta și pe cont propriu, atunci când HKI 7 nu este pe telefon. Pe ceas este introdusă numai adresa Home Assistant — pagina de conectare se deschide în browserul telefonului, astfel încât parola rămâne acolo.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Acțiunile tale rapide sunt, de asemenea, o piesă de ceas, o glisare de pe cadranul ceasului fără nicio aplicație de deschis și o complicație a feței de ceas care arată starea primului dintr-o privire.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Aplicația ceas urmărește Home Assistant în direct în timp ce un ecran este pornit, așa că ceva comutat la perete se mișcă pe încheietura mâinii în timp ce te uiți la el.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","O a doua placă de ceas reglează un termostat de la încheietura mâinii. Alegeți care din Setări, Android Auto și Wear OS.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","Ceasul tău își poate raporta propria baterie către Home Assistant, așa că devine un dispozitiv acolo, iar bateria sa poate conduce automatizări. Opriți până îl porniți, iar bateria este tot ceea ce este trimis.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,Comutarea serverelor Home Assistant de pe telefonul dvs. mută acum ceasul cu acesta.,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","Nou: Setări › Android Auto & Wear OS. Alegeți câteva lucruri pe care le doriți la îndemână din mașină și de la încheietura mâinii, fiecare cu propriul nume, pictogramă și acțiune de atingere, afișate sau ascunse pe suprafață. Lista este a ta mai degrabă decât a unui tablou de bord, așa că schimbarea tablourilor de bord o lasă în pace.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","Permisiunile familiei se aplică pentru mașină și ceas. O entitate restricționată nu apare niciodată în selector, nu ajunge niciodată la ceas și încetează să lucreze în mașină de îndată ce accesul este revocat.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","Setările vă avertizează când o acțiune rapidă nu ar face nimic în afara tabloului de bord. Dispozitivele fără semnificație clară la o atingere, cum ar fi o încuietoare sau un panou de alarmă, vă solicită să alegeți Comutare sau o acțiune Home Assistant în loc să ghiciți o direcție în timp ce conduceți.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7 verifică acum o sesiune salvată Home Assistant înainte de a începe conexiunile REST, WebSocket și push. Acreditările respinse sunt reîmprospătate o dată într-un mod coordonat sau vă revin la autentificare, în loc să producă suficiente eșecuri de autentificare simultane pentru a declanșa interdicția IP a Home Assistant.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.",Un răspuns 403 Forbidden întrerupe acum conexiunea și încercările de telemetrie fără a șterge datele de conectare salvate și vă indică setările de interdicție IP sau proxy inversă ale Home Assistant în loc să afișați o eroare JSON.,don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,"Salutările lungi și titlurile paginilor se micșorează acum în spațiul de lângă oameni și indicatorii de stare, rămânând pe o singură linie. Acest lucru fixează ultimele litere care se împachetează pe un al doilea rând pe ecranele înguste.",
@@ -830,7 +812,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",,needs translation
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",,needs translation; don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,,needs translation; don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,,needs translation
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",,needs translation
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",,"needs translation; don't translate Home Assistant, Google Drive"
@@ -964,7 +946,6 @@ tidyshop_status_ready,,Connected,Conectat,
 tidyshop_status_error,,The last sync did not go through.,Ultima sincronizare nu a trecut.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,Ultima sincronizare nu a avut loc: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,Acest dispozitiv a fost eliminat de pe serverul său de familie.,
-tidyshop_lists_found,,%1$d lists,%1$d liste,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,Reîmprospăta,
 tidyshop_lists_title,,Lists,Liste,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",Ce poate ajunge acest dispozitiv și ce poate face cu fiecare,
@@ -998,7 +979,6 @@ core_last_seen_days,few,,Văzut ultima dată acum %1$d zile,
 core_last_seen_weeks,one,Last seen %1$d week ago,Văzut ultima dată acum %1$d săptămână,app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,Văzut ultima dată acum %1$d săptămâni,app fills in %1$d — keep them
 core_last_seen_weeks,few,,Văzut ultima dată acum %1$d săptămâni,
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 bloc de stenografie avansat (păstrat neschimbat),
 dlg_24_hour_format,,24-Hour Format,Format de 24 de ore,
 dlg_action_count,,%1$s action,%1$s acțiune,app fills in %1$s — keep them
 dlg_action,,Action,Acţiune,
@@ -1015,9 +995,7 @@ dlg_add_button,,Add button,butonul Adaugă,
 dlg_add_custom_buttons,,Add Custom Buttons,Adăugați butoane personalizate,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Adăugați încă %1$s pentru un rând complet.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Adăugați la %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,Avansat,
 dlg_advanced_action_data_json,,Advanced action data (JSON),Date de acțiune avansată (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s blocuri scurte avansate (păstrate neschimbate),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,Entități de alarmă,
 dlg_alarm_pending,,Alarm pending,Alarmă în așteptare,
 dlg_alignment,,Alignment,Aliniere,
@@ -1042,7 +1020,6 @@ dlg_cancel_arming,,Cancel arming,Anulează armarea,
 dlg_change,,Change,Schimba,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,Alegeți o parte când bara insignei este despărțită,
 dlg_choose_a_state,,Choose a state,Alegeți un stat,
-dlg_condition,,Condition,Stare,
 dlg_condition_is,,Is,este,
 dlg_condition_is_not,,Is not,nu este,
 dlg_condition_state,,State,Stat,
@@ -1054,9 +1031,6 @@ dlg_visible,,Visible,Vizibil,
 dlg_choose_person,,Choose person,Alege persoana,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,Se potrivește cu utilizatorul Home Assistant conectat. Această regulă se deplasează cu un tablou de bord comun.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,Vizibilitatea persoanei necesită componenta HKI 7 Cloud. Instalați-l pentru a selecta Home Assistant utilizatori aici.,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,Meci,
-dlg_vis_match_all,,All rules,Toate regulile,
-dlg_vis_match_any,,Any rule,Orice regulă,
 dlg_vis_or,,OR,SAU,
 dlg_vis_time_schedule,,Time schedule,Program de timp,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,Alegeți un bloc vizual Home Assistant,don't translate Home Assistant
@@ -1077,7 +1051,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,Rezumatul climatului,
 dlg_close,,Close,Aproape,
 dlg_confirm,,Confirm,Confirma,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,Controlează %1$s light%2$s în acest profil.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,Cronometru cu numărătoare inversă,
 dlg_create_a_flow,,Create a flow,Creați un flux,
 dlg_current,,Current %1$s%%,%1$s%% actual,app fills in %1$s — keep them
@@ -1087,9 +1060,8 @@ dlg_custom_buttons,,Custom buttons,Butoane personalizate,
 dlg_custom_value,,Custom %1$s,Personalizat %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,Nume personalizat,
 dlg_custom_seconds,,Custom seconds,Secunde personalizate,
-dlg_custom_state,,Custom state...,Stare personalizată...,
+dlg_custom_state,,Custom state…,Stare personalizată…,
 dlg_date,,Date,Data,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s zi%2$s până la %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,Ștergeți automatizarea?,
 dlg_delete,,Delete,Şterge,
 dlg_description,,Description,Descriere,
@@ -1128,7 +1100,6 @@ dlg_forward,,Forward,Redirecţiona,
 dlg_from,,From %1$s,De la %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,De la stat,
 dlg_full_day_name,,Full Day Name,Numele zilei întregi,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s lumina de grup%2$s a fost întreruptă pentru control manual.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,Aspectul antetului,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),Culoare personalizată antet (#RRGGBB),
 dlg_header_pill,,Header pill,Pilula de antet,
@@ -1145,8 +1116,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",Importați numai camerele care nu au fost editate sau reconstruiți totul. Reconstrucția elimină toate camerele și etajele editate înainte de a le importa de la zero.,
 dlg_import_unedited,,Import unedited,Import needitat,
 dlg_interactions,,Interactions,Interacțiuni,
-dlg_is,, is,este,keep the space at the start/end
-dlg_items,,%1$s items,%1$s articole,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,Ultima rulare %1$s,app fills in %1$s — keep them
 dlg_left,,Left,Stânga,
 dlg_left_side_overflows_right,,Left side overflows right,Partea stângă se revarsă în dreapta,
@@ -1238,11 +1207,9 @@ dlg_room_climate,,Room climate,Clima camerei,
 dlg_room_name,,Room name,Numele camerei,
 dlg_run_mode,,Run mode,Modul Run,
 dlg_running_state_entity,,Running-state entity,Entitate în stare de rulare,
-dlg_s_are,,s are,s sunt,
 dlg_save,,Save,Salva,
 dlg_save_in_home_assistant,,Save in Home Assistant,Salvați în Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,Salvat direct în automatizarea nativă,
-dlg_scheduled,,Scheduled,Programat,
 dlg_search_actions,,Search actions,Acțiuni de căutare,
 dlg_search_automations,,Search automations,Automatizări de căutare,
 dlg_season,,Season,Sezon,
@@ -1312,7 +1279,6 @@ dlg_water_value,,Water: %1$s,Apă: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,Apă,
 dlg_weather_details,,Weather details,Detalii meteo,
 dlg_weather_entities,,Weather entities,Entități meteorologice,
-dlg_when,,When,Când,
 dlg_when_and_if_then,,When · And if · Then,Când · Și dacă · Atunci,
 dlg_widget_width,,Widget width,Lățimea widgetului,
 dlg_wind,,Wind,Vânt,
@@ -1502,7 +1468,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,Dale sursă live,
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,Totalul energiei electrice și consumul,
 energy_extra_card_home_battery,,Home battery,Baterie de acasă,
 energy_extra_card_gas_usage,,Gas usage,Consumul de gaz,
-energy_extra_card_city_heating_usage,,City-heating usage,Utilizarea încălzirii orașului,
 energy_extra_card_water_usage,,Water usage,Utilizarea apei,
 energy_extra_card_device_energy_bars,,Device energy bars,Bare energetice pentru dispozitiv,
 energy_extra_select_energy_cards,,Select energy cards,Selectați carduri energetice,
@@ -1601,7 +1566,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,Niciun eveniment nu este urmărit,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,Alegeți ce entități apar aici în Setări › Partajare în familie › Evenimente.,
 events_not_configured_member,,Your family admin decides which entities appear here.,Administratorul familiei dvs. decide ce entități apar aici.,
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,Cronologia evenimentului necesită HKI 7 Cloud %1$s.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,Alegeți entitățile,
 events_no_matches,,No matching events,Nu există evenimente care se potrivesc,
 events_loading,,Loading events…,Se încarcă evenimente...,
@@ -1701,20 +1665,13 @@ event_verb_started_playing,,started playing,a început să se joace,
 event_verb_paused,,was paused,a fost întreruptă,
 event_verb_stopped,,stopped,oprit,
 event_verb_generic,,changed to %1$s,schimbat în %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 bloc de stenografie avansat (păstrat neschimbat),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f kWh autoutilizat (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f din %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,Format de 24 de ore,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.","Un tablou de bord rapid, cu generare automată pentru Home Assistant\nSă ne conectăm la serverul tău.",don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.","Un tablou de bord Android modern, mai întâi tactil și însoțitor pentru Home Assistant.",don't translate Home Assistant
 ui_about_6b21fb7,,About,Despre,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,Protecție împotriva atingerii accidentale,
 ui_account_85dfa32,,Account,Cont,
-ui_action_49924bc,,%1$s action,%1$s acțiune,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,Acţiune,
-ui_action_data_e5a7704,,Action data,Date de acțiune,
-ui_action_data_object_8850c05,,Action data object,Obiect de date de acțiune,
-ui_action_details_d623b1c,,Action details,Detalii de acțiune,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s activ,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s activ,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,Activ,
@@ -1722,20 +1679,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • ACTIV,app fills in %1$s — keep
 ui_active_connection_54db7a1,,Active connection,Conexiune activă,
 ui_activity_81c0d91,,Activity,Activitate,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,Indicație de activitate și prăbușire,
-ui_adapt_now_c30eb08,,Adapt now,Adaptați-vă acum,
 ui_adaptive_lighting_7587880,,Adaptive lighting,Iluminare adaptivă,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Iluminare adaptivă,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Iluminatul adaptiv nu este disponibil,
 ui_add_016df71,,Add (%1$s),Adăugați (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,Adăugați 4–10 butoane de entitate la bara de navigare a acestui dialog.,
 ui_add_61cc55a,,Add,Adăuga,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,Adăugați și editați fiecare diagramă din această stivă,
-ui_add_at_least_one_step_3620909,,Add at least one step,Adăugați cel puțin un pas,
-ui_add_button_3d7db43,,Add button,butonul Adaugă,
 ui_add_camera_cf03528,,Add Camera,Adăugați o cameră,
 ui_add_carrier_device_7945283,,Add carrier device,Adăugați dispozitivul de transport,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""",Adăugați rețeaua actuală „%1$s”,app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,Adăugați butoane personalizate,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,Adăugați o adresă URL personalizată a camerei,
 ui_add_entities_333152e,,Add entities,Adăugați entități,
 ui_add_entity_f99dc1d,,Add entity,Adăugați entitate,
@@ -1746,22 +1697,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Adăugați Home Assistant,don'
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Adăugați instanța Home Assistant,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,Adăugați apometre individuale pentru a compara utilizarea acestora.,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,Adăugați încă %1$s pentru un rând complet.,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,Adăugați un card focalizat,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,Adăugați sau editați entități,
 ui_add_parcel_82c0bf8,,Add parcel,Adăugați pachet,
 ui_add_parcel_bde8afb,,Add Parcel,Adăugați pachet,
 ui_add_room_5a95991,,Add Room,Adăugați o cameră,
 ui_add_sensors_d6df16f,,Add sensors,Adăugați senzori,
-ui_add_to_cd52e85,,Add to %1$s,Adăugați la %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,Adăugați widget,
 ui_add_widget_dd4416e,,Add widget,Adăugați widget,
 ui_adding_ffb2e62,,Adding…,Se adaugă…,
 ui_admin_b38222e,,%1$s (admin),%1$s (administrator),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Controale administrative pentru serverul dvs. Home Assistant,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,Avansat,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),Date de acțiune avansată (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s blocuri scurte avansate (păstrate neschimbate),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,Doar modificări estetice,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,Purtători de agregate,
 ui_agree_ee68d34,,Agree,De acord,
@@ -1772,7 +1718,6 @@ ui_air_purifiers_476147b,,Air purifiers,Purificatoare de aer,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.","Purificatoarele de aer sunt entități ventilatoare în Home Assistant, așa că nu pot fi detectate automat. Selectează-l pe al tău aici.",don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,Alarma,
-ui_alarm_entities_b462ba5,,Alarm entities,Entități de alarmă,
 ui_alarm_pending_e2c04aa,,Alarm pending,Alarmă în așteptare,
 ui_alarm_triggered_641ff6f,,Alarm triggered,Alarma declanșată,
 ui_alarm_unavailable_867909b,,Alarm unavailable,Alarma indisponibilă,
@@ -1794,37 +1739,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Permisiune d
 ui_animated_icons_aa39cfe,,Animated icons,Pictograme animate,
 ui_animation_62afd21,,Animation,Animaţie,
 ui_announced_letter_3a7ac05,,Announced letter,Scrisoare anunțată,
-ui_any_state_c7274cb,,Any state,Orice stat,
 ui_appearance_41def7a,,Appearance,Aspect,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","Se aplică tuturor butoanelor din tabloul de bord, widget-urilor, stivelor, camerelor și cardurilor.",
-ui_apply_cfea419,,Apply,Aplicați,
 ui_archived_eddc813,,Archived,Arhivat,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,Sigur doriți să ștergeți configurația bateriei?,
 ui_armed_32caa31,,Armed,Armat,
 ui_armed_away_6834abf,,Armed away,Înarmat departe,
 ui_armed_home_c8d0b44,,Armed home,Acasă înarmată,
 ui_armed_night_80659bd,,Armed night,Noapte înarmată,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,Armare în %1$s secunde,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,Raportul de aspect,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,Raportul de aspect utilizat de fiecare flux,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,Astronomic · atingeți sau glisați,
 ui_at_target_6a8dbb5,,At target,La țintă,
 ui_auto_c614ba7,,Auto,Auto,
 ui_auto_dashboard_c7a509a,,Auto dashboard,Tabloul de bord automat,
 ui_auto_discovered_e0643da,,Auto-discovered,Descoperit automat,
-ui_auto_generate_0f86c24,,Auto Generate,Generare automată,
 ui_auto_generate_1502534,,Auto generate,Generare automată,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.",Generarea automată este un punct de plecare unic. Pagina de pornire începe goală în oricare dintre modurile și puteți reimporta datele Home Assistant ulterior din vizualizări individuale.,don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,Auto + %1$s manual,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,Auto / niciunul,
-ui_auto_scan_150eb4b,,Auto-scan,Scanare automată,
 ui_auto_unavailable_33737ba,,Auto / unavailable,Auto / indisponibil,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,Backup automat în cloud,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,Configurare automată: sunt incluși doar senzorii procentuali din clasa bateriei.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,Backup automat local în cloud,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,Paginare automată și stil de tranziție,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","Face backup automat pentru tabloul de bord și setările de aspect pe propriul Home Assistant în fiecare zi, astfel încât să le puteți restaura oricând. Necesită componenta personalizată HKI 7 Cloud (instalați-o prin HACS).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,Automatizare,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n","automatizări, chiar și atunci când aplicația este închisă sau nu este utilizată.",\n = line break
 ui_autoplay_95619b5,,Autoplay,Redare automată,
 ui_average_93a8018,,average,medie,
@@ -1836,27 +1772,20 @@ ui_background_location_5f56f21,,Background location,Locație de fundal,
 ui_background_notifications_563a463,,Background notifications,Notificări de fundal,
 ui_background_usage_fd8ed73,,Background Usage,Utilizare de fundal,
 ui_backing_up_f600558,,Backing up…,Se face backup...,
-ui_backspace_88d130a,,Backspace,Backspace,
 ui_backup_and_restore_a593246,,Backup and Restore,Backup și restaurare,
 ui_backup_dd96994,,Backup,Backup,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","Backup-urile conțin tablou de bord, aspect, screensaver, cameră pop-up și configurație dispozitiv-camera. Detaliile conexiunii, permisiunile aplicației, starea locației și istoricul notificărilor nu sunt incluse.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,Dispunerea barei de insignă,
 ui_bars_ad5fb3b,,Bars,Baruri,
-ui_batt_679d0aa,,Batt,Batt,
 ui_batteries_0970f9d,,Batteries,baterii,
 ui_battery_4a9be04,,Battery,Baterie,
-ui_battery_74dff99,,Battery: %1$s,Baterie: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,baterie-atentie,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Battery+ / Battery Notes only,
-ui_battery_energy_25638f8,,battery-energy,baterie-energie,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s entități baterie vizibile,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,umplerea bateriei,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,SĂNĂTATEA BATERIELOR,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,BATERIE+ SĂNĂTATE,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,Nivelul bateriei este sănătos,
 ui_battery_levels_7c61b65,,Battery Levels,Nivelurile bateriei,
 ui_battery_optimization_7676ca5,,Battery Optimization,Optimizarea bateriei,
-ui_battery_orbit_9aa5d8c,,battery-orbit,baterie-orbita,
 ui_battery_rules_be75b3c,,Battery rules,Regulile bateriei,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),Senzor baterie (optional),
 ui_behavior_70cb647,,Behavior,Comportament,
@@ -1884,14 +1813,11 @@ ui_camera_4da9c9a,,Camera,Camera foto,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,Raportul de aspect al camerei,
 ui_camera_display_20a9c82,,Camera display,Afișajul camerei,
 ui_camera_feed_cc1f19e,,Camera Feed,Feed camera,
-ui_camera_page_6b1987b,,camera_page,camera_page,
 ui_camera_stack_645ea0f,,Camera Stack,Camera Stack,
 ui_camera_url_0eebe87,,Camera URL,Adresa URL a camerei,
 ui_cameras_d3daff3,,Cameras,Camere de luat vederi,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,Nu se poate ajunge la server,
 ui_cancel_77dfd21,,Cancel,Anula,
-ui_cancel_arming_5d383c8,,Cancel arming,Anulează armarea,
 ui_card_4d4ce73,,Card,Card,
 ui_card_data_4a42176,,Card & data,Card și date,
 ui_card_entities_e548a55,,Card & entities,Card și entități,
@@ -1918,17 +1844,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,Se 
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,Se verifică componenta HKI 7 Cloud...,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,Alege,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,Alegeți un alt server,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,Alegeți o parte când bara insignei este despărțită,
-ui_choose_a_state_7ab7191,,Choose a state,Alegeți un stat,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,Alegeți un bloc vizual Home Assistant,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,Alegeți acțiunea,
-ui_choose_an_action_e82323b,,Choose an action,Alegeți o acțiune,
-ui_choose_an_entity_00fd1cc,,Choose an entity,Alegeți o entitate,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,Alegeți mai întâi o entitate,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,Alegeți un antet de tablou de bord extins sau compact,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,Alegeți imaginea avatarului,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,Alegeți între antetul complet și o bară de navigare compactă,
-ui_choose_entity_31b0424,,Choose entity,Alege entitatea,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,Alegeți cum apare acest telefon sau tabletă în Home Assistant,don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,Alege pictograma,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,Alegeți cardurile incluse și înlocuirile de entități partajate,
@@ -1938,16 +1856,11 @@ ui_choose_person_entity_977db64,,Choose person entity,Alegeți entitate persoan�
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,Alegeți vizualizarea climatului și suprascrierile opționale ale entităților,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,Alegeți vizualizarea energiei și suprascrieți entitățile acesteia dacă este necesar,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,Alegeți entitatea și conținutul cardului,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,Alegeți entitățile Home Assistant care conduc indicatorii live ai acestei săli. Indicatorii apar numai când sunt activi.,don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,Alegeți Home Assistant afișat în HKI 7,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,Alegeți eticheta playerului și a tabloului de bord,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,Alegeți profilul pentru această lumină,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,Alegeți senzorii reprezentați împreună,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,Alegeți sursa și când o baterie este considerată slabă,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","Alegeți ce ar trebui să facă atingerea, atingerea de două ori și menținerea apăsată",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,Alegeți ce ar trebui să controleze această acțiune,
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,Alegeți ceea ce rezumă această insignă,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,Alegeți ce arată această pilulă de antet,
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,Alegeți de unde să restabiliți configurația tabloului de bord.,
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,Alegeți dacă această persoană apare în antetul Acasă,
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,Alegeți ce profiluri poate controla acest widget,
@@ -1974,10 +1887,7 @@ ui_clear_selection_247fd63,,Clear selection,Ștergeți selecția,
 ui_climate_4857860,,Climate,Clima,
 ui_climate_cards_f4996fd,,Climate Cards,Carduri Climatice,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,Dispozitivele de climatizare sunt găsite automat; adăugați aici entități suplimentare dacă lipsesc.,
-ui_climate_dialog_control_add9f2b,,Climate dialog control,Controlul dialogului climatic,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,Sursele climatice au prioritate și își folosesc valorile current_temperature și current_humidity.,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,Carduri Climate Stack,
-ui_climate_summary_4686577,,Climate summary,Rezumatul climatului,
 ui_climatedooropen_026f1c8,,climateDoorOpen,climatUșăDeschisă,
 ui_climatehouse_9c0637a,,climateHouse,climateHouse,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,climateWindowOpen,
@@ -1993,12 +1903,9 @@ ui_columns_cf723c5,,Columns,Coloane,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,Combinați mai multe conturi de la același operator de transport într-o singură filă și o listă de colete.,
 ui_comfortpulse_100b63b,,comfortPulse,comfortPulse,
 ui_community_source_716abd9,,Community source,Sursa comunitară,
-ui_compact_1df39aa,,Compact,Compact,
 ui_compact_header_50275e8,,Compact header,Antet compact,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","Modul compact ascunde pilula din antetul din stânga, persoanele, informațiile de subtitrare/stare și contoarele de camere. Glisați în jos pe bara compactă pentru a deschide Căutare, Fluxuri, Editare și Setări.",
 ui_compact_tile_height_78b57a3,,Compact tile height,Înălțime compactă a plăcilor,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s lumina configurată%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,Confirma,
 ui_connect_b65463c,,Connect,Conectați-vă,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,Conectat prin Home Assistant Cloud,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,Conectat prin adresa dvs. externă Home Assistant,don't translate Home Assistant
@@ -2014,7 +1921,6 @@ ui_control_ea1d3df,,Control,Controla,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,Controlați modul în care conturile devin file și liste,
 ui_control_layout_4c3b047,,Control layout,Dispunerea controlului,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,Controale și senzori istorici utilizați de dialog,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,Controlează %1$s light%2$s în acest profil.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,Răcire,
 ui_copy_af74f7c,,Copy,Copie,
 ui_copy_dashboard_2ea354e,,Copy dashboard,Copiați tabloul de bord,
@@ -2025,10 +1931,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,Nu s-a putut ajunge la %1$s,app f
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Nu s-a putut accesa serverul dvs. Home Assistant.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,Cronometru cu numărătoare inversă,
 ui_create_6e157c5,,Create,Crea,
-ui_create_a_flow_11b4415,,Create a flow,Creați un flux,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,Creați un tablou de bord separat. Auto Generare importuri o dată și apoi devine editabil; Start Empty menține doar persoanele disponibile.,
 ui_create_custom_page_d1f53e7,,Create custom page,Creați o pagină personalizată,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Creat de Jimz011 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Creat de Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","Creat de Jimz011 cu ajutorul instrumentelor de dezvoltare asistate de AI. Direcția de produs, alegerile de design, testarea și responsabilitatea pentru aplicația lansată rămân în sarcina creatorului proiectului.",
 ui_created_openly_1cc16d4,,Created openly,Creat deschis,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","Creează o copie completă a „%1$s”, inclusiv toate camerele, widget-urile și setările paginii. Copia este adăugată în tablourile de bord fără a trece la ea.",app fills in %1$s — keep them
@@ -2038,24 +1942,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,Critic - înlocuiți
 ui_current_4fc0e2b,,Current,Actual,
 ui_current_88a0a02,,%1$s° current,%1$s° curent,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,Taxa curenta,
-ui_current_e4ef83d,,Current %1$s%%,%1$s%% actual,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,Vremea actuală,
 ui_currently_loaded_69ef6fb,,Currently loaded,În prezent încărcat,
 ui_custom_081ae3f,,Custom,Personalizat,
-ui_custom_buttons_c580449,,Custom buttons,Butoane personalizate,
 ui_custom_camera_ada9096,,Custom Camera,Cameră personalizată,
 ui_custom_camera_url_8191b15,,Custom camera URL,Adresa URL personalizată a camerei,
-ui_custom_ed17691,,Custom %1$s,Personalizat %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,Entități personalizate,
-ui_custom_name_6af17c2,,Custom name,Nume personalizat,
 ui_custom_order_a7a5984,,Custom order,Comanda personalizata,
-ui_custom_seconds_7467e28,,Custom seconds,Secunde personalizate,
-ui_custom_state_378153b,,Custom state...,Stare personalizată...,
 ui_custom_url_9c155e9,,Custom URL,Adresă URL personalizată,
 ui_customize_device_energy_b754bb5,,Customize device energy,Personalizați energia dispozitivului,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,Personalizați consumatorii de top,
 ui_customize_water_devices_81ce5f6,,Customize water devices,Personalizați dispozitivele de apă,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,Backup-ul zilnic este activ,
 ui_dashboard_d87f47b,,Dashboard,Bord,
 ui_dashboard_header_36d8656,,Dashboard header,Antetul tabloului de bord,
@@ -2066,9 +1962,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","Tablouri de bord, stil vizual și navigare de zi cu zi",
 ui_data_series_e5977fb,,Data series,Seria de date,
 ui_data_sources_dadd6ac,,Data sources,Surse de date,
-ui_date_eb9a4bc,,Date,Data,
-ui_datetime_f1e5baf,,DateTime,DateTime,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s zi%2$s până la %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,Scădere,
 ui_default_808d7dc,,Default,Implicit,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,Efect implicit pentru fiecare tip,
@@ -2077,15 +1970,12 @@ ui_default_weather_entity_588d455,,Default weather entity,Entitate meteo implici
 ui_defrosting_c3b2817,,Defrosting,Dezghețare,
 ui_delete_0c6013a,,"Delete ""%1$s""?",Ștergeți „%1$s”?,app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,Ștergeți %1$s?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,Ștergeți automatizarea?,
 ui_delete_f6fdbe4,,Delete,Şterge,
 ui_delete_floor_07c4a91,,Delete floor,Șterge etajul,
 ui_delivered_eea956c,,Delivered,Livrat,
 ui_demo_mode_a85b728,,Demo mode,Modul demonstrativ,
-ui_description_55f8ebc,,Description,Descriere,
 ui_details_dc3decb,,Details,Detalii,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,Intensitatea carbonului detectată,
-ui_device_8c01559,,Device: %1$s,Dispozitiv: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,Dispozitiv,
 ui_device_details_39c277d,,Device details,Detalii despre dispozitiv,
 ui_device_details_eb36018,,DEVICE DETAILS,DETALII DISPOZITIV,
@@ -2093,23 +1983,16 @@ ui_device_energy_79de3d8,,Device energy,Energia dispozitivului,
 ui_device_helpers_6a8b199,,Device & helpers,Dispozitiv și ajutoare,
 ui_device_name_79d7a15,,Device name,Numele dispozitivului,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,Tracker dispozitiv și locație geocodata,
-ui_devices_728190e,,devices,dispozitive,
 ui_devices_df485c8,,Devices,Dispozitive,
 ui_dialog_control_63e18cf,,Dialog control,Controlul dialogului,
-ui_direction_5a47d4d,,Direction —,Direcție -,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,Dezactivați optimizarea bateriei,
 ui_disarmed_aaa4d9e,,Disarmed,Dezarmat,
 ui_discovered_acbb9e0,,Discovered,Descoperit,
 ui_dismiss_70afe9e,,Dismiss,Respingeți,
-ui_display_574ff9b,,Display,Afişa,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Afișare, entități legate și aspect de dialog",
-ui_display_mode_627bc30,,Display mode,Modul de afișare,
-ui_display_order_5f1293a,,Display order,Ordinea de afișare,
 ui_done_e9b450d,,Done,Făcut,
 ui_door_locked_4b46012,,Door\nLocked,Ușă\nBlocat,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Ușă\nDeschide,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Senzor de ușă (devine roșu cardul de blocare când este deschis),
-ui_door_sensors_a7bb309,,Door sensors,Senzori pentru usi,
 ui_double_tap_a268e89,,Double tap,Atingeți de două ori,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,Trageți orizontal peste butonul complet,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,Trageți pentru a reordona. Folosiți butonul ochi pentru a ascunde un articol sau programați când apare.,
@@ -2117,7 +2000,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,Trageți pentru a seta ordinea în care cărțile apar sub casă în vizualizarea Energie.,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,Trageți pentru a seta ordinea termostatele și unitățile AC apar în vizualizarea Climă.,
 ui_drying_7ea61a9,,Drying,Uscare,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,Fiecare grup controlează o parte a acestei pagini,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","Fiecare casă își păstrează propria autentificare, tablou de bord, conexiune de notificare și înregistrare a locației",
 ui_edit_5301648,,Edit,Edita,
@@ -2130,7 +2012,6 @@ ui_electricity_total_c81c63f,,Electricity Total,Electricitate Total,
 ui_elevation_a514da1,,Elevation,Altitudinea,
 ui_empty_3159fe4,,Empty,Gol,
 ui_empty_bin_0cbe2d7,,Empty bin,Coșul gol,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,Coș gol: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),Coș gol (opțional alternativă),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,Goliți iFrame — deschideți setările acestuia în modul de editare și introduceți o adresă web.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,Widget gol de markdown — deschideți setările acestuia în modul de editare pentru a scrie conținut.,
@@ -2144,41 +2025,27 @@ ui_energy_437bcb1,,Energy,Energie,
 ui_energy_cards_c84abda,,Energy Cards,Carduri de energie,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Contoare de energie importate din tabloul de bord Energie al lui Home Assistant.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,Carduri Energy Stack,
-ui_energyscene_374cbbb,,energyScene,EnergyScene,
 ui_enter_a_pin_4e6a960,,Enter a PIN,Introduceți un PIN,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,Introduceți un obiect JSON valid,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,Introduceți o adresă manual,
-ui_enter_code_ab45ae5,,Enter code,Introdu codul,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","Introduceți adresa URL HTTP, calea relativă sau ID-ul WebRTC (de ex., poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","Introduceți adresa URL HTTP, calea relativă sau calea WebRTC (de ex., url: poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,"Introduceți același obiect de date Home Assistant afișat în YAML. JSON este folosit aici, astfel încât valorile își păstrează tipul exact.",don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,Entități · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),Entități (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,entitati,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","Entități, aspect și interacțiuni",
 ui_entities_f7638a2,,Entities,Entități,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,Entități care semnalează activități sau stări de siguranță,
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","Pictogramele entităților strălucesc, se rotesc sau pulsează ușor în timp ce dispozitivul este pornit. Numai dispozitivele active sunt animate.",
 ui_entity_integrations_852a3e0,,Entity integrations,Integrari de entitati,
-ui_entity_name_9543eb8,,Entity name,Numele entității,
 ui_entity_picture_0569c68,,Entity picture,Imaginea entității,
 ui_entity_unavailable_3974ddb,,Entity unavailable,Entitate indisponibilă,
-ui_event_ad8919a,,Event,Eveniment,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required","Fiecare contribuție ajută, iar plata nu este niciodată necesară",
 ui_everyday_navigation_e2f1711,,Everyday navigation,Navigare de zi cu zi,
 ui_everyone_c756f6a,,Everyone,Toată lumea,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Text exact sau număr raportat de Home Assistant,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com sau https://…,
 ui_existing_camera_5fb3653,,Existing Camera,Camera existentă,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,Ieșiți din modul Demo,
-ui_exit_full_screen_3d9afda,,Exit full screen,Ieșiți din ecranul complet,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","Ieșirea elimină eșantionul de pornire și revine la ecranul de întâmpinare, unde puteți conecta un server Home Assistant real.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,Livrare așteptată,
 ui_expected_today_4af5600,,Expected today,Așteptată astăzi,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,Adresă URL externă sau URL Nabu Casa,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,Împărtășirea în familie,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,Setările de Partajare în familie sunt controlate de un administrator Home Assistant. Puteți folosi un tablou de bord distribuit cu dvs. mai jos.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,Ventilator,
 ui_fan_modes_fbaa3df,,Fan & modes,Ventilator și moduri,
 ui_fans_73d38db,,Fans,Fani,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,Preluați din nou entitățile climatice din Home Assistant.,don't translate Home Assistant
@@ -2190,25 +2057,17 @@ ui_firmware_94fe490,,Firmware %1$s,Firmware %1$s,app fills in %1$s — keep them
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,Cinci gesturi simple sunt tot ce ai nevoie pentru a ocoli HKI 7.,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,Filă fixă,
 ui_floor_7db82f7,,Floor,Podea,
-ui_floor_assignment_288a740,,Floor assignment,Atribuirea etajului,
 ui_floor_name_e9d98d6,,Floor name,Numele etajului,
 ui_floor_settings_640cb8e,,Floor settings,Setări de podea,
-ui_flowphase_101d9f0,,flowPhase,Fază de flux,
 ui_flows_1242655,,Flows,Fluxuri,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,Grupurile focalizate păstrează opțiunile avansate ușor de găsit,
 ui_font_family_54a1848,,Font family,Familia de fonturi,
 ui_font_size_ef89fc7,,Font size · %1$s%%,Dimensiunea fontului · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,Fonturi,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,Forțați o rată de reîmprospătare ridicată,
-ui_forecast_528bc4b,,Forecast,Prognoza,
 ui_forecast_entities_c950412,,Forecast entities,Entități de prognoză,
-ui_forget_selection_7864f34,,Forget selection,Uitați de selecție,
-ui_forward_ba4e722,,Forward,Redirecţiona,
-ui_from_ad3b521,,From %1$s,De la %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,De la stat,
 ui_full_changelog_ae838e7,,Full changelog,Jurnal complet de modificări,
 ui_full_controls_68749a5,,Full controls,Controale complete,
-ui_full_day_name_25ab7ee,,Full Day Name,Numele zilei întregi,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),"Adresa URL completă sau o cale pe serverul dvs. Home Assistant (de exemplu, /local/vacuum.png)",don't translate Home Assistant
 ui_gas_ead9650,,Gas,Gaz,
 ui_generating_your_rooms_01654a1,,Generating your rooms,Generarea camerelor dvs,
@@ -2216,18 +2075,15 @@ ui_get_started_bd2cb05,,Get Started,Începeți,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.","Dați unui umidificator un ventilator / select / input_select pentru a-i controla viteza; opțiunile sale înlocuiesc cipurile de mod ale umidificatorului, iar modurile se mută în bara de navigare a casetei de dialog.",
 ui_glow_6ae5a62,,glow,strălucire,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,glowPulse,
 ui_good_61dedcf,,Good,Bun,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,Am înţeles,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,Am înțeles - haideți să explorăm,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,Grafic %1$s · %2$s senzor%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,Stil grafic,
 ui_graphs_7839947,,Graphs,Grafice,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,Densitatea grilei și prezentarea butoanelor,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","Densitatea grilei, lățimea și forma plăcilor",
 ui_grid_phases_0a5eae5,,Grid & phases,Grilă și faze,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s lumina de grup%2$s a fost întreruptă pentru control manual.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,Grupați cardurile asociate într-o singură secțiune,
 ui_guide_motion_579dcaf,,guide_motion,ghid_mișcare,
 ui_guide_progress_6138614,,guide_progress,ghid_progres,
@@ -2236,7 +2092,6 @@ ui_h_0be1674,,%1$sh,%1$sh,app fills in %1$s — keep them
 ui_header_31341c6,,Header,Antet,
 ui_header_appearance_40327c9,,Header appearance,Aspectul antetului,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),Culoare personalizată antet (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,Pilula de antet,
 ui_header_text_7f71314,,Header text,Textul antetului,
 ui_header_text_f7593e7,,Header Text,Textul antetului,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,Adresa URL sau cale a imaginii de fundal antet,
@@ -2249,12 +2104,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s ascuns,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,Ascuns,
 ui_hidden_during_c0afbbc,,Hidden during,Ascuns în timpul,
 ui_hidden_rooms_f621ba4,,Hidden rooms,Camere ascunse,
-ui_hidden_items_advanced_title,,Hidden items (advanced),Elemente ascunse (avansat),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,"Listă, separată prin virgulă, de ID-uri de entități de butoane sau ID-uri de insigna/widget pentru a le ascunde în mod specific acestei persoane. Id-ul unui buton este id-ul său de entitate; ID-ul unei insigne sau al unui widget este afișat în propriile setări de Aspect.",
 ui_hidden_views_3e16d85,,Hidden views,Vederi ascunse,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,Ascundeți anumite vederi sau săli de la anumite persoane pentru a le menține tabloul de bord simplu. Aceasta este ascunderea la nivel UX - nu restricționează ceea ce pot face în Home Assistant în sine.,don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,Ascunde notificarea conexiunii,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears",Ascunde această insignă sau programează când apare,
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears",Ascunde acest buton sau programează când apare,
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,Mod de înaltă precizie,
 ui_history_90ccd64,,History,Istorie,
@@ -2275,24 +2127,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.",Cum se anime această pictogramă în timp ce dispozitivul este activ. „Automat” urmează setarea globală; restul îl înlocuiesc pentru această pictogramă.,
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","Adresă URL HTTP, cale relativă sau nume WebRTC (de ex., url: poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,Umidificatoare,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,Umidificatoarele se gasesc automat din domeniul umidificatoare; adăugați aici entități suplimentare dacă lipsesc.,
 ui_humidifying_5d5f6c5,,Humidifying,Umidificare,
-ui_humidity_65adb9c,,Humidity,Umiditate,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,Dispozitive de control al umidității,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),Senzor de umiditate (grafic în Activitate),
 ui_icon_716f63b,,Icon,Pictogramă,
 ui_icon_animation_5b1faae,,Icon animation,Animație cu pictograme,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,Animații și efecte de pictograme,
-ui_icon_eeaa97d,,Icon: %1$s,Pictogramă: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,Pictogramă și feedback,
 ui_icons_edb8f6c,,Icons,Pictograme,
 ui_identity_7e5a975,,Identity,Identitate,
 ui_identity_and_connection_bee53f8,,Identity and connection,Identitate și conexiune,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","Identitate, prezentare, indicatori și întreținere",
-ui_idle_cc1ebdd,,Idle,Inactiv,
 ui_image_50e19fd,,Image,Imagine,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","Stilul, dimensiunea, forma și fundalul imaginii",
 ui_image_url_or_path_ddd8d74,,Image URL or path,Adresa URL sau calea imaginii,
@@ -2301,15 +2148,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.",Importați entitățile care nu au fost editate sau eliminați toate editările de securitate și importați de la zero.,
 ui_import_from_family_f9eb88d,,Import from family,Import din familie,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.",Importați numai camere și entități care nu au fost editate sau eliminați toate camerele și etajele editate și importați totul de la zero.,
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",Importați numai camerele care nu au fost editate sau reconstruiți totul. Reconstrucția elimină toate camerele și etajele editate înainte de a le importa de la zero.,
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,Importați senzori cu baterie device_class și unit_of_measurement %.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.",Importați setările care nu au fost editate sau eliminați toate editările de energie și importați de la zero.,
 ui_import_unedited_4a58143,,Import unedited,Import needitat,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.",Stivele importate nu pot fi eliminate în modul automat. Ascundeți stiva sau preluați / comutați în modul manual pentru a-l șterge definitiv.,
 ui_importing_820599d,,Importing…,Se importă...,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Se importă zone și entități din Home Assistant...,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s de intrare · %2$s de ieșire%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s de intrare · %2$s de ieșire,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,PIN incorect,
 ui_increase_5a7fecf,,Increase,Crește,
 ui_individual_water_usage_21dd78c,,Individual water usage,Utilizarea individuală a apei,
@@ -2320,20 +2164,15 @@ ui_instance_name_e98a2eb,,Instance name,Numele instanței,
 ui_interactions_0b3583e,,Interactions,Interacțiuni,
 ui_internal_url_acab9b2,,Internal URL,Adresa URL internă,
 ui_interval_seconds_eaeeb46,,Interval seconds,Secunde de interval,
-ui_is_c24d775,, is,este,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,Rotunjimea colțului articolului,
-ui_items_cabff0b,,%1$s items,%1$s articole,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",Păstrați editările existente sau eliminați toate editările bateriei și importați de la zero.,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","Păstrați doar titlul, pilula din antetul din dreapta și butonul Înapoi atunci când o pagină are unul.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,Păstrează o conexiune la Home Assistant pentru notificări instantanee,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,Funcționează detectarea prezenței și automatizările zonei. Android ar trebui să afișeze „Permite tot timpul”.,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Ține actualizată locația dispozitivului în Home Assistant,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/h,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Limbi și cadre utilizate de aplicația Android,
 ui_last_backup_05509f8,,Last backup %1$s,Ultima copie de rezervă %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,Ultima %1$sh,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,Ultima rulare %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,Aspect,
 ui_leave_a_tip_5f90f10,,Leave a tip,Lasă un bacșiș,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,Lăsați necompletat pentru a utiliza numele Home Assistant,don't translate Home Assistant
@@ -2352,13 +2191,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,Conectați un control al vitezei,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),Controlul vitezei conectat (opțional),
 ui_live_65c821a,,Live,Trăi,
-ui_live_6990f01,,LIVE,TRĂI,
-ui_live_indicators_11ef687,,Live indicators,Indicatori live,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,Senzori de putere activi importați de la dispozitivele energetice configurate de Home Assistant.,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,Se încarcă acțiunile...,
-ui_loading_actions_877bfd9,,Loading actions...,Se încarcă acțiunile...,
 ui_loading_camera_50a8065,,Loading camera…,Se încarcă camera...,
-ui_loading_device_a3fda88,,Loading device...,Se încarcă dispozitivul...,
+ui_loading_device_a3fda88,,Loading device…,Se încarcă dispozitivul…,
 ui_local_file_576d5ac,,Local file,Fișier local,
 ui_local_network_optional_42aba01,,Local network (optional),Rețea locală (opțional),
 ui_local_only_05ed059,,Local Only,Numai local,
@@ -2375,65 +2210,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),Deconectare (Păstrați configurația),
 ui_low_a124947,,Low,Scăzut,
 ui_low_ba7cae2,,%1$s low,%1$s scăzut,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s baterii slabe,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,Scăzut - planificați o înlocuire,
 ui_low_threshold_1ecfd8b,,Low threshold (%),Prag scăzut (%),
-ui_lunar_phase_301b75e,,Lunar phase,Faza lunară,
 ui_mail_92379cb,,Mail,Mail,
 ui_maintenance_94de303,,Maintenance,Întreţinere,
 ui_manage_items_d854c4b,,Manage items,Gestionați articolele,
 ui_manage_order_411f2d9,,Manage order,Gestionați comanda,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,Gestionat de un administrator,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,Configurare manuală: sunt afișate doar entitățile și dispozitivele selectate.,
-ui_map_ab478f3,,Map,Hartă,
-ui_map_c5cc79f,,Map: %1$s,Hartă: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),Camera pentru hartă (pentru dialog),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","Hartă, senzori de stare și legături de control",
 ui_map_unavailable_0ccd149,,Map unavailable,Harta indisponibilă,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,Entitățile care se potrivesc sunt adăugate automat de către clasa de dispozitiv Home Assistant. Adăugați aici orice entități lipsă sau personalizate.,don't translate Home Assistant
-ui_media_0c77aee,,Media,Media,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,Navigarea media nu este disponibilă pentru acest player.,
-ui_media_library_b9c5845,,Media library,Biblioteca media,
-ui_media_players_a4b8cf2,,Media players,Playere media,
 ui_media_players_ec25525,,Media Players,Playere media,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","Mesaje, siguranță și portabilitate",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,Mesaje trimise pe acest dispozitiv prin\nServiciul de notificare al lui Home Assistant apare aici.,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,Meteorologice · atingeți sau glisați,
 ui_meter_readings_a3c12c4,,Meter readings,Citirile contorului,
 ui_mixed_climate_5d22eb9,,Mixed climate,Climă mixtă,
-ui_mm_ce9b88b,,%1$s mm,%1$s mm,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM d",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,Modul,
 ui_modes_6fc3ca8,,MODES,MODURI,
 ui_modes_79f5b22,,Modes,Moduri,
 ui_monitoring_a814345,,Monitoring,Monitorizare,
-ui_moon_846b902,,Moon,Luna,
 ui_move_down_260ff8a,,Move down,Deplasați-vă în jos,
 ui_move_up_b4f57cd,,Move up,Mișcă-te în sus,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Licență publică Mozilla 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,Se face o medie a mai multor valori climatice. Valorile separate ale senzorilor sunt mediate numai atunci când nu este selectată nicio sursă de climă.,
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,Nume,
 ui_name_a_z_257c1c4,,Name A-Z,Numele A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,Numele și pictograma afișate deasupra acestui container,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,Numele și pictograma afișate deasupra acestui etaj,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,Numele și pictograma utilizate în aplicație,
-ui_name_optional_9c9f03a,,Name (optional),Nume (opțional),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","Nume, subtitrare și pictogramă de navigare",
 ui_name_this_device_4d603e2,,Name this device,Denumiți acest dispozitiv,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","Nume, lățime și pictogramă",
 ui_name_z_a_daabfb6,,Name Z-A,Numele Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync","Automatizări native Home Assistant, întotdeauna sincronizate",don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,Bara de navigare,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,Rute de rețea pentru %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ",nu a fost trimis niciodată dezvoltatorului sau unei terțe părți și puteți transforma acest lucru,keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,Niciodată declanșat,
 ui_new_dashboard_4d3c071,,New Dashboard,Tabloul de bord nou,
 ui_new_floor_1389094,,New floor,Etajul nou,
-ui_new_flow_d4cef94,,New flow,Flux nou,
-ui_next_camera_14994be,,Next camera,Următoarea cameră,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,Fără colete sau poștă active.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,Nicio activitate în această perioadă,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,"În prezent, nu sunt disponibile profiluri de iluminare adaptivă.",
@@ -2449,16 +2264,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,Încă nu există cărți — deschideți setările stivei pentru a alege cărți de climă.,
 ui_no_climate_data_37d45e0,,No climate data,Nu există date climatice,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,Nu s-au găsit dispozitive de climatizare. Termostatele și unitățile AC de la Home Assistant apar aici automat.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,Nicio colecție în următoarele 7 zile.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,Fără condiții – acest flux continuă întotdeauna,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.",Nu vi s-a partajat încă niciun tablou de bord. Cereți unui administrator să distribuie unul sau alegeți o altă opțiune de mai sus.,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,Nu vi s-a partajat încă niciun tablou de bord. Cereți unui administrator să distribuie unul.,
 ui_no_data_d802d23,,No data,Fără date,
-ui_no_door_sensor_f6b60c8,,No door sensor,Fără senzor de ușă,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,Nu s-au găsit senzori de energie.,
 ui_no_events_e339ba7,,No events,Fără evenimente,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,Nu s-au găsit fani. Entitățile fan din Home Assistant apar aici automat.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,Nu este disponibilă nicio prognoză,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,Încă nu există grafice — deschideți setările stivei pentru a adăuga grafice cu senzori.,
 ui_no_heading_162947f,,No heading,Fără titlu,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,Nu este disponibilă nicio prognoză orară,
@@ -2468,9 +2279,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,Nicio imagine de
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,Fără cameră pentru hartă\nconfigurat,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,Nicio cameră pentru hartă setată.\nConfigurați în setările butoanelor.,\n = line break
 ui_no_matches_cd0af6c,,No matches,Fără meciuri,
-ui_no_matching_automations_4489522,,No matching automations,Fără automatizări care se potrivesc,
 ui_no_media_players_found_1248a89,,No media players found.,Nu s-au găsit playere media.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,Nu s-au găsit automatizări native Home Assistant,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,Nu s-au găsit utilizatori non-administratori pe acest Home Assistant.,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,Fără notificări,
 ui_no_notifications_b08626f,,No notifications,Fără notificări,
@@ -2478,20 +2287,15 @@ ui_no_options_available_7a19b6d,,No options available,Nu există opțiuni dispon
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,Nu există alte entități pe acest dispozitiv.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,Nu s-au găsit alți utilizatori pe acest Home Assistant.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,Niciun pachet selectat,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,Nu există pachete %1$s.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,Nu au fost configurați senzori de fază în Setări de energie.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,Nu s-au găsit senzori de putere.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,Nu s-au găsit încă senzori de putere pe acest dispozitiv (sau sub-dispozitivele acestuia).,
-ui_no_profile_available_98d6e00,,No profile available,Niciun profil disponibil,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,Nu s-au găsit senzori %1$s.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,Niciun senzor selectat — deschideți setările widgetului în modul de editare.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.",Nu au fost găsite servere încă. Asigurați-vă că sunteți pe același Wi-Fi sau introduceți adresa de mai jos.,
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,Nu este conectat controlul vitezei,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),Fără istoric de stare (activați istoricul coletului în opțiunile de integrare),
 ui_no_stream_available_0535c4e,,No stream available,Niciun flux disponibil,
 ui_no_stream_available_6bfd14a,,No Stream Available,Niciun flux disponibil,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,Nu există moduri de alarmă acceptate raportate de această entitate,
-ui_no_target_f919b89,,No target,Nicio țintă,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,Nu au fost configurați senzori de tarif în Setări energie.,
 ui_no_thanks_6d745b3,,No thanks,"Nu, mulțumesc",
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,Nu există colecții viitoare,
@@ -2508,9 +2312,7 @@ ui_none_selected_5798946,,None selected,Niciunul selectat,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,Niciunul — temporizatorul urmărește numai timpul de finalizare,
 ui_not_enough_data_cdb9d58,,Not enough data,Nu sunt suficiente date,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,Nu sunt suficiente date în această perioadă,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Neîncărcat de Home Assistant,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,Nu setat,
-ui_nothing_here_7f42022,,Nothing here.,Nimic aici.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,Nimic ascuns,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,Nimic nu este împărtășit încă.,
 ui_nothing_removed_d67902f,,Nothing removed.,Nimic eliminat.,
@@ -2520,14 +2322,12 @@ ui_notification_c18f8f2,,Notification,Notificare,
 ui_notifications_753a22b,,Notifications,Notificări,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,Notificările sunt livrate prin conexiunea live a aplicației ori de câte ori este deschisă - trimiteți-le de la Home Assistant cu serviciul de notificare pentru acest dispozitiv. Glisați dinspre marginea stângă pentru a vedea istoricul.,don't translate Home Assistant
 ui_now_e3b8204,,Now,Acum,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s din 3 activat,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,%1$s%% din casă,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,OFF,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,dezactivat în orice moment în setările Android.,
 ui_off_e3de5ab,,Off,Oprit,
 ui_ok_9ce3bd4,,OK,Bine,
 ui_on_12469c7,,On - %1$s%%,Activat - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,PE,
 ui_on_e0049a6,,On,Pe,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • ACTIVAT,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,"Pe aceste rețele Wi-Fi, aplicația se conectează prin adresa URL internă; peste tot, folosește adresa URL a serverului principal de mai sus.",
@@ -2536,7 +2336,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,Sunt importați doar senzorii procentuali clasificați de Home Assistant drept baterii.,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,Afișați numai entitățile Battery+ și includeți detalii despre tipul bateriei,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Afișați numai entitățile Battery+ și includeți tipul, cantitatea și informațiile legate de baterie.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,Deschideți camera pe ecran complet,
 ui_open_cf9b770,,Open,Deschide,
 ui_open_history_for_graph_ae801d5,,Open history for graph,Deschideți istoricul pentru grafic,
 ui_open_link_d2de1a2,,Open link,Deschide linkul,
@@ -2544,12 +2343,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,Deschideți componenta pe GitHub,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,Deschideți acest panou glisând spre stânga din marginea din dreapta sus a oricărui antet de pagină.,
 ui_opening_dashboard_8e99930,,Opening dashboard…,Se deschide tabloul de bord...,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,Context opțional afișat de cardul de blocare,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,Comenzi și senzori opționali pentru dialoguri mai bogate,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,Numele afișat opțional și înlocuirea pictogramei,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,Câmpuri opționale transmise către Home Assistant,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above",Etichetă opțională afișată când „Nume” este activat mai sus,
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,Numele și pictograma opționale înlocuiesc,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,Numele și pictograma opționale afișate deasupra acestei stive,
 ui_optional_premium_5ae8183,,Optional Premium,Opțional Premium,
@@ -2558,7 +2353,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","Titlu, lățime și formă opțională",
 ui_options_6bf5da9,,Options,Opțiuni,
 ui_organization_519255a,,Organization,Organizare,
-ui_oscillate_3d3c9bd,,Oscillate,Oscila,
 ui_outside_cbbef8c,,OUTSIDE,EXTERIOR,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","Exteriorul nu este niciodată detectat automat. Fie conectați o entitate meteorologică (de obicei transportă temperatură, umiditate și presiune) sau alegeți senzori individuali de exterior de mai jos. Temperatura alimentează țigla de exterior și citirea exterioară a eroului.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,Entitate meteo din afara,
@@ -2569,13 +2363,9 @@ ui_page_name_c99f51a,,Page name,Numele paginii,
 ui_page_settings_0a44afc,,Page settings,Setările paginii,
 ui_page_subtitle_8a04084,,Page subtitle,Subtitrarea paginii,
 ui_parcel_9ddaaee,,Parcel,Pachet,
-ui_parcels_16129ec,,Parcels,Colete,
 ui_parental_controls_c4f61d0,,Parental controls,Control parental,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","Control parental, partajarea tabloului de bord și permisiunile",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,Control parental și partajare — necesită componenta HKI 7 Cloud,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,Pauză,
-ui_pause_adaptation_821b33e,,Pause adaptation,Întrerupeți adaptarea,
-ui_pending_timer_dbf15fa,,Pending timer,Temporizator în așteptare,
 ui_people_b37554f,,People,Oameni,
 ui_permission_needed_7c7a8e5,,Permission needed,Este nevoie de permisiunea,
 ui_permissions_d06d555,,Permissions,Permisiuni,
@@ -2586,32 +2376,21 @@ ui_persons_order_9fe91dc,,Persons order,Persoanele comandă,
 ui_phase_17619b8,,Phase %1$s,Faza %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,Alegeți un dispozitiv pentru amprenta de carbon,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,Alegeți un dispozitiv pentru a completa automat senzorii de mai jos,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,Alegeți un dispozitiv sursă sau ajustați rolurile individuale,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,Alegeți un punct de plecare; totul rămâne editabil,
 ui_pickup_b6da461,,Pickup: %1$s,Ridicare: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,Plasați această cameră în grupul de etaj corect,
-ui_placement_ab89d05,,Placement,Plasarea,
 ui_playback_c8e3087,,Playback,Redare,
 ui_player_e53407c,,Player,Player,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,Jucători rezumați după antetul camerei și cartea,
-ui_please_wait_5afeca7,,Please wait…,Va rugam asteptati…,
 ui_position_d0b0314,,POSITION,POZIŢIE,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),Cod poștal (opțional),
 ui_power_c2b6b52,,POWER,PUTERE,
 ui_power_overview_a204dd7,,Power overview,Privire de ansamblu asupra puterii,
 ui_power_per_phase_1f38fb0,,Power per phase,Putere pe fază,
-ui_precipitation_60d5e73,,Precipitation,Precipitare,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","Pachetele de pictograme premium, pictogramele și lucrările de artă animate, temele premium, serviciile de drepturi și orice module premium marcate separat nu sunt acoperite de MPL-2.0. Acestea rămân proprietare și sunt licențiate pentru uz personal printr-un drept Premium valabil.",
-ui_presets_6891289,,PRESETS,PRESETĂRI,
-ui_presets_e709e76,,Presets,Presetări,
 ui_press_ea683ad,,Press,Presa,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","Împiedică Android să întârzie bateria, încărcarea și actualizările de prezență în timp ce dispozitivul este inactiv.",
-ui_previous_camera_5014da7,,Previous camera,Camera anterioară,
 ui_produced_5028c07,,Produced %1$s,Produs %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,Prezentare generală a producției,
 ui_profile_ff4fc02,,Profile,Profil,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,Comutatoarele de profil afectează fiecare lumină alocată lui %1$s.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,Profiluri,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","Informații despre proiect, licențiere și sprijin comunitar",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,Publicați unul dintre tablourile de bord pentru familia dvs. Destinatarii îl importă din Setări › Tabloul de bord și pot extrage actualizări mai târziu. Setați ce pot schimba în Permisiuni.,
@@ -2623,10 +2402,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,Împingeți-mi modificările
 ui_pushing_3c52088,,Pushing…,Împingând…,
 ui_quick_actions_e47e804,,Quick actions,Acțiuni rapide,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,gest_de_pornire_rapidă,
-ui_rain_0a858c9,,Rain,Ploaie,
 ui_rain_map_7c1862a,,Rain map,Harta ploii,
 ui_rain_map_image_url_0c47012,,Rain map image URL,URL-ul imaginii hărții ploii,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),Adresa URL a hărții ploii (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,Reimporta bateriile,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,Reimport baterii,
 ui_re_import_climate_3ed098c,,Re-import climate,Reimport climat,
@@ -2637,11 +2414,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,Reimport camere,
 ui_re_import_rooms_b49077d,,Re-import Rooms,Re-import camere,
 ui_re_import_security_411e76d,,Re-import Security,Re-import de securitate,
 ui_re_import_security_fcf0ad8,,Re-import security,Reimport de securitate,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,Automatizare numai citire Home Assistant,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,Citiți întregul MPL 2.0,
 ui_ready_20c7c55,,Ready,Gata,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,Primiți alerte Home Assistant și notificări posibile pe acest dispozitiv.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,"Rețetele creează automatizări obișnuite Home Assistant. Puteți continua să le editați fie în HKI7, fie în Home Assistant.","don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,RECOMANDAT,
 ui_recording_09b5b61,,Recording · ,Înregistrare ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,Reîmprospăta,
@@ -2673,8 +2448,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,Se repetă în fiecare săptămână — sunt folosite doar ziua și ora săptămânii.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","Se repetă în fiecare an - anul este ignorat, deci de ex. 24–26 decembrie se repetă în fiecare Crăciun.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,Solicitați un gest suplimentar sau un cod PIN înainte de a rula acțiunile,
-ui_required_9100e2e,, (required),(necesar),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,Stare obligatorie,
 ui_reset_44c57ab,,Reset,Resetați,
 ui_reset_everything_2d6cd07,,Reset Everything,Resetează totul,
 ui_restart_b134bd5,,Restart,Repornire,
@@ -2685,13 +2458,9 @@ ui_restore_3cbe6d6,,Restore,Restabili,
 ui_restore_backup_a65eaa8,,Restore backup,Restaurați backupul,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Restaurați din cloud,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Restaurați din Home Assistant,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,Reluați adaptarea,
-ui_resume_b3bd0b5,,Resume,Relua,
 ui_reverse_57f9933,,Reverse,Verso,
 ui_right_954daa8,,Right,Corect,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,Partea dreaptă se revarsă la stânga,
-ui_room_areas_584c8ee,,Room areas,Zonele camerei,
-ui_room_climate_c57811d,,Room climate,Clima camerei,
 ui_room_name_8605e33,,Room name,Numele camerei,
 ui_room_scale_6602c22,,room-scale,la scara camerei,
 ui_rooms_3a28d6f,,Rooms,Camerele,
@@ -2700,23 +2469,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,rotaţie,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","Rotunzimea butoanelor, cardurilor și widget-urilor",
 ui_run_b1b3926,,Run,Fugi,
-ui_run_mode_12ce660,,Run mode,Modul Run,
 ui_running_state_entity_3c8ffde,,Running-state entity,Entitate în stare de rulare,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,s sunt,
 ui_s_refresh_10a9b0b,,%1$ss refresh,Reîmprospătarea %1$s,app fills in %1$s — keep them
 ui_save_efc007a,,Save,Salva,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Salvați în Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,Salvați rețeaua locală,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,Salvați sau restabiliți configurația tabloului de bord,
 ui_save_profile_f597c0e,,Save profile,Salvați profilul,
 ui_save_remote_access_05740bc,,Save Remote Access,Salvați acces la distanță,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,Salvat direct în automatizarea nativă,
 ui_saving_56a2285,,Saving…,Economisire…,
 ui_scanning_36c4a06,,Scanning…,Se scanează…,
 ui_scheduled_1cd1bda,,Scheduled,Programat,
-ui_search_actions_9313854,,Search actions,Acțiuni de căutare,
-ui_search_automations_9172ba9,,Search automations,Automatizări de căutare,
 ui_search_batteries_a63e58b,,Search batteries,Caută baterii,
 ui_search_bce0641,,Search,Căutare,
 ui_search_by_name_28abc03,,Search by name,Căutați după nume,
@@ -2727,19 +2489,9 @@ ui_search_filters_3d10e32,,Search & filters,Căutare și filtre,
 ui_search_sort_9fe6cb4,,Search & sort,Căutați și sortați,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Căutați în biblioteca de pictograme Material Design,
 ui_search_widgets_9525879,,Search widgets,Căutați widget-uri,
-ui_season_62255f5,,Season,Sezon,
-ui_season_card_flip_6683142,,season-card-flip,sezon-card-flip,
 ui_secondary_line_ca81690,,Secondary line,Linie secundară,
 ui_seconds_5fb1db5,,Seconds,secunde,
-ui_securitydoor_929c4fc,,securityDoor,ușă de securitate,
-ui_securitygarage_499e9f7,,securityGarage,securitateGaraj,
-ui_securitygate_0743480,,securityGate,securityGate,
-ui_securityhouse_08bd121,,securityHouse,SecurityHouse,
-ui_securityphase_f4739f6,,securityPhase,fază de securitate,
-ui_securitypulse_5340cf8,,securityPulse,securityPulse,
-ui_securitywindow_4619bf3,,securityWindow,securityWindow,
 ui_select_0fc8ec5,,Select %1$s,Selectați %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,Selectați un mod pentru a continua,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,Selectați un efect pentru a-l activa,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,Selectați un dispozitiv invertor în Setări energie → Solar pentru a-și lista invertoarele aici.,
 ui_select_an_option_08d7aa3,,Select an option,Selectați o opțiune,
@@ -2755,24 +2507,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,Selectați Senzor ușă,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,Selectați Controlul coșului gol,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,Selectați cardul energetic,
 ui_select_entities_affed45,,Select Entities,Selectați Entități,
-ui_select_entity_4b3713e,,Select Entity,Selectați Entitate,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,Selectați Entități de prognoză,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,Selectați Senzor de umiditate,
 ui_select_map_camera_d5ae262,,Select Map Camera,Selectați Map Camera,
 ui_select_media_player_73f4f5b,,Select Media Player,Selectați Media Player,
-ui_select_media_players_e0da90e,,Select Media Players,Selectați Media Players,
-ui_select_outside_3593063,,Select outside %1$s,Selectați în afara %1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,Selectați entitatea în stare de rulare,
 ui_select_sensor_2564e1a,,Select Sensor,Selectați Senzor,
 ui_select_sensors_5141d75,,Select Sensors,Selectați Senzori,
 ui_select_speed_control_20f7efa,,Select speed control,Selectați controlul vitezei,
-ui_select_target_entity_654e6ac,,Select Target Entity,Selectați Entitatea țintă,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,Selectați Senzor de temperatură,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,Selectați panourile de alarmă rezumate de această pastilă,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","Selectați pentru a detecta automat harta, bateria și comenzile",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,Selectați pentru a completa automat entitățile de ajutor de mai jos,
 ui_select_vacuum_4663021,,Select Vacuum,Selectați Vacuum,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,Selectați Vacuum Entity,
 ui_select_vacuums_7c2d22a,,Select Vacuums,Selectați Aspiratoare,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,Selectați Waste Sensors,
 ui_select_water_level_562845a,,Select Water Level,Selectați Nivelul apei,
@@ -2780,9 +2526,7 @@ ui_select_weather_2357e9d,,Select Weather,Selectați Vremea,
 ui_select_weather_entity_d489986,,Select Weather Entity,Selectați Entitatea meteo,
 ui_select_week_calendar_640f382,,Select Week Calendar,Selectați Calendarul săptămânii,
 ui_selected_61ed328,,%1$s selected,%1$s selectat,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · Selectat,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,%1$s selectat pentru acest card,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s senzor%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,SENSOR,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,Grafice senzoriale,
 ui_sensor_picture_c3a0ed2,,Sensor picture,Imaginea senzorului,
@@ -2793,7 +2537,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,Conținut co
 ui_server_url_1d5d1ef,,Server URL,Adresa URL a serverului,
 ui_services_data_7864c0a,,Services & data,Servicii și date,
 ui_session_f7f1997,,Session,Sesiune,
-ui_set_448ab73,,Set,Set,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,Setați o adresă URL a imaginii hărții ploii în setările acestui widget,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,Setați stilul de control pentru fiecare termostat pe această pagină Climatizare. Widgeturile climatice independente își păstrează propriile setări de aspect.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","Setați ceea ce poate face fiecare persoană – pentru fiecare utilizator, cum ar fi vizualizările ascunse de mai sus. Acestea se aplică atunci când folosesc un tablou de bord pe care l-ați partajat.",
@@ -2802,15 +2545,12 @@ ui_setup_changed_b184bf0,,Setup changed,Configurarea a fost schimbată,
 ui_setup_progress_1a8adef,,Setup progress,Progresul de configurare,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,Forma și lățimea pe tabloul de bord,
 ui_shape_ea5c1a2,,Shape,Formă,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","Forma, informații vizibile și comportamentul pictogramei",
 ui_share_09ca55c,,Share,Distribuie,
 ui_share_b300e5f,,"Share ""%1$s""",Distribuie „%1$s”,app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,Partajați tablouri de bord,
 ui_shared_dashboard_86876c0,,Shared dashboard,Tabloul de bord partajat,
 ui_shared_with_me_f40ca84,,Shared with me,Împărtășită cu mine,
 ui_sharing_ad00590,,Sharing…,Se partajează...,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","Afișați un temporizator descendent când valoarea este un timp de finalizare (de exemplu, un timp de terminare a mașinii de spălat/uscător). Activ în timpul numărării, oprit la zero.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),Afișați un card de hartă radar/ploaie în direct — o entitate de cameră sau o pagină web încorporată (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,Afișați insigna de activitate,
 ui_show_badge_bar_827499b,,Show badge bar,Afișați bara de insigne,
 ui_show_flows_button_9e888be,,Show flows button,Butonul Afișare fluxuri,
@@ -2820,24 +2560,20 @@ ui_show_in_header_43f0dfd,,Show in header,Afișați în antet,
 ui_show_persons_c4e81a0,,Show persons,Arată persoane,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,Afișați butonul de automatizări (fluxuri).,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",Afișați starea entității sau unul dintre atributele acesteia,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",Afișați starea entității sau unul dintre atributele acesteia.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,Afișați butonul de căutare globală,
 ui_show_widget_name_5ad7fc9,,Show widget name,Afișați numele widgetului,
 ui_shown_b1015a1,,%1$s shown,%1$s afișat,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","Afișează o pictogramă care se potrivește cu tipul de deșeu (GFT, PMD, hârtie, …).",
-ui_side_split_alignment_b9c5399,,Side (split alignment),Lateral (aliniere divizată),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,Deconectați-vă în siguranță sau resetați această instalare,
 ui_signing_you_in_10d0636,,Signing you in…,Te conectez...,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","Dimensiunea, forma și opera de artă",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","Dimensiune, formă și fundal",
-ui_snapshot_b08ae37,,Snapshot,Instantaneu,
 ui_solar_0e26539,,Solar,Solar,
 ui_solar_noon_599372c,,Solar noon %1$s,Amiază solară %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,Sortare: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,Comportamentul de reîmprospătare a sursei și a cardului,
 ui_source_device_4ddad2a,,Source device,Dispozitiv sursă,
 ui_span_badges_58c73f2,,Span badges,insigne Span,
-ui_speed_265ffc5,,SPEED,VITEZĂ,
 ui_speed_control_89a2786,,Speed control,Controlul vitezei,
 ui_spin_a801301,,spin,rotire,
 ui_square_82810cb,,Square,Pătrat,
@@ -2851,12 +2587,9 @@ ui_stacks_249f056,,Stacks,Stive,
 ui_standard_2dfa660,,Standard,Standard,
 ui_start_24758a5,,Start: %1$s,Început: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,Începe gol,
-ui_start_empty_888db50,,Start Empty,Începeți gol,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,Porniți un nou tablou de bord?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step","Începeți cu o rețetă utilă, apoi ajustați fiecare pas",
 ui_state_a725020,,State,Stat,
 ui_state_bef84bb,,STATE,STAT,
-ui_state_text_6749c0a,,State text,Textul de stat,
 ui_stream_df06386,,Stream,Flux,
 ui_style_99a0efc,,Style,Stil,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,Datele privind răsăritul și apusul soarelui nu sunt disponibile,
@@ -2867,35 +2600,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,Asistență 
 ui_support_via_paypal_7184a5d,,Support via PayPal,Asistență prin PayPal,
 ui_support_without_premium_0a4aebd,,Support without Premium,Asistență fără Premium,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","Acceptă # titluri, liste, > ghilimele, cod ```, **bold**, *italic*, `code`, ~~strike~~ și [link-uri](https://…).",
-ui_swing_65d8d45,,Swing,Leagăn,
-ui_swing_horizontal_c166cda,,Swing (horizontal),Leagăn (orizontal),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,Glisați spre stânga din marginea din dreapta sus a antetului unei pagini pentru a schimba oricând domiciliul.,
 ui_switch_b02cbd9,,SWITCH,COMUTATOR,
 ui_switch_home_e6ceda2,,Switch home,Schimbați acasă,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,Tema întunecată a sistemului,
 ui_system_light_theme_5bc7623,,System Light Theme,Tema Light System,
 ui_systems_idle_584a6f0,,Systems idle,Sisteme inactiv,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,Filele și comenzile media sunt afișate în aplicație,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,Atingeți aici sau utilizați butonul + în timp ce modul de editare este activ pentru a adăuga widget-uri la această stivă.,
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,Atingeți aici sau utilizați butonul + în timp ce modul de editare este activ pentru a adăuga entități la această stivă.,
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","Atingeți, mențineți apăsat și dialogați cu acțiuni rapide",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,Atingeți Partajați pentru a publica sau actualiza,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,Atingeți + pentru a adăuga un card meteo,
 ui_tap_to_load_0c49cab,,Tap to load,Atingeți pentru a încărca,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,Atingeți X pentru a restabili o entitate pe pagina bateriei.,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),ȚINTĂ (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,Ţintă,
-ui_target_entity_optional_cdb68af,,Target entity (optional),Entitatea țintă (opțional),
 ui_target_f762108,,TARGET,ŢINTĂ,
 ui_technology_d018b08,,Technology,Tehnologie,
-ui_temperature_0a9062a,,Temperature,Temperatură,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,Surse de temperatură și umiditate pentru cameră,
 ui_temperature_cc6906a,,TEMPERATURE,TEMPERATURĂ,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),Senzor de temperatură (grafic în Activitate),
 ui_text_c3328c3,,Text,Text,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","Dimensiunea textului, îndrăzneala și familia de fonturi",
-ui_that_profile_35adbf0,,that profile,acel profil,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.",Efectul utilizat atunci când animația unui buton este setată la „Automat”. Puteți încă să anulați orice buton individual.,
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.",Datele exacte pe care le alegeți. Lăsați o limită ca „Orice” pentru un interval deschis.,
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,Titlul afișat între secțiunile tabloului de bord,
@@ -2905,27 +2629,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,Nucleul comunității open-source rămâne utilizabil fără Premium. Achizițiile premium finanțează conținut vizual suplimentar și dezvoltarea continuă; nu înlătură libertățile acordate fișierelor acoperite de MPL.,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","Pagina începe goală cu propriile setări de antet și de pagină, păstrând în același timp catalogul de widgeturi Acasă.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,Vulpea maro iute sare peste câinele leneș — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.",Antetul camerei și cardul arată media unui singur jucător sau un număr de jucători activi atunci când sunt selectați mai mulți jucători.,
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,Textul afișat pe tabloul de bord,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,Pagina web afișată pe acest card,
 ui_theme_a797e30,,Theme,Temă,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,Temă și bară de navigare,
 ui_thermostat_dial_e6af91b,,Thermostat dial,Cadran termostat,
 ui_thermostats_601da0c,,Thermostats,Termostate,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,Termostate și AC,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.","Acestea sunt stocate în cloud. Importați unul pentru al edita sau redistribui sau ștergeți-l pentru a-l elimina de la toată lumea. Editările dvs. sunt, de asemenea, trimise automat când deschideți aplicația.",
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,Aceste link-uri se deschid în browserul dvs. Sfaturile nu deblochează funcțiile Premium și nu creează obligația de a oferi asistență individuală.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,Aceste permisiuni sunt opționale și pot fi modificate ulterior în Setările Android.,
 ui_thin_100_9e7a443,,Thin (-100),Subțire (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),Mai subțire (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,Această acțiune nu folosește o entitate țintă.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,Această acțiune nu are țintă obligatorie sau câmpuri suplimentare.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","Această automatizare este gestionată în afara interfeței de utilizare a lui Home Assistant (de obicei YAML). HKI7 îl poate afișa, dar nu îl va suprascrie.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,Acest card folosește propriile sale entități,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,Acest tablou de bord este în prezent generat de la Home Assistant. Puteți edita camere de îndată ce importul unic se termină.,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,Această entitate,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,Această entitate nu are atribute de afișat.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,Această lumină este întreruptă pentru control manual.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,Acest nume este folosit când dispozitivul se înregistrează cu Home Assistant.,don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,Acest lucru elimină definitiv acest tablou de bord și configurația camerei și a paginii.,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,Aceasta elimină toate entitățile baterie importate din această vizualizare.,
@@ -2934,21 +2650,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,Acest lucru elimină toate camerele și etajele importate din această vedere.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,Aceasta elimină toate entitățile de securitate importate din această vizualizare.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","Acest lucru elimină datele de conectare, detaliile de înregistrare a aplicației mobile și tablourile de bord HKI de pe acest dispozitiv. Serverul Home Assistant în sine nu este schimbat.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,Aceasta elimină automatizarea nativă din Home Assistant. Acest lucru nu poate fi anulat din HKI7.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,Acest lucru elimină tabloul de bord partajat din cloud pentru toată lumea. Persoanele care îl folosesc în prezent revin la un tablou de bord generat automat. Copiile lor locale nu sunt atinse până când nu deschid aplicația.,
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","Acest formular de cod sursă este supus termenilor Licenței publice Mozilla, v. 2.0. Dacă o copie a MPL nu a fost distribuită împreună cu acest fișier, puteți obține una la mozilla.org/MPL/2.0/.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,Această stivă nu are articole.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","Acesta călătorește cu tabloul de bord, așa că backupurile în cloud și partajarea în familie îl păstrează.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,Ţiglă,
 ui_tilt_aceae6f,,TILT,ÎNCLINARE,
-ui_time_6c82e6d,,Time,Timp,
 ui_time_range_9257117,,Time Range,Interval de timp,
 ui_title_768e0c1,,Title,Titlu,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","Titlul, comportamentul de restrângere și lățimea tabloului de bord",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","Titlu, comportament de restrângere și lățime",
 ui_title_optional_932fc13,,Title (optional),Titlu (opțional),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","Titlu, lățime și pictogramă",
-ui_to_state_2a995a1,,To state,A afirma,
 ui_today_24345a1,,Today,Astăzi,
 ui_tomorrow_1948bf2,,Tomorrow,Mâine,
 ui_top_consumers_0199dbf,,Top consumers,Consumatori de top,
@@ -2971,13 +2684,11 @@ ui_unlock_button_ad521c4,,Unlock button,Buton de deblocare,
 ui_unlock_method_dff380e,,Unlock method,Metoda de deblocare,
 ui_unlocked_b3da702,,Unlocked,Deblocat,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,Fundal nerestricționat,
-ui_untitled_621521f,,Untitled,Fără titlu,
 ui_untitled_event_ef8d264,,Untitled event,Eveniment fără titlu,
 ui_upcoming_523baab,,Upcoming,În viitor,
 ui_update_fb91e24,,Update,Actualizare,
 ui_update_location_now_d338c2c,,Update Location Now,Actualizați locația acum,
 ui_updated_62d2331,,Updated %1$s,Actualizat %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,Prezentare generală a utilizării,
 ui_use_1d4d43c,,Use,Utilizare,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,Utilizați un tablou de bord pe care un administrator vi l-a distribuit.,
@@ -2992,7 +2703,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,Utilizarea entităților vizualizării Energie,
 ui_vacuum_5fe15df,,Vacuum,Vid,
 ui_vacuum_device_3deae52,,Vacuum device,Dispozitiv de vacuum,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,Entități de vid,
 ui_vacuum_map_8236541,,Vacuum map,Harta vidului,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,Stiva de vid,
 ui_vertical_slider_e09cef1,,Vertical slider,Glisor vertical,
@@ -3003,23 +2713,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,Vizibil în timpul,
 ui_visible_persons_4b7ae6c,,Visible persons,Persoane vizibile,
 ui_visual_style_bc567f3,,Visual style,Stilul vizual,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Se așteaptă Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,Tapet și o culoare personalizată opțională,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,Tapet și culoare personalizată opțională,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,Adresa URL sau cale de fundal,
 ui_waste_collection_7cdf205,,Waste Collection,Colectarea deșeurilor,
 ui_waste_sensors_8bfd3ec,,Waste sensors,Senzori de deșeuri,
 ui_watch_d91ebf5,,Watch,Ceas,
-ui_water_5480538,,Water: %1$s,Apă: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,Apă,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),Nivelul apei (retur opțional),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,Apometre importate din tabloul de bord Energie al lui Home Assistant.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,Vă vom verifica mai întâi rețeaua de domiciliu; puteți introduce și o adresă,
 ui_weather_284af3e,,Weather,Vreme,
 ui_weather_card_0c6594c,,Weather Card,Cardul meteo,
-ui_weather_details_bc94175,,Weather details,Detalii meteo,
-ui_weather_entities_0a2c547,,Weather entities,Entități meteorologice,
 ui_weather_entity_402cbd9,,Weather entity,Entitate meteo,
 ui_weather_source_778baeb,,Weather source,Sursa vremii,
 ui_weather_stack_4d4f763,,Weather Stack,Stiva de vreme,
@@ -3031,13 +2734,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,Ce face,
 ui_what_s_new_4d8dc5f,,What's new,Ce este nou,
 ui_when_769bb19,,When,Când,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,Când · Și dacă · Atunci,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","Când raportați o problemă, includeți versiunea dvs. de Android, versiunea Home Assistant, entitatea sau integrarea afectată și pași clari pentru a o reproduce. Eliminarea adreselor URL private, a simbolurilor, a numelor și a datelor despre locație, mai întâi, ajută la păstrarea în siguranță a asistenței.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","Când valoarea este un timp de finalizare (de exemplu, un timp de terminare a mașinii de spălat/uscător), afișați un temporizator descendent. Butonul citește activ în timpul numărării și se oprește la zero.",
 ui_widget_height_b26de24,,Widget height,Înălțimea widgetului,
 ui_widget_name_55e5340,,Widget name,Numele widgetului,
 ui_widget_presentation_a3a8cdc,,Widget presentation,Prezentare widget,
-ui_widget_width_1d89599,,Widget width,Lățimea widgetului,
 ui_width_a58ddf5,,Width,Lăţime,
 ui_width_and_height_6ed6746,,Width and height,Latime si inaltime,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,Lățimea și pictograma opțională,
@@ -3085,7 +2786,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","Integrari, aspec
 homelab_sources_title,,Sources,Surse,
 homelab_sources_subtitle,,Integrations this card reads,Integrari pe care le citește acest card,
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,Tot ce s-a găsit este afișat. Dezactivați o integrare pentru a o lăsa în afara acestui card.,
-homelab_source_found,,%1$d found,%1$d găsit,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,Neinstalat,
 homelab_downloads_title,,Downloads,Descărcări,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent și Transmission: viteze, coadă și pauză",
@@ -3103,6 +2803,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd are avertismente,
 homelab_tab_clients,,Clients,Clienții,
 homelab_tab_queue,,Queue,Coadă,
 homelab_queue_empty,,Nothing in the queue,Nimic în coadă,
+homelab_tab_history,,History,Istorie,
+homelab_history_empty,,Nothing has finished yet,Nimic nu s-a terminat încă,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,Conectați SABnzbd direct pentru a lista aici NZB-urile terminate,
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Biblioteca dvs. Calibre-Web: cărți noi, aleatorii și cele mai bine cotate, căutare și descărcări",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Conectați mai întâi Calibre-Web,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Cărți, căutare și descărcări din biblioteca dvs. Calibre-Web",
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,Adresa dvs. Calibre-Web și autentificarea unui cont care poate răsfoi și descărca cărți.,
+calibre_web_settings_key,,Username:password,Nume utilizator:parolă,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.","Numele de utilizator și parola contului, separate prin două puncte. Stocat numai pe acest telefon.",
+calibre_web_tab_new,,New,Nou,
+calibre_web_tab_random,,Random,Aleatoriu,
+calibre_web_tab_top,,Top rated,Cel mai bine cotat,
+calibre_web_tab_popular,,Popular,Popular,
+calibre_web_search_hint,,Search your library,Căutați în biblioteca dvs,
+calibre_web_empty,,No books here yet,Nu există încă cărți aici,
+calibre_web_download,,Download,Descărcați,
+calibre_web_download_started,,Downloading %1$s,Se descarcă %1$s,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,"De asemenea, pe OpenBooks",
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,Căutați în OpenBooks un titlu care nu se află în bibliotecă,
+calibre_web_openbooks_search,,Search OpenBooks,Căutați în OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,Se conectează la OpenBooks...,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s salvat,app fills in %1$s — keep them
+calibre_web_card_books,,books,cărți,
+calibre_web_demo_download,,Demo mode: books are not downloaded,Modul demonstrativ: cărțile nu sunt descărcate,
+calibre_web_page_settings,,Calibre-Web page settings,Setările paginii Calibre-Web,
 homelab_alt_speed,,Alternative speed limits,Limite alternative de viteză,
 homelab_alt_speed_hint,,The slower limits set in the client,Limitele mai lente stabilite în client,
 homelab_speed_limit,,Speed limit,Limită de viteză,
@@ -3118,14 +2845,9 @@ homelab_media_title,,Upcoming Media,Media viitoare,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Lansările Sonarr și Radarr și ceea ce Plex a adăugat recent,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Nu s-au găsit Sonarr, Radarr sau Plex în Home Assistant",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,Nu va apărea nimic în următoarele două săptămâni,
-homelab_media_recent,,Recently added,Adăugat recent,
 homelab_media_recent_none,,Nothing added recently,Nimic adăugat recent,
 homelab_media_downloaded,,Downloaded,Descărcat,
 homelab_media_this_week,,This week: %1$d,Săptămâna aceasta: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,Vizionează acum: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,În viitor,
-homelab_media_tab_recent,,Recent,Recent,
-homelab_media_tab_playing,,Now playing,Acum joacă,
 homelab_adguard_title,,AdGuard Home,Acasă AdGuard,
 homelab_adguard_description,,"Blocked queries, protection and filters","Interogări blocate, protecție și filtre",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,AdGuard Home nu a fost găsit în Home Assistant,don't translate Home Assistant
@@ -3255,8 +2977,6 @@ unifi_wlan_regenerate,,New password,Parolă Nouă,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,Fiecare dispozitiv de pe %1$s va trebui să se alăture din nou cu noua parolă.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","Căutați nume, IP sau MAC",
 unifi_clients_none,,No clients match,Niciun client nu se potrivește,
-unifi_clients_online,,%1$d of %2$d online,%1$d din %2$d online,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,Afișați toți clienții %1$d,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,Nicio regulă nu este expusă la Home Assistant,don't translate Home Assistant
 unifi_rules_networks,,Networks,Rețele,
 unifi_rules_vpn,,VPN,VPN,
@@ -3311,7 +3031,6 @@ unraid_disk_details,,Details,Detalii,
 unraid_temperature,,Temperature,Temperatură,
 unraid_health,,Health,Sănătate,
 unraid_spin,,Spin state,Stare de rotire,
-unraid_running,,%1$d of %2$d running,%1$d din %2$d rulează,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,Afișați toate %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,Temperaturi și ventilatoare,
 unraid_ups,,UPS,UPS,
@@ -3354,9 +3073,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,Introduceți un titlu 
 nzbhydra_searching,,Searching your indexers…,Se caută indexatoarele...,
 nzbhydra_no_results,,No results. Try fewer words or another category.,Niciun rezultat. Încercați mai puține cuvinte sau altă categorie.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra nu a răspuns: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,%1$d rezultate pentru „%2$s”,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,Se afișează %1$d din %2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),Încărcați mai multe (%1$d rămase),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,Căutări recente,
 nzbhydra_setup_title,,Connect NZBHydra,Conectați NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,Adăugați adresa dvs. NZBHydra și cheia API în Setări pentru a căuta de aici.,
@@ -3397,7 +3114,6 @@ nzbhydra_send_again,,Send again,Trimite din nou,
 nzbhydra_send_failed,,Could not send: %1$s,Nu s-a putut trimite: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Configurați SABnzbd sau NZBGet în Setări pentru a trimite rezultate.,
 homelab_adguard_partly,,Protected on %1$d of %2$d,Protejat pe %1$d din %2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d instrumentele de urmărire a clienților sunt dezactivate,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,Integrarea UniFi creează dispozitive de urmărire a clienților dezactivate. Permiteți-le să vadă cine este în rețeaua dvs.,
 unifi_uplink_via,,via %1$s,prin %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3424,7 +3140,6 @@ homelab_open_unraid,,Open Unraid,Deschide Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,Deschideți NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,Plex Adăugat recent,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","Cele mai noi filme și episoade de pe serverul dvs. Plex, cu afișele lor",
-homelab_plex_recent_today,,%1$d added today,%1$d adăugat astăzi,app fills in %1$d — keep them
 homelab_plex_all,,All,Toate,
 homelab_plex_movies,,Movies,Filme,
 homelab_plex_episodes,,Episodes,Episoade,
@@ -3433,15 +3148,12 @@ homelab_plex_other,,Other,Alte,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Are nevoie de integrarea Plex sau Plex adăugat recent în Home Assistant.,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,Rețeaua UniFi,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Dispozitivele dvs. UniFi, clienții și traficul de internet dintr-o privire",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d clienți,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,%1$d actualizare,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d actualizări,app fills in %1$d — keep them
 homelab_unifi_updates,few,,%1$d actualizări,
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Necesita integrarea rețelei UniFi în Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Utilizarea matricei, CPU, memorie, discuri și containere ale serverului dvs. Unraid",
-homelab_unraid_status,,Array %1$s · %2$d containers,Matrice %1$s · %2$d containere,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,Discurile %1$d necesită atenție,app fills in %1$d — keep them
 homelab_unraid_array,,Array,Matrice,
 homelab_unraid_containers,,Containers,Containere,
 homelab_unraid_hottest,,Hottest disk,Cel mai tare disc,
@@ -3523,7 +3235,6 @@ immich_no_people,,No named people,Fără persoane numite,
 immich_nothing_to_pick,,Nothing to choose from,Nimic de unde alege,
 immich_stat_photos,,Photos,Fotografii,
 immich_stat_videos,,Videos,Videoclipuri,
-immich_stat_items,,"%1$,d items","%1$,d articole","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s din %2$s folosit (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","O ramă foto, o grilă de miniaturi sau statistici din bibliotecă",
 immich_display_slideshow,,Photo frame,Rama foto,
@@ -3569,7 +3280,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,Perioadă,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Coada de descărcare, descărcări recente și o modalitate rapidă de a adăuga un link",
-metube_downloading,,%1$d downloading,%1$d se descarcă,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,descărcare,
 metube_nothing_queued,,Nothing in the queue,Nimic în coadă,
 metube_nothing_done,,No finished downloads,Nicio descărcare finalizată,
@@ -3600,7 +3310,6 @@ metube_display_recent,,Recent downloads,Descărcări recente,
 metube_default_preset,,Default format,Format implicit,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Cine urmărește ce pe Plex, istorie și cele mai vizionate",
-tautulli_streams,,%1$d streaming,%1$d streaming,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,Nu se joacă nimic,
 tautulli_tab_now,,Now,Acum,
 tautulli_tab_history,,History,Istorie,
@@ -3608,7 +3317,6 @@ tautulli_tab_popular,,Popular,Popular,
 tautulli_tab_users,,Users,Utilizatori,
 tautulli_display_subtitle,,Show on the widget,Afișați pe widget,
 tautulli_display_history,,Recently watched,Vizionat recent,
-tautulli_last_days,,Last %1$d days,Ultimele %1$d zile,app fills in %1$d — keep them
 tautulli_direct,,Direct play,Redare directă,
 tautulli_direct_stream,,Direct stream,Flux direct,
 tautulli_transcode,,Transcode,Transcodare,
@@ -3620,7 +3328,6 @@ tautulli_plays,few,,%1$d redări,
 homelab_duplicacy_title,,Duplicacy,Duplicare,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Starea copiei de rezervă, creșterea spațiului de stocare și începerea unei copii de rezervă",
 duplicacy_all_ok,,All backups OK,Toate backup-urile sunt OK,
-duplicacy_failed,,%1$d failed,%1$d a eșuat,app fills in %1$d — keep them
 duplicacy_running,,Running,Funcţionare,
 duplicacy_never_run,,Not run yet,Nu a alergat încă,
 duplicacy_no_backups,,No backups set up,Nu s-au configurat copii de rezervă,
@@ -3634,7 +3341,6 @@ duplicacy_start,,Start,Început,
 duplicacy_stop,,Stop,Stop,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","Top artiști, cântece și albume și ce ai cântat ultima dată",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d joacă,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,Artiști,
 spotify_tab_songs,,Songs,Cântece,
 spotify_tab_albums,,Albums,Albume,
@@ -3678,7 +3384,6 @@ stash_scenes,,Scenes,Scene,
 stash_duration,,Total length,Lungime totală,
 stash_plays,,Plays,Joacă,
 stash_no_scenes,,Nothing found,Nu s-a găsit nimic,
-stash_scene_count,,%1$d scenes,%1$d scene,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,jucat %1$d×,app fills in %1$d — keep them
 stash_play,,Play,Juca,
 stash_open_web,,Open in Stash,Deschide în Stash,
@@ -3719,7 +3424,6 @@ app_lock_use_biometrics,,Use biometrics,Utilizați biometria,
 app_lock_backspace,,Delete digit,Ștergeți cifra,
 app_lock_ok,,OK,Bine,
 app_lock_set_pin,,Set a PIN,Setați un PIN,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Alegeți un PIN de la %1$d la %2$d cifre.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,PIN nou,
 app_lock_repeat_pin,,Repeat PIN,Repetați codul PIN,
 app_lock_pin_mismatch,,The PINs do not match,PIN-urile nu se potrivesc,
@@ -3733,7 +3437,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,Blocați din nou după,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Cât timp poate fi HKI 7 în fundal înainte de a cere din nou,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,Imediat,
-app_lock_delay_seconds,,%1$d seconds,%1$d secunde,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Nicio pagină nu este blocată. Blocați o pagină din setările acesteia.,
 app_lock_pages_locked,,Locked pages: %1$d,Pagini blocate: %1$d,app fills in %1$d — keep them
@@ -3804,6 +3507,126 @@ nfc_write_error_generic,,Could not write the tag. Try again.,Nu s-a putut scrie 
 parcel_letter_count,one,%1$d letter,%1$d scrisoare,app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d litere,app fills in %1$d — keep them
 parcel_letter_count,few,,%1$d litere,
+parcel_summary,one,%1$d incoming · %2$d outgoing,%1$d de intrare · %2$d de ieșire,app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d de intrare · %2$d de ieșire,app fills in %1$d %2$d — keep them
+parcel_summary,few,,%1$d de intrare · %2$d de ieșire,
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,%1$d de intrare · %2$d de ieșire · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d de intrare · %2$d de ieșire · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,few,,%1$d de intrare · %2$d de ieșire · %3$s,
+core_percent_value,one,%1$d percent,%1$d procente,app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d procente,app fills in %1$d — keep them
+core_percent_value,few,,%1$d procente,
+cr_active_of_total,one,%1$d of %2$d active,%1$d din %2$d activ,app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d din %2$d activ,app fills in %1$d %2$d — keep them
+cr_active_of_total,few,,%1$d din %2$d activ,
+tidyshop_lists_found,one,%1$d list,%1$d listă,app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,%1$d liste,app fills in %1$d — keep them
+tidyshop_lists_found,few,,%1$d liste,
+homelab_source_found,one,%1$d found,%1$d găsit,app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,%1$d găsit,app fills in %1$d — keep them
+homelab_source_found,few,,%1$d găsit,
+unifi_clients_online,one,%1$d of %2$d online,%1$d din %2$d online,app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d din %2$d online,app fills in %1$d %2$d — keep them
+unifi_clients_online,few,,%1$d din %2$d online,
+unifi_show_clients,one,Show all %1$d client,Afișați toți clienții %1$d,app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,Afișați toți clienții %1$d,app fills in %1$d — keep them
+unifi_show_clients,few,,Afișați toți clienții %1$d,
+unraid_running,one,%1$d of %2$d running,%1$d din %2$d rulează,app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,%1$d din %2$d rulează,app fills in %1$d %2$d — keep them
+unraid_running,few,,%1$d din %2$d rulează,
+nzbhydra_results_for,one,%1$d results for “%2$s”,%1$d rezultate pentru „%2$s”,app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,%1$d rezultate pentru „%2$s”,app fills in %1$d %2$s — keep them
+nzbhydra_results_for,few,,%1$d rezultate pentru „%2$s”,
+nzbhydra_load_more,one,Load more (%1$d left),Încărcați mai multe (%1$d rămase),app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),Încărcați mai multe (%1$d rămase),app fills in %1$d — keep them
+nzbhydra_load_more,few,,Încărcați mai multe (%1$d rămase),
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,Urmăritorul clientului %1$d este dezactivat,app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,%1$d instrumentele de urmărire a clienților sunt dezactivate,app fills in %1$d — keep them
+unifi_trackers_disabled_title,few,,%1$d instrumentele de urmărire a clienților sunt dezactivate,
+homelab_plex_recent_today,one,%1$d added today,%1$d adăugat astăzi,app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,%1$d adăugat astăzi,app fills in %1$d — keep them
+homelab_plex_recent_today,few,,%1$d adăugat astăzi,
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d clienți,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d clienți,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,few,,%1$d/%2$d online · %3$d clienți,
+homelab_unraid_status,one,Array %1$s · %2$d container,Matrice %1$s · %2$d container,app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,Matrice %1$s · %2$d containere,app fills in %1$s %2$d — keep them
+homelab_unraid_status,few,,Matrice %1$s · %2$d containere,
+homelab_unraid_disk_problems,one,%1$d disk needs attention,Discul %1$d necesită atenție,app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,Discurile %1$d necesită atenție,app fills in %1$d — keep them
+homelab_unraid_disk_problems,few,,Discurile %1$d necesită atenție,
+immich_stat_items,one,"%1$,d item","%1$,d articol","app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d articole","app fills in %1$,d — keep them"
+immich_stat_items,few,,"%1$,d articole",
+metube_downloading,one,%1$d downloading,%1$d se descarcă,app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,%1$d se descarcă,app fills in %1$d — keep them
+metube_downloading,few,,%1$d se descarcă,
+tautulli_streams,one,%1$d streaming,%1$d streaming,app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,%1$d streaming,app fills in %1$d — keep them
+tautulli_streams,few,,%1$d streaming,
+tautulli_last_days,one,Last %1$d day,Ultima %1$d zi,app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,Ultimele %1$d zile,app fills in %1$d — keep them
+tautulli_last_days,few,,Ultimele %1$d zile,
+duplicacy_failed,one,%1$d failed,%1$d a eșuat,app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d a eșuat,app fills in %1$d — keep them
+duplicacy_failed,few,,%1$d a eșuat,
+spotify_plays_period,one,%2$s: %1$d play,%2$s: %1$d joacă,app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d joacă,app fills in %2$s %1$d — keep them
+spotify_plays_period,few,,%2$s: %1$d joacă,
+stash_scene_count,one,%1$d scene,%1$d scena,app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d scene,app fills in %1$d — keep them
+stash_scene_count,few,,%1$d scene,
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,Alegeți un PIN de la %1$d la %2$d cifre.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,Alegeți un PIN de la %1$d la %2$d cifre.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,few,,Alegeți un PIN de la %1$d la %2$d cifre.,
+app_lock_delay_seconds,one,%1$d second,%1$d secundă,app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d secunde,app fills in %1$d — keep them
+app_lock_delay_seconds,few,,%1$d secunde,
+quick_actions_watch_thermostat_count,one,%1$d thermostat,%1$d termostat,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d termostate,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,few,,%1$d termostate,
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d entități și domenii %2$d salvate. Lista cronologică este limitată.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d entități și domenii %2$d salvate. Lista cronologică este limitată.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,few,,%1$d entități și domenii %2$d salvate. Lista cronologică este limitată.,
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),Toate %1$s (entitatea %2$d),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),Toate %1$s (%2$d entități),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,few,,Toate %1$s (%2$d entități),
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Această listă acoperă entitățile %2$d, dar o cronologie se abonează la cel mult %1$d. Eliminați un domeniu sau adăugați entități după nume.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Această listă acoperă entitățile %2$d, dar o cronologie se abonează la cel mult %1$d. Eliminați un domeniu sau adăugați entități după nume.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,few,,"Această listă acoperă entitățile %2$d, dar o cronologie se abonează la cel mult %1$d. Eliminați un domeniu sau adăugați entități după nume.",
+settings_extra_events_hidden_count,one,%1$d hidden,%1$d ascuns,app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d ascuns,app fills in %1$d — keep them
+settings_extra_events_hidden_count,few,,%1$d ascuns,
+settings_camera_popup_timeout,one,Closes after %1$d second,Se închide după %1$d secundă,app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,Se închide după %1$d secunde,app fills in %1$d — keep them
+settings_camera_popup_timeout,few,,Se închide după %1$d secunde,
+settings_screensaver_timeout,one,Idle timeout: %1$d second,Timeout inactiv: %1$d secundă,app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,Timeout inactiv: %1$d secunde,app fills in %1$d — keep them
+settings_screensaver_timeout,few,,Timeout inactiv: %1$d secunde,
+settings_screensaver_calendars_count,one,%1$d calendar selected,%1$d calendar selectat,app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,%1$d calendare selectate,app fills in %1$d — keep them
+settings_screensaver_calendars_count,few,,%1$d calendare selectate,
+settings_notification_retention_hours,one,%1$d hour,%1$d oră,app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d ore,app fills in %1$d — keep them
+settings_notification_retention_hours,few,,%1$d ore,
+settings_notification_retention_days,one,%1$d day,%1$d zi,app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d zile,app fills in %1$d — keep them
+settings_notification_retention_days,few,,%1$d zile,
+uif_of_enabled,one,%1$d of %2$d enabled,%1$d din %2$d activat,app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,%1$d din %2$d activat,app fills in %1$d %2$d — keep them
+uif_of_enabled,few,,%1$d din %2$d activat,
+widgets_todo_remaining,one,%1$d of %2$d left,%1$d din %2$d a rămas,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,%1$d din %2$d a rămas,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,few,,%1$d din %2$d a rămas,
+widgets_find_showing_selected,one,Showing %1$d selected,Se afișează %1$d selectat,app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,Se afișează %1$d selectat,app fills in %1$d — keep them
+widgets_find_showing_selected,few,,Se afișează %1$d selectat,
+widgets_find_summary,one,%1$d of %2$d home,%1$d din %2$d acasă,app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%1$d din %2$d acasă,app fills in %1$d %2$d — keep them
+widgets_find_summary,few,,%1$d din %2$d acasă,
+widgets_waste_calendar_days,one,%1$d day,%1$d zi,app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d zile,app fills in %1$d — keep them
+widgets_waste_calendar_days,few,,%1$d zile,
 spacer_empty_button,,Empty button,Buton gol,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,Substituent transparent care rezervă doar spațiu,
 spacer_add_empty_button,,Add empty button,Adăugați butonul gol,
@@ -3823,15 +3646,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,Această fereastră p
 popup_settings_title,,Popups,Ferestre pop-up,
 popup_settings_subtitle_section,,Build and edit your custom popups,Creați și editați ferestrele pop-up personalizate,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","Ferestrele pop-up se deschid dintr-un buton, insignă sau buton de dialog setat la acțiunea pop-up Personalizat. Editați conținutul deschide propriul pop-up, astfel încât să puteți aranja widget-urile acestuia.",
-button_icon_only,,Icon only,Doar pictogramă,
 button_icon_size,,Icon size,Dimensiunea pictogramei,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","Auto micșorează pictograma pe măsură ce stiva câștigă coloane, astfel încât încă se potrivește unui buton îngust.",
 button_icon_size_auto,,Auto,Auto,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,Pictogramă numai pentru fiecare buton,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","Se aplică tuturor butoanelor din această stivă, deci nu trebuie să-l setați pe fiecare.",
 stack_child_icon_size,,Icon size for every button,Dimensiunea pictogramei pentru fiecare buton,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button","Ascundeți numele și starea, centrând pictograma pe buton",
 action_button,,Action button,Buton de acțiune,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","Un buton fără entitate: dă-i un nume, o pictogramă și orice acțiune",
 action_button_add,,Add action button,Adăugați butonul de acțiune,
@@ -3847,7 +3666,6 @@ quick_actions_reorder,,Reorder,Reordonați,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,Trageți pentru a seta ordinea în care apar.,
 quick_actions_show_in_car,,Show in Android Auto,Afișați în Android Auto,
 quick_actions_show_on_watch,,Show on Wear OS,Afișați pe Wear OS,
-quick_actions_surfaces,,Show on,Afișează,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,Ascuns de mașină și ceas.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,Nu va alerga în mașină sau pe ceas. Alegeți Comutare sau o acțiune Home Assistant.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,Acțiune rapidă,
@@ -3857,20 +3675,16 @@ quick_actions_icon,,Icon,Pictogramă,
 quick_actions_remove,,Remove,Elimina,
 quick_actions_when_tapped,,When tapped,La atingere,
 quick_actions_pick_entity,,Choose an entity,Alegeți o entitate,
-quick_actions_already_added,,Already a quick action,Deja o acțiune rapidă,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Android Auto funcționează numai pentru copiile instalate de pe Google Play. Google nu permite aplicațiilor instalate în alt mod să apară în mașină, așa că pe această copie acțiunile rapide ajung la ceas, dar nu la mașină.",
 quick_actions_watch_thermostat,,Watch thermostat,Termostat ceas,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,Termostatele pe care le reglează ceasul tău,
 quick_actions_watch_thermostat_none,,No thermostat chosen,Nu a fost ales niciun termostat,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,Atingeți numele de pe țiglă ceas pentru a vă deplasa între ele,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d termostate,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,Ceasul dvs. vorbește direct cu Home Assistant. Este configurat de pe acest telefon - nu există nimic la care să vă conectați pe ceas.,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,Acțiuni rapide,
-car_loading,,Loading,Încărcare,
 car_action_sent,,Sent,Trimis,
 car_action_failed,,Couldn't reach Home Assistant,Nu s-a putut ajunge la Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,Nu este disponibil,
-car_refresh,,Refresh,Reîmprospăta,
 car_not_connected,,Not connected to Home Assistant,Nu este conectat la Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Nu există încă acțiuni rapide,
 parcel_edit_contents,,Edit parcel contents,Editați conținutul coletului,
@@ -4025,7 +3839,6 @@ uif_onboarding_shared_already_added,,Already added,Deja adăugată,
 settings_extra_dashboard_shared_badge,,Shared,Partajat,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,Împărtășită cu tine de familia ta. Atingeți pentru a încărca,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,Împărtășită cu tine de familia ta. În prezent încărcat,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,Noul tablou de bord este generat automat.,
 settings_extra_dashboard_mode_auto,,Automatic,Automat,
 settings_extra_dashboard_mode_manual,,Manual,Manual,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,Configurația tabloului de bord a fost restaurată.,
@@ -4051,7 +3864,6 @@ settings_extra_effect_group_other,,Everything else,Orice altceva,
 settings_extra_effect_none,,None,Nici unul,
 settings_extra_effect_pulse,,Pulse,Puls,
 settings_extra_effect_spin,,Spin,Învârtiți,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,A fost creat un tablou de bord gol.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson Hiperlizibil,
 settings_extra_font_bree_serif,,Bree Serif,Bree Serif,
 settings_extra_font_comfortaa,,Comfortaa,Confortaaa,
@@ -4127,13 +3939,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,Totul de pe pagina de securitate este deja pe listă.,
 settings_extra_events_pick_title,,Entities to show events for,Entități pentru care să arate evenimente,
 settings_extra_events_save_failed,,Could not save the event roster.,Nu s-a putut salva lista de evenimente.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,%1$d entități și domenii %2$d salvate. Lista cronologică este limitată.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),Toate %1$s (%2$d entități),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Această listă acoperă entitățile %2$d, dar o cronologie se abonează la cel mult %1$d. Eliminați un domeniu sau adăugați entități după nume.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,Cine vede ce,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,"Toată lumea vede întreaga cronologie, cu excepția cazului în care scoți ceva din ea pentru ei.",
 settings_extra_events_sees_everything,,Sees the whole timeline,Vede întreaga cronologie,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d ascuns,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,Gestionează,
 settings_extra_events_hidden_title,,Hide from this person,Ascunde-te de această persoană,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","Fila Evenimente din sertarul de notificări arată activitatea recentă pentru entitățile alese de administratorul familiei dvs. Este setat pentru întreaga familie în Family Sharing, nu pentru fiecare dispozitiv.",
@@ -4151,7 +3959,6 @@ settings_camera_popup_choose,,Choose…,Alege…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,Alegeți un declanșator de mișcare sau persoană,
 settings_camera_popup_pick_camera,,Choose a camera,Alegeți o cameră,
 settings_camera_popup_pick_helper,,Choose an enable helper,Alegeți un ajutor de activare,
-settings_camera_popup_timeout,,Closes after %1$d seconds,Se închide după %1$d secunde,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,Doar când acest ajutor este activat,
 settings_camera_popup_helper_none,,Always allowed,Întotdeauna permis,
 settings_camera_popup_helper_clear,,Clear helper,Ajutor clar,
@@ -4165,7 +3972,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.","După expirarea timpului fără atingeri, HKI 7 afișează un ceas pe ecran complet. O cameră pop-up o închide întotdeauna prima, astfel încât videoclipul în direct să fie vizibil.",don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,Activați screensaverul,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,Afișați ceasul de perete după ce dispozitivul este inactiv,
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,Timeout inactiv: %1$d secunde,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,Aspect,
 settings_screensaver_layout_panel,,Clock and info bar,Ceas și bară de informații,
 settings_screensaver_layout_clock,,Clock only,Doar ceas,
@@ -4187,7 +3993,6 @@ settings_screensaver_calendar,,Calendar,Calendaristic,
 settings_screensaver_show_calendar,,Show calendar,Afișează calendarul,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Evenimente viitoare din calendarele Home Assistant,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,Alegeți calendare,
-settings_screensaver_calendars_count,,%1$d calendars selected,%1$d calendare selectate,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,Alege vremea,
 settings_screensaver_pick_temperature,,Choose temperature sensor,Alegeți senzorul de temperatură,
 settings_screensaver_pick_humidity,,Choose humidity sensor,Alegeți senzorul de umiditate,
@@ -4257,8 +4062,6 @@ settings_active_buttons_intensity,,Intensity,Intensitate,
 settings_active_buttons_theme,,Theme colour,Culoarea temei,
 settings_notification_retention,,Keep notifications for,Păstrați notificările pentru,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",Notificările mai vechi sunt eliminate automat din panoul de notificări și dețin cel mult 200. Notificările arhivate nu sunt șterse în funcție de vârstă.,
-settings_notification_retention_hours,,%1$d hours,%1$d ore,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d zile,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Până le șterg,
 settings_extra_theme_dark,,Dark,Întuneric,
 settings_extra_theme_green,,Green,Verde,
@@ -4511,7 +4314,6 @@ uif_open,,Open,Deschide,
 uif_open_doors,,Open doors,Deschide ușile,
 uif_open_settings,,Open settings,Deschideți setările,
 uif_open_windows,,Open windows,Deschide ferestre,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d din %2$d activat,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,Pauză,
 uif_percentage,,Percentage,Procent,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,Puteți modifica aceste permisiuni mai târziu în Setări Android.,
@@ -4790,7 +4592,6 @@ widgets_todo_shopping_title,,Shopping List,Lista de cumpărături,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,O listă de verificare comună la care familia ta poate adăuga și bifa,
 widgets_todo_empty,,No items yet,Niciun articol încă,
 widgets_todo_all_done,,All done,Toate gata,
-widgets_todo_remaining,,%1$d of %2$d left,%1$d din %2$d a rămas,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,Adăugați un articol...,
 widgets_todo_read_only,,You don't have permission to edit this list.,Nu aveți permisiunea de a edita această listă.,
 widgets_todo_filter_active,,To do,De făcut,
@@ -4816,9 +4617,6 @@ widgets_todo_checked_by,,Checked by %1$s,Verificat de %1$s,app fills in %1$s —
 widgets_todo_added_by,,Added by %1$s,Adăugat de %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,General,
 widgets_todo_tab_permissions,,Permissions,Permisiuni,
-widgets_todo_list_type,,List type,Tip de listă,
-widgets_todo_type_todo,,To-do,De făcut,
-widgets_todo_type_shopping,,Shopping,Cumpărături,
 widgets_todo_sort_mode,,Sort order,Ordinea de sortare,
 widgets_todo_sort_manual,,Manual,Manual,
 widgets_todo_sort_alphabetical,,A–Z,A–Z,
@@ -4841,15 +4639,12 @@ widgets_find_devices_label,,Devices,Dispozitive,
 widgets_find_select_devices,,Select devices,Selectați dispozitivele,
 widgets_find_sources_subtitle,,Trackers to show on the map,Trackere de afișat pe hartă,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,Poate fi adăugată orice entitate device_tracker sau persoană. Acele care raportează coordonatele GPS apar pe hartă; restul sunt în continuare listate cu starea lor.,
-widgets_find_my_devices,,My devices,Dispozitivele mele,
 widgets_find_filter_all,,All,Toate,
 widgets_find_filter_devices,,Devices,Dispozitive,
 widgets_find_filter_persons,,People,Oameni,
-widgets_find_showing_selected,,Showing %1$d selected,Se afișează %1$d selectat,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,Arată tot,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Nimic de acest fel în acest widget,
 widgets_find_refresh,,Refresh,Reîmprospăta,
-widgets_find_summary,,%1$d of %2$d home,%1$d din %2$d acasă,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,Niciun dispozitiv selectat,
 widgets_find_no_location,,None of these devices report a location yet,Niciunul dintre aceste dispozitive nu a raportat încă o locație,
 widgets_find_no_gps,,No location,Fără locație,
@@ -4859,7 +4654,6 @@ widgets_find_state_unknown,,Unknown,Necunoscut,
 cr_widget_find_devices,,Find my devices,Găsiți dispozitivele mele,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","Harta telefoanelor, a etichetelor și a dispozitivelor de urmărire",
 widgets_waste_calendar_range,,Calendar range,Interval de calendar,
-widgets_waste_calendar_days,,%1$d days,%1$d zile,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.","Cât de departe arată calendarul dialogului. Este afișat ca o grilă de săptămână, rotunjită la săptămâni întregi.",
 widgets_waste_no_collection_on,,No collection on %1$s,Nicio colecție pe %1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,Deșeuri organice,

@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="other">%1$d วินาที</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="other">เลือก PIN ตั้งแต่ %1$d ถึง %2$d หลัก</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="other">เห็นล่าสุด %1$d วันที่ผ่านมา</item>
     </plurals>
@@ -14,6 +20,12 @@
     </plurals>
     <plurals name="core_media_players_playing">
         <item quantity="other">%1$d กำลังเล่นเครื่องเล่นสื่อ</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="other">%1$d เปอร์เซ็นต์</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="other">%1$d จาก %2$d ใช้งานอยู่</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="other">อัตโนมัติ + %d คู่มือ</item>
@@ -51,23 +63,62 @@
     <plurals name="dlg_selected_entities_summary">
         <item quantity="other">%1$d เลือกแล้ว · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="other">%1$d ล้มเหลว</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="other">เรียกดูเอนทิตี %1$d บนอุปกรณ์นี้</item>
     </plurals>
     <plurals name="global_search_entity_count">
         <item quantity="other">%1$d เอนทิตี</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="other">%1$d เพิ่มแล้ววันนี้</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="other">พบ %1$d แล้ว</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="other">%1$d/%2$d ออนไลน์ · ลูกค้า %3$d</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="other">%1$d อัปเดต</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="other">ดิสก์ %1$d จำเป็นต้องได้รับการดูแล</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="other">อาร์เรย์ %1$s · %2$d คอนเทนเนอร์</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="other">%1$d รายการ</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="other">%1$,d รายการ</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="other">%1$d ปีที่แล้ว</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="other">%1$d กำลังดาวน์โหลด</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="other">โหลดเพิ่มเติม (เหลือ %1$d)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="other">%1$d ผลลัพธ์สำหรับ “%2$s”</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="other">%1$d ตัวอักษร</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="other">%1$d ขาเข้า · %2$d ขาออก</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="other">%1$d ขาเข้า · %2$d ขาออก · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="other">%1$d ตัวควบคุมอุณหภูมิ</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="other">%1$d ห้อง</item>
@@ -75,8 +126,23 @@
     <plurals name="security_entity_count">
         <item quantity="other">%1$d เอนทิตี</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="other">ปิดหลังจาก %1$d วินาที</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="other">%1$d วันที่ผ่านมา</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="other">บันทึกเอนทิตี %1$d และโดเมน %2$d แล้ว บัญชีรายชื่อไทม์ไลน์ถูกต่อยอด</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="other">%1$d ซ่อนอยู่</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="other">บัญชีรายชื่อนี้ครอบคลุมเอนทิตี %2$d แต่ไทม์ไลน์สมัครรับข้อมูลได้สูงสุด %1$d ลบโดเมนหรือเพิ่มเอนทิตีตามชื่อแทน</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="other">%1$s ทั้งหมด (%2$d เอนทิตี)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="other">%1$d ชั่วโมงที่แล้ว</item>
@@ -87,11 +153,38 @@
     <plurals name="settings_extra_shared_dashboards_pushed">
         <item quantity="other">ผลักดันการเปลี่ยนแปลงไปยังแดชบอร์ดที่ใช้ร่วมกัน %1$d</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="other">%1$d วัน</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="other">%1$d ชั่วโมง</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="other">%1$d เลือกปฏิทินแล้ว</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="other">ระยะหมดเวลาเมื่อไม่ได้ใช้งาน: %1$d วินาที</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="other">เล่น %1$d ครั้ง</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="other">%2$s: %1$d เล่นแล้ว</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="other">%1$d ฉาก</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="other">%1$d วันที่ผ่านมา</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="other">เล่น %1$d ครั้ง</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="other">%1$d สตรีมมิ่ง</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="other">%1$d รายการ</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="other">%1$d อุปกรณ์ที่ใช้งานอยู่</item>
@@ -129,6 +222,9 @@
     <plurals name="uif_motion_sensor_count">
         <item quantity="other">%1$d เซ็นเซอร์ตรวจจับความเคลื่อนไหวทำงานอยู่</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="other">เปิดใช้งาน %1$d จาก %2$d แล้ว</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="other">%1$d เปิดประตู</item>
     </plurals>
@@ -141,6 +237,18 @@
     <plurals name="uif_smoke_detector_count">
         <item quantity="other">%1$d เครื่องตรวจจับควันทำงานอยู่</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="other">%1$d จาก %2$d ออนไลน์</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="other">แสดงไคลเอนต์ %1$d ทั้งหมด</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="other">%1$d ตัวติดตามไคลเอ็นต์ถูกปิดใช้งาน</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="other">%1$d จาก %2$d ทำงานอยู่</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="other">%1$d แบตเตอรี่จำเป็นต้องได้รับการดูแล</item>
     </plurals>
@@ -150,7 +258,19 @@
     <plurals name="widgets_battery_low_count">
         <item quantity="other">%1$d แบตเตอรี่เหลือน้อย</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="other">กำลังแสดง %1$d ที่เลือก</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="other">%1$d จาก %2$d บ้าน</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="other">กราฟ %1$d · เซ็นเซอร์ %2$d</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="other">%1$d จาก %2$d เหลืออยู่</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="other">%1$d วัน</item>
     </plurals>
 </resources>

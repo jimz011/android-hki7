@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="zero">%1$d sekundes</item>
+        <item quantity="one">%1$d sekunde</item>
+        <item quantity="other">%1$d sekundes</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="zero">Izvēlieties PIN kodu no %1$d līdz %2$d cipariem.</item>
+        <item quantity="one">Izvēlieties PIN kodu no %1$d līdz %2$d cipariem.</item>
+        <item quantity="other">Izvēlieties PIN kodu no %1$d līdz %2$d cipariem.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="zero">Pēdējoreiz redzēts pirms %1$d dienām</item>
         <item quantity="one">Pēdējoreiz redzēts pirms %1$d dienas</item>
@@ -24,6 +34,16 @@
         <item quantity="zero">Tiek atskaņoti %1$d multivides atskaņotāji</item>
         <item quantity="one">Tiek atskaņots %1$d multivides atskaņotājs</item>
         <item quantity="other">Tiek atskaņoti %1$d multivides atskaņotāji</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="zero">%1$d procenti</item>
+        <item quantity="one">%1$d procenti</item>
+        <item quantity="other">%1$d procenti</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="zero">%1$d no %2$d aktīva</item>
+        <item quantity="one">%1$d no %2$d aktīva</item>
+        <item quantity="other">%1$d no %2$d aktīva</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="zero">Automātiski + %d manuāli</item>
@@ -85,6 +105,11 @@
         <item quantity="one">%1$d atlasīts · %2$s</item>
         <item quantity="other">%1$d atlasīts · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="zero">%1$d neizdevās</item>
+        <item quantity="one">%1$d neizdevās</item>
+        <item quantity="other">%1$d neizdevās</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="zero">Pārlūkojiet %1$d entītijas šajā ierīcē</item>
         <item quantity="one">Pārlūkojiet %1$d entītiju šajā ierīcē</item>
@@ -95,25 +120,85 @@
         <item quantity="one">%1$d entītija</item>
         <item quantity="other">%1$d entītijām</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="zero">%1$d pievienots šodien</item>
+        <item quantity="one">%1$d pievienots šodien</item>
+        <item quantity="other">%1$d pievienots šodien</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="zero">%1$d atrasts</item>
+        <item quantity="one">%1$d atrasts</item>
+        <item quantity="other">%1$d atrasts</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="zero">%1$d/%2$d tiešsaistē · %3$d klienti</item>
+        <item quantity="one">%1$d/%2$d tiešsaistē · %3$d klienti</item>
+        <item quantity="other">%1$d/%2$d tiešsaistē · %3$d klienti</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="zero">%1$d atjauninājumi</item>
         <item quantity="one">%1$d atjauninājums</item>
         <item quantity="other">%1$d atjauninājumi</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="zero">%1$d diskiem jāpievērš uzmanība</item>
+        <item quantity="one">%1$d diskam jāpievērš uzmanība</item>
+        <item quantity="other">%1$d diskiem jāpievērš uzmanība</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="zero">Masīvs %1$s · %2$d konteineri</item>
+        <item quantity="one">Masīvs %1$s · %2$d konteiners</item>
+        <item quantity="other">Masīvs %1$s · %2$d konteineri</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="zero">%1$d vienumi</item>
         <item quantity="one">%1$d vienums</item>
         <item quantity="other">%1$d vienumi</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="zero">%1$,d vienumi</item>
+        <item quantity="one">%1$,d vienums</item>
+        <item quantity="other">%1$,d vienumi</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="zero">pirms %1$d gadiem</item>
         <item quantity="one">pirms %1$d gada</item>
         <item quantity="other">pirms %1$d gadiem</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="zero">%1$d lejupielāde</item>
+        <item quantity="one">%1$d lejupielāde</item>
+        <item quantity="other">%1$d lejupielāde</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="zero">Ielādēt vairāk (%1$d palicis)</item>
+        <item quantity="one">Ielādēt vairāk (%1$d palicis)</item>
+        <item quantity="other">Ielādēt vairāk (%1$d palicis)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="zero">%1$d rezultāti vaicājumam “%2$s”</item>
+        <item quantity="one">%1$d rezultāti vaicājumam “%2$s”</item>
+        <item quantity="other">%1$d rezultāti vaicājumam “%2$s”</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="zero">%1$d burti</item>
         <item quantity="one">%1$d burtu</item>
         <item quantity="other">%1$d burti</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="zero">%1$d ienākošais · %2$d izejošais</item>
+        <item quantity="one">%1$d ienākošais · %2$d izejošais</item>
+        <item quantity="other">%1$d ienākošais · %2$d izejošais</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="zero">%1$d ienākošais · %2$d izejošais · %3$s</item>
+        <item quantity="one">%1$d ienākošais · %2$d izejošais · %3$s</item>
+        <item quantity="other">%1$d ienākošais · %2$d izejošais · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="zero">%1$d termostati</item>
+        <item quantity="one">%1$d termostats</item>
+        <item quantity="other">%1$d termostati</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="zero">%1$d istabas</item>
@@ -125,10 +210,35 @@
         <item quantity="one">%1$d entītija</item>
         <item quantity="other">%1$d entītijām</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="zero">Aizveras pēc %1$d sekundēm</item>
+        <item quantity="one">Aizveras pēc %1$d sekundes</item>
+        <item quantity="other">Aizveras pēc %1$d sekundēm</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="zero">pirms %1$d dienām</item>
         <item quantity="one">pirms %1$d dienas</item>
         <item quantity="other">pirms %1$d dienām</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="zero">Saglabātas %1$d entītijas un %2$d domēni. Laika skalas saraksts ir ierobežots.</item>
+        <item quantity="one">Saglabātas %1$d entītijas un %2$d domēni. Laika skalas saraksts ir ierobežots.</item>
+        <item quantity="other">Saglabātas %1$d entītijas un %2$d domēni. Laika skalas saraksts ir ierobežots.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="zero">%1$d paslēpts</item>
+        <item quantity="one">%1$d paslēpts</item>
+        <item quantity="other">%1$d paslēpts</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="zero">Šis saraksts aptver %2$d entītijas, bet laika skala abonē ne vairāk kā %1$d. Noņemiet domēnu vai pievienojiet entītijas pēc nosaukuma.</item>
+        <item quantity="one">Šis saraksts aptver %2$d entītijas, bet laika skala abonē ne vairāk kā %1$d. Noņemiet domēnu vai pievienojiet entītijas pēc nosaukuma.</item>
+        <item quantity="other">Šis saraksts aptver %2$d entītijas, bet laika skala abonē ne vairāk kā %1$d. Noņemiet domēnu vai pievienojiet entītijas pēc nosaukuma.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="zero">Visas %1$s (%2$d entītijas)</item>
+        <item quantity="one">Visas %1$s (%2$d entītija)</item>
+        <item quantity="other">Visas %1$s (%2$d entītijas)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="zero">pirms %1$d stundām</item>
@@ -145,15 +255,60 @@
         <item quantity="one">Pārsūtītas izmaiņas %1$d koplietotajā informācijas panelī.</item>
         <item quantity="other">Pārsūtītas izmaiņas %1$d kopīgotajos informācijas paneļos.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="zero">%1$d dienas</item>
+        <item quantity="one">%1$d diena</item>
+        <item quantity="other">%1$d dienas</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="zero">%1$d stundas</item>
+        <item quantity="one">%1$d stundu</item>
+        <item quantity="other">%1$d stundas</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="zero">Atlasīti %1$d kalendāri</item>
+        <item quantity="one">Atlasīts %1$d kalendārs</item>
+        <item quantity="other">Atlasīti %1$d kalendāri</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="zero">Dīkstāves taimauts: %1$d sekundes</item>
+        <item quantity="one">Dīkstāves taimauts: %1$d sekunde</item>
+        <item quantity="other">Dīkstāves taimauts: %1$d sekundes</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="zero">%1$d atskaņojumi</item>
         <item quantity="one">%1$d atskaņojums</item>
         <item quantity="other">%1$d atskaņojumi</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="zero">%2$s: %1$d atskaņo</item>
+        <item quantity="one">%2$s: %1$d atskaņot</item>
+        <item quantity="other">%2$s: %1$d atskaņo</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="zero">%1$d ainas</item>
+        <item quantity="one">%1$d aina</item>
+        <item quantity="other">%1$d ainas</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="zero">Pēdējās %1$d dienas</item>
+        <item quantity="one">Pēdējā %1$d diena</item>
+        <item quantity="other">Pēdējās %1$d dienas</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="zero">%1$d atskaņojumi</item>
         <item quantity="one">%1$d atskaņojums</item>
         <item quantity="other">%1$d atskaņojumi</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="zero">%1$d straumēšana</item>
+        <item quantity="one">%1$d straumēšana</item>
+        <item quantity="other">%1$d straumēšana</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="zero">%1$d sarakstus</item>
+        <item quantity="one">%1$d sarakstu</item>
+        <item quantity="other">%1$d sarakstus</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="zero">%1$d aktīvās ierīces</item>
@@ -215,6 +370,11 @@
         <item quantity="one">%1$d kustības sensors ir aktīvs</item>
         <item quantity="other">%1$d kustības sensori ir aktīvi</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="zero">%1$d no %2$d ir iespējots</item>
+        <item quantity="one">%1$d no %2$d ir iespējots</item>
+        <item quantity="other">%1$d no %2$d ir iespējots</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="zero">%1$d atvērtas durvis</item>
         <item quantity="one">%1$d atvērtas durvis</item>
@@ -235,6 +395,26 @@
         <item quantity="one">%1$d dūmu detektors ir aktīvs</item>
         <item quantity="other">%1$d dūmu detektori ir aktīvi</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="zero">%1$d no %2$d tiešsaistē</item>
+        <item quantity="one">%1$d no %2$d tiešsaistē</item>
+        <item quantity="other">%1$d no %2$d tiešsaistē</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="zero">Rādīt visus %1$d klientus</item>
+        <item quantity="one">Rādīt visu %1$d klientu</item>
+        <item quantity="other">Rādīt visus %1$d klientus</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="zero">%1$d klientu izsekotāji ir atspējoti</item>
+        <item quantity="one">%1$d klienta izsekotājs ir atspējots</item>
+        <item quantity="other">%1$d klientu izsekotāji ir atspējoti</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="zero">%1$d no %2$d darbojas</item>
+        <item quantity="one">%1$d no %2$d darbojas</item>
+        <item quantity="other">%1$d no %2$d darbojas</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="zero">%1$d akumulatoriem jāpievērš uzmanība</item>
         <item quantity="one">%1$d akumulatoram ir jāpievērš uzmanība</item>
@@ -250,9 +430,29 @@
         <item quantity="one">%1$d zems akumulatora uzlādes līmenis</item>
         <item quantity="other">%1$d zems bateriju līmenis</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="zero">Tiek rādīts atlasītais %1$d</item>
+        <item quantity="one">Tiek rādīts atlasītais %1$d</item>
+        <item quantity="other">Tiek rādīts atlasītais %1$d</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="zero">%1$d no %2$d mājas</item>
+        <item quantity="one">%1$d no %2$d mājas</item>
+        <item quantity="other">%1$d no %2$d mājas</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="zero">Diagramma %1$d · %2$d sensori</item>
         <item quantity="one">Diagramma %1$d · %2$d sensors</item>
         <item quantity="other">Diagramma %1$d · %2$d sensori</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="zero">Atlicis %1$d no %2$d</item>
+        <item quantity="one">Atlicis %1$d no %2$d</item>
+        <item quantity="other">Atlicis %1$d no %2$d</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="zero">%1$d dienas</item>
+        <item quantity="one">%1$d diena</item>
+        <item quantity="other">%1$d dienas</item>
     </plurals>
 </resources>

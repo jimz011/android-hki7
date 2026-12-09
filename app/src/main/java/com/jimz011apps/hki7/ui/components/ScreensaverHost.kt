@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.components
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.app.Activity
 import android.view.WindowManager
 import androidx.activity.compose.BackHandler
@@ -91,7 +92,7 @@ fun ScreensaverHost(viewModel: MainViewModel) {
     LaunchedEffect(settings.enabled) {
         while (isActive && settings.enabled) {
             viewModel.tickScreensaver()
-            delay(1_000)
+            delay(1_000.milliseconds)
         }
     }
     if (!visible || cameraPopup != null) return
@@ -115,7 +116,7 @@ fun ScreensaverHost(viewModel: MainViewModel) {
         val controller = WindowCompat.getInsetsController(w, w.decorView)
         controller.systemBarsBehavior =
             WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
-        delay(1)
+        delay(1.milliseconds)
         controller.hide(WindowInsetsCompat.Type.systemBars())
     }
     Box(Modifier.fillMaxSize().background(Color(0xFF101010)).zIndex(10f)) {
@@ -162,7 +163,7 @@ private fun ScreensaverScreen(
         while (isActive) {
             clockNow = LocalTime.now()
             dateNow = LocalDate.now()
-            delay(250)
+            delay(250.milliseconds)
         }
     }
     val weatherId = settings.weatherEntityId.ifBlank { headerWeather?.entity_id.orEmpty() }
@@ -263,7 +264,7 @@ private fun ScreensaverPhoto(seed: Long) {
             .build()
     }
     LaunchedEffect(seed) {
-        delay(5_000)
+        delay(5_000.milliseconds)
         if (!loaded && activeUrl == picsumUrl) activeUrl = fallbackUrl
     }
     AsyncImage(
@@ -537,7 +538,7 @@ private fun formatSensor(entity: HAEntity?, fallbackUnit: String): String {
         ?: return "—"
     val number = raw.toDoubleOrNull()
     val unit = entity.attributes?.get("unit_of_measurement")?.jsonPrimitiveOrNull?.contentOrNull ?: fallbackUnit
-    return if (number != null) "${if (number % 1.0 == 0.0) number.toInt() else String.format("%.1f", number)} $unit" else raw
+    return if (number != null) "${if (number % 1.0 == 0.0) number.toInt() else String.format(Locale.getDefault(), "%.1f", number)} $unit" else raw
 }
 
 private fun forecastDayLabel(datetime: String, locale: Locale): String =

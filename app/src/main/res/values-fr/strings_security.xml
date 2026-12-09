@@ -2,6 +2,7 @@
 <resources>
     <plurals name="security_entity_count">
         <item quantity="one">%1$d entité</item>
+        <item quantity="many">%1$d entités</item>
         <item quantity="other">%1$d entités</item>
     </plurals>
 </resources>

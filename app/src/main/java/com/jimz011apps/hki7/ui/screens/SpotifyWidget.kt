@@ -84,10 +84,10 @@ internal fun SpotifyHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMod
     var dialog by remember(widget.id) { mutableStateOf(false) }
 
     val plays = rememberServiceData(key = config to period, every = 15.minutes, initial = null as Int?, cacheKey = "spotify-plays") { client.plays(period) }
-    val top = rememberServiceData(key = Triple(config, period, display), every = 30.minutes, initial = emptyList<SpotifyTopItem>(), cacheKey = "spotify-top") {
+    val top = rememberServiceData(key = Triple(config, period, display), every = 30.minutes, initial = emptyList(), cacheKey = "spotify-top") {
         if (display == SPOTIFY_DISPLAY_RECENT) emptyList() else client.top(spotifyKind(display), period, 10)
     }
-    val recent = rememberServiceData(key = config to display, every = 5.minutes, initial = emptyList<SpotifyPlay>(), cacheKey = "spotify-recent") {
+    val recent = rememberServiceData(key = config to display, every = 5.minutes, initial = emptyList(), cacheKey = "spotify-recent") {
         if (display == SPOTIFY_DISPLAY_RECENT) client.history(20) else emptyList()
     }
     val kindLabel = when (display) {
@@ -103,7 +103,7 @@ internal fun SpotifyHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMod
         failure = plays.error.takeIf { plays.value == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.YOUR_SPOTIFY),
         status = when {
             plays.value == null && plays.error != null -> plays.error
-            plays.value != null -> stringResource(R.string.spotify_plays_period, plays.value!!, spotifyPeriodLabel(period))
+            plays.value != null -> pluralStringResource(R.plurals.spotify_plays_period, plays.value, plays.value, spotifyPeriodLabel(period))
             else -> null
         },
         statusColor = Color1DB954,
@@ -176,7 +176,7 @@ private fun SpotifyDialog(widget: HKIHomelabWidget, client: YourSpotifyClient, i
     var tab by remember { mutableStateOf(initialDisplay) }
     var period by remember { mutableStateOf(initialPeriod) }
     HomelabDialog(
-        settingsRoute = connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY),
+        settingsRoute = connectedServiceSettingsRoute(ConnectedService.YOUR_SPOTIFY),
         title = widget.title ?: stringResource(R.string.homelab_spotify_title),
         icon = "si:spotify",
         tabs = listOf(
@@ -188,7 +188,7 @@ private fun SpotifyDialog(widget: HKIHomelabWidget, client: YourSpotifyClient, i
         selected = tab, onSelect = { tab = it }, onDismiss = onDismiss
     ) {
         if (tab == SPOTIFY_DISPLAY_RECENT) {
-            val data = rememberServiceData(key = "recent", every = null, initial = emptyList<SpotifyPlay>()) { client.history(20) }
+            val data = rememberServiceData(key = "recent", every = null, initial = emptyList()) { client.history(20) }
             if (data.value.isEmpty()) HomelabEmptyState("mdi:history", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.spotify_nothing))
             data.value.forEach { HomelabRow { SpotifyPlayRow(it) } }
         } else {
@@ -197,10 +197,10 @@ private fun SpotifyDialog(widget: HKIHomelabWidget, client: YourSpotifyClient, i
             }
             val plays = rememberServiceData(key = period, every = null, initial = null as Int?) { client.plays(period) }
             plays.value?.let {
-                Text(stringResource(R.string.spotify_plays_period, it, spotifyPeriodLabel(period)), color = LocalHKIAppColors.current.onMuted, style = MaterialTheme.typography.bodySmall)
+                Text(pluralStringResource(R.plurals.spotify_plays_period, it, it, spotifyPeriodLabel(period)), color = LocalHKIAppColors.current.onMuted, style = MaterialTheme.typography.bodySmall)
             }
             val kind = spotifyKind(tab)
-            val data = rememberServiceData(key = kind to period, every = null, initial = emptyList<SpotifyTopItem>()) { client.top(kind, period, 30) }
+            val data = rememberServiceData(key = kind to period, every = null, initial = emptyList()) { client.top(kind, period, 30) }
             if (data.value.isEmpty()) HomelabEmptyState(spotifyKindIcon(kind), data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.spotify_nothing))
             data.value.forEachIndexed { i, item -> HomelabRow { SpotifyTopRow(i, item, kind) } }
         }

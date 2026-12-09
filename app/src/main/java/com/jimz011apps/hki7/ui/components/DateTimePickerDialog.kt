@@ -31,8 +31,6 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.staticCompositionLocalOf
@@ -203,7 +201,6 @@ val LocalVisibilityFamilyContext = staticCompositionLocalOf { VisibilityFamilyCo
  * a time window or an entity-state check — combined with match-all (AND) or match-any (OR). Blocks
  * can be added and removed freely, so an item can depend on several entities and/or windows at once.
  */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun VisibilityEditor(spec: VisibilitySpec, onChange: (VisibilitySpec) -> Unit) {
     val appColors = LocalHKIAppColors.current

@@ -6,7 +6,11 @@
 
 android {
     namespace = "com.jimz011apps.hki7.wear"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         // Same applicationId as the phone app: Play then delivers this bundle to watches and the

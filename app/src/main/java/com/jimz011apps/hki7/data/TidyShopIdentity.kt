@@ -1,6 +1,5 @@
 package com.jimz011apps.hki7.data
 
-import android.os.Build
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.Base64
@@ -47,7 +46,7 @@ object TidyShopIdentity {
      */
     fun ensureKey(): Result<Unit> = runCatching {
         if (hasKey()) return@runCatching
-        generate(strongBox = Build.VERSION.SDK_INT >= Build.VERSION_CODES.P)
+        generate(strongBox = true)
     }.recoverCatching {
         generate(strongBox = false)
     }
@@ -59,7 +58,7 @@ object TidyShopIdentity {
             // The dashboard signs while the screen is on but the device may still be locked,
             // so this deliberately is not tied to an unlock prompt.
             .setUserAuthenticationRequired(false)
-        if (strongBox && Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+        if (strongBox) {
             builder.setIsStrongBoxBacked(true)
         }
         KeyPairGenerator.getInstance(KeyProperties.KEY_ALGORITHM_EC, KEYSTORE).apply {

@@ -46,7 +46,7 @@ data class StashScene(
 
 data class StashTile(val id: String, val name: String, val image: String?, val count: Int?)
 
-enum class StashSort(val field: String) { RECENT("created_at"), PLAYED("play_count"), RANDOM("random"), DATE("date"), RATING("rating") }
+enum class StashSort(val field: String) { RECENT("created_at"), PLAYED("play_count"), RANDOM("random"), DATE("date") }
 
 class StashClient(private val config: ServiceConfig) {
     private val base = normalizeServiceUrl(config.url).trimEnd('/')

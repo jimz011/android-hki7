@@ -242,7 +242,7 @@ internal fun HAEntity.coverSecurityType(): String {
 /** entity_id and friendly name, lowercased, with `_`, `.` and `-` turned into spaces and padded
  *  with spaces, so callers can match whole words (" oven ") as well as substrings. */
 private fun HAEntity.securityNameText(): String =
-    " " + "${entity_id} ${friendlyName.orEmpty()}".lowercase(Locale.ROOT).replace(SECURITY_NAME_SEPARATORS, " ") + " "
+    " " + "$entity_id ${friendlyName.orEmpty()}".lowercase(Locale.ROOT).replace(SECURITY_NAME_SEPARATORS, " ") + " "
 
 private val SECURITY_NAME_SEPARATORS = Regex("[_.\\-]+")
 
@@ -367,8 +367,8 @@ private fun HAEntity.isSecurityCameraOnline(): Boolean =
 private fun HAEntity.isOpenSecurityEntity(): Boolean {
     if (!isSecurityAvailable()) return false
     val normalized = state.securityState()
-    if (normalized in setOf("on", "open", "opening", "closing")) return true
-    return attributes?.get("current_position")?.jsonPrimitive?.intOrNull?.let { it > 0 } == true
+    return normalized in setOf("on", "open", "opening", "closing") ||
+        attributes?.get("current_position")?.jsonPrimitive?.intOrNull?.let { it > 0 } == true
 }
 
 private fun HAEntity.isTriggeredSecurityEntity(): Boolean =
@@ -498,7 +498,7 @@ fun SecurityScreen(viewModel: MainViewModel) {
     BackHandler(page != "security") { page = "security" }
     // Tell the host a sub-page is open so a sideways swipe does not carry the user out of it into
     // an unrelated tab. Reported per route because the pager keeps neighbours composed.
-    val subPageReporter = com.jimz011apps.hki7.ui.components.LocalSubPageReporter.current
+    val subPageReporter = LocalSubPageReporter.current
     androidx.compose.runtime.DisposableEffect(subPageReporter, page) {
         subPageReporter?.invoke("security", page != "security")
         onDispose { subPageReporter?.invoke("security", false) }
@@ -558,7 +558,7 @@ fun SecurityScreen(viewModel: MainViewModel) {
     val activeGroup = securityGroups.find { it.key == page }
     val pageScrollStates = rememberSaveableStateHolder()
     val securityListState = androidx.compose.foundation.lazy.rememberLazyListState()
-    com.jimz011apps.hki7.ui.components.ScrollToTopOnTabReselect("security") { securityListState.animateScrollToItem(0) }
+    ScrollToTopOnTabReselect("security") { securityListState.animateScrollToItem(0) }
     fun filteredEntities(source: List<HAEntity>): List<HAEntity> {
         val needle = entitySearch.trim().lowercase()
         val filtered = if (needle.isBlank()) source else source.filter { entity ->
@@ -717,7 +717,7 @@ private fun SecurityOverview(
             val present = securityGroups.filter { it.key != "cameras" && grouped[it.key].orEmpty().isNotEmpty() }
                 .orderedBy(sectionOrder) { it.key }
             if (isEditMode && present.size > 1) {
-                com.jimz011apps.hki7.ui.components.ReorderCategoriesButton(
+                ReorderCategoriesButton(
                     viewModel, SECURITY_PAGE_KEY,
                     present.map { ReorderItem(it.key, stringResource(it.titleRes)) },
                     Modifier.padding(horizontal = 16.dp, vertical = 4.dp)

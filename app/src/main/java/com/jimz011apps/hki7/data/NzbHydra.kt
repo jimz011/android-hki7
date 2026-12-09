@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.data
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
@@ -558,7 +559,7 @@ fun parseNewznab(text: String): NzbSearchPage {
 /** Canned Hydra for demo mode, so the search and send flow can be tried without a server. */
 private class DemoNzbHydraClient(config: NzbHydraConfig) : NzbHydraClient(config) {
     override suspend fun search(query: String, category: NzbCategory, offset: Int, limit: Int): NzbSearchPage {
-        delay(450)
+        delay(450.milliseconds)
         val base = query.trim().ifBlank { "Demo" }.split(' ').joinToString(".") { it.replaceFirstChar(Char::uppercaseChar) }
         val now = ZonedDateTime.now()
         // Made-up indexers and groups: the demo must not look like it vouches for real ones.
@@ -596,10 +597,10 @@ private class DemoNzbHydraClient(config: NzbHydraConfig) : NzbHydraClient(config
         return NzbSearchPage(results, results.size, offset)
     }
 
-    override suspend fun testHydra(): String { delay(300); return "NZBHydra 2 (demo)" }
-    override suspend fun testDownloader(): String { delay(300); return "SABnzbd 4.4.1 (demo)" }
+    override suspend fun testHydra(): String { delay(300.milliseconds); return "NZBHydra 2 (demo)" }
+    override suspend fun testDownloader(): String { delay(300.milliseconds); return "SABnzbd 4.4.1 (demo)" }
     override suspend fun downloaderCategories(): List<String> = listOf("movies", "tv", "audio", "software")
-    override suspend fun send(result: NzbSearchResult, category: String?): String { delay(600); return "SABnzbd_nzo_demo" }
+    override suspend fun send(result: NzbSearchResult, category: String?): String { delay(600.milliseconds); return "SABnzbd_nzo_demo" }
 }
 
 /**

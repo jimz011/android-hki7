@@ -153,7 +153,7 @@ fun RoomsScreen(viewModel: MainViewModel, navController: NavController) {
             )
         }
         val closeActivity = { activityRole = null; activityEntityIds = emptyList() }
-        if (role == com.jimz011apps.hki7.ui.RoomStatusRoles.PEOPLE) {
+        if (role == RoomStatusRoles.PEOPLE) {
             // People are not devices: listing their sensor cards would answer the wrong question.
             // What the counter is asked is who, and — from the household counter — where.
             val entitiesById = entities.associateBy { it.entity_id }
@@ -535,8 +535,8 @@ private fun FloorSection(
     onDeleteArea: (String) -> Unit,
     onSettingsArea: (String) -> Unit,
     onClickArea: (String) -> Unit,
-    onActivityClick: ((String, List<String>) -> Unit)? = null,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    onActivityClick: ((String, List<String>) -> Unit)? = null
 ) {
     val appColors = LocalHKIAppColors.current
     Column(modifier = modifier.fillMaxWidth()) {

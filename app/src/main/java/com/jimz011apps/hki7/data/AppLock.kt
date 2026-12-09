@@ -194,6 +194,17 @@ object AppLockSession {
         }
     }
 
+    /**
+     * Whether [key] was away longer than its timer, so it must show its lock on the way back. Read
+     * during composition so the page never draws its contents for a frame before [pageEntered]
+     * relocks it in an effect.
+     */
+    fun relockDue(key: String, delaySeconds: Int): Boolean {
+        if (key !in _unlockedPages.value) return false
+        val left = leftAt[key] ?: return false
+        return delaySeconds != PAGE_LOCK_WITH_APP && SystemClock.elapsedRealtime() - left >= delaySeconds * 1000L
+    }
+
     fun onBackground() {
         val now = SystemClock.elapsedRealtime()
         backgroundedAt = now

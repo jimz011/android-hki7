@@ -18,7 +18,6 @@
     <string name="settings_extra_dashboard_backup_saved">Sauvegarde du tableau de bord enregistrée.</string>
     <string name="settings_extra_dashboard_copy_name">Copie de %1$s</string>
     <string name="settings_extra_dashboard_default_name">Tableau de bord %1$d</string>
-    <string name="settings_extra_dashboard_generating">Votre nouveau tableau de bord est en cours de création automatique.</string>
     <string name="settings_extra_dashboard_mode_auto">Automatique</string>
     <string name="settings_extra_dashboard_mode_manual">Manuel</string>
     <string name="settings_extra_dashboard_restored">Configuration du tableau de bord restaurée.</string>
@@ -44,7 +43,6 @@
     <string name="settings_extra_effect_none">Aucun</string>
     <string name="settings_extra_effect_pulse">Pulsation</string>
     <string name="settings_extra_effect_spin">Rotation</string>
-    <string name="settings_extra_empty_dashboard_created">Un tableau de bord vide a été créé.</string>
     <string name="settings_extra_font_atkinson">Atkinson Hyperlegible</string>
     <string name="settings_extra_font_bree_serif">Bree Serif</string>
     <string name="settings_extra_font_comfortaa">Comfortaa</string>
@@ -145,18 +143,22 @@
     <string name="settings_extra_view_security">Sécurité</string>
     <plurals name="settings_extra_minutes_ago">
         <item quantity="one">il y a %1$d minute</item>
+        <item quantity="many">il y a %1$d minutes</item>
         <item quantity="other">il y a %1$d minutes</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">il y a %1$d heure</item>
+        <item quantity="many">il y a %1$d heures</item>
         <item quantity="other">il y a %1$d heures</item>
     </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">il y a %1$d jour</item>
+        <item quantity="many">il y a %1$d jours</item>
         <item quantity="other">il y a %1$d jours</item>
     </plurals>
     <plurals name="settings_extra_shared_dashboards_pushed">
         <item quantity="one">Modifications envoyées à %1$d tableau de bord partagé.</item>
+        <item quantity="many">Modifications envoyées à %1$d tableaux de bord partagés.</item>
         <item quantity="other">Modifications envoyées à %1$d tableaux de bord partagés.</item>
     </plurals>
     <string name="family_permission_switch_dashboards">Autoriser le changement de tableau de bord</string>

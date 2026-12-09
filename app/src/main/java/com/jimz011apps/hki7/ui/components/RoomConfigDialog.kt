@@ -467,7 +467,7 @@ fun RoomConfigDialog(
                         name        = name.trim().ifBlank { null }?.takeUnless { it == area?.name },
                         mediaPlayerEntityIds = normalizedMediaPlayerEntityIds,
                         mediaPlayerEntityId = null,
-                        mediaPlayersCustomized = if (mediaPlayersChanged) true else config.mediaPlayersCustomized,
+                        mediaPlayersCustomized = mediaPlayersChanged || config.mediaPlayersCustomized,
                         icon        = iconName,
                         wallpaper   = wallpaper.ifBlank { null },
                         headerColor = headerColor.ifBlank { null },
@@ -485,7 +485,7 @@ fun RoomConfigDialog(
                         roomPowerEntityIds = normalizeRoomEntityIds(roomPowerEntityIds),
                         roomTemperatureEntityId = null,
                         roomHumidityEntityId = null,
-                        roomEntitiesCustomized = if (roomEntitiesChanged) true else config.roomEntitiesCustomized
+                        roomEntitiesCustomized = roomEntitiesChanged || config.roomEntitiesCustomized
                     )
                 )
                 onHeaderColorPreview(null)

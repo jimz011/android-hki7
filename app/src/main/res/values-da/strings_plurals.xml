@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d sekund</item>
+        <item quantity="other">%1$d sekunder</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Vælg en pinkode på %1$d til %2$d cifre.</item>
+        <item quantity="other">Vælg en pinkode på %1$d til %2$d cifre.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">Sidst set for %1$d dag siden</item>
         <item quantity="other">Sidst set for %1$d dage siden</item>
@@ -19,6 +27,14 @@
     <plurals name="core_media_players_playing">
         <item quantity="one">%1$d medieafspiller afspiller</item>
         <item quantity="other">%1$d medieafspillere afspiller</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d procent</item>
+        <item quantity="other">%1$d procent</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d af %2$d aktive</item>
+        <item quantity="other">%1$d af %2$d aktive</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automatisk + %d manuel</item>
@@ -68,6 +84,10 @@
         <item quantity="one">%1$d valgt · %2$s</item>
         <item quantity="other">%1$d valgt · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d mislykkedes</item>
+        <item quantity="other">%1$d mislykkedes</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Gennemse %1$d enhed på denne enhed</item>
         <item quantity="other">Gennemse %1$d enheder på denne enhed</item>
@@ -76,21 +96,69 @@
         <item quantity="one">%1$d enhed</item>
         <item quantity="other">%1$d enheder</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d tilføjet i dag</item>
+        <item quantity="other">%1$d tilføjet i dag</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d fundet</item>
+        <item quantity="other">%1$d fundet</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d online · %3$d klienter</item>
+        <item quantity="other">%1$d/%2$d online · %3$d klienter</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d opdatering</item>
         <item quantity="other">%1$d opdateringer</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d disk har brug for opmærksomhed</item>
+        <item quantity="other">%1$d diske har brug for opmærksomhed</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Array %1$s · %2$d container</item>
+        <item quantity="other">Array %1$s · %2$d containere</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d vare</item>
         <item quantity="other">%1$d elementer</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d vare</item>
+        <item quantity="other">%1$,d elementer</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">%1$d år siden</item>
         <item quantity="other">%1$d år siden</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d downloader</item>
+        <item quantity="other">%1$d downloader</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Indlæs mere (%1$d tilbage)</item>
+        <item quantity="other">Indlæs mere (%1$d tilbage)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d resultater for "%2$s"</item>
+        <item quantity="other">%1$d resultater for "%2$s"</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d brev</item>
         <item quantity="other">%1$d bogstaver</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d indgående · %2$d udgående</item>
+        <item quantity="other">%1$d indgående · %2$d udgående</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d indgående · %2$d udgående · %3$s</item>
+        <item quantity="other">%1$d indgående · %2$d udgående · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d termostat</item>
+        <item quantity="other">%1$d termostater</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d værelse</item>
@@ -100,9 +168,29 @@
         <item quantity="one">%1$d enhed</item>
         <item quantity="other">%1$d enheder</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Lukker efter %1$d sekund</item>
+        <item quantity="other">Lukker efter %1$d sekunder</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">%1$d dag siden</item>
         <item quantity="other">%1$d dage siden</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">Gemte %1$d enheder og %2$d domæner. Tidslinjens liste er begrænset.</item>
+        <item quantity="other">Gemte %1$d enheder og %2$d domæner. Tidslinjens liste er begrænset.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d skjult</item>
+        <item quantity="other">%1$d skjult</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Denne liste dækker %2$d enheder, men en tidslinje abonnerer på højst %1$d. Fjern et domæne, eller tilføj enheder efter navn i stedet.</item>
+        <item quantity="other">Denne liste dækker %2$d enheder, men en tidslinje abonnerer på højst %1$d. Fjern et domæne, eller tilføj enheder efter navn i stedet.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Alle %1$s (%2$d enhed)</item>
+        <item quantity="other">Alle %1$s (%2$d enheder)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">%1$d time siden</item>
@@ -116,13 +204,49 @@
         <item quantity="one">Skubbede ændringer til %1$d delt dashboard.</item>
         <item quantity="other">Skubbede ændringer til %1$d delte dashboards.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dage</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d time</item>
+        <item quantity="other">%1$d timer</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d kalender valgt</item>
+        <item quantity="other">%1$d kalendere valgt</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Inaktiv timeout: %1$d sekund</item>
+        <item quantity="other">Inaktiv timeout: %1$d sekunder</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d afspilning</item>
         <item quantity="other">%1$d afspilninger</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d afspil</item>
+        <item quantity="other">%2$s: %1$d spiller</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d scene</item>
+        <item quantity="other">%1$d scener</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Sidste %1$d dag</item>
+        <item quantity="other">Sidste %1$d dage</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d afspilning</item>
         <item quantity="other">%1$d afspilninger</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d streaming</item>
+        <item quantity="other">%1$d streaming</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d liste</item>
+        <item quantity="other">%1$d lister</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktiv enhed</item>
@@ -172,6 +296,10 @@
         <item quantity="one">%1$d bevægelsessensor aktiv</item>
         <item quantity="other">%1$d bevægelsessensorer aktive</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d af %2$d aktiveret</item>
+        <item quantity="other">%1$d af %2$d aktiveret</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d åben dør</item>
         <item quantity="other">%1$d åbne døre</item>
@@ -188,6 +316,22 @@
         <item quantity="one">%1$d røgdetektor aktiv</item>
         <item quantity="other">%1$d røgdetektorer aktive</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d af %2$d online</item>
+        <item quantity="other">%1$d af %2$d online</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Vis alle %1$d klienter</item>
+        <item quantity="other">Vis alle %1$d klienter</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d klientsporing er deaktiveret</item>
+        <item quantity="other">%1$d klienttrackere er deaktiveret</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d af %2$d kører</item>
+        <item quantity="other">%1$d af %2$d kører</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">%1$d batteri kræver opmærksomhed</item>
         <item quantity="other">%1$d batterier kræver opmærksomhed</item>
@@ -200,8 +344,24 @@
         <item quantity="one">%1$d lavt batteri</item>
         <item quantity="other">%1$d lavt batteriniveau</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Viser %1$d valgt</item>
+        <item quantity="other">Viser %1$d valgt</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d af %2$d hjem</item>
+        <item quantity="other">%1$d af %2$d hjem</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">Graf %1$d · %2$d sensor</item>
         <item quantity="other">Graf %1$d · %2$d sensorer</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%1$d af %2$d tilbage</item>
+        <item quantity="other">%1$d af %2$d tilbage</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dage</item>
     </plurals>
 </resources>

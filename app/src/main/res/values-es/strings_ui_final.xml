@@ -6,15 +6,18 @@
     <string name="uif_active">Activo</string>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d dispositivo activo</item>
+        <item quantity="many">%1$d dispositivos activos</item>
         <item quantity="other">%1$d dispositivos activos</item>
     </plurals>
     <string name="uif_adaptive">Adaptativo</string>
     <plurals name="uif_adaptive_group_paused_count">
         <item quantity="one">%1$d luz del grupo está en pausa por control manual.</item>
+        <item quantity="many">%1$d luces del grupo están en pausa por control manual.</item>
         <item quantity="other">%1$d luces del grupo están en pausa por control manual.</item>
     </plurals>
     <plurals name="uif_adaptive_profile_light_count">
         <item quantity="one">Controla %1$d luz de este perfil.</item>
+        <item quantity="many">Controla %1$d luces de este perfil.</item>
         <item quantity="other">Controla %1$d luces de este perfil.</item>
     </plurals>
     <string name="uif_advanced">Avanzado</string>
@@ -40,11 +43,13 @@
     <string name="uif_date_and_time">Fecha y hora</string>
     <plurals name="uif_days_to_season">
         <item quantity="one">%1$d día para %2$s</item>
+        <item quantity="many">%1$d días para %2$s</item>
         <item quantity="other">%1$d días para %2$s</item>
     </plurals>
     <string name="uif_defrost">Descongelación</string>
     <plurals name="uif_device_on_count">
         <item quantity="one">%1$d dispositivo encendido</item>
+        <item quantity="many">%1$d dispositivos encendidos</item>
         <item quantity="other">%1$d dispositivos encendidos</item>
     </plurals>
     <string name="uif_devices_on">Dispositivos encendidos</string>
@@ -69,6 +74,7 @@
     <string name="uif_fire">Incendio</string>
     <plurals name="uif_fire_detector_count">
         <item quantity="one">%1$d detector de incendios activo</item>
+        <item quantity="many">%1$d detectores de incendios activos</item>
         <item quantity="other">%1$d detectores de incendios activos</item>
     </plurals>
 
@@ -76,6 +82,7 @@
     <string name="uif_flow_actions_load_failed">No se pudieron cargar las acciones de Home Assistant</string>
     <plurals name="uif_flow_advanced_block_count">
         <item quantity="one">%1$d bloque avanzado abreviado (se mantiene sin cambios)</item>
+        <item quantity="many">%1$d bloques avanzados abreviados (se mantienen sin cambios)</item>
         <item quantity="other">%1$d bloques avanzados abreviados (se mantienen sin cambios)</item>
     </plurals>
     <string name="uif_flow_advanced_block_unchanged">Bloque avanzado (se mantiene sin cambios)</string>
@@ -118,6 +125,7 @@
     <string name="uif_flow_group_back">Atrás</string>
     <plurals name="uif_flow_group_count">
         <item quantity="one">%1$d condición dentro</item>
+        <item quantity="many">%1$d condiciones dentro</item>
         <item quantity="other">%1$d condiciones dentro</item>
     </plurals>
     <string name="uif_flow_within_time_window">Dentro de un intervalo horario</string>
@@ -126,6 +134,7 @@
     <string name="uif_gas">Gas</string>
     <plurals name="uif_gas_detector_count">
         <item quantity="one">%1$d detector de gas activo</item>
+        <item quantity="many">%1$d detectores de gas activos</item>
         <item quantity="other">%1$d detectores de gas activos</item>
     </plurals>
     <string name="uif_glow">Resplandor</string>
@@ -136,11 +145,13 @@
     <string name="uif_ionizer">Ionizador</string>
     <plurals name="uif_light_on_count">
         <item quantity="one">%1$d luz encendida</item>
+        <item quantity="many">%1$d luces encendidas</item>
         <item quantity="other">%1$d luces encendidas</item>
     </plurals>
     <string name="uif_lights_on">Luces encendidas</string>
     <plurals name="uif_media_item_count">
         <item quantity="one">%1$d elemento</item>
+        <item quantity="many">%1$d elementos</item>
         <item quantity="other">%1$d elementos</item>
     </plurals>
     <string name="uif_mode_auto">Automático</string>
@@ -174,6 +185,7 @@
     <string name="uif_motion">Movimiento</string>
     <plurals name="uif_motion_sensor_count">
         <item quantity="one">%1$d sensor de movimiento activo</item>
+        <item quantity="many">%1$d sensores de movimiento activos</item>
         <item quantity="other">%1$d sensores de movimiento activos</item>
     </plurals>
     <string name="uif_mute">Silenciar</string>
@@ -204,12 +216,14 @@
     <string name="uif_open">Abrir</string>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d puerta abierta</item>
+        <item quantity="many">%1$d puertas abiertas</item>
         <item quantity="other">%1$d puertas abiertas</item>
     </plurals>
     <string name="uif_open_doors">Puertas abiertas</string>
     <string name="uif_open_settings">Abrir ajustes</string>
     <plurals name="uif_open_window_count">
         <item quantity="one">%1$d ventana abierta</item>
+        <item quantity="many">%1$d ventanas abiertas</item>
         <item quantity="other">%1$d ventanas abiertas</item>
     </plurals>
     <string name="uif_open_windows">Ventanas abiertas</string>
@@ -224,6 +238,7 @@
     <string name="uif_presence">Presencia</string>
     <plurals name="uif_presence_sensor_count">
         <item quantity="one">%1$d sensor de presencia activo</item>
+        <item quantity="many">%1$d sensores de presencia activos</item>
         <item quantity="other">%1$d sensores de presencia activos</item>
     </plurals>
     <string name="uif_pressure">Presión</string>
@@ -275,6 +290,7 @@
     <string name="uif_smoke">Humo</string>
     <plurals name="uif_smoke_detector_count">
         <item quantity="one">%1$d detector de humo activo</item>
+        <item quantity="many">%1$d detectores de humo activos</item>
         <item quantity="other">%1$d detectores de humo activos</item>
     </plurals>
     <string name="uif_source">Fuente</string>

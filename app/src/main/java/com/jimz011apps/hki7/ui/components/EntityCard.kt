@@ -4,16 +4,11 @@ package com.jimz011apps.hki7.ui.components
 
 import com.jimz011apps.hki7.R
 
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 
-import androidx.compose.animation.core.LinearEasing
-import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.animateFloat
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
-import androidx.compose.animation.core.tween
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -39,7 +34,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -271,7 +265,6 @@ fun SpacerButtonCard(
     )
 }
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun EntityCard(
     entity: HAEntity,
@@ -348,10 +341,7 @@ fun EntityCard(
     val brightnessContentDescription = stringResource(R.string.ui_brightness_222d6d5, name)
     val entityBrightness = if (isActive) (entity.brightness ?: 255) / 255f else 0f
     var localBrightness by remember(entity.entity_id) { mutableFloatStateOf(entityBrightness) }
-    val brightnessStateDescription = stringResource(
-        R.string.core_percent_value,
-        (localBrightness * 100f).toInt().coerceIn(0, 100)
-    )
+    val brightnessStateDescription = pluralStringResource(R.plurals.core_percent_value, (localBrightness * 100f).toInt().coerceIn(0, 100), (localBrightness * 100f).toInt().coerceIn(0, 100))
     LaunchedEffect(entity.brightness, entity.state) { localBrightness = entityBrightness }
 
     val sliderModifier = if (brightnessEnabled) {

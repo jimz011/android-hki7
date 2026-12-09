@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d секунда</item>
+        <item quantity="other">%1$d секунди</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Изберете ПИН от %1$d до %2$d цифри.</item>
+        <item quantity="other">Изберете ПИН от %1$d до %2$d цифри.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">Последно ползване преди %1$d ден</item>
         <item quantity="other">Последно ползване преди %1$d дни</item>
@@ -19,6 +27,14 @@
     <plurals name="core_media_players_playing">
         <item quantity="one">Възпроизвежда се мултимедиен плейър %1$d</item>
         <item quantity="other">Възпроизвеждат се %1$d медийни плейъри</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d процента</item>
+        <item quantity="other">%1$d процента</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d от %2$d активен</item>
+        <item quantity="other">%1$d от %2$d активен</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Автоматично + %d ръчно</item>
@@ -68,6 +84,10 @@
         <item quantity="one">%1$d избрано · %2$s</item>
         <item quantity="other">%1$d избрано · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d неуспешно</item>
+        <item quantity="other">%1$d неуспешно</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Прегледайте %1$d обект на това устройство</item>
         <item quantity="other">Прегледайте %1$d обекти на това устройство</item>
@@ -76,21 +96,69 @@
         <item quantity="one">%1$d обект</item>
         <item quantity="other">%1$d обекти</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d добавен днес</item>
+        <item quantity="other">%1$d добавен днес</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d намерен</item>
+        <item quantity="other">%1$d намерен</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d онлайн · %3$d клиенти</item>
+        <item quantity="other">%1$d/%2$d онлайн · %3$d клиенти</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d актуализация</item>
         <item quantity="other">%1$d актуализации</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d диск изисква внимание</item>
+        <item quantity="other">%1$d дисковете се нуждаят от внимание</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Масив %1$s · %2$d контейнер</item>
+        <item quantity="other">Масив %1$s · %2$d контейнери</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d елемент</item>
         <item quantity="other">%1$d елемента</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d елемент</item>
+        <item quantity="other">%1$,d елемента</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">преди %1$d година</item>
         <item quantity="other">преди %1$d години</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d се изтегля</item>
+        <item quantity="other">%1$d се изтегля</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Зареди още (%1$d остава)</item>
+        <item quantity="other">Зареди още (%1$d остава)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d резултати за „%2$s“</item>
+        <item quantity="other">%1$d резултати за „%2$s“</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d писмо</item>
         <item quantity="other">%1$d букви</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d входящи · %2$d изходящи</item>
+        <item quantity="other">%1$d входящи · %2$d изходящи</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d входящи · %2$d изходящи · %3$s</item>
+        <item quantity="other">%1$d входящи · %2$d изходящи · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d термостат</item>
+        <item quantity="other">%1$d термостати</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d стая</item>
@@ -100,9 +168,29 @@
         <item quantity="one">%1$d обект</item>
         <item quantity="other">%1$d обекти</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Затваря се след %1$d секунда</item>
+        <item quantity="other">Затваря се след %1$d секунди</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">преди %1$d ден</item>
         <item quantity="other">преди %1$d дни</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">Запазени %1$d обекти и %2$d домейни. Списъкът с времевата линия е ограничен.</item>
+        <item quantity="other">Запазени %1$d обекти и %2$d домейни. Списъкът с времевата линия е ограничен.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d скрит</item>
+        <item quantity="other">%1$d скрит</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Този списък обхваща %2$d обекти, но времевата линия се абонира за най-много %1$d. Премахнете домейн или вместо това добавете обекти по име.</item>
+        <item quantity="other">Този списък обхваща %2$d обекти, но времевата линия се абонира за най-много %1$d. Премахнете домейн или вместо това добавете обекти по име.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Всички %1$s (%2$d обект)</item>
+        <item quantity="other">Всички %1$s (%2$d обекти)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">преди %1$d час</item>
@@ -116,13 +204,49 @@
         <item quantity="one">Изпратени промени в %1$d споделено табло за управление.</item>
         <item quantity="other">Изпратени промени в %1$d споделени табла за управление.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d ден</item>
+        <item quantity="other">%1$d дни</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d избран календар</item>
+        <item quantity="other">%1$d избрани календари</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Време за изчакване на неактивност: %1$d секунда</item>
+        <item quantity="other">Време за изчакване на неактивност: %1$d секунди</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d пускане</item>
         <item quantity="other">%1$d пускания</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d игра</item>
+        <item quantity="other">%2$s: %1$d играе</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d сцена</item>
+        <item quantity="other">%1$d сцени</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Последен %1$d ден</item>
+        <item quantity="other">Последните %1$d дни</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d пускане</item>
         <item quantity="other">%1$d пускания</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d стрийминг</item>
+        <item quantity="other">%1$d стрийминг</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d списък</item>
+        <item quantity="other">%1$d списъци</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d активно устройство</item>
@@ -172,6 +296,10 @@
         <item quantity="one">%1$d активен сензор за движение</item>
         <item quantity="other">%1$d активни сензори за движение</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d от %2$d активиран</item>
+        <item quantity="other">%1$d от %2$d активиран</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d отворена врата</item>
         <item quantity="other">%1$d отворени врати</item>
@@ -188,6 +316,22 @@
         <item quantity="one">%1$d активен детектор за дим</item>
         <item quantity="other">%1$d активни детектори за дим</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d от %2$d онлайн</item>
+        <item quantity="other">%1$d от %2$d онлайн</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Показване на всички %1$d клиент</item>
+        <item quantity="other">Показване на всички %1$d клиенти</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d програмата за проследяване на клиенти е деактивирана</item>
+        <item quantity="other">%1$d клиентските тракери са деактивирани</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d от %2$d работи</item>
+        <item quantity="other">%1$d от %2$d работи</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">%1$d батерия изисква внимание</item>
         <item quantity="other">%1$d батериите се нуждаят от внимание</item>
@@ -200,8 +344,24 @@
         <item quantity="one">%1$d ниска батерия</item>
         <item quantity="other">%1$d изтощени батерии</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Показани са %1$d избрани</item>
+        <item quantity="other">Показани са %1$d избрани</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d от %2$d дом</item>
+        <item quantity="other">%1$d от %2$d дом</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">Графика %1$d · %2$d сензор</item>
         <item quantity="other">Графика %1$d · %2$d сензори</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">Остават %1$d от %2$d</item>
+        <item quantity="other">Остават %1$d от %2$d</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d ден</item>
+        <item quantity="other">%1$d дни</item>
     </plurals>
 </resources>

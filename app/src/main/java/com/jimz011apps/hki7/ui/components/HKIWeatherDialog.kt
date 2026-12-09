@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.components
 
+import kotlin.time.Duration.Companion.milliseconds
 import com.jimz011apps.hki7.R
 
 import androidx.compose.ui.res.pluralStringResource
@@ -574,7 +575,7 @@ fun SeasonCard(season: HAEntity?) {
     // Autoplay: gently flip between the astronomical and meteorological face every 3 seconds.
     LaunchedEffect(season?.entity_id) {
         while (true) {
-            kotlinx.coroutines.delay(3000)
+            kotlinx.coroutines.delay(3000.milliseconds)
             showMeteorological = !showMeteorological
         }
     }
@@ -959,6 +960,7 @@ fun WindCard(weather: HAEntity) {
 
 /** Rain/radar map card: renders a camera stream or an embedded web page (iframe) in a WebView,
  * clipped to the app's card rounding, at the configured aspect ratio (e.g. "16:9"). */
+@android.annotation.SuppressLint("SetJavaScriptEnabled") // the radar map is a JavaScript page
 @Composable
 fun RainMapCard(camera: HAEntity?, iframeUrl: String?, currentUrl: String, aspect: String?) {
     val appColors = LocalHKIAppColors.current
@@ -1377,31 +1379,6 @@ fun WeatherConfigView(
 }
 
 @Composable
-private fun WeatherCardWidthRow(label: String, width: String, onWidthChange: (String) -> Unit) {
-    val appColors = LocalHKIAppColors.current
-    Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .background(appColors.subtleSurface, itemCornerShape())
-            .padding(horizontal = 14.dp, vertical = 10.dp),
-        verticalArrangement = Arrangement.spacedBy(6.dp)
-    ) {
-        Text(label, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium)
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            listOf(
-                "full" to stringResource(R.string.uif_full),
-                "half" to stringResource(R.string.uif_half),
-                "third" to stringResource(R.string.uif_third)
-            ).forEach { (value, text) ->
-                SettingsChoiceChip(
-                    selected = width == value,
-                    onClick = { onWidthChange(value) },
-                    label = { Text(text, style = MaterialTheme.typography.labelSmall) }
-                )
-            }
-        }
-    }
-}
 
 private fun headerDisplayIcon(displayType: String, weatherState: String): ImageVector = when (displayType) {
     "Alarm" -> Icons.Default.Security

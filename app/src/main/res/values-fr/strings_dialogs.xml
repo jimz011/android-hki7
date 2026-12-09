@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Dialog and widget-editor copy. Stable Home Assistant tokens remain in Kotlin. -->
-    <string name="dlg_1_advanced_shorthand_block_kept_unchanged">1 bloc de sténographie avancé (conservé inchangé)</string>
     <string name="dlg_24_hour_format">Format 24 heures</string>
     <string name="dlg_action_count">Action %1$s</string>
     <string name="dlg_action">Action</string>
@@ -18,9 +17,7 @@
     <string name="dlg_add_custom_buttons">Ajouter des boutons personnalisés</string>
     <string name="dlg_add_more_for_a_full_row">Ajoutez %1$s supplémentaires pour une ligne complète.</string>
     <string name="dlg_add_to">Ajouter à %1$s</string>
-    <string name="dlg_advanced">Avancé</string>
     <string name="dlg_advanced_action_data_json">Données d\&apos;action avancées (JSON)</string>
-    <string name="dlg_advanced_shorthand_blocks_kept_unchanged">%1$s blocs de sténographie avancés (conservés inchangés)</string>
     <string name="dlg_alarm_entities">Entités d\&apos;alarme</string>
     <string name="dlg_alarm_pending">Alarme en attente</string>
     <string name="dlg_alignment">Alignement</string>
@@ -63,7 +60,6 @@
     <string name="dlg_climate_summary">Résumé climatique</string>
     <string name="dlg_close">Fermer</string>
     <string name="dlg_confirm">Confirmer</string>
-    <string name="dlg_controls_light_in_this_profile">Contrôle la lumière %1$s%2$s dans ce profil.</string>
     <string name="dlg_countdown_timer">Compte à rebours</string>
     <string name="dlg_create_a_flow">Créer un flux</string>
     <string name="dlg_current">Actuel %1$s%%</string>
@@ -73,9 +69,8 @@
     <string name="dlg_custom_value">Personnalisé %1$s</string>
     <string name="dlg_custom_name">Nom personnalisé</string>
     <string name="dlg_custom_seconds">Secondes personnalisées</string>
-    <string name="dlg_custom_state">État personnalisé...</string>
+    <string name="dlg_custom_state">État personnalisé…</string>
     <string name="dlg_date">Date</string>
-    <string name="dlg_day_to">%1$s jour%2$s au %3$s</string>
     <string name="dlg_delete_automation">Supprimer l\&apos;automatisation ?</string>
     <string name="dlg_delete">Supprimer</string>
     <string name="dlg_description">Description</string>
@@ -114,7 +109,6 @@
     <string name="dlg_from">De %1$s</string>
     <string name="dlg_from_state">De l\&apos;état</string>
     <string name="dlg_full_day_name">Nom de la journée complète</string>
-    <string name="dlg_group_light_paused_for_manual_control">%1$s groupe lumineux%2$s en pause pour le contrôle manuel.</string>
     <string name="dlg_header_appearance">Apparition de l\&apos;en-tête</string>
     <string name="dlg_header_custom_color_rrggbb">Couleur personnalisée de l\&apos;en-tête (#RRGGBB)</string>
     <string name="dlg_header_pill">Pilule d\&apos;en-tête</string>
@@ -131,8 +125,6 @@
     <string name="dlg_import_only_rooms_that_have_not_been_edited_or">Importez uniquement les pièces qui n\&apos;ont pas été modifiées ou reconstruisez tout. La reconstruction supprime toutes les pièces et tous les étages modifiés avant de les importer à partir de zéro.</string>
     <string name="dlg_import_unedited">Importer sans modification</string>
     <string name="dlg_interactions">Interactions</string>
-    <string name="dlg_is">est</string>
-    <string name="dlg_items">%1$s articles</string>
     <string name="dlg_last_run">Dernière exécution %1$s</string>
     <string name="dlg_left">Gauche</string>
     <string name="dlg_left_side_overflows_right">Le côté gauche déborde à droite</string>
@@ -224,11 +216,9 @@
     <string name="dlg_room_name">Nom de la pièce</string>
     <string name="dlg_run_mode">Mode exécution</string>
     <string name="dlg_running_state_entity">Entité à l\&apos;état d\&apos;exécution</string>
-    <string name="dlg_s_are">les s sont</string>
     <string name="dlg_save">Sauvegarder</string>
     <string name="dlg_save_in_home_assistant">Enregistrer dans Home Assistant</string>
     <string name="dlg_saved_directly_in_the_native_automation">Enregistré directement dans l\&apos;automatisation native</string>
-    <string name="dlg_scheduled">Programmé</string>
     <string name="dlg_search_actions">Actions de recherche</string>
     <string name="dlg_search_automations">Automatisations de recherche</string>
     <string name="dlg_season">Saison</string>
@@ -311,7 +301,6 @@
     <string name="dlg_water">Eau</string>
     <string name="dlg_weather_details">Détails météo</string>
     <string name="dlg_weather_entities">Entités météorologiques</string>
-    <string name="dlg_when">Quand</string>
     <string name="dlg_when_and_if_then">Quand · Et si · Alors</string>
     <string name="dlg_widget_width">Largeur du widget</string>
     <string name="dlg_wind">Vent</string>
@@ -414,8 +403,8 @@
     <string name="dlg_weather_state_sunny">Ensoleillé</string>
     <string name="dlg_weather_state_windy">Venteux</string>
     <string name="dlg_weather_state_windy_variant">Venteux et nuageux</string>
-    <plurals name="dlg_selected_entities_summary"><item quantity="one">%1$d sélectionnée · %2$s</item><item quantity="other">%1$d sélectionnées · %2$s</item></plurals>
-    <plurals name="dlg_action_data_value_summary"><item quantity="one">%1$s · %2$d valeur de données</item><item quantity="other">%1$s · %2$d valeurs de données</item></plurals>
-    <plurals name="dlg_seconds_short"><item quantity="one">%d s</item><item quantity="other">%d s</item></plurals>
-    <plurals name="dlg_arming_in_seconds"><item quantity="one">Armement dans %d seconde</item><item quantity="other">Armement dans %d secondes</item></plurals>
+    <plurals name="dlg_selected_entities_summary"><item quantity="one">%1$d sélectionnée · %2$s</item><item quantity="many">%1$d sélectionnées · %2$s</item><item quantity="other">%1$d sélectionnées · %2$s</item></plurals>
+    <plurals name="dlg_action_data_value_summary"><item quantity="one">%1$s · %2$d valeur de données</item><item quantity="many">%1$s · %2$d valeurs de données</item><item quantity="other">%1$s · %2$d valeurs de données</item></plurals>
+    <plurals name="dlg_seconds_short"><item quantity="one">%d s</item><item quantity="many">%d s</item><item quantity="other">%d s</item></plurals>
+    <plurals name="dlg_arming_in_seconds"><item quantity="one">Armement dans %d seconde</item><item quantity="many">Armement dans %d secondes</item><item quantity="other">Armement dans %d secondes</item></plurals>
 </resources>

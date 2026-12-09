@@ -51,6 +51,7 @@ fun connectedServiceName(service: ConnectedService): String = when (service) {
     ConnectedService.YOUR_SPOTIFY -> "your_spotify"
     ConnectedService.STASH -> "Stash"
     ConnectedService.OPENBOOKS -> "OpenBooks"
+    ConnectedService.CALIBRE_WEB -> "Calibre-Web"
 }
 
 fun connectedServiceIcon(service: ConnectedService): String = when (service) {
@@ -60,6 +61,7 @@ fun connectedServiceIcon(service: ConnectedService): String = when (service) {
     ConnectedService.YOUR_SPOTIFY -> "si:spotify"
     ConnectedService.STASH -> "mdi:filmstrip-box-multiple"
     ConnectedService.OPENBOOKS -> "mdi:book-open-page-variant"
+    ConnectedService.CALIBRE_WEB -> "mdi:bookshelf"
 }
 
 @Composable
@@ -71,6 +73,7 @@ private fun serviceSubtitle(service: ConnectedService): String = stringResource(
         ConnectedService.YOUR_SPOTIFY -> R.string.connected_apps_spotify_subtitle
         ConnectedService.STASH -> R.string.connected_apps_stash_subtitle
         ConnectedService.OPENBOOKS -> R.string.connected_apps_openbooks_subtitle
+        ConnectedService.CALIBRE_WEB -> R.string.connected_apps_calibre_web_subtitle
     }
 )
 
@@ -94,6 +97,7 @@ internal suspend fun testConnectedService(service: ConnectedService, config: Ser
     ConnectedService.YOUR_SPOTIFY -> YourSpotifyClient(config).test()
     ConnectedService.STASH -> com.jimz011apps.hki7.data.StashClient(config).test()
     ConnectedService.OPENBOOKS -> com.jimz011apps.hki7.data.OpenBooksSession.test(config)
+    ConnectedService.CALIBRE_WEB -> com.jimz011apps.hki7.data.CalibreWebClient(config).test()
 }
 
 /**
@@ -144,6 +148,7 @@ internal fun ConnectedServiceSettingsContent(
                 ConnectedService.YOUR_SPOTIFY -> R.string.spotify_settings_intro
                 ConnectedService.STASH -> R.string.stash_settings_intro
                 ConnectedService.OPENBOOKS -> R.string.openbooks_settings_intro
+                ConnectedService.CALIBRE_WEB -> R.string.calibre_web_settings_intro
             }
         )
     )
@@ -163,6 +168,7 @@ internal fun ConnectedServiceSettingsContent(
                             ConnectedService.YOUR_SPOTIFY -> "https://spotify.example.com/api"
                             ConnectedService.STASH -> "http://192.168.1.10:9999"
                             ConnectedService.OPENBOOKS -> "http://192.168.1.10:5228"
+                            ConnectedService.CALIBRE_WEB -> "http://192.168.1.10:8083"
                         }
                     )
                 },
@@ -172,16 +178,23 @@ internal fun ConnectedServiceSettingsContent(
             if (service == ConnectedService.YOUR_SPOTIFY) {
                 Text(stringResource(R.string.spotify_settings_url_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
             }
-            if (service == ConnectedService.TAUTULLI || service == ConnectedService.YOUR_SPOTIFY || service == ConnectedService.STASH) {
+            if (service == ConnectedService.TAUTULLI || service == ConnectedService.YOUR_SPOTIFY || service == ConnectedService.STASH || service == ConnectedService.CALIBRE_WEB) {
                 SecretField(
                     key, { key = it; test = TestState.Idle },
-                    stringResource(if (service == ConnectedService.YOUR_SPOTIFY) R.string.spotify_settings_token else R.string.nzbhydra_settings_api_key)
+                    stringResource(
+                        when (service) {
+                            ConnectedService.YOUR_SPOTIFY -> R.string.spotify_settings_token
+                            ConnectedService.CALIBRE_WEB -> R.string.calibre_web_settings_key
+                            else -> R.string.nzbhydra_settings_api_key
+                        }
+                    )
                 )
                 Text(
                     stringResource(
                         when (service) {
                             ConnectedService.YOUR_SPOTIFY -> R.string.spotify_settings_token_hint
                             ConnectedService.STASH -> R.string.stash_settings_key_hint
+                            ConnectedService.CALIBRE_WEB -> R.string.calibre_web_settings_key_hint
                             else -> R.string.tautulli_settings_key_hint
                         }
                     ),

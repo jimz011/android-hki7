@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.wear
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
@@ -18,7 +19,6 @@ import com.jimz011apps.hki7.wear.data.WearHomeClient
 import com.jimz011apps.hki7.wear.data.createWearHomeClient
 import com.jimz011apps.hki7.wear.tiles.TileRefresh
 import com.jimz011apps.hki7.data.WearRoom
-import com.jimz011apps.hki7.wear.R
 import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
@@ -163,7 +163,6 @@ class WearViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     override fun onCleared() {
-        super.onCleared()
         socket?.dispose()
         socket = null
     }
@@ -237,7 +236,7 @@ class WearViewModel(application: Application) : AndroidViewModel(application) {
     /** Home Assistant applies a call asynchronously; reading back immediately usually returns the
      *  pre-call state and makes the tap look like it did nothing. */
     private suspend fun refreshAfterCommand() {
-        delay(700)
+        delay(700.milliseconds)
         refresh()
         // The tiles show the same entities; leaving them stale would have the wrist disagree
         // with itself depending on which surface the user looked at.

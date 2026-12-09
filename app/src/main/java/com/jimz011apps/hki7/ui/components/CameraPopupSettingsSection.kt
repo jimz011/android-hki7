@@ -27,6 +27,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.jimz011apps.hki7.R
@@ -245,7 +246,7 @@ private fun CameraPopupRuleEditor(
         )
     }
     Text(
-        stringResource(R.string.settings_camera_popup_timeout, timeout.roundToInt()),
+        pluralStringResource(R.plurals.settings_camera_popup_timeout, timeout.roundToInt(), timeout.roundToInt()),
         color = appColors.onSurface,
         style = MaterialTheme.typography.titleSmall,
     )

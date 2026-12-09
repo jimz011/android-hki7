@@ -145,7 +145,6 @@ internal fun EnergySankeyChart(
     )
     val measurer = rememberTextMeasurer()
     val labelColor = appColors.onSurface
-    val valueColor = appColors.onMuted
     val columns = flows.nodes.maxOf { it.column } + 1
     Box(modifier.fillMaxWidth().height(if (columns > 2) 280.dp else 220.dp).padding(12.dp)) {
         Canvas(Modifier.fillMaxWidth().height(if (columns > 2) 256.dp else 196.dp)) {

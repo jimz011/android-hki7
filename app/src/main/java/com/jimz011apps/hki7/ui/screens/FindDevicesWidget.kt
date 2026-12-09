@@ -4,12 +4,11 @@ package com.jimz011apps.hki7.ui.screens
 
 import com.jimz011apps.hki7.R
 
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.gestures.detectTapGestures
-import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -20,7 +19,6 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -57,26 +55,18 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
-import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.layout.onSizeChanged
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
-import coil3.network.NetworkHeaders
-import coil3.network.httpHeaders
-import coil3.request.ImageRequest
-import coil3.request.crossfade
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HKIButtonConfig
 import com.jimz011apps.hki7.data.HKIFindDevicesWidget
@@ -106,9 +96,6 @@ import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
 import kotlinx.serialization.json.doubleOrNull
 import kotlinx.serialization.json.jsonPrimitive
-import kotlin.math.abs
-import kotlin.math.floor
-import kotlin.math.roundToInt
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Model
@@ -252,7 +239,7 @@ private fun FindDevicesCard(
     val stateText = when {
         widget.entityIds.isEmpty() -> stringResource(R.string.widgets_find_no_devices_selected)
         devices.isEmpty() -> stringResource(R.string.widgets_find_no_devices_selected)
-        else -> stringResource(R.string.widgets_find_summary, homeCount, devices.size)
+        else -> pluralStringResource(R.plurals.widgets_find_summary, homeCount, homeCount, devices.size)
     }
 
     Surface(
@@ -436,7 +423,7 @@ private fun FindDevicesDialog(
                         horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
                         Text(
-                            stringResource(R.string.widgets_find_showing_selected, picked.size),
+                            pluralStringResource(R.plurals.widgets_find_showing_selected, picked.size, picked.size),
                             color = appColors.onMuted,
                             style = MaterialTheme.typography.labelSmall,
                             modifier = Modifier.weight(1f)

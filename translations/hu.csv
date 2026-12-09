@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","A projekt, a technológia és az emberek a HKI 7 mögött",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,Nyílt forráskódú közösségi mag és opcionális prémium anyagok,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,Módszerek a HKI 7 növekedéséhez prémium vásárlás nélkül,don't translate HKI 7
-notification_channel_general,,General,Általános,
-location_channel_name,,Location sharing,Helymegosztás,
-location_notification_title,,Home Assistant location,Home Assistant hely,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Tartózkodási hely megosztása a következővel: Home Assistant,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,Értesítési kapcsolat,
-push_connection_notification_title,,Connected to Home Assistant,Csatlakozva a következőhöz: Home Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,Figyeli az értesítéseket,
 parcel_title,,Parcels,Csomagok,
 parcel_generic_carrier,,Carrier,Futárszolgálat,
 parcel_incoming,,Incoming,Bejövő,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,Szállítva,
 parcel_outgoing,,Outgoing,Kimenő,
 parcel_letters,,Letters,Levelek,
 parcel_mail,,Mail,Felad,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d bejövő · %2$d kimenő,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d bejövő · %2$d kimenő · %3$d levél,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d bejövő · %2$d kimenő · %3$d levél,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d bejövő · %2$d kimenő · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,Nyomon követési előzmények,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,Csomagútvonal és állapotfrissítések,
 parcel_choose_carrier_account,,Choose a carrier account,Válasszon szolgáltatói fiókot,
-parcel_empty_tab,,No %1$s parcels.,Nincsenek %1$s csomagok.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,Nincs bejövő csomag.,
 parcel_no_delivered,,No delivered parcels.,Nincs kézbesített csomag.,
 parcel_no_outgoing,,No outgoing parcels.,Nincs kimenő csomag.,
@@ -117,7 +105,6 @@ security_title,,Security,Biztonság,
 security_subtitle,,Home status and activity,Otthoni állapot és tevékenység,
 security_settings,,Security settings,Biztonsági beállítások,
 security_entities,,Security entities,Biztonsági entitások,
-security_reimport,,Re-import,Újraimportálás,
 security_group_doors,,Doors,Ajtók,
 security_group_doors_subtitle,,Door contacts,Ajtóérintkezők,
 security_group_appliance_doors,,Appliance doors,Készülékajtók,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,Napellenzők,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,Napellenzők az ablakokra és teraszokra,
 security_group_dampers,,Vent dampers,Szellőztető csappantyúk,
 security_group_dampers_subtitle,,Ventilation dampers and vents,Szellőztető csappantyúk és szellőzők,
-security_group_covers,,Covers,Borítók,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","Redőnyök, redőnyök és kapuk",
 security_group_locks,,Locks,Zárak,
 security_group_locks_subtitle,,Door and gate locks,Ajtó- és kapuzárak,
 security_group_motion,,Motion,Mozgás,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,Nyissa ki az ajtót,
 universal_vacuum_dock,,Dock,Dokk,
 universal_start,,Start,Indul,
 universal_pause,,Pause,Szünet,
-universal_stop,,Stop,Stop,
 universal_locate,,Locate,Keresse meg,
 universal_room_number,,Room %1$d,%1$d szoba,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,Opcionális megjelenített név felülírása,
 core_media_paused_track,,Paused: %1$s,Szüneteltetve: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d százalék,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,Jelenlegi páratartalom,
 core_tank_water_level,,Tank / water level,Tartály / vízszint,
 core_pm25,,PM2.5,"PM2,5",
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,Légtisztítók,
 cr_climate_humidifiers,,Humidifiers,Párásítók,
 cr_temperature_sensors,,Temperature sensors,Hőmérséklet érzékelők,
 cr_devices_active,,Devices active,Eszközök aktívak,
-cr_active_of_total,,%1$d of %2$d active,%1$d/%2$d aktív,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,Nincs aktív keresés · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,Keresés összecsukása,
 cr_expand_search,,Expand search,Keresés kibontása,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","A HKI 7 mostantól megjelenik az Android Auto rendszeren. Az autó képernyőjén egy rácson látható a gyors műveletek aktuális állapotával, és egy koppintással futtathatók. Az Android Auto megrajzolja a Google saját sablonjait, és elrejti az általa beállított határon túli dolgokat, miközben az autó halad, így az irányítópult helyett az Ön által összeállított rövid listát jeleníti meg.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","Most már van egy Wear OS alkalmazás. Megjeleníti a gyors műveleteket élő állapottal és alatta lévő szobákkal, és közvetlenül Home Assistant-val beszél, így tovább működik, amikor a telefon egy másik szobában van.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","Az óra beállítása nem vesz igénybe semmit. Telefonja átadja neki a szerver címét, egy tokent, a gyors műveleteket és a szobákat, így egyáltalán nem kell bejelentkezni az órára.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Új: Beállítások › Android Auto és Wear OS. Válassza ki azt a maroknyi dolgot, amelyet elérhető közelségben szeretne elérni az autóból és a csuklójáról, mindegyiknek saját neve, ikonja és érintési művelete, felületenként megjelenítve vagy elrejtve. A lista az Öné, nem pedig egy irányítópultoé, így az irányítópultok váltása magára hagyja.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","A családi engedélyek az autóra és az órára vonatkoznak. A korlátozott entitás soha nem jelenik meg a pickerben, soha nem éri el az órát, és a hozzáférés visszavonása után azonnal leáll az autóban.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","A Beállítások figyelmezteti, ha egy gyors művelet nem tesz semmit az irányítópulton kívül. Azok az eszközök, amelyeknek nincs egyértelmű, egyérintéses jelentése, mint például a zár vagy a riasztópanel, arra kérik, hogy válasszon Váltás vagy egy Home Assistant műveletet az irány kitalálása helyett vezetés közben.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Az óra önállóan is bejelentkezhet, ha HKI 7 nincs a telefonon. Csak a Home Assistant cím van beírva az órán – a bejelentkezési oldal megnyílik a telefon böngészőjében, így a jelszava ott marad.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","A gyors műveletek közé tartozik egy óralapka is, egyetlen csúsztatással az óralapról anélkül, hogy alkalmazást kellene megnyitni, valamint az óralap-komplikációt, amely egy pillantással megmutatja az első állapotát.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Az óraalkalmazás élőben követi a Home Assistant oldalt, miközben a képernyő be van kapcsolva, így valami, ami a falon van kapcsolva, a csuklóján mozog, miközben nézi.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","A második óralapka egy termosztátot állít be a csuklójából. Válassza ki, melyiket a Beállítások, Android Auto és Wear OS alatt.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","Az Ön órája jelentheti saját akkumulátorát a Home Assistant számára, így ott eszközzé válik, és az akkumulátora automatizálásokat hajthat végre. Kikapcsolva, amíg be nem kapcsolja, és csak az akkumulátort küldi.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,"Ha Home Assistant szervert vált a telefonon, akkor az órát is magával viszi.",don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","Új: Beállítások › Android Auto és Wear OS. Válassza ki azt a maroknyi dolgot, amelyet elérhető közelségben szeretne elérni az autóból és a csuklójáról, mindegyiknek saját neve, ikonja és érintési művelete, felületenként megjelenítve vagy elrejtve. A lista az Öné, nem pedig egy irányítópultoé, így az irányítópultok váltása magára hagyja.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","A családi engedélyek az autóra és az órára vonatkoznak. A korlátozott entitás soha nem jelenik meg a pickerben, soha nem éri el az órát, és a hozzáférés visszavonása után azonnal leáll az autóban.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","A Beállítások figyelmezteti, ha egy gyors művelet nem tesz semmit az irányítópulton kívül. Azok az eszközök, amelyeknek nincs egyértelmű, egyérintéses jelentése, mint például a zár vagy a riasztópanel, arra kérik, hogy válasszon Váltás vagy egy Home Assistant műveletet az irány kitalálása helyett vezetés közben.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","A HKI 7 most ellenőrzi a mentett Home Assistant munkamenetet, mielőtt elindítaná a REST, WebSocket és push kapcsolatokat. Az elutasított hitelesítési adatok egyszer, összehangolt módon frissülnek, vagy visszatérnek a bejelentkezéshez, ahelyett, hogy elegendő számú hitelesítési hiba lépne fel a Home Assistant IP-tiltásának kiváltásához.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.","A 403-as tiltott válasz most szünetelteti a csatlakozást és a telemetriai újrapróbálkozásokat a mentett bejelentkezés törlése nélkül, és a Home Assistant IP-ban vagy fordított proxybeállításaira irányítja a JSON-hiba megjelenítése helyett.",don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,"A hosszú üdvözlések és az oldalcímek mostantól az emberek és az állapotjelzők melletti helyre zsugorodnak, miközben egy sorban maradnak. Ez rögzíti az utolsó betűket egy második sorba a keskeny képernyőkön.",
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",,needs translation
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",,needs translation; don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,,needs translation; don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,,needs translation
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",,needs translation
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",,"needs translation; don't translate Home Assistant, Google Drive"
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,Csatlakozva,
 tidyshop_status_error,,The last sync did not go through.,Az utolsó szinkronizálás nem sikerült.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,Az utolsó szinkronizálás nem sikerült: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,Ezt az eszközt eltávolították a családi szerveréről.,
-tidyshop_lists_found,,%1$d lists,%1$d listák,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,Frissítés,
 tidyshop_lists_title,,Lists,Listák,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each","Mit érhet el ez az eszköz, és mit tehet mindegyikkel",
@@ -982,7 +963,6 @@ core_last_seen_days,one,Last seen %1$d day ago,Utoljára %1$d napja látták,app
 core_last_seen_days,other,Last seen %1$d days ago,Utoljára %1$d napja látták,app fills in %1$d — keep them
 core_last_seen_weeks,one,Last seen %1$d week ago,Utoljára %1$d hete látták,app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,Utoljára %1$d hete látták,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 speciális gyorsírási blokk (változatlanul megtartva),
 dlg_24_hour_format,,24-Hour Format,24 órás formátum,
 dlg_action_count,,%1$s action,%1$s művelet,app fills in %1$s — keep them
 dlg_action,,Action,Akció,
@@ -999,9 +979,7 @@ dlg_add_button,,Add button,Hozzáadás gomb,
 dlg_add_custom_buttons,,Add Custom Buttons,Egyéni gombok hozzáadása,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Adjon hozzá még %1$s egy teljes sort.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Hozzáadás ehhez: %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,Fejlett,
 dlg_advanced_action_data_json,,Advanced action data (JSON),Speciális műveletadatok (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s speciális gyorsírási blokkok (változatlanul tartva),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,Riasztási entitások,
 dlg_alarm_pending,,Alarm pending,Riasztás függőben,
 dlg_alignment,,Alignment,Igazítás,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,Élesítés megszakítása,
 dlg_change,,Change,Változás,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,"Válasszon egy oldalt, amikor a jelvénysáv osztott",
 dlg_choose_a_state,,Choose a state,Válasszon államot,
-dlg_condition,,Condition,Állapot,
 dlg_condition_is,,Is,Is,
 dlg_condition_is_not,,Is not,Nem,
 dlg_condition_state,,State,Állami,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,Látható,
 dlg_choose_person,,Choose person,Válassz személyt,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,Megfelel a bejelentkezett Home Assistant felhasználónak. Ez a szabály megosztott irányítópulttal utazik.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,A személyek láthatóságához a HKI 7 Cloud összetevő szükséges. Telepítse Home Assistant felhasználó kiválasztásához itt.,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,Mérkőzés,
-dlg_vis_match_all,,All rules,Minden szabály,
-dlg_vis_match_any,,Any rule,Bármilyen szabályt,
 dlg_vis_or,,OR,VAGY,
 dlg_vis_time_schedule,,Time schedule,Időbeosztás,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,Válasszon egy vizuális Home Assistant blokkot,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,Klíma összefoglaló,
 dlg_close,,Close,Közeli,
 dlg_confirm,,Confirm,Erősítse meg,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,A %1$s light%2$s vezérlése ebben a profilban.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,Visszaszámláló,
 dlg_create_a_flow,,Create a flow,Hozzon létre egy áramlást,
 dlg_current,,Current %1$s%%,Jelenlegi %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,Egyedi gombok,
 dlg_custom_value,,Custom %1$s,Egyéni %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,Egyéni név,
 dlg_custom_seconds,,Custom seconds,Egyedi másodpercek,
-dlg_custom_state,,Custom state...,Egyedi állapot...,
+dlg_custom_state,,Custom state…,Egyedi állapot…,
 dlg_date,,Date,Dátum,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s nap%2$s - %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,Törli az automatizálást?,
 dlg_delete,,Delete,Töröl,
 dlg_description,,Description,Leírás,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,Előre,
 dlg_from,,From %1$s,%1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,Államból,
 dlg_full_day_name,,Full Day Name,Teljes napi név,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s csoportfény%2$s szünetel a kézi vezérléshez.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,Fejléc megjelenése,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),Fejléc egyéni színe (#RRGGBB),
 dlg_header_pill,,Header pill,Fejléc pirula,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Csak olyan szobákat importáljon, amelyeket nem szerkesztett, vagy építsen újjá mindent. Az újjáépítés eltávolítja az összes szerkesztett helyiséget és emeletet, mielőtt a semmiből importálja őket.",
 dlg_import_unedited,,Import unedited,Importálás szerkesztetlenül,
 dlg_interactions,,Interactions,Interakciók,
-dlg_is,, is,van,keep the space at the start/end
-dlg_items,,%1$s items,%1$s elem,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,Utolsó futás %1$s,app fills in %1$s — keep them
 dlg_left,,Left,Balra,
 dlg_left_side_overflows_right,,Left side overflows right,A bal oldal túlcsordul a jobb oldalon,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,Szobaklíma,
 dlg_room_name,,Room name,Szoba neve,
 dlg_run_mode,,Run mode,Futtatás mód,
 dlg_running_state_entity,,Running-state entity,Futó állapotú entitás,
-dlg_s_are,,s are,s vannak,
 dlg_save,,Save,Megtakarítás,
 dlg_save_in_home_assistant,,Save in Home Assistant,Mentés ide: Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,Közvetlenül a natív automatizálásba mentve,
-dlg_scheduled,,Scheduled,Ütemezett,
 dlg_search_actions,,Search actions,Keresési műveletek,
 dlg_search_automations,,Search automations,Keresési automatizálások,
 dlg_season,,Season,Évad,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,Víz: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,Víz,
 dlg_weather_details,,Weather details,Időjárás részletei,
 dlg_weather_entities,,Weather entities,Időjárás entitások,
-dlg_when,,When,Amikor,
 dlg_when_and_if_then,,When · And if · Then,Mikor · És ha · Akkor,
 dlg_widget_width,,Widget width,Widget szélessége,
 dlg_wind,,Wind,Szél,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,Élő forrás csempék,
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,Összesített villamos energia és felhasználás,
 energy_extra_card_home_battery,,Home battery,Otthoni akkumulátor,
 energy_extra_card_gas_usage,,Gas usage,Gázhasználat,
-energy_extra_card_city_heating_usage,,City-heating usage,Városi fűtési felhasználás,
 energy_extra_card_water_usage,,Water usage,Vízhasználat,
 energy_extra_card_device_energy_bars,,Device energy bars,Készülék energia sávok,
 energy_extra_select_energy_cards,,Select energy cards,Válassza ki az energiakártyákat,
@@ -1581,7 +1546,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,Nincsenek események nyomon követése,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,"Válassza ki, hogy mely entitások jelenjenek meg itt a Beállítások › Családi megosztás › Események menüpontban.",
 events_not_configured_member,,Your family admin decides which entities appear here.,"A családi rendszergazda dönti el, hogy mely entitások jelenjenek meg itt.",
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,Az esemény idővonalához HKI 7 Cloud %1$s szükséges.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,Válasszon entitásokat,
 events_no_matches,,No matching events,Nincs egyező esemény,
 events_loading,,Loading events…,Események betöltése…,
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,játszani kezdett,
 event_verb_paused,,was paused,szüneteltették,
 event_verb_stopped,,stopped,megállt,
 event_verb_generic,,changed to %1$s,módosítva erre: %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 speciális gyorsírási blokk (változatlanul megtartva),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f kWh saját használatú (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f / %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24 órás formátum,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.","Gyors, automatikusan generáló irányítópult a Home Assistant számára\nCsatlakozzunk a szerveredhez.",don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.","Modern, érintőképernyős Android-műszerfal és társ a Home Assistant számára.",don't translate Home Assistant
 ui_about_6b21fb7,,About,Körülbelül,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,Véletlen érintés elleni védelem,
 ui_account_85dfa32,,Account,fiók,
-ui_action_49924bc,,%1$s action,%1$s művelet,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,Akció,
-ui_action_data_e5a7704,,Action data,Műveleti adatok,
-ui_action_data_object_8850c05,,Action data object,Művelet adatobjektum,
-ui_action_details_d623b1c,,Action details,A művelet részletei,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s aktív,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s aktív,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,Aktív,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • AKTÍV,app fills in %1$s — kee
 ui_active_connection_54db7a1,,Active connection,Aktív kapcsolat,
 ui_activity_81c0d91,,Activity,Tevékenység,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,Tevékenység jelzése és összecsukása,
-ui_adapt_now_c30eb08,,Adapt now,Alkalmazkodj most,
 ui_adaptive_lighting_7587880,,Adaptive lighting,Adaptív világítás,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Adaptív világítás,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Az adaptív világítás nem érhető el,
 ui_add_016df71,,Add (%1$s),Hozzáadás (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,Adjon hozzá 4–10 entitásgombot a párbeszédpanel navigációs sávjához.,
 ui_add_61cc55a,,Add,Hozzáadás,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,Adjon hozzá és szerkesszen minden diagramot ebben a veremben,
-ui_add_at_least_one_step_3620909,,Add at least one step,Adjon hozzá legalább egy lépést,
-ui_add_button_3d7db43,,Add button,Hozzáadás gomb,
 ui_add_camera_cf03528,,Add Camera,Kamera hozzáadása,
 ui_add_carrier_device_7945283,,Add carrier device,Szolgáltatói eszköz hozzáadása,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","A jelenlegi hálózat hozzáadása ""%1$s""",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,Egyéni gombok hozzáadása,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,Egyéni kamera URL hozzáadása,
 ui_add_entities_333152e,,Add entities,Entitások hozzáadása,
 ui_add_entity_f99dc1d,,Add entity,Entitás hozzáadása,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Home Assistant hozzáadása,do
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Home Assistant példány hozzáadása,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,Adjon hozzá egyedi vízmérőket a használatuk összehasonlításához.,
 ui_add_instance_step_df337b3,,add_instance_step,add_példány_lépés,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,Adjon hozzá még %1$s egy teljes sort.,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,Adjon hozzá egy fókuszált kártyát,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,Entitások hozzáadása vagy szerkesztése,
 ui_add_parcel_82c0bf8,,Add parcel,Csomag hozzáadása,
 ui_add_parcel_bde8afb,,Add Parcel,Csomag hozzáadása,
 ui_add_room_5a95991,,Add Room,Szoba hozzáadása lehetőségre,
 ui_add_sensors_d6df16f,,Add sensors,Érzékelők hozzáadása,
-ui_add_to_cd52e85,,Add to %1$s,Hozzáadás ehhez: %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,Widget hozzáadása,
 ui_add_widget_dd4416e,,Add widget,Widget hozzáadása,
 ui_adding_ffb2e62,,Adding…,Hozzáadás…,
 ui_admin_b38222e,,%1$s (admin),%1$s (adminisztrátor),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Felügyeleti vezérlők a Home Assistant szerverhez,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,Fejlett,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),Speciális műveletadatok (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s speciális gyorsírási blokkok (változatlanul tartva),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,Csak esztétikai változtatások,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,Összesített hordozók,
 ui_agree_ee68d34,,Agree,Egyetért,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,Légtisztítók,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.","A légtisztítók ventilátorok a Home Assistant-ban, ezért nem észlelhetők automatikusan. Válassza ki a sajátját itt.",don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,Riasztás,
-ui_alarm_entities_b462ba5,,Alarm entities,Riasztási entitások,
 ui_alarm_pending_e2c04aa,,Alarm pending,Riasztás függőben,
 ui_alarm_triggered_641ff6f,,Alarm triggered,Riasztás bekapcsolva,
 ui_alarm_unavailable_867909b,,Alarm unavailable,Riasztás nem elérhető,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Android hely
 ui_animated_icons_aa39cfe,,Animated icons,Animált ikonok,
 ui_animation_62afd21,,Animation,Animáció,
 ui_announced_letter_3a7ac05,,Announced letter,Bejelentett levél,
-ui_any_state_c7274cb,,Any state,Bármilyen állam,
 ui_appearance_41def7a,,Appearance,Megjelenés,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","Az összes irányítópult-gombra, widgetre, halomra, szobára és kártyára vonatkozik.",
-ui_apply_cfea419,,Apply,Alkalmazni,
 ui_archived_eddc813,,Archived,Archivált,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,Biztosan törli az akkumulátor konfigurációját?,
 ui_armed_32caa31,,Armed,Fegyveres,
 ui_armed_away_6834abf,,Armed away,Felfegyverkezve,
 ui_armed_home_c8d0b44,,Armed home,Fegyveres otthon,
 ui_armed_night_80659bd,,Armed night,Fegyveres éjszaka,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,Élesítés %1$s másodpercen belül,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,Képarány,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,Minden adatfolyam által használt képarány,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,Csillagászati · Koppintson vagy csúsztassa az ujját,
 ui_at_target_6a8dbb5,,At target,A célban,
 ui_auto_c614ba7,,Auto,Auto,
 ui_auto_dashboard_c7a509a,,Auto dashboard,Automatikus műszerfal,
 ui_auto_discovered_e0643da,,Auto-discovered,Automatikusan felfedezve,
-ui_auto_generate_0f86c24,,Auto Generate,Automatikus generálás,
 ui_auto_generate_1502534,,Auto generate,Automatikus generálás,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.","Az automatikus generálás egyszeri kiindulópont. A kezdőlap mindkét módban üresen kezdődik, és később az egyes nézetekből újra importálhatja a Home Assistant adatokat.",don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,Auto + %1$s manuális,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,Automatikus / nincs,
-ui_auto_scan_150eb4b,,Auto-scan,Automatikus keresés,
 ui_auto_unavailable_33737ba,,Auto / unavailable,Automatikus / nem elérhető,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,Automatikus felhőalapú biztonsági mentés,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,Automatikus konfiguráció: csak az akkumulátor osztályú százalékos érzékelőket tartalmazza.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,Automatikus helyi felhőalapú biztonsági mentés,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,Automatikus lapozás és átmenet stílus,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","Minden nap automatikusan biztonsági másolatot készít az irányítópult- és megjelenési beállításokról a saját Home Assistant-ra, így bármikor visszaállíthatja azokat. Szükséges a HKI 7 Cloud egyéni komponens (telepítés HACS-en keresztül).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,Automatizálás,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n","automatizálások, még akkor is, ha az alkalmazás be van zárva, vagy nincs használatban.",\n = line break
 ui_autoplay_95619b5,,Autoplay,Automatikus lejátszás,
 ui_average_93a8018,,average,átlagos,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,Háttérben található hely
 ui_background_notifications_563a463,,Background notifications,Háttérértesítések,
 ui_background_usage_fd8ed73,,Background Usage,Háttérhasználat,
 ui_backing_up_f600558,,Backing up…,Biztonsági mentés…,
-ui_backspace_88d130a,,Backspace,Backspace,
 ui_backup_and_restore_a593246,,Backup and Restore,Biztonsági mentés és visszaállítás,
 ui_backup_dd96994,,Backup,Biztonsági mentés,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","A biztonsági másolatok tartalmazzák az irányítópultot, a megjelenést, a képernyővédőt, a kamera-előugró ablakot és az eszköz-kamera konfigurációt. A kapcsolat részleteit, az alkalmazásengedélyeket, a hely állapotát és az értesítési előzményeket nem tartalmazza.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,Jelvénysáv elrendezése,
 ui_bars_ad5fb3b,,Bars,Bárok,
-ui_batt_679d0aa,,Batt,Batt,
 ui_batteries_0970f9d,,Batteries,Elemek,
 ui_battery_4a9be04,,Battery,Akkumulátor,
-ui_battery_74dff99,,Battery: %1$s,Akkumulátor: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,akkumulátor-figyelem,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Akkumulátor+ / Csak akkumulátorral kapcsolatos megjegyzések,
-ui_battery_energy_25638f8,,battery-energy,akkumulátor-energia,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s akkumulátor entitások láthatók,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,akkumulátor-töltés,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,AZ AKKUMULÁTOR EGÉSZSÉGE,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,AKKUMULÁTOR+ EGÉSZSÉG,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,Az akkumulátor töltöttségi szintje egészséges,
 ui_battery_levels_7c61b65,,Battery Levels,Az akkumulátor töltöttségi szintje,
 ui_battery_optimization_7676ca5,,Battery Optimization,Akkumulátor optimalizálás,
-ui_battery_orbit_9aa5d8c,,battery-orbit,akkumulátor-pálya,
 ui_battery_rules_be75b3c,,Battery rules,Az akkumulátorra vonatkozó szabályok,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),Akkumulátor érzékelő (opcionális),
 ui_behavior_70cb647,,Behavior,Viselkedés,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,Kamera,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,Kamera képarány,
 ui_camera_display_20a9c82,,Camera display,Kamera kijelző,
 ui_camera_feed_cc1f19e,,Camera Feed,Kamera feed,
-ui_camera_page_6b1987b,,camera_page,kamera_oldal,
 ui_camera_stack_645ea0f,,Camera Stack,Kamera verem,
 ui_camera_url_0eebe87,,Camera URL,Kamera URL,
 ui_cameras_d3daff3,,Cameras,Fényképezőgépek,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,Nem lehet elérni a szervert,
 ui_cancel_77dfd21,,Cancel,Mégsem,
-ui_cancel_arming_5d383c8,,Cancel arming,Élesítés megszakítása,
 ui_card_4d4ce73,,Card,Kártya,
 ui_card_data_4a42176,,Card & data,Kártya és adatok,
 ui_card_entities_e548a55,,Card & entities,Kártya és entitások,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,Meg
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,A HKI 7 Cloud összetevő keresése…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,Válasszon,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,Válasszon másik szervert,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,"Válasszon egy oldalt, amikor a jelvénysáv osztott",
-ui_choose_a_state_7ab7191,,Choose a state,Válasszon államot,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,Válasszon egy vizuális Home Assistant blokkot,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,Válasszon műveletet,
-ui_choose_an_action_e82323b,,Choose an action,Válasszon egy műveletet,
-ui_choose_an_entity_00fd1cc,,Choose an entity,Válasszon egy entitást,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,Először válasszon egy entitást,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,Válasszon kibővített vagy kompakt irányítópult-fejlécet,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,Válassz avatar képet,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,Válasszon a teljes fejléc és a kompakt navigációs sáv között,
-ui_choose_entity_31b0424,,Choose entity,Válasszon entitást,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,"Válassza ki, hogyan jelenjen meg ez a telefon vagy táblagép itt: Home Assistant",don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,Válassza ki az ikont,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,Válassza ki a mellékelt kártyákat és a megosztott entitásfelülbírálásokat,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,Válasszon személy entit�
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,Válassza ki az éghajlati nézetet és a választható entitásfelülbírálásokat,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,"Válassza ki az energianézetet, és szükség esetén írja felül az entitásokat",
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,Válassza ki az entitást és a kártya tartalmát,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,"Válassza ki azokat a Home Assistant entitásokat, amelyek ennek a helyiségnek az élő jelzéseit irányítják. A jelzőfények csak aktív állapotban jelennek meg.",don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,"Válassza ki a Home Assistant, amely a HKI 7-ban látható","don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,Válassza ki a lejátszó és a műszerfal címkéjét,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,Válassza ki a profilt ehhez a lámpához,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,Válassza ki az együtt ábrázolt érzékelőket,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,"Válassza ki a forrást és azt, hogy mikor tekinthető alacsonynak az akkumulátor",
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","Válassza ki, mit tegyen a koppintás, a dupla koppintás és a hosszan tartás",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,"Válassza ki, hogy ez a művelet mit irányítson",
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,"Válassza ki, mit foglal össze ez a jelvény",
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,"Válassza ki, hogy mit jelenítsen meg ez a fejléc",
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,"Válassza ki, honnan szeretné visszaállítani az irányítópult konfigurációját.",
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,"Válassza ki, hogy ez a személy megjelenjen-e a Kezdőlap fejlécben",
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,"Válassza ki, hogy ez a modul mely profilokat vezérelheti",
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,Kiválasztás törlése,
 ui_climate_4857860,,Climate,Éghajlat,
 ui_climate_cards_f4996fd,,Climate Cards,Klímakártyák,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,"A klímaberendezések automatikusan megtalálhatók; adjon hozzá további entitásokat, ha hiányzik.",
-ui_climate_dialog_control_add9f2b,,Climate dialog control,Klíma párbeszéd vezérlés,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,"Az éghajlati források elsőbbséget élveznek, és az aktuális_hőmérséklet és jelenlegi_nedvesség értékeit használják.",keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,Climate Stack kártyák,
-ui_climate_summary_4686577,,Climate summary,Klíma összefoglaló,
 ui_climatedooropen_026f1c8,,climateDoorOpen,klímaDoorOpen,
 ui_climatehouse_9c0637a,,climateHouse,klímaHáz,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,klímaWindowOpen,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,Oszlopok,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,Egyesítsen több fiókot ugyanazon fuvarozótól egyetlen lapra és csomaglistára.,
 ui_comfortpulse_100b63b,,comfortPulse,comfortPulse,
 ui_community_source_716abd9,,Community source,közösségi forrás,
-ui_compact_1df39aa,,Compact,Kompakt,
 ui_compact_header_50275e8,,Compact header,Kompakt fejléc,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","A kompakt mód elrejti a bal oldali fejlécet, a személyeket, a felirat-/állapotinformációkat és a szobaszámlálókat. Csúsztassa lefelé az ujját a kompakt sávon a Keresés, Folyamatok, Szerkesztés és Beállítások megnyitásához.",
 ui_compact_tile_height_78b57a3,,Compact tile height,Kompakt csempe magasság,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s konfigurált világítás%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,Erősítse meg,
 ui_connect_b65463c,,Connect,Csatlakozás,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,Csatlakozva a Home Assistant felhőn keresztül,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,Az Ön külső Home Assistant címén keresztül csatlakozik,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,Ellenőrzés,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,"Szabályozza, hogy a fiókok hogyan váljanak lapokká és listákká",
 ui_control_layout_4c3b047,,Control layout,Vezérlő elrendezés,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,A párbeszédpanel által használt vezérlők és előzményérzékelők,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,A %1$s light%2$s vezérlése ebben a profilban.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,Hűtés,
 ui_copy_af74f7c,,Copy,Másolat,
 ui_copy_dashboard_2ea354e,,Copy dashboard,Irányítópult másolása,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,Nem sikerült elérni a következ
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Nem sikerült elérni a Home Assistant szerverét.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,Visszaszámláló,
 ui_create_6e157c5,,Create,Teremt,
-ui_create_a_flow_11b4415,,Create a flow,Hozzon létre egy áramlást,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,"Hozzon létre egy külön irányítópultot. Az automatikus generálás egyszeri importálást végez, majd szerkeszthetővé válik; Az Üres indítás funkció csak személyeket tart elérhetővé.",
 ui_create_custom_page_d1f53e7,,Create custom page,Egyéni oldal létrehozása,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Készítette: Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Készítette: Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","Jimz011 készítette az AI által támogatott fejlesztőeszközök segítségével. A termék iránya, a tervezési döntések, a tesztelés és a kiadott alkalmazás felelőssége a projekt létrehozója marad.",
 ui_created_openly_1cc16d4,,Created openly,Nyíltan létrehozva,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","Létrehozza a ""%1$s"" teljes másolatát, beleértve az összes helyiséget, modult és oldalbeállításokat. A másolatot a rendszer hozzáadja az irányítópultokhoz anélkül, hogy átváltana rá.",app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,Kritikus – hamaros
 ui_current_4fc0e2b,,Current,Jelenlegi,
 ui_current_88a0a02,,%1$s° current,%1$s° áram,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,Aktuális díj,
-ui_current_e4ef83d,,Current %1$s%%,Jelenlegi %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,Jelenlegi időjárás,
 ui_currently_loaded_69ef6fb,,Currently loaded,Jelenleg betöltve,
 ui_custom_081ae3f,,Custom,Szokás,
-ui_custom_buttons_c580449,,Custom buttons,Egyedi gombok,
 ui_custom_camera_ada9096,,Custom Camera,Egyedi kamera,
 ui_custom_camera_url_8191b15,,Custom camera URL,Egyedi kamera URL,
-ui_custom_ed17691,,Custom %1$s,Egyéni %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,Egyéni entitások,
-ui_custom_name_6af17c2,,Custom name,Egyéni név,
 ui_custom_order_a7a5984,,Custom order,Egyedi rendelés,
-ui_custom_seconds_7467e28,,Custom seconds,Egyedi másodpercek,
-ui_custom_state_378153b,,Custom state...,Egyedi állapot...,
 ui_custom_url_9c155e9,,Custom URL,Egyéni URL,
 ui_customize_device_energy_b754bb5,,Customize device energy,Testreszabhatja az eszköz energiáját,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,A legjobb fogyasztók testreszabása,
 ui_customize_water_devices_81ce5f6,,Customize water devices,A vízi eszközök testreszabása,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,A napi biztonsági mentés aktív,
 ui_dashboard_d87f47b,,Dashboard,Műszerfal,
 ui_dashboard_header_36d8656,,Dashboard header,Irányítópult fejléce,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","Irányítópultok, vizuális stílus és mindennapi navigáció",
 ui_data_series_e5977fb,,Data series,Adatsorok,
 ui_data_sources_dadd6ac,,Data sources,Adatforrások,
-ui_date_eb9a4bc,,Date,Dátum,
-ui_datetime_f1e5baf,,DateTime,DateTime,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s nap%2$s - %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,Csökkenés,
 ui_default_808d7dc,,Default,Alapértelmezett,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,Alapértelmezett hatás típusonként,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,Alapértelmezett időj
 ui_defrosting_c3b2817,,Defrosting,Leolvasztás,
 ui_delete_0c6013a,,"Delete ""%1$s""?","Törli a következőt: ""%1$s""?",app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,Törli a következőt: %1$s?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,Törli az automatizálást?,
 ui_delete_f6fdbe4,,Delete,Töröl,
 ui_delete_floor_07c4a91,,Delete floor,Emelet törlése,
 ui_delivered_eea956c,,Delivered,Szállítva,
 ui_demo_mode_a85b728,,Demo mode,Demo mód,
-ui_description_55f8ebc,,Description,Leírás,
 ui_details_dc3decb,,Details,Részletek,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,Észlelt szénintenzitás,
-ui_device_8c01559,,Device: %1$s,Eszköz: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,Eszköz,
 ui_device_details_39c277d,,Device details,Az eszköz adatai,
 ui_device_details_eb36018,,DEVICE DETAILS,A KÉSZÜLÉK RÉSZLETEI,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,A készülék energiája,
 ui_device_helpers_6a8b199,,Device & helpers,Eszköz és segítők,
 ui_device_name_79d7a15,,Device name,Eszköz neve,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,Eszközkövető és geokódolt hely,
-ui_devices_728190e,,devices,eszközöket,
 ui_devices_df485c8,,Devices,Eszközök,
 ui_dialog_control_63e18cf,,Dialog control,Dialógus vezérlés,
-ui_direction_5a47d4d,,Direction —,Irány -,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,Az akkumulátor optimalizálás letiltása,
 ui_disarmed_aaa4d9e,,Disarmed,Lefegyverzett,
 ui_discovered_acbb9e0,,Discovered,Felfedezte,
 ui_dismiss_70afe9e,,Dismiss,Elvetés,
-ui_display_574ff9b,,Display,Kijelző,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Megjelenítés, csatolt entitások és párbeszédpanel-elrendezés",
-ui_display_mode_627bc30,,Display mode,Megjelenítési mód,
-ui_display_order_5f1293a,,Display order,Megjelenítési sorrend,
 ui_done_e9b450d,,Done,Kész,
 ui_door_locked_4b46012,,Door\nLocked,Ajtó\nLezárva,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Ajtó\nNyissa meg,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Ajtóérzékelő (nyitáskor pirosra vált a zárkártya),
-ui_door_sensors_a7bb309,,Door sensors,Ajtóérzékelők,
 ui_double_tap_a268e89,,Double tap,Koppintson duplán,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,Húzza vízszintesen a teljes gombon keresztül,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,"Húzza át az átrendezéshez. A szem gombbal elrejtheti az elemet vagy ütemezést, amikor megjelenik.",
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,Húzással állítsa be a kártyák megjelenési sorrendjét a ház alatt az Energia nézetben.,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,"Húzza el a termosztátok sorrendjének beállításához, és az AC egységek megjelennek a Klíma nézetben.",
 ui_drying_7ea61a9,,Drying,Szárítás,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,Minden csoport az oldal egy részét vezérli,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","Minden otthon megőrzi saját bejelentkezési adatait, irányítópultját, értesítési kapcsolatát és helyregisztrációját",
 ui_edit_5301648,,Edit,Szerkesztés,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,Villamos energia összesen,
 ui_elevation_a514da1,,Elevation,Magasság,
 ui_empty_3159fe4,,Empty,Üres,
 ui_empty_bin_0cbe2d7,,Empty bin,Üres szemetes,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,Üres kuka: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),Üres tartály (opcionális tartalék),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,"Üres iFrame — nyissa meg a beállításait szerkesztési módban, és írjon be egy webcímet.",
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,Üres markdown widget — tartalom írásához nyissa meg a beállításait szerkesztési módban.,
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,Energia,
 ui_energy_cards_c84abda,,Energy Cards,Energia kártyák,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Energiaszámlálók importálva Home Assistant energia irányítópultjáról.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,Energy Stack kártyák,
-ui_energyscene_374cbbb,,energyScene,EnergyScene,
 ui_enter_a_pin_4e6a960,,Enter a PIN,Adjon meg egy PIN-kódot,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,Adjon meg egy érvényes JSON-objektumot,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,Adjon meg egy címet manuálisan,
-ui_enter_code_ab45ae5,,Enter code,Írja be a kódot,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","Adja meg a HTTP URL-t, a relatív elérési utat vagy a WebRTC azonosítót (pl. poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","Adja meg a HTTP URL-t, a relatív elérési utat vagy a WebRTC elérési utat (pl. URL: poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,"Írja be ugyanazt az adatobjektumot, amely a YAML-ben látható Home Assistant. Itt JSON-t használunk, így az értékek megtartják a pontos típusukat.",don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,Entitások · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),Entitások (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,entitások,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","Entitások, megjelenés és interakciók",
 ui_entities_f7638a2,,Entities,Entitások,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,"Olyan entitások, amelyek tevékenységet vagy biztonsági állapotokat jeleznek",
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","Az entitásikonok finoman világítanak, forognak vagy lüktetnek, miközben az eszköz be van kapcsolva. Csak az aktív eszközök animálnak.",
 ui_entity_integrations_852a3e0,,Entity integrations,Entitásintegrációk,
-ui_entity_name_9543eb8,,Entity name,Entitás neve,
 ui_entity_picture_0569c68,,Entity picture,Entitás képe,
 ui_entity_unavailable_3974ddb,,Entity unavailable,Az entitás nem elérhető,
-ui_event_ad8919a,,Event,Esemény,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required","Minden hozzájárulás segít, és soha nem kell fizetni",
 ui_everyday_navigation_e2f1711,,Everyday navigation,Mindennapi navigáció,
 ui_everyone_c756f6a,,Everyone,Mindenki,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,A pontos szöveget vagy számot jelentette: Home Assistant,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com vagy https://…,
 ui_existing_camera_5fb3653,,Existing Camera,Meglévő kamera,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,Lépjen ki a Demo módból,
-ui_exit_full_screen_3d9afda,,Exit full screen,Kilépés a teljes képernyőről,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","A kilépéssel eltávolítja a minta kezdőlapját, és visszatér az üdvözlő képernyőre, ahol valódi Home Assistant szervert tud csatlakoztatni.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,Várható szállítás,
 ui_expected_today_4af5600,,Expected today,Ma várható,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,Külső URL vagy Nabu Casa URL,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,Családi megosztás,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,A Családi megosztás beállításait egy Home Assistant adminisztrátor vezérli. Az alábbiakban Önnel megosztott irányítópultot használhat.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,Ventilátor,
 ui_fan_modes_fbaa3df,,Fan & modes,Ventilátor és üzemmódok,
 ui_fans_73d38db,,Fans,Rajongók,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,Az éghajlati entitások lekérése ismét innen: Home Assistant.,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,Firmware %1$s,app fills in %1$s — keep them
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,Öt egyszerű kézmozdulat elegendő a HKI 7 megkerüléséhez.,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,Fix fül,
 ui_floor_7db82f7,,Floor,Emelet,
-ui_floor_assignment_288a740,,Floor assignment,Emeleti feladat,
 ui_floor_name_e9d98d6,,Floor name,Emelet neve,
 ui_floor_settings_640cb8e,,Floor settings,Padlóbeállítások,
-ui_flowphase_101d9f0,,flowPhase,flowPhase,
 ui_flows_1242655,,Flows,Flows,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,A fókuszcsoportok segítségével a speciális beállítások könnyen megtalálhatók,
 ui_font_family_54a1848,,Font family,Betűcsalád,
 ui_font_size_ef89fc7,,Font size · %1$s%%,Betűméret · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,Betűtípusok,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,Magas frissítési gyakoriság kényszerítése,
-ui_forecast_528bc4b,,Forecast,Előrejelzés,
 ui_forecast_entities_c950412,,Forecast entities,Előrejelzési entitások,
-ui_forget_selection_7864f34,,Forget selection,Felejtsd el a kiválasztást,
-ui_forward_ba4e722,,Forward,Előre,
-ui_from_ad3b521,,From %1$s,%1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,Államból,
 ui_full_changelog_ae838e7,,Full changelog,Teljes változásnapló,
 ui_full_controls_68749a5,,Full controls,Teljes vezérlés,
-ui_full_day_name_25ab7ee,,Full Day Name,Teljes napi név,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),Teljes URL vagy elérési út a Home Assistant szerverén (pl. /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,Gáz,
 ui_generating_your_rooms_01654a1,,Generating your rooms,A szobák létrehozása,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,Kezdje el,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.","Adjon egy párásítónak ventilátort / select / input_select a sebességének szabályozásához; opciói helyettesítik a párásító üzemmód chipjeit, a módok pedig a párbeszédpanel navigációs sávjába kerülnek.",
 ui_glow_6ae5a62,,glow,izzás,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,glowPulse,
 ui_good_61dedcf,,Good,Jó,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,Értem,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,Megvan – fedezzük fel,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,Grafikon %1$s · %2$s érzékelő%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,Grafikon stílus,
 ui_graphs_7839947,,Graphs,Grafikonok,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,Rácssűrűség és gomb megjelenítése,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","Rács sűrűsége, szélessége és csempe alakja",
 ui_grid_phases_0a5eae5,,Grid & phases,Rács és fázisok,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s csoportfény%2$s szünetel a kézi vezérléshez.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,Csoportosítsa a kapcsolódó kártyákat egy szakaszban,
 ui_guide_motion_579dcaf,,guide_motion,útmutató_mozgás,
 ui_guide_progress_6138614,,guide_progress,útmutató_haladás,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$sh,app fills in %1$s — keep them
 ui_header_31341c6,,Header,Fejléc,
 ui_header_appearance_40327c9,,Header appearance,Fejléc megjelenése,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),Fejléc egyéni színe (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,Fejléc pirula,
 ui_header_text_7f71314,,Header text,Fejléc szövege,
 ui_header_text_f7593e7,,Header Text,Fejléc szövege,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,Fejléc háttérkép URL-je vagy elérési útja,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s elrejtve,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,Rejtett,
 ui_hidden_during_c0afbbc,,Hidden during,alatt elrejtve,
 ui_hidden_rooms_f621ba4,,Hidden rooms,Rejtett szobák,
-ui_hidden_items_advanced_title,,Hidden items (advanced),Rejtett elemek (speciális),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,"A gomb entitásazonosítóinak vagy jelvény-/modulazonosítóinak vesszővel elválasztott listája, amelyek elrejthetők az adott személy elől. A gomb azonosítója az entitásazonosító; a jelvény vagy widget azonosítója megjelenik a saját megjelenési beállításaiban.",
 ui_hidden_views_3e16d85,,Hidden views,Rejtett nézetek,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,"Elrejthet bizonyos nézeteket vagy szobákat bizonyos személyek elől, hogy az irányítópult egyszerű legyen. Ez UX-szintű elrejtés – nem korlátozza, hogy magában a Home Assistant-ban mit tehetnek.",don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,Kapcsolódási értesítés elrejtése,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears","Rejtsd el ezt a jelvényt, vagy ütemezd, amikor megjelenik",
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears","A gomb elrejtése, vagy ütemezése, amikor megjelenik",
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,Nagy pontosságú üzemmód,
 ui_history_90ccd64,,History,Történelem,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","Hogyan animál ez az ikon, miközben az eszköz aktív. Az ""Auto"" a globális beállítást követi; a többi felülírja ennél az ikonnál.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","HTTP URL, relatív elérési út vagy WebRTC név (pl. URL: poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,Párásítók,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,"A párásítók automatikusan megtalálhatók a párásító tartományból; adjon hozzá további entitásokat, ha hiányzik.",
 ui_humidifying_5d5f6c5,,Humidifying,Párásító,
-ui_humidity_65adb9c,,Humidity,Nedvesség,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,Páratartalom-szabályozó eszközök,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),Páratartalom érzékelő (grafikon a tevékenység alatt),
 ui_icon_716f63b,,Icon,Ikon,
 ui_icon_animation_5b1faae,,Icon animation,Ikon animáció,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,Ikonanimációk és effektusok,
-ui_icon_eeaa97d,,Icon: %1$s,Ikon: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,Ikon és visszajelzés,
 ui_icons_edb8f6c,,Icons,Ikonok,
 ui_identity_7e5a975,,Identity,Identitás,
 ui_identity_and_connection_bee53f8,,Identity and connection,Identitás és kapcsolat,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","Identitás, bemutatás, mutatók és karbantartás",
-ui_idle_cc1ebdd,,Idle,Tétlen,
 ui_image_50e19fd,,Image,Kép,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","A kép stílusa, mérete, alakja és háttere",
 ui_image_url_or_path_ddd8d74,,Image URL or path,A kép URL-je vagy elérési útja,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.","Importálja a nem szerkesztett entitásokat, vagy távolítsa el az összes biztonsági szerkesztést, és a semmiből importálja.",
 ui_import_from_family_f9eb88d,,Import from family,Import a családból,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.","Csak olyan szobákat és entitásokat importáljon, amelyeket nem szerkesztett, vagy távolítsa el az összes szerkesztett helyiséget és emeletet, és importáljon mindent a semmiből.",
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Csak olyan szobákat importáljon, amelyeket nem szerkesztett, vagy építsen újjá mindent. Az újjáépítés eltávolítja az összes szerkesztett helyiséget és emeletet, mielőtt a semmiből importálja őket.",
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,Érzékelők importálása eszközosztályú akkumulátorral és mértékegység %-kal.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.","Importálja a nem szerkesztett beállításokat, vagy távolítsa el az összes energiamódosítást, és importálja a semmiből.",
 ui_import_unedited_4a58143,,Import unedited,Importálás szerkesztetlenül,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.","Az importált kötegek nem távolíthatók el automatikus módban. Ehelyett rejtse el a köteget, vagy vegye át / váltson kézi módba a végleges törléshez.",
 ui_importing_820599d,,Importing…,Importálás…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Területek és entitások importálása innen: Home Assistant…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s bejövő · %2$s kimenő%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s bejövő · %2$s kimenő,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,Helytelen PIN-kód,
 ui_increase_5a7fecf,,Increase,Növekedés,
 ui_individual_water_usage_21dd78c,,Individual water usage,Egyéni vízhasználat,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,Példány neve,
 ui_interactions_0b3583e,,Interactions,Interakciók,
 ui_internal_url_acab9b2,,Internal URL,Belső URL,
 ui_interval_seconds_eaeeb46,,Interval seconds,Intervallum másodperc,
-ui_is_c24d775,, is,van,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,A cikk sarok kereksége,
-ui_items_cabff0b,,%1$s items,%1$s elem,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.","Tartsa meg a meglévő módosításokat, vagy távolítsa el az összes akkumulátor-módosítást, és importálja a semmiből.",
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","Csak a címet, a jobb oldali fejlécet és a vissza gombot tartsa meg, ha az oldalon van.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,Kapcsolatot tart fenn a Home Assistant szolgáltatással az azonnali értesítések érdekében,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,Működik a jelenlétérzékelés és a zónaautomatika. Az Androidon az „Engedélyezés mindig” feliratot kell jeleznie.,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Frissíti az eszköz helyét itt: Home Assistant,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/h,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Az Android alkalmazás által használt nyelvek és keretrendszerek,
 ui_last_backup_05509f8,,Last backup %1$s,Utolsó biztonsági mentés %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,Utolsó %1$só,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,Utolsó futás %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,Elrendezés,
 ui_leave_a_tip_5f90f10,,Leave a tip,Hagyj egy borravalót,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,Hagyja üresen a Home Assistant név használatához,don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,Kapcsoljon sebességszabályzót,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),Kapcsolt sebességszabályozás (opcionális),
 ui_live_65c821a,,Live,Élő,
-ui_live_6990f01,,LIVE,ÉLŐ,
-ui_live_indicators_11ef687,,Live indicators,Élő indikátorok,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,Élő teljesítményérzékelők a Home Assistant konfigurált energiaeszközeiről importálva.,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,Műveletek betöltése…,
-ui_loading_actions_877bfd9,,Loading actions...,Műveletek betöltése...,
 ui_loading_camera_50a8065,,Loading camera…,Kamera betöltése…,
-ui_loading_device_a3fda88,,Loading device...,Eszköz betöltése...,
+ui_loading_device_a3fda88,,Loading device…,Eszköz betöltése…,
 ui_local_file_576d5ac,,Local file,Helyi fájl,
 ui_local_network_optional_42aba01,,Local network (optional),Helyi hálózat (opcionális),
 ui_local_only_05ed059,,Local Only,Csak helyi,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),Kijelentkezés (Keep Config),
 ui_low_a124947,,Low,Alacsony,
 ui_low_ba7cae2,,%1$s low,%1$s alacsony,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s alacsony akkumulátorszint,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,Alacsony – tervezzen cserét,
 ui_low_threshold_1ecfd8b,,Low threshold (%),Alacsony küszöb (%),
-ui_lunar_phase_301b75e,,Lunar phase,Holdfázis,
 ui_mail_92379cb,,Mail,Felad,
 ui_maintenance_94de303,,Maintenance,Karbantartás,
 ui_manage_items_d854c4b,,Manage items,Elemek kezelése,
 ui_manage_order_411f2d9,,Manage order,Rendelés kezelése,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,Adminisztrátor kezeli,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,Kézi konfiguráció: csak a kiválasztott entitások és eszközök jelennek meg.,
-ui_map_ab478f3,,Map,Térkép,
-ui_map_c5cc79f,,Map: %1$s,Térkép: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),Térképkamera (párbeszédhez),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","Térkép, állapotérzékelők és vezérlőkötések",
 ui_map_unavailable_0ccd149,,Map unavailable,A térkép nem elérhető,
 ui_markdown_23e67fc,,Markdown,Árleszállítás,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,A megfelelő entitásokat a Home Assistant eszközosztály automatikusan hozzáadja. Adja hozzá a hiányzó vagy egyéni entitásokat.,don't translate Home Assistant
-ui_media_0c77aee,,Media,Média,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,A médiaböngészés nem érhető el ennél a lejátszónál.,
-ui_media_library_b9c5845,,Media library,Médiatár,
-ui_media_players_a4b8cf2,,Media players,Médialejátszók,
 ui_media_players_ec25525,,Media Players,Médialejátszók,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","Üzenetek, biztonság és hordozhatóság",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,Az eszközre küldött üzenetek a következőn keresztül:\nItt jelennek meg a Home Assistant értesítési szolgáltatásai.,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,Meteorológiai · érintse meg vagy csúsztassa az ujját,
 ui_meter_readings_a3c12c4,,Meter readings,Mérőállások,
 ui_mixed_climate_5d22eb9,,Mixed climate,Vegyes klíma,
-ui_mm_ce9b88b,,%1$s mm,%1$s mm,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM d",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,Mód,
 ui_modes_6fc3ca8,,MODES,MÓDOK,
 ui_modes_79f5b22,,Modes,Módok,
 ui_monitoring_a814345,,Monitoring,Monitoring,
-ui_moon_846b902,,Moon,Hold,
 ui_move_down_260ff8a,,Move down,Mozgás lefelé,
 ui_move_up_b4f57cd,,Move up,Lépj felfelé,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla Public License 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,"Több klímaértéket átlagolnak. A különálló érzékelőértékek átlagolása csak akkor történik, ha nincs klímaforrás kiválasztva.",
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,Név,
 ui_name_a_z_257c1c4,,Name A-Z,Név A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,A tároló felett látható név és ikon,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,Az emelet felett látható név és ikon,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,Az alkalmazásban használt név és ikon,
-ui_name_optional_9c9f03a,,Name (optional),Név (nem kötelező),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","Név, felirat és navigációs ikon",
 ui_name_this_device_4d603e2,,Name this device,Nevezze el ezt az eszközt,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","Név, szélesség és ikon",
 ui_name_z_a_daabfb6,,Name Z-A,Név Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync","Natív Home Assistant automatizálás, mindig szinkronban",don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,Navigációs sáv,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,Hálózati útvonalak a következőhöz: %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ","soha nem küldték el a fejlesztőnek vagy harmadik félnek, és ezt megváltoztathatja",keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,Soha nem váltott ki,
 ui_new_dashboard_4d3c071,,New Dashboard,Új műszerfal,
 ui_new_floor_1389094,,New floor,Új padló,
-ui_new_flow_d4cef94,,New flow,Új áramlás,
-ui_next_camera_14994be,,Next camera,Következő kamera,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,Nincs aktív csomag vagy posta.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,Ebben az időszakban nincs tevékenység,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,Jelenleg nem állnak rendelkezésre adaptív világítási profilok.,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,Még nincsenek kártyák – nyissa meg a verem beállításait a klímakártyák kiválasztásához.,
 ui_no_climate_data_37d45e0,,No climate data,Nincsenek klímaadatok,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,Nem található klímaberendezés. Itt automatikusan megjelennek a Home Assistant termosztátjai és váltakozó áramú egységei.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,Nincs gyűjtemény a következő 7 napban.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,Nincsenek feltételek – ez az áramlás mindig folytatódik,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.","Még nem osztottak meg veled irányítópultot. Kérjen meg egy adminisztrátort, hogy ossza meg valamelyiket, vagy válasszon másik lehetőséget fent.",
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,"Még nem osztottak meg veled irányítópultot. Kérj meg egy adminisztrátort, hogy ossza meg.",
 ui_no_data_d802d23,,No data,Nincs adat,
-ui_no_door_sensor_f6b60c8,,No door sensor,Nincs ajtóérzékelő,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,Nem található energiaérzékelő.,
 ui_no_events_e339ba7,,No events,Nincsenek események,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,Nem találhatók rajongók. Itt automatikusan megjelennek a Home Assistant rajongói entitásai.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,Nem áll rendelkezésre előrejelzés,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,Még nincsenek grafikonok – nyissa meg a verem beállításait érzékelőgrafikonok hozzáadásához.,
 ui_no_heading_162947f,,No heading,Nincs címsor,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,Nem áll rendelkezésre óránkénti előrejelzés,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,Nem áll rendelk
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,Nincs térképkamera\nkonfigurálva,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,Nincs beállítva térképkamera.\nKonfigurálja a gomb beállításait.,\n = line break
 ui_no_matches_cd0af6c,,No matches,Nincs egyezés,
-ui_no_matching_automations_4489522,,No matching automations,Nincs megfelelő automatika,
 ui_no_media_players_found_1248a89,,No media players found.,Nem található médialejátszó.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,Nem található natív Home Assistant automatizálás,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,Nem található nem rendszergazdai felhasználó ezen a Home Assistant-on.,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,Nincsenek értesítések,
 ui_no_notifications_b08626f,,No notifications,Nincsenek értesítések,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,Nem állnak rendelkezésre
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,Nincs más entitás ezen az eszközön.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,Nem található más felhasználó ezen a Home Assistant oldalon.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,Nincs kiválasztott csomag,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,Nincsenek %1$s csomagok.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,Nincsenek fázisérzékelők konfigurálva az Energiabeállításokban.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,Nem található teljesítményérzékelő.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,Még nem található teljesítményérzékelő ezen az eszközön (vagy annak aleszközein).,
-ui_no_profile_available_98d6e00,,No profile available,Nincs elérhető profil,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,Nem található %1$s érzékelő.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,Nincsenek kiválasztva érzékelők — nyissa meg a widget beállításait szerkesztési módban.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.","Még nem találhatók szerverek. Győződjön meg arról, hogy ugyanazt a Wi-Fi-t használja, vagy írja be az alábbi címet.",
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,Nincs sebességszabályozás összekapcsolva,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),Nincs állapotelőzmény (engedélyezze a csomagelőzményeket az integrációs lehetőségek között),
 ui_no_stream_available_0535c4e,,No stream available,Nincs elérhető adatfolyam,
 ui_no_stream_available_6bfd14a,,No Stream Available,Nincs adatfolyam,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,Ez az entitás nem jelentett támogatott riasztási módokat,
-ui_no_target_f919b89,,No target,Nincs cél,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,Nincsenek tarifaérzékelők konfigurálva az Energiabeállításokban.,
 ui_no_thanks_6d745b3,,No thanks,Nem köszönöm,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,Nincsenek közelgő gyűjtemények,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,Nincs kiválasztva,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,Nincs – az időzítő csak a befejezési időt követi,
 ui_not_enough_data_cdb9d58,,Not enough data,Nincs elég adat,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,Nincs elég adat ebben az időszakban,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Nem töltötte be Home Assistant,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,Nincs beállítva,
-ui_nothing_here_7f42022,,Nothing here.,Itt semmi.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,Semmi rejtett,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,Még nincs megosztva semmi.,
 ui_nothing_removed_d67902f,,Nothing removed.,Semmit sem távolítottak el.,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,Bejelentés,
 ui_notifications_753a22b,,Notifications,Értesítések,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,"Az értesítéseket a rendszer az alkalmazás élő kapcsolatán keresztül kézbesíti, amikor az alkalmazás nyitva van – küldje el őket innen: Home Assistant az eszköz értesítési szolgáltatásával. Csúsztassa ujját a bal széltől az előzmények megtekintéséhez.",don't translate Home Assistant
 ui_now_e3b8204,,Now,Jelenleg,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s/3 engedélyezve,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,az otthon %1$s%%-a,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,LE,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,bármikor kikapcsolható az Android beállításaiban.,
 ui_off_e3de5ab,,Off,Le,
 ui_ok_9ce3bd4,,OK,RENDBEN,
 ui_on_12469c7,,On - %1$s%%,Be - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,ON,
 ui_on_e0049a6,,On,On,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • BE,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,Ezeken a Wi-Fi hálózatokon az alkalmazás a belső URL-en keresztül csatlakozik; mindenhol a fenti fő szerver URL-t használja.,
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,Csak a Home Assistant elemnek minősített százalékos érzékelőket importálják.,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,"Csak a Battery+ entitásokat jelenítse meg, és adja meg az akkumulátortípus adatait",
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Csak a Battery+ entitásokat jelenítse meg, és adja meg a típust, a mennyiséget és a kapcsolódó akkumulátoradatokat.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,Nyissa meg a kamerát teljes képernyőn,
 ui_open_cf9b770,,Open,Nyitott,
 ui_open_history_for_graph_ae801d5,,Open history for graph,Nyissa meg a grafikon előzményeit,
 ui_open_link_d2de1a2,,Open link,Link megnyitása,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,Nyissa meg az összetevőt a GitHubon,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,Nyissa meg ezt a panelt az oldal fejlécének jobb felső szélétől balra húzva.,
 ui_opening_dashboard_8e99930,,Opening dashboard…,Irányítópult megnyitása…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,A zárkártya által megjelenített opcionális kontextus,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,Választható vezérlők és érzékelők a gazdagabb párbeszédekért,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,Opcionális megjelenített név és ikon felülírása,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,Nem kötelező mezők átadva a következőnek: Home Assistant,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above","Opcionális címke akkor jelenik meg, ha fent a „Név” engedélyezve van",
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,Opcionális név és ikon felülbírálása,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,Opcionális név és ikon látható a verem felett,
 ui_optional_premium_5ae8183,,Optional Premium,Opcionális prémium,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","Opcionális cím, szélesség és támogatott forma",
 ui_options_6bf5da9,,Options,Opciók,
 ui_organization_519255a,,Organization,Szervezet,
-ui_oscillate_3d3c9bd,,Oscillate,Oszcillál,
 ui_outside_cbbef8c,,OUTSIDE,KÍVÜL,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","A külső soha nem észlelhető automatikusan. Vagy kapcsoljon össze egy időjárási entitást (általában hőmérsékletet, páratartalmat és nyomást hordoz), vagy válasszon egyedi kültéri érzékelőket alább. A hőmérséklet táplálja a külső lapkát és a hős külső olvasatát.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,Külső időjárási entitás,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,Az oldal neve,
 ui_page_settings_0a44afc,,Page settings,Oldalbeállítások,
 ui_page_subtitle_8a04084,,Page subtitle,Oldal alcíme,
 ui_parcel_9ddaaee,,Parcel,Parcella,
-ui_parcels_16129ec,,Parcels,Csomagok,
 ui_parental_controls_c4f61d0,,Parental controls,Szülői felügyelet,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","Szülői felügyelet, az irányítópult megosztása és engedélyek",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,Szülői felügyelet és megosztás – szüksége van a HKI 7 Cloud összetevőre,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,Szünet,
-ui_pause_adaptation_821b33e,,Pause adaptation,Az alkalmazkodás szüneteltetése,
-ui_pending_timer_dbf15fa,,Pending timer,Függőben lévő időzítő,
 ui_people_b37554f,,People,Emberek,
 ui_permission_needed_7c7a8e5,,Permission needed,Engedély szükséges,
 ui_permissions_d06d555,,Permissions,Engedélyek,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,Személyek rendelése,
 ui_phase_17619b8,,Phase %1$s,%1$s fázis,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,Válasszon egy szénlábnyom-eszközt,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,Válasszon egy eszközt az alábbi érzékelők automatikus kitöltéséhez,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,"Válasszon forráseszközt, vagy finomítsa az egyes szerepköröket",
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,Válasszon kiindulási pontot; minden szerkeszthető marad,
 ui_pickup_b6da461,,Pickup: %1$s,Átvétel: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN kódot,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,Helyezze ezt a szobát a megfelelő emeletcsoportba,
-ui_placement_ab89d05,,Placement,Elhelyezés,
 ui_playback_c8e3087,,Playback,Lejátszás,
 ui_player_e53407c,,Player,Játékos,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,A játékosok összegzése a szoba fejlécével és kártyájával,
-ui_please_wait_5afeca7,,Please wait…,"Kérjük, várjon…",
 ui_position_d0b0314,,POSITION,POZÍCIÓ,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),Irányítószám (nem kötelező),
 ui_power_c2b6b52,,POWER,HATALOM,
 ui_power_overview_a204dd7,,Power overview,Teljesítmény áttekintése,
 ui_power_per_phase_1f38fb0,,Power per phase,Fázisonkénti teljesítmény,
-ui_precipitation_60d5e73,,Precipitation,Csapadék,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","A prémium ikoncsomagokra, az animált ikonokra és grafikákra, a prémium témákra, a jogosultsági szolgáltatásokra és a külön megjelölt prémium modulokra nem vonatkozik az MPL-2.0. Tulajdonosak maradnak, és személyes használatra engedélyezettek egy érvényes prémium jogosultsággal.",
-ui_presets_6891289,,PRESETS,PRESETS,
-ui_presets_e709e76,,Presets,Előbeállítások,
 ui_press_ea683ad,,Press,Sajtó,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","Megakadályozza, hogy az Android késleltesse az akkumulátor, a töltés és a jelenlét frissítését, miközben az eszköz tétlen.",
-ui_previous_camera_5014da7,,Previous camera,Előző kamera,
 ui_produced_5028c07,,Produced %1$s,Készült %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,Gyártás áttekintése,
 ui_profile_ff4fc02,,Profile,Profil,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,A profilkapcsolók a %1$s-hoz rendelt összes lámpát érintik.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,Profilok,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","Projektinformációk, licencelés és közösségi támogatás",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,"Tegye közzé az egyik irányítópultját a családja számára. A címzettek importálják a Beállítások › Irányítópultból, és később letölthetik a frissítéseket. Állítsa be, hogy mit módosíthatnak az Engedélyek alatt.",
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,Tolja el a változtatásaima
 ui_pushing_3c52088,,Pushing…,Toló…,
 ui_quick_actions_e47e804,,Quick actions,Gyors cselekvések,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,gyors_indítás_gesztus,
-ui_rain_0a858c9,,Rain,Eső,
 ui_rain_map_7c1862a,,Rain map,Esőtérkép,
 ui_rain_map_image_url_0c47012,,Rain map image URL,Esőtérkép kép URL-je,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),Esőtérkép URL (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,Importálja újra az elemeket,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,Importálja újra az akkumulátorokat,
 ui_re_import_climate_3ed098c,,Re-import climate,Újraimport klíma,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,Szobák újraimportálása,
 ui_re_import_rooms_b49077d,,Re-import Rooms,Szobák újraimportálása,
 ui_re_import_security_411e76d,,Re-import Security,Biztonság újraimportálása,
 ui_re_import_security_fcf0ad8,,Re-import security,Biztonság újraimportálása,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,Csak olvasható Home Assistant automatizálás,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,Olvassa el a teljes MPL 2.0-t,
 ui_ready_20c7c55,,Ready,Kész,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,Home Assistant riasztásokat és cselekvésre alkalmas értesítéseket kaphat ezen az eszközön.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,A receptek rendszeres Home Assistant automatizálásokat hoznak létre. Folytathatja a szerkesztésüket itt: HKI7 vagy Home Assistant.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,AJÁNLOTT,
 ui_recording_09b5b61,,Recording · ,Felvétel ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,Frissítés,
@@ -2653,8 +2428,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,Hetente ismétlődik – csak a hétköznap és az idő kerül felhasználásra.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","Minden évben ismétlődik – az évet figyelmen kívül hagyja, így pl. December 24–26. minden karácsonykor megismétlődik.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,A műveletek végrehajtása előtt egy további kézmozdulatot vagy PIN-kódot kérhet,
-ui_required_9100e2e,, (required),(kívánt),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,Kötelező állapot,
 ui_reset_44c57ab,,Reset,Reset,
 ui_reset_everything_2d6cd07,,Reset Everything,Mindent visszaállít,
 ui_restart_b134bd5,,Restart,Indítsa újra,
@@ -2665,13 +2438,9 @@ ui_restore_3cbe6d6,,Restore,Visszaállítás,
 ui_restore_backup_a65eaa8,,Restore backup,Biztonsági másolat visszaállítása,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Visszaállítás felhőből,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Visszaállítás innen: Home Assistant,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,Folytassa az alkalmazkodást,
-ui_resume_b3bd0b5,,Resume,Folytatás,
 ui_reverse_57f9933,,Reverse,Fordított,
 ui_right_954daa8,,Right,Jobbra,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,A jobb oldal túlcsordul balra,
-ui_room_areas_584c8ee,,Room areas,Szobaterületek,
-ui_room_climate_c57811d,,Room climate,Szobaklíma,
 ui_room_name_8605e33,,Room name,Szoba neve,
 ui_room_scale_6602c22,,room-scale,szoba léptékű,
 ui_rooms_3a28d6f,,Rooms,Szobák,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,forgás,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","A gombok, kártyák és kütyük kereksége",
 ui_run_b1b3926,,Run,Fut,
-ui_run_mode_12ce660,,Run mode,Futtatás mód,
 ui_running_state_entity_3c8ffde,,Running-state entity,Futó állapotú entitás,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,s vannak,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$ss frissítés,app fills in %1$s — keep them
 ui_save_efc007a,,Save,Megtakarítás,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Mentés ide: Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,Helyi hálózat mentése,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,Mentse vagy állítsa vissza az irányítópult konfigurációját,
 ui_save_profile_f597c0e,,Save profile,Profil mentése,
 ui_save_remote_access_05740bc,,Save Remote Access,Távoli hozzáférés mentése,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,Közvetlenül a natív automatizálásba mentve,
 ui_saving_56a2285,,Saving…,Megtakarítás…,
 ui_scanning_36c4a06,,Scanning…,Szkennelés…,
 ui_scheduled_1cd1bda,,Scheduled,Ütemezett,
-ui_search_actions_9313854,,Search actions,Keresési műveletek,
-ui_search_automations_9172ba9,,Search automations,Keresési automatizálások,
 ui_search_batteries_a63e58b,,Search batteries,Keresse meg az akkumulátorokat,
 ui_search_bce0641,,Search,Keresés,
 ui_search_by_name_28abc03,,Search by name,Keresés név szerint,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,Keresés és szűrők,
 ui_search_sort_9fe6cb4,,Search & sort,Keresés és rendezés,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Keressen a Material Design ikontárban,
 ui_search_widgets_9525879,,Search widgets,Keresés widgetek,
-ui_season_62255f5,,Season,Évad,
-ui_season_card_flip_6683142,,season-card-flip,szezon-kártya-flip,
 ui_secondary_line_ca81690,,Secondary line,Másodlagos vonal,
 ui_seconds_5fb1db5,,Seconds,Másodpercek,
-ui_securitydoor_929c4fc,,securityDoor,securityDoor,
-ui_securitygarage_499e9f7,,securityGarage,biztonságGarázs,
-ui_securitygate_0743480,,securityGate,securityGate,
-ui_securityhouse_08bd121,,securityHouse,biztonsági Ház,
-ui_securityphase_f4739f6,,securityPhase,securityPhase,
-ui_securitypulse_5340cf8,,securityPulse,securityPulse,
-ui_securitywindow_4619bf3,,securityWindow,biztonsági ablak,
 ui_select_0fc8ec5,,Select %1$s,Válassza a %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,A folytatáshoz válasszon módot,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,Válasszon ki egy effektust a bekapcsoláshoz,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,"Válassza ki az inverter eszközt az Energiabeállítások → Solar menüpontban, hogy itt felsorolja az invertereit.",
 ui_select_an_option_08d7aa3,,Select an option,Válasszon egy lehetőséget,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,Válassza az Ajtóérzékelő 
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,Válassza az Empty Bin Control lehetőséget,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,Válassza az Energiakártya lehetőséget,
 ui_select_entities_affed45,,Select Entities,Válassza az Entitások lehetőséget,
-ui_select_entity_4b3713e,,Select Entity,Válassza az Entitás lehetőséget,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,Válassza az Előrejelzési entitások lehetőséget,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,Válassza a Páratartalom érzékelőt,
 ui_select_map_camera_d5ae262,,Select Map Camera,Válassza a Térképkamera lehetőséget,
 ui_select_media_player_73f4f5b,,Select Media Player,Válassza a Médialejátszó lehetőséget,
-ui_select_media_players_e0da90e,,Select Media Players,Válassza a Médialejátszók lehetőséget,
-ui_select_outside_3593063,,Select outside %1$s,Kiválasztás a következőn kívül: %1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,Válassza ki a futó állapotú entitást,
 ui_select_sensor_2564e1a,,Select Sensor,Válassza az Érzékelő lehetőséget,
 ui_select_sensors_5141d75,,Select Sensors,Válassza a Szenzorok lehetőséget,
 ui_select_speed_control_20f7efa,,Select speed control,Válassza ki a sebességszabályozást,
-ui_select_target_entity_654e6ac,,Select Target Entity,Válassza a Cél entitás lehetőséget,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,Válassza a Hőmérséklet-érzékelő lehetőséget,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,Válassza ki a tabletta által összefoglalt riasztópaneleket,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","Válassza ki a térkép, az akkumulátor és a vezérlők automatikus észleléséhez",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,Válassza ki az alábbi segítő entitások automatikus kitöltéséhez,
 ui_select_vacuum_4663021,,Select Vacuum,Válassza a Vákuum lehetőséget,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,Válassza a Vákuum entitás lehetőséget,
 ui_select_vacuums_7c2d22a,,Select Vacuums,Válassza a Porszívók lehetőséget,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,Válassza a Hulladékérzékelők lehetőséget,
 ui_select_water_level_562845a,,Select Water Level,Válassza a Vízszint lehetőséget,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,Válassza az Időjárás lehetőséget
 ui_select_weather_entity_d489986,,Select Weather Entity,Válassza az Időjárás entitást,
 ui_select_week_calendar_640f382,,Select Week Calendar,Válassza a Heti naptár lehetőséget,
 ui_selected_61ed328,,%1$s selected,%1$s kiválasztva,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · Kijelölve,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,%1$s kiválasztva ehhez a kártyához,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s érzékelő%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,ÉRZÉKELŐ,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,Szenzoros grafikonok,
 ui_sensor_picture_c3a0ed2,,Sensor picture,Érzékelő kép,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,Külön kere
 ui_server_url_1d5d1ef,,Server URL,Szerver URL,
 ui_services_data_7864c0a,,Services & data,Szolgáltatások és adatok,
 ui_session_f7f1997,,Session,Ülés,
-ui_set_448ab73,,Set,Készlet,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,Állítsa be az esőtérkép kép URL-jét a widget beállításaiban,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,Állítsa be a szabályozási stílust minden termosztáthoz ezen a klímaoldalon. Az önálló klímamodulok megtartják saját elrendezési beállításaikat.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","Állítsa be, hogy az egyes személyek mit tehetnek – felhasználónként, mint a fenti rejtett nézetek. Ezek akkor érvényesek, amikor egy Ön által megosztott irányítópultot használnak.",
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,A beállítás megváltozott,
 ui_setup_progress_1a8adef,,Setup progress,A beállítás folyamata,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,Forma és szélesség a műszerfalon,
 ui_shape_ea5c1a2,,Shape,Alak,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","Alak, látható információk és ikonviselkedés",
 ui_share_09ca55c,,Share,Részesedés,
 ui_share_b300e5f,,"Share ""%1$s""",„%1$s” megosztása,app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,Irányítópultok megosztása,
 ui_shared_dashboard_86876c0,,Shared dashboard,Megosztott irányítópult,
 ui_shared_with_me_f40ca84,,Shared with me,Megosztva velem,
 ui_sharing_ad00590,,Sharing…,Megosztás…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","Csökkenő időzítő megjelenítése, ha az érték egy befejezési idő (például egy mosó-/szárítógép befejezési ideje). Számlálás közben aktív, nullánál kikapcsolva.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),Élő radar/esőtérkép kártya megjelenítése – kamera entitás vagy beágyazott weboldal (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,Tevékenység jelvény megjelenítése,
 ui_show_badge_bar_827499b,,Show badge bar,Jelvénysáv megjelenítése,
 ui_show_flows_button_9e888be,,Show flows button,Folyamatok megjelenítése gomb,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,Megjelenítés a fejlécben,
 ui_show_persons_c4e81a0,,Show persons,Személyek megjelenítése,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,Az automatizálások (folyamatok) gomb megjelenítése,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",Mutassa meg az entitás állapotát vagy helyette valamelyik attribútumot,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",Mutassa meg az entitás állapotát vagy helyette valamelyik attribútumot.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,A globális keresés gomb megjelenítése,
 ui_show_widget_name_5ad7fc9,,Show widget name,A widget nevének megjelenítése,
 ui_shown_b1015a1,,%1$s shown,%1$s látható,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","A hulladéktípusnak megfelelő ikont jelenít meg (GFT, PMD, papír stb.).",
-ui_side_split_alignment_b9c5399,,Side (split alignment),Oldalsó (osztott igazítás),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,"Jelentkezzen ki biztonságosan, vagy állítsa vissza a telepítést",
 ui_signing_you_in_10d0636,,Signing you in…,Bejelentkezéskor…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","Méret, forma és műalkotás",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","Méret, forma és háttér",
-ui_snapshot_b08ae37,,Snapshot,Pillanatkép,
 ui_solar_0e26539,,Solar,Nap,
 ui_solar_noon_599372c,,Solar noon %1$s,Napelemes dél %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,Rendezés: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,Forrás és kártya frissítési viselkedése,
 ui_source_device_4ddad2a,,Source device,Forrás eszköz,
 ui_span_badges_58c73f2,,Span badges,Span jelvények,
-ui_speed_265ffc5,,SPEED,SEBESSÉG,
 ui_speed_control_89a2786,,Speed control,Sebességszabályozás,
 ui_spin_a801301,,spin,spin,
 ui_square_82810cb,,Square,Négyzet,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,Stackek,
 ui_standard_2dfa660,,Standard,Standard,
 ui_start_24758a5,,Start: %1$s,Kezdés: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,Kezdje üresen,
-ui_start_empty_888db50,,Start Empty,Kezdje Üres,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,Új irányítópultot indít?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step","Kezdje egy hasznos recepttel, majd állítsa be az egyes lépéseket",
 ui_state_a725020,,State,Állami,
 ui_state_bef84bb,,STATE,ÁLLAMI,
-ui_state_text_6749c0a,,State text,Állami szöveg,
 ui_stream_df06386,,Stream,Folyam,
 ui_style_99a0efc,,Style,Stílus,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,Napkelte és napnyugta adatok nem állnak rendelkezésre,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,Támogatás 
 ui_support_via_paypal_7184a5d,,Support via PayPal,Támogatás PayPal-on keresztül,
 ui_support_without_premium_0a4aebd,,Support without Premium,Támogatás Premium nélkül,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","# címsor, lista, > idézőjel, ``` kód, **félkövér**, *dőlt*, `code`, ~~strike~~ és [linkek](https://…) támogatása.",
-ui_swing_65d8d45,,Swing,Hinta,
-ui_swing_horizontal_c166cda,,Swing (horizontal),hinta (vízszintes),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,Az oldal fejlécének jobb felső szélétől balra csúsztatva bármikor válthat otthonról.,
 ui_switch_b02cbd9,,SWITCH,KAPCSOLÓ,
 ui_switch_home_e6ceda2,,Switch home,Váltson haza,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,Rendszer sötét téma,
 ui_system_light_theme_5bc7623,,System Light Theme,System Light téma,
 ui_systems_idle_584a6f0,,Systems idle,Rendszerek tétlen,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,Az alkalmazásban megjelenő lapok és médiavezérlők,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,"Koppintson ide, vagy használja a + gombot, amikor a szerkesztési mód aktív, hogy widgeteket adjon ehhez a köteghez.",
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,"Koppintson ide, vagy használja a + gombot, amíg a szerkesztési mód aktív, hogy entitásokat adjon hozzá ehhez a veremhez.",
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","Érintse meg, tartsa lenyomva, és párbeszédpanel gyorsműveletek",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,Koppintson a Megosztás elemre a közzétételhez vagy frissítéshez,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,Érintse meg a + gombot időjárás-kártya hozzáadásához,
 ui_tap_to_load_0c49cab,,Tap to load,Koppintson a betöltéshez,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,Érintse meg az X elemet egy entitás visszaállításához az akkumulátoroldalra.,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),CÉL (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,Cél,
-ui_target_entity_optional_cdb68af,,Target entity (optional),Cél entitás (nem kötelező),
 ui_target_f762108,,TARGET,CÉL,
 ui_technology_d018b08,,Technology,Technológia,
-ui_temperature_0a9062a,,Temperature,Hőmérséklet,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,A helyiség hőmérséklet- és páraforrásai,
 ui_temperature_cc6906a,,TEMPERATURE,HŐMÉRSÉKLET,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),Hőmérséklet-érzékelő (grafikon a tevékenység alatt),
 ui_text_c3328c3,,Text,Szöveg,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","Szövegméret, vastagság és betűcsalád",
-ui_that_profile_35adbf0,,that profile,azt a profilt,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","Az az effektus, amelyet akkor használnak, ha egy gomb animációja ""Auto""-ra van állítva. Továbbra is felülbírálhatja az egyes gombokat.",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.","Az Ön által választott pontos dátumok. Hagyjon egy korlátot ""Bármilyen""-ként egy nyílt végű tartományhoz.",
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,Az irányítópult részei között látható fejléc,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,A nyílt forráskódú közösségi mag Premium nélkül is használható marad. A prémium vásárlások extra vizuális tartalmat és folyamatos fejlesztést finanszíroznak; nem szüntetik meg az MPL-lel lefedett fájlok számára biztosított szabadságjogokat.,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","Az oldal üresen indul, saját fejlécével és oldalbeállításaival, miközben megtartja a Kezdőlap widget katalógust.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,A gyors barna róka átugrik a lusta kutyán — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.","A szoba fejléce és kártya egy játékos médiáját, vagy több játékos kiválasztása esetén az aktív játékosok számát mutatja.",
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,A műszerfalon látható szöveg,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,A kártyán látható weboldal,
 ui_theme_a797e30,,Theme,Téma,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,Téma és navigációs sáv,
 ui_thermostat_dial_e6af91b,,Thermostat dial,Termosztát tárcsa,
 ui_thermostats_601da0c,,Thermostats,Termosztátok,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,Termosztátok és AC,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.","Ezeket a felhőben tárolják. Importáljon egyet a szerkesztéséhez vagy újramegosztásához, vagy törölje, ha mindenkitől eltávolítja. Az alkalmazás megnyitásakor a módosításokat a rendszer automatikusan leküldi.",
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,"Ezek a hivatkozások a böngészőjében nyílnak meg. A tippek nem szabadítanak fel prémium funkciókat, és nem kötelezik az egyéni támogatást.",
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,"Ezek az engedélyek nem kötelezőek, és később módosíthatók az Android beállításaiban.",
 ui_thin_100_9e7a443,,Thin (-100),Vékony (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),Vékonyabb (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,Ez a művelet nem használ entitáscélt.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,Ez a művelet nem tartalmaz kötelező célt vagy további mezőket.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","Ezt az automatizálást a Home Assistant felhasználói felületén (általában YAML) kívül kezelik. HKI7 meg tudja mutatni, de nem írja felül.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,Ez a kártya saját entitásokat használ,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,Ez az irányítópult jelenleg a következőből jön létre: Home Assistant. Az egyszeri importálás befejeztével azonnal szerkesztheti a szobákat.,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,Ez az entitás,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,Ennek az entitásnak nincsenek megjeleníthető attribútumai.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,Ez a lámpa a kézi vezérléshez szünetel.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,"Ez a név akkor használatos, amikor az eszköz regisztrálja a Home Assistant.",don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,"Ezzel véglegesen eltávolítja ezt az irányítópultot, valamint annak helyiség- és oldalkonfigurációját.",
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,Ezzel eltávolítja az összes importált akkumulátor-entitást ebből a nézetből.,
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,Ezzel az összes importált szobát és emeletet eltávolítja ebből a nézetből.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,Ezzel eltávolítja az összes importált biztonsági entitást ebből a nézetből.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","Ezzel eltávolítja a bejelentkezési adatokat, a mobilalkalmazás regisztrációs adatait és a HKI irányítópultjait erről az eszközről. Maga a Home Assistant szerver nem változott.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,Ez eltávolítja a natív automatizálást a Home Assistant-ból. Ez a művelet nem vonható vissza innen: HKI7.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,"Ezzel mindenki számára eltávolítja a megosztott irányítópultot a felhőből. A jelenleg használó emberek egy automatikusan generált irányítópulthoz térnek vissza. A helyi példányaikat addig nem érintik meg, amíg legközelebb meg nem nyitják az alkalmazást.",
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","Erre a Forráskód-űrlapra a Mozilla Public License, v. 2.0 feltételei vonatkoznak. Ha az MPL másolatát nem terjesztették ezzel a fájllal, a mozilla.org/MPL/2.0/ címen szerezhet be egyet.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,Ebben a kötegben nincsenek elemek.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","Ez az irányítópulttal együtt utazik, így a felhőalapú biztonsági mentések és a családi megosztás megtartja.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,Csempe,
 ui_tilt_aceae6f,,TILT,DÖNTÉS,
-ui_time_6c82e6d,,Time,Idő,
 ui_time_range_9257117,,Time Range,Időtartomány,
 ui_title_768e0c1,,Title,Cím,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","Cím, összecsukási viselkedés és az irányítópult szélessége",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","Cím, összecsukási viselkedés és szélesség",
 ui_title_optional_932fc13,,Title (optional),Cím (nem kötelező),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","Cím, szélesség és ikon",
-ui_to_state_2a995a1,,To state,Kijelenteni,
 ui_today_24345a1,,Today,Ma,
 ui_tomorrow_1948bf2,,Tomorrow,Holnap,
 ui_top_consumers_0199dbf,,Top consumers,Legjobb fogyasztók,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,Feloldó gomb,
 ui_unlock_method_dff380e,,Unlock method,Feloldási módszer,
 ui_unlocked_b3da702,,Unlocked,Feloldva,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,Korlátlan háttér,
-ui_untitled_621521f,,Untitled,Cím nélkül,
 ui_untitled_event_ef8d264,,Untitled event,Névtelen esemény,
 ui_upcoming_523baab,,Upcoming,Közelgő,
 ui_update_fb91e24,,Update,Frissítés,
 ui_update_location_now_d338c2c,,Update Location Now,Frissítse a helyet most,
 ui_updated_62d2331,,Updated %1$s,Frissítve %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,Használati áttekintés,
 ui_use_1d4d43c,,Use,Használat,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,Az adminisztrátor által megosztott irányítópult használata.,
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,Az Energia nézet entitásainak használata,
 ui_vacuum_5fe15df,,Vacuum,Vákuum,
 ui_vacuum_device_3deae52,,Vacuum device,Vákuumos készülék,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,Vákuum entitások,
 ui_vacuum_map_8236541,,Vacuum map,Vákuum térkép,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,Vákuum Stack,
 ui_vertical_slider_e09cef1,,Vertical slider,Függőleges csúszka,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,alatt látható,
 ui_visible_persons_4b7ae6c,,Visible persons,Látható személyek,
 ui_visual_style_bc567f3,,Visual style,Vizuális stílus,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Várakozás: Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,Háttérkép és választható egyedi szín,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,Háttérkép és választható egyedi szín,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,Háttérkép URL-je vagy elérési útja,
 ui_waste_collection_7cdf205,,Waste Collection,Hulladékgyűjtés,
 ui_waste_sensors_8bfd3ec,,Waste sensors,Hulladékérzékelők,
 ui_watch_d91ebf5,,Watch,Óra,
-ui_water_5480538,,Water: %1$s,Víz: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,Víz,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),Vízszint (opcionális visszaállítás),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,A Home Assistant Energy műszerfaláról importált vízmérők.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,Először ellenőrizzük az otthoni hálózatát; címet is megadhat,
 ui_weather_284af3e,,Weather,Időjárás,
 ui_weather_card_0c6594c,,Weather Card,Időjárás kártya,
-ui_weather_details_bc94175,,Weather details,Időjárás részletei,
-ui_weather_entities_0a2c547,,Weather entities,Időjárás entitások,
 ui_weather_entity_402cbd9,,Weather entity,Időjárás entitás,
 ui_weather_source_778baeb,,Weather source,Időjárási forrás,
 ui_weather_stack_4d4f763,,Weather Stack,Időjárás Stack,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,Mit csinál,
 ui_what_s_new_4d8dc5f,,What's new,Újdonságok,
 ui_when_769bb19,,When,Amikor,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,Mikor · És ha · Akkor,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","Probléma bejelentésekor adja meg Android-verzióját, Home Assistant verzióját, az érintett entitást vagy integrációt, és adja meg a reprodukálásához szükséges lépéseket. A privát URL-ek, tokenek, nevek és helyadatok eltávolítása először segít a támogatás biztonságában.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","Ha az érték egy befejezési idő (például egy mosó-/szárítógép befejezési ideje), mutasson egy csökkenő időzítőt. Számlálás közben a gomb aktív, és nullánál kikapcsol.",
 ui_widget_height_b26de24,,Widget height,Widget magassága,
 ui_widget_name_55e5340,,Widget name,Widget neve,
 ui_widget_presentation_a3a8cdc,,Widget presentation,Widget bemutató,
-ui_widget_width_1d89599,,Widget width,Widget szélessége,
 ui_width_a58ddf5,,Width,Szélesség,
 ui_width_and_height_6ed6746,,Width and height,Szélesség és magasság,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,Szélesség és opcionális ikon,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","Integrációk, m
 homelab_sources_title,,Sources,Források,
 homelab_sources_subtitle,,Integrations this card reads,"Integrációk, amelyeket ez a kártya olvas",
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,"Minden talált megjelenik. Kapcsolja ki az integrációt, hogy kihagyja erről a kártyáról.",
-homelab_source_found,,%1$d found,%1$d található,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,Nincs telepítve,
 homelab_downloads_title,,Downloads,Letöltések,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent és átvitel: sebességek, sor és szünet",
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,A SABnzbd figyelmeztetéseket tartalm
 homelab_tab_clients,,Clients,Ügyfelek,
 homelab_tab_queue,,Queue,Sor,
 homelab_queue_empty,,Nothing in the queue,Nincs semmi a sorban,
+homelab_tab_history,,History,Történelem,
+homelab_history_empty,,Nothing has finished yet,Még semmi sem fejeződött be,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,Csatlakoztassa közvetlenül a SABnzbd-t a kész NZB-k listázásához,
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Az Ön Calibre-Web könyvtára: új, véletlenszerű és legjobb értékelésű könyvek, keresés és letöltések",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Először csatlakoztassa a Calibre-Web-et,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Könyvek, keresés és letöltések a Calibre-Web könyvtárból",
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,"Az Ön Calibre-Web címe és egy olyan fiók bejelentkezési neve, amellyel böngészhet és letölthet könyveket.",
+calibre_web_settings_key,,Username:password,Felhasználónév: jelszó,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.","A fiók felhasználóneve és jelszava, kettősponttal elválasztva. Csak ezen a telefonon tárolva.",
+calibre_web_tab_new,,New,Új,
+calibre_web_tab_random,,Random,Véletlen,
+calibre_web_tab_top,,Top rated,Legjobbra értékelt,
+calibre_web_tab_popular,,Popular,Népszerű,
+calibre_web_search_hint,,Search your library,Keressen a könyvtárában,
+calibre_web_empty,,No books here yet,Itt még nincsenek könyvek,
+calibre_web_download,,Download,Letöltés,
+calibre_web_download_started,,Downloading %1$s,%1$s letöltése,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,OpenBooks-on is,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,"Keressen az OpenBooksban olyan címet, amely nem szerepel a könyvtárban",
+calibre_web_openbooks_search,,Search OpenBooks,Keressen az OpenBooksban,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,Csatlakozás az OpenBookshoz…,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s mentve,app fills in %1$s — keep them
+calibre_web_card_books,,books,könyveket,
+calibre_web_demo_download,,Demo mode: books are not downloaded,Demo mód: a könyvek nem töltődnek le,
+calibre_web_page_settings,,Calibre-Web page settings,Calibre-Weboldal beállítások,
 homelab_alt_speed,,Alternative speed limits,Alternatív sebességkorlátozások,
 homelab_alt_speed_hint,,The slower limits set in the client,A kliensben beállított lassabb korlátok,
 homelab_speed_limit,,Speed limit,Sebességhatár,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,Közelgő média,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",A Sonarr és a Radarr kiadásai és a Plex által a közelmúltban hozzáadott tartalmak,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Nem található Sonarr, Radarr vagy Plex itt: Home Assistant",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,A következő két hétben nem lesz semmi,
-homelab_media_recent,,Recently added,Nemrég hozzáadva,
 homelab_media_recent_none,,Nothing added recently,Nem adtak hozzá mostanában semmit,
 homelab_media_downloaded,,Downloaded,Letöltve,
 homelab_media_this_week,,This week: %1$d,Ezen a héten: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,Most nézi: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,Közelgő,
-homelab_media_tab_recent,,Recent,Legutóbbi,
-homelab_media_tab_playing,,Now playing,Most játszik,
 homelab_adguard_title,,AdGuard Home,AdGuard főoldal,
 homelab_adguard_description,,"Blocked queries, protection and filters","Blokkolt lekérdezések, védelem és szűrők",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,Az AdGuard Home nem található itt: Home Assistant,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,Új jelszó,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,A %1$s minden eszközének újra csatlakoznia kell az új jelszóval.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","Keresés név, IP vagy MAC",
 unifi_clients_none,,No clients match,Nincs egyező ügyfél,
-unifi_clients_online,,%1$d of %2$d online,%1$d / %2$d online,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,Az összes %1$d ügyfél megjelenítése,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,A Home Assistant nem rendelkezik szabályokkal,don't translate Home Assistant
 unifi_rules_networks,,Networks,Hálózatok,
 unifi_rules_vpn,,VPN,VPN,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,Részletek,
 unraid_temperature,,Temperature,Hőmérséklet,
 unraid_health,,Health,Egészség,
 unraid_spin,,Spin state,Pörgés állapot,
-unraid_running,,%1$d of %2$d running,%1$d/%2$d fut,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,Összes megjelenítése %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,Hőmérséklet és ventilátorok,
 unraid_ups,,UPS,UPS,
@@ -3334,9 +3053,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,Írjon be egy címet a
 nzbhydra_searching,,Searching your indexers…,Indexelők keresése…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,Nincs eredmény. Próbálkozzon kevesebb szóval vagy másik kategóriával.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra nem válaszolt: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,%1$d találat a „%2$s” kifejezésre,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,%1$d/%2$d megjelenítése,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),További betöltése (%1$d maradt),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,Legutóbbi keresések,
 nzbhydra_setup_title,,Connect NZBHydra,Csatlakoztassa az NZBHydra-t,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,"Adja hozzá NZBHydra-címét és API-kulcsát a Beállításokban, ha innen szeretne keresni.",
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,Küldje el újra,
 nzbhydra_send_failed,,Could not send: %1$s,Nem sikerült elküldeni: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Az eredmények elküldéséhez állítsa be a SABnzbd-t vagy az NZBGet-et a Beállításokban.,
 homelab_adguard_partly,,Protected on %1$d of %2$d,Védett: %1$d/%2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,A %1$d ügyfélkövetők le vannak tiltva,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"Az UniFi integráció letiltja az ügyfélkövetőket. Engedélyezze számukra, hogy lássák, kik vannak a hálózaton.",
 unifi_uplink_via,,via %1$s,ezen keresztül: %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,Nyissa meg az Unraid-et,
 homelab_open_nzbhydra,,Open NZBHydra,Nyissa meg az NZBHydra-t,
 homelab_plex_recent_title,,Plex Recently Added,Plex Nemrég hozzáadva,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters","A legújabb filmek és epizódok a Plex szerveren, plakátjaikkal",
-homelab_plex_recent_today,,%1$d added today,%1$d ma hozzáadva,app fills in %1$d — keep them
 homelab_plex_all,,All,Minden,
 homelab_plex_movies,,Movies,Filmek,
 homelab_plex_episodes,,Episodes,Epizódok,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,Más,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,"Szüksége van a Plexre vagy a Plexre, a közelmúltban hozzáadott integrációra a Home Assistant-ban.",don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi hálózat,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Az Ön UniFi-eszközei, kliensei és internetes forgalma egy pillantással",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d ügyfelek,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,%1$d frissítés,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d frissítések,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,UniFi Network integrációt igényel a Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Az Unraid szerver tömbhasználata, CPU, memória, lemezek és konténerek",
-homelab_unraid_status,,Array %1$s · %2$d containers,%1$s tömb · %2$d tároló,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d lemezek figyelmet igényelnek,app fills in %1$d — keep them
 homelab_unraid_array,,Array,Sor,
 homelab_unraid_containers,,Containers,Konténerek,
 homelab_unraid_hottest,,Hottest disk,Legforróbb lemez,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,Nincsenek megnevezett személyek,
 immich_nothing_to_pick,,Nothing to choose from,Nincs miből választani,
 immich_stat_photos,,Photos,Fényképek,
 immich_stat_videos,,Videos,Videók,
-immich_stat_items,,"%1$,d items","%1$,d elem","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s/%2$s használt (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Képkeret, miniatűrrács vagy könyvtári statisztikák",
 immich_display_slideshow,,Photo frame,Fényképkeret,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,Időszak,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Letöltési sor, legutóbbi letöltések és egy link hozzáadása",
-metube_downloading,,%1$d downloading,%1$d letöltés,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,letöltés,
 metube_nothing_queued,,Nothing in the queue,Nincs semmi a sorban,
 metube_nothing_done,,No finished downloads,Nincsenek befejezett letöltések,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,Legutóbbi letöltések,
 metube_default_preset,,Default format,Alapértelmezett formátum,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Ki mit néz a Plexen, a történelem és a legnézettebb",
-tautulli_streams,,%1$d streaming,%1$d streaming,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,Semmi sem játszik,
 tautulli_tab_now,,Now,Jelenleg,
 tautulli_tab_history,,History,Történelem,
@@ -3585,7 +3294,6 @@ tautulli_tab_popular,,Popular,Népszerű,
 tautulli_tab_users,,Users,Felhasználók,
 tautulli_display_subtitle,,Show on the widget,Megjelenítés a widgeten,
 tautulli_display_history,,Recently watched,Nemrég nézték,
-tautulli_last_days,,Last %1$d days,Az elmúlt %1$d nap,app fills in %1$d — keep them
 tautulli_direct,,Direct play,Közvetlen játék,
 tautulli_direct_stream,,Direct stream,Közvetlen adatfolyam,
 tautulli_transcode,,Transcode,Átkódolás,
@@ -3596,7 +3304,6 @@ tautulli_plays,other,%1$d plays,%1$d lejátszás,app fills in %1$d — keep them
 homelab_duplicacy_title,,Duplicacy,Duplicacy,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","A biztonsági mentés állapota, a tárhely bővítése és a biztonsági mentés indítása",
 duplicacy_all_ok,,All backups OK,Minden biztonsági mentés rendben van,
-duplicacy_failed,,%1$d failed,%1$d sikertelen,app fills in %1$d — keep them
 duplicacy_running,,Running,Futás,
 duplicacy_never_run,,Not run yet,Még nem futott,
 duplicacy_no_backups,,No backups set up,Nincs biztonsági mentés beállítva,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,Indul,
 duplicacy_stop,,Stop,Stop,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","Legnépszerűbb előadók, dalok és albumok, valamint az, amit legutóbb játszottál",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d játszik,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,Művészek,
 spotify_tab_songs,,Songs,Dalok,
 spotify_tab_albums,,Albums,Albumok,
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,Jelenetek,
 stash_duration,,Total length,Teljes hossz,
 stash_plays,,Plays,Játszik,
 stash_no_scenes,,Nothing found,Nem találtunk semmit,
-stash_scene_count,,%1$d scenes,%1$d jelenetek,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,játszott %1$d×,app fills in %1$d — keep them
 stash_play,,Play,Játék,
 stash_open_web,,Open in Stash,Nyissa meg a Stashban,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,Használjon biometrikus adatokat,
 app_lock_backspace,,Delete digit,Számjegy törlése,
 app_lock_ok,,OK,RENDBEN,
 app_lock_set_pin,,Set a PIN,Állítson be PIN-kódot,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Válasszon egy %1$d és %2$d számjegyű PIN-kódot.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,Új PIN kód,
 app_lock_repeat_pin,,Repeat PIN,Ismételje meg a PIN kódot,
 app_lock_pin_mismatch,,The PINs do not match,A PIN kódok nem egyeznek,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,Utána újra zár,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,"Mennyi ideig lehet a HKI 7 a háttérben, mielőtt újra rákérdez",don't translate HKI 7
 app_lock_delay_immediately,,Immediately,Azonnal,
-app_lock_delay_seconds,,%1$d seconds,%1$d másodperc,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Egyetlen oldal sincs zárolva. Zároljon egy oldalt az oldalbeállításokból.,
 app_lock_pages_locked,,Locked pages: %1$d,Zárolt oldalak: %1$d,app fills in %1$d — keep them
@@ -3778,6 +3481,86 @@ nfc_write_error_lost,,The tag was moved away before the write finished. Try agai
 nfc_write_error_generic,,Could not write the tag. Try again.,Nem sikerült beírni a címkét. Próbáld újra.,
 parcel_letter_count,one,%1$d letter,%1$d levél,app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d betűk,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,%1$d bejövő · %2$d kimenő,app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d bejövő · %2$d kimenő,app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,%1$d bejövő · %2$d kimenő · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d bejövő · %2$d kimenő · %3$s,app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,%1$d százalék,app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d százalék,app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,%1$d/%2$d aktív,app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d/%2$d aktív,app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,%1$d listán,app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,%1$d listák,app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,%1$d található,app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,%1$d található,app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,%1$d / %2$d online,app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d / %2$d online,app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,Az összes %1$d ügyfél megjelenítése,app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,Az összes %1$d ügyfél megjelenítése,app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,%1$d/%2$d fut,app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,%1$d/%2$d fut,app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,%1$d találat a „%2$s” kifejezésre,app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,%1$d találat a „%2$s” kifejezésre,app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),További betöltése (%1$d maradt),app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),További betöltése (%1$d maradt),app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,A %1$d ügyfélkövető le van tiltva,app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,A %1$d ügyfélkövetők le vannak tiltva,app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,%1$d ma hozzáadva,app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,%1$d ma hozzáadva,app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d ügyfelek,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d ügyfelek,app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,%1$s tömb · %2$d tároló,app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,%1$s tömb · %2$d tároló,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,A %1$d lemez figyelmet igényel,app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,%1$d lemezek figyelmet igényelnek,app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item","%1$,d elem","app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d elem","app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,%1$d letöltés,app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,%1$d letöltés,app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,%1$d streaming,app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,%1$d streaming,app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,Utolsó %1$d nap,app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,Az elmúlt %1$d nap,app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,%1$d sikertelen,app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d sikertelen,app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,%2$s: %1$d lejátszás,app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d játszik,app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,%1$d jelenet,app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d jelenetek,app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,Válasszon egy %1$d és %2$d számjegyű PIN-kódot.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,Válasszon egy %1$d és %2$d számjegyű PIN-kódot.,app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,%1$d másodperc,app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d másodperc,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,%1$d termosztát,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d termosztátok,app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Mentett %1$d entitást és %2$d domaint. Az idővonal névsora korlátozott.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Mentett %1$d entitást és %2$d domaint. Az idővonal névsora korlátozott.,app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),Összes %1$s (%2$d entitás),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),Összes %1$s (%2$d entitás),app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Ez a névsor %2$d entitást fed le, de egy idővonal legfeljebb %1$d-ra fizet elő. Távolítson el egy domaint, vagy adjon hozzá entitásokat név szerint.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Ez a névsor %2$d entitást fed le, de egy idővonal legfeljebb %1$d-ra fizet elő. Távolítson el egy domaint, vagy adjon hozzá entitásokat név szerint.",app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,%1$d elrejtve,app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d elrejtve,app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,%1$d másodperc múlva bezár,app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,%1$d másodperc múlva bezárul,app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,Üresjárati időtúllépés: %1$d másodperc,app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,Üresjárati időtúllépés: %1$d másodperc,app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,%1$d naptár kiválasztva,app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,%1$d naptár kiválasztva,app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,%1$d óra,app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d óra,app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,%1$d nap,app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d nap,app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,%1$d/%2$d engedélyezve,app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,%1$d/%2$d engedélyezve,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,%1$d/%2$d maradt,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,%1$d/%2$d maradt,app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,A kiválasztott %1$d megjelenítése,app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,A kiválasztott %1$d megjelenítése,app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,%1$d / %2$d otthon,app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%1$d / %2$d otthon,app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,%1$d nap,app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d nap,app fills in %1$d — keep them
 spacer_empty_button,,Empty button,Üres gomb,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,"Átlátszó helyőrző, amely csak helyet foglal le",
 spacer_add_empty_button,,Add empty button,Üres gomb hozzáadása,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,Ez a felugró ablak �
 popup_settings_title,,Popups,Előugró ablakok,
 popup_settings_subtitle_section,,Build and edit your custom popups,Készítse el és szerkessze egyéni előugró ablakait,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","Az előugró ablakok az Egyéni felugró műveletre beállított gombról, jelvényről vagy párbeszédpanel gombról nyílnak meg. A Tartalom szerkesztése megnyitja magát az előugró ablakot, így elrendezheti a widgeteket.",
-button_icon_only,,Icon only,Csak ikon,
 button_icon_size,,Icon size,Ikon mérete,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","Az automatikus zsugorítja az ikont, ahogy a verem oszlopokat gyarapszik, így továbbra is elfér egy keskeny gomb.",
 button_icon_size_auto,,Auto,Auto,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,Minden gombhoz csak ikon,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","A verem összes gombjára vonatkozik, így nem kell mindegyiken beállítania.",
 stack_child_icon_size,,Icon size for every button,Ikonméret minden gombhoz,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button","A név és az állapot elrejtése, az ikon a gomb közepére helyezve",
 action_button,,Action button,Művelet gomb,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","Entitás nélküli gomb: adjon neki nevet, ikont és bármilyen műveletet",
 action_button_add,,Add action button,Művelet hozzáadása gomb,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,Újrarendelés,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,"Húzással állítsa be, hogy milyen sorrendben jelenjenek meg.",
 quick_actions_show_in_car,,Show in Android Auto,Megjelenítés az Android Autoban,
 quick_actions_show_on_watch,,Show on Wear OS,Megjelenítés Wear OS-en,
-quick_actions_surfaces,,Show on,Mutasd tovább,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,Elrejtve az autó és az óra elől.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,Nem fut az autóban vagy az órádon. Válassza a Váltás vagy egy Home Assistant műveletet.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,Gyors cselekvés,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,Ikon,
 quick_actions_remove,,Remove,Távolítsa el,
 quick_actions_when_tapped,,When tapped,Amikor megérinti,
 quick_actions_pick_entity,,Choose an entity,Válasszon egy entitást,
-quick_actions_already_added,,Already a quick action,Már gyors intézkedés,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Az Android Auto csak a Google Playről telepített példányokon működik. A Google nem engedi, hogy más módon telepített alkalmazások megjelenjenek az autóban, így ezen a példányon a gyors műveletek elérik az órát, de nem az autót.",
 quick_actions_watch_thermostat,,Watch thermostat,Óra termosztát,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,Az óralapon beállított termosztátok,
 quick_actions_watch_thermostat_none,,No thermostat chosen,Nincs kiválasztva termosztát,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,"Koppintson a névre az óralapon, hogy váltson közöttük",
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d termosztátok,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,"Az órája közvetlenül beszél a következővel: Home Assistant. Erről a telefonról van beállítva – nincs semmi, amibe be kellene jelentkezni az órán.",don't translate Home Assistant
 car_quick_actions_title,,Quick actions,Gyors cselekvések,
-car_loading,,Loading,Terhelés,
 car_action_sent,,Sent,Küldött,
 car_action_failed,,Couldn't reach Home Assistant,Nem sikerült elérni a következőt: Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,Nem elérhető,
-car_refresh,,Refresh,Frissítés,
 car_not_connected,,Not connected to Home Assistant,Nincs csatlakoztatva a következőhöz: Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Még nincs gyors intézkedés,
 parcel_edit_contents,,Edit parcel contents,A csomag tartalmának szerkesztése,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,Már hozzáadva,
 settings_extra_dashboard_shared_badge,,Shared,Megosztva,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,A családod megosztotta veled. Koppintson a betöltéshez,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,A családod megosztotta veled. Jelenleg betöltve,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,Az új irányítópult automatikusan jön létre.,
 settings_extra_dashboard_mode_auto,,Automatic,Automatikus,
 settings_extra_dashboard_mode_manual,,Manual,Kézikönyv,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,Az irányítópult konfigurációja visszaállítva.,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,Minden mást,
 settings_extra_effect_none,,None,Egyik sem,
 settings_extra_effect_pulse,,Pulse,Impulzus,
 settings_extra_effect_spin,,Spin,Spin,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,Üres irányítópult jött létre.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson Hiperolvasható,
 settings_extra_font_bree_serif,,Bree Serif,Bree Serif,
 settings_extra_font_comfortaa,,Comfortaa,Comfortaa,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,A Biztonság oldalon minden már szerepel a listán.,
 settings_extra_events_pick_title,,Entities to show events for,Entitások az események megjelenítéséhez,
 settings_extra_events_save_failed,,Could not save the event roster.,Nem sikerült menteni az eseménylistát.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Mentett %1$d entitást és %2$d domaint. Az idővonal névsora korlátozott.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),Összes %1$s (%2$d entitás),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Ez a névsor %2$d entitást fed le, de egy idővonal legfeljebb %1$d-ra fizet elő. Távolítson el egy domaint, vagy adjon hozzá entitásokat név szerint.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,Ki mit lát,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,"Mindenki látja a teljes idővonalat, hacsak nem vesz ki belőle valamit.",
 settings_extra_events_sees_everything,,Sees the whole timeline,A teljes idővonalat látja,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d elrejtve,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,Kezelése,
 settings_extra_events_hidden_title,,Hide from this person,Bújj el ettől a személytől,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","Az értesítési fiók Események lapján a családi rendszergazdája által kiválasztott entitások legutóbbi tevékenységei láthatók. A Családi megosztásban az egész család számára beállítva, nem eszközönként.",
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,Válassz…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,Válasszon egy mozdulatot vagy személyt,
 settings_camera_popup_pick_camera,,Choose a camera,Válasszon fényképezőgépet,
 settings_camera_popup_pick_helper,,Choose an enable helper,Válasszon egy engedélyezési segédet,
-settings_camera_popup_timeout,,Closes after %1$d seconds,%1$d másodperc múlva bezárul,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,"Csak akkor, ha ez a segítő be van kapcsolva",
 settings_camera_popup_helper_none,,Always allowed,Mindig megengedett,
 settings_camera_popup_helper_clear,,Clear helper,Világos segítő,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.","Az érintés nélküli időtúllépés után a HKI 7 teljes képernyős órát mutat. A kamera előugró ablaka mindig először bezárja, így az élő videó látható.",don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,Képernyővédő engedélyezése,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,"Mutassa meg a fali órát, miután az eszköz tétlen",
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,Üresjárati időtúllépés: %1$d másodperc,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,Elrendezés,
 settings_screensaver_layout_panel,,Clock and info bar,Óra és információs sáv,
 settings_screensaver_layout_clock,,Clock only,Csak óra,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,Naptár,
 settings_screensaver_show_calendar,,Show calendar,Naptár megjelenítése,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Közelgő események Home Assistant naptárból,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,Válasszon naptárakat,
-settings_screensaver_calendars_count,,%1$d calendars selected,%1$d naptár kiválasztva,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,Válasszon időjárást,
 settings_screensaver_pick_temperature,,Choose temperature sensor,Válasszon hőmérséklet-érzékelőt,
 settings_screensaver_pick_humidity,,Choose humidity sensor,Válasszon páratartalom érzékelőt,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,Intenzitás,
 settings_active_buttons_theme,,Theme colour,Téma színe,
 settings_notification_retention,,Keep notifications for,Tartsa meg az értesítéseket,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","A régebbi értesítések automatikusan eltávolításra kerülnek az értesítési panelről, és legfeljebb 200 fér el benne. Az archivált értesítéseket a rendszer nem távolítja el életkor szerint.",
-settings_notification_retention_hours,,%1$d hours,%1$d óra,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d nap,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Amíg nem törlöm őket,
 settings_extra_theme_dark,,Dark,Sötét,
 settings_extra_theme_green,,Green,Zöld,
@@ -4479,7 +4242,6 @@ uif_open,,Open,Nyitott,
 uif_open_doors,,Open doors,Nyitott ajtók,
 uif_open_settings,,Open settings,Nyissa meg a beállításokat,
 uif_open_windows,,Open windows,Nyissa ki az ablakokat,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d/%2$d engedélyezve,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,Szünet,
 uif_percentage,,Percentage,Százalék,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,Ezeket az engedélyeket később módosíthatja az Android beállításaiban.,
@@ -4742,7 +4504,6 @@ widgets_todo_shopping_title,,Shopping List,Bevásárlólista,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,"Megosztott ellenőrzőlista, amelyet a családja hozzáadhat és ellenőrizhet",
 widgets_todo_empty,,No items yet,Még nincsenek tételek,
 widgets_todo_all_done,,All done,Minden kész,
-widgets_todo_remaining,,%1$d of %2$d left,%1$d/%2$d maradt,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,Elem hozzáadása…,
 widgets_todo_read_only,,You don't have permission to edit this list.,Nincs engedélye a lista szerkesztésére.,
 widgets_todo_filter_active,,To do,tenni,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,Ellenőrizte: %1$s,app fills in %1$s �
 widgets_todo_added_by,,Added by %1$s,Hozzáadta: %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,Általános,
 widgets_todo_tab_permissions,,Permissions,Engedélyek,
-widgets_todo_list_type,,List type,Lista típusa,
-widgets_todo_type_todo,,To-do,Teendők,
-widgets_todo_type_shopping,,Shopping,Bevásárlás,
 widgets_todo_sort_mode,,Sort order,Rendezési sorrend,
 widgets_todo_sort_manual,,Manual,Kézikönyv,
 widgets_todo_sort_alphabetical,,A–Z,A–Z,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,Eszközök,
 widgets_find_select_devices,,Select devices,Válasszon eszközöket,
 widgets_find_sources_subtitle,,Trackers to show on the map,A térképen megjelenítendő nyomkövetők,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,Bármilyen device_tracker vagy személy entitás hozzáadható. A GPS-koordinátákat szolgáltatók megjelennek a térképen; a többi még mindig az állapotukkal együtt szerepel.,
-widgets_find_my_devices,,My devices,Saját készülékeim,
 widgets_find_filter_all,,All,Minden,
 widgets_find_filter_devices,,Devices,Eszközök,
 widgets_find_filter_persons,,People,Emberek,
-widgets_find_showing_selected,,Showing %1$d selected,A kiválasztott %1$d megjelenítése,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,Összes megjelenítése,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Ebben a widgetben semmi ilyen nincs,
 widgets_find_refresh,,Refresh,Frissítés,
-widgets_find_summary,,%1$d of %2$d home,%1$d / %2$d otthon,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,Nincsenek kiválasztott eszközök,
 widgets_find_no_location,,None of these devices report a location yet,Ezen eszközök egyike sem jelent még helyet,
 widgets_find_no_gps,,No location,Nincs hely,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,Ismeretlen,
 cr_widget_find_devices,,Find my devices,Keresse meg a készülékeimet,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","Telefonjainak, címkéinek és nyomkövetőinek térképe",
 widgets_waste_calendar_range,,Calendar range,Naptár tartomány,
-widgets_waste_calendar_days,,%1$d days,%1$d nap,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.","Milyen messzire néz ki a párbeszédpanel naptára. Hetes rácsként jelenik meg, egész hetekre kerekítve.",
 widgets_waste_no_collection_on,,No collection on %1$s,Nincs gyűjtemény itt: %1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,Szerves hulladék,

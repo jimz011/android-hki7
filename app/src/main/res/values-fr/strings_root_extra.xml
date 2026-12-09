@@ -61,7 +61,6 @@
     <string name="core_ionizer">Ioniseur</string>
     <string name="core_media_paused_track">En pause : %1$s</string>
     <string name="core_optional_display_name">Nom d’affichage personnalisé facultatif</string>
-    <string name="core_percent_value">%1$d pour cent</string>
     <string name="core_pm25">PM2.5</string>
     <string name="core_pump">Pompe</string>
     <string name="core_solar_noon">Midi solaire</string>
@@ -108,12 +107,10 @@
     <string name="page_settings_header_description">Fond d’écran et couleur d’en-tête personnalisée</string>
     <string name="page_settings_persons">Personnes</string>
     <string name="page_settings_persons_description">Visibilité et ordre</string>
-    <string name="parcel_carrier_summary_with_letters">%1$d entrants · %2$d sortants · %3$d lettres</string>
     <string name="parcel_carriers">Transporteurs</string>
     <string name="parcel_choose_carrier">Choisir un transporteur</string>
     <string name="parcel_choose_carrier_account">Choisir un compte de transporteur</string>
     <string name="parcel_delivered">Livrés</string>
-    <string name="parcel_empty_tab">Aucun colis dans « %1$s ».</string>
     <string name="parcel_generic_carrier">Transporteur</string>
     <string name="parcel_incoming">Entrants</string>
     <string name="parcel_letter_preview">Aperçu de la lettre</string>
@@ -134,9 +131,6 @@
     <string name="parcel_status_in_transit">En transit</string>
     <string name="parcel_status_out_for_delivery">En cours de livraison</string>
     <string name="parcel_status_ready_to_send">Prêt à expédier</string>
-    <string name="parcel_summary">%1$d entrants · %2$d sortants</string>
-    <string name="parcel_summary_with_letter_count">%1$d entrants · %2$d sortants · %3$s</string>
-    <string name="parcel_summary_with_letters">%1$d entrants · %2$d sortants · %3$d lettres</string>
     <string name="parcel_tab_count">%1$s (%2$d)</string>
     <string name="parcel_title">Colis</string>
     <string name="parcel_track_new">Suivre un nouveau colis %1$s avec son numéro</string>
@@ -159,8 +153,6 @@
     <string name="security_group_cameras_subtitle">Flux des caméras</string>
     <string name="security_group_co2">CO / CO₂</string>
     <string name="security_group_co2_subtitle">Capteurs de monoxyde de carbone et de dioxyde de carbone</string>
-    <string name="security_group_covers">Ouvrants</string>
-    <string name="security_group_covers_subtitle">Stores, volets et portails</string>
     <string name="security_group_doors">Portes</string>
     <string name="security_group_doors_subtitle">Contacts de porte</string>
     <string name="security_group_fire">Incendie et température</string>
@@ -191,7 +183,6 @@
     <string name="security_metric_locked">Verrouillés</string>
     <string name="security_metric_openings">Ouvertures</string>
     <string name="security_no_search_active">Aucune recherche active · %1$s</string>
-    <string name="security_reimport">Réimporter</string>
     <string name="security_restore">Restaurer</string>
     <string name="security_settings">Paramètres de sécurité</string>
     <string name="security_stat_active">Actifs</string>
@@ -230,7 +221,6 @@
     <string name="universal_pause">Pause</string>
     <string name="universal_room_number">Pièce %1$d</string>
     <string name="universal_start">Démarrer</string>
-    <string name="universal_stop">Arrêter</string>
     <string name="universal_vacuum_dock">Station de recharge</string>
     <string name="weather_cloudy">Nuageux</string>
 </resources>

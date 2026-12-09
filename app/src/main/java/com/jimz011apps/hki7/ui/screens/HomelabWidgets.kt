@@ -46,6 +46,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -127,27 +128,10 @@ fun homelabKindTitle(kind: String): String = stringResource(
         com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> R.string.homelab_spotify_title
         com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> R.string.homelab_stash_title
         com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS -> R.string.homelab_openbooks_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_CALIBRE_WEB -> R.string.homelab_calibre_web_title
         else -> R.string.homelab_downloads_title
     }
 )
-
-fun homelabKindIcon(kind: String): String = when (kind) {
-    HOMELAB_KIND_MEDIA -> "mdi:movie-open"
-    HOMELAB_KIND_ADGUARD -> "si:adguard"
-    HOMELAB_KIND_OMBI -> "mdi:ticket"
-    HOMELAB_KIND_PLEX_RECENT -> "si:plex"
-    HOMELAB_KIND_UNIFI -> "si:ubiquiti"
-    HOMELAB_KIND_UNRAID -> "si:unraid"
-    HOMELAB_KIND_NZBHYDRA -> "mdi:magnify-scan"
-    HOMELAB_KIND_IMMICH -> "si:immich"
-    com.jimz011apps.hki7.data.HOMELAB_KIND_METUBE -> "mdi:youtube"
-    com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> "mdi:chart-box-outline"
-    com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> "mdi:backup-restore"
-    com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> "si:spotify"
-    com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> "mdi:filmstrip-box-multiple"
-    com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS -> "mdi:book-open-page-variant"
-    else -> "mdi:download-network"
-}
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Entry point
@@ -181,6 +165,7 @@ fun HomelabWidgetItem(
             com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> SpotifyHomelabCard(widget, viewModel, isEditMode)
             com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> StashHomelabCard(widget, viewModel, isEditMode)
             com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS -> OpenBooksHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_CALIBRE_WEB -> CalibreWebHomelabCard(widget, viewModel, isEditMode)
             else -> DownloadsHomelabCard(widget, viewModel, isEditMode)
         }
         if (isEditMode) {
@@ -234,7 +219,7 @@ internal fun HomelabCardFrame(
 ) {
     if (failure != null && settingsRoute != null) {
         val openSettings = com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute.current
-        val toSettings: (() -> Unit)? = if (onClick == null && openSettings == null) null else ({ openSettings?.invoke(settingsRoute); Unit })
+        val toSettings: (() -> Unit)? = if (onClick == null && openSettings == null) null else ({ openSettings?.invoke(settingsRoute) })
         HomelabCardFrame(
             widget = widget, icon = icon, title = title,
             status = stringResource(R.string.homelab_service_failed), statusColor = Color(0xFFFF453A),
@@ -498,7 +483,7 @@ internal fun HomelabEmptyState(icon: String, message: String, modifier: Modifier
     ) {
         MdiIcon(icon, tint = appColors.onMuted.copy(alpha = 0.45f), size = 36.dp)
         Text(message, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center)
-        if (onRetry != null) androidx.compose.material3.TextButton(onClick = onRetry) { Text(stringResource(R.string.ui_try_again_042c862)) }
+        if (onRetry != null) TextButton(onClick = onRetry) { Text(stringResource(R.string.ui_try_again_042c862)) }
     }
 }
 
@@ -641,7 +626,7 @@ internal val LocalServiceFailures = androidx.compose.runtime.staticCompositionLo
 internal fun ServiceFailureBanner(failures: Map<Any, String>, settingsRoute: String?, onBeforeOpen: () -> Unit = {}) {
     val error = failures.values.firstOrNull() ?: return
     val openSettings = com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute.current
-    Surface(color = MaterialTheme.colorScheme.errorContainer, shape = com.jimz011apps.hki7.ui.components.itemCornerShape(), modifier = Modifier.fillMaxWidth()) {
+    Surface(color = MaterialTheme.colorScheme.errorContainer, shape = itemCornerShape(), modifier = Modifier.fillMaxWidth()) {
         Row(Modifier.padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             MdiIcon("mdi:alert-circle-outline", tint = MaterialTheme.colorScheme.onErrorContainer, size = 20.dp)
             Column(Modifier.weight(1f)) {
@@ -798,7 +783,7 @@ fun HomelabWidgetSettingsDialog(
                             val count = registry.count { it.platform == platform && it.disabled_by == null }
                             HomelabSwitchRow(
                                 title = homelabPlatformName(platform),
-                                subtitle = if (count > 0) stringResource(R.string.homelab_source_found, count)
+                                subtitle = if (count > 0) pluralStringResource(R.plurals.homelab_source_found, count, count)
                                 else stringResource(R.string.homelab_source_missing),
                                 icon = homelabPlatformIcon(platform),
                                 checked = platform !in hidden,

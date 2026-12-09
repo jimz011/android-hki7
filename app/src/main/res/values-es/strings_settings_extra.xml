@@ -18,7 +18,6 @@
     <string name="settings_extra_dashboard_backup_saved">Copia de seguridad del panel guardada.</string>
     <string name="settings_extra_dashboard_copy_name">Copia de %1$s</string>
     <string name="settings_extra_dashboard_default_name">Panel %1$d</string>
-    <string name="settings_extra_dashboard_generating">Tu nuevo panel se está generando automáticamente.</string>
     <string name="settings_extra_dashboard_mode_auto">Automático</string>
     <string name="settings_extra_dashboard_mode_manual">Manual</string>
     <string name="settings_extra_dashboard_restored">Configuración del panel restaurada.</string>
@@ -44,7 +43,6 @@
     <string name="settings_extra_effect_none">Ninguno</string>
     <string name="settings_extra_effect_pulse">Pulso</string>
     <string name="settings_extra_effect_spin">Giro</string>
-    <string name="settings_extra_empty_dashboard_created">Se ha creado un panel vacío.</string>
     <string name="settings_extra_font_atkinson">Atkinson Hyperlegible</string>
     <string name="settings_extra_font_bree_serif">Bree Serif</string>
     <string name="settings_extra_font_comfortaa">Comfortaa</string>
@@ -145,18 +143,22 @@
     <string name="settings_extra_view_security">Seguridad</string>
     <plurals name="settings_extra_minutes_ago">
         <item quantity="one">hace %1$d minuto</item>
+        <item quantity="many">hace %1$d minutos</item>
         <item quantity="other">hace %1$d minutos</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">hace %1$d hora</item>
+        <item quantity="many">hace %1$d horas</item>
         <item quantity="other">hace %1$d horas</item>
     </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">hace %1$d día</item>
+        <item quantity="many">hace %1$d días</item>
         <item quantity="other">hace %1$d días</item>
     </plurals>
     <plurals name="settings_extra_shared_dashboards_pushed">
         <item quantity="one">Se enviaron los cambios a %1$d panel compartido.</item>
+        <item quantity="many">Se enviaron los cambios a %1$d paneles compartidos.</item>
         <item quantity="other">Se enviaron los cambios a %1$d paneles compartidos.</item>
     </plurals>
     <string name="family_permission_switch_dashboards">Permitir cambiar de panel</string>

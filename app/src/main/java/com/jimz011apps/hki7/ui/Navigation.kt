@@ -44,6 +44,9 @@ sealed class Screen(
     object Stash    : Screen("stash",    "Stash",    Icons.Default.Movie, mdiIcon = "mdi:filmstrip-box-multiple") {
         const val STANDALONE_ROUTE = "stash/standalone"
     }
+    object CalibreWeb : Screen("calibre_web", "Calibre-Web", Icons.Default.MenuBook, mdiIcon = "mdi:bookshelf") {
+        const val STANDALONE_ROUTE = "calibre_web/standalone"
+    }
     object Settings : Screen("settings", "Settings", Icons.Default.Settings)
     data class Custom(val page: HKICustomPage) : Screen(
         route = "custom_page/${page.id}",
@@ -69,6 +72,7 @@ fun Screen.localizedTitle(): String = when (this) {
     Screen.NzbHydra -> stringResource(R.string.nav_nzbhydra)
     Screen.Immich -> stringResource(R.string.homelab_immich_title)
     Screen.Stash -> stringResource(R.string.homelab_stash_title)
+    Screen.CalibreWeb -> stringResource(R.string.homelab_calibre_web_title)
     Screen.Settings -> stringResource(R.string.nav_settings)
     Screen.RoomDetail -> stringResource(R.string.nav_room_detail)
     is Screen.Custom -> page.name
@@ -93,6 +97,7 @@ fun navRouteForTarget(target: String): String? = when {
     target == "nzbhydra" -> Screen.NzbHydra.route
     target == "immich" -> Screen.Immich.route
     target == "stash" -> Screen.Stash.route
+    target == "calibre_web" -> Screen.CalibreWeb.route
     target == "settings" -> Screen.Settings.route
     target.startsWith("room:") -> Screen.RoomDetail.createRoute(target.removePrefix("room:"))
     else -> null
@@ -100,14 +105,14 @@ fun navRouteForTarget(target: String): String? = when {
 
 object NavBarConfig {
     val fixed: List<Screen> = listOf(Screen.Home, Screen.Rooms)
-    val configurable: List<Screen> = listOf(Screen.Climate, Screen.Security, Screen.Energy, Screen.Battery, Screen.Unifi, Screen.Unraid, Screen.NzbHydra, Screen.Immich, Screen.Stash)
+    val configurable: List<Screen> = listOf(Screen.Climate, Screen.Security, Screen.Energy, Screen.Battery, Screen.Unifi, Screen.Unraid, Screen.NzbHydra, Screen.Immich, Screen.Stash, Screen.CalibreWeb)
 
     /**
      * Tabs that only appear once what they show exists: UniFi and Unraid need their Home Assistant
      * integration, NZBHydra needs its connected app set up. The caller passes the routes that are
      * currently available; a gated tab that is not stays out of the bar even if never hidden.
      */
-    val gated: Set<String> = setOf(Screen.Unifi.route, Screen.Unraid.route, Screen.NzbHydra.route, Screen.Immich.route, Screen.Stash.route)
+    val gated: Set<String> = setOf(Screen.Unifi.route, Screen.Unraid.route, Screen.NzbHydra.route, Screen.Immich.route, Screen.Stash.route, Screen.CalibreWeb.route)
 
     /** Configurable tabs in the saved order; unknown/legacy routes are dropped and new ones appended. */
     fun orderedConfigurable(savedOrder: List<String>, customPages: List<HKICustomPage> = emptyList()): List<Screen> {

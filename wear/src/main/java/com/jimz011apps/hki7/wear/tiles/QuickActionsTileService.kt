@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.wear.tiles
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.content.Context
 import androidx.compose.ui.graphics.toArgb
 import androidx.wear.protolayout.ActionBuilders
@@ -69,7 +70,7 @@ class QuickActionsTileService : TileService() {
                 // carries the old state. Ask once more when it has caught up rather than leaving
                 // the tile showing the state the tap was meant to change.
                 scope.launch {
-                    delay(SETTLE_MILLIS)
+                    delay((SETTLE_MILLIS).milliseconds)
                     TileRefresh.requestTiles(applicationContext)
                 }
             }
@@ -201,7 +202,7 @@ class QuickActionsTileService : TileService() {
                             .build(),
                     )
                     .setMaxLines(1)
-                    .setOverflow(LayoutElementBuilders.TEXT_OVERFLOW_ELLIPSIZE_END)
+                    .setOverflow(LayoutElementBuilders.TEXT_OVERFLOW_ELLIPSIZE)
                     .build(),
             )
             .build()

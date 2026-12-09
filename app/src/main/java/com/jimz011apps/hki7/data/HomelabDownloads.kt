@@ -95,6 +95,10 @@ data class DownloadItem(
         get() = itemId != null && (platform == HomelabPlatform.SABNZBD || (platform == HomelabPlatform.TRANSMISSION && configEntryId != null))
     val isPaused: Boolean
         get() = status?.let { it.contains("paus", ignoreCase = true) || it.contains("stop", ignoreCase = true) } == true
+
+    /** A torrent that has downloaded completely; it belongs in the history, not the queue. */
+    val isFinishedTorrent: Boolean
+        get() = (platform == HomelabPlatform.QBITTORRENT || platform == HomelabPlatform.TRANSMISSION) && (percent ?: 0.0) >= 100.0
 }
 
 private val TORRENT_COUNT_KEYS = listOf("active", "paused", "inactive", "seeding", "started", "completed", "errored", "all", "total")
@@ -226,7 +230,7 @@ fun parseTorrentItems(response: JsonObject?, source: String, platform: String? =
             platform = platform,
             configEntryId = configEntryId
         )
-    }.sortedWith(compareBy<DownloadItem>({ (it.percent ?: 0.0) >= 100.0 }, { -(it.percent ?: 0.0) }))
+    }.sortedWith(compareBy({ (it.percent ?: 0.0) >= 100.0 }, { -(it.percent ?: 0.0) }))
 
 /** Items from `sonarr.get_queue` / `radarr.get_queue`: what the *arr apps have sent to the
  *  download clients, which is the only per-item view SABnzbd and NZBGet expose through HA. */

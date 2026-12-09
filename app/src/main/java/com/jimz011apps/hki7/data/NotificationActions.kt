@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.data
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.app.NotificationManager
 import android.content.BroadcastReceiver
 import android.content.Context
@@ -100,7 +101,7 @@ object NotificationActions {
         return try {
             val remaining = notificationActionRemainingMillis(requestedAtMillis, System.currentTimeMillis())
             if (remaining == 0L) return ActionDispatchResult.EXPIRED
-            withTimeoutOrNull(remaining) {
+            withTimeoutOrNull((remaining).milliseconds) {
                 val (status, _) = client.postWebhook(webhookUrl, payload)
                 if (status in 200..299) ActionDispatchResult.SENT else ActionDispatchResult.RETRY
             } ?: ActionDispatchResult.EXPIRED

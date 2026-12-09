@@ -5,11 +5,9 @@ import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
@@ -97,7 +95,7 @@ class EdgePanelState(initial: Float = 0f) {
 }
 
 /**
- * Watches the two screen edges and drags [left]/[right] open as the finger moves.
+ * Watches the two screen edges and drags `left`/`right` open as the finger moves.
  *
  * Runs on the Initial pass and consumes movement once the drag is clearly horizontal, so an edge
  * drag belongs to the panel rather than being shared with the tab pager underneath it — the two

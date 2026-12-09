@@ -9,7 +9,6 @@ import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.booleanOrNull
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.doubleOrNull
-import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
@@ -375,7 +374,7 @@ data class F1CalendarRace(
     val raceStart: ZonedDateTime?
 )
 
-/** [year] is the championship year; [CURRENT_SEASON]'s own state is the race *count*, not this. */
+/** [year] is the championship year; `CURRENT_SEASON`'s own state is the race *count*, not this. */
 data class F1Season(val year: String?, val races: List<F1CalendarRace>)
 
 fun parseCurrentSeason(entity: HAEntity?): F1Season? {

@@ -1,7 +1,7 @@
 package com.jimz011apps.hki7.data
 
+import androidx.core.net.toUri
 import android.content.Intent
-import android.net.Uri
 import android.nfc.FormatException
 import android.nfc.NdefMessage
 import android.nfc.NdefRecord
@@ -92,7 +92,7 @@ sealed class NfcWriteException(message: String) : Exception(message) {
  *  not installed. The URI stays first, so the tag id still reads everywhere (iPhones, the official
  *  app while it is open). Like the official app, a tag too small for both gets the URI alone. */
 fun writeUri(tag: Tag, uri: String, appPackage: String? = null): Result<Unit> {
-    val uriRecord = NdefRecord.createUri(Uri.parse(uri))
+    val uriRecord = NdefRecord.createUri(uri.toUri())
     val plainMessage = NdefMessage(arrayOf(uriRecord))
     val message = appPackage
         ?.let { NdefMessage(arrayOf(uriRecord, NdefRecord.createApplicationRecord(it))) }
@@ -130,7 +130,7 @@ fun writeUri(tag: Tag, uri: String, appPackage: String? = null): Result<Unit> {
 }
 
 /** The Settings › NFC tags Write tab's handoff: while it is waiting for a tap, it claims the next
- *  one here so [MainActivity]'s dispatch treats it as a write instead of the default read-and-
+ *  one here so `MainActivity`'s dispatch treats it as a write instead of the default read-and-
  *  report-to-Home-Assistant behavior. Cleared on success, cancel, or leaving the screen. */
 object NfcTagManager {
     var pendingWrite: ((Tag) -> Unit)? = null

@@ -78,17 +78,6 @@ fun homelabPlatformIcon(platform: String): String = when (platform) {
     else -> "mdi:server"
 }
 
-/** Whether any registry entry belongs to one of [platforms]. Disabled entities don't count. */
-fun List<HAEntityRegistryEntry>.hasPlatform(platforms: Collection<String>): Boolean =
-    any { it.platform in platforms && it.disabled_by == null }
-
-/** Entity-id heuristic for when only states are known (the widget picker). Generous on purpose:
- *  a usable card greyed out is worse than one that turns out to be empty. */
-fun List<HAEntity>.mentionsAny(vararg needles: String): Boolean = any { entity ->
-    val id = entity.entity_id
-    needles.any { id.contains(it, ignoreCase = true) }
-}
-
 /** The registry's integration-defined keys for an entry, normalised for suffix matching. */
 internal fun HAEntityRegistryEntry.keyCandidates(): List<String> = listOfNotNull(
     translation_key,
@@ -129,9 +118,6 @@ val HAEntity.isUnavailable: Boolean
 
 fun HAEntity.attrString(name: String): String? =
     (attributes?.get(name) as? JsonPrimitive)?.contentOrNull?.takeIf { it.isNotBlank() }
-
-fun HAEntity.attrDouble(name: String): Double? =
-    (attributes?.get(name) as? JsonPrimitive)?.let { it.doubleOrNull ?: it.contentOrNull?.toDoubleOrNull() }
 
 /** Bytes per second from a value in [unit] ("MB/s", "kB/s", "Mbit/s", …). Assumes MB/s when the
  *  integration gave no unit, which is what SABnzbd and NZBGet report by default. */

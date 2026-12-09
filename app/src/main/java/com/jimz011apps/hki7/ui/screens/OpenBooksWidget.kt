@@ -2,6 +2,7 @@ package com.jimz011apps.hki7.ui.screens
 
 import android.content.Intent
 import android.net.Uri
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -31,7 +32,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.stringResource
@@ -109,6 +109,7 @@ internal const val OPENBOOKS_OPT_FOLDER = "folder"
  */
 @Composable
 private fun OpenBooksDialog(config: ServiceConfig, onDismiss: () -> Unit) {
+    val resources = LocalResources.current
     val context = LocalContext.current
     val appColors = LocalHKIAppColors.current
     val focus = LocalFocusManager.current
@@ -141,7 +142,7 @@ private fun OpenBooksDialog(config: ServiceConfig, onDismiss: () -> Unit) {
     fun requestDownload(book: OpenBook) {
         if (session.download(book)) {
             books = books + (book.full to BookState.REQUESTED)
-            status = context.getString(R.string.openbooks_requested, book.title) to false
+            status = resources.getString(R.string.openbooks_requested, book.title) to false
         }
     }
     val pickFolder = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
@@ -171,7 +172,7 @@ private fun OpenBooksDialog(config: ServiceConfig, onDismiss: () -> Unit) {
                 is OpenBooksEvent.Saved -> {
                     filesTick++
                     books = books.filterValues { it != BookState.REQUESTED } // whichever was asked for has arrived
-                    status = context.getString(R.string.openbooks_saved_file, e.name) to false
+                    status = resources.getString(R.string.openbooks_saved_file, e.name) to false
                 }
                 is OpenBooksEvent.Failed -> { status = e.message to true; searching = false; books = books.filterValues { it != BookState.REQUESTED } }
             }

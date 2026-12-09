@@ -8,6 +8,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderColors
 import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.SliderState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
@@ -34,18 +35,22 @@ fun HKISlider(
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val shape = itemCornerShape()
+    // Material 3 only exposes the thumb and track slots on the SliderState overload, so the
+    // state is kept here and synced with the caller's value on every composition.
+    val sliderState = remember(steps, valueRange) {
+        SliderState(value = value, steps = steps, trackRange = valueRange)
+    }
+    sliderState.value = value
 
     Slider(
-        value = value,
+        state = sliderState,
         onValueChange = onValueChange,
         modifier = modifier,
         enabled = enabled,
-        valueRange = valueRange,
-        steps = steps,
         onValueChangeFinished = onValueChangeFinished,
         colors = colors,
         interactionSource = interactionSource,
-        thumb = {
+        thumb = { _ ->
             // Draw the handle with our shape directly. Clipping Material's stock 4dp-wide,
             // fully-rounded handle cannot make its transparent corners less round.
             Spacer(
@@ -55,9 +60,9 @@ fun HKISlider(
                     .background(if (enabled) colors.thumbColor else colors.disabledThumbColor)
             )
         },
-        track = { sliderState ->
+        track = { state ->
             SliderDefaults.Track(
-                sliderState = sliderState,
+                sliderState = state,
                 modifier = Modifier.clip(shape),
                 colors = colors,
                 enabled = enabled

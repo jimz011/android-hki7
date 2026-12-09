@@ -51,8 +51,10 @@ sealed interface OpenBooksEvent {
 
 enum class OpenBooksState { CONNECTING, CONNECTED, CLOSED }
 
+/** Handshake answers that mean a single sign-on proxy wants the user again. */
+private val SIGN_ON_CODES = listOf(301, 302, 303, 307, 308, 401, 403)
+
 private object OpenBooksType {
-    const val STATUS = 0
     const val CONNECT = 1
     const val SEARCH = 2
     const val DOWNLOAD = 3
@@ -85,6 +87,20 @@ class OpenBooksSession(private val context: Context, config: ServiceConfig) {
     fun connect() {
         if (_state.value != OpenBooksState.CLOSED) return
         _state.value = OpenBooksState.CONNECTING
+        if (demo) {
+            nickname.value = "Demo"
+            _state.value = OpenBooksState.CONNECTED
+            return
+        }
+        openSocket(ssoRetried = false)
+    }
+
+    /**
+     * Opens the socket. A single sign-on proxy whose session ran out answers the handshake with its
+     * login page; its session is renewed silently and the handshake is tried once more, as the
+     * other connected apps do.
+     */
+    private fun openSocket(ssoRetried: Boolean) {
         val wsUrl = base.replaceFirst("https://", "wss://").replaceFirst("http://", "ws://") + "/ws"
         val request = Request.Builder().url(wsUrl).header("User-Agent", "HKI7").apply { cookieHeader()?.let { header("Cookie", it) } }.build()
         socket = http.newWebSocket(request, object : WebSocketListener() {
@@ -98,13 +114,17 @@ class OpenBooksSession(private val context: Context, config: ServiceConfig) {
             override fun onMessage(webSocket: WebSocket, text: String) = handle(text)
 
             override fun onFailure(webSocket: WebSocket, t: Throwable, response: Response?) {
-                _state.value = OpenBooksState.CLOSED
                 val code = response?.code
+                if (!ssoRetried && code in SIGN_ON_CODES && ssoSilentRefresh("$base/")) {
+                    openSocket(ssoRetried = true)
+                    return
+                }
+                _state.value = OpenBooksState.CLOSED
                 _events.tryEmit(
                     OpenBooksEvent.Failed(
                         when {
                             code == 400 -> "OpenBooks is already in use. Close its web page (it allows one connection) and try again."
-                            code in listOf(301, 302, 303, 307, 308, 401, 403) -> "A login page answered instead of OpenBooks. Sign in to OpenBooks in its settings, then try again."
+                            code in SIGN_ON_CODES ->"A login page answered instead of OpenBooks. Sign in to OpenBooks in its settings, then try again."
                             else -> t.message ?: "Could not reach OpenBooks"
                         }
                     )
@@ -125,9 +145,25 @@ class OpenBooksSession(private val context: Context, config: ServiceConfig) {
     }
 
     /** Frames are capped at 512 bytes by the server; a longer search is cut rather than dropping the socket. */
-    fun search(query: String): Boolean = socket?.send(frame(OpenBooksType.SEARCH) { put("query", query.trim().take(300)) }) == true
+    fun search(query: String): Boolean {
+        if (demo) {
+            val q = query.trim().lowercase()
+            _events.tryEmit(OpenBooksEvent.Results(DemoConnectedServices.openBooks.filter { q.isEmpty() || q in it.title.lowercase() || q in it.author.lowercase() }, 0))
+            return true
+        }
+        return socket?.send(frame(OpenBooksType.SEARCH) { put("query", query.trim().take(300)) }) == true
+    }
 
-    fun download(book: OpenBook): Boolean = socket?.send(frame(OpenBooksType.DOWNLOAD) { put("book", book.full) }) == true
+    fun download(book: OpenBook): Boolean {
+        if (demo) {
+            _events.tryEmit(OpenBooksEvent.Failed("Demo mode: books are not downloaded"))
+            return true
+        }
+        return socket?.send(frame(OpenBooksType.DOWNLOAD) { put("book", book.full) }) == true
+    }
+
+    /** Demo mode talks to no socket: it answers from the sample library. */
+    private val demo = DemoConnectedServices.isDemoUrl(base)
 
     private fun frame(type: Int, payload: kotlinx.serialization.json.JsonObjectBuilder.() -> Unit) =
         buildJsonObject { put("type", type); put("payload", buildJsonObject(payload)) }.toString()
@@ -263,7 +299,6 @@ object OpenBooksFiles {
         val resolver = context.contentResolver
         val out = mutableListOf<SavedBook>()
         if (tree != null && hasAccess(context, tree)) {
-            val D = android.provider.DocumentsContract.Document::class
             val children = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(tree, android.provider.DocumentsContract.getTreeDocumentId(tree))
             resolver.query(
                 children,

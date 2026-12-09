@@ -57,6 +57,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -163,7 +164,7 @@ fun NzbHydraScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
         viewModel = viewModel,
         title = stringResource(R.string.nzbhydra_title),
         subtitle = when {
-            searchedFor != null -> stringResource(R.string.nzbhydra_results_for, results.size, searchedFor ?: "")
+            searchedFor != null -> pluralStringResource(R.plurals.nzbhydra_results_for, results.size, results.size, searchedFor ?: "")
             else -> stringResource(R.string.nzbhydra_subtitle)
         },
         pageKey = NZBHYDRA_PAGE_KEY,
@@ -258,7 +259,7 @@ fun NzbHydraScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                                 if (more) item {
                                     OutlinedButton(onClick = { runSearch(searchedFor!!, more = true) }, enabled = !loadingMore, modifier = Modifier.fillMaxWidth()) {
                                         if (loadingMore) CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp)
-                                        else Text(stringResource(R.string.nzbhydra_load_more, (total ?: 0) - results.size))
+                                        else Text(pluralStringResource(R.plurals.nzbhydra_load_more, (total ?: 0) - results.size, (total ?: 0) - results.size))
                                     }
                                 }
                             }

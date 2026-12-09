@@ -120,7 +120,7 @@ private fun calendarViewLabel(view: String): String = when (view) {
 // label them identically — a Monday-first grid beside a Sunday-first one reads as a bug.
 @Composable
 internal fun appLocale(): Locale =
-    LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    LocalConfiguration.current.locales[0]
 
 internal fun startOfLocaleWeek(date: LocalDate, locale: Locale): LocalDate =
     date.with(TemporalAdjusters.previousOrSame(WeekFields.of(locale).firstDayOfWeek))
@@ -663,7 +663,6 @@ private fun CompactCalendarEventPill(
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun CalendarDatePickerDialog(
     selectedDate: LocalDate,

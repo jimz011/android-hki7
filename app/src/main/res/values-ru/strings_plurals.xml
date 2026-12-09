@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d секунда</item>
+        <item quantity="few">%1$d секунд</item>
+        <item quantity="many">%1$d секунд</item>
+        <item quantity="other">%1$d секунд</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Выберите PIN-код длиной от %1$d до %2$d цифр.</item>
+        <item quantity="few">Выберите PIN-код длиной от %1$d до %2$d цифр.</item>
+        <item quantity="many">Выберите PIN-код длиной от %1$d до %2$d цифр.</item>
+        <item quantity="other">Выберите PIN-код длиной от %1$d до %2$d цифр.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">Последний раз видели %1$d день назад</item>
         <item quantity="few">Последний раз видели %1$d дней назад</item>
@@ -29,6 +41,18 @@
         <item quantity="few">%1$d медиаплееры воспроизводят</item>
         <item quantity="many">%1$d медиаплееры воспроизводят</item>
         <item quantity="other">%1$d медиаплееры воспроизводят</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d процентов</item>
+        <item quantity="few">%1$d процентов</item>
+        <item quantity="many">%1$d процентов</item>
+        <item quantity="other">%1$d процентов</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d из %2$d активен</item>
+        <item quantity="few">%1$d из %2$d активен</item>
+        <item quantity="many">%1$d из %2$d активен</item>
+        <item quantity="other">%1$d из %2$d активен</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Автоматически + %d вручную</item>
@@ -102,6 +126,12 @@
         <item quantity="many">%1$d выбрано · %2$s</item>
         <item quantity="other">%1$d выбрано · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d не удалось</item>
+        <item quantity="few">%1$d не удалось</item>
+        <item quantity="many">%1$d не удалось</item>
+        <item quantity="other">%1$d не удалось</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Просмотр объекта %1$d на этом устройстве</item>
         <item quantity="few">Просмотр объектов %1$d на этом устройстве</item>
@@ -114,11 +144,41 @@
         <item quantity="many">%1$d объектов</item>
         <item quantity="other">%1$d объектов</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d добавлен сегодня</item>
+        <item quantity="few">%1$d добавлен сегодня</item>
+        <item quantity="many">%1$d добавлен сегодня</item>
+        <item quantity="other">%1$d добавлен сегодня</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d найден</item>
+        <item quantity="few">%1$d найден</item>
+        <item quantity="many">%1$d найден</item>
+        <item quantity="other">%1$d найден</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d онлайн · %3$d клиентов</item>
+        <item quantity="few">%1$d/%2$d онлайн · %3$d клиентов</item>
+        <item quantity="many">%1$d/%2$d онлайн · %3$d клиентов</item>
+        <item quantity="other">%1$d/%2$d онлайн · %3$d клиентов</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d обновление</item>
         <item quantity="few">%1$d обновлений</item>
         <item quantity="many">%1$d обновлений</item>
         <item quantity="other">%1$d обновлений</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">Диск %1$d требует внимания</item>
+        <item quantity="few">Диски %1$d требуют внимания</item>
+        <item quantity="many">Диски %1$d требуют внимания</item>
+        <item quantity="other">Диски %1$d требуют внимания</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Контейнер массив %1$s · %2$d</item>
+        <item quantity="few">Контейнеры массива %1$s · %2$d</item>
+        <item quantity="many">Контейнеры массива %1$s · %2$d</item>
+        <item quantity="other">Контейнеры массива %1$s · %2$d</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d предмет</item>
@@ -126,17 +186,59 @@
         <item quantity="many">%1$d предметов</item>
         <item quantity="other">%1$d предметов</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d элемент</item>
+        <item quantity="few">%1$,d предметов</item>
+        <item quantity="many">%1$,d предметов</item>
+        <item quantity="other">%1$,d предметов</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">%1$d год назад</item>
         <item quantity="few">%1$d лет назад</item>
         <item quantity="many">%1$d лет назад</item>
         <item quantity="other">%1$d лет назад</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d скачивание</item>
+        <item quantity="few">%1$d скачивание</item>
+        <item quantity="many">%1$d скачивание</item>
+        <item quantity="other">%1$d скачивание</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Загрузить еще (осталось %1$d)</item>
+        <item quantity="few">Загрузить еще (осталось %1$d)</item>
+        <item quantity="many">Загрузить еще (осталось %1$d)</item>
+        <item quantity="other">Загрузить еще (осталось %1$d)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d результаты для «%2$s»</item>
+        <item quantity="few">%1$d результаты для «%2$s»</item>
+        <item quantity="many">%1$d результаты для «%2$s»</item>
+        <item quantity="other">%1$d результаты для «%2$s»</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d письмо</item>
         <item quantity="few">%1$d букв</item>
         <item quantity="many">%1$d букв</item>
         <item quantity="other">%1$d букв</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d входящий · %2$d исходящий</item>
+        <item quantity="few">%1$d входящий · %2$d исходящий</item>
+        <item quantity="many">%1$d входящий · %2$d исходящий</item>
+        <item quantity="other">%1$d входящий · %2$d исходящий</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d входящий · %2$d исходящий · %3$s</item>
+        <item quantity="few">%1$d входящий · %2$d исходящий · %3$s</item>
+        <item quantity="many">%1$d входящий · %2$d исходящий · %3$s</item>
+        <item quantity="other">%1$d входящий · %2$d исходящий · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d термостат</item>
+        <item quantity="few">%1$d термостаты</item>
+        <item quantity="many">%1$d термостаты</item>
+        <item quantity="other">%1$d термостаты</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d комната</item>
@@ -150,11 +252,41 @@
         <item quantity="many">%1$d объектов</item>
         <item quantity="other">%1$d объектов</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Закрывается через %1$d секунды</item>
+        <item quantity="few">Закрывается через %1$d секунд.</item>
+        <item quantity="many">Закрывается через %1$d секунд.</item>
+        <item quantity="other">Закрывается через %1$d секунд.</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">%1$d день назад</item>
         <item quantity="few">%1$d дней назад</item>
         <item quantity="many">%1$d дней назад</item>
         <item quantity="other">%1$d дней назад</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">Сохранено %1$d объектов и %2$d доменов. Список временных рамок ограничен.</item>
+        <item quantity="few">Сохранено %1$d объектов и %2$d доменов. Список временных рамок ограничен.</item>
+        <item quantity="many">Сохранено %1$d объектов и %2$d доменов. Список временных рамок ограничен.</item>
+        <item quantity="other">Сохранено %1$d объектов и %2$d доменов. Список временных рамок ограничен.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d скрыто</item>
+        <item quantity="few">%1$d скрыто</item>
+        <item quantity="many">%1$d скрыто</item>
+        <item quantity="other">%1$d скрыто</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Этот список охватывает %2$d объектов, но временная шкала подписывается не более чем на %1$d. Удалите домен или вместо этого добавьте объекты по имени.</item>
+        <item quantity="few">Этот список охватывает %2$d объектов, но временная шкала подписывается не более чем на %1$d. Удалите домен или вместо этого добавьте объекты по имени.</item>
+        <item quantity="many">Этот список охватывает %2$d объектов, но временная шкала подписывается не более чем на %1$d. Удалите домен или вместо этого добавьте объекты по имени.</item>
+        <item quantity="other">Этот список охватывает %2$d объектов, но временная шкала подписывается не более чем на %1$d. Удалите домен или вместо этого добавьте объекты по имени.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Все %1$s (объект %2$d)</item>
+        <item quantity="few">Все %1$s (объекты %2$d)</item>
+        <item quantity="many">Все %1$s (объекты %2$d)</item>
+        <item quantity="other">Все %1$s (объекты %2$d)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">%1$d час назад</item>
@@ -174,17 +306,71 @@
         <item quantity="many">Внесены изменения в общие информационные панели %1$d.</item>
         <item quantity="other">Внесены изменения в общие информационные панели %1$d.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дней</item>
+        <item quantity="many">%1$d дней</item>
+        <item quantity="other">%1$d дней</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часов</item>
+        <item quantity="many">%1$d часов</item>
+        <item quantity="other">%1$d часов</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">Календарь %1$d выбран</item>
+        <item quantity="few">Выбрано %1$d календарей</item>
+        <item quantity="many">Выбрано %1$d календарей</item>
+        <item quantity="other">Выбрано %1$d календарей</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Тайм-аут простоя: %1$d секунда</item>
+        <item quantity="few">Тайм-аут простоя: %1$d секунд</item>
+        <item quantity="many">Тайм-аут простоя: %1$d секунд</item>
+        <item quantity="other">Тайм-аут простоя: %1$d секунд</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d прослушивание</item>
         <item quantity="few">%1$d прослушиваний</item>
         <item quantity="many">%1$d прослушиваний</item>
         <item quantity="other">%1$d прослушиваний</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d играть</item>
+        <item quantity="few">%2$s: %1$d играет</item>
+        <item quantity="many">%2$s: %1$d играет</item>
+        <item quantity="other">%2$s: %1$d играет</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d сцена</item>
+        <item quantity="few">%1$d сцен</item>
+        <item quantity="many">%1$d сцен</item>
+        <item quantity="other">%1$d сцен</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Последний %1$d день</item>
+        <item quantity="few">Последние %1$d дней</item>
+        <item quantity="many">Последние %1$d дней</item>
+        <item quantity="other">Последние %1$d дней</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d прослушивание</item>
         <item quantity="few">%1$d прослушиваний</item>
         <item quantity="many">%1$d прослушиваний</item>
         <item quantity="other">%1$d прослушиваний</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d потоковая передача</item>
+        <item quantity="few">%1$d потоковая передача</item>
+        <item quantity="many">%1$d потоковая передача</item>
+        <item quantity="other">%1$d потоковая передача</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">список %1$d</item>
+        <item quantity="few">%1$d списков</item>
+        <item quantity="many">%1$d списков</item>
+        <item quantity="other">%1$d списков</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d активное устройство</item>
@@ -258,6 +444,12 @@
         <item quantity="many">%1$d датчики движения активны</item>
         <item quantity="other">%1$d датчики движения активны</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d из %2$d включен</item>
+        <item quantity="few">%1$d из %2$d включен</item>
+        <item quantity="many">%1$d из %2$d включен</item>
+        <item quantity="other">%1$d из %2$d включен</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d открытая дверь</item>
         <item quantity="few">%1$d открытые двери</item>
@@ -282,6 +474,30 @@
         <item quantity="many">%1$d детекторы дыма активны</item>
         <item quantity="other">%1$d детекторы дыма активны</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d из %2$d онлайн</item>
+        <item quantity="few">%1$d из %2$d онлайн</item>
+        <item quantity="many">%1$d из %2$d онлайн</item>
+        <item quantity="other">%1$d из %2$d онлайн</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Показать всех клиентов %1$d</item>
+        <item quantity="few">Показать всех клиентов %1$d</item>
+        <item quantity="many">Показать всех клиентов %1$d</item>
+        <item quantity="other">Показать всех клиентов %1$d</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d трекер клиента отключен.</item>
+        <item quantity="few">%1$d клиентские трекеры отключены</item>
+        <item quantity="many">%1$d клиентские трекеры отключены</item>
+        <item quantity="other">%1$d клиентские трекеры отключены</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d из %2$d работает</item>
+        <item quantity="few">%1$d из %2$d работает</item>
+        <item quantity="many">%1$d из %2$d работает</item>
+        <item quantity="other">%1$d из %2$d работает</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">Аккумулятор %1$d требует внимания</item>
         <item quantity="few">Батареи %1$d требуют внимания</item>
@@ -300,10 +516,34 @@
         <item quantity="many">%1$d низкий заряд батареи</item>
         <item quantity="other">%1$d низкий заряд батареи</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Показан выбранный %1$d</item>
+        <item quantity="few">Показан выбранный %1$d</item>
+        <item quantity="many">Показан выбранный %1$d</item>
+        <item quantity="other">Показан выбранный %1$d</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d из %2$d дома</item>
+        <item quantity="few">%1$d из %2$d дома</item>
+        <item quantity="many">%1$d из %2$d дома</item>
+        <item quantity="other">%1$d из %2$d дома</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">График датчика %1$d · %2$d</item>
         <item quantity="few">График датчиков %1$d · %2$d</item>
         <item quantity="many">График датчиков %1$d · %2$d</item>
         <item quantity="other">График датчиков %1$d · %2$d</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%1$d из %2$d осталось</item>
+        <item quantity="few">%1$d из %2$d осталось</item>
+        <item quantity="many">%1$d из %2$d осталось</item>
+        <item quantity="other">%1$d из %2$d осталось</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дней</item>
+        <item quantity="many">%1$d дней</item>
+        <item quantity="other">%1$d дней</item>
     </plurals>
 </resources>

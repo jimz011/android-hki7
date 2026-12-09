@@ -4,6 +4,7 @@ package com.jimz011apps.hki7.ui.screens
 
 import com.jimz011apps.hki7.R
 
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 
 import androidx.compose.foundation.*
@@ -46,10 +47,8 @@ import com.jimz011apps.hki7.ui.components.*
 import com.jimz011apps.hki7.ui.components.surfaceGradient
 import com.jimz011apps.hki7.ui.components.itemCornerShape
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
-import kotlinx.coroutines.delay
 import kotlinx.serialization.json.*
 import java.util.Locale
-import kotlin.time.Duration.Companion.seconds
 
 @Composable
 private fun vacuumStateLabel(state: String): String = when (state.lowercase(Locale.ROOT)) {
@@ -87,7 +86,7 @@ fun VacuumStackContent(
         return
     }
     // 3 on a dashboard page, 6 inside a custom popup (see LocalMaxStackColumns).
-    val columns = stack.columns.coerceIn(1, com.jimz011apps.hki7.ui.components.LocalMaxStackColumns.current)
+    val columns = stack.columns.coerceIn(1, LocalMaxStackColumns.current)
 
     if (isEditMode) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -573,7 +572,7 @@ fun VacuumStackDialog(
                             modifier = Modifier.size(18.dp)
                         )
                         Spacer(Modifier.width(8.dp))
-                        val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+                        val locale = LocalConfiguration.current.locales[0]
                         LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             items(fanSpeedList) { speed ->
                                 FilterChip(
@@ -600,7 +599,7 @@ fun VacuumStackDialog(
                                 modifier = Modifier.size(18.dp)
                             )
                             Spacer(Modifier.width(8.dp))
-                            val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+                            val locale = LocalConfiguration.current.locales[0]
                             LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                                 items(waterOptions) { option ->
                                     FilterChip(
@@ -665,7 +664,7 @@ private fun VacuumControlDropdown(
     onSelect: (String) -> Unit
 ) {
     var open by remember { mutableStateOf(false) }
-    val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     Box {
         FilterChip(
             selected = false,
@@ -711,6 +710,7 @@ private fun ValetudoMapSection(
     reportNoMapData: Boolean,
     fallback: @Composable () -> Unit
 ) {
+    val resources = LocalResources.current
     val state = rememberValetudoMapState(
         cameraEntityId = cameraEntityId,
         vacuumEntityId = vacuumEntityId,
@@ -727,7 +727,6 @@ private fun ValetudoMapSection(
     val canClean = state.segmentAreas.isNotEmpty()
     var lastCleaned by remember { mutableStateOf<String?>(null) }
 
-    val context = androidx.compose.ui.platform.LocalContext.current
     val hintText = when {
         state.render == null -> null
         canClean -> lastCleaned?.let { stringResource(R.string.widgets_vacuum_valetudo_cleaning, it) }
@@ -742,7 +741,7 @@ private fun ValetudoMapSection(
                 val areaId = state.segmentAreas[segmentId] ?: return@ValetudoMapPane
                 val info = state.render?.segments?.firstOrNull { it.segmentId == segmentId }
                 lastCleaned = info?.name
-                    ?: context.getString(R.string.widgets_vacuum_room_label, segmentId)
+                    ?: resources.getString(R.string.widgets_vacuum_room_label, segmentId)
                 viewModel.vacuumCleanAreas(vacuumEntityId, listOf(areaId))
             },
             modifier = Modifier.fillMaxSize()

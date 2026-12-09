@@ -1,7 +1,8 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
+import androidx.core.net.toUri
 import android.content.Intent
-import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -147,14 +148,14 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         HomelabCardFrame(
             widget = widget, icon = "si:immich", title = title,
             status = stringResource(R.string.homelab_requires_immich), statusColor = appColors.onMuted,
-            onClick = if (isEditMode) null else ({ openSettings?.invoke(SETTINGS_ROUTE_IMMICH); Unit }),
+            onClick = if (isEditMode) null else ({ openSettings?.invoke(SETTINGS_ROUTE_IMMICH) }),
             hero = { square -> MdiIcon("si:immich", tint = appColors.onMuted, size = if (square) 48.dp else 36.dp) }
         ) {
             HomelabEmptyState("si:immich", stringResource(R.string.homelab_requires_immich), Modifier.weight(1f))
         }
         return
     }
-    val client = remember(config) { ImmichClient(config!!) }
+    val client = remember(config) { ImmichClient(config) }
 
     if (display == IMMICH_DISPLAY_STATS) {
         val stats = rememberServiceData(key = config, every = 30.minutes, initial = null as ImmichStats?, cacheKey = "immich-stats") { client.stats() }
@@ -163,7 +164,7 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
             widget = widget, icon = "si:immich", title = title,
             failure = stats.error.takeIf { s == null }, settingsRoute = SETTINGS_ROUTE_IMMICH,
             status = when {
-                s != null -> stringResource(R.string.immich_stat_items, s.photos + s.videos)
+                s != null -> pluralStringResource(R.plurals.immich_stat_items, s.photos + s.videos, s.photos + s.videos)
                 stats.error != null -> stringResource(R.string.immich_unreachable)
                 else -> null
             },
@@ -197,14 +198,14 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
     }
 
     val data = rememberServiceData(
-        key = Triple(config, source, target), every = 30.minutes, initial = emptyList<ImmichAsset>(), cacheKey = "immich-assets"
+        key = Triple(config, source, target), every = 30.minutes, initial = emptyList(), cacheKey = "immich-assets"
     ) { client.assets(source, target, if (display == IMMICH_DISPLAY_GRID) 24 else 60) }
     val assets = data.value
     var index by remember(assets) { mutableIntStateOf(0) }
     LaunchedEffect(assets, interval, display) {
         if (assets.size < 2 || display == IMMICH_DISPLAY_GRID && widget.width == "full") return@LaunchedEffect
         while (true) {
-            delay(interval * 1000L)
+            delay((interval * 1000L).milliseconds)
             index = (index + 1) % assets.size
         }
     }
@@ -330,12 +331,12 @@ private fun ImmichBrowserDialog(
     val state = rememberImmichLibraryState(source, target, targetName)
     val openPage = LocalOpenTopLevelRoute.current
     HomelabDialog(
-        settingsRoute = com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH,
+        settingsRoute = SETTINGS_ROUTE_IMMICH,
         title = widget.title ?: stringResource(R.string.homelab_immich_title),
         icon = "si:immich",
         tabs = immichLibraryTabs(),
         selected = state.tab, onSelect = { state.tab = it }, onDismiss = onDismiss,
-        onOpen = openPage?.let { open -> { open(com.jimz011apps.hki7.ui.Screen.Immich.route); Unit } }
+        onOpen = openPage?.let { open -> { open(com.jimz011apps.hki7.ui.Screen.Immich.route) } }
     ) {
         ImmichLibraryBody(client, state)
     }
@@ -358,7 +359,7 @@ internal fun ColumnScope.ImmichLibraryBody(client: ImmichClient, state: ImmichLi
     }
     when (state.tab) {
         TAB_MEMORIES -> {
-            val data = rememberServiceData(key = "memories", every = null, initial = emptyList<com.jimz011apps.hki7.data.ImmichMemory>(), cacheKey = "immich-memories-${client.webUrl("")}") { client.memories() }
+            val data = rememberServiceData(key = "memories", every = null, initial = emptyList(), cacheKey = "immich-memories-${client.webUrl("")}") { client.memories() }
             when {
                 data.value.isEmpty() -> HomelabEmptyState("mdi:calendar-heart", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.immich_no_memories))
                 else -> data.value.forEach { memory ->
@@ -381,7 +382,7 @@ internal fun ColumnScope.ImmichLibraryBody(client: ImmichClient, state: ImmichLi
                 ImmichBackRow(open.second) { state.album = null }
                 ImmichAssetSection(client, ImmichSource.ALBUM, open.first, count = 200) { list, i -> state.viewing = list to i }
             } else {
-                val data = rememberServiceData(key = "albums", every = null, initial = emptyList<ImmichAlbum>()) { client.albums() }
+                val data = rememberServiceData(key = "albums", every = null, initial = emptyList()) { client.albums() }
                 if (data.value.isEmpty()) HomelabEmptyState("mdi:image-album", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.immich_no_albums))
                 ImmichTileGrid(
                     items = data.value,
@@ -398,7 +399,7 @@ internal fun ColumnScope.ImmichLibraryBody(client: ImmichClient, state: ImmichLi
                 ImmichBackRow(open.second) { state.person = null }
                 ImmichAssetSection(client, ImmichSource.PERSON, open.first, count = 200) { list, i -> state.viewing = list to i }
             } else {
-                val data = rememberServiceData(key = "people", every = null, initial = emptyList<ImmichPerson>()) { client.people() }
+                val data = rememberServiceData(key = "people", every = null, initial = emptyList()) { client.people() }
                 if (data.value.isEmpty()) HomelabEmptyState("mdi:account-group", data.error ?: stringResource(if (data.loading) R.string.homelab_loading else R.string.immich_no_people))
                 ImmichTileGrid(
                     items = data.value,
@@ -569,7 +570,7 @@ private fun ImmichViewerDialog(client: ImmichClient, assets: List<ImmichAsset>, 
                             }
                         }) { MdiIcon(if (fav) "mdi:heart" else "mdi:heart-outline", tint = if (fav) Color(0xFFE5484D) else appColors.onSurface, size = 24.dp) }
                         IconButton(onClick = {
-                            runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(client.webUrl(asset.id))).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+                            runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, client.webUrl(asset.id).toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
                         }) { MdiIcon("mdi:open-in-new", tint = appColors.onSurface, size = 22.dp) }
                     }
                 }
@@ -592,7 +593,7 @@ private fun ImmichVideo(client: ImmichClient, asset: ImmichAsset) {
                 setOnErrorListener { _, _, _ -> failed = true; true }
                 setOnPreparedListener { mp -> mp.isLooping = true; start() }
                 setOnClickListener { if (isPlaying) pause() else start() }
-                setVideoURI(Uri.parse(client.videoUrl(asset.id)), client.headers())
+                setVideoURI(client.videoUrl(asset.id).toUri(), client.headers())
             }
         },
         onRelease = { it.stopPlayback() },
@@ -648,7 +649,7 @@ internal fun ImmichWidgetOptions(
         }
     }
     if (source == ImmichSource.ALBUM) {
-        val albums = rememberServiceData(key = config, every = null, initial = emptyList<ImmichAlbum>()) { client.albums() }
+        val albums = rememberServiceData(key = config, every = null, initial = emptyList()) { client.albums() }
         ImmichPickList(
             loading = albums.loading, error = albums.error,
             items = albums.value.map { Triple(it.id, it.name, it.coverAssetId?.let(client::thumbnailUrl)) },
@@ -656,7 +657,7 @@ internal fun ImmichWidgetOptions(
         ) { id, name -> onOptions(options + (IMMICH_OPT_TARGET to id) + (IMMICH_OPT_TARGET_NAME to name)) }
     }
     if (source == ImmichSource.PERSON) {
-        val people = rememberServiceData(key = config, every = null, initial = emptyList<ImmichPerson>()) { client.people() }
+        val people = rememberServiceData(key = config, every = null, initial = emptyList()) { client.people() }
         ImmichPickList(
             loading = people.loading, error = people.error,
             items = people.value.map { Triple(it.id, it.name, client.personUrl(it.id)) },

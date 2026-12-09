@@ -21,7 +21,6 @@ import androidx.compose.ui.unit.dp
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AdvancedEntitySearchDialog(
     allEntities: List<HAEntity>,

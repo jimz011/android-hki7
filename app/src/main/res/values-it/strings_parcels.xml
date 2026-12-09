@@ -2,6 +2,7 @@
 <resources>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d lettera</item>
+        <item quantity="many">%1$d lettere</item>
         <item quantity="other">%1$d lettere</item>
     </plurals>
 </resources>

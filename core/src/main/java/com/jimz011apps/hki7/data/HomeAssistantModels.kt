@@ -816,7 +816,7 @@ data class HKIBadge(
     val customName: String? = null,
     /** Hidden outright until unhidden (edit-mode still shows it so it can be restored). */
     val hidden: Boolean = false,
-    /** Optional visibility schedule, same semantics as buttons (see [isVisibleAt]). */
+    /** Optional visibility schedule, same semantics as buttons (see `isVisibleAt`). */
     val visibilityStart: String? = null,
     val visibilityEnd: String? = null,
     val visibilityRangeMode: String = "show",   // "show" (visible within) or "hide" (hidden within)
@@ -825,7 +825,7 @@ data class HKIBadge(
     val visibilityConditionEntityId: String? = null,
     val visibilityConditionState: String? = null,
     val visibilityConditionNegate: Boolean = false,
-    /** Combinable visibility rules; supersedes the flat fields above (see [normalizedVisibilityConditions]). */
+    /** Combinable visibility rules; supersedes the flat fields above (see `normalizedVisibilityConditions`). */
     val visibilityConditions: List<HKIVisibilityCondition> = emptyList(),
     val visibilityMatch: String = VISIBILITY_MATCH_ALL,
     val showState: Boolean = true,
@@ -1129,7 +1129,7 @@ sealed class HKIRoomWidget {
     abstract val id: String
     abstract val width: String
     /** Whole-widget visibility: the same hide/schedule/recurrence rule buttons and badges use (see
-     * [HKIButtonConfig.hidden] and friends, evaluated by [isVisibleAt]/[isWidgetVisibleNow]). */
+     * [HKIButtonConfig.hidden] and friends, evaluated by `isVisibleAt`/`isWidgetVisibleNow`). */
     abstract val isHidden: Boolean
     abstract val visibilityStart: String?
     abstract val visibilityEnd: String?
@@ -1307,7 +1307,7 @@ const val ICON_SIZE_AUTO = 0
  *
  * A fourth option beside Standard/Square/Tile rather than a set of per-element alignment
  * controls: those were tried and were more fiddly than the one arrangement anyone actually
- * wanted. The card is square exactly as [Square] is; what differs is that the icon owns the space
+ * wanted. The card is square exactly as `Square` is; what differs is that the icon owns the space
  * above the text and sits in the middle of it, so a grid of these reads as a keypad.
  */
 const val BUTTON_STYLE_CENTERED = "centered"
@@ -1469,7 +1469,7 @@ data class HKIButtonConfig(
     val visibilityConditionState: String? = null,
     val visibilityConditionNegate: Boolean = false,
     /** Combinable visibility rules; supersedes the flat fields above, which are kept so items saved
-     * before blocks existed keep working (see [normalizedVisibilityConditions]). */
+     * before blocks existed keep working (see `normalizedVisibilityConditions`). */
     val visibilityConditions: List<HKIVisibilityCondition> = emptyList(),
     val visibilityMatch: String = VISIBILITY_MATCH_ALL,
     /** Superseded by [showName]/[showState] plus centred alignment. Kept because dashboards saved
@@ -2044,6 +2044,7 @@ const val HOMELAB_KIND_DUPLICACY = "duplicacy"
 const val HOMELAB_KIND_SPOTIFY = "your_spotify"
 const val HOMELAB_KIND_STASH = "stash"
 const val HOMELAB_KIND_OPENBOOKS = "openbooks"
+const val HOMELAB_KIND_CALIBRE_WEB = "calibre_web"
 
 @Serializable
 @SerialName("battery_card")
@@ -2140,12 +2141,12 @@ const val TODO_ITEM_PRIORITY_HIGH = "high"
 /**
  * Shared todo/shopping list. Items live on the widget itself and sync the same way every other
  * widget does — through the normal dashboard save path, and across devices via the existing
- * shared-dashboard publish/import flow ([HaDashboardSharing]) rather than a bespoke live channel.
+ * shared-dashboard publish/import flow (`HaDashboardSharing`) rather than a bespoke live channel.
  *
  * Editing can be restricted: [editPermission] gates whether a signed-in family member may add,
  * check off, or remove items, evaluated against the [Hki7Identity] the `hki7` companion component
  * reports for the signed-in user. Admins/owners can always edit, matching how every other
- * admin-only feature in this app treats them (see [HaParentalControls]).
+ * admin-only feature in this app treats them (see `HaParentalControls`).
  */
 @Serializable
 @SerialName("todo")
@@ -2222,8 +2223,7 @@ data class HKIUnknownWidget(
 /** Whether [userId] (already known non-admin) may add/check/remove items on [this] list. Admins and
  *  owners should be passed as [isAdmin] = true, which always grants edit access. */
 fun HKITodoWidget.canEdit(userId: String?, isAdmin: Boolean): Boolean {
-    if (isAdmin) return true
-    return when (editPermission) {
+    return isAdmin || when (editPermission) {
         TODO_EDIT_ADMIN_ONLY -> false
         TODO_EDIT_SPECIFIC -> userId != null && userId in editableMemberIds
         else -> true

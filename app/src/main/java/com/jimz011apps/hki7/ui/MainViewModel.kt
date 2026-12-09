@@ -533,8 +533,7 @@ internal fun isCompleteDashboardRegistrySnapshot(
             resolvedAreaId in areaIds
         }
         .mapTo(hashSetOf()) { it.entity_id }
-    if (roomRegistryEntityIds.isEmpty()) return true
-    return entities.any { it.entity_id in roomRegistryEntityIds }
+    return roomRegistryEntityIds.isEmpty() || entities.any { it.entity_id in roomRegistryEntityIds }
 }
 
 /** Accept a supporting Energy entity only when it belongs to the resolved source device. */
@@ -1056,7 +1055,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     }
 
     /** Surfaces the entity registry's icon override (which HA does not put in state attributes) as the
-     * `icon` attribute, so [defaultEntityIconSlug] and every badge/button honour the icon set in Home
+     * `icon` attribute, so `defaultEntityIconSlug` and every badge/button honour the icon set in Home
      * Assistant for all domains. A customize:-based `icon` attribute, when present, is left untouched. */
     private fun applyRegistryIcon(entity: HAEntity): HAEntity {
         if (registryIconById.isEmpty()) return entity
@@ -1111,7 +1110,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         }.stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
 
     /** The area this device's owner is in right now, or null when following is off, the sensor
-     *  says they are away, or the state matches no area. Unlike [confirmedRoomMove] this tracks
+     *  says they are away, or the state matches no area. Unlike `confirmedRoomMove` this tracks
      *  the raw sensor with no dwell window — it is what the launch navigation reads. */
     val followedAreaId: StateFlow<String?> =
         combine(roomFollow, _entities, _areas) { follow, entities, areas ->
@@ -1660,7 +1659,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         _cameraPopupSettings.value = settings
         cameraPopupSettingsPersistJob?.cancel()
         cameraPopupSettingsPersistJob = viewModelScope.launch {
-            delay(300)
+            delay(300.milliseconds)
             prefs.saveCameraPopupSettings(_cameraPopupSettings.value)
         }
     }
@@ -1686,7 +1685,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         _screensaverSettings.value = settings
         screensaverSettingsPersistJob?.cancel()
         screensaverSettingsPersistJob = viewModelScope.launch {
-            delay(300)
+            delay(300.milliseconds)
             prefs.saveScreensaverSettings(_screensaverSettings.value)
         }
     }
@@ -1701,7 +1700,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         _devicePanelSettings.value = settings
         devicePanelSettingsPersistJob?.cancel()
         devicePanelSettingsPersistJob = viewModelScope.launch {
-            delay(300)
+            delay(300.milliseconds)
             prefs.saveDevicePanelSettings(_devicePanelSettings.value)
             if (previous.extraSensorsEnabled != settings.extraSensorsEnabled ||
                 previous.cameraStreamEnabled != settings.cameraStreamEnabled
@@ -1788,7 +1787,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
             .maxByOrNull { it.timestamp }?.id == notification.id
         if (newestWithTag) {
             runCatching {
-                (context.getSystemService(android.content.Context.NOTIFICATION_SERVICE) as android.app.NotificationManager)
+                (context.getSystemService(Context.NOTIFICATION_SERVICE) as android.app.NotificationManager)
                     .cancel(systemNotificationId(notification.instanceId, notification.tag, notification.id))
             }
         }
@@ -2854,7 +2853,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         timeoutMs: Long = 10_000L,
         block: suspend () -> T
     ): T = withTimeoutOrNull(timeoutMs.milliseconds) { block() }
-            ?: throw java.net.SocketTimeoutException("$label timed out")
+            ?: throw SocketTimeoutException("$label timed out")
 
     private suspend fun markConnectionEstablished(url: String, connectedClient: HomeAssistantClient) {
         val route = classifyHomeAssistantConnectionRoute(
@@ -3265,7 +3264,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     }
 
     /** One entity's history, for screens that hold it themselves (UniFi Protect's event list). */
-    suspend fun entityHistoryNow(entityId: String, hours: Long = 24): List<com.jimz011apps.hki7.data.HAHistoryEntry> {
+    suspend fun entityHistoryNow(entityId: String, hours: Long = 24): List<HAHistoryEntry> {
         val currentClient = client ?: return emptyList()
         return withContext(Dispatchers.Default) { currentClient.getEntityHistory(entityId, hours, true) }
     }
@@ -4152,7 +4151,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         val currentClient = client ?: return
         runCatching {
             currentClient.callServiceRaw("homeassistant", "update_entity", buildJsonObject {
-                put("entity_id", kotlinx.serialization.json.JsonArray(entityIds.map { kotlinx.serialization.json.JsonPrimitive(it) }))
+                put("entity_id", JsonArray(entityIds.map { JsonPrimitive(it) }))
             })
         }
     }

@@ -109,7 +109,6 @@ class QuickActionsCarScreen(carContext: CarContext) : Screen(carContext) {
      * Everything that touches the state above runs here: one thread at a time, so the per-home
      * subscriptions can update [entities] side by side without a lock.
      */
-    @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
     private val worker = Dispatchers.Default.limitedParallelism(1)
 
     init {

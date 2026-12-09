@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.data
 
+import androidx.core.content.edit
 import android.app.Activity
 import android.app.LocaleManager
 import android.content.Context
@@ -72,7 +73,7 @@ fun setAppLanguage(context: Context, languageTag: String) {
         setPlatformAppLanguage(context, tag)
         return
     }
-    localePrefs(context).edit().putString(LOCALE_KEY, tag).apply()
+    localePrefs(context).edit { putString(LOCALE_KEY, tag) }
     // Nothing recreates the Activity for us below API 33, and the running one still holds the old
     // configuration, so ask for it explicitly.
     context.findActivity()?.recreate()

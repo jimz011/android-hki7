@@ -81,8 +81,7 @@ fun isCameraPopupTriggerFiring(
 
 fun isCameraPopupEnableSatisfied(enableEntityId: String?, enableState: String?): Boolean {
     val id = enableEntityId?.trim().orEmpty()
-    if (id.isEmpty()) return true
-    return enableState?.trim()?.lowercase() in ACTIVE_STATES
+    return id.isEmpty() || enableState?.trim()?.lowercase() in ACTIVE_STATES
 }
 
 /** Minutes from midnight, 0..1439. */
@@ -112,7 +111,7 @@ fun isWithinCameraPopupTimeWindow(after: String?, before: String?, nowMinutes: I
     val end = beforeMin!!
     return when {
         start < end -> nowMinutes in start until end
-        start > end -> nowMinutes >= start || nowMinutes < end
+        start > end -> nowMinutes !in end until start
         else -> false
     }
 }

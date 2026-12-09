@@ -124,18 +124,18 @@ fun ReorderCategoriesButton(
     viewModel: com.jimz011apps.hki7.ui.MainViewModel,
     pageKey: String,
     categories: List<ReorderItem>,
-    modifier: androidx.compose.ui.Modifier = androidx.compose.ui.Modifier
+    modifier: Modifier = Modifier
 ) {
     var show by remember { mutableStateOf(false) }
     androidx.compose.material3.OutlinedButton(onClick = { show = true }, modifier = modifier.fillMaxWidth()) {
-        androidx.compose.material3.Icon(Icons.Default.SwapVert, null)
-        androidx.compose.foundation.layout.Spacer(androidx.compose.ui.Modifier.width(8.dp))
-        androidx.compose.material3.Text(androidx.compose.ui.res.stringResource(com.jimz011apps.hki7.R.string.reorder_categories))
+        Icon(Icons.Default.SwapVert, null)
+        Spacer(Modifier.width(8.dp))
+        Text(androidx.compose.ui.res.stringResource(R.string.reorder_categories))
     }
     if (show) {
         ReorderItemsDialog(
-            title = androidx.compose.ui.res.stringResource(com.jimz011apps.hki7.R.string.reorder_categories),
-            subtitle = androidx.compose.ui.res.stringResource(com.jimz011apps.hki7.R.string.reorder_categories_subtitle),
+            title = androidx.compose.ui.res.stringResource(R.string.reorder_categories),
+            subtitle = androidx.compose.ui.res.stringResource(R.string.reorder_categories_subtitle),
             items = categories,
             onDismiss = { show = false },
             onSave = { keys ->

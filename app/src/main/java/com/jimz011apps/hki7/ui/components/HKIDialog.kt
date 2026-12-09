@@ -34,7 +34,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Circle
-import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -55,7 +54,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -89,7 +87,6 @@ val LocalDialogCustomButtons = compositionLocalOf { emptyList<HKIActionButton>()
 /** NavController for dialog custom-button "navigate" actions; null on surfaces without navigation. */
 val LocalDialogNavController = compositionLocalOf<NavController?> { null }
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun HKIDialog(
     entity: HAEntity,
@@ -160,7 +157,7 @@ fun HKIDialog(
                 )
                 window.addFlags(android.view.WindowManager.LayoutParams.FLAG_DIM_BEHIND)
                 window.setDimAmount(0.9f)
-                window.setWindowAnimations(com.jimz011apps.hki7.R.style.HKI7DialogBottomAnimation)
+                window.setWindowAnimations(R.style.HKI7DialogBottomAnimation)
                 // System-bar colors are deprecated no-ops under edge-to-edge (Android 15+). The
                 // dialog already dims and blurs everything behind it via FLAG_DIM_BEHIND /
                 // FLAG_BLUR_BEHIND below, so the bars read as darkened without setting their color.
@@ -552,7 +549,6 @@ fun EntityMoreInfoDialog(
     }
 }
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun CustomNavButton(
     button: HKIActionButton,

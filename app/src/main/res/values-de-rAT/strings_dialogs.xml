@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Dialog and widget-editor copy. Stable Home Assistant tokens remain in Kotlin. -->
-    <string name="dlg_1_advanced_shorthand_block_kept_unchanged">1 erweiterter Kurzschriftblock (unverändert beibehalten)</string>
     <string name="dlg_24_hour_format">24-Stunden-Format</string>
     <string name="dlg_action_count">%1$s Aktion</string>
     <string name="dlg_action">Aktion</string>
@@ -18,9 +17,7 @@
     <string name="dlg_add_custom_buttons">Fügen Sie benutzerdefinierte Schaltflächen hinzu</string>
     <string name="dlg_add_more_for_a_full_row">Fügen Sie %1$s weitere hinzu, um eine vollständige Zeile zu erhalten.</string>
     <string name="dlg_add_to">Zu %1$s hinzufügen</string>
-    <string name="dlg_advanced">Fortschrittlich</string>
     <string name="dlg_advanced_action_data_json">Erweiterte Aktionsdaten (JSON)</string>
-    <string name="dlg_advanced_shorthand_blocks_kept_unchanged">%1$s erweiterte Kurzschriftblöcke (unverändert beibehalten)</string>
     <string name="dlg_alarm_entities">Alarmeinheiten</string>
     <string name="dlg_alarm_pending">Alarm steht an</string>
     <string name="dlg_alignment">Ausrichtung</string>
@@ -63,7 +60,6 @@
     <string name="dlg_climate_summary">Klimazusammenfassung</string>
     <string name="dlg_close">Schließen</string>
     <string name="dlg_confirm">Bestätigen</string>
-    <string name="dlg_controls_light_in_this_profile">Steuert %1$s light%2$s in diesem Profil.</string>
     <string name="dlg_countdown_timer">Countdown-Timer</string>
     <string name="dlg_create_a_flow">Erstellen Sie einen Fluss</string>
     <string name="dlg_current">Aktuell %1$s%%</string>
@@ -73,9 +69,8 @@
     <string name="dlg_custom_value">Benutzerdefiniert %1$s</string>
     <string name="dlg_custom_name">Benutzerdefinierter Name</string>
     <string name="dlg_custom_seconds">Benutzerdefinierte Sekunden</string>
-    <string name="dlg_custom_state">Benutzerdefinierter Status...</string>
+    <string name="dlg_custom_state">Benutzerdefinierter Status…</string>
     <string name="dlg_date">Datum</string>
-    <string name="dlg_day_to">%1$s Tag%2$s bis %3$s</string>
     <string name="dlg_delete_automation">Automatisierung löschen?</string>
     <string name="dlg_delete">Löschen</string>
     <string name="dlg_description">Beschreibung</string>
@@ -114,7 +109,6 @@
     <string name="dlg_from">Von %1$s</string>
     <string name="dlg_from_state">Vom Staat</string>
     <string name="dlg_full_day_name">Vollständiger Name</string>
-    <string name="dlg_group_light_paused_for_manual_control">%1$s Gruppenlicht%2$s zur manuellen Steuerung angehalten.</string>
     <string name="dlg_header_appearance">Erscheinungsbild der Kopfzeile</string>
     <string name="dlg_header_custom_color_rrggbb">Benutzerdefinierte Kopfzeilenfarbe (#RRGGBB)</string>
     <string name="dlg_header_pill">Kopfpille</string>
@@ -131,8 +125,6 @@
     <string name="dlg_import_only_rooms_that_have_not_been_edited_or">Importieren Sie nur Räume, die nicht bearbeitet wurden, oder erstellen Sie alles neu. Beim Neuaufbau werden alle bearbeiteten Räume und Etagen entfernt, bevor sie von Grund auf importiert werden.</string>
     <string name="dlg_import_unedited">Unbearbeitet importieren</string>
     <string name="dlg_interactions">Interaktionen</string>
-    <string name="dlg_is">Ist</string>
-    <string name="dlg_items">%1$s Artikel</string>
     <string name="dlg_last_run">Letzter Lauf %1$s</string>
     <string name="dlg_left">Links</string>
     <string name="dlg_left_side_overflows_right">Die linke Seite läuft nach rechts über</string>
@@ -224,11 +216,9 @@
     <string name="dlg_room_name">Raumname</string>
     <string name="dlg_run_mode">Run-Modus</string>
     <string name="dlg_running_state_entity">Laufende Entität</string>
-    <string name="dlg_s_are">s sind</string>
     <string name="dlg_save">Speichern</string>
     <string name="dlg_save_in_home_assistant">Speichern Sie im Home Assistant</string>
     <string name="dlg_saved_directly_in_the_native_automation">Direkt in der nativen Automatisierung gespeichert</string>
-    <string name="dlg_scheduled">Geplant</string>
     <string name="dlg_search_actions">Suchaktionen</string>
     <string name="dlg_search_automations">Suchautomatisierungen</string>
     <string name="dlg_season">Jahreszeit</string>
@@ -311,7 +301,6 @@
     <string name="dlg_water">Wasser</string>
     <string name="dlg_weather_details">Wetterdetails</string>
     <string name="dlg_weather_entities">Wetterentitäten</string>
-    <string name="dlg_when">Wann</string>
     <string name="dlg_when_and_if_then">Wann · Und wenn · Dann</string>
     <string name="dlg_widget_width">Widget-Breite</string>
     <string name="dlg_wind">Wind</string>

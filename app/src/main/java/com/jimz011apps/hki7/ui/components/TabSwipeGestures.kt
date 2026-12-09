@@ -14,13 +14,12 @@ import androidx.compose.ui.input.pointer.positionChangeIgnoreConsumed
 import androidx.compose.ui.input.pointer.util.VelocityTracker
 import androidx.compose.ui.input.pointer.util.addPointerInputChange
 import kotlin.math.abs
-import kotlin.math.max
 
 /**
  * Observes horizontal swipes for tab navigation without ever consuming pointer events.
  *
  * Used where a real pager cannot be: dialog tab strips, whose pages are `when`-branches of one
- * composable rather than a list, and the app's edge panels, which only need [onDown]/[onMove]. The
+ * composable rather than a list, and the app's edge panels, which only need `onDown`/`onMove`. The
  * bottom-bar tabs and the room pager use `HorizontalPager` instead and do not come through here.
  *
  * Reliability rules (all decided from the raw finger movement, so a vertically scrolling child
@@ -28,20 +27,20 @@ import kotlin.math.max
  * - The gesture's axis is locked once the raw travel crosses touch slop. A vertically dominant
  *   gesture never navigates; a horizontally dominant one keeps counting even if a vertical list
  *   nibbles at it afterward.
- * - When [respectChildGestures] is set, only a child that consumes *horizontal* movement (sliders,
+ * - When `respectChildGestures` is set, only a child that consumes *horizontal* movement (sliders,
  *   nested pagers, horizontal rows) owns the gesture and suppresses navigation. Consuming the down
  *   — which every tap target does — or consuming vertical scroll does not count, so a swipe that
  *   starts on a card or button pages the same as one starting on empty space.
  * - Navigation is decided when the finger lifts, from where it ended up. Committing mid-gesture
- *   made the first [commitDistancePx] of travel irreversible: dragging back the other way without
+ *   made the first `commitDistancePx` of travel irreversible: dragging back the other way without
  *   lifting could not undo it, which is not how anything else on the platform behaves.
- * - A short flick that lifts before [commitDistancePx] still navigates when the tracked velocity
+ * - A short flick that lifts before `commitDistancePx` still navigates when the tracked velocity
  *   (measured with [VelocityTracker], not a whole-gesture average) exceeds
- *   [flingVelocityPxPerSecond] after at least [flingDistancePx] of travel.
+ *   `flingVelocityPxPerSecond` after at least `flingDistancePx` of travel.
  *
- * [onDown] reports the touch position at gesture start. [onMove] observes every raw drag total
+ * `onDown` reports the touch position at gesture start. `onMove` observes every raw drag total
  * and may return true to claim the gesture for the caller (e.g. an edge-drawer region), which
- * suppresses navigation while keeping the observation loop alive. [onSwipe] may be null for
+ * suppresses navigation while keeping the observation loop alive. `onSwipe` may be null for
  * callers that only want the observation hooks.
  */
 /**

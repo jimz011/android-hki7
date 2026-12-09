@@ -27,7 +27,6 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Color
@@ -107,7 +106,6 @@ private fun representativeBadgeEntity(entities: List<HAEntity>): HAEntity? {
 // Main composable
 // ─────────────────────────────────────────────────────────────────────────────
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun HKIBadgeBar(
     badgeBarConfig: HKIBadgeBarConfig?,
@@ -574,7 +572,6 @@ fun HKIBadgeBar(
 // Draggable badge row
 // ─────────────────────────────────────────────────────────────────────────────
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun BadgeDraggableRow(
     badges: List<HKIBadge>,
@@ -693,7 +690,6 @@ private fun BadgeDraggableRow(
 // Single badge chip
 // ─────────────────────────────────────────────────────────────────────────────
 
-@OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun BadgeItem(
     badge: HKIBadge,
@@ -1106,7 +1102,6 @@ fun AddBadgePill(
 // Per-badge settings dialog
 // ─────────────────────────────────────────────────────────────────────────────
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BadgeSettingsDialog(
     badge: HKIBadge,
@@ -1429,7 +1424,7 @@ fun BadgeSettingsDialog(
                             Switch(checked = stateAsTimer, onCheckedChange = {
                                 stateAsTimer = it
                                 if (it && timerStateEntityId == null) {
-                                    timerStateEntityId = com.jimz011apps.hki7.ui.components.guessMachineStateEntityId(editingEntityIds.firstOrNull(), allEntities, entityRegistry)
+                                    timerStateEntityId = guessMachineStateEntityId(editingEntityIds.firstOrNull(), allEntities, entityRegistry)
                                 }
                             })
                         }
@@ -1487,7 +1482,7 @@ fun BadgeSettingsDialog(
                 }
                 HorizontalDivider(color = appColors.onMuted.copy(alpha = 0.15f))
                 SettingsSubcategory(stringResource(R.string.dlg_name), stringResource(R.string.dlg_optional_label_shown_when_name_is_enabled_above))
-                androidx.compose.material3.OutlinedTextField(
+                OutlinedTextField(
                     value = customName,
                     onValueChange = { customName = it },
                     singleLine = true,

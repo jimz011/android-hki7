@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Dialog and widget-editor copy. Stable Home Assistant tokens remain in Kotlin. -->
-    <string name="dlg_1_advanced_shorthand_block_kept_unchanged">1 blocco abbreviato avanzato (mantenuto invariato)</string>
     <string name="dlg_24_hour_format">Formato 24 ore</string>
     <string name="dlg_action_count">%1$s azione</string>
     <string name="dlg_action">Azione</string>
@@ -11,16 +10,14 @@
     <string name="dlg_adapt_now">Adattati adesso</string>
     <string name="dlg_adaptive_lighting">Illuminazione adattiva</string>
     <string name="dlg_adaptive_lighting_is_unavailable">L\&apos;illuminazione adattiva non è disponibile</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Aggiungi 4-10 pulsanti di entità alla barra di navigazione di questa finestra di dialogo.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Aggiungi 4–10 pulsanti di entità alla barra di navigazione di questa finestra di dialogo.</string>
     <string name="dlg_add">Aggiungere</string>
     <string name="dlg_add_at_least_one_step">Aggiungi almeno un passaggio</string>
     <string name="dlg_add_button">Aggiungi pulsante</string>
     <string name="dlg_add_custom_buttons">Aggiungi pulsanti personalizzati</string>
     <string name="dlg_add_more_for_a_full_row">Aggiungi %1$s altro per una riga completa.</string>
     <string name="dlg_add_to">Aggiungi a %1$s</string>
-    <string name="dlg_advanced">Avanzato</string>
     <string name="dlg_advanced_action_data_json">Dati di azione avanzati (JSON)</string>
-    <string name="dlg_advanced_shorthand_blocks_kept_unchanged">%1$s blocchi abbreviati avanzati (mantenuti invariati)</string>
     <string name="dlg_alarm_entities">Entità di allarme</string>
     <string name="dlg_alarm_pending">Allarme in sospeso</string>
     <string name="dlg_alignment">Allineamento</string>
@@ -63,7 +60,6 @@
     <string name="dlg_climate_summary">Sintesi del clima</string>
     <string name="dlg_close">Vicino</string>
     <string name="dlg_confirm">Confermare</string>
-    <string name="dlg_controls_light_in_this_profile">Controlla %1$s light%2$s in questo profilo.</string>
     <string name="dlg_countdown_timer">Conto alla rovescia</string>
     <string name="dlg_create_a_flow">Crea un flusso</string>
     <string name="dlg_current">Attuale %1$s%%</string>
@@ -73,9 +69,8 @@
     <string name="dlg_custom_value">Personalizzato %1$s</string>
     <string name="dlg_custom_name">Nome personalizzato</string>
     <string name="dlg_custom_seconds">Secondi personalizzati</string>
-    <string name="dlg_custom_state">Stato personalizzato...</string>
+    <string name="dlg_custom_state">Stato personalizzato…</string>
     <string name="dlg_date">Data</string>
-    <string name="dlg_day_to">%1$s giorno%2$s a %3$s</string>
     <string name="dlg_delete_automation">Eliminare l\&apos;automazione?</string>
     <string name="dlg_delete">Eliminare</string>
     <string name="dlg_description">Descrizione</string>
@@ -114,7 +109,6 @@
     <string name="dlg_from">Da %1$s</string>
     <string name="dlg_from_state">Dallo stato</string>
     <string name="dlg_full_day_name">Nome del giorno completo</string>
-    <string name="dlg_group_light_paused_for_manual_control">%1$s luce di gruppo%2$s in pausa per il controllo manuale.</string>
     <string name="dlg_header_appearance">Aspetto dell\&apos;intestazione</string>
     <string name="dlg_header_custom_color_rrggbb">Colore personalizzato dell\&apos;intestazione (#RRGGBB)</string>
     <string name="dlg_header_pill">Pillola di testa</string>
@@ -131,8 +125,6 @@
     <string name="dlg_import_only_rooms_that_have_not_been_edited_or">Importa solo le stanze che non sono state modificate o ricostruisci tutto. La ricostruzione rimuove tutte le stanze e i piani modificati prima di importarli da zero.</string>
     <string name="dlg_import_unedited">Importazione inedita</string>
     <string name="dlg_interactions">Interazioni</string>
-    <string name="dlg_is">È</string>
-    <string name="dlg_items">%1$s elementi</string>
     <string name="dlg_last_run">Ultima esecuzione %1$s</string>
     <string name="dlg_left">Sinistra</string>
     <string name="dlg_left_side_overflows_right">Il lato sinistro trabocca a destra</string>
@@ -211,7 +203,7 @@
     <string name="dlg_repeats_every_day_only_the_time_of_day_is">Si ripete ogni giorno: viene utilizzata solo l\&apos;ora del giorno.</string>
     <string name="dlg_repeats_every_month_only_the_day_of_the_month">Si ripete ogni mese: vengono utilizzati solo il giorno del mese e l\&apos;ora.</string>
     <string name="dlg_repeats_every_week_only_the_weekday_and_time_are">Si ripete ogni settimana: vengono utilizzati solo il giorno della settimana e l\&apos;ora.</string>
-    <string name="dlg_repeats_every_year_the_year_is_ignored_so_e">Si ripete ogni anno: l\&apos;anno viene ignorato, quindi ad es. Il 24-26 dicembre ricorre ogni Natale.</string>
+    <string name="dlg_repeats_every_year_the_year_is_ignored_so_e">Si ripete ogni anno: l\&apos;anno viene ignorato, quindi ad es. Il 24–26 dicembre ricorre ogni Natale.</string>
     <string name="dlg_required">(necessario)</string>
     <string name="dlg_required_state">Stato richiesto</string>
     <string name="dlg_resume_adaptation">Riprendere l\&apos;adattamento</string>
@@ -224,11 +216,9 @@
     <string name="dlg_room_name">Nome della stanza</string>
     <string name="dlg_run_mode">Modalità di esecuzione</string>
     <string name="dlg_running_state_entity">Entità dello stato corrente</string>
-    <string name="dlg_s_are">lo sono</string>
     <string name="dlg_save">Salva</string>
     <string name="dlg_save_in_home_assistant">Salva nell\&apos;Assistente domestico</string>
     <string name="dlg_saved_directly_in_the_native_automation">Salvato direttamente nell\&apos;automazione nativa</string>
-    <string name="dlg_scheduled">Programmato</string>
     <string name="dlg_search_actions">Azioni di ricerca</string>
     <string name="dlg_search_automations">Cerca automazioni</string>
     <string name="dlg_season">Stagione</string>
@@ -311,7 +301,6 @@
     <string name="dlg_water">Acqua</string>
     <string name="dlg_weather_details">Dettagli meteo</string>
     <string name="dlg_weather_entities">Entità meteorologiche</string>
-    <string name="dlg_when">Quando</string>
     <string name="dlg_when_and_if_then">Quando · E se · Allora</string>
     <string name="dlg_widget_width">Larghezza del widget</string>
     <string name="dlg_wind">Vento</string>
@@ -414,8 +403,8 @@
     <string name="dlg_weather_state_sunny">Soleggiato</string>
     <string name="dlg_weather_state_windy">Ventoso</string>
     <string name="dlg_weather_state_windy_variant">Ventoso e nuvoloso</string>
-    <plurals name="dlg_selected_entities_summary"><item quantity="one">%1$d selezionata · %2$s</item><item quantity="other">%1$d selezionate · %2$s</item></plurals>
-    <plurals name="dlg_action_data_value_summary"><item quantity="one">%1$s · %2$d valore dati</item><item quantity="other">%1$s · %2$d valori dati</item></plurals>
-    <plurals name="dlg_seconds_short"><item quantity="one">%d s</item><item quantity="other">%d s</item></plurals>
-    <plurals name="dlg_arming_in_seconds"><item quantity="one">Inserimento tra %d secondo</item><item quantity="other">Inserimento tra %d secondi</item></plurals>
+    <plurals name="dlg_selected_entities_summary"><item quantity="one">%1$d selezionata · %2$s</item><item quantity="many">%1$d selezionate · %2$s</item><item quantity="other">%1$d selezionate · %2$s</item></plurals>
+    <plurals name="dlg_action_data_value_summary"><item quantity="one">%1$s · %2$d valore dati</item><item quantity="many">%1$s · %2$d valori dati</item><item quantity="other">%1$s · %2$d valori dati</item></plurals>
+    <plurals name="dlg_seconds_short"><item quantity="one">%d s</item><item quantity="many">%d s</item><item quantity="other">%d s</item></plurals>
+    <plurals name="dlg_arming_in_seconds"><item quantity="one">Inserimento tra %d secondo</item><item quantity="many">Inserimento tra %d secondi</item><item quantity="other">Inserimento tra %d secondi</item></plurals>
 </resources>

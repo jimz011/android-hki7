@@ -18,7 +18,6 @@
     <string name="settings_extra_dashboard_backup_saved">Dashboardback-up opgeslagen.</string>
     <string name="settings_extra_dashboard_copy_name">Kopie van %1$s</string>
     <string name="settings_extra_dashboard_default_name">Dashboard %1$d</string>
-    <string name="settings_extra_dashboard_generating">Je nieuwe dashboard wordt automatisch samengesteld.</string>
     <string name="settings_extra_dashboard_mode_auto">Automatisch</string>
     <string name="settings_extra_dashboard_mode_manual">Handmatig</string>
     <string name="settings_extra_dashboard_restored">Dashboardconfiguratie hersteld.</string>
@@ -44,7 +43,6 @@
     <string name="settings_extra_effect_none">Geen</string>
     <string name="settings_extra_effect_pulse">Pulseren</string>
     <string name="settings_extra_effect_spin">Draaien</string>
-    <string name="settings_extra_empty_dashboard_created">Er is een leeg dashboard gemaakt.</string>
     <string name="settings_extra_font_atkinson">Atkinson Hyperlegible</string>
     <string name="settings_extra_font_bree_serif">Bree Serif</string>
     <string name="settings_extra_font_comfortaa">Comfortaa</string>

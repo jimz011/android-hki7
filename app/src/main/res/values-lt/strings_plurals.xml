@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d sekundę</item>
+        <item quantity="few">%1$d sekundžių</item>
+        <item quantity="many">%1$d sekundžių</item>
+        <item quantity="other">%1$d sekundžių</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Pasirinkite PIN kodą iš %1$d iki %2$d skaitmenų.</item>
+        <item quantity="few">Pasirinkite PIN kodą iš %1$d iki %2$d skaitmenų.</item>
+        <item quantity="many">Pasirinkite PIN kodą iš %1$d iki %2$d skaitmenų.</item>
+        <item quantity="other">Pasirinkite PIN kodą iš %1$d iki %2$d skaitmenų.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">Paskutinį kartą matytas prieš %1$d dieną</item>
         <item quantity="few">Paskutinį kartą matytas prieš %1$d dienas</item>
@@ -29,6 +41,18 @@
         <item quantity="few">%1$d groja medijos leistuvai</item>
         <item quantity="many">%1$d groja medijos leistuvai</item>
         <item quantity="other">%1$d groja medijos leistuvai</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d proc</item>
+        <item quantity="few">%1$d proc</item>
+        <item quantity="many">%1$d proc</item>
+        <item quantity="other">%1$d proc</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d iš %2$d aktyvių</item>
+        <item quantity="few">%1$d iš %2$d aktyvių</item>
+        <item quantity="many">%1$d iš %2$d aktyvių</item>
+        <item quantity="other">%1$d iš %2$d aktyvių</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automatinis + %d rankinis</item>
@@ -102,6 +126,12 @@
         <item quantity="many">%1$d pasirinkta · %2$s</item>
         <item quantity="other">%1$d pasirinkta · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d nepavyko</item>
+        <item quantity="few">%1$d nepavyko</item>
+        <item quantity="many">%1$d nepavyko</item>
+        <item quantity="other">%1$d nepavyko</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Šiame įrenginyje naršykite %1$d objektą</item>
         <item quantity="few">Šiame įrenginyje naršykite %1$d objektus</item>
@@ -114,11 +144,41 @@
         <item quantity="many">%1$d subjektai</item>
         <item quantity="other">%1$d subjektai</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d pridėta šiandien</item>
+        <item quantity="few">%1$d pridėta šiandien</item>
+        <item quantity="many">%1$d pridėta šiandien</item>
+        <item quantity="other">%1$d pridėta šiandien</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d rasta</item>
+        <item quantity="few">%1$d rasta</item>
+        <item quantity="many">%1$d rasta</item>
+        <item quantity="other">%1$d rasta</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d internete · %3$d klientų</item>
+        <item quantity="few">%1$d/%2$d internete · %3$d klientų</item>
+        <item quantity="many">%1$d/%2$d internete · %3$d klientų</item>
+        <item quantity="other">%1$d/%2$d internete · %3$d klientų</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d atnaujinimas</item>
         <item quantity="few">%1$d atnaujinimai</item>
         <item quantity="many">%1$d atnaujinimai</item>
         <item quantity="other">%1$d atnaujinimai</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d diskas reikalauja dėmesio</item>
+        <item quantity="few">Reikia dėmesio %1$d diskams</item>
+        <item quantity="many">Reikia dėmesio %1$d diskams</item>
+        <item quantity="other">Reikia dėmesio %1$d diskams</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Masyvas %1$s · %2$d sudėtinis rodinys</item>
+        <item quantity="few">Masyvas %1$s · %2$d sudėtiniai rodiniai</item>
+        <item quantity="many">Masyvas %1$s · %2$d sudėtiniai rodiniai</item>
+        <item quantity="other">Masyvas %1$s · %2$d sudėtiniai rodiniai</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d elementas</item>
@@ -126,17 +186,59 @@
         <item quantity="many">%1$d elementų</item>
         <item quantity="other">%1$d elementų</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d elementas</item>
+        <item quantity="few">%1$,d elementų</item>
+        <item quantity="many">%1$,d elementų</item>
+        <item quantity="other">%1$,d elementų</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">Prieš %1$d metus</item>
         <item quantity="few">Prieš %1$d metus</item>
         <item quantity="many">Prieš %1$d metus</item>
         <item quantity="other">Prieš %1$d metus</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d atsisiunčiama</item>
+        <item quantity="few">%1$d atsisiunčiama</item>
+        <item quantity="many">%1$d atsisiunčiama</item>
+        <item quantity="other">%1$d atsisiunčiama</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Įkelti daugiau (%1$d liko)</item>
+        <item quantity="few">Įkelti daugiau (%1$d liko)</item>
+        <item quantity="many">Įkelti daugiau (%1$d liko)</item>
+        <item quantity="other">Įkelti daugiau (%1$d liko)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d rezultatai pagal „%2$s“</item>
+        <item quantity="few">%1$d rezultatai pagal „%2$s“</item>
+        <item quantity="many">%1$d rezultatai pagal „%2$s“</item>
+        <item quantity="other">%1$d rezultatai pagal „%2$s“</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d raidė</item>
         <item quantity="few">%1$d raidės</item>
         <item quantity="many">%1$d raidės</item>
         <item quantity="other">%1$d raidės</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d gaunamas · %2$d siunčiamas</item>
+        <item quantity="few">%1$d gaunamas · %2$d siunčiamas</item>
+        <item quantity="many">%1$d gaunamas · %2$d siunčiamas</item>
+        <item quantity="other">%1$d gaunamas · %2$d siunčiamas</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d gaunamas · %2$d siunčiamas · %3$s</item>
+        <item quantity="few">%1$d gaunamas · %2$d siunčiamas · %3$s</item>
+        <item quantity="many">%1$d gaunamas · %2$d siunčiamas · %3$s</item>
+        <item quantity="other">%1$d gaunamas · %2$d siunčiamas · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d termostatas</item>
+        <item quantity="few">%1$d termostatai</item>
+        <item quantity="many">%1$d termostatai</item>
+        <item quantity="other">%1$d termostatai</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d kambarys</item>
@@ -150,11 +252,41 @@
         <item quantity="many">%1$d subjektai</item>
         <item quantity="other">%1$d subjektai</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Užsidaro po %1$d sekundės</item>
+        <item quantity="few">Užsidaro po %1$d sekundžių</item>
+        <item quantity="many">Užsidaro po %1$d sekundžių</item>
+        <item quantity="other">Užsidaro po %1$d sekundžių</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">Prieš %1$d dieną</item>
         <item quantity="few">Prieš %1$d dienas</item>
         <item quantity="many">Prieš %1$d dienas</item>
         <item quantity="other">Prieš %1$d dienas</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">Išsaugoti %1$d subjektai ir %2$d domenai. Laiko juostos sąrašas yra apribotas.</item>
+        <item quantity="few">Išsaugoti %1$d subjektai ir %2$d domenai. Laiko juostos sąrašas yra apribotas.</item>
+        <item quantity="many">Išsaugoti %1$d subjektai ir %2$d domenai. Laiko juostos sąrašas yra apribotas.</item>
+        <item quantity="other">Išsaugoti %1$d subjektai ir %2$d domenai. Laiko juostos sąrašas yra apribotas.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d paslėptas</item>
+        <item quantity="few">%1$d paslėptas</item>
+        <item quantity="many">%1$d paslėptas</item>
+        <item quantity="other">%1$d paslėptas</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Šis sąrašas apima %2$d subjektus, bet laiko juosta prenumeruoja daugiausia %1$d. Pašalinkite domeną arba pridėkite objektus pagal pavadinimą.</item>
+        <item quantity="few">Šis sąrašas apima %2$d subjektus, bet laiko juosta prenumeruoja daugiausia %1$d. Pašalinkite domeną arba pridėkite objektus pagal pavadinimą.</item>
+        <item quantity="many">Šis sąrašas apima %2$d subjektus, bet laiko juosta prenumeruoja daugiausia %1$d. Pašalinkite domeną arba pridėkite objektus pagal pavadinimą.</item>
+        <item quantity="other">Šis sąrašas apima %2$d subjektus, bet laiko juosta prenumeruoja daugiausia %1$d. Pašalinkite domeną arba pridėkite objektus pagal pavadinimą.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Visi %1$s (%2$d subjektas)</item>
+        <item quantity="few">Visi %1$s (%2$d subjektai)</item>
+        <item quantity="many">Visi %1$s (%2$d subjektai)</item>
+        <item quantity="other">Visi %1$s (%2$d subjektai)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">Prieš %1$d valandą</item>
@@ -174,17 +306,71 @@
         <item quantity="many">Perkelti %1$d bendrinamų informacijos suvestinių pakeitimai.</item>
         <item quantity="other">Perkelti %1$d bendrinamų informacijos suvestinių pakeitimai.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d dieną</item>
+        <item quantity="few">%1$d dienų</item>
+        <item quantity="many">%1$d dienų</item>
+        <item quantity="other">%1$d dienų</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d val</item>
+        <item quantity="few">%1$d valandos</item>
+        <item quantity="many">%1$d valandos</item>
+        <item quantity="other">%1$d valandos</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">Pasirinktas %1$d kalendorius</item>
+        <item quantity="few">Pasirinkta %1$d kalendorių</item>
+        <item quantity="many">Pasirinkta %1$d kalendorių</item>
+        <item quantity="other">Pasirinkta %1$d kalendorių</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Tuščiosios eigos skirtasis laikas: %1$d sekundė</item>
+        <item quantity="few">Laukimo laikas: %1$d sekundės</item>
+        <item quantity="many">Laukimo laikas: %1$d sekundės</item>
+        <item quantity="other">Laukimo laikas: %1$d sekundės</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d perklausa</item>
         <item quantity="few">%1$d perklausų</item>
         <item quantity="many">%1$d perklausų</item>
         <item quantity="other">%1$d perklausų</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d žaisti</item>
+        <item quantity="few">%2$s: groja %1$d</item>
+        <item quantity="many">%2$s: groja %1$d</item>
+        <item quantity="other">%2$s: groja %1$d</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d scena</item>
+        <item quantity="few">%1$d scenos</item>
+        <item quantity="many">%1$d scenos</item>
+        <item quantity="other">%1$d scenos</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Paskutinę %1$d dieną</item>
+        <item quantity="few">Paskutinės %1$d dienos</item>
+        <item quantity="many">Paskutinės %1$d dienos</item>
+        <item quantity="other">Paskutinės %1$d dienos</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d perklausa</item>
         <item quantity="few">%1$d perklausų</item>
         <item quantity="many">%1$d perklausų</item>
         <item quantity="other">%1$d perklausų</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d srautinis perdavimas</item>
+        <item quantity="few">%1$d srautinis perdavimas</item>
+        <item quantity="many">%1$d srautinis perdavimas</item>
+        <item quantity="other">%1$d srautinis perdavimas</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d sąrašą</item>
+        <item quantity="few">%1$d sąrašus</item>
+        <item quantity="many">%1$d sąrašus</item>
+        <item quantity="other">%1$d sąrašus</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktyvus įrenginys</item>
@@ -258,6 +444,12 @@
         <item quantity="many">%1$d judesio jutikliai aktyvūs</item>
         <item quantity="other">%1$d judesio jutikliai aktyvūs</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d iš %2$d įgalinta</item>
+        <item quantity="few">%1$d iš %2$d įgalinta</item>
+        <item quantity="many">%1$d iš %2$d įgalinta</item>
+        <item quantity="other">%1$d iš %2$d įgalinta</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d atidarytos durys</item>
         <item quantity="few">%1$d atviros durys</item>
@@ -282,6 +474,30 @@
         <item quantity="many">%1$d dūmų detektoriai aktyvūs</item>
         <item quantity="other">%1$d dūmų detektoriai aktyvūs</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d iš %2$d internete</item>
+        <item quantity="few">%1$d iš %2$d internete</item>
+        <item quantity="many">%1$d iš %2$d internete</item>
+        <item quantity="other">%1$d iš %2$d internete</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Rodyti visą %1$d klientą</item>
+        <item quantity="few">Rodyti visus %1$d klientus</item>
+        <item quantity="many">Rodyti visus %1$d klientus</item>
+        <item quantity="other">Rodyti visus %1$d klientus</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d kliento stebėjimo priemonė išjungta</item>
+        <item quantity="few">%1$d klientų stebėjimo priemonės išjungtos</item>
+        <item quantity="many">%1$d klientų stebėjimo priemonės išjungtos</item>
+        <item quantity="other">%1$d klientų stebėjimo priemonės išjungtos</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d iš %2$d veikia</item>
+        <item quantity="few">%1$d iš %2$d veikia</item>
+        <item quantity="many">%1$d iš %2$d veikia</item>
+        <item quantity="other">%1$d iš %2$d veikia</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">%1$d baterija reikalauja dėmesio</item>
         <item quantity="few">Reikia dėmesio %1$d akumuliatoriams</item>
@@ -300,10 +516,34 @@
         <item quantity="many">%1$d senka baterijos</item>
         <item quantity="other">%1$d senka baterijos</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Rodoma pasirinkta %1$d</item>
+        <item quantity="few">Rodoma pasirinkta %1$d</item>
+        <item quantity="many">Rodoma pasirinkta %1$d</item>
+        <item quantity="other">Rodoma pasirinkta %1$d</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d iš %2$d namų</item>
+        <item quantity="few">%1$d iš %2$d namų</item>
+        <item quantity="many">%1$d iš %2$d namų</item>
+        <item quantity="other">%1$d iš %2$d namų</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">Grafikas %1$d · %2$d jutiklis</item>
         <item quantity="few">Diagrama %1$d · %2$d jutikliai</item>
         <item quantity="many">Diagrama %1$d · %2$d jutikliai</item>
         <item quantity="other">Diagrama %1$d · %2$d jutikliai</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">Liko %1$d iš %2$d</item>
+        <item quantity="few">Liko %1$d iš %2$d</item>
+        <item quantity="many">Liko %1$d iš %2$d</item>
+        <item quantity="other">Liko %1$d iš %2$d</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d dieną</item>
+        <item quantity="few">%1$d dienų</item>
+        <item quantity="many">%1$d dienų</item>
+        <item quantity="other">%1$d dienų</item>
     </plurals>
 </resources>

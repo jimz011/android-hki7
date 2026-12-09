@@ -1,7 +1,8 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
+import androidx.core.net.toUri
 import android.content.Intent
-import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -25,7 +26,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.Surface
 import androidx.compose.foundation.layout.size
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -50,6 +50,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -140,7 +141,7 @@ internal fun StashHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
             widget = widget, icon = "mdi:filmstrip-box-multiple", title = title,
             failure = stats.error.takeIf { s == null }, settingsRoute = connectedServiceSettingsRoute(ConnectedService.STASH),
             status = s?.let { formatServiceBytes(it.scenesSize) }, statusColor = MaterialTheme.colorScheme.primary,
-            onClick = if (isEditMode) null else ({ openPage?.invoke(com.jimz011apps.hki7.ui.Screen.Stash.route); Unit }),
+            onClick = if (isEditMode) null else ({ openPage?.invoke(com.jimz011apps.hki7.ui.Screen.Stash.route) }),
             hero = { square -> HomelabHeroValue("%,d".format(s?.scenes ?: 0), stringResource(R.string.stash_scenes), "mdi:filmstrip", square = square) }
         ) {
             if (s == null) {
@@ -163,14 +164,14 @@ internal fun StashHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
     }
 
     val sort = displaySort(display)
-    val data = rememberServiceData(key = config to sort, every = 30.minutes, initial = emptyList<StashScene>(), cacheKey = "stash-scenes") {
+    val data = rememberServiceData(key = config to sort, every = 30.minutes, initial = emptyList(), cacheKey = "stash-scenes") {
         client.scenes(sort, count = 12)
     }
     val scenes = data.value
     var index by remember(scenes) { mutableIntStateOf(0) }
     LaunchedEffect(scenes) {
         if (scenes.size < 2) return@LaunchedEffect
-        while (true) { delay(8_000); index = (index + 1) % scenes.size }
+        while (true) { delay(8_000.milliseconds); index = (index + 1) % scenes.size }
     }
     val current = scenes.getOrNull(index)
     HomelabCardFrame(
@@ -323,11 +324,11 @@ fun StashScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                     StashSceneSection(client, StashSort.DATE, blur, studioId = st.id, onOpen = { open = it })
                 }
                 tab == STASH_TAB_PERFORMERS -> {
-                    val data = rememberServiceData(key = "performers", every = null, initial = emptyList<StashTile>()) { client.performers(60) }
+                    val data = rememberServiceData(key = "performers", every = null, initial = emptyList()) { client.performers(60) }
                     StashTiles(data.value, data.error, data.loading, circle = true, blur = blur, onRetry = data.refresh) { performer = it }
                 }
                 tab == STASH_TAB_STUDIOS -> {
-                    val data = rememberServiceData(key = "studios", every = null, initial = emptyList<StashTile>()) { client.studios(60) }
+                    val data = rememberServiceData(key = "studios", every = null, initial = emptyList()) { client.studios(60) }
                     StashTiles(data.value, data.error, data.loading, circle = false, blur = blur, onRetry = data.refresh) { studio = it }
                 }
                 else -> StashSceneSection(
@@ -365,7 +366,9 @@ private fun ColumnScope.StashSceneSection(
     studioId: String? = null,
     onOpen: (StashScene) -> Unit,
 ) {
-    val data = rememberServiceData(key = listOf(sort, query, performerId, studioId), every = null, initial = emptyList<StashScene>()) {
+    // cacheKey: when the page is rebuilt (fold, unfold, cover screen) the last list shows at once
+    // instead of an empty list that depends on one new load succeeding.
+    val data = rememberServiceData(key = listOf(sort, query, performerId, studioId), every = null, initial = emptyList(), cacheKey = "stash_scenes") {
         client.scenes(sort, count = 60, query = query, performerId = performerId, studioId = studioId)
     }
     if (data.value.isEmpty()) {
@@ -430,7 +433,7 @@ private fun StashTiles(items: List<StashTile>, error: String?, loading: Boolean,
                             }
                             Spacer(Modifier.height(4.dp))
                             Text(item.name, color = appColors.onSurface, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
-                            item.count?.let { Text(stringResource(R.string.stash_scene_count, it), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center) }
+                            item.count?.let { Text(pluralStringResource(R.plurals.stash_scene_count, it, it), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center) }
                         }
                     }
                 }
@@ -504,7 +507,7 @@ private fun StashSceneDialog(client: StashClient, scene: StashScene, onDismiss: 
                         Text(stringResource(if (playing) R.string.stash_fullscreen else R.string.stash_play))
                     }
                     OutlinedButton(onClick = {
-                        runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(client.webUrl(scene.id))).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+                        runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, client.webUrl(scene.id).toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
                     }) { MdiIcon("mdi:open-in-new", size = 18.dp); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.stash_open_web)) }
                 }
             }
@@ -528,7 +531,7 @@ private fun StashVideo(client: StashClient, url: String, loop: Boolean, controls
                     setOnPreparedListener { mp -> mp.isLooping = loop; if (loop) mp.setVolume(0f, 0f); start() }
                     if (controls) setMediaController(android.widget.MediaController(ctx).also { it.setAnchorView(this) })
                     else setOnClickListener { if (isPlaying) pause() else start() }
-                    setVideoURI(Uri.parse(url), client.headers())
+                    setVideoURI(url.toUri(), client.headers())
                 }
             },
             onRelease = { it.stopPlayback() },
@@ -577,7 +580,7 @@ private fun StashPlayer(
                 latestPosition(position)
             }
             if (playing && controls && dragging == null && System.currentTimeMillis() - lastTouch > 3500) controls = false
-            delay(250)
+            delay(250.milliseconds)
         }
     }
     fun touch() { lastTouch = System.currentTimeMillis() }
@@ -606,7 +609,7 @@ private fun StashPlayer(
                             start()
                         }
                         setOnCompletionListener { playing = false; controls = true }
-                        setVideoURI(Uri.parse(url), client.headers())
+                        setVideoURI(url.toUri(), client.headers())
                         video = this
                     }
                 },

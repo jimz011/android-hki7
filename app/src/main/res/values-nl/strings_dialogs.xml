@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Dialog and widget-editor copy. Stable Home Assistant tokens remain in Kotlin. -->
-    <string name="dlg_1_advanced_shorthand_block_kept_unchanged">1 geavanceerd stenoblok (ongewijzigd gehouden)</string>
     <string name="dlg_24_hour_format">24-uursformaat</string>
     <string name="dlg_action_count">%1$s actie</string>
     <string name="dlg_action">Actie</string>
@@ -18,9 +17,7 @@
     <string name="dlg_add_custom_buttons">Aangepaste knoppen toevoegen</string>
     <string name="dlg_add_more_for_a_full_row">Voeg nog %1$s toe voor een volledige rij.</string>
     <string name="dlg_add_to">Toevoegen aan %1$s</string>
-    <string name="dlg_advanced">Geavanceerd</string>
     <string name="dlg_advanced_action_data_json">Geavanceerde actiegegevens (JSON)</string>
-    <string name="dlg_advanced_shorthand_blocks_kept_unchanged">%1$s geavanceerde stenoblokken (ongewijzigd gebleven)</string>
     <string name="dlg_alarm_entities">Alarmentiteiten</string>
     <string name="dlg_alarm_pending">Alarm wordt ingeschakeld</string>
     <string name="dlg_alignment">Uitlijning</string>
@@ -63,7 +60,6 @@
     <string name="dlg_climate_summary">Klimaatoverzicht</string>
     <string name="dlg_close">Sluiten</string>
     <string name="dlg_confirm">Bevestigen</string>
-    <string name="dlg_controls_light_in_this_profile">Bestuurt %1$s light%2$s in dit profiel.</string>
     <string name="dlg_countdown_timer">Afteltimer</string>
     <string name="dlg_create_a_flow">Flow maken</string>
     <string name="dlg_current">Huidig: %1$s%%</string>
@@ -75,7 +71,6 @@
     <string name="dlg_custom_seconds">Aangepaste seconden</string>
     <string name="dlg_custom_state">Aangepaste status…</string>
     <string name="dlg_date">Datum</string>
-    <string name="dlg_day_to">%1$s dag%2$s tot %3$s</string>
     <string name="dlg_delete_automation">Automatisering verwijderen?</string>
     <string name="dlg_delete">Verwijderen</string>
     <string name="dlg_description">Beschrijving</string>
@@ -114,7 +109,6 @@
     <string name="dlg_from">Van %1$s</string>
     <string name="dlg_from_state">Van-status</string>
     <string name="dlg_full_day_name">Volledige dagnaam</string>
-    <string name="dlg_group_light_paused_for_manual_control">%1$s groepslicht%2$s gepauzeerd voor handmatige bediening.</string>
     <string name="dlg_header_appearance">Koptekst uiterlijk</string>
     <string name="dlg_header_custom_color_rrggbb">Aangepaste kleur koptekst (#RRGGBB)</string>
     <string name="dlg_header_pill">Hoofd pil</string>
@@ -131,8 +125,6 @@
     <string name="dlg_import_only_rooms_that_have_not_been_edited_or">Importeer alleen kamers die nog niet zijn bewerkt, of bouw alles opnieuw op. Bij het opnieuw opbouwen worden alle bewerkte kamers en verdiepingen verwijderd voordat ze helemaal opnieuw worden geïmporteerd.</string>
     <string name="dlg_import_unedited">Onbewerkt importeren</string>
     <string name="dlg_interactions">Interacties</string>
-    <string name="dlg_is">is</string>
-    <string name="dlg_items">%1$s artikelen</string>
     <string name="dlg_last_run">Laatste run %1$s</string>
     <string name="dlg_left">Links</string>
     <string name="dlg_left_side_overflows_right">De linkerkant loopt over naar rechts</string>
@@ -224,11 +216,9 @@
     <string name="dlg_room_name">Naam kamer</string>
     <string name="dlg_run_mode">Uitvoermodus</string>
     <string name="dlg_running_state_entity">Entiteit met actieve status</string>
-    <string name="dlg_s_are">s zijn</string>
     <string name="dlg_save">Opslaan</string>
     <string name="dlg_save_in_home_assistant">Opslaan in Home Assistant</string>
     <string name="dlg_saved_directly_in_the_native_automation">Direct opgeslagen in de native automatisering</string>
-    <string name="dlg_scheduled">Gepland</string>
     <string name="dlg_search_actions">Zoekacties</string>
     <string name="dlg_search_automations">Zoekautomatiseringen</string>
     <string name="dlg_season">Seizoen</string>
@@ -311,7 +301,6 @@
     <string name="dlg_water">Water</string>
     <string name="dlg_weather_details">Weerdetails</string>
     <string name="dlg_weather_entities">Weerentiteiten</string>
-    <string name="dlg_when">Wanneer</string>
     <string name="dlg_when_and_if_then">Wanneer · En als · Dan</string>
     <string name="dlg_widget_width">Widgetbreedte</string>
     <string name="dlg_wind">Wind</string>

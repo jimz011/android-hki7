@@ -2,6 +2,9 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.material.icons.automirrored.filled.MenuBook
 import android.content.ClipData
 
 import android.Manifest
@@ -44,7 +47,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Logout
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.PhotoLibrary
-import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.Movie
 import androidx.compose.material.icons.filled.LibraryMusic
 import androidx.compose.material.icons.filled.Insights
@@ -56,10 +58,7 @@ import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.DeleteSweep
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Bolt
-import androidx.compose.material.icons.filled.DirectionsCar
 import androidx.compose.material.icons.filled.SwapVert
-import androidx.compose.material.icons.filled.Warning
-import androidx.compose.material.icons.filled.Watch
 import androidx.compose.material.icons.filled.Build
 import androidx.compose.material.icons.filled.CloudUpload
 import androidx.compose.material.icons.filled.Close
@@ -240,12 +239,8 @@ import com.jimz011apps.hki7.data.Hki7Policy
 import com.jimz011apps.hki7.data.WearSync
 import com.jimz011apps.hki7.data.canSearchEntity
 import com.jimz011apps.hki7.data.HKIQuickAction
-import com.jimz011apps.hki7.data.QuickActionKind
-import com.jimz011apps.hki7.data.resolvedKind
-import com.jimz011apps.hki7.ui.components.ActionEditor
 import com.jimz011apps.hki7.ui.components.ReorderItem
 import com.jimz011apps.hki7.ui.components.ReorderItemsDialog
-import com.jimz011apps.hki7.ui.components.defaultEntityIconSlug
 import com.jimz011apps.hki7.data.Hki7RoomFollow
 import com.jimz011apps.hki7.data.HAArea
 import com.jimz011apps.hki7.ui.components.RoomFollowRoomDialog
@@ -271,10 +266,9 @@ import kotlinx.coroutines.withContext
 import kotlin.time.Duration.Companion.seconds
 import kotlin.math.roundToInt
 import java.util.UUID
-import coil3.compose.AsyncImage
 
 private enum class SettingsSection {
-    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, IMMICH, METUBE, TAUTULLI, DUPLICACY, YOUR_SPOTIFY, STASH, OPENBOOKS, NFC_TAGS, APP_LOCK, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
+    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, IMMICH, METUBE, TAUTULLI, DUPLICACY, YOUR_SPOTIFY, STASH, OPENBOOKS, CALIBRE_WEB, NFC_TAGS, APP_LOCK, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
 }
 
 /** The Home Assistant frontend paths reachable from the Home Assistant category. */
@@ -304,7 +298,7 @@ private fun relativeBackupTime(epochMillis: Long): String {
         val days = (elapsed / DateUtils.DAY_IN_MILLIS).toInt()
         return pluralStringResource(R.plurals.settings_extra_days_ago, days, days)
     }
-    val locale = LocalContext.current.resources.configuration.locales[0]
+    val locale = LocalConfiguration.current.locales[0]
     return java.time.Instant.ofEpochMilli(epochMillis)
         .atZone(java.time.ZoneId.systemDefault())
         .format(
@@ -339,7 +333,7 @@ private fun sharedWithSummary(
 @Composable
 private fun formatSharedUpdated(iso: String): String {
     if (iso.isBlank()) return ""
-    val locale = LocalContext.current.resources.configuration.locales[0]
+    val locale = LocalConfiguration.current.locales[0]
     return runCatching {
         java.time.OffsetDateTime.parse(iso)
             .atZoneSameInstant(java.time.ZoneId.systemDefault())
@@ -383,6 +377,7 @@ private fun sectionTitle(section: SettingsSection): String = stringResource(when
     SettingsSection.YOUR_SPOTIFY -> R.string.settings_title_spotify
     SettingsSection.STASH -> R.string.settings_title_stash
     SettingsSection.OPENBOOKS -> R.string.settings_title_openbooks
+    SettingsSection.CALIBRE_WEB -> R.string.settings_title_calibre_web
     SettingsSection.NFC_TAGS -> R.string.settings_title_nfc_tags
     SettingsSection.APP_LOCK -> R.string.app_lock_settings_title
     SettingsSection.BACKUP_RESTORE -> R.string.settings_title_backup_restore
@@ -426,6 +421,7 @@ private fun sectionSubtitle(section: SettingsSection): String = stringResource(w
     SettingsSection.YOUR_SPOTIFY -> R.string.connected_apps_spotify_subtitle
     SettingsSection.STASH -> R.string.connected_apps_stash_subtitle
     SettingsSection.OPENBOOKS -> R.string.connected_apps_openbooks_subtitle
+    SettingsSection.CALIBRE_WEB -> R.string.connected_apps_calibre_web_subtitle
     SettingsSection.NFC_TAGS -> R.string.settings_subtitle_nfc_tags
     SettingsSection.APP_LOCK -> R.string.app_lock_settings_subtitle
     SettingsSection.ABOUT -> R.string.settings_subtitle_about
@@ -456,7 +452,7 @@ private fun sectionIcon(section: SettingsSection): ImageVector = when (section) 
     SettingsSection.FAMILY_SHARING -> Icons.Default.Shield
     SettingsSection.CONNECTED_APPS, SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH,
     SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY,
-    SettingsSection.STASH, SettingsSection.OPENBOOKS -> Icons.Default.Extension
+    SettingsSection.STASH, SettingsSection.OPENBOOKS, SettingsSection.CALIBRE_WEB -> Icons.Default.Extension
     SettingsSection.NFC_TAGS -> Icons.Default.Nfc
     SettingsSection.APP_LOCK -> Icons.Default.Lock
     SettingsSection.ABOUT -> Icons.Default.Info
@@ -474,7 +470,7 @@ private fun parentSection(section: SettingsSection): SettingsSection = when (sec
     SettingsSection.PROFILE -> SettingsSection.ACCOUNT
     SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH,
     SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY,
-    SettingsSection.STASH, SettingsSection.OPENBOOKS -> SettingsSection.CONNECTED_APPS
+    SettingsSection.STASH, SettingsSection.OPENBOOKS, SettingsSection.CALIBRE_WEB -> SettingsSection.CONNECTED_APPS
     else -> SettingsSection.MENU
 }
 
@@ -491,6 +487,7 @@ fun SettingsDialog(
     /** Menu position captured before Settings was temporarily replaced by an embedded HA page. */
     initialMenuScrollOffset: Int = 0,
 ) {
+    val resources = LocalResources.current
     val initialSection = when (initialRoute) {
         SETTINGS_ROUTE_FAMILY_EVENTS -> SettingsSection.FAMILY_SHARING
         SETTINGS_ROUTE_TIDYSHOP -> SettingsSection.TIDYSHOP
@@ -502,6 +499,7 @@ fun SettingsDialog(
         connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY) -> SettingsSection.YOUR_SPOTIFY
         connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.STASH) -> SettingsSection.STASH
         connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS) -> SettingsSection.OPENBOOKS
+        connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.CALIBRE_WEB) -> SettingsSection.CALIBRE_WEB
         SETTINGS_ROUTE_NFC_TAGS -> SettingsSection.NFC_TAGS
         com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_APP_LOCK -> SettingsSection.APP_LOCK
         else -> SettingsSection.MENU
@@ -631,15 +629,15 @@ fun SettingsDialog(
     val familySettingsLocked = sharingAvailable && !isHaAdmin
     // ── Parental controls (admin editor) ──
     var parentalUsers by remember { mutableStateOf(emptyList<com.jimz011apps.hki7.data.Hki7User>()) }
-    var parentalPolicies by remember { mutableStateOf(emptyMap<String, com.jimz011apps.hki7.data.Hki7Policy>()) }
+    var parentalPolicies by remember { mutableStateOf(emptyMap<String, Hki7Policy>()) }
     var parentalExpandedUser by remember { mutableStateOf<String?>(null) }
     // ── Family devices (which HKI version everyone runs) ──
     // Null means the component could not answer — too old for hki7/device/list — which the tab
     // reports as such instead of showing an empty list that would read as "nobody has HKI".
-    var familyDevices by remember { mutableStateOf<List<com.jimz011apps.hki7.data.Hki7FamilyDevice>?>(null) }
+    var familyDevices by remember { mutableStateOf<List<Hki7FamilyDevice>?>(null) }
     var familyDevicesLoading by remember { mutableStateOf(false) }
     var familyDevicesBusy by remember { mutableStateOf(false) }
-    var familyUpdatePolicy by remember { mutableStateOf<com.jimz011apps.hki7.data.Hki7AppUpdatePolicy?>(null) }
+    var familyUpdatePolicy by remember { mutableStateOf<Hki7AppUpdatePolicy?>(null) }
     // Probe the hki7 component once so the menu can show admin-only entries (Parental Controls).
     LaunchedEffect(Unit) {
         val id = runCatching { HaDashboardSharing.whoami(context) }.getOrNull()
@@ -662,13 +660,13 @@ fun SettingsDialog(
             scope.launch {
                 runCatching {
                     context.contentResolver.openOutputStream(it)?.bufferedWriter()?.use { writer -> writer.write(prefs.exportUiBackup()) }
-                        ?: error(context.getString(R.string.settings_extra_selected_file_open_failed))
+                        ?: error(resources.getString(R.string.settings_extra_selected_file_open_failed))
                 }.onSuccess {
-                    setupChangedMessage = context.getString(R.string.settings_extra_dashboard_backup_saved)
+                    setupChangedMessage = resources.getString(R.string.settings_extra_dashboard_backup_saved)
                 }.onFailure { error ->
-                    setupChangedMessage = context.getString(
+                    setupChangedMessage = resources.getString(
                         R.string.settings_extra_backup_failed,
-                        error.message ?: context.getString(R.string.settings_extra_unknown_error)
+                        error.message ?: resources.getString(R.string.settings_extra_unknown_error)
                     )
                 }
             }
@@ -679,14 +677,14 @@ fun SettingsDialog(
             scope.launch {
                 runCatching {
                     val raw = context.contentResolver.openInputStream(it)?.bufferedReader()?.use { reader -> reader.readText() }
-                        ?: error(context.getString(R.string.settings_extra_selected_file_open_failed))
+                        ?: error(resources.getString(R.string.settings_extra_selected_file_open_failed))
                     prefs.restoreUiBackup(raw)
                 }.onSuccess {
-                    setupChangedMessage = context.getString(R.string.settings_extra_dashboard_restored)
+                    setupChangedMessage = resources.getString(R.string.settings_extra_dashboard_restored)
                 }.onFailure { error ->
-                    setupChangedMessage = context.getString(
+                    setupChangedMessage = resources.getString(
                         R.string.settings_extra_restore_failed,
-                        error.message ?: context.getString(R.string.settings_extra_unknown_error)
+                        error.message ?: resources.getString(R.string.settings_extra_unknown_error)
                     )
                 }
             }
@@ -696,7 +694,7 @@ fun SettingsDialog(
         scope.launch {
             prefs.saveCloudBackup(true)
             CloudBackupWork.schedule(context)
-            setupChangedMessage = context.getString(R.string.settings_extra_automatic_cloud_backup_enabled)
+            setupChangedMessage = resources.getString(R.string.settings_extra_automatic_cloud_backup_enabled)
         }
     }
     val driveAuthorizationLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartIntentSenderForResult()) { result ->
@@ -705,15 +703,15 @@ fun SettingsDialog(
                 Identity.getAuthorizationClient(context).getAuthorizationResultFromIntent(result.data!!)
             }.onSuccess { authorization ->
                 if (authorization.accessToken != null) enableCloudBackup()
-                else setupChangedMessage = context.getString(R.string.settings_extra_drive_access_token_missing)
+                else setupChangedMessage = resources.getString(R.string.settings_extra_drive_access_token_missing)
             }.onFailure {
-                setupChangedMessage = context.getString(
+                setupChangedMessage = resources.getString(
                     R.string.settings_extra_drive_authorization_failed,
-                    it.message ?: context.getString(R.string.settings_extra_unknown_error)
+                    it.message ?: resources.getString(R.string.settings_extra_unknown_error)
                 )
             }
         } else {
-            setupChangedMessage = context.getString(R.string.settings_extra_drive_authorization_cancelled)
+            setupChangedMessage = resources.getString(R.string.settings_extra_drive_authorization_cancelled)
         }
     }
     val requestDriveAuthorization = {
@@ -723,15 +721,15 @@ fun SettingsDialog(
                     val pendingIntent = authorization.pendingIntent
                     if (pendingIntent != null) {
                         driveAuthorizationLauncher.launch(IntentSenderRequest.Builder(pendingIntent.intentSender).build())
-                    } else setupChangedMessage = context.getString(R.string.settings_extra_drive_authorization_open_failed)
+                    } else setupChangedMessage = resources.getString(R.string.settings_extra_drive_authorization_open_failed)
                 } else if (authorization.accessToken != null) {
                     enableCloudBackup()
-                } else setupChangedMessage = context.getString(R.string.settings_extra_drive_access_token_missing)
+                } else setupChangedMessage = resources.getString(R.string.settings_extra_drive_access_token_missing)
             }
             .addOnFailureListener {
-                setupChangedMessage = context.getString(
+                setupChangedMessage = resources.getString(
                     R.string.settings_extra_drive_authorization_failed,
-                    it.message ?: context.getString(R.string.settings_extra_unknown_error)
+                    it.message ?: resources.getString(R.string.settings_extra_unknown_error)
                 )
             }
     }
@@ -1263,7 +1261,7 @@ fun SettingsDialog(
                                         scope.launch {
                                             prefs.saveDisplayName(
                                                 nameInput.trim().ifBlank {
-                                                    context.getString(R.string.settings_extra_default_user_name)
+                                                    resources.getString(R.string.settings_extra_default_user_name)
                                                 }
                                             )
                                             prefs.saveProfileBirthday(birthdayInput.trim().ifBlank { null })
@@ -1377,11 +1375,11 @@ fun SettingsDialog(
                                 Text(stringResource(R.string.settings_notification_retention_subtitle), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
                                 SettingsChipRow(
                                     options = listOf(
-                                        "12" to stringResource(R.string.settings_notification_retention_hours, 12),
-                                        "24" to stringResource(R.string.settings_notification_retention_hours, 24),
-                                        "48" to stringResource(R.string.settings_notification_retention_hours, 48),
-                                        "168" to stringResource(R.string.settings_notification_retention_days, 7),
-                                        "720" to stringResource(R.string.settings_notification_retention_days, 30),
+                                        "12" to pluralStringResource(R.plurals.settings_notification_retention_hours, 12, 12),
+                                        "24" to pluralStringResource(R.plurals.settings_notification_retention_hours, 24, 24),
+                                        "48" to pluralStringResource(R.plurals.settings_notification_retention_hours, 48, 48),
+                                        "168" to pluralStringResource(R.plurals.settings_notification_retention_days, 7, 7),
+                                        "720" to pluralStringResource(R.plurals.settings_notification_retention_days, 30, 30),
                                         "0" to stringResource(R.string.settings_notification_retention_forever)
                                     ),
                                     selected = retentionHours.toString(),
@@ -2300,7 +2298,7 @@ fun SettingsDialog(
                                 if (!familyDashboardSubscribed || allowDashboardCreate) {
                                     Button(
                                         onClick = {
-                                            newDashboardName = context.getString(
+                                            newDashboardName = resources.getString(
                                                 R.string.settings_extra_dashboard_default_name,
                                                 dashboards.size + 1
                                             )
@@ -2346,9 +2344,9 @@ fun SettingsDialog(
                                                         scope.launch {
                                                             val localId = runCatching { HaDashboardSharing.import(context, prefs, meta) }.getOrNull()
                                                             setupChangedMessage = if (localId != null) {
-                                                                context.getString(R.string.settings_extra_shared_dashboard_imported, meta.name)
+                                                                resources.getString(R.string.settings_extra_shared_dashboard_imported, meta.name)
                                                             } else {
-                                                                context.getString(R.string.settings_extra_shared_dashboard_import_failed, meta.name)
+                                                                resources.getString(R.string.settings_extra_shared_dashboard_import_failed, meta.name)
                                                             }
                                                             shareBusy = false
                                                         }
@@ -2592,10 +2590,7 @@ fun SettingsDialog(
                                                 wearThermostats.size == 1 ->
                                                     qaEntityById[wearThermostats.first()]?.friendlyName
                                                         ?: wearThermostats.first()
-                                                else -> stringResource(
-                                                    R.string.quick_actions_watch_thermostat_count,
-                                                    wearThermostats.size,
-                                                )
+                                                else -> pluralStringResource(R.plurals.quick_actions_watch_thermostat_count, wearThermostats.size, wearThermostats.size)
                                             },
                                             color = appColors.onSurface,
                                             style = MaterialTheme.typography.labelLarge,
@@ -2663,7 +2658,8 @@ fun SettingsDialog(
                                 "unraid" to stringResource(R.string.unraid_title),
                                 "nzbhydra" to stringResource(R.string.nzbhydra_title),
                                 "immich" to stringResource(R.string.homelab_immich_title),
-                                "stash" to stringResource(R.string.homelab_stash_title)
+                                "stash" to stringResource(R.string.homelab_stash_title),
+                                "calibre_web" to stringResource(R.string.homelab_calibre_web_title)
                             ) + pcCustomPages.map { "custom_page/${it.id}" to it.name }
                             var familyTab by remember { mutableStateOf(initialFamilyTab ?: "parental") }
                             var searchAccessPicker by remember { mutableStateOf<Pair<String, Boolean>?>(null) }
@@ -2704,16 +2700,16 @@ fun SettingsDialog(
                                         // An out-of-date component saves the permissions but silently
                                         // drops the lists; say so instead of implying nothing saved.
                                         Hki7PolicySaveResult.SAVED_WITHOUT_SEARCH_ACCESS ->
-                                            context.getString(R.string.settings_extra_policy_needs_component_update)
+                                            resources.getString(R.string.settings_extra_policy_needs_component_update)
                                         Hki7PolicySaveResult.SAVED_WITHOUT_ROOM_FOLLOW ->
-                                            context.getString(R.string.settings_extra_policy_needs_component_update_room_follow)
+                                            resources.getString(R.string.settings_extra_policy_needs_component_update_room_follow)
                                         // Worth being blunt about: the admin asked to keep someone
                                         // away from certain events and, until the component is
                                         // updated, that person still sees all of them.
                                         Hki7PolicySaveResult.SAVED_WITHOUT_EVENT_ACCESS ->
-                                            context.getString(R.string.settings_extra_policy_needs_component_update_events)
+                                            resources.getString(R.string.settings_extra_policy_needs_component_update_events)
                                         Hki7PolicySaveResult.FAILED ->
-                                            context.getString(R.string.settings_extra_policy_update_failed)
+                                            resources.getString(R.string.settings_extra_policy_update_failed)
                                     }
                                 }
                             }
@@ -2759,7 +2755,7 @@ fun SettingsDialog(
                                     }.getOrNull()
                                     if (stored == null) {
                                         setupChangedMessage =
-                                            context.getString(R.string.settings_extra_events_save_failed)
+                                            resources.getString(R.string.settings_extra_events_save_failed)
                                     } else {
                                         eventsRoster = stored
                                         // The component caps entities and domains, so say
@@ -2767,11 +2763,7 @@ fun SettingsDialog(
                                         if (stored.visible.size < ids.size ||
                                             stored.visibleDomains.size < domains.size
                                         ) {
-                                            setupChangedMessage = context.getString(
-                                                R.string.settings_extra_events_capped,
-                                                stored.visible.size,
-                                                stored.visibleDomains.size,
-                                            )
+                                            setupChangedMessage = resources.getQuantityString(R.plurals.settings_extra_events_capped, stored.visible.size, stored.visible.size, stored.visibleDomains.size)
                                         }
                                     }
                                     eventsRosterBusy = false
@@ -2904,12 +2896,12 @@ fun SettingsDialog(
                                                                     val localId = runCatching { HaDashboardSharing.import(context, prefs, meta) }.getOrNull()
                                                                     if (localId != null) {
                                                                         viewModel.useFamilyDashboard(localId)
-                                                                        setupChangedMessage = context.getString(
+                                                                        setupChangedMessage = resources.getString(
                                                                             R.string.settings_extra_shared_dashboard_now_using,
                                                                             meta.name
                                                                         )
                                                                     } else {
-                                                                        setupChangedMessage = context.getString(
+                                                                        setupChangedMessage = resources.getString(
                                                                             R.string.settings_extra_shared_dashboard_use_failed,
                                                                             meta.name
                                                                         )
@@ -2957,7 +2949,7 @@ fun SettingsDialog(
                                                 Text(stringResource(R.string.ui_no_non_admin_users_found_on_this_home_assistant_e9e665d), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
                                             }
                                             nonAdmin.forEach { user ->
-                                                val policy = parentalPolicies[user.id] ?: com.jimz011apps.hki7.data.Hki7Policy()
+                                                val policy = parentalPolicies[user.id] ?: Hki7Policy()
                                                 val expanded = parentalExpandedUser == user.id
                                                 val hiddenCount = policy.hiddenViews.size + policy.hiddenRooms.size +
                                                     policy.hiddenSearchDomains.size + policy.hiddenSearchEntityIds.size
@@ -3099,12 +3091,12 @@ fun SettingsDialog(
                                                             val pushed = runCatching { HaDashboardSharing.pushOwnedUpdates(context, prefs) }.getOrDefault(0)
                                                             sharedWithMe = runCatching { HaDashboardSharing.listSharedForMe(context) }.getOrDefault(sharedWithMe)
                                                             setupChangedMessage = when {
-                                                                pushed > 0 -> context.resources.getQuantityString(
+                                                                pushed > 0 -> resources.getQuantityString(
                                                                     R.plurals.settings_extra_shared_dashboards_pushed,
                                                                     pushed,
                                                                     pushed
                                                                 )
-                                                                else -> context.getString(R.string.settings_extra_shared_dashboards_up_to_date)
+                                                                else -> resources.getString(R.string.settings_extra_shared_dashboards_up_to_date)
                                                             }
                                                             shareBusy = false
                                                         }
@@ -3136,9 +3128,9 @@ fun SettingsDialog(
                                                                     scope.launch {
                                                                         val localId = runCatching { HaDashboardSharing.import(context, prefs, meta) }.getOrNull()
                                                                         setupChangedMessage = if (localId != null) {
-                                                                            context.getString(R.string.settings_extra_shared_dashboard_imported, meta.name)
+                                                                            resources.getString(R.string.settings_extra_shared_dashboard_imported, meta.name)
                                                                         } else {
-                                                                            context.getString(R.string.settings_extra_shared_dashboard_import_failed, meta.name)
+                                                                            resources.getString(R.string.settings_extra_shared_dashboard_import_failed, meta.name)
                                                                         }
                                                                         shareBusy = false
                                                                     }
@@ -3307,7 +3299,7 @@ fun SettingsDialog(
                                                         .getOrDefault(false)
                                                     if (ok) reloadFamilyDevices() else {
                                                         setupChangedMessage =
-                                                            context.getString(R.string.settings_extra_family_require_failed)
+                                                            resources.getString(R.string.settings_extra_family_require_failed)
                                                     }
                                                     familyDevicesBusy = false
                                                 }
@@ -3318,7 +3310,7 @@ fun SettingsDialog(
                                                     val ok = runCatching { HaFamilyDevices.nudge(context, device, code, name) }
                                                         .getOrDefault(false)
                                                     if (ok) reloadFamilyDevices() else {
-                                                        setupChangedMessage = context.getString(
+                                                        setupChangedMessage = resources.getString(
                                                             R.string.settings_extra_family_nudge_failed,
                                                             device.deviceName,
                                                         )
@@ -3335,7 +3327,7 @@ fun SettingsDialog(
                                                             it.userId == device.userId && it.deviceId == device.deviceId
                                                         }
                                                     } else {
-                                                        setupChangedMessage = context.getString(
+                                                        setupChangedMessage = resources.getString(
                                                             R.string.settings_extra_family_device_forget_failed,
                                                             device.deviceName,
                                                         )
@@ -3376,7 +3368,7 @@ fun SettingsDialog(
                                                 val domains = (eventsRoster?.allDomains ?: eventsRoster?.visibleDomains).orEmpty()
                                                 val merged = (current + securityIds).distinct().sorted()
                                                 if (merged.size == current.size) {
-                                                    setupChangedMessage = context.getString(R.string.settings_events_security_nothing_new)
+                                                    setupChangedMessage = resources.getString(R.string.settings_events_security_nothing_new)
                                                 } else {
                                                     saveEventsRoster(merged, domains.sorted())
                                                 }
@@ -3424,6 +3416,7 @@ fun SettingsDialog(
                                 com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY to SettingsSection.YOUR_SPOTIFY,
                                 com.jimz011apps.hki7.data.ConnectedService.STASH to SettingsSection.STASH,
                                 com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS to SettingsSection.OPENBOOKS,
+                                com.jimz011apps.hki7.data.ConnectedService.CALIBRE_WEB to SettingsSection.CALIBRE_WEB,
                             ).forEach { (service, target) ->
                                 SettingsChoice(
                                     when (service) {
@@ -3432,7 +3425,8 @@ fun SettingsDialog(
                                         com.jimz011apps.hki7.data.ConnectedService.DUPLICACY -> Icons.Default.Backup
                                         com.jimz011apps.hki7.data.ConnectedService.YOUR_SPOTIFY -> Icons.Default.LibraryMusic
                                         com.jimz011apps.hki7.data.ConnectedService.STASH -> Icons.Default.Movie
-                                        com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS -> Icons.Default.MenuBook
+                                        com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS -> Icons.AutoMirrored.Filled.MenuBook
+                                        com.jimz011apps.hki7.data.ConnectedService.CALIBRE_WEB -> Icons.AutoMirrored.Filled.MenuBook
                                     },
                                     connectedServiceName(service),
                                     connectedServiceRowSubtitle(service),
@@ -3440,8 +3434,9 @@ fun SettingsDialog(
                             }
                         }
                         SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY,
-                        SettingsSection.STASH, SettingsSection.OPENBOOKS -> {
+                        SettingsSection.STASH, SettingsSection.OPENBOOKS, SettingsSection.CALIBRE_WEB -> {
                             val service = when (section) {
+                                SettingsSection.CALIBRE_WEB -> com.jimz011apps.hki7.data.ConnectedService.CALIBRE_WEB
                                 SettingsSection.METUBE -> com.jimz011apps.hki7.data.ConnectedService.METUBE
                                 SettingsSection.TAUTULLI -> com.jimz011apps.hki7.data.ConnectedService.TAUTULLI
                                 SettingsSection.DUPLICACY -> com.jimz011apps.hki7.data.ConnectedService.DUPLICACY
@@ -3471,7 +3466,7 @@ fun SettingsDialog(
                                 panel = { content -> SettingsPanel(content) },
                                 onOpenSearch = {
                                     onDismiss()
-                                    openTopLevel?.invoke(com.jimz011apps.hki7.ui.Screen.NzbHydra.route)
+                                    openTopLevel?.invoke(Screen.NzbHydra.route)
                                 }
                             )
                         }
@@ -3552,7 +3547,7 @@ fun SettingsDialog(
                                             style = MaterialTheme.typography.labelSmall
                                         )
                                         Text(
-                                            stringResource(R.string.tidyshop_lists_found, tidyShopState.lists.size),
+                                            pluralStringResource(R.plurals.tidyshop_lists_found, tidyShopState.lists.size, tidyShopState.lists.size),
                                             color = appColors.onMuted, style = MaterialTheme.typography.labelSmall
                                         )
                                         // The stream only runs in the foreground, so a page opened
@@ -4073,12 +4068,12 @@ fun SettingsDialog(
                                                 runCatching { CloudBackupStorage.write(context, prefs.exportUiBackup()) }
                                                     .onSuccess {
                                                         prefs.saveCloudBackupLastAt(System.currentTimeMillis())
-                                                        setupChangedMessage = context.getString(R.string.settings_extra_cloud_backup_created)
+                                                        setupChangedMessage = resources.getString(R.string.settings_extra_cloud_backup_created)
                                                     }
                                                     .onFailure {
-                                                        setupChangedMessage = context.getString(
+                                                        setupChangedMessage = resources.getString(
                                                             R.string.settings_extra_cloud_backup_failed,
-                                                            it.message ?: context.getString(R.string.settings_extra_unknown_error)
+                                                            it.message ?: resources.getString(R.string.settings_extra_unknown_error)
                                                         )
                                                     }
                                                 cloudBackupNowBusy = false
@@ -4128,9 +4123,9 @@ fun SettingsDialog(
                                                     if (available) {
                                                         prefs.saveHaBackup(true)
                                                         CloudBackupWork.schedule(context)
-                                                        setupChangedMessage = context.getString(R.string.settings_extra_ha_backup_enabled)
+                                                        setupChangedMessage = resources.getString(R.string.settings_extra_ha_backup_enabled)
                                                     } else {
-                                                        setupChangedMessage = context.getString(R.string.settings_extra_cloud_component_missing)
+                                                        setupChangedMessage = resources.getString(R.string.settings_extra_cloud_component_missing)
                                                     }
                                                     haBackupBusy = false
                                                 }
@@ -4149,9 +4144,9 @@ fun SettingsDialog(
                                                 val ok = runCatching { HaBackupStorage.write(context) }.getOrDefault(false)
                                                 if (ok) {
                                                     prefs.saveHaBackupLastAt(System.currentTimeMillis())
-                                                    setupChangedMessage = context.getString(R.string.settings_extra_ha_backup_created)
+                                                    setupChangedMessage = resources.getString(R.string.settings_extra_ha_backup_created)
                                                 } else {
-                                                    setupChangedMessage = context.getString(R.string.settings_extra_ha_backup_failed)
+                                                    setupChangedMessage = resources.getString(R.string.settings_extra_ha_backup_failed)
                                                 }
                                                 haBackupNowBusy = false
                                             }
@@ -4511,14 +4506,14 @@ fun SettingsDialog(
                                     .onSuccess { backups ->
                                         cloudRestoreFiles = backups
                                         if (backups.isEmpty()) {
-                                            setupChangedMessage = context.getString(R.string.settings_extra_no_drive_backups)
+                                            setupChangedMessage = resources.getString(R.string.settings_extra_no_drive_backups)
                                         }
                                         else showCloudRestore = true
                                     }
                                     .onFailure {
-                                        setupChangedMessage = context.getString(
+                                        setupChangedMessage = resources.getString(
                                             R.string.settings_extra_drive_backups_load_failed,
-                                            it.message ?: context.getString(R.string.settings_extra_unknown_error)
+                                            it.message ?: resources.getString(R.string.settings_extra_unknown_error)
                                         )
                                     }
                             }
@@ -4533,14 +4528,14 @@ fun SettingsDialog(
                                     .onSuccess { backups ->
                                         haRestoreFiles = backups
                                         if (backups.isEmpty()) {
-                                            setupChangedMessage = context.getString(R.string.settings_extra_no_ha_backups)
+                                            setupChangedMessage = resources.getString(R.string.settings_extra_no_ha_backups)
                                         }
                                         else showHaRestore = true
                                     }
                                     .onFailure {
-                                        setupChangedMessage = context.getString(
+                                        setupChangedMessage = resources.getString(
                                             R.string.settings_extra_ha_backups_load_failed,
-                                            it.message ?: context.getString(R.string.settings_extra_unknown_error)
+                                            it.message ?: resources.getString(R.string.settings_extra_unknown_error)
                                         )
                                     }
                             }
@@ -4567,14 +4562,14 @@ fun SettingsDialog(
                                 scope.launch {
                                     runCatching {
                                         val raw = HaBackupStorage.read(context, meta.id)
-                                            ?: error(context.getString(R.string.settings_extra_backup_unreadable))
+                                            ?: error(resources.getString(R.string.settings_extra_backup_unreadable))
                                         prefs.restoreUiBackup(raw)
                                     }.onSuccess {
-                                        setupChangedMessage = context.getString(R.string.settings_extra_dashboard_restored)
+                                        setupChangedMessage = resources.getString(R.string.settings_extra_dashboard_restored)
                                     }.onFailure {
-                                        setupChangedMessage = context.getString(
+                                        setupChangedMessage = resources.getString(
                                             R.string.settings_extra_restore_failed,
-                                            it.message ?: context.getString(R.string.settings_extra_unknown_error)
+                                            it.message ?: resources.getString(R.string.settings_extra_unknown_error)
                                         )
                                     }
                                 }
@@ -4656,9 +4651,9 @@ fun SettingsDialog(
                             }.getOrNull()
                             familyRefresh++
                             setupChangedMessage = if (meta != null) {
-                                context.getString(R.string.settings_extra_dashboard_shared, dash.name)
+                                resources.getString(R.string.settings_extra_dashboard_shared, dash.name)
                             } else {
-                                context.getString(R.string.settings_extra_dashboard_sharing_failed)
+                                resources.getString(R.string.settings_extra_dashboard_sharing_failed)
                             }
                             shareBusy = false
                             shareDashboard = null
@@ -4741,9 +4736,9 @@ fun SettingsDialog(
                                 .getOrDefault(false)
                             familyRefresh++
                             setupChangedMessage = if (ok) {
-                                context.getString(R.string.settings_extra_shared_dashboard_access_updated, meta.name)
+                                resources.getString(R.string.settings_extra_shared_dashboard_access_updated, meta.name)
                             } else {
-                                context.getString(R.string.settings_extra_shared_dashboard_access_failed, meta.name)
+                                resources.getString(R.string.settings_extra_shared_dashboard_access_failed, meta.name)
                             }
                             shareBusy = false
                             manageAccessDashboard = null
@@ -4774,11 +4769,11 @@ fun SettingsDialog(
                                         val raw = CloudBackupStorage.read(context, file.id)
                                         prefs.restoreUiBackup(raw)
                                     }.onSuccess {
-                                        setupChangedMessage = context.getString(R.string.settings_extra_dashboard_restored)
+                                        setupChangedMessage = resources.getString(R.string.settings_extra_dashboard_restored)
                                     }.onFailure {
-                                        setupChangedMessage = context.getString(
+                                        setupChangedMessage = resources.getString(
                                             R.string.settings_extra_restore_failed,
-                                            it.message ?: context.getString(R.string.settings_extra_unknown_error)
+                                            it.message ?: resources.getString(R.string.settings_extra_unknown_error)
                                         )
                                     }
                                 }
@@ -4832,7 +4827,7 @@ fun SettingsDialog(
                 onBack = { showNewDashboardSetup = false },
                 onComplete = {
                     showNewDashboardSetup = false
-                    setupChangedMessage = context.getString(R.string.settings_extra_new_dashboard_created, createdName)
+                    setupChangedMessage = resources.getString(R.string.settings_extra_new_dashboard_created, createdName)
                 }
             )
         }
@@ -4878,7 +4873,7 @@ fun SettingsDialog(
 
     LaunchedEffect(copyDashboard?.id) {
         copyDashboard?.let {
-            newDashboardName = context.getString(R.string.settings_extra_dashboard_copy_name, it.name)
+            newDashboardName = resources.getString(R.string.settings_extra_dashboard_copy_name, it.name)
         }
     }
 
@@ -4901,9 +4896,9 @@ fun SettingsDialog(
                             val ok = runCatching { HaDashboardSharing.delete(context, target.id) }.getOrDefault(false)
                             familyRefresh++
                             setupChangedMessage = if (ok) {
-                                context.getString(R.string.settings_extra_shared_dashboard_deleted, target.name)
+                                resources.getString(R.string.settings_extra_shared_dashboard_deleted, target.name)
                             } else {
-                                context.getString(R.string.settings_extra_shared_dashboard_delete_failed, target.name)
+                                resources.getString(R.string.settings_extra_shared_dashboard_delete_failed, target.name)
                             }
                             shareBusy = false
                         }
@@ -4958,7 +4953,7 @@ fun SettingsDialog(
                                 .onFailure {
                                     showRestartConfirm = false
                                     homeAssistantMessage = it.message
-                                        ?: context.getString(R.string.settings_extra_restart_home_assistant_failed)
+                                        ?: resources.getString(R.string.settings_extra_restart_home_assistant_failed)
                                 }
                             restartBusy = false
                         }
@@ -5721,11 +5716,7 @@ private fun EventsRosterPanel(
                 Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     rosterDomains.forEach { domain ->
                         Text(
-                            stringResource(
-                                R.string.settings_extra_events_whole_domain,
-                                domain.replace('_', ' '),
-                                domainCounts[domain] ?: 0,
-                            ),
+                            pluralStringResource(R.plurals.settings_extra_events_whole_domain, domainCounts[domain] ?: 0, domain.replace('_', ' '), domainCounts[domain] ?: 0),
                             color = appColors.onSurface,
                             fontWeight = FontWeight.SemiBold,
                             style = MaterialTheme.typography.bodySmall
@@ -5747,7 +5738,7 @@ private fun EventsRosterPanel(
         val requested = rosterIds.size + rosterDomains.sumOf { domainCounts[it] ?: 0 }
         if (requested > resolved) {
             Text(
-                stringResource(R.string.settings_extra_events_resolved_capped, resolved, requested),
+                pluralStringResource(R.plurals.settings_extra_events_resolved_capped, resolved, resolved, requested),
                 color = MaterialTheme.colorScheme.error,
                 style = MaterialTheme.typography.bodySmall
             )
@@ -5805,7 +5796,7 @@ private fun EventsRosterPanel(
                             Text(user.name, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium)
                             Text(
                                 if (hiddenCount == 0) stringResource(R.string.settings_extra_events_sees_everything)
-                                else stringResource(R.string.settings_extra_events_hidden_count, hiddenCount),
+                                else pluralStringResource(R.plurals.settings_extra_events_hidden_count, hiddenCount, hiddenCount),
                                 color = appColors.onMuted,
                                 style = MaterialTheme.typography.labelSmall
                             )

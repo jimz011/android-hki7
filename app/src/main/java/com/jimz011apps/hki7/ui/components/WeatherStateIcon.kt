@@ -64,7 +64,7 @@ val LocalWeatherAnimations = compositionLocalOf { WeatherAnimationSettings() }
  * dashboard weather widget.
  *
  * `WeatherMainCard`, `ForecastCard` and `HourlyForecastCard` are shared by both, so a call site
- * cannot tell which it is; the container declares it here instead. Only [PILL] and the forecast
+ * cannot tell which it is; the container declares it here instead. Only `PILL` and the forecast
  * strips are context-free — a strip is a strip wherever it appears, and it is the expensive one
  * either way.
  */

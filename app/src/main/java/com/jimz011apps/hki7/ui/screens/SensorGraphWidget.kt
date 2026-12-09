@@ -700,7 +700,7 @@ fun SensorGraphWidgetSettingsDialog(
                         )
                         IconButton(onClick = { editingItemVisibility = id }) {
                             Icon(
-                                if (com.jimz011apps.hki7.data.isButtonVisibleNow(itemConfigs[id] ?: HKIButtonConfig())) Icons.Default.Visibility else Icons.Default.VisibilityOff,
+                                if (isButtonVisibleNow(itemConfigs[id] ?: HKIButtonConfig())) Icons.Default.Visibility else Icons.Default.VisibilityOff,
                                 contentDescription = stringResource(R.string.ui_visibility_7d9ff4f)
                             )
                         }

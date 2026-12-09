@@ -126,7 +126,6 @@
     <string name="cr_climate_humidifiers">Humidifiers</string>
     <string name="cr_temperature_sensors">Temperature sensors</string>
     <string name="cr_devices_active">Devices active</string>
-    <string name="cr_active_of_total">%1$d of %2$d active</string>
     <string name="cr_no_search_active">No active search · %1$s</string>
     <string name="cr_collapse_search">Collapse search</string>
     <string name="cr_expand_search">Expand search</string>
@@ -562,7 +561,7 @@
 </string-array>
 
     <string-array name="cr_whats_new_beta_11">
-        <item>Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.</item>
+        <item>Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.</item>
         <item>State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.</item>
         <item>Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*</item>
         <item>Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*</item>

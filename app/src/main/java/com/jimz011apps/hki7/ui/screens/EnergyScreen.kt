@@ -149,7 +149,7 @@ private data class EnergyWindow(
     /** Human title, e.g. "Today", "Yesterday", "23 Jun – 29 Jun", "May 2026", "2025". */
     @Composable
     fun title(): String {
-        val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+        val locale = LocalConfiguration.current.locales[0]
         val dayMonth = java.time.format.DateTimeFormatter.ofPattern("d MMM", locale)
         return when {
             offset == 0 -> when (range) {
@@ -249,7 +249,6 @@ private fun energyOffsetForDate(range: EnergyRange, selectedDate: LocalDate, loc
     }.coerceAtMost(0)
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun EnergyScreen(
     viewModel: MainViewModel,
@@ -259,7 +258,7 @@ fun EnergyScreen(
      *  spending a round trip on a swipe the user reverses. */
     isActive: Boolean = true,
 ) {
-    val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     val energyEntityFlow = remember(viewModel) {
         viewModel.entitiesMatching("domain:sensor") { it.entity_id.startsWith("sensor.") }
     }
@@ -2834,7 +2833,7 @@ private fun formatW(w: Float): String {
 internal fun formatEnergyMeasurement(value: Float, rawUnit: String): String {
     val unit = rawUnit.trim()
     if (unit.equals("W", ignoreCase = true)) return formatW(value)
-    val number = if (kotlin.math.abs(value) >= 100f) "%.0f".format(value) else "%.1f".format(value)
+    val number = if (abs(value) >= 100f) "%.0f".format(value) else "%.1f".format(value)
     return listOf(number, unit).filter(String::isNotBlank).joinToString(" ")
 }
 
@@ -3244,7 +3243,7 @@ private fun EnergySensorSection(
     /** Row that opens the currency picker, previewing what cost stats will be labelled with. */
     @Composable
     fun currencyRow() {
-        val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+        val locale = LocalConfiguration.current.locales[0]
         // Automatic follows Home Assistant: the cost sensors carry the instance currency.
         val sensorUnit = listOfNotNull(
             cfg.energyCostEntityId, cfg.gasCostEntityId, cfg.cityHeatingCostEntityId, cfg.waterCostEntityId
@@ -3824,7 +3823,7 @@ fun EnergyCardWidgetView(
     configOverride: HKIEnergyConfig? = null
 ) {
     val appColors = LocalHKIAppColors.current
-    val locale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     val pageConfigsMap by viewModel.pageConfigsMapping.collectAsState()
     val pageEnergyConfig = (pageConfigsMap[ENERGY_PAGE_KEY] ?: HKIPageConfig()).energyConfig ?: HKIEnergyConfig()
     val cfg = configOverride ?: pageEnergyConfig

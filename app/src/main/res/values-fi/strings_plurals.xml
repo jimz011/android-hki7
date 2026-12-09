@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d sekunti</item>
+        <item quantity="other">%1$d sekuntia</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Valitse PIN-koodi, jossa on %1$d–%2$d numeroa.</item>
+        <item quantity="other">Valitse PIN-koodi, jossa on %1$d–%2$d numeroa.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">Viimeksi nähty %1$d päivä sitten</item>
         <item quantity="other">Nähty viimeksi %1$d päivää sitten</item>
@@ -19,6 +27,14 @@
     <plurals name="core_media_players_playing">
         <item quantity="one">%1$d mediasoitinta toistetaan</item>
         <item quantity="other">%1$d mediasoittimia toistetaan</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d prosenttia</item>
+        <item quantity="other">%1$d prosenttia</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d / %2$d aktiivinen</item>
+        <item quantity="other">%1$d / %2$d aktiivinen</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automaattinen + %d manuaalinen</item>
@@ -68,6 +84,10 @@
         <item quantity="one">%1$d valittu · %2$s</item>
         <item quantity="other">%1$d valittu · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d epäonnistui</item>
+        <item quantity="other">%1$d epäonnistui</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Selaa %1$d entiteettiä tällä laitteella</item>
         <item quantity="other">Selaa %1$d entiteettiä tällä laitteella</item>
@@ -76,21 +96,69 @@
         <item quantity="one">%1$d entiteetti</item>
         <item quantity="other">%1$d entiteetit</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d lisätty tänään</item>
+        <item quantity="other">%1$d lisätty tänään</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d löytyi</item>
+        <item quantity="other">%1$d löytyi</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d verkossa · %3$d asiakasta</item>
+        <item quantity="other">%1$d/%2$d verkossa · %3$d asiakasta</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d päivitys</item>
         <item quantity="other">%1$d päivitykset</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d levy vaatii huomiota</item>
+        <item quantity="other">%1$d levyt vaativat huomiota</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Joukko %1$s · %2$d säilö</item>
+        <item quantity="other">Joukko %1$s · %2$d säilöä</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d kohde</item>
         <item quantity="other">%1$d kohdetta</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d kohde</item>
+        <item quantity="other">%1$,d kohdetta</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">%1$d vuosi sitten</item>
         <item quantity="other">%1$d vuotta sitten</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d ladataan</item>
+        <item quantity="other">%1$d ladataan</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Lataa lisää (%1$d jäljellä)</item>
+        <item quantity="other">Lataa lisää (%1$d jäljellä)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d tulokset haulle "%2$s"</item>
+        <item quantity="other">%1$d tulokset haulle "%2$s"</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d kirjain</item>
         <item quantity="other">%1$d kirjainta</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d saapuva · %2$d lähtevä</item>
+        <item quantity="other">%1$d saapuva · %2$d lähtevä</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d saapuva · %2$d lähtevä · %3$s</item>
+        <item quantity="other">%1$d saapuva · %2$d lähtevä · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d termostaatti</item>
+        <item quantity="other">%1$d termostaatit</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d huone</item>
@@ -100,9 +168,29 @@
         <item quantity="one">%1$d entiteetti</item>
         <item quantity="other">%1$d entiteetit</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Sulkee %1$d sekunnin kuluttua</item>
+        <item quantity="other">Sulkee %1$d sekunnin kuluttua</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">%1$d päivä sitten</item>
         <item quantity="other">%1$d päivää sitten</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">Tallennettu %1$d entiteettiä ja %2$d verkkotunnusta. Aikajanan lista on rajattu.</item>
+        <item quantity="other">Tallennettu %1$d entiteettiä ja %2$d verkkotunnusta. Aikajanan lista on rajattu.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d piilotettu</item>
+        <item quantity="other">%1$d piilotettu</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Tämä luettelo kattaa %2$d entiteetin, mutta aikajanalla on enintään %1$d. Poista verkkotunnus tai lisää entiteetit nimen mukaan.</item>
+        <item quantity="other">Tämä luettelo kattaa %2$d entiteetin, mutta aikajanalla on enintään %1$d. Poista verkkotunnus tai lisää entiteetit nimen mukaan.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Kaikki %1$s (%2$d entiteetti)</item>
+        <item quantity="other">Kaikki %1$s (%2$d entiteetit)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">%1$d tunti sitten</item>
@@ -116,13 +204,49 @@
         <item quantity="one">Muutoksia työnnettiin %1$d jaettuun hallintapaneeliin.</item>
         <item quantity="other">Työnnettiin muutoksia %1$d jaettuun hallintapaneeliin.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d päivä</item>
+        <item quantity="other">%1$d päivää</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d tunti</item>
+        <item quantity="other">%1$d tuntia</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d kalenteri valittu</item>
+        <item quantity="other">%1$d kalentereita valittu</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Tyhjäkäynnin aikakatkaisu: %1$d sekunti</item>
+        <item quantity="other">Tyhjäkäynnin aikakatkaisu: %1$d sekuntia</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d toisto</item>
         <item quantity="other">%1$d toistoa</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d toisto</item>
+        <item quantity="other">%2$s: %1$d soi</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d kohtaus</item>
+        <item quantity="other">%1$d kohtauksia</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Viimeinen %1$d päivä</item>
+        <item quantity="other">Viimeiset %1$d päivää</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d toisto</item>
         <item quantity="other">%1$d toistoa</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d suoratoisto</item>
+        <item quantity="other">%1$d suoratoisto</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d luettelo</item>
+        <item quantity="other">%1$d luetteloita</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d aktiivinen laite</item>
@@ -172,6 +296,10 @@
         <item quantity="one">%1$d liiketunnistin aktiivinen</item>
         <item quantity="other">%1$d liiketunnistimet käytössä</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d / %2$d käytössä</item>
+        <item quantity="other">%1$d / %2$d käytössä</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d avaa ovi</item>
         <item quantity="other">%1$d avoimia ovia</item>
@@ -188,6 +316,22 @@
         <item quantity="one">%1$d savuilmaisin aktiivinen</item>
         <item quantity="other">%1$d palovaroittimet käytössä</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d / %2$d verkossa</item>
+        <item quantity="other">%1$d / %2$d verkossa</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Näytä kaikki %1$d asiakas</item>
+        <item quantity="other">Näytä kaikki %1$d-asiakkaat</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d asiakasseuranta on poistettu käytöstä</item>
+        <item quantity="other">%1$d asiakasseurantalaitteet on poistettu käytöstä</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d / %2$d käynnissä</item>
+        <item quantity="other">%1$d / %2$d käynnissä</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">%1$d akku vaatii huomiota</item>
         <item quantity="other">%1$d akut vaativat huomiota</item>
@@ -200,8 +344,24 @@
         <item quantity="one">%1$d akku vähissä</item>
         <item quantity="other">%1$d paristot vähissä</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Näytetään %1$d valittu</item>
+        <item quantity="other">Näytetään %1$d valittu</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d / %2$d koti</item>
+        <item quantity="other">%1$d / %2$d koti</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">Kaavio %1$d · %2$d anturi</item>
         <item quantity="other">Kaavio %1$d · %2$d anturia</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%1$d/%2$d jäljellä</item>
+        <item quantity="other">%1$d/%2$d jäljellä</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d päivä</item>
+        <item quantity="other">%1$d päivää</item>
     </plurals>
 </resources>

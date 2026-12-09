@@ -50,7 +50,6 @@ data class ValetudoMap(
         const val ENTITY_ROBOT = "robot_position"
         const val ENTITY_PATH = "path"
         const val ENTITY_PREDICTED_PATH = "predicted_path"
-        const val ENTITY_GO_TO_TARGET = "go_to_target"
     }
 }
 

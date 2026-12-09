@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7",โครงการ เทคโนโลยี และบุคคลที่อยู่เบื้องหลัง HKI 7,don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,แกนชุมชนโอเพ่นซอร์สและสื่อพรีเมียมเสริม,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,วิธีที่จะช่วยให้ HKI 7 เติบโตโดยไม่ต้องซื้อ Premium,don't translate HKI 7
-notification_channel_general,,General,ทั่วไป,
-location_channel_name,,Location sharing,การแชร์ตำแหน่ง,
-location_notification_title,,Home Assistant location,Home Assistant ตำแหน่ง,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,แบ่งปันตำแหน่งของคุณกับ Home Assistant,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,การเชื่อมต่อการแจ้งเตือน,
-push_connection_notification_title,,Connected to Home Assistant,เชื่อมต่อกับ Home Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,กำลังฟังการแจ้งเตือน,
 parcel_title,,Parcels,พัสดุ,
 parcel_generic_carrier,,Carrier,ผู้ให้บริการขนส่ง,
 parcel_incoming,,Incoming,เข้ามา,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,จัดส่งแล้ว,
 parcel_outgoing,,Outgoing,ขาออก,
 parcel_letters,,Letters,จดหมาย,
 parcel_mail,,Mail,จดหมาย,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d ขาเข้า · %2$d ขาออก,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d ขาเข้า · %2$d ขาออก · %3$d ตัวอักษร,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d ขาเข้า · %2$d ขาออก · %3$d ตัวอักษร,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d ขาเข้า · %2$d ขาออก · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,ติดตามประวัติ,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,การเดินทางพัสดุและการอัปเดตสถานะ,
 parcel_choose_carrier_account,,Choose a carrier account,เลือกบัญชีผู้ให้บริการ,
-parcel_empty_tab,,No %1$s parcels.,ไม่มีพัสดุ %1$s,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,ไม่มีพัสดุขาเข้า,
 parcel_no_delivered,,No delivered parcels.,ไม่มีพัสดุจัดส่ง.,
 parcel_no_outgoing,,No outgoing parcels.,ไม่มีพัสดุขาออก,
@@ -117,7 +105,6 @@ security_title,,Security,ความปลอดภัย,
 security_subtitle,,Home status and activity,สถานะบ้านและกิจกรรม,
 security_settings,,Security settings,การตั้งค่าความปลอดภัย,
 security_entities,,Security entities,หน่วยงานรักษาความปลอดภัย,
-security_reimport,,Re-import,นำเข้าอีกครั้ง,
 security_group_doors,,Doors,ประตู,
 security_group_doors_subtitle,,Door contacts,หน้าสัมผัสประตู,
 security_group_appliance_doors,,Appliance doors,ประตูเครื่องใช้ไฟฟ้า,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,กันสาด,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,กันสาดเหนือหน้าต่างและระเบียง,
 security_group_dampers,,Vent dampers,แดมเปอร์ระบายอากาศ,
 security_group_dampers_subtitle,,Ventilation dampers and vents,แดมเปอร์ระบายอากาศและช่องระบายอากาศ,
-security_group_covers,,Covers,ปก,
-security_group_covers_subtitle,,"Blinds, shutters, and gates",มู่ลี่ บานประตูหน้าต่าง และประตู,
 security_group_locks,,Locks,ล็อค,
 security_group_locks_subtitle,,Door and gate locks,ล็อคประตูและประตู,
 security_group_motion,,Motion,การเคลื่อนไหว,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,เปิดประตู,
 universal_vacuum_dock,,Dock,ท่าเรือ,
 universal_start,,Start,เริ่ม,
 universal_pause,,Pause,หยุดชั่วคราว,
-universal_stop,,Stop,หยุด,
 universal_locate,,Locate,ค้นหา,
 universal_room_number,,Room %1$d,ห้อง %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,การแทนที่ชื่อที่แสดงเพิ่มเติม,
 core_media_paused_track,,Paused: %1$s,หยุดชั่วคราว: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d เปอร์เซ็นต์,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,ความชื้นในปัจจุบัน,
 core_tank_water_level,,Tank / water level,ระดับถัง/น้ำ,
 core_pm25,,PM2.5,PM2.5,
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,เครื่องฟอกอาก�
 cr_climate_humidifiers,,Humidifiers,เครื่องเพิ่มความชื้น,
 cr_temperature_sensors,,Temperature sensors,เซ็นเซอร์อุณหภูมิ,
 cr_devices_active,,Devices active,อุปกรณ์ใช้งานอยู่,
-cr_active_of_total,,%1$d of %2$d active,%1$d จาก %2$d ใช้งานอยู่,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,ไม่มีการค้นหาที่ใช้งานอยู่ · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,ยุบการค้นหา,
 cr_expand_search,,Expand search,ขยายการค้นหา,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.",HKI 7 ปรากฏบน Android Auto แล้ว หน้าจอรถยนต์จะแสดงตารางการดำเนินการด่วนของคุณพร้อมสถานะปัจจุบัน และแตะเพื่อเรียกใช้การกระทำเหล่านั้น Android Auto วาดเทมเพลตของ Google และซ่อนทุกสิ่งที่เกินขีดจำกัดที่ตั้งไว้ในขณะที่รถกำลังเคลื่อนที่ ดังนั้นจึงแสดงรายการสั้น ๆ ที่คุณดูแลแทนแดชบอร์ดของคุณ,don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.",ขณะนี้มีแอป Wear OS แล้ว โดยจะแสดงการดำเนินการอย่างรวดเร็วของคุณด้วยสถานะสดและห้องของคุณข้างใต้ และพูดคุยกับ Home Assistant โดยตรง เพื่อให้ทำงานต่อไปได้เมื่อโทรศัพท์ของคุณอยู่อีกห้องหนึ่ง,don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.",การตั้งค่านาฬิกาไม่ทำอะไรเลย โทรศัพท์ของคุณจะมอบที่อยู่เซิร์ฟเวอร์ โทเค็น การดำเนินการด่วน และห้องของคุณให้กับเครื่อง ดังนั้นจึงไม่มีการลงชื่อเข้าใช้บนนาฬิกาเลย,
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.",ใหม่: การตั้งค่า > Android Auto & Wear OS เลือกสิ่งของจำนวนหนึ่งที่คุณต้องการให้เข้าถึงได้จากรถและจากข้อมือของคุณ โดยแต่ละรายการจะมีชื่อ ไอคอน และการแตะเป็นของตัวเอง แสดงหรือซ่อนไว้ในแต่ละพื้นผิว รายการนี้เป็นของคุณแทนที่จะเป็นของแดชบอร์ด ดังนั้นการเปลี่ยนแดชบอร์ดจึงปล่อยไว้ตามลำพัง,"don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.",การอนุญาตแบบครอบครัวมีผลกับรถยนต์และนาฬิกา เอนทิตีที่ถูกจำกัดจะไม่ปรากฏในตัวเลือก ไม่เคยเข้าถึงนาฬิกา และหยุดทำงานในรถทันทีที่การเข้าถึงถูกเพิกถอน,
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.",การตั้งค่าจะเตือนคุณเมื่อการดำเนินการด่วนไม่ทำอะไรเลยจากแดชบอร์ด อุปกรณ์ที่ไม่มีความหมายในการแตะเพียงครั้งเดียว เช่น ล็อคหรือแผงสัญญาณเตือน ขอให้คุณเลือกสลับหรือการกระทำ Home Assistant แทนที่จะคาดเดาทิศทางในขณะที่คุณกำลังขับรถ,don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.",นาฬิกายังสามารถลงชื่อเข้าใช้ได้ด้วยตัวเอง เมื่อ HKI 7 ไม่ได้อยู่ในโทรศัพท์ พิมพ์เฉพาะที่อยู่ Home Assistant บนนาฬิกาเท่านั้น หน้าเข้าสู่ระบบจะเปิดขึ้นบนเบราว์เซอร์ของโทรศัพท์ ดังนั้นรหัสผ่านของคุณจึงยังคงอยู่ตรงนั้น,"don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.",การดำเนินการด่วนของคุณยังเป็นไทล์นาฬิกา เพียงแค่ปัดจากหน้าปัดนาฬิกาโดยไม่ต้องเปิดแอปใด ๆ เลย และความยุ่งยากของหน้าปัดนาฬิกาที่แสดงสถานะของนาฬิกาเรือนแรกได้อย่างรวดเร็ว,
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.",แอปนาฬิกาจะติดตาม Home Assistant แบบถ่ายทอดสดขณะที่หน้าจอเปิดอยู่ ดังนั้นบางสิ่งที่สวิตช์อยู่บนผนังจะเคลื่อนไปบนข้อมือของคุณขณะที่คุณกำลังดูนาฬิกา,don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",แถบนาฬิกาอันที่สองจะปรับเทอร์โมสตัทหนึ่งอันจากข้อมือของคุณ เลือกอันไหนภายใต้การตั้งค่า Android Auto และ Wear OS,
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",นาฬิกาของคุณสามารถรายงานแบตเตอรี่ของตัวเองไปที่ Home Assistant เพื่อให้กลายเป็นอุปกรณ์ที่นั่นและแบตเตอรี่ของนาฬิกาสามารถขับเคลื่อนระบบอัตโนมัติได้ ปิดจนกว่าคุณจะเปิดเครื่องและแบตเตอรี่ก็ถูกส่งไปทั้งหมด,don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,การสลับเซิร์ฟเวอร์ Home Assistant บนโทรศัพท์ของคุณจะเป็นการเคลื่อนย้ายนาฬิกาไปด้วย,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",ใหม่: การตั้งค่า > Android Auto & Wear OS เลือกสิ่งของจำนวนหนึ่งที่คุณต้องการให้เข้าถึงได้จากรถและจากข้อมือของคุณ โดยแต่ละรายการจะมีชื่อ ไอคอน และการแตะเป็นของตัวเอง แสดงหรือซ่อนไว้ในแต่ละพื้นผิว รายการนี้เป็นของคุณแทนที่จะเป็นของแดชบอร์ด ดังนั้นการเปลี่ยนแดชบอร์ดจึงปล่อยไว้ตามลำพัง,
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",การอนุญาตแบบครอบครัวมีผลกับรถยนต์และนาฬิกา เอนทิตีที่ถูกจำกัดจะไม่ปรากฏในตัวเลือก ไม่เคยเข้าถึงนาฬิกา และหยุดทำงานในรถทันทีที่การเข้าถึงถูกเพิกถอน,
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",การตั้งค่าจะเตือนคุณเมื่อการดำเนินการด่วนไม่ทำอะไรเลยจากแดชบอร์ด อุปกรณ์ที่ไม่มีความหมายในการแตะเพียงครั้งเดียว เช่น ล็อคหรือแผงสัญญาณเตือน ขอให้คุณเลือกสลับหรือการกระทำ Home Assistant แทนที่จะคาดเดาทิศทางในขณะที่คุณกำลังขับรถ,don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7 ตรวจสอบเซสชัน Home Assistant ที่บันทึกไว้ก่อนที่จะเริ่มการเชื่อมต่อ REST, WebSocket และพุช ข้อมูลประจำตัวที่ถูกปฏิเสธจะถูกรีเฟรชหนึ่งครั้งในลักษณะที่ประสานกันหรือให้คุณกลับเข้าสู่ระบบ แทนที่จะสร้างความล้มเหลวในการตรวจสอบสิทธิ์พร้อมกันเพียงพอที่จะทริกเกอร์การแบน IP ของ Home Assistant","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.",การตอบสนองที่ต้องห้าม 403 จะหยุดการเชื่อมต่อและลองส่งทางไกลชั่วคราวโดยไม่ลบการเข้าสู่ระบบที่บันทึกไว้ และนำคุณไปที่การตั้งค่าการแบน IP หรือพร็อกซีย้อนกลับของ Home Assistant แทนที่จะแสดงข้อผิดพลาด JSON,don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,คำทักทายที่ยาวและชื่อหน้าจะย่อลงเหลือพื้นที่ด้านข้างบุคคลและตัวบ่งชี้สถานะโดยยังคงอยู่ในบรรทัดเดียว วิธีนี้จะแก้ไขตัวอักษรตัวสุดท้ายที่ตัดบนแถวที่สองบนหน้าจอแคบ,
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",,needs translation
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",,needs translation; don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,,needs translation; don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,,needs translation
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",,needs translation
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",,"needs translation; don't translate Home Assistant, Google Drive"
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,เชื่อมต่อแล้ว,
 tidyshop_status_error,,The last sync did not go through.,การซิงค์ครั้งล่าสุดไม่ผ่าน,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,การซิงค์ครั้งล่าสุดไม่ผ่าน: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,อุปกรณ์นี้ถูกนำออกจากเซิร์ฟเวอร์ครอบครัวแล้ว,
-tidyshop_lists_found,,%1$d lists,%1$d รายการ,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,รีเฟรช,
 tidyshop_lists_title,,Lists,รายการ,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",อุปกรณ์นี้เข้าถึงอะไรได้บ้าง และอาจทำอะไรกับแต่ละอุปกรณ์ได้,
@@ -982,7 +963,6 @@ core_last_seen_days,one,Last seen %1$d day ago,,needs translation; app fills in 
 core_last_seen_days,other,Last seen %1$d days ago,เห็นล่าสุด %1$d วันที่ผ่านมา,app fills in %1$d — keep them
 core_last_seen_weeks,one,Last seen %1$d week ago,,needs translation; app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,เห็นล่าสุดเมื่อ %1$d สัปดาห์ที่ผ่านมา,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),บล็อกชวเลขขั้นสูง 1 อัน (ไม่เปลี่ยนแปลง),
 dlg_24_hour_format,,24-Hour Format,รูปแบบ 24 ชั่วโมง,
 dlg_action_count,,%1$s action,การดำเนินการ %1$s,app fills in %1$s — keep them
 dlg_action,,Action,การกระทำ,
@@ -999,9 +979,7 @@ dlg_add_button,,Add button,ปุ่มเพิ่ม,
 dlg_add_custom_buttons,,Add Custom Buttons,เพิ่มปุ่มแบบกำหนดเอง,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,เพิ่มอีก %1$s สำหรับแถวเต็ม,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,เพิ่มใน %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,ขั้นสูง,
 dlg_advanced_action_data_json,,Advanced action data (JSON),ข้อมูลการดำเนินการขั้นสูง (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s บล็อกชวเลขขั้นสูง (ไม่เปลี่ยนแปลง),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,หน่วยงานปลุก,
 dlg_alarm_pending,,Alarm pending,รอการปลุก,
 dlg_alignment,,Alignment,การจัดตำแหน่ง,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,ยกเลิกการติดอาว�
 dlg_change,,Change,เปลี่ยน,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,เลือกด้านเมื่อแถบป้ายถูกแยก,
 dlg_choose_a_state,,Choose a state,เลือกรัฐ,
-dlg_condition,,Condition,เงื่อนไข,
 dlg_condition_is,,Is,เป็น,
 dlg_condition_is_not,,Is not,ไม่ใช่,
 dlg_condition_state,,State,สถานะ,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,มองเห็นได้,
 dlg_choose_person,,Choose person,เลือกคน,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,ตรงกับผู้ใช้ Home Assistant ที่ลงชื่อเข้าใช้ กฎนี้เดินทางด้วยแดชบอร์ดที่ใช้ร่วมกัน,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,การมองเห็นบุคคลต้องใช้องค์ประกอบ HKI 7 Cloud ติดตั้งเพื่อเลือกผู้ใช้ Home Assistant ที่นี่,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,จับคู่,
-dlg_vis_match_all,,All rules,กฎทั้งหมด,
-dlg_vis_match_any,,Any rule,กฎเกณฑ์อะไรก็ได้,
 dlg_vis_or,,OR,หรือ,
 dlg_vis_time_schedule,,Time schedule,ตารางเวลา,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,เลือกบล็อกภาพ Home Assistant,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,สรุปสภาพภูมิอากาศ,
 dlg_close,,Close,ปิด,
 dlg_confirm,,Confirm,ยืนยัน,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,ควบคุม %1$s light%2$s ในโปรไฟล์นี้,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,จับเวลาถอยหลัง,
 dlg_create_a_flow,,Create a flow,สร้างกระแส,
 dlg_current,,Current %1$s%%,ปัจจุบัน %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,ปุ่มแบบกำหนดเอง
 dlg_custom_value,,Custom %1$s,กำหนดเอง %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,ชื่อที่กำหนดเอง,
 dlg_custom_seconds,,Custom seconds,วินาทีที่กำหนดเอง,
-dlg_custom_state,,Custom state...,สถานะที่กำหนดเอง...,
+dlg_custom_state,,Custom state…,สถานะที่กำหนดเอง…,
 dlg_date,,Date,วันที่,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s วัน%2$s ถึง %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,ลบการทำงานอัตโนมัติใช่ไหม,
 dlg_delete,,Delete,ลบ,
 dlg_description,,Description,คำอธิบาย,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,ซึ่งไปข้างหน้า,
 dlg_from,,From %1$s,จาก %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,จากรัฐ,
 dlg_full_day_name,,Full Day Name,ชื่อเต็มวัน,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s ไฟกลุ่ม%2$s หยุดชั่วคราวเพื่อการควบคุมด้วยตนเอง,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,ลักษณะส่วนหัว,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),สีที่กำหนดเองของส่วนหัว (#RRGGBB),
 dlg_header_pill,,Header pill,ยาเม็ดหัว,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",นำเข้าเฉพาะห้องที่ยังไม่ได้รับการแก้ไขหรือสร้างใหม่ทั้งหมด การสร้างใหม่จะเป็นการลบห้องและชั้นที่แก้ไขแล้วออกทั้งหมดก่อนที่จะนำเข้าตั้งแต่ต้น,
 dlg_import_unedited,,Import unedited,นำเข้าไม่มีการแก้ไข,
 dlg_interactions,,Interactions,การโต้ตอบ,
-dlg_is,, is,เป็น,keep the space at the start/end
-dlg_items,,%1$s items,%1$s รายการ,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,วิ่งครั้งสุดท้าย %1$s,app fills in %1$s — keep them
 dlg_left,,Left,ซ้าย,
 dlg_left_side_overflows_right,,Left side overflows right,ด้านซ้ายล้นด้านขวา,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,สภาพห้อง,
 dlg_room_name,,Room name,ชื่อห้อง,
 dlg_run_mode,,Run mode,โหมดการทำงาน,
 dlg_running_state_entity,,Running-state entity,เอนทิตีสถานะกำลังทำงาน,
-dlg_s_are,,s are,คือ,
 dlg_save,,Save,บันทึก,
 dlg_save_in_home_assistant,,Save in Home Assistant,บันทึกใน Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,บันทึกโดยตรงในระบบอัตโนมัติดั้งเดิม,
-dlg_scheduled,,Scheduled,กำหนดเวลาแล้ว,
 dlg_search_actions,,Search actions,การดำเนินการค้นหา,
 dlg_search_automations,,Search automations,ระบบค้นหาอัตโนมัติ,
 dlg_season,,Season,ฤดูกาล,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,น้ำ: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,น้ำ,
 dlg_weather_details,,Weather details,รายละเอียดสภาพอากาศ,
 dlg_weather_entities,,Weather entities,เอนทิตีสภาพอากาศ,
-dlg_when,,When,เมื่อไร,
 dlg_when_and_if_then,,When · And if · Then,เมื่อไหร่ · และถ้า · แล้ว,
 dlg_widget_width,,Widget width,ความกว้างของวิดเจ็ต,
 dlg_wind,,Wind,ลม,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,ไทล์แหล่�
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,ยอดรวมไฟฟ้าและการใช้ไฟฟ้า,
 energy_extra_card_home_battery,,Home battery,แบตเตอรี่บ้าน,
 energy_extra_card_gas_usage,,Gas usage,การใช้แก๊ส,
-energy_extra_card_city_heating_usage,,City-heating usage,การใช้เครื่องทำความร้อนในเมือง,
 energy_extra_card_water_usage,,Water usage,การใช้น้ำ,
 energy_extra_card_device_energy_bars,,Device energy bars,แถบพลังงานของอุปกรณ์,
 energy_extra_select_energy_cards,,Select energy cards,เลือกการ์ดพลังงาน,
@@ -1581,7 +1546,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,ไม่มีกิจกรรมที่กำลังถูกติดตาม,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,เลือกเอนทิตีที่ปรากฏที่นี่ในการตั้งค่า > การแชร์กันในครอบครัว > กิจกรรม,
 events_not_configured_member,,Your family admin decides which entities appear here.,ผู้ดูแลครอบครัวของคุณจะเป็นผู้ตัดสินใจว่าเอนทิตีใดจะปรากฏที่นี่,
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,ไทม์ไลน์ของกิจกรรมต้องมี HKI 7 Cloud %1$s,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,เลือกเอนทิตี,
 events_no_matches,,No matching events,ไม่มีเหตุการณ์ที่ตรงกัน,
 events_loading,,Loading events…,กำลังโหลดกิจกรรม...,
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,เริ่มเล่น,
 event_verb_paused,,was paused,ถูกหยุดชั่วคราว,
 event_verb_stopped,,stopped,หยุดแล้ว,
 event_verb_generic,,changed to %1$s,เปลี่ยนเป็น %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),บล็อกชวเลขขั้นสูง 1 อัน (ไม่เปลี่ยนแปลง),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f kWh ใช้เอง (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f ของ %.1f กิโลวัตต์ชั่วโมง · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,รูปแบบ 24 ชั่วโมง,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.",แดชบอร์ดที่รวดเร็วและสร้างอัตโนมัติสำหรับ Home Assistant\nมาเชื่อมต่อกับเซิร์ฟเวอร์ของคุณกันเถอะ,don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.",แดชบอร์ด Android ที่ทันสมัยและรองรับการสัมผัสเป็นหลักสำหรับ Home Assistant,don't translate Home Assistant
 ui_about_6b21fb7,,About,เกี่ยวกับ,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,การป้องกันการสัมผัสโดยไม่ได้ตั้งใจ,
 ui_account_85dfa32,,Account,บัญชี,
-ui_action_49924bc,,%1$s action,การดำเนินการ %1$s,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,การกระทำ,
-ui_action_data_e5a7704,,Action data,ข้อมูลการดำเนินการ,
-ui_action_data_object_8850c05,,Action data object,ออบเจ็กต์ข้อมูลการดำเนินการ,
-ui_action_details_d623b1c,,Action details,รายละเอียดการดำเนินการ,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s ใช้งานอยู่,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s ใช้งานอยู่,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,คล่องแคล่ว,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • ใช้งานอยู่,a
 ui_active_connection_54db7a1,,Active connection,การเชื่อมต่อที่ใช้งานอยู่,
 ui_activity_81c0d91,,Activity,กิจกรรม,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,บ่งชี้กิจกรรมและการยุบตัว,
-ui_adapt_now_c30eb08,,Adapt now,ปรับตัวตอนนี้,
 ui_adaptive_lighting_7587880,,Adaptive lighting,แสงที่ปรับได้,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,การจัดแสงแบบปรับได้,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,การปรับแสงอัตโนมัติไม่พร้อมใช้งาน,
 ui_add_016df71,,Add (%1$s),เพิ่ม (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,เพิ่มปุ่มเอนทิตี 4–10 ปุ่มลงในแถบนำทางของกล่องโต้ตอบนี้,
 ui_add_61cc55a,,Add,เพิ่ม,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,เพิ่มและแก้ไขแต่ละแผนภูมิในสแต็กนี้,
-ui_add_at_least_one_step_3620909,,Add at least one step,เพิ่มอย่างน้อยหนึ่งขั้นตอน,
-ui_add_button_3d7db43,,Add button,ปุ่มเพิ่ม,
 ui_add_camera_cf03528,,Add Camera,เพิ่มกล้อง,
 ui_add_carrier_device_7945283,,Add carrier device,เพิ่มอุปกรณ์ของผู้ให้บริการ,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","เพิ่มเครือข่ายปัจจุบัน ""%1$s""",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,เพิ่มปุ่มแบบกำหนดเอง,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,เพิ่ม URL ของกล้องที่กำหนดเอง,
 ui_add_entities_333152e,,Add entities,เพิ่มเอนทิตี,
 ui_add_entity_f99dc1d,,Add entity,เพิ่มเอนทิตี,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,เพิ่ม Home Assistant
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,เพิ่ม Home Assistant อินสแตนซ์,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,เพิ่มมาตรวัดน้ำแต่ละอันเพื่อเปรียบเทียบการใช้งาน,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,เพิ่มอีก %1$s สำหรับแถวเต็ม,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,เพิ่มการ์ดที่เน้นหนึ่งใบ,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,เพิ่มหรือแก้ไขเอนทิตี,
 ui_add_parcel_82c0bf8,,Add parcel,เพิ่มพัสดุ,
 ui_add_parcel_bde8afb,,Add Parcel,เพิ่มพัสดุ,
 ui_add_room_5a95991,,Add Room,เพิ่มห้อง,
 ui_add_sensors_d6df16f,,Add sensors,เพิ่มเซ็นเซอร์,
-ui_add_to_cd52e85,,Add to %1$s,เพิ่มใน %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,เพิ่มวิดเจ็ต,
 ui_add_widget_dd4416e,,Add widget,เพิ่มวิดเจ็ต,
 ui_adding_ffb2e62,,Adding…,กำลังเพิ่ม...,
 ui_admin_b38222e,,%1$s (admin),%1$s (ผู้ดูแลระบบ),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,การควบคุมการดูแลระบบสำหรับเซิร์ฟเวอร์ Home Assistant ของคุณ,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,ขั้นสูง,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),ข้อมูลการดำเนินการขั้นสูง (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s บล็อกชวเลขขั้นสูง (ไม่เปลี่ยนแปลง),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,การเปลี่ยนแปลงด้านสุนทรียศาสตร์เท่านั้น,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,ผู้ให้บริการรวม,
 ui_agree_ee68d34,,Agree,เห็นด้วย,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,เครื่องฟอกอาก�
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.",เครื่องฟอกอากาศเป็นองค์ประกอบพัดลมใน Home Assistant ดังนั้นจึงไม่สามารถตรวจพบได้โดยอัตโนมัติ เลือกของคุณที่นี่,don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,แอร์เฟส,
 ui_alarm_25f8c55,,Alarm,เตือน,
-ui_alarm_entities_b462ba5,,Alarm entities,หน่วยงานปลุก,
 ui_alarm_pending_e2c04aa,,Alarm pending,รอการปลุก,
 ui_alarm_triggered_641ff6f,,Alarm triggered,ปลุกแล้ว,
 ui_alarm_unavailable_867909b,,Alarm unavailable,นาฬิกาปลุกไม่พร้อมใช้งาน,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,การอ
 ui_animated_icons_aa39cfe,,Animated icons,ไอคอนเคลื่อนไหว,
 ui_animation_62afd21,,Animation,แอนิเมชั่น,
 ui_announced_letter_3a7ac05,,Announced letter,จดหมายประกาศ,
-ui_any_state_c7274cb,,Any state,รัฐใดก็ได้,
 ui_appearance_41def7a,,Appearance,รูปร่าง,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.",ใช้กับปุ่มแดชบอร์ด วิดเจ็ต สแต็ค ห้อง และการ์ดทั้งหมด,
-ui_apply_cfea419,,Apply,นำมาใช้,
 ui_archived_eddc813,,Archived,เก็บถาวรแล้ว,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,คุณแน่ใจหรือไม่ว่าต้องการล้างการกำหนดค่าแบตเตอรี่,
 ui_armed_32caa31,,Armed,ติดอาวุธ,
 ui_armed_away_6834abf,,Armed away,ติดอาวุธไปแล้ว,
 ui_armed_home_c8d0b44,,Armed home,บ้านติดอาวุธ,
 ui_armed_night_80659bd,,Armed night,คืนติดอาวุธ,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,เตรียมพร้อมใน %1$s วินาที,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,อัตราส่วนภาพ,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,อัตราส่วนภาพที่ใช้โดยทุกสตรีม,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,ดาราศาสตร์ · แตะหรือปัด,
 ui_at_target_6a8dbb5,,At target,ถึงเป้าหมาย,
 ui_auto_c614ba7,,Auto,อัตโนมัติ,
 ui_auto_dashboard_c7a509a,,Auto dashboard,แดชบอร์ดอัตโนมัติ,
 ui_auto_discovered_e0643da,,Auto-discovered,ค้นพบอัตโนมัติ,
-ui_auto_generate_0f86c24,,Auto Generate,สร้างอัตโนมัติ,
 ui_auto_generate_1502534,,Auto generate,สร้างอัตโนมัติ,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.",การสร้างอัตโนมัติเป็นจุดเริ่มต้นเพียงครั้งเดียว หน้าแรกเริ่มต้นว่างเปล่าในโหมดใดโหมดหนึ่ง และคุณสามารถนำเข้าข้อมูล Home Assistant อีกครั้งในภายหลังจากมุมมองแต่ละรายการ,don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,อัตโนมัติ + %1$s คู่มือ,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,อัตโนมัติ / ไม่มี,
-ui_auto_scan_150eb4b,,Auto-scan,สแกนอัตโนมัติ,
 ui_auto_unavailable_33737ba,,Auto / unavailable,อัตโนมัติ / ไม่พร้อมใช้งาน,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,การสำรองข้อมูลบนคลาวด์อัตโนมัติ,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,การกำหนดค่าอัตโนมัติ: รวมเฉพาะเซ็นเซอร์เปอร์เซ็นต์ระดับแบตเตอรี่เท่านั้น,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,การสำรองข้อมูลบนคลาวด์ในเครื่องอัตโนมัติ,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,เพจและรูปแบบการเปลี่ยนอัตโนมัติ,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).",สำรองข้อมูลแดชบอร์ดและการตั้งค่ารูปลักษณ์ของคุณโดยอัตโนมัติไปยัง Home Assistant ของคุณเองทุกวัน เพื่อให้คุณสามารถกู้คืนได้ตลอดเวลา ต้องใช้องค์ประกอบที่กำหนดเอง HKI 7 Cloud (ติดตั้งผ่าน HACS),"don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,ระบบอัตโนมัติ,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n",ระบบอัตโนมัติแม้ว่าแอปจะปิดหรือไม่ได้ใช้งานก็ตาม,\n = line break
 ui_autoplay_95619b5,,Autoplay,เล่นอัตโนมัติ,
 ui_average_93a8018,,average,เฉลี่ย,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,ตำแหน่งพื�
 ui_background_notifications_563a463,,Background notifications,การแจ้งเตือนเบื้องหลัง,
 ui_background_usage_fd8ed73,,Background Usage,การใช้พื้นหลัง,
 ui_backing_up_f600558,,Backing up…,กำลังสำรองข้อมูล...,
-ui_backspace_88d130a,,Backspace,แบ็คสเปซ,
 ui_backup_and_restore_a593246,,Backup and Restore,สำรองและกู้คืน,
 ui_backup_dd96994,,Backup,สำรองข้อมูล,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.",การสำรองข้อมูลประกอบด้วยแดชบอร์ด ลักษณะ สกรีนเซฟเวอร์ ป๊อปอัพกล้อง และการกำหนดค่ากล้องของอุปกรณ์ ไม่รวมรายละเอียดการเชื่อมต่อ การอนุญาตแอป สถานะตำแหน่ง และประวัติการแจ้งเตือน,
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,เค้าโครงแถบป้าย,
 ui_bars_ad5fb3b,,Bars,บาร์,
-ui_batt_679d0aa,,Batt,แบต,
 ui_batteries_0970f9d,,Batteries,แบตเตอรี่,
 ui_battery_4a9be04,,Battery,แบตเตอรี่,
-ui_battery_74dff99,,Battery: %1$s,แบตเตอรี่: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,ความสนใจแบตเตอรี่,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,แบตเตอรี่+ / หมายเหตุแบตเตอรี่เท่านั้น,
-ui_battery_energy_25638f8,,battery-energy,พลังงานแบตเตอรี่,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s มองเห็นเอนทิตีแบตเตอรี่,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,เติมแบตเตอรี่,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,สุขภาพแบตเตอรี่,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,แบตเตอรี่+ สุขภาพ,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,ระดับแบตเตอรี่อยู่ในเกณฑ์ดี,
 ui_battery_levels_7c61b65,,Battery Levels,ระดับแบตเตอรี่,
 ui_battery_optimization_7676ca5,,Battery Optimization,การเพิ่มประสิทธิภาพแบตเตอรี่,
-ui_battery_orbit_9aa5d8c,,battery-orbit,วงโคจรของแบตเตอรี่,
 ui_battery_rules_be75b3c,,Battery rules,กฎแบตเตอรี่,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),เซ็นเซอร์แบตเตอรี่ (อุปกรณ์เสริม),
 ui_behavior_70cb647,,Behavior,พฤติกรรม,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,กล้อง,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,อัตราส่วนภาพของกล้อง,
 ui_camera_display_20a9c82,,Camera display,จอแสดงผลกล้อง,
 ui_camera_feed_cc1f19e,,Camera Feed,ฟีดกล้อง,
-ui_camera_page_6b1987b,,camera_page,กล้อง_เพจ,
 ui_camera_stack_645ea0f,,Camera Stack,กองกล้อง,
 ui_camera_url_0eebe87,,Camera URL,URL ของกล้อง,
 ui_cameras_d3daff3,,Cameras,กล้อง,
-ui_camerascan_00bd2cb,,cameraScan,กล้องสแกน,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,ไม่สามารถเข้าถึงเซิร์ฟเวอร์ได้,
 ui_cancel_77dfd21,,Cancel,ยกเลิก,
-ui_cancel_arming_5d383c8,,Cancel arming,ยกเลิกการติดอาวุธ,
 ui_card_4d4ce73,,Card,การ์ด,
 ui_card_data_4a42176,,Card & data,การ์ดและข้อมูล,
 ui_card_entities_e548a55,,Card & entities,การ์ดและเอนทิตี,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,ก
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,กำลังตรวจสอบองค์ประกอบ HKI 7 Cloud...,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,เลือก,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,เลือกเซิร์ฟเวอร์อื่น,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,เลือกด้านเมื่อแถบป้ายถูกแยก,
-ui_choose_a_state_7ab7191,,Choose a state,เลือกรัฐ,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,เลือกบล็อกภาพ Home Assistant,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,เลือกการกระทำ,
-ui_choose_an_action_e82323b,,Choose an action,เลือกการกระทำ,
-ui_choose_an_entity_00fd1cc,,Choose an entity,เลือกเอนทิตี,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,เลือกเอนทิตีก่อน,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,เลือกส่วนหัวแดชบอร์ดแบบขยายหรือกะทัดรัด,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,เลือกภาพประจำตัว,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,เลือกระหว่างส่วนหัวแบบเต็มและแถบนำทางขนาดกะทัดรัด,
-ui_choose_entity_31b0424,,Choose entity,เลือกเอนทิตี,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,เลือกลักษณะที่โทรศัพท์หรือแท็บเล็ตนี้จะปรากฏใน Home Assistant,don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,เลือกไอคอน,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,เลือกบัตรที่รวมไว้และการแทนที่เอนทิตีที่ใช้ร่วมกัน,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,เลือกเอน�
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,เลือกมุมมองสภาพอากาศและการแทนที่เอนทิตีที่เป็นตัวเลือก,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,เลือกมุมมองพลังงานและแทนที่เอนทิตีหากจำเป็น,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,เลือกเอนทิตีและเนื้อหาการ์ด,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,เลือกเอนทิตี Home Assistant ที่ขับเคลื่อนตัวบ่งชี้สดของห้องนี้ ตัวบ่งชี้จะปรากฏเฉพาะในขณะที่ใช้งานอยู่เท่านั้น,don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,เลือก Home Assistant ที่แสดงใน HKI 7,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,เลือกเครื่องเล่นและป้ายกำกับแดชบอร์ด,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,เลือกโปรไฟล์สำหรับไฟนี้,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,เลือกเซ็นเซอร์ที่วางแผนไว้ด้วยกัน,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,เลือกแหล่งที่มาและเวลาที่ถือว่าแบตเตอรี่เหลือน้อย,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do",เลือกสิ่งที่ควรแตะ แตะสองครั้ง และค้างไว้,
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,เลือกสิ่งที่การดำเนินการนี้ควรควบคุม,
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,เลือกสิ่งที่ป้ายนี้สรุป,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,เลือกสิ่งที่เม็ดส่วนหัวนี้แสดง,
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,เลือกตำแหน่งที่จะคืนค่าการกำหนดค่าแดชบอร์ด,
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,เลือกว่าจะให้บุคคลนี้ปรากฏในส่วนหัวของหน้าแรกหรือไม่,
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,เลือกโปรไฟล์ที่วิดเจ็ตนี้สามารถควบคุมได้,
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,ล้างการเลือก
 ui_climate_4857860,,Climate,ภูมิอากาศ,
 ui_climate_cards_f4996fd,,Climate Cards,การ์ดสภาพภูมิอากาศ,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,อุปกรณ์ควบคุมสภาพอากาศจะพบโดยอัตโนมัติ เพิ่มเอนทิตีพิเศษที่นี่ หากมีสิ่งใดหายไป,
-ui_climate_dialog_control_add9f2b,,Climate dialog control,การควบคุมกล่องโต้ตอบสภาพอากาศ,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,แหล่งที่มาของสภาพภูมิอากาศมีความสำคัญและใช้ค่าปัจจุบัน_อุณหภูมิและความชื้นปัจจุบัน,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,การ์ดสแต็กสภาพอากาศ,
-ui_climate_summary_4686577,,Climate summary,สรุปสภาพภูมิอากาศ,
 ui_climatedooropen_026f1c8,,climateDoorOpen,ภูมิอากาศประตูเปิด,
 ui_climatehouse_9c0637a,,climateHouse,ภูมิอากาศบ้าน,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,สภาพภูมิอากาศWindowOpen,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,คอลัมน์,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,รวมบัญชีหลายบัญชีจากผู้ให้บริการรายเดียวกันไว้ในแท็บเดียวและรายการพัสดุ,
 ui_comfortpulse_100b63b,,comfortPulse,ความสะดวกสบายชีพจร,
 ui_community_source_716abd9,,Community source,แหล่งที่มาของชุมชน,
-ui_compact_1df39aa,,Compact,กะทัดรัด,
 ui_compact_header_50275e8,,Compact header,ส่วนหัวขนาดกะทัดรัด,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.",โหมดกะทัดรัดจะซ่อนแถบส่วนหัวด้านซ้าย บุคคล ข้อมูลคำบรรยาย/สถานะ และตัวนับห้อง ปัดลงบนแถบขนาดกะทัดรัดเพื่อเปิดการค้นหา โฟลว์ แก้ไข และการตั้งค่า,
 ui_compact_tile_height_78b57a3,,Compact tile height,ความสูงของกระเบื้องขนาดกะทัดรัด,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s กำหนดค่าแสง%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,ยืนยัน,
 ui_connect_b65463c,,Connect,เชื่อมต่อ,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,เชื่อมต่อผ่าน Home Assistant คลาวด์,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,เชื่อมต่อผ่านที่อยู่ Home Assistant ภายนอกของคุณ,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,ควบคุม,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,ควบคุมวิธีที่บัญชีกลายเป็นแท็บและรายการ,
 ui_control_layout_4c3b047,,Control layout,รูปแบบการควบคุม,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,การควบคุมและเซ็นเซอร์ประวัติที่ใช้โดยกล่องโต้ตอบ,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,ควบคุม %1$s light%2$s ในโปรไฟล์นี้,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,ระบายความร้อน,
 ui_copy_af74f7c,,Copy,สำเนา,
 ui_copy_dashboard_2ea354e,,Copy dashboard,คัดลอกแดชบอร์ด,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,ไม่สามารถเข
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,ไม่สามารถเข้าถึงเซิร์ฟเวอร์ Home Assistant ของคุณ,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,จับเวลาถอยหลัง,
 ui_create_6e157c5,,Create,สร้าง,
-ui_create_a_flow_11b4415,,Create a flow,สร้างกระแส,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,สร้างแดชบอร์ดแยกต่างหาก สร้างการนำเข้าอัตโนมัติเพียงครั้งเดียว จากนั้นจะสามารถแก้ไขได้ เริ่มว่างเปล่าจะทำให้บุคคลว่างเท่านั้น,
 ui_create_custom_page_d1f53e7,,Create custom page,สร้างเพจแบบกำหนดเอง,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,สร้างโดย Jimz011 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,สร้างโดย Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.",สร้างโดย Jimz011 ด้วยความช่วยเหลือจากเครื่องมือการพัฒนาที่ได้รับความช่วยเหลือจาก AI ทิศทางผลิตภัณฑ์ ตัวเลือกการออกแบบ การทดสอบ และความรับผิดชอบสำหรับแอปที่เผยแพร่ยังคงเป็นของผู้สร้างโปรเจ็กต์,
 ui_created_openly_1cc16d4,,Created openly,สร้างขึ้นอย่างเปิดเผย,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","สร้างสำเนาทั้งหมดของ ""%1$s"" รวมถึงห้อง วิดเจ็ต และการตั้งค่าเพจทั้งหมด สำเนาจะถูกเพิ่มลงในแดชบอร์ดของคุณโดยไม่ต้องสลับไปใช้",app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,สำคัญ — 
 ui_current_4fc0e2b,,Current,ปัจจุบัน,
 ui_current_88a0a02,,%1$s° current,%1$s° ปัจจุบัน,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,ค่าใช้จ่ายในปัจจุบัน,
-ui_current_e4ef83d,,Current %1$s%%,ปัจจุบัน %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,สภาพอากาศปัจจุบัน,
 ui_currently_loaded_69ef6fb,,Currently loaded,กำลังโหลดอยู่ครับ,
 ui_custom_081ae3f,,Custom,กำหนดเอง,
-ui_custom_buttons_c580449,,Custom buttons,ปุ่มแบบกำหนดเอง,
 ui_custom_camera_ada9096,,Custom Camera,กล้องแบบกำหนดเอง,
 ui_custom_camera_url_8191b15,,Custom camera URL,URL ของกล้องที่กำหนดเอง,
-ui_custom_ed17691,,Custom %1$s,กำหนดเอง %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,เอนทิตีแบบกำหนดเอง,
-ui_custom_name_6af17c2,,Custom name,ชื่อที่กำหนดเอง,
 ui_custom_order_a7a5984,,Custom order,คำสั่งซื้อที่กำหนดเอง,
-ui_custom_seconds_7467e28,,Custom seconds,วินาทีที่กำหนดเอง,
-ui_custom_state_378153b,,Custom state...,สถานะที่กำหนดเอง...,
 ui_custom_url_9c155e9,,Custom URL,URL ที่กำหนดเอง,
 ui_customize_device_energy_b754bb5,,Customize device energy,ปรับแต่งพลังงานของอุปกรณ์,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,ปรับแต่งผู้บริโภคชั้นนำ,
 ui_customize_water_devices_81ce5f6,,Customize water devices,ปรับแต่งอุปกรณ์น้ำ,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s ง, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,การสำรองข้อมูลรายวันเปิดใช้งานอยู่,
 ui_dashboard_d87f47b,,Dashboard,แดชบอร์ด,
 ui_dashboard_header_36d8656,,Dashboard header,ส่วนหัวของแดชบอร์ด,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation",แดชบอร์ด สไตล์ภาพ และการนำทางในชีวิตประจำวัน,
 ui_data_series_e5977fb,,Data series,ชุดข้อมูล,
 ui_data_sources_dadd6ac,,Data sources,แหล่งข้อมูล,
-ui_date_eb9a4bc,,Date,วันที่,
-ui_datetime_f1e5baf,,DateTime,วันที่และเวลา,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s วัน%2$s ถึง %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,ลด,
 ui_default_808d7dc,,Default,ค่าเริ่มต้น,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,เอฟเฟกต์เริ่มต้นต่อประเภท,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,เอนทิตี�
 ui_defrosting_c3b2817,,Defrosting,การละลายน้ำแข็ง,
 ui_delete_0c6013a,,"Delete ""%1$s""?","ลบ ""%1$s"" หรือไม่",app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,ลบ %1$s หรือไม่,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,ลบการทำงานอัตโนมัติใช่ไหม,
 ui_delete_f6fdbe4,,Delete,ลบ,
 ui_delete_floor_07c4a91,,Delete floor,ลบชั้น,
 ui_delivered_eea956c,,Delivered,จัดส่งแล้ว,
 ui_demo_mode_a85b728,,Demo mode,โหมดสาธิต,
-ui_description_55f8ebc,,Description,คำอธิบาย,
 ui_details_dc3decb,,Details,รายละเอียด,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,ตรวจพบความเข้มข้นของคาร์บอน,
-ui_device_8c01559,,Device: %1$s,อุปกรณ์: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,อุปกรณ์,
 ui_device_details_39c277d,,Device details,รายละเอียดอุปกรณ์,
 ui_device_details_eb36018,,DEVICE DETAILS,รายละเอียดอุปกรณ์,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,พลังงานของอุป�
 ui_device_helpers_6a8b199,,Device & helpers,อุปกรณ์และตัวช่วย,
 ui_device_name_79d7a15,,Device name,ชื่ออุปกรณ์,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,ตัวติดตามอุปกรณ์และตำแหน่งรหัสทางภูมิศาสตร์,
-ui_devices_728190e,,devices,อุปกรณ์,
 ui_devices_df485c8,,Devices,อุปกรณ์,
 ui_dialog_control_63e18cf,,Dialog control,การควบคุมกล่องโต้ตอบ,
-ui_direction_5a47d4d,,Direction —,ทิศทาง -,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,ปิดการใช้งานการเพิ่มประสิทธิภาพแบตเตอรี่,
 ui_disarmed_aaa4d9e,,Disarmed,ปลดอาวุธแล้ว,
 ui_discovered_acbb9e0,,Discovered,ค้นพบ,
 ui_dismiss_70afe9e,,Dismiss,อนุญาตให้ออกไป,
-ui_display_574ff9b,,Display,แสดง,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout",จอแสดงผล เอนทิตีที่เชื่อมโยง และโครงร่างกล่องโต้ตอบ,
-ui_display_mode_627bc30,,Display mode,โหมดการแสดงผล,
-ui_display_order_5f1293a,,Display order,แสดงลำดับ,
 ui_done_e9b450d,,Done,เสร็จแล้ว,
 ui_door_locked_4b46012,,Door\nLocked,ประตู\nล็อคแล้ว,\n = line break
 ui_door_open_74899a4,,Door\nOpen,ประตู\nเปิด,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),เซ็นเซอร์ประตู (เปลี่ยนเป็นการ์ดล็อคสีแดงเมื่อเปิด),
-ui_door_sensors_a7bb309,,Door sensors,เซ็นเซอร์ประตู,
 ui_double_tap_a268e89,,Double tap,แตะสองครั้ง,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,ลากตามแนวนอนผ่านปุ่มเต็ม,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,ลากเพื่อเรียงลำดับใหม่ ใช้ปุ่มตาเพื่อซ่อนรายการหรือกำหนดการเมื่อมันแสดง,
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,ลากเพื่อกำหนดลำดับการ์ดที่ปรากฏใต้บ้านในมุมมองพลังงาน,
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,ลากเพื่อตั้งค่าลำดับเทอร์โมสตัทและหน่วย AC ปรากฏในมุมมองสภาพอากาศ,
 ui_drying_7ea61a9,,Drying,การอบแห้ง,
-ui_e_e0184ad,,E,อี,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,แต่ละกลุ่มควบคุมส่วนหนึ่งของหน้านี้,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration",บ้านแต่ละหลังจะเก็บข้อมูลการเข้าสู่ระบบ แดชบอร์ด การเชื่อมต่อการแจ้งเตือน และการลงทะเบียนตำแหน่งของตัวเอง,
 ui_edit_5301648,,Edit,แก้ไข,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,ค่าไฟฟ้ารว�
 ui_elevation_a514da1,,Elevation,ระดับความสูง,
 ui_empty_3159fe4,,Empty,ว่างเปล่า,
 ui_empty_bin_0cbe2d7,,Empty bin,ถังขยะเปล่า,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,ถังว่างเปล่า: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),ถังขยะเปล่า (ตัวเลือกสำรอง),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,ล้าง iFrame — เปิดการตั้งค่าในโหมดแก้ไขและป้อนที่อยู่เว็บ,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,วิดเจ็ตมาร์กดาวน์ว่างเปล่า — เปิดการตั้งค่าในโหมดแก้ไขเพื่อเขียนเนื้อหา,
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,พลังงาน,
 ui_energy_cards_c84abda,,Energy Cards,การ์ดพลังงาน,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,ตัวนับพลังงานนำเข้าจากแดชบอร์ดพลังงานของ Home Assistant,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,การ์ดสแต็คพลังงาน,
-ui_energyscene_374cbbb,,energyScene,พลังงานฉาก,
 ui_enter_a_pin_4e6a960,,Enter a PIN,ป้อน PIN,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,ป้อนออบเจ็กต์ JSON ที่ถูกต้อง,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,ป้อนที่อยู่ด้วยตนเอง,
-ui_enter_code_ab45ae5,,Enter code,ใส่รหัส,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","ป้อน HTTP URL, เส้นทางสัมพัทธ์ หรือ WebRTC ID (เช่น Poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","ป้อน HTTP URL, เส้นทางสัมพัทธ์ หรือเส้นทาง WebRTC (เช่น url: Poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,ป้อนวัตถุข้อมูลเดียวกัน Home Assistant แสดงใน YAML JSON ถูกใช้ที่นี่ ดังนั้นค่าจะคงประเภทที่แน่นอนไว้,don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,เอนทิตี · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),เอนทิตี (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,เอนทิตี,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions",ตัวตน รูปลักษณ์ และปฏิสัมพันธ์,
 ui_entities_f7638a2,,Entities,เอนทิตี,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,หน่วยงานที่ส่งสัญญาณกิจกรรมหรือสถานะความปลอดภัย,
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.",ไอคอนเอนทิตีจะค่อยๆ เรืองแสง หมุน หรือเป็นจังหวะในขณะที่อุปกรณ์เปิดอยู่ เฉพาะอุปกรณ์ที่ใช้งานอยู่เท่านั้นที่เคลื่อนไหว,
 ui_entity_integrations_852a3e0,,Entity integrations,การรวมเอนทิตี,
-ui_entity_name_9543eb8,,Entity name,ชื่อเอนทิตี,
 ui_entity_picture_0569c68,,Entity picture,รูปภาพเอนทิตี,
 ui_entity_unavailable_3974ddb,,Entity unavailable,เอนทิตีไม่พร้อมใช้งาน,
-ui_event_ad8919a,,Event,เหตุการณ์,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required",ทุกการบริจาคช่วยได้และไม่จำเป็นต้องชำระเงิน,
 ui_everyday_navigation_e2f1711,,Everyday navigation,การนำทางทุกวัน,
 ui_everyone_c756f6a,,Everyone,ทุกคน,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,ข้อความหรือตัวเลขที่รายงานโดย Home Assistant,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com หรือ https://…,
 ui_existing_camera_5fb3653,,Existing Camera,กล้องที่มีอยู่,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,ออกจากโหมดสาธิต,
-ui_exit_full_screen_3d9afda,,Exit full screen,ออกจากโหมดเต็มหน้าจอ,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.",การออกจากระบบจะนำหน้าแรกตัวอย่างออกและกลับสู่หน้าจอต้อนรับ ซึ่งคุณสามารถเชื่อมต่อเซิร์ฟเวอร์ Home Assistant จริงได้,don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,คาดว่าจะจัดส่ง,
 ui_expected_today_4af5600,,Expected today,คาดว่าวันนี้.,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,URL ภายนอกหรือ Nabu Casa URL,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,การแบ่งปันครอบครัว,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,การตั้งค่าการแบ่งปันครอบครัวได้รับการควบคุมโดยผู้ดูแลระบบ Home Assistant คุณสามารถใช้แดชบอร์ดที่แชร์กับคุณด้านล่าง,don't translate Home Assistant
-ui_fan_ec38406,,Fan,พัดลม,
 ui_fan_modes_fbaa3df,,Fan & modes,พัดลมและโหมด,
 ui_fans_73d38db,,Fans,แฟนๆ,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,ดึงเอนทิตีสภาพภูมิอากาศจาก Home Assistant อีกครั้ง,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,เฟิร์มแวร์ %1$s,app fills
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,เพียงใช้ท่าทางง่ายๆ ห้านิ้วเพื่อไปที่ HKI 7,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,แท็บคงที่,
 ui_floor_7db82f7,,Floor,พื้น,
-ui_floor_assignment_288a740,,Floor assignment,การกำหนดพื้น,
 ui_floor_name_e9d98d6,,Floor name,ชื่อชั้น,
 ui_floor_settings_640cb8e,,Floor settings,การตั้งค่าพื้น,
-ui_flowphase_101d9f0,,flowPhase,โฟลว์เฟส,
 ui_flows_1242655,,Flows,กระแส,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,กลุ่มเป้าหมายจะทำให้ตัวเลือกขั้นสูงค้นหาได้ง่าย,
 ui_font_family_54a1848,,Font family,ครอบครัวแบบอักษร,
 ui_font_size_ef89fc7,,Font size · %1$s%%,ขนาดตัวอักษร · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,แบบอักษร,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,บังคับอัตราการรีเฟรชที่สูง,
-ui_forecast_528bc4b,,Forecast,พยากรณ์,
 ui_forecast_entities_c950412,,Forecast entities,เอนทิตีการคาดการณ์,
-ui_forget_selection_7864f34,,Forget selection,ลืมการเลือก,
-ui_forward_ba4e722,,Forward,ซึ่งไปข้างหน้า,
-ui_from_ad3b521,,From %1$s,จาก %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,จากรัฐ,
 ui_full_changelog_ae838e7,,Full changelog,บันทึกการเปลี่ยนแปลงแบบเต็ม,
 ui_full_controls_68749a5,,Full controls,การควบคุมเต็มรูปแบบ,
-ui_full_day_name_25ab7ee,,Full Day Name,ชื่อเต็มวัน,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),URL แบบเต็มหรือเส้นทางบนเซิร์ฟเวอร์ Home Assistant ของคุณ (เช่น /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,แก๊ส,
 ui_generating_your_rooms_01654a1,,Generating your rooms,กำลังสร้างห้องของคุณ,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,เริ่มต้นเลย,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.",ให้พัดลมเพิ่มความชื้น / select / input_select เพื่อควบคุมความเร็ว ตัวเลือกจะแทนที่ชิปโหมดของเครื่องทำความชื้น และโหมดต่างๆ จะย้ายไปที่แถบนำทางของกล่องโต้ตอบ,
 ui_glow_6ae5a62,,glow,เรืองแสง,
 ui_glowphase_748e6d6,,glowPhase,เฟสเรืองแสง,
-ui_glowpulse_9269294,,glowPulse,โกลว์พัลส์,
 ui_good_61dedcf,,Good,ดี,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,เข้าใจแล้ว,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,เข้าใจแล้ว - มาสำรวจกัน,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,กราฟ %1$s · %2$s เซ็นเซอร์%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,สไตล์กราฟ,
 ui_graphs_7839947,,Graphs,กราฟ,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,ความหนาแน่นของตารางและการนำเสนอปุ่ม,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape",ความหนาแน่นของตาราง ความกว้าง และรูปร่างของกระเบื้อง,
 ui_grid_phases_0a5eae5,,Grid & phases,ตารางและเฟส,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s ไฟกลุ่ม%2$s หยุดชั่วคราวเพื่อการควบคุมด้วยตนเอง,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,จัดกลุ่มการ์ดที่เกี่ยวข้องไว้ในส่วนเดียว,
 ui_guide_motion_579dcaf,,guide_motion,guide_motion,
 ui_guide_progress_6138614,,guide_progress,guide_progress,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$sชม,app fills in %1$s — keep them
 ui_header_31341c6,,Header,ส่วนหัว,
 ui_header_appearance_40327c9,,Header appearance,ลักษณะส่วนหัว,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),สีที่กำหนดเองของส่วนหัว (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,ยาเม็ดหัว,
 ui_header_text_7f71314,,Header text,ข้อความส่วนหัว,
 ui_header_text_f7593e7,,Header Text,ข้อความส่วนหัว,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,URL หรือเส้นทางวอลเปเปอร์ส่วนหัว,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s ซ่อนอยู่,app fills in %1$s �
 ui_hidden_d4c2792,,Hidden,ที่ซ่อนอยู่,
 ui_hidden_during_c0afbbc,,Hidden during,ซ่อนอยู่ระหว่าง,
 ui_hidden_rooms_f621ba4,,Hidden rooms,ห้องที่ซ่อนอยู่,
-ui_hidden_items_advanced_title,,Hidden items (advanced),รายการที่ซ่อน (ขั้นสูง),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,รายการที่คั่นด้วยเครื่องหมายจุลภาคของรหัสเอนทิตีปุ่มหรือรหัสป้าย/วิดเจ็ตที่จะซ่อนจากบุคคลนี้โดยเฉพาะ รหัสของปุ่มคือรหัสเอนทิตี รหัสของป้ายหรือวิดเจ็ตจะแสดงในการตั้งค่าลักษณะที่ปรากฏของตัวเอง,
 ui_hidden_views_3e16d85,,Hidden views,มุมมองที่ซ่อนอยู่,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,ซ่อนมุมมองหรือห้องบางห้องจากบุคคลใดบุคคลหนึ่งเพื่อให้แดชบอร์ดเรียบง่าย นี่คือการซ่อนระดับ UX — ไม่จำกัดสิ่งที่พวกเขาสามารถทำได้ใน Home Assistant เอง,don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,ซ่อนการแจ้งเตือนการเชื่อมต่อ,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears",ซ่อนป้ายนี้หรือกำหนดเวลาที่ปรากฏ,
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears",ซ่อนปุ่มนี้หรือกำหนดเวลาที่ปรากฏ,
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,โหมดความแม่นยำสูง,
 ui_history_90ccd64,,History,ประวัติศาสตร์,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","ไอคอนนี้เคลื่อนไหวอย่างไรในขณะที่อุปกรณ์ทำงานอยู่ ""อัตโนมัติ"" เป็นไปตามการตั้งค่าส่วนกลาง ส่วนที่เหลือจะแทนที่ไอคอนนี้",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","HTTP URL, เส้นทางสัมพัทธ์ หรือชื่อ WebRTC (เช่น url: Poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,เครื่องเพิ่มความชื้น,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,เครื่องทำความชื้นจะพบโดยอัตโนมัติจากโดเมนเครื่องทำความชื้น เพิ่มเอนทิตีพิเศษที่นี่ หากมีสิ่งใดหายไป,
 ui_humidifying_5d5f6c5,,Humidifying,ความชื้น,
-ui_humidity_65adb9c,,Humidity,ความชื้น,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,อุปกรณ์ควบคุมความชื้น,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),เซ็นเซอร์ความชื้น (กราฟในกิจกรรม),
 ui_icon_716f63b,,Icon,ไอคอน,
 ui_icon_animation_5b1faae,,Icon animation,แอนิเมชั่นไอคอน,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,ภาพเคลื่อนไหวและเอฟเฟกต์ของไอคอน,
-ui_icon_eeaa97d,,Icon: %1$s,ไอคอน: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,ไอคอนและข้อเสนอแนะ,
 ui_icons_edb8f6c,,Icons,ไอคอน,
 ui_identity_7e5a975,,Identity,ตัวตน,
 ui_identity_and_connection_bee53f8,,Identity and connection,ตัวตนและการเชื่อมต่อ,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance",อัตลักษณ์ การนำเสนอ ตัวชี้วัด และการดูแลรักษา,
-ui_idle_cc1ebdd,,Idle,ไม่ได้ใช้งาน,
 ui_image_50e19fd,,Image,ภาพ,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background",รูปแบบ ขนาด รูปร่าง และพื้นหลังของภาพ,
 ui_image_url_or_path_ddd8d74,,Image URL or path,URL รูปภาพหรือเส้นทาง,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.",นำเข้าเอนทิตีที่ไม่ได้รับการแก้ไข หรือลบการแก้ไขด้านความปลอดภัยทั้งหมดและนำเข้าตั้งแต่ต้น,
 ui_import_from_family_f9eb88d,,Import from family,นำเข้าจากครอบครัว,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.",นำเข้าเฉพาะห้องและเอนทิตีที่ไม่ได้รับการแก้ไข หรือลบห้องและชั้นที่แก้ไขทั้งหมด และนำเข้าทุกอย่างตั้งแต่เริ่มต้น,
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.",นำเข้าเฉพาะห้องที่ยังไม่ได้รับการแก้ไขหรือสร้างใหม่ทั้งหมด การสร้างใหม่จะเป็นการลบห้องและชั้นที่แก้ไขแล้วออกทั้งหมดก่อนที่จะนำเข้าตั้งแต่ต้น,
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,นำเข้าเซ็นเซอร์ที่มีแบตเตอรี่ device_class และ unit_of_measurement %,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.",นำเข้าการตั้งค่าที่ไม่ได้รับการแก้ไข หรือลบการแก้ไขพลังงานทั้งหมดและนำเข้าตั้งแต่ต้น,
 ui_import_unedited_4a58143,,Import unedited,นำเข้าไม่มีการแก้ไข,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.",สแต็คที่นำเข้าไม่สามารถลบออกได้ในโหมดอัตโนมัติ ซ่อนสแต็กแทน หรือเข้าครอบครอง / สลับไปที่โหมดแมนนวลเพื่อลบออกอย่างถาวร,
 ui_importing_820599d,,Importing…,กำลังนำเข้า...,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,กำลังนำเข้าพื้นที่และเอนทิตีจาก Home Assistant...,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s ขาเข้า · %2$s ขาออก%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s ขาเข้า · %2$s ขาออก,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,PIN ไม่ถูกต้อง,
 ui_increase_5a7fecf,,Increase,เพิ่มขึ้น,
 ui_individual_water_usage_21dd78c,,Individual water usage,การใช้น้ำส่วนบุคคล,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,ชื่ออินสแตนซ์,
 ui_interactions_0b3583e,,Interactions,การโต้ตอบ,
 ui_internal_url_acab9b2,,Internal URL,URL ภายใน,
 ui_interval_seconds_eaeeb46,,Interval seconds,ช่วงเวลาวินาที,
-ui_is_c24d775,, is,เป็น,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,ความกลมของมุมรายการ,
-ui_items_cabff0b,,%1$s items,%1$s รายการ,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",เก็บการแก้ไขที่มีอยู่ หรือลบการแก้ไขแบตเตอรี่ทั้งหมด และนำเข้าตั้งแต่ต้น,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.",เก็บเฉพาะชื่อเรื่อง เม็ดส่วนหัวด้านขวา และปุ่มย้อนกลับเมื่อมีหน้าเว็บ,
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,คงการเชื่อมต่อกับ Home Assistant เพื่อการแจ้งเตือนทันที,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,"ช่วยให้การตรวจจับการแสดงตนและระบบอัตโนมัติของโซนทำงานต่อไป Android ควรแสดง ""อนุญาตตลอดเวลา""",
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,อัปเดตตำแหน่งอุปกรณ์ของคุณใน Home Assistant,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s กม./ชม,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,ภาษาและกรอบงานที่ใช้โดยแอป Android,
 ui_last_backup_05509f8,,Last backup %1$s,การสำรองข้อมูลครั้งล่าสุด %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,%1$sชม. ล่าสุด,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,วิ่งครั้งสุดท้าย %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,เค้าโครง,
 ui_leave_a_tip_5f90f10,,Leave a tip,ทิ้งทิปไว้,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,เว้นว่างไว้เพื่อใช้ชื่อ Home Assistant,don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,เชื่อมโยงการควบคุมความเร็ว,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),การควบคุมความเร็วที่เชื่อมโยง (อุปกรณ์เสริม),
 ui_live_65c821a,,Live,สด,
-ui_live_6990f01,,LIVE,สด,
-ui_live_indicators_11ef687,,Live indicators,ตัวชี้วัดสด,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,เซ็นเซอร์พลังงานสดนำเข้าจากอุปกรณ์พลังงานที่กำหนดค่าของ Home Assistant,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,กำลังโหลดการดำเนินการ...,
-ui_loading_actions_877bfd9,,Loading actions...,กำลังโหลดการดำเนินการ...,
 ui_loading_camera_50a8065,,Loading camera…,กำลังโหลดกล้อง...,
-ui_loading_device_a3fda88,,Loading device...,กำลังโหลดอุปกรณ์...,
+ui_loading_device_a3fda88,,Loading device…,กำลังโหลดอุปกรณ์…,
 ui_local_file_576d5ac,,Local file,ไฟล์ในเครื่อง,
 ui_local_network_optional_42aba01,,Local network (optional),เครือข่ายท้องถิ่น (ไม่จำเป็น),
 ui_local_only_05ed059,,Local Only,เฉพาะท้องถิ่นเท่านั้น,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),ออกจากระบบ (เก็บการกำหนดค่า),
 ui_low_a124947,,Low,ต่ำ,
 ui_low_ba7cae2,,%1$s low,%1$s ต่ำ,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s แบตเตอรี่เหลือน้อย,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,ต่ำ — วางแผนการเปลี่ยนใหม่,
 ui_low_threshold_1ecfd8b,,Low threshold (%),เกณฑ์ต่ำ (%),
-ui_lunar_phase_301b75e,,Lunar phase,ระยะจันทรคติ,
 ui_mail_92379cb,,Mail,จดหมาย,
 ui_maintenance_94de303,,Maintenance,การซ่อมบำรุง,
 ui_manage_items_d854c4b,,Manage items,จัดการรายการ,
 ui_manage_order_411f2d9,,Manage order,จัดการคำสั่งซื้อ,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,จัดการโดยผู้ดูแลระบบ,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,การกำหนดค่าด้วยตนเอง: แสดงเฉพาะเอนทิตีและอุปกรณ์ที่เลือกเท่านั้น,
-ui_map_ab478f3,,Map,แผนที่,
-ui_map_c5cc79f,,Map: %1$s,แผนที่: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),กล้องแผนที่ (สำหรับการสนทนา),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings",แผนที่ เซ็นเซอร์สถานะ และการเชื่อมโยงการควบคุม,
 ui_map_unavailable_0ccd149,,Map unavailable,แผนที่ไม่พร้อมใช้งาน,
 ui_markdown_23e67fc,,Markdown,มาร์กดาวน์,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,เอนทิตีที่ตรงกันจะถูกเพิ่มโดยอัตโนมัติตามคลาสอุปกรณ์ Home Assistant เพิ่มเอนทิตีที่ขาดหายไปหรือแบบกำหนดเองที่นี่,don't translate Home Assistant
-ui_media_0c77aee,,Media,สื่อ,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,การเรียกดูสื่อไม่พร้อมใช้งานสำหรับเครื่องเล่นนี้,
-ui_media_library_b9c5845,,Media library,ห้องสมุดสื่อ,
-ui_media_players_a4b8cf2,,Media players,เครื่องเล่นสื่อ,
 ui_media_players_ec25525,,Media Players,เครื่องเล่นมีเดีย,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability",ข้อความ ความปลอดภัย และการพกพา,
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,ข้อความที่ส่งไปยังอุปกรณ์นี้ผ่านทาง\nบริการแจ้งเตือนของ Home Assistant ปรากฏที่นี่,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,อุตุนิยมวิทยา · แตะหรือปัด,
 ui_meter_readings_a3c12c4,,Meter readings,การอ่านค่ามิเตอร์,
 ui_mixed_climate_5d22eb9,,Mixed climate,ภูมิอากาศแบบผสม,
-ui_mm_ce9b88b,,%1$s mm,%1$s มม,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM วัน",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,โหมด,
 ui_modes_6fc3ca8,,MODES,โหมด,
 ui_modes_79f5b22,,Modes,โหมด,
 ui_monitoring_a814345,,Monitoring,การตรวจสอบ,
-ui_moon_846b902,,Moon,ดวงจันทร์,
 ui_move_down_260ff8a,,Move down,เลื่อนลง,
 ui_move_up_b4f57cd,,Move up,เลื่อนขึ้น,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),ใบอนุญาตสาธารณะของ Mozilla 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,ค่าสภาพอากาศหลายค่าเป็นค่าเฉลี่ย ค่าเซ็นเซอร์ที่แยกกันจะถูกเฉลี่ยเมื่อไม่ได้เลือกแหล่งที่มาของสภาพอากาศเท่านั้น,
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,เอ็น,
 ui_name_709a232,,Name,ชื่อ,
 ui_name_a_z_257c1c4,,Name A-Z,ชื่อ ก-ฮ,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,ชื่อและไอคอนที่แสดงอยู่เหนือคอนเทนเนอร์นี้,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,ชื่อและไอคอนที่แสดงอยู่เหนือชั้นนี้,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,ชื่อและไอคอนที่ใช้ทั่วทั้งแอป,
-ui_name_optional_9c9f03a,,Name (optional),ชื่อ (ไม่บังคับ),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon",ไอคอนชื่อ คำบรรยาย และการนำทาง,
 ui_name_this_device_4d603e2,,Name this device,ตั้งชื่ออุปกรณ์นี้,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon",ชื่อ ความกว้าง และไอคอน,
 ui_name_z_a_daabfb6,,Name Z-A,ชื่อ Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync",ระบบอัตโนมัติ Home Assistant แบบเนทีฟซิงค์อยู่เสมอ,don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,แถบนำทาง,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,เส้นทางเครือข่ายสำหรับ %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ",ไม่เคยส่งไปยังผู้พัฒนาหรือบุคคลที่สามใดๆ และคุณสามารถเปิดใช้งานได้,keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,ไม่เคยถูกกระตุ้น,
 ui_new_dashboard_4d3c071,,New Dashboard,แดชบอร์ดใหม่,
 ui_new_floor_1389094,,New floor,พื้นใหม่,
-ui_new_flow_d4cef94,,New flow,กระแสใหม่,
-ui_next_camera_14994be,,Next camera,กล้องตัวต่อไป,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,ไม่มีพัสดุหรือไปรษณีย์ที่ใช้งานอยู่,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,ไม่มีกิจกรรมในช่วงนี้,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,ขณะนี้ไม่มีโปรไฟล์ Adaptive Lighting,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,ยังไม่มีการ์ด — เปิดการตั้งค่าสแต็กเพื่อเลือกการ์ดสภาพอากาศ,
 ui_no_climate_data_37d45e0,,No climate data,ไม่มีข้อมูลสภาพภูมิอากาศ,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,ไม่พบอุปกรณ์ควบคุมสภาพอากาศ ตัวควบคุมอุณหภูมิและหน่วย AC จาก Home Assistant จะปรากฏที่นี่โดยอัตโนมัติ,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,ไม่มีคอลเลกชันใน 7 วันข้างหน้า,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,ไม่มีเงื่อนไข — กระแสนี้จะดำเนินต่อไปเสมอ,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.",ยังไม่มีการแชร์แดชบอร์ดกับคุณ ขอให้ผู้ดูแลระบบแชร์หรือเลือกตัวเลือกอื่นด้านบน,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,ยังไม่มีการแชร์แดชบอร์ดกับคุณ ขอให้ผู้ดูแลระบบแบ่งปันหนึ่งรายการ,
 ui_no_data_d802d23,,No data,ไม่มีข้อมูล,
-ui_no_door_sensor_f6b60c8,,No door sensor,ไม่มีเซ็นเซอร์ประตู,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,ไม่พบเซ็นเซอร์พลังงาน,
 ui_no_events_e339ba7,,No events,ไม่มีกิจกรรม,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,ไม่พบแฟนๆ หน่วยงานแฟนคลับจาก Home Assistant ปรากฏที่นี่โดยอัตโนมัติ,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,ไม่มีการคาดการณ์,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,ยังไม่มีกราฟ — เปิดการตั้งค่าสแต็กเพื่อเพิ่มกราฟเซ็นเซอร์,
 ui_no_heading_162947f,,No heading,ไม่มีหัวเรื่อง,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,ไม่มีการพยากรณ์อากาศรายชั่วโมง,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,ไม่มี�
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,ไม่มีกล้องแผนที่\nกำหนดค่าแล้ว,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,ไม่มีการตั้งค่ากล้องแผนที่\nกำหนดค่าในการตั้งค่าปุ่ม,\n = line break
 ui_no_matches_cd0af6c,,No matches,ไม่มีการแข่งขัน,
-ui_no_matching_automations_4489522,,No matching automations,ไม่มีระบบอัตโนมัติที่ตรงกัน,
 ui_no_media_players_found_1248a89,,No media players found.,ไม่พบเครื่องเล่นสื่อ,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,ไม่พบการทำงานอัตโนมัติ Home Assistant แบบเนทีฟ,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,ไม่พบผู้ใช้ที่ไม่ใช่ผู้ดูแลระบบใน Home Assistant นี้,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,ไม่มีการแจ้งเตือน,
 ui_no_notifications_b08626f,,No notifications,ไม่มีการแจ้งเตือน,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,ไม่มีตัว�
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,ไม่มีเอนทิตีอื่นบนอุปกรณ์นี้,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,ไม่พบผู้ใช้รายอื่นใน Home Assistant นี้,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,ไม่ได้เลือกพัสดุ,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,ไม่มีพัสดุ %1$s,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,ไม่มีการกำหนดค่าเซ็นเซอร์เฟสในการตั้งค่าพลังงาน,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,ไม่พบเซ็นเซอร์พลังงาน,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,ยังไม่พบเซ็นเซอร์วัดพลังงานในอุปกรณ์นี้ (หรืออุปกรณ์ย่อย),
-ui_no_profile_available_98d6e00,,No profile available,ไม่มีโปรไฟล์,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,ไม่พบเซ็นเซอร์ %1$s,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,ไม่ได้เลือกเซ็นเซอร์ — เปิดการตั้งค่าวิดเจ็ตในโหมดแก้ไข,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.",ยังไม่พบเซิร์ฟเวอร์ ตรวจสอบว่าคุณใช้ Wi-Fi เดียวกัน หรือป้อนที่อยู่ด้านล่าง,
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,ไม่มีการเชื่อมโยงการควบคุมความเร็ว,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),ไม่มีประวัติสถานะ (เปิดใช้งานประวัติพัสดุในตัวเลือกการรวมระบบ),
 ui_no_stream_available_0535c4e,,No stream available,ไม่มีสตรีม,
 ui_no_stream_available_6bfd14a,,No Stream Available,ไม่มีการสตรีม,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,ไม่มีโหมดสัญญาณเตือนที่รองรับที่รายงานโดยเอนทิตีนี้,
-ui_no_target_f919b89,,No target,ไม่มีเป้าหมาย,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,ไม่มีการกำหนดค่าเซ็นเซอร์ภาษีในการตั้งค่าพลังงาน,
 ui_no_thanks_6d745b3,,No thanks,ไม่ล่ะ ขอบคุณ,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,ไม่มีคอลเลกชันที่กำลังจะมาถึง,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,ไม่มีการเลือก�
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,ไม่มี — ตัวจับเวลาจะตามเวลาที่เสร็จสิ้นเท่านั้น,
 ui_not_enough_data_cdb9d58,,Not enough data,ข้อมูลไม่เพียงพอ,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,ข้อมูลไม่เพียงพอในช่วงนี้,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,ไม่ได้โหลดโดย Home Assistant,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,ไม่ได้ตั้งค่า,
-ui_nothing_here_7f42022,,Nothing here.,ไม่มีอะไรที่นี่,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,ไม่มีอะไรซ่อนเร้น,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,ยังไม่มีการแชร์ใดๆ,
 ui_nothing_removed_d67902f,,Nothing removed.,ไม่มีอะไรถูกลบออก,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,การแจ้งเตือน,
 ui_notifications_753a22b,,Notifications,การแจ้งเตือน,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,การแจ้งเตือนจะถูกส่งผ่านการเชื่อมต่อสดของแอปทุกครั้งที่เปิดอยู่ - ส่งจาก Home Assistant ด้วยบริการแจ้งเตือนสำหรับอุปกรณ์นี้ ปัดเข้ามาจากขอบซ้ายเพื่อดูประวัติ,don't translate Home Assistant
 ui_now_e3b8204,,Now,ตอนนี้,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s จาก 3 เปิดใช้งานแล้ว,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,%1$s%% ของบ้าน,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,ปิด,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,ปิดได้ตลอดเวลาในการตั้งค่า Android,
 ui_off_e3de5ab,,Off,ปิด,
 ui_ok_9ce3bd4,,OK,ตกลง,
 ui_on_12469c7,,On - %1$s%%,เปิด - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,บน,
 ui_on_e0049a6,,On,บน,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • เปิด,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,บนเครือข่าย Wi-Fi เหล่านี้ แอปจะเชื่อมต่อผ่าน URL ภายใน ทุกที่ที่ใช้ URL เซิร์ฟเวอร์หลักด้านบน,
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,ออนบอร์ด_สเต็ป,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,เฉพาะเซ็นเซอร์เปอร์เซ็นต์ที่จำแนกตาม Home Assistant เนื่องจากการนำเข้าแบตเตอรี่,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,แสดงเฉพาะเอนทิตีแบตเตอรี่+ และรวมรายละเอียดประเภทแบตเตอรี่,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.",แสดงเฉพาะเอนทิตี Battery+ และรวมประเภท ปริมาณ และข้อมูลแบตเตอรี่ที่เกี่ยวข้อง,
-ui_open_camera_full_screen_afc186b,,Open camera full screen,เปิดกล้องแบบเต็มหน้าจอ,
 ui_open_cf9b770,,Open,เปิด,
 ui_open_history_for_graph_ae801d5,,Open history for graph,เปิดประวัติกราฟ,
 ui_open_link_d2de1a2,,Open link,เปิดลิงก์,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,เปิดส่วนประกอบบน GitHub,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,เปิดแผงนี้โดยปัดไปทางซ้ายจากขอบขวาบนของส่วนหัวของหน้าใดก็ได้,
 ui_opening_dashboard_8e99930,,Opening dashboard…,กำลังเปิดแดชบอร์ด...,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,บริบทเพิ่มเติมที่แสดงโดยการ์ดล็อค,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,การควบคุมและเซ็นเซอร์เสริมเพื่อการโต้ตอบที่สมบูรณ์ยิ่งขึ้น,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,ชื่อที่แสดงและแทนที่ไอคอนที่เป็นตัวเลือก,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,ช่องทางเลือกที่ส่งผ่านไปยัง Home Assistant,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above","ป้ายกำกับเพิ่มเติมที่แสดงเมื่อเปิดใช้งาน ""ชื่อ"" ด้านบน",
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,การแทนที่ชื่อและไอคอนเพิ่มเติม,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,ชื่อและไอคอนเพิ่มเติมที่แสดงอยู่เหนือกองนี้,
 ui_optional_premium_5ae8183,,Optional Premium,พรีเมี่ยมเสริม,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape",ชื่อ ความกว้าง และรูปร่างที่สนับสนุน (ไม่บังคับ),
 ui_options_6bf5da9,,Options,ตัวเลือก,
 ui_organization_519255a,,Organization,องค์กร,
-ui_oscillate_3d3c9bd,,Oscillate,สั่น,
 ui_outside_cbbef8c,,OUTSIDE,ข้างนอก,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.",ภายนอกไม่เคยถูกตรวจพบโดยอัตโนมัติ เชื่อมโยงเอนทิตีสภาพอากาศ (โดยปกติจะมีอุณหภูมิ ความชื้น และความดัน) หรือเลือกเซ็นเซอร์กลางแจ้งแต่ละตัวด้านล่าง อุณหภูมิจะป้อนไทล์ด้านนอกและการอ่านด้านนอกของฮีโร่,
 ui_outside_weather_entity_98e8465,,Outside weather entity,เอนทิตีสภาพอากาศภายนอก,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,ชื่อเพจ,
 ui_page_settings_0a44afc,,Page settings,การตั้งค่าหน้า,
 ui_page_subtitle_8a04084,,Page subtitle,คำบรรยายหน้า,
 ui_parcel_9ddaaee,,Parcel,พัสดุ,
-ui_parcels_16129ec,,Parcels,พัสดุ,
 ui_parental_controls_c4f61d0,,Parental controls,การควบคุมโดยผู้ปกครอง,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions",การควบคุมโดยผู้ปกครอง การแชร์แดชบอร์ด และการอนุญาต,
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,การควบคุมและการแชร์โดยผู้ปกครอง — จำเป็นต้องมีองค์ประกอบ HKI 7 Cloud,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,หยุดชั่วคราว,
-ui_pause_adaptation_821b33e,,Pause adaptation,หยุดการปรับตัวชั่วคราว,
-ui_pending_timer_dbf15fa,,Pending timer,ตัวจับเวลาที่รอดำเนินการ,
 ui_people_b37554f,,People,ประชากร,
 ui_permission_needed_7c7a8e5,,Permission needed,จำเป็นต้องได้รับอนุญาต,
 ui_permissions_d06d555,,Permissions,สิทธิ์,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,คนสั่ง,
 ui_phase_17619b8,,Phase %1$s,เฟส %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,เลือกอุปกรณ์ลดการปล่อยก๊าซคาร์บอน,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,เลือกอุปกรณ์ที่จะเติมเซ็นเซอร์ด้านล่างอัตโนมัติ,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,เลือกอุปกรณ์ต้นทางหรือปรับแต่งบทบาทแต่ละรายการ,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,เลือกจุดเริ่มต้น ทุกอย่างยังคงสามารถแก้ไขได้,
 ui_pickup_b6da461,,Pickup: %1$s,การรับสินค้า: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,เข็มหมุด,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,วางห้องนี้ในกลุ่มชั้นที่ถูกต้อง,
-ui_placement_ab89d05,,Placement,ตำแหน่ง,
 ui_playback_c8e3087,,Playback,การเล่น,
 ui_player_e53407c,,Player,ผู้เล่น,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,ผู้เล่นสรุปตามส่วนหัวห้องและการ์ด,
-ui_please_wait_5afeca7,,Please wait…,โปรดรอ…,
 ui_position_d0b0314,,POSITION,ตำแหน่ง,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),รหัสไปรษณีย์ (ไม่บังคับ),
 ui_power_c2b6b52,,POWER,พลัง,
 ui_power_overview_a204dd7,,Power overview,ภาพรวมพลังงาน,
 ui_power_per_phase_1f38fb0,,Power per phase,กำลังไฟต่อเฟส,
-ui_precipitation_60d5e73,,Precipitation,ปริมาณน้ำฝน,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.",ชุดไอคอนพรีเมียม ไอคอนภาพเคลื่อนไหวและอาร์ตเวิร์ค ธีมพรีเมียม บริการให้สิทธิ์ และโมดูลพรีเมียมที่ทำเครื่องหมายแยกต่างหากจะไม่ครอบคลุมโดย MPL-2.0 พวกเขายังคงเป็นกรรมสิทธิ์และได้รับอนุญาตให้ใช้งานส่วนบุคคลผ่านการให้สิทธิ์ระดับพรีเมียมที่ถูกต้อง,
-ui_presets_6891289,,PRESETS,ตั้งค่าล่วงหน้า,
-ui_presets_e709e76,,Presets,ค่าที่ตั้งล่วงหน้า,
 ui_press_ea683ad,,Press,กด,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.",ป้องกันไม่ให้ Android ทำให้แบตเตอรี่ การชาร์จ และการอัปเดตการแสดงตนล่าช้าในขณะที่ไม่ได้ใช้งานอุปกรณ์,
-ui_previous_camera_5014da7,,Previous camera,กล้องก่อนหน้า,
 ui_produced_5028c07,,Produced %1$s,ผลิต %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,ภาพรวมการผลิต,
 ui_profile_ff4fc02,,Profile,ประวัติโดยย่อ,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,สวิตช์โปรไฟล์ส่งผลต่อไฟทุกดวงที่กำหนดให้กับ %1$s,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,โปรไฟล์,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support",ข้อมูลโครงการ ใบอนุญาต และการสนับสนุนชุมชน,
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,เผยแพร่หนึ่งในแดชบอร์ดของคุณให้กับครอบครัวของคุณ ผู้รับนำเข้าจากการตั้งค่า > แดชบอร์ด และสามารถดึงการอัปเดตในภายหลังได้ ตั้งค่าสิ่งที่พวกเขาอาจเปลี่ยนแปลงภายใต้สิทธิ์,
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,ผลักดันกา�
 ui_pushing_3c52088,,Pushing…,กำลังผลักดัน...,
 ui_quick_actions_e47e804,,Quick actions,การดำเนินการด่วน,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,ด่วน_start_gesture,
-ui_rain_0a858c9,,Rain,ฝน,
 ui_rain_map_7c1862a,,Rain map,แผนที่ฝน,
 ui_rain_map_image_url_0c47012,,Rain map image URL,URL รูปภาพแผนที่ฝน,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),URL แผนที่ฝน (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,นำเข้าแบตเตอรี่อีกครั้ง,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,นำเข้าแบตเตอรี่อีกครั้ง,
 ui_re_import_climate_3ed098c,,Re-import climate,นำเข้าบรรยากาศอีกครั้ง,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,นำเข้าห้องพั
 ui_re_import_rooms_b49077d,,Re-import Rooms,นำเข้าห้องอีกครั้ง,
 ui_re_import_security_411e76d,,Re-import Security,นำเข้าความปลอดภัยอีกครั้ง,
 ui_re_import_security_fcf0ad8,,Re-import security,นำเข้าความปลอดภัยอีกครั้ง,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,อ่านอย่างเดียว Home Assistant การทำงานอัตโนมัติ,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,อ่าน MPL 2.0 ฉบับเต็ม,
 ui_ready_20c7c55,,Ready,พร้อม,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,รับการแจ้งเตือน Home Assistant และการแจ้งเตือนที่ดำเนินการได้บนอุปกรณ์นี้,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,สูตรอาหารสร้างการทำงานอัตโนมัติ Home Assistant เป็นประจำ คุณสามารถแก้ไขต่อได้ใน HKI7 หรือ Home Assistant,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,ที่แนะนำ,
 ui_recording_09b5b61,,Recording · ,การบันทึก ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,รีเฟรช,
@@ -2653,8 +2428,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,ทำซ้ำทุกสัปดาห์ - ใช้เฉพาะวันธรรมดาและเวลาเท่านั้น,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.",ซ้ำทุกปี — ปีจะถูกละเว้น ดังนั้น เช่น 24–26 ธันวาคม เกิดขึ้นซ้ำทุกคริสต์มาส,
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,ต้องใช้ท่าทางหรือ PIN เพิ่มเติมก่อนดำเนินการ,
-ui_required_9100e2e,, (required),(ที่จำเป็น),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,สถานะที่จำเป็น,
 ui_reset_44c57ab,,Reset,รีเซ็ต,
 ui_reset_everything_2d6cd07,,Reset Everything,รีเซ็ตทุกอย่าง,
 ui_restart_b134bd5,,Restart,รีสตาร์ท,
@@ -2665,13 +2438,9 @@ ui_restore_3cbe6d6,,Restore,คืนค่า,
 ui_restore_backup_a65eaa8,,Restore backup,คืนค่าการสำรองข้อมูล,
 ui_restore_from_cloud_52b6663,,Restore from cloud,กู้คืนจากคลาวด์,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,กู้คืนจาก Home Assistant,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,ดำเนินการปรับตัวต่อ,
-ui_resume_b3bd0b5,,Resume,ประวัติย่อ,
 ui_reverse_57f9933,,Reverse,ย้อนกลับ,
 ui_right_954daa8,,Right,ขวา,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,ด้านขวาล้นด้านซ้าย,
-ui_room_areas_584c8ee,,Room areas,บริเวณห้องพัก,
-ui_room_climate_c57811d,,Room climate,สภาพห้อง,
 ui_room_name_8605e33,,Room name,ชื่อห้อง,
 ui_room_scale_6602c22,,room-scale,ขนาดห้อง,
 ui_rooms_3a28d6f,,Rooms,ห้องพัก,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,การหมุน,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets",ความกลมของปุ่ม การ์ด และวิดเจ็ต,
 ui_run_b1b3926,,Run,วิ่ง,
-ui_run_mode_12ce660,,Run mode,โหมดการทำงาน,
 ui_running_state_entity_3c8ffde,,Running-state entity,เอนทิตีสถานะกำลังทำงาน,
-ui_s_02aa629,,S,ส,
-ui_s_are_81c69ca,,s are,คือ,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$s รีเฟรช,app fills in %1$s — keep them
 ui_save_efc007a,,Save,บันทึก,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,บันทึกใน Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,บันทึกเครือข่ายท้องถิ่น,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,บันทึกหรือเรียกคืนการกำหนดค่าแดชบอร์ด,
 ui_save_profile_f597c0e,,Save profile,บันทึกโปรไฟล์,
 ui_save_remote_access_05740bc,,Save Remote Access,บันทึกการเข้าถึงระยะไกล,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,บันทึกโดยตรงในระบบอัตโนมัติดั้งเดิม,
 ui_saving_56a2285,,Saving…,ประหยัด…,
 ui_scanning_36c4a06,,Scanning…,กำลังสแกน...,
 ui_scheduled_1cd1bda,,Scheduled,กำหนดเวลาแล้ว,
-ui_search_actions_9313854,,Search actions,การดำเนินการค้นหา,
-ui_search_automations_9172ba9,,Search automations,ระบบค้นหาอัตโนมัติ,
 ui_search_batteries_a63e58b,,Search batteries,ค้นหาแบตเตอรี่,
 ui_search_bce0641,,Search,ค้นหา,
 ui_search_by_name_28abc03,,Search by name,ค้นหาตามชื่อ,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,ค้นหาและตัวก
 ui_search_sort_9fe6cb4,,Search & sort,ค้นหาและจัดเรียง,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,ค้นหาไลบรารีไอคอนดีไซน์ Material,
 ui_search_widgets_9525879,,Search widgets,วิดเจ็ตการค้นหา,
-ui_season_62255f5,,Season,ฤดูกาล,
-ui_season_card_flip_6683142,,season-card-flip,ซีซั่นการ์ดพลิก,
 ui_secondary_line_ca81690,,Secondary line,สายรอง,
 ui_seconds_5fb1db5,,Seconds,วินาที,
-ui_securitydoor_929c4fc,,securityDoor,ประตูรักษาความปลอดภัย,
-ui_securitygarage_499e9f7,,securityGarage,ความปลอดภัยโรงรถ,
-ui_securitygate_0743480,,securityGate,ประตูรักษาความปลอดภัย,
-ui_securityhouse_08bd121,,securityHouse,การรักษาความปลอดภัยบ้าน,
-ui_securityphase_f4739f6,,securityPhase,ระยะการรักษาความปลอดภัย,
-ui_securitypulse_5340cf8,,securityPulse,ความปลอดภัยพัลส์,
-ui_securitywindow_4619bf3,,securityWindow,หน้าต่างการรักษาความปลอดภัย,
 ui_select_0fc8ec5,,Select %1$s,เลือก %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,เลือกโหมดเพื่อดำเนินการต่อ,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,เลือกเอฟเฟ็กต์เพื่อเปิด,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,เลือกอุปกรณ์อินเวอร์เตอร์ในการตั้งค่าพลังงาน → พลังงานแสงอาทิตย์ เพื่อแสดงรายการอินเวอร์เตอร์ที่นี่,
 ui_select_an_option_08d7aa3,,Select an option,เลือกตัวเลือก,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,เลือกเซ็นเ
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,เลือกการควบคุมถังเปล่า,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,เลือกการ์ดพลังงาน,
 ui_select_entities_affed45,,Select Entities,เลือกเอนทิตี,
-ui_select_entity_4b3713e,,Select Entity,เลือกเอนทิตี,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,เลือกเอนทิตีการคาดการณ์,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,เลือกเซ็นเซอร์ความชื้น,
 ui_select_map_camera_d5ae262,,Select Map Camera,เลือกกล้องแผนที่,
 ui_select_media_player_73f4f5b,,Select Media Player,เลือกเครื่องเล่นมีเดีย,
-ui_select_media_players_e0da90e,,Select Media Players,เลือกเครื่องเล่นสื่อ,
-ui_select_outside_3593063,,Select outside %1$s,เลือกภายนอก %1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,เลือกเอนทิตีสถานะกำลังทำงาน,
 ui_select_sensor_2564e1a,,Select Sensor,เลือกเซ็นเซอร์,
 ui_select_sensors_5141d75,,Select Sensors,เลือกเซ็นเซอร์,
 ui_select_speed_control_20f7efa,,Select speed control,เลือกการควบคุมความเร็ว,
-ui_select_target_entity_654e6ac,,Select Target Entity,เลือกเอนทิตีเป้าหมาย,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,เลือกเซ็นเซอร์อุณหภูมิ,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,เลือกแผงการแจ้งเตือนที่สรุปโดยยานี้,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls",เลือกเพื่อตรวจหาแผนที่ แบตเตอรี่ และส่วนควบคุมอัตโนมัติ,
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,เลือกเพื่อกรอกเอนทิตีตัวช่วยด้านล่างโดยอัตโนมัติ,
 ui_select_vacuum_4663021,,Select Vacuum,เลือก สุญญากาศ,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,เลือกเอนทิตีสุญญากาศ,
 ui_select_vacuums_7c2d22a,,Select Vacuums,เลือกเครื่องดูดฝุ่น,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,เลือกเซ็นเซอร์ของเสีย,
 ui_select_water_level_562845a,,Select Water Level,เลือกระดับน้ำ,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,เลือกสภาพอาก�
 ui_select_weather_entity_d489986,,Select Weather Entity,เลือกเอนทิตีสภาพอากาศ,
 ui_select_week_calendar_640f382,,Select Week Calendar,เลือกปฏิทินรายสัปดาห์,
 ui_selected_61ed328,,%1$s selected,%1$s เลือกแล้ว,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · เลือกแล้ว,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,%1$s ถูกเลือกสำหรับการ์ดใบนี้,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s เซ็นเซอร์%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,เซ็นเซอร์,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,กราฟเซ็นเซอร์,
 ui_sensor_picture_c3a0ed2,,Sensor picture,ภาพเซ็นเซอร์,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,แยกเ
 ui_server_url_1d5d1ef,,Server URL,URL ของเซิร์ฟเวอร์,
 ui_services_data_7864c0a,,Services & data,บริการและข้อมูล,
 ui_session_f7f1997,,Session,การประชุม,
-ui_set_448ab73,,Set,ชุด,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,ตั้งค่า URL รูปภาพแผนที่ฝนในการตั้งค่าวิดเจ็ตนี้,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,ตั้งค่ารูปแบบการควบคุมสำหรับตัวควบคุมอุณหภูมิทุกตัวในหน้าสภาพอากาศนี้ วิดเจ็ตสภาพอากาศแบบสแตนด์อโลนจะเก็บการตั้งค่าเค้าโครงของตัวเองไว้,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.",กำหนดสิ่งที่แต่ละคนสามารถทำได้ — ต่อผู้ใช้ เช่น มุมมองที่ซ่อนอยู่ด้านบน สิ่งเหล่านี้มีผลเมื่อพวกเขาใช้แดชบอร์ดที่คุณแชร์,
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,มีการเปลี่ยนแ�
 ui_setup_progress_1a8adef,,Setup progress,ความคืบหน้าการตั้งค่า,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,รูปร่างและความกว้างบนแผงหน้าปัด,
 ui_shape_ea5c1a2,,Shape,รูปร่าง,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior",รูปร่าง ข้อมูลที่มองเห็นได้ และลักษณะการทำงานของไอคอน,
 ui_share_09ca55c,,Share,แบ่งปัน,
 ui_share_b300e5f,,"Share ""%1$s""","แบ่งปัน ""%1$s""",app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,แบ่งปันแดชบอร์ด,
 ui_shared_dashboard_86876c0,,Shared dashboard,แดชบอร์ดที่ใช้ร่วมกัน,
 ui_shared_with_me_f40ca84,,Shared with me,แบ่งปันกับฉัน,
 ui_sharing_ad00590,,Sharing…,กำลังแชร์...,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.",แสดงตัวจับเวลาจากมากไปหาน้อยเมื่อค่าเป็นเวลาเสร็จสิ้น (เช่น เวลาสิ้นสุดเครื่องซักผ้า/เครื่องอบผ้า) ใช้งานขณะนับ ปิดที่ศูนย์,
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),แสดงการ์ดแผนที่เรดาร์/ฝนแบบเรียลไทม์ — เอนทิตีกล้องหรือหน้าเว็บแบบฝัง (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,แสดงป้ายกิจกรรม,
 ui_show_badge_bar_827499b,,Show badge bar,แสดงแถบป้าย,
 ui_show_flows_button_9e888be,,Show flows button,ปุ่มแสดงโฟลว์,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,แสดงในส่วนหั�
 ui_show_persons_c4e81a0,,Show persons,แสดงบุคคล,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,แสดงปุ่มการทำงานอัตโนมัติ (โฟลว์),
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",แสดงสถานะของเอนทิตีหรือแอตทริบิวต์อย่างใดอย่างหนึ่งแทน,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",แสดงสถานะของเอนทิตีหรือแอตทริบิวต์อย่างใดอย่างหนึ่งแทน,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,แสดงปุ่มค้นหาทั่วโลก,
 ui_show_widget_name_5ad7fc9,,Show widget name,แสดงชื่อวิดเจ็ต,
 ui_shown_b1015a1,,%1$s shown,%1$s แสดงแล้ว,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","แสดงไอคอนที่ตรงกับประเภทขยะ (GFT, PMD, กระดาษ, …)",
-ui_side_split_alignment_b9c5399,,Side (split alignment),ด้านข้าง (การจัดตำแหน่งแบบแยก),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,ออกจากระบบอย่างปลอดภัยหรือรีเซ็ตการติดตั้งนี้,
 ui_signing_you_in_10d0636,,Signing you in…,กำลังลงชื่อเข้าใช้...,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork",ขนาด รูปร่าง และงานศิลปะ,
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background",ขนาด รูปร่าง และพื้นหลัง,
-ui_snapshot_b08ae37,,Snapshot,สแนปชอต,
 ui_solar_0e26539,,Solar,พลังงานแสงอาทิตย์,
 ui_solar_noon_599372c,,Solar noon %1$s,เที่ยงสุริยะ %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,เรียงลำดับ: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,ลักษณะการรีเฟรชแหล่งที่มาและการ์ด,
 ui_source_device_4ddad2a,,Source device,อุปกรณ์ต้นทาง,
 ui_span_badges_58c73f2,,Span badges,ป้ายช่วง,
-ui_speed_265ffc5,,SPEED,ความเร็ว,
 ui_speed_control_89a2786,,Speed control,การควบคุมความเร็ว,
 ui_spin_a801301,,spin,หมุน,
 ui_square_82810cb,,Square,สี่เหลี่ยม,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,สแต็ค,
 ui_standard_2dfa660,,Standard,มาตรฐาน,
 ui_start_24758a5,,Start: %1$s,เริ่มต้น: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,เริ่มว่างเปล่า,
-ui_start_empty_888db50,,Start Empty,เริ่มว่างเปล่า,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,เริ่มแดชบอร์ดใหม่ใช่ไหม,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step",เริ่มต้นด้วยสูตรอาหารที่มีประโยชน์ จากนั้นจึงปรับแต่ละขั้นตอน,
 ui_state_a725020,,State,สถานะ,
 ui_state_bef84bb,,STATE,สถานะ,
-ui_state_text_6749c0a,,State text,ข้อความสถานะ,
 ui_stream_df06386,,Stream,ลำธาร,
 ui_style_99a0efc,,Style,สไตล์,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,ไม่มีข้อมูลพระอาทิตย์ขึ้นและพระอาทิตย์ตก,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,สนับ
 ui_support_via_paypal_7184a5d,,Support via PayPal,สนับสนุนผ่าน PayPal,
 ui_support_without_premium_0a4aebd,,Support without Premium,การสนับสนุนที่ไม่มีพรีเมี่ยม,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","รองรับ # หัวเรื่อง, รายการ, > เครื่องหมายคำพูด, ``` รหัส, **ตัวหนา**, *ตัวเอียง*, `รหัส`, ~~strike~~ และ [ลิงก์](https://…)",
-ui_swing_65d8d45,,Swing,แกว่ง,
-ui_swing_horizontal_c166cda,,Swing (horizontal),สวิง (แนวนอน),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,ปัดไปทางซ้ายจากขอบขวาบนของส่วนหัวของหน้าเพื่อสลับหน้าแรกได้ตลอดเวลา,
 ui_switch_b02cbd9,,SWITCH,สวิตช์,
 ui_switch_home_e6ceda2,,Switch home,สลับบ้าน,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,ธีมระบบมืด,
 ui_system_light_theme_5bc7623,,System Light Theme,ธีมไฟระบบ,
 ui_systems_idle_584a6f0,,Systems idle,ระบบไม่ได้ใช้งาน,
-ui_t_c2c53d6,,T,ต,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,แท็บและส่วนควบคุมสื่อที่แสดงทั่วทั้งแอป,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,แตะที่นี่หรือใช้ปุ่ม + ขณะที่โหมดแก้ไขทำงานอยู่เพื่อเพิ่มวิดเจ็ตลงในสแต็กนี้,
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,แตะที่นี่หรือใช้ปุ่ม + ขณะที่โหมดแก้ไขทำงานอยู่เพื่อเพิ่มเอนทิตีลงในสแต็กนี้,
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions",แตะค้างไว้และโต้ตอบการดำเนินการด่วน,
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,แตะแชร์เพื่อเผยแพร่หรืออัปเดต,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,แตะ + เพื่อเพิ่มการ์ดสภาพอากาศ,
 ui_tap_to_load_0c49cab,,Tap to load,แตะเพื่อโหลด,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,แตะ X เพื่อคืนค่าเอนทิตีไปที่หน้าแบตเตอรี่,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),เป้าหมาย (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,เป้า,
-ui_target_entity_optional_cdb68af,,Target entity (optional),เอนทิตีเป้าหมาย (ไม่บังคับ),
 ui_target_f762108,,TARGET,เป้า,
 ui_technology_d018b08,,Technology,เทคโนโลยี,
-ui_temperature_0a9062a,,Temperature,อุณหภูมิ,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,แหล่งอุณหภูมิและความชื้นสำหรับห้อง,
 ui_temperature_cc6906a,,TEMPERATURE,อุณหภูมิ,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),เซ็นเซอร์อุณหภูมิ (กราฟในกิจกรรม),
 ui_text_c3328c3,,Text,ข้อความ,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family",ขนาดข้อความ ความหนา และตระกูลแบบอักษร,
-ui_that_profile_35adbf0,,that profile,โปรไฟล์นั้น,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","เอฟเฟกต์ที่ใช้เมื่อภาพเคลื่อนไหวของปุ่มถูกตั้งค่าเป็น ""อัตโนมัติ"" คุณยังคงสามารถแทนที่แต่ละปุ่มได้",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.","วันที่แน่นอนที่คุณเลือก ปล่อยให้ขอบเขตเป็น ""ใดๆ"" สำหรับช่วงปลายเปิด",
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,ส่วนหัวที่แสดงระหว่างส่วนแดชบอร์ด,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,แกนชุมชนโอเพ่นซอร์สยังคงใช้งานได้โดยไม่ต้องใช้ Premium การซื้อแบบพรีเมียมให้ทุนกับเนื้อหาภาพพิเศษและการพัฒนาอย่างต่อเนื่อง พวกเขาไม่ได้ลบเสรีภาพที่ได้รับสำหรับไฟล์ที่ครอบคลุม MPL,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.",เพจเริ่มต้นว่างเปล่าด้วยการตั้งค่าส่วนหัวและเพจของตัวเอง ขณะเดียวกันก็เก็บแค็ตตาล็อกวิดเจ็ต Home ไว้,
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,สุนัขจิ้งจอกสีน้ำตาลกระโดดข้ามสุนัขขี้เกียจ — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.",ส่วนหัวของห้องและการ์ดแสดงสื่อของผู้เล่นคนเดียว หรือจำนวนผู้เล่นที่ใช้งานอยู่เมื่อมีการเลือกผู้เล่นหลายคน,
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,ข้อความที่แสดงบนแดชบอร์ด,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,หน้าเว็บที่แสดงบนการ์ดใบนี้,
 ui_theme_a797e30,,Theme,ธีม,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,ธีมและแถบนำทาง,
 ui_thermostat_dial_e6af91b,,Thermostat dial,หน้าปัดเทอร์โมสตัท,
 ui_thermostats_601da0c,,Thermostats,เทอร์โมสตัท,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,เทอร์โมสตัทและเครื่องปรับอากาศ,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.",สิ่งเหล่านี้ถูกเก็บไว้ในระบบคลาวด์ นำเข้าเพื่อแก้ไขหรือแชร์ต่อ หรือลบออกเพื่อลบออกจากทุกคน การแก้ไขของคุณจะถูกผลักโดยอัตโนมัติเมื่อคุณเปิดแอป,
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,ลิงก์เหล่านี้เปิดในเบราว์เซอร์ของคุณ เคล็ดลับไม่ได้ปลดล็อกคุณสมบัติพรีเมียมและไม่สร้างภาระผูกพันในการให้การสนับสนุนเป็นรายบุคคล,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,การอนุญาตเหล่านี้เป็นทางเลือกและสามารถเปลี่ยนแปลงได้ในภายหลังในการตั้งค่า Android,
 ui_thin_100_9e7a443,,Thin (-100),บาง (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),ทินเนอร์ (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,การดำเนินการนี้ไม่ได้ใช้เป้าหมายเอนทิตี,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,การดำเนินการนี้ไม่มีเป้าหมายบังคับหรือช่องเพิ่มเติม,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.",ระบบอัตโนมัตินี้ได้รับการจัดการภายนอก UI ของ Home Assistant (โดยปกติคือ YAML) HKI7 สามารถแสดงได้ แต่จะไม่เขียนทับ,"don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,การ์ดใบนี้ใช้เอนทิตีของตัวเอง,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,ขณะนี้แดชบอร์ดนี้ถูกสร้างขึ้นจาก Home Assistant คุณจะแก้ไขห้องได้ทันทีที่การนำเข้าครั้งเดียวเสร็จสิ้น,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,เอนทิตีนี้,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,เอนทิตีนี้ไม่มีแอตทริบิวต์ที่จะแสดง,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,ไฟนี้จะหยุดชั่วคราวเพื่อควบคุมด้วยตนเอง,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,ชื่อนี้ใช้เมื่ออุปกรณ์ลงทะเบียนกับ Home Assistant,don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,การดำเนินการนี้จะลบแดชบอร์ดนี้รวมถึงการกำหนดค่าห้องและเพจอย่างถาวร,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,วิธีนี้จะลบเอนทิตีแบตเตอรี่ที่นำเข้าทั้งหมดออกจากมุมมองนี้,
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,การดำเนินการนี้จะลบห้องและชั้นที่นำเข้าทั้งหมดออกจากมุมมองนี้,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,วิธีนี้จะลบเอนทิตีความปลอดภัยที่นำเข้าทั้งหมดออกจากมุมมองนี้,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.",การดำเนินการนี้จะลบการเข้าสู่ระบบ รายละเอียดการลงทะเบียนแอปบนอุปกรณ์เคลื่อนที่ และแดชบอร์ด HKI ออกจากอุปกรณ์นี้ เซิร์ฟเวอร์ Home Assistant เองไม่มีการเปลี่ยนแปลง,don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,วิธีนี้จะลบการทำงานอัตโนมัติดั้งเดิมออกจาก Home Assistant การดำเนินการนี้ไม่สามารถยกเลิกได้จาก HKI7,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,การดำเนินการนี้จะลบแดชบอร์ดที่แชร์ออกจากระบบคลาวด์สำหรับทุกคน ผู้ที่ใช้งานอยู่ในปัจจุบันจะกลับไปใช้แดชบอร์ดที่สร้างขึ้นโดยอัตโนมัติ สำเนาในเครื่องของพวกเขาจะไม่ถูกแตะต้องจนกว่าพวกเขาจะเปิดแอปครั้งถัดไป,
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.",แบบฟอร์มซอร์สโค้ดนี้อยู่ภายใต้เงื่อนไขของ Mozilla Public License v. 2.0 หากไม่มีการแจกจ่ายสำเนาของ MPL กับไฟล์นี้ คุณสามารถขอรับได้ที่ mozilla.org/MPL/2.0/,
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,กองนี้ไม่มีรายการ,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.",สิ่งนี้เดินทางไปพร้อมกับแดชบอร์ด ดังนั้นการสำรองข้อมูลบนคลาวด์และการแชร์ในครอบครัวจะเก็บไว้,keep the space at the start/end
 ui_tile_2dd2c66,,Tile,กระเบื้อง,
 ui_tilt_aceae6f,,TILT,เอียง,
-ui_time_6c82e6d,,Time,เวลา,
 ui_time_range_9257117,,Time Range,ช่วงเวลา,
 ui_title_768e0c1,,Title,ชื่อ,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width",ชื่อเรื่อง ลักษณะการล่มสลาย และความกว้างของแดชบอร์ด,
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width",ชื่อเรื่อง ลักษณะการยุบ และความกว้าง,
 ui_title_optional_932fc13,,Title (optional),ชื่อเรื่อง (ไม่บังคับ),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon",ชื่อเรื่อง ความกว้าง และไอคอน,
-ui_to_state_2a995a1,,To state,เพื่อระบุ,
 ui_today_24345a1,,Today,วันนี้,
 ui_tomorrow_1948bf2,,Tomorrow,พรุ่งนี้,
 ui_top_consumers_0199dbf,,Top consumers,ผู้บริโภคอันดับต้นๆ,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,ปุ่มปลดล็อค,
 ui_unlock_method_dff380e,,Unlock method,วิธีการปลดล็อค,
 ui_unlocked_b3da702,,Unlocked,ปลดล็อคแล้ว,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,พื้นหลังไม่จำกัด,
-ui_untitled_621521f,,Untitled,ไม่มีชื่อ,
 ui_untitled_event_ef8d264,,Untitled event,กิจกรรมที่ไม่มีชื่อ,
 ui_upcoming_523baab,,Upcoming,ที่กำลังจะมีขึ้น,
 ui_update_fb91e24,,Update,อัปเดต,
 ui_update_location_now_d338c2c,,Update Location Now,อัปเดตตำแหน่งทันที,
 ui_updated_62d2331,,Updated %1$s,อัปเดต %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,ภาพรวมการใช้งาน,
 ui_use_1d4d43c,,Use,ใช้,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,ใช้แดชบอร์ดที่ผู้ดูแลระบบแชร์กับคุณ,
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,การใช้เอนทิตีของมุมมองพลังงาน,
 ui_vacuum_5fe15df,,Vacuum,เครื่องดูดฝุ่น,
 ui_vacuum_device_3deae52,,Vacuum device,อุปกรณ์สูญญากาศ,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,เอนทิตีสุญญากาศ,
 ui_vacuum_map_8236541,,Vacuum map,แผนที่สุญญากาศ,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,กองสูญญากาศ,
 ui_vertical_slider_e09cef1,,Vertical slider,แถบเลื่อนแนวตั้ง,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,มองเห็นได้ในระหว่าง,
 ui_visible_persons_4b7ae6c,,Visible persons,บุคคลที่มองเห็นได้,
 ui_visual_style_bc567f3,,Visual style,สไตล์การมองเห็น,
-ui_w_e2415cb,,W,ว,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,กำลังรอ Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,วอลล์เปเปอร์และสีที่กำหนดเองเสริม,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,วอลล์เปเปอร์และสีที่กำหนดเองเสริม,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,URL หรือเส้นทางของวอลเปเปอร์,
 ui_waste_collection_7cdf205,,Waste Collection,การรวบรวมขยะ,
 ui_waste_sensors_8bfd3ec,,Waste sensors,เซ็นเซอร์ของเสีย,
 ui_watch_d91ebf5,,Watch,ดู,
-ui_water_5480538,,Water: %1$s,น้ำ: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,น้ำ,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),ระดับน้ำ (ทางเลือกเสริม),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,มาตรวัดน้ำนำเข้าจากแดชบอร์ดพลังงานของ Home Assistant,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,เราจะตรวจสอบเครือข่ายในบ้านของคุณก่อน คุณยังสามารถป้อนที่อยู่ได้,
 ui_weather_284af3e,,Weather,สภาพอากาศ,
 ui_weather_card_0c6594c,,Weather Card,การ์ดสภาพอากาศ,
-ui_weather_details_bc94175,,Weather details,รายละเอียดสภาพอากาศ,
-ui_weather_entities_0a2c547,,Weather entities,เอนทิตีสภาพอากาศ,
 ui_weather_entity_402cbd9,,Weather entity,เอนทิตีสภาพอากาศ,
 ui_weather_source_778baeb,,Weather source,แหล่งที่มาของสภาพอากาศ,
 ui_weather_stack_4d4f763,,Weather Stack,กองสภาพอากาศ,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,มันทำอะไร,
 ui_what_s_new_4d8dc5f,,What's new,มีอะไรใหม่,
 ui_when_769bb19,,When,เมื่อไร,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,เมื่อไหร่ · และถ้า · แล้ว,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","เมื่อรายงานปัญหา ให้รวมเวอร์ชัน Android, เวอร์ชัน Home Assistant, เอนทิตีหรือการผสานรวมที่ได้รับผลกระทบ และขั้นตอนที่ชัดเจนในการทำซ้ำ การลบ URL ส่วนตัว โทเค็น ชื่อ และข้อมูลตำแหน่งออกก่อนจะช่วยให้การสนับสนุนปลอดภัย",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.",เมื่อค่าเป็นเวลาเสร็จสิ้น (เช่น เวลาสิ้นสุดเครื่องซักผ้า/เครื่องอบผ้า) ให้แสดงตัวจับเวลาจากมากไปหาน้อย ปุ่มจะอ่านค่าขณะนับและปิดที่ศูนย์,
 ui_widget_height_b26de24,,Widget height,ความสูงของวิดเจ็ต,
 ui_widget_name_55e5340,,Widget name,ชื่อวิดเจ็ต,
 ui_widget_presentation_a3a8cdc,,Widget presentation,การนำเสนอวิดเจ็ต,
-ui_widget_width_1d89599,,Widget width,ความกว้างของวิดเจ็ต,
 ui_width_a58ddf5,,Width,ความกว้าง,
 ui_width_and_height_6ed6746,,Width and height,ความกว้างและความสูง,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,ไอคอนความกว้างและตัวเลือกเสริม,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility",บูรณา�
 homelab_sources_title,,Sources,แหล่งที่มา,
 homelab_sources_subtitle,,Integrations this card reads,บูรณาการการ์ดใบนี้อ่าน,
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,ทุกสิ่งที่พบจะถูกแสดง ปิดการผสานการทำงานเพื่อละเว้นจากการ์ดใบนี้,
-homelab_source_found,,%1$d found,พบ %1$d แล้ว,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,ไม่ได้ติดตั้ง,
 homelab_downloads_title,,Downloads,ดาวน์โหลด,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent และ Transmission: ความเร็ว คิว และหยุดชั่วคราว",
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd มีคำเตือน,
 homelab_tab_clients,,Clients,ลูกค้า,
 homelab_tab_queue,,Queue,คิว,
 homelab_queue_empty,,Nothing in the queue,ไม่มีอะไรอยู่ในคิว,
+homelab_tab_history,,History,ประวัติศาสตร์,
+homelab_history_empty,,Nothing has finished yet,ไม่มีอะไรเสร็จเลย,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,เชื่อมต่อ SABnzbd โดยตรงเพื่อแสดงรายการ NZB ที่เสร็จสิ้นแล้วที่นี่,
+homelab_calibre_web_title,,Calibre-Web,Calibre-เว็บ,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads",ห้องสมุด Calibre-Web ของคุณ: หนังสือใหม่ แบบสุ่มและติดอันดับยอดนิยม การค้นหาและดาวน์โหลด,
+homelab_requires_calibre_web,,Connect Calibre-Web first,เชื่อมต่อ Calibre-Web ก่อน,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library",หนังสือ ค้นหา และดาวน์โหลดจากห้องสมุด Calibre-Web ของคุณ,
+settings_title_calibre_web,,Calibre-Web,Calibre-เว็บ,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,ที่อยู่ Calibre-Web ของคุณและการเข้าสู่ระบบบัญชีที่สามารถเรียกดูและดาวน์โหลดหนังสือได้,
+calibre_web_settings_key,,Username:password,ชื่อผู้ใช้:รหัสผ่าน,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.",ชื่อผู้ใช้และรหัสผ่านของบัญชี คั่นด้วยเครื่องหมายโคลอน เก็บไว้ในโทรศัพท์เครื่องนี้เท่านั้น,
+calibre_web_tab_new,,New,ใหม่,
+calibre_web_tab_random,,Random,สุ่ม,
+calibre_web_tab_top,,Top rated,ได้รับการจัดอันดับสูงสุด,
+calibre_web_tab_popular,,Popular,เป็นที่นิยม,
+calibre_web_search_hint,,Search your library,ค้นหาห้องสมุดของคุณ,
+calibre_web_empty,,No books here yet,ยังไม่มีหนังสือที่นี่,
+calibre_web_download,,Download,ดาวน์โหลด,
+calibre_web_download_started,,Downloading %1$s,กำลังดาวน์โหลด %1$s,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,นอกจากนี้ใน OpenBooks,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,ค้นหา OpenBooks สำหรับหนังสือที่ไม่ได้อยู่ในห้องสมุด,
+calibre_web_openbooks_search,,Search OpenBooks,ค้นหา OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,กำลังเชื่อมต่อกับ OpenBooks...,
+calibre_web_openbooks_saved,,Saved %1$s,บันทึก %1$s แล้ว,app fills in %1$s — keep them
+calibre_web_card_books,,books,หนังสือ,
+calibre_web_demo_download,,Demo mode: books are not downloaded,โหมดสาธิต: หนังสือไม่ได้ดาวน์โหลด,
+calibre_web_page_settings,,Calibre-Web page settings,การตั้งค่าหน้าเว็บ Calibre,
 homelab_alt_speed,,Alternative speed limits,การจำกัดความเร็วทางเลือก,
 homelab_alt_speed_hint,,The slower limits set in the client,ขีดจำกัดที่ช้ากว่าที่กำหนดไว้ในไคลเอนต์,
 homelab_speed_limit,,Speed limit,จำกัดความเร็ว,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,สื่อที่กำลังจะ�
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr และ Radarr เผยแพร่และสิ่งที่ Plex เพิ่มล่าสุด,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","ไม่พบ Sonarr, Radarr หรือ Plex ใน Home Assistant",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,ไม่มีอะไรเกิดขึ้นในอีกสองสัปดาห์ข้างหน้า,
-homelab_media_recent,,Recently added,เพิ่มล่าสุด,
 homelab_media_recent_none,,Nothing added recently,ไม่มีอะไรเพิ่มเมื่อเร็ว ๆ นี้,
 homelab_media_downloaded,,Downloaded,ดาวน์โหลดแล้ว,
 homelab_media_this_week,,This week: %1$d,สัปดาห์นี้: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,กำลังดูอยู่: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,ที่กำลังจะมีขึ้น,
-homelab_media_tab_recent,,Recent,ล่าสุด,
-homelab_media_tab_playing,,Now playing,กำลังเล่นอยู่,
 homelab_adguard_title,,AdGuard Home,หน้าแรกของ AdGuard,
 homelab_adguard_description,,"Blocked queries, protection and filters",ข้อความค้นหา การป้องกัน และตัวกรองที่ถูกบล็อก,
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,ไม่พบหน้าแรกของ AdGuard ใน Home Assistant,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,รหัสผ่านใหม่,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,อุปกรณ์ทุกเครื่องบน %1$s จะต้องเข้าร่วมอีกครั้งด้วยรหัสผ่านใหม่,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC",ค้นหาชื่อ IP หรือ MAC,
 unifi_clients_none,,No clients match,ไม่มีลูกค้าที่ตรงกัน,
-unifi_clients_online,,%1$d of %2$d online,%1$d จาก %2$d ออนไลน์,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,แสดงไคลเอนต์ %1$d ทั้งหมด,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,ไม่มีกฎเกณฑ์ใดที่เปิดเผยต่อ Home Assistant,don't translate Home Assistant
 unifi_rules_networks,,Networks,เครือข่าย,
 unifi_rules_vpn,,VPN,วีพีพีเอ็น,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,รายละเอียด,
 unraid_temperature,,Temperature,อุณหภูมิ,
 unraid_health,,Health,สุขภาพ,
 unraid_spin,,Spin state,สถานะหมุน,
-unraid_running,,%1$d of %2$d running,%1$d จาก %2$d ทำงานอยู่,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,แสดงทั้งหมด %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,อุณหภูมิและพัดลม,
 unraid_ups,,UPS,ยูพีเอส,
@@ -3334,9 +3053,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,พิมพ์ชื�
 nzbhydra_searching,,Searching your indexers…,กำลังค้นหาตัวสร้างดัชนีของคุณ...,
 nzbhydra_no_results,,No results. Try fewer words or another category.,ไม่มีผลลัพธ์ ลองใช้คำน้อยลงหรือหมวดหมู่อื่น,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra ไม่ตอบ: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,%1$d ผลลัพธ์สำหรับ “%2$s”,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,กำลังแสดง %1$d จาก %2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),โหลดเพิ่มเติม (เหลือ %1$d),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,การค้นหาล่าสุด,
 nzbhydra_setup_title,,Connect NZBHydra,เชื่อมต่อ NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,เพิ่มที่อยู่ NZBHydra และคีย์ API ของคุณในการตั้งค่าเพื่อค้นหาจากที่นี่,
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,ส่งอีกครั้ง,
 nzbhydra_send_failed,,Could not send: %1$s,ไม่สามารถส่ง: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,ตั้งค่า SABnzbd หรือ NZBGet ในการตั้งค่าเพื่อส่งผลลัพธ์,
 homelab_adguard_partly,,Protected on %1$d of %2$d,ป้องกันเมื่อ %1$d จาก %2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d ตัวติดตามไคลเอ็นต์ถูกปิดใช้งาน,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,การรวม UniFi ทำให้ตัวติดตามไคลเอนต์ถูกปิดใช้งาน ช่วยให้พวกเขาเห็นว่าใครอยู่ในเครือข่ายของคุณ,
 unifi_uplink_via,,via %1$s,ผ่าน %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,โพอี %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,เปิด Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,เปิด NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,เพล็กซ์ที่เพิ่มล่าสุด,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",ภาพยนตร์และตอนใหม่ล่าสุดบนเซิร์ฟเวอร์ Plex ของคุณพร้อมโปสเตอร์,
-homelab_plex_recent_today,,%1$d added today,%1$d เพิ่มแล้ววันนี้,app fills in %1$d — keep them
 homelab_plex_all,,All,ทั้งหมด,
 homelab_plex_movies,,Movies,ภาพยนตร์,
 homelab_plex_episodes,,Episodes,ตอน,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,อื่น,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,ต้องการการรวม Plex หรือ Plex ที่เพิ่มล่าสุดใน Home Assistant,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,เครือข่ายยูนิไฟ,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance",ภาพรวมอุปกรณ์ UniFi ไคลเอนต์ และการรับส่งข้อมูลอินเทอร์เน็ตของคุณ,
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d ออนไลน์ · ลูกค้า %3$d,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,,needs translation; app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d อัปเดต,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,ต้องการการรวมเครือข่าย UniFi ใน Home Assistant,don't translate Home Assistant
 homelab_unraid_title,,Unraid,ยกเลิกการจู่โจม,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server",การใช้งานอาร์เรย์ CPU หน่วยความจำ ดิสก์ และคอนเทนเนอร์ของเซิร์ฟเวอร์ Unraid ของคุณ,
-homelab_unraid_status,,Array %1$s · %2$d containers,อาร์เรย์ %1$s · %2$d คอนเทนเนอร์,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,ดิสก์ %1$d จำเป็นต้องได้รับการดูแล,app fills in %1$d — keep them
 homelab_unraid_array,,Array,อาร์เรย์,
 homelab_unraid_containers,,Containers,ตู้คอนเทนเนอร์,
 homelab_unraid_hottest,,Hottest disk,ดิสก์ที่ร้อนแรงที่สุด,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,ไม่มีชื่อบุคคล,
 immich_nothing_to_pick,,Nothing to choose from,ไม่มีอะไรให้เลือก,
 immich_stat_photos,,Photos,ภาพถ่าย,
 immich_stat_videos,,Videos,วิดีโอ,
-immich_stat_items,,"%1$,d items","%1$,d รายการ","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s จาก %2$s ใช้แล้ว (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics",กรอบรูป ตารางภาพขนาดย่อ หรือสถิติของห้องสมุด,
 immich_display_slideshow,,Photo frame,กรอบรูป,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,ระยะเวลา,
 homelab_metube_title,,MeTube,มีทูป,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link",คิวการดาวน์โหลด การดาวน์โหลดล่าสุด และวิธีการเพิ่มลิงก์อย่างรวดเร็ว,
-metube_downloading,,%1$d downloading,%1$d กำลังดาวน์โหลด,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,กำลังดาวน์โหลด,
 metube_nothing_queued,,Nothing in the queue,ไม่มีอะไรอยู่ในคิว,
 metube_nothing_done,,No finished downloads,ไม่มีการดาวน์โหลดเสร็จสิ้น,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,ดาวน์โหลดล่าส�
 metube_default_preset,,Default format,รูปแบบเริ่มต้น,
 homelab_tautulli_title,,Tautulli,เทาตุลลี,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched",ใครกำลังดูอะไรบน Plex ประวัติศาสตร์และดูมากที่สุด,
-tautulli_streams,,%1$d streaming,%1$d สตรีมมิ่ง,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,ไม่มีอะไรเล่น,
 tautulli_tab_now,,Now,ตอนนี้,
 tautulli_tab_history,,History,ประวัติศาสตร์,
@@ -3585,7 +3294,6 @@ tautulli_tab_popular,,Popular,เป็นที่นิยม,
 tautulli_tab_users,,Users,ผู้ใช้,
 tautulli_display_subtitle,,Show on the widget,แสดงบนวิดเจ็ต,
 tautulli_display_history,,Recently watched,เพิ่งดู,
-tautulli_last_days,,Last %1$d days,%1$d วันที่ผ่านมา,app fills in %1$d — keep them
 tautulli_direct,,Direct play,เล่นตรง,
 tautulli_direct_stream,,Direct stream,สตรีมโดยตรง,
 tautulli_transcode,,Transcode,แปลงรหัส,
@@ -3596,7 +3304,6 @@ tautulli_plays,other,%1$d plays,เล่น %1$d ครั้ง,app fills in %
 homelab_duplicacy_title,,Duplicacy,การทำซ้ำ,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup",สถานะการสำรองข้อมูล การเติบโตของพื้นที่จัดเก็บข้อมูล และการเริ่มต้นการสำรองข้อมูล,
 duplicacy_all_ok,,All backups OK,การสำรองข้อมูลทั้งหมดตกลง,
-duplicacy_failed,,%1$d failed,%1$d ล้มเหลว,app fills in %1$d — keep them
 duplicacy_running,,Running,วิ่ง,
 duplicacy_never_run,,Not run yet,ยังไม่วิ่ง.,
 duplicacy_no_backups,,No backups set up,ไม่มีการตั้งค่าการสำรองข้อมูล,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,เริ่ม,
 duplicacy_stop,,Stop,หยุด,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last",ศิลปิน เพลงและอัลบั้มยอดนิยม และสิ่งที่คุณเล่นล่าสุด,
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d เล่นแล้ว,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,ศิลปิน,
 spotify_tab_songs,,Songs,เพลง,
 spotify_tab_albums,,Albums,อัลบั้ม,
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,ฉาก,
 stash_duration,,Total length,ความยาวรวม,
 stash_plays,,Plays,เล่น,
 stash_no_scenes,,Nothing found,ไม่พบอะไรเลย,
-stash_scene_count,,%1$d scenes,%1$d ฉาก,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,เล่นแล้ว %1$d×,app fills in %1$d — keep them
 stash_play,,Play,เล่น,
 stash_open_web,,Open in Stash,เปิดในคลังเก็บของ,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,ใช้ไบโอเมตริก�
 app_lock_backspace,,Delete digit,ลบหลัก,
 app_lock_ok,,OK,ตกลง,
 app_lock_set_pin,,Set a PIN,ตั้งรหัส PIN,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,เลือก PIN ตั้งแต่ %1$d ถึง %2$d หลัก,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,รหัส PIN ใหม่,
 app_lock_repeat_pin,,Repeat PIN,ทำซ้ำ PIN,
 app_lock_pin_mismatch,,The PINs do not match,PIN ไม่ตรงกัน,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,ล็อคอีกครั้งหลังจากนั้น,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,HKI 7 อาจอยู่ในพื้นหลังนานเท่าใดจึงจะถามอีกครั้ง,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,โดยทันที,
-app_lock_delay_seconds,,%1$d seconds,%1$d วินาที,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d นาที,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,ไม่มีหน้าใดที่ถูกล็อค ล็อคเพจจากการตั้งค่าเพจ,
 app_lock_pages_locked,,Locked pages: %1$d,เพจที่ถูกล็อค: %1$d,app fills in %1$d — keep them
@@ -3778,6 +3481,86 @@ nfc_write_error_lost,,The tag was moved away before the write finished. Try agai
 nfc_write_error_generic,,Could not write the tag. Try again.,ไม่สามารถเขียนแท็กได้ ลองอีกครั้ง,
 parcel_letter_count,one,%1$d letter,,needs translation; app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d ตัวอักษร,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d ขาเข้า · %2$d ขาออก,app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d ขาเข้า · %2$d ขาออก · %3$s,app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,,needs translation; app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d เปอร์เซ็นต์,app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d จาก %2$d ใช้งานอยู่,app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,,needs translation; app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,%1$d รายการ,app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,,needs translation; app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,พบ %1$d แล้ว,app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d จาก %2$d ออนไลน์,app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,,needs translation; app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,แสดงไคลเอนต์ %1$d ทั้งหมด,app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,%1$d จาก %2$d ทำงานอยู่,app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,%1$d ผลลัพธ์สำหรับ “%2$s”,app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),โหลดเพิ่มเติม (เหลือ %1$d),app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,,needs translation; app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,%1$d ตัวติดตามไคลเอ็นต์ถูกปิดใช้งาน,app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,,needs translation; app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,%1$d เพิ่มแล้ววันนี้,app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d ออนไลน์ · ลูกค้า %3$d,app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,,needs translation; app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,อาร์เรย์ %1$s · %2$d คอนเทนเนอร์,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,,needs translation; app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,ดิสก์ %1$d จำเป็นต้องได้รับการดูแล,app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item",,"needs translation; app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d รายการ","app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,,needs translation; app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,%1$d กำลังดาวน์โหลด,app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,,needs translation; app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,%1$d สตรีมมิ่ง,app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,,needs translation; app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,%1$d วันที่ผ่านมา,app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,,needs translation; app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d ล้มเหลว,app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,,needs translation; app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d เล่นแล้ว,app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,,needs translation; app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d ฉาก,app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,เลือก PIN ตั้งแต่ %1$d ถึง %2$d หลัก,app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,,needs translation; app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d วินาที,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,,needs translation; app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d ตัวควบคุมอุณหภูมิ,app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,บันทึกเอนทิตี %1$d และโดเมน %2$d แล้ว บัญชีรายชื่อไทม์ไลน์ถูกต่อยอด,app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),,needs translation; app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),%1$s ทั้งหมด (%2$d เอนทิตี),app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",บัญชีรายชื่อนี้ครอบคลุมเอนทิตี %2$d แต่ไทม์ไลน์สมัครรับข้อมูลได้สูงสุด %1$d ลบโดเมนหรือเพิ่มเอนทิตีตามชื่อแทน,app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,,needs translation; app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d ซ่อนอยู่,app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,,needs translation; app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,ปิดหลังจาก %1$d วินาที,app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,,needs translation; app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,ระยะหมดเวลาเมื่อไม่ได้ใช้งาน: %1$d วินาที,app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,,needs translation; app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,%1$d เลือกปฏิทินแล้ว,app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d ชั่วโมง,app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d วัน,app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,เปิดใช้งาน %1$d จาก %2$d แล้ว,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,%1$d จาก %2$d เหลืออยู่,app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,กำลังแสดง %1$d ที่เลือก,app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%1$d จาก %2$d บ้าน,app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d วัน,app fills in %1$d — keep them
 spacer_empty_button,,Empty button,ปุ่มว่างเปล่า,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,ตัวยึดตำแหน่งแบบโปร่งใสที่สงวนพื้นที่เท่านั้น,
 spacer_add_empty_button,,Add empty button,เพิ่มปุ่มว่าง,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,ป๊อปอัป
 popup_settings_title,,Popups,ป๊อปอัป,
 popup_settings_subtitle_section,,Build and edit your custom popups,สร้างและแก้ไขป๊อปอัปที่คุณกำหนดเอง,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.",ป๊อปอัปเปิดจากปุ่ม ป้าย หรือปุ่มโต้ตอบที่ตั้งค่าเป็นป๊อปอัปแบบกำหนดเอง แก้ไขเนื้อหาจะเปิดป๊อปอัปขึ้นเพื่อให้คุณสามารถจัดเรียงวิดเจ็ตได้,
-button_icon_only,,Icon only,ไอคอนเท่านั้น,
 button_icon_size,,Icon size,ขนาดไอคอน,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.",ย่อขนาดไอคอนอัตโนมัติเมื่อสแต็กเพิ่มคอลัมน์ ดังนั้นจึงยังคงพอดีกับปุ่มแคบๆ,
 button_icon_size_auto,,Auto,อัตโนมัติ,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,ไอคอนสำหรับทุกปุ่มเท่านั้น,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.",ใช้กับทุกปุ่มในกลุ่มนี้ คุณจึงไม่จำเป็นต้องตั้งค่าในแต่ละปุ่ม,
 stack_child_icon_size,,Icon size for every button,ขนาดไอคอนสำหรับทุกปุ่ม,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button",ซ่อนชื่อและสถานะ โดยวางไอคอนไว้ตรงกลางปุ่ม,
 action_button,,Action button,ปุ่มการดำเนินการ,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action",ปุ่มที่ไม่มีเอนทิตี: ตั้งชื่อ ไอคอน และการดำเนินการใดๆ,
 action_button_add,,Add action button,เพิ่มปุ่มการดำเนินการ,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,สั่งซื้อใหม่,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,ลากเพื่อกำหนดลำดับที่ปรากฏ,
 quick_actions_show_in_car,,Show in Android Auto,แสดงใน Android Auto,
 quick_actions_show_on_watch,,Show on Wear OS,แสดงบน Wear OS,
-quick_actions_surfaces,,Show on,แสดงต่อ,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,ซ่อนตัวจากรถและนาฬิกาของคุณ,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,จะไม่วิ่งในรถหรือบนนาฬิกาของคุณ เลือกสลับหรือการกระทำ Home Assistant,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,ดำเนินการอย่างรวดเร็ว,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,ไอคอน,
 quick_actions_remove,,Remove,ลบ,
 quick_actions_when_tapped,,When tapped,เมื่อแตะแล้ว,
 quick_actions_pick_entity,,Choose an entity,เลือกเอนทิตี,
-quick_actions_already_added,,Already a quick action,เป็นการดำเนินการที่รวดเร็วแล้ว,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.",Android Auto ใช้งานได้กับสำเนาที่ติดตั้งจาก Google Play เท่านั้น Google ไม่อนุญาตให้แอปที่ติดตั้งในลักษณะอื่นปรากฏในรถ ดังนั้นการดำเนินการด่วนในการคัดลอกนี้จะเข้าถึงนาฬิกาของคุณ แต่จะเข้าถึงรถไม่ได้,
 quick_actions_watch_thermostat,,Watch thermostat,ดูเทอร์โมสตัท,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,ตัวควบคุมอุณหภูมิที่ไทล์นาฬิกาของคุณปรับ,
 quick_actions_watch_thermostat_none,,No thermostat chosen,ไม่ได้เลือกตัวควบคุมอุณหภูมิ,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,แตะชื่อบนไทล์นาฬิกาเพื่อย้ายไปมาระหว่างกัน,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d ตัวควบคุมอุณหภูมิ,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,นาฬิกาของคุณพูดคุยกับ Home Assistant โดยตรง ได้รับการตั้งค่าจากโทรศัพท์เครื่องนี้ — ไม่มีอะไรให้ลงชื่อเข้าใช้บนนาฬิกา,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,การดำเนินการด่วน,
-car_loading,,Loading,กำลังโหลด,
 car_action_sent,,Sent,ส่งแล้ว,
 car_action_failed,,Couldn't reach Home Assistant,ไม่สามารถเข้าถึง Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,ไม่สามารถใช้ได้,
-car_refresh,,Refresh,รีเฟรช,
 car_not_connected,,Not connected to Home Assistant,ไม่ได้เชื่อมต่อกับ Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,ยังไม่มีการดำเนินการด่วน,
 parcel_edit_contents,,Edit parcel contents,แก้ไขเนื้อหาพัสดุ,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,เพิ่มแล้ว,
 settings_extra_dashboard_shared_badge,,Shared,แบ่งปันแล้ว,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,แบ่งปันกับคุณโดยครอบครัวของคุณ แตะเพื่อโหลด,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,แบ่งปันกับคุณโดยครอบครัวของคุณ กำลังโหลดอยู่ครับ,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,แดชบอร์ดใหม่ของคุณถูกสร้างขึ้นโดยอัตโนมัติ,
 settings_extra_dashboard_mode_auto,,Automatic,อัตโนมัติ,
 settings_extra_dashboard_mode_manual,,Manual,คู่มือ,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,คืนค่าการกำหนดค่าแดชบอร์ดแล้ว,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,ทุกอย่างอ�
 settings_extra_effect_none,,None,ไม่มี,
 settings_extra_effect_pulse,,Pulse,ชีพจร,
 settings_extra_effect_spin,,Spin,สปิน,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,สร้างแดชบอร์ดเปล่าแล้ว,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,แอตกินสันอ่านง่าย,
 settings_extra_font_bree_serif,,Bree Serif,บรี เซริฟ,
 settings_extra_font_comfortaa,,Comfortaa,สบายตา,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,ทุกอย่างในหน้าความปลอดภัยอยู่ในรายการแล้ว,
 settings_extra_events_pick_title,,Entities to show events for,เอนทิตีเพื่อแสดงกิจกรรมสำหรับ,
 settings_extra_events_save_failed,,Could not save the event roster.,ไม่สามารถบันทึกบัญชีรายชื่อกิจกรรมได้,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,บันทึกเอนทิตี %1$d และโดเมน %2$d แล้ว บัญชีรายชื่อไทม์ไลน์ถูกต่อยอด,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),%1$s ทั้งหมด (%2$d เอนทิตี),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",บัญชีรายชื่อนี้ครอบคลุมเอนทิตี %2$d แต่ไทม์ไลน์สมัครรับข้อมูลได้สูงสุด %1$d ลบโดเมนหรือเพิ่มเอนทิตีตามชื่อแทน,app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,ใครเห็นอะไร.,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,ทุกคนเห็นไทม์ไลน์ทั้งหมด เว้นแต่คุณจะนำอะไรออกไปให้พวกเขา,
 settings_extra_events_sees_everything,,Sees the whole timeline,มองเห็นไทม์ไลน์ทั้งหมด,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d ซ่อนอยู่,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,จัดการ,
 settings_extra_events_hidden_title,,Hide from this person,ซ่อนตัวจากบุคคลนี้,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.",แท็บเหตุการณ์ในแถบการแจ้งเตือนจะแสดงกิจกรรมล่าสุดสำหรับเอนทิตีที่ผู้ดูแลครอบครัวของคุณเลือก มันถูกตั้งค่าไว้สำหรับทั้งครอบครัวในการแชร์กันในครอบครัว ไม่ใช่ตามอุปกรณ์,
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,เลือก…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,เลือกการเคลื่อนไหวหรือทริกเกอร์บุคคล,
 settings_camera_popup_pick_camera,,Choose a camera,เลือกกล้อง,
 settings_camera_popup_pick_helper,,Choose an enable helper,เลือกตัวช่วยเปิดใช้งาน,
-settings_camera_popup_timeout,,Closes after %1$d seconds,ปิดหลังจาก %1$d วินาที,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,เมื่อตัวช่วยนี้เปิดอยู่เท่านั้น,
 settings_camera_popup_helper_none,,Always allowed,ได้รับอนุญาตเสมอ,
 settings_camera_popup_helper_clear,,Clear helper,ตัวช่วยที่ชัดเจน,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.",หลังจากหมดเวลาโดยไม่ต้องแตะใดๆ HKI 7 จะแสดงนาฬิกาแบบเต็มหน้าจอ ป๊อปอัปของกล้องจะปิดก่อนเสมอเพื่อให้มองเห็นวิดีโอสดได้,don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,เปิดใช้งานสกรีนเซฟเวอร์,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,แสดงนาฬิกาแขวนหลังจากที่ไม่ได้ใช้งานอุปกรณ์นี้,
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,ระยะหมดเวลาเมื่อไม่ได้ใช้งาน: %1$d วินาที,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,เค้าโครง,
 settings_screensaver_layout_panel,,Clock and info bar,นาฬิกาและแถบข้อมูล,
 settings_screensaver_layout_clock,,Clock only,นาฬิกาเท่านั้น,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,ปฏิทิน,
 settings_screensaver_show_calendar,,Show calendar,แสดงปฏิทิน,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,กิจกรรมที่กำลังจะมีขึ้นจากปฏิทิน Home Assistant,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,เลือกปฏิทิน,
-settings_screensaver_calendars_count,,%1$d calendars selected,%1$d เลือกปฏิทินแล้ว,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,เลือกสภาพอากาศ,
 settings_screensaver_pick_temperature,,Choose temperature sensor,เลือกเซ็นเซอร์อุณหภูมิ,
 settings_screensaver_pick_humidity,,Choose humidity sensor,เลือกเซ็นเซอร์ความชื้น,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,ความเข้ม,
 settings_active_buttons_theme,,Theme colour,สีของธีม,
 settings_notification_retention,,Keep notifications for,เก็บการแจ้งเตือนสำหรับ,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",การแจ้งเตือนเก่าจะถูกลบออกจากแผงการแจ้งเตือนโดยอัตโนมัติ และเก็บไว้ได้สูงสุด 200 รายการ การแจ้งเตือนที่เก็บไว้จะไม่ถูกลบตามอายุ,
-settings_notification_retention_hours,,%1$d hours,%1$d ชั่วโมง,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d วัน,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,จนกว่าฉันจะลบพวกเขา,
 settings_extra_theme_dark,,Dark,มืด,
 settings_extra_theme_green,,Green,สีเขียว,
@@ -4479,7 +4242,6 @@ uif_open,,Open,เปิด,
 uif_open_doors,,Open doors,เปิดประตู,
 uif_open_settings,,Open settings,เปิดการตั้งค่า,
 uif_open_windows,,Open windows,เปิดหน้าต่าง,
-uif_of_enabled,,%1$d of %2$d enabled,เปิดใช้งาน %1$d จาก %2$d แล้ว,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,หยุดชั่วคราว,
 uif_percentage,,Percentage,เปอร์เซ็นต์,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,คุณสามารถเปลี่ยนการอนุญาตเหล่านี้ได้ในภายหลังในการตั้งค่า Android,
@@ -4742,7 +4504,6 @@ widgets_todo_shopping_title,,Shopping List,รายการช้อปปิ�
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,รายการตรวจสอบที่ใช้ร่วมกันที่ครอบครัวของคุณสามารถเพิ่มและทำเครื่องหมายได้,
 widgets_todo_empty,,No items yet,ยังไม่มีรายการ,
 widgets_todo_all_done,,All done,เสร็จแล้ว,
-widgets_todo_remaining,,%1$d of %2$d left,%1$d จาก %2$d เหลืออยู่,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,เพิ่มรายการ...,
 widgets_todo_read_only,,You don't have permission to edit this list.,คุณไม่ได้รับอนุญาตให้แก้ไขรายการนี้,
 widgets_todo_filter_active,,To do,ที่จะทำ,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,ตรวจสอบโดย %1$s,app
 widgets_todo_added_by,,Added by %1$s,เพิ่มโดย %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,ทั่วไป,
 widgets_todo_tab_permissions,,Permissions,สิทธิ์,
-widgets_todo_list_type,,List type,ประเภทรายการ,
-widgets_todo_type_todo,,To-do,สิ่งที่ต้องทำ,
-widgets_todo_type_shopping,,Shopping,ช้อปปิ้ง,
 widgets_todo_sort_mode,,Sort order,เรียงลำดับ,
 widgets_todo_sort_manual,,Manual,คู่มือ,
 widgets_todo_sort_alphabetical,,A–Z,ก-ฮ,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,อุปกรณ์,
 widgets_find_select_devices,,Select devices,เลือกอุปกรณ์,
 widgets_find_sources_subtitle,,Trackers to show on the map,ตัวติดตามเพื่อแสดงบนแผนที่,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,คุณสามารถเพิ่ม device_tracker หรือเอนทิตีบุคคลใดๆ ได้ พิกัด GPS การรายงานเหล่านั้นจะปรากฏบนแผนที่ ส่วนที่เหลือยังคงแสดงสถานะอยู่,
-widgets_find_my_devices,,My devices,อุปกรณ์ของฉัน,
 widgets_find_filter_all,,All,ทั้งหมด,
 widgets_find_filter_devices,,Devices,อุปกรณ์,
 widgets_find_filter_persons,,People,ประชากร,
-widgets_find_showing_selected,,Showing %1$d selected,กำลังแสดง %1$d ที่เลือก,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,แสดงทั้งหมด,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,ไม่มีอะไรประเภทนี้ในวิดเจ็ตนี้,
 widgets_find_refresh,,Refresh,รีเฟรช,
-widgets_find_summary,,%1$d of %2$d home,%1$d จาก %2$d บ้าน,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,ไม่ได้เลือกอุปกรณ์,
 widgets_find_no_location,,None of these devices report a location yet,อุปกรณ์เหล่านี้ยังไม่มีรายงานตำแหน่ง,
 widgets_find_no_gps,,No location,ไม่มีที่ตั้ง,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,ไม่ทราบ,
 cr_widget_find_devices,,Find my devices,ค้นหาอุปกรณ์ของฉัน,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers",แผนที่ของโทรศัพท์ แท็ก และเครื่องมือติดตามของคุณ,
 widgets_waste_calendar_range,,Calendar range,ช่วงปฏิทิน,
-widgets_waste_calendar_days,,%1$d days,%1$d วัน,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.",ปฏิทินของกล่องโต้ตอบจะดูล้ำหน้าไปไกลแค่ไหน โดยจะแสดงเป็นตารางสัปดาห์ โดยปัดเศษเป็นทั้งสัปดาห์,
 widgets_waste_no_collection_on,,No collection on %1$s,ไม่มีคอลเล็กชันบน %1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,ขยะอินทรีย์,

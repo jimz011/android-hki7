@@ -71,7 +71,6 @@ import com.jimz011apps.hki7.data.automationBlocksAtPath
 import com.jimz011apps.hki7.data.automationGroupChildren
 import com.jimz011apps.hki7.data.automationPathExists
 import com.jimz011apps.hki7.data.withAutomationBlocksAtPath
-import com.jimz011apps.hki7.data.automationBlockSummary
 import com.jimz011apps.hki7.data.automationElements
 import com.jimz011apps.hki7.data.automationsIncludingRegistry
 import com.jimz011apps.hki7.data.automationItems

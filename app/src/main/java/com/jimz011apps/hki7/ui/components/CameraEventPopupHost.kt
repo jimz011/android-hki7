@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.components
 
+import kotlin.time.Duration.Companion.milliseconds
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -21,7 +22,7 @@ fun CameraEventPopupHost(viewModel: MainViewModel) {
     val camera = entities.firstOrNull { it.entity_id == current.cameraEntityId }
     val liveUrl = resolveEntityCameraUrl(camera, currentUrl, preferLive = true)
     LaunchedEffect(current.nonce) {
-        delay(current.timeoutMs)
+        delay((current.timeoutMs).milliseconds)
         viewModel.dismissCameraPopup(current.nonce)
     }
     val title = current.title.ifBlank { stringResource(R.string.ui_camera_4da9c9a) }

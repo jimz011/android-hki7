@@ -1,5 +1,7 @@
 package com.jimz011apps.hki7.ui.components
 
+import kotlin.time.Duration.Companion.milliseconds
+import androidx.compose.runtime.mutableLongStateOf
 import com.jimz011apps.hki7.R
 
 import androidx.compose.ui.res.stringResource
@@ -238,7 +240,7 @@ fun NfcScanResultBanner(
     val result by viewModel.nfcScanResult.collectAsState()
     LaunchedEffect(result) {
         if (result != null) {
-            delay(3500)
+            delay(3500.milliseconds)
             viewModel.clearNfcScanResult()
         }
     }
@@ -474,7 +476,7 @@ fun NotificationPanel(viewModel: MainViewModel, isVisible: Boolean = true) {
     // Shorter than the history dialogs' 24h default on purpose: a timeline answers "what just
     // happened", and a day of a busy household buries that under hundreds of older rows. The
     // longer windows are one tap away for when the question really is about yesterday.
-    var eventHours by remember { mutableStateOf(3L) }
+    var eventHours by remember { mutableLongStateOf(3L) }
 
     // Subscribed only while the Events tab is genuinely being looked at — [isVisible] is what
     // distinguishes that from the drawer merely being composed off-screen. Holding an extra

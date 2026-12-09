@@ -1,5 +1,7 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -8,7 +10,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
@@ -87,7 +88,7 @@ private fun rememberDownloadClients(widget: HKIHomelabWidget, viewModel: MainVie
         sabConfig to directOn, every = if (directOn) 5.seconds else null,
         initial = null as com.jimz011apps.hki7.data.SabnzbdQueue?, cacheKey = "sabnzbd_direct"
     ) {
-        if (!directOn || sabClient == null) null
+        if (!directOn) null
         else com.jimz011apps.hki7.data.SabnzbdDirectClient(sabConfig).queue(sabClient.name)
     }
     val ids = remember(clients) { clients.flatMap { it.entityIds } }
@@ -98,7 +99,7 @@ private fun rememberDownloadClients(widget: HKIHomelabWidget, viewModel: MainVie
     androidx.compose.runtime.LaunchedEffect(pollIds) {
         if (pollIds.isEmpty()) return@LaunchedEffect
         while (true) {
-            kotlinx.coroutines.delay(10_000)
+            kotlinx.coroutines.delay(10_000.milliseconds)
             viewModel.requestEntityUpdate(pollIds)
         }
     }
@@ -301,8 +302,9 @@ private fun DownloadsDialog(
         torrentClients to arrEntries
     }
     val queueControl = rememberQueueControl()
-    val queue = rememberServiceData(queueSources to (tab == "queue"), every = if (tab == "queue") 10.seconds else null, initial = emptyList<DownloadItem>()) {
-        if (tab != "queue") return@rememberServiceData emptyList()
+    val listing = tab == "queue" || tab == "history"
+    val queue = rememberServiceData(queueSources to listing, every = if (tab == "queue") 10.seconds else null, initial = emptyList()) {
+        if (!listing) return@rememberServiceData emptyList()
         val (torrentClients, arrEntries) = queueSources
         val items = mutableListOf<DownloadItem>()
         torrentClients.forEach { client ->
@@ -330,12 +332,25 @@ private fun DownloadsDialog(
         items
     }
 
+    // SABnzbd's finished and failed NZBs, straight from its history (needs the direct connection).
+    val sabSource = readings.firstOrNull { it.client.platform == HomelabPlatform.SABNZBD }?.client?.name ?: "SABnzbd"
+    val demo = viewModel.isDemoMode()
+    val sabHistory = rememberServiceData(live.sabConfig to (tab == "history" && (live.sabConfigured || demo)), every = null, initial = emptyList()) {
+        if (tab != "history") return@rememberServiceData emptyList()
+        if (demo) return@rememberServiceData demoSabHistory(sabSource)
+        if (!live.sabConfigured) return@rememberServiceData emptyList()
+        com.jimz011apps.hki7.data.SabnzbdDirectClient(live.sabConfig).history(sabSource)
+    }
+    // Torrents that have finished downloading move from the queue to the history.
+    val finishedTorrents = queue.value.filter { it.isFinishedTorrent }
+
     HomelabDialog(
         title = widget.title ?: stringResource(R.string.homelab_downloads_title),
         icon = "mdi:download-network",
         tabs = listOf(
             "clients" to stringResource(R.string.homelab_tab_clients),
-            "queue" to stringResource(R.string.homelab_tab_queue)
+            "queue" to stringResource(R.string.homelab_tab_queue),
+            "history" to stringResource(R.string.homelab_tab_history)
         ),
         selected = tab,
         onSelect = { tab = it },
@@ -353,6 +368,18 @@ private fun DownloadsDialog(
                 if (readings.isEmpty()) HomelabEmptyState("mdi:download-off", stringResource(R.string.homelab_downloads_none))
                 readings.forEach { DownloadClientPanel(it, actions) }
             }
+            "history" -> {
+                if (live.hasSabnzbd && !live.sabConfigured && !viewModel.isDemoMode()) {
+                    Text(stringResource(R.string.homelab_history_sab_hint), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                }
+                val items = (sabHistory.value + finishedTorrents).sortedByDescending { it.addedAt?.toInstant()?.toEpochMilli() ?: 0L }
+                when {
+                    (queue.loading || sabHistory.loading) && items.isEmpty() -> HomelabEmptyState("mdi:timer-sand", stringResource(R.string.homelab_loading))
+                    items.isEmpty() -> HomelabEmptyState("mdi:history", stringResource(R.string.homelab_history_empty))
+                    else -> items.forEach { DownloadItemRow(it) }
+                }
+                (sabHistory.error ?: queue.error)?.let { Text(it, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall) }
+            }
             else -> {
                 if (live.hasSabnzbd && !live.sabConfigured && !viewModel.isDemoMode()) {
                     HomelabRow {
@@ -369,7 +396,7 @@ private fun DownloadsDialog(
                 // SABnzbd's own queue first; Sonarr/Radarr items it already holds would repeat it.
                 val sabItems = live.sabQueue?.items.orEmpty()
                 val sabNames = sabItems.map { it.name.lowercase() }.toSet()
-                val allItems = sabItems + queue.value.filterNot { live.sabQueue != null && it.name.lowercase() in sabNames }
+                val allItems = sabItems + queue.value.filterNot { it.isFinishedTorrent || (live.sabQueue != null && it.name.lowercase() in sabNames) }
                 when {
                     queue.loading && allItems.isEmpty() -> HomelabEmptyState("mdi:timer-sand", stringResource(R.string.homelab_loading))
                     allItems.isEmpty() -> HomelabEmptyState("mdi:playlist-check", stringResource(R.string.homelab_queue_empty))
@@ -552,7 +579,7 @@ private class QueueControl(
     fun run(live: DownloadsLive, after: () -> Unit = {}, block: suspend () -> Unit) {
         scope.launch {
             runCatching { block() }
-                .onSuccess { kotlinx.coroutines.delay(400); live.refreshSab(); after() }
+                .onSuccess { kotlinx.coroutines.delay(400.milliseconds); live.refreshSab(); after() }
                 .onFailure { android.widget.Toast.makeText(context, failed.format(it.message ?: ""), android.widget.Toast.LENGTH_SHORT).show() }
         }
     }
@@ -593,6 +620,22 @@ private fun rememberQueueControl(): QueueControl {
     return remember(scope) { QueueControl(scope, context, failed) }
 }
 
+/** Demo mode's finished NZBs, so the history tab has something to show without a SABnzbd. */
+private fun demoSabHistory(source: String): List<DownloadItem> {
+    val now = java.time.OffsetDateTime.now()
+    return listOf(
+        "Dune.Part.Two.2024.2160p" to 0L,
+        "Severance.S02E04.1080p" to 2L,
+        "Ubuntu.Server.24.04.iso" to 26L,
+    ).map { (name, hoursAgo) ->
+        DownloadItem(
+            name = name, percent = 100.0, status = "Completed", etaSeconds = null,
+            sizeBytes = 4.2e9, leftBytes = null, ratio = null, source = source,
+            extra = "tv", addedAt = now.minusHours(hoursAgo),
+        )
+    }
+}
+
 private class ItemControls(val paused: Boolean, val onPause: () -> Unit, val onResume: () -> Unit, val onStop: () -> Unit)
 
 @Composable
@@ -626,12 +669,12 @@ private fun DownloadItemRow(item: DownloadItem, controls: ItemControls? = null) 
         Text(item.name, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
         HomelabProgressBar(item.percent?.let { (it / 100).toFloat() }, color)
         val detail = buildList {
-            item.percent?.let { add(String.format(java.util.Locale.getDefault(), "%.1f%%", it)) }
+            item.percent?.let { add(String.format(LocalConfiguration.current.locales[0], "%.1f%%", it)) }
             item.status?.let { add(it.replace('_', ' ').replaceFirstChar { c -> c.titlecase() }) }
             formatEta(item.etaSeconds)?.let { add(it) }
             item.leftBytes?.takeIf { it > 0 }?.let { add(stringResource(R.string.homelab_left_value, formatBytes(it))) }
                 ?: item.sizeBytes?.let { add(formatBytes(it)) }
-            item.ratio?.let { add(stringResource(R.string.homelab_ratio_value, String.format(java.util.Locale.getDefault(), "%.2f", it))) }
+            item.ratio?.let { add(stringResource(R.string.homelab_ratio_value, String.format(LocalConfiguration.current.locales[0], "%.2f", it))) }
             item.extra?.let { add(it) }
         }.joinToString("  ·  ")
         Text(detail, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)

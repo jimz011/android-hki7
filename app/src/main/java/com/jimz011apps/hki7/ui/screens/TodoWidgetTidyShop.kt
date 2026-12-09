@@ -59,6 +59,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
@@ -253,7 +254,7 @@ private fun TidyShopTodoCard(
                 lists.isEmpty() -> stringResource(R.string.widgets_todo_sync_no_lists)
                 total == 0 -> stringResource(R.string.widgets_todo_empty)
                 remaining == 0 -> stringResource(R.string.widgets_todo_all_done)
-                else -> stringResource(R.string.widgets_todo_remaining, remaining, total)
+                else -> pluralStringResource(R.plurals.widgets_todo_remaining, remaining, remaining, total)
             }
             val dotColor = when {
                 !state.isConnected || state.status == TidyShopStatus.REVOKED -> MaterialTheme.colorScheme.error

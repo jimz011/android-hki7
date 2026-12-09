@@ -123,7 +123,6 @@
     <string name="cr_climate_humidifiers">Humidificadores</string>
     <string name="cr_temperature_sensors">Sensores de temperatura</string>
     <string name="cr_devices_active">Dispositivos activos</string>
-    <string name="cr_active_of_total">%1$d de %2$d activos</string>
     <string name="cr_no_search_active">No hay ninguna búsqueda activa · %1$s</string>
     <string name="cr_collapse_search">Contraer búsqueda</string>
     <string name="cr_expand_search">Expandir búsqueda</string>
@@ -179,26 +178,32 @@
 
     <plurals name="cr_sensor_count">
         <item quantity="one">%d sensor</item>
+        <item quantity="many">%d sensores</item>
         <item quantity="other">%d sensores</item>
     </plurals>
     <plurals name="cr_device_count_on">
         <item quantity="one">%1$d dispositivo · %2$d encendido</item>
+        <item quantity="many">%1$d dispositivos · %2$d encendidos</item>
         <item quantity="other">%1$d dispositivos · %2$d encendidos</item>
     </plurals>
     <plurals name="cr_outside_sensors_set">
         <item quantity="one">%d sensor exterior configurado</item>
+        <item quantity="many">%d sensores exteriores configurados</item>
         <item quantity="other">%d sensores exteriores configurados</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automático + %d manual</item>
+        <item quantity="many">Automático + %d manuales</item>
         <item quantity="other">Automático + %d manuales</item>
     </plurals>
     <plurals name="cr_selected_count">
         <item quantity="one">%d seleccionado</item>
+        <item quantity="many">%d seleccionados</item>
         <item quantity="other">%d seleccionados</item>
     </plurals>
     <plurals name="cr_removed_count">
         <item quantity="one">%d eliminado</item>
+        <item quantity="many">%d eliminados</item>
         <item quantity="other">%d eliminados</item>
     </plurals>
 
@@ -314,10 +319,12 @@
 
     <plurals name="cr_widget_option_count">
         <item quantity="one">%d opción</item>
+        <item quantity="many">%d opciones</item>
         <item quantity="other">%d opciones</item>
     </plurals>
     <plurals name="cr_configured_lights">
         <item quantity="one">%d luz configurada</item>
+        <item quantity="many">%d luces configuradas</item>
         <item quantity="other">%d luces configuradas</item>
     </plurals>
 
@@ -608,6 +615,12 @@
         <item>HKI 7 ahora aparece en Android Auto. La pantalla del automóvil muestra una cuadrícula de sus acciones rápidas con su estado actual y un toque las ejecuta. Android Auto dibuja las propias plantillas de Google y oculta todo lo que supera un límite que establece mientras el automóvil está en movimiento, por lo que muestra una lista breve que usted selecciona en lugar de su tablero.</item>
         <item>Ahora hay una aplicación Wear OS. Muestra sus acciones rápidas con el estado en vivo y sus habitaciones debajo, y habla directamente con Home Assistant, por lo que sigue funcionando cuando su teléfono está en otra habitación.</item>
         <item>Configurar el reloj no requiere nada. Su teléfono le entrega la dirección del servidor, un token, sus acciones rápidas y sus salas, por lo que no es necesario iniciar sesión en el reloj.</item>
+        <item>El reloj también puede iniciar sesión por sí solo, cuando HKI 7 no está hablando por teléfono. Solo se escribe la dirección Home Assistant en el reloj; la página de inicio de sesión se abre en el navegador de su teléfono, por lo que su contraseña permanece allí.</item>
+        <item>Tus acciones rápidas también son un mosaico de reloj, un deslizamiento desde la esfera del reloj sin ninguna aplicación para abrir y una complicación de la esfera del reloj que muestra el estado de la primera de un vistazo.</item>
+        <item>La aplicación del reloj sigue a Home Assistant en vivo mientras la pantalla está encendida, por lo que algo que se activa en la pared se mueve en tu muñeca mientras lo miras.</item>
+        <item>Un segundo mosaico de reloj ajusta un termostato desde su muñeca. Elija cuál en Configuración, Android Auto y Wear OS.</item>
+        <item>Su reloj puede informar su propia batería a Home Assistant, por lo que allí se convierte en un dispositivo y su batería puede impulsar automatizaciones. Apagado hasta que lo enciendas y la batería es todo lo que se envía.</item>
+        <item>Al cambiar los servidores Home Assistant en su teléfono ahora el reloj se mueve con él.</item>
         <item>Nuevo: Configuración › Android Auto y Wear OS. Elige el puñado de cosas que quieras que estén al alcance desde el auto y desde tu muñeca, cada una con su propio nombre, ícono y acción de toque, mostradas u ocultas por superficie. La lista es suya y no de un panel, por lo que al cambiar de panel la deja en paz.</item>
         <item>Los permisos familiares se aplican al coche y al reloj. Una entidad restringida nunca aparece en el selector, nunca llega al reloj y deja de funcionar en el automóvil tan pronto como se revoca el acceso.</item>
         <item>La configuración le advierte cuando una acción rápida no haría nada fuera del tablero. Los dispositivos sin un significado inequívoco de un solo toque, como una cerradura o un panel de alarma, le piden que elija Alternar o una acción Home Assistant en lugar de adivinar una dirección mientras conduce.</item>

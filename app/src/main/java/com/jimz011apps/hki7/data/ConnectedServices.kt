@@ -7,6 +7,8 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.emitAll
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
@@ -17,7 +19,12 @@ import kotlinx.serialization.json.JsonObject
 import okhttp3.HttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.Interceptor
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.Protocol
+import okhttp3.Request
 import okhttp3.Response
+import okhttp3.ResponseBody.Companion.toResponseBody
+import okio.Buffer
 import java.net.HttpURLConnection
 import java.net.URL
 import java.util.concurrent.ConcurrentHashMap
@@ -34,7 +41,9 @@ enum class ConnectedService(val id: String, val keyRequired: Boolean) {
     YOUR_SPOTIFY("your_spotify", keyRequired = true),
     /** The API key is only needed once Stash has credentials set. */
     STASH("stash", keyRequired = false),
-    OPENBOOKS("openbooks", keyRequired = false);
+    OPENBOOKS("openbooks", keyRequired = false),
+    /** The key is "username:password" for Calibre-Web's OPDS feeds (HTTP Basic). */
+    CALIBRE_WEB("calibre_web", keyRequired = false);
 
     companion object {
         fun of(id: String?) = entries.firstOrNull { it.id == id }
@@ -52,13 +61,19 @@ object ConnectedServiceStore {
     private fun store(context: Context) = context.applicationContext.connectedServicesStore
 
     @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
-    fun configFlow(context: Context, service: ConnectedService): Flow<ServiceConfig> = activeHome(context).flatMapLatest { home ->
-        kotlinx.coroutines.flow.flow {
-            emitAll(store(context).data.map { p ->
-                ServiceConfig(p[key(home, service, "url")].orEmpty(), p[key(home, service, "key")].orEmpty())
-                    .also { ServiceAuth.remember(service, it) }
-            })
+    /** In demo mode every connected app is given its sample address (see [DemoConnectedServices]). */
+    fun configFlow(context: Context, service: ConnectedService): Flow<ServiceConfig> = combine(
+        PreferencesManager(context.applicationContext).serverUrl.map { isDemoServerUrl(it) }.distinctUntilChanged(),
+        activeHome(context).flatMapLatest { home ->
+            kotlinx.coroutines.flow.flow {
+                emitAll(store(context).data.map { p ->
+                    ServiceConfig(p[key(home, service, "url")].orEmpty(), p[key(home, service, "key")].orEmpty())
+                        .also { ServiceAuth.remember(service, it) }
+                })
+            }
         }
+    ) { demo, config ->
+        if (demo) DemoConnectedServices.config(service).also { ServiceAuth.remember(service, it) } else config
     }
 
     fun configuredFlow(context: Context, service: ConnectedService): Flow<Boolean> =
@@ -125,23 +140,47 @@ internal fun serviceHeaders(service: ConnectedService, base: String, key: String
     if (key.isNotBlank()) when (service) {
         ConnectedService.TAUTULLI -> put("X-Api-Key", key)
         ConnectedService.STASH -> put("ApiKey", key)
+        ConnectedService.CALIBRE_WEB -> put("Authorization", "Basic " + java.util.Base64.getEncoder().encodeToString(key.toByteArray()))
         else -> Unit
     }
     val cookies = nzbHydraSignInCookies(base)
     if (cookies.isNotEmpty()) put("Cookie", cookies.entries.joinToString("; ") { "${it.key}=${it.value}" })
 }
 
+/**
+ * Adds a service's key and single sign-on session to the calls made to it (images, streams and
+ * sockets included). When the proxy answers with its sign-on page instead, the session is renewed
+ * silently and the call is made once more, the same as the JSON calls in [serviceRequest] do.
+ */
 internal class ServiceAuthInterceptor : Interceptor {
     override fun intercept(chain: Interceptor.Chain): Response {
         val request = chain.request()
+        val demoBody = request.body?.let { body -> Buffer().also { body.writeTo(it) }.readUtf8() }
+        DemoConnectedServices.reply(request.url.toString(), request.method, demoBody)?.let { return demoResponse(request, it) }
         val (base, service, key) = ServiceAuth.lookup(request.url) ?: return chain.proceed(request)
-        val headers = serviceHeaders(service, base, key)
-        if (headers.isEmpty()) return chain.proceed(request)
-        val builder = request.newBuilder()
+        val first =chain.proceed(request.withServiceHeaders(serviceHeaders(service, base, key)))
+        if (!first.isSignOnAnswer()) return first
+        if (!ssoSilentRefresh(request.url.toString())) return first
+        first.close()
+        return chain.proceed(request.withServiceHeaders(serviceHeaders(service, base, key)))
+    }
+
+    private fun demoResponse(request: Request, reply: DemoReply): Response = Response.Builder()
+        .request(request).protocol(Protocol.HTTP_1_1).code(200).message("OK")
+        .body(reply.bytes.toResponseBody(reply.contentType.toMediaType()))
+        .build()
+
+    private fun Request.withServiceHeaders(headers: Map<String, String>): Request {
+        if (headers.isEmpty()) return this
+        val builder = newBuilder()
         headers.forEach { (k, v) -> builder.header(k, v) }
-        return chain.proceed(builder.build())
+        return builder.build()
     }
 }
+
+/** A redirect, or an HTML page where media or JSON was expected: a single sign-on proxy's login page. */
+private fun Response.isSignOnAnswer(): Boolean =
+    code in 300..399 || (code in 200..299 && header("Content-Type")?.contains("html", ignoreCase = true) == true)
 
 class ServiceException(message: String) : Exception(message)
 
@@ -160,6 +199,7 @@ internal fun serviceRequest(
     expectHtml: Boolean = false,
     ssoRetried: Boolean = false,
 ): String {
+    DemoConnectedServices.reply(url, method, body)?.let { return String(it.bytes) }
     val connection = (URL(url).openConnection() as HttpURLConnection).apply {
         requestMethod = method
         connectTimeout = 10_000
@@ -238,7 +278,16 @@ private fun keepSsoCookies(url: String, connection: HttpURLConnection) {
  * the service, which happens when the identity provider still knows the user. When it ends on a
  * login page instead, the user has to sign in again in the service's settings.
  */
-internal fun ssoSilentRefresh(target: String): Boolean = runCatching {
+internal fun ssoSilentRefresh(target: String): Boolean = synchronized(ssoRefreshLock) {
+    // Calls that hit the login page together share one refresh: the first one renews the session
+    // in the cookie jar, and the others wait here and then use it. Without this, each request
+    // starts its own redirect chain and the identity provider starts answering 429.
+    performSsoSilentRefresh(target)
+}
+
+private val ssoRefreshLock = Any()
+
+private fun performSsoSilentRefresh(target: String): Boolean = runCatching {
     val manager = android.webkit.CookieManager.getInstance()
     if (manager.getCookie(target).isNullOrBlank()) return@runCatching false // never signed in through the app
     val targetHost = URL(target).host
@@ -262,7 +311,9 @@ internal fun ssoSilentRefresh(target: String): Boolean = runCatching {
             } else {
                 manager.flush()
                 val path = current.path.orEmpty()
-                return@runCatching current.host == targetHost &&
+                // A rate limit or a refusal is not a renewed session, whatever the host.
+                val refused = code == 401 || code == 403 || code == 429 || code >= 500
+                return@runCatching !refused && current.host == targetHost &&
                     !path.contains("outpost.goauthentik.io") && !path.contains("/if/flow/") && !path.contains("/oauth2/")
             }
         } finally {

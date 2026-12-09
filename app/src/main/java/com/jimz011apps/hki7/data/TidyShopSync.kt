@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.data
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.os.Build
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.CoroutineStart
@@ -80,6 +81,7 @@ object TidyShopSync {
     private val _state = MutableStateFlow(TidyShopState())
     val state: StateFlow<TidyShopState> = _state.asStateFlow()
 
+    @android.annotation.SuppressLint("StaticFieldLeak") // built on the application context
     private var prefs: PreferencesManager? = null
     private var started = false
     private var appVisible = false
@@ -137,7 +139,7 @@ object TidyShopSync {
                         householdName = household,
                         memberName = member,
                         serverUrl = url,
-                        live = if (enrolled) current.live else false,
+                        live = enrolled && current.live,
                     )
                 }
                 if (enrolled && !wasEnrolled) restart() else if (!enrolled) stopStream()
@@ -182,7 +184,7 @@ object TidyShopSync {
                 // Reset the backoff after any connection that actually opened, so a long-lived
                 // stream that finally drops reconnects promptly instead of at the old ceiling.
                 backoff = if (opened) RECONNECT_MIN_MS else (backoff * 2).coerceAtMost(RECONNECT_MAX_MS)
-                delay(backoff)
+                delay((backoff).milliseconds)
             }
         }
     }
@@ -297,7 +299,7 @@ object TidyShopSync {
             job = scope.launch(start = CoroutineStart.LAZY) {
                 var enteredInFlight = false
                 try {
-                    delay(PUSH_DEBOUNCE_MS)
+                    delay((PUSH_DEBOUNCE_MS).milliseconds)
                     synchronized(pushSchedulingLock) {
                         pushJobs.remove(listId, job)
                         inFlightPushes[listId] = job
@@ -505,14 +507,4 @@ object TidyShopSync {
             .onFailure { reportFailure(it) }
     }
 
-    /** Used by tests and by a full app reset, which must not leave a stream running. */
-    internal suspend fun shutdownForTest() {
-        stopStream()
-        streamJob?.cancelAndJoin()
-        cancelAllPushes()
-        started = false
-        prefs = null
-        synchronized(stateLock) { pendingChanges.clear() }
-        _state.value = TidyShopState()
-    }
 }

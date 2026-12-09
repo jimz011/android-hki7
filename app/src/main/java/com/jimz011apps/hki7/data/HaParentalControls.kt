@@ -19,9 +19,6 @@ object HaParentalControls {
     /** Component version that first stored the event roster and per-person event visibility. */
     const val MIN_EVENTS_COMPONENT_VERSION = "0.9.0"
 
-    /** Component version that first stored whole domains on the event roster. */
-    const val MIN_EVENT_DOMAINS_COMPONENT_VERSION = "0.10.0"
-
     /**
      * Fetches the current user's policy and caches it. Admins/owners get an empty policy.
      * On failure (no component, no credentials, offline) the cached policy is left as-is,

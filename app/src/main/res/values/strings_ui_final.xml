@@ -160,7 +160,6 @@
     <string name="uif_open_doors">Open doors</string>
     <string name="uif_open_settings">Open settings</string>
     <string name="uif_open_windows">Open windows</string>
-    <string name="uif_of_enabled">%1$d of %2$d enabled</string>
     <string name="uif_pause">Pause</string>
     <string name="uif_percentage">Percentage</string>
     <string name="uif_percentage_value">%1$d%%</string>

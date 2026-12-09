@@ -58,7 +58,7 @@ class CloudBackupWorker(appContext: Context, params: WorkerParameters) :
                 CloudBackupStorage.write(applicationContext, prefs.exportUiBackup())
             }.isSuccess
             if (ok) prefs.saveCloudBackupLastAt(System.currentTimeMillis())
-            allOk = ok && allOk
+            allOk = ok
         }
         if (haOn) {
             val ok = runCatching { HaBackupStorage.write(applicationContext) }.getOrDefault(false)

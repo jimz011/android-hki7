@@ -1,6 +1,8 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.launch
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.foundation.Canvas
@@ -39,6 +41,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -168,7 +171,7 @@ fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
     val actions = rememberHomelabActions(viewModel)
     // Container and VM services the installed Unraid integration offers (restart, pause …), read
     // once from HA's service list; start/stop fall back to each container's switch.
-    val workloadServices = rememberServiceData(key = "unraid-services", every = null, initial = emptyList<com.jimz011apps.hki7.data.HAActionDefinition>(), cacheKey = "unraid_services") {
+    val workloadServices = rememberServiceData(key = "unraid-services", every = null, initial = emptyList(), cacheKey = "unraid_services") {
         viewModel.getAutomationActions().filter { it.key.substringBefore('.') in HomelabPlatform.UNRAID }
     }.value
     val entryBySwitch = remember(registry) { registry.filter { it.platform in HomelabPlatform.UNRAID }.associate { it.entity_id to it.config_entry_id } }
@@ -259,7 +262,7 @@ fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                 item {
                     HomelabSectionLabel(
                         stringResource(R.string.unraid_section_docker),
-                        stringResource(R.string.unraid_running, server.containers.count { states[it.switchId]?.state == "on" }, server.containers.size)
+                        pluralStringResource(R.plurals.unraid_running, server.containers.count { states[it.switchId]?.state == "on" }, server.containers.count { states[it.switchId]?.state == "on" }, server.containers.size)
                     )
                 }
                 item(key = "docker") { WorkloadList(server.containers, states, actions, "mdi:docker", if (section == "overview") 8 else Int.MAX_VALUE, WorkloadKind.CONTAINER, workloadServices, entryBySwitch) { section = "docker" } }
@@ -268,7 +271,7 @@ fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                 item {
                     HomelabSectionLabel(
                         stringResource(R.string.unraid_section_vms),
-                        stringResource(R.string.unraid_running, server.vms.count { states[it.switchId]?.state == "on" }, server.vms.size)
+                        pluralStringResource(R.plurals.unraid_running, server.vms.count { states[it.switchId]?.state == "on" }, server.vms.count { states[it.switchId]?.state == "on" }, server.vms.size)
                     )
                 }
                 item(key = "vms") { WorkloadList(server.vms, states, actions, "mdi:monitor", Int.MAX_VALUE, WorkloadKind.VM, workloadServices, entryBySwitch) {} }
@@ -705,7 +708,7 @@ private fun workloadStateLabel(state: String?): Pair<String, Color> = when {
     "pause" in state -> stringResource(R.string.unraid_state_paused) to Color(0xFFFF9F0A)
     state == "running" || state == "on" || state == "started" || state == "up" -> stringResource(R.string.unraid_state_running) to Color(0xFF34C759)
     state == "stopped" || state == "off" || state == "exited" || state == "shutoff" || state == "down" -> stringResource(R.string.unraid_state_stopped) to Color(0xFF8E8E93)
-    else -> state.replaceFirstChar { it.titlecase(Locale.getDefault()) } to Color(0xFF0A84FF)
+    else -> state.replaceFirstChar { it.titlecase(LocalConfiguration.current.locales[0]) } to Color(0xFF0A84FF)
 }
 
 @Composable
@@ -792,10 +795,10 @@ private fun WorkloadRow(
             // off, wait until Unraid reports it stopped, then on again.
             WorkloadVerb.RESTART -> restartScope.launch {
                 actions.setSwitch(w.switchId, false)
-                kotlinx.coroutines.withTimeoutOrNull(90_000) {
-                    while (latestSwitch?.state != "off") kotlinx.coroutines.delay(500)
+                kotlinx.coroutines.withTimeoutOrNull(90_000.milliseconds) {
+                    while (latestSwitch?.state != "off") kotlinx.coroutines.delay(500.milliseconds)
                 }
-                kotlinx.coroutines.delay(1_000)
+                kotlinx.coroutines.delay(1_000.milliseconds)
                 actions.setSwitch(w.switchId, true)
             }
         }

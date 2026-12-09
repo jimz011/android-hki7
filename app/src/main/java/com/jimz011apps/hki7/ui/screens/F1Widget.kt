@@ -203,7 +203,7 @@ private fun countdownLabel(duration: Duration): String {
 @Composable
 private fun raceWhenLabel(race: F1NextRace, now: ZonedDateTime): String {
     val zone = ZoneId.systemDefault()
-    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0]
     val start = race.raceStart?.withZoneSameInstant(zone) ?: return stringResource(R.string.widgets_f1_time_unknown)
     val time = start.format(DateTimeFormatter.ofPattern("HH:mm", locale))
     val today = now.withZoneSameInstant(zone).toLocalDate()
@@ -477,7 +477,7 @@ private fun F1NextRaceTab(bundle: F1Bundle, now: ZonedDateTime) {
         return
     }
     val zone = ZoneId.systemDefault()
-    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0]
 
     Surface(shape = itemCornerShape(), color = appColors.subtleSurface) {
         Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -595,7 +595,7 @@ private fun F1CalendarTab(bundle: F1Bundle, now: ZonedDateTime) {
         return
     }
     val zone = ZoneId.systemDefault()
-    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0]
     val nextRound = bundle.nextRace?.round
 
     races.forEach { race ->

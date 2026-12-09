@@ -2,7 +2,7 @@
 
 package com.jimz011apps.hki7.ui.screens
 
-import android.graphics.Bitmap
+import androidx.core.graphics.createBitmap
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectTransformGestures
@@ -17,7 +17,6 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
@@ -111,7 +110,7 @@ data class ValetudoSegmentInfo(
 
 /**
  * Bakes [map]'s layers into a [ValetudoMapRender]. Pure and Android-bitmap-bound, so it must run
- * off the main thread; [rememberValetudoMapRender] handles that for callers.
+ * off the main thread; `rememberValetudoMapRender` handles that for callers.
  */
 fun rasterizeValetudoMap(map: ValetudoMap): ValetudoMapRender? {
     val layers = map.layers.filter { it.type.isNotEmpty() }
@@ -180,7 +179,7 @@ fun rasterizeValetudoMap(map: ValetudoMap): ValetudoMapRender? {
 
     map.walls.forEach { paint(it, WallColor.toArgb()) }
 
-    val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+    val bitmap = createBitmap(width, height)
     bitmap.setPixels(pixels, 0, width, 0, 0, width, height)
 
     val robot = map.entity(ValetudoMap.ENTITY_ROBOT)

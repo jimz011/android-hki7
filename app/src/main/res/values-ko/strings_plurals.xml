@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="other">%1$d초</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="other">%1$d~%2$d 자리의 PIN을 선택하세요.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="other">%1$d일 전에 마지막으로 확인되었습니다.</item>
     </plurals>
@@ -14,6 +20,12 @@
     </plurals>
     <plurals name="core_media_players_playing">
         <item quantity="other">%1$d 미디어 플레이어가 재생 중입니다.</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="other">%1$d퍼센트</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="other">%1$d/%2$d 활성</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="other">자동 + %d 수동</item>
@@ -51,23 +63,62 @@
     <plurals name="dlg_selected_entities_summary">
         <item quantity="other">%1$d 선택됨 · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="other">%1$d 실패</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="other">이 기기에서 %1$d 항목을 찾아보세요.</item>
     </plurals>
     <plurals name="global_search_entity_count">
         <item quantity="other">%1$d 엔터티</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="other">%1$d 오늘 추가됨</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="other">%1$d 발견됨</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="other">%1$d/%2$d 온라인 · %3$d 클라이언트</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="other">%1$d 업데이트</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="other">%1$d 디스크에 주의가 필요함</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="other">배열 %1$s · %2$d 컨테이너</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="other">%1$d 항목</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="other">%1$,d 항목</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="other">%1$d년 전</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="other">%1$d 다운로드 중</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="other">더 로드하세요(%1$d 남음)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="other">“%2$s”에 대한 %1$d 결과</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="other">%1$d 글자</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="other">%1$d 수신 · %2$d 발신</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="other">%1$d 수신 · %2$d 발신 · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="other">%1$d 온도 조절기</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="other">%1$d 객실</item>
@@ -75,8 +126,23 @@
     <plurals name="security_entity_count">
         <item quantity="other">%1$d 엔터티</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="other">%1$d초 후에 닫힙니다.</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="other">%1$d일 전</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="other">%1$d 엔터티와 %2$d 도메인을 저장했습니다. 타임라인 명단이 제한되어 있습니다.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="other">%1$d 숨김</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="other">이 명단에는 %2$d 엔터티가 포함되지만 타임라인은 최대 %1$d을(를) 구독합니다. 도메인을 제거하거나 대신 이름으로 엔터티를 추가하세요.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="other">모든 %1$s(%2$d 엔터티)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="other">%1$d시간 전</item>
@@ -87,11 +153,38 @@
     <plurals name="settings_extra_shared_dashboards_pushed">
         <item quantity="other">%1$d 공유 대시보드에 변경 사항을 푸시했습니다.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="other">%1$d일</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="other">%1$d시간</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="other">%1$d 캘린더가 선택됨</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="other">유휴 시간 초과: %1$d초</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="other">%1$d회 재생</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="other">%2$s: %1$d 재생</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="other">%1$d 장면</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="other">지난 %1$d일</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="other">%1$d회 재생</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="other">%1$d 스트리밍</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="other">%1$d 목록</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="other">%1$d 활성 장치</item>
@@ -129,6 +222,9 @@
     <plurals name="uif_motion_sensor_count">
         <item quantity="other">%1$d 동작 센서가 활성화되었습니다.</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="other">%1$d 중 %2$d 활성화됨</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="other">%1$d 문을 열다</item>
     </plurals>
@@ -141,6 +237,18 @@
     <plurals name="uif_smoke_detector_count">
         <item quantity="other">%1$d 연기 감지기 활성화됨</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="other">%1$d/%2$d 온라인</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="other">모든 %1$d 클라이언트 표시</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="other">%1$d 클라이언트 추적기가 비활성화되었습니다.</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="other">%1$d 중 %2$d 실행 중</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="other">%1$d 배터리에 주의가 필요합니다</item>
     </plurals>
@@ -150,7 +258,19 @@
     <plurals name="widgets_battery_low_count">
         <item quantity="other">%1$d 배터리 부족</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="other">%1$d 선택됨 표시</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="other">%2$d 집 중 %1$d</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="other">그래프 %1$d · %2$d 센서</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="other">%1$d/%2$d 남음</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="other">%1$d일</item>
     </plurals>
 </resources>

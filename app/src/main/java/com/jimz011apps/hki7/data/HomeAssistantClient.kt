@@ -103,8 +103,8 @@ private fun parseActionFieldDefinitions(fields: JsonObject): List<HAActionFieldD
 fun isHomeAssistantForbidden(error: Throwable): Boolean =
     generateSequence(error) { it.cause }.take(8).any { cause ->
         cause is HomeAssistantForbiddenException ||
-            (cause is io.ktor.client.plugins.ResponseException &&
-                cause.response.status == io.ktor.http.HttpStatusCode.Forbidden)
+            (cause is ResponseException &&
+                cause.response.status == HttpStatusCode.Forbidden)
     }
 
 open class HomeAssistantClient(
@@ -352,7 +352,7 @@ open class HomeAssistantClient(
 
     /** Stores a UI backup blob on the HA instance. [payload] is a parsed `exportUiBackup()` object. */
     open suspend fun hki7PutBackup(payload: JsonObject, label: String? = null): Boolean = withWebSocket {
-        val data = buildMap<String, JsonElement> {
+        val data = buildMap {
             put("payload", payload)
             if (!label.isNullOrBlank()) put("label", JsonPrimitive(label))
         }
@@ -406,7 +406,7 @@ open class HomeAssistantClient(
         sharedWith: List<String>,
         dashboardId: String? = null,
     ): Hki7SharedDashboardMeta? = withWebSocket {
-        val data = buildMap<String, JsonElement> {
+        val data = buildMap {
             put("name", JsonPrimitive(name))
             put("payload", payload)
             put("shared_with", JsonArray(sharedWith.map { JsonPrimitive(it) }))
@@ -577,7 +577,7 @@ open class HomeAssistantClient(
      * understand is still stored, and the result says whether anything had to be dropped — a
      * component that is merely out of date must not block every other permission from saving. */
     open suspend fun hki7SetPolicy(userId: String, policy: Hki7Policy): Hki7PolicySaveResult = withWebSocket {
-        val base = mapOf<String, JsonElement>(
+        val base = mapOf(
             "user_id" to JsonPrimitive(userId),
             "hidden_views" to JsonArray(policy.hiddenViews.map { JsonPrimitive(it) }),
             "hidden_rooms" to JsonArray(policy.hiddenRooms.map { JsonPrimitive(it) }),

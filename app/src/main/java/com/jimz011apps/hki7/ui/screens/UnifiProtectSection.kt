@@ -1,5 +1,8 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.core.net.toUri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -10,7 +13,6 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -64,7 +66,6 @@ import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
 import kotlinx.coroutines.delay
 import kotlinx.serialization.json.JsonArray
-import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.doubleOrNull
@@ -127,7 +128,7 @@ private fun ProtectSnapshot(camera: HAEntity?, viewModel: MainViewModel, refresh
     val currentUrl by viewModel.currentUrl.collectAsState()
     var tick by remember { mutableIntStateOf(0) }
     LaunchedEffect(camera?.entity_id, refreshSeconds) {
-        while (true) { delay(refreshSeconds * 1000L); tick++ }
+        while (true) { delay((refreshSeconds * 1000L).milliseconds); tick++ }
     }
     val url = buildCameraRefreshModel(resolveEntityCameraUrl(camera, currentUrl, preferLive = false), refreshSeconds, tick)
     Box(modifier.background(Color.Black), contentAlignment = Alignment.Center) {
@@ -343,7 +344,7 @@ private fun ProtectControl(id: String, entity: HAEntity?, deviceName: String, ac
             Column(Modifier.fillMaxWidth()) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(title, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    Text(String.format(Locale.getDefault(), if (step % 1.0 == 0.0) "%.0f" else "%.1f", value) + (entity?.unit?.let { " $it" } ?: ""), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                    Text(String.format(LocalConfiguration.current.locales[0], if (step % 1.0 == 0.0) "%.0f" else "%.1f", value) + (entity?.unit?.let { " $it" } ?: ""), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
                 }
                 val steps = if (max > min && step > 0) (((max - min) / step).toInt() - 1).coerceIn(0, 200) else 0
                 Slider(
@@ -511,7 +512,7 @@ private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel,
                 if (v.duration > 0) duration = v.duration
                 playing = v.isPlaying
             }
-            delay(250)
+            delay(250.milliseconds)
         }
     }
     fun applySpeed(mp: android.media.MediaPlayer?, value: Float) {
@@ -546,7 +547,7 @@ private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel,
                                         applySpeed(mp, speed)
                                     }
                                     setOnCompletionListener { playing = false }
-                                    setVideoURI(android.net.Uri.parse(src))
+                                    setVideoURI(src.toUri())
                                     video = this
                                 }
                             },

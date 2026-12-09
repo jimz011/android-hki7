@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.wear.data
 
+import kotlin.time.Duration.Companion.milliseconds
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HAStateChange
 import kotlinx.coroutines.channels.awaitClose
@@ -99,7 +100,7 @@ class HomeAssistantSocket(
     }.retryWhen { cause, attempt ->
         // A rejected token is not something reconnecting can fix; everything else usually is.
         if (cause is IllegalStateException) return@retryWhen false
-        delay(minOf(RECONNECT_BASE_MILLIS * (attempt + 1), RECONNECT_MAX_MILLIS))
+        delay((minOf(RECONNECT_BASE_MILLIS * (attempt + 1), RECONNECT_MAX_MILLIS)).milliseconds)
         true
     }
 

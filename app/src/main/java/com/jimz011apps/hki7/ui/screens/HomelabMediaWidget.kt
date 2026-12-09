@@ -1,5 +1,8 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -42,13 +45,11 @@ import com.jimz011apps.hki7.data.HKIHomelabWidget
 import com.jimz011apps.hki7.data.HomelabPlatform
 import com.jimz011apps.hki7.data.MediaItem
 import com.jimz011apps.hki7.data.MediaKind
-import com.jimz011apps.hki7.data.attrString
 import com.jimz011apps.hki7.data.calendarEventsToMedia
 import com.jimz011apps.hki7.data.homelabPlatformIcon
 import com.jimz011apps.hki7.data.homelabPlatformName
 import com.jimz011apps.hki7.data.parseRadarrPosters
 import com.jimz011apps.hki7.data.parseSonarrUpcoming
-import com.jimz011apps.hki7.data.unit
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
@@ -59,7 +60,6 @@ import java.time.ZonedDateTime
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 import java.time.temporal.ChronoUnit
-import java.util.Locale
 import kotlin.time.Duration.Companion.minutes
 
 private const val UPCOMING_DAYS = 14L
@@ -94,7 +94,7 @@ private fun rememberMediaBundle(widget: HKIHomelabWidget, viewModel: MainViewMod
         registry.filter { it.platform == HomelabPlatform.LIDARR && it.entity_id.startsWith("calendar.") }.map { it.entity_id }
     }
 
-    val sonarr = rememberServiceData(sonarrEntries, every = 30.minutes, initial = emptyList<MediaItem>(), cacheKey = "sonarr_upcoming") {
+    val sonarr = rememberServiceData(sonarrEntries, every = 30.minutes, initial = emptyList(), cacheKey = "sonarr_upcoming") {
         sonarrEntries.flatMap { entry ->
             parseSonarrUpcoming(
                 viewModel.callServiceForResponse("sonarr", "get_upcoming", buildJsonObject {
@@ -166,12 +166,12 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
     // what is coming (the first dozen) every few seconds while the card is on screen.
     val halfWidth = widget.width != "full"
     val cycle = minOf(shelf.size, 12)
-    var heroIndex by remember(widget.id) { mutableStateOf(0) }
+    var heroIndex by remember(widget.id) { mutableIntStateOf(0) }
     LaunchedEffect(halfWidth, cycle) {
         heroIndex = 0
         if (!halfWidth || cycle < 2) return@LaunchedEffect
         while (true) {
-            kotlinx.coroutines.delay(6_000)
+            kotlinx.coroutines.delay(6_000.milliseconds)
             heroIndex = (heroIndex + 1) % cycle
         }
     }
@@ -261,7 +261,7 @@ private fun mediaKindIcon(kind: MediaKind) = when (kind) {
 private fun shortWhen(item: MediaItem): String {
     val at = item.at ?: return item.subtitle ?: ""
     val days = ChronoUnit.DAYS.between(LocalDate.now(), at.toLocalDate())
-    val locale = Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     return when (days) {
         0L -> if (item.allDay) stringResource(R.string.homelab_today) else at.format(DateTimeFormatter.ofLocalizedTime(FormatStyle.SHORT).withLocale(locale))
         1L -> stringResource(R.string.homelab_tomorrow)
@@ -306,7 +306,7 @@ private fun dayLabel(day: LocalDate?): String {
     return when (diff) {
         0L -> stringResource(R.string.homelab_today)
         1L -> stringResource(R.string.homelab_tomorrow)
-        else -> day.format(DateTimeFormatter.ofPattern("EEEE d MMMM", Locale.getDefault()))
+        else -> day.format(DateTimeFormatter.ofPattern("EEEE d MMMM", LocalConfiguration.current.locales[0]))
     }
 }
 
@@ -321,8 +321,8 @@ private fun MediaRow(item: MediaItem, showAge: Boolean = false) {
                 item.subtitle?.let { Text(it, color = appColors.onSurface.copy(alpha = 0.8f), style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis) }
                 val meta = buildList {
                     item.at?.let { at ->
-                        if (showAge) add(at.format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withLocale(Locale.getDefault())))
-                        else if (!item.allDay) add(at.format(DateTimeFormatter.ofLocalizedTime(FormatStyle.SHORT).withLocale(Locale.getDefault())))
+                        if (showAge) add(at.format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withLocale(LocalConfiguration.current.locales[0])))
+                        else if (!item.allDay) add(at.format(DateTimeFormatter.ofLocalizedTime(FormatStyle.SHORT).withLocale(LocalConfiguration.current.locales[0])))
                     }
                     item.network?.let { add(it) }
                     if (item.hasFile == true) add(stringResource(R.string.homelab_media_downloaded))

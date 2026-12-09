@@ -2,8 +2,11 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
 import com.jimz011apps.hki7.R
 
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 
 import android.Manifest
@@ -417,6 +420,7 @@ internal fun DashboardSetupStep(
     onBack: (() -> Unit)? = null,
     onComplete: () -> Unit,
 ) {
+    val resources = LocalResources.current
     val colors = LocalHKIAppColors.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -464,7 +468,7 @@ internal fun DashboardSetupStep(
             }.onSuccess {
                 onComplete()
             }.onFailure { error ->
-                restoreError = context.getString(
+                restoreError = resources.getString(
                     R.string.settings_extra_restore_failed,
                     error.message ?: unknownError,
                 )
@@ -478,9 +482,9 @@ internal fun DashboardSetupStep(
             scope.launch {
                 runCatching {
                     context.contentResolver.openInputStream(it)?.bufferedReader()?.use { reader -> reader.readText() }
-                        ?: error(context.getString(R.string.settings_extra_selected_file_open_failed))
+                        ?: error(resources.getString(R.string.settings_extra_selected_file_open_failed))
                 }.onSuccess(::restoreRaw).onFailure { error ->
-                    restoreError = context.getString(
+                    restoreError = resources.getString(
                         R.string.settings_extra_restore_failed,
                         error.message ?: unknownError,
                     )
@@ -498,14 +502,14 @@ internal fun DashboardSetupStep(
                     cloudRestoreFiles = backups
                     restoreBusy = false
                     if (backups.isEmpty()) {
-                        restoreError = context.getString(R.string.settings_extra_no_drive_backups)
+                        restoreError = resources.getString(R.string.settings_extra_no_drive_backups)
                     } else {
                         showCloudRestore = true
                     }
                 }
                 .onFailure { error ->
                     restoreBusy = false
-                    restoreError = context.getString(
+                    restoreError = resources.getString(
                         R.string.settings_extra_drive_backups_load_failed,
                         error.message ?: unknownError,
                     )
@@ -520,18 +524,18 @@ internal fun DashboardSetupStep(
                 if (authorization.accessToken != null) loadDriveBackups()
                 else {
                     restoreBusy = false
-                    restoreError = context.getString(R.string.settings_extra_drive_access_token_missing)
+                    restoreError = resources.getString(R.string.settings_extra_drive_access_token_missing)
                 }
             }.onFailure { error ->
                 restoreBusy = false
-                restoreError = context.getString(
+                restoreError = resources.getString(
                     R.string.settings_extra_drive_authorization_failed,
                     error.message ?: unknownError,
                 )
             }
         } else {
             restoreBusy = false
-            restoreError = context.getString(R.string.settings_extra_drive_authorization_cancelled)
+            restoreError = resources.getString(R.string.settings_extra_drive_authorization_cancelled)
         }
     }
     val requestDriveRestore = {
@@ -546,18 +550,18 @@ internal fun DashboardSetupStep(
                         )
                     } ?: run {
                         restoreBusy = false
-                        restoreError = context.getString(R.string.settings_extra_drive_authorization_open_failed)
+                        restoreError = resources.getString(R.string.settings_extra_drive_authorization_open_failed)
                     }
                 } else if (authorization.accessToken != null) {
                     loadDriveBackups()
                 } else {
                     restoreBusy = false
-                    restoreError = context.getString(R.string.settings_extra_drive_access_token_missing)
+                    restoreError = resources.getString(R.string.settings_extra_drive_access_token_missing)
                 }
             }
             .addOnFailureListener { error ->
                 restoreBusy = false
-                restoreError = context.getString(
+                restoreError = resources.getString(
                     R.string.settings_extra_drive_authorization_failed,
                     error.message ?: unknownError,
                 )
@@ -573,7 +577,7 @@ internal fun DashboardSetupStep(
             else emptyList()
             // While access is blocked, keep the chooser live so a newly shared dashboard or relaxed
             // permission appears without requiring the user to restart the app.
-            if (familyAccessLost) delay(5_000)
+            if (familyAccessLost) delay(5_000.milliseconds)
         } while (familyAccessLost)
     }
     fun finish(auto: Boolean) {
@@ -844,14 +848,14 @@ internal fun DashboardSetupStep(
                         haRestoreFiles = backups
                         restoreBusy = false
                         if (backups.isEmpty()) {
-                            restoreError = context.getString(R.string.settings_extra_no_ha_backups)
+                            restoreError = resources.getString(R.string.settings_extra_no_ha_backups)
                         } else {
                             showHaRestore = true
                         }
                     }
                     .onFailure { error ->
                         restoreBusy = false
-                        restoreError = context.getString(
+                        restoreError = resources.getString(
                             R.string.settings_extra_ha_backups_load_failed,
                             error.message ?: unknownError,
                         )
@@ -869,7 +873,7 @@ internal fun DashboardSetupStep(
                     }
                     .onFailure { error ->
                         restoreBusy = false
-                        restoreError = context.getString(
+                        restoreError = resources.getString(
                             R.string.settings_extra_restore_failed,
                             error.message ?: unknownError,
                         )
@@ -882,13 +886,13 @@ internal fun DashboardSetupStep(
             scope.launch {
                 runCatching {
                     HaBackupStorage.read(context, meta.id)
-                        ?: error(context.getString(R.string.settings_extra_backup_unreadable))
+                        ?: error(resources.getString(R.string.settings_extra_backup_unreadable))
                 }.onSuccess { raw ->
                     restoreBusy = false
                     restoreRaw(raw)
                 }.onFailure { error ->
                     restoreBusy = false
-                    restoreError = context.getString(
+                    restoreError = resources.getString(
                         R.string.settings_extra_restore_failed,
                         error.message ?: unknownError,
                     )
@@ -1317,7 +1321,7 @@ private fun NameStep(prefs: PreferencesManager, onBack: () -> Unit, onNext: () -
     val scope = rememberCoroutineScope()
     val defaultName = remember {
         runCatching { Settings.Global.getString(context.contentResolver, Settings.Global.DEVICE_NAME) }
-            .getOrNull()?.takeIf { it.isNotBlank() } ?: android.os.Build.MODEL
+            .getOrNull()?.takeIf { it.isNotBlank() } ?: Build.MODEL
     }
     var name by remember { mutableStateOf(defaultName) }
     var saving by remember { mutableStateOf(false) }
@@ -1773,7 +1777,7 @@ private fun PermissionsStep(onFinish: () -> Unit) {
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Text(stringResource(R.string.ui_setup_progress_1a8adef), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold)
-                            Text(stringResource(R.string.uif_of_enabled, enabledCount, permissionCount), style = MaterialTheme.typography.labelMedium, color = appColors.onMuted)
+                            Text(pluralStringResource(R.plurals.uif_of_enabled, enabledCount, enabledCount, permissionCount), style = MaterialTheme.typography.labelMedium, color = appColors.onMuted)
                         }
                         Box(
                             modifier = Modifier

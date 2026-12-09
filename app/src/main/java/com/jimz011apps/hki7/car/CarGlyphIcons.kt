@@ -1,7 +1,7 @@
 package com.jimz011apps.hki7.car
 
+import androidx.core.graphics.createBitmap
 import android.content.Context
-import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
@@ -34,7 +34,7 @@ object CarGlyphIcons {
         val typeface = runCatching { ResourcesCompat.getFont(context, pack.fontRes) }.getOrNull()
             ?: return null
 
-        val bitmap = Bitmap.createBitmap(SIZE_PX, SIZE_PX, Bitmap.Config.ARGB_8888)
+        val bitmap = createBitmap(SIZE_PX, SIZE_PX)
         val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             this.typeface = typeface
             textSize = SIZE_PX * 0.78f

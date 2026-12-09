@@ -22,6 +22,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -81,7 +82,7 @@ internal fun DuplicacyHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
         backups.value == null && backups.error != null -> backups.error
         backups.value == null -> null
         running > 0 -> stringResource(R.string.duplicacy_running)
-        failed > 0 -> stringResource(R.string.duplicacy_failed, failed)
+        failed > 0 -> pluralStringResource(R.plurals.duplicacy_failed, failed, failed)
         list.isEmpty() -> stringResource(R.string.duplicacy_no_backups)
         else -> stringResource(R.string.duplicacy_all_ok)
     }
@@ -145,7 +146,7 @@ private fun DuplicacyDialog(widget: HKIHomelabWidget, client: DuplicacyClient, r
     val scope = rememberCoroutineScope()
     var tab by remember { mutableStateOf("backups") }
     HomelabDialog(
-        settingsRoute = connectedServiceSettingsRoute(com.jimz011apps.hki7.data.ConnectedService.DUPLICACY),
+        settingsRoute = connectedServiceSettingsRoute(ConnectedService.DUPLICACY),
         title = widget.title ?: stringResource(R.string.homelab_duplicacy_title),
         icon = "mdi:backup-restore",
         tabs = listOf("backups" to stringResource(R.string.duplicacy_backups), "storage" to stringResource(R.string.duplicacy_display_storage)),

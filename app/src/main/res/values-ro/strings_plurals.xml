@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d secundă</item>
+        <item quantity="few">%1$d secunde</item>
+        <item quantity="other">%1$d secunde</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Alegeți un PIN de la %1$d la %2$d cifre.</item>
+        <item quantity="few">Alegeți un PIN de la %1$d la %2$d cifre.</item>
+        <item quantity="other">Alegeți un PIN de la %1$d la %2$d cifre.</item>
+    </plurals>
     <plurals name="core_last_seen_days">
         <item quantity="one">Văzut ultima dată acum %1$d zi</item>
         <item quantity="few">Văzut ultima dată acum %1$d zile</item>
@@ -24,6 +34,16 @@
         <item quantity="one">%1$d playerul media se redă</item>
         <item quantity="few">%1$d playere media se joacă</item>
         <item quantity="other">%1$d playere media se joacă</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d procente</item>
+        <item quantity="few">%1$d procente</item>
+        <item quantity="other">%1$d procente</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d din %2$d activ</item>
+        <item quantity="few">%1$d din %2$d activ</item>
+        <item quantity="other">%1$d din %2$d activ</item>
     </plurals>
     <plurals name="cr_auto_plus_manual">
         <item quantity="one">Automat + %d manual</item>
@@ -85,6 +105,11 @@
         <item quantity="few">%1$d selectat · %2$s</item>
         <item quantity="other">%1$d selectat · %2$s</item>
     </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d a eșuat</item>
+        <item quantity="few">%1$d a eșuat</item>
+        <item quantity="other">%1$d a eșuat</item>
+    </plurals>
     <plurals name="global_search_browse_entities">
         <item quantity="one">Răsfoiți entitatea %1$d pe acest dispozitiv</item>
         <item quantity="few">Răsfoiți entitățile %1$d pe acest dispozitiv</item>
@@ -95,25 +120,85 @@
         <item quantity="few">%1$d entități</item>
         <item quantity="other">%1$d entități</item>
     </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d adăugat astăzi</item>
+        <item quantity="few">%1$d adăugat astăzi</item>
+        <item quantity="other">%1$d adăugat astăzi</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d găsit</item>
+        <item quantity="few">%1$d găsit</item>
+        <item quantity="other">%1$d găsit</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d online · %3$d clienți</item>
+        <item quantity="few">%1$d/%2$d online · %3$d clienți</item>
+        <item quantity="other">%1$d/%2$d online · %3$d clienți</item>
+    </plurals>
     <plurals name="homelab_unifi_updates">
         <item quantity="one">%1$d actualizare</item>
         <item quantity="few">%1$d actualizări</item>
         <item quantity="other">%1$d actualizări</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">Discul %1$d necesită atenție</item>
+        <item quantity="few">Discurile %1$d necesită atenție</item>
+        <item quantity="other">Discurile %1$d necesită atenție</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Matrice %1$s · %2$d container</item>
+        <item quantity="few">Matrice %1$s · %2$d containere</item>
+        <item quantity="other">Matrice %1$s · %2$d containere</item>
     </plurals>
     <plurals name="immich_item_count">
         <item quantity="one">%1$d articol</item>
         <item quantity="few">%1$d articole</item>
         <item quantity="other">%1$d articole</item>
     </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d articol</item>
+        <item quantity="few">%1$,d articole</item>
+        <item quantity="other">%1$,d articole</item>
+    </plurals>
     <plurals name="immich_years_ago">
         <item quantity="one">%1$d an în urmă</item>
         <item quantity="few">%1$d ani în urmă</item>
         <item quantity="other">%1$d ani în urmă</item>
     </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d se descarcă</item>
+        <item quantity="few">%1$d se descarcă</item>
+        <item quantity="other">%1$d se descarcă</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Încărcați mai multe (%1$d rămase)</item>
+        <item quantity="few">Încărcați mai multe (%1$d rămase)</item>
+        <item quantity="other">Încărcați mai multe (%1$d rămase)</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d rezultate pentru „%2$s”</item>
+        <item quantity="few">%1$d rezultate pentru „%2$s”</item>
+        <item quantity="other">%1$d rezultate pentru „%2$s”</item>
+    </plurals>
     <plurals name="parcel_letter_count">
         <item quantity="one">%1$d scrisoare</item>
         <item quantity="few">%1$d litere</item>
         <item quantity="other">%1$d litere</item>
+    </plurals>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d de intrare · %2$d de ieșire</item>
+        <item quantity="few">%1$d de intrare · %2$d de ieșire</item>
+        <item quantity="other">%1$d de intrare · %2$d de ieșire</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d de intrare · %2$d de ieșire · %3$s</item>
+        <item quantity="few">%1$d de intrare · %2$d de ieșire · %3$s</item>
+        <item quantity="other">%1$d de intrare · %2$d de ieșire · %3$s</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d termostat</item>
+        <item quantity="few">%1$d termostate</item>
+        <item quantity="other">%1$d termostate</item>
     </plurals>
     <plurals name="rooms_count">
         <item quantity="one">%1$d cameră</item>
@@ -125,10 +210,35 @@
         <item quantity="few">%1$d entități</item>
         <item quantity="other">%1$d entități</item>
     </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Se închide după %1$d secundă</item>
+        <item quantity="few">Se închide după %1$d secunde</item>
+        <item quantity="other">Se închide după %1$d secunde</item>
+    </plurals>
     <plurals name="settings_extra_days_ago">
         <item quantity="one">%1$d zi în urmă</item>
         <item quantity="few">%1$d zile în urmă</item>
         <item quantity="other">%1$d zile în urmă</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">%1$d entități și domenii %2$d salvate. Lista cronologică este limitată.</item>
+        <item quantity="few">%1$d entități și domenii %2$d salvate. Lista cronologică este limitată.</item>
+        <item quantity="other">%1$d entități și domenii %2$d salvate. Lista cronologică este limitată.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d ascuns</item>
+        <item quantity="few">%1$d ascuns</item>
+        <item quantity="other">%1$d ascuns</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Această listă acoperă entitățile %2$d, dar o cronologie se abonează la cel mult %1$d. Eliminați un domeniu sau adăugați entități după nume.</item>
+        <item quantity="few">Această listă acoperă entitățile %2$d, dar o cronologie se abonează la cel mult %1$d. Eliminați un domeniu sau adăugați entități după nume.</item>
+        <item quantity="other">Această listă acoperă entitățile %2$d, dar o cronologie se abonează la cel mult %1$d. Eliminați un domeniu sau adăugați entități după nume.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Toate %1$s (entitatea %2$d)</item>
+        <item quantity="few">Toate %1$s (%2$d entități)</item>
+        <item quantity="other">Toate %1$s (%2$d entități)</item>
     </plurals>
     <plurals name="settings_extra_hours_ago">
         <item quantity="one">acum %1$d oră</item>
@@ -145,15 +255,60 @@
         <item quantity="few">S-au introdus modificări la %1$d tablouri de bord partajate.</item>
         <item quantity="other">S-au introdus modificări la %1$d tablouri de bord partajate.</item>
     </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d zi</item>
+        <item quantity="few">%1$d zile</item>
+        <item quantity="other">%1$d zile</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d oră</item>
+        <item quantity="few">%1$d ore</item>
+        <item quantity="other">%1$d ore</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d calendar selectat</item>
+        <item quantity="few">%1$d calendare selectate</item>
+        <item quantity="other">%1$d calendare selectate</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Timeout inactiv: %1$d secundă</item>
+        <item quantity="few">Timeout inactiv: %1$d secunde</item>
+        <item quantity="other">Timeout inactiv: %1$d secunde</item>
+    </plurals>
     <plurals name="spotify_plays">
         <item quantity="one">%1$d redare</item>
         <item quantity="few">%1$d redări</item>
         <item quantity="other">%1$d redări</item>
     </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d joacă</item>
+        <item quantity="few">%2$s: %1$d joacă</item>
+        <item quantity="other">%2$s: %1$d joacă</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d scena</item>
+        <item quantity="few">%1$d scene</item>
+        <item quantity="other">%1$d scene</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Ultima %1$d zi</item>
+        <item quantity="few">Ultimele %1$d zile</item>
+        <item quantity="other">Ultimele %1$d zile</item>
+    </plurals>
     <plurals name="tautulli_plays">
         <item quantity="one">%1$d redare</item>
         <item quantity="few">%1$d redări</item>
         <item quantity="other">%1$d redări</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d streaming</item>
+        <item quantity="few">%1$d streaming</item>
+        <item quantity="other">%1$d streaming</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d listă</item>
+        <item quantity="few">%1$d liste</item>
+        <item quantity="other">%1$d liste</item>
     </plurals>
     <plurals name="uif_active_device_count">
         <item quantity="one">%1$d dispozitiv activ</item>
@@ -215,6 +370,11 @@
         <item quantity="few">%1$d senzori de mișcare activi</item>
         <item quantity="other">%1$d senzori de mișcare activi</item>
     </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d din %2$d activat</item>
+        <item quantity="few">%1$d din %2$d activat</item>
+        <item quantity="other">%1$d din %2$d activat</item>
+    </plurals>
     <plurals name="uif_open_door_count">
         <item quantity="one">%1$d deschide ușa</item>
         <item quantity="few">%1$d deschide ușile</item>
@@ -235,6 +395,26 @@
         <item quantity="few">%1$d detectoare de fum active</item>
         <item quantity="other">%1$d detectoare de fum active</item>
     </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d din %2$d online</item>
+        <item quantity="few">%1$d din %2$d online</item>
+        <item quantity="other">%1$d din %2$d online</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Afișați toți clienții %1$d</item>
+        <item quantity="few">Afișați toți clienții %1$d</item>
+        <item quantity="other">Afișați toți clienții %1$d</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">Urmăritorul clientului %1$d este dezactivat</item>
+        <item quantity="few">%1$d instrumentele de urmărire a clienților sunt dezactivate</item>
+        <item quantity="other">%1$d instrumentele de urmărire a clienților sunt dezactivate</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d din %2$d rulează</item>
+        <item quantity="few">%1$d din %2$d rulează</item>
+        <item quantity="other">%1$d din %2$d rulează</item>
+    </plurals>
     <plurals name="widgets_battery_attention_count">
         <item quantity="one">%1$d bateria necesită atenție</item>
         <item quantity="few">%1$d bateriile necesită atenție</item>
@@ -250,9 +430,29 @@
         <item quantity="few">%1$d baterii slabe</item>
         <item quantity="other">%1$d baterii slabe</item>
     </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Se afișează %1$d selectat</item>
+        <item quantity="few">Se afișează %1$d selectat</item>
+        <item quantity="other">Se afișează %1$d selectat</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d din %2$d acasă</item>
+        <item quantity="few">%1$d din %2$d acasă</item>
+        <item quantity="other">%1$d din %2$d acasă</item>
+    </plurals>
     <plurals name="widgets_graph_sensor_count">
         <item quantity="one">Grafic %1$d · %2$d senzor</item>
         <item quantity="few">Grafic %1$d · %2$d senzori</item>
         <item quantity="other">Grafic %1$d · %2$d senzori</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%1$d din %2$d a rămas</item>
+        <item quantity="few">%1$d din %2$d a rămas</item>
+        <item quantity="other">%1$d din %2$d a rămas</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d zi</item>
+        <item quantity="few">%1$d zile</item>
+        <item quantity="other">%1$d zile</item>
     </plurals>
 </resources>

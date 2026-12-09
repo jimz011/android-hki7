@@ -54,8 +54,6 @@ import com.jimz011apps.hki7.data.NzbHydraConfig
 import com.jimz011apps.hki7.data.NzbHydraStore
 import com.jimz011apps.hki7.data.normalizeServiceUrl
 import com.jimz011apps.hki7.data.clearNzbHydraSignIn
-import androidx.compose.foundation.layout.height
-import androidx.compose.ui.draw.clip
 import com.jimz011apps.hki7.ui.components.itemCornerShape
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon

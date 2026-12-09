@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","Projekt, technológia a ľudia stojaci za HKI 7",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,Open source komunitné jadro a voliteľné prémiové materiály,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,"Spôsoby, ako pomôcť HKI 7 rásť bez nákupu Premium",don't translate HKI 7
-notification_channel_general,,General,generál,
-location_channel_name,,Location sharing,Zdieľanie polohy,
-location_notification_title,,Home Assistant location,Home Assistant umiestnenie,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Zdieľanie vašej polohy s Home Assistant,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,Pripojenie upozornení,
-push_connection_notification_title,,Connected to Home Assistant,Pripojené k Home Assistant,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,Počúvanie upozornení,
 parcel_title,,Parcels,Zásielky,
 parcel_generic_carrier,,Carrier,Prepravca,
 parcel_incoming,,Incoming,Prichádzajúce,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,Doručené,
 parcel_outgoing,,Outgoing,Odchádzajúce,
 parcel_letters,,Letters,Listy,
 parcel_mail,,Mail,Mail,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d prichádzajúce · %2$d odchádzajúce,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d prichádzajúce · %2$d odchádzajúce · %3$d písmen,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d prichádzajúce · %2$d odchádzajúce · %3$d písmen,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d prichádzajúce · %2$d odchádzajúce · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,História sledovania,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,Aktualizácia cesty balíka a stavu,
 parcel_choose_carrier_account,,Choose a carrier account,Vyberte účet operátora,
-parcel_empty_tab,,No %1$s parcels.,Žiadne %1$s balíky.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,Žiadne prichádzajúce balíky.,
 parcel_no_delivered,,No delivered parcels.,Žiadne doručené balíky.,
 parcel_no_outgoing,,No outgoing parcels.,Žiadne odchádzajúce balíky.,
@@ -117,7 +105,6 @@ security_title,,Security,Bezpečnosť,
 security_subtitle,,Home status and activity,Stav a aktivita domova,
 security_settings,,Security settings,Nastavenia zabezpečenia,
 security_entities,,Security entities,Bezpečnostné subjekty,
-security_reimport,,Re-import,Opätovný import,
 security_group_doors,,Doors,Dvere,
 security_group_doors_subtitle,,Door contacts,Dverové kontakty,
 security_group_appliance_doors,,Appliance doors,Dvere spotrebičov,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,Markízy,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,Slnečné markízy na okná a terasy,
 security_group_dampers,,Vent dampers,Odvzdušňovacie klapky,
 security_group_dampers_subtitle,,Ventilation dampers and vents,Ventilačné klapky a prieduchy,
-security_group_covers,,Covers,Kryty,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","Žalúzie, žalúzie a brány",
 security_group_locks,,Locks,Zámky,
 security_group_locks_subtitle,,Door and gate locks,Zámky na dvere a brány,
 security_group_motion,,Motion,Pohyb,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,Otvorte dvere,
 universal_vacuum_dock,,Dock,Dock,
 universal_start,,Start,Štart,
 universal_pause,,Pause,Pauza,
-universal_stop,,Stop,Stop,
 universal_locate,,Locate,Nájdite,
 universal_room_number,,Room %1$d,Miestnosť %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,Voliteľné prepísanie zobrazovaného názvu,
 core_media_paused_track,,Paused: %1$s,Pozastavené: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d percent,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,Aktuálna vlhkosť,
 core_tank_water_level,,Tank / water level,Nádrž / hladina vody,
 core_pm25,,PM2.5,"PM2,5",
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,Čističe vzduchu,
 cr_climate_humidifiers,,Humidifiers,Zvlhčovače,
 cr_temperature_sensors,,Temperature sensors,Snímače teploty,
 cr_devices_active,,Devices active,Zariadenia sú aktívne,
-cr_active_of_total,,%1$d of %2$d active,%1$d z %2$d aktívnych,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,Žiadne aktívne vyhľadávanie · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,Zbaliť vyhľadávanie,
 cr_expand_search,,Expand search,Rozbaliť vyhľadávanie,
@@ -710,15 +692,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","HKI 7 sa teraz zobrazuje v systéme Android Auto. Obrazovka auta zobrazuje mriežku vašich rýchlych akcií s ich aktuálnym stavom a klepnutím ich spustíte. Android Auto kreslí vlastné šablóny Google a skryje všetko, čo prekračuje stanovený limit, keď je auto v pohybe, takže namiesto vášho prístrojového panela zobrazuje krátky zoznam, ktorý spravujete.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","Teraz existuje aplikácia Wear OS. Zobrazuje vaše rýchle akcie so živým stavom a vašimi miestnosťami pod ním a hovorí priamo s Home Assistant, takže funguje aj vtedy, keď je váš telefón v inej miestnosti.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","Nastavenie hodiniek nezaberie nič. Váš telefón mu odovzdá adresu servera, token, vaše rýchle akcie a vaše izby, takže na hodinkách nie je vôbec žiadne prihlásenie.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Novinka: Nastavenia › Android Auto & Wear OS. Vyberte si hrsť vecí, ktoré chcete mať na dosah z auta a zo zápästia, pričom každá má svoj vlastný názov, ikonu a akciu klepnutia, zobrazené alebo skryté podľa povrchu. Zoznam je váš a nie zoznam dashboardu, takže pri prepínaní dashboardov je to samo.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Na auto a hodinky sa vzťahujú rodinné povolenia. Obmedzená entita sa nikdy neobjaví v nástroji na výber, nikdy sa nedostane k hodinkám a prestane fungovať v aute, akonáhle je prístup odvolaný.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Nastavenia vás upozornia, keď rýchla akcia z palubnej dosky nič nezmení. Zariadenia, ktoré nemajú jednoznačný význam jediného klepnutia, ako je napríklad zámok alebo panel s alarmom, vás požiadajú, aby ste počas jazdy zvolili možnosť Prepnúť alebo akciu Home Assistant, a nie hádanie smeru.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Hodinky sa môžu prihlásiť aj samostatne, keď HKI 7 nie je na telefóne. Na hodinkách je zadaná iba adresa Home Assistant – prihlasovacia stránka sa otvorí v prehliadači vášho telefónu, takže vaše heslo tam zostane.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Medzi vaše rýchle akcie patrí aj dlaždica hodiniek, jedno potiahnutie z ciferníka bez otvorenia aplikácie a komplikácia ciferníka, ktorá na prvý pohľad ukáže stav prvého.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Aplikácia hodiniek sleduje Home Assistant naživo, keď je obrazovka zapnutá, takže niečo prepnuté na stene sa pohybuje na vašom zápästí, keď sa na to pozeráte.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","Druhá doska hodiniek nastavuje jeden termostat z vášho zápästia. Vyberte si, ktoré z nich je v Nastaveniach, Android Auto a Wear OS.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","Vaše hodinky môžu nahlásiť svoju vlastnú batériu do Home Assistant, takže sa tam stanú zariadením a ich batéria môže poháňať automatizáciu. Vypnite, kým ho nezapnete a odošle sa iba batéria.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,Prepnutie serverov Home Assistant na vašom telefóne teraz posúva hodinky spolu s nimi.,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","Novinka: Nastavenia › Android Auto & Wear OS. Vyberte si hrsť vecí, ktoré chcete mať na dosah z auta a zo zápästia, pričom každá má svoj vlastný názov, ikonu a akciu klepnutia, zobrazené alebo skryté podľa povrchu. Zoznam je váš a nie zoznam dashboardu, takže pri prepínaní dashboardov je to samo.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","Na auto a hodinky sa vzťahujú rodinné povolenia. Obmedzená entita sa nikdy neobjaví v nástroji na výber, nikdy sa nedostane k hodinkám a prestane fungovať v aute, akonáhle je prístup odvolaný.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","Nastavenia vás upozornia, keď rýchla akcia z palubnej dosky nič nezmení. Zariadenia, ktoré nemajú jednoznačný význam jediného klepnutia, ako je napríklad zámok alebo panel s alarmom, vás požiadajú, aby ste počas jazdy zvolili možnosť Prepnúť alebo akciu Home Assistant, a nie hádanie smeru.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7 teraz kontroluje uloženú reláciu Home Assistant pred spustením pripojenia REST, WebSocket a push. Odmietnuté prihlasovacie údaje sa obnovia raz koordinovaným spôsobom alebo vás vrátia na prihlásenie namiesto toho, aby došlo k dostatočnému počtu súčasných zlyhaní overenia na spustenie zákazu IP adresy Home Assistant.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.","Odpoveď 403 Forbidden teraz pozastaví pripojenie a pokusy o telemetriu bez toho, aby sa odstránili vaše uložené prihlasovacie údaje, a namiesto zobrazenia chyby JSON vás nasmeruje na nastavenia zákazu IP alebo reverzného proxy servera Home Assistant.",don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,"Dlhé pozdravy a názvy stránok sa teraz zmenšujú na miesto vedľa ľudí a indikátorov stavu, pričom zostávajú na jednom riadku. Tým sa opravia posledné písmená zalomené do druhého radu na úzkych obrazovkách.",
@@ -838,7 +820,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",,needs translation
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",,needs translation; don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,,needs translation; don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,,needs translation
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",,needs translation
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",,"needs translation; don't translate Home Assistant, Google Drive"
@@ -975,7 +957,6 @@ tidyshop_status_ready,,Connected,Pripojené,
 tidyshop_status_error,,The last sync did not go through.,Posledná synchronizácia neprebehla.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,Posledná synchronizácia neprebehla: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,Toto zariadenie bolo odstránené z jeho rodinného servera.,
-tidyshop_lists_found,,%1$d lists,%1$d zoznamy,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,Obnoviť,
 tidyshop_lists_title,,Lists,zoznamy,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",Čo môže toto zariadenie dosiahnuť a čo môže robiť s každým,
@@ -1014,7 +995,6 @@ core_last_seen_weeks,one,Last seen %1$d week ago,Naposledy online pred %1$d tý�
 core_last_seen_weeks,other,Last seen %1$d weeks ago,Naposledy online pred %1$d týždňami,app fills in %1$d — keep them
 core_last_seen_weeks,few,,Naposledy online pred %1$d týždňami,
 core_last_seen_weeks,many,,Naposledy online pred %1$d týždňami,
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 pokročilý stenografický blok (ponechaný nezmenený),
 dlg_24_hour_format,,24-Hour Format,24-hodinový formát,
 dlg_action_count,,%1$s action,%1$s akciu,app fills in %1$s — keep them
 dlg_action,,Action,Akcia,
@@ -1031,9 +1011,7 @@ dlg_add_button,,Add button,tlačidlo Pridať,
 dlg_add_custom_buttons,,Add Custom Buttons,Pridať vlastné tlačidlá,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Pridajte %1$s ďalších pre celý riadok.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Pridať do %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,Pokročilé,
 dlg_advanced_action_data_json,,Advanced action data (JSON),Údaje rozšírených akcií (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s pokročilé stenografické bloky (zachované nezmenené),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,Alarmové entity,
 dlg_alarm_pending,,Alarm pending,Čaká sa na poplach,
 dlg_alignment,,Alignment,Zarovnanie,
@@ -1058,7 +1036,6 @@ dlg_cancel_arming,,Cancel arming,Zrušiť zapínanie,
 dlg_change,,Change,Zmeniť,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,"Vyberte stranu, keď je lišta odznaku rozdelená",
 dlg_choose_a_state,,Choose a state,Vyberte si štát,
-dlg_condition,,Condition,Podmienka,
 dlg_condition_is,,Is,Je,
 dlg_condition_is_not,,Is not,nie je,
 dlg_condition_state,,State,štátu,
@@ -1070,9 +1047,6 @@ dlg_visible,,Visible,Viditeľné,
 dlg_choose_person,,Choose person,Vyberte osobu,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,Zodpovedá prihlásenému používateľovi Home Assistant. Toto pravidlo sa používa so zdieľaným informačným panelom.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,"Viditeľnosť osoby vyžaduje komponent HKI 7 Cloud. Nainštalujte si ho, aby ste tu vybrali Home Assistant používateľov.","don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,Zápas,
-dlg_vis_match_all,,All rules,Všetky pravidlá,
-dlg_vis_match_any,,Any rule,Akékoľvek pravidlo,
 dlg_vis_or,,OR,ALEBO,
 dlg_vis_time_schedule,,Time schedule,Časový harmonogram,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,Vyberte vizuálny blok Home Assistant,don't translate Home Assistant
@@ -1093,7 +1067,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,Súhrn klímy,
 dlg_close,,Close,Zavrieť,
 dlg_confirm,,Confirm,Potvrďte,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,Ovláda %1$s light%2$s v tomto profile.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,Časovač odpočítavania,
 dlg_create_a_flow,,Create a flow,Vytvorte tok,
 dlg_current,,Current %1$s%%,Aktuálne %1$s%%,app fills in %1$s — keep them
@@ -1103,9 +1076,8 @@ dlg_custom_buttons,,Custom buttons,Vlastné tlačidlá,
 dlg_custom_value,,Custom %1$s,Vlastné %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,Vlastný názov,
 dlg_custom_seconds,,Custom seconds,Vlastné sekundy,
-dlg_custom_state,,Custom state...,Vlastný stav...,
+dlg_custom_state,,Custom state…,Vlastný stav…,
 dlg_date,,Date,Dátum,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s deň%2$s až %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,Odstrániť automatizáciu?,
 dlg_delete,,Delete,Odstrániť,
 dlg_description,,Description,Popis,
@@ -1144,7 +1116,6 @@ dlg_forward,,Forward,Vpred,
 dlg_from,,From %1$s,Od %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,Zo štátu,
 dlg_full_day_name,,Full Day Name,Meno celého dňa,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s skupinové svetlo%2$s pozastavené na manuálne ovládanie.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,Vzhľad hlavičky,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),Vlastná farba hlavičky (#RRGGBB),
 dlg_header_pill,,Header pill,Hlavička pilulka,
@@ -1161,8 +1132,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Importujte iba miestnosti, ktoré neboli upravené, alebo všetko prestavte. Prestavba odstráni všetky upravené miestnosti a poschodia pred ich importovaním od začiatku.",
 dlg_import_unedited,,Import unedited,Importovať neupravené,
 dlg_interactions,,Interactions,Interakcie,
-dlg_is,, is,je,keep the space at the start/end
-dlg_items,,%1$s items,%1$s položiek,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,Posledné spustenie %1$s,app fills in %1$s — keep them
 dlg_left,,Left,Vľavo,
 dlg_left_side_overflows_right,,Left side overflows right,Ľavá strana presahuje pravú,
@@ -1254,11 +1223,9 @@ dlg_room_climate,,Room climate,Klíma v miestnosti,
 dlg_room_name,,Room name,Názov miestnosti,
 dlg_run_mode,,Run mode,Režim chodu,
 dlg_running_state_entity,,Running-state entity,Subjekt bežiaceho štátu,
-dlg_s_are,,s are,s sú,
 dlg_save,,Save,Uložiť,
 dlg_save_in_home_assistant,,Save in Home Assistant,Uložiť v Home Assistant,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,Uložené priamo v natívnej automatizácii,
-dlg_scheduled,,Scheduled,Naplánované,
 dlg_search_actions,,Search actions,Akcie vyhľadávania,
 dlg_search_automations,,Search automations,Vyhľadávacie automatizácie,
 dlg_season,,Season,Sezóna,
@@ -1328,7 +1295,6 @@ dlg_water_value,,Water: %1$s,Voda: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,Voda,
 dlg_weather_details,,Weather details,Podrobnosti o počasí,
 dlg_weather_entities,,Weather entities,Entity počasia,
-dlg_when,,When,Kedy,
 dlg_when_and_if_then,,When · And if · Then,Kedy · A ak · Vtedy,
 dlg_widget_width,,Widget width,Šírka widgetu,
 dlg_wind,,Wind,Vietor,
@@ -1522,7 +1488,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,Živé zdrojové dlaždic
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,Celková elektrina a spotreba,
 energy_extra_card_home_battery,,Home battery,Domáca batéria,
 energy_extra_card_gas_usage,,Gas usage,Spotreba plynu,
-energy_extra_card_city_heating_usage,,City-heating usage,Využitie vykurovania mesta,
 energy_extra_card_water_usage,,Water usage,Spotreba vody,
 energy_extra_card_device_energy_bars,,Device energy bars,Energetické tyčinky zariadenia,
 energy_extra_select_energy_cards,,Select energy cards,Vyberte energetické karty,
@@ -1621,7 +1586,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,Nesledujú sa žiadne udalosti,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,"V časti Nastavenia › Rodinné zdieľanie › Udalosti vyberte, ktoré entity sa tu zobrazia.",
 events_not_configured_member,,Your family admin decides which entities appear here.,"O tom, ktoré entity sa tu zobrazia, rozhoduje váš rodinný správca.",
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,Časová os udalosti potrebuje HKI 7 Cloud %1$s.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,Vyberte entity,
 events_no_matches,,No matching events,Žiadne zodpovedajúce udalosti,
 events_loading,,Loading events…,Načítavajú sa udalosti…,
@@ -1721,20 +1685,13 @@ event_verb_started_playing,,started playing,začal hrať,
 event_verb_paused,,was paused,bola pozastavená,
 event_verb_stopped,,stopped,zastavil,
 event_verb_generic,,changed to %1$s,zmenené na %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 pokročilý stenografický blok (ponechaný nezmenený),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f kWh na vlastnú spotrebu (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f z %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24-hodinový formát,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.","Rýchly, automaticky sa generujúci informačný panel pre Home Assistant\nPoďme sa pripojiť k vášmu serveru.",don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.",Moderný dotykový panel Android a spoločník pre Home Assistant.,don't translate Home Assistant
 ui_about_6b21fb7,,About,O,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,Ochrana proti náhodnému dotyku,
 ui_account_85dfa32,,Account,účtu,
-ui_action_49924bc,,%1$s action,%1$s akciu,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,Akcia,
-ui_action_data_e5a7704,,Action data,Údaje o akciách,
-ui_action_data_object_8850c05,,Action data object,Akčný dátový objekt,
-ui_action_details_d623b1c,,Action details,Podrobnosti o akcii,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s aktívny,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s aktívny,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,Aktívne,
@@ -1742,20 +1699,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • AKTÍVNY,app fills in %1$s — k
 ui_active_connection_54db7a1,,Active connection,Aktívne pripojenie,
 ui_activity_81c0d91,,Activity,Aktivita,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,Indikácia aktivity a kolaps,
-ui_adapt_now_c30eb08,,Adapt now,Prispôsobte sa teraz,
 ui_adaptive_lighting_7587880,,Adaptive lighting,Adaptívne osvetlenie,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Adaptívne osvetlenie,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Adaptívne osvetlenie nie je k dispozícii,
 ui_add_016df71,,Add (%1$s),Pridať (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,Pridajte 4–10 tlačidiel entít na navigačnú lištu tohto dialógového okna.,
 ui_add_61cc55a,,Add,Pridať,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,Pridajte a upravte každý graf v tomto zásobníku,
-ui_add_at_least_one_step_3620909,,Add at least one step,Pridajte aspoň jeden krok,
-ui_add_button_3d7db43,,Add button,tlačidlo Pridať,
 ui_add_camera_cf03528,,Add Camera,Pridať fotoaparát,
 ui_add_carrier_device_7945283,,Add carrier device,Pridajte zariadenie operátora,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""",Pridať aktuálnu sieť „%1$s“,app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,Pridať vlastné tlačidlá,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,Pridať vlastnú webovú adresu fotoaparátu,
 ui_add_entities_333152e,,Add entities,Pridať entity,
 ui_add_entity_f99dc1d,,Add entity,Pridať entitu,
@@ -1766,22 +1717,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Pridať Home Assistant,don't t
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Pridať inštanciu Home Assistant,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,Pridajte jednotlivé vodomery na porovnanie ich spotreby.,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,Pridajte %1$s ďalších pre celý riadok.,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,Pridajte jednu zameranú kartu,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,Pridajte alebo upravte entity,
 ui_add_parcel_82c0bf8,,Add parcel,Pridať balík,
 ui_add_parcel_bde8afb,,Add Parcel,Pridať balík,
 ui_add_room_5a95991,,Add Room,Pridať miestnosť,
 ui_add_sensors_d6df16f,,Add sensors,Pridajte senzory,
-ui_add_to_cd52e85,,Add to %1$s,Pridať do %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,Pridať miniaplikáciu,
 ui_add_widget_dd4416e,,Add widget,Pridať miniaplikáciu,
 ui_adding_ffb2e62,,Adding…,Pridáva sa…,
 ui_admin_b38222e,,%1$s (admin),%1$s (správca),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Administratívne ovládacie prvky pre váš server Home Assistant,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,Pokročilé,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),Údaje rozšírených akcií (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s pokročilé stenografické bloky (zachované nezmenené),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,Len estetické zmeny,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,Súhrnné nosiče,
 ui_agree_ee68d34,,Agree,Súhlasím,
@@ -1792,7 +1738,6 @@ ui_air_purifiers_476147b,,Air purifiers,Čističe vzduchu,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.","Čističe vzduchu sú ventilátorové entity v Home Assistant, takže ich nemožno automaticky rozpoznať. Vyberte si tu svoju.",don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,Alarm,
-ui_alarm_entities_b462ba5,,Alarm entities,Alarmové entity,
 ui_alarm_pending_e2c04aa,,Alarm pending,Čaká sa na poplach,
 ui_alarm_triggered_641ff6f,,Alarm triggered,Spustený alarm,
 ui_alarm_unavailable_867909b,,Alarm unavailable,Alarm nedostupný,
@@ -1814,37 +1759,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Povolenie po
 ui_animated_icons_aa39cfe,,Animated icons,Animované ikony,
 ui_animation_62afd21,,Animation,Animácia,
 ui_announced_letter_3a7ac05,,Announced letter,Oznámený list,
-ui_any_state_c7274cb,,Any state,Akýkoľvek štát,
 ui_appearance_41def7a,,Appearance,Vzhľad,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","Vzťahuje sa na všetky tlačidlá na ovládacom paneli, miniaplikácie, zásobníky, miestnosti a karty.",
-ui_apply_cfea419,,Apply,Použiť,
 ui_archived_eddc813,,Archived,Archivované,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,Naozaj chcete vymazať konfiguráciu batérie?,
 ui_armed_32caa31,,Armed,Ozbrojený,
 ui_armed_away_6834abf,,Armed away,Ozbrojený preč,
 ui_armed_home_c8d0b44,,Armed home,Ozbrojený domov,
 ui_armed_night_80659bd,,Armed night,Ozbrojená noc,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,Aktivuje sa o %1$s sekúnd,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,Pomer strán,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,Pomer strán používaný každým streamom,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,Astronomické · ťuknite alebo potiahnite prstom,
 ui_at_target_6a8dbb5,,At target,V cieli,
 ui_auto_c614ba7,,Auto,Auto,
 ui_auto_dashboard_c7a509a,,Auto dashboard,Automatická palubná doska,
 ui_auto_discovered_e0643da,,Auto-discovered,Automaticky objavené,
-ui_auto_generate_0f86c24,,Auto Generate,Automatické generovanie,
 ui_auto_generate_1502534,,Auto generate,Automatické generovanie,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.",Automatické generovanie je jednorazovým východiskovým bodom. Domovská stránka začína prázdna v oboch režimoch a neskôr môžete znova importovať údaje Home Assistant z jednotlivých zobrazení.,don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,Auto + %1$s manuál,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,Auto / žiadne,
-ui_auto_scan_150eb4b,,Auto-scan,Automatické skenovanie,
 ui_auto_unavailable_33737ba,,Auto / unavailable,Auto / nedostupné,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,Automatické zálohovanie v cloude,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,Automatická konfigurácia: zahrnuté sú iba percentuálne senzory triedy batérie.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,Automatické lokálne zálohovanie do cloudu,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,Automatické stránkovanie a štýl prechodu,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","Každý deň automaticky zálohuje váš informačný panel a nastavenia vzhľadu do vášho vlastného Home Assistant, takže ich môžete kedykoľvek obnoviť. Vyžaduje vlastný komponent HKI 7 Cloud (nainštalujte ho cez HACS).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,automatizácia,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n","automatizácie, aj keď je aplikácia zatvorená alebo sa nepoužíva.",\n = line break
 ui_autoplay_95619b5,,Autoplay,Automatické prehrávanie,
 ui_average_93a8018,,average,priemer,
@@ -1856,27 +1792,20 @@ ui_background_location_5f56f21,,Background location,Umiestnenie na pozadí,
 ui_background_notifications_563a463,,Background notifications,Upozornenia na pozadí,
 ui_background_usage_fd8ed73,,Background Usage,Použitie na pozadí,
 ui_backing_up_f600558,,Backing up…,Zálohuje sa…,
-ui_backspace_88d130a,,Backspace,Backspace,
 ui_backup_and_restore_a593246,,Backup and Restore,Zálohovanie a obnovenie,
 ui_backup_dd96994,,Backup,Zálohovanie,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","Zálohy obsahujú dashboard, vzhľad, šetrič obrazovky, vyskakovacie okno fotoaparátu a konfiguráciu zariadenia a fotoaparátu. Podrobnosti o pripojení, povolenia aplikácie, stav polohy a história upozornení nie sú zahrnuté.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,Rozloženie lišty odznakov,
 ui_bars_ad5fb3b,,Bars,Bary,
-ui_batt_679d0aa,,Batt,Batt,
 ui_batteries_0970f9d,,Batteries,Batérie,
 ui_battery_4a9be04,,Battery,Batéria,
-ui_battery_74dff99,,Battery: %1$s,Batéria: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,batéria-pozornosť,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Batéria+ / Batéria Iba poznámky,
-ui_battery_energy_25638f8,,battery-energy,batéria-energia,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,Viditeľné entity batérie %1$s,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,naplnenie batérie,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,ZDRAVIE BATÉRIE,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,BATÉRIA+ ZDRAVIE,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,Úroveň batérie je zdravá,
 ui_battery_levels_7c61b65,,Battery Levels,Úrovne batérie,
 ui_battery_optimization_7676ca5,,Battery Optimization,Optimalizácia batérie,
-ui_battery_orbit_9aa5d8c,,battery-orbit,batéria-obežná dráha,
 ui_battery_rules_be75b3c,,Battery rules,Pravidlá batérie,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),Senzor batérie (voliteľné),
 ui_behavior_70cb647,,Behavior,Správanie,
@@ -1904,14 +1833,11 @@ ui_camera_4da9c9a,,Camera,Fotoaparát,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,Pomer strán fotoaparátu,
 ui_camera_display_20a9c82,,Camera display,Displej fotoaparátu,
 ui_camera_feed_cc1f19e,,Camera Feed,Podávanie fotoaparátu,
-ui_camera_page_6b1987b,,camera_page,camera_page,
 ui_camera_stack_645ea0f,,Camera Stack,Stoh fotoaparátu,
 ui_camera_url_0eebe87,,Camera URL,Adresa URL fotoaparátu,
 ui_cameras_d3daff3,,Cameras,Fotoaparáty,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,Nedá sa spojiť so serverom,
 ui_cancel_77dfd21,,Cancel,Zrušiť,
-ui_cancel_arming_5d383c8,,Cancel arming,Zrušiť zapínanie,
 ui_card_4d4ce73,,Card,kard,
 ui_card_data_4a42176,,Card & data,Karta a údaje,
 ui_card_entities_e548a55,,Card & entities,Karta a entity,
@@ -1938,17 +1864,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,Kon
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,Kontroluje sa komponent HKI 7 Cloud…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,Vyberte si,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,Vyberte iný server,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,"Vyberte stranu, keď je lišta odznaku rozdelená",
-ui_choose_a_state_7ab7191,,Choose a state,Vyberte si štát,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,Vyberte vizuálny blok Home Assistant,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,Vyberte akciu,
-ui_choose_an_action_e82323b,,Choose an action,Vyberte akciu,
-ui_choose_an_entity_00fd1cc,,Choose an entity,Vyberte entitu,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,Najprv vyberte entitu,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,Vyberte rozšírenú alebo kompaktnú hlavičku palubnej dosky,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,Vyberte obrázok avatara,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,Vyberte si medzi úplnou hlavičkou a kompaktným navigačným panelom,
-ui_choose_entity_31b0424,,Choose entity,Vyberte entitu,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,"Vyberte, ako sa tento telefón alebo tablet zobrazí v Home Assistant",don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,Vyberte ikonu,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,Vyberte zahrnuté karty a prepísania zdieľaných entít,
@@ -1958,16 +1876,11 @@ ui_choose_person_entity_977db64,,Choose person entity,Vyberte entitu osoby,
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,Vyberte zobrazenie klímy a voliteľné prepísania entity,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,Vyberte zobrazenie energie a v prípade potreby prepíšte jeho entity,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,Vyberte entitu a obsah karty,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,"Vyberte entity Home Assistant, ktoré riadia živé indikátory tejto miestnosti. Indikátory sa zobrazujú iba vtedy, keď sú aktívne.",don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,Vyberte Home Assistant zobrazené v HKI 7,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,Vyberte štítok prehrávača a ovládacieho panela,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,Vyberte profil pre toto svetlo,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,Vyberte senzory zobrazené spolu,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,Vyberte zdroj a kedy sa batéria považuje za slabú,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","Vyberte, čo má robiť klepnutie, dvojité klepnutie a podržanie",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,"Vyberte, čo má táto akcia ovládať",
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,"Vyberte, čo tento odznak zhŕňa",
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,"Vyberte, čo zobrazuje táto hlavička",
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,"Vyberte, odkiaľ chcete obnoviť konfiguráciu dashboardu.",
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,"Vyberte, či sa táto osoba zobrazí v hlavičke Domov",
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,"Vyberte, ktoré profily môže tento widget ovládať",
@@ -1994,10 +1907,7 @@ ui_clear_selection_247fd63,,Clear selection,Vymazať výber,
 ui_climate_4857860,,Climate,Klíma,
 ui_climate_cards_f4996fd,,Climate Cards,Klimatické karty,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,"Klimatizačné zariadenia sa nájdu automaticky; pridajte sem ďalšie entity, ak nejaké chýbajú.",
-ui_climate_dialog_control_add9f2b,,Climate dialog control,Dialógové ovládanie klimatizácie,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,Klimatické zdroje majú prioritu a používajú svoje hodnoty aktuálna_teplota a aktuálna_vlhkosť.,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,Klimatické karty,
-ui_climate_summary_4686577,,Climate summary,Súhrn klímy,
 ui_climatedooropen_026f1c8,,climateDoorOpen,klimaDoorOpen,
 ui_climatehouse_9c0637a,,climateHouse,klimaDom,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,klimaOknoOtvorené,
@@ -2013,12 +1923,9 @@ ui_columns_cf723c5,,Columns,Stĺpce,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,Skombinujte viacero účtov od toho istého prepravcu do jednej karty a zoznamu balíkov.,
 ui_comfortpulse_100b63b,,comfortPulse,komfortPulse,
 ui_community_source_716abd9,,Community source,zdroj komunity,
-ui_compact_1df39aa,,Compact,Kompaktný,
 ui_compact_header_50275e8,,Compact header,Kompaktná hlavička,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","Kompaktný režim skrýva ľavú hlavičku, osoby, informácie o titulkoch/stave a počítadlá miestností. Potiahnutím prstom nadol po kompaktnom paneli otvorte Vyhľadávanie, Toky, Upraviť a Nastavenia.",
 ui_compact_tile_height_78b57a3,,Compact tile height,Kompaktná výška dlaždíc,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s nakonfigurované svetlo%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,Potvrďte,
 ui_connect_b65463c,,Connect,Pripojte sa,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,Pripojené cez Home Assistant Cloud,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,Pripojené prostredníctvom vašej externej adresy Home Assistant,don't translate Home Assistant
@@ -2034,7 +1941,6 @@ ui_control_ea1d3df,,Control,Kontrola,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,"Ovládajte, ako sa účty stanú kartami a zoznamami",
 ui_control_layout_4c3b047,,Control layout,Rozloženie ovládania,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,Ovládacie prvky a senzory histórie používané v dialógovom okne,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,Ovláda %1$s light%2$s v tomto profile.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,Chladenie,
 ui_copy_af74f7c,,Copy,Kopírovať,
 ui_copy_dashboard_2ea354e,,Copy dashboard,Kopírovať informačný panel,
@@ -2045,10 +1951,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,Nepodarilo sa spojiť s %1$s,app 
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Nepodarilo sa pripojiť k vášmu serveru Home Assistant.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,Časovač odpočítavania,
 ui_create_6e157c5,,Create,Vytvorte,
-ui_create_a_flow_11b4415,,Create a flow,Vytvorte tok,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,Vytvorte samostatný informačný panel. Automaticky vygenerovať importy raz a potom bude upraviteľné; Spustiť prázdne ponecháva k dispozícii iba osoby.,
 ui_create_custom_page_d1f53e7,,Create custom page,Vytvorte si vlastnú stránku,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Vytvoril Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Vytvoril Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","Vytvoril Jimz011 s pomocou vývojových nástrojov s podporou AI. Smerovanie produktu, výber dizajnu, testovanie a zodpovednosť za vydanú aplikáciu zostáva na tvorcovi projektu.",
 ui_created_openly_1cc16d4,,Created openly,Vytvorené otvorene,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","Vytvorí úplný duplikát „%1$s“ vrátane všetkých miestností, miniaplikácií a nastavení stránky. Kópia sa pridá na vaše informačné panely bez prepínania.",app fills in %1$s — keep them
@@ -2058,24 +1962,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,Kritické – čosko
 ui_current_4fc0e2b,,Current,Aktuálne,
 ui_current_88a0a02,,%1$s° current,%1$s° prúd,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,Aktuálny poplatok,
-ui_current_e4ef83d,,Current %1$s%%,Aktuálne %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,Aktuálne počasie,
 ui_currently_loaded_69ef6fb,,Currently loaded,Aktuálne načítané,
 ui_custom_081ae3f,,Custom,Vlastné,
-ui_custom_buttons_c580449,,Custom buttons,Vlastné tlačidlá,
 ui_custom_camera_ada9096,,Custom Camera,Vlastný fotoaparát,
 ui_custom_camera_url_8191b15,,Custom camera URL,Adresa URL vlastnej kamery,
-ui_custom_ed17691,,Custom %1$s,Vlastné %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,Vlastné entity,
-ui_custom_name_6af17c2,,Custom name,Vlastný názov,
 ui_custom_order_a7a5984,,Custom order,Vlastná objednávka,
-ui_custom_seconds_7467e28,,Custom seconds,Vlastné sekundy,
-ui_custom_state_378153b,,Custom state...,Vlastný stav...,
 ui_custom_url_9c155e9,,Custom URL,Vlastná adresa URL,
 ui_customize_device_energy_b754bb5,,Customize device energy,Prispôsobte energiu zariadenia,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,Prispôsobte si špičkových spotrebiteľov,
 ui_customize_water_devices_81ce5f6,,Customize water devices,Prispôsobte vodné zariadenia,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,Denná záloha je aktívna,
 ui_dashboard_d87f47b,,Dashboard,Dashboard,
 ui_dashboard_header_36d8656,,Dashboard header,Hlavička palubnej dosky,
@@ -2086,9 +1982,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","Prístrojové panely, vizuálny štýl a každodenná navigácia",
 ui_data_series_e5977fb,,Data series,Rad údajov,
 ui_data_sources_dadd6ac,,Data sources,Zdroje údajov,
-ui_date_eb9a4bc,,Date,Dátum,
-ui_datetime_f1e5baf,,DateTime,DateTime,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s deň%2$s až %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,Znížiť,
 ui_default_808d7dc,,Default,Predvolené,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,Predvolený efekt podľa typu,
@@ -2097,15 +1990,12 @@ ui_default_weather_entity_588d455,,Default weather entity,Predvolená entita po�
 ui_defrosting_c3b2817,,Defrosting,Rozmrazovanie,
 ui_delete_0c6013a,,"Delete ""%1$s""?",Odstrániť „%1$s“?,app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,Odstrániť %1$s?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,Odstrániť automatizáciu?,
 ui_delete_f6fdbe4,,Delete,Odstrániť,
 ui_delete_floor_07c4a91,,Delete floor,Odstrániť poschodie,
 ui_delivered_eea956c,,Delivered,Doručené,
 ui_demo_mode_a85b728,,Demo mode,Demo režim,
-ui_description_55f8ebc,,Description,Popis,
 ui_details_dc3decb,,Details,Podrobnosti,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,Zistená uhlíková intenzita,
-ui_device_8c01559,,Device: %1$s,Zariadenie: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,Zariadenie,
 ui_device_details_39c277d,,Device details,Podrobnosti o zariadení,
 ui_device_details_eb36018,,DEVICE DETAILS,PODROBNOSTI ZARIADENIA,
@@ -2113,23 +2003,16 @@ ui_device_energy_79de3d8,,Device energy,Energia zariadenia,
 ui_device_helpers_6a8b199,,Device & helpers,Zariadenie a pomocníci,
 ui_device_name_79d7a15,,Device name,Názov zariadenia,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,Sledovač zariadenia a geokódovaná poloha,
-ui_devices_728190e,,devices,zariadení,
 ui_devices_df485c8,,Devices,Zariadenia,
 ui_dialog_control_63e18cf,,Dialog control,Dialógové ovládanie,
-ui_direction_5a47d4d,,Direction —,Smer —,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,Zakázať optimalizáciu batérie,
 ui_disarmed_aaa4d9e,,Disarmed,Odzbrojený,
 ui_discovered_acbb9e0,,Discovered,Objavené,
 ui_dismiss_70afe9e,,Dismiss,Odmietnuť,
-ui_display_574ff9b,,Display,Displej,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Displej, prepojené entity a rozloženie dialógov",
-ui_display_mode_627bc30,,Display mode,Režim zobrazenia,
-ui_display_order_5f1293a,,Display order,Zobraziť poradie,
 ui_done_e9b450d,,Done,Hotovo,
 ui_door_locked_4b46012,,Door\nLocked,Dvere\nZamknuté,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Dvere\nOtvorte,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Snímač dverí (pri otvorení zmení farbu zámkovej karty na červenú),
-ui_door_sensors_a7bb309,,Door sensors,Dverové senzory,
 ui_double_tap_a268e89,,Double tap,Dvakrát klepnite,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,Potiahnite vodorovne cez celé tlačidlo,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,"Presunutím zmeníte poradie. Pomocou tlačidla oka skryjete položku alebo plán, keď sa zobrazí.",
@@ -2137,7 +2020,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,"Potiahnutím nastavte poradie, v akom sa karty zobrazia pod domom v zobrazení Energia.",
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,"Potiahnutím nastavíte poradie termostatov a jednotiek klimatizácie, ktoré sa zobrazia v zobrazení Klíma.",
 ui_drying_7ea61a9,,Drying,Sušenie,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,Každá skupina ovláda jednu časť tejto stránky,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","Každá domácnosť si uchováva svoje vlastné prihlasovacie údaje, informačný panel, pripojenie upozornení a registráciu polohy",
 ui_edit_5301648,,Edit,Upraviť,
@@ -2150,7 +2032,6 @@ ui_electricity_total_c81c63f,,Electricity Total,Elektrina Celkom,
 ui_elevation_a514da1,,Elevation,Nadmorská výška,
 ui_empty_3159fe4,,Empty,Prázdny,
 ui_empty_bin_0cbe2d7,,Empty bin,Prázdny kôš,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,Prázdny kôš: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),Vyprázdniť kôš (voliteľné záložné),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,Vyprázdniť iFrame — otvorte jeho nastavenia v režime úprav a zadajte webovú adresu.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,Prázdna miniaplikácia markdown — otvorte jej nastavenia v režime úprav a napíšte obsah.,
@@ -2164,41 +2045,27 @@ ui_energy_437bcb1,,Energy,Energia,
 ui_energy_cards_c84abda,,Energy Cards,Energetické karty,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Počítadlá energie importované z informačného panela energie Home Assistant.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,Karty energetického zásobníka,
-ui_energyscene_374cbbb,,energyScene,energyScene,
 ui_enter_a_pin_4e6a960,,Enter a PIN,Zadajte kód PIN,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,Zadajte platný objekt JSON,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,Zadajte adresu ručne,
-ui_enter_code_ab45ae5,,Enter code,Zadajte kód,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","Zadajte HTTP URL, relatívnu cestu alebo WebRTC ID (napr. poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","Zadajte adresu URL HTTP, relatívnu cestu alebo cestu WebRTC (napr. url: poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,"Zadajte rovnaký dátový objekt, aký sa zobrazuje v YAML Home Assistant. Používa sa tu JSON, takže hodnoty si zachovávajú svoj presný typ.",don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,Entity · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),Entity (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,subjektov,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","Entity, vzhľad a interakcie",
 ui_entities_f7638a2,,Entities,entity,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,"Subjekty, ktoré signalizujú stavy aktivity alebo bezpečnosti",
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","Keď je zariadenie zapnuté, ikony entít jemne žiaria, otáčajú sa alebo pulzujú. Animujú sa iba aktívne zariadenia.",
 ui_entity_integrations_852a3e0,,Entity integrations,Integrácie entít,
-ui_entity_name_9543eb8,,Entity name,Názov entity,
 ui_entity_picture_0569c68,,Entity picture,Obrázok entity,
 ui_entity_unavailable_3974ddb,,Entity unavailable,Entita je nedostupná,
-ui_event_ad8919a,,Event,Udalosť,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required",Každý príspevok pomáha a platba sa nikdy nevyžaduje,
 ui_everyday_navigation_e2f1711,,Everyday navigation,Každodenná navigácia,
 ui_everyone_c756f6a,,Everyone,Všetci,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Presný text alebo číslo nahlásil Home Assistant,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com alebo https://…,
 ui_existing_camera_5fb3653,,Existing Camera,Existujúca kamera,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,Ukončite režim Demo,
-ui_exit_full_screen_3d9afda,,Exit full screen,Ukončiť celú obrazovku,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","Ukončením odstránite domovskú stránku vzorky a vrátite sa na uvítaciu obrazovku, kde môžete pripojiť skutočný server Home Assistant.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,Očakávané doručenie,
 ui_expected_today_4af5600,,Expected today,Očakáva sa dnes,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,Externá adresa URL alebo adresa URL Nabu Casa,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,Rodinné zdieľanie,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,"Nastavenia rodinného zdieľania spravuje správca Home Assistant. Môžete použiť informačný panel, ktorý je s vami zdieľaný nižšie.",don't translate Home Assistant
-ui_fan_ec38406,,Fan,Ventilátor,
 ui_fan_modes_fbaa3df,,Fan & modes,Ventilátor a režimy,
 ui_fans_73d38db,,Fans,Fanúšikovia,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,Znovu získajte klimatické entity z Home Assistant.,don't translate Home Assistant
@@ -2210,25 +2077,17 @@ ui_firmware_94fe490,,Firmware %1$s,Firmvér %1$s,app fills in %1$s — keep them
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,Na obídenie HKI 7 vám postačí päť jednoduchých gest.,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,Pevná karta,
 ui_floor_7db82f7,,Floor,Poschodie,
-ui_floor_assignment_288a740,,Floor assignment,Priradenie podlahy,
 ui_floor_name_e9d98d6,,Floor name,Názov poschodia,
 ui_floor_settings_640cb8e,,Floor settings,Nastavenie podlahy,
-ui_flowphase_101d9f0,,flowPhase,flowPhase,
 ui_flows_1242655,,Flows,Toky,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,Zamerané skupiny umožňujú ľahké nájdenie pokročilých možností,
 ui_font_family_54a1848,,Font family,Rodina písiem,
 ui_font_size_ef89fc7,,Font size · %1$s%%,Veľkosť písma · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,Písma,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,Vynútiť vysokú obnovovaciu frekvenciu,
-ui_forecast_528bc4b,,Forecast,Predpoveď,
 ui_forecast_entities_c950412,,Forecast entities,Prognostické entity,
-ui_forget_selection_7864f34,,Forget selection,Zabudnite na výber,
-ui_forward_ba4e722,,Forward,Vpred,
-ui_from_ad3b521,,From %1$s,Od %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,Zo štátu,
 ui_full_changelog_ae838e7,,Full changelog,Kompletný zoznam zmien,
 ui_full_controls_68749a5,,Full controls,Úplné ovládanie,
-ui_full_day_name_25ab7ee,,Full Day Name,Meno celého dňa,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),Úplná adresa URL alebo cesta na vašom serveri Home Assistant (napr. /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,Plyn,
 ui_generating_your_rooms_01654a1,,Generating your rooms,Generovanie vašich izieb,
@@ -2236,18 +2095,15 @@ ui_get_started_bd2cb05,,Get Started,Začíname,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.",Dajte zvlhčovaču ventilátor / select / input_select na ovládanie jeho rýchlosti; jeho možnosti nahrádzajú čipy režimov zvlhčovača a režimy sa presúvajú na navigačnú lištu dialógového okna.,
 ui_glow_6ae5a62,,glow,žiara,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,glowPulse,
 ui_good_61dedcf,,Good,Dobre,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,Dobre,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,Rozumiem – poďme preskúmať,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,Graf %1$s · %2$s senzor%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,Štýl grafu,
 ui_graphs_7839947,,Graphs,Grafy,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,Hustota mriežky a prezentácia tlačidiel,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","Hustota mriežky, šírka a tvar dlaždíc",
 ui_grid_phases_0a5eae5,,Grid & phases,Mriežka a fázy,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s skupinové svetlo%2$s pozastavené na manuálne ovládanie.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,Zoskupte súvisiace karty do jednej sekcie,
 ui_guide_motion_579dcaf,,guide_motion,guide_motion,
 ui_guide_progress_6138614,,guide_progress,sprievodca_pokrok,
@@ -2256,7 +2112,6 @@ ui_h_0be1674,,%1$sh,%1$sh,app fills in %1$s — keep them
 ui_header_31341c6,,Header,Hlavička,
 ui_header_appearance_40327c9,,Header appearance,Vzhľad hlavičky,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),Vlastná farba hlavičky (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,Hlavička pilulka,
 ui_header_text_7f71314,,Header text,Text hlavičky,
 ui_header_text_f7593e7,,Header Text,Text hlavičky,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,Adresa URL tapety hlavičky alebo cesta,
@@ -2269,12 +2124,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s skryté,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,Skryté,
 ui_hidden_during_c0afbbc,,Hidden during,Skryté počas,
 ui_hidden_rooms_f621ba4,,Hidden rooms,Skryté miestnosti,
-ui_hidden_items_advanced_title,,Hidden items (advanced),Skryté položky (pokročilé),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,"Čiarkami oddelený zoznam ID entít tlačidiel alebo odznakov/miniaplikácií, ktoré sa majú pred touto osobou skryť. ID tlačidla je id jeho entity; ID odznaku alebo miniaplikácie sa zobrazuje v jeho vlastných nastaveniach vzhľadu.",
 ui_hidden_views_3e16d85,,Hidden views,Skryté pohľady,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,"Skryť určité zobrazenia alebo miestnosti pred konkrétnymi ľuďmi, aby bol ich informačný panel jednoduchý. Toto je skrytie na úrovni UX – neobmedzuje to, čo môžu robiť v samotnom Home Assistant.",don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,Skryť upozornenie na pripojenie,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears","Skryť tento odznak alebo naplánovať, keď sa objaví",
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears","Skryť toto tlačidlo alebo naplánovať, keď sa zobrazí",
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,Režim vysokej presnosti,
 ui_history_90ccd64,,History,História,
@@ -2295,24 +2147,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","Ako sa táto ikona animuje, keď je zariadenie aktívne. „Auto“ sa riadi globálnym nastavením; zvyšok ho pre túto ikonu prepíše.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","URL HTTP, relatívna cesta alebo názov WebRTC (napr. webová adresa: poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,Zvlhčovače,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,"Zvlhčovače sa nachádzajú automaticky v doméne zvlhčovačov; pridajte sem ďalšie entity, ak nejaké chýbajú.",
 ui_humidifying_5d5f6c5,,Humidifying,Zvlhčovanie,
-ui_humidity_65adb9c,,Humidity,Vlhkosť,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,Zariadenia na reguláciu vlhkosti,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),Senzor vlhkosti (graficky znázornený v časti Aktivita),
 ui_icon_716f63b,,Icon,Ikona,
 ui_icon_animation_5b1faae,,Icon animation,Animácia ikon,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,Animácie a efekty ikon,
-ui_icon_eeaa97d,,Icon: %1$s,Ikona: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,Ikona a spätná väzba,
 ui_icons_edb8f6c,,Icons,ikony,
 ui_identity_7e5a975,,Identity,Identita,
 ui_identity_and_connection_bee53f8,,Identity and connection,Identita a spojenie,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","Identita, prezentácia, indikátory a údržba",
-ui_idle_cc1ebdd,,Idle,Nečinný,
 ui_image_50e19fd,,Image,Obrázok,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","Štýl, veľkosť, tvar a pozadie obrázka",
 ui_image_url_or_path_ddd8d74,,Image URL or path,Adresa URL obrázka alebo cesta,
@@ -2321,15 +2168,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.","Importujte entity, ktoré neboli upravené, alebo odstráňte všetky úpravy zabezpečenia a importujte úplne od začiatku.",
 ui_import_from_family_f9eb88d,,Import from family,Dovoz od rodiny,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.","Importujte iba miestnosti a entity, ktoré neboli upravené, alebo odstráňte všetky upravené miestnosti a poschodia a importujte všetko od začiatku.",
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Importujte iba miestnosti, ktoré neboli upravené, alebo všetko prestavte. Prestavba odstráni všetky upravené miestnosti a poschodia pred ich importovaním od začiatku.",
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,Importujte senzory s batériou triedy zariadenia a percentami merania.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.","Importujte nastavenia, ktoré neboli upravené, alebo odstráňte všetky energetické úpravy a importujte od začiatku.",
 ui_import_unedited_4a58143,,Import unedited,Importovať neupravené,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.",Importované stohy nemožno odstrániť v automatickom režime. Namiesto toho zásobník skryte alebo ho prevezmite / prepnite do manuálneho režimu a natrvalo ho odstráňte.,
 ui_importing_820599d,,Importing…,Importuje sa…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Importujú sa oblasti a entity z Home Assistant…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s prichádzajúce · %2$s odchádzajúce%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s prichádzajúce · %2$s odchádzajúce,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,Nesprávny PIN,
 ui_increase_5a7fecf,,Increase,Zvýšiť,
 ui_individual_water_usage_21dd78c,,Individual water usage,Individuálna spotreba vody,
@@ -2340,20 +2184,15 @@ ui_instance_name_e98a2eb,,Instance name,Názov inštancie,
 ui_interactions_0b3583e,,Interactions,Interakcie,
 ui_internal_url_acab9b2,,Internal URL,Interná adresa URL,
 ui_interval_seconds_eaeeb46,,Interval seconds,Intervalové sekundy,
-ui_is_c24d775,, is,je,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,Zaoblenie rohu položky,
-ui_items_cabff0b,,%1$s items,%1$s položiek,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",Ponechajte existujúce úpravy alebo odstráňte všetky úpravy batérie a importujte úplne od začiatku.,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","Ponechajte iba nadpis, pravú hlavičku a tlačidlo Späť, ak ho stránka obsahuje.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,Udržuje spojenie s Home Assistant pre okamžité upozornenia,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,Udržuje detekciu prítomnosti a zónovú automatizáciu v činnosti. Android by mal zobrazovať „Povoliť vždy“.,
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Aktualizuje polohu vášho zariadenia v Home Assistant,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/h,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Jazyky a rámce používané aplikáciou pre Android,
 ui_last_backup_05509f8,,Last backup %1$s,Posledná záloha %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,Posledných %1$sh,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,Posledné spustenie %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,Rozloženie,
 ui_leave_a_tip_5f90f10,,Leave a tip,Nechajte tip,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,"Ak chcete použiť názov Home Assistant, nechajte pole prázdne",don't translate Home Assistant
@@ -2372,13 +2211,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,Pripojte ovládač rýchlosti,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),Prepojené ovládanie rýchlosti (voliteľné),
 ui_live_65c821a,,Live,Naživo,
-ui_live_6990f01,,LIVE,NAŽIVO,
-ui_live_indicators_11ef687,,Live indicators,Živé ukazovatele,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,Senzory živého výkonu importované z nakonfigurovaných energetických zariadení Home Assistant.,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,Načítavajú sa akcie…,
-ui_loading_actions_877bfd9,,Loading actions...,Načítavajú sa akcie...,
 ui_loading_camera_50a8065,,Loading camera…,Načítava sa fotoaparát…,
-ui_loading_device_a3fda88,,Loading device...,Načítava sa zariadenie...,
+ui_loading_device_a3fda88,,Loading device…,Načítava sa zariadenie…,
 ui_local_file_576d5ac,,Local file,Miestny súbor,
 ui_local_network_optional_42aba01,,Local network (optional),Lokálna sieť (voliteľné),
 ui_local_only_05ed059,,Local Only,Len miestne,
@@ -2395,65 +2230,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),Odhlásiť sa (ponechať konfiguráciu),
 ui_low_a124947,,Low,Nízka,
 ui_low_ba7cae2,,%1$s low,%1$s nízka,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s vybité batérie,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,Nízka – naplánujte si náhradu,
 ui_low_threshold_1ecfd8b,,Low threshold (%),Nízky prah (%),
-ui_lunar_phase_301b75e,,Lunar phase,Lunárna fáza,
 ui_mail_92379cb,,Mail,Mail,
 ui_maintenance_94de303,,Maintenance,Údržba,
 ui_manage_items_d854c4b,,Manage items,Spravovať položky,
 ui_manage_order_411f2d9,,Manage order,Spravovať objednávku,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,Spravuje správca,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,Manuálna konfigurácia: zobrazia sa len vybrané entity a zariadenia.,
-ui_map_ab478f3,,Map,Mapa,
-ui_map_c5cc79f,,Map: %1$s,Mapa: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),Kamera mapy (pre dialógové okno),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","Mapa, stavové senzory a riadiace väzby",
 ui_map_unavailable_0ccd149,,Map unavailable,Mapa je nedostupná,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,Zodpovedajúce entity sa pridávajú automaticky podľa triedy zariadení Home Assistant. Sem pridajte akékoľvek chýbajúce alebo vlastné entity.,don't translate Home Assistant
-ui_media_0c77aee,,Media,Médiá,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,Prehliadanie médií nie je pre tento prehrávač k dispozícii.,
-ui_media_library_b9c5845,,Media library,Knižnica médií,
-ui_media_players_a4b8cf2,,Media players,Prehrávače médií,
 ui_media_players_ec25525,,Media Players,Prehrávače médií,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","Správy, bezpečnosť a prenosnosť",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,Správy odoslané do tohto zariadenia cez\nTu sa zobrazí služba upozornení Home Assistant.,don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,Meteorologické · ťuknite alebo potiahnite prstom,
 ui_meter_readings_a3c12c4,,Meter readings,Stavy meračov,
 ui_mixed_climate_5d22eb9,,Mixed climate,Zmiešané podnebie,
-ui_mm_ce9b88b,,%1$s mm,%1$s mm,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, d. MMM",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,Režim,
 ui_modes_6fc3ca8,,MODES,MODES,
 ui_modes_79f5b22,,Modes,Režimy,
 ui_monitoring_a814345,,Monitoring,Monitorovanie,
-ui_moon_846b902,,Moon,Mesiac,
 ui_move_down_260ff8a,,Move down,Presuňte sa nadol,
 ui_move_up_b4f57cd,,Move up,Posunúť sa hore,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla Public License 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,"Viaceré klimatické hodnoty sú spriemerované. Hodnoty samostatných senzorov sa spriemerujú iba vtedy, keď nie je vybratý žiadny zdroj klímy.",
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,Meno,
 ui_name_a_z_257c1c4,,Name A-Z,Meno A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,Názov a ikona zobrazené nad týmto kontajnerom,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,Názov a ikona zobrazené nad týmto poschodím,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,Názov a ikona používané v celej aplikácii,
-ui_name_optional_9c9f03a,,Name (optional),Meno (voliteľné),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","Ikona názvu, titulkov a navigácie",
 ui_name_this_device_4d603e2,,Name this device,Pomenujte toto zariadenie,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","Názov, šírka a ikona",
 ui_name_z_a_daabfb6,,Name Z-A,Meno Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync","Natívne Home Assistant automatizácie, vždy synchronizované",don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,Navigačný panel,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,Sieťové trasy pre %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ",sa nikdy neposlali vývojárovi ani žiadnej tretej strane a môžete to zmeniť,keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,Nikdy nespustené,
 ui_new_dashboard_4d3c071,,New Dashboard,Nový informačný panel,
 ui_new_floor_1389094,,New floor,Nová podlaha,
-ui_new_flow_d4cef94,,New flow,Nový tok,
-ui_next_camera_14994be,,Next camera,Ďalšia kamera,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,Žiadne aktívne balíky ani pošta.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,V tomto období žiadna aktivita,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,Momentálne nie sú dostupné žiadne profily adaptívneho osvetlenia.,
@@ -2469,16 +2284,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,Zatiaľ žiadne karty – otvorte nastavenia zásobníka a vyberte klimatické karty.,
 ui_no_climate_data_37d45e0,,No climate data,Žiadne údaje o klíme,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,Nenašli sa žiadne klimatické zariadenia. Termostaty a klimatizačné jednotky od Home Assistant sa tu zobrazia automaticky.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,Žiadne zbierky počas nasledujúcich 7 dní.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,Žiadne podmienky – tento tok vždy pokračuje,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.","Zatiaľ s vami neboli zdieľané žiadne informačné panely. Požiadajte správcu, aby ho zdieľal, alebo vyberte inú možnosť vyššie.",
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,Zatiaľ s vami neboli zdieľané žiadne informačné panely. Požiadajte správcu o zdieľanie.,
 ui_no_data_d802d23,,No data,Žiadne údaje,
-ui_no_door_sensor_f6b60c8,,No door sensor,Žiadny snímač dverí,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,Nenašli sa žiadne energetické senzory.,
 ui_no_events_e339ba7,,No events,Žiadne udalosti,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,Nenašli sa žiadni fanúšikovia. Entity fanúšikov z Home Assistant sa tu zobrazujú automaticky.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,Nie je k dispozícii žiadna predpoveď,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,Zatiaľ žiadne grafy – otvorte nastavenia zásobníka a pridajte grafy senzorov.,
 ui_no_heading_162947f,,No heading,Bez nadpisu,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,Nie je k dispozícii hodinová predpoveď,
@@ -2488,9 +2299,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,Nie je k dispoz�
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,Žiadna mapová kamera\nnakonfigurovaný,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,Bez súpravy mapovej kamery.\nKonfigurujte v nastaveniach tlačidiel.,\n = line break
 ui_no_matches_cd0af6c,,No matches,Žiadne zápasy,
-ui_no_matching_automations_4489522,,No matching automations,Žiadne zodpovedajúce automatizácie,
 ui_no_media_players_found_1248a89,,No media players found.,Nenašli sa žiadne prehrávače médií.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,Nenašli sa žiadne natívne automatizácie Home Assistant,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,"V tomto Home Assistant sa nenašli žiadni používatelia, ktorí nie sú správcami.",don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,Žiadne upozornenia,
 ui_no_notifications_b08626f,,No notifications,Žiadne upozornenia,
@@ -2498,20 +2307,15 @@ ui_no_options_available_7a19b6d,,No options available,Nie sú dostupné žiadne 
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,Na tomto zariadení nie sú žiadne ďalšie entity.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,V tomto Home Assistant sa nenašli žiadni iní používatelia.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,Nie je vybraný žiadny balík,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,Žiadne %1$s balíky.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,V nastaveniach energie nie sú nakonfigurované žiadne fázové snímače.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,Nenašli sa žiadne snímače napájania.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,Na tomto zariadení (alebo jeho vedľajších zariadeniach) sa zatiaľ nenašli žiadne snímače napájania.,
-ui_no_profile_available_98d6e00,,No profile available,Nie je k dispozícii žiadny profil,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,Nenašli sa žiadne senzory %1$s.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,Nie sú vybraté žiadne senzory — otvorte nastavenia miniaplikácie v režime úprav.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.","Zatiaľ sa nenašli žiadne servery. Uistite sa, že ste na rovnakej sieti Wi-Fi, alebo zadajte adresu nižšie.",
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,Nie je prepojené ovládanie rýchlosti,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),Žiadna história stavu (povoliť históriu balíkov v možnostiach integrácie),
 ui_no_stream_available_0535c4e,,No stream available,Nie je k dispozícii žiadny stream,
 ui_no_stream_available_6bfd14a,,No Stream Available,Nie je dostupný žiadny stream,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,Táto entita nenahlásila žiadne podporované režimy alarmu,
-ui_no_target_f919b89,,No target,Žiadny cieľ,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,V nastaveniach energie nie sú nakonfigurované žiadne tarifné senzory.,
 ui_no_thanks_6d745b3,,No thanks,"Nie, ďakujem",
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,Žiadne pripravované kolekcie,
@@ -2528,9 +2332,7 @@ ui_none_selected_5798946,,None selected,Nie je vybratá žiadna,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,Žiadne – časovač sleduje iba čas dokončenia,
 ui_not_enough_data_cdb9d58,,Not enough data,Nedostatok údajov,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,V tomto období nie je dostatok údajov,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Nenačítané Home Assistant,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,Nie je nastavené,
-ui_nothing_here_7f42022,,Nothing here.,Nič tu.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,Nič skryté,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,Zatiaľ sa nič nezdieľa.,
 ui_nothing_removed_d67902f,,Nothing removed.,Nič nebolo odstránené.,
@@ -2540,14 +2342,12 @@ ui_notification_c18f8f2,,Notification,Oznámenie,
 ui_notifications_753a22b,,Notifications,Upozornenia,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,"Upozornenia sa doručujú cez živé pripojenie aplikácie vždy, keď je otvorená – odošlite ich z Home Assistant pomocou služby upozornení pre toto zariadenie. Históriu zobrazíte potiahnutím prstom z ľavého okraja.",don't translate Home Assistant
 ui_now_e3b8204,,Now,Teraz,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s z 3 povolených,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,%1$s%% domova,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,VYPNUTÉ,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,vypnúť kedykoľvek v nastaveniach systému Android.,
 ui_off_e3de5ab,,Off,Vypnuté,
 ui_ok_9ce3bd4,,OK,OK,
 ui_on_12469c7,,On - %1$s%%,Zapnuté – %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,ON,
 ui_on_e0049a6,,On,Zapnuté,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • ZAPNUTÉ,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,V týchto sieťach Wi-Fi sa aplikácia pripája prostredníctvom internej adresy URL; všade inde používa vyššie uvedenú adresu URL hlavného servera.,
@@ -2556,7 +2356,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,Importujú sa iba percentuálne senzory klasifikované Home Assistant ako batérie.,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,Zobraziť iba entity Battery+ a zahrnúť podrobnosti o type batérie,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Zobrazte iba entity Battery+ a uveďte typ, množstvo a súvisiace informácie o batérii.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,Otvorte fotoaparát na celú obrazovku,
 ui_open_cf9b770,,Open,OTVORENÉ,
 ui_open_history_for_graph_ae801d5,,Open history for graph,Otvoriť históriu grafu,
 ui_open_link_d2de1a2,,Open link,Otvoriť odkaz,
@@ -2564,12 +2363,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,Otvorte komponent na GitHub,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,Otvorte tento panel potiahnutím doľava z pravého horného okraja ľubovoľnej hlavičky stránky.,
 ui_opening_dashboard_8e99930,,Opening dashboard…,Otvára sa informačný panel…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,Voliteľný kontext zobrazený na karte zámku,
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,Voliteľné ovládacie prvky a senzory pre bohatšie dialógy,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,Voliteľné prepísanie zobrazovaného názvu a ikony,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,Nepovinné polia boli odovzdané do Home Assistant,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above","Voliteľný štítok sa zobrazí, keď je vyššie povolené „Názov“.",
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,Voliteľné prepísanie názvu a ikony,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,Voliteľný názov a ikona zobrazené nad týmto zásobníkom,
 ui_optional_premium_5ae8183,,Optional Premium,Voliteľné Premium,
@@ -2578,7 +2373,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","Voliteľný názov, šírka a podporovaný tvar",
 ui_options_6bf5da9,,Options,Možnosti,
 ui_organization_519255a,,Organization,Organizácia,
-ui_oscillate_3d3c9bd,,Oscillate,Oscilovať,
 ui_outside_cbbef8c,,OUTSIDE,VONKU,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","Vonku nie je nikdy automaticky detekované. Buď prepojte meteorologickú entitu (zvyčajne prenáša teplotu, vlhkosť a tlak) alebo nižšie vyberte jednotlivé vonkajšie senzory. Teplota sa napája na dlaždicu Vonkajšie a hrdinove vonkajšie hodnoty.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,Entita vonkajšieho počasia,
@@ -2589,13 +2383,9 @@ ui_page_name_c99f51a,,Page name,Názov stránky,
 ui_page_settings_0a44afc,,Page settings,Nastavenia stránky,
 ui_page_subtitle_8a04084,,Page subtitle,Podnadpis stránky,
 ui_parcel_9ddaaee,,Parcel,Parcela,
-ui_parcels_16129ec,,Parcels,Zásielky,
 ui_parental_controls_c4f61d0,,Parental controls,Rodičovská kontrola,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","Rodičovská kontrola, zdieľanie hlavného panela a povolenia",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,Rodičovská kontrola a zdieľanie – vyžaduje komponent HKI 7 Cloud,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,Pauza,
-ui_pause_adaptation_821b33e,,Pause adaptation,Pozastaviť adaptáciu,
-ui_pending_timer_dbf15fa,,Pending timer,Čakajúci časovač,
 ui_people_b37554f,,People,Ľudia,
 ui_permission_needed_7c7a8e5,,Permission needed,Vyžaduje sa povolenie,
 ui_permissions_d06d555,,Permissions,Povolenia,
@@ -2606,32 +2396,21 @@ ui_persons_order_9fe91dc,,Persons order,Objednávka osôb,
 ui_phase_17619b8,,Phase %1$s,Fáza %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,Vyberte si zariadenie na uhlíkovú stopu,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,Vyberte zariadenie na automatické naplnenie senzorov nižšie,
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,Vyberte zdrojové zariadenie alebo dolaďte jednotlivé roly,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,Vyberte východiskový bod; všetko zostáva upraviteľné,
 ui_pickup_b6da461,,Pickup: %1$s,Vyzdvihnutie: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,Umiestnite túto miestnosť do správnej skupiny poschodí,
-ui_placement_ab89d05,,Placement,Umiestnenie,
 ui_playback_c8e3087,,Playback,Prehrávanie,
 ui_player_e53407c,,Player,Hráč,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,Hráči sú zhrnutí podľa hlavičky miestnosti a karty,
-ui_please_wait_5afeca7,,Please wait…,Čakajte prosím…,
 ui_position_d0b0314,,POSITION,POSITION,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),PSČ (voliteľné),
 ui_power_c2b6b52,,POWER,POWER,
 ui_power_overview_a204dd7,,Power overview,Prehľad napájania,
 ui_power_per_phase_1f38fb0,,Power per phase,Výkon na fázu,
-ui_precipitation_60d5e73,,Precipitation,Zrážky,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","Balíky prémiových ikon, animované ikony a umelecké diela, prémiové témy, služby oprávnení a akékoľvek samostatne označené prémiové moduly nie sú zahrnuté v MPL-2.0. Zostávajú vlastníctvom a sú licencované na osobné použitie prostredníctvom platného prémiového nároku.",
-ui_presets_6891289,,PRESETS,PREDVOĽBY,
-ui_presets_e709e76,,Presets,Predvoľby,
 ui_press_ea683ad,,Press,Stlačte tlačidlo,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","Zabraňuje systému Android oneskoriť batériu, nabíjanie a aktualizácie prítomnosti, keď je zariadenie nečinné.",
-ui_previous_camera_5014da7,,Previous camera,Predchádzajúca kamera,
 ui_produced_5028c07,,Produced %1$s,Vyrobené %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,Prehľad výroby,
 ui_profile_ff4fc02,,Profile,Profil,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,Prepínače profilov ovplyvňujú každé svetlo priradené k %1$s.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,Profily,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","Informácie o projekte, licencovanie a podpora komunity",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,"Zverejnite jeden zo svojich informačných panelov pre svoju rodinu. Príjemcovia ho importujú z Nastavenia › Dashboard a môžu si stiahnuť aktualizácie neskôr. V časti Povolenia nastavte, čo môžu zmeniť.",
@@ -2643,10 +2422,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,Zatlačte moje zmeny teraz,
 ui_pushing_3c52088,,Pushing…,Tlačí sa…,
 ui_quick_actions_e47e804,,Quick actions,Rýchle akcie,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,gesto rýchleho_spustenia,
-ui_rain_0a858c9,,Rain,Dážď,
 ui_rain_map_7c1862a,,Rain map,Dažďová mapa,
 ui_rain_map_image_url_0c47012,,Rain map image URL,Adresa URL obrázka dažďovej mapy,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),Adresa URL dažďovej mapy (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,Znova importujte batérie,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,Znova importujte batérie,
 ui_re_import_climate_3ed098c,,Re-import climate,Opätovný dovoz klímy,
@@ -2657,11 +2434,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,Znova importujte miestnosti,
 ui_re_import_rooms_b49077d,,Re-import Rooms,Opätovne importovať miestnosti,
 ui_re_import_security_411e76d,,Re-import Security,Opätovný import zabezpečenia,
 ui_re_import_security_fcf0ad8,,Re-import security,Opätovný import zabezpečenia,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,Automatizácia Home Assistant len na čítanie,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,Prečítajte si celý MPL 2.0,
 ui_ready_20c7c55,,Ready,Pripravený,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,Dostávať Home Assistant upozornenia a upozornenia na akciu na tomto zariadení.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,Recepty vytvárajú bežné automatizácie Home Assistant. Môžete pokračovať v ich úprave v HKI7 alebo Home Assistant.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,ODPORÚČAME,
 ui_recording_09b5b61,,Recording · ,Nahrávanie ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,Obnoviť,
@@ -2693,8 +2468,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,Opakuje sa každý týždeň – používa sa iba deň v týždni a čas.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","Opakuje sa každý rok — rok sa ignoruje, takže napr. 24. – 26. december sa opakuje každé Vianoce.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,Pred spustením akcií vyžadovať ďalšie gesto alebo PIN,
-ui_required_9100e2e,, (required),(povinné),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,Požadovaný stav,
 ui_reset_44c57ab,,Reset,Resetovať,
 ui_reset_everything_2d6cd07,,Reset Everything,Obnoviť všetko,
 ui_restart_b134bd5,,Restart,Reštartujte,
@@ -2705,13 +2478,9 @@ ui_restore_3cbe6d6,,Restore,Obnoviť,
 ui_restore_backup_a65eaa8,,Restore backup,Obnoviť zálohu,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Obnoviť z cloudu,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Obnoviť z Home Assistant,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,Obnovte adaptáciu,
-ui_resume_b3bd0b5,,Resume,Obnoviť,
 ui_reverse_57f9933,,Reverse,Obrátené,
 ui_right_954daa8,,Right,Správne,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,Pravá strana preteká doľava,
-ui_room_areas_584c8ee,,Room areas,Priestory miestnosti,
-ui_room_climate_c57811d,,Room climate,Klíma v miestnosti,
 ui_room_name_8605e33,,Room name,Názov miestnosti,
 ui_room_scale_6602c22,,room-scale,izbová mierka,
 ui_rooms_3a28d6f,,Rooms,Izby,
@@ -2720,23 +2489,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,rotácia,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","Okrúhlosť tlačidiel, kariet a widgetov",
 ui_run_b1b3926,,Run,Bežať,
-ui_run_mode_12ce660,,Run mode,Režim chodu,
 ui_running_state_entity_3c8ffde,,Running-state entity,Subjekt bežiaceho štátu,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,s sú,
 ui_s_refresh_10a9b0b,,%1$ss refresh,Obnovenie %1$ss,app fills in %1$s — keep them
 ui_save_efc007a,,Save,Uložiť,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Uložiť v Home Assistant,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,Uložiť lokálnu sieť,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,Uložte alebo obnovte konfiguráciu dashboardu,
 ui_save_profile_f597c0e,,Save profile,Uložiť profil,
 ui_save_remote_access_05740bc,,Save Remote Access,Uložiť vzdialený prístup,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,Uložené priamo v natívnej automatizácii,
 ui_saving_56a2285,,Saving…,Ukladá sa…,
 ui_scanning_36c4a06,,Scanning…,Skenuje sa…,
 ui_scheduled_1cd1bda,,Scheduled,Naplánované,
-ui_search_actions_9313854,,Search actions,Akcie vyhľadávania,
-ui_search_automations_9172ba9,,Search automations,Vyhľadávacie automatizácie,
 ui_search_batteries_a63e58b,,Search batteries,Vyhľadajte batérie,
 ui_search_bce0641,,Search,Hľadať,
 ui_search_by_name_28abc03,,Search by name,Hľadajte podľa mena,
@@ -2747,19 +2509,9 @@ ui_search_filters_3d10e32,,Search & filters,Vyhľadávanie a filtre,
 ui_search_sort_9fe6cb4,,Search & sort,Hľadať a triediť,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Vyhľadajte knižnicu ikon Material Design,
 ui_search_widgets_9525879,,Search widgets,Hľadať miniaplikácie,
-ui_season_62255f5,,Season,Sezóna,
-ui_season_card_flip_6683142,,season-card-flip,season-card-flip,
 ui_secondary_line_ca81690,,Secondary line,Sekundárna línia,
 ui_seconds_5fb1db5,,Seconds,sekúnd,
-ui_securitydoor_929c4fc,,securityDoor,bezpečnostnéDvere,
-ui_securitygarage_499e9f7,,securityGarage,zabezpečenieGaráž,
-ui_securitygate_0743480,,securityGate,securityGate,
-ui_securityhouse_08bd121,,securityHouse,securityHouse,
-ui_securityphase_f4739f6,,securityPhase,bezpečnostná fáza,
-ui_securitypulse_5340cf8,,securityPulse,bezpečnosťPulz,
-ui_securitywindow_4619bf3,,securityWindow,securityWindow,
 ui_select_0fc8ec5,,Select %1$s,Vyberte %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,Pokračujte výberom režimu,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,"Vyberte efekt, ktorý chcete zapnúť",
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,"Vyberte invertorové zariadenie v Nastaveniach energie → Solárne, aby ste tu zobrazili jeho meniče.",
 ui_select_an_option_08d7aa3,,Select an option,Vyberte možnosť,
@@ -2775,24 +2527,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,Vyberte Snímač dverí,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,Vyberte položku Kontrola vyprázdnenia koša,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,Vyberte Energetickú kartu,
 ui_select_entities_affed45,,Select Entities,Vyberte položku Entity,
-ui_select_entity_4b3713e,,Select Entity,Vyberte položku Entita,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,Vyberte položku Prognostické entity,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,Vyberte Snímač vlhkosti,
 ui_select_map_camera_d5ae262,,Select Map Camera,Vyberte položku Map Camera,
 ui_select_media_player_73f4f5b,,Select Media Player,Vyberte Prehrávač médií,
-ui_select_media_players_e0da90e,,Select Media Players,Vyberte Prehrávače médií,
-ui_select_outside_3593063,,Select outside %1$s,Vybrať mimo %1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,Vyberte entitu spusteného stavu,
 ui_select_sensor_2564e1a,,Select Sensor,Vyberte položku Senzor,
 ui_select_sensors_5141d75,,Select Sensors,Vyberte položku Senzory,
 ui_select_speed_control_20f7efa,,Select speed control,Zvoľte ovládanie rýchlosti,
-ui_select_target_entity_654e6ac,,Select Target Entity,Vyberte Cieľová entita,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,Vyberte Snímač teploty,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,Vyberte panely alarmov zhrnuté v tejto pilulke,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","Vyberte, ak chcete automaticky zistiť mapu, batériu a ovládacie prvky",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,Vyberte na automatické dopĺňanie pomocných entít nižšie,
 ui_select_vacuum_4663021,,Select Vacuum,Vyberte položku Vákuum,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,Vyberte položku Vákuová entita,
 ui_select_vacuums_7c2d22a,,Select Vacuums,Vyberte položku Vákua,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,Vyberte položku Senzory odpadu,
 ui_select_water_level_562845a,,Select Water Level,Vyberte položku Hladina vody,
@@ -2800,9 +2546,7 @@ ui_select_weather_2357e9d,,Select Weather,Vyberte položku Počasie,
 ui_select_weather_entity_d489986,,Select Weather Entity,Vyberte položku Počasie,
 ui_select_week_calendar_640f382,,Select Week Calendar,Vyberte Týždenný kalendár,
 ui_selected_61ed328,,%1$s selected,%1$s vybraté,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · Vybraté,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,%1$s vybraté pre túto kartu,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s senzor%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,SNÍMAČ,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,Grafy senzorov,
 ui_sensor_picture_c3a0ed2,,Sensor picture,Obrázok snímača,
@@ -2813,7 +2557,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,Samostatný 
 ui_server_url_1d5d1ef,,Server URL,Adresa URL servera,
 ui_services_data_7864c0a,,Services & data,Služby a údaje,
 ui_session_f7f1997,,Session,Relácia,
-ui_set_448ab73,,Set,Set,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,Nastavte adresu URL obrázka dažďovej mapy v nastaveniach tohto widgetu,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,Nastavte štýl ovládania pre každý termostat na tejto stránke Klíma. Samostatné klimatické widgety si uchovávajú svoje vlastné nastavenia rozloženia.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","Nastavte, čo môže robiť každá osoba – podľa používateľa, ako sú skryté zobrazenia vyššie. Tieto platia, keď používajú informačný panel, ktorý ste zdieľali.",
@@ -2822,15 +2565,12 @@ ui_setup_changed_b184bf0,,Setup changed,Nastavenie zmenené,
 ui_setup_progress_1a8adef,,Setup progress,Priebeh nastavenia,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,Tvar a šírka na palubnej doske,
 ui_shape_ea5c1a2,,Shape,Tvar,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","Tvar, viditeľné informácie a správanie ikon",
 ui_share_09ca55c,,Share,zdieľať,
 ui_share_b300e5f,,"Share ""%1$s""",Zdieľať „%1$s“,app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,Zdieľanie informačných panelov,
 ui_shared_dashboard_86876c0,,Shared dashboard,Zdieľaný informačný panel,
 ui_shared_with_me_f40ca84,,Shared with me,Zdieľané so mnou,
 ui_sharing_ad00590,,Sharing…,Zdieľa sa…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","Zobraziť zostupný časovač, keď je hodnotou čas dokončenia (napr. čas dokončenia práčky/sušičky). Aktívne počas počítania, vypnuté na nule.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),Zobrazte živú kartu radaru/dažďovej mapy – entitu kamery alebo vloženú webovú stránku (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,Zobraziť odznak aktivity,
 ui_show_badge_bar_827499b,,Show badge bar,Zobraziť lištu odznakov,
 ui_show_flows_button_9e888be,,Show flows button,Tlačidlo Zobraziť toky,
@@ -2840,24 +2580,20 @@ ui_show_in_header_43f0dfd,,Show in header,Zobraziť v hlavičke,
 ui_show_persons_c4e81a0,,Show persons,Zobraziť osoby,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,Zobraziť tlačidlo automatizácie (toky).,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",Zobrazte namiesto toho stav entity alebo jeden z jej atribútov,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",Zobrazte namiesto toho stav entity alebo jeden z jej atribútov.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,Zobraziť tlačidlo globálneho vyhľadávania,
 ui_show_widget_name_5ad7fc9,,Show widget name,Zobraziť názov miniaplikácie,
 ui_shown_b1015a1,,%1$s shown,%1$s zobrazené,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","Zobrazuje ikonu zodpovedajúcu typu odpadu (GFT, PMD, papier, ...).",
-ui_side_split_alignment_b9c5399,,Side (split alignment),Strana (rozdelené zarovnanie),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,Bezpečne sa odhláste alebo resetujte túto inštaláciu,
 ui_signing_you_in_10d0636,,Signing you in…,Prebieha prihlasovanie...,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","Veľkosť, tvar a umelecké dielo",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","Veľkosť, tvar a pozadie",
-ui_snapshot_b08ae37,,Snapshot,Snímka,
 ui_solar_0e26539,,Solar,Solárne,
 ui_solar_noon_599372c,,Solar noon %1$s,Slnečné poludnie %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,Zoradiť: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,Správanie zdroja a karty,
 ui_source_device_4ddad2a,,Source device,Zdrojové zariadenie,
 ui_span_badges_58c73f2,,Span badges,Span odznaky,
-ui_speed_265ffc5,,SPEED,RÝCHLOSŤ,
 ui_speed_control_89a2786,,Speed control,Ovládanie rýchlosti,
 ui_spin_a801301,,spin,točiť,
 ui_square_82810cb,,Square,Štvorcový,
@@ -2871,12 +2607,9 @@ ui_stacks_249f056,,Stacks,Hromady,
 ui_standard_2dfa660,,Standard,Štandardné,
 ui_start_24758a5,,Start: %1$s,Začiatok: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,Začnite naprázdno,
-ui_start_empty_888db50,,Start Empty,Začať naprázdno,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,Chcete spustiť nový informačný panel?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step",Začnite s užitočným receptom a potom upravte každý krok,
 ui_state_a725020,,State,štátu,
 ui_state_bef84bb,,STATE,ŠTÁT,
-ui_state_text_6749c0a,,State text,Štátny text,
 ui_stream_df06386,,Stream,Stream,
 ui_style_99a0efc,,Style,štýl,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,Údaje o východe a západe slnka nie sú k dispozícii,
@@ -2887,35 +2620,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,Podpora pros
 ui_support_via_paypal_7184a5d,,Support via PayPal,Podpora cez PayPal,
 ui_support_without_premium_0a4aebd,,Support without Premium,Podpora bez Premium,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","Podporuje # nadpisy, zoznamy, > úvodzovky, kód ```, **tučné**, *kurzíva*, `kód`, ~~strike~~ a [odkazy](https://…).",
-ui_swing_65d8d45,,Swing,Hojdačka,
-ui_swing_horizontal_c166cda,,Swing (horizontal),Hojdačka (horizontálna),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,Potiahnutím doľava z pravého horného okraja hlavičky stránky môžete kedykoľvek prepnúť domovské stránky.,
 ui_switch_b02cbd9,,SWITCH,SPÍNAŤ,
 ui_switch_home_e6ceda2,,Switch home,Prepnúť domov,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,Tmavá téma systému,
 ui_system_light_theme_5bc7623,,System Light Theme,Svetlá téma systému,
 ui_systems_idle_584a6f0,,Systems idle,Systémy nečinné,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,Karty a ovládacie prvky médií zobrazené v celej aplikácii,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,"Ťuknite sem alebo použite tlačidlo +, keď je aktívny režim úprav, na pridanie miniaplikácií do tohto zásobníka.",
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,"Klepnite sem alebo použite tlačidlo +, keď je aktívny režim úprav, aby ste pridali entity do tohto zásobníka.",
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","Rýchle akcie ťuknite, podržte a dialógujte",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,Klepnutím na Zdieľať zverejníte alebo aktualizujete,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,Klepnutím na + pridáte kartu počasia,
 ui_tap_to_load_0c49cab,,Tap to load,Klepnutím načítajte,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,Klepnutím na X obnovíte entitu na stránku batérie.,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),TARGET (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,Cieľ,
-ui_target_entity_optional_cdb68af,,Target entity (optional),Cieľová entita (voliteľné),
 ui_target_f762108,,TARGET,CIEĽ,
 ui_technology_d018b08,,Technology,Technológia,
-ui_temperature_0a9062a,,Temperature,Teplota,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,Zdroje teploty a vlhkosti v miestnosti,
 ui_temperature_cc6906a,,TEMPERATURE,TEPLOTA,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),Senzor teploty (graficky znázornený v Aktivite),
 ui_text_c3328c3,,Text,Text,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","Veľkosť textu, tučné písmo a rodina písma",
-ui_that_profile_35adbf0,,that profile,ten profil,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","Efekt, ktorý sa používa, keď je animácia tlačidla nastavená na „Automaticky“. Stále môžete prepísať akékoľvek jednotlivé tlačidlo.",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.","Presné dátumy, ktoré si vyberiete. Pre rozsah s otvoreným koncom ponechajte hranicu „Akýkoľvek“.",
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,Nadpis zobrazený medzi sekciami palubnej dosky,
@@ -2925,27 +2649,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,Open source komunitné jadro zostáva použiteľné aj bez Premium. Prémiové nákupy financujú dodatočný vizuálny obsah a pokračujúci vývoj; neodstraňujú slobody udelené pre súbory s MPL.,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","Stránka začína prázdna s vlastnou hlavičkou a nastaveniami stránky, pričom si ponechá katalóg miniaplikácií Domov.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,Rýchla hnedá líška preskočí lenivého psa — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.","Hlavička a karta miestnosti zobrazujú médiá jedného hráča alebo počet aktívnych hráčov, ak je vybratých viacero hráčov.",
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,Text zobrazený na prístrojovej doske,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,Webová stránka zobrazená na tejto karte,
 ui_theme_a797e30,,Theme,Téma,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,Téma a navigačná lišta,
 ui_thermostat_dial_e6af91b,,Thermostat dial,Číselník termostatu,
 ui_thermostats_601da0c,,Thermostats,Termostaty,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,Termostaty a AC,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.","Tie sú uložené v cloude. Importujte ho a upravte ho alebo ho znova zdieľajte, prípadne ho odstráňte, ak ho chcete odstrániť zo všetkých. Vaše úpravy sa automaticky odošlú aj pri otvorení aplikácie.",
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,Tieto odkazy sa otvárajú vo vašom prehliadači. Tipy neodomykajú prémiové funkcie a nezakladajú povinnosť poskytovať individuálnu podporu.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,Tieto povolenia sú voliteľné a možno ich neskôr zmeniť v nastaveniach systému Android.,
 ui_thin_100_9e7a443,,Thin (-100),Tenký (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),Riedidlo (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,Táto akcia nepoužíva cieľ entity.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,Táto akcia nemá žiadny povinný cieľ ani ďalšie polia.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","Táto automatizácia je spravovaná mimo používateľského rozhrania Home Assistant (zvyčajne YAML). HKI7 ho môže zobraziť, ale neprepíše ho.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,Táto karta používa svoje vlastné entity,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,Tento informačný panel sa momentálne generuje z Home Assistant. Miestnosti môžete upravovať hneď po dokončení jednorazového importu.,don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,Táto entita,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,Táto entita nemá žiadne atribúty na zobrazenie.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,Toto svetlo je pre ručné ovládanie pozastavené.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,"Tento názov sa používa, keď sa zariadenie zaregistruje s Home Assistant.",don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,Toto natrvalo odstráni tento informačný panel a jeho konfiguráciu miestnosti a stránky.,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,Týmto sa z tohto zobrazenia odstránia všetky importované entity batérie.,
@@ -2954,21 +2670,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,Týmto sa z tohto zobrazenia odstránia všetky importované miestnosti a poschodia.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,Týmto sa z tohto zobrazenia odstránia všetky importované entity zabezpečenia.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","Týmto sa z tohto zariadenia odstránia jeho prihlasovacie údaje, podrobnosti o registrácii mobilnej aplikácie a informačné panely HKI. Samotný server Home Assistant sa nemení.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,Toto odstráni natívnu automatizáciu z Home Assistant. Toto nie je možné vrátiť späť z HKI7.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,"Týmto sa odstráni zdieľaný informačný panel z cloudu pre všetkých. Ľudia, ktorí ho momentálne používajú, sa vrátia k automaticky generovanému informačnému panelu. Ich miestne kópie sa nedotknú, kým najbližšie otvoria aplikáciu.",
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","Tento formulár zdrojového kódu podlieha podmienkam verejnej licencie Mozilla, v. 2.0. Ak kópia MPL nebola distribuovaná s týmto súborom, môžete ju získať na mozilla.org/MPL/2.0/.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,Tento zásobník neobsahuje žiadne položky.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","To cestuje s prístrojovou doskou, takže zálohovanie v cloude a rodinné zdieľanie si to ponechá.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,Dlaždice,
 ui_tilt_aceae6f,,TILT,TILT,
-ui_time_6c82e6d,,Time,Čas,
 ui_time_range_9257117,,Time Range,Časový rozsah,
 ui_title_768e0c1,,Title,Názov,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","Názov, správanie zbalenia a šírka panela",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","Názov, správanie pri zbalení a šírka",
 ui_title_optional_932fc13,,Title (optional),Názov (voliteľné),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","Názov, šírka a ikona",
-ui_to_state_2a995a1,,To state,Konštatovať,
 ui_today_24345a1,,Today,Dnes,
 ui_tomorrow_1948bf2,,Tomorrow,zajtra,
 ui_top_consumers_0199dbf,,Top consumers,Top spotrebitelia,
@@ -2991,13 +2704,11 @@ ui_unlock_button_ad521c4,,Unlock button,Tlačidlo odomknutia,
 ui_unlock_method_dff380e,,Unlock method,Metóda odomknutia,
 ui_unlocked_b3da702,,Unlocked,Odomknuté,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,Neobmedzené pozadie,
-ui_untitled_621521f,,Untitled,Bez názvu,
 ui_untitled_event_ef8d264,,Untitled event,Udalosť bez názvu,
 ui_upcoming_523baab,,Upcoming,Nadchádzajúce,
 ui_update_fb91e24,,Update,Aktualizovať,
 ui_update_location_now_d338c2c,,Update Location Now,Aktualizujte polohu,
 ui_updated_62d2331,,Updated %1$s,Aktualizované %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,Prehľad použitia,
 ui_use_1d4d43c,,Use,Použite,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,"Použite informačný panel, ktorý s vami zdieľa správca.",
@@ -3012,7 +2723,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,Použitie entít zobrazenia Energia,
 ui_vacuum_5fe15df,,Vacuum,Vákuum,
 ui_vacuum_device_3deae52,,Vacuum device,Vákuové zariadenie,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,Vákuové entity,
 ui_vacuum_map_8236541,,Vacuum map,Vákuová mapa,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,Vákuový zásobník,
 ui_vertical_slider_e09cef1,,Vertical slider,Vertikálny posúvač,
@@ -3023,23 +2733,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,Viditeľné počas,
 ui_visible_persons_4b7ae6c,,Visible persons,Viditeľné osoby,
 ui_visual_style_bc567f3,,Visual style,Vizuálny štýl,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Čaká sa na Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,Tapeta a voliteľná vlastná farba,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,Tapeta a voliteľná vlastná farba,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,URL alebo cesta tapety,
 ui_waste_collection_7cdf205,,Waste Collection,Zber odpadu,
 ui_waste_sensors_8bfd3ec,,Waste sensors,Senzory odpadu,
 ui_watch_d91ebf5,,Watch,Sledujte,
-ui_water_5480538,,Water: %1$s,Voda: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,Voda,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),Hladina vody (voliteľné záložné),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,Vodomery importované z informačného panela Energy spoločnosti Home Assistant.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,Najprv skontrolujeme vašu domácu sieť; môžete zadať aj adresu,
 ui_weather_284af3e,,Weather,Počasie,
 ui_weather_card_0c6594c,,Weather Card,Karta počasia,
-ui_weather_details_bc94175,,Weather details,Podrobnosti o počasí,
-ui_weather_entities_0a2c547,,Weather entities,Entity počasia,
 ui_weather_entity_402cbd9,,Weather entity,Entita počasia,
 ui_weather_source_778baeb,,Weather source,Zdroj počasia,
 ui_weather_stack_4d4f763,,Weather Stack,Počasie Stack,
@@ -3051,13 +2754,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,Čo to robí,
 ui_what_s_new_4d8dc5f,,What's new,Čo je nové,
 ui_when_769bb19,,When,Kedy,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,Kedy · A ak · Vtedy,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","Pri nahlasovaní problému uveďte svoju verziu Androidu, verziu Home Assistant, dotknutú entitu alebo integráciu a jasné kroky na ich reprodukovanie. Odstránenie súkromných adries URL, tokenov, názvov a údajov o polohe najprv pomôže udržať podporu v bezpečí.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","Keď je hodnotou čas dokončenia (napr. čas dokončenia práčky/sušičky), zobrazte klesajúci časovač. Tlačidlo je aktívne počas počítania a zhasne pri nule.",
 ui_widget_height_b26de24,,Widget height,Výška widgetu,
 ui_widget_name_55e5340,,Widget name,Názov miniaplikácie,
 ui_widget_presentation_a3a8cdc,,Widget presentation,Prezentácia widgetu,
-ui_widget_width_1d89599,,Widget width,Šírka widgetu,
 ui_width_a58ddf5,,Width,šírka,
 ui_width_and_height_6ed6746,,Width and height,Šírka a výška,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,Šírka a voliteľná ikona,
@@ -3105,7 +2806,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","Integrácie, vzh
 homelab_sources_title,,Sources,Zdroje,
 homelab_sources_subtitle,,Integrations this card reads,"Integrácie, ktoré číta táto karta",
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,Všetko nájdené je zobrazené. Vypnite integráciu a vynechajte ju z tejto karty.,
-homelab_source_found,,%1$d found,%1$d nájdené,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,Nie je nainštalované,
 homelab_downloads_title,,Downloads,sťahovanie,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent a prenos: rýchlosti, rad a pauza",
@@ -3123,6 +2823,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd má varovania,
 homelab_tab_clients,,Clients,klientov,
 homelab_tab_queue,,Queue,Fronta,
 homelab_queue_empty,,Nothing in the queue,Nič v rade,
+homelab_tab_history,,History,História,
+homelab_history_empty,,Nothing has finished yet,Ešte sa nič neskončilo,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,"Pripojte priamo SABnzbd, aby ste tu vypísali hotové NZB",
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Vaša knižnica Calibre-Web: nové, náhodné a najlepšie hodnotené knihy, vyhľadávanie a sťahovanie",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Najprv pripojte Calibre-Web,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Knihy, vyhľadávanie a sťahovanie z vašej knižnice Calibre-Web",
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,"Vaša webová adresa Calibre a prihlasovacie meno účtu, ktorý môže prehliadať a sťahovať knihy.",
+calibre_web_settings_key,,Username:password,Používateľské meno: heslo,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.",Používateľské meno a heslo účtu oddelené dvojbodkou. Uložené iba v tomto telefóne.,
+calibre_web_tab_new,,New,Nové,
+calibre_web_tab_random,,Random,Náhodný,
+calibre_web_tab_top,,Top rated,Najlepšie hodnotené,
+calibre_web_tab_popular,,Popular,Populárne,
+calibre_web_search_hint,,Search your library,Vyhľadajte svoju knižnicu,
+calibre_web_empty,,No books here yet,Zatiaľ tu nie sú žiadne knihy,
+calibre_web_download,,Download,Stiahnuť,
+calibre_web_download_started,,Downloading %1$s,Sťahuje sa %1$s,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,Aj na OpenBooks,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,"Vyhľadajte v OpenBooks titul, ktorý nie je v knižnici",
+calibre_web_openbooks_search,,Search OpenBooks,Vyhľadajte OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,Pripája sa k OpenBooks…,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s uložené,app fills in %1$s — keep them
+calibre_web_card_books,,books,knihy,
+calibre_web_demo_download,,Demo mode: books are not downloaded,Demo režim: knihy sa nesťahujú,
+calibre_web_page_settings,,Calibre-Web page settings,Nastavenia webovej stránky Calibre,
 homelab_alt_speed,,Alternative speed limits,Alternatívne obmedzenia rýchlosti,
 homelab_alt_speed_hint,,The slower limits set in the client,Pomalšie limity nastavené v klientovi,
 homelab_speed_limit,,Speed limit,Obmedzenie rýchlosti,
@@ -3138,14 +2865,9 @@ homelab_media_title,,Upcoming Media,Pripravované médiá,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music","Vydania Sonarr a Radarr a to, čo nedávno pridal Plex",
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","V Home Assistant sa nenašli žiadne Sonarr, Radarr ani Plex",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,V najbližších dvoch týždňoch sa nič nestane,
-homelab_media_recent,,Recently added,Nedávno pridané,
 homelab_media_recent_none,,Nothing added recently,V poslednej dobe nebolo nič pridané,
 homelab_media_downloaded,,Downloaded,Stiahnuté,
 homelab_media_this_week,,This week: %1$d,Tento týždeň: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,Práve pozeráte: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,Nadchádzajúce,
-homelab_media_tab_recent,,Recent,Nedávne,
-homelab_media_tab_playing,,Now playing,Teraz sa hrá,
 homelab_adguard_title,,AdGuard Home,Domovská stránka AdGuard,
 homelab_adguard_description,,"Blocked queries, protection and filters","Blokované dotazy, ochrana a filtre",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,Domovská stránka AdGuard sa nenašla v Home Assistant,don't translate Home Assistant
@@ -3275,8 +2997,6 @@ unifi_wlan_regenerate,,New password,Nové heslo,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,Každé zariadenie na %1$s sa bude musieť znova pripojiť s novým heslom.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","Vyhľadajte názov, IP alebo MAC",
 unifi_clients_none,,No clients match,Žiadni klienti sa nezhodujú,
-unifi_clients_online,,%1$d of %2$d online,%1$d z %2$d online,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,Zobraziť všetkých %1$d klientov,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,Žiadne pravidlá nie sú vystavené Home Assistant,don't translate Home Assistant
 unifi_rules_networks,,Networks,siete,
 unifi_rules_vpn,,VPN,VPN,
@@ -3331,7 +3051,6 @@ unraid_disk_details,,Details,Podrobnosti,
 unraid_temperature,,Temperature,Teplota,
 unraid_health,,Health,Zdravie,
 unraid_spin,,Spin state,Stav otáčania,
-unraid_running,,%1$d of %2$d running,%1$d z %2$d spustených,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,Zobraziť všetky %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,Teploty a ventilátory,
 unraid_ups,,UPS,UPS,
@@ -3374,9 +3093,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,"Ak chcete vyhľadáva
 nzbhydra_searching,,Searching your indexers…,Vyhľadávajú sa vaše indexátory…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,Žiadne výsledky. Skúste menej slov alebo inú kategóriu.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra neodpovedal: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,%1$d výsledkov pre „%2$s“,app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,Zobrazuje sa %1$d z %2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),Načítať ďalšie (zostáva %1$d),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,Nedávne vyhľadávania,
 nzbhydra_setup_title,,Connect NZBHydra,Pripojte NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,Pridajte svoju adresu NZBHydra a kľúč API v Nastaveniach a vyhľadávajte odtiaľto.,
@@ -3417,7 +3134,6 @@ nzbhydra_send_again,,Send again,Odoslať znova,
 nzbhydra_send_failed,,Could not send: %1$s,Nepodarilo sa odoslať: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,"Ak chcete odosielať výsledky, nastavte SABnzbd alebo NZBGet v Nastaveniach.",
 homelab_adguard_partly,,Protected on %1$d of %2$d,Chránené na %1$d z %2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,Klientske sledovače %1$d sú zakázané,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"Integrácia UniFi spôsobí, že sledovače klientov sú deaktivované. Umožnite im vidieť, kto je vo vašej sieti.",
 unifi_uplink_via,,via %1$s,cez %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3444,7 +3160,6 @@ homelab_open_unraid,,Open Unraid,Otvorte Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,Otvorte NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,Plex Nedávno pridané,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Najnovšie filmy a epizódy na vašom serveri Plex s ich plagátmi,
-homelab_plex_recent_today,,%1$d added today,%1$d pridané dnes,app fills in %1$d — keep them
 homelab_plex_all,,All,Všetky,
 homelab_plex_movies,,Movies,Filmy,
 homelab_plex_episodes,,Episodes,Epizódy,
@@ -3453,7 +3168,6 @@ homelab_plex_other,,Other,Iné,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,Vyžaduje nedávno pridanú integráciu Plex alebo Plex v Home Assistant.,don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi sieť,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","Vaše UniFi zariadenia, klienti a internetová prevádzka na prvý pohľad",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d klientov,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,Aktualizácia %1$d,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d aktualizácie,app fills in %1$d — keep them
 homelab_unifi_updates,few,,%1$d aktualizácie,
@@ -3461,8 +3175,6 @@ homelab_unifi_updates,many,,%1$d aktualizácie,
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Vyžaduje integráciu siete UniFi v Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Využitie poľa, CPU, pamäť, disky a kontajnery vášho Unraid servera",
-homelab_unraid_status,,Array %1$s · %2$d containers,Pole %1$s · %2$d kontajnerov,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d disky vyžadujú pozornosť,app fills in %1$d — keep them
 homelab_unraid_array,,Array,Pole,
 homelab_unraid_containers,,Containers,Kontajnery,
 homelab_unraid_hottest,,Hottest disk,Najhorúcejší disk,
@@ -3544,7 +3256,6 @@ immich_no_people,,No named people,Žiadne menované osoby,
 immich_nothing_to_pick,,Nothing to choose from,Nie je z čoho vyberať,
 immich_stat_photos,,Photos,Fotografie,
 immich_stat_videos,,Videos,Videá,
-immich_stat_items,,"%1$,d items","%1$,d položiek","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),Použité %1$s z %2$s (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Fotorámik, mriežka miniatúr alebo štatistiky knižnice",
 immich_display_slideshow,,Photo frame,Fotorámik,
@@ -3592,7 +3303,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,Obdobie,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Poradie sťahovania, posledné stiahnuté súbory a rýchly spôsob pridania odkazu",
-metube_downloading,,%1$d downloading,%1$d sťahovanie,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,sťahovanie,
 metube_nothing_queued,,Nothing in the queue,Nič v rade,
 metube_nothing_done,,No finished downloads,Žiadne dokončené sťahovanie,
@@ -3623,7 +3333,6 @@ metube_display_recent,,Recent downloads,Nedávne stiahnuté súbory,
 metube_default_preset,,Default format,Predvolený formát,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Kto čo pozerá na Plex, história a najsledovanejšie",
-tautulli_streams,,%1$d streaming,%1$d streamovanie,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,Nič sa nehrá,
 tautulli_tab_now,,Now,Teraz,
 tautulli_tab_history,,History,História,
@@ -3631,7 +3340,6 @@ tautulli_tab_popular,,Popular,Populárne,
 tautulli_tab_users,,Users,Používatelia,
 tautulli_display_subtitle,,Show on the widget,Zobraziť na miniaplikácii,
 tautulli_display_history,,Recently watched,Nedávno pozerané,
-tautulli_last_days,,Last %1$d days,Posledných %1$d dní,app fills in %1$d — keep them
 tautulli_direct,,Direct play,Priama hra,
 tautulli_direct_stream,,Direct stream,Priamy prúd,
 tautulli_transcode,,Transcode,Prekódovať,
@@ -3644,7 +3352,6 @@ tautulli_plays,many,,%1$d prehratí,
 homelab_duplicacy_title,,Duplicacy,Duplicita,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Stav zálohy, nárast úložiska a spustenie zálohovania",
 duplicacy_all_ok,,All backups OK,Všetky zálohy OK,
-duplicacy_failed,,%1$d failed,%1$d zlyhalo,app fills in %1$d — keep them
 duplicacy_running,,Running,Beh,
 duplicacy_never_run,,Not run yet,Ešte nebehať,
 duplicacy_no_backups,,No backups set up,Nie sú nastavené žiadne zálohy,
@@ -3658,7 +3365,6 @@ duplicacy_start,,Start,Štart,
 duplicacy_stop,,Stop,Stop,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","Najlepší interpreti, skladby a albumy a to, čo ste hrali naposledy",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d hrá,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,Umelci,
 spotify_tab_songs,,Songs,Piesne,
 spotify_tab_albums,,Albums,Albumy,
@@ -3703,7 +3409,6 @@ stash_scenes,,Scenes,Scény,
 stash_duration,,Total length,Celková dĺžka,
 stash_plays,,Plays,Hrá,
 stash_no_scenes,,Nothing found,Nič sa nenašlo,
-stash_scene_count,,%1$d scenes,%1$d scén,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,hrali %1$d×,app fills in %1$d — keep them
 stash_play,,Play,Hrať,
 stash_open_web,,Open in Stash,Otvoriť v Stash,
@@ -3744,7 +3449,6 @@ app_lock_use_biometrics,,Use biometrics,Použite biometriu,
 app_lock_backspace,,Delete digit,Vymazať číslicu,
 app_lock_ok,,OK,OK,
 app_lock_set_pin,,Set a PIN,Nastavte si PIN,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,Vyberte si kód PIN v rozsahu %1$d až %2$d číslic.,app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,Nový PIN,
 app_lock_repeat_pin,,Repeat PIN,Zopakujte PIN,
 app_lock_pin_mismatch,,The PINs do not match,Kódy PIN sa nezhodujú,
@@ -3758,7 +3462,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,Potom znova zamknite,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,"Ako dlho môže byť HKI 7 na pozadí, kým sa znova opýta",don't translate HKI 7
 app_lock_delay_immediately,,Immediately,Okamžite,
-app_lock_delay_seconds,,%1$d seconds,%1$d sekúnd,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Žiadne stránky nie sú zamknuté. Zamknite stránku v nastaveniach stránky.,
 app_lock_pages_locked,,Locked pages: %1$d,Zamknuté stránky: %1$d,app fills in %1$d — keep them
@@ -3830,6 +3533,166 @@ parcel_letter_count,one,%1$d letter,%1$d písmeno,app fills in %1$d — keep the
 parcel_letter_count,other,%1$d letters,%1$d písmen,app fills in %1$d — keep them
 parcel_letter_count,few,,%1$d písmen,
 parcel_letter_count,many,,%1$d písmen,
+parcel_summary,one,%1$d incoming · %2$d outgoing,%1$d prichádzajúce · %2$d odchádzajúce,app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d prichádzajúce · %2$d odchádzajúce,app fills in %1$d %2$d — keep them
+parcel_summary,few,,%1$d prichádzajúce · %2$d odchádzajúce,
+parcel_summary,many,,%1$d prichádzajúce · %2$d odchádzajúce,
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,%1$d prichádzajúce · %2$d odchádzajúce · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d prichádzajúce · %2$d odchádzajúce · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,few,,%1$d prichádzajúce · %2$d odchádzajúce · %3$s,
+parcel_summary_with_letter_count,many,,%1$d prichádzajúce · %2$d odchádzajúce · %3$s,
+core_percent_value,one,%1$d percent,%1$d percent,app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d percent,app fills in %1$d — keep them
+core_percent_value,few,,%1$d percent,
+core_percent_value,many,,%1$d percent,
+cr_active_of_total,one,%1$d of %2$d active,%1$d z %2$d aktívnych,app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d z %2$d aktívnych,app fills in %1$d %2$d — keep them
+cr_active_of_total,few,,%1$d z %2$d aktívnych,
+cr_active_of_total,many,,%1$d z %2$d aktívnych,
+tidyshop_lists_found,one,%1$d list,%1$d zoznam,app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,%1$d zoznamy,app fills in %1$d — keep them
+tidyshop_lists_found,few,,%1$d zoznamy,
+tidyshop_lists_found,many,,%1$d zoznamy,
+homelab_source_found,one,%1$d found,%1$d nájdené,app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,%1$d nájdené,app fills in %1$d — keep them
+homelab_source_found,few,,%1$d nájdené,
+homelab_source_found,many,,%1$d nájdené,
+unifi_clients_online,one,%1$d of %2$d online,%1$d z %2$d online,app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d z %2$d online,app fills in %1$d %2$d — keep them
+unifi_clients_online,few,,%1$d z %2$d online,
+unifi_clients_online,many,,%1$d z %2$d online,
+unifi_show_clients,one,Show all %1$d client,Zobraziť všetkých klientov %1$d,app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,Zobraziť všetkých %1$d klientov,app fills in %1$d — keep them
+unifi_show_clients,few,,Zobraziť všetkých %1$d klientov,
+unifi_show_clients,many,,Zobraziť všetkých %1$d klientov,
+unraid_running,one,%1$d of %2$d running,%1$d z %2$d spustených,app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,%1$d z %2$d spustených,app fills in %1$d %2$d — keep them
+unraid_running,few,,%1$d z %2$d spustených,
+unraid_running,many,,%1$d z %2$d spustených,
+nzbhydra_results_for,one,%1$d results for “%2$s”,%1$d výsledkov pre „%2$s“,app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,%1$d výsledkov pre „%2$s“,app fills in %1$d %2$s — keep them
+nzbhydra_results_for,few,,%1$d výsledkov pre „%2$s“,
+nzbhydra_results_for,many,,%1$d výsledkov pre „%2$s“,
+nzbhydra_load_more,one,Load more (%1$d left),Načítať ďalšie (zostáva %1$d),app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),Načítať ďalšie (zostáva %1$d),app fills in %1$d — keep them
+nzbhydra_load_more,few,,Načítať ďalšie (zostáva %1$d),
+nzbhydra_load_more,many,,Načítať ďalšie (zostáva %1$d),
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,Klientsky sledovač %1$d je zakázaný,app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,Klientske sledovače %1$d sú zakázané,app fills in %1$d — keep them
+unifi_trackers_disabled_title,few,,Klientske sledovače %1$d sú zakázané,
+unifi_trackers_disabled_title,many,,Klientske sledovače %1$d sú zakázané,
+homelab_plex_recent_today,one,%1$d added today,%1$d pridané dnes,app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,%1$d pridané dnes,app fills in %1$d — keep them
+homelab_plex_recent_today,few,,%1$d pridané dnes,
+homelab_plex_recent_today,many,,%1$d pridané dnes,
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d klientov,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d online · %3$d klientov,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,few,,%1$d/%2$d online · %3$d klientov,
+homelab_unifi_status,many,,%1$d/%2$d online · %3$d klientov,
+homelab_unraid_status,one,Array %1$s · %2$d container,Pole %1$s · %2$d kontajner,app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,Pole %1$s · %2$d kontajnerov,app fills in %1$s %2$d — keep them
+homelab_unraid_status,few,,Pole %1$s · %2$d kontajnerov,
+homelab_unraid_status,many,,Pole %1$s · %2$d kontajnerov,
+homelab_unraid_disk_problems,one,%1$d disk needs attention,Disk %1$d vyžaduje pozornosť,app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,%1$d disky vyžadujú pozornosť,app fills in %1$d — keep them
+homelab_unraid_disk_problems,few,,%1$d disky vyžadujú pozornosť,
+homelab_unraid_disk_problems,many,,%1$d disky vyžadujú pozornosť,
+immich_stat_items,one,"%1$,d item","%1$,d položka","app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d položiek","app fills in %1$,d — keep them"
+immich_stat_items,few,,"%1$,d položiek",
+immich_stat_items,many,,"%1$,d položiek",
+metube_downloading,one,%1$d downloading,%1$d sťahovanie,app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,%1$d sťahovanie,app fills in %1$d — keep them
+metube_downloading,few,,%1$d sťahovanie,
+metube_downloading,many,,%1$d sťahovanie,
+tautulli_streams,one,%1$d streaming,%1$d streamovanie,app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,%1$d streamovanie,app fills in %1$d — keep them
+tautulli_streams,few,,%1$d streamovanie,
+tautulli_streams,many,,%1$d streamovanie,
+tautulli_last_days,one,Last %1$d day,Posledný %1$d deň,app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,Posledných %1$d dní,app fills in %1$d — keep them
+tautulli_last_days,few,,Posledných %1$d dní,
+tautulli_last_days,many,,Posledných %1$d dní,
+duplicacy_failed,one,%1$d failed,%1$d zlyhalo,app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d zlyhalo,app fills in %1$d — keep them
+duplicacy_failed,few,,%1$d zlyhalo,
+duplicacy_failed,many,,%1$d zlyhalo,
+spotify_plays_period,one,%2$s: %1$d play,%2$s: %1$d hrať,app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d hrá,app fills in %2$s %1$d — keep them
+spotify_plays_period,few,,%2$s: %1$d hrá,
+spotify_plays_period,many,,%2$s: %1$d hrá,
+stash_scene_count,one,%1$d scene,%1$d scéna,app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d scén,app fills in %1$d — keep them
+stash_scene_count,few,,%1$d scén,
+stash_scene_count,many,,%1$d scén,
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,Vyberte si kód PIN v rozsahu %1$d až %2$d číslic.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,Vyberte si kód PIN v rozsahu %1$d až %2$d číslic.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,few,,Vyberte si kód PIN v rozsahu %1$d až %2$d číslic.,
+app_lock_set_pin_body,many,,Vyberte si kód PIN v rozsahu %1$d až %2$d číslic.,
+app_lock_delay_seconds,one,%1$d second,%1$d sekundy,app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d sekúnd,app fills in %1$d — keep them
+app_lock_delay_seconds,few,,%1$d sekúnd,
+app_lock_delay_seconds,many,,%1$d sekúnd,
+quick_actions_watch_thermostat_count,one,%1$d thermostat,%1$d termostat,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d termostaty,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,few,,%1$d termostaty,
+quick_actions_watch_thermostat_count,many,,%1$d termostaty,
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Uložených %1$d entít a %2$d domén. Súpiska časovej osi je obmedzená.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Uložených %1$d entít a %2$d domén. Súpiska časovej osi je obmedzená.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,few,,Uložených %1$d entít a %2$d domén. Súpiska časovej osi je obmedzená.,
+settings_extra_events_capped,many,,Uložených %1$d entít a %2$d domén. Súpiska časovej osi je obmedzená.,
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),Všetky %1$s (entita %2$d),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),Všetky %1$s (%2$d entity),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,few,,Všetky %1$s (%2$d entity),
+settings_extra_events_whole_domain,many,,Všetky %1$s (%2$d entity),
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Tento zoznam zahŕňa %2$d entity, ale časová os odoberá najviac %1$d. Odstráňte doménu alebo namiesto toho pridajte entity podľa názvu.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Tento zoznam zahŕňa %2$d entity, ale časová os odoberá najviac %1$d. Odstráňte doménu alebo namiesto toho pridajte entity podľa názvu.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,few,,"Tento zoznam zahŕňa %2$d entity, ale časová os odoberá najviac %1$d. Odstráňte doménu alebo namiesto toho pridajte entity podľa názvu.",
+settings_extra_events_resolved_capped,many,,"Tento zoznam zahŕňa %2$d entity, ale časová os odoberá najviac %1$d. Odstráňte doménu alebo namiesto toho pridajte entity podľa názvu.",
+settings_extra_events_hidden_count,one,%1$d hidden,%1$d skryté,app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d skryté,app fills in %1$d — keep them
+settings_extra_events_hidden_count,few,,%1$d skryté,
+settings_extra_events_hidden_count,many,,%1$d skryté,
+settings_camera_popup_timeout,one,Closes after %1$d second,Zatvorí sa po %1$d sekunde,app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,Zatvorí sa po %1$d sekundách,app fills in %1$d — keep them
+settings_camera_popup_timeout,few,,Zatvorí sa po %1$d sekundách,
+settings_camera_popup_timeout,many,,Zatvorí sa po %1$d sekundách,
+settings_screensaver_timeout,one,Idle timeout: %1$d second,Časový limit nečinnosti: %1$d sekundy,app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,Časový limit nečinnosti: %1$d sekúnd,app fills in %1$d — keep them
+settings_screensaver_timeout,few,,Časový limit nečinnosti: %1$d sekúnd,
+settings_screensaver_timeout,many,,Časový limit nečinnosti: %1$d sekúnd,
+settings_screensaver_calendars_count,one,%1$d calendar selected,Je vybratý %1$d kalendár,app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,Počet vybratých kalendárov: %1$d,app fills in %1$d — keep them
+settings_screensaver_calendars_count,few,,Počet vybratých kalendárov: %1$d,
+settings_screensaver_calendars_count,many,,Počet vybratých kalendárov: %1$d,
+settings_notification_retention_hours,one,%1$d hour,%1$d hodina,app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d hodín,app fills in %1$d — keep them
+settings_notification_retention_hours,few,,%1$d hodín,
+settings_notification_retention_hours,many,,%1$d hodín,
+settings_notification_retention_days,one,%1$d day,%1$d deň,app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d dní,app fills in %1$d — keep them
+settings_notification_retention_days,few,,%1$d dní,
+settings_notification_retention_days,many,,%1$d dní,
+uif_of_enabled,one,%1$d of %2$d enabled,%1$d z %2$d povolených,app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,%1$d z %2$d povolených,app fills in %1$d %2$d — keep them
+uif_of_enabled,few,,%1$d z %2$d povolených,
+uif_of_enabled,many,,%1$d z %2$d povolených,
+widgets_todo_remaining,one,%1$d of %2$d left,Zostáva %1$d z %2$d,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,Zostáva %1$d z %2$d,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,few,,Zostáva %1$d z %2$d,
+widgets_todo_remaining,many,,Zostáva %1$d z %2$d,
+widgets_find_showing_selected,one,Showing %1$d selected,Zobrazuje sa vybraté %1$d,app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,Zobrazuje sa vybraté %1$d,app fills in %1$d — keep them
+widgets_find_showing_selected,few,,Zobrazuje sa vybraté %1$d,
+widgets_find_showing_selected,many,,Zobrazuje sa vybraté %1$d,
+widgets_find_summary,one,%1$d of %2$d home,%1$d z %2$d domov,app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%1$d z %2$d domov,app fills in %1$d %2$d — keep them
+widgets_find_summary,few,,%1$d z %2$d domov,
+widgets_find_summary,many,,%1$d z %2$d domov,
+widgets_waste_calendar_days,one,%1$d day,%1$d deň,app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d dní,app fills in %1$d — keep them
+widgets_waste_calendar_days,few,,%1$d dní,
+widgets_waste_calendar_days,many,,%1$d dní,
 spacer_empty_button,,Empty button,Prázdne tlačidlo,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,"Transparentný zástupný symbol, ktorý iba vyhradzuje miesto",
 spacer_add_empty_button,,Add empty button,Pridať prázdne tlačidlo,
@@ -3849,15 +3712,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,Toto kontextové okno
 popup_settings_title,,Popups,Vyskakovacie okná,
 popup_settings_subtitle_section,,Build and edit your custom popups,Vytvárajte a upravujte svoje vlastné kontextové okná,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","Kontextové okná sa otvárajú z tlačidla, odznaku alebo dialógového tlačidla nastaveného na akciu Vlastné kontextové okno. Upraviť obsah otvorí samotné kontextové okno, takže si môžete usporiadať jeho widgety.",
-button_icon_only,,Icon only,Iba ikona,
 button_icon_size,,Icon size,Veľkosť ikony,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","Auto zmenšuje ikonu, keď zásobník získava stĺpce, takže sa stále zmestí na úzke tlačidlo.",
 button_icon_size_auto,,Auto,Auto,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,Ikona len pre každé tlačidlo,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","Platí pre všetky tlačidlá v tomto zásobníku, takže ho nemusíte nastavovať na každom z nich.",
 stack_child_icon_size,,Icon size for every button,Veľkosť ikony pre každé tlačidlo,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button",Skryte názov a štát a vycentrujte ikonu na tlačidle,
 action_button,,Action button,Akčné tlačidlo,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","Tlačidlo bez entity: dajte mu názov, ikonu a akúkoľvek akciu",
 action_button_add,,Add action button,Tlačidlo Pridať akciu,
@@ -3873,7 +3732,6 @@ quick_actions_reorder,,Reorder,Zmeniť poradie,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,"Potiahnutím nastavíte poradie, v akom sa zobrazia.",
 quick_actions_show_in_car,,Show in Android Auto,Zobraziť v Android Auto,
 quick_actions_show_on_watch,,Show on Wear OS,Zobraziť na Wear OS,
-quick_actions_surfaces,,Show on,Ukážte sa,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,Skryté pred autom a vašimi hodinkami.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,Nebude behať v aute ani na hodinkách. Vyberte možnosť Prepnúť alebo akciu Home Assistant.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,Rýchla akcia,
@@ -3883,20 +3741,16 @@ quick_actions_icon,,Icon,Ikona,
 quick_actions_remove,,Remove,Odstrániť,
 quick_actions_when_tapped,,When tapped,Pri poklepaní,
 quick_actions_pick_entity,,Choose an entity,Vyberte entitu,
-quick_actions_already_added,,Already a quick action,Už rýchla akcia,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Android Auto funguje iba na kópiách nainštalovaných zo služby Google Play. Google nepovoľuje, aby sa aplikácie nainštalované iným spôsobom zobrazovali v aute, takže pri tejto kópii sa rýchle akcie dostanú do vašich hodiniek, ale nie do auta.",
 quick_actions_watch_thermostat,,Watch thermostat,Sledujte termostat,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,"Termostaty, ktoré sa prispôsobujú vašim hodinkám",
 quick_actions_watch_thermostat_none,,No thermostat chosen,Nie je zvolený žiadny termostat,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,Klepnutím na názov na dlaždici hodiniek sa medzi nimi môžete pohybovať,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d termostaty,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,"Vaše hodinky hovoria priamo s Home Assistant. Nastavuje sa z tohto telefónu — na hodinkách nie je nič, do čoho by ste sa mohli prihlásiť.",don't translate Home Assistant
 car_quick_actions_title,,Quick actions,Rýchle akcie,
-car_loading,,Loading,Načítava sa,
 car_action_sent,,Sent,Odoslané,
 car_action_failed,,Couldn't reach Home Assistant,Nepodarilo sa spojiť s Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,Nie je k dispozícii,
-car_refresh,,Refresh,Obnoviť,
 car_not_connected,,Not connected to Home Assistant,Nie je pripojené k Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Zatiaľ žiadne rýchle akcie,
 parcel_edit_contents,,Edit parcel contents,Upravte obsah balíka,
@@ -4052,7 +3906,6 @@ uif_onboarding_shared_already_added,,Already added,Už pridané,
 settings_extra_dashboard_shared_badge,,Shared,Zdieľané,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,Zdieľa s vami vaša rodina. Klepnutím načítajte,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,Zdieľa s vami vaša rodina. Aktuálne načítané,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,Váš nový informačný panel sa generuje automaticky.,
 settings_extra_dashboard_mode_auto,,Automatic,Automaticky,
 settings_extra_dashboard_mode_manual,,Manual,manuál,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,Konfigurácia palubnej dosky bola obnovená.,
@@ -4078,7 +3931,6 @@ settings_extra_effect_group_other,,Everything else,Všetko ostatné,
 settings_extra_effect_none,,None,žiadne,
 settings_extra_effect_pulse,,Pulse,Pulz,
 settings_extra_effect_spin,,Spin,Spin,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,Bol vytvorený prázdny informačný panel.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson hyperčitateľný,
 settings_extra_font_bree_serif,,Bree Serif,Bree Serif,
 settings_extra_font_comfortaa,,Comfortaa,Comfortaa,
@@ -4154,13 +4006,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,Všetko na stránke Zabezpečenie je už v zozname.,
 settings_extra_events_pick_title,,Entities to show events for,"Entity, pre ktoré sa majú zobraziť udalosti",
 settings_extra_events_save_failed,,Could not save the event roster.,Nepodarilo sa uložiť zoznam udalosti.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Uložených %1$d entít a %2$d domén. Súpiska časovej osi je obmedzená.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),Všetky %1$s (%2$d entity),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Tento zoznam zahŕňa %2$d entity, ale časová os odoberá najviac %1$d. Odstráňte doménu alebo namiesto toho pridajte entity podľa názvu.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,Kto čo vidí,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,"Každý vidí celú časovú os, pokiaľ z nej niečo nevyberiete.",
 settings_extra_events_sees_everything,,Sees the whole timeline,Vidí celú časovú os,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d skryté,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,Spravovať,
 settings_extra_events_hidden_title,,Hide from this person,Skryť sa pred touto osobou,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","Karta Udalosti na vysúvacom paneli upozornení zobrazuje nedávnu aktivitu pre entity, ktoré vybral váš rodinný správca. V Rodinnom zdieľaní je nastavený pre celú rodinu, nie pre každé zariadenie.",
@@ -4178,7 +4026,6 @@ settings_camera_popup_choose,,Choose…,Vyberte si…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,Vyberte spúšť pohybu alebo osoby,
 settings_camera_popup_pick_camera,,Choose a camera,Vyberte fotoaparát,
 settings_camera_popup_pick_helper,,Choose an enable helper,Vyberte pomocníka na aktiváciu,
-settings_camera_popup_timeout,,Closes after %1$d seconds,Zatvorí sa po %1$d sekundách,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,Len keď je tento pomocník zapnutý,
 settings_camera_popup_helper_none,,Always allowed,Vždy povolené,
 settings_camera_popup_helper_clear,,Clear helper,Jasný pomocník,
@@ -4192,7 +4039,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.","Po uplynutí časového limitu bez dotykov sa na HKI 7 zobrazia hodiny na celej obrazovke. Vyskakovacie okno kamery ju vždy zatvorí ako prvé, aby bolo viditeľné živé video.",don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,Povoliť šetrič obrazovky,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,"Keď je toto zariadenie nečinné, zobrazte nástenné hodiny",
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,Časový limit nečinnosti: %1$d sekúnd,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,Rozloženie,
 settings_screensaver_layout_panel,,Clock and info bar,Hodiny a informačná lišta,
 settings_screensaver_layout_clock,,Clock only,Iba hodiny,
@@ -4214,7 +4060,6 @@ settings_screensaver_calendar,,Calendar,Kalendár,
 settings_screensaver_show_calendar,,Show calendar,Zobraziť kalendár,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Nadchádzajúce udalosti z Home Assistant kalendárov,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,Vyberte kalendáre,
-settings_screensaver_calendars_count,,%1$d calendars selected,Počet vybratých kalendárov: %1$d,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,Vyberte počasie,
 settings_screensaver_pick_temperature,,Choose temperature sensor,Vyberte snímač teploty,
 settings_screensaver_pick_humidity,,Choose humidity sensor,Vyberte snímač vlhkosti,
@@ -4284,8 +4129,6 @@ settings_active_buttons_intensity,,Intensity,Intenzita,
 settings_active_buttons_theme,,Theme colour,Farba motívu,
 settings_notification_retention,,Keep notifications for,Uchovávajte upozornenia pre,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","Staršie upozornenia sa z panela upozornení odstraňujú automaticky, pričom ich môže byť najviac 200. Archivované upozornenia sa neodstraňujú podľa veku.",
-settings_notification_retention_hours,,%1$d hours,%1$d hodín,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d dní,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Kým ich nevymažem,
 settings_extra_theme_dark,,Dark,Tmavý,
 settings_extra_theme_green,,Green,Zelená,
@@ -4543,7 +4386,6 @@ uif_open,,Open,OTVORENÉ,
 uif_open_doors,,Open doors,Otvorte dvere,
 uif_open_settings,,Open settings,Otvorte nastavenia,
 uif_open_windows,,Open windows,Otvorte okná,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d z %2$d povolených,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,Pauza,
 uif_percentage,,Percentage,Percento,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,Tieto povolenia môžete neskôr zmeniť v nastaveniach systému Android.,
@@ -4838,7 +4680,6 @@ widgets_todo_shopping_title,,Shopping List,Nákupný zoznam,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,"Zdieľaný kontrolný zoznam, do ktorého môže vaša rodina pridať a odškrtnúť",
 widgets_todo_empty,,No items yet,Zatiaľ žiadne položky,
 widgets_todo_all_done,,All done,Všetko hotovo,
-widgets_todo_remaining,,%1$d of %2$d left,Zostáva %1$d z %2$d,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,Pridať položku…,
 widgets_todo_read_only,,You don't have permission to edit this list.,Nemáte povolenie na úpravu tohto zoznamu.,
 widgets_todo_filter_active,,To do,Ak chcete urobiť,
@@ -4864,9 +4705,6 @@ widgets_todo_checked_by,,Checked by %1$s,Skontrolované %1$s,app fills in %1$s �
 widgets_todo_added_by,,Added by %1$s,Pridal %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,generál,
 widgets_todo_tab_permissions,,Permissions,Povolenia,
-widgets_todo_list_type,,List type,Typ zoznamu,
-widgets_todo_type_todo,,To-do,To-do,
-widgets_todo_type_shopping,,Shopping,Nakupovanie,
 widgets_todo_sort_mode,,Sort order,Zoradiť poradie,
 widgets_todo_sort_manual,,Manual,manuál,
 widgets_todo_sort_alphabetical,,A–Z,A–Z,
@@ -4889,15 +4727,12 @@ widgets_find_devices_label,,Devices,Zariadenia,
 widgets_find_select_devices,,Select devices,Vyberte zariadenia,
 widgets_find_sources_subtitle,,Trackers to show on the map,Sledovače na zobrazenie na mape,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,"Môžete pridať ľubovoľný nástroj na sledovanie zariadení alebo osobu. Tie, ktoré hlásia GPS súradnice, sa zobrazia na mape; zvyšok je stále uvedený s ich stavom.",
-widgets_find_my_devices,,My devices,Moje zariadenia,
 widgets_find_filter_all,,All,Všetky,
 widgets_find_filter_devices,,Devices,Zariadenia,
 widgets_find_filter_persons,,People,Ľudia,
-widgets_find_showing_selected,,Showing %1$d selected,Zobrazuje sa vybraté %1$d,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,Zobraziť všetky,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Nič také v tomto widgete,
 widgets_find_refresh,,Refresh,Obnoviť,
-widgets_find_summary,,%1$d of %2$d home,%1$d z %2$d domov,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,Nie sú vybraté žiadne zariadenia,
 widgets_find_no_location,,None of these devices report a location yet,Žiadne z týchto zariadení zatiaľ nehlási polohu,
 widgets_find_no_gps,,No location,Žiadna poloha,
@@ -4907,7 +4742,6 @@ widgets_find_state_unknown,,Unknown,Neznámy,
 cr_widget_find_devices,,Find my devices,Nájsť moje zariadenia,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","Mapa vašich telefónov, značiek a sledovačov",
 widgets_waste_calendar_range,,Calendar range,Rozsah kalendára,
-widgets_waste_calendar_days,,%1$d days,%1$d dní,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.","Ako ďaleko dopredu vyzerá kalendár dialógu. Zobrazuje sa ako týždenná mriežka, zaokrúhlená na celé týždne.",
 widgets_waste_no_collection_on,,No collection on %1$s,Žiadna zbierka na %1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,Organický odpad,

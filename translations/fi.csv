@@ -51,13 +51,6 @@ settings_subtitle_family_sharing,,"Parental controls, dashboard sharing, and rec
 settings_subtitle_about,,"The project, technology, and people behind HKI 7","Projekti, tekniikka ja ihmiset HKI 7:n takana",don't translate HKI 7
 settings_subtitle_license,,Open-source community core and optional premium materials,Avoimen lähdekoodin yhteisön ydin ja valinnaiset premium-materiaalit,
 settings_subtitle_support,,Ways to help HKI 7 grow without buying Premium,Tapoja auttaa HKI 7:ää kasvamaan ostamatta Premiumia,don't translate HKI 7
-notification_channel_general,,General,Kenraali,
-location_channel_name,,Location sharing,Sijainnin jakaminen,
-location_notification_title,,Home Assistant location,Home Assistant sijainti,don't translate Home Assistant
-location_notification_text,,Sharing your location with Home Assistant,Sijaintisi jakaminen Home Assistantin kanssa,don't translate Home Assistant
-push_connection_channel_name,,Notification connection,Ilmoitusyhteys,
-push_connection_notification_title,,Connected to Home Assistant,Yhdistetty Home Assistantiin,don't translate Home Assistant
-push_connection_notification_text,,Listening for notifications,Kuuntelee ilmoituksia,
 parcel_title,,Parcels,Paketit,
 parcel_generic_carrier,,Carrier,Kuljetusyhtiö,
 parcel_incoming,,Incoming,Saapuva,
@@ -65,14 +58,9 @@ parcel_delivered,,Delivered,Toimitettu,
 parcel_outgoing,,Outgoing,Lähtevät,
 parcel_letters,,Letters,Kirjeitä,
 parcel_mail,,Mail,Mail,
-parcel_summary,,%1$d incoming · %2$d outgoing,%1$d saapuva · %2$d lähtevä,app fills in %1$d %2$d — keep them
-parcel_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d saapuva · %2$d lähtevä · %3$d kirjainta,app fills in %1$d %2$d %3$d — keep them
-parcel_carrier_summary_with_letters,,%1$d incoming · %2$d outgoing · %3$d letters,%1$d saapuva · %2$d lähtevä · %3$d kirjainta,app fills in %1$d %2$d %3$d — keep them
-parcel_summary_with_letter_count,,%1$d incoming · %2$d outgoing · %3$s,%1$d saapuva · %2$d lähtevä · %3$s,app fills in %1$d %2$d %3$s — keep them
 parcel_tracking_history,,Tracking history,Seurantahistoria,
 parcel_tracking_history_subtitle,,Parcel journey and status updates,Paketin matka ja tilapäivitykset,
 parcel_choose_carrier_account,,Choose a carrier account,Valitse operaattoritili,
-parcel_empty_tab,,No %1$s parcels.,Ei %1$s paketteja.,app fills in %1$s — keep them
 parcel_no_incoming,,No incoming parcels.,Ei saapuvia paketteja.,
 parcel_no_delivered,,No delivered parcels.,Ei toimitettuja paketteja.,
 parcel_no_outgoing,,No outgoing parcels.,Ei lähteviä paketteja.,
@@ -117,7 +105,6 @@ security_title,,Security,Turvallisuus,
 security_subtitle,,Home status and activity,Kodin tila ja toiminta,
 security_settings,,Security settings,Suojausasetukset,
 security_entities,,Security entities,Turvallisuusyksiköt,
-security_reimport,,Re-import,Tuo uudelleen,
 security_group_doors,,Doors,Ovet,
 security_group_doors_subtitle,,Door contacts,Oven kontaktit,
 security_group_appliance_doors,,Appliance doors,Kodinkoneiden ovet,
@@ -146,8 +133,6 @@ security_group_awnings,,Awnings,Markiisit,
 security_group_awnings_subtitle,,Sun awnings over windows and terraces,Aurinkoteltat ikkunoiden ja terassien päälle,
 security_group_dampers,,Vent dampers,Tuuletuspellit,
 security_group_dampers_subtitle,,Ventilation dampers and vents,Tuuletuspellit ja tuuletusaukot,
-security_group_covers,,Covers,Kannet,
-security_group_covers_subtitle,,"Blinds, shutters, and gates","Kaihtimet, ikkunaluukut ja portit",
 security_group_locks,,Locks,Lukot,
 security_group_locks_subtitle,,Door and gate locks,Ovien ja porttien lukot,
 security_group_motion,,Motion,Liike,
@@ -268,12 +253,10 @@ universal_open_door,,Open door,Avaa ovi,
 universal_vacuum_dock,,Dock,Telakka,
 universal_start,,Start,Aloita,
 universal_pause,,Pause,Tauko,
-universal_stop,,Stop,Stop,
 universal_locate,,Locate,Paikantaa,
 universal_room_number,,Room %1$d,Huone %1$d,app fills in %1$d — keep them
 core_optional_display_name,,Optional display name override,Valinnainen näyttönimen ohitus,
 core_media_paused_track,,Paused: %1$s,Keskeytetty: %1$s,app fills in %1$s — keep them
-core_percent_value,,%1$d percent,%1$d prosenttia,app fills in %1$d — keep them
 core_current_humidity,,Current humidity,Nykyinen kosteus,
 core_tank_water_level,,Tank / water level,Säiliön/veden taso,
 core_pm25,,PM2.5,"PM2,5",
@@ -462,7 +445,6 @@ cr_climate_air_purifiers,,Air purifiers,Ilmanpuhdistimet,
 cr_climate_humidifiers,,Humidifiers,Ilmankostuttimet,
 cr_temperature_sensors,,Temperature sensors,Lämpötila-anturit,
 cr_devices_active,,Devices active,Laitteet aktiivisia,
-cr_active_of_total,,%1$d of %2$d active,%1$d / %2$d aktiivinen,app fills in %1$d %2$d — keep them
 cr_no_search_active,,No active search · %1$s,Ei aktiivista hakua · %1$s,app fills in %1$s — keep them
 cr_collapse_search,,Collapse search,Tiivistä haku,
 cr_expand_search,,Expand search,Laajenna haku,
@@ -694,15 +676,15 @@ cr_whats_new_1_3_0,13,"Fixed the pull-down header closing while you scroll its b
 cr_whats_new_1_2_0,1,"HKI 7 now appears on Android Auto. The car screen shows a grid of your quick actions with their current state, and a tap runs them. Android Auto draws Google's own templates and hides anything past a limit it sets while the car is moving, so it shows a short list you curate rather than your dashboard.","HKI 7 näkyy nyt Android Autossa. Auton näyttö näyttää ruudukon nopeista toimistasi niiden nykyisen tilan kanssa, ja napautus suorittaa ne. Android Auto piirtää Googlen omia malleja ja piilottaa kaiken asettamansa rajan ylittävän auton liikkuessa, joten se näyttää kojelaudan sijaan lyhyen luettelon, jonka valitset.",don't translate HKI 7
 cr_whats_new_1_2_0,2,"There is now a Wear OS app. It shows your quick actions with live state and your rooms underneath, and talks to Home Assistant directly, so it keeps working when your phone is in another room.","Nyt on olemassa Wear OS -sovellus. Se näyttää nopeat toiminnot live-tilassa ja alla olevat huoneet ja puhuu suoraan Home Assistant, joten se toimii edelleen, kun puhelimesi on toisessa huoneessa.",don't translate Home Assistant
 cr_whats_new_1_2_0,3,"Setting up the watch usually takes nothing: your phone hands it the server address, a session, your quick actions and your rooms, with no typing at all.","Kellon asettaminen ei vie mitään. Puhelimesi luovuttaa sille palvelimen osoitteen, tunnuksen, nopeat toiminnot ja huoneesi, joten kelloon ei kirjaudu ollenkaan.",
-cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Uutta: Asetukset › Android Auto & Wear OS. Valitse kourallinen asioita, joita haluat käden ulottuvilla autosta ja ranteestasi. Jokaisella on oma nimi, kuvake ja napautustoiminto, joka näkyy tai piilotetaan pinnan mukaan. Luettelo on sinun eikä kojelaudan, joten kojelaudan vaihtaminen jättää sen rauhaan.","don't translate Home Assistant, HKI 7"
-cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Perheen luvat koskevat autoa ja kelloa. Rajoitettu entiteetti ei koskaan näy poimijassa, ei koskaan saavuta kelloa ja lakkaa toimimasta autossa heti, kun pääsy peruutetaan.",
-cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Asetukset varoittavat sinua, kun nopea toiminto ei tee mitään pois kojelaudalta. Laitteet, joilla ei ole yksiselitteistä yhden kosketuksen merkitystä, kuten lukko tai hälytyspaneeli, pyytävät sinua valitsemaan Toggle tai Home Assistant toiminnon sen sijaan, että arvaat suunnan ajon aikana.",don't translate Home Assistant
-cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.",,needs translation
-cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.",,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,,needs translation; don't translate Home Assistant
-cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.",,needs translation
-cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.",,needs translation
-cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_2_0,4,"The watch can also sign in on its own, for when HKI 7 is not on the phone. Only the Home Assistant address is typed on the watch — the login page opens on your phone’s browser, so your password stays there.","Kello voi myös kirjautua sisään itsenäisesti, kun HKI 7 ei ole puhelimessa. Kelloon kirjoitetaan vain osoite Home Assistant – kirjautumissivu avautuu puhelimesi selaimeen, joten salasanasi pysyy siellä.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_2_0,5,"Your quick actions are also a watch tile, one swipe from the watch face with no app to open, and a watch-face complication showing the first one’s state at a glance.","Nopeat toiminnot ovat myös kelloruutu, yksi pyyhkäisy kellotaulusta ilman avattavaa sovellusta ja kellotaulun komplikaatio, joka näyttää ensimmäisen tilan yhdellä silmäyksellä.",
+cr_whats_new_1_2_0,6,"The watch app follows Home Assistant live while a screen is on, so something switched at the wall moves on your wrist while you are looking at it.","Kellosovellus seuraa Home Assistant livenä, kun näyttö on päällä, joten jotain seinälle kytkettyä liikkuu ranteessasi, kun katsot sitä.",don't translate Home Assistant
+cr_whats_new_1_2_0,7,"A second watch tile adjusts one thermostat from your wrist. Choose which one under Settings, Android Auto and Wear OS.","Toinen kellolaatta säätää yhtä termostaattia ranteesta käsin. Valitse asetuksista, Android Autosta ja Wear OS:stä kumpi.",
+cr_whats_new_1_2_0,8,"Your watch can report its own battery to Home Assistant, so it becomes a device there and its battery can drive automations. Off until you turn it on, and battery is all that is sent.","Kellosi voi ilmoittaa omasta akustaan Home Assistant, joten siitä tulee laite siellä ja sen akku voi ohjata automaatioita. Pois päältä, kunnes kytket sen päälle, ja akku lähetetään.",don't translate Home Assistant
+cr_whats_new_1_2_0,9,Switching Home Assistant servers on your phone now moves the watch with it.,Puhelimen Home Assistant palvelimen vaihtaminen siirtää nyt kellon sen mukana.,don't translate Home Assistant
+cr_whats_new_1_2_0,10,"New: Settings › Android Auto & Wear OS. Pick the handful of things you want within reach from the car and from your wrist, each with its own name, icon and tap action, shown or hidden per surface. The list is yours rather than a dashboard's, so switching dashboards leaves it alone.","Uutta: Asetukset › Android Auto & Wear OS. Valitse kourallinen asioita, joita haluat käden ulottuvilla autosta ja ranteestasi. Jokaisella on oma nimi, kuvake ja napautustoiminto, joka näkyy tai piilotetaan pinnan mukaan. Luettelo on sinun eikä kojelaudan, joten kojelaudan vaihtaminen jättää sen rauhaan.",
+cr_whats_new_1_2_0,11,"Family permissions apply to the car and the watch. A restricted entity never appears in the picker, never reaches the watch, and stops working in the car as soon as access is revoked.","Perheen luvat koskevat autoa ja kelloa. Rajoitettu entiteetti ei koskaan näy poimijassa, ei koskaan saavuta kelloa ja lakkaa toimimasta autossa heti, kun pääsy peruutetaan.",
+cr_whats_new_1_2_0,12,"Settings warns you when a quick action would not do anything away from the dashboard. Devices with no unambiguous one-tap meaning, such as a lock or an alarm panel, ask you to choose Toggle or a Home Assistant action rather than guessing a direction while you are driving.","Asetukset varoittavat sinua, kun nopea toiminto ei tee mitään pois kojelaudalta. Laitteet, joilla ei ole yksiselitteistä yhden kosketuksen merkitystä, kuten lukko tai hälytyspaneeli, pyytävät sinua valitsemaan Toggle tai Home Assistant toiminnon sen sijaan, että arvaat suunnan ajon aikana.",don't translate Home Assistant
 cr_whats_new_1_1_3,1,"HKI 7 now checks a saved Home Assistant session before starting its REST, WebSocket and push connections. Rejected credentials are refreshed once in a coordinated way or return you to login, instead of producing enough simultaneous authentication failures to trigger Home Assistant's IP ban.","HKI 7 tarkistaa nyt tallennetun Home Assistant-istunnon ennen REST-, WebSocket- ja push-yhteyksien käynnistämistä. Hylätyt tunnistetiedot päivitetään kerran koordinoidulla tavalla tai palauttavat sinut kirjautumiseen sen sijaan, että syntyisi tarpeeksi samanaikaisia todennusvirheitä Home Assistant:n IP-kiellon laukaisemiseksi.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_1_3,2,"A 403 Forbidden response now pauses connection and telemetry retries without deleting your saved login, and points you to Home Assistant's IP-ban or reverse-proxy settings instead of showing a JSON error.","403 Kielletty -vastaus keskeyttää nyt yhteyden ja telemetrian uudelleenyritykset poistamatta tallennettua kirjautumistietoasi ja ohjaa sinut Home Assistant IP-kiellon tai käänteisen välityspalvelimen asetuksiin sen sijaan, että näyttäisi JSON-virheen.",don't translate Home Assistant
 cr_whats_new_1_1_3,3,Long greetings and page titles now shrink to the space beside people and status indicators while staying on one line. This fixes the final letters wrapping onto a second row on narrow screens.,Pitkät tervehdykset ja sivujen otsikot kutistuvat nyt ihmisten ja tilailmaisimien viereen ja pysyvät samalla rivillä. Tämä korjaa viimeiset kirjaimet toiselle riville kapeilla näytöillä.,
@@ -720,7 +702,7 @@ cr_whats_new_1_1_1,5,"Media players show what is playing, not just which app is 
 cr_whats_new_1_1_1,6,"Back goes to the page you were on before, every time, until you reach Home. It no longer skips pages or leaves the app early.","Takaisin siirtyy sivulle, jolla olit aiemmin, joka kerta, kunnes tulet etusivulle. Se ei enää ohita sivuja tai poistu sovelluksesta aikaisin.",
 cr_whats_new_1_1_1,7,"Fixed temperature and energy readings in Czech, Slovak, Greek, Norwegian, Swedish and Danish, where numbers showed wrongly or could crash the screen.","Kiinteät lämpötila- ja energialukemat tšekin, slovakin, kreikan, norjan, ruotsin ja tanskan kielellä, joissa numerot näyttivät väärin tai voivat kaataa näytön.",
 cr_whats_new_1_1_1,8,"Something worded badly in your language? Each language is now a single file you can correct on GitHub, no code needed.","Onko kielelläsi jotain huonosti sanottu? Jokainen kieli on nyt yksi tiedosto, jonka voit korjata GitHubissa ilman koodia.",
-cr_whats_new_1_1_0,1,"Eighteen more languages, taking HKI 7 to 36. Polish, Russian, Czech, Slovak, Hungarian, Romanian, Bulgarian, Croatian, Greek, Lithuanian, Latvian, Estonian, Danish, Thai and Hebrew join the list, along with Austrian German, Swiss German and Mexican Spanish. Hebrew lays the interface out right to left, as Arabic does.","Kahdeksantoista muuta kieltä, HKI 7 - 36. Puola, venäjä, tšekki, slovakki, unkari, romania, bulgaria, kroatia, kreikka, liettua, latvia, viro, tanska, thai ja heprea liittyvät luetteloon sekä Itävallan saksa, Sveitsin saksa ja Meksikon espanja. Heprea näyttää käyttöliittymän oikealta vasemmalle, kuten arabia tekee.",don't translate HKI 7
+cr_whats_new_1_1_0,1,"Eighteen more languages, taking HKI 7 to 36. Polish, Russian, Czech, Slovak, Hungarian, Romanian, Bulgarian, Croatian, Greek, Lithuanian, Latvian, Estonian, Danish, Thai and Hebrew join the list, along with Austrian German, Swiss German and Mexican Spanish. Hebrew lays the interface out right to left, as Arabic does.","Kahdeksantoista muuta kieltä, HKI 7 – 36. Puola, venäjä, tšekki, slovakki, unkari, romania, bulgaria, kroatia, kreikka, liettua, latvia, viro, tanska, thai ja heprea liittyvät luetteloon sekä Itävallan saksa, Sveitsin saksa ja Meksikon espanja. Heprea näyttää käyttöliittymän oikealta vasemmalle, kuten arabia tekee.",don't translate HKI 7
 cr_whats_new_1_1_0,2,"HKI 7 now runs on Android 12 and later. It previously needed Android 14, which ruled out a lot of perfectly capable phones and tablets.","HKI 7 toimii nyt Android 12:ssa ja uudemmissa. Se tarvitsi aiemmin Android 14:n, mikä sulki pois monia täysin toimivia puhelimia ja tabletteja.",don't translate HKI 7
 cr_whats_new_1_1_0,3,"Energy costs are shown in your own currency instead of always in euros. HKI 7 follows what your cost sensors report, and there is a Currency setting in Energy settings if you would rather choose one yourself.","Energiakustannukset näkyvät omassa valuutassasi aina eurojen sijaan. HKI 7 seuraa, mitä kustannusanturit raportoivat, ja Energia-asetuksissa on Valuutta-asetus, jos haluat mieluummin valita sellaisen itse.",don't translate HKI 7
 cr_whats_new_1_1_0,4,"The language picker has a search box and is sorted, which it needed at 36 entries. If you ever land in a language you cannot read, the way back is still the first thing on screen.","Kielenvalitsimessa on hakukenttä ja se on lajiteltu niin, että se tarvitsi 36 merkintää. Jos koskaan päädyt kieleen, jota et osaa lukea, paluumatka on edelleen ensimmäinen asia ruudulla.",
@@ -822,7 +804,7 @@ cr_whats_new_beta_12,3,"New Custom popup action for buttons, badges, and dialog 
 cr_whats_new_beta_12,4,"Fixed the Energy detail views (Solar, Electricity, Gas, Water, City heating, Battery) drawing their cards flush against each other with their headings missing. Production, Forecast, Inverters and the rest were hidden behind the card below them; the cards now keep their headings and the usual spacing.",,needs translation
 cr_whats_new_beta_12,5,"Fixed Parental Controls refusing to save. An out-of-date HKI 7 Cloud component rejects the Visible and Invisible lists, which used to fail the whole policy; the permissions now save regardless and the message says the component needs updating. Those lists only filter entity lists such as global search — a button on a family dashboard stays visible unless it is hidden for that person explicitly.*",,needs translation; don't translate HKI 7 Cloud
 cr_whats_new_beta_12,6,* HKI 7 Cloud Component integration required.,,needs translation; don't translate HKI 7 Cloud
-cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room 1/2/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
+cr_whats_new_beta_11,1,"Rooms, Climate, Security, Energy, and Battery dashboards now make better use of tablets and foldables. Large cards follow the Home and individual-room ½/3-column layout, while compact tiles auto-fit without becoming cramped. Climate, Security, and Energy cards use a height-aware masonry layout on wider displays, eliminating large gaps below shorter cards.",,needs translation
 cr_whats_new_beta_11,2,State-colored icons on entity buttons and header/status pills now preserve their semantic hue while automatically shifting lighter or darker when they would blend into the current theme.,,needs translation
 cr_whats_new_beta_11,3,"Selecting a family dashboard during onboarding now subscribes that installation to it. Owner edits are published when Save or Done is tapped, active clients refresh immediately, and offline clients reconcile when reopened. Non-admin subscribers cannot create or duplicate dashboards unless the app is fully reset.*",,needs translation
 cr_whats_new_beta_11,4,"Dashboard setup during onboarding can now restore a local, Google Drive, or Home Assistant backup. New Google Drive and Home Assistant backups use consistent, informative names containing the app version and creation date.*",,"needs translation; don't translate Home Assistant, Google Drive"
@@ -953,7 +935,6 @@ tidyshop_status_ready,,Connected,Yhdistetty,
 tidyshop_status_error,,The last sync did not go through.,Viimeinen synkronointi ei mennyt läpi.,
 tidyshop_status_error_detail,,The last sync did not go through: %1$s,Viimeisin synkronointi ei mennyt läpi: %1$s,app fills in %1$s — keep them
 tidyshop_status_revoked,,This device was removed from its family server.,Tämä laite poistettiin perheen palvelimelta.,
-tidyshop_lists_found,,%1$d lists,%1$d luetteloita,app fills in %1$d — keep them
 tidyshop_refresh,,Refresh,Päivitä,
 tidyshop_lists_title,,Lists,Luettelot,
 tidyshop_lists_subtitle,,"What this device can reach, and what it may do with each",Mitä tämä laite voi saavuttaa ja mitä se voi tehdä kunkin kanssa,
@@ -982,7 +963,6 @@ core_last_seen_days,one,Last seen %1$d day ago,Viimeksi nähty %1$d päivä sitt
 core_last_seen_days,other,Last seen %1$d days ago,Nähty viimeksi %1$d päivää sitten,app fills in %1$d — keep them
 core_last_seen_weeks,one,Last seen %1$d week ago,Nähty viimeksi %1$d viikko sitten,app fills in %1$d — keep them
 core_last_seen_weeks,other,Last seen %1$d weeks ago,Nähty viimeksi %1$d viikkoa sitten,app fills in %1$d — keep them
-dlg_1_advanced_shorthand_block_kept_unchanged,,1 advanced shorthand block (kept unchanged),1 edistynyt pikakirjoituslohko (pidetty ennallaan),
 dlg_24_hour_format,,24-Hour Format,24 tunnin muoto,
 dlg_action_count,,%1$s action,%1$s -toiminto,app fills in %1$s — keep them
 dlg_action,,Action,Toiminta,
@@ -999,9 +979,7 @@ dlg_add_button,,Add button,Lisää-painike,
 dlg_add_custom_buttons,,Add Custom Buttons,Lisää mukautettuja painikkeita,
 dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Lisää %1$s lisää koko riville.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Lisää %1$s,app fills in %1$s — keep them
-dlg_advanced,,Advanced,Edistynyt,
 dlg_advanced_action_data_json,,Advanced action data (JSON),Advanced action data (JSON),
-dlg_advanced_shorthand_blocks_kept_unchanged,,%1$s advanced shorthand blocks (kept unchanged),%1$s edistyneet pikasanat (pidetty ennallaan),app fills in %1$s — keep them
 dlg_alarm_entities,,Alarm entities,Hälytysyksiköt,
 dlg_alarm_pending,,Alarm pending,Hälytys odottaa,
 dlg_alignment,,Alignment,Tasaus,
@@ -1026,7 +1004,6 @@ dlg_cancel_arming,,Cancel arming,Peru viritys,
 dlg_change,,Change,Muuttaa,
 dlg_choose_a_side_when_the_badge_bar_is_split,,Choose a side when the badge bar is split,"Valitse sivu, kun merkkipalkki on jaettu",
 dlg_choose_a_state,,Choose a state,Valitse osavaltio,
-dlg_condition,,Condition,Kunto,
 dlg_condition_is,,Is,Is,
 dlg_condition_is_not,,Is not,ei ole,
 dlg_condition_state,,State,Osavaltio,
@@ -1038,9 +1015,6 @@ dlg_visible,,Visible,Näkyy,
 dlg_choose_person,,Choose person,Valitse henkilö,
 dlg_person_condition_hint,,Matches the signed-in Home Assistant user. This rule travels with a shared dashboard.,Vastaa sisäänkirjautunutta Home Assistant -käyttäjää. Tämä sääntö kulkee jaetun kojelaudan kanssa.,don't translate Home Assistant
 dlg_person_requires_hki7_cloud,,Person visibility requires the HKI 7 Cloud component. Install it to select Home Assistant users here.,Henkilön näkyvyys vaatii HKI 7 Cloud -komponentin. Asenna se valitaksesi Home Assistant -käyttäjät täältä.,"don't translate HKI 7 Cloud, Home Assistant"
-dlg_vis_match,,Match,Ottelu,
-dlg_vis_match_all,,All rules,Kaikki säännöt,
-dlg_vis_match_any,,Any rule,Mikä tahansa sääntö,
 dlg_vis_or,,OR,TAI,
 dlg_vis_time_schedule,,Time schedule,Aikataulu,
 dlg_choose_a_visual_home_assistant_block,,Choose a visual Home Assistant block,Valitse visuaalinen Home Assistant -lohko,don't translate Home Assistant
@@ -1061,7 +1035,6 @@ dlg_climate_sources_take_priority_and_use_their_current_temper,,Climate sources 
 dlg_climate_summary,,Climate summary,Yhteenveto ilmastosta,
 dlg_close,,Close,Lähellä,
 dlg_confirm,,Confirm,Vahvistaa,
-dlg_controls_light_in_this_profile,,Controls %1$s light%2$s in this profile.,Ohjaa %1$s light%2$s tässä profiilissa.,app fills in %1$s %2$s — keep them
 dlg_countdown_timer,,Countdown timer,Ajastin,
 dlg_create_a_flow,,Create a flow,Luo virtaus,
 dlg_current,,Current %1$s%%,Nykyinen %1$s%%,app fills in %1$s — keep them
@@ -1071,9 +1044,8 @@ dlg_custom_buttons,,Custom buttons,Mukautetut painikkeet,
 dlg_custom_value,,Custom %1$s,Muokattu %1$s,app fills in %1$s — keep them
 dlg_custom_name,,Custom name,Mukautettu nimi,
 dlg_custom_seconds,,Custom seconds,Mukautetut sekunnit,
-dlg_custom_state,,Custom state...,Mukautettu tila...,
+dlg_custom_state,,Custom state…,Mukautettu tila…,
 dlg_date,,Date,Päivämäärä,
-dlg_day_to,,%1$s day%2$s to %3$s,%1$s päivä%2$s - %3$s,app fills in %1$s %2$s %3$s — keep them
 dlg_delete_automation,,Delete automation?,Poistetaanko automaatio?,
 dlg_delete,,Delete,Poistaa,
 dlg_description,,Description,Kuvaus,
@@ -1112,7 +1084,6 @@ dlg_forward,,Forward,Eteenpäin,
 dlg_from,,From %1$s,Lähde: %1$s,app fills in %1$s — keep them
 dlg_from_state,,From state,Osavaltiosta,
 dlg_full_day_name,,Full Day Name,Koko päivän nimi,
-dlg_group_light_paused_for_manual_control,,%1$s group light%2$s paused for manual control.,%1$s ryhmävalo%2$s keskeytetty manuaalista ohjausta varten.,app fills in %1$s %2$s — keep them
 dlg_header_appearance,,Header appearance,Otsikon ulkonäkö,
 dlg_header_custom_color_rrggbb,,Header custom color (#RRGGBB),Otsikon mukautettu väri (#RRGGBB),
 dlg_header_pill,,Header pill,Otsikkopilleri,
@@ -1129,8 +1100,6 @@ dlg_identity_presentation_indicators_and_maintenance,,"Identity, presentation, i
 dlg_import_only_rooms_that_have_not_been_edited_or,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Tuo vain huoneet, joita ei ole muokattu, tai rakenna kaikki uudelleen. Uudelleenrakennus poistaa kaikki muokatut huoneet ja kerrokset ennen kuin ne tuodaan tyhjästä.",
 dlg_import_unedited,,Import unedited,Tuo muokkaamaton,
 dlg_interactions,,Interactions,Vuorovaikutuksia,
-dlg_is,, is,on,keep the space at the start/end
-dlg_items,,%1$s items,%1$s kohdetta,app fills in %1$s — keep them
 dlg_last_run,,Last run %1$s,Viimeisin ajo %1$s,app fills in %1$s — keep them
 dlg_left,,Left,Vasen,
 dlg_left_side_overflows_right,,Left side overflows right,Vasen puoli vuotaa oikealle,
@@ -1222,11 +1191,9 @@ dlg_room_climate,,Room climate,Huoneen ilmasto,
 dlg_room_name,,Room name,Huoneen nimi,
 dlg_run_mode,,Run mode,Run-tila,
 dlg_running_state_entity,,Running-state entity,Käynnissä oleva kokonaisuus,
-dlg_s_are,,s are,s ovat,
 dlg_save,,Save,Tallentaa,
 dlg_save_in_home_assistant,,Save in Home Assistant,Tallenna Home Assistantissa,don't translate Home Assistant
 dlg_saved_directly_in_the_native_automation,,Saved directly in the native automation,Tallennetaan suoraan alkuperäiseen automaatioon,
-dlg_scheduled,,Scheduled,Aikataulutettu,
 dlg_search_actions,,Search actions,Hakutoiminnot,
 dlg_search_automations,,Search automations,Hakuautomaatit,
 dlg_season,,Season,Kausi,
@@ -1296,7 +1263,6 @@ dlg_water_value,,Water: %1$s,Vesi: %1$s,app fills in %1$s — keep them
 dlg_water,,Water,Vesi,
 dlg_weather_details,,Weather details,Säätiedot,
 dlg_weather_entities,,Weather entities,Sääolennot,
-dlg_when,,When,Kun,
 dlg_when_and_if_then,,When · And if · Then,Milloin · Ja jos · Sitten,
 dlg_widget_width,,Widget width,Widgetin leveys,
 dlg_wind,,Wind,Tuuli,
@@ -1482,7 +1448,6 @@ energy_extra_card_live_source_tiles,,Live source tiles,Live-lähdelaatat,
 energy_extra_card_electricity_totals_usage,,Electricity totals and usage,Sähkön kokonaismäärä ja käyttö,
 energy_extra_card_home_battery,,Home battery,Kodin akku,
 energy_extra_card_gas_usage,,Gas usage,Kaasun käyttö,
-energy_extra_card_city_heating_usage,,City-heating usage,Kaupunkilämmityksen käyttö,
 energy_extra_card_water_usage,,Water usage,Veden käyttö,
 energy_extra_card_device_energy_bars,,Device energy bars,Laitteen energiapalkit,
 energy_extra_select_energy_cards,,Select energy cards,Valitse energiakortit,
@@ -1581,7 +1546,6 @@ events_empty_hint,,Recent activity for the entities your family admin added to t
 events_not_configured,,No events are being tracked,Tapahtumia ei seurata,
 events_not_configured_admin,,Choose which entities appear here in Settings › Family Sharing › Events.,"Valitse, mitkä entiteetit näkyvät tässä kohdassa Asetukset › Perhejako › Tapahtumat.",
 events_not_configured_member,,Your family admin decides which entities appear here.,"Perheenvalvojasi päättää, mitkä entiteetit näkyvät täällä.",
-events_unavailable,,The event timeline needs HKI 7 Cloud %1$s.,Tapahtuman aikajanalla tarvitaan HKI 7 Cloud %1$s.,app fills in %1$s — keep them; don't translate HKI 7 Cloud
 events_set_up_button,,Choose entities,Valitse entiteetit,
 events_no_matches,,No matching events,Ei vastaavia tapahtumia,
 events_loading,,Loading events…,Ladataan tapahtumia…,
@@ -1681,20 +1645,13 @@ event_verb_started_playing,,started playing,alkoi pelata,
 event_verb_paused,,was paused,keskeytettiin,
 event_verb_stopped,,stopped,pysähtyi,
 event_verb_generic,,changed to %1$s,muutettu muotoon %1$s,app fills in %1$s — keep them
-ui_1_advanced_shorthand_block_kept_unchanged_d4dcbd7,,1 advanced shorthand block (kept unchanged),1 edistynyt pikakirjoituslohko (pidetty ennallaan),
 ui_1f_kwh_self_used_b4798a5,, · %%.1f kWh self-used (%1$s%%%%),· %%.1f kWh itse käytetty (%1$s%%%%),app fills in %1$s — keep them; keep the space at the start/end
 ui_1f_of_1f_kwh_d_00c25f6,,%.1f of %.1f kWh · %d%%,%.1f / %.1f kWh · %d%%,app fills in %.1f %d — keep them
-ui_24_hour_format_b195a8f,,24-Hour Format,24 tunnin muoto,
 ui_a_fast_auto_generating_dashboard_for_home_assistant_let_0fad4a9,,"A fast, auto-generating dashboard for Home Assistant\nLet's connect to your server.","Nopea, automaattisesti luotava kojelauta Home Assistantille\nMuodostetaan yhteys palvelimeesi.",don't translate Home Assistant; \n = line break
 ui_a_modern_touch_first_android_dashboard_and_companion_for_814cbdb,,"A modern, touch-first Android dashboard and companion for Home Assistant.","Moderni, kosketusnäyttöinen Android-kojelauta ja kumppani Home Assistantille.",don't translate Home Assistant
 ui_about_6b21fb7,,About,Noin,
 ui_accidental_touch_protection_e2683f4,,Accidental-touch protection,Suojaus vahingossa koskevilta kosketuksilta,
 ui_account_85dfa32,,Account,Tili,
-ui_action_49924bc,,%1$s action,%1$s -toiminto,app fills in %1$s — keep them
-ui_action_97c89a4,,Action,Toiminta,
-ui_action_data_e5a7704,,Action data,Toimintatiedot,
-ui_action_data_object_8850c05,,Action data object,Toimintotietoobjekti,
-ui_action_details_d623b1c,,Action details,Toiminnon tiedot,
 ui_active_0af2854,,%1$s · %2$s active,%1$s · %2$s aktiivinen,app fills in %1$s %2$s — keep them
 ui_active_25ff32f,,%1$s/%2$s active,%1$s/%2$s aktiivinen,app fills in %1$s %2$s — keep them
 ui_active_a733b80,,Active,Aktiivinen,
@@ -1702,20 +1659,14 @@ ui_active_c7260b5,,%1$s%% • ACTIVE,%1$s%% • AKTIIVINEN,app fills in %1$s —
 ui_active_connection_54db7a1,,Active connection,Aktiivinen yhteys,
 ui_activity_81c0d91,,Activity,Toiminta,
 ui_activity_indication_and_collapsing_0764a94,,Activity indication and collapsing,Aktiviteetin ilmaisin ja romahtaminen,
-ui_adapt_now_c30eb08,,Adapt now,Sopeudu nyt,
 ui_adaptive_lighting_7587880,,Adaptive lighting,Mukautuva valaistus,
 ui_adaptive_lighting_e2cffbd,,Adaptive Lighting,Mukautuva valaistus,
-ui_adaptive_lighting_is_unavailable_6b9ada3,,Adaptive Lighting is unavailable,Mukautuva valaistus ei ole käytettävissä,
 ui_add_016df71,,Add (%1$s),Lisää (%1$s),app fills in %1$s — keep them
-ui_add_4_10_entity_buttons_to_this_dialog_s_cdedf23,,Add 4–10 entity buttons to this dialog's nav bar.,Lisää 4–10 entiteettipainiketta tämän valintaikkunan navigointipalkkiin.,
 ui_add_61cc55a,,Add,Lisätä,
 ui_add_and_edit_each_chart_in_this_stack_0c0cb11,,Add and edit each chart in this stack,Lisää ja muokkaa jokaista kaaviota tässä pinossa,
-ui_add_at_least_one_step_3620909,,Add at least one step,Lisää vähintään yksi askel,
-ui_add_button_3d7db43,,Add button,Lisää-painike,
 ui_add_camera_cf03528,,Add Camera,Lisää kamera,
 ui_add_carrier_device_7945283,,Add carrier device,Lisää operaattorin laite,
 ui_add_current_network_64cabf3,,"Add current network ""%1$s""","Lisää nykyinen verkko ""%1$s""",app fills in %1$s — keep them
-ui_add_custom_buttons_83a0768,,Add Custom Buttons,Lisää mukautettuja painikkeita,
 ui_add_custom_camera_url_aab29ef,,Add Custom Camera URL,Lisää mukautetun kameran URL-osoite,
 ui_add_entities_333152e,,Add entities,Lisää entiteettejä,
 ui_add_entity_f99dc1d,,Add entity,Lisää entiteetti,
@@ -1726,22 +1677,17 @@ ui_add_home_assistant_a6ccea8,,Add Home Assistant,Lisää Home Assistant,don't t
 ui_add_home_assistant_instance_625838a,,Add Home Assistant instance,Lisää Home Assistant -esiintymä,don't translate Home Assistant
 ui_add_individual_water_meters_to_compare_their_usage_daec0de,,Add individual water meters to compare their usage.,Lisää yksittäisiä vesimittareita vertaillaksesi niiden käyttöä.,
 ui_add_instance_step_df337b3,,add_instance_step,add_instance_step,
-ui_add_more_for_a_full_row_ed977e3,,Add %1$s more for a full row.,Lisää %1$s lisää koko riville.,app fills in %1$s — keep them
 ui_add_one_focused_card_c2f2ed8,,Add one focused card,Lisää yksi kohdistettu kortti,
 ui_add_or_edit_entities_b59919b,,Add or edit entities,Lisää tai muokkaa kokonaisuuksia,
 ui_add_parcel_82c0bf8,,Add parcel,Lisää paketti,
 ui_add_parcel_bde8afb,,Add Parcel,Lisää paketti,
 ui_add_room_5a95991,,Add Room,Lisää huone,
 ui_add_sensors_d6df16f,,Add sensors,Lisää antureita,
-ui_add_to_cd52e85,,Add to %1$s,Lisää %1$s,app fills in %1$s — keep them
 ui_add_widget_a9df350,,Add Widget,Lisää widget,
 ui_add_widget_dd4416e,,Add widget,Lisää widget,
 ui_adding_ffb2e62,,Adding…,Lisätään…,
 ui_admin_b38222e,,%1$s (admin),%1$s (järjestelmänvalvoja),app fills in %1$s — keep them
 ui_administrative_controls_for_your_home_assistant_server_e56ebd9,,Administrative controls for your Home Assistant server,Hallinnolliset asetukset Home Assistant -palvelimellesi,don't translate Home Assistant
-ui_advanced_4d06472,,Advanced,Edistynyt,
-ui_advanced_action_data_json_622e363,,Advanced action data (JSON),Advanced action data (JSON),
-ui_advanced_shorthand_blocks_kept_unchanged_aa253ae,,%1$s advanced shorthand blocks (kept unchanged),%1$s edistyneet pikasanat (pidetty ennallaan),app fills in %1$s — keep them
 ui_aesthetic_changes_only_f31f444,,Aesthetic changes only,Vain esteettiset muutokset,
 ui_aggregate_carriers_eae26c7,,Aggregate carriers,Aggregaatit,
 ui_agree_ee68d34,,Agree,samaa mieltä,
@@ -1752,7 +1698,6 @@ ui_air_purifiers_476147b,,Air purifiers,Ilmanpuhdistimet,
 ui_air_purifiers_are_fan_entities_in_home_assistant_so_3fa4fdb,,"Air purifiers are fan entities in Home Assistant, so they can't be auto-detected. Select yours here.","Ilmanpuhdistimet ovat Home Assistantin tuuletinkokonaisuuksia, joten niitä ei voida tunnistaa automaattisesti. Valitse omasi tästä.",don't translate Home Assistant
 ui_airphase_1f2d2b6,,airPhase,airPhase,
 ui_alarm_25f8c55,,Alarm,Hälytys,
-ui_alarm_entities_b462ba5,,Alarm entities,Hälytysyksiköt,
 ui_alarm_pending_e2c04aa,,Alarm pending,Hälytys odottaa,
 ui_alarm_triggered_641ff6f,,Alarm triggered,Hälytys lauennut,
 ui_alarm_unavailable_867909b,,Alarm unavailable,Hälytys ei ole käytettävissä,
@@ -1774,37 +1719,28 @@ ui_android_location_permission_2ff3839,,Android Location Permission,Android-sija
 ui_animated_icons_aa39cfe,,Animated icons,Animoidut kuvakkeet,
 ui_animation_62afd21,,Animation,Animaatio,
 ui_announced_letter_3a7ac05,,Announced letter,Ilmoitettu kirje,
-ui_any_state_c7274cb,,Any state,Mikä tahansa osavaltio,
 ui_appearance_41def7a,,Appearance,Ulkonäkö,
 ui_applies_to_all_dashboard_buttons_widgets_stacks_rooms_and_9715deb,,"Applies to all dashboard buttons, widgets, stacks, rooms, and cards.","Koskee kaikkia kojelaudan painikkeita, widgetejä, pinoja, huoneita ja kortteja.",
-ui_apply_cfea419,,Apply,Käytä,
 ui_archived_eddc813,,Archived,Arkistoitu,
 ui_are_you_sure_you_want_to_clear_battery_config_3e19f24,,Are you sure you want to clear battery config?,Haluatko varmasti tyhjentää akun asetukset?,
 ui_armed_32caa31,,Armed,Aseistettu,
 ui_armed_away_6834abf,,Armed away,Aseistettu pois,
 ui_armed_home_c8d0b44,,Armed home,Aseistettu koti,
 ui_armed_night_80659bd,,Armed night,Aseellinen yö,
-ui_arming_in_seconds_b9e07a8,,Arming in %1$s seconds,Viritys %1$s sekunnissa,app fills in %1$s — keep them
-ui_aspect_ratio_4e077cf,,Aspect ratio,Kuvasuhde,
 ui_aspect_ratio_used_by_every_stream_275bb52,,Aspect ratio used by every stream,Jokaisen streamin käyttämä kuvasuhde,
-ui_astronomical_tap_or_swipe_683fe28,,Astronomical · tap or swipe,Tähtitieteellinen · napauta tai pyyhkäise,
 ui_at_target_6a8dbb5,,At target,Kohteessa,
 ui_auto_c614ba7,,Auto,Auto,
 ui_auto_dashboard_c7a509a,,Auto dashboard,Automaattinen kojelauta,
 ui_auto_discovered_e0643da,,Auto-discovered,Automaattisesti löydetty,
-ui_auto_generate_0f86c24,,Auto Generate,Luo automaattisesti,
 ui_auto_generate_1502534,,Auto generate,Luo automaattisesti,
 ui_auto_generation_is_a_one_time_starting_point_the_6b317fe,,"Auto generation is a one-time starting point. The Home page starts empty in either mode, and you can re-import Home Assistant data later from individual views.","Automaattinen generointi on kertaluonteinen lähtökohta. Kotisivu alkaa tyhjänä kummassakin tilassa, ja voit tuoda Home Assistant -tiedot uudelleen myöhemmin yksittäisistä näkymistä.",don't translate Home Assistant
 ui_auto_manual_342b68e,,Auto + %1$s manual,Auto + %1$s manuaalinen,app fills in %1$s — keep them
-ui_auto_none_f606e9b,,Auto / none,Automaattinen / ei mitään,
-ui_auto_scan_150eb4b,,Auto-scan,Automaattinen skannaus,
 ui_auto_unavailable_33737ba,,Auto / unavailable,Automaattinen / ei saatavilla,
 ui_automatic_cloud_backup_494d882,,Automatic cloud backup,Automaattinen pilvivarmuuskopiointi,
 ui_automatic_configuration_only_battery_class_percentage_sens_ce9ab03,,Automatic configuration: only battery-class percentage sensors are included.,Automaattinen konfigurointi: mukana tulee vain akkuluokan prosenttianturit.,
 ui_automatic_local_cloud_backup_7aef407,,Automatic local cloud backup,Automaattinen paikallinen pilvivarmuuskopiointi,
 ui_automatic_paging_and_transition_style_792709a,,Automatic paging and transition style,Automaattinen sivutus ja siirtymistyyli,
 ui_automatically_backs_up_your_dashboard_and_appearance_setti_cd89812,,"Automatically backs up your dashboard and appearance settings to your own Home Assistant every day, so you can restore them any time. Requires the HKI 7 Cloud custom component (install it via HACS).","Varmuuskopioi automaattisesti kojelauta- ja ulkoasuasetuksesi omalle Home Assistantille joka päivä, jotta voit palauttaa ne milloin tahansa. Vaatii mukautetun HKI 7 Cloud -komponentin (asenna se HACS:n kautta).","don't translate HKI 7 Cloud, Home Assistant"
-ui_automation_a15fde5,,Automation,Automaatio,
 ui_automations_even_when_the_app_is_closed_or_not_d27e5b1,,"automations, even when the app is closed or not in use.\n\n","automaatiota, vaikka sovellus olisi suljettu tai sitä ei käytetä.",\n = line break
 ui_autoplay_95619b5,,Autoplay,Automaattinen toisto,
 ui_average_93a8018,,average,keskimäärin,
@@ -1816,27 +1752,20 @@ ui_background_location_5f56f21,,Background location,Sijainti taustalla,
 ui_background_notifications_563a463,,Background notifications,Taustailmoitukset,
 ui_background_usage_fd8ed73,,Background Usage,Taustan käyttö,
 ui_backing_up_f600558,,Backing up…,Varmuuskopioidaan…,
-ui_backspace_88d130a,,Backspace,Askelpalautin,
 ui_backup_and_restore_a593246,,Backup and Restore,Varmuuskopioi ja palauta,
 ui_backup_dd96994,,Backup,Varmuuskopio,
 ui_backups_contain_dashboard_and_appearance_configuration_onl_d5856be,,"Backups contain dashboard, appearance, screensaver, camera-popup and device-camera configuration. Connection details, app permissions, location state, and notification history are not included.","Varmuuskopiot sisältävät kojelaudan, ulkoasun, näytönsäästäjän, kameran ponnahdusikkunan ja laitteen ja kameran asetukset. Yhteystiedot, sovellusten käyttöoikeudet, sijainnin tila ja ilmoitushistoria eivät sisälly.",
 ui_badge_bar_layout_4b4dfdd,,Badge bar layout,Merkkipalkin asettelu,
 ui_bars_ad5fb3b,,Bars,Baarit,
-ui_batt_679d0aa,,Batt,Batt,
 ui_batteries_0970f9d,,Batteries,Paristot,
 ui_battery_4a9be04,,Battery,Akku,
-ui_battery_74dff99,,Battery: %1$s,Akku: %1$s,app fills in %1$s — keep them
-ui_battery_attention_0feaa08,,battery-attention,akku-huomio,
 ui_battery_battery_notes_only_14e5936,,Battery+ / Battery Notes only,Battery+ / Battery Huomautuksia vain,
-ui_battery_energy_25638f8,,battery-energy,akku-energia,
 ui_battery_entities_visible_9299588,,%1$s battery entities visible,%1$s akun kokonaisuudet näkyvissä,app fills in %1$s — keep them
-ui_battery_fill_8b6793e,,battery-fill,akun täyttö,
 ui_battery_health_12c0ce4,,BATTERY HEALTH,AKUN TERVEYS,
 ui_battery_health_8cc8e64,,BATTERY+ HEALTH,AKKU+ TERVEYS,
 ui_battery_level_is_healthy_1de4c4f,,Battery level is healthy,Akun varaustaso on terve,
 ui_battery_levels_7c61b65,,Battery Levels,Akun tasot,
 ui_battery_optimization_7676ca5,,Battery Optimization,Akun optimointi,
-ui_battery_orbit_9aa5d8c,,battery-orbit,akku-kiertorata,
 ui_battery_rules_be75b3c,,Battery rules,Akun säännöt,
 ui_battery_sensor_optional_0e261e6,,Battery sensor (optional),Akkutunnistin (valinnainen),
 ui_behavior_70cb647,,Behavior,Käyttäytyminen,
@@ -1864,14 +1793,11 @@ ui_camera_4da9c9a,,Camera,Kamera,
 ui_camera_aspect_ratio_928bf09,,Camera aspect ratio,Kameran kuvasuhde,
 ui_camera_display_20a9c82,,Camera display,Kameran näyttö,
 ui_camera_feed_cc1f19e,,Camera Feed,Kameran syöttö,
-ui_camera_page_6b1987b,,camera_page,kamera_sivu,
 ui_camera_stack_645ea0f,,Camera Stack,Kamerapino,
 ui_camera_url_0eebe87,,Camera URL,Kameran URL-osoite,
 ui_cameras_d3daff3,,Cameras,Kamerat,
-ui_camerascan_00bd2cb,,cameraScan,cameraScan,
 ui_can_t_reach_the_server_73079bd,,Can't reach the server,Palvelimeen ei saada yhteyttä,
 ui_cancel_77dfd21,,Cancel,Peruuttaa,
-ui_cancel_arming_5d383c8,,Cancel arming,Peru viritys,
 ui_card_4d4ce73,,Card,Kortti,
 ui_card_data_4a42176,,Card & data,Kortti ja tiedot,
 ui_card_entities_e548a55,,Card & entities,Kortti ja kokonaisuudet,
@@ -1898,17 +1824,9 @@ ui_checking_for_shared_dashboards_5f2f823,,Checking for shared dashboards…,Tar
 ui_checking_for_the_hki_7_cloud_component_c76112a,,Checking for the HKI 7 Cloud component…,Tarkistetaan HKI 7 Cloud -komponenttia…,don't translate HKI 7 Cloud
 ui_choose_78b7c9f,,Choose,Valita,
 ui_choose_a_different_server_47e6ce6,,Choose a different server,Valitse toinen palvelin,
-ui_choose_a_side_when_the_badge_bar_is_split_6e3c73d,,Choose a side when the badge bar is split,"Valitse sivu, kun merkkipalkki on jaettu",
-ui_choose_a_state_7ab7191,,Choose a state,Valitse osavaltio,
-ui_choose_a_visual_home_assistant_block_e7c8652,,Choose a visual Home Assistant block,Valitse visuaalinen Home Assistant -lohko,don't translate Home Assistant
-ui_choose_action_cf9c80e,,Choose action,Valitse toiminto,
-ui_choose_an_action_e82323b,,Choose an action,Valitse toiminto,
-ui_choose_an_entity_00fd1cc,,Choose an entity,Valitse entiteetti,
-ui_choose_an_entity_first_d59e681,,Choose an entity first,Valitse ensin kokonaisuus,
 ui_choose_an_expanded_or_compact_dashboard_header_815902d,,Choose an expanded or compact dashboard header,Valitse laajennettu tai kompakti kojelaudan otsikko,
 ui_choose_avatar_image_bcd5b00,,Choose avatar image,Valitse avatar-kuva,
 ui_choose_between_the_full_header_and_a_compact_navigation_90ec55e,,Choose between the full header and a compact navigation bar,Valitse täydellinen otsikko tai kompakti navigointipalkki,
-ui_choose_entity_31b0424,,Choose entity,Valitse entiteetti,
 ui_choose_how_this_phone_or_tablet_appears_in_home_419da67,,Choose how this phone or tablet appears in Home Assistant,"Valitse, miten tämä puhelin tai tabletti näkyy Home Assistantissa",don't translate Home Assistant
 ui_choose_icon_b0047ce,,Choose icon,Valitse kuvake,
 ui_choose_included_cards_and_shared_entity_overrides_a507343,,Choose included cards and shared entity overrides,Valitse mukana tulevat kortit ja jaetut kokonaisuuden ohitukset,
@@ -1918,16 +1836,11 @@ ui_choose_person_entity_977db64,,Choose person entity,Valitse henkilökokonaisuu
 ui_choose_the_climate_view_and_optional_entity_overrides_a69cbbc,,Choose the climate view and optional entity overrides,Valitse ilmastonäkymä ja valinnaiset kokonaisuuden ohitukset,
 ui_choose_the_energy_view_and_override_its_entities_if_523c3be,,Choose the energy view and override its entities if needed,Valitse energianäkymä ja ohita sen entiteetit tarvittaessa,
 ui_choose_the_entity_and_card_content_8bde89a,,Choose the entity and card content,Valitse kokonaisuus ja kortin sisältö,
-ui_choose_the_home_assistant_entities_that_drive_this_room_53a4061,,Choose the Home Assistant entities that drive this room's live indicators. Indicators only appear while they are active.,"Valitse Home Assistant -yksiköt, jotka ohjaavat tämän huoneen live-indikaattoreita. Ilmaisimet näkyvät vain, kun ne ovat aktiivisia.",don't translate Home Assistant
 ui_choose_the_home_assistant_shown_in_hki_7_b29bc26,,Choose the Home Assistant shown in HKI 7,Valitse HKI 7:ssä näkyvä Home Assistant,"don't translate Home Assistant, HKI 7"
 ui_choose_the_player_and_dashboard_label_7fa88ba,,Choose the player and dashboard label,Valitse soittimen ja kojelaudan otsikko,
-ui_choose_the_profile_for_this_light_d8c7bae,,Choose the profile for this light,Valitse profiili tälle valolle,
 ui_choose_the_sensors_plotted_together_3bc1663,,Choose the sensors plotted together,Valitse yhdessä piirretyt anturit,
 ui_choose_the_source_and_when_a_battery_is_considered_0b993df,,Choose the source and when a battery is considered low,Valitse lähde ja milloin akun katsotaan olevan vähissä,
 ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8,,"Choose what tap, double tap, and hold should do","Valitse, mitä napauttamalla, kaksoisnapauttamalla ja pitämällä painettuna pitäisi tehdä",
-ui_choose_what_this_action_should_control_7ebe4ab,,Choose what this action should control,"Valitse, mitä tämän toiminnon tulee hallita",
-ui_choose_what_this_badge_summarizes_a7af7e6,,Choose what this badge summarizes,Valitse tämän merkin yhteenveto,
-ui_choose_what_this_header_pill_shows_0bbdbc2,,Choose what this header pill shows,"Valitse, mitä tämä otsikkopilleri näyttää",
 ui_choose_where_to_restore_the_dashboard_configuration_from_bb40b34,,Choose where to restore the dashboard configuration from.,"Valitse, mistä haluat palauttaa kojelaudan määritykset.",
 ui_choose_whether_this_person_appears_in_the_home_header_49f0ec2,,Choose whether this person appears in the Home header,"Valitse, näkyykö tämä henkilö Koti-otsikossa",
 ui_choose_which_profiles_this_widget_can_control_2cd9b2b,,Choose which profiles this widget can control,"Valitse, mitä profiileja tämä widget voi hallita",
@@ -1954,10 +1867,7 @@ ui_clear_selection_247fd63,,Clear selection,Tyhjennä valinta,
 ui_climate_4857860,,Climate,Ilmasto,
 ui_climate_cards_f4996fd,,Climate Cards,Ilmastokortit,
 ui_climate_devices_are_found_automatically_add_extra_entities_5ebd8b7,,Climate devices are found automatically; add extra entities here if any are missing.,"Ilmastolaitteet löytyvät automaattisesti; lisää tähän ylimääräisiä entiteettejä, jos niitä puuttuu.",
-ui_climate_dialog_control_add9f2b,,Climate dialog control,Ilmastoinnin dialogiohjaus,
-ui_climate_sources_take_priority_and_use_their_current_temper_5dbcde3,,Climate sources take priority and use their current_temperature and current_humidity values. ,Ilmastolähteet ovat etusijalla ja käyttävät nykyinen_lämpötila- ja nykyinen_kosteusarvojaan.,keep the space at the start/end
 ui_climate_stack_cards_dcff178,,Climate Stack Cards,Ilmastopinokortit,
-ui_climate_summary_4686577,,Climate summary,Yhteenveto ilmastosta,
 ui_climatedooropen_026f1c8,,climateDoorOpen,ilmastoOviAvaa,
 ui_climatehouse_9c0637a,,climateHouse,ilmastoHouse,
 ui_climatewindowopen_9b0794a,,climateWindowOpen,ilmastoWindowOpen,
@@ -1973,12 +1883,9 @@ ui_columns_cf723c5,,Columns,Sarakkeet,
 ui_combine_multiple_accounts_from_the_same_carrier_into_one_0006a49,,Combine multiple accounts from the same carrier into one tab and parcel list.,Yhdistä useita saman operaattorin tilejä yhdeksi välilehdeksi ja pakettiluetteloksi.,
 ui_comfortpulse_100b63b,,comfortPulse,ComfortPulse,
 ui_community_source_716abd9,,Community source,yhteisön lähde,
-ui_compact_1df39aa,,Compact,Kompakti,
 ui_compact_header_50275e8,,Compact header,Kompakti otsikko,
 ui_compact_mode_hides_the_left_header_pill_persons_subtitle_da84968,,"Compact mode hides the left header pill, persons, subtitle/status information, and room counters. Swipe down on the compact bar to open Search, Flows, Edit, and Settings.","Kompakti tila piilottaa vasemman ylätunnisteen, henkilöt, tekstityksen/tilatiedot ja huonelaskurit. Avaa Haku, Flows, Muokkaa ja Asetukset pyyhkäisemällä alaspäin kompaktissa palkissa.",
 ui_compact_tile_height_78b57a3,,Compact tile height,Kompakti laatan korkeus,
-ui_configured_light_65a3aad,,%1$s configured light%2$s,%1$s määritetty valo%2$s,app fills in %1$s %2$s — keep them
-ui_confirm_04a2122,,Confirm,Vahvistaa,
 ui_connect_b65463c,,Connect,Yhdistä,
 ui_connected_through_home_assistant_cloud_47a54c0,,Connected through Home Assistant Cloud,Yhdistetty Home Assistant Cloudin kautta,don't translate Home Assistant
 ui_connected_through_your_external_home_assistant_address_966b0e6,,Connected through your external Home Assistant address,Yhdistetty ulkoisen Home Assistant -osoitteesi kautta,don't translate Home Assistant
@@ -1994,7 +1901,6 @@ ui_control_ea1d3df,,Control,Ohjaus,
 ui_control_how_accounts_become_tabs_and_lists_f100249,,Control how accounts become tabs and lists,"Hallitse, miten tileistä tulee välilehtiä ja luetteloita",
 ui_control_layout_4c3b047,,Control layout,Ohjausasettelu,
 ui_controls_and_history_sensors_used_by_the_dialog_f71675d,,Controls and history sensors used by the dialog,Valintaikkunan käyttämät säätimet ja historiaanturit,
-ui_controls_light_in_this_profile_cd11089,,Controls %1$s light%2$s in this profile.,Ohjaa %1$s light%2$s tässä profiilissa.,app fills in %1$s %2$s — keep them
 ui_cooling_5569ac4,,Cooling,Jäähdytys,
 ui_copy_af74f7c,,Copy,Kopioida,
 ui_copy_dashboard_2ea354e,,Copy dashboard,Kopioi kojelauta,
@@ -2005,10 +1911,8 @@ ui_couldn_t_reach_a30cc1b,,Couldn't reach %1$s,Ei saatu yhteyttä %1$s,app fills
 ui_couldn_t_reach_your_home_assistant_server_2a17c09,,Couldn't reach your Home Assistant server.,Home Assistant -palvelimellesi ei saatu yhteyttä.,don't translate Home Assistant
 ui_countdown_timer_282cb17,,Countdown timer,Ajastin,
 ui_create_6e157c5,,Create,Luoda,
-ui_create_a_flow_11b4415,,Create a flow,Luo virtaus,
-ui_create_a_separate_dashboard_auto_generate_imports_once_and_a5f0ef1,,Create a separate dashboard. Auto Generate imports once and then becomes editable; Start Empty only keeps persons available.,Luo erillinen kojelauta. Luo automaattinen tuonti kerran ja tulee sitten muokattavaksi; Start Empty pitää vain henkilöt käytettävissä.,
 ui_create_custom_page_d1f53e7,,Create custom page,Luo mukautettu sivu,
-ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 - 2026 • HKI 7 v%1$s,Tekijä Jimz011 - 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
+ui_created_by_jimz011_2026_hki_7_v_20cbca0,,Created by Jimz011 – 2026 • HKI 7 v%1$s,Tekijä Jimz011 – 2026 • HKI 7 v%1$s,app fills in %1$s — keep them; don't translate HKI 7
 ui_created_by_jimz011_with_help_from_ai_assisted_development_47c9a41,,"Created by Jimz011 with help from AI-assisted development tools. Product direction, design choices, testing, and responsibility for the released app remain with the project creator.","Luonut Jimz011 tekoälyavusteisten kehitystyökalujen avulla. Tuotteen suunta, suunnitteluvalinnat, testaus ja vastuu julkaistusta sovelluksesta jäävät projektin luojalle.",
 ui_created_openly_1cc16d4,,Created openly,Luotu avoimesti,
 ui_creates_a_full_duplicate_of_including_all_rooms_widgets_b96bbb1,,"Creates a full duplicate of ""%1$s"", including all rooms, widgets, and page settings. The copy is added to your dashboards without switching to it.","Luo täydellisen kopion kohteesta ""%1$s"", mukaan lukien kaikki huoneet, widgetit ja sivuasetukset. Kopio lisätään hallintapaneeleihisi vaihtamatta siihen.",app fills in %1$s — keep them
@@ -2018,24 +1922,16 @@ ui_critical_replace_soon_dbd946d,,Critical — replace soon,Kriittinen – vaihd
 ui_current_4fc0e2b,,Current,Nykyinen,
 ui_current_88a0a02,,%1$s° current,%1$s° virta,app fills in %1$s — keep them
 ui_current_charge_b6b0b3d,,Current charge,Nykyinen maksu,
-ui_current_e4ef83d,,Current %1$s%%,Nykyinen %1$s%%,app fills in %1$s — keep them
-ui_current_weather_0fc6239,,Current weather,Tämänhetkinen sää,
 ui_currently_loaded_69ef6fb,,Currently loaded,Tällä hetkellä ladattu,
 ui_custom_081ae3f,,Custom,Mukautettu,
-ui_custom_buttons_c580449,,Custom buttons,Mukautetut painikkeet,
 ui_custom_camera_ada9096,,Custom Camera,Mukautettu kamera,
 ui_custom_camera_url_8191b15,,Custom camera URL,Muokattu kameran URL-osoite,
-ui_custom_ed17691,,Custom %1$s,Muokattu %1$s,app fills in %1$s — keep them
 ui_custom_entities_d6e76ae,,Custom entities,Mukautetut kokonaisuudet,
-ui_custom_name_6af17c2,,Custom name,Mukautettu nimi,
 ui_custom_order_a7a5984,,Custom order,Mukautettu tilaus,
-ui_custom_seconds_7467e28,,Custom seconds,Mukautetut sekunnit,
-ui_custom_state_378153b,,Custom state...,Mukautettu tila...,
 ui_custom_url_9c155e9,,Custom URL,Muokattu URL-osoite,
 ui_customize_device_energy_b754bb5,,Customize device energy,Mukauta laitteen energiaa,
 ui_customize_top_consumers_eb249c5,,Customize top consumers,Mukauta huippukuluttajia,
 ui_customize_water_devices_81ce5f6,,Customize water devices,Mukauta vesilaitteita,
-ui_d_6388bb3,,"%1$s d, %2$s","%1$s d, %2$s",app fills in %1$s %2$s — keep them
 ui_daily_backup_is_active_111a631,,Daily backup is active,Päivittäinen varmuuskopiointi on aktiivinen,
 ui_dashboard_d87f47b,,Dashboard,Kojelauta,
 ui_dashboard_header_36d8656,,Dashboard header,Kojelaudan otsikko,
@@ -2046,9 +1942,6 @@ ui_dashboards_shared_by_your_family_import_to_add_a_8a6d06e,,Dashboards shared b
 ui_dashboards_visual_style_and_everyday_navigation_17f3ac2,,"Dashboards, visual style, and everyday navigation","Kojelaudat, visuaalinen tyyli ja jokapäiväinen navigointi",
 ui_data_series_e5977fb,,Data series,Tietosarja,
 ui_data_sources_dadd6ac,,Data sources,Tietolähteet,
-ui_date_eb9a4bc,,Date,Päivämäärä,
-ui_datetime_f1e5baf,,DateTime,DateTime,
-ui_day_to_839bf92,,%1$s day%2$s to %3$s,%1$s päivä%2$s - %3$s,app fills in %1$s %2$s %3$s — keep them
 ui_decrease_67e19d8,,Decrease,Vähennä,
 ui_default_808d7dc,,Default,Oletus,
 ui_default_effect_per_type_a4ce3c4,,Default effect per type,Oletustehoste tyypin mukaan,
@@ -2057,15 +1950,12 @@ ui_default_weather_entity_588d455,,Default weather entity,Oletussääkokonaisuus
 ui_defrosting_c3b2817,,Defrosting,Sulatus,
 ui_delete_0c6013a,,"Delete ""%1$s""?","Poistetaanko ""%1$s""?",app fills in %1$s — keep them
 ui_delete_137cdc2,,Delete %1$s?,Poistetaanko %1$s?,app fills in %1$s — keep them
-ui_delete_automation_442d61c,,Delete automation?,Poistetaanko automaatio?,
 ui_delete_f6fdbe4,,Delete,Poistaa,
 ui_delete_floor_07c4a91,,Delete floor,Poista kerros,
 ui_delivered_eea956c,,Delivered,Toimitettu,
 ui_demo_mode_a85b728,,Demo mode,Esittelytila,
-ui_description_55f8ebc,,Description,Kuvaus,
 ui_details_dc3decb,,Details,Yksityiskohdat,
 ui_detected_carbon_intensity_9983458,,Detected carbon intensity,Havaittu hiili-intensiteetti,
-ui_device_8c01559,,Device: %1$s,Laite: %1$s,app fills in %1$s — keep them
 ui_device_a5a74a6,,Device,Laite,
 ui_device_details_39c277d,,Device details,Laitteen tiedot,
 ui_device_details_eb36018,,DEVICE DETAILS,LAITTEEN TIEDOT,
@@ -2073,23 +1963,16 @@ ui_device_energy_79de3d8,,Device energy,Laitteen energia,
 ui_device_helpers_6a8b199,,Device & helpers,Laite ja apulaiset,
 ui_device_name_79d7a15,,Device name,Laitteen nimi,
 ui_device_tracker_and_geocoded_location_f9e2d34,,Device tracker and geocoded location,Laitteen seuranta ja geokoodattu sijainti,
-ui_devices_728190e,,devices,laitteita,
 ui_devices_df485c8,,Devices,Laitteet,
 ui_dialog_control_63e18cf,,Dialog control,Dialogiohjaus,
-ui_direction_5a47d4d,,Direction —,Suunta -,
 ui_disable_battery_optimization_d3201bf,,Disable Battery Optimization,Poista akun optimointi käytöstä,
 ui_disarmed_aaa4d9e,,Disarmed,Aseesta pois,
 ui_discovered_acbb9e0,,Discovered,Löytyi,
 ui_dismiss_70afe9e,,Dismiss,Hylkää,
-ui_display_574ff9b,,Display,Näyttö,
-ui_display_linked_entities_and_dialog_layout_e6987f9,,"Display, linked entities, and dialog layout","Näyttö, linkitetyt entiteetit ja valintaikkunan asettelu",
-ui_display_mode_627bc30,,Display mode,Näyttötila,
-ui_display_order_5f1293a,,Display order,Näytä järjestys,
 ui_done_e9b450d,,Done,Tehty,
 ui_door_locked_4b46012,,Door\nLocked,Ovi\nLukittu,\n = line break
 ui_door_open_74899a4,,Door\nOpen,Ovi\nAvaa,\n = line break
 ui_door_sensor_turns_lock_card_red_when_open_9bc1372,,Door sensor (turns lock card red when open),Ovitunnistin (muuttuu lukkokortin punaiseksi avattaessa),
-ui_door_sensors_a7bb309,,Door sensors,Oven anturit,
 ui_double_tap_a268e89,,Double tap,Kaksoisnapauta,
 ui_drag_horizontally_across_the_full_button_547ea8c,,Drag horizontally across the full button,Vedä vaakasuunnassa täyspainikkeen yli,
 ui_drag_to_reorder_use_the_eye_button_to_hide_cd28b4c,,Drag to reorder. Use the eye button to hide an item or schedule when it shows.,"Järjestä uudelleen vetämällä. Käytä silmäpainiketta piilottaaksesi kohteen tai aikataulun, kun se näkyy.",
@@ -2097,7 +1980,6 @@ ui_drag_to_set_the_order_cameras_appear_on_the_7bcb4f5,,Drag to set the order ca
 ui_drag_to_set_the_order_the_cards_appear_below_b6a92e4,,Drag to set the order the cards appear below the house on the Energy view.,"Vedä asettaaksesi järjestyksen, jossa kortit näkyvät talon alla Energia-näkymässä.",
 ui_drag_to_set_the_order_thermostats_and_ac_units_62d49e7,,Drag to set the order thermostats and AC units appear on the Climate view.,"Vedä asettaaksesi järjestyksen, jossa termostaatit ja vaihtovirtayksiköt näkyvät Ilmastonäkymässä.",
 ui_drying_7ea61a9,,Drying,Kuivaus,
-ui_e_e0184ad,,E,E,
 ui_each_group_controls_one_part_of_this_page_286a40b,,Each group controls one part of this page,Jokainen ryhmä hallitsee yhtä tämän sivun osaa,
 ui_each_home_keeps_its_own_login_dashboard_notification_conne_c261f94,,"Each home keeps its own login, dashboard, notification connection, and location registration","Jokaisella kodilla on oma kirjautumistunnus, kojelauta, ilmoitusyhteys ja sijaintirekisteröinti",
 ui_edit_5301648,,Edit,Muokata,
@@ -2110,7 +1992,6 @@ ui_electricity_total_c81c63f,,Electricity Total,Sähkö yhteensä,
 ui_elevation_a514da1,,Elevation,Korkeus,
 ui_empty_3159fe4,,Empty,Tyhjä,
 ui_empty_bin_0cbe2d7,,Empty bin,Tyhjä roskakori,
-ui_empty_bin_bcf05c4,,Empty bin: %1$s,Tyhjä roskakori: %1$s,app fills in %1$s — keep them
 ui_empty_bin_optional_fallback_e40b857,,Empty bin (optional fallback),Tyhjä roskakori (valinnainen vara),
 ui_empty_iframe_open_its_settings_in_edit_mode_and_c17ba2f,,Empty iFrame — open its settings in edit mode and enter a web address.,Tyhjennä iFrame — avaa sen asetukset muokkaustilassa ja anna verkko-osoite.,
 ui_empty_markdown_widget_open_its_settings_in_edit_mode_b65072d,,Empty markdown widget — open its settings in edit mode to write content.,Tyhjä markdown-widget — avaa sen asetukset muokkaustilassa sisällön kirjoittamista varten.,
@@ -2124,41 +2005,27 @@ ui_energy_437bcb1,,Energy,Energia,
 ui_energy_cards_c84abda,,Energy Cards,Energiakortit,
 ui_energy_counters_imported_from_home_assistant_s_energy_dash_9dd23f9,,Energy counters imported from Home Assistant's Energy dashboard.,Energialaskurit tuotu Home Assistantin energianhallintapaneelista.,don't translate Home Assistant
 ui_energy_stack_cards_5ac4b4c,,Energy Stack Cards,Energy Stack -kortit,
-ui_energyscene_374cbbb,,energyScene,energia kohtaus,
 ui_enter_a_pin_4e6a960,,Enter a PIN,Anna PIN-koodi,
-ui_enter_a_valid_json_object_00d1e89,,Enter a valid JSON object,Anna kelvollinen JSON-objekti,
 ui_enter_an_address_manually_5eda99d,,Enter an address manually,Anna osoite manuaalisesti,
-ui_enter_code_ab45ae5,,Enter code,Syötä koodi,
 ui_enter_http_url_relative_path_or_webrtc_id_e_bb736eb,,"Enter HTTP URL, relative path, or WebRTC ID (e.g., poort_hd)","Anna HTTP-URL-osoite, suhteellinen polku tai WebRTC-tunnus (esim. poort_hd)",
 ui_enter_http_url_relative_path_or_webrtc_path_e_41da8c2,,"Enter HTTP URL, relative path, or WebRTC path (e.g., url: poort_hd)","Anna HTTP-URL-osoite, suhteellinen polku tai WebRTC-polku (esim. url: poort_hd)",
-ui_enter_the_same_data_object_home_assistant_shows_in_f7e27af,,Enter the same data object Home Assistant shows in YAML. JSON is used here so values keep their exact type.,"Syötä sama tietoobjekti, jonka Home Assistant näyttää YAML:ssa. Tässä käytetään JSONia, joten arvot säilyttävät tarkan tyyppinsä.",don't translate Home Assistant
-ui_entities_390082d,,Entities · %1$s,Entiteetit · %1$s,app fills in %1$s — keep them
-ui_entities_6510c2f,,Entities (%1$s),Entiteetit (%1$s),app fills in %1$s — keep them
-ui_entities_9d88f3c,,entities,kokonaisuuksia,
-ui_entities_appearance_and_interactions_b90b013,,"Entities, appearance, and interactions","Entiteetit, ulkonäkö ja vuorovaikutukset",
 ui_entities_f7638a2,,Entities,Entiteetit,
-ui_entities_that_signal_activity_or_safety_states_769b862,,Entities that signal activity or safety states,"Entiteetit, jotka signaloivat toimintaa tai turvallisuustiloja",
 ui_entity_icons_gently_glow_spin_or_pulse_while_the_b3a8910,,"Entity icons gently glow, spin, or pulse while the device is on. Only active devices animate.","Entiteettikuvakkeet hehkuvat, pyörivät tai sykkivät kevyesti laitteen ollessa päällä. Vain aktiiviset laitteet animoivat.",
 ui_entity_integrations_852a3e0,,Entity integrations,Entiteettiintegraatiot,
-ui_entity_name_9543eb8,,Entity name,Entiteetin nimi,
 ui_entity_picture_0569c68,,Entity picture,Kokonaisuuden kuva,
 ui_entity_unavailable_3974ddb,,Entity unavailable,Entiteetti ei ole käytettävissä,
-ui_event_ad8919a,,Event,Tapahtuma,
 ui_every_contribution_helps_and_payment_is_never_required_1bc44f2,,"Every contribution helps, and payment is never required","Jokainen panos auttaa, eikä maksua vaadita koskaan",
 ui_everyday_navigation_e2f1711,,Everyday navigation,Jokapäiväinen navigointi,
 ui_everyone_c756f6a,,Everyone,Kaikki,
-ui_exact_text_or_number_reported_by_home_assistant_00e5cc6,,Exact text or number reported by Home Assistant,Tarkan tekstin tai numeron raportoi Home Assistant,don't translate Home Assistant
 ui_example_com_or_https_8381ca6,,example.com or https://…,example.com tai https://…,
 ui_existing_camera_5fb3653,,Existing Camera,Olemassa oleva kamera,
 ui_exit_demo_mode_ab94122,,Exit Demo Mode,Poistu demotilasta,
-ui_exit_full_screen_3d9afda,,Exit full screen,Poistu koko näytöstä,
 ui_exiting_removes_the_sample_home_and_returns_to_the_05548e1,,"Exiting removes the sample home and returns to the welcome screen, where you can connect a real Home Assistant server.","Poistuminen poistaa mallikodin ja palaa tervetulonäyttöön, jossa voit yhdistää oikean Home Assistant -palvelimen.",don't translate Home Assistant
 ui_expected_delivery_78d54b2,,Expected delivery,Odotettu toimitus,
 ui_expected_today_4af5600,,Expected today,Odotettavissa tänään,
 ui_external_url_or_nabu_casa_url_d2e1eed,,External URL or Nabu Casa URL,Ulkoinen URL tai Nabu Casa URL,don't translate Nabu Casa
 ui_family_sharing_160fddb,,Family Sharing,Perheen jakaminen,
 ui_family_sharing_settings_are_controlled_by_a_home_assistant_cdb35a2,,Family Sharing settings are controlled by a Home Assistant admin. You can use a dashboard shared with you below.,Perhejako-asetuksia hallitsee Home Assistantin järjestelmänvalvoja. Voit käyttää alla olevaa kanssasi jaettua hallintapaneelia.,don't translate Home Assistant
-ui_fan_ec38406,,Fan,Tuuletin,
 ui_fan_modes_fbaa3df,,Fan & modes,Tuuletin ja tilat,
 ui_fans_73d38db,,Fans,Fanit,
 ui_fetch_climate_entities_from_home_assistant_again_a65f837,,Fetch climate entities from Home Assistant again.,Hae ilmastokokonaisuudet Home Assistantista uudelleen.,don't translate Home Assistant
@@ -2170,25 +2037,17 @@ ui_firmware_94fe490,,Firmware %1$s,Laiteohjelmisto %1$s,app fills in %1$s — ke
 ui_five_simple_gestures_are_all_you_need_to_get_d4c2675,,Five simple gestures are all you need to get around HKI 7.,Tarvitset vain viisi yksinkertaista elettä liikkuaksesi HKI 7:ssä.,don't translate HKI 7
 ui_fixed_tab_10fe998,,Fixed tab,Kiinteä välilehti,
 ui_floor_7db82f7,,Floor,Kerros,
-ui_floor_assignment_288a740,,Floor assignment,Kerrostehtävä,
 ui_floor_name_e9d98d6,,Floor name,Kerroksen nimi,
 ui_floor_settings_640cb8e,,Floor settings,Lattian asetukset,
-ui_flowphase_101d9f0,,flowPhase,flowPhase,
 ui_flows_1242655,,Flows,Virtaukset,
 ui_focused_groups_keep_advanced_options_easy_to_find_44ac86e,,Focused groups keep advanced options easy to find,Kohdistetut ryhmät pitävät lisäasetukset helposti löydettävissä,
 ui_font_family_54a1848,,Font family,Fonttiperhe,
 ui_font_size_ef89fc7,,Font size · %1$s%%,Fonttikoko · %1$s%%,app fills in %1$s — keep them
 ui_fonts_ffe688a,,Fonts,Fontit,
 ui_force_high_refresh_rate_214de79,,Force high refresh rate,Pakota korkea virkistystaajuus,
-ui_forecast_528bc4b,,Forecast,Ennuste,
 ui_forecast_entities_c950412,,Forecast entities,Ennustekokonaisuudet,
-ui_forget_selection_7864f34,,Forget selection,Unohda valinta,
-ui_forward_ba4e722,,Forward,Eteenpäin,
-ui_from_ad3b521,,From %1$s,Lähde: %1$s,app fills in %1$s — keep them
-ui_from_state_6c7eaef,,From state,Osavaltiosta,
 ui_full_changelog_ae838e7,,Full changelog,Täysi muutosloki,
 ui_full_controls_68749a5,,Full controls,Täydet säätimet,
-ui_full_day_name_25ab7ee,,Full Day Name,Koko päivän nimi,
 ui_full_url_or_a_path_on_your_home_assistant_66f9c59,,Full URL or a path on your Home Assistant server (e.g. /local/vacuum.png),Koko URL-osoite tai polku Home Assistant -palvelimellasi (esim. /local/vacuum.png),don't translate Home Assistant
 ui_gas_ead9650,,Gas,Kaasu,
 ui_generating_your_rooms_01654a1,,Generating your rooms,Huoneiden luominen,
@@ -2196,18 +2055,15 @@ ui_get_started_bd2cb05,,Get Started,Aloita,
 ui_give_a_humidifier_a_fan_select_input_select_to_860be4d,,"Give a humidifier a fan / select / input_select to control its speed; its options replace the humidifier's mode chips, and modes move to the dialog's nav bar.",Anna ilmankostuttimelle tuuletin / valitse / input_select säätääksesi sen nopeutta; sen asetukset korvaavat ilmankostuttimen tilasirut ja tilat siirtyvät valintaikkunan navigointipalkkiin.,
 ui_glow_6ae5a62,,glow,hehku,
 ui_glowphase_748e6d6,,glowPhase,glowPhase,
-ui_glowpulse_9269294,,glowPulse,hehkupulssi,
 ui_good_61dedcf,,Good,Hyvä,
 ui_google_drive_07c2964,,Google Drive,Google Drive,don't translate Google Drive
 ui_got_it_5b8027f,,Got it,Selvä,
 ui_got_it_let_s_explore_107038f,,Got it — let's explore,Selvä – tutkitaan,
-ui_graph_sensor_c63cbb6,,Graph %1$s · %2$s sensor%3$s,Kaavio %1$s · %2$s anturi%3$s,app fills in %1$s %2$s %3$s — keep them
 ui_graph_style_6acd980,,Graph Style,Kaavion tyyli,
 ui_graphs_7839947,,Graphs,Kaaviot,
 ui_grid_density_and_button_presentation_b7907e5,,Grid density and button presentation,Ruudukkotiheys ja painikkeiden esitys,
 ui_grid_density_width_and_tile_shape_267ad9a,,"Grid density, width, and tile shape","Ristikkotiheys, leveys ja laatan muoto",
 ui_grid_phases_0a5eae5,,Grid & phases,Ruudukko ja vaiheet,
-ui_group_light_paused_for_manual_control_78d6b74,,%1$s group light%2$s paused for manual control.,%1$s ryhmävalo%2$s keskeytetty manuaalista ohjausta varten.,app fills in %1$s %2$s — keep them
 ui_group_related_cards_in_one_section_f978d2b,,Group related cards in one section,Ryhmittele liittyvät kortit yhteen osioon,
 ui_guide_motion_579dcaf,,guide_motion,opas_liike,
 ui_guide_progress_6138614,,guide_progress,opas_progress,
@@ -2216,7 +2072,6 @@ ui_h_0be1674,,%1$sh,%1$sh,app fills in %1$s — keep them
 ui_header_31341c6,,Header,Otsikko,
 ui_header_appearance_40327c9,,Header appearance,Otsikon ulkonäkö,
 ui_header_custom_color_rrggbb_1887d0a,,Header custom color (#RRGGBB),Otsikon mukautettu väri (#RRGGBB),
-ui_header_pill_d7520cf,,Header pill,Otsikkopilleri,
 ui_header_text_7f71314,,Header text,Otsikkoteksti,
 ui_header_text_f7593e7,,Header Text,Otsikkoteksti,
 ui_header_wallpaper_url_or_path_25cf2b6,,Header wallpaper URL or path,Otsikkotaustakuvan URL-osoite tai polku,
@@ -2229,12 +2084,9 @@ ui_hidden_1364716,,%1$s hidden,%1$s piilotettu,app fills in %1$s — keep them
 ui_hidden_d4c2792,,Hidden,Piilotettu,
 ui_hidden_during_c0afbbc,,Hidden during,Piilotettu aikana,
 ui_hidden_rooms_f621ba4,,Hidden rooms,Piilotetut huoneet,
-ui_hidden_items_advanced_title,,Hidden items (advanced),Piilotetut kohteet (lisäasetukset),
-ui_hidden_items_advanced_hint,,Comma-separated list of button entity ids or badge/widget ids to hide from this person specifically. A button's id is its entity id; a badge or widget's id is shown in its own Appearance settings.,"Pilkuilla eroteltu luettelo painikekokonaisuuksien tunnuksista tai merkki-/widget-tunnuksista, jotka piilotetaan tältä henkilöltä. Painikkeen tunnus on sen entiteettitunnus; tunnuksen tai widgetin tunnus näkyy sen omissa ulkoasuasetuksissa.",
 ui_hidden_views_3e16d85,,Hidden views,Piilotetut näkymät,
 ui_hide_certain_views_or_rooms_from_specific_people_to_f10458c,,Hide certain views or rooms from specific people to keep their dashboard simple. This is UX-level hiding — it does not restrict what they can do in Home Assistant itself.,"Piilota tietyt näkymät tai huoneet tietyiltä ihmisiltä pitääksesi heidän hallintapaneelinsa yksinkertaisena. Tämä on UX-tason piilottelu – se ei rajoita sitä, mitä he voivat tehdä itse Home Assistantissa.",don't translate Home Assistant
 ui_hide_connection_notification_dcee06a,,Hide Connection Notification,Piilota yhteysilmoitus,
-ui_hide_this_badge_or_schedule_when_it_appears_e149fbf,,"Hide this badge, or schedule when it appears",Piilota tämä merkki tai ajoita se näkyviin,
 ui_hide_this_button_or_schedule_when_it_appears_a28bf66,,"Hide this button, or schedule when it appears","Piilota tämä painike tai ajoita, kun se tulee näkyviin",
 ui_high_accuracy_mode_954d2c5,,High accuracy mode,Korkean tarkkuuden tila,
 ui_history_90ccd64,,History,Historia,
@@ -2255,24 +2107,19 @@ ui_how_this_control_communicates_state_ad17a3d,,How this control communicates st
 ui_how_this_icon_animates_while_the_device_is_active_dffdaf5,,"How this icon animates while the device is active. ""Auto"" follows the global setting; the rest override it for this icon.","Kuinka tämä kuvake animoituu, kun laite on aktiivinen. ""Auto"" seuraa yleistä asetusta; loput ohittavat sen tälle kuvakkeelle.",
 ui_http_homeassistant_local_8123_67b2235,,http://homeassistant.local:8123,http://homeassistant.local:8123,
 ui_http_url_relative_path_or_webrtc_name_e_g_dfc56c4,,"HTTP URL, relative path, or WebRTC name (e.g., url: poort_hd)","HTTP URL, suhteellinen polku tai WebRTC-nimi (esim. url: poort_hd)",
-ui_https_1a66279,,https://…,https://…,
 ui_https_example_ui_nabu_casa_4d97501,,https://example.ui.nabu.casa,https://example.ui.nabu.casa,
 ui_humidifiers_aa38e2a,,Humidifiers,Ilmankostuttimet,
 ui_humidifiers_are_found_automatically_from_the_humidifier_do_0717429,,Humidifiers are found automatically from the humidifier domain; add extra entities here if any are missing.,"Ilmankostuttimet löydetään automaattisesti ilmankostuttimen alueelta; lisää tähän ylimääräisiä entiteettejä, jos niitä puuttuu.",
 ui_humidifying_5d5f6c5,,Humidifying,Kosteuttava,
-ui_humidity_65adb9c,,Humidity,Kosteus,
 ui_humidity_control_devices_c7e4846,,Humidity control devices,Kosteudensäätölaitteet,
 ui_humidity_sensor_graphed_in_activity_5b792e1,,Humidity sensor (graphed in Activity),Kosteusanturi (kaaviona toiminnassa),
 ui_icon_716f63b,,Icon,Kuvake,
 ui_icon_animation_5b1faae,,Icon animation,Ikoni animaatio,
 ui_icon_animations_and_effects_db0dea4,,Icon animations and effects,Kuvakeanimaatiot ja tehosteet,
-ui_icon_eeaa97d,,Icon: %1$s,Kuvake: %1$s,app fills in %1$s — keep them
 ui_icon_feedback_180b871,,Icon & feedback,Kuvake ja palaute,
 ui_icons_edb8f6c,,Icons,Kuvakkeet,
 ui_identity_7e5a975,,Identity,Identiteetti,
 ui_identity_and_connection_bee53f8,,Identity and connection,Identiteetti ja yhteys,
-ui_identity_presentation_indicators_and_maintenance_d46fbf4,,"Identity, presentation, indicators, and maintenance","Identiteetti, esitys, indikaattorit ja ylläpito",
-ui_idle_cc1ebdd,,Idle,Tyhjäkäynti,
 ui_image_50e19fd,,Image,Kuva,
 ui_image_style_size_shape_and_background_40c17b6,,"Image style, size, shape, and background","Kuvan tyyli, koko, muoto ja tausta",
 ui_image_url_or_path_ddd8d74,,Image URL or path,Kuvan URL-osoite tai polku,
@@ -2281,15 +2128,12 @@ ui_import_entities_that_have_not_been_edited_or_remove_6edde59,,"Import entities
 ui_import_entities_that_have_not_been_edited_or_remove_9851b28,,"Import entities that have not been edited, or remove all security edits and import from scratch.","Tuo entiteetit, joita ei ole muokattu, tai poista kaikki suojausmuokkaukset ja tuo alusta.",
 ui_import_from_family_f9eb88d,,Import from family,Tuonti perheestä,
 ui_import_only_rooms_and_entities_that_have_not_been_478d449,,"Import only rooms and entities that have not been edited, or remove all edited rooms and floors and import everything from scratch.","Tuo vain huoneet ja entiteetit, joita ei ole muokattu, tai poista kaikki muokatut huoneet ja kerrokset ja tuo kaikki alusta alkaen.",
-ui_import_only_rooms_that_have_not_been_edited_or_d59bee5,,"Import only rooms that have not been edited, or rebuild everything. Rebuilding removes all edited rooms and floors before importing them from scratch.","Tuo vain huoneet, joita ei ole muokattu, tai rakenna kaikki uudelleen. Uudelleenrakennus poistaa kaikki muokatut huoneet ja kerrokset ennen kuin ne tuodaan tyhjästä.",
 ui_import_sensors_with_device_class_battery_and_unit_of_dfaced9,,Import sensors with device_class battery and unit_of_measurement %.,Tuo anturit laiteluokan akulla ja mittayksikkö %.,
 ui_import_settings_that_have_not_been_edited_or_remove_2fc3850,,"Import settings that have not been edited, or remove all energy edits and import from scratch.","Tuo asetukset, joita ei ole muokattu, tai poista kaikki energiamuokkaukset ja tuo ne alusta alkaen.",
 ui_import_unedited_4a58143,,Import unedited,Tuo muokkaamaton,
 ui_imported_stacks_cannot_be_removed_in_auto_mode_hide_608f9ed,,"Imported stacks cannot be removed in auto mode. Hide the stack instead, or take over / switch to manual mode to delete it permanently.",Tuotuja pinoja ei voi poistaa automaattitilassa. Piilota pino sen sijaan tai ota se käyttöön / vaihda manuaaliseen tilaan poistaaksesi sen pysyvästi.,
 ui_importing_820599d,,Importing…,Tuodaan…,
 ui_importing_areas_and_entities_from_home_assistant_0e50b82,,Importing areas and entities from Home Assistant…,Tuodaan alueita ja kokonaisuuksia Home Assistantista…,don't translate Home Assistant
-ui_incoming_outgoing_1815915,,%1$s incoming · %2$s outgoing%3$s,%1$s saapuva · %2$s lähtevä%3$s,app fills in %1$s %2$s %3$s — keep them
-ui_incoming_outgoing_49b9c0b,,%1$s incoming · %2$s outgoing,%1$s saapuva · %2$s lähtevä,app fills in %1$s %2$s — keep them
 ui_incorrect_pin_2de1d18,,Incorrect PIN,Väärä PIN-koodi,
 ui_increase_5a7fecf,,Increase,Lisätä,
 ui_individual_water_usage_21dd78c,,Individual water usage,Yksilöllinen vedenkäyttö,
@@ -2300,20 +2144,15 @@ ui_instance_name_e98a2eb,,Instance name,Esineen nimi,
 ui_interactions_0b3583e,,Interactions,Vuorovaikutuksia,
 ui_internal_url_acab9b2,,Internal URL,Sisäinen URL-osoite,
 ui_interval_seconds_eaeeb46,,Interval seconds,Intervalli sekuntia,
-ui_is_c24d775,, is,on,keep the space at the start/end
 ui_item_corner_roundness_5032003,,Item corner roundness,Tuotteen kulman pyöreys,
-ui_items_cabff0b,,%1$s items,%1$s kohdetta,app fills in %1$s — keep them
 ui_k_df46805,,%1$sK,%1$sK,app fills in %1$s — keep them
 ui_keep_existing_edits_or_remove_all_battery_edits_and_acc0236,,"Keep existing edits, or remove all battery edits and import from scratch.",Säilytä nykyiset muokkaukset tai poista kaikki akun muokkaukset ja tuo ne alusta alkaen.,
 ui_keep_only_the_title_right_header_pill_and_back_7777651,,"Keep only the title, right header pill, and back button when a page has one.","Säilytä vain otsikko, oikeanpuoleinen otsikkopilleri ja Takaisin-painike, kun sivulla on sellainen.",
-ui_keeps_a_connection_to_home_assistant_for_instant_notificat_ecaee7d,,Keeps a connection to Home Assistant for instant notifications,Pitää yhteyttä Home Assistantiin välittömiä ilmoituksia varten,don't translate Home Assistant
 ui_keeps_presence_detection_and_zone_automations_working_andr_c48598a,,Keeps presence detection and zone automations working. Android should show ‘Allow all the time’.,"Pitää läsnäolotunnistuksen ja vyöhykeautomaation toiminnassa. Androidin pitäisi näyttää ""Salli koko ajan"".",
-ui_keeps_your_device_location_updated_in_home_assistant_e295875,,Keeps your device location updated in Home Assistant,Pitää laitteesi sijainnin ajan tasalla Home Assistantissa,don't translate Home Assistant
 ui_km_h_ede7178,,%1$s km/h,%1$s km/h,app fills in %1$s — keep them
 ui_languages_and_frameworks_used_by_the_android_app_fb4ac97,,Languages and frameworks used by the Android app,Android-sovelluksen käyttämät kielet ja puitteet,
 ui_last_backup_05509f8,,Last backup %1$s,Viimeisin varmuuskopio %1$s,app fills in %1$s — keep them
 ui_last_h_3faaee1,,Last %1$sh,Viimeinen %1$sh,app fills in %1$s — keep them
-ui_last_run_b27f32a,,Last run %1$s,Viimeisin ajo %1$s,app fills in %1$s — keep them
 ui_layout_972ad8d,,Layout,Layout,
 ui_leave_a_tip_5f90f10,,Leave a tip,Jätä tippiä,
 ui_leave_empty_to_use_the_home_assistant_name_f769e92,,Leave empty to use the Home Assistant name,"Jätä tyhjäksi, jos haluat käyttää Home Assistantin nimeä",don't translate Home Assistant
@@ -2332,13 +2171,9 @@ ui_link_a_device_to_auto_fill_the_humidifier_s_6f65010,,"Link a device to auto-f
 ui_link_a_speed_control_197d75a,,Link a speed control,Yhdistä nopeussäädin,
 ui_linked_speed_control_optional_95fd680,,Linked speed control (optional),Yhdistetty nopeudensäätö (valinnainen),
 ui_live_65c821a,,Live,Elää,
-ui_live_6990f01,,LIVE,ELÄÄ,
-ui_live_indicators_11ef687,,Live indicators,Live-indikaattorit,
 ui_live_power_sensors_imported_from_home_assistant_s_configur_1b926f2,,Live power sensors imported from Home Assistant's configured Energy devices.,Live-tehoanturit tuotu Home Assistantin määritetyistä energialaitteista.,don't translate Home Assistant
-ui_loading_actions_260b0c0,,Loading actions…,Ladataan toimintoja…,
-ui_loading_actions_877bfd9,,Loading actions...,Ladataan toimintoja...,
 ui_loading_camera_50a8065,,Loading camera…,Ladataan kameraa…,
-ui_loading_device_a3fda88,,Loading device...,Ladataan laitetta...,
+ui_loading_device_a3fda88,,Loading device…,Ladataan laitetta…,
 ui_local_file_576d5ac,,Local file,Paikallinen tiedosto,
 ui_local_network_optional_42aba01,,Local network (optional),Paikallinen verkko (valinnainen),
 ui_local_only_05ed059,,Local Only,Vain paikallinen,
@@ -2355,65 +2190,45 @@ ui_logo_url_or_ha_local_path_optional_e795f06,,Logo URL or HA/local path (option
 ui_logout_keep_config_32a0cfb,,Logout (Keep Config),Kirjaudu ulos (Keep Config),
 ui_low_a124947,,Low,Matala,
 ui_low_ba7cae2,,%1$s low,%1$s alhainen,app fills in %1$s — keep them
-ui_low_batteries_41d22d9,,%1$s low batteries,%1$s paristot vähissä,app fills in %1$s — keep them
 ui_low_plan_a_replacement_34435da,,Low — plan a replacement,Matala – suunnittele vaihto,
 ui_low_threshold_1ecfd8b,,Low threshold (%),Matala kynnys (%),
-ui_lunar_phase_301b75e,,Lunar phase,Kuun vaihe,
 ui_mail_92379cb,,Mail,Mail,
 ui_maintenance_94de303,,Maintenance,Huolto,
 ui_manage_items_d854c4b,,Manage items,Hallitse kohteita,
 ui_manage_order_411f2d9,,Manage order,Hallitse tilausta,
 ui_managed_by_an_admin_805ae65,,Managed by an admin,Järjestelmänvalvojan hallinnoima,
 ui_manual_configuration_only_selected_entities_and_devices_ar_10e150b,,Manual configuration: only selected entities and devices are shown.,Manuaalinen konfigurointi: vain valitut entiteetit ja laitteet näytetään.,
-ui_map_ab478f3,,Map,Kartta,
-ui_map_c5cc79f,,Map: %1$s,Kartta: %1$s,app fills in %1$s — keep them
 ui_map_camera_for_dialog_2bc4344,,Map camera (for dialog),Karttakamera (dialogia varten),
 ui_map_status_sensors_and_control_bindings_8cc2dbd,,"Map, status sensors, and control bindings","Kartta, tila-anturit ja ohjaussidokset",
 ui_map_unavailable_0ccd149,,Map unavailable,Kartta ei ole saatavilla,
 ui_markdown_23e67fc,,Markdown,Markdown,
 ui_matching_entities_are_added_automatically_by_home_assistan_07ebdac,,Matching entities are added automatically by Home Assistant device class. Add any missing or custom entities here.,Vastaavat entiteetit lisätään automaattisesti Home Assistant -laiteluokan mukaan. Lisää tähän puuttuvat tai mukautetut entiteetit.,don't translate Home Assistant
-ui_media_0c77aee,,Media,Media,
-ui_media_browsing_isn_t_available_for_this_player_e068417,,Media browsing isn't available for this player.,Median selaus ei ole käytettävissä tällä soittimella.,
-ui_media_library_b9c5845,,Media library,Mediakirjasto,
-ui_media_players_a4b8cf2,,Media players,Mediasoittimet,
 ui_media_players_ec25525,,Media Players,Mediasoittimet,
 ui_messages_safety_and_portability_ee58dfe,,"Messages, safety, and portability","Viestit, turvallisuus ja siirrettävyys",
 ui_messages_sent_to_this_device_via_home_assistant_s_87e4a32,,Messages sent to this device via\nHome Assistant's notify service appear here.,"Viestit, jotka on lähetetty tälle laitteelle:\nHome Assistantin ilmoituspalvelu näkyvät täällä.",don't translate Home Assistant; \n = line break
-ui_meteorological_tap_or_swipe_3f3d67e,,Meteorological · tap or swipe,Meteorologinen · napauta tai pyyhkäise,
 ui_meter_readings_a3c12c4,,Meter readings,Mittarin lukemat,
 ui_mixed_climate_5d22eb9,,Mixed climate,Sekoitettu ilmasto,
-ui_mm_ce9b88b,,%1$s mm,%1$s mm,app fills in %1$s — keep them
-ui_mmm_d_9367bcf,,"%1$s, MMM d","%1$s, MMM d",app fills in %1$s — keep them
 ui_mode_a7b93d2,,Mode,tila,
 ui_modes_6fc3ca8,,MODES,TILAT,
 ui_modes_79f5b22,,Modes,Tilat,
 ui_monitoring_a814345,,Monitoring,Valvonta,
-ui_moon_846b902,,Moon,Kuu,
 ui_move_down_260ff8a,,Move down,Siirry alas,
 ui_move_up_b4f57cd,,Move up,Siirrä ylös,
 ui_mozilla_public_license_2_0_mpl_2_0_4ec8335,,Mozilla Public License 2.0 (MPL-2.0),Mozilla Public License 2.0 (MPL-2.0),
-ui_multiple_climate_values_are_averaged_separate_sensor_value_cfccbf4,,Multiple climate values are averaged. Separate sensor values are averaged only when no climate source is selected.,"Useista ilmastoarvoista lasketaan keskiarvo. Erillisten anturiarvojen keskiarvo lasketaan vain, kun mitään ilmastolähdettä ei ole valittu.",
 ui_mywifi_mywifi_5g_2a163c1,,"MyWiFi, MyWiFi-5G","MyWiFi, MyWiFi-5G",
-ui_n_b51a607,,N,N,
 ui_name_709a232,,Name,Nimi,
 ui_name_a_z_257c1c4,,Name A-Z,Nimi A-Z,
 ui_name_and_icon_shown_above_this_container_9076bde,,Name and icon shown above this container,Tämän säilön yläpuolella näkyvä nimi ja kuvake,
 ui_name_and_icon_shown_above_this_floor_3755eda,,Name and icon shown above this floor,Nimi ja kuvake tämän kerroksen yläpuolella,
-ui_name_and_icon_used_throughout_the_app_bed8e83,,Name and icon used throughout the app,Koko sovelluksessa käytetty nimi ja kuvake,
-ui_name_optional_9c9f03a,,Name (optional),Nimi (valinnainen),
 ui_name_subtitle_and_navigation_icon_3f2e8c4,,"Name, subtitle, and navigation icon","Nimi, tekstitys ja navigointikuvake",
 ui_name_this_device_4d603e2,,Name this device,Nimeä tämä laite,
 ui_name_width_and_icon_a4d694b,,"Name, width, and icon","Nimi, leveys ja kuvake",
 ui_name_z_a_daabfb6,,Name Z-A,Nimi Z-A,
-ui_native_home_assistant_automations_always_in_sync_ae8941e,,"Native Home Assistant automations, always in sync","Natiivi Home Assistant -automaatio, aina synkronoitu",don't translate Home Assistant
 ui_navigation_bar_e90e3de,,Navigation Bar,Navigointipalkki,
 ui_network_routes_for_1d18efd,,Network routes for %1$s,Verkkoreitit kohteelle %1$s,app fills in %1$s — keep them
 ui_never_sent_to_the_developer_or_to_any_third_f0479e9,,"never sent to the developer or to any third party, and you can turn this ","ei koskaan lähetetty kehittäjälle tai millekään kolmannelle osapuolelle, ja voit muuttaa tämän",keep the space at the start/end
-ui_never_triggered_c91b347,,Never triggered,Ei koskaan laukaissut,
 ui_new_dashboard_4d3c071,,New Dashboard,Uusi hallintapaneeli,
 ui_new_floor_1389094,,New floor,Uusi lattia,
-ui_new_flow_d4cef94,,New flow,Uusi virtaus,
-ui_next_camera_14994be,,Next camera,Seuraava kamera,
 ui_no_active_parcels_or_mail_6c9d49c,,No active parcels or mail.,Ei aktiivisia paketteja tai postia.,
 ui_no_activity_in_this_period_5cb3978,,No activity in this period,Ei toimintaa tänä aikana,
 ui_no_adaptive_lighting_profiles_are_currently_available_6d29642,,No Adaptive Lighting profiles are currently available.,Adaptive Lighting -profiileja ei ole tällä hetkellä saatavilla.,
@@ -2429,16 +2244,12 @@ ui_no_cards_yet_open_the_stack_settings_to_pick_021dada,,No cards yet — open t
 ui_no_cards_yet_open_the_stack_settings_to_pick_ca8008f,,No cards yet — open the stack settings to pick climate cards.,Ei vielä kortteja – valitse ilmastokortit avaamalla pinon asetukset.,
 ui_no_climate_data_37d45e0,,No climate data,Ei ilmastotietoja,
 ui_no_climate_devices_found_thermostats_and_ac_units_from_2e47541,,No climate devices found. Thermostats and AC units from Home Assistant appear here automatically.,Ilmastointilaitteita ei löytynyt. Home Assistantin termostaatit ja vaihtovirtayksiköt näkyvät täällä automaattisesti.,don't translate Home Assistant
-ui_no_collections_in_the_next_7_days_6d48bf4,,No collections in the next 7 days.,Ei kokoelmia seuraavan 7 päivän aikana.,
-ui_no_conditions_this_flow_always_continues_c95e76f,,No conditions — this flow always continues,Ei ehtoja – tämä virtaus jatkuu aina,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_38b2c0d,,"No dashboards have been shared with you yet. Ask an admin to share one, or pick another option above.",Sinun kanssasi ei ole vielä jaettu hallintapaneeleja. Pyydä järjestelmänvalvojaa jakamaan sellainen tai valitse toinen vaihtoehto yllä.,
 ui_no_dashboards_have_been_shared_with_you_yet_ask_877080a,,No dashboards have been shared with you yet. Ask an admin to share one.,Sinun kanssasi ei ole vielä jaettu hallintapaneeleja. Pyydä järjestelmänvalvojaa jakamaan sellainen.,
 ui_no_data_d802d23,,No data,Ei dataa,
-ui_no_door_sensor_f6b60c8,,No door sensor,Ei ovianturia,
 ui_no_energy_sensors_found_eeecdec,,No energy sensors found.,Energiaantureita ei löytynyt.,
 ui_no_events_e339ba7,,No events,Ei tapahtumia,
 ui_no_fans_found_fan_entities_from_home_assistant_appear_279dab7,,No fans found. Fan entities from Home Assistant appear here automatically.,Faneja ei löytynyt. Home Assistantin fanikokonaisuudet näkyvät täällä automaattisesti.,don't translate Home Assistant
-ui_no_forecast_available_ed48809,,No forecast available,Ennustetta ei ole saatavilla,
 ui_no_graphs_yet_open_the_stack_settings_to_add_87f742f,,No graphs yet — open the stack settings to add sensor graphs.,Ei vielä kaavioita – avaa pinoasetukset lisätäksesi anturikaavioita.,
 ui_no_heading_162947f,,No heading,Ei otsikkoa,
 ui_no_hourly_forecast_available_9ef5a5f,,No hourly forecast available,Tuntikohtaista ennustetta ei ole saatavilla,
@@ -2448,9 +2259,7 @@ ui_no_letter_image_available_eeb42c0,,No letter image available,Kirjainkuvaa ei 
 ui_no_map_camera_configured_d72057b,,No map camera\nconfigured,Ei karttakameraa\nmääritetty,\n = line break
 ui_no_map_camera_set_configure_in_button_settings_b54466c,,No map camera set.\nConfigure in button settings.,Ei karttakameraa.\nMääritä painikeasetuksissa.,\n = line break
 ui_no_matches_cd0af6c,,No matches,Ei osumia,
-ui_no_matching_automations_4489522,,No matching automations,Ei vastaavia automaatioita,
 ui_no_media_players_found_1248a89,,No media players found.,Mediasoittimia ei löytynyt.,
-ui_no_native_home_assistant_automations_found_725a043,,No native Home Assistant automations found,Home Assistantin alkuperäisiä automaatioita ei löytynyt,don't translate Home Assistant
 ui_no_non_admin_users_found_on_this_home_assistant_e9e665d,,No non-admin users found on this Home Assistant.,Tästä Home Assistantista ei löytynyt muita kuin järjestelmänvalvojan käyttäjiä.,don't translate Home Assistant
 ui_no_notifications_a72159d,,No Notifications,Ei ilmoituksia,
 ui_no_notifications_b08626f,,No notifications,Ei ilmoituksia,
@@ -2458,20 +2267,15 @@ ui_no_options_available_7a19b6d,,No options available,Ei vaihtoehtoja,
 ui_no_other_entities_on_this_device_fbc481b,,No other entities on this device.,Tällä laitteella ei ole muita entiteettejä.,
 ui_no_other_users_found_on_this_home_assistant_cb89d3d,,No other users found on this Home Assistant.,Tästä Home Assistantista ei löytynyt muita käyttäjiä.,don't translate Home Assistant
 ui_no_parcel_selected_922a402,,No parcel selected,Pakettia ei ole valittu,
-ui_no_parcels_cf4c0a0,,No %1$s parcels.,Ei %1$s paketteja.,app fills in %1$s — keep them
 ui_no_phase_sensors_configured_in_energy_settings_b88c1dc,,No phase sensors configured in Energy Settings.,Energia-asetuksissa ei ole määritetty vaiheantureita.,
 ui_no_power_sensors_found_caf2e07,,No power sensors found.,Tehoantureita ei löytynyt.,
 ui_no_power_sensors_found_on_this_device_or_its_942e9be,,No power sensors found on this device (or its sub-devices) yet.,Tästä laitteesta (tai sen alilaitteista) ei vielä löytynyt tehoantureita.,
-ui_no_profile_available_98d6e00,,No profile available,Profiilia ei ole saatavilla,
-ui_no_sensors_found_edacf22,,No %1$s sensors found.,Ei löytynyt %1$s antureita.,app fills in %1$s — keep them
 ui_no_sensors_selected_open_the_widget_settings_in_edit_cd87a2e,,No sensors selected — open the widget settings in edit mode.,Ei valittuja antureita — avaa widgetin asetukset muokkaustilassa.,
 ui_no_servers_found_yet_make_sure_you_re_on_7e6832d,,"No servers found yet. Make sure you're on the same Wi-Fi, or enter the address below.","Palvelimia ei vielä löytynyt. Varmista, että käytät samaa Wi-Fi-yhteyttä, tai kirjoita osoite alle.",
 ui_no_speed_control_linked_cb0e9ad,,No speed control linked,Nopeussäätöä ei ole yhdistetty,
 ui_no_status_history_enable_parcel_history_in_the_integration_302ca4a,,No status history (enable parcel history in the integration options),Ei tilahistoriaa (ota pakettihistoria käyttöön integrointiasetuksissa),
 ui_no_stream_available_0535c4e,,No stream available,Suoratoistoa ei ole saatavilla,
 ui_no_stream_available_6bfd14a,,No Stream Available,Streamia ei ole saatavilla,
-ui_no_supported_alarm_modes_reported_by_this_entity_588b22a,,No supported alarm modes reported by this entity,Tämä entiteetti ei ole ilmoittanut tuettuja hälytystiloja,
-ui_no_target_f919b89,,No target,Ei tavoitetta,
 ui_no_tariff_sensors_configured_in_energy_settings_2ad6a3c,,No tariff sensors configured in Energy Settings.,Energia-asetuksissa ei ole määritetty tariffiantureita.,
 ui_no_thanks_6d745b3,,No thanks,Ei kiitos,
 ui_no_upcoming_collections_feff2a6,,No upcoming collections,Ei tulevia kokoelmia,
@@ -2488,9 +2292,7 @@ ui_none_selected_5798946,,None selected,Ei valittu,
 ui_none_timer_follows_the_completion_time_only_09d470a,,None — timer follows the completion time only,Ei mitään — ajastin seuraa vain valmistumisaikaa,
 ui_not_enough_data_cdb9d58,,Not enough data,Ei tarpeeksi dataa,
 ui_not_enough_data_in_this_period_48188c4,,Not enough data in this period,Ei tarpeeksi dataa tällä ajanjaksolla,
-ui_not_loaded_by_home_assistant_95f811a,,Not loaded by Home Assistant,Home Assistant ei ole ladannut,don't translate Home Assistant
 ui_not_set_93039e6,,Not set,Ei asetettu,
-ui_nothing_here_7f42022,,Nothing here.,Ei täällä mitään.,
 ui_nothing_hidden_fd1cdd3,,Nothing hidden,Ei mitään piilotettua,
 ui_nothing_is_shared_yet_fca61d0,,Nothing is shared yet.,Mitään ei ole vielä jaettu.,
 ui_nothing_removed_d67902f,,Nothing removed.,Mitään ei poistettu.,
@@ -2500,14 +2302,12 @@ ui_notification_c18f8f2,,Notification,Ilmoitus,
 ui_notifications_753a22b,,Notifications,Ilmoitukset,
 ui_notifications_are_delivered_over_the_app_s_live_connection_d2aa965,,Notifications are delivered over the app's live connection whenever it is open — send them from Home Assistant with the notify service for this device. Swipe in from the left edge to see the history.,"Ilmoitukset toimitetaan sovelluksen reaaliaikaisen yhteyden kautta aina, kun se on auki – lähetä ne Home Assistantista tämän laitteen ilmoituspalvelun avulla. Pyyhkäise sisään vasemmasta reunasta nähdäksesi historian.",don't translate Home Assistant
 ui_now_e3b8204,,Now,Nyt,
-ui_of_3_enabled_5cdedd4,,%1$s of 3 enabled,%1$s/3 käytössä,app fills in %1$s — keep them
 ui_of_home_fdfd824,,%1$s%% of home,%1$s%% kodista,app fills in %1$s — keep them
 ui_off_ad50489,,OFF,POIS,
 ui_off_at_any_time_in_android_settings_4607e2c,,off at any time in Android settings.,pois päältä milloin tahansa Android-asetuksista.,
 ui_off_e3de5ab,,Off,Pois,
 ui_ok_9ce3bd4,,OK,OK,
 ui_on_12469c7,,On - %1$s%%,Päällä - %1$s%%,app fills in %1$s — keep them
-ui_on_387d7a5,,ON,PÄÄLLÄ,
 ui_on_e0049a6,,On,Päällä,
 ui_on_f9ca2fe,,%1$s%% • ON,%1$s%% • PÄÄLLÄ,app fills in %1$s — keep them
 ui_on_these_wi_fi_networks_the_app_connects_via_82d3f1f,,On these Wi-Fi networks the app connects via the internal URL; everywhere else it uses the main server URL above.,Näissä Wi-Fi-verkoissa sovellus muodostaa yhteyden sisäisen URL-osoitteen kautta. kaikkialla muualla se käyttää yllä olevaa pääpalvelimen URL-osoitetta.,
@@ -2516,7 +2316,6 @@ ui_onboard_step_fefaac1,,onboard_step,onboard_step,
 ui_only_percentage_sensors_classified_by_home_assistant_as_ba_0d94a2a,,Only percentage sensors classified by Home Assistant as batteries are imported. ,Vain Home Assistantin paristoiksi luokittelemat prosenttianturit tuodaan.,don't translate Home Assistant; keep the space at the start/end
 ui_only_show_battery_entities_and_include_battery_type_detail_b216867,,Only show Battery+ entities and include battery type details,Näytä vain Battery+ -kohteet ja akkutyypin tiedot,
 ui_only_show_battery_entities_and_include_type_quantity_and_0d8ce40,,"Only show Battery+ entities and include type, quantity, and related battery info.","Näytä vain Battery+ -kohteet ja sisällytä tyyppi, määrä ja niihin liittyvät akkutiedot.",
-ui_open_camera_full_screen_afc186b,,Open camera full screen,Avaa kamera koko näytöllä,
 ui_open_cf9b770,,Open,Avata,
 ui_open_history_for_graph_ae801d5,,Open history for graph,Avaa kaavion historia,
 ui_open_link_d2de1a2,,Open link,Avaa linkki,
@@ -2524,12 +2323,8 @@ ui_open_source_and_premium_licensing_0328125,,Open-source and premium licensing,
 ui_open_the_component_on_github_c1e5ee5,,Open the component on GitHub,Avaa komponentti GitHubissa,
 ui_open_this_panel_by_swiping_left_from_the_upper_671e63c,,Open this panel by swiping left from the upper-right edge of any page header.,Avaa tämä paneeli pyyhkäisemällä vasemmalle minkä tahansa sivun otsikon oikeasta yläreunasta.,
 ui_opening_dashboard_8e99930,,Opening dashboard…,Avataan kojelauta…,
-ui_openstreetmap_fa78a33,,OpenStreetMap,OpenStreetMap,
 ui_optional_context_shown_by_the_lock_card_03f6814,,Optional context shown by the lock card,"Valinnainen konteksti, jonka lukkokortti näyttää",
-ui_optional_controls_and_sensors_for_richer_dialogs_7a80e7b,,Optional controls and sensors for richer dialogs,Valinnaiset säätimet ja anturit monipuolisempia dialogeja varten,
 ui_optional_display_name_and_icon_override_f7a6cda,,Optional display name and icon override,Valinnainen näyttönimen ja kuvakkeen ohitus,
-ui_optional_fields_passed_to_home_assistant_54dffc6,,Optional fields passed to Home Assistant,Valinnaiset kentät välitettiin Home Assistantille,don't translate Home Assistant
-ui_optional_label_shown_when_name_is_enabled_above_8229e92,,"Optional label shown when ""Name"" is enabled above","Valinnainen tunniste näytetään, kun ""Nimi"" on käytössä yllä",
 ui_optional_name_and_icon_overrides_5dfd062,,Optional name and icon overrides,Valinnainen nimi ja kuvake ohittaa,
 ui_optional_name_and_icon_shown_above_this_stack_272f237,,Optional name and icon shown above this stack,Valinnainen nimi ja kuvake tämän pinon yläpuolella,
 ui_optional_premium_5ae8183,,Optional Premium,Valinnainen Premium,
@@ -2538,7 +2333,6 @@ ui_optional_title_and_dashboard_width_e04c6e8,,Optional title and dashboard widt
 ui_optional_title_width_and_supported_shape_8b2e456,,"Optional title, width, and supported shape","Valinnainen otsikko, leveys ja tuettu muoto",
 ui_options_6bf5da9,,Options,Vaihtoehdot,
 ui_organization_519255a,,Organization,Organisaatio,
-ui_oscillate_3d3c9bd,,Oscillate,Oskilloida,
 ui_outside_cbbef8c,,OUTSIDE,ULKOPUOLELLA,
 ui_outside_is_never_auto_detected_either_link_a_weather_eb8cc14,,"Outside is never auto-detected. Either link a weather entity (it usually carries temperature, humidity and pressure) or pick individual outdoor sensors below. The temperature feeds the Outside tile and the hero's outside reading.","Ulkoa ei koskaan tunnisteta automaattisesti. Joko linkitä sääkokonaisuus (se yleensä kuljettaa lämpötilaa, kosteutta ja painetta) tai valitse yksittäiset ulkoanturit alta. Lämpötila syöttää Outside-laatan ja sankarin ulkolukeman.",
 ui_outside_weather_entity_98e8465,,Outside weather entity,Ulkopuolinen sääyksikkö,
@@ -2549,13 +2343,9 @@ ui_page_name_c99f51a,,Page name,Sivun nimi,
 ui_page_settings_0a44afc,,Page settings,Sivun asetukset,
 ui_page_subtitle_8a04084,,Page subtitle,Sivun alaotsikko,
 ui_parcel_9ddaaee,,Parcel,Paketti,
-ui_parcels_16129ec,,Parcels,Paketit,
 ui_parental_controls_c4f61d0,,Parental controls,Lapsilukko,
 ui_parental_controls_dashboard_sharing_and_permissions_b74e0c0,,"Parental controls, dashboard sharing, and permissions","Lapsilukko, hallintapaneelin jakaminen ja käyttöoikeudet",
 ui_parental_controls_sharing_needs_the_hki_7_cloud_component_7929459,,Parental controls & sharing — needs the HKI 7 Cloud component,Lapsilukko ja jakaminen — tarvitsee HKI 7 Cloud -komponentin,don't translate HKI 7 Cloud
-ui_pause_781961b,,Pause,Tauko,
-ui_pause_adaptation_821b33e,,Pause adaptation,Keskeytä sopeutuminen,
-ui_pending_timer_dbf15fa,,Pending timer,Odottava ajastin,
 ui_people_b37554f,,People,Ihmiset,
 ui_permission_needed_7c7a8e5,,Permission needed,Lupa tarvitaan,
 ui_permissions_d06d555,,Permissions,Käyttöoikeudet,
@@ -2566,32 +2356,21 @@ ui_persons_order_9fe91dc,,Persons order,Henkilöt tilaavat,
 ui_phase_17619b8,,Phase %1$s,Vaihe %1$s,app fills in %1$s — keep them
 ui_pick_a_carbon_footprint_device_ea1fe94,,Pick a carbon footprint device,Valitse hiilijalanjälkilaite,
 ui_pick_a_device_to_auto_fill_the_sensors_below_f396326,,Pick a device to auto-fill the sensors below,"Valitse laite, joka täyttää alla olevat anturit automaattisesti",
-ui_pick_a_source_device_or_fine_tune_individual_roles_beb54f5,,Pick a source device or fine-tune individual roles,Valitse lähdelaite tai hienosäädä yksittäisiä rooleja,
 ui_pick_a_starting_point_everything_remains_editable_340924e,,Pick a starting point; everything remains editable,Valitse aloituspiste; kaikki on muokattavissa,
 ui_pickup_b6da461,,Pickup: %1$s,Nouto: %1$s,app fills in %1$s — keep them
 ui_pin_3adadd3,,PIN,PIN-koodi,
-ui_place_this_room_in_the_correct_floor_group_52c044a,,Place this room in the correct floor group,Sijoita tämä huone oikeaan kerrosryhmään,
-ui_placement_ab89d05,,Placement,Sijoitus,
 ui_playback_c8e3087,,Playback,Toisto,
 ui_player_e53407c,,Player,Pelaaja,
-ui_players_summarized_by_the_room_header_and_card_729ea70,,Players summarized by the room header and card,Pelaajat yhteenvetona huoneen otsikon ja kortin mukaan,
-ui_please_wait_5afeca7,,Please wait…,Odota…,
 ui_position_d0b0314,,POSITION,SIJOITUS,
-ui_postal_code_optional_b86b6a2,,Postal code (optional),postinumero (valinnainen),
 ui_power_c2b6b52,,POWER,POWER,
 ui_power_overview_a204dd7,,Power overview,Tehon yleiskatsaus,
 ui_power_per_phase_1f38fb0,,Power per phase,Teho per vaihe,
-ui_precipitation_60d5e73,,Precipitation,Sademäärä,
 ui_premium_icon_packs_animated_icons_and_artwork_premium_them_6363fef,,"Premium icon packs, animated icons and artwork, premium themes, entitlement services, and any separately marked premium modules are not covered by MPL-2.0. They remain proprietary and are licensed for personal use through a valid Premium entitlement.","MPL-2.0 ei kata Premium-kuvakepaketit, animoidut kuvakkeet ja taideteokset, premium-teemat, käyttöoikeuspalvelut ja mitkään erikseen merkityt premium-moduulit. Ne pysyvät omistuksessa ja niille on myönnetty lisenssi henkilökohtaiseen käyttöön voimassa olevan Premium-oikeuden kautta.",
-ui_presets_6891289,,PRESETS,PRESETS,
-ui_presets_e709e76,,Presets,Esiasetukset,
 ui_press_ea683ad,,Press,Paina,
 ui_prevents_android_from_delaying_battery_charging_and_presen_623b898,,"Prevents Android from delaying battery, charging, and presence updates while the device is idle.","Estää Androidia viivästyttämästä akkua, latausta ja läsnäolopäivityksiä laitteen ollessa käyttämättömänä.",
-ui_previous_camera_5014da7,,Previous camera,Edellinen kamera,
 ui_produced_5028c07,,Produced %1$s,Tuotettu %1$s,app fills in %1$s — keep them
 ui_production_overview_fbbfc38,,Production overview,Tuotannon yleiskatsaus,
 ui_profile_ff4fc02,,Profile,Profiili,
-ui_profile_switches_affect_every_light_assigned_to_19ba9ec,,Profile switches affect every light assigned to %1$s.,Profiilikytkimet vaikuttavat kaikkiin %1$s-valoihin.,app fills in %1$s — keep them
 ui_profiles_0c2a930,,Profiles,Profiilit,
 ui_project_information_licensing_and_community_support_9fc47d6,,"Project information, licensing, and community support","Projektitiedot, lisensointi ja yhteisön tuki",
 ui_publish_one_of_your_dashboards_to_your_family_recipients_88c1d49,,Publish one of your dashboards to your family. Recipients import it from Settings › Dashboard and can pull updates later. Set what they may change under Permissions.,"Julkaise yksi hallintapaneeleistasi perheellesi. Vastaanottajat tuovat sen Asetukset › Dashboardista ja voivat hakea päivityksiä myöhemmin. Määritä Käyttöoikeudet-kohdassa, mitä he voivat muuttaa.",
@@ -2603,10 +2382,8 @@ ui_push_my_changes_now_ddff3f6,,Push my changes now,Työnnä muutokset nyt,
 ui_pushing_3c52088,,Pushing…,Työnnetään…,
 ui_quick_actions_e47e804,,Quick actions,Nopeita toimia,
 ui_quick_start_gesture_23ee6fe,,quick_start_gesture,quick_start_ele,
-ui_rain_0a858c9,,Rain,Sade,
 ui_rain_map_7c1862a,,Rain map,Sade kartta,
 ui_rain_map_image_url_0c47012,,Rain map image URL,Sadekartan kuvan URL-osoite,
-ui_rain_map_url_iframe_3f22653,,Rain map URL (iframe),Sadekartan URL-osoite (iframe),
 ui_re_import_batteries_9473d07,,Re-import batteries,Tuo paristot uudelleen,
 ui_re_import_batteries_f3b8458,,Re-import Batteries,Tuo paristot uudelleen,
 ui_re_import_climate_3ed098c,,Re-import climate,Uudelleentuonti ilmasto,
@@ -2617,11 +2394,9 @@ ui_re_import_rooms_6cc58f9,,Re-import rooms,Tuo huoneet uudelleen,
 ui_re_import_rooms_b49077d,,Re-import Rooms,Tuo huoneet uudelleen,
 ui_re_import_security_411e76d,,Re-import Security,Tuo suojaus uudelleen,
 ui_re_import_security_fcf0ad8,,Re-import security,Tuo turvallisuus uudelleen,
-ui_read_only_home_assistant_automation_46d25b7,,Read-only Home Assistant automation,Vain luku -tilassa oleva Home Assistant -automaatio,don't translate Home Assistant
 ui_read_the_full_mpl_2_0_4d68c7d,,Read the full MPL 2.0,Lue koko MPL 2.0,
 ui_ready_20c7c55,,Ready,Valmis,
 ui_receive_home_assistant_alerts_and_actionable_notifications_386435f,,Receive Home Assistant alerts and actionable notifications on this device.,Vastaanota Home Assistant -hälytyksiä ja toimivia ilmoituksia tällä laitteella.,don't translate Home Assistant
-ui_recipes_create_regular_home_assistant_automations_you_can_a81bf72,,Recipes create regular Home Assistant automations. You can continue editing them in either HKI7 or Home Assistant.,Reseptit luovat tavallisia Home Assistant -automaatioita. Voit jatkaa niiden muokkaamista joko HKI7:ssä tai Home Assistantissa.,"don't translate Home Assistant, HKI7"
 ui_recommended_e37d21e,,RECOMMENDED,SUOSITELTU,
 ui_recording_09b5b61,,Recording · ,Tallennus ·,keep the space at the start/end
 ui_refresh_56e3bad,,Refresh,Päivitä,
@@ -2653,8 +2428,6 @@ ui_repeats_every_month_only_the_day_of_the_month_93ca445,,Repeats every month �
 ui_repeats_every_week_only_the_weekday_and_time_are_8f36757,,Repeats every week — only the weekday and time are used.,Toistuu joka viikko – vain viikonpäivä ja kellonaika ovat käytössä.,
 ui_repeats_every_year_the_year_is_ignored_so_e_a661f32,,"Repeats every year — the year is ignored, so e.g. 24–26 Dec recurs each Christmas.","Toistuu joka vuosi — vuosi jätetään huomiotta, joten esim. 24.–26.12. toistuu joka joulu.",
 ui_require_an_extra_gesture_or_pin_before_actions_run_19ae393,,Require an extra gesture or PIN before actions run,Vaadi ylimääräinen ele tai PIN-koodi ennen toimintojen suorittamista,
-ui_required_9100e2e,, (required),(pakollinen),keep the space at the start/end
-ui_required_state_bdc9c95,,Required state,Vaadittu tila,
 ui_reset_44c57ab,,Reset,Nollaa,
 ui_reset_everything_2d6cd07,,Reset Everything,Nollaa kaikki,
 ui_restart_b134bd5,,Restart,Käynnistä uudelleen,
@@ -2665,13 +2438,9 @@ ui_restore_3cbe6d6,,Restore,Palauttaa,
 ui_restore_backup_a65eaa8,,Restore backup,Palauta varmuuskopio,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Palauta pilvestä,
 ui_restore_from_home_assistant_13aec1d,,Restore from Home Assistant,Palauta Home Assistantista,don't translate Home Assistant
-ui_resume_adaptation_ac73b12,,Resume adaptation,Jatka sopeutumista,
-ui_resume_b3bd0b5,,Resume,Jatkaa,
 ui_reverse_57f9933,,Reverse,Käänteinen,
 ui_right_954daa8,,Right,Oikein,
 ui_right_side_overflows_left_d75893d,,Right side overflows left,Oikea puoli ylivuoto vasemmalle,
-ui_room_areas_584c8ee,,Room areas,Huoneen alueet,
-ui_room_climate_c57811d,,Room climate,Huoneen ilmasto,
 ui_room_name_8605e33,,Room name,Huoneen nimi,
 ui_room_scale_6602c22,,room-scale,huoneen mittakaavassa,
 ui_rooms_3a28d6f,,Rooms,Huoneet,
@@ -2680,23 +2449,16 @@ ui_rooms_in_auto_mode_are_imported_from_home_assistant_c583d84,,Rooms in auto mo
 ui_rotation_acaf322,,rotation,kierto,
 ui_roundness_of_buttons_cards_and_widgets_3573fff,,"Roundness of buttons, cards and widgets","Painikkeiden, korttien ja widgetien pyöreys",
 ui_run_b1b3926,,Run,Juokse,
-ui_run_mode_12ce660,,Run mode,Run-tila,
 ui_running_state_entity_3c8ffde,,Running-state entity,Käynnissä oleva kokonaisuus,
-ui_s_02aa629,,S,S,
-ui_s_are_81c69ca,,s are,s ovat,
 ui_s_refresh_10a9b0b,,%1$ss refresh,%1$ss päivitys,app fills in %1$s — keep them
 ui_save_efc007a,,Save,Tallentaa,
-ui_save_in_home_assistant_eacb2ce,,Save in Home Assistant,Tallenna Home Assistantissa,don't translate Home Assistant
 ui_save_local_network_7f0247d,,Save Local Network,Tallenna paikallinen verkko,
 ui_save_or_restore_dashboard_configuration_be8f39f,,Save or restore dashboard configuration,Tallenna tai palauta kojelaudan asetukset,
 ui_save_profile_f597c0e,,Save profile,Tallenna profiili,
 ui_save_remote_access_05740bc,,Save Remote Access,Tallenna etäkäyttö,
-ui_saved_directly_in_the_native_automation_734f9ba,,Saved directly in the native automation,Tallennetaan suoraan alkuperäiseen automaatioon,
 ui_saving_56a2285,,Saving…,Tallennetaan…,
 ui_scanning_36c4a06,,Scanning…,Skannataan…,
 ui_scheduled_1cd1bda,,Scheduled,Aikataulutettu,
-ui_search_actions_9313854,,Search actions,Hakutoiminnot,
-ui_search_automations_9172ba9,,Search automations,Hakuautomaatit,
 ui_search_batteries_a63e58b,,Search batteries,Etsi akut,
 ui_search_bce0641,,Search,Haku,
 ui_search_by_name_28abc03,,Search by name,Hae nimellä,
@@ -2707,19 +2469,9 @@ ui_search_filters_3d10e32,,Search & filters,Haku ja suodattimet,
 ui_search_sort_9fe6cb4,,Search & sort,Etsi ja lajittele,
 ui_search_the_material_design_icon_library_2a2aa8d,,Search the Material Design icon library,Hae Material Design -kuvakekirjastosta,
 ui_search_widgets_9525879,,Search widgets,Etsi widgetit,
-ui_season_62255f5,,Season,Kausi,
-ui_season_card_flip_6683142,,season-card-flip,kausi-kortti-flip,
 ui_secondary_line_ca81690,,Secondary line,Toissijainen linja,
 ui_seconds_5fb1db5,,Seconds,Sekuntia,
-ui_securitydoor_929c4fc,,securityDoor,turvaovi,
-ui_securitygarage_499e9f7,,securityGarage,turvallisuus Autotalli,
-ui_securitygate_0743480,,securityGate,turvaportti,
-ui_securityhouse_08bd121,,securityHouse,turvallisuustalo,
-ui_securityphase_f4739f6,,securityPhase,securityPhase,
-ui_securitypulse_5340cf8,,securityPulse,turvallisuusPulse,
-ui_securitywindow_4619bf3,,securityWindow,turvallisuusikkuna,
 ui_select_0fc8ec5,,Select %1$s,Valitse %1$s,app fills in %1$s — keep them
-ui_select_a_mode_to_continue_0426fc8,,Select a mode to continue,Valitse tila jatkaaksesi,
 ui_select_an_effect_to_turn_it_on_75d9bec,,Select an effect to turn it on,Valitse tehoste ottaaksesi sen käyttöön,
 ui_select_an_inverter_device_in_energy_settings_solar_to_4a0aade,,Select an inverter device in Energy Settings → Solar to list its inverters here.,Valitse invertteri kohdasta Energiaasetukset → Aurinko ja luettele sen invertterit tähän.,
 ui_select_an_option_08d7aa3,,Select an option,Valitse vaihtoehto,
@@ -2735,24 +2487,18 @@ ui_select_door_sensor_f345fbf,,Select Door Sensor,Valitse Ovianturi,
 ui_select_empty_bin_control_d992252,,Select Empty Bin Control,Valitse Empty Bin Control,
 ui_select_energy_card_9b5bf0c,,Select Energy Card,Valitse Energiakortti,
 ui_select_entities_affed45,,Select Entities,Valitse Entiteetit,
-ui_select_entity_4b3713e,,Select Entity,Valitse Entiteetti,
 ui_select_forecast_entities_f0ec511,,Select Forecast Entities,Valitse Ennitteetit,
 ui_select_humidity_sensor_8192d0e,,Select Humidity Sensor,Valitse Kosteusanturi,
 ui_select_map_camera_d5ae262,,Select Map Camera,Valitse Karttakamera,
 ui_select_media_player_73f4f5b,,Select Media Player,Valitse Mediasoitin,
-ui_select_media_players_e0da90e,,Select Media Players,Valitse Mediasoittimet,
-ui_select_outside_3593063,,Select outside %1$s,Valitse ulkopuolelta %1$s,app fills in %1$s — keep them
 ui_select_running_state_entity_136482a,,Select running-state entity,Valitse käynnissä olevan tilan entiteetti,
 ui_select_sensor_2564e1a,,Select Sensor,Valitse Anturi,
 ui_select_sensors_5141d75,,Select Sensors,Valitse Anturit,
 ui_select_speed_control_20f7efa,,Select speed control,Valitse nopeudensäätö,
-ui_select_target_entity_654e6ac,,Select Target Entity,Valitse Kohdeentiteetti,
 ui_select_temperature_sensor_821f54c,,Select Temperature Sensor,Valitse Lämpötila-anturi,
-ui_select_the_alarm_panels_summarized_by_this_pill_f9b23e6,,Select the alarm panels summarized by this pill,Valitse tämän pillerin yhteenveto hälytyspaneelit,
 ui_select_to_auto_detect_map_battery_and_controls_72bc9d7,,"Select to auto-detect map, battery and controls","Valitse tunnistaaksesi kartan, akun ja säätimet automaattisesti",
 ui_select_to_auto_fill_helper_entities_below_84a8833,,Select to auto-fill helper entities below,"Valitse alta, jos haluat täyttää automaattisesti apuyksiköt",
 ui_select_vacuum_4663021,,Select Vacuum,Valitse Tyhjiö,
-ui_select_vacuum_entity_dbda6f4,,Select Vacuum Entity,Valitse Vacuum Entity,
 ui_select_vacuums_7c2d22a,,Select Vacuums,Valitse Tyhjiöt,
 ui_select_waste_sensors_6006d5f,,Select Waste Sensors,Valitse Jäteanturit,
 ui_select_water_level_562845a,,Select Water Level,Valitse Veden taso,
@@ -2760,9 +2506,7 @@ ui_select_weather_2357e9d,,Select Weather,Valitse Sää,
 ui_select_weather_entity_d489986,,Select Weather Entity,Valitse sääkokonaisuus,
 ui_select_week_calendar_640f382,,Select Week Calendar,Valitse Viikkokalenteri,
 ui_selected_61ed328,,%1$s selected,%1$s valittu,app fills in %1$s — keep them
-ui_selected_b82aaa5,,%1$s · Selected,%1$s · Valittu,app fills in %1$s — keep them
 ui_selected_for_this_card_3c4a588,,%1$s selected for this card,%1$s valittu tälle kortille,app fills in %1$s — keep them
-ui_sensor_620ec21,,%1$s sensor%2$s,%1$s anturi%2$s,app fills in %1$s %2$s — keep them
 ui_sensor_efb9fbf,,SENSOR,ANTURI,
 ui_sensor_graphs_5eb3573,,Sensor Graphs,Anturikaaviot,
 ui_sensor_picture_c3a0ed2,,Sensor picture,Sensorin kuva,
@@ -2773,7 +2517,6 @@ ui_separate_commercial_content_0408620,,Separate commercial content,Erillinen ka
 ui_server_url_1d5d1ef,,Server URL,Palvelimen URL-osoite,
 ui_services_data_7864c0a,,Services & data,Palvelut & data,
 ui_session_f7f1997,,Session,Istunto,
-ui_set_448ab73,,Set,Sarja,
 ui_set_a_rain_map_image_url_in_this_widget_03729b8,,Set a rain map image URL in this widget's settings,Aseta sadekartan kuvan URL-osoite tämän widgetin asetuksista,
 ui_set_the_control_style_for_every_thermostat_on_this_de5cd1e,,Set the control style for every thermostat on this Climate page. Standalone climate widgets keep their own layout settings.,Aseta ohjaustyyli jokaiselle termostaatille tällä ilmastosivulla. Itsenäiset ilmasto-widgetit säilyttävät omat asetteluasetuksensa.,
 ui_set_what_each_person_may_do_per_user_like_aa86ea2,,"Set what each person may do — per user, like the hidden views above. These apply when they use a dashboard you shared.","Määritä, mitä kukin henkilö voi tehdä – käyttäjää kohti, kuten yllä olevat piilotetut näkymät. Nämä pätevät, kun he käyttävät jakamaasi hallintapaneelia.",
@@ -2782,15 +2525,12 @@ ui_setup_changed_b184bf0,,Setup changed,Asetus muutettu,
 ui_setup_progress_1a8adef,,Setup progress,Asennuksen edistyminen,
 ui_shape_and_width_on_the_dashboard_c89fefa,,Shape and width on the dashboard,Muoto ja leveys kojelaudassa,
 ui_shape_ea5c1a2,,Shape,Muoto,
-ui_shape_visible_information_and_icon_behavior_63dec1c,,"Shape, visible information, and icon behavior","Muoto, näkyvät tiedot ja kuvakkeen käyttäytyminen",
 ui_share_09ca55c,,Share,Jakaa,
 ui_share_b300e5f,,"Share ""%1$s""","Jaa ""%1$s""",app fills in %1$s — keep them
 ui_share_dashboards_0917ff1,,Share dashboards,Jaa hallintapaneelit,
 ui_shared_dashboard_86876c0,,Shared dashboard,Jaettu hallintapaneeli,
 ui_shared_with_me_f40ca84,,Shared with me,Jaettu kanssani,
 ui_sharing_ad00590,,Sharing…,Jaetaan…,
-ui_show_a_descending_timer_when_the_value_is_a_1ae7350,,"Show a descending timer when the value is a completion time (e.g. a washer/dryer finish time). Active while counting, off at zero.","Näytä laskeva ajastin, kun arvo on valmistumisaika (esim. pesukoneen/kuivausrummun päättymisaika). Aktiivinen laskennan aikana, pois nollasta.",
-ui_show_a_live_radar_rain_map_card_a_camera_a0e11c8,,Show a live radar/rain map card — a camera entity or an embedded web page (iframe),Näytä live-tutka-/sadekarttakortti – kamerakokonaisuus tai upotettu verkkosivu (iframe),
 ui_show_activity_badge_f5d56bb,,Show activity badge,Näytä aktiviteettimerkki,
 ui_show_badge_bar_827499b,,Show badge bar,Näytä merkkipalkki,
 ui_show_flows_button_9e888be,,Show flows button,Näytä virtaukset -painike,
@@ -2800,24 +2540,20 @@ ui_show_in_header_43f0dfd,,Show in header,Näytä otsikossa,
 ui_show_persons_c4e81a0,,Show persons,Näytä henkilöt,
 ui_show_the_automations_flows_button_16254ce,,Show the automations (flows) button,Näytä automaatio (virtaukset) -painike,
 ui_show_the_entity_s_state_or_one_of_its_1008a4d,,"Show the entity's state, or one of its attributes instead",Näytä entiteetin tila tai jokin sen attribuuteista sen sijaan,
-ui_show_the_entity_s_state_or_one_of_its_e721168,,"Show the entity's state, or one of its attributes instead.",Näytä entiteetin tila tai jokin sen attribuuteista sen sijaan.,
 ui_show_the_global_search_button_0517d8b,,Show the global search button,Näytä yleinen hakupainike,
 ui_show_widget_name_5ad7fc9,,Show widget name,Näytä widgetin nimi,
 ui_shown_b1015a1,,%1$s shown,%1$s näytetään,app fills in %1$s — keep them
 ui_shows_an_icon_matching_the_waste_type_gft_pmd_1966fe0,,"Shows an icon matching the waste type (GFT, PMD, paper, …).","Näyttää jätetyyppiä vastaavan kuvakkeen (GFT, PMD, paperi, ...).",
-ui_side_split_alignment_b9c5399,,Side (split alignment),Sivu (jaettu kohdistus),
 ui_sign_out_safely_or_reset_this_installation_681fac2,,Sign out safely or reset this installation,Kirjaudu ulos turvallisesti tai nollaa tämä asennus,
 ui_signing_you_in_10d0636,,Signing you in…,Kirjataan sisään…,
 ui_size_shape_and_artwork_4bb38bb,,"Size, shape, and artwork","Koko, muoto ja taideteos",
 ui_size_shape_and_background_24dd9b6,,"Size, shape, and background","Koko, muoto ja tausta",
-ui_snapshot_b08ae37,,Snapshot,Tilannekuva,
 ui_solar_0e26539,,Solar,Aurinko,
 ui_solar_noon_599372c,,Solar noon %1$s,Aurinkokeskipäivä %1$s,app fills in %1$s — keep them
 ui_sort_d5f73d6,,Sort: %1$s,Lajittele: %1$s,app fills in %1$s — keep them
 ui_source_and_card_refresh_behavior_0a26324,,Source and card refresh behavior,Lähteen ja kortin päivityskäyttäytyminen,
 ui_source_device_4ddad2a,,Source device,Lähdelaite,
 ui_span_badges_58c73f2,,Span badges,Span merkit,
-ui_speed_265ffc5,,SPEED,NOPEUS,
 ui_speed_control_89a2786,,Speed control,Nopeudensäätö,
 ui_spin_a801301,,spin,pyöritä,
 ui_square_82810cb,,Square,Neliö,
@@ -2831,12 +2567,9 @@ ui_stacks_249f056,,Stacks,Pinot,
 ui_standard_2dfa660,,Standard,Vakio,
 ui_start_24758a5,,Start: %1$s,Aloita: %1$s,app fills in %1$s — keep them
 ui_start_empty_25336ee,,Start empty,Aloita tyhjästä,
-ui_start_empty_888db50,,Start Empty,Aloita tyhjä,
 ui_start_new_dashboard_8c71127,,Start new dashboard?,Aloitetaanko uusi hallintapaneeli?,
-ui_start_with_a_useful_recipe_then_adjust_each_step_d560a2a,,"Start with a useful recipe, then adjust each step",Aloita hyödyllisellä reseptillä ja säädä sitten jokaista vaihetta,
 ui_state_a725020,,State,Osavaltio,
 ui_state_bef84bb,,STATE,OSAVALTIO,
-ui_state_text_6749c0a,,State text,Valtion teksti,
 ui_stream_df06386,,Stream,Striimaa,
 ui_style_99a0efc,,Style,Tyyli,
 ui_sunrise_and_sunset_data_unavailable_3295324,,Sunrise and sunset data unavailable,Auringonnousun ja auringonlaskun tiedot eivät ole saatavilla,
@@ -2847,35 +2580,26 @@ ui_support_via_buy_me_a_coffee_d7dadd1,,Support via Buy Me a Coffee,Tuki Buy Me 
 ui_support_via_paypal_7184a5d,,Support via PayPal,Tuki PayPalin kautta,
 ui_support_without_premium_0a4aebd,,Support without Premium,Tuki ilman Premiumia,
 ui_supports_headings_lists_quotes_code_bold_italic_code_strik_e295744,,"Supports # headings, lists, > quotes, ``` code, **bold**, *italic*, `code`, ~~strike~~ and [links](https://…).","Tukee # otsikkoa, luetteloa, > lainausmerkkejä, ``` koodia, **lihavointia**, *kursivointia*, `koodia`, ~~ strike~~ ja [linkkejä](https://…).",
-ui_swing_65d8d45,,Swing,Swing,
-ui_swing_horizontal_c166cda,,Swing (horizontal),Swing (vaakasuora),
 ui_swipe_left_from_the_upper_right_edge_of_a_416c467,,Swipe left from the upper-right edge of a page header to switch homes at any time.,Pyyhkäise vasemmalle sivun otsikon oikeasta yläreunasta vaihtaaksesi kotia milloin tahansa.,
 ui_switch_b02cbd9,,SWITCH,KYTKIN,
 ui_switch_home_e6ceda2,,Switch home,Vaihda kotiin,
 ui_system_dark_theme_c7e4ff9,,System Dark Theme,Järjestelmän tumma teema,
 ui_system_light_theme_5bc7623,,System Light Theme,System Light -teema,
 ui_systems_idle_584a6f0,,Systems idle,Järjestelmät tyhjäkäynnillä,
-ui_t_c2c53d6,,T,T,
 ui_tabs_and_media_controls_shown_throughout_the_app_5d9c1ff,,Tabs and media controls shown throughout the app,Välilehdet ja mediaohjaimet näkyvät kaikkialla sovelluksessa,
 ui_tap_here_or_use_the_button_while_edit_mode_8baf490,,Tap here or use the + button while edit mode is active to add widgets to this stack.,"Napauta tätä tai käytä +-painiketta, kun muokkaustila on aktiivinen lisätäksesi widgetejä tähän pinoon.",
 ui_tap_here_or_use_the_button_while_edit_mode_b06aac5,,Tap here or use the + button while edit mode is active to add entities to this stack.,"Napauta tätä tai käytä +-painiketta, kun muokkaustila on aktiivinen lisätäksesi kokonaisuuksia tähän pinoon.",
-ui_tap_hold_and_dialog_quick_actions_2052817,,"Tap, hold, and dialog quick actions","Napauta, pidä painettuna ja valitse pikatoiminnot",
 ui_tap_share_to_publish_or_update_d185341,,Tap Share to publish or update,Julkaise tai päivitä napauttamalla Jaa,
 ui_tap_to_add_a_weather_card_a3508a9,,Tap + to add a weather card,Lisää sääkortti napauttamalla +,
 ui_tap_to_load_0c49cab,,Tap to load,Napauta ladataksesi,
 ui_tap_x_to_restore_an_entity_to_the_battery_ad0eb75,,Tap X to restore an entity to the battery page.,Napauta X palauttaaksesi entiteetin akkusivulle.,
-ui_target_49d76ad,,TARGET (%1$s–%2$s%%),TARGET (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 ui_target_61ad50a,,Target,Kohde,
-ui_target_entity_optional_cdb68af,,Target entity (optional),Kohdekokonaisuus (valinnainen),
 ui_target_f762108,,TARGET,TAVOITE,
 ui_technology_d018b08,,Technology,Tekniikka,
-ui_temperature_0a9062a,,Temperature,Lämpötila,
-ui_temperature_and_humidity_sources_for_the_room_8960580,,Temperature and humidity sources for the room,Huoneen lämpötila- ja kosteuslähteet,
 ui_temperature_cc6906a,,TEMPERATURE,LÄMPÖTILA,
 ui_temperature_sensor_graphed_in_activity_1088c3d,,Temperature sensor (graphed in Activity),Lämpötila-anturi (kaaviona toiminnassa),
 ui_text_c3328c3,,Text,Teksti,
 ui_text_size_boldness_and_font_family_365f489,,"Text size, boldness and font family","Tekstin koko, lihavointi ja kirjasinperhe",
-ui_that_profile_35adbf0,,that profile,tuo profiili,
 ui_the_effect_used_when_a_button_s_animation_is_7cce891,,"The effect used when a button's animation is set to ""Auto"". You can still override any individual button.","Tehoste, jota käytetään, kun painikkeen animaatioksi on asetettu ""Auto"". Voit silti ohittaa minkä tahansa yksittäisen painikkeen.",
 ui_the_exact_dates_you_pick_leave_a_bound_as_19357e8,,"The exact dates you pick. Leave a bound as ""Any"" for an open-ended range.","Valitsemasi tarkat päivämäärät. Jätä rajoitukseksi ""Mikä tahansa"" avoimelle valikoimalle.",
 ui_the_heading_shown_between_dashboard_sections_b03805f,,The heading shown between dashboard sections,Kojelaudan osien välissä näkyvä otsikko,
@@ -2885,27 +2609,19 @@ ui_the_interface_is_built_with_jetpack_compose_coroutines_and_fe7f52d,,"The inte
 ui_the_open_source_community_core_remains_usable_without_prem_d83ff8a,,The open-source community core remains usable without Premium. Premium purchases fund extra visual content and continued development; they do not remove the freedoms granted for MPL-covered files.,Avoimen lähdekoodin yhteisön ydin on edelleen käyttökelpoinen ilman Premiumia. Premium-ostoilla rahoitetaan ylimääräistä visuaalista sisältöä ja jatkuvaa kehitystä; ne eivät poista MPL-suojatuille tiedostoille myönnettyjä vapauksia.,
 ui_the_page_starts_empty_with_its_own_header_and_5a325c0,,"The page starts empty with its own header and page settings, while keeping the Home widget catalogue.","Sivu alkaa tyhjänä omilla otsikoillaan ja sivuasetuksillaan, samalla kun Home-widget-luettelo säilyy.",
 ui_the_quick_brown_fox_jumps_over_the_lazy_dog_2204ad2,,The quick brown fox jumps over the lazy dog — 0123456789,Nopea ruskea kettu hyppää laiskan koiran yli — 0123456789,
-ui_the_room_header_and_card_show_a_single_player_3e24a17,,"The room header and card show a single player's media, or an active-player count when multiple players are selected.","Huoneen otsikko ja kortti näyttävät yhden pelaajan median tai aktiivisten pelaajien määrän, kun useita pelaajia on valittu.",
 ui_the_text_shown_on_the_dashboard_fff5c98,,The text shown on the dashboard,Kojelaudassa näkyvä teksti,
 ui_the_web_page_shown_on_this_card_ce97bfd,,The web page shown on this card,Tässä kortissa näkyvä verkkosivu,
 ui_theme_a797e30,,Theme,Teema,
 ui_theme_and_navigation_bar_474ee6b,,Theme and navigation bar,Teema ja navigointipalkki,
 ui_thermostat_dial_e6af91b,,Thermostat dial,Termostaatin valitsin,
 ui_thermostats_601da0c,,Thermostats,Termostaatit,
-ui_thermostats_ac_7d2ace4,,Thermostats & AC,Termostaatit & AC,
 ui_these_are_stored_in_the_cloud_import_one_to_558c62d,,"These are stored in the cloud. Import one to edit or re-share it, or delete it to remove it from everyone. Your edits are also pushed automatically when you open the app.","Nämä tallennetaan pilveen. Tuo yksi, jos haluat muokata tai jakaa sen uudelleen, tai poista se, jos haluat poistaa sen kaikilta. Muokkauksesi työnnetään myös automaattisesti, kun avaat sovelluksen.",
 ui_these_links_open_in_your_browser_tips_do_not_049b881,,These links open in your browser. Tips do not unlock Premium features and do not create an obligation to provide individual support.,Nämä linkit avautuvat selaimessasi. Vinkit eivät avaa Premium-ominaisuuksia eivätkä velvoita tarjoamaan yksilöllistä tukea.,
-ui_these_permissions_are_optional_and_can_be_changed_later_aa7a106,,These permissions are optional and can be changed later in Android Settings.,"Nämä luvat ovat valinnaisia, ja niitä voidaan muuttaa myöhemmin Android-asetuksissa.",
 ui_thin_100_9e7a443,,Thin (-100),Ohut (-100),
 ui_thinner_200_6ae7a6f,,Thinner (-200),Ohenne (-200),
-ui_this_action_does_not_use_an_entity_target_5952444,,This action does not use an entity target.,Tämä toiminto ei käytä entiteettikohdetta.,
-ui_this_action_has_no_required_target_or_additional_fields_987a410,,This action has no required target or additional fields.,Tällä toiminnolla ei ole pakollisia kohde- tai lisäkenttiä.,
-ui_this_automation_is_managed_outside_home_assistant_s_ui_89d26f5,,"This automation is managed outside Home Assistant's UI (usually YAML). HKI7 can show it, but will not overwrite it.","Tätä automaatiota hallitaan Home Assistantin käyttöliittymän (yleensä YAML) ulkopuolella. HKI7 voi näyttää sen, mutta ei korvaa sitä.","don't translate Home Assistant, HKI7"
 ui_this_card_uses_its_own_entities_e572388,,This card uses its own entities,Tämä kortti käyttää omia kokonaisuuksiaan,
 ui_this_dashboard_is_currently_being_generated_from_home_assi_470200d,,This dashboard is currently being generated from Home Assistant. You can edit rooms as soon as the one-time import finishes.,"Tätä hallintapaneelia luodaan parhaillaan Home Assistantista. Voit muokata huoneita heti, kun kertaluonteinen tuonti on päättynyt.",don't translate Home Assistant
-ui_this_entity_2ddd36d,,This entity,Tämä kokonaisuus,
 ui_this_entity_has_no_attributes_to_show_b09f4c9,,This entity has no attributes to show.,Tällä entiteetillä ei ole näytettäviä määritteitä.,
-ui_this_light_is_paused_for_manual_control_706bffa,,This light is paused for manual control.,Tämä valo on pysäytetty manuaalista ohjausta varten.,
 ui_this_name_is_used_when_the_device_registers_with_8aba2f2,,This name is used when the device registers with Home Assistant.,"Tätä nimeä käytetään, kun laite rekisteröityy Home Assistantiin.",don't translate Home Assistant
 ui_this_permanently_removes_this_dashboard_and_its_room_and_8087734,,This permanently removes this dashboard and its room and page configuration.,Tämä poistaa pysyvästi tämän kojelaudan sekä sen huone- ja sivumääritykset.,
 ui_this_removes_all_imported_battery_entities_from_this_view_7a74283,,This removes all imported battery entities from this view.,Tämä poistaa kaikki tuodut akkukokonaisuudet tästä näkymästä.,
@@ -2914,21 +2630,18 @@ ui_this_removes_all_imported_energy_entities_from_this_view_7397917,,This remove
 ui_this_removes_all_imported_rooms_and_floors_from_this_d1cbbff,,This removes all imported rooms and floors from this view.,Tämä poistaa kaikki tuodut huoneet ja kerrokset tästä näkymästä.,
 ui_this_removes_all_imported_security_entities_from_this_view_6443e5c,,This removes all imported security entities from this view.,Tämä poistaa kaikki tuodut suojausoliot tästä näkymästä.,
 ui_this_removes_its_login_mobile_app_registration_details_and_69afc19,,"This removes its login, mobile-app registration details, and HKI dashboards from this device. The Home Assistant server itself is not changed.","Tämä poistaa sen kirjautumistiedot, mobiilisovelluksen rekisteröintitiedot ja HKI-hallintapaneelit tältä laitteelta. Itse Home Assistant -palvelinta ei muuteta.",don't translate Home Assistant
-ui_this_removes_the_native_automation_from_home_assistant_thi_2a48e1a,,This removes the native automation from Home Assistant. This cannot be undone from HKI7.,Tämä poistaa alkuperäisen automaation Home Assistantista. Tätä ei voi kumota HKI7:stä.,"don't translate Home Assistant, HKI7"
 ui_this_removes_the_shared_dashboard_from_the_cloud_for_4bab01c,,This removes the shared dashboard from the cloud for everyone. People currently using it fall back to an auto-generated dashboard. Their local copies aren't touched until they next open the app.,Tämä poistaa jaetun hallintapaneelin pilvestä kaikilta. Sitä tällä hetkellä käyttävät ihmiset palaavat automaattisesti luotuun kojelautaan. Heidän paikallisiin kopioihin ei kosketa ennen kuin he seuraavan kerran avaavat sovelluksen.,
 ui_this_source_code_form_is_subject_to_the_terms_c8e4e24,,"This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, you can obtain one at mozilla.org/MPL/2.0/.","Tämä lähdekoodilomake on Mozilla Public License -lisenssin v. 2.0 ehtojen alainen. Jos MPL-kopiota ei jaettu tämän tiedoston mukana, voit hankkia sellaisen osoitteesta mozilla.org/MPL/2.0/.",
 ui_this_stack_has_no_items_0f92c8d,,This stack has no items.,Tässä pinossa ei ole kohteita.,
 ui_this_travels_with_the_dashboard_so_cloud_backups_and_1dd603d,," This travels with the dashboard, so cloud backups and family sharing keep it.","Tämä kulkee kojelaudan mukana, joten pilvivarmuuskopiot ja perheen jakaminen pitävät sen.",keep the space at the start/end
 ui_tile_2dd2c66,,Tile,Laatta,
 ui_tilt_aceae6f,,TILT,KALLISTAA,
-ui_time_6c82e6d,,Time,Aika,
 ui_time_range_9257117,,Time Range,Aikaväli,
 ui_title_768e0c1,,Title,Otsikko,
 ui_title_collapse_behavior_and_dashboard_width_a64a590,,"Title, collapse behavior, and dashboard width","Otsikko, tiivistystoiminta ja kojelaudan leveys",
 ui_title_collapse_behavior_and_width_dd2b475,,"Title, collapse behavior, and width","Otsikko, tiivistystoiminta ja leveys",
 ui_title_optional_932fc13,,Title (optional),Otsikko (valinnainen),
 ui_title_width_and_icon_41ec073,,"Title, width, and icon","Otsikko, leveys ja kuvake",
-ui_to_state_2a995a1,,To state,todeta,
 ui_today_24345a1,,Today,Tänään,
 ui_tomorrow_1948bf2,,Tomorrow,Huomenna,
 ui_top_consumers_0199dbf,,Top consumers,Huippukuluttajat,
@@ -2951,13 +2664,11 @@ ui_unlock_button_ad521c4,,Unlock button,Avauspainike,
 ui_unlock_method_dff380e,,Unlock method,Avausmenetelmä,
 ui_unlocked_b3da702,,Unlocked,Avattu,
 ui_unrestricted_background_cebdb1e,,Unrestricted background,Rajoittamaton tausta,
-ui_untitled_621521f,,Untitled,Nimetön,
 ui_untitled_event_ef8d264,,Untitled event,Nimetön tapahtuma,
 ui_upcoming_523baab,,Upcoming,Tuleva,
 ui_update_fb91e24,,Update,Päivittää,
 ui_update_location_now_d338c2c,,Update Location Now,Päivitä sijainti nyt,
 ui_updated_62d2331,,Updated %1$s,Päivitetty %1$s,app fills in %1$s — keep them
-ui_url_https_a1a19ec,,URL (https://…),URL-osoite (https://…),
 ui_usage_overview_fc2eefc,,Usage overview,Käyttökatsaus,
 ui_use_1d4d43c,,Use,Käyttää,
 ui_use_a_dashboard_an_admin_has_shared_with_you_8b1cfdb,,Use a dashboard an admin has shared with you.,"Käytä hallintapaneelia, jonka järjestelmänvalvoja on jakanut kanssasi.",
@@ -2972,7 +2683,6 @@ ui_using_the_climate_view_s_entities_8befb0f,,Using the Climate view's entities,
 ui_using_the_energy_view_s_entities_7ca9bed,,Using the Energy view's entities,Energia-näkymän entiteettien käyttäminen,
 ui_vacuum_5fe15df,,Vacuum,Tyhjiö,
 ui_vacuum_device_3deae52,,Vacuum device,Tyhjiölaite,
-ui_vacuum_entities_c7da1d7,,Vacuum entities,Tyhjiökokonaisuudet,
 ui_vacuum_map_8236541,,Vacuum map,Tyhjiö kartta,
 ui_vacuum_stack_b93d3b7,,Vacuum Stack,Tyhjiöpino,
 ui_vertical_slider_e09cef1,,Vertical slider,Pystysuora liukusäädin,
@@ -2983,23 +2693,16 @@ ui_visibility_and_ordering_in_the_page_header_0f9e3d8,,Visibility and ordering i
 ui_visible_during_791f42c,,Visible during,Näkyy aikana,
 ui_visible_persons_4b7ae6c,,Visible persons,Näkyviä henkilöitä,
 ui_visual_style_bc567f3,,Visual style,Visuaalinen tyyli,
-ui_w_e2415cb,,W,W,
-ui_waiting_for_home_assistant_af224aa,,Waiting for Home Assistant,Odotetaan Home Assistant,don't translate Home Assistant
 ui_wallpaper_and_an_optional_custom_color_f4f12f1,,Wallpaper and an optional custom color,Taustakuva ja valinnainen mukautettu väri,
-ui_wallpaper_and_optional_custom_color_0dc6738,,Wallpaper and optional custom color,Taustakuva ja valinnainen mukautettu väri,
-ui_wallpaper_url_or_path_e208631,,Wallpaper URL or path,Taustakuvan URL-osoite tai polku,
 ui_waste_collection_7cdf205,,Waste Collection,Jätteiden keräys,
 ui_waste_sensors_8bfd3ec,,Waste sensors,Jäteanturit,
 ui_watch_d91ebf5,,Watch,Katsella,
-ui_water_5480538,,Water: %1$s,Vesi: %1$s,app fills in %1$s — keep them
 ui_water_de9b1be,,Water,Vesi,
 ui_water_level_optional_fallback_61b2be5,,Water level (optional fallback),Veden taso (valinnainen varmistus),
 ui_water_meters_imported_from_home_assistant_s_energy_dashboa_b1ac157,,Water meters imported from Home Assistant's Energy dashboard.,Vesimittarit tuotu Home Assistantin Energian kojelaudalta.,don't translate Home Assistant
 ui_we_ll_check_your_home_network_first_you_can_c7ca0f0,,We'll check your home network first; you can also enter an address,Tarkistamme ensin kotiverkkosi. voit myös kirjoittaa osoitteen,
 ui_weather_284af3e,,Weather,Sää,
 ui_weather_card_0c6594c,,Weather Card,Sääkortti,
-ui_weather_details_bc94175,,Weather details,Säätiedot,
-ui_weather_entities_0a2c547,,Weather entities,Sääolennot,
 ui_weather_entity_402cbd9,,Weather entity,Sääkokonaisuus,
 ui_weather_source_778baeb,,Weather source,Säälähde,
 ui_weather_stack_4d4f763,,Weather Stack,Sää Stack,
@@ -3011,13 +2714,11 @@ ui_what_hki_7_is_and_how_it_is_built_247bace,,What HKI 7 is and how it is built,
 ui_what_it_does_ca032b5,,What it does,Mitä se tekee,
 ui_what_s_new_4d8dc5f,,What's new,Mitä uutta,
 ui_when_769bb19,,When,Kun,
-ui_when_and_if_then_dd86ebe,,When · And if · Then,Milloin · Ja jos · Sitten,
 ui_when_reporting_a_problem_include_your_android_version_home_784a4e6,,"When reporting a problem, include your Android version, Home Assistant version, the affected entity or integration, and clear steps to reproduce it. Removing private URLs, tokens, names, and location data first helps keep support safe.","Kun ilmoitat ongelmasta, ilmoita Android-versiosi, Home Assistant -versiosi, ongelman kohteena oleva kokonaisuus tai integraatio ja selkeät vaiheet sen toistamiseksi. Yksityisten URL-osoitteiden, tunnuksien, nimien ja sijaintitietojen poistaminen auttaa pitämään tuen turvassa.",don't translate Home Assistant
 ui_when_the_value_is_a_completion_time_e_g_7dce367,,"When the value is a completion time (e.g. a washer/dryer finish time), show a descending timer. The button reads active while counting and turns off at zero.","Kun arvo on valmistumisaika (esim. pesukoneen/kuivausrummun päättymisaika), näytä laskeva ajastin. Painike on aktiivinen laskennan aikana ja sammuu nollassa.",
 ui_widget_height_b26de24,,Widget height,Widgetin korkeus,
 ui_widget_name_55e5340,,Widget name,Widgetin nimi,
 ui_widget_presentation_a3a8cdc,,Widget presentation,Widgetin esitys,
-ui_widget_width_1d89599,,Widget width,Widgetin leveys,
 ui_width_a58ddf5,,Width,Leveys,
 ui_width_and_height_6ed6746,,Width and height,Leveys ja korkeus,
 ui_width_and_optional_icon_671e2ef,,Width and optional icon,Leveys ja valinnainen kuvake,
@@ -3065,7 +2766,6 @@ homelab_settings_subtitle,,"Integrations, look and visibility","Integraatiot, ul
 homelab_sources_title,,Sources,Lähteet,
 homelab_sources_subtitle,,Integrations this card reads,"Integraatiot, joita tämä kortti lukee",
 homelab_sources_help,,Everything found is shown. Switch an integration off to leave it out of this card.,"Kaikki löydetty näytetään. Kytke integrointi pois päältä, jos haluat jättää sen pois tästä kortista.",
-homelab_source_found,,%1$d found,%1$d löytyi,app fills in %1$d — keep them
 homelab_source_missing,,Not installed,Ei asennettu,
 homelab_downloads_title,,Downloads,Lataukset,
 homelab_downloads_description,,"SABnzbd, NZBGet, qBittorrent and Transmission: speeds, queue and pause","SABnzbd, NZBGet, qBittorrent ja lähetys: nopeudet, jono ja tauko",
@@ -3083,6 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd:llä on varoituksia,
 homelab_tab_clients,,Clients,Asiakkaat,
 homelab_tab_queue,,Queue,Jonottaa,
 homelab_queue_empty,,Nothing in the queue,Ei mitään jonossa,
+homelab_tab_history,,History,Historia,
+homelab_history_empty,,Nothing has finished yet,Mikään ei ole vielä valmis,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,Liitä SABnzbd suoraan listataksesi valmiit NZB:t tähän,
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Calibre-Web-kirjastosi: uudet, satunnaiset ja suosituimmat kirjat, haku ja lataukset",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Yhdistä ensin Calibre-Web,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Kirjat, haut ja lataukset Calibre-Web-kirjastostasi",
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,"Calibre-Web-osoitteesi ja kirjautumistunnus tilille, jolla voi selata ja ladata kirjoja.",
+calibre_web_settings_key,,Username:password,Käyttäjätunnus: salasana,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.",Tilin käyttäjätunnus ja salasana kaksoispisteellä erotettuina. Tallennetaan vain tähän puhelimeen.,
+calibre_web_tab_new,,New,Uusi,
+calibre_web_tab_random,,Random,Satunnainen,
+calibre_web_tab_top,,Top rated,Parhaiten arvioitu,
+calibre_web_tab_popular,,Popular,Suosittu,
+calibre_web_search_hint,,Search your library,Hae kirjastostasi,
+calibre_web_empty,,No books here yet,Täällä ei ole vielä kirjoja,
+calibre_web_download,,Download,Lataa,
+calibre_web_download_started,,Downloading %1$s,Ladataan %1$s,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,Myös OpenBooksissa,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,"Etsi OpenBooksista nimike, jota ei ole kirjastossa",
+calibre_web_openbooks_search,,Search OpenBooks,Hae OpenBooksista,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,Yhdistetään OpenBooksiin…,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s tallennettu,app fills in %1$s — keep them
+calibre_web_card_books,,books,kirjat,
+calibre_web_demo_download,,Demo mode: books are not downloaded,Demotila: kirjoja ei ladata,
+calibre_web_page_settings,,Calibre-Web page settings,Kaliiperi-Web-sivun asetukset,
 homelab_alt_speed,,Alternative speed limits,Vaihtoehtoiset nopeusrajoitukset,
 homelab_alt_speed_hint,,The slower limits set in the client,Asiakkaassa asetetut hitaammat rajat,
 homelab_speed_limit,,Speed limit,Nopeusrajoitus,
@@ -3098,14 +2825,9 @@ homelab_media_title,,Upcoming Media,Tulevat mediat,
 homelab_media_description,,"What Sonarr, Radarr and Lidarr have coming, as TV, movies and music",Sonarr ja Radarr -julkaisut ja mitä Plex lisäsi äskettäin,
 homelab_media_none,,"No Sonarr, Radarr or Plex found in Home Assistant","Sonarria, Radarria tai Plexiä ei löytynyt kohteesta Home Assistant",don't translate Home Assistant
 homelab_media_nothing,,Nothing coming up in the next two weeks,Ei tule mitään seuraavan kahden viikon aikana,
-homelab_media_recent,,Recently added,Äskettäin lisätty,
 homelab_media_recent_none,,Nothing added recently,Mitään ei ole lisätty viime aikoina,
 homelab_media_downloaded,,Downloaded,Ladattu,
 homelab_media_this_week,,This week: %1$d,Tällä viikolla: %1$d,app fills in %1$d — keep them
-homelab_media_watching,,Watching now: %1$d,Katsotaan nyt: %1$d,app fills in %1$d — keep them
-homelab_media_tab_upcoming,,Upcoming,Tuleva,
-homelab_media_tab_recent,,Recent,Viimeaikaiset,
-homelab_media_tab_playing,,Now playing,Nyt pelaa,
 homelab_adguard_title,,AdGuard Home,AdGuardin etusivu,
 homelab_adguard_description,,"Blocked queries, protection and filters","Estetyt kyselyt, suojaus ja suodattimet",
 homelab_adguard_none,,AdGuard Home was not found in Home Assistant,AdGuard Homea ei löytynyt kohteesta Home Assistant,don't translate Home Assistant
@@ -3235,8 +2957,6 @@ unifi_wlan_regenerate,,New password,Uusi salasana,
 unifi_wlan_regenerate_body,,Every device on %1$s will have to join again with the new password.,Jokaisen verkkotunnuksen %1$s laitteen on liityttävä uudelleen uudella salasanalla.,app fills in %1$s — keep them
 unifi_client_search,,"Search name, IP or MAC","Hae nimi, IP tai MAC",
 unifi_clients_none,,No clients match,Ei vastaavia asiakkaita,
-unifi_clients_online,,%1$d of %2$d online,%1$d / %2$d verkossa,app fills in %1$d %2$d — keep them
-unifi_show_clients,,Show all %1$d clients,Näytä kaikki %1$d asiakasta,app fills in %1$d — keep them
 unifi_rules_none,,No rules are exposed to Home Assistant,Home Assistant ei koske sääntöjä,don't translate Home Assistant
 unifi_rules_networks,,Networks,Verkot,
 unifi_rules_vpn,,VPN,VPN,
@@ -3291,7 +3011,6 @@ unraid_disk_details,,Details,Yksityiskohdat,
 unraid_temperature,,Temperature,Lämpötila,
 unraid_health,,Health,Terveys,
 unraid_spin,,Spin state,Pyörityksen tila,
-unraid_running,,%1$d of %2$d running,%1$d / %2$d käynnissä,app fills in %1$d %2$d — keep them
 unraid_show_all,,Show all %1$d,Näytä kaikki %1$d,app fills in %1$d — keep them
 unraid_temperatures,,Temperatures and fans,Lämpötilat ja tuulettimet,
 unraid_ups,,UPS,UPS,
@@ -3334,9 +3053,7 @@ nzbhydra_start_hint,,Type a title to search your indexers,Kirjoita otsikko etsi�
 nzbhydra_searching,,Searching your indexers…,Haetaan indeksoijia…,
 nzbhydra_no_results,,No results. Try fewer words or another category.,Ei tuloksia. Kokeile vähemmän sanoja tai muuta luokkaa.,
 nzbhydra_error,,NZBHydra did not answer: %1$s,NZBHydra ei vastannut: %1$s,app fills in %1$s — keep them
-nzbhydra_results_for,,%1$d results for “%2$s”,"%1$d tulokset haulle ""%2$s""",app fills in %1$d %2$s — keep them
 nzbhydra_showing,,Showing %1$d of %2$d,Näytetään %1$d / %2$d,app fills in %1$d %2$d — keep them
-nzbhydra_load_more,,Load more (%1$d left),Lataa lisää (%1$d jäljellä),app fills in %1$d — keep them
 nzbhydra_recent,,Recent searches,Viimeaikaiset haut,
 nzbhydra_setup_title,,Connect NZBHydra,Yhdistä NZBHydra,
 nzbhydra_setup_body,,Add your NZBHydra address and API key in Settings to search from here.,Lisää NZBHydra-osoitteesi ja API-avaimesi asetuksiin tehdäksesi hakuja täältä.,
@@ -3377,7 +3094,6 @@ nzbhydra_send_again,,Send again,Lähetä uudelleen,
 nzbhydra_send_failed,,Could not send: %1$s,Ei voitu lähettää: %1$s,app fills in %1$s — keep them
 nzbhydra_no_downloader,,Set up SABnzbd or NZBGet in Settings to send results.,Aseta SABnzbd tai NZBGet asetuksissa tulosten lähettämistä varten.,
 homelab_adguard_partly,,Protected on %1$d of %2$d,Suojattu %1$d / %2$d,app fills in %1$d %2$d — keep them
-unifi_trackers_disabled_title,,%1$d client trackers are disabled,%1$d asiakasseurantalaitteet on poistettu käytöstä,app fills in %1$d — keep them
 unifi_trackers_disabled_body,,The UniFi integration creates client trackers disabled. Enable them to see who is on your network.,"UniFi-integraatio luo asiakasseurantalaitteet pois käytöstä. Anna heille mahdollisuus nähdä, ketkä ovat verkossasi.",
 unifi_uplink_via,,via %1$s,kautta %1$s,app fills in %1$s — keep them
 unifi_poe_summary,,PoE %1$d/%2$d,PoE %1$d/%2$d,app fills in %1$d %2$d — keep them
@@ -3404,7 +3120,6 @@ homelab_open_unraid,,Open Unraid,Avaa Unraid,
 homelab_open_nzbhydra,,Open NZBHydra,Avaa NZBHydra,
 homelab_plex_recent_title,,Plex Recently Added,Plex äskettäin lisätty,
 homelab_plex_recent_description,,"The newest movies and episodes on your Plex server, with their posters",Uusimmat elokuvat ja jaksot Plex-palvelimellasi julisteineen,
-homelab_plex_recent_today,,%1$d added today,%1$d lisätty tänään,app fills in %1$d — keep them
 homelab_plex_all,,All,Kaikki,
 homelab_plex_movies,,Movies,Elokuvat,
 homelab_plex_episodes,,Episodes,Jaksot,
@@ -3413,14 +3128,11 @@ homelab_plex_other,,Other,muu,
 homelab_requires_plex,,Needs the Plex or Plex Recently Added integration in Home Assistant.,"Tarvitsee Plexin tai Plexin, joka on äskettäin lisätty integraatioon Home Assistant.",don't translate Home Assistant
 homelab_unifi_title,,UniFi Network,UniFi verkko,
 homelab_unifi_description,,"Your UniFi devices, clients and internet traffic at a glance","UniFi-laitteesi, asiakkaasi ja Internet-liikenne yhdellä silmäyksellä",
-homelab_unifi_status,,%1$d/%2$d online · %3$d clients,%1$d/%2$d verkossa · %3$d asiakasta,app fills in %1$d %2$d %3$d — keep them
 homelab_unifi_updates,one,%1$d update,%1$d päivitys,app fills in %1$d — keep them
 homelab_unifi_updates,other,%1$d updates,%1$d päivitykset,app fills in %1$d — keep them
 homelab_requires_unifi,,Needs the UniFi Network integration in Home Assistant.,Tarvitsee UniFi-verkkointegraation kohteessa Home Assistant.,don't translate Home Assistant
 homelab_unraid_title,,Unraid,Unraid,
 homelab_unraid_description,,"Array usage, CPU, memory, disks and containers of your Unraid server","Unraid-palvelimesi joukon käyttö, suoritin, muisti, levyt ja kontit",
-homelab_unraid_status,,Array %1$s · %2$d containers,Joukko %1$s · %2$d säilöä,app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,,%1$d disks need attention,%1$d levyt vaativat huomiota,app fills in %1$d — keep them
 homelab_unraid_array,,Array,Array,
 homelab_unraid_containers,,Containers,Säiliöt,
 homelab_unraid_hottest,,Hottest disk,Kuumin levy,
@@ -3502,7 +3214,6 @@ immich_no_people,,No named people,Ei nimettyjä henkilöitä,
 immich_nothing_to_pick,,Nothing to choose from,Ei mitään mistä valita,
 immich_stat_photos,,Photos,Valokuvat,
 immich_stat_videos,,Videos,Videot,
-immich_stat_items,,"%1$,d items","%1$,d kohdetta","app fills in %1$,d — keep them"
 immich_stat_storage,,%1$s of %2$s used (%3$s),%1$s / %2$s käytetty (%3$s),app fills in %1$s %2$s %3$s — keep them
 immich_display_subtitle,,"A photo frame, a grid of thumbnails, or library statistics","Valokuvakehys, pikkukuvien ruudukko tai kirjaston tilastot",
 immich_display_slideshow,,Photo frame,Valokuvakehys,
@@ -3546,7 +3257,6 @@ homelab_requires_spotify,,"Set up your_spotify under Settings, Connected apps.",
 service_period_title,,Period,Kausi,
 homelab_metube_title,,MeTube,MeTube,
 homelab_metube_description,,"Download queue, recent downloads and a quick way to add a link","Latausjono, viimeisimmät lataukset ja nopea tapa lisätä linkki",
-metube_downloading,,%1$d downloading,%1$d ladataan,app fills in %1$d — keep them
 metube_downloading_caption,,downloading,lataaminen,
 metube_nothing_queued,,Nothing in the queue,Ei mitään jonossa,
 metube_nothing_done,,No finished downloads,Ei valmiita latauksia,
@@ -3577,7 +3287,6 @@ metube_display_recent,,Recent downloads,Viimeisimmät lataukset,
 metube_default_preset,,Default format,Oletusmuoto,
 homelab_tautulli_title,,Tautulli,Tautulli,
 homelab_tautulli_description,,"Who is watching what on Plex, history and most watched","Kuka katsoo mitä Plexissä, historia ja katsotuimmat",
-tautulli_streams,,%1$d streaming,%1$d suoratoisto,app fills in %1$d — keep them
 tautulli_nothing_playing,,Nothing playing,Ei pelaa mitään,
 tautulli_tab_now,,Now,Nyt,
 tautulli_tab_history,,History,Historia,
@@ -3585,7 +3294,6 @@ tautulli_tab_popular,,Popular,Suosittu,
 tautulli_tab_users,,Users,Käyttäjät,
 tautulli_display_subtitle,,Show on the widget,Näytä widgetissä,
 tautulli_display_history,,Recently watched,Äskettäin katsottu,
-tautulli_last_days,,Last %1$d days,Viimeiset %1$d päivää,app fills in %1$d — keep them
 tautulli_direct,,Direct play,Suoraa peliä,
 tautulli_direct_stream,,Direct stream,Suora stream,
 tautulli_transcode,,Transcode,Transkoodaus,
@@ -3596,7 +3304,6 @@ tautulli_plays,other,%1$d plays,%1$d toistoa,app fills in %1$d — keep them
 homelab_duplicacy_title,,Duplicacy,Päällekkäisyys,
 homelab_duplicacy_description,,"Backup status, storage growth and starting a backup","Varmuuskopioinnin tila, tallennustilan kasvu ja varmuuskopioinnin aloittaminen",
 duplicacy_all_ok,,All backups OK,Kaikki varmuuskopiot OK,
-duplicacy_failed,,%1$d failed,%1$d epäonnistui,app fills in %1$d — keep them
 duplicacy_running,,Running,Juoksemassa,
 duplicacy_never_run,,Not run yet,Ei juosta vielä,
 duplicacy_no_backups,,No backups set up,Varmuuskopioita ei ole määritetty,
@@ -3610,7 +3317,6 @@ duplicacy_start,,Start,Aloita,
 duplicacy_stop,,Stop,Stop,
 homelab_spotify_title,,your_spotify,your_spotify,
 homelab_spotify_description,,"Top artists, songs and albums and what you played last","Parhaat artistit, kappaleet ja albumit sekä viimeksi soittamasi",
-spotify_plays_period,,%2$s: %1$d plays,%2$s: %1$d soi,app fills in %2$s %1$d — keep them
 spotify_tab_artists,,Artists,Taiteilijat,
 spotify_tab_songs,,Songs,Songs,
 spotify_tab_albums,,Albums,Albumit,
@@ -3653,7 +3359,6 @@ stash_scenes,,Scenes,Kohtauksia,
 stash_duration,,Total length,Kokonaispituus,
 stash_plays,,Plays,Toistetaan,
 stash_no_scenes,,Nothing found,Mitään ei löytynyt,
-stash_scene_count,,%1$d scenes,%1$d kohtauksia,app fills in %1$d — keep them
 stash_played_times,,played %1$d×,pelannut %1$d×,app fills in %1$d — keep them
 stash_play,,Play,Pelata,
 stash_open_web,,Open in Stash,Avaa Stashissa,
@@ -3694,7 +3399,6 @@ app_lock_use_biometrics,,Use biometrics,Käytä biometrisiä tietoja,
 app_lock_backspace,,Delete digit,Poista numero,
 app_lock_ok,,OK,OK,
 app_lock_set_pin,,Set a PIN,Aseta PIN-koodi,
-app_lock_set_pin_body,,Choose a PIN of %1$d to %2$d digits.,"Valitse PIN-koodi, jossa on %1$d–%2$d numeroa.",app fills in %1$d %2$d — keep them
 app_lock_new_pin,,New PIN,Uusi PIN,
 app_lock_repeat_pin,,Repeat PIN,Toista PIN,
 app_lock_pin_mismatch,,The PINs do not match,PIN-koodit eivät täsmää,
@@ -3708,7 +3412,6 @@ app_lock_biometrics_unavailable,,No biometrics or screen lock is set up on this 
 app_lock_delay,,Lock again after,Lukitse uudelleen sen jälkeen,
 app_lock_delay_body,,How long HKI 7 may be in the background before it asks again,Kuinka kauan HKI 7 voi olla taustalla ennen kuin se kysyy uudelleen,don't translate HKI 7
 app_lock_delay_immediately,,Immediately,Heti,
-app_lock_delay_seconds,,%1$d seconds,%1$d sekuntia,app fills in %1$d — keep them
 app_lock_delay_minutes,,%1$d min,%1$d min,app fills in %1$d — keep them
 app_lock_no_pages,,No pages are locked. Lock a page from its page settings.,Sivuja ei ole lukittu. Lukitse sivu sen sivuasetuksista.,
 app_lock_pages_locked,,Locked pages: %1$d,Lukitut sivut: %1$d,app fills in %1$d — keep them
@@ -3778,6 +3481,86 @@ nfc_write_error_lost,,The tag was moved away before the write finished. Try agai
 nfc_write_error_generic,,Could not write the tag. Try again.,Tunnistetta ei voitu kirjoittaa. Yritä uudelleen.,
 parcel_letter_count,one,%1$d letter,%1$d kirjain,app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d kirjainta,app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,%1$d saapuva · %2$d lähtevä,app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d saapuva · %2$d lähtevä,app fills in %1$d %2$d — keep them
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,%1$d saapuva · %2$d lähtevä · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d saapuva · %2$d lähtevä · %3$s,app fills in %1$d %2$d %3$s — keep them
+core_percent_value,one,%1$d percent,%1$d prosenttia,app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d prosenttia,app fills in %1$d — keep them
+cr_active_of_total,one,%1$d of %2$d active,%1$d / %2$d aktiivinen,app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d / %2$d aktiivinen,app fills in %1$d %2$d — keep them
+tidyshop_lists_found,one,%1$d list,%1$d luettelo,app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,%1$d luetteloita,app fills in %1$d — keep them
+homelab_source_found,one,%1$d found,%1$d löytyi,app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,%1$d löytyi,app fills in %1$d — keep them
+unifi_clients_online,one,%1$d of %2$d online,%1$d / %2$d verkossa,app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d / %2$d verkossa,app fills in %1$d %2$d — keep them
+unifi_show_clients,one,Show all %1$d client,Näytä kaikki %1$d asiakas,app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,Näytä kaikki %1$d-asiakkaat,app fills in %1$d — keep them
+unraid_running,one,%1$d of %2$d running,%1$d / %2$d käynnissä,app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,%1$d / %2$d käynnissä,app fills in %1$d %2$d — keep them
+nzbhydra_results_for,one,%1$d results for “%2$s”,"%1$d tulokset haulle ""%2$s""",app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,"%1$d tulokset haulle ""%2$s""",app fills in %1$d %2$s — keep them
+nzbhydra_load_more,one,Load more (%1$d left),Lataa lisää (%1$d jäljellä),app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),Lataa lisää (%1$d jäljellä),app fills in %1$d — keep them
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,%1$d asiakasseuranta on poistettu käytöstä,app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,%1$d asiakasseurantalaitteet on poistettu käytöstä,app fills in %1$d — keep them
+homelab_plex_recent_today,one,%1$d added today,%1$d lisätty tänään,app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,%1$d lisätty tänään,app fills in %1$d — keep them
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,%1$d/%2$d verkossa · %3$d asiakasta,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d verkossa · %3$d asiakasta,app fills in %1$d %2$d %3$d — keep them
+homelab_unraid_status,one,Array %1$s · %2$d container,Joukko %1$s · %2$d säilö,app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,Joukko %1$s · %2$d säilöä,app fills in %1$s %2$d — keep them
+homelab_unraid_disk_problems,one,%1$d disk needs attention,%1$d levy vaatii huomiota,app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,%1$d levyt vaativat huomiota,app fills in %1$d — keep them
+immich_stat_items,one,"%1$,d item","%1$,d kohde","app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d kohdetta","app fills in %1$,d — keep them"
+metube_downloading,one,%1$d downloading,%1$d ladataan,app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,%1$d ladataan,app fills in %1$d — keep them
+tautulli_streams,one,%1$d streaming,%1$d suoratoisto,app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,%1$d suoratoisto,app fills in %1$d — keep them
+tautulli_last_days,one,Last %1$d day,Viimeinen %1$d päivä,app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,Viimeiset %1$d päivää,app fills in %1$d — keep them
+duplicacy_failed,one,%1$d failed,%1$d epäonnistui,app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d epäonnistui,app fills in %1$d — keep them
+spotify_plays_period,one,%2$s: %1$d play,%2$s: %1$d toisto,app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d soi,app fills in %2$s %1$d — keep them
+stash_scene_count,one,%1$d scene,%1$d kohtaus,app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d kohtauksia,app fills in %1$d — keep them
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,"Valitse PIN-koodi, jossa on %1$d–%2$d numeroa.",app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,"Valitse PIN-koodi, jossa on %1$d–%2$d numeroa.",app fills in %1$d %2$d — keep them
+app_lock_delay_seconds,one,%1$d second,%1$d sekunti,app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d sekuntia,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,one,%1$d thermostat,%1$d termostaatti,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d termostaatit,app fills in %1$d — keep them
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Tallennettu %1$d entiteettiä ja %2$d verkkotunnusta. Aikajanan lista on rajattu.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Tallennettu %1$d entiteettiä ja %2$d verkkotunnusta. Aikajanan lista on rajattu.,app fills in %1$d %2$d — keep them
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),Kaikki %1$s (%2$d entiteetti),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),Kaikki %1$s (%2$d entiteetit),app fills in %1$s %2$d — keep them
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Tämä luettelo kattaa %2$d entiteetin, mutta aikajanalla on enintään %1$d. Poista verkkotunnus tai lisää entiteetit nimen mukaan.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Tämä luettelo kattaa %2$d entiteetin, mutta aikajanalla on enintään %1$d. Poista verkkotunnus tai lisää entiteetit nimen mukaan.",app fills in %2$d %1$d — keep them
+settings_extra_events_hidden_count,one,%1$d hidden,%1$d piilotettu,app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d piilotettu,app fills in %1$d — keep them
+settings_camera_popup_timeout,one,Closes after %1$d second,Sulkee %1$d sekunnin kuluttua,app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,Sulkee %1$d sekunnin kuluttua,app fills in %1$d — keep them
+settings_screensaver_timeout,one,Idle timeout: %1$d second,Tyhjäkäynnin aikakatkaisu: %1$d sekunti,app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,Tyhjäkäynnin aikakatkaisu: %1$d sekuntia,app fills in %1$d — keep them
+settings_screensaver_calendars_count,one,%1$d calendar selected,%1$d kalenteri valittu,app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,%1$d kalentereita valittu,app fills in %1$d — keep them
+settings_notification_retention_hours,one,%1$d hour,%1$d tunti,app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d tuntia,app fills in %1$d — keep them
+settings_notification_retention_days,one,%1$d day,%1$d päivä,app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d päivää,app fills in %1$d — keep them
+uif_of_enabled,one,%1$d of %2$d enabled,%1$d / %2$d käytössä,app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,%1$d / %2$d käytössä,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,one,%1$d of %2$d left,%1$d/%2$d jäljellä,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,%1$d/%2$d jäljellä,app fills in %1$d %2$d — keep them
+widgets_find_showing_selected,one,Showing %1$d selected,Näytetään %1$d valittu,app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,Näytetään %1$d valittu,app fills in %1$d — keep them
+widgets_find_summary,one,%1$d of %2$d home,%1$d / %2$d koti,app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%1$d / %2$d koti,app fills in %1$d %2$d — keep them
+widgets_waste_calendar_days,one,%1$d day,%1$d päivä,app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d päivää,app fills in %1$d — keep them
 spacer_empty_button,,Empty button,Tyhjä painike,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,"Läpinäkyvä paikkamerkki, joka varaa vain tilaa",
 spacer_add_empty_button,,Add empty button,Lisää tyhjä painike,
@@ -3797,15 +3580,11 @@ popup_empty,,This popup is empty. Tap Edit to add widgets.,Tämä ponnahdusikkun
 popup_settings_title,,Popups,Ponnahdusikkunat,
 popup_settings_subtitle_section,,Build and edit your custom popups,Luo ja muokkaa mukautettuja ponnahdusikkunoita,
 popup_settings_hint,,"Popups open from a button, badge, or dialog button set to the Custom popup action. Edit contents opens the popup itself so you can arrange its widgets.","Ponnahdusikkunat avautuvat painikkeesta, merkistä tai valintaikkunasta, joka on asetettu mukautetuksi ponnahdusikkunaksi. Muokkaa sisältöä avaa itse ponnahdusikkunan, jotta voit järjestää sen widgetit.",
-button_icon_only,,Icon only,Vain kuvake,
 button_icon_size,,Icon size,Ikonin koko,
 button_icon_size_description,,"Auto shrinks the icon as the stack gains columns, so it still fits a narrow button.","Automaattinen kutistaa kuvaketta, kun pino saa sarakkeita, joten se mahtuu silti kapeaan painikkeeseen.",
 button_icon_size_auto,,Auto,Auto,
 button_icon_size_value,,%1$d dp,%1$d dp,app fills in %1$d — keep them
-stack_child_icon_only,,Icon only for every button,Kuvake vain jokaiselle painikkeelle,
-stack_child_icon_only_description,,"Applies to all buttons in this stack, so you don't have to set it on each one.","Koskee kaikkia tämän pinon painikkeita, joten sinun ei tarvitse asettaa sitä jokaiselle.",
 stack_child_icon_size,,Icon size for every button,Jokaisen painikkeen kuvakkeen koko,
-button_icon_only_description,,"Hide the name and state, centering the icon on the button",Piilota nimi ja tila ja keskitä kuvake painikkeen päälle,
 action_button,,Action button,Toimintopainike,
 action_button_description,,"A button without an entity: give it a name, an icon, and any action","Painike ilman entiteettiä: anna sille nimi, kuvake ja mikä tahansa toiminto",
 action_button_add,,Add action button,Lisää toimintopainike,
@@ -3821,7 +3600,6 @@ quick_actions_reorder,,Reorder,Järjestä uudelleen,
 quick_actions_reorder_subtitle,,Drag to set the order they appear in.,"Vedä asettaaksesi järjestyksen, jossa ne näkyvät.",
 quick_actions_show_in_car,,Show in Android Auto,Näytä Android Autossa,
 quick_actions_show_on_watch,,Show on Wear OS,Näytä Wear OS:ssä,
-quick_actions_surfaces,,Show on,Näytä päälle,
 quick_actions_hidden_everywhere,,Hidden from the car and your watch.,Piilossa autolta ja kelloltasi.,
 quick_actions_unsupported,,Won't run in the car or on your watch. Choose Toggle or a Home Assistant action.,Ei juokse autossa tai kellossa. Valitse Toggle tai Home Assistant-toiminto.,don't translate Home Assistant
 quick_actions_edit_title,,Quick action,Nopea toiminta,
@@ -3831,20 +3609,16 @@ quick_actions_icon,,Icon,Kuvake,
 quick_actions_remove,,Remove,Poistaa,
 quick_actions_when_tapped,,When tapped,Kun naputetaan,
 quick_actions_pick_entity,,Choose an entity,Valitse entiteetti,
-quick_actions_already_added,,Already a quick action,Jo nopea toimenpide,
 quick_actions_car_needs_play,,"Android Auto only works on copies installed from Google Play. Google does not let apps installed any other way appear in the car, so on this copy quick actions reach your watch but not the car.","Android Auto toimii vain Google Playsta asennetuilla kopioilla. Google ei anna millään muulla tavalla asennettujen sovellusten näkyä autossa, joten tässä kopiossa nopeat toiminnot tavoittavat kellosi, mutta eivät autoa.",
 quick_actions_watch_thermostat,,Watch thermostat,Katso termostaatti,
 quick_actions_watch_thermostat_subtitle,,The thermostats your watch tile adjusts,Kellon termostaatit säätyvät,
 quick_actions_watch_thermostat_none,,No thermostat chosen,Termostaattia ei ole valittu,
 quick_actions_watch_thermostat_cycle,,Tap the name on the watch tile to move between them,Napauta kelloruudun nimeä siirtyäksesi niiden välillä,
-quick_actions_watch_thermostat_count,,%1$d thermostats,%1$d termostaatit,app fills in %1$d — keep them
 quick_actions_watch_note,,Your watch talks to Home Assistant directly. It is set up from this phone — there is nothing to sign in to on the watch.,Kellosi puhuu suoraan Home Assistant:lle. Se on määritetty tästä puhelimesta – kelloon ei voi kirjautua mihinkään.,don't translate Home Assistant
 car_quick_actions_title,,Quick actions,Nopeita toimia,
-car_loading,,Loading,Ladataan,
 car_action_sent,,Sent,Lähetetty,
 car_action_failed,,Couldn't reach Home Assistant,Ei saatu yhteyttä Home Assistant,don't translate Home Assistant
 car_action_unavailable,,Not available,Ei saatavilla,
-car_refresh,,Refresh,Päivitä,
 car_not_connected,,Not connected to Home Assistant,Ei yhdistetty Home Assistant,don't translate Home Assistant
 car_no_quick_actions,,No quick actions yet,Ei vielä nopeita toimia,
 parcel_edit_contents,,Edit parcel contents,Muokkaa paketin sisältöä,
@@ -3998,7 +3772,6 @@ uif_onboarding_shared_already_added,,Already added,Jo lisätty,
 settings_extra_dashboard_shared_badge,,Shared,Jaettu,
 settings_extra_dashboard_shared_subtitle,,Shared with you by your family. Tap to load,Perheesi jakaa kanssasi. Napauta ladataksesi,
 settings_extra_dashboard_shared_loaded,,Shared with you by your family. Currently loaded,Perheesi jakaa kanssasi. Tällä hetkellä ladattu,
-settings_extra_dashboard_generating,,Your new dashboard is being generated automatically.,Uusi kojelautasi luodaan automaattisesti.,
 settings_extra_dashboard_mode_auto,,Automatic,Automaattinen,
 settings_extra_dashboard_mode_manual,,Manual,Manuaalinen,
 settings_extra_dashboard_restored,,Dashboard configuration restored.,Kojelaudan asetukset palautettu.,
@@ -4024,7 +3797,6 @@ settings_extra_effect_group_other,,Everything else,Kaikki muu,
 settings_extra_effect_none,,None,Ei mitään,
 settings_extra_effect_pulse,,Pulse,Pulssi,
 settings_extra_effect_spin,,Spin,Pyöritä,
-settings_extra_empty_dashboard_created,,An empty dashboard was created.,Tyhjä kojelauta luotiin.,
 settings_extra_font_atkinson,,Atkinson Hyperlegible,Atkinson Hyperlukuinen,
 settings_extra_font_bree_serif,,Bree Serif,Bree Serif,
 settings_extra_font_comfortaa,,Comfortaa,Comfortaa,
@@ -4100,13 +3872,9 @@ settings_events_add_security_description,,"Adds the doors, windows, motion and o
 settings_events_security_nothing_new,,Everything on the Security page is already on the list.,Kaikki Tietoturva-sivulla on jo luettelossa.,
 settings_extra_events_pick_title,,Entities to show events for,"Entiteetit, joiden tapahtumia näytetään",
 settings_extra_events_save_failed,,Could not save the event roster.,Tapahtumalistaa ei voitu tallentaa.,
-settings_extra_events_capped,,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Tallennettu %1$d entiteettiä ja %2$d verkkotunnusta. Aikajanan lista on rajattu.,app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,,All %1$s (%2$d entities),Kaikki %1$s (%2$d entiteetit),app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Tämä luettelo kattaa %2$d entiteetin, mutta aikajanalla on enintään %1$d. Poista verkkotunnus tai lisää sen sijaan kokonaisuuksia nimen mukaan.",app fills in %2$d %1$d — keep them
 settings_extra_events_per_person_title,,Who sees what,Kuka näkee mitä,
 settings_extra_events_per_person_description,,Everyone sees the whole timeline unless you take something out of it for them.,"Kaikki näkevät koko aikajanan, ellet ota siitä jotain irti heidän puolestaan.",
 settings_extra_events_sees_everything,,Sees the whole timeline,Näkee koko aikajanan,
-settings_extra_events_hidden_count,,%1$d hidden,%1$d piilotettu,app fills in %1$d — keep them
 settings_extra_events_manage,,Manage,Hallitse,
 settings_extra_events_hidden_title,,Hide from this person,Piilota tältä henkilöltä,
 settings_extra_events_notifications_hint,,"The Events tab in the notification drawer shows recent activity for the entities your family admin chose. It is set for the whole family in Family Sharing, not per device.","Ilmoituslaatikon Tapahtumat-välilehti näyttää perheen järjestelmänvalvojasi valitsemien kohteiden viimeaikaiset tapahtumat. Se on asetettu koko perheelle Family Sharingissa, ei laitekohtaisesti.",
@@ -4124,7 +3892,6 @@ settings_camera_popup_choose,,Choose…,Valita…,
 settings_camera_popup_pick_trigger,,Choose a motion or person trigger,Valitse liikkeen tai henkilön liipaisin,
 settings_camera_popup_pick_camera,,Choose a camera,Valitse kamera,
 settings_camera_popup_pick_helper,,Choose an enable helper,Valitse käyttöönoton apulainen,
-settings_camera_popup_timeout,,Closes after %1$d seconds,Sulkeutuu %1$d sekunnin kuluttua,app fills in %1$d — keep them
 settings_camera_popup_helper,,Only when this helper is on,Vain kun tämä apuohjelma on päällä,
 settings_camera_popup_helper_none,,Always allowed,Aina sallittu,
 settings_camera_popup_helper_clear,,Clear helper,Selkeä apulainen,
@@ -4138,7 +3905,6 @@ settings_screensaver_subtitle,,"Idle clock, weather, and calendar for wall table
 settings_screensaver_hint,,"After the timeout with no touches, HKI 7 shows a full-screen clock. A camera popup always closes it first so the live video is visible.","Koskemattoman aikakatkaisun jälkeen HKI 7 näyttää koko näytön kellon. Kameran ponnahdusikkuna sulkee sen aina ensin, jotta suora video näkyy.",don't translate HKI 7
 settings_screensaver_enable,,Enable screensaver,Ota näytönsäästäjä käyttöön,
 settings_screensaver_enable_subtitle,,Show the wall clock after this device is idle,"Näytä seinäkello, kun tämä laite on käyttämättömänä",
-settings_screensaver_timeout,,Idle timeout: %1$d seconds,Tyhjäkäynnin aikakatkaisu: %1$d sekuntia,app fills in %1$d — keep them
 settings_screensaver_layout,,Layout,Layout,
 settings_screensaver_layout_panel,,Clock and info bar,Kello ja tietopalkki,
 settings_screensaver_layout_clock,,Clock only,Vain kello,
@@ -4160,7 +3926,6 @@ settings_screensaver_calendar,,Calendar,Kalenteri,
 settings_screensaver_show_calendar,,Show calendar,Näytä kalenteri,
 settings_screensaver_show_calendar_subtitle,,Upcoming events from Home Assistant calendars,Tulevia tapahtumia Home Assistant kalentereista,don't translate Home Assistant
 settings_screensaver_pick_calendars,,Choose calendars,Valitse kalenterit,
-settings_screensaver_calendars_count,,%1$d calendars selected,%1$d kalentereita valittu,app fills in %1$d — keep them
 settings_screensaver_pick_weather,,Choose weather,Valitse sää,
 settings_screensaver_pick_temperature,,Choose temperature sensor,Valitse lämpötila-anturi,
 settings_screensaver_pick_humidity,,Choose humidity sensor,Valitse kosteusanturi,
@@ -4230,8 +3995,6 @@ settings_active_buttons_intensity,,Intensity,Intensiteetti,
 settings_active_buttons_theme,,Theme colour,Teeman väri,
 settings_notification_retention,,Keep notifications for,Säilytä ilmoitukset,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","Vanhemmat ilmoitukset poistetaan automaattisesti ilmoituspaneelista, ja se sisältää enintään 200. Arkistoituja ilmoituksia ei poisteta iän mukaan.",
-settings_notification_retention_hours,,%1$d hours,%1$d tuntia,app fills in %1$d — keep them
-settings_notification_retention_days,,%1$d days,%1$d päivää,app fills in %1$d — keep them
 settings_notification_retention_forever,,Until I delete them,Kunnes poistan ne,
 settings_extra_theme_dark,,Dark,Tumma,
 settings_extra_theme_green,,Green,Vihreä,
@@ -4479,7 +4242,6 @@ uif_open,,Open,Avata,
 uif_open_doors,,Open doors,Avaa ovet,
 uif_open_settings,,Open settings,Avaa asetukset,
 uif_open_windows,,Open windows,Avaa ikkunat,
-uif_of_enabled,,%1$d of %2$d enabled,%1$d / %2$d käytössä,app fills in %1$d %2$d — keep them
 uif_pause,,Pause,Tauko,
 uif_percentage,,Percentage,Prosenttiosuus,
 uif_permissions_can_be_changed_later,,You can change these permissions later in Android Settings.,Voit muuttaa näitä käyttöoikeuksia myöhemmin Android-asetuksissa.,
@@ -4742,7 +4504,6 @@ widgets_todo_shopping_title,,Shopping List,Ostoslista,
 widgets_todo_subtitle,,A shared checklist your family can add to and check off,"Jaettu tarkistuslista, johon perheesi voi lisätä ja tarkistaa",
 widgets_todo_empty,,No items yet,Ei kohteita vielä,
 widgets_todo_all_done,,All done,Kaikki tehty,
-widgets_todo_remaining,,%1$d of %2$d left,%1$d/%2$d jäljellä,app fills in %1$d %2$d — keep them
 widgets_todo_add_placeholder,,Add an item…,Lisää kohde…,
 widgets_todo_read_only,,You don't have permission to edit this list.,Sinulla ei ole lupaa muokata tätä luetteloa.,
 widgets_todo_filter_active,,To do,tehdä,
@@ -4768,9 +4529,6 @@ widgets_todo_checked_by,,Checked by %1$s,Tarkastettu: %1$s,app fills in %1$s —
 widgets_todo_added_by,,Added by %1$s,Lisäänyt %1$s,app fills in %1$s — keep them
 widgets_todo_tab_general,,General,Kenraali,
 widgets_todo_tab_permissions,,Permissions,Käyttöoikeudet,
-widgets_todo_list_type,,List type,Listan tyyppi,
-widgets_todo_type_todo,,To-do,Tehtävä,
-widgets_todo_type_shopping,,Shopping,Ostokset,
 widgets_todo_sort_mode,,Sort order,Lajittelujärjestys,
 widgets_todo_sort_manual,,Manual,Manuaalinen,
 widgets_todo_sort_alphabetical,,A–Z,A–Z,
@@ -4793,15 +4551,12 @@ widgets_find_devices_label,,Devices,Laitteet,
 widgets_find_select_devices,,Select devices,Valitse laitteet,
 widgets_find_sources_subtitle,,Trackers to show on the map,Jäljittimet näytettäväksi kartalla,
 widgets_find_gps_help,,Any device_tracker or person entity can be added. Those reporting GPS coordinates appear on the map; the rest are still listed with their state.,"Mikä tahansa device_tracker tai henkilökokonaisuus voidaan lisätä. Ne, jotka ilmoittavat GPS-koordinaatit, näkyvät kartalla; loput on edelleen listattu niiden tilalla.",
-widgets_find_my_devices,,My devices,Omat laitteet,
 widgets_find_filter_all,,All,Kaikki,
 widgets_find_filter_devices,,Devices,Laitteet,
 widgets_find_filter_persons,,People,Ihmiset,
-widgets_find_showing_selected,,Showing %1$d selected,Näytetään %1$d valittu,app fills in %1$d — keep them
 widgets_find_show_all,,Show all,Näytä kaikki,
 widgets_find_none_in_filter,,Nothing of this kind in this widget,Tässä widgetissä ei ole mitään tällaista,
 widgets_find_refresh,,Refresh,Päivitä,
-widgets_find_summary,,%1$d of %2$d home,%1$d / %2$d koti,app fills in %1$d %2$d — keep them
 widgets_find_no_devices_selected,,No devices selected,Ei valittuja laitteita,
 widgets_find_no_location,,None of these devices report a location yet,Mikään näistä laitteista ei ilmoita vielä sijaintia,
 widgets_find_no_gps,,No location,Ei sijaintia,
@@ -4811,7 +4566,6 @@ widgets_find_state_unknown,,Unknown,Tuntematon,
 cr_widget_find_devices,,Find my devices,Etsi laitteeni,
 cr_widget_find_devices_description,,"Map of your phones, tags, and trackers","Kartta puhelimistasi, tunnisteistasi ja seurantalaitteistasi",
 widgets_waste_calendar_range,,Calendar range,Kalenterin valikoima,
-widgets_waste_calendar_days,,%1$d days,%1$d päivää,app fills in %1$d — keep them
 widgets_waste_calendar_range_help,,"How far ahead the dialog's calendar looks. It is shown as a week grid, rounded out to whole weeks.",Kuinka pitkälle eteenpäin valintaikkunan kalenteri näyttää. Se näytetään viikkoruudukkona pyöristettynä kokonaisiksi viikoiksi.,
 widgets_waste_no_collection_on,,No collection on %1$s,Ei kokoelmaa %1$s,app fills in %1$s — keep them
 widgets_waste_organic,,Organic waste,Orgaaninen jäte,

@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.components
 
+import kotlin.time.Duration.Companion.milliseconds
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -101,7 +102,7 @@ fun rememberCountdownText(targetIso: String?): String? {
     androidx.compose.runtime.LaunchedEffect(targetIso, elapsed) {
         while (Instant.now().isBefore(target)) {
             now = Instant.now()
-            delay(1000)
+            delay(1000.milliseconds)
         }
         now = Instant.now()
     }

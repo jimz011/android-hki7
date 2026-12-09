@@ -1872,7 +1872,7 @@ class PreferencesManager(
     )
 
     /** Role -> preference key for the header weather pill's linked entities and rain map. */
-    private val headerWeatherRoleKeys: Map<String, androidx.datastore.preferences.core.Preferences.Key<String>>
+    private val headerWeatherRoleKeys: Map<String, Preferences.Key<String>>
         get() = mapOf(
             "sun" to sunEntityKey, "moon" to moonEntityKey, "aqi" to aqiEntityKey,
             "season" to seasonEntityKey, "rain" to rainEntityKey, "device" to weatherDeviceKey,
@@ -1974,7 +1974,6 @@ class PreferencesManager(
     suspend fun saveFontScale(scale: Float) { context.dataStore.edit { it[fontScaleKey] = scale } }
     suspend fun saveFontWeightAdjust(adjust: Int) { context.dataStore.edit { it[fontWeightAdjustKey] = adjust } }
     suspend fun saveFontFamily(family: String) { context.dataStore.edit { it[fontFamilyKey] = family } }
-    suspend fun saveDefaultIconPack(pack: String) { context.dataStore.edit { it[iconPackKey] = pack } }
     suspend fun saveIconAnimationsEnabled(enabled: Boolean) { context.dataStore.edit { it[iconAnimationsKey] = enabled } }
     suspend fun saveWeatherAnimatePill(enabled: Boolean) { context.dataStore.edit { it[weatherAnimatePillKey] = enabled } }
     suspend fun saveWeatherAnimateDialog(enabled: Boolean) { context.dataStore.edit { it[weatherAnimateDialogKey] = enabled } }

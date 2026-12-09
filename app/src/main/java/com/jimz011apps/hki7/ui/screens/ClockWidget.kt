@@ -1,8 +1,10 @@
 package com.jimz011apps.hki7.ui.screens
 
+import kotlin.time.Duration.Companion.milliseconds
 import android.app.AlarmManager
 import android.content.Context
 import android.content.Intent
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -10,7 +12,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -42,7 +43,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.DrawScope
@@ -63,9 +63,9 @@ import com.jimz011apps.hki7.data.CLOCK_MODE_DIGITAL
 import com.jimz011apps.hki7.data.HKIClockWidget
 import com.jimz011apps.hki7.data.isWidgetVisibleNow
 import com.jimz011apps.hki7.ui.components.EditRemoveBadge
+import com.jimz011apps.hki7.ui.components.VisibilityEditor
 import com.jimz011apps.hki7.ui.components.EditSettingsButton
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog
-import com.jimz011apps.hki7.ui.components.VisibilityEditor
 import com.jimz011apps.hki7.ui.components.WidgetBackground
 import com.jimz011apps.hki7.ui.components.WidgetBackgroundSelector
 import com.jimz011apps.hki7.ui.components.WidgetWidthSelector
@@ -79,7 +79,6 @@ import java.time.LocalDateTime
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
-import java.util.Locale
 import kotlin.math.cos
 import kotlin.math.sin
 
@@ -196,7 +195,7 @@ fun ClockWidgetItem(
     val now by produceState(initialValue = LocalDateTime.now(zone), zone, period) {
         while (true) {
             value = LocalDateTime.now(zone)
-            delay(period)
+            delay((period).milliseconds)
         }
     }
     var showAlarms by remember { mutableStateOf(false) }
@@ -285,7 +284,7 @@ fun ClockWidgetItem(
 /** The date line under the face, assembled from whichever parts the user asked for. */
 @Composable
 private fun clockSubtitle(widget: HKIClockWidget, now: LocalDateTime): String {
-    val locale = LocalContext.current.resources.configuration.locales[0]
+    val locale = LocalConfiguration.current.locales[0]
     if (!widget.showDate && !widget.showDayName && !widget.showYear) return ""
     val pattern = buildString {
         if (widget.showDayName) append("EEEE")
@@ -305,7 +304,7 @@ private fun clockSubtitle(widget: HKIClockWidget, now: LocalDateTime): String {
 
 @Composable
 private fun DigitalClockFace(widget: HKIClockWidget, now: LocalDateTime, ink: Color, accent: Color) {
-    val locale = LocalContext.current.resources.configuration.locales[0]
+    val locale = LocalConfiguration.current.locales[0]
     val hour = if (widget.use24Hour) now.hour else ((now.hour % 12).takeIf { it != 0 } ?: 12)
     val hh = "%02d".format(locale, hour)
     val mm = "%02d".format(locale, now.minute)
@@ -555,7 +554,7 @@ private fun NextAlarmDialog(context: Context, preferredPackage: String?, onDismi
         }.getOrNull()
     }
 
-    com.jimz011apps.hki7.ui.components.ModernAlertDialog(
+    ModernAlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.clock_alarms_title)) },
         text = {
@@ -758,7 +757,7 @@ fun ClockWidgetSettingsDialog(
                         stringResource(R.string.ui_visibility_7d9ff4f),
                         stringResource(R.string.ui_hide_this_button_or_schedule_when_it_appears_a28bf66)
                     )
-                    com.jimz011apps.hki7.ui.components.VisibilityEditor(visSpec) { visSpec = it }
+                    VisibilityEditor(visSpec) { visSpec = it }
                 }
             }
         },

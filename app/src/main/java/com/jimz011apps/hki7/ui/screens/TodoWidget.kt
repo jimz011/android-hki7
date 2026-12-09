@@ -64,6 +64,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -251,7 +252,7 @@ private fun TodoCard(
             val stateText = when {
                 total == 0 -> stringResource(R.string.widgets_todo_empty)
                 remaining == 0 -> stringResource(R.string.widgets_todo_all_done)
-                else -> stringResource(R.string.widgets_todo_remaining, remaining, total)
+                else -> pluralStringResource(R.plurals.widgets_todo_remaining, remaining, remaining, total)
             }
             val dotColor = if (remaining > 0) accent else appColors.onMuted
             Box {
@@ -332,7 +333,7 @@ private fun priorityWeight(priority: String): Int = when (priority) {
 @Composable
 private fun formatTodoDueDate(iso: String): String {
     val date = runCatching { LocalDate.parse(iso) }.getOrNull() ?: return iso
-    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0] ?: Locale.getDefault()
+    val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0]
     val pattern = if (date.year == LocalDate.now().year) "MMM d" else "MMM d, yyyy"
     return date.format(DateTimeFormatter.ofPattern(pattern, locale))
 }
@@ -360,7 +361,6 @@ private fun TodoPrioritySelector(priority: String, onChange: (String) -> Unit) {
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun TodoDueDateField(dueDate: String?, onChange: (String?) -> Unit) {
     var showPicker by remember { mutableStateOf(false) }
