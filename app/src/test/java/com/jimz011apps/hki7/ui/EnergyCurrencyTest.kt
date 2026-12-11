@@ -77,8 +77,16 @@ class EnergyCurrencyTest {
 
     @Test
     fun `a locale without a region still resolves a currency`() {
-        val text = formatEnergyCost(12.34f, null, null, Locale.forLanguageTag("en"))
-        assertTrue(text, text.none { it == '¤' })
+        // The fallback is the system default locale, so the test pins one that has a region. CI
+        // runners default to C.UTF-8, which Java reads as plain "en" with no country at all.
+        val saved = Locale.getDefault()
+        Locale.setDefault(dutch)
+        try {
+            val text = formatEnergyCost(12.34f, null, null, Locale.forLanguageTag("en"))
+            assertTrue(text, text.none { it == '¤' })
+        } finally {
+            Locale.setDefault(saved)
+        }
     }
 
     @Test
