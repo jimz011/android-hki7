@@ -749,7 +749,7 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
         if (tabRegistry.isNotEmpty()) {
             val platforms = tabRegistry.mapTo(HashSet()) { it.platform }
             integrationTabsHolder[0] = buildSet {
-                if ("unifi" in platforms || "unifiprotect" in platforms) add(Screen.Unifi.route)
+                if (platforms.any { it in com.jimz011apps.hki7.data.HomelabPlatform.UNIFI_VIEW }) add(Screen.Unifi.route)
                 if (platforms.any { it in com.jimz011apps.hki7.data.HomelabPlatform.UNRAID }) add(Screen.Unraid.route)
             }
         }

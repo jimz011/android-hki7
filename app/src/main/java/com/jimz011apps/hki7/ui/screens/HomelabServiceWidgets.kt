@@ -467,7 +467,9 @@ internal fun UnraidHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
     val namesSnapshot = remember(registry) {
         viewModel.entitiesForNow(registry.filter { it.platform in HomelabPlatform.UNRAID }.map { it.entity_id }).associateBy { it.entity_id }
     }
-    val server = remember(registry, devices, namesSnapshot) { buildUnraidServer(registry, devices, namesSnapshot) }
+    val pageConfigs by viewModel.pageConfigsMapping.collectAsState()
+    val hidden = pageConfigs[UNRAID_PAGE_KEY]?.hiddenSections.orEmpty()
+    val server = remember(registry, devices, namesSnapshot, hidden) { buildUnraidServer(registry, devices, namesSnapshot, hidden) }
     val ids = remember(server) { server.entityIds }
     val flow = remember(viewModel, ids) { viewModel.entitiesFor(ids) }
     val entities by flow.collectAsState()
@@ -653,7 +655,12 @@ internal fun PlexRecentHomelabCard(widget: HKIHomelabWidget, viewModel: MainView
     val appColors = LocalHKIAppColors.current
     val (items, available) = rememberPlexRecent(widget, viewModel)
     var showDialog by remember(widget.id) { mutableStateOf(false) }
-    val latest = items.firstOrNull()
+    // Half width shows one title at a time, the newest first.
+    val slides = rememberHomelabSlides(
+        widget.id, if (widget.width != "full") minOf(items.size, 15) else 0,
+        homelabInterval(widget.options, HOMELAB_DEFAULT_MEDIA_INTERVAL), isEditMode
+    )
+    val latest = items.getOrNull(slides.index)
     val today = items.count { it.at?.let { at -> ChronoUnit.DAYS.between(at.toLocalDate(), LocalDate.now()) < 1 } == true }
 
     HomelabCardFrame(
@@ -670,6 +677,7 @@ internal fun PlexRecentHomelabCard(widget: HKIHomelabWidget, viewModel: MainView
         statusColor = PlexGold,
         onClick = if (isEditMode || !available) null else ({ showDialog = true }),
         // Square cards take the poster; wide ones the backdrop, which is shot for that shape.
+        slides = slides,
         heroImage = if (widget.isSquare) latest?.posterUrl ?: latest?.fanartUrl else latest?.fanartUrl ?: latest?.posterUrl,
         hero = { _ -> MdiIcon("si:plex", tint = PlexGold, size = 44.dp) }
     ) {
@@ -677,7 +685,7 @@ internal fun PlexRecentHomelabCard(widget: HKIHomelabWidget, viewModel: MainView
             !available -> HomelabEmptyState("si:plex", stringResource(R.string.homelab_requires_plex), Modifier.weight(1f))
             items.isEmpty() -> HomelabEmptyState("si:plex", stringResource(R.string.homelab_media_recent_none), Modifier.weight(1f))
             else -> Row(
-                Modifier.fillMaxWidth().weight(1f).horizontalScroll(rememberScrollState()),
+                Modifier.fillMaxWidth().weight(1f).horizontalScroll(rememberScrollState(), enabled = !LocalInSwipingStack.current),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 items.take(15).forEach { PlexPoster(it, Modifier.fillMaxHeight()) }

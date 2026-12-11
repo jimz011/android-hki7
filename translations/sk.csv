@@ -3185,11 +3185,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Klepnutím spustíte vyhľadávanie,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Najprv nastavte NZBHydra v Nastaveniach › Pripojené aplikácie.,
 unifi_section_protect,,Protect,Chrániť,
+unifi_section_access,,Access,Prístup,
+unifi_access_confirm_on,,Turn on %1$s?,Zapnúť %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Vypnúť %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,To sa okamžite prejaví na všetkých ovládacích prvkoch UniFi Access.,
 protect_tab_live,,Live,Naživo,
 protect_tab_controls,,Controls,Ovládacie prvky,
 protect_tab_events,,Events,Udalosti,
 protect_tab_info,,Info,Info,
-protect_open_live,,Open live view,Otvoriť živý náhľad,
 protect_detected,,Detected,Zistené,
 protect_clear,,Clear,Jasné,
 protect_controls_none,,This device has no controls in Home Assistant.,Toto zariadenie nemá žiadne ovládacie prvky v Home Assistant.,don't translate Home Assistant
@@ -3262,8 +3265,8 @@ immich_display_slideshow,,Photo frame,Fotorámik,
 immich_display_grid,,Grid,Mriežka,
 immich_display_stats,,Statistics,Štatistiky,
 immich_source_title,,Pictures from,Obrázky z,
+homelab_slide_interval_title,,Next title every,Ďalší titul každých,
 immich_interval_title,,Next picture every,Každý ďalší obrázok,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotorámik mení obraz týmto tempom. Mriežka s polovičnou šírkou funguje aj ako fotorámik.,
 immich_years_ago,one,%1$d year ago,pred %1$d rokom,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,pred %1$d rokmi,app fills in %1$d — keep them
 immich_years_ago,few,,pred %1$d rokmi,
@@ -3306,7 +3309,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,sťahovanie,
 metube_nothing_queued,,Nothing in the queue,Nič v rade,
 metube_nothing_done,,No finished downloads,Žiadne dokončené sťahovanie,
-metube_clear_done,,Clear finished,Vymazať hotovo,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Týmto sa vyprázdni zoznam dokončených sťahovaní na YouTube. Súbory zostanú, pokiaľ nie je MeTube nastavené na ich odstránenie spolu so zoznamom.",
+homelab_history_clear,,Clear history,Vymazať históriu,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Tým sa vyprázdni história SABnzbd. Stiahnuté súbory zostanú.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,"Tým sa vyprázdni história SABnzbd. Stiahnuté súbory zostanú. Hotové torrenty zostanú v zozname, kým ich neodstránite z torrent klienta.",
+immich_opens_title,,Tapping opens,Otvorí sa klepnutie,
+immich_opens_photo,,The photo,Fotografia,
+immich_opens_library,,Whole library,Celá knižnica,
 metube_add_link,,Add link,Pridať odkaz,
 metube_link_hint,,Video or playlist link,Odkaz na video alebo zoznam videí,
 metube_send,,Download,Stiahnuť,
@@ -3385,6 +3394,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s sa odstráni z po
 homelab_delete_item_confirm,,Delete,Odstrániť,
 homelab_service_failed,,Not connected,Nepripojené,
 homelab_service_open_settings,,Settings,Nastavenia,
+homelab_service_sign_in,,Sign in,Prihláste sa,
+homelab_service_signed_out,,Signed out,Odhlásený,
 immich_page_settings,,Immich settings,Nastavenia Immich,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotografií · %2$s videí,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Zobrazí sa po nastavení %1$s v časti Pripojené aplikácie,app fills in %1$s — keep them

@@ -3185,11 +3185,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,הקש כדי לחפש,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,תחילה הגדר את NZBHydra בהגדרות › אפליקציות מחוברות.,
 unifi_section_protect,,Protect,לְהַגֵן,
+unifi_section_access,,Access,גִישָׁה,
+unifi_access_confirm_on,,Turn on %1$s?,להפעיל את %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,לכבות את %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,זה נכנס לתוקף מיד על כל בקרות UniFi Access.,
 protect_tab_live,,Live,לִחיוֹת,
 protect_tab_controls,,Controls,בקרות,
 protect_tab_events,,Events,אירועים,
 protect_tab_info,,Info,מידע,
-protect_open_live,,Open live view,פתח תצוגה חיה,
 protect_detected,,Detected,זוהה,
 protect_clear,,Clear,בָּרוּר,
 protect_controls_none,,This device has no controls in Home Assistant.,למכשיר הזה אין פקדים ב-Home Assistant.,don't translate Home Assistant
@@ -3262,8 +3265,8 @@ immich_display_slideshow,,Photo frame,מסגרת תמונה,
 immich_display_grid,,Grid,רֶשֶׁת,
 immich_display_stats,,Statistics,סטָטִיסטִיקָה,
 immich_source_title,,Pictures from,תמונות מ,
+homelab_slide_interval_title,,Next title every,הכותרת הבאה כל פעם,
 immich_interval_title,,Next picture every,התמונה הבאה כל,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,מסגרת התמונה משנה תמונה בקצב הזה. רשת בחצי רוחב עובדת גם כמסגרת תמונה.,
 immich_years_ago,one,%1$d year ago,%1$d לפני שנה,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,לפני %1$d שנים,app fills in %1$d — keep them
 immich_years_ago,two,,לפני %1$d שנים,
@@ -3306,7 +3309,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,מוריד,
 metube_nothing_queued,,Nothing in the queue,שום דבר בתור,
 metube_nothing_done,,No finished downloads,אין הורדות שהושלמו,
-metube_clear_done,,Clear finished,ברור סיים,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","זה רוקן את רשימת ההורדות שהושלמו של MeTube. הקבצים נשארים, אלא אם כן MeTube מוגדר למחוק אותם יחד עם הרשימה.",
+homelab_history_clear,,Clear history,נקה היסטוריה,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,זה מרוקן את ההיסטוריה של SABnzbd. הקבצים שהורדת נשארים.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,זה מרוקן את ההיסטוריה של SABnzbd. הקבצים שהורדת נשארים. טורנטים שהסתיימו נשארים ברשימה עד שתסיר אותם מלקוח הטורנטים.,
+immich_opens_title,,Tapping opens,הקשה נפתחת,
+immich_opens_photo,,The photo,התמונה,
+immich_opens_library,,Whole library,כל הספרייה,
 metube_add_link,,Add link,הוסף קישור,
 metube_link_hint,,Video or playlist link,קישור לסרטון או לפלייליסט,
 metube_send,,Download,הורד,
@@ -3385,6 +3394,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s הוסר מהתו
 homelab_delete_item_confirm,,Delete,לִמְחוֹק,
 homelab_service_failed,,Not connected,לא מחובר,
 homelab_service_open_settings,,Settings,הגדרות,
+homelab_service_sign_in,,Sign in,היכנס,
+homelab_service_signed_out,,Signed out,יצא,
 immich_page_settings,,Immich settings,הגדרות Immich,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s תמונות · %2$s סרטונים,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,מופיע לאחר הגדרת %1$s תחת אפליקציות מחוברות,app fills in %1$s — keep them

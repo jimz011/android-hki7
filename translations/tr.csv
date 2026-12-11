@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Aramak için dokunun,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Önce Ayarlar › Bağlı uygulamalar bölümünde NZBHydra'yı kurun.,
 unifi_section_protect,,Protect,Korumak,
+unifi_section_access,,Access,Erişim,
+unifi_access_confirm_on,,Turn on %1$s?,%1$s açılsın mı?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,%1$s kapatılsın mı?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,"Bu, her kapının UniFi Access kontrollerinde anında etkili olur.",
 protect_tab_live,,Live,Canlı,
 protect_tab_controls,,Controls,Kontroller,
 protect_tab_events,,Events,Olaylar,
 protect_tab_info,,Info,Bilgi,
-protect_open_live,,Open live view,Canlı görünümü aç,
 protect_detected,,Detected,Algılandı,
 protect_clear,,Clear,Temiz,
 protect_controls_none,,This device has no controls in Home Assistant.,Bu cihazın Home Assistant içinde hiçbir kontrolü yok.,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,Fotoğraf çerçevesi,
 immich_display_grid,,Grid,Izgara,
 immich_display_stats,,Statistics,İstatistikler,
 immich_source_title,,Pictures from,Resimler,
+homelab_slide_interval_title,,Next title every,Sonraki başlık her,
 immich_interval_title,,Next picture every,Sonraki resim her,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotoğraf çerçevesi resmi bu hızda değiştirir. Yarı genişlikte bir ızgara aynı zamanda fotoğraf çerçevesi olarak da çalışır.,
 immich_years_ago,one,%1$d year ago,%1$d yıl önce,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d yıl önce,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d öğe,app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,indiriliyor,
 metube_nothing_queued,,Nothing in the queue,Sırada hiçbir şey yok,
 metube_nothing_done,,No finished downloads,Biten indirme yok,
-metube_clear_done,,Clear finished,Temizle tamamlandı,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Bu, MeTube'un tamamlanan indirmeler listesini boşaltır. MeTube bunları listeyle birlikte silecek şekilde ayarlanmadığı sürece dosyalar kalır.",
+homelab_history_clear,,Clear history,Geçmişi temizle,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Bu SABnzbd'nin geçmişini boşaltır. İndirilen dosyalar kalır.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,"Bu SABnzbd'nin geçmişini boşaltır. İndirilen dosyalar kalır. Biten torrentler, siz onları torrent istemcisinden kaldırana kadar listede kalır.",
+immich_opens_title,,Tapping opens,Dokunma açılır,
+immich_opens_photo,,The photo,fotoğraf,
+immich_opens_library,,Whole library,Tüm kütüphane,
 metube_add_link,,Add link,Bağlantı ekle,
 metube_link_hint,,Video or playlist link,Video veya oynatma listesi bağlantısı,
 metube_send,,Download,İndirmek,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s kuyruktan kaldır
 homelab_delete_item_confirm,,Delete,Sil,
 homelab_service_failed,,Not connected,Bağlı değil,
 homelab_service_open_settings,,Settings,Ayarlar,
+homelab_service_sign_in,,Sign in,Oturum aç,
+homelab_service_signed_out,,Signed out,Oturumu kapattım,
 immich_page_settings,,Immich settings,Immich ayarları,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotoğraf · %2$s video,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Bağlı uygulamalar altında %1$s kurulduğunda görünür,app fills in %1$s — keep them

@@ -3164,11 +3164,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Appuyez pour rechercher,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Configurez d'abord NZBHydra dans Paramètres > Applications connectées.,
 unifi_section_protect,,Protect,Protéger,
+unifi_section_access,,Access,Accéder,
+unifi_access_confirm_on,,Turn on %1$s?,Activer %1$s ?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Désactiver %1$s ?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Cela prend effet immédiatement sur chaque contrôle d'accès UniFi de porte.,
 protect_tab_live,,Live,En direct,
 protect_tab_controls,,Controls,Commandes,
 protect_tab_events,,Events,Événements,
 protect_tab_info,,Info,Informations,
-protect_open_live,,Open live view,Ouvrir la vue en direct,
 protect_detected,,Detected,Détecté,
 protect_clear,,Clear,Aucun problème,
 protect_controls_none,,This device has no controls in Home Assistant.,Cet appareil n'a aucune commande dans Home Assistant.,don't translate Home Assistant
@@ -3241,8 +3244,8 @@ immich_display_slideshow,,Photo frame,Cadre photo,
 immich_display_grid,,Grid,Grille,
 immich_display_stats,,Statistics,Statistiques,
 immich_source_title,,Pictures from,Photos de,
+homelab_slide_interval_title,,Next title every,Titre suivant tous les,
 immich_interval_title,,Next picture every,Photo suivante tous les,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Le cadre photo change d'image à ce rythme. Une grille à mi-largeur fonctionne également comme cadre photo.,
 immich_years_ago,one,%1$d year ago,il y a %1$d an,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,il y a %1$d ans,app fills in %1$d — keep them
 immich_years_ago,many,,il y a %1$d ans,
@@ -3283,7 +3286,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,téléchargement,
 metube_nothing_queued,,Nothing in the queue,Rien dans la file d'attente,
 metube_nothing_done,,No finished downloads,Aucun téléchargement terminé,
-metube_clear_done,,Clear finished,Effacer terminé,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Cela vide la liste des téléchargements terminés de MeTube. Les fichiers restent, à moins que MeTube ne soit configuré pour les supprimer avec la liste.",
+homelab_history_clear,,Clear history,Effacer l'historique,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Cela vide l'historique de SABnzbd. Les fichiers téléchargés restent.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,Cela vide l'historique de SABnzbd. Les fichiers téléchargés restent. Les torrents terminés restent dans la liste jusqu'à ce que vous les supprimiez du client torrent.,
+immich_opens_title,,Tapping opens,Le fait d'appuyer sur s'ouvre,
+immich_opens_photo,,The photo,La photo,
+immich_opens_library,,Whole library,Bibliothèque entière,
 metube_add_link,,Add link,Ajouter un lien,
 metube_link_hint,,Video or playlist link,Lien vidéo ou playlist,
 metube_send,,Download,Télécharger,
@@ -3360,6 +3369,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s est supprimé de 
 homelab_delete_item_confirm,,Delete,Supprimer,
 homelab_service_failed,,Not connected,Non connecté,
 homelab_service_open_settings,,Settings,Paramètres,
+homelab_service_sign_in,,Sign in,Se connecter,
+homelab_service_signed_out,,Signed out,Déconnecté,
 immich_page_settings,,Immich settings,Paramètres immigrés,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s photos · %2$s vidéos,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Apparaît une fois que %1$s est configuré sous Applications connectées,app fills in %1$s — keep them

@@ -25,6 +25,7 @@ object HomelabPlatform {
     const val TRANSMISSION = "transmission"
     const val UNIFI = "unifi"
     const val UNIFI_PROTECT = "unifiprotect"
+    const val UNIFI_ACCESS = "unifi_access"
     const val PLEX = "plex"
     const val SONARR = "sonarr"
     const val RADARR = "radarr"
@@ -39,6 +40,9 @@ object HomelabPlatform {
     /** Every Unraid integration in circulation: domalab's ha-unraid, its management-agent
      *  successor, and chris-mc1's GraphQL `unraid_api`. They overlap in what they expose. */
     val UNRAID = setOf("unraid", "unraid_api", "unraid_management_agent", "unraid_connect")
+
+    /** The integrations that fill the UniFi view. */
+    val UNIFI_VIEW = setOf(UNIFI, UNIFI_PROTECT, UNIFI_ACCESS)
 
     /** Community UniFi add-ons whose rules, networks and VPN switches belong on the UniFi view. */
     val UNIFI_EXTRAS = setOf("unifi_network_rules", "unifi_insights", "unifi_network")

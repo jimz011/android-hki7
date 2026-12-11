@@ -5600,8 +5600,10 @@ fun ButtonStackItem(
                     config.vacuumBatteryEntityId,
                     config.climateTempSensorEntityId,
                     config.climateHumiditySensorEntityId,
-                    config.weatherEntityId
-                ).forEach(::add)
+                    config.weatherEntityId,
+                    config.powerEntityId,
+                    config.timerStateEntityId
+                ).filter(String::isNotBlank).forEach(::add)
                 addAll(config.visibilityConditionEntityIds())
             }
         }.toList()
@@ -6086,8 +6088,10 @@ fun SingleEntityWidgetItem(
             widget.config.vacuumBatteryEntityId,
             widget.config.climateTempSensorEntityId,
             widget.config.climateHumiditySensorEntityId,
-            widget.config.weatherEntityId
-        ).distinct()
+            widget.config.weatherEntityId,
+            widget.config.powerEntityId,
+            widget.config.timerStateEntityId
+        ).filter(String::isNotBlank).distinct()
     }
     val dependencyFlow = remember(viewModel, dependencyIds, isEditMode) {
         if (isEditMode) viewModel.entitySnapshotFor(dependencyIds) else viewModel.entitiesFor(dependencyIds)
@@ -6444,7 +6448,9 @@ fun SwipingStackItem(
                                     }
                                 }
                         ) {
-                            content(renderedWidgets[page])
+                            CompositionLocalProvider(LocalInSwipingStack provides true) {
+                                content(renderedWidgets[page])
+                            }
                         }
                     }
                 }

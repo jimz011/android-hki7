@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Koppintson a kereséshez,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Állítsa be az NZBHydra szolgáltatást a Beállítások › Először a csatlakoztatott alkalmazásokban.,
 unifi_section_protect,,Protect,Védje,
+unifi_section_access,,Access,Hozzáférés,
+unifi_access_confirm_on,,Turn on %1$s?,Bekapcsolja a következőt: %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Kikapcsolja a következőt: %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Ez azonnal érvénybe lép minden ajtó UniFi Access vezérlőjén.,
 protect_tab_live,,Live,Élő,
 protect_tab_controls,,Controls,Vezérlők,
 protect_tab_events,,Events,Események,
 protect_tab_info,,Info,Info,
-protect_open_live,,Open live view,Élő nézet megnyitása,
 protect_detected,,Detected,Észlelve,
 protect_clear,,Clear,Világos,
 protect_controls_none,,This device has no controls in Home Assistant.,Ennek az eszköznek nincsenek vezérlői a Home Assistant-ban.,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,Fényképkeret,
 immich_display_grid,,Grid,Rács,
 immich_display_stats,,Statistics,Statisztika,
 immich_source_title,,Pictures from,Képek innen,
+homelab_slide_interval_title,,Next title every,Következő cím minden,
 immich_interval_title,,Next picture every,Következő kép minden,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,A képkeret ilyen ütemben változtatja a képet. A félszélességű rács képkeretként is működik.,
 immich_years_ago,one,%1$d year ago,%1$d éve,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d évvel ezelőtt,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d elem,app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,letöltés,
 metube_nothing_queued,,Nothing in the queue,Nincs semmi a sorban,
 metube_nothing_done,,No finished downloads,Nincsenek befejezett letöltések,
-metube_clear_done,,Clear finished,Tiszta kész,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Ez kiüríti a MeTube befejezett letöltéseinek listáját. A fájlok megmaradnak, kivéve, ha a MeTube úgy van beállítva, hogy törölje őket a listával együtt.",
+homelab_history_clear,,Clear history,Törölje az előzményeket,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Ez kiüríti a SABnzbd előzményeit. A letöltött fájlok megmaradnak.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,"Ez kiüríti a SABnzbd előzményeit. A letöltött fájlok megmaradnak. A kész torrentek addig maradnak a listában, amíg el nem távolítja őket a torrent kliensből.",
+immich_opens_title,,Tapping opens,Megnyílik a koppintás,
+immich_opens_photo,,The photo,A fénykép,
+immich_opens_library,,Whole library,Egész könyvtár,
 metube_add_link,,Add link,Link hozzáadása,
 metube_link_hint,,Video or playlist link,Videó vagy lejátszási lista linkje,
 metube_send,,Download,Letöltés,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,A %1$s eltávolítva a
 homelab_delete_item_confirm,,Delete,Töröl,
 homelab_service_failed,,Not connected,Nincs csatlakoztatva,
 homelab_service_open_settings,,Settings,Beállítások elemre,
+homelab_service_sign_in,,Sign in,Jelentkezzen be,
+homelab_service_signed_out,,Signed out,Kijelentkezve,
 immich_page_settings,,Immich settings,Immich beállítások,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotó · %2$s videó,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,"Akkor jelenik meg, ha a %1$s be van állítva a Csatlakoztatott alkalmazások alatt",app fills in %1$s — keep them

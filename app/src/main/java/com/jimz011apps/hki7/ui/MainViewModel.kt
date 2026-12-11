@@ -210,6 +210,10 @@ private const val HOME_ASSISTANT_RESTART_TIMEOUT_MS = 2 * 60 * 1000L
 /** Longest a pager swipe may hold state updates back. Comfortably longer than a swipe and its
  *  settle, short enough that a missed "scroll ended" signal is never noticeable. */
 private const val MAX_UI_UPDATE_PAUSE_MS = 1_500L
+
+/** The states an alarm only passes through. */
+private val CHANGING_ALARM_STATES = setOf("arming", "pending", "disarming")
+
 private const val HOME_ASSISTANT_RESTART_FALLBACK_CONNECTED_MS = 8_000L
 
 /** How long a fetched weather forecast is served from cache before re-fetching. */
@@ -1007,7 +1011,49 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     fun entitySnapshotMatching(predicate: (HAEntity) -> Boolean): StateFlow<List<HAEntity>> =
         MutableStateFlow(_entitiesById.value.values.filter(predicate))
 
-    private fun publishEntities(value: List<HAEntity>) {
+    /** Guards read-change-publish of the entity list, so two of them at once can't undo each other. */
+    private val publishLock = Any()
+
+    /**
+     * [downloaded] or what the app already has, whichever Home Assistant updated last. The full
+     * list takes seconds to arrive on mobile data, and by then the live connection may have
+     * brought something newer (an alarm going from arming to armed) that it must not undo.
+     */
+    private fun newerOf(downloaded: HAEntity): HAEntity {
+        val known = _entitiesById.value[downloaded.entity_id] ?: return downloaded
+        val knownAt = known.last_updated ?: return downloaded
+        val downloadedAt = downloaded.last_updated ?: return downloaded
+        return if (knownAt > downloadedAt) known else downloaded
+    }
+
+    private var alarmWatchJob: Job? = null
+
+    /**
+     * Follows an alarm through arming, pending and disarming by asking for its state every couple
+     * of seconds, next to the live connection: an alarm stuck on "arming" because one event went
+     * missing is not acceptable. Runs only during those states.
+     */
+    private fun watchChangingAlarms() {
+        if (alarmWatchJob?.isActive == true) return
+        fun changing() = _entitiesById.value.values.filter {
+            it.entity_id.startsWith("alarm_control_panel.") && it.state in CHANGING_ALARM_STATES
+        }
+        if (changing().isEmpty()) return
+        alarmWatchJob = viewModelScope.launch(Dispatchers.Default) {
+            while (true) {
+                delay(2.seconds)
+                val alarms = changing().ifEmpty { break }
+                val currentClient = client?.takeIf { appVisible } ?: continue
+                alarms.forEach { alarm ->
+                    val now = runCatching { currentClient.getEntityState(alarm.entity_id) }.getOrNull()
+                    if (now != null && now.state != alarm.state) realtimeBuffer[alarm.entity_id] = HAStateChange(alarm.entity_id, now)
+                }
+                flushRealtimeBuffer()
+            }
+        }
+    }
+
+    private fun publishEntities(value: List<HAEntity>) = synchronized(publishLock) {
         val profiled = value.map(::applyProfileOverride).map(::applyRegistryIcon)
         val alarmIds = profiled.asSequence()
             .map { it.entity_id }
@@ -1033,6 +1079,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
             val next = nextById[entityId]
             if (previousById[entityId] != next) stateFlow.value = next
         }
+        watchChangingAlarms()
     }
 
     private fun applyProfileOverride(entity: HAEntity): HAEntity {
@@ -2646,6 +2693,11 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                         for (signal in flushSignal) {
                             delay(120.milliseconds)
                             flushRealtimeBuffer()
+                            // Held back by a swipe: the next event may be a while, so come back for it.
+                            if (realtimeBuffer.isNotEmpty()) {
+                                delay(MAX_UI_UPDATE_PAUSE_MS.milliseconds)
+                                flushRealtimeBuffer()
+                            }
                         }
                     }
                     try {
@@ -2739,7 +2791,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
 
     /** Applies all buffered state changes in one batch so a burst of events causes a single UI
      *  update rather than one recomposition per event. */
-    private fun flushRealtimeBuffer() {
+    private fun flushRealtimeBuffer(): Unit = synchronized(publishLock) {
         if (realtimeBuffer.isEmpty()) return
         // Bounded, so a pause flag left set by a scroll that never reported its end can delay the
         // dashboard briefly but can never freeze it.
@@ -2969,8 +3021,9 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     currentClient.getEntities()
                 }
                 baseConnectionEstablished = true
-                val displayEntities = applyPendingEntityStates(allEntities)
-                publishEntities(displayEntities)
+                val displayEntities = synchronized(publishLock) {
+                    applyPendingEntityStates(allEntities.map(::newerOf)).also(::publishEntities)
+                }
                 _people.value = _entities.value.filter { it.entity_id.startsWith("person.") }
 
                 val weatherId = prefs.weatherEntityId.first() ?: "weather.home"

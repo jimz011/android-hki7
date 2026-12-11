@@ -226,7 +226,9 @@ private fun MeTubeDialog(
             else -> {
                 val items = q?.done.orEmpty()
                 if (items.isEmpty()) HomelabEmptyState("mdi:check-circle", data.error ?: stringResource(R.string.metube_nothing_done))
-                else TextButton(onClick = { act { client.delete(items.map { it.id }, fromDone = true) } }) { Text(stringResource(R.string.metube_clear_done)) }
+                else ClearHistoryButton(stringResource(R.string.metube_clear_done_body)) {
+                    act { client.delete(items.map { it.id }, fromDone = true) }
+                }
                 items.forEach { item ->
                     HomelabRow {
                         MeTubeRow(item, compact = false) {

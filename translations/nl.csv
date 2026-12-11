@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Tik om te zoeken,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Stel eerst NZBHydra in Instellingen › Verbonden apps in.,
 unifi_section_protect,,Protect,Beschermen,
+unifi_section_access,,Access,Toegang,
+unifi_access_confirm_on,,Turn on %1$s?,%1$s inschakelen?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,%1$s uitschakelen?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Dit wordt meteen van kracht op elke UniFi Access-deurbediening.,
 protect_tab_live,,Live,Live,
 protect_tab_controls,,Controls,Bediening,
 protect_tab_events,,Events,Evenementen,
 protect_tab_info,,Info,Info,
-protect_open_live,,Open live view,Liveweergave openen,
 protect_detected,,Detected,Gedetecteerd,
 protect_clear,,Clear,In orde,
 protect_controls_none,,This device has no controls in Home Assistant.,Dit apparaat heeft geen bedieningselementen in Home Assistant.,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,Fotolijst,
 immich_display_grid,,Grid,Rooster,
 immich_display_stats,,Statistics,Statistieken,
 immich_source_title,,Pictures from,Foto's van,
+homelab_slide_interval_title,,Next title every,Volgende titel elke,
 immich_interval_title,,Next picture every,Volgende foto elke,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,De fotolijst verandert in dit tempo van beeld. Een raster op halve breedte werkt ook als een fotolijst.,
 immich_years_ago,one,%1$d year ago,%1$d jaar geleden,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d jaar geleden,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d item,app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,downloaden,
 metube_nothing_queued,,Nothing in the queue,Er staat niets in de wachtrij,
 metube_nothing_done,,No finished downloads,Geen voltooide downloads,
-metube_clear_done,,Clear finished,Duidelijk afgewerkt,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Hierdoor wordt de lijst met voltooide downloads van MeTube leeggemaakt. De bestanden blijven staan, tenzij MeTube is ingesteld om ze samen met de lijst te verwijderen.",
+homelab_history_clear,,Clear history,Geschiedenis wissen,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Hiermee wordt de geschiedenis van SABnzbd geleegd. De gedownloade bestanden blijven.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,Hiermee wordt de geschiedenis van SABnzbd geleegd. De gedownloade bestanden blijven. Voltooide torrents blijven in de lijst totdat je ze uit de torrent-client verwijdert.,
+immich_opens_title,,Tapping opens,Tikken gaat open,
+immich_opens_photo,,The photo,De foto,
+immich_opens_library,,Whole library,Hele bibliotheek,
 metube_add_link,,Add link,Koppeling toevoegen,
 metube_link_hint,,Video or playlist link,Video- of afspeellijstlink,
 metube_send,,Download,Downloaden,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s wordt uit de wach
 homelab_delete_item_confirm,,Delete,Verwijderen,
 homelab_service_failed,,Not connected,Niet verbonden,
 homelab_service_open_settings,,Settings,Instellingen,
+homelab_service_sign_in,,Sign in,Log in,
+homelab_service_signed_out,,Signed out,Uitgelogd,
 immich_page_settings,,Immich settings,Immich-instellingen,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s foto's · %2$s video's,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Verschijnt zodra %1$s is ingesteld onder Verbonden apps,app fills in %1$s — keep them

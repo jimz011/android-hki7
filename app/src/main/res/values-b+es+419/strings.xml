@@ -4483,7 +4483,6 @@
     <string name="protect_kind_other">Dispositivo</string>
     <string name="protect_kind_sensor">Sensor</string>
     <string name="protect_kind_viewer">Espectador</string>
-    <string name="protect_open_live">Abrir vista en vivo</string>
     <string name="protect_press">Prensa</string>
     <string name="protect_tab_controls">Controles</string>
     <string name="protect_tab_events">Eventos</string>
@@ -4515,7 +4514,6 @@
     <string name="immich_display_slideshow">marco de fotos</string>
     <string name="immich_display_stats">Estadística</string>
     <string name="immich_display_subtitle">Un marco de fotos, una cuadrícula de miniaturas o estadísticas de la biblioteca</string>
-    <string name="immich_interval_hint">El marco de fotos cambia de imagen a este ritmo. Una cuadrícula de medio ancho también funciona como marco de fotos.</string>
     <string name="immich_interval_title">Siguiente foto cada</string>
     <string name="immich_no_albums">Sin álbumes</string>
     <string name="immich_no_memories">No hay recuerdos para hoy</string>
@@ -4589,7 +4587,6 @@
     <string name="homelab_tautulli_title">Tautulli</string>
     <string name="metube_add_link">Agregar enlace</string>
     <string name="metube_added">Agregado a MeTube</string>
-    <string name="metube_clear_done">Acabado claro</string>
     <string name="metube_default_preset">Formato predeterminado</string>
     <string name="metube_display_queue">Cola</string>
     <string name="metube_display_recent">Descargas recientes</string>
@@ -4803,4 +4800,18 @@
     <string name="homelab_requires_calibre_web">Conecte Calibre-Web primero</string>
     <string name="homelab_tab_history">Historial</string>
     <string name="settings_title_calibre_web">Calibre-Web</string>
+    <string name="homelab_slide_interval_title">Siguiente título cada</string>
+    <string name="homelab_history_clear">Borrar historial</string>
+    <string name="homelab_history_clear_sab">Esto vacía la historia de SABnzbd. Los archivos descargados permanecen.</string>
+    <string name="homelab_history_clear_sab_torrents">Esto vacía la historia de SABnzbd. Los archivos descargados permanecen. Los torrents terminados permanecen en la lista hasta que los elimines del cliente de torrents.</string>
+    <string name="homelab_service_sign_in">Iniciar sesión</string>
+    <string name="homelab_service_signed_out">Cerrado sesión</string>
+    <string name="immich_opens_library">Toda la biblioteca</string>
+    <string name="immich_opens_photo">la foto</string>
+    <string name="immich_opens_title">Al tocar se abre</string>
+    <string name="metube_clear_done_body">Esto vacía la lista de descargas finalizadas de MeTube. Los archivos permanecen, a menos que MeTube esté configurado para eliminarlos junto con la lista.</string>
+    <string name="unifi_access_confirm_body">Esto entra en vigor de inmediato en cada puerta que controle UniFi Access.</string>
+    <string name="unifi_access_confirm_off">¿Desactivar %1$s?</string>
+    <string name="unifi_access_confirm_on">¿Activar %1$s?</string>
+    <string name="unifi_section_access">Acceso</string>
 </resources>

@@ -331,6 +331,9 @@ fun SettingsTabRow(
     }
     // Same edge affordance the navigation bar and pull-down menu use, so an overflowing row of
     // tabs says so wherever one appears. Family Sharing is the one people meet first.
+    // Sized to the row, never the other way round: the chevron fills its height, so left to
+    // measure itself it stretched the strip over the whole page as soon as the tabs overflowed.
+    Box(Modifier.matchParentSize()) {
     ScrollEdgeChevron(
         visible = tabScrollState.canScrollBackward,
         fadeColor = LocalHKIAppColors.current.elevated,
@@ -343,6 +346,7 @@ fun SettingsTabRow(
         fromStart = false,
         modifier = Modifier.align(Alignment.CenterEnd)
     )
+    }
     }
 }
 

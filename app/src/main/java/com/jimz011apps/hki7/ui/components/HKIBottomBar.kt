@@ -31,8 +31,6 @@ import kotlin.math.abs
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.rememberCoroutineScope
-import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -66,11 +64,9 @@ fun HKIBottomBar(
      *  Null (or non-scrollable mode) leaves the scroll position alone. */
     selectedIndex: Int? = null,
     /** Called with forward = true for a swipe to the next tab (leftwards, or rightwards in a
-     *  right-to-left layout) and false for the previous one. When set, a horizontal drag on the bar
-     *  moves one tab instead of dragging the bar along. While the bar overflows, a swipe first
-     *  brings the bar to its end in that direction, so every tab can be seen before paging on;
-     *  only a swipe with nothing left to reveal moves to the next tab. Null keeps the bar's own
-     *  scrolling. */
+     *  right-to-left layout) and false for the previous one. While the bar overflows it scrolls
+     *  under the finger like any list; only a swipe that starts with nothing left to reveal in its
+     *  direction moves to the next tab. Null leaves just the scrolling. */
     onSwipe: ((forward: Boolean) -> Unit)? = null,
     content: @Composable RowScope.() -> Unit
 ) {
@@ -82,20 +78,15 @@ fun HKIBottomBar(
     var viewportWidthPx by remember { mutableIntStateOf(0) }
     val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     val currentOnSwipe by rememberUpdatedState(onSwipe)
-    val scope = rememberCoroutineScope()
     // Set when a swipe scrolled the bar: the selected tab then stays where it is on screen instead
     // of being pulled back to the middle, which would undo the scroll the user just asked for.
     var scrolledBySwipe by remember { mutableStateOf(false) }
-    val handleSwipe: (Boolean) -> Unit = { forward ->
-        val canReveal = scrollable && (if (forward) scrollState.canScrollForward else scrollState.canScrollBackward)
-        if (canReveal) {
-            scrolledBySwipe = true
-            scope.launch { scrollState.animateScrollTo(if (forward) scrollState.maxValue else 0) }
-        } else {
-            currentOnSwipe?.invoke(forward)
-        }
+    // Whether a swipe that way has tabs to bring into view, and so is the row's to scroll with.
+    val scrolls: (Boolean) -> Boolean = { forward ->
+        (scrollable && (if (forward) scrollState.canScrollForward else scrollState.canScrollBackward))
+            .also { if (it) scrolledBySwipe = true }
     }
-    val currentHandleSwipe by rememberUpdatedState(handleSwipe)
+    val currentScrolls by rememberUpdatedState(scrolls)
 
     // Tabs are fixed-width in scrollable mode, so the target offset is arithmetic — no per-item
     // onGloballyPositioned bookkeeping needed. maxValue is a key because the row is measured after
@@ -134,7 +125,7 @@ fun HKIBottomBar(
             )
             .then(
                 if (onSwipe != null) {
-                    Modifier.pointerInput(rtl) { detectBarSwipes(rtl) { forward -> currentHandleSwipe(forward) } }
+                    Modifier.pointerInput(rtl) { detectBarSwipes(rtl, { currentScrolls(it) }) { forward -> currentOnSwipe?.invoke(forward) } }
                 } else Modifier
             )
     ) {
@@ -145,9 +136,7 @@ fun HKIBottomBar(
                 Modifier
                     .fillMaxHeight()
                     .onSizeChanged { viewportWidthPx = it.width }
-                    // With swipe navigation the bar follows the selected tab on its own; letting
-                    // the finger scroll it as well would make one drag do two things.
-                    .horizontalScroll(scrollState, enabled = onSwipe == null)
+                    .horizontalScroll(scrollState)
                     .padding(horizontal = TabRowPadding)
             } else {
                 Modifier.fillMaxSize()
@@ -178,13 +167,14 @@ fun HKIBottomBar(
 
 
 /**
- * Turns a horizontal drag anywhere on the bar into one step to the neighbouring tab.
+ * Turns a horizontal drag anywhere on the bar into one step to the neighbouring tab, unless
+ * [scrolls] says the bar itself can still scroll that way: such a drag is left to it entirely.
  *
  * Runs on the Initial pass so it sees the drag before the tabs do, and consumes it once it is
  * clearly horizontal: otherwise the tab under the finger would still take the lift as a tap and
  * jump there instead. Vertical drags are left alone for the media-bar reveal gesture above.
  */
-private suspend fun PointerInputScope.detectBarSwipes(rtl: Boolean, onSwipe: (forward: Boolean) -> Unit) {
+private suspend fun PointerInputScope.detectBarSwipes(rtl: Boolean, scrolls: (forward: Boolean) -> Boolean, onSwipe: (forward: Boolean) -> Unit) {
     val slop = viewConfiguration.touchSlop
     val commitPx = 40.dp.toPx()
     val flingDistancePx = 12.dp.toPx()
@@ -216,6 +206,7 @@ private suspend fun PointerInputScope.detectBarSwipes(rtl: Boolean, onSwipe: (fo
             tracker.addPointerInputChange(change)
             if (!dragging) {
                 if (abs(totalX) > slop && abs(totalX) > abs(totalY)) {
+                    if (scrolls((totalX < 0f) != rtl)) break
                     dragging = true
                 } else if (abs(totalY) > slop) {
                     break

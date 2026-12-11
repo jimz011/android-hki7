@@ -89,6 +89,7 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
 import kotlin.time.Duration
+import kotlin.time.Duration.Companion.minutes
 import kotlin.time.Duration.Companion.seconds
 import androidx.compose.runtime.rememberUpdatedState
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
@@ -208,6 +209,10 @@ internal fun HomelabCardFrame(
     hero: (@Composable BoxScope.(square: Boolean) -> Unit)? = null,
     /** Use the picture-card layout at every width (a photo frame), not only at half width. */
     fullBleed: Boolean = false,
+    /** The slides [heroImage] is one of: swiping the picture card moves between them. */
+    slides: HomelabSlides? = null,
+    /** [hero] fills the picture card to its edges (a grid) instead of sitting in the middle. */
+    heroFills: Boolean = false,
     /**
      * Why a connected app's data could not be fetched (expired sign-in, wrong key, unreachable).
      * With [settingsRoute] the card says so, offers a Settings button and a tap opens that app's
@@ -219,10 +224,11 @@ internal fun HomelabCardFrame(
 ) {
     if (failure != null && settingsRoute != null) {
         val openSettings = com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute.current
-        val toSettings: (() -> Unit)? = if (onClick == null && openSettings == null) null else ({ openSettings?.invoke(settingsRoute) })
+        val signIn = rememberServiceSignIn(settingsRoute, failure)
+        val toSettings: () -> Unit = signIn?.open ?: ({ openSettings?.invoke(settingsRoute) })
         HomelabCardFrame(
             widget = widget, icon = icon, title = title,
-            status = stringResource(R.string.homelab_service_failed), statusColor = Color(0xFFFF453A),
+            status = stringResource(if (signIn != null) R.string.homelab_service_signed_out else R.string.homelab_service_failed), statusColor = Color(0xFFFF453A),
             onClick = if (onClick == null) null else toSettings,
             hero = { square -> MdiIcon("mdi:alert-circle-outline", tint = Color(0xFFFF453A), size = if (square) 48.dp else 36.dp) },
             fullBleed = fullBleed,
@@ -234,17 +240,17 @@ internal fun HomelabCardFrame(
             ) {
                 MdiIcon("mdi:alert-circle-outline", tint = Color(0xFFFF453A), size = 28.dp)
                 Text(failure, color = LocalHKIAppColors.current.onMuted, style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center, maxLines = 3, overflow = TextOverflow.Ellipsis)
-                if (onClick != null) androidx.compose.material3.FilledTonalButton(onClick = { openSettings?.invoke(settingsRoute) }) {
-                    MdiIcon("mdi:cog", size = 16.dp)
+                if (onClick != null) androidx.compose.material3.FilledTonalButton(onClick = toSettings) {
+                    MdiIcon(if (signIn != null) "mdi:login" else "mdi:cog", size = 16.dp)
                     Spacer(Modifier.width(6.dp))
-                    Text(stringResource(R.string.homelab_service_open_settings))
+                    Text(stringResource(if (signIn != null) R.string.homelab_service_sign_in else R.string.homelab_service_open_settings))
                 }
             }
         }
         return
     }
     if (hero != null && (widget.width != "full" || fullBleed)) {
-        HomelabHeroCard(widget, icon, title, status, statusColor, onClick, heroImage, hero)
+        HomelabHeroCard(widget, icon, title, status, statusColor, onClick, heroImage, slides, heroFills, hero)
         return
     }
     val appColors = LocalHKIAppColors.current
@@ -300,6 +306,8 @@ private fun HomelabHeroCard(
     statusColor: Color,
     onClick: (() -> Unit)?,
     heroImage: String?,
+    slides: HomelabSlides?,
+    heroFills: Boolean,
     hero: @Composable BoxScope.(square: Boolean) -> Unit
 ) {
     val appColors = LocalHKIAppColors.current
@@ -314,15 +322,18 @@ private fun HomelabHeroCard(
         shape = RoundedCornerShape(widget.cornerRadius.dp),
         color = Color.Transparent
     ) {
-        Box {
+        Box(Modifier.homelabSlideSwipe(slides)) {
             when {
                 !widget.backgroundUrl.isNullOrBlank() -> WidgetBackground(widget.backgroundUrl, currentUrl)
-                // A card that cycles through pictures slides the next one in from the right.
+                // A card that cycles through pictures slides the next one in from the end, and the
+                // previous one, when swiped back to, from the start.
                 heroImage != null -> androidx.compose.animation.AnimatedContent(
                     targetState = heroImage,
                     transitionSpec = {
-                        (androidx.compose.animation.slideInHorizontally(androidx.compose.animation.core.tween(600)) { it } togetherWith
-                            androidx.compose.animation.slideOutHorizontally(androidx.compose.animation.core.tween(600)) { -it })
+                        val towards = if (slides?.backward == true) androidx.compose.animation.AnimatedContentTransitionScope.SlideDirection.End
+                        else androidx.compose.animation.AnimatedContentTransitionScope.SlideDirection.Start
+                        val spec = androidx.compose.animation.core.tween<androidx.compose.ui.unit.IntOffset>(400)
+                        slideIntoContainer(towards, spec) togetherWith slideOutOfContainer(towards, spec)
                     },
                     label = "homelabHero"
                 ) { url ->
@@ -335,7 +346,7 @@ private fun HomelabHeroCard(
             if (heroImage == null || !widget.backgroundUrl.isNullOrBlank()) {
                 // Centred on the whole card, like the other picture cards; the label pill may overlap it.
                 Box(
-                    Modifier.fillMaxSize().padding(10.dp),
+                    Modifier.fillMaxSize().padding(if (heroFills) 0.dp else 10.dp),
                     contentAlignment = Alignment.Center
                 ) { hero(widget.isSquare) }
             }
@@ -583,7 +594,9 @@ internal fun <T> rememberServiceData(
     var refreshTick by remember(key) { mutableIntStateOf(0) }
     // The latest lambda, so a client rebuilt from changed settings is the one that gets called.
     val latestLoad by rememberUpdatedState(load)
-    LaunchedEffect(key, refreshTick) {
+    // Closing a sign-in page reloads whatever was waiting for it.
+    val signedIn by com.jimz011apps.hki7.data.SsoSignIn.signedIn.collectAsState()
+    LaunchedEffect(key, refreshTick, signedIn) {
         // A one-shot load (every == null) that fails is retried a few times: pages are composed
         // in the background at app start, often before the network is up, and nothing else would
         // ever ask again.
@@ -604,7 +617,8 @@ internal fun <T> rememberServiceData(
                 delay(ONE_SHOT_RETRY_DELAYS[retries++])
                 continue
             }
-            delay(every)
+            // Signed out: asking again every few seconds cannot help until the user signs in.
+            delay(if (isSignInError(data.error)) maxOf(every, 1.minutes) else every)
         }
     }
     if (failures != null) {
@@ -624,7 +638,9 @@ internal val LocalServiceFailures = androidx.compose.runtime.staticCompositionLo
 /** "Not connected" with the error and a button to the service's settings; nothing while all loads succeed. */
 @Composable
 internal fun ServiceFailureBanner(failures: Map<Any, String>, settingsRoute: String?, onBeforeOpen: () -> Unit = {}) {
-    val error = failures.values.firstOrNull() ?: return
+    val error = failures.values.firstOrNull()
+    val signIn = rememberServiceSignIn(settingsRoute, error)
+    if (error == null) return
     val openSettings = com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute.current
     Surface(color = MaterialTheme.colorScheme.errorContainer, shape = itemCornerShape(), modifier = Modifier.fillMaxWidth()) {
         Row(Modifier.padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -633,7 +649,11 @@ internal fun ServiceFailureBanner(failures: Map<Any, String>, settingsRoute: Str
                 Text(stringResource(R.string.homelab_service_failed), color = MaterialTheme.colorScheme.onErrorContainer, style = MaterialTheme.typography.labelLarge)
                 Text(error, color = MaterialTheme.colorScheme.onErrorContainer, style = MaterialTheme.typography.bodySmall, maxLines = 3, overflow = TextOverflow.Ellipsis)
             }
-            if (settingsRoute != null && openSettings != null) {
+            if (signIn != null) {
+                androidx.compose.material3.FilledTonalButton(onClick = signIn.open) {
+                    Text(stringResource(R.string.homelab_service_sign_in))
+                }
+            } else if (settingsRoute != null && openSettings != null) {
                 androidx.compose.material3.FilledTonalButton(onClick = { onBeforeOpen(); openSettings(settingsRoute) }) {
                     Text(stringResource(R.string.homelab_service_open_settings))
                 }
@@ -795,6 +815,10 @@ fun HomelabWidgetSettingsDialog(
                             style = MaterialTheme.typography.bodySmall, color = appColors.onMuted
                         )
                         when (widget.kind) {
+                            // Only the half-width cards show one title at a time; the wide ones are a shelf.
+                            HOMELAB_KIND_MEDIA, HOMELAB_KIND_PLEX_RECENT -> if (width != "full") HomelabIntervalPicker(
+                                stringResource(R.string.homelab_slide_interval_title), options, HOMELAB_DEFAULT_MEDIA_INTERVAL
+                            ) { options = it }
                             HOMELAB_KIND_IMMICH -> ImmichWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
                             com.jimz011apps.hki7.data.HOMELAB_KIND_METUBE -> MeTubeWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
                             com.jimz011apps.hki7.data.HOMELAB_KIND_TAUTULLI -> TautulliWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })

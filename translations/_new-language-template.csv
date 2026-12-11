@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,,needs translation
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,,needs translation
 unifi_section_protect,,Protect,,needs translation
+unifi_section_access,,Access,,needs translation
+unifi_access_confirm_on,,Turn on %1$s?,,needs translation; app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,,needs translation; app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,,needs translation
 protect_tab_live,,Live,,needs translation
 protect_tab_controls,,Controls,,needs translation
 protect_tab_events,,Events,,needs translation
 protect_tab_info,,Info,,needs translation
-protect_open_live,,Open live view,,needs translation
 protect_detected,,Detected,,needs translation
 protect_clear,,Clear,,needs translation
 protect_controls_none,,This device has no controls in Home Assistant.,,needs translation; don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,,needs translation
 immich_display_grid,,Grid,,needs translation
 immich_display_stats,,Statistics,,needs translation
 immich_source_title,,Pictures from,,needs translation
+homelab_slide_interval_title,,Next title every,,needs translation
 immich_interval_title,,Next picture every,,needs translation
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,,needs translation
 immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,,needs translation; app fills in %1$d — keep them
 immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,,needs translation
 metube_nothing_queued,,Nothing in the queue,,needs translation
 metube_nothing_done,,No finished downloads,,needs translation
-metube_clear_done,,Clear finished,,needs translation
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.",,needs translation
+homelab_history_clear,,Clear history,,needs translation
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,,needs translation
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,,needs translation
+immich_opens_title,,Tapping opens,,needs translation
+immich_opens_photo,,The photo,,needs translation
+immich_opens_library,,Whole library,,needs translation
 metube_add_link,,Add link,,needs translation
 metube_link_hint,,Video or playlist link,,needs translation
 metube_send,,Download,,needs translation
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,,needs translation; ap
 homelab_delete_item_confirm,,Delete,,needs translation
 homelab_service_failed,,Not connected,,needs translation
 homelab_service_open_settings,,Settings,,needs translation
+homelab_service_sign_in,,Sign in,,needs translation
+homelab_service_signed_out,,Signed out,,needs translation
 immich_page_settings,,Immich settings,,needs translation
 immich_page_subtitle,,%1$s photos · %2$s videos,,needs translation; app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,,needs translation; app fills in %1$s — keep them

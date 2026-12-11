@@ -3164,11 +3164,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,"Pieskarieties, lai meklētu",
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Iestatiet NZBHydra sadaļā Iestatījumi › Vispirms pievienotās lietotnes.,
 unifi_section_protect,,Protect,Aizsargāt,
+unifi_section_access,,Access,Piekļuve,
+unifi_access_confirm_on,,Turn on %1$s?,Vai ieslēgt %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Vai izslēgt %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Tas stājas spēkā uzreiz katrā durvju UniFi Access vadīklā.,
 protect_tab_live,,Live,Tiešraidē,
 protect_tab_controls,,Controls,Vadības ierīces,
 protect_tab_events,,Events,Pasākumi,
 protect_tab_info,,Info,Informācija,
-protect_open_live,,Open live view,Atveriet tiešo skatu,
 protect_detected,,Detected,Atklāts,
 protect_clear,,Clear,Skaidrs,
 protect_controls_none,,This device has no controls in Home Assistant.,Šai ierīcei nav vadības ierīču Home Assistant.,don't translate Home Assistant
@@ -3241,8 +3244,8 @@ immich_display_slideshow,,Photo frame,Foto rāmis,
 immich_display_grid,,Grid,Režģis,
 immich_display_stats,,Statistics,Statistika,
 immich_source_title,,Pictures from,Bildes no,
+homelab_slide_interval_title,,Next title every,Nākamais nosaukums katru,
 immich_interval_title,,Next picture every,Nākamā bilde katru,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotoattēlu rāmis maina attēlu šādā tempā. Pusplatuma režģis darbojas arī kā foto rāmis.,
 immich_years_ago,one,%1$d year ago,pirms %1$d gada,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,pirms %1$d gadiem,app fills in %1$d — keep them
 immich_years_ago,zero,,pirms %1$d gadiem,
@@ -3283,7 +3286,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,lejupielāde,
 metube_nothing_queued,,Nothing in the queue,Rinda ir tukša,
 metube_nothing_done,,No finished downloads,Nav pabeigtu lejupielāžu,
-metube_clear_done,,Clear finished,Skaidrs pabeigts,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Tas iztukšo MeTube pabeigto lejupielāžu sarakstu. Faili paliek, ja vien MeTube nav iestatīts tos dzēst kopā ar sarakstu.",
+homelab_history_clear,,Clear history,Notīrīt vēsturi,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Tas iztukšo SABnzbd vēsturi. Lejupielādētie faili paliek.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,"Tas iztukšo SABnzbd vēsturi. Lejupielādētie faili paliek. Pabeigtie torrenti paliek sarakstā, līdz tos noņemat no torrent klienta.",
+immich_opens_title,,Tapping opens,Tiek atvērts pieskaršanās,
+immich_opens_photo,,The photo,Fotoattēls,
+immich_opens_library,,Whole library,Visa bibliotēka,
 metube_add_link,,Add link,Pievienot saiti,
 metube_link_hint,,Video or playlist link,Video vai atskaņošanas saraksta saite,
 metube_send,,Download,Lejupielāde,
@@ -3360,6 +3369,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s ir noņemts no ri
 homelab_delete_item_confirm,,Delete,Dzēst,
 homelab_service_failed,,Not connected,Nav savienots,
 homelab_service_open_settings,,Settings,Iestatījumi,
+homelab_service_sign_in,,Sign in,Pierakstīties,
+homelab_service_signed_out,,Signed out,Izrakstījies,
 immich_page_settings,,Immich settings,Immich iestatījumi,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotoattēli · %2$s videoklipi,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,"Parādās, kad %1$s ir iestatīts sadaļā Saistītās lietotnes",app fills in %1$s — keep them

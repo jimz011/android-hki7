@@ -32,11 +32,26 @@ class CalibreWebClient(private val config: ServiceConfig) {
 
     /** The feed at `/opds/<path>`: "new", "discover" (random), "rated", "hot", or "search/<query>". */
     suspend fun feed(path: String): List<CalibreWebBook> = withContext(Dispatchers.IO) {
-        parseOpdsFeed(serviceRequest("Calibre-Web", "$base/opds/${path.trimStart('/')}", headers = headers()), base)
+        val xml = try {
+            serviceRequest("Calibre-Web", "$base/opds/${path.trimStart('/')}", headers = headers())
+        } catch (e: ServiceException) {
+            // Calibre-Web answers 404 for a list hidden from the account, which has nothing to do
+            // with the address. Being its Guest is the usual reason.
+            if (e.code == 404 && path in ACCOUNT_FEEDS) throw ServiceException(
+                "Calibre-Web hides this list from the account you are using. You may be signed in as Guest.", code = 404
+            )
+            throw e
+        }
+        parseOpdsFeed(xml, base)
     }
 
     suspend fun search(query: String): List<CalibreWebBook> =
         feed("search/" + URLEncoder.encode(query.trim(), "UTF-8").replace("+", "%20"))
+
+    private companion object {
+        /** Feeds Calibre-Web only serves when the account is allowed to see them. */
+        val ACCOUNT_FEEDS = setOf("discover", "rated", "hot")
+    }
 
     suspend fun test(): String = "Calibre-Web · ${feed("new").size} newest books"
 }

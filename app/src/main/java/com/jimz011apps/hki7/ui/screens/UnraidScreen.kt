@@ -163,7 +163,10 @@ fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
     val namesSnapshot = remember(registry) {
         viewModel.entitiesForNow(registry.filter { it.platform in HomelabPlatform.UNRAID }.map { it.entity_id }).associateBy { it.entity_id }
     }
-    val server = remember(registry, devices, namesSnapshot) { buildUnraidServer(registry, devices, namesSnapshot) }
+    val pageConfigs by viewModel.pageConfigsMapping.collectAsState()
+    val hidden = pageConfigs[UNRAID_PAGE_KEY]?.hiddenSections.orEmpty()
+    val server = remember(registry, devices, namesSnapshot, hidden) { buildUnraidServer(registry, devices, namesSnapshot, hidden) }
+    val platforms = remember(registry) { com.jimz011apps.hki7.data.unraidPlatforms(registry) }
     val ids = remember(server) { server.entityIds }
     val flow = remember(viewModel, ids) { viewModel.entitiesFor(ids) }
     val entities by flow.collectAsState()
@@ -191,6 +194,9 @@ fun UnraidScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
         subtitle = subtitle,
         pageKey = UNRAID_PAGE_KEY,
         pageSettingsTitle = stringResource(R.string.unraid_page_settings),
+        // With several Unraid integrations installed, which of them fill this page.
+        visibilityGroups = if (platforms.size < 2) emptyList()
+            else platforms.map { com.jimz011apps.hki7.data.unraidPlatformKey(it) to com.jimz011apps.hki7.data.unraidPlatformName(it) },
         showBadgeBar = false,
         onBack = onBack,
         headerBar = if (server.isEmpty) null else ({

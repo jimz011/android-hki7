@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,แตะเพื่อค้นหา,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,ตั้งค่า NZBHydra ในการตั้งค่า > แอปที่เชื่อมต่อก่อน,
 unifi_section_protect,,Protect,ปกป้อง,
+unifi_section_access,,Access,เข้าถึง,
+unifi_access_confirm_on,,Turn on %1$s?,เปิด %1$s หรือไม่,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,ปิด %1$s หรือไม่,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,ซึ่งจะมีผลทันทีกับส่วนควบคุม UniFi Access ทุกประตู,
 protect_tab_live,,Live,สด,
 protect_tab_controls,,Controls,การควบคุม,
 protect_tab_events,,Events,กิจกรรม,
 protect_tab_info,,Info,ข้อมูล,
-protect_open_live,,Open live view,เปิดไลฟ์วิว,
 protect_detected,,Detected,ตรวจพบ,
 protect_clear,,Clear,ชัดเจน,
 protect_controls_none,,This device has no controls in Home Assistant.,อุปกรณ์นี้ไม่มีการควบคุมใน Home Assistant,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,กรอบรูป,
 immich_display_grid,,Grid,กริด,
 immich_display_stats,,Statistics,สถิติ,
 immich_source_title,,Pictures from,รูปภาพจาก,
+homelab_slide_interval_title,,Next title every,ชื่อถัดไปทุกๆ,
 immich_interval_title,,Next picture every,ภาพต่อไปทุก ๆ,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,กรอบรูปจะเปลี่ยนภาพตามจังหวะนี้ เส้นตารางที่มีความกว้างครึ่งหนึ่งก็สามารถใช้เป็นกรอบรูปได้เช่นกัน,
 immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d ปีที่แล้ว,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,กำลังดาวน์โหลด,
 metube_nothing_queued,,Nothing in the queue,ไม่มีอะไรอยู่ในคิว,
 metube_nothing_done,,No finished downloads,ไม่มีการดาวน์โหลดเสร็จสิ้น,
-metube_clear_done,,Clear finished,เคลียร์เสร็จแล้ว,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.",เพื่อล้างรายการดาวน์โหลดที่เสร็จแล้วของ MeTube ไฟล์จะยังคงอยู่ เว้นแต่จะตั้งค่า MeTube ให้ลบไฟล์เหล่านั้นพร้อมกับรายการ,
+homelab_history_clear,,Clear history,ล้างประวัติ,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,การดำเนินการนี้จะล้างประวัติของ SABnzbd ไฟล์ที่ดาวน์โหลดจะยังคงอยู่,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,การดำเนินการนี้จะล้างประวัติของ SABnzbd ไฟล์ที่ดาวน์โหลดจะยังคงอยู่ ทอร์เรนต์ที่เสร็จแล้วจะยังคงอยู่ในรายการจนกว่าคุณจะลบออกจากไคลเอนต์ทอร์เรนต์,
+immich_opens_title,,Tapping opens,การแตะจะเปิดขึ้น,
+immich_opens_photo,,The photo,ภาพถ่าย,
+immich_opens_library,,Whole library,ห้องสมุดทั้งหมด,
 metube_add_link,,Add link,เพิ่มลิงค์,
 metube_link_hint,,Video or playlist link,ลิงก์วิดีโอหรือเพลย์ลิสต์,
 metube_send,,Download,ดาวน์โหลด,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s ถูกลบ�
 homelab_delete_item_confirm,,Delete,ลบ,
 homelab_service_failed,,Not connected,ไม่ได้เชื่อมต่อ,
 homelab_service_open_settings,,Settings,การตั้งค่า,
+homelab_service_sign_in,,Sign in,เข้าสู่ระบบ,
+homelab_service_signed_out,,Signed out,ออกจากระบบแล้ว,
 immich_page_settings,,Immich settings,การตั้งค่าอิมมิช,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s รูปภาพ · %2$s วิดีโอ,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,ปรากฏขึ้นเมื่อตั้งค่า %1$s ภายใต้แอปที่เชื่อมต่อ,app fills in %1$s — keep them

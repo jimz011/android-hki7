@@ -1756,7 +1756,7 @@ fun SettingsDialog(
                             val gatedNotes = remember(navRegistry, nzbHydraReady, immichReady, stashReady, navCurrentUrl, unifiNote, unraidNote, nzbNote, immichNote, stashNote) {
                                 val platforms = navRegistry.mapTo(HashSet()) { it.platform }
                                 buildMap {
-                                    if (navRegistry.isNotEmpty() && "unifi" !in platforms && "unifiprotect" !in platforms) put(Screen.Unifi.route, unifiNote)
+                                    if (navRegistry.isNotEmpty() && platforms.none { it in com.jimz011apps.hki7.data.HomelabPlatform.UNIFI_VIEW }) put(Screen.Unifi.route, unifiNote)
                                     if (navRegistry.isNotEmpty() && platforms.none { it in com.jimz011apps.hki7.data.HomelabPlatform.UNRAID }) put(Screen.Unraid.route, unraidNote)
                                     if (!nzbHydraReady && !com.jimz011apps.hki7.data.isDemoServerUrl(navCurrentUrl)) put(Screen.NzbHydra.route, nzbNote)
                                     if (!immichReady) put(Screen.Immich.route, immichNote)

@@ -83,6 +83,7 @@ private const val CW_TAB_NEW = "new"
 private const val CW_TAB_RANDOM = "random"
 private const val CW_TAB_TOP = "top"
 private const val CW_TAB_POPULAR = "popular"
+private const val CW_TAB_OPENBOOKS = "openbooks"
 
 /** The OPDS feed behind each tab; a search goes to `search/<query>` instead. */
 private fun calibreFeedPath(tab: String) = when (tab) {
@@ -145,6 +146,9 @@ fun CalibreWebScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
     var tab by rememberSaveable { mutableStateOf(CW_TAB_NEW) }
     var query by rememberSaveable { mutableStateOf("") }
     var searched by rememberSaveable { mutableStateOf<String?>(null) }
+    val openBooksConnected = openBooks.isConfigured(ConnectedService.OPENBOOKS)
+    // A remembered OpenBooks tab falls back once OpenBooks is disconnected.
+    val shownTab = if (tab == CW_TAB_OPENBOOKS && !openBooksConnected) CW_TAB_NEW else tab
 
     HKIPage(
         viewModel = viewModel,
@@ -160,18 +164,29 @@ fun CalibreWebScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                     value = query, onValueChange = { query = it },
                     placeholder = { Text(stringResource(R.string.calibre_web_search_hint)) },
                     leadingIcon = { MdiIcon("mdi:magnify", size = 20.dp) },
+                    trailingIcon = if (searched != null || query.isNotEmpty()) ({
+                        androidx.compose.material3.IconButton(onClick = { query = ""; searched = null }) { MdiIcon("mdi:close", size = 18.dp) }
+                    }) else null,
                     singleLine = true, modifier = Modifier.fillMaxWidth(), shape = itemCornerShape(),
                     keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
                     keyboardActions = KeyboardActions(onSearch = { searched = query.trim().ifEmpty { null }; focus.clearFocus() })
                 )
-                if (searched == null) SettingsTabRow(
-                    tabs = listOf(
+                // The tabs stay during a search when OpenBooks is connected: switching between the
+                // library and OpenBooks then keeps the words.
+                if (searched == null || openBooksConnected) SettingsTabRow(
+                    tabs = listOfNotNull(
                         CW_TAB_NEW to stringResource(R.string.calibre_web_tab_new),
                         CW_TAB_RANDOM to stringResource(R.string.calibre_web_tab_random),
                         CW_TAB_TOP to stringResource(R.string.calibre_web_tab_top),
                         CW_TAB_POPULAR to stringResource(R.string.calibre_web_tab_popular),
+                        if (openBooksConnected) CW_TAB_OPENBOOKS to stringResource(R.string.homelab_openbooks_title) else null,
                     ),
-                    selected = tab, onSelect = { tab = it }
+                    selected = shownTab,
+                    onSelect = {
+                        // From one library list to another means that list, not the search again.
+                        if (it != CW_TAB_OPENBOOKS && shownTab != CW_TAB_OPENBOOKS) { searched = null; query = "" }
+                        tab = it
+                    }
                 )
             }
         })
@@ -194,15 +209,14 @@ fun CalibreWebScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
             Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(start = 16.dp, end = 16.dp, top = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
+            if (shownTab == CW_TAB_OPENBOOKS) {
+                OpenBooksSearchSection(searched.orEmpty(), openBooks)
+            } else {
             val failures = remember { androidx.compose.runtime.mutableStateMapOf<Any, String>() }
             ServiceFailureBanner(failures, connectedServiceSettingsRoute(ConnectedService.CALIBRE_WEB))
             androidx.compose.runtime.CompositionLocalProvider(LocalServiceFailures provides failures) {
-                CalibreBookList(c, tab = tab, searched = searched)
+                CalibreBookList(c, tab = shownTab, searched = searched)
             }
-            // OpenBooks, when it is connected too: books the library does not have. It shows
-            // whenever it is connected and searches once there is something to search for.
-            if (openBooks.isConfigured(ConnectedService.OPENBOOKS)) {
-                OpenBooksSearchSection(searched.orEmpty(), openBooks)
             }
             Spacer(Modifier.fillMaxWidth().height(96.dp + LocalMediaPlayerBarInset.current))
         }
@@ -276,7 +290,7 @@ private fun downloadCalibreBook(context: Context, client: CalibreWebClient, book
 private fun OpenBooksSearchSection(query: String, config: ServiceConfig) {
     val appColors = LocalHKIAppColors.current
     Column(Modifier.fillMaxWidth().padding(top = 8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(stringResource(R.string.calibre_web_openbooks_title), color = appColors.onSurface, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+        Text(stringResource(R.string.homelab_openbooks_title), color = appColors.onSurface, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
         Text(stringResource(R.string.calibre_web_openbooks_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
         if (query.isNotBlank()) OpenBooksResults(query, config)
     }

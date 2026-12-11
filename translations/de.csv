@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Zum Suchen tippen,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Richten Sie NZBHydra zunächst unter „Einstellungen“ > „Verbundene Apps“ ein.,
 unifi_section_protect,,Protect,Schützen,
+unifi_section_access,,Access,Zugang,
+unifi_access_confirm_on,,Turn on %1$s?,%1$s einschalten?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,%1$s ausschalten?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Dies wirkt sich sofort auf alle UniFi Access-Türsteuerungen aus.,
 protect_tab_live,,Live,Live,
 protect_tab_controls,,Controls,Steuerungen,
 protect_tab_events,,Events,Veranstaltungen,
 protect_tab_info,,Info,Info,
-protect_open_live,,Open live view,Live-Ansicht öffnen,
 protect_detected,,Detected,Erkannt,
 protect_clear,,Clear,In Ordnung,
 protect_controls_none,,This device has no controls in Home Assistant.,Dieses Gerät verfügt über keine Steuerelemente in Home Assistant.,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,Fotorahmen,
 immich_display_grid,,Grid,Netz,
 immich_display_stats,,Statistics,Statistiken,
 immich_source_title,,Pictures from,Bilder von,
+homelab_slide_interval_title,,Next title every,Nächster Titel alle,
 immich_interval_title,,Next picture every,Nächstes Bild alle,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Der Bilderrahmen wechselt das Bild in diesem Tempo. Ein Raster in halber Breite funktioniert auch als Fotorahmen.,
 immich_years_ago,one,%1$d year ago,vor %1$d Jahr,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,vor %1$d Jahren,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d Element,app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,Herunterladen,
 metube_nothing_queued,,Nothing in the queue,Nichts in der Warteschlange,
 metube_nothing_done,,No finished downloads,Keine fertigen Downloads,
-metube_clear_done,,Clear finished,Klar fertig,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Dadurch wird die Liste der abgeschlossenen Downloads von MeTube geleert. Die Dateien bleiben erhalten, es sei denn, MeTube ist so eingerichtet, dass sie zusammen mit der Liste gelöscht werden.",
+homelab_history_clear,,Clear history,Klare Geschichte,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Dadurch wird der Verlauf von SABnzbd geleert. Die heruntergeladenen Dateien bleiben erhalten.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,"Dadurch wird der Verlauf von SABnzbd geleert. Die heruntergeladenen Dateien bleiben erhalten. Fertiggestellte Torrents bleiben in der Liste, bis Sie sie aus dem Torrent-Client entfernen.",
+immich_opens_title,,Tapping opens,Durch Antippen wird geöffnet,
+immich_opens_photo,,The photo,Das Foto,
+immich_opens_library,,Whole library,Ganze Bibliothek,
 metube_add_link,,Add link,Link hinzufügen,
 metube_link_hint,,Video or playlist link,Video- oder Playlist-Link,
 metube_send,,Download,Herunterladen,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s wird aus der Wart
 homelab_delete_item_confirm,,Delete,Löschen,
 homelab_service_failed,,Not connected,Nicht verbunden,
 homelab_service_open_settings,,Settings,Einstellungen,
+homelab_service_sign_in,,Sign in,anmelden,
+homelab_service_signed_out,,Signed out,Abgemeldet,
 immich_page_settings,,Immich settings,Immich-Einstellungen,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s Fotos · %2$s Videos,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,"Erscheint, sobald %1$s unter „Verbundene Apps“ eingerichtet ist",app fills in %1$s — keep them

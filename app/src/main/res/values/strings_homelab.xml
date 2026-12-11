@@ -433,11 +433,14 @@
     <string name="homelab_nzbhydra_tap_to_search">Tap to search</string>
     <string name="homelab_requires_nzbhydra">Set up NZBHydra in Settings › Connected apps first.</string>
     <string name="unifi_section_protect">Protect</string>
+    <string name="unifi_section_access">Access</string>
+    <string name="unifi_access_confirm_on">Turn on %1$s?</string>
+    <string name="unifi_access_confirm_off">Turn off %1$s?</string>
+    <string name="unifi_access_confirm_body">This takes effect right away on every door UniFi Access controls.</string>
     <string name="protect_tab_live">Live</string>
     <string name="protect_tab_controls">Controls</string>
     <string name="protect_tab_events">Events</string>
     <string name="protect_tab_info">Info</string>
-    <string name="protect_open_live">Open live view</string>
     <string name="protect_detected">Detected</string>
     <string name="protect_clear">Clear</string>
     <string name="protect_controls_none">This device has no controls in Home Assistant.</string>
@@ -511,8 +514,8 @@
     <string name="immich_display_grid">Grid</string>
     <string name="immich_display_stats">Statistics</string>
     <string name="immich_source_title">Pictures from</string>
+    <string name="homelab_slide_interval_title">Next title every</string>
     <string name="immich_interval_title">Next picture every</string>
-    <string name="immich_interval_hint">The photo frame changes picture at this pace. A grid at half width works as a photo frame too.</string>
     <plurals name="immich_years_ago">
         <item quantity="one">%1$d year ago</item>
         <item quantity="other">%1$d years ago</item>
@@ -558,7 +561,13 @@
     <string name="metube_downloading_caption">downloading</string>
     <string name="metube_nothing_queued">Nothing in the queue</string>
     <string name="metube_nothing_done">No finished downloads</string>
-    <string name="metube_clear_done">Clear finished</string>
+    <string name="metube_clear_done_body">This empties MeTube\'s list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.</string>
+    <string name="homelab_history_clear">Clear history</string>
+    <string name="homelab_history_clear_sab">This empties SABnzbd\'s history. The downloaded files stay.</string>
+    <string name="homelab_history_clear_sab_torrents">This empties SABnzbd\'s history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.</string>
+    <string name="immich_opens_title">Tapping opens</string>
+    <string name="immich_opens_photo">The photo</string>
+    <string name="immich_opens_library">Whole library</string>
     <string name="metube_add_link">Add link</string>
     <string name="metube_link_hint">Video or playlist link</string>
     <string name="metube_send">Download</string>
@@ -640,6 +649,8 @@
     <string name="homelab_delete_item_confirm">Delete</string>
     <string name="homelab_service_failed">Not connected</string>
     <string name="homelab_service_open_settings">Settings</string>
+    <string name="homelab_service_sign_in">Sign in</string>
+    <string name="homelab_service_signed_out">Signed out</string>
 
     <!-- Immich page, Stash, OpenBooks -->
     <string name="immich_page_settings">Immich settings</string>

@@ -3,7 +3,6 @@ package com.jimz011apps.hki7.ui.screens
 import com.jimz011apps.hki7.ui.components.HKIStandardSlider
 import kotlin.time.Duration.Companion.milliseconds
 import androidx.compose.ui.platform.LocalConfiguration
-import androidx.core.net.toUri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -22,6 +21,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
@@ -58,7 +58,7 @@ import com.jimz011apps.hki7.data.isUnavailable
 import com.jimz011apps.hki7.data.numberValue
 import com.jimz011apps.hki7.data.unit
 import com.jimz011apps.hki7.ui.MainViewModel
-import com.jimz011apps.hki7.ui.components.HKICameraDialog
+import com.jimz011apps.hki7.ui.localizedStateLabel
 import com.jimz011apps.hki7.ui.components.buildCameraRefreshModel
 import com.jimz011apps.hki7.ui.components.itemCornerShape
 import com.jimz011apps.hki7.ui.components.resolveEntityCameraUrl
@@ -192,34 +192,53 @@ internal fun ProtectDeviceRow(device: ProtectDevice, states: UnifiStates, onClic
  * recent events (detections and doorbell rings from HA's history) and device details.
  */
 @Composable
-internal fun ProtectDeviceDialog(device: ProtectDevice, states: UnifiStates, viewModel: MainViewModel, actions: HomelabActions, onDismiss: () -> Unit) {
+internal fun ProtectDeviceDialog(
+    device: ProtectDevice,
+    states: UnifiStates,
+    viewModel: MainViewModel,
+    actions: HomelabActions,
+    /** The way to the neighbouring cameras, when it was opened from a stack of them. */
+    onPrevious: (() -> Unit)? = null,
+    onNext: (() -> Unit)? = null,
+    onDismiss: () -> Unit
+) {
     val appColors = LocalHKIAppColors.current
+    val currentUrl by viewModel.currentUrl.collectAsState()
+    val accessToken by viewModel.accessToken.collectAsState()
+    val camera = states[device.cameraId]
+    val liveUrl = resolveEntityCameraUrl(camera, currentUrl, preferLive = true)
     var tab by remember(device.deviceId) { mutableStateOf(if (device.isCamera) "live" else "controls") }
-    var showLive by remember { mutableStateOf(false) }
+    val fullscreen = com.jimz011apps.hki7.ui.components.rememberCameraFullscreen(device.name, liveUrl, accessToken, onPrevious, onNext)
     val tabs = buildList {
         if (device.isCamera) add("live" to stringResource(R.string.protect_tab_live))
         add("controls" to stringResource(R.string.protect_tab_controls))
         if (device.detectionIds.isNotEmpty() || device.eventIds.isNotEmpty()) add("events" to stringResource(R.string.protect_tab_events))
         add("info" to stringResource(R.string.protect_tab_info))
     }
+    // Never two streams of one camera: the dialog makes way while the picture is full screen.
+    if (fullscreen.isOpen) return
     HomelabDialog(
         title = device.name,
         icon = protectKindIcon(device.kind),
+        headerTrailing = if (onPrevious == null && onNext == null) null else ({
+            Row {
+                onPrevious?.let { IconButton(onClick = it) { MdiIcon("mdi:chevron-left", tint = appColors.onSurface, size = 24.dp) } }
+                onNext?.let { IconButton(onClick = it) { MdiIcon("mdi:chevron-right", tint = appColors.onSurface, size = 24.dp) } }
+            }
+        }),
         tabs = tabs, selected = tab, onSelect = { tab = it }, onDismiss = onDismiss
     ) {
         when (tab) {
             "live" -> {
-                val camera = states[device.cameraId]
-                Box(Modifier.fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(12.dp)).clickable { showLive = true }) {
-                    ProtectSnapshot(camera, viewModel, 2, Modifier.fillMaxSize())
+                Box(Modifier.fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(12.dp)).background(Color.Black)) {
+                    if (camera != null && !camera.isUnavailable) {
+                        com.jimz011apps.hki7.ui.components.LiveCameraView(device.name, liveUrl, accessToken, onFullscreen = fullscreen.open)
+                    } else {
+                        MdiIcon("mdi:cctv-off", tint = Color.White.copy(alpha = 0.5f), size = 32.dp, modifier = Modifier.align(Alignment.Center))
+                    }
                     Surface(Modifier.align(Alignment.TopStart).padding(8.dp), shape = RoundedCornerShape(6.dp), color = DetectionRed) {
                         Text(stringResource(R.string.cr_live), color = Color.White, style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp))
                     }
-                }
-                Button(onClick = { showLive = true }, modifier = Modifier.fillMaxWidth(), enabled = camera != null) {
-                    MdiIcon("mdi:play-circle", size = 18.dp)
-                    Spacer(Modifier.width(8.dp))
-                    Text(stringResource(R.string.protect_open_live))
                 }
                 val detections = device.detectionIds
                 if (detections.isNotEmpty()) {
@@ -269,21 +288,35 @@ internal fun ProtectDeviceDialog(device: ProtectDevice, states: UnifiStates, vie
             }
         }
     }
-    if (showLive) {
-        val currentUrl by viewModel.currentUrl.collectAsState()
-        val accessToken by viewModel.accessToken.collectAsState()
-        val camera = states[device.cameraId]
-        val liveUrl = resolveEntityCameraUrl(camera, currentUrl, preferLive = true)
-        HKICameraDialog(
-            title = device.name,
-            imageUrl = liveUrl,
-            liveWebUrl = liveUrl,
-            authToken = accessToken,
-            statusText = stringResource(R.string.cr_live),
-            entity = camera,
-            viewModel = viewModel,
-            onDismiss = { showLive = false }
-        )
+}
+
+/** The Protect camera or doorbell [entity] belongs to, showing that entity's picture; null for any other camera. */
+@Composable
+internal fun rememberProtectCamera(entity: HAEntity?, viewModel: MainViewModel): ProtectDevice? {
+    val registry by viewModel.entityRegistry.collectAsState()
+    val devices by viewModel.deviceRegistry.collectAsState()
+    val id = entity?.entity_id
+    val entries = remember(registry, id) {
+        val own = registry.firstOrNull { it.entity_id == id && it.platform == com.jimz011apps.hki7.data.HomelabPlatform.UNIFI_PROTECT }
+        if (own?.device_id == null) emptyList() else registry.filter { it.device_id == own.device_id }
+    }
+    LaunchedEffect(entries.isEmpty(), devices.isEmpty()) { if (entries.isNotEmpty() && devices.isEmpty()) viewModel.fetchRegistries() }
+    return remember(entries, devices) {
+        if (entries.isEmpty()) return@remember null
+        val states = viewModel.entitiesForNow(entries.map { it.entity_id }).associateBy { it.entity_id }
+        com.jimz011apps.hki7.data.buildProtectModel(entries, devices, states).cameras.firstOrNull()?.copy(cameraId = id)
+    }
+}
+
+/** [ProtectDeviceDialog] for use outside the UniFi page: a Protect camera looks the same wherever it is opened. */
+@Composable
+internal fun ProtectCameraDialog(device: ProtectDevice, viewModel: MainViewModel, onPrevious: (() -> Unit)?, onNext: (() -> Unit)?, onDismiss: () -> Unit) {
+    val ids = device.entityIds
+    val entities by remember(viewModel, ids) { viewModel.entitiesFor(ids) }.collectAsState()
+    val states = remember(entities) { UnifiStates(entities.associateBy { it.entity_id }) }
+    val actions = rememberHomelabActions(viewModel)
+    androidx.compose.runtime.CompositionLocalProvider(LocalUnifiCatalog provides rememberUnifiCatalog()) {
+        ProtectDeviceDialog(device, states, viewModel, actions, onPrevious, onNext, onDismiss)
     }
 }
 
@@ -296,7 +329,7 @@ private fun protectValue(e: HAEntity?): String {
 
 /** One Protect control, rendered by its domain. */
 @Composable
-private fun ProtectControl(id: String, entity: HAEntity?, deviceName: String, actions: HomelabActions) {
+internal fun ProtectControl(id: String, entity: HAEntity?, deviceName: String, actions: HomelabActions) {
     val appColors = LocalHKIAppColors.current
     val domain = id.substringBefore('.')
     val title = protectShortName(entity, id, deviceName)
@@ -375,7 +408,13 @@ private fun ProtectControl(id: String, entity: HAEntity?, deviceName: String, ac
         }
         else -> Row(verticalAlignment = Alignment.CenterVertically) {
             Text(title, color = appColors.onSurface, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
-            Text(protectValue(entity), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+            val firedAt = if (domain == "event") parseInstant(entity?.state) else null
+            Text(
+                when {
+                    firedAt != null -> DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withZone(ZoneId.systemDefault()).format(Instant.ofEpochMilli(firedAt))
+                    domain == "binary_sensor" && entity != null -> entity.localizedStateLabel()
+                    else -> protectValue(entity)
+                }, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
         }
     }
 }
@@ -481,7 +520,8 @@ private fun formatClipTime(ms: Int): String {
 }
 
 /**
- * Plays one event's clip: the media source resolves it to a signed MP4 on Home Assistant.
+ * Plays one event's clip: the media source resolves it to a signed MP4 on Home Assistant, which is
+ * downloaded first (see [com.jimz011apps.hki7.data.downloadClip]).
  * Own controls instead of MediaController (whose popup misplaces itself in dialogs): a timeline,
  * 10 s back and forward, play/pause and playback speed.
  */
@@ -489,8 +529,11 @@ private fun formatClipTime(ms: Int): String {
 private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel, onDismiss: () -> Unit) {
     val appColors = LocalHKIAppColors.current
     val currentUrl by viewModel.currentUrl.collectAsState()
-    var url by remember(clip.media_content_id) { mutableStateOf<String?>(null) }
-    var failed by remember(clip.media_content_id) { mutableStateOf(false) }
+    val context = androidx.compose.ui.platform.LocalContext.current
+    var file by remember(clip.media_content_id) { mutableStateOf<java.io.File?>(null) }
+    var progress by remember(clip.media_content_id) { mutableStateOf<Float?>(null) }
+    /** Why it can't be played, in the technical words worth passing on. */
+    var failure by remember(clip.media_content_id) { mutableStateOf<String?>(null) }
     var player by remember { mutableStateOf<android.media.MediaPlayer?>(null) }
     var video by remember { mutableStateOf<android.widget.VideoView?>(null) }
     var playing by remember { mutableStateOf(false) }
@@ -499,10 +542,17 @@ private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel,
     var duration by remember { mutableIntStateOf(0) }
     var dragging by remember { mutableStateOf<Float?>(null) }
     LaunchedEffect(clip.media_content_id) {
-        val resolved = runCatching { viewModel.resolveMediaSource(clip.media_content_id!!) }.getOrNull()
-        if (resolved == null) failed = true
-        else url = resolved.first.let { if (it.startsWith("/")) currentUrl.trimEnd('/') + it else it }
+        try {
+            val resolved = viewModel.resolveMediaSource(clip.media_content_id!!) ?: throw java.io.IOException("No clip")
+            val url = resolved.first.let { if (it.startsWith("/")) currentUrl.trimEnd('/') + it else it }
+            file = com.jimz011apps.hki7.data.downloadClip(url, java.io.File(context.cacheDir, "protect-clip")) { progress = it }
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            failure = e.message ?: e.javaClass.simpleName
+        }
     }
+    androidx.compose.runtime.DisposableEffect(clip.media_content_id) { onDispose { file?.delete() } }
     // Follow the playhead while the dialog is open.
     LaunchedEffect(video) {
         val v = video ?: return@LaunchedEffect
@@ -532,14 +582,19 @@ private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel,
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Box(Modifier.fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(12.dp)).background(Color.Black), contentAlignment = Alignment.Center) {
-                    val src = url
+                    val src = file
+                    val problem = failure
                     when {
-                        failed -> Text(stringResource(R.string.protect_clip_failed), color = Color.White, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(16.dp))
-                        src == null -> androidx.compose.material3.CircularProgressIndicator(color = Color.White, modifier = Modifier.size(28.dp))
+                        problem != null -> Text(stringResource(R.string.protect_clip_failed) + "\n($problem)", color = Color.White, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(16.dp))
+                        src == null -> {
+                            val known = progress
+                            if (known == null) androidx.compose.material3.CircularProgressIndicator(color = Color.White, modifier = Modifier.size(28.dp))
+                            else androidx.compose.material3.CircularProgressIndicator(progress = { known }, color = Color.White, modifier = Modifier.size(28.dp))
+                        }
                         else -> androidx.compose.ui.viewinterop.AndroidView(
                             factory = { ctx ->
                                 android.widget.VideoView(ctx).apply {
-                                    setOnErrorListener { _, _, _ -> failed = true; true }
+                                    setOnErrorListener { _, what, extra -> failure = "player $what/$extra"; true }
                                     setOnPreparedListener { mp ->
                                         player = mp
                                         duration = mp.duration
@@ -547,7 +602,7 @@ private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel,
                                         applySpeed(mp, speed)
                                     }
                                     setOnCompletionListener { playing = false }
-                                    setVideoURI(src.toUri())
+                                    setVideoURI(android.net.Uri.fromFile(src))
                                     video = this
                                 }
                             },
@@ -558,7 +613,7 @@ private fun ProtectClipDialog(clip: HAMediaBrowseItem, viewModel: MainViewModel,
                         )
                     }
                 }
-                if (url != null && !failed) {
+                if (file != null && failure == null) {
                     HKIStandardSlider(
                         value = dragging ?: if (duration > 0) position.toFloat() / duration else 0f,
                         onValueChange = { dragging = it },

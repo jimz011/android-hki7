@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Hae napauttamalla,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Määritä NZBHydra ensin kohdassa Asetukset › Yhdistetyt sovellukset.,
 unifi_section_protect,,Protect,Suojella,
+unifi_section_access,,Access,Pääsy,
+unifi_access_confirm_on,,Turn on %1$s?,Laitetaanko %1$s päälle?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Poistetaanko %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Tämä tulee voimaan välittömästi jokaisessa oven UniFi Access -ohjaimessa.,
 protect_tab_live,,Live,Elää,
 protect_tab_controls,,Controls,Säätimet,
 protect_tab_events,,Events,Tapahtumat,
 protect_tab_info,,Info,Tiedot,
-protect_open_live,,Open live view,Avaa live-näkymä,
 protect_detected,,Detected,Havaittu,
 protect_clear,,Clear,Selkeä,
 protect_controls_none,,This device has no controls in Home Assistant.,Tällä laitteella ei ole ohjaimia kohteessa Home Assistant.,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,Valokuvakehys,
 immich_display_grid,,Grid,Ruudukko,
 immich_display_stats,,Statistics,Tilastot,
 immich_source_title,,Pictures from,Kuvia kohteesta,
+homelab_slide_interval_title,,Next title every,Seuraava otsikko joka,
 immich_interval_title,,Next picture every,Seuraava kuva joka,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Valokuvakehys vaihtaa kuvaa tähän tahtiin. Puolileveä ruudukko toimii myös valokuvakehyksenä.,
 immich_years_ago,one,%1$d year ago,%1$d vuosi sitten,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d vuotta sitten,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d kohde,app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,lataaminen,
 metube_nothing_queued,,Nothing in the queue,Ei mitään jonossa,
 metube_nothing_done,,No finished downloads,Ei valmiita latauksia,
-metube_clear_done,,Clear finished,Selkeä valmis,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Tämä tyhjentää MeTuben valmiiden latausten luettelon. Tiedostot säilyvät, ellei MeTube ole asetettu poistamaan niitä luettelon mukana.",
+homelab_history_clear,,Clear history,Tyhjennä historia,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Tämä tyhjentää SABnzbd:n historian. Ladatut tiedostot säilyvät.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,"Tämä tyhjentää SABnzbd:n historian. Ladatut tiedostot säilyvät. Valmiit torrentit pysyvät luettelossa, kunnes poistat ne torrent-asiakasohjelmasta.",
+immich_opens_title,,Tapping opens,Napauttaminen avautuu,
+immich_opens_photo,,The photo,Valokuva,
+immich_opens_library,,Whole library,Koko kirjasto,
 metube_add_link,,Add link,Lisää linkki,
 metube_link_hint,,Video or playlist link,Videon tai soittolistan linkki,
 metube_send,,Download,Lataa,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s poistetaan jonost
 homelab_delete_item_confirm,,Delete,Poistaa,
 homelab_service_failed,,Not connected,Ei yhdistetty,
 homelab_service_open_settings,,Settings,Asetukset,
+homelab_service_sign_in,,Sign in,Kirjaudu sisään,
+homelab_service_signed_out,,Signed out,Kirjautunut ulos,
 immich_page_settings,,Immich settings,Immich-asetukset,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s valokuvaa · %2$s videota,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,"Näkyy, kun %1$s on määritetty kohdassa Yhdistetyt sovellukset",app fills in %1$s — keep them

@@ -229,7 +229,13 @@ fun NzbHydraScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                         when {
                             loading -> item { HydraLoading() }
                             error != null -> item {
-                                HomelabEmptyState("mdi:alert-circle-outline", stringResource(R.string.nzbhydra_error, error ?: ""))
+                                val signIn = rememberServiceSignIn(SETTINGS_ROUTE_NZBHYDRA, error)
+                                Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+                                    HomelabEmptyState("mdi:alert-circle-outline", stringResource(R.string.nzbhydra_error, error ?: ""))
+                                    if (signIn != null) androidx.compose.material3.FilledTonalButton(onClick = signIn.open) {
+                                        Text(stringResource(R.string.homelab_service_sign_in))
+                                    }
+                                }
                             }
                             searchedFor == null -> item {
                                 HydraStart(recent, onPick = { query = it; runSearch(it) }, onClear = { scope.launch { NzbHydraStore.clearRecentSearches(context) } })

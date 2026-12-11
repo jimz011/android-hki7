@@ -3164,11 +3164,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Tocca per cercare,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Configura prima NZBHydra in Impostazioni › App connesse.,
 unifi_section_protect,,Protect,Proteggere,
+unifi_section_access,,Access,Accesso,
+unifi_access_confirm_on,,Turn on %1$s?,Attivare %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Disattivare %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Ciò ha effetto immediato su ogni porta UniFi Access Controls.,
 protect_tab_live,,Live,In diretta,
 protect_tab_controls,,Controls,Controlli,
 protect_tab_events,,Events,Eventi,
 protect_tab_info,,Info,Informazioni,
-protect_open_live,,Open live view,Apri la visualizzazione dal vivo,
 protect_detected,,Detected,Rilevato,
 protect_clear,,Clear,Nessun problema,
 protect_controls_none,,This device has no controls in Home Assistant.,Questo dispositivo non ha controlli in Home Assistant.,don't translate Home Assistant
@@ -3241,8 +3244,8 @@ immich_display_slideshow,,Photo frame,Cornice per foto,
 immich_display_grid,,Grid,Griglia,
 immich_display_stats,,Statistics,Statistiche,
 immich_source_title,,Pictures from,Immagini da,
+homelab_slide_interval_title,,Next title every,Prossimo titolo ogni,
 immich_interval_title,,Next picture every,Immagine successiva ogni,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,La cornice digitale cambia l'immagine a questo ritmo. Una griglia a metà larghezza funziona anche come cornice per foto.,
 immich_years_ago,one,%1$d year ago,%1$d anno fa,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d anni fa,app fills in %1$d — keep them
 immich_years_ago,many,,%1$d anni fa,
@@ -3283,7 +3286,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,scaricamento,
 metube_nothing_queued,,Nothing in the queue,Niente in coda,
 metube_nothing_done,,No finished downloads,Nessun download terminato,
-metube_clear_done,,Clear finished,Finitura trasparente,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","L'elenco dei download completati di MeTube verrà svuotato. I file rimangono, a meno che MeTube non sia configurato per eliminarli insieme all'elenco.",
+homelab_history_clear,,Clear history,Cancella cronologia,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Questo svuota la storia di SABnzbd. I file scaricati rimangono.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,Questo svuota la storia di SABnzbd. I file scaricati rimangono. I torrent completati rimangono nell'elenco finché non li rimuovi dal client torrent.,
+immich_opens_title,,Tapping opens,Toccando si apre,
+immich_opens_photo,,The photo,La foto,
+immich_opens_library,,Whole library,Tutta la biblioteca,
 metube_add_link,,Add link,Aggiungi collegamento,
 metube_link_hint,,Video or playlist link,Collegamento a video o playlist,
 metube_send,,Download,Scaricamento,
@@ -3360,6 +3369,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s viene rimosso dal
 homelab_delete_item_confirm,,Delete,Elimina,
 homelab_service_failed,,Not connected,Non connesso,
 homelab_service_open_settings,,Settings,Impostazioni,
+homelab_service_sign_in,,Sign in,Registrazione,
+homelab_service_signed_out,,Signed out,Disconnesso,
 immich_page_settings,,Immich settings,Impostazioni Immich,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s foto · %2$s video,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Viene visualizzato una volta configurato %1$s in App connesse,app fills in %1$s — keep them

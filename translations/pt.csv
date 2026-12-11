@@ -3164,11 +3164,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Toque para pesquisar,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Configure o NZBHydra em Definições › Aplicações ligadas primeiro.,
 unifi_section_protect,,Protect,Proteger,
+unifi_section_access,,Access,Acesso,
+unifi_access_confirm_on,,Turn on %1$s?,Ativar %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Desativar %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Isto entra em vigor imediatamente em todos os controlos de acesso UniFi das portas.,
 protect_tab_live,,Live,Vivo,
 protect_tab_controls,,Controls,Controlos,
 protect_tab_events,,Events,Eventos,
 protect_tab_info,,Info,Informações,
-protect_open_live,,Open live view,Abrir visualização em direto,
 protect_detected,,Detected,Detectado,
 protect_clear,,Clear,Limpar,
 protect_controls_none,,This device has no controls in Home Assistant.,Este dispositivo não possui controlos em Home Assistant.,don't translate Home Assistant
@@ -3241,8 +3244,8 @@ immich_display_slideshow,,Photo frame,Porta-retratos,
 immich_display_grid,,Grid,Rede,
 immich_display_stats,,Statistics,Estatísticas,
 immich_source_title,,Pictures from,Fotos de,
+homelab_slide_interval_title,,Next title every,Próximo título a cada,
 immich_interval_title,,Next picture every,Próxima foto cada,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,A moldura fotográfica muda de imagem a este ritmo. Uma grelha com meia largura também funciona como moldura de fotografia.,
 immich_years_ago,one,%1$d year ago,há %1$d ano,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,há %1$d anos,app fills in %1$d — keep them
 immich_years_ago,many,,há %1$d anos,
@@ -3283,7 +3286,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,a transferir,
 metube_nothing_queued,,Nothing in the queue,Nada na fila,
 metube_nothing_done,,No finished downloads,Nenhuma transferência concluída,
-metube_clear_done,,Clear finished,Limpar concluídas,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Isto esvazia a lista de downloads concluídos do MeTube. Os ficheiros permanecem, a menos que o MeTube esteja configurado para os eliminar juntamente com a lista.",
+homelab_history_clear,,Clear history,Limpar histórico,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Esvazia a história do SABnzbd. Os ficheiros descarregados permanecem.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,Esvazia a história do SABnzbd. Os ficheiros descarregados permanecem. Os torrents finalizados permanecem na lista até que os remova do cliente de torrent.,
+immich_opens_title,,Tapping opens,Tocar abre,
+immich_opens_photo,,The photo,A foto,
+immich_opens_library,,Whole library,Biblioteca inteira,
 metube_add_link,,Add link,Adicionar ligação,
 metube_link_hint,,Video or playlist link,Ligação de vídeo ou lista de reprodução,
 metube_send,,Download,Transferir,
@@ -3360,6 +3369,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s é removido da fi
 homelab_delete_item_confirm,,Delete,Eliminar,
 homelab_service_failed,,Not connected,Não conectado,
 homelab_service_open_settings,,Settings,Definições,
+homelab_service_sign_in,,Sign in,Entrar,
+homelab_service_signed_out,,Signed out,Desconectado,
 immich_page_settings,,Immich settings,Definições do Immich,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotos · %2$s vídeos,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Aparece quando o %1$s estiver configurado em Apps ligadas,app fills in %1$s — keep them

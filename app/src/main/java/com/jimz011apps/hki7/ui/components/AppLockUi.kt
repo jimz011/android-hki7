@@ -132,11 +132,20 @@ fun PageLockGate(lockKey: String?, content: @Composable () -> Unit) {
     val c = config
     val onScreen = LocalPageOnScreen.current
     if (lockKey != null && c != null) {
-        val delay = c.pageDelay(lockKey)
-        LaunchedEffect(lockKey, onScreen) {
-            if (onScreen) AppLockSession.pageEntered(lockKey, delay) else AppLockSession.pageLeft(lockKey)
+        val relockAfter = c.pageDelay(lockKey)
+        val latestRelockAfter by rememberUpdatedState(relockAfter)
+        LaunchedEffect(lockKey, onScreen, relockAfter) {
+            if (onScreen) {
+                AppLockSession.pageEntered(lockKey, relockAfter)
+            } else {
+                AppLockSession.pageLeft(lockKey, relockAfter)
+                if (relockAfter > 0) {
+                    kotlinx.coroutines.delay(relockAfter * 1000L)
+                    AppLockSession.relockIfDue(lockKey, relockAfter)
+                }
+            }
         }
-        DisposableEffect(lockKey) { onDispose { AppLockSession.pageLeft(lockKey) } }
+        DisposableEffect(lockKey) { onDispose { AppLockSession.pageLeft(lockKey, latestRelockAfter) } }
     }
     when {
         lockKey == null -> content()

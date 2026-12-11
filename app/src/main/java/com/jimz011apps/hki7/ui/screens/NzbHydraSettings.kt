@@ -308,6 +308,14 @@ internal fun ServiceSignInPage(url: String, title: String, onDone: () -> Unit) {
     val appColors = LocalHKIAppColors.current
     var webView by remember { mutableStateOf<android.webkit.WebView?>(null) }
     var loading by remember { mutableStateOf(true) }
+    val finish by androidx.compose.runtime.rememberUpdatedState(onDone)
+    androidx.compose.runtime.DisposableEffect(Unit) {
+        com.jimz011apps.hki7.data.SsoSignIn.opened()
+        onDispose {
+            android.webkit.CookieManager.getInstance().flush()
+            com.jimz011apps.hki7.data.SsoSignIn.closed()
+        }
+    }
     androidx.compose.ui.window.Dialog(
         onDismissRequest = onDone,
         properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)
@@ -342,13 +350,18 @@ internal fun ServiceSignInPage(url: String, title: String, onDone: () -> Unit) {
                             settings.domStorageEnabled = true
                             settings.loadWithOverviewMode = true
                             settings.useWideViewPort = true
+                            val target = url
                             android.webkit.CookieManager.getInstance().setAcceptCookie(true)
                             android.webkit.CookieManager.getInstance().setAcceptThirdPartyCookies(this, true)
                             webViewClient = object : android.webkit.WebViewClient() {
                                 override fun onPageStarted(view: android.webkit.WebView?, url: String?, favicon: android.graphics.Bitmap?) { loading = true }
+                                // The login page was shown; landing back on the service after it means signed in.
+                                private var sawLogin = false
                                 override fun onPageFinished(view: android.webkit.WebView?, url: String?) {
                                     loading = false
                                     android.webkit.CookieManager.getInstance().flush()
+                                    val onService = isServicePage(url, target)
+                                    if (!onService) sawLogin = true else if (sawLogin) finish()
                                 }
                             }
                             loadUrl(url)
@@ -368,6 +381,14 @@ internal fun ServiceSignInPage(url: String, title: String, onDone: () -> Unit) {
             if (w != null && w.canGoBack()) w.goBack() else onDone()
         }
     }
+}
+
+/** Whether [page] belongs to the service at [service] rather than to the login in front of it. */
+private fun isServicePage(page: String?, service: String): Boolean {
+    val at = page?.let(android.net.Uri::parse) ?: return false
+    val path = at.path.orEmpty()
+    return at.host == android.net.Uri.parse(service).host &&
+        !path.contains("outpost.goauthentik.io") && !path.contains("/if/flow/") && !path.contains("/oauth2/")
 }
 
 @Composable

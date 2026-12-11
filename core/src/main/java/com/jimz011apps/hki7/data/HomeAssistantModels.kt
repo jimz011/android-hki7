@@ -94,7 +94,8 @@ data class HAEntity(
     val entity_id: String,
     val state: String,
     val attributes: JsonObject? = null,
-    val last_changed: String? = null
+    val last_changed: String? = null,
+    val last_updated: String? = null
 ) {
     val friendlyName: String?
         get() = attributes?.get("friendly_name")?.jsonPrimitiveOrNull?.contentOrNull

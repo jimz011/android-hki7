@@ -182,7 +182,7 @@ internal class ServiceAuthInterceptor : Interceptor {
 private fun Response.isSignOnAnswer(): Boolean =
     code in 300..399 || (code in 200..299 && header("Content-Type")?.contains("html", ignoreCase = true) == true)
 
-class ServiceException(message: String) : Exception(message)
+class ServiceException(message: String, val code: Int? = null) : Exception(message)
 
 /**
  * One JSON (or text) call to a connected service. A redirect or an HTML page where JSON was
@@ -217,7 +217,6 @@ internal fun serviceRequest(
         if (body != null) connection.outputStream.use { it.write(body.toByteArray()) }
         val code = connection.responseCode
         val html = connection.contentType?.contains("html", ignoreCase = true) == true
-        keepSsoCookies(url, connection)
         if (code in 300..399 || (code in 200..299 && html && !expectHtml)) {
             // The proxy's own session ran out. With the identity provider's session still alive
             // a browser gets a new one without asking; do the same once before giving up.
@@ -229,9 +228,11 @@ internal fun serviceRequest(
             "A login page answered instead of $serviceName. Sign in to $serviceName in its settings, then try again."
             )
         }
+        // Only a real answer's cookies: a login page would swap the session for an anonymous one.
+        keepSsoCookies(url, connection)
         val text = (if (code in 200..299) connection.inputStream else connection.errorStream)?.bufferedReader()?.use { it.readText() }.orEmpty()
         if (code == 401 || code == 403) throw ServiceException("$serviceName refused the request ($code). Check the key.")
-        if (code == 404) throw ServiceException("Not found (404). Is this the $serviceName address?")
+        if (code == 404) throw ServiceException("Not found (404). Is this the $serviceName address?", code = 404)
         if (code !in 200..299) {
             val message = runCatching { (Json.parseToJsonElement(text) as? JsonObject)?.let { it["message"].str() ?: it["error"].str() } }.getOrNull()
             throw ServiceException("$serviceName: HTTP $code" + (message?.let { ": $it" } ?: text.take(120).takeIf { it.isNotBlank() }?.let { ": $it" } ?: ""))
@@ -273,52 +274,104 @@ private fun keepSsoCookies(url: String, connection: HttpURLConnection) {
 }
 
 /**
- * Follows the sign-on redirects for [target] like a browser would — carrying and storing cookies
- * for every host on the way — without showing anything. It succeeds when the chain lands back on
- * the service, which happens when the identity provider still knows the user. When it ends on a
- * login page instead, the user has to sign in again in the service's settings.
+ * Follows the sign-on redirects for [target] like a browser would — carrying cookies for every
+ * host on the way — without showing anything. It succeeds when the chain lands back on the
+ * service, which happens when the identity provider still knows the user. When it ends on a
+ * login page instead, the user has to sign in again: nothing is stored then (an anonymous session
+ * must not replace a real one), and the service is left alone for a while, so widgets that poll
+ * every few seconds don't hammer the identity provider.
  */
-internal fun ssoSilentRefresh(target: String): Boolean = synchronized(ssoRefreshLock) {
-    // Calls that hit the login page together share one refresh: the first one renews the session
-    // in the cookie jar, and the others wait here and then use it. Without this, each request
-    // starts its own redirect chain and the identity provider starts answering 429.
-    performSsoSilentRefresh(target)
+internal fun ssoSilentRefresh(target: String): Boolean {
+    if (SsoSignIn.pageOpen) return false
+    return synchronized(ssoRefreshLock) {
+        // Calls that hit the login page together share one refresh: the first one renews the session
+        // in the cookie jar, and the others wait here and then use it. Without this, each request
+        // starts its own redirect chain and the identity provider starts answering 429.
+        val host = runCatching { URL(target).host }.getOrNull() ?: return@synchronized false
+        if (!SsoSignIn.mayRetry(host)) return@synchronized false
+        // Null means the network failed, which says nothing about the sign-in.
+        val renewed = performSsoSilentRefresh(target)
+        if (renewed != null) SsoSignIn.refreshed(host, renewed)
+        renewed == true
+    }
 }
 
 private val ssoRefreshLock = Any()
 
-private fun performSsoSilentRefresh(target: String): Boolean = runCatching {
+/** What the silent renewals and the sign-in page need to know about each other. */
+internal object SsoSignIn {
+    /** While the user is signing in, nothing else may touch the login's cookies. */
+    @Volatile var pageOpen = false
+        private set
+
+    private val failedAt = java.util.concurrent.ConcurrentHashMap<String, Long>()
+    private val _signedIn = kotlinx.coroutines.flow.MutableStateFlow(0)
+
+    /** Counts closed sign-in pages, so whatever failed before one can load again. */
+    val signedIn: kotlinx.coroutines.flow.StateFlow<Int> = _signedIn
+
+    fun opened() { pageOpen = true }
+
+    fun closed() {
+        pageOpen = false
+        failedAt.clear()
+        _signedIn.value++
+    }
+
+    fun mayRetry(host: String, now: Long = System.currentTimeMillis()): Boolean =
+        failedAt[host]?.let { now - it !in 0 until RETRY_AFTER_MS } ?: true
+
+    fun refreshed(host: String, success: Boolean, now: Long = System.currentTimeMillis()) {
+        if (success) failedAt.remove(host) else failedAt[host] = now
+    }
+
+    private const val RETRY_AFTER_MS = 10 * 60 * 1000L
+}
+
+private fun performSsoSilentRefresh(target: String): Boolean? = runCatching {
     val manager = android.webkit.CookieManager.getInstance()
     if (manager.getCookie(target).isNullOrBlank()) return@runCatching false // never signed in through the app
     val targetHost = URL(target).host
     var current = URL(target)
+    // Cookies set along the way, kept aside until the chain turns out to be a renewed session.
+    val received = mutableListOf<Pair<String, String>>()
+    val byHost = mutableMapOf<String, MutableMap<String, String>>()
     repeat(12) {
+        val jar = nzbHydraSignInCookies(current.toString()) + byHost[current.host].orEmpty()
         val connection = (current.openConnection() as HttpURLConnection).apply {
             instanceFollowRedirects = false
             connectTimeout = 10_000
             readTimeout = 15_000
             setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android) HKI7")
             setRequestProperty("Accept", "text/html,application/xhtml+xml,*/*")
-            manager.getCookie(current.toString())?.let { setRequestProperty("Cookie", it) }
+            if (jar.isNotEmpty()) setRequestProperty("Cookie", jar.entries.joinToString("; ") { "${it.key}=${it.value}" })
         }
         try {
             val code = connection.responseCode
             connection.headerFields.entries.filter { it.key?.equals("Set-Cookie", true) == true }
-                .flatMap { it.value }.forEach { manager.setCookie(current.toString(), it) }
+                .flatMap { it.value }.forEach { cookie ->
+                    received += current.toString() to cookie
+                    val pair = cookie.substringBefore(';')
+                    byHost.getOrPut(current.host) { mutableMapOf() }[pair.substringBefore('=').trim()] = pair.substringAfter('=', "").trim()
+                }
             if (code in 300..399) {
                 val location = connection.getHeaderField("Location") ?: return@runCatching false
                 current = URL(current, location)
             } else {
-                manager.flush()
                 val path = current.path.orEmpty()
                 // A rate limit or a refusal is not a renewed session, whatever the host.
                 val refused = code == 401 || code == 403 || code == 429 || code >= 500
-                return@runCatching !refused && current.host == targetHost &&
+                val renewed = !refused && current.host == targetHost &&
                     !path.contains("outpost.goauthentik.io") && !path.contains("/if/flow/") && !path.contains("/oauth2/")
+                if (renewed && !SsoSignIn.pageOpen) {
+                    received.forEach { (url, cookie) -> manager.setCookie(url, cookie) }
+                    manager.flush()
+                }
+                return@runCatching renewed
             }
         } finally {
             connection.disconnect()
         }
     }
     false
-}.getOrDefault(false)
+}.getOrNull()

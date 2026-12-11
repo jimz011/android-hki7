@@ -1,6 +1,5 @@
 package com.jimz011apps.hki7.ui.screens
 
-import kotlin.time.Duration.Companion.milliseconds
 import androidx.core.net.toUri
 import android.content.Intent
 import androidx.compose.foundation.background
@@ -27,12 +26,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.foundation.layout.ColumnScope
 import com.jimz011apps.hki7.ui.components.LocalOpenTopLevelRoute
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -66,7 +63,6 @@ import com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH
 import com.jimz011apps.hki7.ui.components.itemCornerShape
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
@@ -81,9 +77,13 @@ const val IMMICH_DISPLAY_STATS = "stats"
 const val IMMICH_OPT_SOURCE = "source"
 const val IMMICH_OPT_TARGET = "target"
 const val IMMICH_OPT_TARGET_NAME = "target_name"
-const val IMMICH_OPT_INTERVAL = "interval"
 
-private val IMMICH_INTERVALS = listOf(10, 30, 60, 300)
+/** What a tap on the card opens: the photo it shows, its album (or other source), or the whole library. */
+const val IMMICH_OPT_OPENS = "opens"
+private const val IMMICH_OPENS_PHOTO = "photo"
+private const val IMMICH_OPENS_SOURCE = "source"
+private const val IMMICH_OPENS_LIBRARY = "library"
+private const val IMMICH_DEFAULT_INTERVAL = 30
 
 private val immichDateFormat: DateTimeFormatter = DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
 
@@ -140,7 +140,8 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
     val source = ImmichSource.of(widget.options[IMMICH_OPT_SOURCE])
     val target = widget.options[IMMICH_OPT_TARGET]
     val targetName = widget.options[IMMICH_OPT_TARGET_NAME]
-    val interval = widget.options[IMMICH_OPT_INTERVAL]?.toIntOrNull()?.coerceAtLeast(5) ?: 30
+    val interval = homelabInterval(widget.options, IMMICH_DEFAULT_INTERVAL)
+    val grid = display == IMMICH_DISPLAY_GRID
     var dialog by remember(widget.id) { mutableStateOf(false) }
     val title = stringResource(R.string.homelab_immich_title)
 
@@ -199,17 +200,10 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
 
     val data = rememberServiceData(
         key = Triple(config, source, target), every = 30.minutes, initial = emptyList(), cacheKey = "immich-assets"
-    ) { client.assets(source, target, if (display == IMMICH_DISPLAY_GRID) 24 else 60) }
+    ) { client.assets(source, target, if (grid) 24 else 60) }
     val assets = data.value
-    var index by remember(assets) { mutableIntStateOf(0) }
-    LaunchedEffect(assets, interval, display) {
-        if (assets.size < 2 || display == IMMICH_DISPLAY_GRID && widget.width == "full") return@LaunchedEffect
-        while (true) {
-            delay((interval * 1000L).milliseconds)
-            index = (index + 1) % assets.size
-        }
-    }
-    val current = assets.getOrNull(index)
+    val slides = rememberHomelabSlides(assets, if (grid) 0 else assets.size, interval, isEditMode)
+    val current = assets.getOrNull(slides.index)
     val sourceLabel = immichSourceLabel(source, targetName)
     val memory = source == ImmichSource.MEMORIES
     val empty = when {
@@ -219,35 +213,27 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         else -> null
     }
 
-    if (display == IMMICH_DISPLAY_GRID && widget.width == "full") {
+    if (grid) {
         HomelabCardFrame(
             widget = widget, icon = immichSourceIcon(source), title = sourceLabel,
             failure = data.error.takeIf { assets.isEmpty() }, settingsRoute = SETTINGS_ROUTE_IMMICH,
             status = if (assets.isNotEmpty()) assets.size.toString() else null,
             statusColor = MaterialTheme.colorScheme.primary,
-            onClick = if (isEditMode) null else ({ dialog = true })
+            onClick = if (isEditMode) null else ({ dialog = true }),
+            heroFills = empty == null,
+            hero = { square ->
+                if (empty != null) MdiIcon(immichSourceIcon(source), tint = appColors.onMuted, size = if (square) 48.dp else 36.dp)
+                else ImmichCardGrid(client, assets, columns = 3, rows = if (square) 3 else 2, Modifier.fillMaxSize())
+            }
         ) {
             if (empty != null) {
                 HomelabEmptyState(immichSourceIcon(source), empty, Modifier.weight(1f))
                 return@HomelabCardFrame
             }
-            val columns = if (widget.isSquare) 3 else 5
-            val rows = if (widget.isSquare) 3 else 2
-            Column(Modifier.fillMaxWidth().weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                (0 until rows).forEach { r ->
-                    Row(Modifier.fillMaxWidth().weight(1f), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                        (0 until columns).forEach { c ->
-                            val asset = assets.getOrNull(r * columns + c)
-                            Box(Modifier.weight(1f).fillMaxSize().clip(RoundedCornerShape(8.dp)).background(appColors.subtleSurface)) {
-                                if (asset != null) {
-                                    AsyncImage(client.thumbnailUrl(asset.id), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
-                                    if (asset.isVideo) MdiIcon("mdi:play-circle", tint = Color.White, size = 16.dp, modifier = Modifier.align(Alignment.BottomEnd).padding(3.dp))
-                                }
-                            }
-                        }
-                    }
-                }
-            }
+            ImmichCardGrid(
+                client, assets, columns = if (widget.isSquare) 3 else 5, rows = if (widget.isSquare) 3 else 2,
+                Modifier.fillMaxWidth().weight(1f)
+            )
         }
     } else {
         // The photo frame: one picture at a time across the whole card, label bottom left.
@@ -260,18 +246,43 @@ internal fun ImmichHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
             onClick = if (isEditMode) null else ({ dialog = true }),
             heroImage = current?.let { client.previewUrl(it.id) },
             fullBleed = true,
+            slides = slides,
             hero = { square ->
                 MdiIcon(immichSourceIcon(source), tint = appColors.onMuted, size = if (square) 48.dp else 36.dp)
             }
         ) {}
     }
     if (dialog) {
-        if (display == IMMICH_DISPLAY_GRID && widget.width == "full" || assets.isEmpty()) {
+        val opens = widget.options[IMMICH_OPT_OPENS] ?: if (grid) IMMICH_OPENS_SOURCE else IMMICH_OPENS_PHOTO
+        if (opens == IMMICH_OPENS_LIBRARY) {
+            ImmichBrowserDialog(widget, client, ImmichSource.MEMORIES, null, null) { dialog = false }
+        } else if (opens == IMMICH_OPENS_SOURCE || assets.isEmpty()) {
             ImmichBrowserDialog(widget, client, source, target, targetName) { dialog = false }
         } else {
             // The photo frame opens the picture it is showing, swipeable through the same set,
             // and closing it goes straight back to the dashboard.
-            ImmichViewerDialog(client, assets, index, memory = memory) { dialog = false }
+            ImmichViewerDialog(client, assets, slides.index, memory = memory) { dialog = false }
+        }
+    }
+}
+
+/** The card's thumbnails, sharing out whatever space it is given. */
+@Composable
+private fun ImmichCardGrid(client: ImmichClient, assets: List<ImmichAsset>, columns: Int, rows: Int, modifier: Modifier) {
+    val appColors = LocalHKIAppColors.current
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        (0 until rows).forEach { r ->
+            Row(Modifier.fillMaxWidth().weight(1f), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                (0 until columns).forEach { c ->
+                    val asset = assets.getOrNull(r * columns + c)
+                    Box(Modifier.weight(1f).fillMaxSize().clip(RoundedCornerShape(8.dp)).background(appColors.subtleSurface)) {
+                        if (asset != null) {
+                            AsyncImage(client.thumbnailUrl(asset.id), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                            if (asset.isVideo) MdiIcon("mdi:play-circle", tint = Color.White, size = 16.dp, modifier = Modifier.align(Alignment.BottomEnd).padding(3.dp))
+                        }
+                    }
+                }
+            }
         }
     }
 }
@@ -664,19 +675,19 @@ internal fun ImmichWidgetOptions(
             selected = target, circle = true
         ) { id, name -> onOptions(options + (IMMICH_OPT_TARGET to id) + (IMMICH_OPT_TARGET_NAME to name)) }
     }
-    if (mode == IMMICH_DISPLAY_SLIDESHOW || mode == IMMICH_DISPLAY_GRID) {
-        Text(stringResource(R.string.immich_interval_title), style = MaterialTheme.typography.labelLarge)
-        val current = options[IMMICH_OPT_INTERVAL]?.toIntOrNull() ?: 30
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            IMMICH_INTERVALS.forEach { seconds ->
-                FilterChip(
-                    selected = current == seconds,
-                    onClick = { onOptions(options + (IMMICH_OPT_INTERVAL to seconds.toString())) },
-                    label = { Text(if (seconds < 60) "${seconds}s" else "${seconds / 60}m") }
-                )
-            }
+    Text(stringResource(R.string.immich_opens_title), style = MaterialTheme.typography.labelLarge)
+    val opens = options[IMMICH_OPT_OPENS] ?: if (mode == IMMICH_DISPLAY_GRID) IMMICH_OPENS_SOURCE else IMMICH_OPENS_PHOTO
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        listOf(
+            IMMICH_OPENS_PHOTO to stringResource(R.string.immich_opens_photo),
+            IMMICH_OPENS_SOURCE to immichSourceLabel(source, options[IMMICH_OPT_TARGET_NAME]),
+            IMMICH_OPENS_LIBRARY to stringResource(R.string.immich_opens_library),
+        ).forEach { (key, label) ->
+            FilterChip(selected = opens == key, onClick = { onOptions(options + (IMMICH_OPT_OPENS to key)) }, label = { Text(label) })
         }
-        Text(stringResource(R.string.immich_interval_hint), color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+    }
+    if (mode == IMMICH_DISPLAY_SLIDESHOW) {
+        HomelabIntervalPicker(stringResource(R.string.immich_interval_title), options, IMMICH_DEFAULT_INTERVAL, onOptions)
     }
 }
 

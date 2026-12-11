@@ -3227,11 +3227,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,انقر للبحث,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,قم بإعداد NZBHydra في الإعدادات ›التطبيقات المتصلة أولاً.,
 unifi_section_protect,,Protect,يحمي,
+unifi_section_access,,Access,وصول,
+unifi_access_confirm_on,,Turn on %1$s?,هل تريد تفعيل %1$s؟,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,هل تريد إيقاف %1$s؟,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,يسري هذا على الفور على كل باب من عناصر التحكم في الوصول إلى UniFi.,
 protect_tab_live,,Live,يعيش,
 protect_tab_controls,,Controls,الضوابط,
 protect_tab_events,,Events,الأحداث,
 protect_tab_info,,Info,معلومات,
-protect_open_live,,Open live view,فتح العرض المباشر,
 protect_detected,,Detected,مُكتَشَف,
 protect_clear,,Clear,واضح,
 protect_controls_none,,This device has no controls in Home Assistant.,لا يحتوي هذا الجهاز على عناصر تحكم في Home Assistant.,don't translate Home Assistant
@@ -3304,8 +3307,8 @@ immich_display_slideshow,,Photo frame,إطار الصورة,
 immich_display_grid,,Grid,شبكة,
 immich_display_stats,,Statistics,إحصائيات,
 immich_source_title,,Pictures from,صور من,
+homelab_slide_interval_title,,Next title every,العنوان التالي كل,
 immich_interval_title,,Next picture every,الصورة التالية كل,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,يغير إطار الصورة الصورة بهذه الوتيرة. تعمل الشبكة بنصف العرض كإطار للصورة أيضًا.,
 immich_years_ago,one,%1$d year ago,%1$d منذ عام,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d منذ سنوات,app fills in %1$d — keep them
 immich_years_ago,zero,,%1$d منذ سنوات,
@@ -3352,7 +3355,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,جاري التحميل,
 metube_nothing_queued,,Nothing in the queue,لا شيء في قائمة الانتظار,
 metube_nothing_done,,No finished downloads,لم يتم الانتهاء من التنزيلات,
-metube_clear_done,,Clear finished,واضح الانتهاء,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.",يؤدي هذا إلى إفراغ قائمة التنزيلات النهائية في MeTube. تبقى الملفات ما لم يتم إعداد MeTube لحذفها مع القائمة.,
+homelab_history_clear,,Clear history,مسح التاريخ,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,هذا يفرغ تاريخ SABnzbd. تبقى الملفات التي تم تنزيلها.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,هذا يفرغ تاريخ SABnzbd. تبقى الملفات التي تم تنزيلها. تظل ملفات التورنت النهائية في القائمة حتى تقوم بإزالتها من عميل التورنت.,
+immich_opens_title,,Tapping opens,التنصت يفتح,
+immich_opens_photo,,The photo,الصورة,
+immich_opens_library,,Whole library,مكتبة كاملة,
 metube_add_link,,Add link,إضافة رابط,
 metube_link_hint,,Video or playlist link,رابط الفيديو أو قائمة التشغيل,
 metube_send,,Download,تحميل,
@@ -3435,6 +3444,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,تمت إزالة %1$s
 homelab_delete_item_confirm,,Delete,يمسح,
 homelab_service_failed,,Not connected,غير متصل,
 homelab_service_open_settings,,Settings,إعدادات,
+homelab_service_sign_in,,Sign in,تسجيل الدخول,
+homelab_service_signed_out,,Signed out,تم تسجيل الخروج,
 immich_page_settings,,Immich settings,إعدادات إيميتش,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s صور · %2$s مقاطع فيديو,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,يظهر بمجرد إعداد %1$s ضمن التطبيقات المتصلة,app fills in %1$s — keep them

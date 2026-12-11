@@ -209,9 +209,15 @@ private fun OpenBooksDialog(config: ServiceConfig, onDismiss: () -> Unit) {
         )
         if (state == OpenBooksState.CLOSED) {
             val openSettings = com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute.current
+            val signIn = rememberServiceSignIn(connectedServiceSettingsRoute(ConnectedService.OPENBOOKS), status?.first)
+            val signedIn by com.jimz011apps.hki7.data.SsoSignIn.signedIn.collectAsState()
+            val signedInBefore = remember { signedIn }
+            LaunchedEffect(signedIn) { if (signedIn != signedInBefore) session.connect() }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 androidx.compose.material3.OutlinedButton(onClick = { session.connect() }) { Text(stringResource(R.string.openbooks_reconnect)) }
-                if (openSettings != null) androidx.compose.material3.FilledTonalButton(onClick = {
+                if (signIn != null) androidx.compose.material3.FilledTonalButton(onClick = signIn.open) {
+                    Text(stringResource(R.string.homelab_service_sign_in))
+                } else if (openSettings != null) androidx.compose.material3.FilledTonalButton(onClick = {
                     onDismiss(); openSettings(connectedServiceSettingsRoute(ConnectedService.OPENBOOKS))
                 }) { Text(stringResource(R.string.homelab_service_open_settings)) }
             }

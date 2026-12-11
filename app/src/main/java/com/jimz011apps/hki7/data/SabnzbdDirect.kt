@@ -110,6 +110,9 @@ class SabnzbdDirectClient(private val config: SabnzbdDirectConfig) {
     /** Finished and failed downloads, newest first. */
     suspend fun history(source: String, limit: Int = 60): List<DownloadItem> = parseSabnzbdHistory(call("mode=history&limit=$limit"), source)
 
+    /** Empties the history list; what was downloaded stays on disk. */
+    suspend fun clearHistory() { call("mode=history&name=delete&value=all&del_files=0") }
+
     private fun enc(v: String) = URLEncoder.encode(v, "UTF-8")
 
     private suspend fun call(query: String): JsonObject = withContext(Dispatchers.IO) {

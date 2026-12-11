@@ -1,8 +1,6 @@
 package com.jimz011apps.hki7.ui.screens
 
-import kotlin.time.Duration.Companion.milliseconds
 import androidx.compose.ui.platform.LocalConfiguration
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -163,19 +161,13 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
 
     val shelf = bundle.upcoming
     // Half-width: a poster fills the card and the label says what and when; it cycles through
-    // what is coming (the first dozen) every few seconds while the card is on screen.
+    // what is coming (the first dozen) while the card is on screen, or goes by a swipe.
     val halfWidth = widget.width != "full"
     val cycle = minOf(shelf.size, 12)
-    var heroIndex by remember(widget.id) { mutableIntStateOf(0) }
-    LaunchedEffect(halfWidth, cycle) {
-        heroIndex = 0
-        if (!halfWidth || cycle < 2) return@LaunchedEffect
-        while (true) {
-            kotlinx.coroutines.delay(6_000.milliseconds)
-            heroIndex = (heroIndex + 1) % cycle
-        }
-    }
-    val next = if (halfWidth && cycle > 0) shelf[heroIndex % cycle] else shelf.firstOrNull()
+    val slides = rememberHomelabSlides(
+        widget.id, if (halfWidth) cycle else 0, homelabInterval(widget.options, HOMELAB_DEFAULT_MEDIA_INTERVAL), isEditMode
+    )
+    val next = shelf.getOrNull(slides.index)
     val nextWhen = next?.let { shortWhen(it) }.orEmpty()
     HomelabCardFrame(
         widget = widget,
@@ -189,6 +181,7 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
         statusColor = MaterialTheme.colorScheme.primary,
         onClick = if (isEditMode) null else ({ showDialog = true }),
         heroImage = next?.posterUrl,
+        slides = slides,
         hero = { _ ->
             MdiIcon(if (next != null) mediaKindIcon(next.kind) else "mdi:movie-off", tint = appColors.onMuted, size = 44.dp)
         }
@@ -204,7 +197,7 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
                 // A shelf of posters: the card is about recognising what is coming, and cover art
                 // does that faster than a list of titles.
                 Row(
-                    Modifier.fillMaxWidth().weight(1f).horizontalScroll(rememberScrollState()),
+                    Modifier.fillMaxWidth().weight(1f).horizontalScroll(rememberScrollState(), enabled = !LocalInSwipingStack.current),
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     shelf.take(12).forEach { item -> MediaPoster(item, Modifier.fillMaxHeight()) }

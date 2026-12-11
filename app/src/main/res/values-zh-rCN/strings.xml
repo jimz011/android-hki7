@@ -4389,7 +4389,6 @@
     <string name="protect_kind_other">设备</string>
     <string name="protect_kind_sensor">传感器</string>
     <string name="protect_kind_viewer">观众</string>
-    <string name="protect_open_live">打开实时查看</string>
     <string name="protect_press">按</string>
     <string name="protect_tab_controls">控制</string>
     <string name="protect_tab_events">活动</string>
@@ -4421,7 +4420,6 @@
     <string name="immich_display_slideshow">相框</string>
     <string name="immich_display_stats">统计</string>
     <string name="immich_display_subtitle">相框、缩略图网格或图书馆统计数据</string>
-    <string name="immich_interval_hint">相框以这种速度改变图像。半宽的网格也可以用作相框。</string>
     <string name="immich_interval_title">下一张图片每隔</string>
     <string name="immich_no_albums">没有专辑</string>
     <string name="immich_no_memories">今天没有回忆</string>
@@ -4491,7 +4489,6 @@
     <string name="homelab_tautulli_title">Tautulli</string>
     <string name="metube_add_link">添加链接</string>
     <string name="metube_added">已添加到 MeTube</string>
-    <string name="metube_clear_done">清除已完成</string>
     <string name="metube_default_preset">默认格式</string>
     <string name="metube_display_queue">队列</string>
     <string name="metube_display_recent">最近下载</string>
@@ -4701,4 +4698,18 @@
     <string name="homelab_requires_calibre_web">首先连接 Calibre-Web</string>
     <string name="homelab_tab_history">历史</string>
     <string name="settings_title_calibre_web">Calibre-Web</string>
+    <string name="homelab_slide_interval_title">下一个标题每隔</string>
+    <string name="homelab_history_clear">清除历史记录</string>
+    <string name="homelab_history_clear_sab">这清空了 SABnzbd 的历史记录。下载的文件会保留。</string>
+    <string name="homelab_history_clear_sab_torrents">这清空了 SABnzbd 的历史记录。下载的文件会保留。完成的 torrent 会保留在列表中，直到您将其从 torrent 客户端中删除。</string>
+    <string name="homelab_service_sign_in">登入</string>
+    <string name="homelab_service_signed_out">已退出</string>
+    <string name="immich_opens_library">整个图书馆</string>
+    <string name="immich_opens_photo">照片</string>
+    <string name="immich_opens_title">攻丝打开</string>
+    <string name="metube_clear_done_body">这会清空 MeTube 的已完成下载列表。这些文件会保留下来，除非 MeTube 设置为将它们与列表一起删除。</string>
+    <string name="unifi_access_confirm_body">这会立即对每扇门 UniFi Access 控制生效。</string>
+    <string name="unifi_access_confirm_off">关闭%1$s？</string>
+    <string name="unifi_access_confirm_on">打开%1$s？</string>
+    <string name="unifi_section_access">使用权</string>
 </resources>

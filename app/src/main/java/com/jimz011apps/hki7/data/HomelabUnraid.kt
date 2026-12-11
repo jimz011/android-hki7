@@ -9,7 +9,8 @@ import java.util.Locale
  * Three integrations are in use (domalab's ha-unraid and its management-agent successor, and
  * chris-mc1's `unraid_api`) and none of them shares a key scheme with another, so classification
  * works on the object ids, which all three build the same way: `<server>_<part>_<metric>`. The
- * server prefix is found as the longest prefix every id shares and dropped first.
+ * server prefix is found as the longest prefix every id shares and dropped first. With several of
+ * them installed each is read on its own and the results are merged, see [mergeUnraidServers].
  */
 enum class UnraidDiskRole { PARITY, DATA, CACHE, POOL, FLASH, OTHER }
 
@@ -84,11 +85,102 @@ private fun prettify(raw: String): String =
         else word.replaceFirstChar { it.titlecase(Locale.getDefault()) }
     }
 
+/** The Unraid integrations in use, in the order their readings are preferred. */
+fun unraidPlatforms(registry: List<HAEntityRegistryEntry>): List<String> =
+    HomelabPlatform.UNRAID.filter { p -> registry.any { it.platform == p && it.disabled_by == null } }
+
+/** What an Unraid integration is called; they are product names, so not translated. */
+fun unraidPlatformName(platform: String): String = when (platform) {
+    "unraid_api" -> "Unraid API"
+    "unraid_management_agent" -> "Unraid Management Agent"
+    "unraid_connect" -> "Unraid Connect"
+    else -> "Unraid"
+}
+
+/** Page-settings visibility key that switches one integration off. */
+fun unraidPlatformKey(platform: String) = "integration:$platform"
+
+/**
+ * The server from every integration whose [unraidPlatformKey] isn't in [hidden]; parts that more
+ * than one of them reports appear once. Hiding all of them counts as hiding none.
+ */
 fun buildUnraidServer(
     registry: List<HAEntityRegistryEntry>,
     devices: List<HADeviceRegistryEntry>,
     states: Map<String, HAEntity>,
+    hidden: Collection<String> = emptyList(),
 ): UnraidServer {
+    val all = unraidPlatforms(registry)
+    val used = all.filter { unraidPlatformKey(it) !in hidden }.ifEmpty { all }
+    val platformById = registry.associate { it.entity_id to it.platform }
+    val parts = used.map { platform ->
+        val rests = mutableMapOf<String, String>()
+        buildUnraidServer(registry.filter { it.platform == platform }, devices, states, platformById, rests) to rests
+    }
+    if (parts.size <= 1) return parts.firstOrNull()?.first
+        ?: buildUnraidServer(emptyList(), devices, states, platformById, mutableMapOf())
+    val rests = parts.fold(emptyMap<String, String>()) { acc, p -> acc + p.second }
+    return parts.map { it.first }.reduce { a, b -> mergeUnraidServers(a, b) { rests[it] ?: it } }
+}
+
+/**
+ * [a] with what only [b] knows added: the same disk, share, container, VM or reading from both
+ * appears once, as [a] has it. [rest] is an entity's id without the server's name.
+ */
+private fun mergeUnraidServers(a: UnraidServer, b: UnraidServer, rest: (String) -> String): UnraidServer {
+    fun norm(key: String) = key.lowercase(Locale.ROOT).filter(Char::isLetterOrDigit)
+    fun <T> merge(left: List<T>, right: List<T>, key: (T) -> String, join: (T, T) -> T): List<T> {
+        val extra = right.toMutableList()
+        val joined = left.map { l ->
+            val match = extra.firstOrNull { norm(key(it)) == norm(key(l)) } ?: return@map l
+            extra.remove(match)
+            join(l, match)
+        }
+        return joined + extra
+    }
+    fun ids(left: List<String>, right: List<String>, key: (String) -> String): List<String> {
+        val known = left.mapTo(mutableSetOf(), key)
+        return left + right.filter { known.add(key(it)) }
+    }
+    fun workloads(left: List<UnraidWorkload>, right: List<UnraidWorkload>) =
+        merge(left, right, { it.key }) { l, r -> l.copy(switchId = l.switchId ?: r.switchId, metrics = r.metrics + l.metrics) }
+            .sortedBy { it.name.lowercase() }
+    // One says network_br0_inbound, another network_br0_rx; ups_<model>_battery, ups_battery.
+    fun networkKey(id: String) = rest(id).replace("inbound", "rx").replace("outbound", "tx")
+    fun lastWord(id: String) = rest(id).substringAfterLast('_')
+    return UnraidServer(
+        system = b.system + a.system,
+        array = b.array + a.array,
+        parity = b.parity + a.parity,
+        disks = merge(a.disks, b.disks, { it.key }) { l, r -> l.copy(metrics = r.metrics + l.metrics) }.sortedWith(DISK_ORDER),
+        shares = merge(a.shares, b.shares, { it.key }) { l, r -> l.copy(metrics = r.metrics + l.metrics) }.sortedBy { it.name.lowercase() },
+        containers = workloads(a.containers, b.containers),
+        vms = workloads(a.vms, b.vms),
+        ups = ids(a.ups, b.ups, ::lastWord),
+        network = ids(a.network, b.network, ::networkKey),
+        temperatures = ids(a.temperatures, b.temperatures, rest),
+        fans = ids(a.fans, b.fans, rest),
+        buttons = ids(a.buttons, b.buttons, rest),
+        other = ids(a.other, b.other, rest),
+    )
+}
+
+private val DISK_ORDER = compareBy<UnraidDisk>({ it.role.ordinal }, { it.key.filter(Char::isDigit).toIntOrNull() ?: 0 }, { it.key })
+
+/** One integration's view of the server. [rests] receives each entity's id without the server's name. */
+private fun buildUnraidServer(
+    registry: List<HAEntityRegistryEntry>,
+    devices: List<HADeviceRegistryEntry>,
+    states: Map<String, HAEntity>,
+    platformById: Map<String, String?>,
+    rests: MutableMap<String, String>,
+): UnraidServer {
+    // HA numbers an id another integration already took ("sensor.tower_cpu_usage_2").
+    fun objectId(e: HAEntityRegistryEntry): String {
+        val plain = e.entity_id.replace(Regex("_\\d$"), "")
+        val owner = platformById[plain]
+        return (if (plain != e.entity_id && owner != null && owner != e.platform) plain else e.entity_id).substringAfter('.')
+    }
     // Only entities HA is actually running: a registry entry with no state (or one HA restored
     // from storage because the integration stopped providing it) is a container or disk that has
     // since gone away.
@@ -97,7 +189,7 @@ fun buildUnraidServer(
             (states.isEmpty() || states[it.entity_id]?.let { s -> s.attributes?.get("restored")?.toString() != "true" } == true)
     }
     val devicesById = devices.associateBy { it.id }
-    val objectIds = entries.map { it.entity_id.substringAfter('.') }
+    val objectIds = entries.map(::objectId)
     // Common `<server>_` prefix (e.g. "tower_" or "unraid_"), dropped before classifying.
     val prefix = objectIds.takeIf { it.size > 1 }?.reduce { acc, s -> acc.commonPrefixWith(s) }
         ?.let { it.substring(0, it.lastIndexOf('_') + 1) }.orEmpty()
@@ -125,8 +217,8 @@ fun buildUnraidServer(
 
     entries.forEach { e ->
         val domain = e.entity_id.substringBefore('.')
-        val obj = e.entity_id.substringAfter('.')
-        val rest = obj.removePrefix(prefix).removePrefix("unraid_")
+        val rest = objectId(e).removePrefix(prefix).removePrefix("unraid_")
+        rests[e.entity_id] = rest
         val device = e.device_id?.let(devicesById::get)
         val deviceModel = device?.model.orEmpty().lowercase()
         val deviceName = device?.name_by_user ?: device?.name
@@ -188,7 +280,8 @@ fun buildUnraidServer(
                 val name = if ("share" in deviceModel && deviceName != null) deviceName.lowercase().replace(' ', '_')
                 else rest.removePrefix("share_").substringBeforeLast("_usage").substringBeforeLast("_free").substringBeforeLast("_used").substringBeforeLast("_size")
                 val metric = diskMetric(rest.removePrefix("share_").removePrefix(name).trim('_'), domain)
-                shares.getOrPut(name) { mutableMapOf() }.putIfAbsent(metric, e.entity_id)
+                // The management agent calls it "<share>_storage_usage".
+                shares.getOrPut(name.removeSuffix("_storage").ifEmpty { name }) { mutableMapOf() }.putIfAbsent(metric, e.entity_id)
             }
             rest.startsWith("array") -> {
                 val metric = when {
@@ -247,7 +340,7 @@ fun buildUnraidServer(
     }
     val diskList = disks.map { (key, metrics) ->
         UnraidDisk(key, diskNames[key] ?: prettify(key.replace(Regex("([a-z])(\\d)"), "$1_$2")), role(key), metrics)
-    }.sortedWith(compareBy({ it.role.ordinal }, { it.key.filter(Char::isDigit).toIntOrNull() ?: 0 }, { it.key }))
+    }.sortedWith(DISK_ORDER)
 
     return UnraidServer(
         system = system,

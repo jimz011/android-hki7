@@ -76,6 +76,7 @@ import com.jimz011apps.hki7.data.UnifiModel
 import com.jimz011apps.hki7.data.UnifiRuleKind
 import com.jimz011apps.hki7.data.UnifiWlan
 import com.jimz011apps.hki7.data.attrString
+import com.jimz011apps.hki7.data.HomelabPlatform
 import com.jimz011apps.hki7.data.buildUnifiModel
 import com.jimz011apps.hki7.data.formatRate
 import com.jimz011apps.hki7.data.isUnavailable
@@ -119,18 +120,45 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
 
     // Model from the registry; names need states, but only once — they are re-read live below.
     val namesSnapshot = remember(registry) { viewModel.entitiesForNow(registry.filter { it.platform == "unifi" }.map { it.entity_id }).associateBy { it.entity_id } }
-    val model = remember(registry, devices, namesSnapshot) { buildUnifiModel(registry, devices, namesSnapshot) }
+    // Which of the installed UniFi integrations the page shows, from its settings.
+    val pageConfigs by viewModel.pageConfigsMapping.collectAsState()
+    val hidden = pageConfigs[UNIFI_PAGE_KEY]?.hiddenSections.orEmpty()
+    val integrations = remember(registry) {
+        val platforms = registry.mapTo(HashSet()) { it.platform }
+        listOf(HomelabPlatform.UNIFI to "UniFi Network", HomelabPlatform.UNIFI_PROTECT to "UniFi Protect", HomelabPlatform.UNIFI_ACCESS to "UniFi Access")
+            .filter { it.first in platforms }
+    }
+    fun shown(platform: String) = unifiIntegrationKey(platform) !in hidden
+    val showNetwork = shown(HomelabPlatform.UNIFI)
+    val showProtect = shown(HomelabPlatform.UNIFI_PROTECT)
+    val showAccess = shown(HomelabPlatform.UNIFI_ACCESS)
+    val model = remember(registry, devices, namesSnapshot, showNetwork) {
+        if (showNetwork) buildUnifiModel(registry, devices, namesSnapshot) else buildUnifiModel(emptyList(), emptyList(), emptyMap())
+    }
+    val access = remember(registry, devices, showAccess) {
+        if (showAccess) com.jimz011apps.hki7.data.buildAccessDevices(registry, devices) else emptyList()
+    }
     // UniFi Protect, when that integration is installed too: cameras, doorbells and sensors.
     val protectSnapshot = remember(registry) { viewModel.entitiesForNow(registry.filter { it.platform == com.jimz011apps.hki7.data.HomelabPlatform.UNIFI_PROTECT }.map { it.entity_id }).associateBy { it.entity_id } }
-    val protect = remember(registry, devices, protectSnapshot) { com.jimz011apps.hki7.data.buildProtectModel(registry, devices, protectSnapshot) }
-    val ids = remember(model, protect) { model.entityIds + protect.entityIds }
+    val protect = remember(registry, devices, protectSnapshot, showProtect) {
+        com.jimz011apps.hki7.data.buildProtectModel(if (showProtect) registry else emptyList(), devices, protectSnapshot)
+    }
+    val ids = remember(model, protect, access) { model.entityIds + protect.entityIds + access.flatMap { it.entityIds } }
+    val nothing = model.isEmpty && protect.isEmpty && access.isEmpty()
     val flow = remember(viewModel, ids) { viewModel.entitiesFor(ids) }
     val entities by flow.collectAsState()
     val states = remember(entities) { UnifiStates(entities.associateBy { it.entity_id }) }
     val actions = rememberHomelabActions(viewModel)
     val catalog = rememberUnifiCatalog()
 
-    var section by rememberSaveable { mutableStateOf("overview") }
+    var chosenSection by rememberSaveable { mutableStateOf("overview") }
+    val sections = buildSet {
+        add("overview")
+        if (!model.isEmpty) addAll(listOf("devices", "wifi", "clients", "rules"))
+        if (!protect.isEmpty) add("protect")
+        if (access.isNotEmpty()) add("access")
+    }
+    val section = chosenSection.takeIf { it in sections } ?: "overview"
     var query by rememberSaveable { mutableStateOf("") }
     var openDevice by remember { mutableStateOf<UnifiDevice?>(null) }
     var openWlan by remember { mutableStateOf<UnifiWlan?>(null) }
@@ -148,9 +176,10 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
         subtitle = subtitle,
         pageKey = UNIFI_PAGE_KEY,
         pageSettingsTitle = stringResource(R.string.unifi_page_settings),
+        visibilityGroups = if (integrations.size < 2) emptyList() else integrations.map { (platform, name) -> unifiIntegrationKey(platform) to name },
         showBadgeBar = false,
         onBack = onBack,
-        headerBar = if (model.isEmpty && protect.isEmpty) null else ({
+        headerBar = if (nothing) null else ({
             Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 listOf(
                     "overview" to (R.string.unifi_section_overview to "mdi:view-dashboard"),
@@ -158,11 +187,12 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                     "wifi" to (R.string.unifi_section_wifi to "mdi:wifi"),
                     "clients" to (R.string.unifi_section_clients to "mdi:devices"),
                     "protect" to (R.string.unifi_section_protect to "mdi:cctv"),
+                    "access" to (R.string.unifi_section_access to "mdi:door-closed-lock"),
                     "rules" to (R.string.unifi_section_rules to "mdi:shield-lock")
-                ).filter { it.first != "protect" || !protect.isEmpty }.forEach { (key, value) ->
+                ).filter { it.first in sections }.forEach { (key, value) ->
                     FilterChip(
                         selected = section == key,
-                        onClick = { section = key },
+                        onClick = { chosenSection = key },
                         label = { Text(stringResource(value.first)) },
                         leadingIcon = { MdiIcon(value.second, size = 16.dp) }
                     )
@@ -170,7 +200,7 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
             }
         })
     ) { padding ->
-        if (model.isEmpty && protect.isEmpty) {
+        if (nothing) {
             HomelabEmptyState("si:ubiquiti", stringResource(R.string.unifi_empty), Modifier.fillMaxSize().padding(padding).padding(top = 80.dp))
             return@HKIPage
         }
@@ -203,6 +233,17 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
                 if (section == "protect" && others.isNotEmpty()) {
                     item { HomelabSectionLabel(stringResource(R.string.protect_devices), others.size.toString()) }
                     others.forEach { d -> item(key = "pd-" + d.deviceId) { ProtectDeviceRow(d, states) { openProtect = d.deviceId } } }
+                }
+            }
+            if (section == "overview" || section == "access") {
+                access.forEach { device ->
+                    item(key = "access-" + device.deviceId) {
+                        // The system-wide device carries the integration's own name; don't say it twice.
+                        HomelabSectionLabel(device.name, if (device.name.contains("access", ignoreCase = true)) null else stringResource(R.string.unifi_section_access))
+                        HomelabRow {
+                            (device.controlIds + device.readingIds).forEach { id -> AccessRow(id, states[id], device, actions) }
+                        }
+                    }
                 }
             }
             if ((section == "overview" || section == "devices") && model.devices.isNotEmpty()) {
@@ -260,7 +301,7 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
             }
             if (section == "overview" && model.clients.isNotEmpty()) {
                 item {
-                    OutlinedButton(onClick = { section = "clients" }, modifier = Modifier.fillMaxWidth()) {
+                    OutlinedButton(onClick = { chosenSection = "clients" }, modifier = Modifier.fillMaxWidth()) {
                         MdiIcon("mdi:devices", size = 16.dp)
                         Spacer(Modifier.width(8.dp))
                         Text(pluralStringResource(R.plurals.unifi_show_clients, model.clients.size, model.clients.size))
@@ -304,6 +345,38 @@ fun UnifiScreen(viewModel: MainViewModel, onBack: (() -> Unit)? = null) {
         } ?: run { openProtect = null }
     }
     openWlan?.let { wlan -> UnifiWlanDialog(model.wlans.firstOrNull { it.name == wlan.name } ?: wlan, states, viewModel, actions) { openWlan = null } }
+    }
+}
+
+/** Page-settings visibility key that switches one UniFi integration off. */
+private fun unifiIntegrationKey(platform: String) = "integration:$platform"
+
+/** One control or reading of UniFi Access; the switches that act on every door ask first. */
+@Composable
+private fun AccessRow(id: String, entity: HAEntity?, device: com.jimz011apps.hki7.data.AccessDevice, actions: HomelabActions) {
+    if (id !in device.emergencyIds) {
+        ProtectControl(id, entity, device.name, actions)
+        return
+    }
+    var confirm by remember { mutableStateOf<Boolean?>(null) }
+    val title = protectShortName(entity, id, device.name)
+    HomelabSwitchRow(
+        title = title, subtitle = null,
+        icon = if ("evacuation" in id) "mdi:exit-run" else "mdi:lock-alert",
+        checked = entity?.state == "on", enabled = entity?.isUnavailable == false
+    ) { confirm = it }
+    confirm?.let { on ->
+        com.jimz011apps.hki7.ui.components.ModernAlertDialog(
+            onDismissRequest = { confirm = null },
+            title = { Text(stringResource(if (on) R.string.unifi_access_confirm_on else R.string.unifi_access_confirm_off, title)) },
+            text = { Text(stringResource(R.string.unifi_access_confirm_body)) },
+            confirmButton = {
+                androidx.compose.material3.TextButton(onClick = { confirm = null; actions.setSwitch(id, on) }) {
+                    Text(stringResource(android.R.string.ok), color = MaterialTheme.colorScheme.error)
+                }
+            },
+            dismissButton = { androidx.compose.material3.TextButton(onClick = { confirm = null }) { Text(stringResource(android.R.string.cancel)) } }
+        )
     }
 }
 

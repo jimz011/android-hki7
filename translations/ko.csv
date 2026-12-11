@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,검색하려면 탭하세요.,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,먼저 설정 › 연결된 앱에서 NZBHydra를 설정하세요.,
 unifi_section_protect,,Protect,보호하다,
+unifi_section_access,,Access,입장,
+unifi_access_confirm_on,,Turn on %1$s?,%1$s을 켜시겠습니까?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,%1$s을 끄시겠습니까?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,이는 모든 문 UniFi Access 제어에 즉시 적용됩니다.,
 protect_tab_live,,Live,실시간,
 protect_tab_controls,,Controls,컨트롤,
 protect_tab_events,,Events,이벤트,
 protect_tab_info,,Info,정보,
-protect_open_live,,Open live view,라이브 뷰 열기,
 protect_detected,,Detected,감지됨,
 protect_clear,,Clear,정상,
 protect_controls_none,,This device has no controls in Home Assistant.,이 장치에는 Home Assistant에 컨트롤이 없습니다.,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,액자,
 immich_display_grid,,Grid,그리드,
 immich_display_stats,,Statistics,통계,
 immich_source_title,,Pictures from,사진 출처:,
+homelab_slide_interval_title,,Next title every,다음 타이틀 간격,
 immich_interval_title,,Next picture every,다음 사진은 매,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,포토 프레임은 이 속도로 사진을 변경합니다. 너비가 절반인 격자는 사진 프레임으로도 작동합니다.,
 immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d년 전,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,다운로드 중,
 metube_nothing_queued,,Nothing in the queue,대기열에 아무것도 없습니다,
 metube_nothing_done,,No finished downloads,완료된 다운로드가 없습니다.,
-metube_clear_done,,Clear finished,클리어 완료,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.",이렇게 하면 MeTube의 완료된 다운로드 목록이 비워집니다. MeTube가 목록과 함께 파일을 삭제하도록 설정하지 않는 한 파일은 그대로 유지됩니다.,
+homelab_history_clear,,Clear history,기록 지우기,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,그러면 SABnzbd의 기록이 비워집니다. 다운로드한 파일은 그대로 유지됩니다.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,그러면 SABnzbd의 기록이 비워집니다. 다운로드한 파일은 그대로 유지됩니다. 완료된 토렌트는 토렌트 클라이언트에서 제거할 때까지 목록에 유지됩니다.,
+immich_opens_title,,Tapping opens,탭하면 열립니다,
+immich_opens_photo,,The photo,사진,
+immich_opens_library,,Whole library,도서관 전체,
 metube_add_link,,Add link,링크 추가,
 metube_link_hint,,Video or playlist link,동영상 또는 재생목록 링크,
 metube_send,,Download,다운로드,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s이 대기열에�
 homelab_delete_item_confirm,,Delete,삭제,
 homelab_service_failed,,Not connected,연결되지 않음,
 homelab_service_open_settings,,Settings,설정,
+homelab_service_sign_in,,Sign in,로그인,
+homelab_service_signed_out,,Signed out,로그아웃됨,
 immich_page_settings,,Immich settings,이미히 설정,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s 사진 · %2$s 동영상,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,연결된 앱 아래에 %1$s이 설정되면 표시됩니다.,app fills in %1$s — keep them

@@ -609,6 +609,15 @@ class PushForegroundService : Service() {
         }
     }
 
+    /**
+     * Android 15+ gives dataSync services six hours a day in the background, then crashes any that
+     * doesn't stop here. Opening the app resets the allowance and brings the connection back.
+     */
+    override fun onTimeout(startId: Int, fgsType: Int) {
+        isRunning = false
+        stopSelf()
+    }
+
     override fun onDestroy() {
         isRunning = false
         scope.cancel()
@@ -687,16 +696,6 @@ class PushForegroundService : Service() {
             val _ = runCatching {
                 ContextCompat.startForegroundService(context, Intent(context, PushForegroundService::class.java))
             }
-        }
-
-        /**
-         * Boot-time variant. On Android 15+ the OS forbids launching a dataSync foreground service
-         * from a BOOT_COMPLETED receiver, so we don't try — the connection comes up the next time
-         * the user opens the app. Pre-15 devices restore the persistent connection immediately.
-         */
-        fun startFromBoot(context: Context) {
-            if (Build.VERSION.SDK_INT >= 35) return
-            start(context)
         }
 
         fun stop(context: Context) {

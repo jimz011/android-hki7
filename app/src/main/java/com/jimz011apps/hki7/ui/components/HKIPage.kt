@@ -1017,7 +1017,8 @@ fun HKIPage(
                 }
             }
 
-            if (!pageLocked) headerBar?.invoke()
+            // Not before the lock is known either, or a locked page shows its bar for a frame.
+            if (!pageLocked && (lockKey == null || lockConfig != null)) headerBar?.invoke()
 
             Box(
                 modifier = Modifier

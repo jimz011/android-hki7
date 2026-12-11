@@ -33,6 +33,8 @@ import com.jimz011apps.hki7.data.ConnectedService
 import com.jimz011apps.hki7.data.ConnectedServiceStore
 import com.jimz011apps.hki7.data.HKIHomelabWidget
 import com.jimz011apps.hki7.data.ServiceConfig
+import androidx.compose.runtime.setValue
+import kotlinx.coroutines.flow.map
 import com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
@@ -46,6 +48,41 @@ internal fun rememberServiceConfig(service: ConnectedService): ServiceConfig? {
     val context = LocalContext.current
     val config by remember(context, service) { ConnectedServiceStore.configFlow(context, service) }.collectAsState(initial = null)
     return config
+}
+
+/** Whether [error] is a service's "a login page answered instead": its single sign-on ran out. */
+internal fun isSignInError(error: String?): Boolean = error?.startsWith("A login page answered") == true
+
+/** Opens the sign-in page of a connected app right where it is called from, and the page itself. */
+internal class ServiceSignIn(val open: () -> Unit)
+
+/**
+ * The sign-in for the connected app behind [settingsRoute], or null when [error] isn't about one
+ * (or its address isn't known), so the caller falls back to that app's settings.
+ */
+@Composable
+internal fun rememberServiceSignIn(settingsRoute: String?, error: String?): ServiceSignIn? {
+    val context = LocalContext.current
+    var open by androidx.compose.runtime.remember { androidx.compose.runtime.mutableStateOf(false) }
+    if (!open && !isSignInError(error)) return null
+    val service = ConnectedService.entries.firstOrNull { connectedServiceSettingsRoute(it) == settingsRoute }
+    val urlFlow = remember(context, settingsRoute) {
+        when {
+            service != null -> ConnectedServiceStore.configFlow(context, service).map { it.url }
+            settingsRoute == com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH -> com.jimz011apps.hki7.data.ImmichStore.configFlow(context).map { it.url }
+            settingsRoute == com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_NZBHYDRA -> com.jimz011apps.hki7.data.NzbHydraStore.configFlow(context).map { it.url }
+            else -> kotlinx.coroutines.flow.flowOf("")
+        }
+    }
+    val url by urlFlow.collectAsState(initial = "")
+    if (url.isBlank()) return null
+    val title = when {
+        service != null -> stringResource(R.string.service_sign_in, connectedServiceName(service))
+        settingsRoute == com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH -> stringResource(R.string.immich_sign_in)
+        else -> stringResource(R.string.nzbhydra_sign_in)
+    }
+    if (open) ServiceSignInPage(url, title) { open = false }
+    return ServiceSignIn { open = true }
 }
 
 /** The card a service widget shows until its connected app is set up; tapping opens its settings. */

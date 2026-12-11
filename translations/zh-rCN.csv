@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,点击搜索,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,首先在“设置”>“连接的应用程序”中设置 NZBHydra。,
 unifi_section_protect,,Protect,保护,
+unifi_section_access,,Access,使用权,
+unifi_access_confirm_on,,Turn on %1$s?,打开%1$s？,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,关闭%1$s？,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,这会立即对每扇门 UniFi Access 控制生效。,
 protect_tab_live,,Live,居住,
 protect_tab_controls,,Controls,控制,
 protect_tab_events,,Events,活动,
 protect_tab_info,,Info,信息,
-protect_open_live,,Open live view,打开实时查看,
 protect_detected,,Detected,检测到,
 protect_clear,,Clear,清除,
 protect_controls_none,,This device has no controls in Home Assistant.,该设备在 Home Assistant 中没有控件。,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,相框,
 immich_display_grid,,Grid,网格,
 immich_display_stats,,Statistics,统计,
 immich_source_title,,Pictures from,图片来自,
+homelab_slide_interval_title,,Next title every,下一个标题每隔,
 immich_interval_title,,Next picture every,下一张图片每隔,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,相框以这种速度改变图像。半宽的网格也可以用作相框。,
 immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d 年前,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,正在下载,
 metube_nothing_queued,,Nothing in the queue,队列为空,
 metube_nothing_done,,No finished downloads,没有已完成的下载,
-metube_clear_done,,Clear finished,清除已完成,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.",这会清空 MeTube 的已完成下载列表。这些文件会保留下来，除非 MeTube 设置为将它们与列表一起删除。,
+homelab_history_clear,,Clear history,清除历史记录,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,这清空了 SABnzbd 的历史记录。下载的文件会保留。,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,这清空了 SABnzbd 的历史记录。下载的文件会保留。完成的 torrent 会保留在列表中，直到您将其从 torrent 客户端中删除。,
+immich_opens_title,,Tapping opens,攻丝打开,
+immich_opens_photo,,The photo,照片,
+immich_opens_library,,Whole library,整个图书馆,
 metube_add_link,,Add link,添加链接,
 metube_link_hint,,Video or playlist link,视频或播放列表链接,
 metube_send,,Download,下载,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s 已从队列中�
 homelab_delete_item_confirm,,Delete,删除,
 homelab_service_failed,,Not connected,未连接,
 homelab_service_open_settings,,Settings,设置,
+homelab_service_sign_in,,Sign in,登入,
+homelab_service_signed_out,,Signed out,已退出,
 immich_page_settings,,Immich settings,Immich 设置,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s 张照片 · %2$s 个视频,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,在已连接应用中设置 %1$s 后显示,app fills in %1$s — keep them

@@ -181,9 +181,24 @@ object AppLockSession {
     fun unlockApp() { _appUnlocked.value = true; failures = 0 }
     fun unlockPage(key: String) { _unlockedPages.update { it + key }; leftAt.remove(key); failures = 0 }
 
-    /** A page went off screen; its timer starts. */
-    fun pageLeft(key: String) {
-        if (key in _unlockedPages.value) leftAt.putIfAbsent(key, SystemClock.elapsedRealtime())
+    /**
+     * A page went off screen. One that locks immediately is locked right now: the pagers keep it
+     * composed, so leaving that until it comes back let its contents slide in before the lock.
+     * Any other delay starts counting.
+     */
+    fun pageLeft(key: String, delaySeconds: Int) {
+        if (key !in _unlockedPages.value) return
+        if (delaySeconds == 0) {
+            leftAt.remove(key)
+            _unlockedPages.update { it - key }
+        } else leftAt.putIfAbsent(key, SystemClock.elapsedRealtime())
+    }
+
+    /** Locks a page that is still off screen once its timer has run out. */
+    fun relockIfDue(key: String, delaySeconds: Int) {
+        if (!relockDue(key, delaySeconds)) return
+        leftAt.remove(key)
+        _unlockedPages.update { it - key }
     }
 
     /** A page came back on screen: lock it again if it was away for longer than its timer. */

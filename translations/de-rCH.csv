@@ -2433,7 +2433,7 @@ ui_reset_everything_2d6cd07,,Reset Everything,Alles zurücksetzen,
 ui_restart_b134bd5,,Restart,Neustart,
 ui_restart_home_assistant_0206bf0,,Restart Home Assistant?,Home Assistant neu starten?,don't translate Home Assistant
 ui_restart_home_assistant_551322c,,Restart Home Assistant,Starten Sie Home Assistant neu,don't translate Home Assistant
-ui_restarting_b86eee1,,Restarting…,Neustart…,
+ui_restarting_b86eee1,,Restarting…,Neustart...,
 ui_restore_3cbe6d6,,Restore,Wiederherstellen,
 ui_restore_backup_a65eaa8,,Restore backup,Sicherung wiederherstellen,
 ui_restore_from_cloud_52b6663,,Restore from cloud,Aus der Cloud wiederherstellen,
@@ -2783,33 +2783,33 @@ homelab_sab_warnings,,SABnzbd has warnings,SABnzbd hat Warnungen,
 homelab_tab_clients,,Clients,Kunden,
 homelab_tab_queue,,Queue,Warteschlange,
 homelab_queue_empty,,Nothing in the queue,Nichts in der Warteschlange,
-homelab_tab_history,,History,,needs translation
-homelab_history_empty,,Nothing has finished yet,,needs translation
-homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,,needs translation
-homelab_calibre_web_title,,Calibre-Web,,needs translation
-homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads",,needs translation
-homelab_requires_calibre_web,,Connect Calibre-Web first,,needs translation
-connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library",,needs translation
-settings_title_calibre_web,,Calibre-Web,,needs translation
-calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,,needs translation
-calibre_web_settings_key,,Username:password,,needs translation
-calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.",,needs translation
-calibre_web_tab_new,,New,,needs translation
-calibre_web_tab_random,,Random,,needs translation
-calibre_web_tab_top,,Top rated,,needs translation
-calibre_web_tab_popular,,Popular,,needs translation
-calibre_web_search_hint,,Search your library,,needs translation
-calibre_web_empty,,No books here yet,,needs translation
-calibre_web_download,,Download,,needs translation
-calibre_web_download_started,,Downloading %1$s,,needs translation; app fills in %1$s — keep them
-calibre_web_openbooks_title,,Also on OpenBooks,,needs translation
-calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,,needs translation
-calibre_web_openbooks_search,,Search OpenBooks,,needs translation
-calibre_web_openbooks_connecting,,Connecting to OpenBooks…,,needs translation
-calibre_web_openbooks_saved,,Saved %1$s,,needs translation; app fills in %1$s — keep them
-calibre_web_card_books,,books,,needs translation
-calibre_web_demo_download,,Demo mode: books are not downloaded,,needs translation
-calibre_web_page_settings,,Calibre-Web page settings,,needs translation
+homelab_tab_history,,History,Verlauf,
+homelab_history_empty,,Nothing has finished yet,Noch ist nichts fertig,
+homelab_history_sab_hint,,Connect SABnzbd directly to list finished NZBs here,"Verbinden Sie SABnzbd direkt, um hier fertige NZBs aufzulisten",
+homelab_calibre_web_title,,Calibre-Web,Calibre-Web,
+homelab_calibre_web_description,,"Your Calibre-Web library: new, random and top-rated books, search and downloads","Ihre Calibre-Web-Bibliothek: neue, zufällige und am besten bewertete Bücher, Suche und Downloads",
+homelab_requires_calibre_web,,Connect Calibre-Web first,Verbinden Sie zuerst Calibre-Web,
+connected_apps_calibre_web_subtitle,,"Books, search and downloads from your Calibre-Web library","Bücher, Suche und Downloads aus Ihrer Calibre-Web-Bibliothek",
+settings_title_calibre_web,,Calibre-Web,Calibre-Web,
+calibre_web_settings_intro,,Your Calibre-Web address and the login of an account that can browse and download books.,"Ihre Calibre-Web-Adresse und das Login eines Kontos, mit dem Sie Bücher durchsuchen und herunterladen können.",
+calibre_web_settings_key,,Username:password,Benutzername:Passwort,
+calibre_web_settings_key_hint,,"The account's username and password, separated by a colon. Stored on this phone only.","Der Benutzername und das Passwort des Kontos, getrennt durch einen Doppelpunkt. Nur auf diesem Telefon gespeichert.",
+calibre_web_tab_new,,New,Neu,
+calibre_web_tab_random,,Random,Zufällig,
+calibre_web_tab_top,,Top rated,Bestbewertet,
+calibre_web_tab_popular,,Popular,Beliebt,
+calibre_web_search_hint,,Search your library,Durchsuchen Sie Ihre Bibliothek,
+calibre_web_empty,,No books here yet,Noch keine Bücher hier,
+calibre_web_download,,Download,Herunterladen,
+calibre_web_download_started,,Downloading %1$s,Herunterladen von %1$s,app fills in %1$s — keep them
+calibre_web_openbooks_title,,Also on OpenBooks,Auch auf OpenBooks,
+calibre_web_openbooks_hint,,Search OpenBooks for a title that is not in the library,"Durchsuchen Sie OpenBooks nach einem Titel, der nicht in der Bibliothek vorhanden ist",
+calibre_web_openbooks_search,,Search OpenBooks,Durchsuchen Sie OpenBooks,
+calibre_web_openbooks_connecting,,Connecting to OpenBooks…,Verbindung zu OpenBooks herstellen…,
+calibre_web_openbooks_saved,,Saved %1$s,%1$s gespeichert,app fills in %1$s — keep them
+calibre_web_card_books,,books,Bücher,
+calibre_web_demo_download,,Demo mode: books are not downloaded,Demomodus: Bücher werden nicht heruntergeladen,
+calibre_web_page_settings,,Calibre-Web page settings,Calibre-Webseiteneinstellungen,
 homelab_alt_speed,,Alternative speed limits,Alternative Geschwindigkeitsbegrenzungen,
 homelab_alt_speed_hint,,The slower limits set in the client,Die im Client festgelegten langsameren Grenzwerte,
 homelab_speed_limit,,Speed limit,Geschwindigkeitsbegrenzung,
@@ -3047,7 +3047,7 @@ nzbhydra_downloader_none,,None,Keine,
 nzbhydra_title,,NZBHydra,NZBHydra,
 nzbhydra_subtitle,,Search every indexer at once,Durchsuchen Sie jeden Indexer gleichzeitig,
 nzbhydra_page_settings,,NZBHydra settings,NZBHydra-Einstellungen,
-nzbhydra_search_hint,,"Search movies, shows, music…","Suchen Sie nach Filmen, Shows, Musik …",
+nzbhydra_search_hint,,"Search movies, shows, music…","Suchen Sie nach Filmen, Shows, Musik ...",
 nzbhydra_search_open,,Search NZBHydra,Suchen Sie nach NZBHydra,
 nzbhydra_start_hint,,Type a title to search your indexers,"Geben Sie einen Titel ein, um Ihre Indexer zu durchsuchen",
 nzbhydra_searching,,Searching your indexers…,Durchsuchen Sie Ihre Indexierer…,
@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Zum Suchen tippen,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Richten Sie NZBHydra zunächst unter „Einstellungen“ > „Verbundene Apps“ ein.,
 unifi_section_protect,,Protect,Schützen,
+unifi_section_access,,Access,Zugang,
+unifi_access_confirm_on,,Turn on %1$s?,%1$s einschalten?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,%1$s ausschalten?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Dies wirkt sich sofort auf alle UniFi Access-Türsteuerungen aus.,
 protect_tab_live,,Live,Live,
 protect_tab_controls,,Controls,Steuerungen,
 protect_tab_events,,Events,Veranstaltungen,
 protect_tab_info,,Info,Info,
-protect_open_live,,Open live view,Live-Ansicht öffnen,
 protect_detected,,Detected,Erkannt,
 protect_clear,,Clear,In Ordnung,
 protect_controls_none,,This device has no controls in Home Assistant.,Dieses Gerät verfügt über keine Steuerelemente in Home Assistant.,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,Fotorahmen,
 immich_display_grid,,Grid,Netz,
 immich_display_stats,,Statistics,Statistiken,
 immich_source_title,,Pictures from,Bilder von,
+homelab_slide_interval_title,,Next title every,Nächster Titel alle,
 immich_interval_title,,Next picture every,Nächstes Bild alle,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Der Bilderrahmen wechselt das Bild in diesem Tempo. Ein Raster in halber Breite funktioniert auch als Fotorahmen.,
 immich_years_ago,one,%1$d year ago,vor %1$d Jahr,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,vor %1$d Jahren,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d Element,app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,Herunterladen,
 metube_nothing_queued,,Nothing in the queue,Nichts in der Warteschlange,
 metube_nothing_done,,No finished downloads,Keine fertigen Downloads,
-metube_clear_done,,Clear finished,Klar fertig,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Dadurch wird die Liste der abgeschlossenen Downloads von MeTube geleert. Die Dateien bleiben erhalten, es sei denn, MeTube ist so eingerichtet, dass sie zusammen mit der Liste gelöscht werden.",
+homelab_history_clear,,Clear history,Klare Geschichte,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Dadurch wird der Verlauf von SABnzbd geleert. Die heruntergeladenen Dateien bleiben erhalten.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,"Dadurch wird der Verlauf von SABnzbd geleert. Die heruntergeladenen Dateien bleiben erhalten. Fertiggestellte Torrents bleiben in der Liste, bis Sie sie aus dem Torrent-Client entfernen.",
+immich_opens_title,,Tapping opens,Durch Antippen wird geöffnet,
+immich_opens_photo,,The photo,Das Foto,
+immich_opens_library,,Whole library,Ganze Bibliothek,
 metube_add_link,,Add link,Link hinzufügen,
 metube_link_hint,,Video or playlist link,Video- oder Playlist-Link,
 metube_send,,Download,Herunterladen,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s wird aus der Wart
 homelab_delete_item_confirm,,Delete,Löschen,
 homelab_service_failed,,Not connected,Nicht verbunden,
 homelab_service_open_settings,,Settings,Einstellungen,
+homelab_service_sign_in,,Sign in,anmelden,
+homelab_service_signed_out,,Signed out,Abgemeldet,
 immich_page_settings,,Immich settings,Immich-Einstellungen,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s Fotos · %2$s Videos,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,"Erscheint, sobald %1$s unter „Verbundene Apps“ eingerichtet ist",app fills in %1$s — keep them
@@ -3472,7 +3483,7 @@ nfc_write_opens_app_title,,Read tags while HKI 7 is closed,"Tags lesen, während
 nfc_write_opens_app_on,,"HKI 7 reports the tag even while it is closed, without opening. Android phones without HKI 7 are sent to the Play Store instead of the official Home Assistant app.","HKI 7 meldet das Tag, auch wenn es geschlossen ist, ohne es zu öffnen. Android-Telefone ohne HKI 7 werden anstelle der offiziellen Home Assistant-App an den Play Store gesendet.","don't translate Home Assistant, HKI 7"
 nfc_write_opens_app_off,,Tags work with the official Home Assistant app. HKI 7 only reports them while it is open.,"Tags funktionieren mit der offiziellen Home Assistant-App. HKI 7 meldet sie nur, solange es geöffnet ist.","don't translate Home Assistant, HKI 7"
 nfc_write_start,,Tap a tag to write,Tippen Sie zum Schreiben auf ein Tag,
-nfc_write_waiting,,Hold a tag near your phone…,Halten Sie einen Anhänger in die Nähe Ihres Telefons …,
+nfc_write_waiting,,Hold a tag near your phone…,Halten Sie einen Anhänger in die Nähe Ihres Telefons ...,
 nfc_write_success,,Tag written,Tag geschrieben,
 nfc_write_error_read_only,,This tag is read-only and cannot be written,Dieses Tag ist schreibgeschützt und kann nicht geschrieben werden,
 nfc_write_error_too_small,,This tag does not have enough storage for the link,Dieses Tag verfügt nicht über genügend Speicherplatz für den Link,

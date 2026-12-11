@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Trykk for å søke,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Konfigurer NZBHydra i Innstillinger › Tilkoblede apper først.,
 unifi_section_protect,,Protect,Beskytte,
+unifi_section_access,,Access,Adgang,
+unifi_access_confirm_on,,Turn on %1$s?,Slå på %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Vil du slå av %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Dette trer i kraft umiddelbart på hver dørs UniFi Access-kontroller.,
 protect_tab_live,,Live,Bo,
 protect_tab_controls,,Controls,Kontroller,
 protect_tab_events,,Events,Hendelser,
 protect_tab_info,,Info,Info,
-protect_open_live,,Open live view,Åpne live view,
 protect_detected,,Detected,Oppdaget,
 protect_clear,,Clear,Klar,
 protect_controls_none,,This device has no controls in Home Assistant.,Denne enheten har ingen kontroller i Home Assistant.,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,Fotoramme,
 immich_display_grid,,Grid,Rutenett,
 immich_display_stats,,Statistics,Statistikk,
 immich_source_title,,Pictures from,Bilder fra,
+homelab_slide_interval_title,,Next title every,Neste tittel hver,
 immich_interval_title,,Next picture every,Neste bilde hver,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotorammen endrer bilde i dette tempoet. Et rutenett på halv bredde fungerer også som en fotoramme.,
 immich_years_ago,one,%1$d year ago,%1$d år siden,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d år siden,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d element,app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,nedlasting,
 metube_nothing_queued,,Nothing in the queue,Ingenting i køen,
 metube_nothing_done,,No finished downloads,Ingen ferdige nedlastinger,
-metube_clear_done,,Clear finished,Klar ferdig,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Dette tømmer MeTubes liste over ferdige nedlastinger. Filene blir værende, med mindre MeTube er satt opp til å slette dem sammen med listen.",
+homelab_history_clear,,Clear history,Tøm historikk,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Dette tømmer SABnzbds historie. De nedlastede filene blir værende.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,Dette tømmer SABnzbds historie. De nedlastede filene blir værende. Ferdige torrenter forblir i listen til du fjerner dem fra torrentklienten.,
+immich_opens_title,,Tapping opens,Trykking åpnes,
+immich_opens_photo,,The photo,Bildet,
+immich_opens_library,,Whole library,Hele biblioteket,
 metube_add_link,,Add link,Legg til lenke,
 metube_link_hint,,Video or playlist link,Link til video eller spilleliste,
 metube_send,,Download,Last ned,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s er fjernet fra k�
 homelab_delete_item_confirm,,Delete,Slett,
 homelab_service_failed,,Not connected,Ikke tilkoblet,
 homelab_service_open_settings,,Settings,Innstillinger,
+homelab_service_sign_in,,Sign in,Logg på,
+homelab_service_signed_out,,Signed out,Logget ut,
 immich_page_settings,,Immich settings,Immiche innstillinger,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s bilder · %2$s videoer,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Vises når %1$s er satt opp under Tilkoblede apper,app fills in %1$s — keep them

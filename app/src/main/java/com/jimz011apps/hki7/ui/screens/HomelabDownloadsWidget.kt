@@ -373,6 +373,11 @@ private fun DownloadsDialog(
                 if (live.hasSabnzbd && !live.sabConfigured && !viewModel.isDemoMode()) {
                     Text(stringResource(R.string.homelab_history_sab_hint), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
                 }
+                if (sabHistory.value.isNotEmpty() && live.sabConfigured) {
+                    ClearHistoryButton(stringResource(if (finishedTorrents.isEmpty()) R.string.homelab_history_clear_sab else R.string.homelab_history_clear_sab_torrents)) {
+                        queueControl.run(live, sabHistory.refresh) { sab(live).clearHistory() }
+                    }
+                }
                 val items = (sabHistory.value + finishedTorrents).sortedByDescending { it.addedAt?.toInstant()?.toEpochMilli() ?: 0L }
                 when {
                     (queue.loading || sabHistory.loading) && items.isEmpty() -> HomelabEmptyState("mdi:timer-sand", stringResource(R.string.homelab_loading))
@@ -425,6 +430,28 @@ private fun DownloadsDialog(
         }
     }
     if (connectSab) SabnzbdConnectDialog { connectSab = false }
+}
+
+/** Empties a history list in one go, after asking; [body] says what that does and does not remove. */
+@Composable
+internal fun ClearHistoryButton(body: String, onClear: () -> Unit) {
+    var confirm by remember { mutableStateOf(false) }
+    OutlinedButton(onClick = { confirm = true }, modifier = Modifier.fillMaxWidth()) {
+        MdiIcon("mdi:delete-sweep-outline", size = 18.dp)
+        Spacer(Modifier.width(8.dp))
+        Text(stringResource(R.string.homelab_history_clear))
+    }
+    if (confirm) com.jimz011apps.hki7.ui.components.ModernAlertDialog(
+        onDismissRequest = { confirm = false },
+        title = { Text(stringResource(R.string.homelab_history_clear)) },
+        text = { Text(body) },
+        confirmButton = {
+            androidx.compose.material3.TextButton(onClick = { confirm = false; onClear() }) {
+                Text(stringResource(R.string.homelab_history_clear), color = MaterialTheme.colorScheme.error)
+            }
+        },
+        dismissButton = { androidx.compose.material3.TextButton(onClick = { confirm = false }) { Text(stringResource(android.R.string.cancel)) } }
+    )
 }
 
 /** SABnzbd's address and API key, for its own queue. Saved on this phone only. */

@@ -3164,11 +3164,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Atingeți pentru a căuta,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Configurați mai întâi NZBHydra în Setări › Aplicații conectate.,
 unifi_section_protect,,Protect,Proteja,
+unifi_section_access,,Access,Acces,
+unifi_access_confirm_on,,Turn on %1$s?,Activați %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Dezactivați %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Acest lucru are efect imediat asupra comenzilor UniFi Access pentru fiecare ușă.,
 protect_tab_live,,Live,Trăi,
 protect_tab_controls,,Controls,Controale,
 protect_tab_events,,Events,Evenimente,
 protect_tab_info,,Info,Info,
-protect_open_live,,Open live view,Deschide vizualizarea live,
 protect_detected,,Detected,Detectat,
 protect_clear,,Clear,Clar,
 protect_controls_none,,This device has no controls in Home Assistant.,Acest dispozitiv nu are comenzi în Home Assistant.,don't translate Home Assistant
@@ -3241,8 +3244,8 @@ immich_display_slideshow,,Photo frame,Rama foto,
 immich_display_grid,,Grid,Grilă,
 immich_display_stats,,Statistics,Statistici,
 immich_source_title,,Pictures from,Poze de la,
+homelab_slide_interval_title,,Next title every,Următorul titlu fiecare,
 immich_interval_title,,Next picture every,Poza următoare fiecare,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Rama foto schimbă imaginea în acest ritm. O grilă la jumătate de lățime funcționează și ca o ramă foto.,
 immich_years_ago,one,%1$d year ago,%1$d an în urmă,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d ani în urmă,app fills in %1$d — keep them
 immich_years_ago,few,,%1$d ani în urmă,
@@ -3283,7 +3286,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,descărcare,
 metube_nothing_queued,,Nothing in the queue,Nimic în coadă,
 metube_nothing_done,,No finished downloads,Nicio descărcare finalizată,
-metube_clear_done,,Clear finished,Clar terminat,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","Aceasta golește lista MeTube de descărcări finalizate. Fișierele rămân, cu excepția cazului în care MeTube este configurat să le ștergă împreună cu lista.",
+homelab_history_clear,,Clear history,Ștergeți istoricul,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Acest lucru golește istoria SABnzbd. Fișierele descărcate rămân.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,Acest lucru golește istoria SABnzbd. Fișierele descărcate rămân. Torrentele terminate rămân în listă până când le eliminați din clientul torrent.,
+immich_opens_title,,Tapping opens,Atingerea se deschide,
+immich_opens_photo,,The photo,Poza,
+immich_opens_library,,Whole library,Întreaga bibliotecă,
 metube_add_link,,Add link,Adăugați link,
 metube_link_hint,,Video or playlist link,Link video sau playlist,
 metube_send,,Download,Descărcați,
@@ -3360,6 +3369,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s este eliminat din
 homelab_delete_item_confirm,,Delete,Şterge,
 homelab_service_failed,,Not connected,Nu este conectat,
 homelab_service_open_settings,,Settings,Setări,
+homelab_service_sign_in,,Sign in,Conectare,
+homelab_service_signed_out,,Signed out,Deconectat,
 immich_page_settings,,Immich settings,Setări Immich,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotografii · %2$s videoclipuri,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Apare odată ce %1$s este configurat în Aplicații conectate,app fills in %1$s — keep them

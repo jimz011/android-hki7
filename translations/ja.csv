@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,タップして検索,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,最初に [設定] › [接続済みアプリ] で NZBHydra をセットアップします。,
 unifi_section_protect,,Protect,守る,
+unifi_section_access,,Access,アクセス,
+unifi_access_confirm_on,,Turn on %1$s?,%1$s をオンにしますか?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,%1$s をオフにしますか?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,これは、すべてのドアの UniFi Access コントロールですぐに有効になります。,
 protect_tab_live,,Live,ライブ,
 protect_tab_controls,,Controls,コントロール,
 protect_tab_events,,Events,イベント,
 protect_tab_info,,Info,情報,
-protect_open_live,,Open live view,ライブビューを開く,
 protect_detected,,Detected,検出,
 protect_clear,,Clear,正常,
 protect_controls_none,,This device has no controls in Home Assistant.,このデバイスには Home Assistant にコントロールがありません。,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,フォトフレーム,
 immich_display_grid,,Grid,グリッド,
 immich_display_stats,,Statistics,統計,
 immich_source_title,,Pictures from,からの写真,
+homelab_slide_interval_title,,Next title every,次のタイトルごとに,
 immich_interval_title,,Next picture every,次の写真ごとに,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,フォトフレームはこのペースで写真が切り替わります。半幅のグリッドはフォトフレームとしても機能します。,
 immich_years_ago,one,%1$d year ago,,needs translation; app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d年前,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,,needs translation; app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,ダウンロード,
 metube_nothing_queued,,Nothing in the queue,キューには何もありません,
 metube_nothing_done,,No finished downloads,完了したダウンロードはありません,
-metube_clear_done,,Clear finished,クリア済み,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.",これにより、MeTube の完了したダウンロードのリストが空になります。 MeTube がリストと一緒にファイルを削除するように設定されていない限り、ファイルは残ります。,
+homelab_history_clear,,Clear history,履歴をクリアする,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,これにより SABnzbd の歴史は空になります。ダウンロードしたファイルはそのまま残ります。,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,これにより SABnzbd の歴史は空になります。ダウンロードしたファイルはそのまま残ります。終了した torrent は、torrent クライアントから削除するまでリストに残ります。,
+immich_opens_title,,Tapping opens,タップすると開きます,
+immich_opens_photo,,The photo,写真,
+immich_opens_library,,Whole library,図書館全体,
 metube_add_link,,Add link,リンクを追加,
 metube_link_hint,,Video or playlist link,ビデオまたはプレイリストのリンク,
 metube_send,,Download,ダウンロード,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s はキューか�
 homelab_delete_item_confirm,,Delete,削除,
 homelab_service_failed,,Not connected,接続されていません,
 homelab_service_open_settings,,Settings,設定,
+homelab_service_sign_in,,Sign in,サインイン,
+homelab_service_signed_out,,Signed out,サインアウトしました,
 immich_page_settings,,Immich settings,イミッチ設定,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s 写真 · %2$s ビデオ,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,%1$s が接続済みアプリの下に設定されると表示されます,app fills in %1$s — keep them

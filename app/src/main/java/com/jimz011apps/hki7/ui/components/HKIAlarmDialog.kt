@@ -71,7 +71,11 @@ fun HKIAlarmDialog(
     /** When more than one alarm is given, the dialog becomes a pager to swipe between them. */
     entities: List<HAEntity> = emptyList()
 ) {
-    val alarms = entities.ifEmpty { listOf(entity) }
+    // Live, whatever the caller passed: an alarm changes state while its dialog is open.
+    val given = entities.ifEmpty { listOf(entity) }
+    val alarmIds = given.map { it.entity_id }
+    val liveAlarms by remember(viewModel, alarmIds) { viewModel.entitiesFor(alarmIds) }.collectAsState()
+    val alarms = given.map { alarm -> liveAlarms.find { it.entity_id == alarm.entity_id }?.let { alarm.copy(state = it.state) } ?: alarm }
     val pagerState = androidx.compose.foundation.pager.rememberPagerState(
         initialPage = alarms.indexOfFirst { it.entity_id == entity.entity_id }.coerceAtLeast(0),
         pageCount = { alarms.size }
@@ -153,6 +157,9 @@ private fun AlarmKeypadContent(entity: HAEntity, viewModel: MainViewModel) {
         delay(1.seconds)
         pendingRemainingSeconds = (pendingRemainingSeconds - 1).coerceAtLeast(0)
     }
+
+    // Home Assistant says it is armed: there is nothing left to count down.
+    LaunchedEffect(state) { if (state.startsWith("armed_")) pendingRemainingSeconds = 0 }
 
     val needsCode = entity.alarmCodeFormat != null
     val isPending = state in setOf("pending", "arming")

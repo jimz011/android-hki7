@@ -3185,11 +3185,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,"Нажмите, чтобы найти",
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Сначала настройте NZBHydra в «Настройки» › «Подключенные приложения».,
 unifi_section_protect,,Protect,Защищать,
+unifi_section_access,,Access,Доступ,
+unifi_access_confirm_on,,Turn on %1$s?,Включить %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Выключить %1$s?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,Это сразу же вступит в силу для элементов управления UniFi Access каждой двери.,
 protect_tab_live,,Live,Жить,
 protect_tab_controls,,Controls,Элементы управления,
 protect_tab_events,,Events,События,
 protect_tab_info,,Info,Информация,
-protect_open_live,,Open live view,Открыть просмотр в реальном времени,
 protect_detected,,Detected,Обнаружено,
 protect_clear,,Clear,Прозрачный,
 protect_controls_none,,This device has no controls in Home Assistant.,Это устройство не имеет элементов управления в Home Assistant.,don't translate Home Assistant
@@ -3262,8 +3265,8 @@ immich_display_slideshow,,Photo frame,Фоторамка,
 immich_display_grid,,Grid,Сетка,
 immich_display_stats,,Statistics,Статистика,
 immich_source_title,,Pictures from,Фотографии из,
+homelab_slide_interval_title,,Next title every,Следующий заголовок каждые,
 immich_interval_title,,Next picture every,Следующее фото каждые,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Фоторамка меняет картинку с такой скоростью. Сетка половинной ширины также работает как фоторамка.,
 immich_years_ago,one,%1$d year ago,%1$d год назад,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d лет назад,app fills in %1$d — keep them
 immich_years_ago,few,,%1$d лет назад,
@@ -3306,7 +3309,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,загрузка,
 metube_nothing_queued,,Nothing in the queue,В очереди ничего нет,
 metube_nothing_done,,No finished downloads,Нет завершенных загрузок,
-metube_clear_done,,Clear finished,Очистить завершено,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","При этом список завершенных загрузок MeTube очищается. Файлы остаются, если только MeTube не настроен на их удаление вместе со списком.",
+homelab_history_clear,,Clear history,Очистить историю,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,Это опустошает историю SABnzbd. Загруженные файлы остаются.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,"Это опустошает историю SABnzbd. Загруженные файлы остаются. Готовые торренты остаются в списке до тех пор, пока вы не удалите их из торрент-клиента.",
+immich_opens_title,,Tapping opens,При нажатии открывается,
+immich_opens_photo,,The photo,Фотография,
+immich_opens_library,,Whole library,Вся библиотека,
 metube_add_link,,Add link,Добавить ссылку,
 metube_link_hint,,Video or playlist link,Ссылка на видео или плейлист,
 metube_send,,Download,Скачать,
@@ -3385,6 +3394,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s удаляетс�
 homelab_delete_item_confirm,,Delete,Удалить,
 homelab_service_failed,,Not connected,Не подключено,
 homelab_service_open_settings,,Settings,Настройки,
+homelab_service_sign_in,,Sign in,Войти,
+homelab_service_signed_out,,Signed out,Вышел из системы,
 immich_page_settings,,Immich settings,Настройки Иммиха,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s фото · %2$s видео,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,Появляется после настройки %1$s в разделе «Подключенные приложения».,app fills in %1$s — keep them

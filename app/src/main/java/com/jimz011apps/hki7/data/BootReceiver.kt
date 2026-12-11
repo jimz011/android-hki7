@@ -3,10 +3,6 @@ package com.jimz011apps.hki7.data
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.launch
 
 /**
  * Re-arms background presence after a reboot. Geofences don't survive a reboot, so we re-register
@@ -25,21 +21,9 @@ class BootReceiver : BroadcastReceiver() {
                 // Fused-location requests don't survive a reboot either; re-arm right away so
                 // geofence detection is responsive before the first worker run.
                 BackgroundLocationReceiver.register(context)
-                // Bring the persistent notification connection back up if the user opted in.
-                val result = goAsync()
-                CoroutineScope(Dispatchers.IO).launch {
-                    try {
-                        val prefs = PreferencesManager(context)
-                        prefs.ensureHomeAssistantInstanceStore()
-                        if (prefs.shouldUsePushService.first()) {
-                            PushForegroundService.startFromBoot(context)
-                        }
-                        // Camera is a while-in-use FGS type: Android 12+ rejects starting it from
-                        // BOOT_COMPLETED. CameraStreamService.sync runs when the app is opened.
-                    } finally {
-                        result.finish()
-                    }
-                }
+                // No foreground service may start from here: Android 15+ crashes an app that starts
+                // a dataSync one (the push connection) from BOOT_COMPLETED, Play rejects code that
+                // could, and 12+ refuses a camera one. Both come up when the app is opened.
             }
         }
     }

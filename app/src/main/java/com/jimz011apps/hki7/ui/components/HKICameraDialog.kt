@@ -139,6 +139,12 @@ fun HKICameraDialog(
     positionText: String? = null,
     onDismiss: () -> Unit
 ) {
+    // A UniFi Protect camera gets Protect's own dialog, wherever it is opened from.
+    val protect = viewModel?.let { com.jimz011apps.hki7.ui.screens.rememberProtectCamera(entity, it) }
+    if (protect != null) {
+        com.jimz011apps.hki7.ui.screens.ProtectCameraDialog(protect, viewModel, onPrevious, onNext, onDismiss)
+        return
+    }
     val appColors = LocalHKIAppColors.current
     var isFullscreen by rememberSaveable { mutableStateOf(false) }
     val fullscreenLauncher = LocalCameraFullscreenLauncher.current
@@ -393,6 +399,16 @@ fun CameraStackDialog(
 
     val cam = cameras[page.coerceIn(0, cameras.lastIndex)]
     val title = cam.friendlyName ?: cam.entity_id
+    val protect = com.jimz011apps.hki7.ui.screens.rememberProtectCamera(cam, viewModel)
+    if (protect != null) {
+        com.jimz011apps.hki7.ui.screens.ProtectCameraDialog(
+            protect, viewModel,
+            onPrevious = if (many) ({ page = (page - 1 + n) % n }) else null,
+            onNext = if (many) ({ page = (page + 1) % n }) else null,
+            onDismiss = onDismiss
+        )
+        return
+    }
     val fullscreenLauncher = LocalCameraFullscreenLauncher.current
 
     // Drive the app-owned fullscreen overlay off the current page, so prev/next in fullscreen swaps
@@ -535,6 +551,41 @@ internal fun CameraFullscreenHost(
             onDismiss()
         }
     )
+}
+
+/** A camera's live picture with a full-screen button, for dialogs that have more to show than that. */
+@Composable
+internal fun LiveCameraView(title: String, liveUrl: String?, authToken: String?, onFullscreen: () -> Unit) {
+    var streamWebView by remember { mutableStateOf<WebView?>(null) }
+    WebViewLifecyclePause { streamWebView }
+    CameraViewerWithFullscreenButton(
+        imageUrl = liveUrl, liveWebUrl = liveUrl, authToken = authToken, title = title,
+        onWebViewChanged = { streamWebView = it }, onFullscreen = onFullscreen
+    )
+}
+
+internal class CameraFullscreen(val isOpen: Boolean, val open: () -> Unit)
+
+/** Full screen for a [LiveCameraView]; its dialog must leave the screen while [CameraFullscreen.isOpen]. */
+@Composable
+internal fun rememberCameraFullscreen(
+    title: String,
+    liveUrl: String?,
+    authToken: String?,
+    onPrevious: (() -> Unit)?,
+    onNext: (() -> Unit)?
+): CameraFullscreen {
+    var isOpen by rememberSaveable { mutableStateOf(false) }
+    val launcher = LocalCameraFullscreenLauncher.current
+    LaunchedEffect(isOpen, launcher, title, liveUrl, authToken) {
+        if (isOpen) launcher?.invoke(
+            CameraFullscreenRequest(title, liveUrl, liveUrl, authToken, onPrevious, onNext, positionText = null, onClosed = { isOpen = false })
+        )
+    }
+    if (isOpen && launcher == null) {
+        FullscreenCameraViewer(title, liveUrl, liveUrl, authToken, onPrevious, onNext, null, onWebViewChanged = {}, onExitFullscreen = { isOpen = false })
+    }
+    return CameraFullscreen(isOpen) { isOpen = true }
 }
 
 @Composable

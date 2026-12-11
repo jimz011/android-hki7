@@ -3143,11 +3143,14 @@ homelab_nzbhydra_description,,Search your indexers and send a result to your dow
 homelab_nzbhydra_tap_to_search,,Tap to search,Puudutage otsimiseks,
 homelab_requires_nzbhydra,,Set up NZBHydra in Settings › Connected apps first.,Seadistage NZBHydra kõigepealt jaotises Seaded › Ühendatud rakendused.,
 unifi_section_protect,,Protect,Kaitsta,
+unifi_section_access,,Access,Juurdepääs,
+unifi_access_confirm_on,,Turn on %1$s?,Kas lülitada %1$s sisse?,app fills in %1$s — keep them
+unifi_access_confirm_off,,Turn off %1$s?,Kas lülitada %1$s välja?,app fills in %1$s — keep them
+unifi_access_confirm_body,,This takes effect right away on every door UniFi Access controls.,See jõustub kohe iga ukse UniFi Accessi juhtnuppude puhul.,
 protect_tab_live,,Live,Otse,
 protect_tab_controls,,Controls,Juhtnupud,
 protect_tab_events,,Events,Sündmused,
 protect_tab_info,,Info,Info,
-protect_open_live,,Open live view,Ava otsevaade,
 protect_detected,,Detected,Tuvastati,
 protect_clear,,Clear,Selge,
 protect_controls_none,,This device has no controls in Home Assistant.,Sellel seadmel pole Home Assistant juhtnuppe.,don't translate Home Assistant
@@ -3220,8 +3223,8 @@ immich_display_slideshow,,Photo frame,Fotoraam,
 immich_display_grid,,Grid,Võre,
 immich_display_stats,,Statistics,Statistika,
 immich_source_title,,Pictures from,Pildid pärit,
+homelab_slide_interval_title,,Next title every,Järgmine pealkiri iga,
 immich_interval_title,,Next picture every,Iga järgmine pilt,
-immich_interval_hint,,The photo frame changes picture at this pace. A grid at half width works as a photo frame too.,Fotoraam muudab pilti sellises tempos. Poollaius ruudustik töötab ka pildiraamina.,
 immich_years_ago,one,%1$d year ago,%1$d aasta tagasi,app fills in %1$d — keep them
 immich_years_ago,other,%1$d years ago,%1$d aastat tagasi,app fills in %1$d — keep them
 immich_item_count,one,%1$d item,%1$d üksus,app fills in %1$d — keep them
@@ -3260,7 +3263,13 @@ homelab_metube_description,,"Download queue, recent downloads and a quick way to
 metube_downloading_caption,,downloading,allalaadimine,
 metube_nothing_queued,,Nothing in the queue,Järjekorras pole midagi,
 metube_nothing_done,,No finished downloads,Lõpetatud allalaadimisi pole,
-metube_clear_done,,Clear finished,Selge lõpetatud,
+metube_clear_done_body,,"This empties MeTube's list of finished downloads. The files stay, unless MeTube is set up to delete them along with the list.","See tühjendab MeTube'i lõpetatud allalaadimiste loendi. Failid jäävad alles, välja arvatud juhul, kui MeTube on seadistatud neid koos loendiga kustutama.",
+homelab_history_clear,,Clear history,Tühjenda ajalugu,
+homelab_history_clear_sab,,This empties SABnzbd's history. The downloaded files stay.,See tühjendab SABnzbd ajaloo. Allalaaditud failid jäävad alles.,
+homelab_history_clear_sab_torrents,,This empties SABnzbd's history. The downloaded files stay. Finished torrents stay in the list until you remove them from the torrent client.,"See tühjendab SABnzbd ajaloo. Allalaaditud failid jäävad alles. Lõppenud torrentid jäävad loendisse seni, kuni eemaldate need torrentikliendist.",
+immich_opens_title,,Tapping opens,Puudutamine avaneb,
+immich_opens_photo,,The photo,Foto,
+immich_opens_library,,Whole library,Terve raamatukogu,
 metube_add_link,,Add link,Lisa link,
 metube_link_hint,,Video or playlist link,Video või esitusloendi link,
 metube_send,,Download,Laadi alla,
@@ -3335,6 +3344,8 @@ homelab_delete_item_body,,%1$s is removed from the queue.,%1$s eemaldatakse jär
 homelab_delete_item_confirm,,Delete,Kustuta,
 homelab_service_failed,,Not connected,Pole ühendatud,
 homelab_service_open_settings,,Settings,Seaded,
+homelab_service_sign_in,,Sign in,Logi sisse,
+homelab_service_signed_out,,Signed out,Välja logitud,
 immich_page_settings,,Immich settings,Immichi seaded,
 immich_page_subtitle,,%1$s photos · %2$s videos,%1$s fotot · %2$s videot,app fills in %1$s %2$s — keep them
 nav_tab_needs_service,,Appears once %1$s is set up under Connected apps,"Ilmub, kui %1$s on jaotises Ühendatud rakendused seadistatud",app fills in %1$s — keep them

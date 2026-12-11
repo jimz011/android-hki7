@@ -181,6 +181,35 @@ class HomelabTest {
     }
 
     @Test
+    fun `two unraid integrations show each part once`() {
+        fun entries(platform: String, vararg ids: String) = ids.map { HAEntityRegistryEntry(entity_id = it, platform = platform, unique_id = it) }
+        val reg = entries(
+            "unraid", "sensor.unraid_cpu_usage", "sensor.unraid_disk_disk1_usage", "sensor.unraid_disk_disk2_usage",
+            "sensor.unraid_share_movies_usage", "switch.unraid_container_plex", "sensor.unraid_network_br0_inbound",
+            "sensor.unraid_ups_back_ups_bx1200mi_battery", "button.unraid_start_parity_check"
+        ) + entries(
+            "unraid_management_agent", "sensor.unraid_cpu_usage_2", "sensor.unraid_disk_disk1_usage_2", "sensor.unraid_disk_disk2_usage_2",
+            "sensor.unraid_disk_disk2_health", "sensor.unraid_share_movies_storage_usage", "switch.unraid_container_plex_2",
+            "switch.unraid_container_sonarr", "sensor.unraid_network_br0_rx", "sensor.unraid_ups_battery", "button.unraid_start_parity_check_2"
+        )
+        val server = buildUnraidServer(reg, emptyList(), emptyMap())
+        assertEquals("sensor.unraid_cpu_usage", server.system["cpu"])
+        assertEquals(listOf("disk1", "disk2"), server.disks.map { it.key })
+        assertEquals("sensor.unraid_disk_disk2_usage", server.disks[1].metrics["usage"])
+        assertEquals("sensor.unraid_disk_disk2_health", server.disks[1].metrics["health"])
+        assertEquals(listOf("movies"), server.shares.map { it.key })
+        assertEquals(listOf("plex", "sonarr"), server.containers.map { it.key })
+        assertEquals(1, server.network.size)
+        assertEquals(1, server.ups.size)
+        assertEquals(1, server.buttons.size)
+
+        val agentOnly = buildUnraidServer(reg, emptyList(), emptyMap(), hidden = listOf(unraidPlatformKey("unraid")))
+        assertEquals("sensor.unraid_cpu_usage_2", agentOnly.system["cpu"])
+        assertEquals(listOf("disk1", "disk2"), agentOnly.disks.map { it.key })
+        assertEquals("sensor.unraid_disk_disk2_usage_2", agentOnly.disks[1].metrics["usage"])
+    }
+
+    @Test
     fun `disabled unifi client trackers are counted`() {
         val reg = registry + listOf(
             HAEntityRegistryEntry(entity_id = "device_tracker.phone", platform = "unifi", unique_id = "default-aa:bb:cc:dd:ee:ff", disabled_by = "integration")
