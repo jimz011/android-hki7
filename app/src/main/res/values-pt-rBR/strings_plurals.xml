@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d chegando · %2$d enviando</item>
+        <item quantity="many">%1$d chegando · %2$d enviando</item>
+        <item quantity="other">%1$d chegando · %2$d enviando</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d chegando · %2$d enviando · %3$s</item>
+        <item quantity="many">%1$d chegando · %2$d enviando · %3$s</item>
+        <item quantity="other">%1$d chegando · %2$d enviando · %3$s</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d por cento</item>
+        <item quantity="many">%1$d por cento</item>
+        <item quantity="other">%1$d por cento</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d de %2$d ativos</item>
+        <item quantity="many">%1$d de %2$d ativos</item>
+        <item quantity="other">%1$d de %2$d ativos</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d lista</item>
+        <item quantity="many">%1$d listas</item>
+        <item quantity="other">%1$d listas</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d encontrados</item>
+        <item quantity="many">%1$d encontrados</item>
+        <item quantity="other">%1$d encontrados</item>
+    </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d de %2$d online</item>
+        <item quantity="many">%1$d de %2$d online</item>
+        <item quantity="other">%1$d de %2$d online</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Mostrar %1$d cliente</item>
+        <item quantity="many">Mostrar todos os %1$d clientes</item>
+        <item quantity="other">Mostrar todos os %1$d clientes</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d de %2$d em execução</item>
+        <item quantity="many">%1$d de %2$d em execução</item>
+        <item quantity="other">%1$d de %2$d em execução</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d resultados para “%2$s”</item>
+        <item quantity="many">%1$d resultados para “%2$s”</item>
+        <item quantity="other">%1$d resultados para “%2$s”</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Carregar mais (faltam %1$d)</item>
+        <item quantity="many">Carregar mais (faltam %1$d)</item>
+        <item quantity="other">Carregar mais (faltam %1$d)</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d rastreador de clientes está desativado</item>
+        <item quantity="many">%1$d rastreadores de clientes estão desativados</item>
+        <item quantity="other">%1$d rastreadores de clientes estão desativados</item>
+    </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d adicionado hoje</item>
+        <item quantity="many">%1$d adicionado hoje</item>
+        <item quantity="other">%1$d adicionado hoje</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d on-line · %3$d clientes</item>
+        <item quantity="many">%1$d/%2$d on-line · %3$d clientes</item>
+        <item quantity="other">%1$d/%2$d on-line · %3$d clientes</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Array %1$s · %2$d contêiner</item>
+        <item quantity="many">Array %1$s · %2$d contêineres</item>
+        <item quantity="other">Array %1$s · %2$d contêineres</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d disco precisa de atenção</item>
+        <item quantity="many">%1$d discos precisam de atenção</item>
+        <item quantity="other">%1$d discos precisam de atenção</item>
+    </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d item</item>
+        <item quantity="many">%1$,d itens</item>
+        <item quantity="other">%1$,d itens</item>
+    </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d baixando</item>
+        <item quantity="many">%1$d baixando</item>
+        <item quantity="other">%1$d baixando</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d em reprodução</item>
+        <item quantity="many">%1$d em reprodução</item>
+        <item quantity="other">%1$d em reprodução</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Último %1$d dia</item>
+        <item quantity="many">Últimos %1$d dias</item>
+        <item quantity="other">Últimos %1$d dias</item>
+    </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d com falha</item>
+        <item quantity="many">%1$d com falha</item>
+        <item quantity="other">%1$d com falha</item>
+    </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d reprodução</item>
+        <item quantity="many">%2$s: %1$d reproduções</item>
+        <item quantity="other">%2$s: %1$d reproduções</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d cena</item>
+        <item quantity="many">%1$d cenas</item>
+        <item quantity="other">%1$d cenas</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Escolha um PIN de %1$d a %2$d dígitos.</item>
+        <item quantity="many">Escolha um PIN de %1$d a %2$d dígitos.</item>
+        <item quantity="other">Escolha um PIN de %1$d a %2$d dígitos.</item>
+    </plurals>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d segundo</item>
+        <item quantity="many">%1$d segundos</item>
+        <item quantity="other">%1$d segundos</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d termostato</item>
+        <item quantity="many">%1$d termostatos</item>
+        <item quantity="other">%1$d termostatos</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">%1$d entidades e domínios %2$d salvos. A lista da linha do tempo está limitada.</item>
+        <item quantity="many">%1$d entidades e domínios %2$d salvos. A lista da linha do tempo está limitada.</item>
+        <item quantity="other">%1$d entidades e domínios %2$d salvos. A lista da linha do tempo está limitada.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Todas as %1$s (%2$d entidade)</item>
+        <item quantity="many">Todas as %1$s (%2$d entidades)</item>
+        <item quantity="other">Todas as %1$s (%2$d entidades)</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Esta lista cobre entidades %2$d, mas uma linha do tempo se inscreve no máximo em %1$d. Remova um domínio ou adicione entidades por nome.</item>
+        <item quantity="many">Esta lista cobre entidades %2$d, mas uma linha do tempo se inscreve no máximo em %1$d. Remova um domínio ou adicione entidades por nome.</item>
+        <item quantity="other">Esta lista cobre entidades %2$d, mas uma linha do tempo se inscreve no máximo em %1$d. Remova um domínio ou adicione entidades por nome.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d oculto</item>
+        <item quantity="many">%1$d oculto</item>
+        <item quantity="other">%1$d oculto</item>
+    </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Fecha após %1$d segundo</item>
+        <item quantity="many">Fecha após %1$d segundos</item>
+        <item quantity="other">Fecha após %1$d segundos</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Tempo de inatividade: %1$d segundo</item>
+        <item quantity="many">Tempo de inatividade: %1$d segundos</item>
+        <item quantity="other">Tempo de inatividade: %1$d segundos</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d calendário selecionado</item>
+        <item quantity="many">%1$d calendários selecionados</item>
+        <item quantity="other">%1$d calendários selecionados</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="many">%1$d horas</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d dia</item>
+        <item quantity="many">%1$d dias</item>
+        <item quantity="other">%1$d dias</item>
+    </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d de %2$d ativado</item>
+        <item quantity="many">%1$d de %2$d ativado</item>
+        <item quantity="other">%1$d de %2$d ativado</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%1$d de %2$d restantes</item>
+        <item quantity="many">%1$d de %2$d restantes</item>
+        <item quantity="other">%1$d de %2$d restantes</item>
+    </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Mostrando %1$d selecionado</item>
+        <item quantity="many">Mostrando %1$d selecionado</item>
+        <item quantity="other">Mostrando %1$d selecionado</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d de %2$d casa</item>
+        <item quantity="many">%1$d de %2$d casa</item>
+        <item quantity="other">%1$d de %2$d casa</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d dia</item>
+        <item quantity="many">%1$d dias</item>
+        <item quantity="other">%1$d dias</item>
+    </plurals>
+</resources>

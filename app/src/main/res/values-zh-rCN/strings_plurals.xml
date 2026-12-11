@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="parcel_summary">
+        <item quantity="other">%1$d 件到件 · %2$d 件寄出</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="other">%1$d 件到件 · %2$d 件寄出 · %3$s</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="other">百分之 %1$d</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="other">%2$d 个中的 %1$d 个已激活</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="other">%1$d 列表</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="other">找到 %1$d 个</item>
+    </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="other">%1$d/%2$d 在线</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="other">显示全部 %1$d 个客户端</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="other">%1$d/%2$d 运行中</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="other">“%2$s”的 %1$d 个结果</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="other">加载更多（剩余 %1$d）</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="other">%1$d 客户端跟踪器已禁用</item>
+    </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="other">%1$d 今天添加</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="other">%1$d/%2$d 在线 · %3$d 客户</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="other">数组 %1$s · %2$d 容器</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="other">%1$d 磁盘需要注意</item>
+    </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="other">%1$,d 项</item>
+    </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="other">%1$d 个正在下载</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="other">%1$d 个正在播放</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="other">最近 %1$d 天</item>
+    </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="other">%1$d 个失败</item>
+    </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="other">%2$s：%1$d 次播放</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="other">%1$d 个场景</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="other">选择 %1$d 到 %2$d 位数字的 PIN。</item>
+    </plurals>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="other">%1$d 秒</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="other">%1$d 恒温器</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="other">已保存 %1$d 实体和 %2$d 域。时间线名单已上限。</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="other">所有 %1$s（%2$d 实体）</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="other">该名册涵盖 %2$d 个实体，但时间线最多订阅 %1$d 个。删除域，或按名称添加实体。</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="other">%1$d 隐藏</item>
+    </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="other">%1$d 秒后关闭</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="other">闲置超时：%1$d 秒</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="other">已选择 %1$d 个日历</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="other">%1$d 小时</item>
+    </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="other">%1$d 天</item>
+    </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="other">已启用 %2$d 的 %1$d</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="other">剩余 %2$d 中的 %1$d</item>
+    </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="other">显示已选择 %1$d</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="other">%2$d 家的 %1$d</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="other">%1$d 天</item>
+    </plurals>
+</resources>
