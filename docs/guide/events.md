@@ -45,8 +45,18 @@ and the categories are ordered by how much of the timeline each accounts for.
 Grouping is by device class first and domain second, since `binary_sensor` alone covers doors,
 windows, motion and smoke and would otherwise pile all of them into one heap.
 
-Days remain the list's own headings. A timeline that reorders itself by category stops being a
-timeline.
+### Order
+
+The list can show **latest first**, as one timeline with the days as headings, or **by type**, with
+a heading per category ordered by its most recent event. The choice is remembered.
+
+### Event filters
+
+**Event filters** go one step further than the category row: per event type, choose whether the
+timeline shows its **active** changes (opened, motion detected, turned on), its **resting** changes
+(closed, no motion, turned off), and **unavailable** or **unknown**. Doors can then show both
+opening and closing while motion only shows motion being detected. Filters are saved on this
+device.
 
 ## Setting it up (admins)
 
@@ -55,7 +65,8 @@ The roster is configured **once for the whole household**, under
 setting this up and setting it up eleven times.
 
 The roster takes **whole domains** as well as named entities, so "every lock" is one choice rather
-than eleven. Domains are stored unexpanded and resolved against your entity list each time the
+than eleven. **Add sensors from the Security page** adds every door, window, motion and other
+sensor that page shows, without its cameras, in one tap; the roster stays editable afterwards. Domains are stored unexpanded and resolved against your entity list each time the
 timeline opens, which means a lock added next month joins the timeline on its own instead of the
 roster quietly meaning whatever existed the day it was set.
 

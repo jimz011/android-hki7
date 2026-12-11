@@ -29,8 +29,8 @@ Assistant integration behind family sharing, parental controls and presence.
 **💬 [Home Assistant Community thread](https://community.home-assistant.io/t/hki-7-a-highly-customizable-android-companion-download-from-the-play-store-today/1017467)**
 — questions, screenshots and feature requests.
 
-Connects to your own Home Assistant server and nothing else — no developer servers, no
-analytics, no ads, no tracking. Not set up yet? A built-in demo home runs without a server or an
+Connects to your own Home Assistant server, and to the self-hosted apps you choose to connect —
+no developer servers, no analytics, no ads, no tracking. Not set up yet? A built-in demo home runs without a server or an
 account. Running more than one Home Assistant? Connect to all of them.
 
 ## Features
@@ -49,7 +49,8 @@ account. Running more than one Home Assistant? Connect to all of them.
 
 - **Every domain** — lights, climate, covers, fans, locks, media players, vacuums, humidifiers,
   alarms, cameras and more, each with a dedicated dialog rather than a generic more-info sheet
-- **Dedicated screens** — climate, energy, security, vacuum and battery overviews
+- **Dedicated screens** — climate, energy (with a live energy flow), security, vacuum and battery
+  overviews
 - **Live camera streams**, and live cleaning maps for [Valetudo](https://valetudo.cloud/) robots
 - **Adaptive Lighting** — per-room controls for the
   [adaptive_lighting](https://github.com/basnijholt/adaptive-lighting) integration
@@ -58,8 +59,20 @@ account. Running more than one Home Assistant? Connect to all of them.
 ### Widgets
 
 Weather, clock, calendar, media player, sensor graphs, markdown, parcels, waste collection,
-iFrame, shared to-do lists, Find my devices, and Formula 1 (via
-[F1 Sensor](https://github.com/Nicxe/f1_sensor)).
+iFrame, shared to-do lists, Find my devices, energy flow, Formula 1 (via
+[F1 Sensor](https://github.com/Nicxe/f1_sensor)), and a whole Homelab category — see below.
+
+### Home lab
+
+- **UniFi** — Network, Protect and Access on one page: devices with their real product pictures,
+  Wi-Fi, clients, firewall and traffic rules, cameras with their recorded clips, and doors
+- **Unraid** — array, disks, Docker containers and VMs, from whichever of the four Unraid
+  integrations you use
+- **Widgets** for SABnzbd, NZBGet, qBittorrent, Transmission, Sonarr, Radarr, Lidarr, Plex,
+  AdGuard Home and Ombi, read from their Home Assistant integrations
+- **Connected apps** — HKI 7 talks directly to NZBHydra, Immich, MeTube, Tautulli, Duplicacy,
+  your_spotify, Stash, OpenBooks and Calibre-Web, including ones behind single sign-on (Authentik,
+  Authelia, oauth2-proxy). Immich, Stash, NZBHydra and Calibre-Web also get their own page
 
 ### Notifications and events
 
@@ -96,6 +109,8 @@ everything on your own Home Assistant, so none of this leaves your home.
 
 ### Elsewhere
 
+- **App lock** — a PIN or biometrics for the whole app, and separate locks for single pages and
+  rooms
 - **Backups** — to your own Google Drive, or to your own Home Assistant
 - **NFC tags** — read and write the same tags as the official app, firing Home Assistant's
   `tag_scanned` event; tags can open HKI 7 directly even while it is closed
@@ -111,7 +126,7 @@ everything on your own Home Assistant, so none of this leaves your home.
 - Android 12+ (minSdk 31)
 - A reachable Home Assistant instance (local URL, remote URL, or Nabu Casa)
 - Family sharing additionally needs [HKI 7 Cloud](https://github.com/jimz011/HKI7-Cloud-Component)
-  `0.10.0` or newer, installed on your Home Assistant via HACS
+  `0.10.0` or newer, installed on your Home Assistant from the Home Assistant Marketplace (HACS)
 
 ## Building
 

@@ -86,6 +86,11 @@ Open a room's settings to set:
 
 : The room's own badges, configured independently of the Home page's.
 
+**Lock**
+
+: Ask for a PIN or biometrics before the room shows. The lock is personal to you on this device.
+  [:octicons-arrow-right-24: App lock and page locks](app-lock.md)
+
 ## People in a room
 
 If your household runs a room-presence sensor — [ESPresense](https://espresense.com/) or Home

@@ -21,7 +21,8 @@ HKI 7 Cloud is in the default HACS store, so there is no custom repository to ad
 
 [![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jimz011&repository=HKI7-Cloud-Component&category=integration)
 
-1. In Home Assistant, open **HACS** and search for **HKI 7 Cloud** (or use the button above).
+1. In Home Assistant, open the **Home Assistant Marketplace** (called **HACS** on older
+   installs) and search for **HKI 7 Cloud** (or use the button above).
 2. Install it, and restart Home Assistant.
 3. Go to **Settings → Devices & Services → Add Integration**, choose **HKI 7 Cloud**, and confirm.
 4. Reopen **Settings › Family Sharing** in the app. The features appear automatically.
@@ -85,7 +86,8 @@ left alone. **Losing a dashboard is not being signed out.**
 
 An admin can hide things from specific family members:
 
-- **Views** — whole navigation routes.
+- **Views** — whole navigation routes, including the [home lab](home-lab.md#pages) pages (UniFi,
+  Unraid, NZBHydra, Immich, Stash and Calibre-Web) whether or not the admin's own phone shows them.
 - **Rooms** — by area.
 - **Individual items** — a button (by its entity id), or a badge or widget (by its id, which is
   visible in its Appearance settings).
@@ -164,6 +166,9 @@ The household's roster of room sensors also feeds the people-per-room counters o
 ## Events
 
 The event timeline's roster and per-person visibility are configured here.
+**Add sensors from the Security page**
+adds the doors, windows, motion and other sensors the Security page shows, without its cameras,
+in one tap.
 [:octicons-arrow-right-24: Event timeline](events.md)
 
 ## Devices

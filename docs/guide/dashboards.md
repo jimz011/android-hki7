@@ -94,6 +94,9 @@ Any button can be locked so it is not triggered by accident. Choose **double-tap
 and how many seconds it stays unlocked before re-locking (30 by default). Useful for the garage
 door, the alarm, or anything with consequences.
 
+To keep a whole page or room, or the whole app, to yourself, use
+[App lock and page locks](app-lock.md) instead.
+
 ### Domain extras
 
 Some domains get extra settings on the button itself:
@@ -169,6 +172,9 @@ always shown; the rest can be reordered and hidden.
 
 Global search reaches every entity on your Home Assistant, whether or not it is on a page. It is
 the answer to "I need this one thing occasionally and do not want a button for it".
+
+Lists where you pick several entities, such as the entity picker, have **Select all** and
+**Deselect all**, which act on what the current filter shows.
 
 An admin can turn search off for a family member, or restrict what it exposes with per-person
 visible/hidden domain and entity lists. See

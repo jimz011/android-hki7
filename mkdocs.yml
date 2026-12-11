@@ -122,7 +122,9 @@ nav:
       - Event timeline: guide/events.md
       - Presence and location: guide/presence.md
       - Family sharing: guide/family-sharing.md
+      - App lock and page locks: guide/app-lock.md
       - Connected apps: guide/connected-apps.md
+      - Home lab: guide/home-lab.md
       - NFC tags: guide/nfc-tags.md
       - Backup and restore: guide/backup.md
       - Multiple homes: guide/multiple-homes.md

@@ -1,6 +1,7 @@
 # Settings map
 
-Settings is grouped into four sections. This page lists what is on each screen, in the order the
+Settings is grouped under six headings: Your Home, Personalize, Tablet Mode, Services & Data, Home
+Assistant (administrators only) and HKI 7. This page lists what is on each screen, in the order the
 app shows them.
 
 ## Your Home
@@ -55,7 +56,8 @@ The subtitle shows whether the dashboard is in **Automatic** or **Manual** mode.
 
 - **Dashboards** — create, switch, duplicate, delete
 - **Navigation bar** — order and visibility, and **Create custom page**. Home and Rooms are always
-  shown
+  shown. The [home lab](../guide/home-lab.md#pages) tabs (UniFi, Unraid, NZBHydra, Immich, Stash,
+  Calibre-Web) are listed with what each one still needs until it can appear
 - **Media players** — rename players and choose which may appear in the media bar
 - **Popups** — create and edit shared custom popups, and set up
   [camera popups](../guide/wall-tablets.md#camera-popups)
@@ -69,15 +71,23 @@ The subtitle shows whether the dashboard is in **Automatic** or **Manual** mode.
 
 - **Visual style** — colour, typography and component shape
 - **Theme** — mode (System / Light / Dark) and colour (System / Rose / Green / Blue / Amber /
-  Custom), plus separate system light and dark theme colours
+  Custom), plus separate system light and dark theme colours, and **Active buttons**: the fill of
+  buttons, tiles and badges that are on (theme colour or your own) with an **Intensity** slider
 - **Fonts** — text size, boldness (Thinner −200 → Boldest +300), and font family with a preview
-- **Language** — follow the system, or pick one of 14 locales
+- **Language** — follow the system, or pick one of 36 languages
 - **Corners** — Sharp / Modern / Round, applied to every button, card and widget
 - **Icons** — animated entity icons, and the four weather-animation switches
 - **Header** — full or compact dashboard header
 - **Force high refresh rate**
 
+The look is saved per Home Assistant connection; refresh rate, clock format and icon animations
+are shared by every home.
+
 [:octicons-arrow-right-24: Appearance](../guide/appearance.md)
+
+## Tablet Mode
+
+*Screensaver and wall-tablet features for this device.*
 
 ### Screensaver
 
@@ -95,7 +105,8 @@ The subtitle shows whether the dashboard is in **Automatic** or **Manual** mode.
 
 *Sensors and tablet camera for Home Assistant.*
 
-- **Extra device sensors** — screen on/off, brightness, Wi-Fi name and local IP
+- **Extra device sensors** — screen on/off, brightness, Wi-Fi name and local IP; off on new
+  installs
 - **Live camera stream** — front or back camera, stream port, and the stream URL to copy
 
 [:octicons-arrow-right-24: Wall tablets](../guide/wall-tablets.md#extra-device-sensors)
@@ -130,6 +141,8 @@ The subtitle shows whether the dashboard is in **Automatic** or **Manual** mode.
   while multiple homes receive notifications
 - **Hide Connection Notification** — turns off the "Notification connection" channel; the
   connection keeps working, only its notification disappears
+- **Keep notifications for** — 12 hours, 24 hours, 48 hours (default), 7 days, 30 days, or until
+  you delete them; the panel holds at most 200, and archived notifications are never removed
 - **Event timeline** — a pointer to where it is configured, since that is set once for the whole
   family rather than per device
 
@@ -155,9 +168,9 @@ Tabs: **Dashboards**, **Parental controls**, **Permissions**, **Presence**, **De
 
 [:octicons-arrow-right-24: Family sharing](../guide/family-sharing.md)
 
-### Connected apps
+### Connected Apps
 
-*Other apps HKI 7 can show data from.* Nothing here needs Home Assistant or the HKI 7 Cloud
+*Other apps this dashboard can show.* Nothing here needs Home Assistant or the HKI 7 Cloud
 component — these are separate services you host yourself, and the connection belongs to this
 device rather than to a dashboard or a server.
 
@@ -168,9 +181,15 @@ generates in the Android Keystore. **Leave family** deletes that key. Until conn
 needed (the TidyShop app and a self-hosted connector), the steps to connect, and links to the setup
 guide and the connector on GitHub.
 
+Below it, in this order: **NZBHydra**, **Immich**, **MeTube**, **Tautulli**, **Duplicacy**,
+**your_spotify**, **Stash**, **OpenBooks** and **Calibre-Web**. Each takes the service's address
+and, where it has one, an API key or login, with **Test**, **Save** and **Disconnect**, and a
+**Single sign-on** section for a service behind a sign-in page. NZBHydra also chooses the downloader
+results are sent to. Everything is stored per home on this device and left out of backups.
+
 [:octicons-arrow-right-24: Connected apps](../guide/connected-apps.md)
 
-### NFC tags
+### NFC Tags
 
 *Read and write tags that trigger Home Assistant.* Only shown in full on a phone with NFC.
 
@@ -183,6 +202,20 @@ guide and the connector on GitHub.
 
 [:octicons-arrow-right-24: NFC tags](../guide/nfc-tags.md)
 
+### App lock
+
+*PIN, biometrics and locked pages.* Kept on this device for your own account only: not backed up,
+not shared with family, not sent to Home Assistant.
+
+- **Set a PIN** (4 to 8 digits), **Change PIN**, **Remove PIN** and **Forgot PIN** (confirmed with
+  the device's screen lock)
+- **Lock the app** — ask for the PIN or biometrics when HKI 7 opens
+- **Biometrics** — fingerprint, face or the device's screen lock
+- **Lock again after** — immediately, 30 seconds, 1, 5 or 15 minutes in the background
+- How many pages are locked; pages and rooms are locked from their own settings
+
+[:octicons-arrow-right-24: App lock and page locks](../guide/app-lock.md)
+
 ## Home Assistant
 
 *Your server's own pages, opened full screen inside HKI 7.* **Administrators only** — the pages
@@ -193,8 +226,8 @@ HKI 7 Cloud component. Also hidden on the demo home, which has no server behind 
 | Entry | Opens |
 | --- | --- |
 | **Home Assistant settings** | Integrations, devices, areas and automations |
-| **Developer tools** | States, services, templates and events |
-| **HACS** | Community integrations and frontend add-ons |
+| **Developer Tools** | States, services, templates and events |
+| **Home Assistant Marketplace** | Community integrations and frontend add-ons (formerly HACS), at `/marketplace` |
 
 Each opens already signed in. The frontend asks the app for a short-lived token as it boots, over
 the same `external_auth` bridge the official companion app uses — nothing is copied into the page's

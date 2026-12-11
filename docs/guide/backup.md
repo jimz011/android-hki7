@@ -23,6 +23,12 @@ A backup is a single JSON file holding the way you have arranged the app:
 **A backup does not contain credentials.** No tokens, no server URLs, no passwords. Restoring one
 onto a fresh install gives you your dashboard back, and you sign in separately.
 
+Also left out on purpose: the [connected apps](connected-apps.md) with their addresses, keys and
+sign-ins, and your [App lock](app-lock.md) PIN and page locks. Set those up again on a new phone.
+
+Android's own cloud backup and device-to-device transfer are switched off for HKI 7, so nothing
+reaches a new phone except through the backups on this page.
+
 ## Backup names
 
 All three destinations share one naming scheme, so a file is identifiable wherever it ends up:

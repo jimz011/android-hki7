@@ -1,10 +1,10 @@
 # HKI 7 Privacy Policy
 
-**Last updated: December 2, 2026**
+**Last updated: December 11, 2026**
 
 HKI 7 ("the app") is an Android client for [Home Assistant](https://www.home-assistant.io/), a home automation platform that you host yourself. This policy explains what data the app handles and where it goes.
 
-**The short version: your data goes to *your own* Home Assistant server and stays on your device. The app has no developer-operated servers, no analytics, no advertising, and no tracking. The developer never receives, sees, or stores any of your data.**
+**The short version: your data goes to *your own* Home Assistant server (and to any other self-hosted services you connect) and stays on your device. The app has no developer-operated servers, no analytics, no advertising, and no tracking. The developer never receives, sees, or stores any of your data.**
 
 ## Data the app handles
 
@@ -52,13 +52,29 @@ The Android Auto screen shows the shortcuts you chose and calls the correspondin
 
 When you tap an NFC tag, the app reads the tag's ID and sends it **only to your own Home Assistant server**, together with this phone's Home Assistant device registration, so automations can react to it. Writing a tag stores an ID and, if you leave **Read tags while HKI 7 is closed** on, the app's package name on the tag itself. An optional label you give a tag, and a list of your recent scans and writes, stay on your device.
 
+### Connected apps (self-hosted services)
+
+Under **Settings › Connected Apps** you can connect the app directly to services that you or your household host yourself, such as NZBHydra, Immich, MeTube, Tautulli, Duplicacy, your_spotify, Stash, OpenBooks and Calibre-Web:
+
+- The address and, where a service needs one, the API key or username and password you enter are stored on your device, separately for each Home Assistant home. They are sent **only to that service**, are never included in the app's backups, and are never passed on through Family Sharing.
+- What the app shows (photos, download queues, play history, books, and so on) is fetched **from that service** for display and is not sent anywhere else.
+- If a service sits behind a single sign-on proxy (such as Authentik, Authelia or oauth2-proxy), you sign in on its own page inside the app. The resulting session cookies are kept on your device and are only sent back to that service and its sign-on provider.
+- Books you download are saved on your device: Calibre-Web downloads go through Android's download manager to your Downloads folder, and OpenBooks saves to a folder you pick yourself.
+- If you share a link with **Send to MeTube** from Android's share menu, the app receives only that link and sends it to your own MeTube.
+
+Nothing is exchanged with a service you have not connected. Disconnecting a service removes its saved details from the device.
+
 ### Connected apps (TidyShop)
 
-If you connect the app to a TidyShop family connector under **Settings › Connected apps**, the app exchanges shopping-list items with **that connector, which you or your household host**. Connecting generates a key pair in the Android Keystore; only the public key is sent, and the private key never leaves the device and is excluded from backups. Nothing is exchanged unless you connect, and the connection is only open while the app is on screen.
+If you connect the app to a TidyShop family connector under **Settings › Connected Apps**, the app exchanges shopping-list items with **that connector, which you or your household host**. Connecting generates a key pair in the Android Keystore; only the public key is sent, and the private key never leaves the device and is excluded from backups. Nothing is exchanged unless you connect, and the connection is only open while the app is on screen.
 
 ### Home Assistant data (entities, cameras, media)
 
-Dashboards, entity states, history, camera streams, and media are fetched **from your own Home Assistant server** for display on your device. Camera streams are viewed live and are not recorded or stored by the app.
+Dashboards, entity states, history, camera streams, and media are fetched **from your own Home Assistant server** for display on your device. Camera streams are viewed live and are not recorded or stored by the app. This includes the home lab pages for UniFi and Unraid, which read their data from the integrations in your Home Assistant. Clips from a UniFi Protect camera are downloaded from your own Home Assistant to the app's private cache so they can play.
+
+### App lock and page locks
+
+If you set an app PIN or lock a page or room, the PIN itself is never stored: the app keeps only a salted hash of it, on your device, separately for each Home Assistant login. It is never included in backups or passed on through Family Sharing. If you switch on **Biometrics**, unlocking uses Android's own fingerprint, face or screen-lock prompt; the app only learns whether Android accepted it and never receives any biometric data.
 
 ### Notifications
 
@@ -68,6 +84,8 @@ Notifications are delivered directly from your own Home Assistant server to the 
 
 Your app settings (dashboards, preferences, connection configuration) are stored locally on your device.
 
+Android's own system backup and device-to-device transfer are switched off for the app, so none of its data leaves your device that way.
+
 Optionally, you can enable **cloud backup to Google Drive**. If you do, the app asks for Google's `drive.appdata` permission and stores a backup of your app configuration in the private app-data area of **your own Google Drive account**. This data is accessible only to the app and to you; the developer has no access to it. Google's handling of your Drive data is governed by the [Google Privacy Policy](https://policies.google.com/privacy). You can disable backups and delete them at any time from the app's settings, or by removing the app's access in your Google account settings.
 
 ## What the app does NOT do
@@ -75,7 +93,7 @@ Optionally, you can enable **cloud backup to Google Drive**. If you do, the app 
 - No data is sent to the developer — there are no developer-operated servers.
 - No analytics, crash-reporting, advertising, or tracking SDKs.
 - No sale or sharing of personal data with third parties.
-- No collection of contacts, messages, photos, or files. The device camera is used only for the optional local stream described above, and nothing from it is stored.
+- No collection of contacts, messages, or the photos and files on your device. The device camera is used only for the optional local stream described above, and nothing from it is stored.
 
 ## Third-party services
 
@@ -83,11 +101,18 @@ The app uses **Google Play services** on your device for location (fused locatio
 
 Maps (a person's location, the Find Devices widget) are drawn from [OpenStreetMap](https://www.openstreetmap.org/)'s public tile server. To show a map, the app downloads the map images for the area being shown, so OpenStreetMap receives your device's IP address and which map area was requested, as with any website. No account, identifier, or location history is sent. Their handling is governed by the [OpenStreetMap Foundation Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
 
-Your self-hosted Home Assistant server is operated by you (or your server's administrator) and is outside the scope of this policy.
+A few optional features load public content from other services. None of them is sent an account, an identifier, or anything from your Home Assistant beyond what is listed here, and each, like any website, sees your device's IP address:
+
+- **Addresses for a person's location.** When you open a person's details, the coordinates shown are looked up on OpenStreetMap's [Nominatim](https://nominatim.openstreetmap.org/) service to show a street address. This falls under the same [OpenStreetMap Foundation Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
+- **Screensaver photos.** If you choose the **Photo** screensaver, a random landscape photo is loaded from [Lorem Picsum](https://picsum.photos/), with a few fixed photos from [Unsplash](https://unsplash.com/) as a fallback.
+- **UniFi product pictures.** The UniFi page and widgets look up product names and pictures in Ubiquiti's public device catalogue (`static.ui.com` and `images.svc.ui.com`), the same one Ubiquiti's own apps use. Only the public catalogue and pictures are downloaded; nothing about your network is sent. Ubiquiti's own privacy policy applies to these downloads.
+- **Update checks.** With **Tell me about new releases** on (Settings › About, on by default), a copy of the app that was not installed from Google Play asks GitHub's public API for the newest release. A copy installed from Google Play asks Google Play first and only contacts GitHub once Google Play has an update for it. See the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
+Services you connect yourself (see *Connected apps* above) and your self-hosted Home Assistant server are operated by you (or your server's administrator) and are outside the scope of this policy.
 
 ## Data retention and deletion
 
-All app data lives on your device, on your Home Assistant server, or (if you enabled backups) in your own Google Drive. To delete it:
+All app data lives on your device, on your Home Assistant server, on the services you connected, or (if you enabled backups) in your own Google Drive. To delete it:
 
 - **On device:** clear the app's data or uninstall the app.
 - **On your Home Assistant server:** remove the device/entities from your Home Assistant instance.

@@ -14,6 +14,12 @@ Each instance is genuinely separate, not a bookmark. Every home keeps its own:
 - Notification settings and connection
 - Location and device-tracker settings
 - Internal/external URLs and Wi-Fi network list
+- Look: theme and colours, fonts, icons and corners — see [Appearance](appearance.md)
+- [Connected apps](connected-apps.md) such as Immich or NZBHydra, with their addresses and keys
+- [App lock](app-lock.md) PIN and locked pages, kept per login
+
+Android Auto shows the quick actions of every home at once, each running on the home it was added
+on. See [Android Auto and Wear OS](car-and-watch.md#android-auto).
 
 ## Adding and switching
 

@@ -4,6 +4,16 @@
 the dashboard is *made of* (dashboards themselves, the navigation bar, media players and popups)
 lives under **Settings › Dashboard** instead.
 
+!!! info "Each home has its own look"
+
+    With [more than one home](multiple-homes.md), the theme and its colours, the active-button
+    colour, fonts, icon pack and icon effects, and corner radius are kept **per Home Assistant
+    connection**. Switching homes switches the look with it, so your house and your office can each
+    look their own way. A home you have never switched away from takes over the current look.
+
+    Settings that belong to the device rather than to a home — the refresh rate, the clock format
+    and icon animations — stay shared.
+
 ## Theme
 
 **Mode**
@@ -14,6 +24,12 @@ lives under **Settings › Dashboard** instead.
 
 : **System** (Material You, from your wallpaper), **Rose**, **Green**, **Blue**, **Amber**, or
   **Custom**. With Custom you set the light and dark schemes yourself.
+
+**Active buttons**
+
+: The fill of buttons, room tiles and badges that are **on**: the theme colour, or a colour of your
+  own. **Intensity** (30 to 100 %) mixes it with the card surface for a softer tone. Choices made
+  with the earlier Soft and preset options keep working.
 
 ## Fonts
 

@@ -23,6 +23,16 @@
     `notify.mobile_app_<device>` service and its own device tracker — the official app's stay
     where they are.
 
+??? question "Does it do anything for my home lab?"
+
+    Yes. UniFi and Unraid get their own pages, built from their Home Assistant integrations, and
+    the Homelab widget category covers downloaders, Sonarr, Radarr, Lidarr, Plex, AdGuard Home and
+    Ombi. Services without a Home Assistant integration — NZBHydra, Immich, MeTube, Tautulli,
+    Duplicacy, your_spotify, Stash, OpenBooks and Calibre-Web — can be connected directly, also
+    behind a single sign-on proxy.
+
+    [:octicons-arrow-right-24: Home lab](guide/home-lab.md)
+
 ??? question "Which Android versions are supported?"
 
     Android 12 and newer (`minSdk 31`).
@@ -51,9 +61,12 @@
 
 ??? question "Where does my data go?"
 
-    To your own Home Assistant server, and nowhere else. There are no developer-operated servers,
-    no analytics, no advertising and no tracking. The developer never receives, sees or stores any
-    of your data.
+    To your own Home Assistant server, and to any self-hosted services you connect yourself under
+    **Settings › Connected Apps**. There are no developer-operated servers, no analytics, no
+    advertising and no tracking. The developer never receives, sees or stores any of your data.
+
+    A few optional features load public content from elsewhere — map tiles, screensaver photos,
+    UniFi product pictures — and the privacy policy lists each of them.
 
     [:octicons-arrow-right-24: Privacy policy](reference/privacy.md)
 
@@ -62,6 +75,13 @@
     Only if you turn them on. They go to the private app-data area of **your own** Google Drive,
     which only HKI 7 and you can read. Disable them at any time, or revoke the app's access from
     your Google account settings.
+
+??? question "Where are my connected-app keys and my PIN kept?"
+
+    On the device, separately for each home. Keys and passwords for connected apps are only sent to
+    the service they belong to, and neither they nor App lock's PIN are included in backups or
+    passed on through Family Sharing. The PIN itself is never stored, only a salted hash of it.
+    Android's own system backup is switched off for HKI 7 altogether.
 
 ??? question "Does family sharing send anything to the internet?"
 

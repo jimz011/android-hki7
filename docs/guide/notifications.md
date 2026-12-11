@@ -23,6 +23,13 @@ HKI 7 listens for those calls on its live connection and turns them into Android
 which keeps a persistent connection to Home Assistant. This uses more battery, which is why it is
 a switch rather than a default.
 
+!!! note "After a restart, and on Android 15 and newer"
+
+    Android does not let an app start this kind of connection while the phone boots, so after a
+    restart it comes back the first time you open HKI 7. On Android 15 and newer, Android also
+    limits such a connection to six hours a day in the background and then stops it; opening the
+    app starts it again with a fresh allowance.
+
 !!! info "Multiple homes"
 
     Background notifications are **required** as soon as more than one home is set to receive
@@ -103,18 +110,21 @@ Any `action_data` you attach is echoed back inside the fired event, so an automa
 - **Events** — a live timeline of what the house has been doing. See
   [Event timeline](events.md).
 
-Per-entry actions are mark unread, archive and delete, plus mark-all-read.
+Per-entry actions are mark unread, archive and delete, plus mark-all-read. Clearing everything
+does not move the panel: its header keeps its height when the buttons disappear.
 
 A notification sent with `data.image` shows its picture in the panel and in the pop-up banner too,
 not only in Android's notification shade. The picture is downloaded once when the notification
 arrives and kept with the entry, so it still shows offline, and is deleted together with the entry.
-Action buttons appear in the panel and banner as well, because while HKI 7 is open no Android
-notification is posted.
+Action buttons appear in the panel and banner as well, centred under the message, because while
+HKI 7 is open no Android notification is posted. Using a button in the panel also removes that
+notification from Android's notification shade, if it is there.
 
 ### Retention
 
-Non-archived entries are **purged 48 hours after arrival**. Archived entries are kept
-indefinitely. The unread badge counts unread, non-archived entries only — and deliberately ignores
+**Settings › Notifications › Keep notifications for** decides when non-archived entries are
+removed: **12 hours**, **24 hours**, **48 hours** (the default), **7 days**, **30 days**, or **Until I delete them**. The panel never holds more than 200 entries, whatever the setting. Archived entries are
+kept indefinitely. The unread badge counts unread, non-archived entries only — and deliberately ignores
 the Events tab entirely, because a feed of doors opening would leave the badge permanently lit and
 drain it of any meaning.
 

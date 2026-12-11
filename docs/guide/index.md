@@ -25,6 +25,10 @@ your question is.
 
     Per-domain dialogs, and the dedicated Climate, Energy, Security, Vacuum and Battery screens.
 
+-   :material-server-network: **[Home lab](home-lab.md)**
+
+    UniFi and Unraid pages, and widgets for downloaders, media servers, AdGuard Home and more.
+
 -   :material-palette-outline: **[Appearance](appearance.md)**
 
     Theme, colours, fonts, corners, icon animation, header style and language.
@@ -44,6 +48,15 @@ your question is.
 -   :material-account-group-outline: **[Family sharing](family-sharing.md)**
 
     Shared dashboards, parental controls, permissions and device management.
+
+-   :material-shield-lock-outline: **[App lock and page locks](app-lock.md)**
+
+    A PIN or biometrics for the whole app, a single page or a single room.
+
+-   :material-apps: **[Connected apps](connected-apps.md)**
+
+    TidyShop, NZBHydra, Immich, MeTube, Tautulli, Duplicacy, your_spotify, Stash, OpenBooks and
+    Calibre-Web.
 
 -   :material-backup-restore: **[Backup and restore](backup.md)**
 
