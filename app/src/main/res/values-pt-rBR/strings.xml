@@ -4814,4 +4814,23 @@
     <string name="unifi_access_confirm_off">Desativar %1$s?</string>
     <string name="unifi_access_confirm_on">Ativar %1$s?</string>
     <string name="unifi_section_access">Acesso</string>
+    <string name="authentik_app_password">Senha do aplicativo</string>
+    <string name="authentik_app_password_hint">Crie-o no Authentik em Diretório, tokens e senhas de aplicativo, com senha de aplicativo como intenção.</string>
+    <string name="authentik_app_password_saved">Uma senha de aplicativo é salva. Deixe vazio para mantê-lo.</string>
+    <string name="authentik_needs_https">Precisa de um endereço https</string>
+    <string name="authentik_no_apps">Conecte um aplicativo primeiro.</string>
+    <string name="authentik_remove">Remover senha do aplicativo</string>
+    <string name="authentik_remove_body">HKI 7 esquece a senha do aplicativo. Você também pode revogá-lo no Authentik.</string>
+    <string name="authentik_save_failed">Não foi possível salvar a senha do aplicativo neste dispositivo.</string>
+    <string name="authentik_save_test">Salve e teste</string>
+    <string name="authentik_settings_intro">Se seus aplicativos conectados estiverem atrás do Authentik, uma senha de aplicativo manterá HKI 7 conectado sem visitar a página de login. Ele ignora o login de dois fatores, portanto, use uma conta Authentik separada que só possa abrir os aplicativos necessários. A senha é criptografada e permanece neste dispositivo.</string>
+    <string name="authentik_test_not_authentik">Este endereço não está atrás do Authentik, portanto a senha do aplicativo não foi enviada.</string>
+    <string name="authentik_test_ok">Conectado</string>
+    <string name="authentik_test_refused">Authentik recusou a senha do aplicativo. Verifique o nome de usuário, a senha e se esta conta pode abrir o aplicativo.</string>
+    <string name="authentik_test_unreachable">Não foi possível acessar este endereço</string>
+    <string name="authentik_use_for">Use-o para</string>
+    <string name="authentik_use_for_hint">A senha do aplicativo é enviada apenas para os aplicativos que você ativa aqui.</string>
+    <string name="connected_apps_authentik_subtitle">Mantenha-se conectado aos aplicativos protegidos pelo Authentik com uma senha de aplicativo</string>
+    <string name="settings_title_authentik">Authentik</string>
+    <string name="settings_ha_version">Home Assistant %1$s</string>
 </resources>

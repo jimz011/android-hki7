@@ -16,6 +16,11 @@ import kotlinx.serialization.json.put
 enum class MeTubeStatus { PENDING, PREPARING, DOWNLOADING, FINISHED, ERROR, OTHER }
 
 data class MeTubeItem(
+    /**
+     * MeTube's key for the download, which /delete, /start and cancel take: its url. The `id` field
+     * in /history is yt-dlp's video id, which MeTube's queues are not keyed by, so sending it made
+     * every clear, delete and cancel a silent no-op.
+     */
     val id: String,
     val title: String,
     val url: String?,
@@ -109,7 +114,7 @@ internal fun parseMeTubeItem(element: JsonElement?, list: String): MeTubeItem? {
     }
     val ts = o["timestamp"].num()
     return MeTubeItem(
-        id = o["id"].str() ?: o["url"].str() ?: return null,
+        id = o["url"].str() ?: o["id"].str() ?: return null,
         title = o["title"].str() ?: o["url"].str() ?: "",
         url = o["url"].str(),
         status = status,

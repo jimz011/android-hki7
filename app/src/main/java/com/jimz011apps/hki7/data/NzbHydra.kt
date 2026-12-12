@@ -382,10 +382,11 @@ open class NzbHydraClient(private val config: NzbHydraConfig) {
         }
     }
 
-    private fun hydraDownloader(): HydraDownloader? {
+    private fun hydraDownloader(ssoRetried: Boolean = false): HydraDownloader? {
         val connection = hydraOpen("/internalapi/config/safe")
         val body = try {
             val code = connection.responseCode
+            if (!ssoRetried && code in 300..399 && ssoSilentRefresh(config.url)) return hydraDownloader(ssoRetried = true)
             collectCookies(connection)
             checkHydraResponse(connection, code)
             connection.inputStream.bufferedReader().use { it.readText() }

@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>설정에는 메뉴 하단의 연결 및 정보 아래에 HKI 7 버전 옆에 Home Assistant 버전이 표시됩니다.</item>
+        <item>Single Sign-On(Authentik 및 유사) 뒤에 연결된 앱은 더 이상 몇 시간마다 로그아웃되지 않습니다. 동영상이 재생된 후 앱은 다시 시작될 때까지 모든 갱신을 차단하는 만료된 로그인을 유지했습니다.</item>
+        <item>설정 › 연결된 앱에 새로운 Authentik 페이지가 있습니다. 앱 비밀번호를 사용하면 Authentik 뒤의 위젯과 페이지는 로그인 페이지를 방문하지 않고도 로그인 상태를 유지합니다.</item>
+        <item>MeTube: 기록 지우기, 완료된 다운로드 제거, 대기 중인 다운로드 취소 또는 시작이 이제 작동합니다.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>커튼, 블라인드, 셔터 및 차고문 팝업에는 슬라이더 아래에 빠른 위치 버튼(0, 25, 75 및 100%)이 있습니다.</item>
         <item>각 페이지를 따라 미끄러지는 대신 페이지 사이를 스와이프하는 동안 왼쪽 가장자리에 있는 알림 그래버는 제자리에 유지됩니다.</item>

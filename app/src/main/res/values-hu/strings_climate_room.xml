@@ -81,6 +81,13 @@
         <item>A frissítésekről szóló értesítések mostantól a HKI 7 saját értesítési paneljén is megjelennek, a kiadási megjegyzésekhez mutató „Nézd meg, mi változott” hivatkozással. A rendszerértesítés eltűnik, ha elcsúsztatja; ez megmarad, és a Beállítások › Névjegy menüpont alatti frissítések keresése visszahozza.</item>
         <item>A Beállításokban található engedélycsempék mostantól frissülnek, amint visszatér az engedély megadása után. A hely, az akkumulátor optimalizálás és a háttérhasználat a régi állapotot mutatta, amíg a Beállításokat be nem zárták és újra meg nem nyitották.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>A beállítások a Home Assistant verziót jelenítik meg a HKI 7 verzió mellett: a menü alján, a Kapcsolat és a Névjegy alatt.</item>
+        <item>Az egyszeri bejelentkezés mögötti csatlakoztatott alkalmazások (Authentik és hasonlók) többé nem jelentkeznek ki néhány óránként. A videó lejátszása után az alkalmazás megtartott egy lejárt bejelentkezést, amely az alkalmazás újraindításáig letiltott minden megújítást.</item>
+        <item>Beállítások › A csatlakoztatott alkalmazások új Authentik oldalt kaptak. Az alkalmazásjelszóval a widgetek és az Authentik mögötti oldalak bejelentkezve maradnak a bejelentkezési oldal meglátogatása nélkül.</item>
+        <item>MeTube: az előzmények törlése, a befejezett letöltés eltávolítása és a sorba állított letöltés megszakítása vagy elindítása most működik.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>A függönyök, redőnyök, redőnyök és garázskapuk előugró ablakaiban a csúszka alatt gyorspozícionáló gombok (0, 25, 75 és 100 százalék) találhatók.</item>
         <item>A bal szélen található értesítési megfogó a helyén marad, miközben az oldalak között csúsztat, ahelyett, hogy az egyes oldalakkal együtt csúsztatna.</item>

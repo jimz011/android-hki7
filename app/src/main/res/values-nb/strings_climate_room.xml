@@ -98,6 +98,13 @@
         <item>Oppdateringsvarsler vises nå også i HKI 7s eget varslingspanel, med en "Se hva som er endret"-lenke til versjonsnotatene. Systemvarslingen er borte når du sveiper den bort; denne blir værende, og å se etter oppdateringer under Innstillinger › Om bringer den tilbake.</item>
         <item>Tillatelsesfelt i Innstillinger oppdateres nå så snart du kommer tilbake fra å gi en. Plassering, batterioptimalisering og bakgrunnsbruk fortsatte å vise den gamle tilstanden til Innstillinger ble lukket og gjenåpnet.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Innstillinger viser Home Assistant-versjonen ved siden av HKI 7-versjonen: nederst på menyen, under Tilkobling og under Om.</item>
+        <item>Tilkoblede apper bak enkeltpålogging (Authentik og lignende) logger ikke lenger av med noen timers mellomrom. Etter at en video hadde spilt av, beholdt appen en utløpt pålogging som blokkerte hver fornyelse til appen ble startet på nytt.</item>
+        <item>Innstillinger › Tilkoblede apper har en ny Authentik-side. Med et app-passord forblir widgeter og sider bak Authentik pålogget uten å besøke påloggingssiden.</item>
+        <item>MeTube: å tømme loggen, fjerne en ferdig nedlasting og kansellere eller starte en i kø fungerer nå.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Popups for gardiner, persienner, persienner og garasjeporter har hurtigposisjonsknapper (0, 25, 75 og 100 prosent) under glideren.</item>
         <item>Varslingsgriperen på venstre kant forblir på plass mens du sveiper mellom sider i stedet for å skyve sammen med hver side.</item>

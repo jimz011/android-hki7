@@ -268,7 +268,7 @@ import kotlin.math.roundToInt
 import java.util.UUID
 
 private enum class SettingsSection {
-    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, IMMICH, METUBE, TAUTULLI, DUPLICACY, YOUR_SPOTIFY, STASH, OPENBOOKS, CALIBRE_WEB, NFC_TAGS, APP_LOCK, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
+    MENU, CONNECTION, PROFILE, LOCATION, NOTIFICATIONS, SCREENSAVER, DEVICE, APPEARANCE, HEADER, THEME, FONTS, LANGUAGE, CORNERS, ICONS, NAV_BAR, MEDIA_PLAYERS, POPUPS, DASHBOARD, QUICK_ACTIONS, FAMILY_SHARING, CONNECTED_APPS, TIDYSHOP, NZBHYDRA, IMMICH, METUBE, TAUTULLI, DUPLICACY, YOUR_SPOTIFY, STASH, OPENBOOKS, CALIBRE_WEB, AUTHENTIK, NFC_TAGS, APP_LOCK, BACKUP_RESTORE, ACCOUNT, ABOUT, LICENSE, SUPPORT
 }
 
 /** The Home Assistant frontend paths reachable from the Home Assistant category. */
@@ -378,6 +378,7 @@ private fun sectionTitle(section: SettingsSection): String = stringResource(when
     SettingsSection.STASH -> R.string.settings_title_stash
     SettingsSection.OPENBOOKS -> R.string.settings_title_openbooks
     SettingsSection.CALIBRE_WEB -> R.string.settings_title_calibre_web
+    SettingsSection.AUTHENTIK -> R.string.settings_title_authentik
     SettingsSection.NFC_TAGS -> R.string.settings_title_nfc_tags
     SettingsSection.APP_LOCK -> R.string.app_lock_settings_title
     SettingsSection.BACKUP_RESTORE -> R.string.settings_title_backup_restore
@@ -422,6 +423,7 @@ private fun sectionSubtitle(section: SettingsSection): String = stringResource(w
     SettingsSection.STASH -> R.string.connected_apps_stash_subtitle
     SettingsSection.OPENBOOKS -> R.string.connected_apps_openbooks_subtitle
     SettingsSection.CALIBRE_WEB -> R.string.connected_apps_calibre_web_subtitle
+    SettingsSection.AUTHENTIK -> R.string.connected_apps_authentik_subtitle
     SettingsSection.NFC_TAGS -> R.string.settings_subtitle_nfc_tags
     SettingsSection.APP_LOCK -> R.string.app_lock_settings_subtitle
     SettingsSection.ABOUT -> R.string.settings_subtitle_about
@@ -452,7 +454,7 @@ private fun sectionIcon(section: SettingsSection): ImageVector = when (section) 
     SettingsSection.FAMILY_SHARING -> Icons.Default.Shield
     SettingsSection.CONNECTED_APPS, SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH,
     SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY,
-    SettingsSection.STASH, SettingsSection.OPENBOOKS, SettingsSection.CALIBRE_WEB -> Icons.Default.Extension
+    SettingsSection.STASH, SettingsSection.OPENBOOKS, SettingsSection.CALIBRE_WEB, SettingsSection.AUTHENTIK -> Icons.Default.Extension
     SettingsSection.NFC_TAGS -> Icons.Default.Nfc
     SettingsSection.APP_LOCK -> Icons.Default.Lock
     SettingsSection.ABOUT -> Icons.Default.Info
@@ -470,7 +472,7 @@ private fun parentSection(section: SettingsSection): SettingsSection = when (sec
     SettingsSection.PROFILE -> SettingsSection.ACCOUNT
     SettingsSection.TIDYSHOP, SettingsSection.NZBHYDRA, SettingsSection.IMMICH,
     SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY,
-    SettingsSection.STASH, SettingsSection.OPENBOOKS, SettingsSection.CALIBRE_WEB -> SettingsSection.CONNECTED_APPS
+    SettingsSection.STASH, SettingsSection.OPENBOOKS, SettingsSection.CALIBRE_WEB, SettingsSection.AUTHENTIK -> SettingsSection.CONNECTED_APPS
     else -> SettingsSection.MENU
 }
 
@@ -514,6 +516,7 @@ fun SettingsDialog(
     // from the process-wide controller rather than from anything the view model owns.
     val tidyShopState by TidyShopSync.state.collectAsState()
     val currentUrl by viewModel.currentUrl.collectAsState()
+    val haVersion by viewModel.haVersion.collectAsState()
     val displayName by viewModel.displayName.collectAsState()
     val themeColor by prefs.themeColor.collectAsState(initial = "system")
     val themeMode by prefs.themeMode.collectAsState(initial = "system")
@@ -945,6 +948,14 @@ fun SettingsDialog(
                                                         maxLines = 1,
                                                         overflow = TextOverflow.Ellipsis
                                                     )
+                                                    // Only the connected home's is known.
+                                                    if (isActive) haVersion?.let {
+                                                        Text(
+                                                            stringResource(R.string.settings_ha_version, it),
+                                                            color = appColors.onMuted,
+                                                            style = MaterialTheme.typography.labelSmall
+                                                        )
+                                                    }
                                                 }
                                                 if (isActive) {
                                                     Icon(
@@ -3432,6 +3443,18 @@ fun SettingsDialog(
                                     connectedServiceRowSubtitle(service),
                                 ) { section = target }
                             }
+                            SettingsChoice(
+                                Icons.Default.Lock,
+                                stringResource(R.string.settings_title_authentik),
+                                stringResource(R.string.connected_apps_authentik_subtitle),
+                            ) { section = SettingsSection.AUTHENTIK }
+                        }
+                        SettingsSection.AUTHENTIK -> {
+                            SettingsSubcategory(
+                                stringResource(R.string.settings_title_authentik),
+                                stringResource(R.string.connected_apps_authentik_subtitle)
+                            )
+                            AuthentikSettingsContent(panel = { content -> SettingsPanel(content) })
                         }
                         SettingsSection.METUBE, SettingsSection.TAUTULLI, SettingsSection.DUPLICACY, SettingsSection.YOUR_SPOTIFY,
                         SettingsSection.STASH, SettingsSection.OPENBOOKS, SettingsSection.CALIBRE_WEB -> {
@@ -4197,6 +4220,15 @@ fun SettingsDialog(
                                     style = MaterialTheme.typography.bodyMedium,
                                     textAlign = TextAlign.Center
                                 )
+                                Text(
+                                    listOfNotNull(
+                                        stringResource(R.string.ui_hki_7_v_d5594a7, BuildConfig.VERSION_NAME),
+                                        haVersion?.let { stringResource(R.string.settings_ha_version, it) },
+                                    ).joinToString(" • "),
+                                    color = appColors.onSurface,
+                                    style = MaterialTheme.typography.labelLarge,
+                                    textAlign = TextAlign.Center
+                                )
                             }
                             // Update checking lives here rather than in its own category: it is
                             // about this app, and About is where people already come to see which
@@ -4474,7 +4506,10 @@ fun SettingsDialog(
                 }
 
                 Text(
-                    stringResource(R.string.ui_created_by_jimz011_2026_hki_7_v_20cbca0, BuildConfig.VERSION_NAME),
+                    listOfNotNull(
+                        stringResource(R.string.ui_created_by_jimz011_2026_hki_7_v_20cbca0, BuildConfig.VERSION_NAME),
+                        haVersion?.let { stringResource(R.string.settings_ha_version, it) },
+                    ).joinToString(" • "),
                     color = appColors.onMuted,
                     style = MaterialTheme.typography.labelSmall,
                     textAlign = TextAlign.Center,

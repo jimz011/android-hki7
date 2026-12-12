@@ -179,7 +179,7 @@ internal class ServiceAuthInterceptor : Interceptor {
 }
 
 /** A redirect, or an HTML page where media or JSON was expected: a single sign-on proxy's login page. */
-private fun Response.isSignOnAnswer(): Boolean =
+internal fun Response.isSignOnAnswer(): Boolean =
     code in 300..399 || (code in 200..299 && header("Content-Type")?.contains("html", ignoreCase = true) == true)
 
 class ServiceException(message: String, val code: Int? = null) : Exception(message)
@@ -255,6 +255,24 @@ fun formatServiceBytes(bytes: Double?): String? {
     return if (i == 0) "${value.toInt()} B" else "%.1f %s".format(value, units[i])
 }
 
+/**
+ * Installs a cookie jar that keeps nothing as the process-wide default, before anything else can.
+ *
+ * Android's media player (`VideoView`, and the WebView's video through it) installs a
+ * `java.net.CookieManager` as the default the first time it streams over http (MediaHTTPService).
+ * From then on every `HttpURLConnection` in the app silently keeps the cookies it is sent and adds
+ * them to its requests next to the app's own Cookie header. A renewal that once hit Authentik's
+ * login page leaves Authentik's anonymous session in that jar, and on every later renewal it is
+ * sent after the in-app sign-in's session and wins: single sign-on then fails until the app is
+ * restarted, which looks like being signed out every few hours. The app sends its cookies itself,
+ * so nothing needs the implicit jar.
+ */
+internal fun refuseImplicitCookies() {
+    val _ = runCatching {
+        java.net.CookieHandler.setDefault(java.net.CookieManager(null, java.net.CookiePolicy.ACCEPT_NONE))
+    }
+}
+
 private fun ssoCookieHeader(url: String): Map<String, String> =
     nzbHydraSignInCookies(url).takeIf { it.isNotEmpty() }?.let { c -> mapOf("Cookie" to c.entries.joinToString("; ") { "${it.key}=${it.value}" }) }.orEmpty()
 
@@ -283,20 +301,31 @@ private fun keepSsoCookies(url: String, connection: HttpURLConnection) {
  */
 internal fun ssoSilentRefresh(target: String): Boolean {
     if (SsoSignIn.pageOpen) return false
+    val asked = System.nanoTime()
     return synchronized(ssoRefreshLock) {
         // Calls that hit the login page together share one refresh: the first one renews the session
         // in the cookie jar, and the others wait here and then use it. Without this, each request
         // starts its own redirect chain and the identity provider starts answering 429.
         val host = runCatching { URL(target).host }.getOrNull() ?: return@synchronized false
+        // Renewed by another call while this one waited.
+        if (ssoRenewedAt[host]?.let { it - asked > 0 } == true) return@synchronized true
         if (!SsoSignIn.mayRetry(host)) return@synchronized false
         // Null means the network failed, which says nothing about the sign-in.
-        val renewed = performSsoSilentRefresh(target)
+        val renewed = if (appPasswordRefresh(target)) true else performSsoSilentRefresh(target)
         if (renewed != null) SsoSignIn.refreshed(host, renewed)
+        if (renewed == true) ssoRenewedAt[host] = System.nanoTime()
         renewed == true
     }
 }
 
 private val ssoRefreshLock = Any()
+private val ssoRenewedAt = ConcurrentHashMap<String, Long>()
+
+/** Renews the session of [target] with the Authentik app password, if one may be used there. */
+private fun appPasswordRefresh(target: String): Boolean {
+    val credentials = AppPasswordAuth.forUrl(target) ?: return false
+    return runCatching { appPasswordSignIn(target, credentials) }.getOrNull() == AppPasswordResult.SIGNED_IN
+}
 
 /** What the silent renewals and the sign-in page need to know about each other. */
 internal object SsoSignIn {
@@ -314,6 +343,11 @@ internal object SsoSignIn {
 
     fun closed() {
         pageOpen = false
+        retryAll()
+    }
+
+    /** Something about the sign-in changed: forget earlier refusals and let everything load again. */
+    fun retryAll() {
         failedAt.clear()
         _signedIn.value++
     }

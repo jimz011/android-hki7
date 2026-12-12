@@ -3452,6 +3452,24 @@ page_lock_delay_body,,How long you can be away from this page before it asks aga
 page_lock_delay_immediately,,Immediately,Straks,
 page_lock_delay_with_app,,With the app,Sammen med appen,
 page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,"Bekræft, at det er dig, med skærmlåsen på denne enhed for at fjerne låsen og pinkoden for denne side.",
+settings_title_authentik,,Authentik,Autentik,
+connected_apps_authentik_subtitle,,Stay signed in to apps behind Authentik with an app password,Forbliv logget ind på apps bag Authentik med en app-adgangskode,
+authentik_settings_intro,,"If your connected apps sit behind Authentik, an app password keeps HKI 7 signed in without visiting the login page. It skips two-factor sign-in, so use a separate Authentik account that can only open the apps you need. The password is encrypted and stays on this device.","Hvis dine tilsluttede apps sidder bag Authentik, holder en app-adgangskode HKI 7 logget ind uden at besøge login-siden. Det springer to-faktor-login over, så brug en separat Authentik-konto, der kun kan åbne de apps, du har brug for. Adgangskoden er krypteret og forbliver på denne enhed.",don't translate HKI 7
+authentik_app_password,,App password,App-adgangskode,
+authentik_app_password_hint,,"Create it in Authentik under Directory, Tokens and App passwords, with App password as its intent.","Opret det i Authentik under Directory, Tokens og App-adgangskoder, med app-adgangskode som formål.",
+authentik_app_password_saved,,An app password is saved. Leave this empty to keep it.,En app-adgangskode er gemt. Lad dette stå tomt for at beholde det.,
+authentik_use_for,,Use it for,Brug det til,
+authentik_use_for_hint,,The app password is only sent to the apps you turn on here.,"App-adgangskoden sendes kun til de apps, du slår til her.",
+authentik_no_apps,,Connect an app first.,Tilslut først en app.,
+authentik_needs_https,,Needs an https address,Har brug for en https-adresse,
+authentik_save_test,,Save and test,Gem og test,
+authentik_save_failed,,Could not save the app password on this device.,Kunne ikke gemme app-adgangskoden på denne enhed.,
+authentik_test_ok,,Signed in,Logget ind,
+authentik_test_refused,,"Authentik refused the app password. Check the username, the password and whether this account may open the app.","Authentik afviste app-adgangskoden. Tjek brugernavnet, adgangskoden og om denne konto kan åbne appen.",
+authentik_test_not_authentik,,"This address is not behind Authentik, so the app password was not sent.","Denne adresse står ikke bag Authentik, så app-adgangskoden blev ikke sendt.",
+authentik_test_unreachable,,Could not reach this address,Kunne ikke nå denne adresse,
+authentik_remove,,Remove app password,Fjern app-adgangskode,
+authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 glemmer app-adgangskoden. Du kan også tilbagekalde den i Authentik.,don't translate HKI 7
 logs_title,,Connection log,Forbindelseslog,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Hvad appens forbindelse til Home Assistant har gjort,don't translate Home Assistant
 logs_empty,,Connection log,Forbindelseslog,
@@ -3710,6 +3728,11 @@ cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Fire nye forbundne apps med egne widgets. MeTube: følg downloadkøen og send links direkte fra delemenuen i enhver app. Tautulli: hvem ser hvad på Plex, historik og mest sete. Duplicacy: backupstatus, lagervækst og start af en backup. your_spotify: dine mest afspillede kunstnere, sange og album pr. periode og hvad du spillede sidst.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Lås appen eller enkelte sider med en pinkode eller biometri, som kun du kan indstille, og som kun gemmes på din telefon. Nyt: en Stash-side og -widget, OpenBooks downloader direkte til telefonen, en fuld Immich-side, en Indstillinger-knap på widgets, der har mistet forbindelsen, plus- og minusknapper på runde klimahjul og genstart af alle Unraid-containere.",
 cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Hver låst side kan have sin egen pinkode og låse igen, så snart du forlader den. Single sign-on (Authentik og lignende) forbliver nu logget ind, Stash afspilles i en fuld afspiller med tidslinje og fuld skærm, OpenBooks gemmer i en mappe efter eget valg, og widgets, der har mistet forbindelsen, viser også en Indstillinger-knap i deres dialog.",
+settings_ha_version,,Home Assistant %1$s,Home Assistant %1$s,app fills in %1$s — keep them; don't translate Home Assistant
+cr_whats_new_1_4_1,1,"Settings shows the Home Assistant version next to the HKI 7 version: at the bottom of the menu, under Connection and under About.","Indstillinger viser Home Assistant-versionen ved siden af HKI 7-versionen: nederst i menuen, under Forbindelse og under Om.","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_4_1,2,"Connected apps behind single sign-on (Authentik and similar) no longer sign out every few hours. After a video had played, the app kept an expired sign-in that blocked every renewal until the app was restarted.","Forbundne apps bag single sign-on (Authentik og lignende) logger ikke længere ud med få timers mellemrum. Efter at en video var blevet afspillet, beholdt appen et udløbet login, der blokerede hver fornyelse, indtil appen blev genstartet.",
+cr_whats_new_1_4_1,3,"Settings › Connected apps has a new Authentik page. With an app password, widgets and pages behind Authentik stay signed in without visiting the login page.",Indstillinger › Forbundne apps har en ny Authentik-side. Med en app-adgangskode forbliver widgets og sider bag Authentik logget ind uden at besøge login-siden.,
+cr_whats_new_1_4_1,4,"MeTube: clearing the history, removing a finished download and cancelling or starting a queued one now work.","MeTube: Rydning af historikken, fjernelse af en færdig download og annullering eller start af en i kø fungerer nu.",
 security_entity_count,one,%1$d entity,%1$d enhed,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheder,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillad skift af dashboards,

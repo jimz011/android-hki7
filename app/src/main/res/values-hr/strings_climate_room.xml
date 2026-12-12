@@ -81,6 +81,13 @@
         <item>Obavijesti o ažuriranju sada se pojavljuju i na vlastitoj ploči s obavijestima HKI 7, s vezom “Pogledajte što se promijenilo” na napomene o izdanju. Obavijest sustava nestaje nakon što je prijeđete; ovaj ostaje, a provjera ažuriranja pod Postavke › O vraća ga.</item>
         <item>Pločice dopuštenja u Postavkama sada se ažuriraju čim se vratite nakon davanja dopuštenja. Lokacija, optimizacija baterije i upotreba u pozadini prikazivali su staro stanje sve dok Postavke nisu zatvorene i ponovno otvorene.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Postavke prikazuju verziju Home Assistant pored verzije HKI 7: na dnu izbornika, pod Povezivanje i Pod O.</item>
+        <item>Povezane aplikacije iza jedinstvene prijave (Authentik i slične) više se ne odjavljuju svakih nekoliko sati. Nakon reprodukcije videozapisa, aplikacija je zadržala isteklu prijavu koja je blokirala svaku obnovu do ponovnog pokretanja aplikacije.</item>
+        <item>Postavke › Povezane aplikacije imaju novu Authentik stranicu. Uz lozinku aplikacije, widgeti i stranice iza Authentika ostaju prijavljeni bez posjeta stranici za prijavu.</item>
+        <item>MeTube: brisanje povijesti, uklanjanje dovršenog preuzimanja i otkazivanje ili pokretanje onog koje je na čekanju sada funkcionira.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Skočni prozori za zavjese, rolete, grilje i garažna vrata imaju gumbe za brzi položaj (0, 25, 75 i 100 posto) ispod klizača.</item>
         <item>Grabber obavijesti na lijevom rubu ostaje na mjestu dok prelazite između stranica umjesto da klizite uz svaku od njih.</item>

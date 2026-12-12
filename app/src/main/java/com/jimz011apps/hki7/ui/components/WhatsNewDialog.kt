@@ -48,6 +48,7 @@ import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
  * future release needs.
  */
 private val changelog: Map<String, Int> = mapOf(
+    "1.4.1" to R.array.cr_whats_new_1_4_1,
     "1.4.0" to R.array.cr_whats_new_1_4_0,
     "1.3.1" to R.array.cr_whats_new_1_3_1,
     "1.3.0" to R.array.cr_whats_new_1_3_0,

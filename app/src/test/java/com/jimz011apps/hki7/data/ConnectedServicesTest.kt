@@ -15,7 +15,8 @@ class ConnectedServicesTest {
                "speed":1048576,"eta":12,"download_type":"audio","quality":"best","timestamp":1765195200000000000}"""
         )
         val item = parseMeTubeItem(json, "queue")!!
-        assertEquals("abc", item.id)
+        // MeTube keys its queues by url; /delete and /start ignore the yt-dlp id.
+        assertEquals("https://youtu.be/x", item.id)
         assertEquals(MeTubeStatus.DOWNLOADING, item.status)
         assertTrue(item.isAudio)
         assertEquals(12, item.eta)

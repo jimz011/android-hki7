@@ -107,6 +107,9 @@ fun isHomeAssistantForbidden(error: Throwable): Boolean =
                 cause.response.status == HttpStatusCode.Forbidden)
     }
 
+/** The parts of Home Assistant's `get_config` the app uses; null fields were unset or missing. */
+data class HAConfigSummary(val country: String?, val version: String?)
+
 open class HomeAssistantClient(
     serverUrl: String,
     private val accessToken: String
@@ -1105,10 +1108,13 @@ open class HomeAssistantClient(
         return json.decodeFromString(ListSerializer(HALogbookEntry.serializer()), responseText)
     }
 
-    /** The two-letter country set in Home Assistant's general settings, or null when unset. */
-    open suspend fun getConfigCountry(): String? = withWebSocket {
+    /** What the app reads from Home Assistant's `get_config`: its country and version. */
+    open suspend fun getConfigSummary(): HAConfigSummary? = withWebSocket {
         val result = sendCommand("get_config")["result"]?.jsonObject ?: return@withWebSocket null
-        result["country"]?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
+        HAConfigSummary(
+            country = result["country"]?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() },
+            version = result["version"]?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() },
+        )
     }
 
     open suspend fun getCurrentUserName(): String? {

@@ -81,6 +81,13 @@
         <item>Värskendusteatised ilmuvad nüüd ka HKI 7 enda teavituspaneelil koos väljalaskemärkmete lingiga „Vaadake, mis muutus”. Süsteemi märguanne kaob, kui selle ära pühite; see jääb alles ja värskenduste otsimine jaotises Seaded › Teave toob selle tagasi.</item>
         <item>Seadete lubade paanid värskendatakse nüüd kohe, kui olete loa andnud. Asukoht, aku optimeerimine ja taustakasutus näitasid vana olekut, kuni seaded suleti ja uuesti avati.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Seaded kuvab Home Assistant versiooni HKI 7 versiooni kõrval: menüü allosas jaotises Ühendus ja jaotises Teave.</item>
+        <item>Ühekordse sisselogimise taga ühendatud rakendused (Authentik ja sarnased) ei logi enam iga paari tunni tagant välja. Pärast video esitamist säilitas rakendus aegunud sisselogimise, mis blokeeris iga uuendamise kuni rakenduse taaskäivitamiseni.</item>
+        <item>Seaded › Ühendatud rakendustel on uus Authentik leht. Rakenduse parooliga jäävad Authentiku taga olevad vidinad ja lehed sisse logituks ilma sisselogimislehte külastamata.</item>
+        <item>MeTube: ajaloo tühjendamine, lõpetatud allalaadimise eemaldamine ja järjekorras oleva allalaadimise tühistamine või käivitamine nüüd toimivad.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Kardinate, ruloode, aknaluukide ja garaažiuste hüpikakendel on liuguri all kiirasendi nupud (0, 25, 75 ja 100 protsenti).</item>
         <item>Vasakpoolses servas olev märguannete haarats jääb paigale, kui libistate lehtede vahel, mitte ei libista lehte mööda.</item>

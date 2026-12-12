@@ -151,8 +151,9 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
     override suspend fun getActionDefinitions(): List<HAActionDefinition> = emptyList()
 
     override suspend fun getCurrentUserName(): String = "Demo"
-    // The demo home has no country set, so air quality uses the US index.
-    override suspend fun getConfigCountry(): String? = null
+    // The demo home has no country set, so air quality uses the US index; and no real Home
+    // Assistant version to show in Settings.
+    override suspend fun getConfigSummary(): HAConfigSummary? = null
 
     override suspend fun getCurrentUser(): HAUser = HAUser(DEMO_USER_ID, "Demo", "demo", true)
 

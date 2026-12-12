@@ -632,6 +632,13 @@
         <item>Update-Benachrichtigungen werden jetzt auch im eigenen Benachrichtigungsfeld von HKI 7 angezeigt, mit einem Link „Sehen Sie, was sich geändert hat“ zu den Versionshinweisen. Die Systembenachrichtigung verschwindet, sobald Sie sie wegwischen. Dieses bleibt bestehen und die Suche nach Updates unter „Einstellungen“ &gt; „Info“ bringt es zurück.</item>
         <item>Berechtigungskacheln in den Einstellungen werden jetzt aktualisiert, sobald Sie von der Gewährung einer Berechtigung zurückkommen. Standort, Akkuoptimierung und Hintergrundnutzung zeigten weiterhin den alten Status an, bis die Einstellungen geschlossen und erneut geöffnet wurden.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>In den Einstellungen wird die Version Home Assistant neben der Version HKI 7 angezeigt: unten im Menü, unter Verbindung und unter Info.</item>
+        <item>Verbundene Apps hinter Single Sign-On (Authentik und ähnliches) melden sich nicht mehr alle paar Stunden ab. Nachdem ein Video abgespielt wurde, behielt die App eine abgelaufene Anmeldung bei, die jede Verlängerung blockierte, bis die App neu gestartet wurde.</item>
+        <item>Einstellungen › Verbundene Apps haben eine neue Authentik-Seite. Mit einem App-Passwort bleiben Widgets und Seiten hinter Authentik angemeldet, ohne die Anmeldeseite aufzurufen.</item>
+        <item>MeTube: Das Löschen des Verlaufs, das Entfernen eines abgeschlossenen Downloads und das Abbrechen oder Starten eines in der Warteschlange befindlichen Downloads funktionieren jetzt.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Popups für Vorhänge, Jalousien, Rollläden und Garagentore verfügen über Schnellpositionstasten (0, 25, 75 und 100 Prozent) unter dem Schieberegler.</item>
         <item>Der Benachrichtigungsgreifer am linken Rand bleibt an Ort und Stelle, während Sie zwischen den Seiten wischen, anstatt mit jeder einzelnen Seite mitzugleiten.</item>

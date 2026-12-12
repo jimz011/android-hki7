@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Configuración muestra la versión Home Assistant junto a la versión HKI 7: en la parte inferior del menú, en Conexión y en Acerca de.</item>
+        <item>Las aplicaciones conectadas detrás del inicio de sesión único (Authentik y similares) ya no cierran sesión cada pocas horas. Después de reproducir un vídeo, la aplicación mantenía un inicio de sesión caducado que bloqueaba cada renovación hasta que se reiniciaba la aplicación.</item>
+        <item>Configuración › Aplicaciones conectadas tiene una nueva página Authentik. Con una contraseña de aplicación, los widgets y las páginas detrás de Authentik permanecen conectados sin visitar la página de inicio de sesión.</item>
+        <item>MeTube: borrar el historial, eliminar una descarga finalizada y cancelar o iniciar una en cola ahora funciona.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Las ventanas emergentes para cortinas, persianas, contraventanas y puertas de garaje tienen botones de posición rápida (0, 25, 75 y 100 por ciento) debajo del control deslizante.</item>
         <item>El captador de notificaciones en el borde izquierdo permanece en su lugar mientras pasas de una página a otra en lugar de deslizarte por cada una.</item>

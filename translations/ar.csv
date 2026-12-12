@@ -3552,6 +3552,24 @@ page_lock_delay_body,,How long you can be away from this page before it asks aga
 page_lock_delay_immediately,,Immediately,في الحال,
 page_lock_delay_with_app,,With the app,مع التطبيق,
 page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,أكّد هويتك بقفل شاشة هذا الجهاز لإزالة قفل هذه الصفحة ورمزها.,
+settings_title_authentik,,Authentik,أصيل,
+connected_apps_authentik_subtitle,,Stay signed in to apps behind Authentik with an app password,ابق مسجلاً للدخول إلى التطبيقات خلف Authentik باستخدام كلمة مرور التطبيق,
+authentik_settings_intro,,"If your connected apps sit behind Authentik, an app password keeps HKI 7 signed in without visiting the login page. It skips two-factor sign-in, so use a separate Authentik account that can only open the apps you need. The password is encrypted and stays on this device.",إذا كانت تطبيقاتك المتصلة موجودة خلف Authentik، فإن كلمة مرور التطبيق تحافظ على تسجيل دخول HKI 7 دون زيارة صفحة تسجيل الدخول. فهو يتخطى تسجيل الدخول الثنائي، لذا استخدم حساب Authentik منفصلاً يمكنه فقط فتح التطبيقات التي تحتاجها. كلمة المرور مشفرة وتبقى على هذا الجهاز.,don't translate HKI 7
+authentik_app_password,,App password,كلمة مرور التطبيق,
+authentik_app_password_hint,,"Create it in Authentik under Directory, Tokens and App passwords, with App password as its intent.",قم بإنشائه في Authentik ضمن الدليل والرموز وكلمات مرور التطبيقات، مع استخدام كلمة مرور التطبيق كهدف لها.,
+authentik_app_password_saved,,An app password is saved. Leave this empty to keep it.,يتم حفظ كلمة مرور التطبيق. اترك هذا فارغًا للاحتفاظ به.,
+authentik_use_for,,Use it for,استخدامه ل,
+authentik_use_for_hint,,The app password is only sent to the apps you turn on here.,يتم إرسال كلمة مرور التطبيق فقط إلى التطبيقات التي تقوم بتشغيلها هنا.,
+authentik_no_apps,,Connect an app first.,قم بتوصيل التطبيق أولاً.,
+authentik_needs_https,,Needs an https address,يحتاج إلى عنوان https,
+authentik_save_test,,Save and test,حفظ واختبار,
+authentik_save_failed,,Could not save the app password on this device.,تعذر حفظ كلمة مرور التطبيق على هذا الجهاز.,
+authentik_test_ok,,Signed in,تم تسجيل الدخول,
+authentik_test_refused,,"Authentik refused the app password. Check the username, the password and whether this account may open the app.",رفض Authentic كلمة مرور التطبيق. تحقق من اسم المستخدم وكلمة المرور وما إذا كان هذا الحساب يمكنه فتح التطبيق.,
+authentik_test_not_authentik,,"This address is not behind Authentik, so the app password was not sent.",هذا العنوان ليس خلف Authentik، لذلك لم يتم إرسال كلمة مرور التطبيق.,
+authentik_test_unreachable,,Could not reach this address,لا يمكن الوصول إلى هذا العنوان,
+authentik_remove,,Remove app password,إزالة كلمة مرور التطبيق,
+authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 نسي كلمة مرور التطبيق. يمكنك أيضًا إبطاله في Authentik.,don't translate HKI 7
 logs_title,,Connection log,سجل الاتصال,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,ما الذي كان يفعله اتصال التطبيق بـ Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,سجل الاتصال,
@@ -3974,6 +3992,11 @@ cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",أربعة تطبيقات متصلة جديدة مع أدوات خاصة بها. MeTube: تابع قائمة التنزيل وأرسل الروابط مباشرة من قائمة المشاركة في أي تطبيق. Tautulli: من يشاهد ماذا على Plex، والسجل والأكثر مشاهدة. Duplicacy: حالة النسخ الاحتياطي ونمو التخزين وبدء نسخة احتياطية. your_spotify: أبرز الفنانين والأغاني والألبومات لكل فترة وآخر ما استمعت إليه.,
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.",اقفل التطبيق أو صفحات محددة برمز PIN أو بالقياسات الحيوية، يضبطها أنت فقط وتُحفظ على هاتفك فقط. الجديد: صفحة وأداة Stash، وتنزيلات OpenBooks مباشرة إلى هاتفك، وصفحة Immich كاملة، وزر للإعدادات في الأدوات التي فقدت اتصالها، وأزرار زائد وناقص في أقراص المناخ الدائرية، وإعادة تشغيل لكل حاوية Unraid.,
 cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.",يمكن أن يكون لكل صفحة مقفلة رمز PIN خاص بها وأن تُقفل مجددًا بمجرد مغادرتها. يبقى تسجيل الدخول الموحد (Authentik وما يشبهه) الآن متصلًا، ويعمل Stash في مشغل كامل بشريط زمني وملء الشاشة، ويحفظ OpenBooks في مجلد تختاره، وتعرض الأدوات التي فقدت اتصالها زر الإعدادات في نوافذها أيضًا.,
+settings_ha_version,,Home Assistant %1$s,Home Assistant %1$s,app fills in %1$s — keep them; don't translate Home Assistant
+cr_whats_new_1_4_1,1,"Settings shows the Home Assistant version next to the HKI 7 version: at the bottom of the menu, under Connection and under About.","تعرض الإعدادات إصدار Home Assistant بجوار إصدار HKI 7: في أسفل القائمة، ضمن ""الاتصال"" وضمن ""حول"".","don't translate Home Assistant, HKI 7"
+cr_whats_new_1_4_1,2,"Connected apps behind single sign-on (Authentik and similar) no longer sign out every few hours. After a video had played, the app kept an expired sign-in that blocked every renewal until the app was restarted.",لم تعد التطبيقات المرتبطة بتسجيل الدخول الموحد (Authentik وما شابه) تقوم بتسجيل الخروج كل بضع ساعات. بعد تشغيل مقطع فيديو، يحتفظ التطبيق ببيانات تسجيل دخول منتهية الصلاحية تمنع كل عملية تجديد حتى تتم إعادة تشغيل التطبيق.,
+cr_whats_new_1_4_1,3,"Settings › Connected apps has a new Authentik page. With an app password, widgets and pages behind Authentik stay signed in without visiting the login page.",الإعدادات › تحتوي التطبيقات المتصلة على صفحة Authentik جديدة. باستخدام كلمة مرور التطبيق، تظل الأدوات والصفحات الموجودة خلف Authentik مسجلة الدخول دون زيارة صفحة تسجيل الدخول.,
+cr_whats_new_1_4_1,4,"MeTube: clearing the history, removing a finished download and cancelling or starting a queued one now work.",MeTube: يعمل الآن مسح السجل وإزالة التنزيل النهائي وإلغاء أو بدء التنزيل في قائمة الانتظار.,
 security_entity_count,one,%1$d entity,%1$d الكيان,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d الكيانات,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d الكيانات,

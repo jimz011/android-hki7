@@ -632,6 +632,13 @@
         <item>Updatemeldingen verschijnen nu ook in het eigen meldingenpaneel van HKI 7, met een link \'Zie wat er is veranderd\' naar de release-opmerkingen. De systeemmelding is verdwenen zodra u deze wegveegt; deze blijft staan, en als je controleert op updates onder Instellingen ›Over, komt deze terug.</item>
         <item>Toestemmingstegels in Instellingen worden nu bijgewerkt zodra u terugkomt van het verlenen ervan. Locatie, batterijoptimalisatie en achtergrondgebruik bleven de oude status tonen totdat Instellingen werd gesloten en opnieuw geopend.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Instellingen toont de Home Assistant versie naast de HKI 7 versie: onderaan het menu, onder Verbinding en onder Info.</item>
+        <item>Verbonden apps achter single sign-on (Authentik en dergelijke) loggen niet meer elke paar uur uit. Nadat een video was afgespeeld, bewaarde de app een verlopen login die elke verlenging blokkeerde totdat de app opnieuw werd opgestart.</item>
+        <item>Instellingen › Verbonden apps hebben een nieuwe Authentik-pagina. Met een app-wachtwoord blijven widgets en pagina\'s achter Authentik ingelogd zonder de inlogpagina te bezoeken.</item>
+        <item>MeTube: het wissen van de geschiedenis, het verwijderen van een voltooide download en het annuleren of starten van een download in de wachtrij werken nu.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Pop-ups voor gordijnen, zonwering, rolluiken en garagedeuren hebben snelpositieknoppen (0, 25, 75 en 100 procent) onder de slider.</item>
         <item>De meldingsgrijper aan de linkerkant blijft op zijn plaats terwijl u tussen pagina\'s veegt in plaats van met elke pagina mee te schuiven.</item>

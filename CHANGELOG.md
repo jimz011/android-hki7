@@ -5,6 +5,13 @@ file in sync with `app/src/main/java/com/jimz011apps/hki7/ui/components/WhatsNew
 
 Items marked with \* require the HKI 7 Cloud Component integration.
 
+## 1.4.1
+
+- **Home Assistant version.** The bottom line of Settings shows the Home Assistant version next to HKI 7's, and Settings › Connection and Settings › About show both (About did not show HKI 7's own version before). It is read from `get_config` once connected and is left out in demo mode or while not connected.
+- **Single sign-on stays signed in.** Android's media player (the Stash player, and video inside web pages) installs a process-wide `java.net.CookieManager` the first time it streams over http. From then on every connected-app request kept the cookies it was sent, so a renewal that once reached Authentik's login page stored Authentik's anonymous session and sent it next to the real one on every later renewal, where the anonymous one won. Renewals then failed until the app restarted, which looked like being signed out every few hours. The app now installs a cookie jar that keeps nothing before anything else can, and sends its sign-in cookies itself.
+- **Authentik app password.** Settings › Connected apps › Authentik stores an app password (encrypted with the Android Keystore, per home) and the https services it may go to. When a session runs out it is sent once as HTTP Basic, and the proxy session cookie Authentik answers with is used from then on.
+- MeTube: Clear history, removing one finished download, cancelling and starting a queued one did nothing. MeTube keys its queues by the download's url, and the app sent yt-dlp's video id instead, which MeTube ignores without an error.
+
 ## 1.4.0
 
 1.4.0 combines the unreleased 1.3.3 work with the 1.3.2 wall-tablet release (published on GitHub only), plus quicker cover controls and a few settings tidy-ups.

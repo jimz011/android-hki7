@@ -3452,6 +3452,24 @@ page_lock_delay_body,,How long you can be away from this page before it asks aga
 page_lock_delay_immediately,,Immediately,立即,
 page_lock_delay_with_app,,With the app,随应用一起,
 page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,使用此设备的屏幕锁确认身份以移除此页面的锁定和 PIN。,
+settings_title_authentik,,Authentik,Authentik,
+connected_apps_authentik_subtitle,,Stay signed in to apps behind Authentik with an app password,使用应用程序密码保持登录到 Authentik 背后的应用程序,
+authentik_settings_intro,,"If your connected apps sit behind Authentik, an app password keeps HKI 7 signed in without visiting the login page. It skips two-factor sign-in, so use a separate Authentik account that can only open the apps you need. The password is encrypted and stays on this device.",如果您连接的应用程序位于 Authentik 后面，则应用程序密码可让 HKI 7 保持登录状态，而无需访问登录页面。它会跳过两步登录，因此请使用单独的 Authentik 帐户，该帐户只能打开您需要的应用程序。密码已加密并保留在此设备上。,don't translate HKI 7
+authentik_app_password,,App password,应用密码,
+authentik_app_password_hint,,"Create it in Authentik under Directory, Tokens and App passwords, with App password as its intent.",在 Authentik 中的目录、令牌和应用程序密码下创建它，以应用程序密码作为其意图。,
+authentik_app_password_saved,,An app password is saved. Leave this empty to keep it.,保存应用程序密码。将其留空以保留它。,
+authentik_use_for,,Use it for,用它来,
+authentik_use_for_hint,,The app password is only sent to the apps you turn on here.,应用程序密码仅发送到您在此处打开的应用程序。,
+authentik_no_apps,,Connect an app first.,首先连接一个应用程序。,
+authentik_needs_https,,Needs an https address,需要一个https地址,
+authentik_save_test,,Save and test,保存并测试,
+authentik_save_failed,,Could not save the app password on this device.,无法在此设备上保存应用程序密码。,
+authentik_test_ok,,Signed in,已登录,
+authentik_test_refused,,"Authentik refused the app password. Check the username, the password and whether this account may open the app.",Authentik 拒绝了应用程序密码。检查用户名、密码以及该帐户是否可以打开应用程序。,
+authentik_test_not_authentik,,"This address is not behind Authentik, so the app password was not sent.",该地址不在 Authentik 之后，因此未发送应用程序密码。,
+authentik_test_unreachable,,Could not reach this address,无法到达该地址,
+authentik_remove,,Remove app password,删除应用程序密码,
+authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 忘记了应用程序密码。您也可以在 Authentik 中撤销它。,don't translate HKI 7
 logs_title,,Connection log,连接日志,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,应用程序与 Home Assistant 的连接做了什么,don't translate Home Assistant
 logs_empty,,Connection log,连接日志,
@@ -3710,6 +3728,11 @@ cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",新增四个带有专属小部件的已连接应用。MeTube：跟踪下载队列，并可从任意应用的分享菜单直接发送链接。Tautulli：谁在 Plex 上看什么、历史记录和最常观看。Duplicacy：备份状态、存储增长以及启动备份。your_spotify：按时间段显示你的热门艺人、歌曲和专辑以及最近播放。,
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.",使用 PIN 或生物识别锁定整个应用或单个页面，仅由你本人设置，并且只保存在你的手机上。新功能：Stash 页面和小组件、OpenBooks 直接下载到手机、完整的 Immich 页面、失去连接的小组件上的设置按钮、圆形温控表盘上的加减按钮，以及所有 Unraid 容器的重启。,
 cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.",每个锁定的页面都可以有自己的 PIN，并在你离开后立即重新锁定。单点登录（Authentik 等）现在会保持登录，Stash 在带时间轴和全屏的完整播放器中播放，OpenBooks 保存到你选择的文件夹，失去连接的小组件在对话框中也会显示设置按钮。,
+settings_ha_version,,Home Assistant %1$s,Home Assistant %1$s,app fills in %1$s — keep them; don't translate Home Assistant
+cr_whats_new_1_4_1,1,"Settings shows the Home Assistant version next to the HKI 7 version: at the bottom of the menu, under Connection and under About.",设置在 HKI 7 版本旁边显示 Home Assistant 版本：位于菜单底部的“连接”和“关于”下。,"don't translate Home Assistant, HKI 7"
+cr_whats_new_1_4_1,2,"Connected apps behind single sign-on (Authentik and similar) no longer sign out every few hours. After a video had played, the app kept an expired sign-in that blocked every renewal until the app was restarted.",单点登录（Authentik 和类似）背后的连接应用程序不再每隔几个小时注销一次。视频播放后，该应用程序会保留过期的登录信息，阻止每次续订，直到应用程序重新启动。,
+cr_whats_new_1_4_1,3,"Settings › Connected apps has a new Authentik page. With an app password, widgets and pages behind Authentik stay signed in without visiting the login page.",设置 › 连接的应用程序有一个新的 Authentik 页面。使用应用程序密码，Authentik 背后的小部件和页面可以保持登录状态，而无需访问登录页面。,
+cr_whats_new_1_4_1,4,"MeTube: clearing the history, removing a finished download and cancelling or starting a queued one now work.",MeTube：清除历史记录、删除已完成的下载以及取消或启动排队的下载现在可以使用。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

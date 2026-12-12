@@ -4817,4 +4817,23 @@
     <string name="unifi_access_confirm_off">Desativar %1$s?</string>
     <string name="unifi_access_confirm_on">Ativar %1$s?</string>
     <string name="unifi_section_access">Acesso</string>
+    <string name="authentik_app_password">Senha do aplicativo</string>
+    <string name="authentik_app_password_hint">Crie-o no Authentik em Diretório, tokens e palavras-passe de aplicações, com a palavra-passe de aplicações como intenção.</string>
+    <string name="authentik_app_password_saved">Uma palavra-passe de aplicação é guardada. Deixe-o vazio para o manter.</string>
+    <string name="authentik_needs_https">Necessita de um endereço https</string>
+    <string name="authentik_no_apps">Ligue um aplicativo primeiro.</string>
+    <string name="authentik_remove">Remover palavra-passe do aplicativo</string>
+    <string name="authentik_remove_body">HKI 7 esquece a palavra-passe da aplicação. Também pode revogá-lo no Authentik.</string>
+    <string name="authentik_save_failed">Não foi possível guardar a palavra-passe da aplicação neste dispositivo.</string>
+    <string name="authentik_save_test">Guarde e teste</string>
+    <string name="authentik_settings_intro">Se as suas aplicações ligadas estiverem atrás do Authentik, uma palavra-passe da aplicação manterá HKI 7 ligado sem visitar a página de início de sessão. Ignora o login de dois fatores, por isso utilize uma conta Authentik separada que só possa abrir as aplicações necessárias. A palavra-passe é encriptada e permanece neste dispositivo.</string>
+    <string name="authentik_test_not_authentik">Este endereço não está atrás do Authentik, pelo que a password da aplicação não foi enviada.</string>
+    <string name="authentik_test_ok">Conectado</string>
+    <string name="authentik_test_refused">Authentik recusou a palavra-passe da aplicação. Verifique o nome de utilizador, a palavra-passe e se esta conta consegue abrir a aplicação.</string>
+    <string name="authentik_test_unreachable">Não foi possível aceder a este endereço</string>
+    <string name="authentik_use_for">Utilize-o para</string>
+    <string name="authentik_use_for_hint">A palavra-passe da aplicação é enviada apenas para as aplicações que ativa aqui.</string>
+    <string name="connected_apps_authentik_subtitle">Mantenha-se ligado às aplicações protegidas pelo Authentik com uma senha de aplicação</string>
+    <string name="settings_title_authentik">Authentik</string>
+    <string name="settings_ha_version">Home Assistant %1$s</string>
 </resources>

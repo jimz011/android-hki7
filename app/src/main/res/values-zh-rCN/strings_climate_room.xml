@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>设置在 HKI 7 版本旁边显示 Home Assistant 版本：位于菜单底部的“连接”和“关于”下。</item>
+        <item>单点登录（Authentik 和类似）背后的连接应用程序不再每隔几个小时注销一次。视频播放后，该应用程序会保留过期的登录信息，阻止每次续订，直到应用程序重新启动。</item>
+        <item>设置 › 连接的应用程序有一个新的 Authentik 页面。使用应用程序密码，Authentik 背后的小部件和页面可以保持登录状态，而无需访问登录页面。</item>
+        <item>MeTube：清除历史记录、删除已完成的下载以及取消或启动排队的下载现在可以使用。</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>窗帘、百叶窗、百叶窗和车库门的弹出窗口在滑块下方有快速定位按钮（0%、25%、75% 和 100%）。</item>
         <item>当您在页面之间滑动而不是沿着每一页滑动时，左侧边缘的通知抓取器保持在原位。</item>

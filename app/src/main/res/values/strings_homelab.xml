@@ -759,4 +759,22 @@
     <string name="page_lock_delay_immediately">Immediately</string>
     <string name="page_lock_delay_with_app">With the app</string>
     <string name="page_lock_forgot_body">Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.</string>
+    <string name="settings_title_authentik">Authentik</string>
+    <string name="connected_apps_authentik_subtitle">Stay signed in to apps behind Authentik with an app password</string>
+    <string name="authentik_settings_intro">If your connected apps sit behind Authentik, an app password keeps HKI 7 signed in without visiting the login page. It skips two-factor sign-in, so use a separate Authentik account that can only open the apps you need. The password is encrypted and stays on this device.</string>
+    <string name="authentik_app_password">App password</string>
+    <string name="authentik_app_password_hint">Create it in Authentik under Directory, Tokens and App passwords, with App password as its intent.</string>
+    <string name="authentik_app_password_saved">An app password is saved. Leave this empty to keep it.</string>
+    <string name="authentik_use_for">Use it for</string>
+    <string name="authentik_use_for_hint">The app password is only sent to the apps you turn on here.</string>
+    <string name="authentik_no_apps">Connect an app first.</string>
+    <string name="authentik_needs_https">Needs an https address</string>
+    <string name="authentik_save_test">Save and test</string>
+    <string name="authentik_save_failed">Could not save the app password on this device.</string>
+    <string name="authentik_test_ok">Signed in</string>
+    <string name="authentik_test_refused">Authentik refused the app password. Check the username, the password and whether this account may open the app.</string>
+    <string name="authentik_test_not_authentik">This address is not behind Authentik, so the app password was not sent.</string>
+    <string name="authentik_test_unreachable">Could not reach this address</string>
+    <string name="authentik_remove">Remove app password</string>
+    <string name="authentik_remove_body">HKI 7 forgets the app password. You can also revoke it in Authentik.</string>
 </resources>

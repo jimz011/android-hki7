@@ -81,6 +81,13 @@
         <item>Naujinimo pranešimai dabar taip pat rodomi paties HKI 7 pranešimų skydelyje su nuoroda „Žiūrėkite, kas pasikeitė“ į laidos pastabas. Sistemos pranešimas dingsta, kai jį perbraukiate; šis išlieka, o patikrinus, ar nėra naujinimų skiltyje „Nustatymai“ › „Apie“, jis grąžinamas.</item>
         <item>Leidimų plytelės nustatymuose dabar atnaujinamos, kai tik grįšite jį suteikę. Vieta, akumuliatoriaus optimizavimas ir naudojimas fone buvo rodomi sena būsena, kol nebuvo uždaryta ir vėl atidaryta „Nustatymai“.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Nustatymuose rodoma Home Assistant versija šalia HKI 7 versijos: meniu apačioje, skiltyje Ryšys ir Apie.</item>
+        <item>Prisijungusios programos (Authentik ir panašios) nebeatsijungia kas kelias valandas. Paleidus vaizdo įrašą, programa išlaikė pasibaigusį prisijungimą, kuris blokavo kiekvieną atnaujinimą, kol programa buvo paleista iš naujo.</item>
+        <item>Nustatymai › Prijungtos programos turi naują Authentik puslapį. Naudodami programos slaptažodį, valdikliai ir puslapiai, esantys už Authentik, lieka prisijungę neapsilankę prisijungimo puslapyje.</item>
+        <item>„MeTube“: dabar veikia istorijos išvalymas, baigto atsisiuntimo pašalinimas ir atsisiuntimo atšaukimas arba paleidimas.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Užuolaidų, žaliuzių, langinių ir garažo durų iššokantys langai turi greitosios padėties mygtukus (0, 25, 75 ir 100 procentų) po slankikliu.</item>
         <item>Kairiajame krašte esantis pranešimų griebtuvas lieka vietoje, kol braukiate tarp puslapių, o ne slenkate kartu su kiekvienu.</item>

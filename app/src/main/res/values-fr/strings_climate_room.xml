@@ -647,6 +647,13 @@
         <item>Les notifications de mise à jour apparaissent désormais également dans le panneau de notification de HKI 7, avec un lien « Voir ce qui a changé » vers les notes de version. La notification système disparaît une fois que vous la faites glisser ; celui-ci reste et la vérification des mises à jour sous Paramètres &gt; À propos le ramène.</item>
         <item>Les vignettes d’autorisation dans les paramètres sont désormais mises à jour dès que vous revenez après en avoir accordé une. L\'emplacement, l\'optimisation de la batterie et l\'utilisation en arrière-plan ont continué à afficher l\'ancien état jusqu\'à ce que les paramètres soient fermés et rouverts.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Paramètres affiche la version Home Assistant à côté de la version HKI 7 : en bas du menu, sous Connexion et sous À propos.</item>
+        <item>Les applications connectées derrière l\'authentification unique (Authentik et similaires) ne se déconnectent plus toutes les quelques heures. Après la lecture d\'une vidéo, l\'application conservait une connexion expirée qui bloquait tout renouvellement jusqu\'au redémarrage de l\'application.</item>
+        <item>Paramètres › Les applications connectées ont une nouvelle page Authentik. Avec un mot de passe d\'application, les widgets et les pages derrière Authentik restent connectés sans visiter la page de connexion.</item>
+        <item>MeTube : effacer l\'historique, supprimer un téléchargement terminé et annuler ou démarrer un téléchargement en file d\'attente fonctionne désormais.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Les fenêtres contextuelles pour rideaux, stores, volets et portes de garage sont dotées de boutons de position rapide (0, 25, 75 et 100 %) sous le curseur.</item>
         <item>Le capteur de notification sur le bord gauche reste en place pendant que vous glissez entre les pages au lieu de glisser avec chacune d\'elles.</item>

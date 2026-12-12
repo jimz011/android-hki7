@@ -81,6 +81,13 @@
         <item>Upozornenia na aktualizácie sa teraz zobrazujú aj na vlastnom paneli upozornení HKI 7 s odkazom „Zobraziť zmeny“ na poznámky k vydaniu. Systémové upozornenie zmizne, keď ho odtiahnete; táto zostane a kontrola aktualizácií v časti Nastavenia › Informácie ju vráti späť.</item>
         <item>Dlaždice povolení v Nastaveniach sa teraz aktualizujú hneď, ako sa vrátite po udelení jedného. Poloha, optimalizácia batérie a využitie na pozadí stále zobrazovali starý stav, kým sa nastavenia nezatvorili a znova neotvorili.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Nastavenia zobrazujú verziu Home Assistant vedľa verzie HKI 7: v dolnej časti ponuky v časti Pripojenie a v časti Informácie.</item>
+        <item>Pripojené aplikácie s jediným prihlásením (Authentik a podobne) sa už neodhlasujú každých pár hodín. Po prehratí videa si aplikácia ponechala prihlásenie s vypršanou platnosťou, ktoré blokovalo každé obnovenie, kým sa aplikácia nereštartovala.</item>
+        <item>Nastavenia › Pripojené aplikácie majú novú stránku Authentik. Vďaka heslu aplikácie zostanú miniaplikácie a stránky za Authentikom prihlásené bez toho, aby ste museli navštíviť prihlasovaciu stránku.</item>
+        <item>MeTube: teraz funguje vymazanie histórie, odstránenie dokončeného sťahovania a zrušenie alebo spustenie sťahovania vo fronte.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Vyskakovacie okná pre závesy, rolety, rolety a garážové brány majú tlačidlá rýchlej polohy (0, 25, 75 a 100 percent) pod posúvačom.</item>
         <item>Držiak upozornení na ľavom okraji zostáva na svojom mieste, keď prechádzate medzi stránkami namiesto posúvania po každej z nich.</item>

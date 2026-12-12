@@ -4712,4 +4712,23 @@
     <string name="unifi_access_confirm_off">关闭%1$s？</string>
     <string name="unifi_access_confirm_on">打开%1$s？</string>
     <string name="unifi_section_access">使用权</string>
+    <string name="authentik_app_password">应用密码</string>
+    <string name="authentik_app_password_hint">在 Authentik 中的目录、令牌和应用程序密码下创建它，以应用程序密码作为其意图。</string>
+    <string name="authentik_app_password_saved">保存应用程序密码。将其留空以保留它。</string>
+    <string name="authentik_needs_https">需要一个https地址</string>
+    <string name="authentik_no_apps">首先连接一个应用程序。</string>
+    <string name="authentik_remove">删除应用程序密码</string>
+    <string name="authentik_remove_body">HKI 7 忘记了应用程序密码。您也可以在 Authentik 中撤销它。</string>
+    <string name="authentik_save_failed">无法在此设备上保存应用程序密码。</string>
+    <string name="authentik_save_test">保存并测试</string>
+    <string name="authentik_settings_intro">如果您连接的应用程序位于 Authentik 后面，则应用程序密码可让 HKI 7 保持登录状态，而无需访问登录页面。它会跳过两步登录，因此请使用单独的 Authentik 帐户，该帐户只能打开您需要的应用程序。密码已加密并保留在此设备上。</string>
+    <string name="authentik_test_not_authentik">该地址不在 Authentik 之后，因此未发送应用程序密码。</string>
+    <string name="authentik_test_ok">已登录</string>
+    <string name="authentik_test_refused">Authentik 拒绝了应用程序密码。检查用户名、密码以及该帐户是否可以打开应用程序。</string>
+    <string name="authentik_test_unreachable">无法到达该地址</string>
+    <string name="authentik_use_for">用它来</string>
+    <string name="authentik_use_for_hint">应用程序密码仅发送到您在此处打开的应用程序。</string>
+    <string name="connected_apps_authentik_subtitle">使用应用程序密码保持登录到 Authentik 背后的应用程序</string>
+    <string name="settings_title_authentik">Authentik</string>
+    <string name="settings_ha_version">Home Assistant %1$s</string>
 </resources>

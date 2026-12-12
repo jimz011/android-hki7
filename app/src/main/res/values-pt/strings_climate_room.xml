@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Definições mostra a versão Home Assistant ao lado da versão HKI 7: na parte inferior do menu, em Ligação e em Acerca de.</item>
+        <item>As aplicações ligadas através de logon único (Authentik e similares) já não saem a cada poucas horas. Após a reprodução de um vídeo, a aplicação mantinha um login expirado que bloqueava todas as renovações até que a aplicação fosse reiniciada.</item>
+        <item>Definições › As aplicações ligadas têm uma nova página Authentik. Com uma palavra-passe de aplicação, os widgets e as páginas atrás do Authentik permanecem ligados sem visitar a página de início de sessão.</item>
+        <item>MeTube: limpar o histórico, remover um download concluído e cancelar ou iniciar um na fila agora funciona.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Os pop-ups para cortinas, estores, persianas e portas de garagem possuem botões de posicionamento rápido (0, 25, 75 e 100 por cento) sob o deslizador.</item>
         <item>O coletor de notificações na margem esquerda permanece no lugar enquanto desliza entre as páginas em vez de deslizar em cada uma delas.</item>

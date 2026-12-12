@@ -81,6 +81,13 @@
         <item>Paziņojumi par atjauninājumiem tagad tiek rādīti arī paša HKI 7 paziņojumu panelī ar saiti “Skatīt, kas mainījies” uz piezīmēm par laidienu. Sistēmas paziņojums ir pazudis, kad to pavelk prom; šis paliek, un, pārbaudot atjauninājumus sadaļā Iestatījumi › Par, tas tiek atjaunots.</item>
         <item>Atļauju elementi sadaļā Iestatījumi tagad tiek atjaunināti, tiklīdz atgriežaties pēc atļaujas piešķiršanas. Atrašanās vieta, akumulatora optimizācija un fona lietojums turpināja rādīt iepriekšējo stāvokli, līdz iestatījumi tika aizvērti un atkārtoti atvērti.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_1">
+        <item>Iestatījumos tiek rādīta Home Assistant versija blakus versijai HKI 7: izvēlnes apakšā, sadaļā Savienojums un sadaļā Par.</item>
+        <item>Savienotās lietotnes, kas ir saistītas ar vienreizējo pierakstīšanos (Authentik un līdzīgas), vairs neizraksta ik pēc dažām stundām. Pēc videoklipa atskaņošanas lietotne saglabāja pierakstīšanās laiku, kuram beidzās derīguma termiņš, kas bloķēja katru atjaunošanu, līdz lietotne tika restartēta.</item>
+        <item>Iestatījumi › Saistītajām programmām ir jauna Authentik lapa. Izmantojot lietotnes paroli, logrīki un lapas, kas atrodas aiz Authentik, paliek pierakstījušās, neapmeklējot pieteikšanās lapu.</item>
+        <item>MeTube: tagad darbojas vēstures notīrīšana, pabeigtas lejupielādes noņemšana un rindā esošās lejupielādes atcelšana vai sākšana.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_0">
         <item>Uznirstošajiem logiem aizkariem, žalūzijām, slēģiem un garāžas durvīm zem slīdņa ir ātrās pozīcijas pogas (0, 25, 75 un 100 procenti).</item>
         <item>Paziņojumu satvērējs kreisajā malā paliek vietā, kamēr jūs velkat starp lapām, nevis slīdāt kopā ar katru.</item>

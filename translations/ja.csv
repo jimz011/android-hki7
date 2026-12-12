@@ -3452,6 +3452,24 @@ page_lock_delay_body,,How long you can be away from this page before it asks aga
 page_lock_delay_immediately,,Immediately,すぐに,
 page_lock_delay_with_app,,With the app,アプリと同時,
 page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,このページのロックとPINを削除するには、このデバイスの画面ロックで本人確認してください。,
+settings_title_authentik,,Authentik,オーセンティク,
+connected_apps_authentik_subtitle,,Stay signed in to apps behind Authentik with an app password,アプリのパスワードを使用して、Authentik の背後にあるアプリにサインインしたままにする,
+authentik_settings_intro,,"If your connected apps sit behind Authentik, an app password keeps HKI 7 signed in without visiting the login page. It skips two-factor sign-in, so use a separate Authentik account that can only open the apps you need. The password is encrypted and stays on this device.",接続されているアプリが Authentik の背後にある場合は、ログイン ページにアクセスしなくても、アプリのパスワードによって HKI 7 がサインインしたままになります。 2 要素サインインがスキップされるため、必要なアプリのみを開くことができる別の Authentik アカウントを使用してください。パスワードは暗号化され、このデバイスに保存されます。,don't translate HKI 7
+authentik_app_password,,App password,アプリのパスワード,
+authentik_app_password_hint,,"Create it in Authentik under Directory, Tokens and App passwords, with App password as its intent.",Authentik の [ディレクトリ、トークン、アプリ パスワード] の下に、アプリ パスワードを目的として作成します。,
+authentik_app_password_saved,,An app password is saved. Leave this empty to keep it.,アプリのパスワードが保存されます。保持するには、これを空のままにしておきます。,
+authentik_use_for,,Use it for,用途:,
+authentik_use_for_hint,,The app password is only sent to the apps you turn on here.,アプリのパスワードは、ここでオンにしたアプリにのみ送信されます。,
+authentik_no_apps,,Connect an app first.,まずアプリを接続します。,
+authentik_needs_https,,Needs an https address,httpsアドレスが必要です,
+authentik_save_test,,Save and test,保存してテストする,
+authentik_save_failed,,Could not save the app password on this device.,このデバイスにアプリのパスワードを保存できませんでした。,
+authentik_test_ok,,Signed in,サインインしました,
+authentik_test_refused,,"Authentik refused the app password. Check the username, the password and whether this account may open the app.",Authentik はアプリのパスワードを拒否しました。ユーザー名、パスワード、およびこのアカウントでアプリを開くことができるかどうかを確認してください。,
+authentik_test_not_authentik,,"This address is not behind Authentik, so the app password was not sent.",このアドレスは Authentik の背後にないため、アプリのパスワードは送信されませんでした。,
+authentik_test_unreachable,,Could not reach this address,このアドレスに到達できませんでした,
+authentik_remove,,Remove app password,アプリのパスワードを削除する,
+authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 はアプリのパスワードを忘れてしまいました。 Authentik で取り消すこともできます。,don't translate HKI 7
 logs_title,,Connection log,接続ログ,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,アプリのホーム アシスタントへの接続の動作,don't translate Home Assistant
 logs_empty,,Connection log,接続ログ,
@@ -3710,6 +3728,11 @@ cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.",専用ウィジェット付きの連携アプリを4つ追加。MeTube：ダウンロードキューを確認し、どのアプリの共有メニューからでもリンクを直接送信。Tautulli：Plex で誰が何を視聴中か、履歴、よく見られた作品。Duplicacy：バックアップの状態、ストレージの増加、バックアップの開始。your_spotify：期間ごとのトップアーティスト、曲、アルバムと最近再生した曲。,
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.",アプリ全体や個別のページをPINまたは生体認証でロック。設定できるのは本人だけで、データはスマートフォン内にのみ保存されます。新機能：Stashのページとウィジェット、OpenBooksからスマートフォンへの直接ダウンロード、Immichの専用ページ、接続が切れたウィジェットの設定ボタン、円形の空調ダイヤルのプラス・マイナスボタン、すべてのUnraidコンテナの再起動。,
 cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.",ロックしたページごとに専用のPINを設定し、離れるとすぐに再ロックできます。シングルサインオン（Authentikなど）がサインインを維持するようになり、Stashはタイムラインと全画面に対応したプレーヤーで再生、OpenBooksは選んだフォルダに保存し、接続が切れたウィジェットはダイアログにも設定ボタンを表示します。,
+settings_ha_version,,Home Assistant %1$s,Home Assistant %1$s,app fills in %1$s — keep them; don't translate Home Assistant
+cr_whats_new_1_4_1,1,"Settings shows the Home Assistant version next to the HKI 7 version: at the bottom of the menu, under Connection and under About.",[設定] では、メニューの下部、[接続] および [バージョン情報] の下に、HKI 7 バージョンの隣に Home Assistant バージョンが表示されます。,"don't translate Home Assistant, HKI 7"
+cr_whats_new_1_4_1,2,"Connected apps behind single sign-on (Authentik and similar) no longer sign out every few hours. After a video had played, the app kept an expired sign-in that blocked every renewal until the app was restarted.",シングル サインオンの背後にある接続アプリ (Authentik など) は、数時間ごとにサインアウトしなくなりました。ビデオの再生後、アプリは期限切れのサインインを保持し、アプリが再起動されるまですべての更新がブロックされました。,
+cr_whats_new_1_4_1,3,"Settings › Connected apps has a new Authentik page. With an app password, widgets and pages behind Authentik stay signed in without visiting the login page.",設定 › 接続済みアプリに新しい Authentik ページが追加されました。アプリのパスワードを使用すると、Authentik の背後にあるウィジェットとページはログイン ページにアクセスしなくてもサインインしたままになります。,
+cr_whats_new_1_4_1,4,"MeTube: clearing the history, removing a finished download and cancelling or starting a queued one now work.",MeTube: 履歴のクリア、完了したダウンロードの削除、キューに入れられたダウンロードのキャンセルまたは開始が機能するようになりました。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

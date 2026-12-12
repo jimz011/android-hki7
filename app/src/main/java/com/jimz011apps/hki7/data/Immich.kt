@@ -115,10 +115,16 @@ internal class ImmichImageInterceptor : Interceptor {
     override fun intercept(chain: Interceptor.Chain): Response {
         val request = chain.request()
         val (base, key) = ImmichAuth.keyFor(request.url) ?: return chain.proceed(request)
-        val builder = request.newBuilder().header("x-api-key", key)
-        val cookies = nzbHydraSignInCookies(base)
-        if (cookies.isNotEmpty()) builder.header("Cookie", cookies.entries.joinToString("; ") { "${it.key}=${it.value}" })
-        return chain.proceed(builder.build())
+        fun signed(): okhttp3.Request {
+            val builder = request.newBuilder().header("x-api-key", key)
+            val cookies = nzbHydraSignInCookies(base)
+            if (cookies.isNotEmpty()) builder.header("Cookie", cookies.entries.joinToString("; ") { "${it.key}=${it.value}" })
+            return builder.build()
+        }
+        val first = chain.proceed(signed())
+        if (!first.isSignOnAnswer() || !ssoSilentRefresh(request.url.toString())) return first
+        first.close()
+        return chain.proceed(signed())
     }
 }
 
@@ -291,7 +297,7 @@ open class ImmichClient(private val config: ImmichConfig) {
             filters()
         }).obj()?.get("assets").obj()?.get("items").arr().orEmpty().mapNotNull { parseImmichAsset(it) }
 
-    private fun request(method: String, path: String, body: JsonObject? = null): JsonElement? {
+    private fun request(method: String, path: String, body: JsonObject? = null, ssoRetried: Boolean = false): JsonElement? {
         val connection = (URL(base + path).openConnection() as HttpURLConnection).apply {
             requestMethod = method
             connectTimeout = 10_000
@@ -310,9 +316,10 @@ open class ImmichClient(private val config: ImmichConfig) {
             if (body != null) connection.outputStream.use { it.write(body.toString().toByteArray()) }
             val code = connection.responseCode
             val html = connection.contentType?.contains("html", ignoreCase = true) == true
-            if (code in 300..399 || (code in 200..299 && html)) throw ImmichException(
-                "A login page answered instead of Immich. Sign in to Immich in its settings, then try again."
-            )
+            if (code in 300..399 || (code in 200..299 && html)) {
+                if (!ssoRetried && ssoSilentRefresh(base + path)) return request(method, path, body, ssoRetried = true)
+                throw ImmichException("A login page answered instead of Immich. Sign in to Immich in its settings, then try again.")
+            }
             val text = (if (code in 200..299) connection.inputStream else connection.errorStream)?.bufferedReader()?.use { it.readText() }.orEmpty()
             if (code == 401 || code == 403) throw ImmichException("Immich refused the API key ($code). Check the key and its permissions.")
             if (code == 404) throw ImmichException("Not found (404). Is this the Immich address?")

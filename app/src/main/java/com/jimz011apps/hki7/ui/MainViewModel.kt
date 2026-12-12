@@ -1412,6 +1412,13 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     private val _currentUrl = MutableStateFlow("")
     val currentUrl: StateFlow<String> = _currentUrl
 
+    /** Home Assistant's version per server address, read from get_config once connected. */
+    private val _haVersions = MutableStateFlow<Map<String, String>>(emptyMap())
+
+    /** The current home's Home Assistant version; null until it is known, and in demo mode. */
+    val haVersion: StateFlow<String?> = combine(_haVersions, _currentUrl) { versions, url -> versions[url] }
+        .stateIn(viewModelScope, SharingStarted.Eagerly, null)
+
     private val _accessToken = MutableStateFlow<String?>(null)
     val accessToken: StateFlow<String?> = _accessToken
 
@@ -3077,8 +3084,9 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     prefetchAdaptiveLightingOptions(entityRegistry)
                     prefetchWeatherRoleEntities(currentClient, entityRegistry)
                     viewModelScope.launch {
-                        runCatching { currentClient.getConfigCountry() }.getOrNull()
-                            ?.let { com.jimz011apps.hki7.ui.screens.HaLocationHints.country = it }
+                        val config = runCatching { currentClient.getConfigSummary() }.getOrNull()
+                        config?.country?.let { com.jimz011apps.hki7.ui.screens.HaLocationHints.country = it }
+                        config?.version?.let { version -> _haVersions.update { it + (attemptedUrl to version) } }
                     }
                     _deviceRegistry.value = deviceRegistry
                     registriesLoaded = true

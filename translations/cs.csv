@@ -3502,6 +3502,24 @@ page_lock_delay_body,,How long you can be away from this page before it asks aga
 page_lock_delay_immediately,,Immediately,Ihned,
 page_lock_delay_with_app,,With the app,S aplikací,
 page_lock_forgot_body,,Confirm it is you with the screen lock of this device to remove the lock and PIN of this page.,Potvrďte svou totožnost zámkem obrazovky tohoto zařízení a odstraňte zámek a PIN této stránky.,
+settings_title_authentik,,Authentik,Autentické,
+connected_apps_authentik_subtitle,,Stay signed in to apps behind Authentik with an app password,Zůstaňte přihlášeni k aplikacím za Authentikem pomocí hesla aplikace,
+authentik_settings_intro,,"If your connected apps sit behind Authentik, an app password keeps HKI 7 signed in without visiting the login page. It skips two-factor sign-in, so use a separate Authentik account that can only open the apps you need. The password is encrypted and stays on this device.","Pokud jsou vaše připojené aplikace umístěny za Authentikem, heslo aplikace zůstane HKI 7 přihlášeno, aniž byste museli navštívit přihlašovací stránku. Přeskočí dvoufaktorové přihlášení, takže použijte samostatný účet Authentik, který může otevřít pouze aplikace, které potřebujete. Heslo je zašifrováno a zůstane v tomto zařízení.",don't translate HKI 7
+authentik_app_password,,App password,Heslo aplikace,
+authentik_app_password_hint,,"Create it in Authentik under Directory, Tokens and App passwords, with App password as its intent.","Vytvořte jej v Authentiku v části Adresář, Tokeny a Hesla aplikací s heslem aplikace.",
+authentik_app_password_saved,,An app password is saved. Leave this empty to keep it.,"Heslo aplikace je uloženo. Nechte toto prázdné, aby zůstalo zachováno.",
+authentik_use_for,,Use it for,Použijte to pro,
+authentik_use_for_hint,,The app password is only sent to the apps you turn on here.,"Heslo aplikace se odesílá pouze aplikacím, které zde zapnete.",
+authentik_no_apps,,Connect an app first.,Nejprve připojte aplikaci.,
+authentik_needs_https,,Needs an https address,Vyžaduje https adresu,
+authentik_save_test,,Save and test,Uložit a otestovat,
+authentik_save_failed,,Could not save the app password on this device.,Do tohoto zařízení se nepodařilo uložit heslo aplikace.,
+authentik_test_ok,,Signed in,Přihlášeno,
+authentik_test_refused,,"Authentik refused the app password. Check the username, the password and whether this account may open the app.","Authentik odmítl heslo aplikace. Zkontrolujte uživatelské jméno, heslo a zda tento účet může aplikaci otevřít.",
+authentik_test_not_authentik,,"This address is not behind Authentik, so the app password was not sent.","Tato adresa není za Authentikem, takže heslo aplikace nebylo odesláno.",
+authentik_test_unreachable,,Could not reach this address,Tuto adresu nelze kontaktovat,
+authentik_remove,,Remove app password,Odstraňte heslo aplikace,
+authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 zapomene heslo aplikace. Můžete jej také odvolat v Authentiku.,don't translate HKI 7
 logs_title,,Connection log,Protokol připojení,
 logs_subtitle,,What the app's connection to Home Assistant has been doing,Co dělalo připojení aplikace k Home Assistant,don't translate Home Assistant
 logs_empty,,Connection log,Protokol připojení,
@@ -3842,6 +3860,11 @@ cr_whats_new_1_4_0,68,"Immich is a new connected app. Add the Immich widget as a
 cr_whats_new_1_4_0,69,"Four more connected apps with their own widgets. MeTube: follow the download queue and send links straight from the share menu of any app. Tautulli: who is watching what on Plex, history and most watched. Duplicacy: backup status, storage growth and starting a backup. your_spotify: your top artists, songs and albums per period and what you played last.","Čtyři další propojené aplikace s vlastními widgety. MeTube: sledujte frontu stahování a posílejte odkazy přímo z nabídky sdílení libovolné aplikace. Tautulli: kdo co sleduje na Plexu, historie a nejsledovanější. Duplicacy: stav záloh, růst úložiště a spuštění zálohy. your_spotify: vaši nejposlouchanější interpreti, skladby a alba za období a co jste přehráli naposledy.",
 cr_whats_new_1_4_0,70,"Lock the app or single pages with a PIN or biometrics, set only by you and kept only on your phone. New: a Stash page and widget, OpenBooks downloads straight to your phone, a full Immich page, a Settings button on widgets that lost their connection, plus and minus buttons on round climate dials and restart for every Unraid container.","Zamkněte aplikaci nebo jednotlivé stránky kódem PIN nebo biometrikou, které nastavujete jen vy a které zůstávají jen ve vašem telefonu. Nově: stránka a widget Stash, OpenBooks stahuje přímo do telefonu, plnohodnotná stránka Immich, tlačítko Nastavení u widgetů, které ztratily připojení, tlačítka plus a minus na kulatých ovladačích klimatu a restart každého kontejneru Unraid.",
 cr_whats_new_1_4_0,71,"Each locked page can have its own PIN and lock again as soon as you leave it. Single sign-on (Authentik and similar) now stays signed in, Stash plays in a full player with a timeline and full screen, OpenBooks saves to a folder you choose, and widgets that lost their connection show a Settings button in their dialogs too.","Každá zamčená stránka může mít vlastní PIN a znovu se zamknout, jakmile ji opustíte. Jednotné přihlášení (Authentik a podobné) nyní zůstává přihlášené, Stash přehrává v plnohodnotném přehrávači s časovou osou a celou obrazovkou, OpenBooks ukládá do zvolené složky a widgety bez připojení zobrazují tlačítko Nastavení i ve svém okně.",
+settings_ha_version,,Home Assistant %1$s,Home Assistant %1$s,app fills in %1$s — keep them; don't translate Home Assistant
+cr_whats_new_1_4_1,1,"Settings shows the Home Assistant version next to the HKI 7 version: at the bottom of the menu, under Connection and under About.",Nastavení zobrazuje verzi Home Assistant vedle verze HKI 7: ve spodní části nabídky v části Připojení a v části O aplikaci.,"don't translate Home Assistant, HKI 7"
+cr_whats_new_1_4_1,2,"Connected apps behind single sign-on (Authentik and similar) no longer sign out every few hours. After a video had played, the app kept an expired sign-in that blocked every renewal until the app was restarted.","Připojené aplikace s jediným přihlášením (Authentik a podobné) se již neodhlašují každých pár hodin. Po přehrání videa si aplikace ponechala přihlášení s vypršenou platností, které blokovalo každé obnovení, dokud nebyla aplikace restartována.",
+cr_whats_new_1_4_1,3,"Settings › Connected apps has a new Authentik page. With an app password, widgets and pages behind Authentik stay signed in without visiting the login page.","Nastavení › Připojené aplikace mají novou stránku Authentik. Díky heslu aplikace zůstanou widgety a stránky za Authentikem přihlášeny, aniž byste museli navštívit přihlašovací stránku.",
+cr_whats_new_1_4_1,4,"MeTube: clearing the history, removing a finished download and cancelling or starting a queued one now work.","MeTube: nyní funguje vymazání historie, odstranění dokončeného stahování a zrušení nebo spuštění stahování ve frontě.",
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,
