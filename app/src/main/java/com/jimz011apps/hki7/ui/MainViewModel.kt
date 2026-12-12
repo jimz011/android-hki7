@@ -3032,6 +3032,14 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     applyPendingEntityStates(allEntities.map(::newerOf)).also(::publishEntities)
                 }
                 _people.value = _entities.value.filter { it.entity_id.startsWith("person.") }
+                // On every connection, whatever the dashboard mode: inside the auto-dashboard import
+                // it was never read once the dashboard had been edited (mode "manual"). One small
+                // command over the live socket, and it notices an HA update after a reconnect.
+                viewModelScope.launch {
+                    val config = runCatching { currentClient.getConfigSummary() }.getOrNull()
+                    config?.country?.let { com.jimz011apps.hki7.ui.screens.HaLocationHints.country = it }
+                    config?.version?.let { version -> _haVersions.update { it + (attemptedUrl to version) } }
+                }
 
                 val weatherId = prefs.weatherEntityId.first() ?: "weather.home"
 
@@ -3083,11 +3091,6 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     _entityRegistry.value = entityRegistry
                     prefetchAdaptiveLightingOptions(entityRegistry)
                     prefetchWeatherRoleEntities(currentClient, entityRegistry)
-                    viewModelScope.launch {
-                        val config = runCatching { currentClient.getConfigSummary() }.getOrNull()
-                        config?.country?.let { com.jimz011apps.hki7.ui.screens.HaLocationHints.country = it }
-                        config?.version?.let { version -> _haVersions.update { it + (attemptedUrl to version) } }
-                    }
                     _deviceRegistry.value = deviceRegistry
                     registriesLoaded = true
                     _areas.value = if (savedOrder.isNotEmpty()) {
