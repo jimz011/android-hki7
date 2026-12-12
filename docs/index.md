@@ -106,6 +106,16 @@ network.
 
 [:octicons-arrow-right-24: Wall tablets](guide/wall-tablets.md)
 
+### Your home lab, too
+
+A UniFi page with your network, Protect cameras and Access doors; an Unraid page with the array,
+disks and containers; and widgets for downloaders, upcoming media, Plex, AdGuard Home and Ombi —
+all read from the integrations you already have in Home Assistant. Self-hosted services such as
+Immich, NZBHydra, MeTube, Tautulli, Stash and Calibre-Web connect straight from the app.
+
+[:octicons-arrow-right-24: Home lab](guide/home-lab.md) ·
+[:octicons-arrow-right-24: Connected apps](guide/connected-apps.md)
+
 ## Requirements
 
 | | |

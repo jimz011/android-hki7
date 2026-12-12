@@ -24,8 +24,13 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: android-actions/setup-android@v3
+        with:
+          # The action's default also asks for the legacy "tools" package, which the SDK repository
+          # no longer has, so sdkmanager fails before the build starts.
+          packages: platform-tools
       - name: Install project SDK
-        run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
+        # compileSdk is release(37) with minorApiLevel 1, which is the android-37.1 platform.
+        run: sdkmanager "platforms;android-37.1" "build-tools;37.0.0"
       - uses: gradle/actions/setup-gradle@v4
       - name: Compile phone and watch, run regression tests
         run: bash ./gradlew :app:testDebugUnitTest :core:testDebugUnitTest :wear:testDebugUnitTest --stacktrace

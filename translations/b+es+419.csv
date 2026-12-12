@@ -3536,86 +3536,126 @@ nfc_write_error_generic,,Could not write the tag. Try again.,No se pudo escribir
 parcel_letter_count,one,%1$d letter,%1$d carta,app fills in %1$d — keep them
 parcel_letter_count,other,%1$d letters,%1$d cartas,app fills in %1$d — keep them
 parcel_letter_count,many,,%1$d cartas,
-parcel_summary,one,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
-parcel_summary,other,%1$d incoming · %2$d outgoing,,needs translation; app fills in %1$d %2$d — keep them
-parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
-parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,,needs translation; app fills in %1$d %2$d %3$s — keep them
-core_percent_value,one,%1$d percent,,needs translation; app fills in %1$d — keep them
-core_percent_value,other,%1$d percent,,needs translation; app fills in %1$d — keep them
-cr_active_of_total,one,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
-cr_active_of_total,other,%1$d of %2$d active,,needs translation; app fills in %1$d %2$d — keep them
-tidyshop_lists_found,one,%1$d list,,needs translation; app fills in %1$d — keep them
-tidyshop_lists_found,other,%1$d lists,,needs translation; app fills in %1$d — keep them
-homelab_source_found,one,%1$d found,,needs translation; app fills in %1$d — keep them
-homelab_source_found,other,%1$d found,,needs translation; app fills in %1$d — keep them
-unifi_clients_online,one,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
-unifi_clients_online,other,%1$d of %2$d online,,needs translation; app fills in %1$d %2$d — keep them
-unifi_show_clients,one,Show all %1$d client,,needs translation; app fills in %1$d — keep them
-unifi_show_clients,other,Show all %1$d clients,,needs translation; app fills in %1$d — keep them
-unraid_running,one,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
-unraid_running,other,%1$d of %2$d running,,needs translation; app fills in %1$d %2$d — keep them
-nzbhydra_results_for,one,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
-nzbhydra_results_for,other,%1$d results for “%2$s”,,needs translation; app fills in %1$d %2$s — keep them
-nzbhydra_load_more,one,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
-nzbhydra_load_more,other,Load more (%1$d left),,needs translation; app fills in %1$d — keep them
-unifi_trackers_disabled_title,one,%1$d client tracker is disabled,,needs translation; app fills in %1$d — keep them
-unifi_trackers_disabled_title,other,%1$d client trackers are disabled,,needs translation; app fills in %1$d — keep them
-homelab_plex_recent_today,one,%1$d added today,,needs translation; app fills in %1$d — keep them
-homelab_plex_recent_today,other,%1$d added today,,needs translation; app fills in %1$d — keep them
-homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
-homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,,needs translation; app fills in %1$d %2$d %3$d — keep them
-homelab_unraid_status,one,Array %1$s · %2$d container,,needs translation; app fills in %1$s %2$d — keep them
-homelab_unraid_status,other,Array %1$s · %2$d containers,,needs translation; app fills in %1$s %2$d — keep them
-homelab_unraid_disk_problems,one,%1$d disk needs attention,,needs translation; app fills in %1$d — keep them
-homelab_unraid_disk_problems,other,%1$d disks need attention,,needs translation; app fills in %1$d — keep them
-immich_stat_items,one,"%1$,d item",,"needs translation; app fills in %1$,d — keep them"
-immich_stat_items,other,"%1$,d items",,"needs translation; app fills in %1$,d — keep them"
-metube_downloading,one,%1$d downloading,,needs translation; app fills in %1$d — keep them
-metube_downloading,other,%1$d downloading,,needs translation; app fills in %1$d — keep them
-tautulli_streams,one,%1$d streaming,,needs translation; app fills in %1$d — keep them
-tautulli_streams,other,%1$d streaming,,needs translation; app fills in %1$d — keep them
-tautulli_last_days,one,Last %1$d day,,needs translation; app fills in %1$d — keep them
-tautulli_last_days,other,Last %1$d days,,needs translation; app fills in %1$d — keep them
-duplicacy_failed,one,%1$d failed,,needs translation; app fills in %1$d — keep them
-duplicacy_failed,other,%1$d failed,,needs translation; app fills in %1$d — keep them
-spotify_plays_period,one,%2$s: %1$d play,,needs translation; app fills in %2$s %1$d — keep them
-spotify_plays_period,other,%2$s: %1$d plays,,needs translation; app fills in %2$s %1$d — keep them
-stash_scene_count,one,%1$d scene,,needs translation; app fills in %1$d — keep them
-stash_scene_count,other,%1$d scenes,,needs translation; app fills in %1$d — keep them
-app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
-app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,,needs translation; app fills in %1$d %2$d — keep them
-app_lock_delay_seconds,one,%1$d second,,needs translation; app fills in %1$d — keep them
-app_lock_delay_seconds,other,%1$d seconds,,needs translation; app fills in %1$d — keep them
-quick_actions_watch_thermostat_count,one,%1$d thermostat,,needs translation; app fills in %1$d — keep them
-quick_actions_watch_thermostat_count,other,%1$d thermostats,,needs translation; app fills in %1$d — keep them
-settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
-settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,,needs translation; app fills in %1$d %2$d — keep them
-settings_extra_events_whole_domain,one,All %1$s (%2$d entity),,needs translation; app fills in %1$s %2$d — keep them
-settings_extra_events_whole_domain,other,All %1$s (%2$d entities),,needs translation; app fills in %1$s %2$d — keep them
-settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
-settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.",,needs translation; app fills in %2$d %1$d — keep them
-settings_extra_events_hidden_count,one,%1$d hidden,,needs translation; app fills in %1$d — keep them
-settings_extra_events_hidden_count,other,%1$d hidden,,needs translation; app fills in %1$d — keep them
-settings_camera_popup_timeout,one,Closes after %1$d second,,needs translation; app fills in %1$d — keep them
-settings_camera_popup_timeout,other,Closes after %1$d seconds,,needs translation; app fills in %1$d — keep them
-settings_screensaver_timeout,one,Idle timeout: %1$d second,,needs translation; app fills in %1$d — keep them
-settings_screensaver_timeout,other,Idle timeout: %1$d seconds,,needs translation; app fills in %1$d — keep them
-settings_screensaver_calendars_count,one,%1$d calendar selected,,needs translation; app fills in %1$d — keep them
-settings_screensaver_calendars_count,other,%1$d calendars selected,,needs translation; app fills in %1$d — keep them
-settings_notification_retention_hours,one,%1$d hour,,needs translation; app fills in %1$d — keep them
-settings_notification_retention_hours,other,%1$d hours,,needs translation; app fills in %1$d — keep them
-settings_notification_retention_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
-settings_notification_retention_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
-uif_of_enabled,one,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
-uif_of_enabled,other,%1$d of %2$d enabled,,needs translation; app fills in %1$d %2$d — keep them
-widgets_todo_remaining,one,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
-widgets_todo_remaining,other,%1$d of %2$d left,,needs translation; app fills in %1$d %2$d — keep them
-widgets_find_showing_selected,one,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
-widgets_find_showing_selected,other,Showing %1$d selected,,needs translation; app fills in %1$d — keep them
-widgets_find_summary,one,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
-widgets_find_summary,other,%1$d of %2$d home,,needs translation; app fills in %1$d %2$d — keep them
-widgets_waste_calendar_days,one,%1$d day,,needs translation; app fills in %1$d — keep them
-widgets_waste_calendar_days,other,%1$d days,,needs translation; app fills in %1$d — keep them
+parcel_summary,one,%1$d incoming · %2$d outgoing,%1$d entrando · %2$d saliendo,app fills in %1$d %2$d — keep them
+parcel_summary,other,%1$d incoming · %2$d outgoing,%1$d entrando · %2$d saliendo,app fills in %1$d %2$d — keep them
+parcel_summary,many,,%1$d entrando · %2$d saliendo,
+parcel_summary_with_letter_count,one,%1$d incoming · %2$d outgoing · %3$s,%1$d entrando · %2$d saliendo · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,other,%1$d incoming · %2$d outgoing · %3$s,%1$d entrando · %2$d saliendo · %3$s,app fills in %1$d %2$d %3$s — keep them
+parcel_summary_with_letter_count,many,,%1$d entrando · %2$d saliendo · %3$s,
+core_percent_value,one,%1$d percent,%1$d por ciento,app fills in %1$d — keep them
+core_percent_value,other,%1$d percent,%1$d por ciento,app fills in %1$d — keep them
+core_percent_value,many,,%1$d por ciento,
+cr_active_of_total,one,%1$d of %2$d active,%1$d de %2$d activos,app fills in %1$d %2$d — keep them
+cr_active_of_total,other,%1$d of %2$d active,%1$d de %2$d activos,app fills in %1$d %2$d — keep them
+cr_active_of_total,many,,%1$d de %2$d activos,
+tidyshop_lists_found,one,%1$d list,%1$d lista,app fills in %1$d — keep them
+tidyshop_lists_found,other,%1$d lists,%1$d listas,app fills in %1$d — keep them
+tidyshop_lists_found,many,,%1$d listas,
+homelab_source_found,one,%1$d found,%1$d encontrado,app fills in %1$d — keep them
+homelab_source_found,other,%1$d found,%1$d encontrado,app fills in %1$d — keep them
+homelab_source_found,many,,%1$d encontrado,
+unifi_clients_online,one,%1$d of %2$d online,%1$d de %2$d en línea,app fills in %1$d %2$d — keep them
+unifi_clients_online,other,%1$d of %2$d online,%1$d de %2$d en línea,app fills in %1$d %2$d — keep them
+unifi_clients_online,many,,%1$d de %2$d en línea,
+unifi_show_clients,one,Show all %1$d client,Mostrar %1$d cliente,app fills in %1$d — keep them
+unifi_show_clients,other,Show all %1$d clients,Mostrar los %1$d clientes,app fills in %1$d — keep them
+unifi_show_clients,many,,Mostrar los %1$d clientes,
+unraid_running,one,%1$d of %2$d running,%1$d de %2$d en ejecución,app fills in %1$d %2$d — keep them
+unraid_running,other,%1$d of %2$d running,%1$d de %2$d en ejecución,app fills in %1$d %2$d — keep them
+unraid_running,many,,%1$d de %2$d en ejecución,
+nzbhydra_results_for,one,%1$d results for “%2$s”,%1$d resultados para “%2$s”,app fills in %1$d %2$s — keep them
+nzbhydra_results_for,other,%1$d results for “%2$s”,%1$d resultados para “%2$s”,app fills in %1$d %2$s — keep them
+nzbhydra_results_for,many,,%1$d resultados para “%2$s”,
+nzbhydra_load_more,one,Load more (%1$d left),Cargar más (%1$d izquierda),app fills in %1$d — keep them
+nzbhydra_load_more,other,Load more (%1$d left),Cargar más (%1$d izquierda),app fills in %1$d — keep them
+nzbhydra_load_more,many,,Cargar más (%1$d izquierda),
+unifi_trackers_disabled_title,one,%1$d client tracker is disabled,%1$d rastreador de clientes está deshabilitado,app fills in %1$d — keep them
+unifi_trackers_disabled_title,other,%1$d client trackers are disabled,%1$d rastreadores de clientes están deshabilitados,app fills in %1$d — keep them
+unifi_trackers_disabled_title,many,,%1$d rastreadores de clientes están deshabilitados,
+homelab_plex_recent_today,one,%1$d added today,%1$d agregado hoy,app fills in %1$d — keep them
+homelab_plex_recent_today,other,%1$d added today,%1$d agregado hoy,app fills in %1$d — keep them
+homelab_plex_recent_today,many,,%1$d agregado hoy,
+homelab_unifi_status,one,%1$d/%2$d online · %3$d clients,%1$d/%2$d en línea · %3$d clientes,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,other,%1$d/%2$d online · %3$d clients,%1$d/%2$d en línea · %3$d clientes,app fills in %1$d %2$d %3$d — keep them
+homelab_unifi_status,many,,%1$d/%2$d en línea · %3$d clientes,
+homelab_unraid_status,one,Array %1$s · %2$d container,Array %1$s · %2$d contenedor,app fills in %1$s %2$d — keep them
+homelab_unraid_status,other,Array %1$s · %2$d containers,Array %1$s · %2$d contenedores,app fills in %1$s %2$d — keep them
+homelab_unraid_status,many,,Array %1$s · %2$d contenedores,
+homelab_unraid_disk_problems,one,%1$d disk needs attention,%1$d disco necesita atención,app fills in %1$d — keep them
+homelab_unraid_disk_problems,other,%1$d disks need attention,%1$d discos necesitan atención,app fills in %1$d — keep them
+homelab_unraid_disk_problems,many,,%1$d discos necesitan atención,
+immich_stat_items,one,"%1$,d item","%1$,d elemento","app fills in %1$,d — keep them"
+immich_stat_items,other,"%1$,d items","%1$,d elementos","app fills in %1$,d — keep them"
+immich_stat_items,many,,"%1$,d elementos",
+metube_downloading,one,%1$d downloading,%1$d descargando,app fills in %1$d — keep them
+metube_downloading,other,%1$d downloading,%1$d descargando,app fills in %1$d — keep them
+metube_downloading,many,,%1$d descargando,
+tautulli_streams,one,%1$d streaming,%1$d transmisión,app fills in %1$d — keep them
+tautulli_streams,other,%1$d streaming,%1$d transmisión,app fills in %1$d — keep them
+tautulli_streams,many,,%1$d transmisión,
+tautulli_last_days,one,Last %1$d day,Último %1$d día,app fills in %1$d — keep them
+tautulli_last_days,other,Last %1$d days,Últimos %1$d días,app fills in %1$d — keep them
+tautulli_last_days,many,,Últimos %1$d días,
+duplicacy_failed,one,%1$d failed,%1$d falló,app fills in %1$d — keep them
+duplicacy_failed,other,%1$d failed,%1$d falló,app fills in %1$d — keep them
+duplicacy_failed,many,,%1$d falló,
+spotify_plays_period,one,%2$s: %1$d play,%2$s: %1$d reproducción,app fills in %2$s %1$d — keep them
+spotify_plays_period,other,%2$s: %1$d plays,%2$s: %1$d reproducciones,app fills in %2$s %1$d — keep them
+spotify_plays_period,many,,%2$s: %1$d reproducciones,
+stash_scene_count,one,%1$d scene,%1$d escena,app fills in %1$d — keep them
+stash_scene_count,other,%1$d scenes,%1$d escenas,app fills in %1$d — keep them
+stash_scene_count,many,,%1$d escenas,
+app_lock_set_pin_body,one,Choose a PIN of %1$d to %2$d digits.,Elija un PIN de %1$d a %2$d dígitos.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,other,Choose a PIN of %1$d to %2$d digits.,Elija un PIN de %1$d a %2$d dígitos.,app fills in %1$d %2$d — keep them
+app_lock_set_pin_body,many,,Elija un PIN de %1$d a %2$d dígitos.,
+app_lock_delay_seconds,one,%1$d second,%1$d segundo,app fills in %1$d — keep them
+app_lock_delay_seconds,other,%1$d seconds,%1$d segundos,app fills in %1$d — keep them
+app_lock_delay_seconds,many,,%1$d segundos,
+quick_actions_watch_thermostat_count,one,%1$d thermostat,%1$d termostato,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,other,%1$d thermostats,%1$d termostatos,app fills in %1$d — keep them
+quick_actions_watch_thermostat_count,many,,%1$d termostatos,
+settings_extra_events_capped,one,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Se guardaron %1$d entidades y %2$d dominios. La lista de la línea de tiempo está limitada.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,other,Saved %1$d entities and %2$d domains. The timeline roster is capped.,Se guardaron %1$d entidades y %2$d dominios. La lista de la línea de tiempo está limitada.,app fills in %1$d %2$d — keep them
+settings_extra_events_capped,many,,Se guardaron %1$d entidades y %2$d dominios. La lista de la línea de tiempo está limitada.,
+settings_extra_events_whole_domain,one,All %1$s (%2$d entity),Todas las %1$s (%2$d entidad),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,other,All %1$s (%2$d entities),Todas las %1$s (%2$d entidades),app fills in %1$s %2$d — keep them
+settings_extra_events_whole_domain,many,,Todas las %1$s (%2$d entidades),
+settings_extra_events_resolved_capped,one,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Esta lista cubre %2$d entidades, pero una línea de tiempo se suscribe como máximo a %1$d. Elimine un dominio o agregue entidades por nombre.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,other,"This roster covers %2$d entities, but a timeline subscribes to at most %1$d. Remove a domain, or add entities by name instead.","Esta lista cubre %2$d entidades, pero una línea de tiempo se suscribe como máximo a %1$d. Elimine un dominio o agregue entidades por nombre.",app fills in %2$d %1$d — keep them
+settings_extra_events_resolved_capped,many,,"Esta lista cubre %2$d entidades, pero una línea de tiempo se suscribe como máximo a %1$d. Elimine un dominio o agregue entidades por nombre.",
+settings_extra_events_hidden_count,one,%1$d hidden,%1$d oculto,app fills in %1$d — keep them
+settings_extra_events_hidden_count,other,%1$d hidden,%1$d oculto,app fills in %1$d — keep them
+settings_extra_events_hidden_count,many,,%1$d oculto,
+settings_camera_popup_timeout,one,Closes after %1$d second,Se cierra después de %1$d segundo,app fills in %1$d — keep them
+settings_camera_popup_timeout,other,Closes after %1$d seconds,Se cierra después de %1$d segundos,app fills in %1$d — keep them
+settings_camera_popup_timeout,many,,Se cierra después de %1$d segundos,
+settings_screensaver_timeout,one,Idle timeout: %1$d second,Tiempo de espera de inactividad: %1$d segundo,app fills in %1$d — keep them
+settings_screensaver_timeout,other,Idle timeout: %1$d seconds,Tiempo de espera de inactividad: %1$d segundos,app fills in %1$d — keep them
+settings_screensaver_timeout,many,,Tiempo de espera de inactividad: %1$d segundos,
+settings_screensaver_calendars_count,one,%1$d calendar selected,%1$d calendario seleccionado,app fills in %1$d — keep them
+settings_screensaver_calendars_count,other,%1$d calendars selected,%1$d calendarios seleccionados,app fills in %1$d — keep them
+settings_screensaver_calendars_count,many,,%1$d calendarios seleccionados,
+settings_notification_retention_hours,one,%1$d hour,%1$d hora,app fills in %1$d — keep them
+settings_notification_retention_hours,other,%1$d hours,%1$d horas,app fills in %1$d — keep them
+settings_notification_retention_hours,many,,%1$d horas,
+settings_notification_retention_days,one,%1$d day,%1$d día,app fills in %1$d — keep them
+settings_notification_retention_days,other,%1$d days,%1$d días,app fills in %1$d — keep them
+settings_notification_retention_days,many,,%1$d días,
+uif_of_enabled,one,%1$d of %2$d enabled,%1$d de %2$d habilitado,app fills in %1$d %2$d — keep them
+uif_of_enabled,other,%1$d of %2$d enabled,%1$d de %2$d habilitado,app fills in %1$d %2$d — keep them
+uif_of_enabled,many,,%1$d de %2$d habilitado,
+widgets_todo_remaining,one,%1$d of %2$d left,%1$d de %2$d queda,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,other,%1$d of %2$d left,%1$d de %2$d queda,app fills in %1$d %2$d — keep them
+widgets_todo_remaining,many,,%1$d de %2$d queda,
+widgets_find_showing_selected,one,Showing %1$d selected,Mostrando %1$d seleccionado,app fills in %1$d — keep them
+widgets_find_showing_selected,other,Showing %1$d selected,Mostrando %1$d seleccionado,app fills in %1$d — keep them
+widgets_find_showing_selected,many,,Mostrando %1$d seleccionado,
+widgets_find_summary,one,%1$d of %2$d home,%1$d de %2$d casa,app fills in %1$d %2$d — keep them
+widgets_find_summary,other,%1$d of %2$d home,%1$d de %2$d casa,app fills in %1$d %2$d — keep them
+widgets_find_summary,many,,%1$d de %2$d casa,
+widgets_waste_calendar_days,one,%1$d day,%1$d día,app fills in %1$d — keep them
+widgets_waste_calendar_days,other,%1$d days,%1$d días,app fills in %1$d — keep them
+widgets_waste_calendar_days,many,,%1$d días,
 spacer_empty_button,,Empty button,Botón vacío,
 spacer_empty_button_description,,Transparent placeholder that only reserves space,Marcador de posición transparente que solo reserva espacio,
 spacer_add_empty_button,,Add empty button,Agregar botón vacío,

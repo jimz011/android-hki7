@@ -7,19 +7,24 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 **Lights**
 
 : Brightness, colour temperature, colour picker, and effects, with a Google Home-style
-  full-height brightness control available on the button itself.
+  full-height brightness control available on the button itself. While you drag a brightness,
+  colour-temperature or hue bar, updates arriving from Home Assistant do not move it under your
+  finger.
 
 **Climate**
 
 : Target temperature as a **slider** or a **dial**, HVAC and preset modes, fan and swing, and an
   Activity tab graphing the room's temperature and humidity sensors. **+** and **−** buttons beside
-  the slider nudge the target; a burst of taps is sent as one call. Their step follows the
+  the slider or under the dial nudge the target; a burst of taps is sent as one call. Their step follows the
   thermostat's own `target_temp_step`, or can be set to 0.1, 0.5 or 1 degree in the popup settings
   of the button or badge.
 
 **Covers**
 
-: Position and, where the device supports it, **tilt**, with a dedicated tilt slider.
+: Position and, where the device supports it, **tilt**, with a dedicated tilt slider. Covers that
+  accept a position also get **0 %**, **25 %**, **75 %** and **100 %** buttons under the slider. The
+  sliders keep responding after every command, and a position update from Home Assistant never
+  pulls the slider away while you drag it.
 
 **Fans**
 
@@ -47,11 +52,14 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 
 **Alarms**
 
-: Arm home / away / night, disarm, with keypad entry.
+: Arm home / away / night, disarm, with keypad entry. The dialog follows the panel live, so the
+  arming countdown ends as soon as Home Assistant reports the alarm armed.
 
 **Cameras**
 
-: Live stream, full screen, with a configurable refresh interval for snapshot cameras.
+: Live stream, full screen, with a configurable refresh interval for snapshot cameras. A
+  [UniFi Protect](home-lab.md#unifi) camera opens the Protect dialog instead, with its controls,
+  events and clips.
 
 **Weather**
 
@@ -83,7 +91,21 @@ them. Like search, it can be hidden per person.
 # Dedicated screens
 
 Five full screens sit beside the dashboard, each reachable from the navigation bar (their order,
-and whether they appear at all, is set under **Settings › Dashboard**).
+and whether they appear at all, is set under **Settings › Dashboard**). The UniFi, Unraid,
+NZBHydra, Immich, Stash and Calibre-Web pages join them when those are installed or connected; see
+[Home lab](home-lab.md#pages).
+
+Climate, Energy and Security share a few things:
+
+- **Visibility.** The page settings have a **Visibility** section that shows or hides whole groups,
+  such as Windows, Child locks, Leaks, Thermostats, Outside or Top consumers. A hidden group keeps
+  its entities; it only leaves the view.
+- **Reorder categories.** In edit mode the category tiles can be dragged into your own order, which
+  is saved with the page.
+- **Removing an entity removes it.** Taking an entity off Security, Climate or Battery removes it
+  from the page's list rather than hiding it, so adding it again later shows it again.
+- **Swiping still changes tab.** Opening one of a view's own pages, such as Solar inside Energy,
+  does not stop a sideways swipe on the navigation bar or the page from moving to the next tab.
 
 ## Climate
 
@@ -97,6 +119,14 @@ Every thermostat, humidifier, air purifier and environmental sensor in the house
   sensor as outdoors), so you name them, or point the page at a `weather.*` entity and let its
   attributes supply the readings.
 - **Fans** can be flagged as air purifiers, since a fan carries no device class to say so.
+- **Air quality** uses one index when an integration (AirVisual and similar) reports two: the
+  Chinese index when Home Assistant's country is China, the US index everywhere else.
+
+Importing only takes room and outdoor readings. Sensors from device-only integrations (phones,
+system monitors, NAS, routers, cars, chargers, appliances) and readings named after a machine (CPU,
+ESP board, fridge, boiler flow, battery and similar) are left out, and so is Formula 1 or other
+race-track weather. Temperature, humidity and pressure sensors named outside, outdoor, buiten,
+außen, extérieur, garden, balcony and similar go to **Outside**.
 
 Anything the auto-discovery gets wrong can be added, hidden, renamed, re-iconed or reordered, and
 there is a **manual only** switch that turns discovery off entirely so only your explicit choices
@@ -127,11 +157,16 @@ A power-flow visualisation and a full set of tabs over your energy data.
   meter, and tariff-split counters. See [Three-phase supplies](#three-phase-supplies) below if your
   solar sits on a single phase.
 - **Solar** — production, last 7 days, lifetime total, and multi-entity forecasts, including Home
-  Assistant's own solar forecast config entries.
+  Assistant's own solar forecast config entries. Home Assistant's Energy dashboard names the solar
+  *lifetime* counter as its source; on import, a daily production sensor on the same device is used
+  for today and the counter goes to the lifetime slot.
 - **Battery** — home battery charge and flow.
 - **Gas**, **Water** and **District heating** — totals, live flow rates, and cost.
 - **Top consumers** and **Device energy** — individual power and energy sensors you choose to
-  track, each addable or removable by hand.
+  track, each addable or removable by hand. Top consumers leaves out devices drawing less than
+  5 W.
+- **Energy flow** — a live Sankey chart from solar, the home battery and the grid to the house, the
+  battery and grid export, with the house split over its biggest consumers and "Other".
 - **Cost** and **carbon footprint** where the sensors exist.
 
 Cards can be reordered and renamed, and any card can be lifted out onto a normal dashboard page as
@@ -169,6 +204,22 @@ Doors, windows, motion, smoke, water, locks and cameras, grouped by what they ar
 device class and domain. Entities can be added, hidden, renamed, re-iconed and reordered, and each
 camera carries its own name and refresh interval.
 
+A few groups keep the obvious ones clean:
+
+- **Appliance doors** — dishwasher, washing machine, fridge and other appliance doors, kept out of
+  Doors and Openings.
+- **Open window detection** — the open-window sensors of tado and other thermostats, kept out of
+  Windows. Any tado entity, and any entity whose translation key or unique id names an open window,
+  goes here.
+- **Child locks** — child-lock locks and switches, kept out of Locks.
+- **Covers by type** — Gates, Shutters, Blinds, Shades, Curtains, Awnings and Dampers join Garage
+  doors, following each cover's Home Assistant device class; door and window covers count as Doors
+  and Windows. A cover without a class is placed by its name (gordijn, rolluik, poort and similar),
+  or under Blinds.
+
+Re-importing the page moves entities that an older version had put in a broader group into their
+new one.
+
 As with the other screens, **manual only** turns discovery off so nothing appears unless you put
 it there.
 
@@ -185,12 +236,3 @@ replacement dates, and lets you add devices the discovery missed, hide ones you 
 rename them, and set the order. **Battery+ / Battery Notes only** limits the page to the Battery+
 sensors Battery Notes creates, leaving out the device's original battery sensor so nothing is listed
 twice.
-
-## Slider reliability in 1.4.0
-
-Cover position and tilt sliders keep the current callbacks and retain your drag while Home
-Assistant reports position changes. A second command can be sent without reopening the popup,
-including in grouped-cover controls. The colour wheel also keeps its latest callbacks, and
-horizontal brightness, colour-temperature and hue bars ignore incoming updates during a drag.
-Climate dials, fan/humidifier controls, media volume and settings sliders were reviewed as part of
-this update; the shared vertical slider retains the earlier climate fix.

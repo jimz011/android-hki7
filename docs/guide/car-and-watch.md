@@ -20,6 +20,9 @@ buttons — and can be shown or hidden per surface. Drag to reorder; the car sho
     Quick actions are stored per device rather than per dashboard, so switching dashboards leaves
     them alone. They travel in your backup.
 
+    Each quick action remembers the [home](multiple-homes.md) it was added on, and always runs on
+    that home. Settings names the home on entries that belong to another one.
+
 ## What a tap does
 
 The action types are deliberately narrower than on the dashboard. A dashboard tap can open a
@@ -59,6 +62,11 @@ State is **live**. HKI 7 follows Home Assistant for as long as the car screen is
 someone switches at the wall updates by itself. There is no refresh button because there is nothing
 to refresh.
 
+With more than one home, the grid shows **every home's** quick actions, each running on its own
+home whichever one is open on the phone. When the grid mixes homes, each tile names its home. A home
+that cannot be reached, or cannot say what you may control there, stays off the grid until it can.
+The car never switches homes itself.
+
 !!! warning "Android Auto needs an install from Google Play"
 
     Android Auto refuses to show apps like this one unless they came from Google Play. Its
@@ -83,7 +91,9 @@ The watch app shows your quick actions with live state, and your rooms underneat
 ### Setting it up
 
 Usually nothing: **if HKI 7 is on your phone, the watch is set up from there**. The phone hands it
-the server address, a session, your quick actions and your rooms. Change what appears on the watch
+the server address, a session, your quick actions and your rooms. With more than one home, the
+watch follows the home that is active on the phone and gets only that home's quick actions, since
+it only has that home's sign-in. Change what appears on the watch
 on your phone and it is there immediately.
 
 If HKI 7 is not on the phone — a reset watch, or a phone that never had it — the watch can sign in

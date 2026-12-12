@@ -18,7 +18,8 @@ If you skipped past it, everything it covers is below.
 **Swipe right from the upper-left edge.**
 
 Opens the notification panel — unread, history, archived, and the
-[Events timeline](../guide/events.md).
+[Events timeline](../guide/events.md). The grabber on the left edge stays put while you swipe
+between pages, and shows on room pages too.
 
 [:octicons-arrow-right-24: Notifications](../guide/notifications.md#the-notification-panel)
 
@@ -70,16 +71,23 @@ Add and reorder rooms, floors and widgets by dragging them; tap any item to open
     Controls that legitimately need horizontal movement — sliders, nested pagers, horizontal rows
     — keep the gesture for themselves, so dragging a brightness slider never pages the dashboard.
 
-    Opening a view's own page — Solar inside Energy, a group inside Security — suspends paging
-    until you leave it, so a sideways swipe cannot carry you out of what you just opened.
+    Paging keeps working while a view is on one of its own pages, such as Solar inside Energy or a
+    group inside Security. Only edit mode stops it.
 
     Tabs inside dialogs are changed by tapping them. They do not swipe: a tab strip that scrolls
     and a page that swipes were competing for the same drag.
 
+**Swipe the navigation bar**
+
+: A sideways swipe on the navigation bar moves one tab forward or back among the visible tabs. On a
+  room it moves from Rooms, never to the next room. When the bar has more tabs than fit, a swipe
+  first scrolls the bar to that end, and only changes tab once there is nothing left to reveal.
+
 **Back**
 
 : Back steps through the pages you actually visited rather than jumping to the first one, and
-  leaves the app once there is nothing behind the page you are on.
+  leaves the app once there is nothing behind the page you are on. On a page with its own levels,
+  such as an Immich album or a Stash performer, Back first closes those.
 
 **Tap the tab you are already on**
 

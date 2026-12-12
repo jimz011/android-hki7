@@ -1,10 +1,63 @@
 # Connected apps
 
 Some things a household wants on its dashboard do not live in Home Assistant. **Settings ›
-Connected apps** is where HKI 7 is pointed at another app that already holds them, so a widget can
+Connected Apps** is where HKI 7 is pointed at another app that already holds them, so a widget can
 show the real thing instead of a copy that drifts.
 
-TidyShop is the first. The section is a list rather than a single page because more will follow.
+| App | What HKI 7 does with it | Since |
+| --- | --- | --- |
+| [TidyShop](#tidyshop) | Family shopping lists in the to-do widget | 1.3.0 |
+| [NZBHydra](#nzbhydra) | Searches your indexers and sends a result to your downloader | 1.4.0 |
+| [Immich](#immich) | Photo frame widget and a page with your photo library | 1.4.0 |
+| [MeTube](#metube) | Download queue, and links sent from Android's share menu | 1.4.0 |
+| [Tautulli](#tautulli) | Who is watching what on Plex | 1.4.0 |
+| [Duplicacy](#duplicacy) | Backup status, storage growth and manual runs | 1.4.0 |
+| [your_spotify](#your_spotify) | Your listening statistics | 1.4.0 |
+| [Stash](#stash) | Scene library page and widget | 1.4.0 |
+| [OpenBooks](#openbooks) | Ebook search that saves books to this phone | 1.4.0 |
+| [Calibre-Web](#calibre-web) | Your book library: browse, search and download | 1.4.0 |
+
+Each of these is a service **you host yourself**. HKI 7 talks to it directly, from this phone, at
+the address you give; nothing passes through Home Assistant, the HKI 7 Cloud component or any
+server of the developer. That means the address has to be reachable from wherever the phone is: at
+home, over a VPN, or through your reverse proxy.
+
+Most of them also bring a widget in the widget picker's Homelab category, and NZBHydra, Immich,
+Stash and Calibre-Web a page of their own in the navigation bar.
+[:octicons-arrow-right-24: Home lab](home-lab.md)
+
+## How connections are kept
+
+TidyShop works differently and has [its own section](#tidyshop). For every other connected app:
+
+- **Per home, on this device.** Addresses, API keys and sign-ins are stored on the phone, separately
+  for each [Home Assistant home](multiple-homes.md). Switching homes switches to that home's
+  connections.
+- **Never in a backup.** None of them are part of HKI 7's [backups](backup.md) or of a shared
+  family dashboard, so a copied backup gives nobody access to your services. After a reinstall you
+  connect them again.
+- **Only sent to their own service.** An API key goes in a request header to the service it belongs
+  to, never into a web address, so it does not end up in an image URL or a log.
+- **Test before saving.** A **Test** button tries the address and key and says what it found.
+- **Disconnect** removes the address, key and sign-in from this device. Widgets that used it ask you
+  to set it up again.
+
+## Single sign-on
+
+Many home labs put a sign-in page in front of their services: Authentik, Authelia, oauth2-proxy or
+another OIDC proxy. Every connected app except TidyShop has a **Single sign-on** section for that.
+
+1. Fill in the address, then tap **Sign in to …**.
+2. The service's own page opens full screen inside HKI 7, with back, reload and **Done** in a top
+   bar. Sign in as you would in a browser.
+3. Tap **Done**. HKI 7 keeps the session and tests the connection with it.
+
+The session's cookies stay in the app and are only ever sent to that service. Cookies the proxy
+renews are kept, and when the proxy session runs out HKI 7 follows the sign-on redirects itself, as
+a browser would, so you are only asked again once the identity provider's own session has ended.
+When that happens, the service is left alone for ten minutes instead of being retried every few
+seconds, and its widgets show **Signed out** with a **Sign in** button that opens the sign-in page
+directly. **Sign out** clears the session.
 
 ## TidyShop
 
@@ -82,3 +135,140 @@ exactly that and no more, and its own
     HKI 7 does not raise notifications for family lists. That would mean holding a connection open
     while the app is closed, which is a cost the dashboard should not impose — TidyShop's own app
     already does it, per device, with its own quiet hours and per-list muting.
+
+## NZBHydra
+
+[NZBHydra](https://github.com/theotherp/nzbhydra2) searches all your Usenet indexers at once. HKI 7
+adds an **NZBHydra** tab (or a page opened from its widget) to search from the phone and send a
+result straight to your downloader.
+
+**Settings › Connected Apps › NZBHydra** takes:
+
+- The **NZBHydra server**: its address and API key (in NZBHydra: *Config › Main › Security › API
+  key*).
+- A **Downloader** for results: **SABnzbd** or **NZBGet** with its address and login, a default
+  category, or **NZBHydra's downloader**, which hands results to the downloader NZBHydra itself is
+  set up with so its own category mapping applies. Fill in NZBHydra's username and password only if
+  NZBHydra has authentication turned on.
+
+The search filters by category (Movies, TV, Audio, Books, Console, PC, Other), sorts by best match,
+newest, size or most grabbed, can hide passworded results, and remembers recent searches. Results
+show their size, age, grabs and indexer, and cover art when the indexer provides it; tap the
+picture to see it larger.
+
+**Sending a result never downloads the NZB to the phone.** The downloader is given NZBHydra's link
+and fetches the file from NZBHydra itself.
+
+The **NZBHydra** widget opens a quick search with the same send button.
+
+## Immich
+
+[Immich](https://immich.app/) is a self-hosted photo library. Connect it with its address and an
+API key, created in Immich under *Account Settings › API Keys*. Read access to assets, albums,
+people, memories and server info is enough; add asset update to mark favourites from the app.
+
+The key is only added to requests for that Immich server's `/api/` addresses, so thumbnails never
+carry it in their web address.
+
+**The Immich widget** is a **Photo frame** (full bleed, a new picture every 10 seconds to 5
+minutes), a **Grid** of thumbnails, or library **Statistics**. Pictures come from **On this day**,
+**Recent**, **Random**, **Favourites**, an **Album** or a **Person**. **Tapping opens** chooses
+between the photo on screen and the whole library.
+
+**The Immich page** has your memories, recent photos, favourites, albums and people. The viewer
+swipes between pictures, plays videos, marks favourites and opens the picture in Immich.
+
+Immich 3 servers are supported, as are older ones.
+
+## MeTube
+
+[MeTube](https://github.com/alexta69/metube) is a web front end for yt-dlp. MeTube has no API key,
+so a MeTube behind a sign-in page uses [single sign-on](#single-sign-on).
+
+**The MeTube widget** shows the download queue (progress, speed and time left) or recent downloads.
+Its dialog has three tabs:
+
+- **Add** — paste a video or playlist link and pick a format: best video, 1080p, 720p, MP3 or M4A.
+  The widget's **Default format** is preselected.
+- **Queue** — start or remove items.
+- **Done** — finished downloads, with **Clear history** to empty the list. The files stay, unless
+  MeTube itself is set up to delete them along with the list.
+
+**Send to MeTube** appears in Android's share menu. Share a link from any app, pick it, and the link
+goes to the active home's MeTube without opening HKI 7.
+
+## Tautulli
+
+[Tautulli](https://tautulli.com/) monitors a Plex server. Connect it with its address and API key
+(Tautulli: *Settings › Web Interface › API key*). The key travels in a request header, also for the
+posters Tautulli serves, so it is never part of an image address.
+
+**The Tautulli widget** shows what is playing now (who, how far along, and whether it is direct
+play, direct stream or transcoding), what was watched recently, or the most watched titles over a
+chosen number of days. The dialog adds a **Users** tab.
+
+## Duplicacy
+
+[Duplicacy Web](https://duplicacy.com/) runs scheduled backups. It has no API, so HKI 7 reads the
+same pages its web interface shows. If Duplicacy asks for a password or sits behind a sign-in page,
+sign in once with [single sign-on](#single-sign-on).
+
+**The Duplicacy widget** shows each backup's status (*All backups OK*, running, failed, or not run
+yet) or the storage growth chart. A backup can be started or stopped from the dialog.
+
+## your_spotify
+
+[your_spotify](https://github.com/Yooooomi/your_spotify) records your Spotify listening history.
+HKI 7 reads it with the API address (usually ending in `/api`) and a public token, created in
+your_spotify under *Settings › Account › Generate public token*.
+
+**The your_spotify widget** shows top artists, songs or albums for today, this week, this month,
+this year or all time, or your recent plays, with play counts and listening time.
+
+## Stash
+
+[Stash](https://stashapp.cc/) organises a video library. Connect it with its address; an API key
+(Stash: *Settings › Security › API key*) is only needed when Stash has a username and password.
+
+**The Stash page** has a search and **Recently added**, **Most played**, **Random**, **Performers**
+and **Studios**. **Blur previews** keeps pictures blurred until you open a scene. A scene shows its
+animated preview with a **Play** button; the player has a timeline, 10-second skip and full screen
+(landscape, with the system bars hidden), and picks up where you left off. **Open in Stash** opens
+the scene in Stash itself.
+
+**The Stash widget** shows library statistics or a slideshow of recent, random or most played
+scenes.
+
+An admin can hide the Stash page from family members under
+[Family Sharing](family-sharing.md#parental-controls); combine it with a
+[page lock](app-lock.md) to keep it to yourself on a shared device.
+
+## OpenBooks
+
+[OpenBooks](https://github.com/evan-buss/openbooks) searches IRC ebook channels. HKI 7 connects to
+it directly. OpenBooks accepts one connection at a time, so close its web page while searching from
+the phone.
+
+**The OpenBooks widget** opens a search by title or author. Joining the book channel takes a few
+seconds and results can take up to a minute; filter them by format. A book you pick is saved to a
+folder you choose (asked on the first download, changeable in the dialog), or to
+*Downloads/OpenBooks* if you do not choose one, and the dialog lists the books already there so you
+can open them in a reader app.
+
+## Calibre-Web
+
+[Calibre-Web](https://github.com/janeczku/calibre-web) is a web front end for a Calibre library.
+HKI 7 reads its OPDS catalogue, the feed e-reader apps use. Connect it with the address and the
+login of an account that may browse and download books, written as `username:password`.
+
+**The Calibre-Web page** has **New**, **Random**, **Top rated** and **Popular** tabs and a search of
+the library. Pick a format to download a book; it is saved to *Downloads* through Android's
+download manager. With [OpenBooks](#openbooks) also connected, a search can continue there for a
+title the library does not have.
+
+**The Calibre-Web widget** shows new, random or top-rated books.
+
+!!! tip "A list says it is hidden"
+
+    Calibre-Web hides some lists from accounts that may not see them, most often the Guest
+    account. HKI 7 says so instead of reporting a wrong address; sign in with a real account.

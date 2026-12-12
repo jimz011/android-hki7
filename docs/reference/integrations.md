@@ -42,6 +42,19 @@ map directly; no extra Home Assistant component is needed beyond whatever expose
 
 Battery types and replacement dates on the Battery screen and the battery card widget.
 
+### tado
+
+Home Assistant's `tado` integration
+
+Its open-window detection is recognised when the Security page is imported, and goes to the **Open
+window detection** group instead of Windows. The same goes for any other entity whose translation
+key or unique id names an open window.
+
+### AirVisual and other air quality integrations
+
+When an integration reports both the US and the Chinese air quality index, the Climate page shows
+the one for the country set in Home Assistant's general settings.
+
 ## Presence
 
 ### ESPresense / mqtt_room
@@ -72,10 +85,10 @@ renaming or localising the entities does not break it.
 
 `ha-parcel-integrations`
 
-The Parcels widget. Every carrier the organisation publishes is recognised: 94 of them as of
-November 2026, from 4PX to XLCourier, including DHL and DHL NL, UPS, FedEx, USPS, PostNL, DPD, GLS,
-bpost, La Poste, Posten Bring, PostNord, InPost, Poste Italiane, Canada Post, Evri and Amazon, plus
-the Parcel Aggregator. Each has its logo bundled in the app.
+The Parcels widget. Every carrier the organisation publishes is recognised: 95 of them as of
+December 2026, from 4PX to XLCourier, including DHL and DHL NL, UPS, FedEx, USPS, PostNL, DPD, GLS,
+bpost, La Poste, Posten Bring, PostNord, InPost, Poste Italiane, Canada Post, Evri, Express One,
+Overseas Express and Amazon, plus the Parcel Aggregator. Each has its logo bundled in the app.
 
 HKI 7 matches a carrier by its integration domain from the entity registry. That domain is read
 from each integration's `manifest.json`; it is usually the repository name without `ha-`, but not
@@ -86,8 +99,12 @@ Assistant which integrations expose `<domain>.track_parcel` and `<domain>.untrac
 always lets you choose the carrier, from every integration that can add a parcel, and shows the
 extra fields that integration asks for (postal code, direction, country). An open parcel can be
 removed with `untrack_parcel`; a parcel shown through the aggregator is removed from the carrier it
-came from. Account-based carriers (PostNL, DHL NL, DPD, Vinted Go and a few others) only track what
-is already in the account, which is why they have no manual add or remove.
+came from. Account-based carriers (PostNL, DHL NL, Vinted Go and a few others) only track what is
+already in the account, which is why they have no manual add or remove. DPD supports manual
+tracking.
+
+Where a carrier integration has `<domain>.update_contents`, the parcel's contents can be edited from
+the widget.
 
 ### Afvalbeheer
 
@@ -95,6 +112,67 @@ is already in the account, which is why they have no manual add or remove.
 
 The Waste collection widget. Anything that exposes waste-type sensors with the next pickup date in
 their state or attributes works the same way.
+
+## Home lab
+
+All of these are optional and all are read from Home Assistant; HKI 7 needs nothing extra.
+[:octicons-arrow-right-24: Home lab](../guide/home-lab.md)
+
+### UniFi
+
+Home Assistant's `unifi` (UniFi Network) and `unifiprotect` (UniFi Protect) integrations, and the
+UniFi Access integration (`unifi_access`)
+
+The UniFi page and the UniFi Network widget. Rules, networks and VPN switches come from community
+add-ons when present: [UniFi Network Rules](https://github.com/sirkirby/unifi-network-rules)
+(`unifi_network_rules`), `unifi_insights` and `unifi_network`. Protect events and clips are read
+through the integration's media source, the list Home Assistant's own Media panel shows.
+
+### Unraid
+
+[domalab/ha-unraid](https://github.com/domalab/ha-unraid) (`unraid`), Unraid Management Agent
+(`unraid_management_agent`), Unraid API (`unraid_api`) and Unraid Connect (`unraid_connect`)
+
+The Unraid page and widget. None of them share a naming scheme, so HKI 7 classifies entities by the
+shape of their ids (`<server>_<part>_<metric>`). With several installed, each is read on its own and
+the results are merged into one server.
+
+### Downloaders
+
+Home Assistant's `sabnzbd`, `nzbget`, `qbittorrent` and `transmission` integrations
+
+The Downloads widget. qBittorrent's torrent list comes from `get_torrents`. SABnzbd can also be
+connected directly from the widget for its full queue, since the integration only reports totals.
+
+### Sonarr, Radarr and Lidarr
+
+Home Assistant's `sonarr`, `radarr` and `lidarr` integrations
+
+The Upcoming Media widget (calendars, and posters from `sonarr.get_upcoming` and
+`radarr.get_movies`) and the Downloads widget's queue (`get_queue`).
+
+### Plex
+
+[upcoming-media-card](https://github.com/custom-cards/upcoming-media-card)'s Plex Recently Added
+sensors (`plex_recently_added`), and Home Assistant's `plex` integration
+
+The Plex Recently Added widget. The per-type sensors (`sensor.plex_recently_added_movie`,
+`…_show`) are preferred; sensors defined in YAML are found by the shape of their `data` attribute.
+Without them, Plex's own library sensors are used.
+
+### AdGuard Home
+
+Home Assistant's `adguard` integration
+
+The AdGuard Home widget, with protection and filter switches. Several servers are grouped by
+config entry and added up.
+
+### Ombi
+
+Home Assistant's `ombi` integration
+
+The Ombi Requests widget; requests go through `ombi.submit_movie_request`,
+`ombi.submit_tv_request` and `ombi.submit_music_request`.
 
 ## Core Home Assistant features HKI 7 uses
 
@@ -122,6 +200,11 @@ These are not integrations you install; they are parts of Home Assistant the app
 **Recorder**
 
 : Feeds entity history and the sensor graph widget.
+
+**Entity registry**
+
+: Finds integrations by platform (the home lab widgets and pages, F1 Sensor, parcel carriers) and
+  switches on the UniFi entities the integration creates disabled, when you ask for them.
 
 **Energy dashboard preferences**
 

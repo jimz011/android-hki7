@@ -3,6 +3,9 @@
 Widgets are the larger cards you place on a page, beside buttons and stacks. Add one in edit mode
 from the **add** menu.
 
+The widget picker lists widgets **By category** or **By name**. By name is one alphabetical grid of
+square tiles, three to a row; the choice is remembered while the app runs.
+
 Every widget shares the same appearance and visibility controls described in
 [Dashboards](dashboards.md#appearance-of-an-item): width (full, half or third), corner radius,
 optional title and icon, an optional background image, and the full set of
@@ -115,7 +118,7 @@ household within seconds.
 - Items you add here also feed TidyShop's own suggestion history, so the family sees them offered
   in that app too.
 
-Set the connection up once in **Settings › Connected apps › TidyShop**; every synced widget on
+Set the connection up once in **Settings › Connected Apps › TidyShop**; every synced widget on
 every dashboard uses it.
 
 ## Find my devices
@@ -125,13 +128,16 @@ auto-framed to fit them all, with pan and pinch. Trackers with no GPS still list
 which is often the answer you wanted. Each device has its own visibility rule.
 
 The map is drawn from tiles directly rather than through a map SDK, which keeps it dependency-free
-and consistent with the rest of the app's maps.
+and consistent with the rest of the app's maps. Pinch zoom follows your fingers continuously:
+between zoom levels the nearest tiles are scaled, and tiles already downloaded fill in while the new
+level loads.
 
 !!! note "Widgets that need an integration"
 
-    Formula 1, Parcels and Waste Collection appear greyed out in the widget picker when nothing
-    backing them is found on your Home Assistant, with the missing integration named. They are
-    still listed rather than hidden, so it is clear what is needed to use them.
+    Formula 1, Parcels, Waste Collection and the [home lab](home-lab.md#widgets) widgets appear
+    greyed out in the widget picker when nothing backing them is found on your Home Assistant (or,
+    for a connected app, when it is not set up yet), with what is missing named. They are still
+    listed rather than hidden, so it is clear what is needed to use them.
 
 ## Parcels
 
@@ -151,14 +157,15 @@ so a carrier that gains the service — or one published after your app version 
 update. Account-based carriers only ever track what is already in the account, so they have no
 manual add unless their running integration supplies it. DPD now supports manual tracking.
 
-From 1.4.0, parcel **contents** are used as the title when supplied, with sender/recipient and tracking
-number as fallbacks. Open parcel details and tap the edit icon to change the contents through the
-carrier integration's `update_contents` action. Clearing the field removes your override. The edit
-button is shown only when your installed integration exposes that action. This also works through
-Parcel Aggregator, where HKI 7 routes the edit to the source carrier.
+A parcel's **contents** are used as its title when the carrier supplies them, with the sender or
+recipient and the tracking number as fallbacks. Open the parcel and tap the edit icon to change the
+contents through the carrier integration's `update_contents` action; clearing the field removes your
+override. The edit button is shown only when your installed integration has that action. Through
+the Parcel Aggregator, the edit goes to the carrier the parcel came from.
 
-Details stay up to date while open. A carrier's canonical sender and delivered flag take precedence
-over older raw fields. Parcels with the same barcode on different carriers remain separate.
+Parcel details update while they are open. A carrier's own sender and delivered status take
+precedence over older raw fields, and parcels with the same tracking number on different carriers
+stay separate.
 
 You can override a carrier's display name and artwork, and merge several accounts of the same
 carrier into one tab.
@@ -199,10 +206,14 @@ When your rooms are imported, a Valetudo robot has its map camera bound automati
 
 A live camera stream, from a `camera.*` entity or a custom URL, at a chosen aspect ratio.
 
-From 1.4.0, camera snapshots and vacuum map images authenticate with the current HA session, so
-expired signed image URLs do not interrupt refreshes. Polling pauses while the app is in the
-background and resumes immediately when you return. Custom image hosts do not receive HA
-credentials. A rejected login is not retried indefinitely.
+Camera snapshots and vacuum map images are fetched with the current Home Assistant session rather
+than the signed image links Home Assistant hands out, which expire, so a picture keeps refreshing
+however long the page is open. Refreshing pauses while the app is in the background and resumes as
+soon as you return. A custom image address on another server is never sent your Home Assistant
+credentials.
+
+A [UniFi Protect](home-lab.md#unifi) camera opens the Protect camera dialog, with its events and
+clips, instead of the plain camera dialog.
 
 ## Battery card
 
@@ -224,6 +235,10 @@ Individual cards lifted out of the [Energy](controls.md#energy) and
 [Climate](controls.md#climate) screens and placed on any page, plus **stacks** for grouping
 several of them. Energy card data always reflects *today*.
 
+Among the energy cards is **Energy flow**: a live Sankey chart from solar, the home battery and the
+grid to the house, the battery and grid export, with the house split over its biggest consumers and
+"Other". As a widget it can be given its own power sensors.
+
 ## Subtitle
 
 A plain text heading with an optional icon — the way to break a long page into labelled sections.
@@ -234,7 +249,18 @@ Per-room controls for the
 [adaptive_lighting](https://github.com/basnijholt/adaptive-lighting) integration, as a stack. Two
 layouts: **full** shows every control, **double row** keeps only the identity line and the two
 action buttons, optionally centred. Auto-generated room widgets are scoped to their own room so
-they cannot operate a profile from somewhere else in the house.
+they cannot operate a profile from somewhere else in the house. The profile list in its settings has
+**Select all** and **Deselect all**.
+
+## Home lab
+
+A **Homelab** category holds cards for the servers next to Home Assistant: Downloads (SABnzbd,
+NZBGet, qBittorrent, Transmission), Upcoming Media (Sonarr, Radarr, Lidarr), Plex Recently Added,
+AdGuard Home, Ombi Requests, UniFi Network and Unraid, plus the widgets of the
+[connected apps](connected-apps.md): NZBHydra, Immich, MeTube, Tautulli, Duplicacy, your_spotify,
+Stash, OpenBooks and Calibre-Web.
+
+[:octicons-arrow-right-24: Home lab widgets](home-lab.md#widgets)
 
 ---
 

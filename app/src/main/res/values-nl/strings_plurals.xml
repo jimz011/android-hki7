@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d inkomend · %2$d uitgaand</item>
+        <item quantity="other">%1$d inkomend · %2$d uitgaand</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d inkomend · %2$d uitgaand · %3$s</item>
+        <item quantity="other">%1$d inkomend · %2$d uitgaand · %3$s</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">%1$d procent</item>
+        <item quantity="other">%1$d procent</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%1$d van %2$d actief</item>
+        <item quantity="other">%1$d van %2$d actief</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d lijst</item>
+        <item quantity="other">%1$d lijsten</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d gevonden</item>
+        <item quantity="other">%1$d gevonden</item>
+    </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d van %2$d online</item>
+        <item quantity="other">%1$d van %2$d online</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Toon %1$d client</item>
+        <item quantity="other">Toon alle %1$d clients</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d van %2$d actief</item>
+        <item quantity="other">%1$d van %2$d actief</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">%1$d resultaten voor “%2$s”</item>
+        <item quantity="other">%1$d resultaten voor “%2$s”</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Meer laden (%1$d over)</item>
+        <item quantity="other">Meer laden (%1$d over)</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d clienttracker is uitgeschakeld</item>
+        <item quantity="other">%1$d clienttrackers zijn uitgeschakeld</item>
+    </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d vandaag toegevoegd</item>
+        <item quantity="other">%1$d vandaag toegevoegd</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d online · %3$d klanten</item>
+        <item quantity="other">%1$d/%2$d online · %3$d klanten</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Array %1$s · %2$d container</item>
+        <item quantity="other">Array %1$s · %2$d containers</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d schijf heeft aandacht nodig</item>
+        <item quantity="other">%1$d schijven hebben aandacht nodig</item>
+    </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d item</item>
+        <item quantity="other">%1$,d items</item>
+    </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d downloaden</item>
+        <item quantity="other">%1$d downloaden</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d streamen</item>
+        <item quantity="other">%1$d streamen</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Afgelopen %1$d dag</item>
+        <item quantity="other">Afgelopen %1$d dagen</item>
+    </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d is mislukt</item>
+        <item quantity="other">%1$d is mislukt</item>
+    </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d keer afgespeeld</item>
+        <item quantity="other">%2$s: %1$d keer afgespeeld</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d scène</item>
+        <item quantity="other">%1$d scènes</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">Kies een pincode van %1$d tot %2$d cijfers.</item>
+        <item quantity="other">Kies een pincode van %1$d tot %2$d cijfers.</item>
+    </plurals>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d seconde</item>
+        <item quantity="other">%1$d seconden</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d thermostaat</item>
+        <item quantity="other">%1$d thermostaten</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">%1$d entiteiten en %2$d domeinen opgeslagen. Het tijdlijnrooster is beperkt.</item>
+        <item quantity="other">%1$d entiteiten en %2$d domeinen opgeslagen. Het tijdlijnrooster is beperkt.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Alle %1$s (%2$d entiteit)</item>
+        <item quantity="other">Alle %1$s (%2$d entiteiten)</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Deze lijst omvat %2$d entiteiten, maar een tijdlijn abonneert zich op maximaal %1$d. Verwijder een domein of voeg in plaats daarvan entiteiten op naam toe.</item>
+        <item quantity="other">Deze lijst omvat %2$d entiteiten, maar een tijdlijn abonneert zich op maximaal %1$d. Verwijder een domein of voeg in plaats daarvan entiteiten op naam toe.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d verborgen</item>
+        <item quantity="other">%1$d verborgen</item>
+    </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">Sluit na %1$d seconde</item>
+        <item quantity="other">Sluit na %1$d seconden</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Time-out bij inactiviteit: %1$d seconde</item>
+        <item quantity="other">Time-out bij inactiviteit: %1$d seconden</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d agenda geselecteerd</item>
+        <item quantity="other">%1$d agenda\'s geselecteerd</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d uur</item>
+        <item quantity="other">%1$d uur</item>
+    </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dagen</item>
+    </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%1$d van %2$d ingeschakeld</item>
+        <item quantity="other">%1$d van %2$d ingeschakeld</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%1$d van %2$d over</item>
+        <item quantity="other">%1$d van %2$d over</item>
+    </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">Toont %1$d geselecteerd</item>
+        <item quantity="other">Toont %1$d geselecteerd</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%1$d van %2$d thuis</item>
+        <item quantity="other">%1$d van %2$d thuis</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dagen</item>
+    </plurals>
+</resources>

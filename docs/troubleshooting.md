@@ -80,9 +80,12 @@ Work down this list:
 3. **Test with the app open.** If it arrives with the app open but not when closed, you need
    **Background notifications** — that is the switch that keeps a connection alive while HKI 7 is
    closed.
-4. **Check the channel.** If your payload sets `data.channel`, that channel may be muted in
+4. **Did the phone just restart?** Android does not let HKI 7 start its notification connection
+   while the phone boots, so it comes back the first time you open the app. On Android 15 and newer,
+   Android also stops it after six hours a day in the background; opening HKI 7 starts it again.
+5. **Check the channel.** If your payload sets `data.channel`, that channel may be muted in
    Android settings.
-5. **Check battery restrictions.** A restricted app has its background connection killed. See
+6. **Check battery restrictions.** A restricted app has its background connection killed. See
    [below](#background-work-gets-killed).
 
 ### Notifications arrive from one home but not another
@@ -126,6 +129,9 @@ working; only the notification disappears. There is a button for this in
 Geofences do not survive a reboot; HKI 7 re-registers them on boot and periodically after that.
 Open the app once to force it, and check that the app is not being blocked from starting at boot
 by a manufacturer's autostart manager.
+
+**High accuracy** mode's location service is the exception: Android does not allow it to start at
+boot, so it resumes the next time you open HKI 7.
 
 ### Presence is accurate but slow
 
@@ -255,6 +261,26 @@ It needs [F1 Sensor](https://github.com/Nicxe/f1_sensor). The widget finds its s
 entity registry by platform and translation key, so renaming them is fine — but the integration
 itself has to be there.
 
+### A home lab widget says "Not connected"
+
+The widget talks to that service directly and could not load. The card shows the error and a
+**Settings** button: check the address and key under **Settings › Connected Apps** and tap **Test**.
+Remember the phone has to reach that address — an internal address only works at home or over a
+VPN, and on Android 17 and newer only once the *Nearby devices* permission is granted.
+
+### A home lab widget says "Signed out"
+
+The sign-in page in front of that service (Authentik, Authelia, oauth2-proxy and so on) wants you
+to sign in again. Tap **Sign in** on the widget. Until you do, HKI 7 leaves the service alone for
+ten minutes at a time rather than hammering the identity provider.
+[:octicons-arrow-right-24: Single sign-on](guide/connected-apps.md#single-sign-on)
+
+### The UniFi or Unraid tab is missing
+
+The tab only appears once its Home Assistant integration is installed. Under
+**Settings › Dashboard › Navigation Bar** a missing tab is listed with what it needs.
+[:octicons-arrow-right-24: Home lab](guide/home-lab.md#pages)
+
 ### The Parcels widget is missing a carrier
 
 Only the carriers listed in [Integrations](reference/integrations.md#parcel-integrations) are
@@ -343,6 +369,21 @@ again from **Settings › NFC tags › Write** with **Read tags while HKI 7 is c
 so your automations keep working.
 
 [:octicons-arrow-right-24: NFC tags](guide/nfc-tags.md#read-tags-while-hki-7-is-closed)
+
+---
+
+## App lock
+
+### I forgot my PIN
+
+Use **Forgot PIN** on the lock screen and confirm with the phone's own screen lock. For the app PIN,
+App lock and every page lock that uses it are switched off; for a page's own PIN, only that lock is
+removed. Nothing else is lost. [:octicons-arrow-right-24: App lock](guide/app-lock.md#forgot-the-pin)
+
+### I have to wait before I can try again
+
+After five wrong PINs, HKI 7 makes you wait before the next try, and the wait grows with every
+further mistake. Wait it out, or use **Forgot PIN**.
 
 ---
 

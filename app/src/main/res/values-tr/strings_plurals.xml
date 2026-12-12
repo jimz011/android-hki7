@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="parcel_summary">
+        <item quantity="one">%1$d gelen · %2$d giden</item>
+        <item quantity="other">%1$d gelen · %2$d giden</item>
+    </plurals>
+    <plurals name="parcel_summary_with_letter_count">
+        <item quantity="one">%1$d gelen · %2$d giden · %3$s</item>
+        <item quantity="other">%1$d gelen · %2$d giden · %3$s</item>
+    </plurals>
+    <plurals name="core_percent_value">
+        <item quantity="one">Yüzde %1$d</item>
+        <item quantity="other">Yüzde %1$d</item>
+    </plurals>
+    <plurals name="cr_active_of_total">
+        <item quantity="one">%2$d cihazdan %1$d tanesi etkin</item>
+        <item quantity="other">%2$d cihazdan %1$d tanesi etkin</item>
+    </plurals>
+    <plurals name="tidyshop_lists_found">
+        <item quantity="one">%1$d listeleri</item>
+        <item quantity="other">%1$d listeleri</item>
+    </plurals>
+    <plurals name="homelab_source_found">
+        <item quantity="one">%1$d bulundu</item>
+        <item quantity="other">%1$d bulundu</item>
+    </plurals>
+    <plurals name="unifi_clients_online">
+        <item quantity="one">%1$d / %2$d çevrimiçi</item>
+        <item quantity="other">%1$d / %2$d çevrimiçi</item>
+    </plurals>
+    <plurals name="unifi_show_clients">
+        <item quantity="one">Tüm %1$d istemcilerini göster</item>
+        <item quantity="other">Tüm %1$d istemcilerini göster</item>
+    </plurals>
+    <plurals name="unraid_running">
+        <item quantity="one">%1$d / %2$d çalışıyor</item>
+        <item quantity="other">%1$d / %2$d çalışıyor</item>
+    </plurals>
+    <plurals name="nzbhydra_results_for">
+        <item quantity="one">“%2$s” için %1$d sonuçları</item>
+        <item quantity="other">“%2$s” için %1$d sonuçları</item>
+    </plurals>
+    <plurals name="nzbhydra_load_more">
+        <item quantity="one">Daha fazlasını yükle (%1$d kaldı)</item>
+        <item quantity="other">Daha fazlasını yükle (%1$d kaldı)</item>
+    </plurals>
+    <plurals name="unifi_trackers_disabled_title">
+        <item quantity="one">%1$d istemci izleyicileri devre dışı bırakıldı</item>
+        <item quantity="other">%1$d istemci izleyicileri devre dışı bırakıldı</item>
+    </plurals>
+    <plurals name="homelab_plex_recent_today">
+        <item quantity="one">%1$d bugün eklendi</item>
+        <item quantity="other">%1$d bugün eklendi</item>
+    </plurals>
+    <plurals name="homelab_unifi_status">
+        <item quantity="one">%1$d/%2$d çevrimiçi · %3$d istemciler</item>
+        <item quantity="other">%1$d/%2$d çevrimiçi · %3$d istemciler</item>
+    </plurals>
+    <plurals name="homelab_unraid_status">
+        <item quantity="one">Dizi %1$s · %2$d kapsayıcılar</item>
+        <item quantity="other">Dizi %1$s · %2$d kapsayıcılar</item>
+    </plurals>
+    <plurals name="homelab_unraid_disk_problems">
+        <item quantity="one">%1$d disklerle ilgilenilmesi gerekiyor</item>
+        <item quantity="other">%1$d disklerle ilgilenilmesi gerekiyor</item>
+    </plurals>
+    <plurals name="immich_stat_items">
+        <item quantity="one">%1$,d öğe</item>
+        <item quantity="other">%1$,d öğe</item>
+    </plurals>
+    <plurals name="metube_downloading">
+        <item quantity="one">%1$d indiriliyor</item>
+        <item quantity="other">%1$d indiriliyor</item>
+    </plurals>
+    <plurals name="tautulli_streams">
+        <item quantity="one">%1$d akışı</item>
+        <item quantity="other">%1$d akışı</item>
+    </plurals>
+    <plurals name="tautulli_last_days">
+        <item quantity="one">Son %1$d gün</item>
+        <item quantity="other">Son %1$d gün</item>
+    </plurals>
+    <plurals name="duplicacy_failed">
+        <item quantity="one">%1$d başarısız oldu</item>
+        <item quantity="other">%1$d başarısız oldu</item>
+    </plurals>
+    <plurals name="spotify_plays_period">
+        <item quantity="one">%2$s: %1$d oynatılıyor</item>
+        <item quantity="other">%2$s: %1$d oynatılıyor</item>
+    </plurals>
+    <plurals name="stash_scene_count">
+        <item quantity="one">%1$d sahneler</item>
+        <item quantity="other">%1$d sahneler</item>
+    </plurals>
+    <plurals name="app_lock_set_pin_body">
+        <item quantity="one">%1$d ila %2$d haneli bir PIN seçin.</item>
+        <item quantity="other">%1$d ila %2$d haneli bir PIN seçin.</item>
+    </plurals>
+    <plurals name="app_lock_delay_seconds">
+        <item quantity="one">%1$d saniye</item>
+        <item quantity="other">%1$d saniye</item>
+    </plurals>
+    <plurals name="quick_actions_watch_thermostat_count">
+        <item quantity="one">%1$d termostatlar</item>
+        <item quantity="other">%1$d termostatlar</item>
+    </plurals>
+    <plurals name="settings_extra_events_capped">
+        <item quantity="one">%1$d varlıkları ve %2$d alanları kaydedildi. Zaman çizelgesi listesi sınırlıdır.</item>
+        <item quantity="other">%1$d varlıkları ve %2$d alanları kaydedildi. Zaman çizelgesi listesi sınırlıdır.</item>
+    </plurals>
+    <plurals name="settings_extra_events_whole_domain">
+        <item quantity="one">Tüm %1$s (%2$d varlıklar)</item>
+        <item quantity="other">Tüm %1$s (%2$d varlıklar)</item>
+    </plurals>
+    <plurals name="settings_extra_events_resolved_capped">
+        <item quantity="one">Bu liste %2$d varlığı kapsar, ancak bir zaman çizelgesi en fazla %1$d\'ye abone olur. Bir alanı kaldırın veya bunun yerine varlıkları ada göre ekleyin.</item>
+        <item quantity="other">Bu liste %2$d varlığı kapsar, ancak bir zaman çizelgesi en fazla %1$d\'ye abone olur. Bir alanı kaldırın veya bunun yerine varlıkları ada göre ekleyin.</item>
+    </plurals>
+    <plurals name="settings_extra_events_hidden_count">
+        <item quantity="one">%1$d gizlendi</item>
+        <item quantity="other">%1$d gizlendi</item>
+    </plurals>
+    <plurals name="settings_camera_popup_timeout">
+        <item quantity="one">%1$d saniye sonra kapanır</item>
+        <item quantity="other">%1$d saniye sonra kapanır</item>
+    </plurals>
+    <plurals name="settings_screensaver_timeout">
+        <item quantity="one">Boşta kalma zaman aşımı: %1$d saniye</item>
+        <item quantity="other">Boşta kalma zaman aşımı: %1$d saniye</item>
+    </plurals>
+    <plurals name="settings_screensaver_calendars_count">
+        <item quantity="one">%1$d takvim seçildi</item>
+        <item quantity="other">%1$d takvim seçildi</item>
+    </plurals>
+    <plurals name="settings_notification_retention_hours">
+        <item quantity="one">%1$d saat</item>
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+    <plurals name="settings_notification_retention_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <plurals name="uif_of_enabled">
+        <item quantity="one">%2$d / %1$d etkin</item>
+        <item quantity="other">%2$d / %1$d etkin</item>
+    </plurals>
+    <plurals name="widgets_todo_remaining">
+        <item quantity="one">%2$d / %1$d kaldı</item>
+        <item quantity="other">%2$d / %1$d kaldı</item>
+    </plurals>
+    <plurals name="widgets_find_showing_selected">
+        <item quantity="one">%1$d seçili olarak gösteriliyor</item>
+        <item quantity="other">%1$d seçili olarak gösteriliyor</item>
+    </plurals>
+    <plurals name="widgets_find_summary">
+        <item quantity="one">%2$d evinden %1$d</item>
+        <item quantity="other">%2$d evinden %1$d</item>
+    </plurals>
+    <plurals name="widgets_waste_calendar_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+</resources>

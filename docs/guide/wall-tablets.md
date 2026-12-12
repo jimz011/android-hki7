@@ -5,7 +5,8 @@ that show who is at the door, a screensaver for when nobody is touching it, extr
 Home Assistant what the screen is doing, and an optional live stream from the tablet's own camera.
 
 All of them are set **per Home Assistant instance on this device**, and all of them are included in
-[backups](backup.md).
+[backups](backup.md). In Settings they sit together under the **Tablet Mode** heading, as
+**Screensaver** and **Device**.
 
 !!! info "Added in 1.3.2"
 
@@ -78,7 +79,8 @@ Touching the screen ends the screensaver.
 ## Extra device sensors
 
 Under **Settings › Device**, **Extra device sensors** adds four sensors to this tablet's existing
-`mobile_app` device in Home Assistant:
+`mobile_app` device in Home Assistant. It is off on new installs; if you already used it before
+1.4.0, it stays on, also when you restore a backup made before then.
 
 | Sensor | What it reports |
 |---|---|
