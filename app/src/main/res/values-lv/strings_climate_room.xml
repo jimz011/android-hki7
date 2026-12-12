@@ -88,6 +88,7 @@
         <item>MeTube: tagad darbojas vēstures notīrīšana, pabeigtas lejupielādes noņemšana un rindā esošās lejupielādes atcelšana vai sākšana.</item>
         <item>Paziņojumos var būt ietverts videoklips, piemēram, UniFi Protect klips. Tas tiek parādīts tūlīt pēc paziņojuma un tiek atskaņots no paziņojumu saraksta vai kad pieskaraties paziņojumam, kas neatver neko citu.</item>
         <item>Pieskaroties paziņojumam vai kādai no tā pogām, kas norāda uz entītiju (entityId), tiek atvērts šīs entītijas uznirstošais logs, kurā iekļautas kameras, arī lietotnes paziņojumu sarakstā. Pieskaroties paziņojumam tagad, tiek sasniegta arī lietotne, kad tā jau ir atvērta.</item>
+        <item>Paziņojumiem var būt sava ikona (icon_url), piemēram, piegādes uzņēmuma logotips vai personas fotoattēls. Android paziņojumos, reklāmkarogā un paziņojumu sarakstā tas tiek rādīts kā neliels attēls blakus tekstam, atsevišķi no kameras attēla.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

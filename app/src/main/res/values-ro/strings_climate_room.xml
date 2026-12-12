@@ -88,6 +88,7 @@
         <item>MeTube: ștergerea istoricului, eliminarea unei descărcări finalizate și anularea sau pornirea uneia aflate în coadă funcționează acum.</item>
         <item>Notificările pot include un videoclip, cum ar fi un clip UniFi Protect. Sosește imediat după notificare și se redă din lista de notificări sau când atingeți o notificare care nu deschide nimic altceva.</item>
         <item>Atingerea unei notificări sau a unuia dintre butoanele acesteia care indică o entitate (entityId) deschide fereastra pop-up a acelei entități, camerele incluse, și în lista de notificări din aplicație. Atingerea unei notificări ajunge acum și în aplicație când este deja deschisă.</item>
+        <item>Notificările pot avea o pictogramă proprie (icon_url), cum ar fi sigla unei companii de livrare sau fotografia unei persoane. Se afișează ca o imagine mică lângă text, separat de imaginea camerei, în notificările Android, bannerul și lista de notificări.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

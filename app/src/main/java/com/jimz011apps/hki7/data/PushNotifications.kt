@@ -26,7 +26,9 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.async
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.supervisorScope
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.delay
@@ -162,7 +164,7 @@ object AppVisibilityTracker {
  * Android system notification plus an entry in the on-device history. Mirrors the official app's
  * behavior for the common payload fields: `title`, `message`, `data.tag` (replace/cancel),
  * `data.channel` (Android notification channel), `data.image` and `data.video` attachments,
- * `data.clickAction` and `URI` actions (web links and `entityId:…`), and the
+ * `data.icon_url` (the subject icon, apart from the picture), `data.clickAction` and `URI` actions (web links and `entityId:…`), and the
  * `clear_notification` special message.
  * Shared by the in-app websocket (app open) and the persistent foreground service (app closed).
  */
@@ -191,15 +193,22 @@ class PushNotificationHandler(
         val historyId = UUID.randomUUID().toString()
         val receivedAt = System.currentTimeMillis()
         // Downloaded once for both destinations: the system notification and the in-app history.
-        val picture = downloadNotificationImage((data?.get("image") as? JsonPrimitive)?.contentOrNull, instanceId)
+        // The event's picture and the subject icon are separate attachments, fetched side by side.
+        val (picture, icon) = coroutineScope {
+            val iconDownload = async {
+                downloadNotificationIcon((data?.get("icon_url") as? JsonPrimitive)?.contentOrNull, instanceId)
+            }
+            downloadNotificationImage((data?.get("image") as? JsonPrimitive)?.contentOrNull, instanceId) to iconDownload.await()
+        }
         val imagePath = picture?.let { saveNotificationImage(context, historyId, it) }
+        val iconPath = icon?.let { saveNotificationIcon(context, historyId, it) }
         val video = (data?.get("video") as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
         // Marked before anything can be tapped, so a tap that comes before the video waits for it.
         if (video != null) NotificationVideoDownloads.started(historyId)
 
         suspend fun post(picture: android.graphics.Bitmap?, update: Boolean) = postSystemNotification(
             title, message, data, tag, instanceId, instanceName, actions, clickAction, historyId, receivedAt,
-            picture, playsVideo = video != null, update = update
+            picture, icon, playsVideo = video != null, update = update
         )
         // The in-app banner and panel carry the actions while HKI is visible. Keep Android
         // notifications for the background, where neither can be seen.
@@ -215,7 +224,8 @@ class PushNotificationHandler(
                 instanceName = instanceName,
                 actions = actions,
                 clickAction = clickAction,
-                imagePath = imagePath
+                imagePath = imagePath,
+                iconPath = iconPath
             )
         )
 
@@ -278,6 +288,7 @@ class PushNotificationHandler(
         historyId: String,
         receivedAt: Long,
         picture: android.graphics.Bitmap?,
+        icon: android.graphics.Bitmap?,
         playsVideo: Boolean,
         update: Boolean
     ) {
@@ -310,7 +321,9 @@ class PushNotificationHandler(
         val sticky = data?.get("sticky")?.jsonPrimitive?.contentOrNull == "true"
         val builder = NotificationCompat.Builder(context, channelId)
             .setSmallIcon(R.drawable.ic_stat_hki)
-            .setLargeIcon(picture ?: appIconBitmap(context))
+            // The large icon is the subject's place (`data.icon_url`). The event's picture has the
+            // big-picture style below and never stands in for it, so without one it's the app icon.
+            .setLargeIcon(icon ?: appIconBitmap(context))
             .setContentTitle(title ?: instanceName ?: "Home Assistant")
             .setContentText(message)
             .setSubText(instanceName)
@@ -336,8 +349,21 @@ class PushNotificationHandler(
 
     /** Downloads HA's `data.image` attachment. Relative `/media` and `/api/image_proxy` URLs are
      * resolved against the sending server and authenticated, matching the official companion app. */
-    private suspend fun downloadNotificationImage(image: String?, instanceId: String?): android.graphics.Bitmap? {
-        val path = image?.trim()?.takeIf(String::isNotEmpty) ?: return null
+    private suspend fun downloadNotificationImage(image: String?, instanceId: String?): android.graphics.Bitmap? =
+        downloadNotificationBitmap(image, instanceId) { BitmapFactory.decodeStream(it) }
+
+    /** Downloads HA's `data.icon_url` like [downloadNotificationImage], scaled down to icon size. */
+    private suspend fun downloadNotificationIcon(icon: String?, instanceId: String?): android.graphics.Bitmap? =
+        downloadNotificationBitmap(icon, instanceId) { input ->
+            input.readAtMost(MAX_NOTIFICATION_IMAGE_BYTES)?.let(::decodeNotificationIcon)
+        }
+
+    private suspend fun downloadNotificationBitmap(
+        url: String?,
+        instanceId: String?,
+        decode: (java.io.InputStream) -> android.graphics.Bitmap?
+    ): android.graphics.Bitmap? {
+        val path = url?.trim()?.takeIf(String::isNotEmpty) ?: return null
         val (serverUrl, token) = attachmentSource(instanceId)
         val resolved = notificationImageUrl(path, serverUrl) ?: return null
         return withContext(Dispatchers.IO) {
@@ -347,7 +373,7 @@ class PushNotificationHandler(
                     connection.connect()
                     if (connection.responseCode !in 200..299) return@runCatching null
                     if (connection.contentLengthLong > MAX_NOTIFICATION_IMAGE_BYTES) return@runCatching null
-                    connection.inputStream.use { BitmapFactory.decodeStream(it) }
+                    connection.inputStream.use(decode)
                 } finally {
                     connection.disconnect()
                 }
@@ -643,6 +669,70 @@ private fun notificationImageDir(context: Context): java.io.File =
 private fun notificationVideoDir(context: Context): java.io.File =
     java.io.File(context.filesDir, "notification_videos")
 
+private fun notificationIconDir(context: Context): java.io.File =
+    java.io.File(context.filesDir, "notification_icons")
+
+/** Longest side of a stored subject icon: the large icon is 64dp at most, the panel's smaller. */
+private const val MAX_NOTIFICATION_ICON_SIZE = 256
+
+/**
+ * The power-of-two sample size that decodes a [width] × [height] picture no smaller than [max] on
+ * its longest side, so a camera-sized photo used as an icon is never decoded whole.
+ */
+internal fun notificationIconSampleSize(width: Int, height: Int, max: Int = MAX_NOTIFICATION_ICON_SIZE): Int {
+    val longest = maxOf(width, height)
+    var sample = 1
+    while (longest / (sample * 2) >= max) sample *= 2
+    return sample
+}
+
+private fun decodeNotificationIcon(bytes: ByteArray): android.graphics.Bitmap? {
+    val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    BitmapFactory.decodeByteArray(bytes, 0, bytes.size, bounds)
+    if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
+    val decoded = BitmapFactory.decodeByteArray(
+        bytes, 0, bytes.size,
+        BitmapFactory.Options().apply { inSampleSize = notificationIconSampleSize(bounds.outWidth, bounds.outHeight) }
+    ) ?: return null
+    val scale = MAX_NOTIFICATION_ICON_SIZE.toFloat() / maxOf(decoded.width, decoded.height)
+    if (scale >= 1f) return decoded
+    return android.graphics.Bitmap.createScaledBitmap(
+        decoded,
+        (decoded.width * scale).toInt().coerceAtLeast(1),
+        (decoded.height * scale).toInt().coerceAtLeast(1),
+        true
+    )
+}
+
+/** The whole stream, or null once it passes [limit] bytes. */
+private fun java.io.InputStream.readAtMost(limit: Long): ByteArray? {
+    val output = java.io.ByteArrayOutputStream()
+    val buffer = ByteArray(16 * 1024)
+    var total = 0L
+    while (true) {
+        val read = read(buffer)
+        if (read < 0) break
+        total += read
+        if (total > limit) return null
+        output.write(buffer, 0, read)
+    }
+    return output.toByteArray()
+}
+
+/** Stores a notification's subject icon for the in-app history, as PNG so a logo keeps its transparency. */
+private suspend fun saveNotificationIcon(
+    context: Context,
+    historyId: String,
+    bitmap: android.graphics.Bitmap
+): String? = withContext(Dispatchers.IO) {
+    runCatching {
+        val dir = notificationIconDir(context).apply { mkdirs() }
+        val file = java.io.File(dir, "$historyId.png")
+        file.outputStream().use { bitmap.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
+        file.absolutePath
+    }.getOrNull()
+}
+
 /** Stores a notification's picture for the in-app history, returning its path. */
 private suspend fun saveNotificationImage(
     context: Context,
@@ -658,7 +748,7 @@ private suspend fun saveNotificationImage(
 }
 
 /**
- * Deletes stored pictures and videos whose history entry is gone (purged, deleted or cleared), and
+ * Deletes stored pictures, subject icons and videos whose history entry is gone (purged, deleted or cleared), and
  * videos beyond [MAX_STORED_NOTIFICATION_VIDEOS]. Files younger than a minute are spared: a file is
  * written just before its entry is appended, so a prune racing that append would otherwise take
  * the attachment of a notification that is still arriving.
@@ -672,6 +762,7 @@ internal suspend fun pruneNotificationImages(context: Context, history: List<HKI
             }
         }
         prune(notificationImageDir(context), history.mapNotNullTo(mutableSetOf()) { it.imagePath })
+        prune(notificationIconDir(context), history.mapNotNullTo(mutableSetOf()) { it.iconPath })
         prune(notificationVideoDir(context), keptNotificationVideos(history))
     }
 

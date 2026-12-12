@@ -10,5 +10,6 @@
         <item>MeTube: clearing the history, removing a finished download and cancelling or starting a queued one now work.</item>
         <item>Notifications can include a video, such as a UniFi Protect clip. It arrives just after the notification and plays from the notification list, or when you tap a notification that opens nothing else.</item>
         <item>Tapping a notification or one of its buttons that points to an entity (entityId) opens that entity\'s popup, cameras included, also in the notification list in the app. Tapping a notification now also reaches the app when it is already open.</item>
+        <item>Notifications can have an icon of their own (icon_url), such as the logo of a delivery company or a photo of a person. It shows as a small picture next to the text, separate from the camera picture, in Android notifications, the banner and the notification list.</item>
     </string-array>
 </resources>

@@ -3735,6 +3735,7 @@ cr_whats_new_1_4_1,3,"Settings › Connected apps has a new Authentik page. With
 cr_whats_new_1_4_1,4,"MeTube: clearing the history, removing a finished download and cancelling or starting a queued one now work.",MeTube：清除历史记录、删除已完成的下载以及取消或启动排队的下载现在可以使用。,
 cr_whats_new_1_4_1,5,"Notifications can include a video, such as a UniFi Protect clip. It arrives just after the notification and plays from the notification list, or when you tap a notification that opens nothing else.",通知可以包括视频，例如 UniFi Protect 剪辑。它会在通知之后立即到达，并从通知列表中播放，或者当您点击未打开任何其他内容的通知时播放。,
 cr_whats_new_1_4_1,6,"Tapping a notification or one of its buttons that points to an entity (entityId) opens that entity's popup, cameras included, also in the notification list in the app. Tapping a notification now also reaches the app when it is already open.",点击指向实体 (entityId) 的通知或其按钮之一会打开该实体的弹出窗口，包括摄像头，也在应用程序的通知列表中。现在，当应用程序已打开时，点击通知也会到达该应用程序。,
+cr_whats_new_1_4_1,7,"Notifications can have an icon of their own (icon_url), such as the logo of a delivery company or a photo of a person. It shows as a small picture next to the text, separate from the camera picture, in Android notifications, the banner and the notification list.",通知可以有自己的图标 (icon_url)，例如送货公司的徽标或人员照片。它在 Android 通知、横幅和通知列表中显示为文本旁边的小图片，与相机图片分开。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

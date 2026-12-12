@@ -638,6 +638,7 @@
         <item>MeTube: geçmişi temizlemek, bitmiş bir indirmeyi kaldırmak ve sıraya alınmış bir indirmeyi iptal etmek veya başlatmak artık işe yarıyor.</item>
         <item>Bildirimler, UniFi Koruma klibi gibi bir videoyu içerebilir. Bildirimden hemen sonra gelir ve bildirim listesinden veya başka hiçbir şeyi açmayan bir bildirime dokunduğunuzda oynatılır.</item>
         <item>Bir varlığa (entityId) işaret eden bir bildirime veya düğmelerinden birine dokunduğunuzda, o varlığın açılır penceresi (kameralar dahil) açılır ve ayrıca uygulamadaki bildirim listesinde de bulunur. Artık bir bildirime dokunulduğunda, uygulama zaten açıkken de ulaşıyor.</item>
+        <item>Bildirimlerin, bir teslimat şirketinin logosu veya bir kişinin fotoğrafı gibi kendilerine ait bir simgesi (icon_url) bulunabilir. Android bildirimlerinde, banner\'da ve bildirim listesinde kamera resminden ayrı olarak metnin yanında küçük bir resim olarak gösterilir.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

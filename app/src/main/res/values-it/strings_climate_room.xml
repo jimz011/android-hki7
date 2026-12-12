@@ -647,6 +647,7 @@
         <item>MeTube: cancellare la cronologia, rimuovere un download terminato e annullare o avviare uno in coda ora funziona.</item>
         <item>Le notifiche possono includere un video, ad esempio una clip UniFi Protect. Arriva subito dopo la notifica e viene riprodotto dall\'elenco delle notifiche o quando tocchi una notifica che non apre nient\'altro.</item>
         <item>Toccando una notifica o uno dei suoi pulsanti che punta a un\'entità (entityId) si apre il popup di quell\'entità, telecamere incluse, anche nell\'elenco delle notifiche nell\'app. Toccando una notifica ora si raggiunge l\'app anche quando è già aperta.</item>
+        <item>Le notifiche possono avere una propria icona (icon_url), ad esempio il logo di una società di consegna o la foto di una persona. Viene visualizzata come una piccola immagine accanto al testo, separata dall\'immagine della fotocamera, nelle notifiche Android, nel banner e nell\'elenco delle notifiche.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

@@ -198,6 +198,7 @@ fun NotificationBannerHost(
                             Text(notification.message, color = if (notification.title.isNullOrBlank()) bannerForeground else bannerMuted,
                                 style = MaterialTheme.typography.bodyMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
                         }
+                        NotificationSubjectIcon(notification, size = 36.dp)
                         TextButton(onClick = {
                             exitMode = "dismiss"
                             visible = false
@@ -291,6 +292,29 @@ fun NfcScanResultBanner(
  * notification with a video (`data.video`) shows a frame of it with a play button, and tapping it
  * plays the video. Nothing is drawn when there is neither or the files have since been pruned.
  */
+/**
+ * `data.icon_url`: what the notification is about (a carrier logo, a person's photo), small beside
+ * its text like the large icon in the shade. Never the event's picture, which [NotificationImage]
+ * shows below; without an icon of its own nothing takes this place.
+ */
+@Composable
+private fun NotificationSubjectIcon(
+    notification: HKINotification,
+    modifier: Modifier = Modifier,
+    size: androidx.compose.ui.unit.Dp = 40.dp
+) {
+    val icon = remember(notification.iconPath) {
+        notification.iconPath?.let { java.io.File(it) }?.takeIf { it.exists() }
+    } ?: return
+    coil3.compose.AsyncImage(
+        model = icon,
+        contentDescription = null,
+        // Fit, not crop: a wide logo must not lose its ends.
+        contentScale = androidx.compose.ui.layout.ContentScale.Fit,
+        modifier = modifier.size(size).clip(RoundedCornerShape(8.dp))
+    )
+}
+
 @Composable
 private fun NotificationImage(
     notification: HKINotification,
@@ -1169,20 +1193,25 @@ private fun NotificationRow(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Column(Modifier.weight(1f)) {
-                    if (!notification.title.isNullOrBlank()) {
-                        Text(
-                            notification.title.orEmpty(),
-                            style = MaterialTheme.typography.labelLarge,
-                            color = appColors.onSurface,
-                            fontWeight = FontWeight.SemiBold
-                        )
-                        Spacer(Modifier.height(2.dp))
+                    Row(verticalAlignment = Alignment.Top) {
+                        Column(Modifier.weight(1f)) {
+                            if (!notification.title.isNullOrBlank()) {
+                                Text(
+                                    notification.title.orEmpty(),
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = appColors.onSurface,
+                                    fontWeight = FontWeight.SemiBold
+                                )
+                                Spacer(Modifier.height(2.dp))
+                            }
+                            Text(
+                                notification.message,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = appColors.onSurface.copy(alpha = 0.85f)
+                            )
+                        }
+                        NotificationSubjectIcon(notification, Modifier.padding(start = 10.dp))
                     }
-                    Text(
-                        notification.message,
-                        style = MaterialTheme.typography.bodySmall,
-                        color = appColors.onSurface.copy(alpha = 0.85f)
-                    )
                     NotificationImage(notification, Modifier.padding(top = 8.dp))
                     Spacer(Modifier.height(4.dp))
                     Text(

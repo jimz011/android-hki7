@@ -651,6 +651,10 @@ data class HKINotification(
      *  when the notification had no picture of its own. Only the newest videos are kept on disk,
      *  so the file may be gone while the entry remains. */
     val videoPath: String? = null,
+    /** Local copy of `data.icon_url`: the notification's subject (a carrier logo, a person's
+     *  photo), shown small beside the text. Kept apart from [imagePath], the event's picture, which
+     *  never stands in for it. */
+    val iconPath: String? = null,
     /** Client-side only: the action already fired from this entry, so the panel can retire the
      *  buttons. HA has no concept of a spent action — it would happily fire the event again. */
     val firedAction: String? = null

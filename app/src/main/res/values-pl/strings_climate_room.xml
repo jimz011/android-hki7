@@ -88,6 +88,7 @@
         <item>MeTube: czyszczenie historii, usuwanie zakończonego pobierania oraz anulowanie lub rozpoczynanie pobierania znajdującego się w kolejce teraz działa.</item>
         <item>Powiadomienia mogą zawierać wideo, na przykład klip UniFi Protect. Pojawia się zaraz po powiadomieniu i odtwarza z listy powiadomień lub po dotknięciu powiadomienia, które nie otwiera niczego innego.</item>
         <item>Dotknięcie powiadomienia lub jednego z jego przycisków wskazujących obiekt (entityId) powoduje otwarcie wyskakującego okienka tego obiektu, łącznie z kamerami, również na liście powiadomień w aplikacji. Dotknięcie powiadomienia powoduje teraz także dotarcie do aplikacji, gdy jest ona już otwarta.</item>
+        <item>Powiadomienia mogą mieć własną ikonę (icon_url), na przykład logo firmy kurierskiej lub zdjęcie osoby. Pokazuje się jako mały obrazek obok tekstu, oddzielony od obrazu z aparatu, w powiadomieniach Androida, banerze i liście powiadomień.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

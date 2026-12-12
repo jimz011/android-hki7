@@ -639,6 +639,7 @@
         <item>MeTube: Das Löschen des Verlaufs, das Entfernen eines abgeschlossenen Downloads und das Abbrechen oder Starten eines in der Warteschlange befindlichen Downloads funktionieren jetzt.</item>
         <item>Benachrichtigungen können ein Video enthalten, beispielsweise einen UniFi Protect-Clip. Es kommt direkt nach der Benachrichtigung und wird aus der Benachrichtigungsliste abgespielt, oder wenn Sie auf eine Benachrichtigung tippen, die nichts anderes öffnet.</item>
         <item>Durch Tippen auf eine Benachrichtigung oder eine ihrer Schaltflächen, die auf eine Entität (entityId) verweist, wird das Popup dieser Entität geöffnet, einschließlich Kameras, auch in der Benachrichtigungsliste in der App. Durch Antippen einer Benachrichtigung wird die App nun auch dann erreicht, wenn diese bereits geöffnet ist.</item>
+        <item>Benachrichtigungen können ein eigenes Symbol (icon_url) haben, beispielsweise das Logo eines Lieferunternehmens oder ein Foto einer Person. Es wird als kleines Bild neben dem Text, getrennt vom Kamerabild, in Android-Benachrichtigungen, im Banner und in der Benachrichtigungsliste angezeigt.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

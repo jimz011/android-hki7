@@ -105,6 +105,7 @@
         <item>MeTube: å tømme loggen, fjerne en ferdig nedlasting og kansellere eller starte en i kø fungerer nå.</item>
         <item>Varsler kan inkludere en video, for eksempel et UniFi Protect-klipp. Den kommer like etter varselet og spiller av fra varsellisten, eller når du trykker på et varsel som ikke åpner noe annet.</item>
         <item>Ved å trykke på et varsel eller en av knappene som peker til en enhet (entityId) åpnes enhetens popup, inkludert kameraer, også i varslingslisten i appen. Når du trykker på et varsel nå, kommer du også til appen når den allerede er åpen.</item>
+        <item>Varsler kan ha et eget ikon (icon_url), for eksempel logoen til et leveringsselskap eller et bilde av en person. Det vises som et lite bilde ved siden av teksten, atskilt fra kamerabildet, i Android-varsler, banneret og varslingslisten.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

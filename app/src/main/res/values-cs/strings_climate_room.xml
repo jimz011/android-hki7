@@ -88,6 +88,7 @@
         <item>MeTube: nyní funguje vymazání historie, odstranění dokončeného stahování a zrušení nebo spuštění stahování ve frontě.</item>
         <item>Oznámení mohou zahrnovat video, jako je klip UniFi Protect. Dorazí hned po oznámení a přehraje se ze seznamu oznámení, nebo když klepnete na oznámení, které neotevře nic jiného.</item>
         <item>Klepnutím na oznámení nebo jedno z jeho tlačítek, které ukazuje na entitu (entityId), se otevře vyskakovací okno této entity, včetně kamer, také v seznamu oznámení v aplikaci. Klepnutím na oznámení se nyní dostane i do aplikace, když je již otevřená.</item>
+        <item>Oznámení mohou mít vlastní ikonu (icon_url), například logo doručovací společnosti nebo fotografii osoby. Zobrazuje se jako malý obrázek vedle textu, oddělený od obrázku z fotoaparátu, v oznámeních systému Android, banneru a seznamu oznámení.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

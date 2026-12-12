@@ -88,6 +88,7 @@
         <item>MeTube: brisanje povijesti, uklanjanje dovršenog preuzimanja i otkazivanje ili pokretanje onog koje je na čekanju sada funkcionira.</item>
         <item>Obavijesti mogu uključivati video, kao što je UniFi Protect isječak. Stiže odmah nakon obavijesti i reproducira se s popisa obavijesti ili kada dodirnete obavijest koja ne otvara ništa drugo.</item>
         <item>Dodirom obavijesti ili jednog od njezinih gumba koji upućuje na entitet (entityId) otvara se skočni prozor tog entiteta, uključujući kamere, također na popisu obavijesti u aplikaciji. Dodirom obavijesti sada se također dolazi do aplikacije kada je već otvorena.</item>
+        <item>Obavijesti mogu imati vlastitu ikonu (icon_url), poput logotipa dostavne tvrtke ili fotografije osobe. Prikazuje se kao mala slika pored teksta, odvojena od slike kamere, u Android obavijestima, natpisu i popisu obavijesti.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

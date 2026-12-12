@@ -7,6 +7,7 @@
         <item>MeTube: limpar o histórico, remover um download concluído e cancelar ou iniciar um na fila agora funciona.</item>
         <item>As notificações podem incluir um vídeo, como um clipe UniFi Protect. Chega logo após a notificação e é reproduzido na lista de notificações ou quando toca numa notificação que já não abre nada.</item>
         <item>Tocar numa notificação ou num dos seus botões que aponta para uma entidade (entityId) abre o pop-up dessa entidade, incluindo câmaras, também na lista de notificações da aplicação. Tocar numa notificação agora também acede à aplicação quando esta já está aberta.</item>
+        <item>As notificações podem ter um ícone próprio (icon_url), como o logótipo de uma empresa de entregas ou a fotografia de uma pessoa. Aparece como uma pequena imagem ao lado do texto, separada da imagem da câmara, nas notificações do Android, no banner e na lista de notificações.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">
