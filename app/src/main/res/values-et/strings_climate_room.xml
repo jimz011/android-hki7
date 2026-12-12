@@ -86,6 +86,8 @@
         <item>Ühekordse sisselogimise taga ühendatud rakendused (Authentik ja sarnased) ei logi enam iga paari tunni tagant välja. Pärast video esitamist säilitas rakendus aegunud sisselogimise, mis blokeeris iga uuendamise kuni rakenduse taaskäivitamiseni.</item>
         <item>Seaded › Ühendatud rakendustel on uus Authentik leht. Rakenduse parooliga jäävad Authentiku taga olevad vidinad ja lehed sisse logituks ilma sisselogimislehte külastamata.</item>
         <item>MeTube: ajaloo tühjendamine, lõpetatud allalaadimise eemaldamine ja järjekorras oleva allalaadimise tühistamine või käivitamine nüüd toimivad.</item>
+        <item>Märguanded võivad sisaldada videot, näiteks UniFi Protecti klippi. See saabub kohe pärast märguannet ja esitatakse teavituste loendist või siis, kui puudutate teatist, mis ei ava midagi muud.</item>
+        <item>Kui puudutate teatist või mõnda selle nuppu, mis osutab olemile (entityId), avaneb selle olemi hüpikaken (kaasa arvatud kaamerad) ka rakenduse teavituste loendis. Teatise kohe puudutamine jõuab ka rakendusse, kui see on juba avatud.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

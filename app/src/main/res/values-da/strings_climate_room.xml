@@ -86,6 +86,8 @@
         <item>Forbundne apps bag single sign-on (Authentik og lignende) logger ikke længere ud med få timers mellemrum. Efter at en video var blevet afspillet, beholdt appen et udløbet login, der blokerede hver fornyelse, indtil appen blev genstartet.</item>
         <item>Indstillinger › Forbundne apps har en ny Authentik-side. Med en app-adgangskode forbliver widgets og sider bag Authentik logget ind uden at besøge login-siden.</item>
         <item>MeTube: Rydning af historikken, fjernelse af en færdig download og annullering eller start af en i kø fungerer nu.</item>
+        <item>Notifikationer kan omfatte en video, såsom et UniFi Protect-klip. Den ankommer lige efter meddelelsen og afspilles fra meddelelseslisten, eller når du trykker på en meddelelse, der ikke åbner noget andet.</item>
+        <item>Ved at trykke på en meddelelse eller en af dens knapper, der peger på en enhed (entityId), åbnes den pågældende enheds popup, inklusive kameraer, også i meddelelseslisten i appen. Hvis du trykker på en notifikation, når den nu også appen, når den allerede er åben.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

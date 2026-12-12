@@ -3733,6 +3733,8 @@ cr_whats_new_1_4_1,1,"Settings shows the Home Assistant version next to the HKI 
 cr_whats_new_1_4_1,2,"Connected apps behind single sign-on (Authentik and similar) no longer sign out every few hours. After a video had played, the app kept an expired sign-in that blocked every renewal until the app was restarted.",單一登入（Authentik 和類似）背後的連接應用程式不再每隔幾個小時註銷一次。影片播放後，該應用程式會保留過期的登入訊息，阻止每次續訂，直到應用程式重新啟動。,
 cr_whats_new_1_4_1,3,"Settings › Connected apps has a new Authentik page. With an app password, widgets and pages behind Authentik stay signed in without visiting the login page.",設定 › 連接的應用程式有一個新的 Authentik 頁面。使用應用程式密碼，Authentik 背後的小工具和頁面可以保持登入狀態，而無需訪問登入頁面。,
 cr_whats_new_1_4_1,4,"MeTube: clearing the history, removing a finished download and cancelling or starting a queued one now work.",MeTube：清除歷史記錄、刪除已完成的下載以及取消或啟動排隊的下載現在可以使用。,
+cr_whats_new_1_4_1,5,"Notifications can include a video, such as a UniFi Protect clip. It arrives just after the notification and plays from the notification list, or when you tap a notification that opens nothing else.",通知可以包括視頻，例如 UniFi Protect 剪輯。它會在通知之後立即到達，並從通知清單中播放，或當您點擊未開啟任何其他內容的通知時播放。,
+cr_whats_new_1_4_1,6,"Tapping a notification or one of its buttons that points to an entity (entityId) opens that entity's popup, cameras included, also in the notification list in the app. Tapping a notification now also reaches the app when it is already open.",點擊指向實體 (entityId) 的通知或其按鈕之一會開啟該實體的彈出窗口，包括鏡頭，也在應用程式的通知清單中。現在，當應用程式已開啟時，點擊通知也會到達該應用程式。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

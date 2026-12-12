@@ -86,6 +86,8 @@
         <item>Prisijungusios programos (Authentik ir panašios) nebeatsijungia kas kelias valandas. Paleidus vaizdo įrašą, programa išlaikė pasibaigusį prisijungimą, kuris blokavo kiekvieną atnaujinimą, kol programa buvo paleista iš naujo.</item>
         <item>Nustatymai › Prijungtos programos turi naują Authentik puslapį. Naudodami programos slaptažodį, valdikliai ir puslapiai, esantys už Authentik, lieka prisijungę neapsilankę prisijungimo puslapyje.</item>
         <item>„MeTube“: dabar veikia istorijos išvalymas, baigto atsisiuntimo pašalinimas ir atsisiuntimo atšaukimas arba paleidimas.</item>
+        <item>Pranešimuose gali būti vaizdo įrašas, pvz., UniFi Protect klipas. Jis gaunamas iškart po pranešimo ir paleidžiamas iš pranešimų sąrašo arba kai paliečiate pranešimą, kuris nieko daugiau atidaro.</item>
+        <item>Palietus pranešimą arba vieną iš jo mygtukų, nukreipiančių į objektą (entityId), atidaromas to objekto iššokantis langas, įskaitant fotoaparatus, taip pat programos pranešimų sąraše. Palietus pranešimą dabar taip pat pasiekiama programa, kai ji jau atidaryta.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

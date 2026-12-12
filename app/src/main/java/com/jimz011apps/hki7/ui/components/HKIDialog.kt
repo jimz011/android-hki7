@@ -545,6 +545,23 @@ fun EntityMoreInfoDialog(
         id.startsWith("alarm_control_panel.") -> HKIAlarmDialog(entity = entity, viewModel = viewModel, onDismiss = onDismiss)
         id.startsWith("person.")      -> PersonDetailDialog(person = entity, viewModel = viewModel, onDismiss = onDismiss)
         id.startsWith("media_player.") -> HKIMediaPlayerDialog(entity, viewModel, currentUrl, onDismiss)
+        // The same dialog a camera card opens (Protect's own for a Protect camera), so a notification's
+        // `entityId:camera.…` shows the picture rather than a bare state.
+        id.startsWith("camera.") -> {
+            val accessToken by viewModel.accessToken.collectAsState()
+            val live = resolveEntityCameraUrl(entity, currentUrl, preferLive = true)
+                ?: "${currentUrl.removeSuffix("/")}/api/camera_proxy_stream/$id"
+            HKICameraDialog(
+                title = entity.friendlyName ?: id,
+                imageUrl = resolveCameraUrl(live, currentUrl),
+                liveWebUrl = live,
+                authToken = accessToken,
+                statusText = stringResource(R.string.cr_live),
+                entity = entity,
+                viewModel = viewModel,
+                onDismiss = onDismiss
+            )
+        }
         else -> GenericEntityDialog(entity = entity, viewModel = viewModel, onDismiss = onDismiss)
     }
 }

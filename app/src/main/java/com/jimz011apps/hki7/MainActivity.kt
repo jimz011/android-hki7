@@ -94,6 +94,7 @@ import com.jimz011apps.hki7.data.extractTag
 import com.jimz011apps.hki7.data.extractTagId
 import com.jimz011apps.hki7.data.PushForegroundService
 import com.jimz011apps.hki7.data.EXTRA_HA_INSTANCE_ID
+import com.jimz011apps.hki7.data.NotificationTargets
 import com.jimz011apps.hki7.data.isDemoServerUrl
 import com.jimz011apps.hki7.data.canAccessLocalNetwork
 import com.jimz011apps.hki7.data.LOCAL_NETWORK_PERMISSION
@@ -144,6 +145,7 @@ import com.jimz011apps.hki7.ui.utils.IconPack
 import com.jimz011apps.hki7.ui.utils.IconPreferences
 import com.jimz011apps.hki7.ui.utils.MdiIcon
 import com.jimz011apps.hki7.ui.components.CustomPopupHost
+import com.jimz011apps.hki7.ui.components.NotificationTargetHost
 import com.jimz011apps.hki7.ui.components.CameraEventPopupHost
 import com.jimz011apps.hki7.ui.components.ScreensaverHost
 import com.jimz011apps.hki7.ui.components.NotificationPanel
@@ -197,6 +199,8 @@ class MainActivity : ComponentActivity() {
             intent?.getStringExtra(EXTRA_HA_INSTANCE_ID)?.let { prefs.switchHomeAssistantInstance(it) }
             if (prefs.shouldUsePushService.first()) PushForegroundService.start(applicationContext)
         }
+        // A recreated activity keeps its launch intent; the notification was handled the first time.
+        if (savedInstanceState == null) NotificationTargets.openFrom(intent)
         
         setContent {
             val forceHighRefresh by prefs.forceHighRefreshRate.collectAsState(initial = false)
@@ -459,6 +463,7 @@ class MainActivity : ComponentActivity() {
         intent.getStringExtra(EXTRA_HA_INSTANCE_ID)?.let { instanceId ->
             lifecycleScope.launch { PreferencesManager(this@MainActivity).switchHomeAssistantInstance(instanceId) }
         }
+        NotificationTargets.openFrom(intent)
         pendingNfcIntent.value = intent
     }
 
@@ -1508,6 +1513,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
         // Popup actions can fire from any surface (buttons, badges, dialog nav bars), so their
         // dialog is hosted here once instead of being threaded through every screen.
         CustomPopupHost(viewModel, navController)
+        // Likewise what a tapped notification opens: an `entityId:` dialog or its video.
+        NotificationTargetHost(viewModel)
 
         // Opaque strip behind three-button navigation, painted over the page but under the floating
         // bar, so scrolling content no longer shows through the system buttons. Collapses to nothing

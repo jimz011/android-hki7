@@ -645,6 +645,8 @@
         <item>Le app connesse dietro Single Sign-On (Authentik e simili) non si disconnettono più ogni poche ore. Dopo la riproduzione di un video, l\'app manteneva un accesso scaduto che bloccava ogni rinnovo fino al riavvio dell\'app.</item>
         <item>Impostazioni › Le app connesse hanno una nuova pagina Authentik. Con una password per l\'app, i widget e le pagine dietro Authentik rimangono connessi senza visitare la pagina di accesso.</item>
         <item>MeTube: cancellare la cronologia, rimuovere un download terminato e annullare o avviare uno in coda ora funziona.</item>
+        <item>Le notifiche possono includere un video, ad esempio una clip UniFi Protect. Arriva subito dopo la notifica e viene riprodotto dall\'elenco delle notifiche o quando tocchi una notifica che non apre nient\'altro.</item>
+        <item>Toccando una notifica o uno dei suoi pulsanti che punta a un\'entità (entityId) si apre il popup di quell\'entità, telecamere incluse, anche nell\'elenco delle notifiche nell\'app. Toccando una notifica ora si raggiunge l\'app anche quando è già aperta.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

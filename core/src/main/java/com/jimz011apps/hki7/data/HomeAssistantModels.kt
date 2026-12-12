@@ -647,6 +647,10 @@ data class HKINotification(
     /** Local copy of `data.image`, downloaded once on arrival so the in-app panel can show it
      *  offline and without re-authenticating against the sending server. */
     val imagePath: String? = null,
+    /** Local copy of `data.video`, for playing it in the app. [imagePath] then holds a frame of it
+     *  when the notification had no picture of its own. Only the newest videos are kept on disk,
+     *  so the file may be gone while the entry remains. */
+    val videoPath: String? = null,
     /** Client-side only: the action already fired from this entry, so the panel can retire the
      *  buttons. HA has no concept of a spent action — it would happily fire the event again. */
     val firedAction: String? = null

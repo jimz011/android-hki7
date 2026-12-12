@@ -637,6 +637,8 @@
         <item>Verbundene Apps hinter Single Sign-On (Authentik und ähnliches) melden sich nicht mehr alle paar Stunden ab. Nachdem ein Video abgespielt wurde, behielt die App eine abgelaufene Anmeldung bei, die jede Verlängerung blockierte, bis die App neu gestartet wurde.</item>
         <item>Einstellungen › Verbundene Apps haben eine neue Authentik-Seite. Mit einem App-Passwort bleiben Widgets und Seiten hinter Authentik angemeldet, ohne die Anmeldeseite aufzurufen.</item>
         <item>MeTube: Das Löschen des Verlaufs, das Entfernen eines abgeschlossenen Downloads und das Abbrechen oder Starten eines in der Warteschlange befindlichen Downloads funktionieren jetzt.</item>
+        <item>Benachrichtigungen können ein Video enthalten, beispielsweise einen UniFi Protect-Clip. Es kommt direkt nach der Benachrichtigung und wird aus der Benachrichtigungsliste abgespielt, oder wenn Sie auf eine Benachrichtigung tippen, die nichts anderes öffnet.</item>
+        <item>Durch Tippen auf eine Benachrichtigung oder eine ihrer Schaltflächen, die auf eine Entität (entityId) verweist, wird das Popup dieser Entität geöffnet, einschliesslich Kameras, auch in der Benachrichtigungsliste in der App. Durch Antippen einer Benachrichtigung wird die App nun auch dann erreicht, wenn diese bereits geöffnet ist.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

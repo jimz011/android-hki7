@@ -8,5 +8,7 @@
         <item>Connected apps behind single sign-on (Authentik and similar) no longer sign out every few hours. After a video had played, the app kept an expired sign-in that blocked every renewal until the app was restarted.</item>
         <item>Settings › Connected apps has a new Authentik page. With an app password, widgets and pages behind Authentik stay signed in without visiting the login page.</item>
         <item>MeTube: clearing the history, removing a finished download and cancelling or starting a queued one now work.</item>
+        <item>Notifications can include a video, such as a UniFi Protect clip. It arrives just after the notification and plays from the notification list, or when you tap a notification that opens nothing else.</item>
+        <item>Tapping a notification or one of its buttons that points to an entity (entityId) opens that entity\'s popup, cameras included, also in the notification list in the app. Tapping a notification now also reaches the app when it is already open.</item>
     </string-array>
 </resources>

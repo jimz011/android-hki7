@@ -103,6 +103,8 @@
         <item>Anslutna appar bakom enkel inloggning (Authentik och liknande) loggar inte längre ut med några timmars mellanrum. Efter att en video hade spelat upp behöll appen en utgången inloggning som blockerade varje förnyelse tills appen startades om.</item>
         <item>Inställningar › Anslutna appar har en ny Authentik-sida. Med ett applösenord förblir widgetar och sidor bakom Authentik inloggade utan att besöka inloggningssidan.</item>
         <item>MeTube: att rensa historiken, ta bort en färdig nedladdning och avbryta eller starta en i kö fungerar nu.</item>
+        <item>Aviseringar kan innehålla en video, till exempel ett UniFi Protect-klipp. Den kommer precis efter aviseringen och spelas upp från aviseringslistan, eller när du trycker på en avisering som inte öppnar något annat.</item>
+        <item>Genom att trycka på en avisering eller en av dess knappar som pekar på en enhet (entityId) öppnas enhetens popup, inklusive kameror, även i aviseringslistan i appen. Om du trycker på en avisering når du nu även appen när den redan är öppen.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

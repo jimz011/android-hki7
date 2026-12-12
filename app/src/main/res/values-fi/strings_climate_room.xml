@@ -103,6 +103,8 @@
         <item>Kertakirjautumisen takana yhdistetyt sovellukset (Authentik ja vastaavat) eivät enää kirjaudu ulos muutaman tunnin välein. Kun video oli toistettu, sovellus säilytti vanhentuneen kirjautumisen, joka esti jokaisen uusimisen, kunnes sovellus käynnistettiin uudelleen.</item>
         <item>Asetukset › Yhdistetyillä sovelluksilla on uusi Authentik-sivu. Sovellussalasanalla widgetit ja Authentikin takana olevat sivut pysyvät kirjautuneena käymättä kirjautumissivulla.</item>
         <item>MeTube: historian tyhjennys, valmiin latauksen poistaminen ja jonossa olevan latauksen peruuttaminen tai aloittaminen toimivat nyt.</item>
+        <item>Ilmoitukset voivat sisältää videon, kuten UniFi Protect -leikkeen. Se saapuu heti ilmoituksen jälkeen ja toistetaan ilmoitusluettelosta tai kun napautat ilmoitusta, joka ei avaa mitään muuta.</item>
+        <item>Napauttamalla ilmoitusta tai jotakin sen painiketta, joka osoittaa entiteettiin (entityId), avautuu kyseisen entiteetin ponnahdusikkuna, kamerat mukaan lukien, myös sovelluksen ilmoitusluettelossa. Napauttamalla ilmoitusta nyt päästään myös sovellukseen, kun se on jo auki.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

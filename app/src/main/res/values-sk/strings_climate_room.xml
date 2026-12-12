@@ -86,6 +86,8 @@
         <item>Pripojené aplikácie s jediným prihlásením (Authentik a podobne) sa už neodhlasujú každých pár hodín. Po prehratí videa si aplikácia ponechala prihlásenie s vypršanou platnosťou, ktoré blokovalo každé obnovenie, kým sa aplikácia nereštartovala.</item>
         <item>Nastavenia › Pripojené aplikácie majú novú stránku Authentik. Vďaka heslu aplikácie zostanú miniaplikácie a stránky za Authentikom prihlásené bez toho, aby ste museli navštíviť prihlasovaciu stránku.</item>
         <item>MeTube: teraz funguje vymazanie histórie, odstránenie dokončeného sťahovania a zrušenie alebo spustenie sťahovania vo fronte.</item>
+        <item>Oznámenia môžu zahŕňať video, napríklad klip UniFi Protect. Príde hneď po upozornení a prehrá sa zo zoznamu upozornení alebo keď klepnete na upozornenie, ktoré neotvorí nič iné.</item>
+        <item>Klepnutím na upozornenie alebo jedno z jeho tlačidiel, ktoré ukazuje na entitu (entityId), sa otvorí kontextové okno tejto entity, vrátane kamier, aj v zozname upozornení v aplikácii. Klepnutím na upozornenie sa teraz dostanete aj do aplikácie, keď je už otvorená.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

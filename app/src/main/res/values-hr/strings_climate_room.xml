@@ -86,6 +86,8 @@
         <item>Povezane aplikacije iza jedinstvene prijave (Authentik i slične) više se ne odjavljuju svakih nekoliko sati. Nakon reprodukcije videozapisa, aplikacija je zadržala isteklu prijavu koja je blokirala svaku obnovu do ponovnog pokretanja aplikacije.</item>
         <item>Postavke › Povezane aplikacije imaju novu Authentik stranicu. Uz lozinku aplikacije, widgeti i stranice iza Authentika ostaju prijavljeni bez posjeta stranici za prijavu.</item>
         <item>MeTube: brisanje povijesti, uklanjanje dovršenog preuzimanja i otkazivanje ili pokretanje onog koje je na čekanju sada funkcionira.</item>
+        <item>Obavijesti mogu uključivati video, kao što je UniFi Protect isječak. Stiže odmah nakon obavijesti i reproducira se s popisa obavijesti ili kada dodirnete obavijest koja ne otvara ništa drugo.</item>
+        <item>Dodirom obavijesti ili jednog od njezinih gumba koji upućuje na entitet (entityId) otvara se skočni prozor tog entiteta, uključujući kamere, također na popisu obavijesti u aplikaciji. Dodirom obavijesti sada se također dolazi do aplikacije kada je već otvorena.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

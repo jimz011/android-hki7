@@ -86,6 +86,8 @@
         <item>Połączone aplikacje korzystające z pojedynczego logowania (Authentik i podobne) nie wylogowują się już co kilka godzin. Po odtworzeniu filmu aplikacja zachowała ważność logowania, która blokowała każde odnowienie do czasu ponownego uruchomienia aplikacji.</item>
         <item>Ustawienia › Połączone aplikacje mają nową stronę Authentik. Dzięki hasłu do aplikacji widżety i strony Authentik pozostają zalogowane bez konieczności odwiedzania strony logowania.</item>
         <item>MeTube: czyszczenie historii, usuwanie zakończonego pobierania oraz anulowanie lub rozpoczynanie pobierania znajdującego się w kolejce teraz działa.</item>
+        <item>Powiadomienia mogą zawierać wideo, na przykład klip UniFi Protect. Pojawia się zaraz po powiadomieniu i odtwarza z listy powiadomień lub po dotknięciu powiadomienia, które nie otwiera niczego innego.</item>
+        <item>Dotknięcie powiadomienia lub jednego z jego przycisków wskazujących obiekt (entityId) powoduje otwarcie wyskakującego okienka tego obiektu, łącznie z kamerami, również na liście powiadomień w aplikacji. Dotknięcie powiadomienia powoduje teraz także dotarcie do aplikacji, gdy jest ona już otwarta.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

@@ -86,6 +86,8 @@
         <item>Az egyszeri bejelentkezés mögötti csatlakoztatott alkalmazások (Authentik és hasonlók) többé nem jelentkeznek ki néhány óránként. A videó lejátszása után az alkalmazás megtartott egy lejárt bejelentkezést, amely az alkalmazás újraindításáig letiltott minden megújítást.</item>
         <item>Beállítások › A csatlakoztatott alkalmazások új Authentik oldalt kaptak. Az alkalmazásjelszóval a widgetek és az Authentik mögötti oldalak bejelentkezve maradnak a bejelentkezési oldal meglátogatása nélkül.</item>
         <item>MeTube: az előzmények törlése, a befejezett letöltés eltávolítása és a sorba állított letöltés megszakítása vagy elindítása most működik.</item>
+        <item>Az értesítések tartalmazhatnak videót, például UniFi Protect klipet. Közvetlenül az értesítés után érkezik, és lejátssza az értesítési listáról, vagy amikor megérint egy értesítést, amely mást nem nyit meg.</item>
+        <item>Egy értesítésre vagy annak egy entitásra mutató gombjára koppintva (entityId) megnyílik az entitás előugró ablaka, beleértve a kamerákat is, az alkalmazás értesítési listájában is. Ha most megérinti az értesítést, akkor az alkalmazást is eléri, ha az már nyitva van.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

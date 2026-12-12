@@ -637,6 +637,8 @@
         <item>Verbonden apps achter single sign-on (Authentik en dergelijke) loggen niet meer elke paar uur uit. Nadat een video was afgespeeld, bewaarde de app een verlopen login die elke verlenging blokkeerde totdat de app opnieuw werd opgestart.</item>
         <item>Instellingen › Verbonden apps hebben een nieuwe Authentik-pagina. Met een app-wachtwoord blijven widgets en pagina\'s achter Authentik ingelogd zonder de inlogpagina te bezoeken.</item>
         <item>MeTube: het wissen van de geschiedenis, het verwijderen van een voltooide download en het annuleren of starten van een download in de wachtrij werken nu.</item>
+        <item>Meldingen kunnen een video bevatten, zoals een UniFi Protect-clip. Die komt vlak na de melding binnen en speelt af vanuit de meldingenlijst, of als je tikt op een melding die verder niets opent.</item>
+        <item>Tikken op een melding of op een van de knoppen ervan die naar een entiteit verwijst (entityId) opent de pop-up van die entiteit, ook bij camera\'s en ook vanuit de meldingenlijst in de app. Een tik op een melding komt nu ook aan als de app al open is.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

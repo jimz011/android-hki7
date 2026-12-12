@@ -5,6 +5,8 @@
         <item>Os aplicativos conectados por meio de logon único (Authentik e similares) não saem mais a cada poucas horas. Após a reprodução de um vídeo, o aplicativo mantinha um login expirado que bloqueava todas as renovações até que o aplicativo fosse reiniciado.</item>
         <item>Configurações › Os aplicativos conectados têm uma nova página Authentik. Com uma senha de aplicativo, os widgets e as páginas atrás do Authentik permanecem conectados sem visitar a página de login.</item>
         <item>MeTube: limpar o histórico, remover um download concluído e cancelar ou iniciar um na fila agora funciona.</item>
+        <item>As notificações podem incluir um vídeo, como um clipe UniFi Protect. Ele chega logo após a notificação e é reproduzido na lista de notificações ou quando você toca em uma notificação que não abre mais nada.</item>
+        <item>Tocar em uma notificação ou em um de seus botões que aponta para uma entidade (entityId) abre o pop-up dessa entidade, incluindo câmeras, também na lista de notificações do aplicativo. Tocar em uma notificação agora também acessa o aplicativo quando ele já está aberto.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

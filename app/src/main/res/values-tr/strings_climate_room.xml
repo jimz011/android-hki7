@@ -636,6 +636,8 @@
         <item>Tek oturum açmanın (Authentik ve benzeri) arkasındaki bağlı uygulamalar artık birkaç saatte bir oturumu kapatmıyor. Bir video oynatıldıktan sonra uygulama, uygulama yeniden başlatılana kadar her yenilemeyi engelleyen süresi dolmuş bir oturum açma işlemini sürdürdü.</item>
         <item>Ayarlar › Bağlı uygulamalarda yeni bir Authentik sayfası var. Authentik\'in arkasındaki uygulama şifresi, widget\'lar ve sayfalar, giriş sayfasını ziyaret etmeden oturumunuzun açık kalmasını sağlar.</item>
         <item>MeTube: geçmişi temizlemek, bitmiş bir indirmeyi kaldırmak ve sıraya alınmış bir indirmeyi iptal etmek veya başlatmak artık işe yarıyor.</item>
+        <item>Bildirimler, UniFi Koruma klibi gibi bir videoyu içerebilir. Bildirimden hemen sonra gelir ve bildirim listesinden veya başka hiçbir şeyi açmayan bir bildirime dokunduğunuzda oynatılır.</item>
+        <item>Bir varlığa (entityId) işaret eden bir bildirime veya düğmelerinden birine dokunduğunuzda, o varlığın açılır penceresi (kameralar dahil) açılır ve ayrıca uygulamadaki bildirim listesinde de bulunur. Artık bir bildirime dokunulduğunda, uygulama zaten açıkken de ulaşıyor.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

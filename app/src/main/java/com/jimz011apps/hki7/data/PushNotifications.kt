@@ -12,6 +12,7 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.pm.ServiceInfo
 import android.graphics.BitmapFactory
+import android.media.MediaMetadataRetriever
 import android.os.Build
 import android.os.IBinder
 import android.provider.Settings
@@ -29,8 +30,12 @@ import kotlinx.coroutines.cancel
 import kotlinx.coroutines.supervisorScope
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -38,6 +43,7 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import java.util.Locale
@@ -48,6 +54,90 @@ import kotlin.time.Duration.Companion.seconds
 import kotlin.time.Duration.Companion.minutes
 
 const val EXTRA_HA_INSTANCE_ID = "com.jimz011apps.hki7.extra.HA_INSTANCE_ID"
+
+/** The entity whose dialog a tapped notification (`entityId:…`) opens. */
+const val EXTRA_NOTIFICATION_ENTITY_ID = "com.jimz011apps.hki7.extra.NOTIFICATION_ENTITY_ID"
+
+/** The history entry whose video a tapped notification plays. */
+const val EXTRA_NOTIFICATION_VIDEO_ID = "com.jimz011apps.hki7.extra.NOTIFICATION_VIDEO_ID"
+
+/** Where a notification's `clickAction`, or the `uri` of a `URI` action, leads. */
+sealed interface NotificationLink {
+    data class Web(val url: String) : NotificationLink
+    /** `entityId:light.kitchen`, like the official app: that entity's dialog. */
+    data class Entity(val entityId: String) : NotificationLink
+    /** Anything else (HA's `/lovelace/…` paths, other schemes): HKI itself, on the sending home. */
+    data object App : NotificationLink
+    /** `noAction`: tapping does nothing. */
+    data object None : NotificationLink
+}
+
+private val NOTIFICATION_ENTITY_ID = Regex("^[a-z0-9_]+\\.[a-z0-9_]+$")
+
+internal fun notificationLink(uri: String?): NotificationLink {
+    val value = uri?.trim().orEmpty()
+    return when {
+        value.equals("noAction", ignoreCase = true) -> NotificationLink.None
+        isWebLink(value) -> NotificationLink.Web(value)
+        value.startsWith("entityId:", ignoreCase = true) ->
+            value.substringAfter(':').trim().lowercase(Locale.ROOT)
+                .takeIf(NOTIFICATION_ENTITY_ID::matches)
+                ?.let { NotificationLink.Entity(it) }
+                ?: NotificationLink.App
+        else -> NotificationLink.App
+    }
+}
+
+private fun isWebLink(uri: String?): Boolean =
+    uri != null && (uri.startsWith("http://", ignoreCase = true) || uri.startsWith("https://", ignoreCase = true))
+
+/** Something a notification asked HKI to show: an entity's dialog or the video it came with. */
+sealed interface NotificationTarget {
+    data class Entity(val instanceId: String?, val entityId: String) : NotificationTarget
+    data class Video(val historyId: String) : NotificationTarget
+}
+
+/**
+ * The target of the last tapped notification, link or in-app button. Shown by the host at the app
+ * root rather than by whatever was tapped, since the in-app banner that offers it is gone seconds
+ * later and a tap in the shade has no UI of its own at all.
+ */
+object NotificationTargets {
+    private val _pending = MutableStateFlow<NotificationTarget?>(null)
+    val pending: StateFlow<NotificationTarget?> = _pending.asStateFlow()
+
+    fun open(target: NotificationTarget) {
+        _pending.value = target
+    }
+
+    /** Shown and closed, or given up on; a newer target is left alone. */
+    fun done(target: NotificationTarget) {
+        val _ = _pending.compareAndSet(target, null)
+    }
+
+    /** Reads a target from an intent built by [PushNotificationHandler]. */
+    fun openFrom(intent: Intent?) {
+        if (intent == null) return
+        intent.getStringExtra(EXTRA_NOTIFICATION_ENTITY_ID)?.let { entityId ->
+            open(NotificationTarget.Entity(intent.getStringExtra(EXTRA_HA_INSTANCE_ID), entityId))
+            return
+        }
+        intent.getStringExtra(EXTRA_NOTIFICATION_VIDEO_ID)?.let { open(NotificationTarget.Video(it)) }
+    }
+}
+
+/** History entries whose `data.video` is still being fetched, so the player can wait for it. */
+object NotificationVideoDownloads {
+    private val _pending = MutableStateFlow<Set<String>>(emptySet())
+    val pending: StateFlow<Set<String>> = _pending.asStateFlow()
+
+    internal fun started(historyId: String) = _pending.update { it + historyId }
+
+    internal fun finished(historyId: String) = _pending.update { it - historyId }
+}
+
+/** Videos are fetched apart from the push connection, so the next notification isn't kept waiting. */
+private val notificationVideoScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
 /**
  * Whether the app may post notifications. POST_NOTIFICATIONS only exists from API 33; below that
@@ -71,7 +161,9 @@ object AppVisibilityTracker {
  * Turns a websocket push-channel event (a `notify.mobile_app_<device>` service call) into an
  * Android system notification plus an entry in the on-device history. Mirrors the official app's
  * behavior for the common payload fields: `title`, `message`, `data.tag` (replace/cancel),
- * `data.channel` (Android notification channel) and the `clear_notification` special message.
+ * `data.channel` (Android notification channel), `data.image` and `data.video` attachments,
+ * `data.clickAction` and `URI` actions (web links and `entityId:…`), and the
+ * `clear_notification` special message.
  * Shared by the in-app websocket (app open) and the persistent foreground service (app closed).
  */
 class PushNotificationHandler(
@@ -97,21 +189,27 @@ class PushNotificationHandler(
         val actions = parseNotificationActions(data)
         val clickAction = data?.get("clickAction")?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
         val historyId = UUID.randomUUID().toString()
+        val receivedAt = System.currentTimeMillis()
         // Downloaded once for both destinations: the system notification and the in-app history.
-        val picture = downloadNotificationImage(data?.get("image")?.jsonPrimitive?.contentOrNull, instanceId)
+        val picture = downloadNotificationImage((data?.get("image") as? JsonPrimitive)?.contentOrNull, instanceId)
         val imagePath = picture?.let { saveNotificationImage(context, historyId, it) }
+        val video = (data?.get("video") as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
+        // Marked before anything can be tapped, so a tap that comes before the video waits for it.
+        if (video != null) NotificationVideoDownloads.started(historyId)
 
+        suspend fun post(picture: android.graphics.Bitmap?, update: Boolean) = postSystemNotification(
+            title, message, data, tag, instanceId, instanceName, actions, clickAction, historyId, receivedAt,
+            picture, playsVideo = video != null, update = update
+        )
         // The in-app banner and panel carry the actions while HKI is visible. Keep Android
         // notifications for the background, where neither can be seen.
-        if (!AppVisibilityTracker.isVisible) {
-            postSystemNotification(title, message, data, tag, instanceId, instanceName, actions, clickAction, historyId, picture)
-        }
+        if (!AppVisibilityTracker.isVisible) post(picture, update = false)
         appendHistory(
             HKINotification(
                 id = historyId,
                 title = title,
                 message = message,
-                timestamp = System.currentTimeMillis(),
+                timestamp = receivedAt,
                 tag = tag,
                 instanceId = instanceId,
                 instanceName = instanceName,
@@ -120,6 +218,52 @@ class PushNotificationHandler(
                 imagePath = imagePath
             )
         )
+
+        // `data.video` arrives after the alert rather than holding it back: Home Assistant may have
+        // to cut the clip first (UniFi Protect's /api/unifiprotect/video does), which takes longer
+        // than anyone should wait to hear about the doorbell.
+        if (video != null) {
+            notificationVideoScope.launch {
+                try {
+                    attachNotificationVideo(video, instanceId, historyId, hasPicture = picture != null) { poster ->
+                        post(poster, update = true)
+                    }
+                } finally {
+                    NotificationVideoDownloads.finished(historyId)
+                }
+            }
+        }
+    }
+
+    /**
+     * Fetches the video of history entry [historyId] and adds it to the entry. Without a picture of
+     * its own, the entry and the notification in the shade (if still there) get a frame of it.
+     */
+    private suspend fun attachNotificationVideo(
+        video: String,
+        instanceId: String?,
+        historyId: String,
+        hasPicture: Boolean,
+        repost: suspend (android.graphics.Bitmap) -> Unit
+    ) {
+        val file = downloadNotificationVideo(video, instanceId, historyId) ?: return
+        val poster = if (hasPicture) null else videoPosterFrame(file)
+        val posterPath = poster?.let { saveNotificationImage(context, historyId, it) }
+        val listed = notificationHistoryMutex.withLock {
+            val history = prefs.notificationHistory.first()
+            if (history.none { it.id == historyId }) return@withLock false
+            prefs.saveNotificationHistory(history.map {
+                if (it.id == historyId) it.copy(videoPath = file.absolutePath, imagePath = it.imagePath ?: posterPath) else it
+            })
+            true
+        }
+        if (!listed) {
+            // Deleted or cleared while the video was on its way.
+            val _ = runCatching { file.delete() }
+            posterPath?.let { val _ = runCatching { java.io.File(it).delete() } }
+            return
+        }
+        if (poster != null) repost(poster)
     }
 
     private suspend fun postSystemNotification(
@@ -132,16 +276,25 @@ class PushNotificationHandler(
         actions: List<HKINotificationAction>,
         clickAction: String?,
         historyId: String,
-        picture: android.graphics.Bitmap?
+        receivedAt: Long,
+        picture: android.graphics.Bitmap?,
+        playsVideo: Boolean,
+        update: Boolean
     ) {
         if (!notificationsAllowed(context)) return
+        val manager = notificationManager()
+        val systemId = systemNotificationId(instanceId, tag, historyId)
+        // An update only fills in a picture: not for a notification swiped away since, nor over a
+        // newer one with the same tag.
+        if (update && manager.activeNotifications.firstOrNull { it.id == systemId }
+                ?.notification?.extras?.getString(EXTRA_NOTIFICATION_HISTORY_ID) != historyId
+        ) return
 
         val requestedChannel = data?.get("channel")?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
         val channelName = requestedChannel ?: context.getString(R.string.background_notification_channel_general)
         val sourcePrefix = instanceId?.take(12)?.replace(Regex("[^A-Za-z0-9]+"), "_") ?: "default"
         val channelIdPart = requestedChannel ?: "general"
         val channelId = "ha_${sourcePrefix}_" + channelIdPart.lowercase(Locale.ROOT).replace(Regex("[^a-z0-9]+"), "_")
-        val manager = notificationManager()
         // Recreate to refresh the localized fallback name after an app-language change. Android
         // retains the user's importance and other channel preferences for an existing ID.
         manager.createNotificationChannel(
@@ -154,7 +307,6 @@ class PushNotificationHandler(
             }
         )
 
-        val systemId = systemNotificationId(instanceId, tag, historyId)
         val sticky = data?.get("sticky")?.jsonPrimitive?.contentOrNull == "true"
         val builder = NotificationCompat.Builder(context, channelId)
             .setSmallIcon(R.drawable.ic_stat_hki)
@@ -162,9 +314,12 @@ class PushNotificationHandler(
             .setContentTitle(title ?: instanceName ?: "Home Assistant")
             .setContentText(message)
             .setSubText(instanceName)
-            .setContentIntent(bodyIntent(clickAction, instanceId))
+            .setContentIntent(bodyIntent(clickAction, instanceId, historyId, playsVideo))
             .setAutoCancel(!sticky)
             .setPriority(NotificationCompat.PRIORITY_HIGH)
+            .setWhen(receivedAt)
+            .setOnlyAlertOnce(update)
+            .addExtras(android.os.Bundle().apply { putString(EXTRA_NOTIFICATION_HISTORY_ID, historyId) })
 
         builder.setStyle(
             picture?.let { NotificationCompat.BigPictureStyle().bigPicture(it).setSummaryText(message) }
@@ -183,23 +338,11 @@ class PushNotificationHandler(
      * resolved against the sending server and authenticated, matching the official companion app. */
     private suspend fun downloadNotificationImage(image: String?, instanceId: String?): android.graphics.Bitmap? {
         val path = image?.trim()?.takeIf(String::isNotEmpty) ?: return null
-        // The sending server's URL and token, not the active one: with several homes connected the
-        // persistent service delivers for all of them, and a relative /media path belongs to the sender.
-        val source = instanceId?.let { prefs.forInstance(it) } ?: prefs
-        val serverUrl = source.serverUrl.first()
+        val (serverUrl, token) = attachmentSource(instanceId)
         val resolved = notificationImageUrl(path, serverUrl) ?: return null
-        val token = source.accessToken.first()
         return withContext(Dispatchers.IO) {
             runCatching {
-                val connection = (URL(resolved).openConnection() as HttpURLConnection).apply {
-                    connectTimeout = 10_000
-                    readTimeout = 15_000
-                    instanceFollowRedirects = true
-                    setRequestProperty("User-Agent", "HKI7 Android")
-                    if (!token.isNullOrBlank() && sameOrigin(resolved, serverUrl)) {
-                        setRequestProperty("Authorization", "Bearer $token")
-                    }
-                }
+                val connection = openAttachment(resolved, serverUrl, token)
                 try {
                     connection.connect()
                     if (connection.responseCode !in 200..299) return@runCatching null
@@ -213,26 +356,140 @@ class PushNotificationHandler(
     }
 
     /**
-     * What tapping the notification body does. `noAction` suppresses the tap entirely and a web
-     * URL opens the browser; everything else (HA's `/lovelace/…` paths, `entityId:…`) opens HKI on
-     * the sending server, since HKI's own dashboards don't share Lovelace's URL space.
+     * Downloads HA's `data.video` attachment for the in-app player, resolved and authenticated like
+     * [downloadNotificationImage]. A clip that HA is still cutting, or a failed connection, is
+     * tried again a few times; one that is too large or takes too long is left out.
      */
-    private fun bodyIntent(clickAction: String?, instanceId: String?): PendingIntent? {
-        if (clickAction.equals("noAction", ignoreCase = true)) return null
-        webIntent(clickAction)?.let {
-            return PendingIntent.getActivity(
-                context, clickAction.hashCode(), it,
-                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
-            )
+    private suspend fun downloadNotificationVideo(video: String, instanceId: String?, historyId: String): java.io.File? {
+        val deadline = System.nanoTime() + VIDEO_DOWNLOAD_NANOS
+        repeat(VIDEO_ATTEMPTS) { attempt ->
+            if (attempt > 0) delay(VIDEO_RETRY_DELAY * attempt)
+            // Again on every attempt: the token may have been renewed meanwhile.
+            val (serverUrl, token) = attachmentSource(instanceId)
+            val resolved = notificationImageUrl(video, serverUrl) ?: return null
+            // A stream playlist has no video in it to keep.
+            val extension = notificationVideoExtension(resolved) ?: return null
+            val file = java.io.File(notificationVideoDir(context).apply { mkdirs() }, "$historyId.$extension")
+            when (fetchNotificationVideo(resolved, serverUrl, token, file, deadline)) {
+                VideoFetch.SAVED -> return file
+                VideoFetch.REFUSED -> return null
+                VideoFetch.FAILED -> if (System.nanoTime() > deadline) return null
+            }
         }
-        val launchIntent = context.packageManager.getLaunchIntentForPackage(context.packageName)?.apply {
-            instanceId?.let { putExtra(EXTRA_HA_INSTANCE_ID, it) }
-        } ?: return null
+        return null
+    }
+
+    private enum class VideoFetch { SAVED, REFUSED, FAILED }
+
+    private suspend fun fetchNotificationVideo(
+        url: String,
+        serverUrl: String?,
+        token: String?,
+        file: java.io.File,
+        deadline: Long
+    ): VideoFetch = withContext(Dispatchers.IO) {
+        val result = runCatching {
+            // Nothing is sent until the clip is cut, which takes a while for a long one.
+            val connection = openAttachment(url, serverUrl, token).apply { readTimeout = 60_000 }
+            try {
+                val code = connection.responseCode
+                if (code == 401 || code == 403) return@runCatching VideoFetch.REFUSED
+                if (code !in 200..299) return@runCatching VideoFetch.FAILED
+                // An error page, not a video.
+                val type = connection.contentType.orEmpty().lowercase(Locale.ROOT)
+                if (type.startsWith("text/") || "json" in type) return@runCatching VideoFetch.REFUSED
+                if (connection.contentLengthLong > MAX_NOTIFICATION_VIDEO_BYTES) return@runCatching VideoFetch.REFUSED
+                var total = 0L
+                connection.inputStream.use { input ->
+                    file.outputStream().use { output ->
+                        val buffer = ByteArray(64 * 1024)
+                        while (true) {
+                            val read = input.read(buffer)
+                            if (read < 0) break
+                            total += read
+                            if (total > MAX_NOTIFICATION_VIDEO_BYTES || System.nanoTime() > deadline) {
+                                return@runCatching VideoFetch.REFUSED
+                            }
+                            output.write(buffer, 0, read)
+                        }
+                    }
+                }
+                if (total > 0) VideoFetch.SAVED else VideoFetch.FAILED
+            } finally {
+                connection.disconnect()
+            }
+        }.getOrDefault(VideoFetch.FAILED)
+        if (result != VideoFetch.SAVED) {
+            val _ = runCatching { file.delete() }
+        }
+        result
+    }
+
+    /**
+     * The sending server's URL and a current token for it, not the active home's: with several
+     * homes connected the persistent service delivers for all of them, and a relative /media path
+     * belongs to the sender. The token is renewed when due, because the connection that delivered
+     * the notification may have been open for hours, far longer than an access token lasts.
+     */
+    private suspend fun attachmentSource(instanceId: String?): Pair<String?, String?> {
+        val source = instanceId?.let { prefs.forInstance(it) } ?: prefs
+        val serverUrl = source.serverUrl.first()
+        val token = source.accessToken.first()
+        if (serverUrl.isNullOrBlank() || !shouldRefreshBeforeAuthenticatedWork(
+                source.refreshToken.first(), source.accessTokenExpiry.first(), System.currentTimeMillis()
+            )
+        ) return serverUrl to token
+        val renewed = runCatching { HomeAssistantAuthRefreshCoordinator.refresh(serverUrl, source, token) }.getOrNull()
+        return serverUrl to ((renewed as? CoordinatedTokenRefreshResult.Success)?.accessToken ?: token)
+    }
+
+    private fun openAttachment(url: String, serverUrl: String?, token: String?): HttpURLConnection =
+        (URL(url).openConnection() as HttpURLConnection).apply {
+            connectTimeout = 10_000
+            readTimeout = 15_000
+            instanceFollowRedirects = true
+            setRequestProperty("User-Agent", "HKI7 Android")
+            if (!token.isNullOrBlank() && sameOrigin(url, serverUrl)) {
+                setRequestProperty("Authorization", "Bearer $token")
+            }
+        }
+
+    /**
+     * What tapping the notification body does. `noAction` suppresses the tap entirely, a web URL
+     * opens the browser and `entityId:…` that entity's dialog. Everything else (HA's `/lovelace/…`
+     * paths) opens HKI on the sending server, since HKI's own dashboards don't share Lovelace's URL
+     * space; with no `clickAction` at all, a notification with a video plays it.
+     */
+    private fun bodyIntent(clickAction: String?, instanceId: String?, historyId: String, playsVideo: Boolean): PendingIntent? {
+        val intent = when (val link = notificationLink(clickAction)) {
+            NotificationLink.None -> return null
+            is NotificationLink.Web -> webIntent(link.url)
+            is NotificationLink.Entity -> appIntent(instanceId, "body/$historyId") {
+                putExtra(EXTRA_NOTIFICATION_ENTITY_ID, link.entityId)
+            }
+            NotificationLink.App -> appIntent(instanceId, "body/$historyId") {
+                if (playsVideo && clickAction.isNullOrBlank()) putExtra(EXTRA_NOTIFICATION_VIDEO_ID, historyId)
+            }
+        }
         return PendingIntent.getActivity(
-            context, instanceId?.hashCode() ?: 0, launchIntent,
+            context, historyId.hashCode(), intent,
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
         )
     }
+
+    /**
+     * Opens HKI on the sending home. Explicit and single-top, so an app already running gets it in
+     * `onNewIntent`: a launcher intent would only bring its task forward and drop the extras.
+     * [key] keeps the intents of different notifications and buttons apart, since PendingIntent
+     * equality ignores extras.
+     */
+    private fun appIntent(instanceId: String?, key: String, extras: Intent.() -> Unit = {}): Intent =
+        Intent(context, com.jimz011apps.hki7.MainActivity::class.java).apply {
+            action = "com.jimz011apps.hki7.action.NOTIFICATION_OPEN/$key"
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
+            instanceId?.let { putExtra(EXTRA_HA_INSTANCE_ID, it) }
+            extras()
+        }
 
     private fun buildAction(
         action: HKINotificationAction,
@@ -243,8 +500,17 @@ class PushNotificationHandler(
     ): NotificationCompat.Action {
         val requestCode = 31 * systemId + index
         // A URI action must go straight to an activity: since Android 12 a broadcast receiver may
-        // not start one on the notification's behalf (the "notification trampoline" ban).
-        webIntent(action.uri)?.let { intent ->
+        // not start one on the notification's behalf (the "notification trampoline" ban). Like the
+        // official app it only navigates; HA gets no event for it.
+        val uri = action.uri?.takeIf { action.isUri || isWebLink(it) }
+        if (uri != null) {
+            val intent = when (val link = notificationLink(uri)) {
+                is NotificationLink.Web -> webIntent(link.url)
+                is NotificationLink.Entity -> appIntent(instanceId, "action/$historyId/$index") {
+                    putExtra(EXTRA_NOTIFICATION_ENTITY_ID, link.entityId)
+                }
+                NotificationLink.App, NotificationLink.None -> appIntent(instanceId, "action/$historyId/$index")
+            }
             return NotificationCompat.Action.Builder(
                 0, action.title,
                 PendingIntent.getActivity(
@@ -282,13 +548,9 @@ class PushNotificationHandler(
         return builder.build()
     }
 
-    /** An `ACTION_VIEW` intent for a web link, or null when [uri] isn't one. */
-    private fun webIntent(uri: String?): Intent? {
-        val target = uri?.takeIf {
-            it.startsWith("http://", ignoreCase = true) || it.startsWith("https://", ignoreCase = true)
-        } ?: return null
-        return Intent(Intent.ACTION_VIEW, target.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-    }
+    /** An `ACTION_VIEW` intent for a web link. */
+    private fun webIntent(url: String): Intent =
+        Intent(Intent.ACTION_VIEW, url.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
 
 
     private suspend fun appendHistory(entry: HKINotification) = notificationHistoryMutex.withLock {
@@ -306,7 +568,62 @@ class PushNotificationHandler(
     companion object {
         internal const val HISTORY_CAP = 200
         private const val MAX_NOTIFICATION_IMAGE_BYTES = 10L * 1024 * 1024
+        private const val MAX_NOTIFICATION_VIDEO_BYTES = 50L * 1024 * 1024
+        /** How long a video may take altogether, retries included. */
+        private const val VIDEO_DOWNLOAD_NANOS = 180_000_000_000L
+        private const val VIDEO_ATTEMPTS = 3
+        private val VIDEO_RETRY_DELAY = 10.seconds
     }
+}
+
+/**
+ * A frame of [file] for the notification and the history, scaled down to notification size.
+ * Half a second in where the clip is long enough, past the black frame cameras often start with.
+ */
+private suspend fun videoPosterFrame(file: java.io.File): android.graphics.Bitmap? = withContext(Dispatchers.IO) {
+    runCatching {
+        val retriever = MediaMetadataRetriever()
+        try {
+            retriever.setDataSource(file.absolutePath)
+            val durationMs = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLongOrNull() ?: 0L
+            val atUs = if (durationMs > 1_000) 500_000L else 0L
+            retriever.getScaledFrameAtTime(atUs, MediaMetadataRetriever.OPTION_CLOSEST_SYNC, MAX_POSTER_SIZE, MAX_POSTER_SIZE)
+        } finally {
+            retriever.release()
+        }
+    }.getOrNull()
+}
+
+private const val MAX_POSTER_SIZE = 1024
+
+/** Stored videos are far larger than pictures: of the ones not archived, only this many stay. */
+internal const val MAX_STORED_NOTIFICATION_VIDEOS = 20
+
+private val NOTIFICATION_VIDEO_EXTENSIONS = setOf("mp4", "m4v", "webm", "mkv", "mov", "3gp", "ts")
+
+/**
+ * The file extension to store a notification video under, from its URL; mp4 when the URL doesn't
+ * say. Null for an HLS playlist (`.m3u8`, what Frigate sends iOS), which holds no video itself.
+ */
+internal fun notificationVideoExtension(url: String): String? {
+    val name = url.substringBefore('#').substringBefore('?').substringAfterLast('/')
+    val extension = name.substringAfterLast('.', "").lowercase(Locale.ROOT)
+    return when {
+        extension == "m3u8" -> null
+        extension in NOTIFICATION_VIDEO_EXTENSIONS -> extension
+        else -> "mp4"
+    }
+}
+
+/** The stored videos to keep: every archived entry's, and of the rest the newest few. */
+internal fun keptNotificationVideos(
+    history: List<HKINotification>,
+    limit: Int = MAX_STORED_NOTIFICATION_VIDEOS
+): Set<String> {
+    val withVideo = history.filter { it.videoPath != null }
+    val archived = withVideo.filter { it.archived }.mapNotNull { it.videoPath }
+    val newest = withVideo.filterNot { it.archived }.sortedByDescending { it.timestamp }.take(limit).mapNotNull { it.videoPath }
+    return (archived + newest).toSet()
 }
 
 /**
@@ -323,6 +640,9 @@ internal fun appIconBitmap(context: Context): android.graphics.Bitmap? = runCatc
 private fun notificationImageDir(context: Context): java.io.File =
     java.io.File(context.filesDir, "notification_images")
 
+private fun notificationVideoDir(context: Context): java.io.File =
+    java.io.File(context.filesDir, "notification_videos")
+
 /** Stores a notification's picture for the in-app history, returning its path. */
 private suspend fun saveNotificationImage(
     context: Context,
@@ -338,19 +658,21 @@ private suspend fun saveNotificationImage(
 }
 
 /**
- * Deletes stored pictures whose history entry is gone (purged, deleted or cleared). Files younger
- * than a minute are spared: a picture is written just before its entry is appended, so a prune
- * racing that append would otherwise take the image of a notification that is still arriving.
+ * Deletes stored pictures and videos whose history entry is gone (purged, deleted or cleared), and
+ * videos beyond [MAX_STORED_NOTIFICATION_VIDEOS]. Files younger than a minute are spared: a file is
+ * written just before its entry is appended, so a prune racing that append would otherwise take
+ * the attachment of a notification that is still arriving.
  */
 internal suspend fun pruneNotificationImages(context: Context, history: List<HKINotification>) =
     withContext(Dispatchers.IO) {
-        val referenced = history.mapNotNullTo(mutableSetOf()) { it.imagePath }
         val graceCutoff = System.currentTimeMillis() - 60_000
-        notificationImageDir(context).listFiles()?.forEach { file ->
-            if (file.absolutePath !in referenced && file.lastModified() < graceCutoff) {
+        fun prune(dir: java.io.File, keep: Set<String>) = dir.listFiles()?.forEach { file ->
+            if (file.absolutePath !in keep && file.lastModified() < graceCutoff) {
                 val _ = runCatching { file.delete() }
             }
         }
+        prune(notificationImageDir(context), history.mapNotNullTo(mutableSetOf()) { it.imagePath })
+        prune(notificationVideoDir(context), keptNotificationVideos(history))
     }
 
 internal fun notificationImageUrl(image: String, serverUrl: String?): String? = when {

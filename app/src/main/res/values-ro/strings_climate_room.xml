@@ -86,6 +86,8 @@
         <item>Aplicațiile conectate în spatele conectării unice (Authentik și similare) nu se mai deconectează la fiecare câteva ore. După ce a fost redat un videoclip, aplicația a păstrat o conectare expirată care a blocat fiecare reînnoire până când aplicația a fost repornită.</item>
         <item>Setări › Aplicațiile conectate au o nouă pagină Authentik. Cu o parolă pentru aplicație, widget-urile și paginile din spatele Authentik rămân conectate fără a vizita pagina de conectare.</item>
         <item>MeTube: ștergerea istoricului, eliminarea unei descărcări finalizate și anularea sau pornirea uneia aflate în coadă funcționează acum.</item>
+        <item>Notificările pot include un videoclip, cum ar fi un clip UniFi Protect. Sosește imediat după notificare și se redă din lista de notificări sau când atingeți o notificare care nu deschide nimic altceva.</item>
+        <item>Atingerea unei notificări sau a unuia dintre butoanele acesteia care indică o entitate (entityId) deschide fereastra pop-up a acelei entități, camerele incluse, și în lista de notificări din aplicație. Atingerea unei notificări ajunge acum și în aplicație când este deja deschisă.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

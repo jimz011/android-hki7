@@ -61,6 +61,11 @@ import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HALogbookEvent
 import com.jimz011apps.hki7.data.HKINotification
 import com.jimz011apps.hki7.data.HKINotificationAction
+import com.jimz011apps.hki7.data.NotificationLink
+import com.jimz011apps.hki7.data.NotificationTarget
+import com.jimz011apps.hki7.data.NotificationTargets
+import com.jimz011apps.hki7.data.NotificationVideoDownloads
+import com.jimz011apps.hki7.data.notificationLink
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
@@ -162,7 +167,8 @@ fun NotificationBannerHost(
         enter = slideInVertically { -it },
         exit = exit
     ) {
-        current?.let { notification ->
+        // The stored entry rather than the copy taken on arrival: its video is added later.
+        (current?.let { c -> notifications.firstOrNull { it.id == c.id } ?: c })?.let { notification ->
             Surface(
                 shape = itemCornerShape(),
                 color = bannerBackground,
@@ -281,8 +287,9 @@ fun NfcScanResultBanner(
 }
 
 /**
- * The picture attached through HA's `data.image`, from the copy stored when it arrived. Nothing is
- * drawn when there is none or the file has since been pruned.
+ * The picture attached through HA's `data.image`, from the copy stored when it arrived. A
+ * notification with a video (`data.video`) shows a frame of it with a play button, and tapping it
+ * plays the video. Nothing is drawn when there is neither or the files have since been pruned.
  */
 @Composable
 private fun NotificationImage(
@@ -290,17 +297,50 @@ private fun NotificationImage(
     modifier: Modifier = Modifier,
     maxHeight: androidx.compose.ui.unit.Dp = 240.dp
 ) {
-    val path = notification.imagePath ?: return
-    val file = remember(path) { java.io.File(path).takeIf { it.exists() } } ?: return
-    coil3.compose.AsyncImage(
-        model = file,
-        contentDescription = notification.title ?: notification.message,
-        contentScale = androidx.compose.ui.layout.ContentScale.FillWidth,
+    val picture = remember(notification.imagePath) { notification.imagePath?.let { java.io.File(it) }?.takeIf { it.exists() } }
+    val video = remember(notification.videoPath) { notification.videoPath?.let { java.io.File(it) }?.takeIf { it.exists() } }
+    // The video follows the notification; until it's in, a spinner takes the play button's place.
+    val downloading by NotificationVideoDownloads.pending.collectAsState()
+    val fetching = video == null && notification.id in downloading
+    if (picture == null && video == null && !fetching) return
+    Box(
         modifier = modifier
             .fillMaxWidth()
             .heightIn(max = maxHeight)
             .clip(RoundedCornerShape(12.dp))
-    )
+            .then(
+                if (video != null || fetching) {
+                    Modifier.clickable { NotificationTargets.open(NotificationTarget.Video(notification.id)) }
+                } else Modifier
+            ),
+        contentAlignment = Alignment.Center
+    ) {
+        if (picture != null) {
+            coil3.compose.AsyncImage(
+                model = picture,
+                contentDescription = notification.title ?: notification.message,
+                contentScale = androidx.compose.ui.layout.ContentScale.FillWidth,
+                modifier = Modifier.fillMaxWidth()
+            )
+        } else {
+            Box(Modifier.fillMaxWidth().aspectRatio(16f / 9f).background(Color.Black))
+        }
+        if (video != null || fetching) {
+            Surface(shape = CircleShape, color = Color.Black.copy(alpha = 0.55f)) {
+                if (fetching) {
+                    CircularProgressIndicator(color = Color.White, strokeWidth = 3.dp, modifier = Modifier.padding(10.dp).size(28.dp))
+                } else {
+                    MdiIcon(
+                        "mdi:play",
+                        tint = Color.White,
+                        size = 32.dp,
+                        contentDescription = stringResource(R.string.uif_play),
+                        modifier = Modifier.padding(8.dp)
+                    )
+                }
+            }
+        }
+    }
 }
 
 /**
@@ -342,7 +382,15 @@ private fun NotificationActionButtons(
                     onClick = {
                         when {
                             action.isUri -> {
-                                action.uri?.let { val _ = runCatching { uriHandler.openUri(it) } }
+                                when (val link = notificationLink(action.uri)) {
+                                    is NotificationLink.Entity -> NotificationTargets.open(
+                                        NotificationTarget.Entity(notification.instanceId, link.entityId)
+                                    )
+                                    // HA's own paths and other schemes: whatever the system can open.
+                                    is NotificationLink.Web, NotificationLink.App ->
+                                        action.uri?.let { val _ = runCatching { uriHandler.openUri(it.trim()) } }
+                                    NotificationLink.None -> {}
+                                }
                                 onActionFired()
                             }
                             action.isReply && inlineReply -> replyingTo = action
