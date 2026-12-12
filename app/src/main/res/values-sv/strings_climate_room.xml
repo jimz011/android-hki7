@@ -106,6 +106,8 @@
         <item>Aviseringar kan innehålla en video, till exempel ett UniFi Protect-klipp. Den kommer precis efter aviseringen och spelas upp från aviseringslistan, eller när du trycker på en avisering som inte öppnar något annat.</item>
         <item>Genom att trycka på en avisering eller en av dess knappar som pekar på en enhet (entityId) öppnas enhetens popup, inklusive kameror, även i aviseringslistan i appen. Om du trycker på en avisering når du nu även appen när den redan är öppen.</item>
         <item>Aviseringar kan ha en egen ikon (icon_url), till exempel logotypen för ett leveransföretag eller ett foto av en person. Den visas som en liten bild bredvid texten, separat från kamerabilden, i Android-aviseringar, bannern och aviseringslistan.</item>
+        <item>Home Assistant inställningar, utvecklarverktyg och HACS öppnas i appen igen. De visade bara en Försök igen-knapp.</item>
+        <item>På knappar som visar strömanvändning sitter watten nu mot högerkanten, och tillståndet bredvid får allt återstående utrymme.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

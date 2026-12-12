@@ -453,10 +453,11 @@ fun EntityCard(
                     Column(Modifier.weight(1f)) {
                         Text(name, style = MaterialTheme.typography.labelLarge, color = mainColor, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         if (!isActionItem) Row(verticalAlignment = Alignment.CenterVertically) {
-                            Text(statusText, style = MaterialTheme.typography.bodySmall, color = secondaryColor, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
+                            // Same split as the button's state line: the state fills what the power
+                            // leaves, so the power always ends at the tile's right edge.
+                            Text(statusText, style = MaterialTheme.typography.bodySmall, color = secondaryColor, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = if (powerText != null) Modifier.weight(1f) else Modifier)
                             if (powerText != null) {
-                                Spacer(Modifier.weight(1f).widthIn(min = 8.dp))
-                                Text(powerText, style = MaterialTheme.typography.bodySmall, color = secondaryColor, maxLines = 1)
+                                Text(powerText, style = MaterialTheme.typography.bodySmall, color = secondaryColor, maxLines = 1, modifier = Modifier.padding(start = 8.dp))
                             }
                         }
                     }
@@ -714,14 +715,22 @@ fun EntityCard(
                         color = stateColor,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
-                        modifier = if (powerText != null && !centered) Modifier.weight(1f, fill = false) else Modifier
+                        modifier = if (powerText != null && !centered) Modifier.weight(1f) else Modifier
                     )
                     // Power sits at the opposite end of the state line, inside the same padding, so
-                    // "On - 80%" stays left and "300W" lines up with the button's right edge.
+                    // "On - 80%" stays left and "300 W" lines up with the button's right edge. The
+                    // state takes ALL the width the power leaves: sharing it with a weighted spacer
+                    // (fill = false on the text) parked the power wherever the text's half ended and
+                    // cut the state off at half the row.
                     if (!isActionItem && powerText != null) {
                         if (centered) Text(" · ", style = MaterialTheme.typography.labelMedium, color = stateColor)
-                        else Spacer(Modifier.weight(1f).widthIn(min = 8.dp))
-                        Text(powerText, style = MaterialTheme.typography.labelMedium, color = stateColor, maxLines = 1)
+                        Text(
+                            powerText,
+                            style = MaterialTheme.typography.labelMedium,
+                            color = stateColor,
+                            maxLines = 1,
+                            modifier = if (centered) Modifier else Modifier.padding(start = 8.dp)
+                        )
                     }
                 }
             }

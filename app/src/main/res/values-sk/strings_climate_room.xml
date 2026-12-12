@@ -89,6 +89,8 @@
         <item>Oznámenia môžu zahŕňať video, napríklad klip UniFi Protect. Príde hneď po upozornení a prehrá sa zo zoznamu upozornení alebo keď klepnete na upozornenie, ktoré neotvorí nič iné.</item>
         <item>Klepnutím na upozornenie alebo jedno z jeho tlačidiel, ktoré ukazuje na entitu (entityId), sa otvorí kontextové okno tejto entity, vrátane kamier, aj v zozname upozornení v aplikácii. Klepnutím na upozornenie sa teraz dostanete aj do aplikácie, keď je už otvorená.</item>
         <item>Oznámenia môžu mať vlastnú ikonu (icon_url), napríklad logo doručovacej spoločnosti alebo fotografiu osoby. Zobrazuje sa ako malý obrázok vedľa textu, oddelene od obrázka fotoaparátu, v upozorneniach systému Android, na banneri a v zozname upozornení.</item>
+        <item>Home Assistant nastavenia, vývojárske nástroje a HACS sa znova otvoria v aplikácii. Zobrazili iba tlačidlo Opakovať.</item>
+        <item>Na tlačidlách, ktoré zobrazujú spotrebu energie, je príkon teraz umiestnený na pravom okraji a stav vedľa neho získa všetok zostávajúci priestor.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

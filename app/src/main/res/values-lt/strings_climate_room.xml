@@ -89,6 +89,8 @@
         <item>Pranešimuose gali būti vaizdo įrašas, pvz., UniFi Protect klipas. Jis gaunamas iškart po pranešimo ir paleidžiamas iš pranešimų sąrašo arba kai paliečiate pranešimą, kuris nieko daugiau atidaro.</item>
         <item>Palietus pranešimą arba vieną iš jo mygtukų, nukreipiančių į objektą (entityId), atidaromas to objekto iššokantis langas, įskaitant fotoaparatus, taip pat programos pranešimų sąraše. Palietus pranešimą dabar taip pat pasiekiama programa, kai ji jau atidaryta.</item>
         <item>Pranešimai gali turėti savo piktogramą (icon_url), pavyzdžiui, pristatymo įmonės logotipą arba asmens nuotrauką. Jis rodomas kaip mažas paveikslėlis šalia teksto, atskirai nuo fotoaparato nuotraukos, „Android“ pranešimuose, reklamjuostėje ir pranešimų sąraše.</item>
+        <item>Home Assistant nustatymai, kūrėjo įrankiai ir HACS vėl atidaromi programoje. Jie rodė tik mygtuką Bandyti iš naujo.</item>
+        <item>Mygtukų, rodančių energijos suvartojimą, galia dabar yra dešiniajame krašte, o šalia jo esanti būsena gauna visą likusią erdvę.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

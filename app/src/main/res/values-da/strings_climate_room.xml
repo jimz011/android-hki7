@@ -89,6 +89,8 @@
         <item>Notifikationer kan omfatte en video, såsom et UniFi Protect-klip. Den ankommer lige efter meddelelsen og afspilles fra meddelelseslisten, eller når du trykker på en meddelelse, der ikke åbner noget andet.</item>
         <item>Ved at trykke på en meddelelse eller en af dens knapper, der peger på en enhed (entityId), åbnes den pågældende enheds popup, inklusive kameraer, også i meddelelseslisten i appen. Hvis du trykker på en notifikation, når den nu også appen, når den allerede er åben.</item>
         <item>Notifikationer kan have et eget ikon (icon_url), såsom logoet for et leveringsfirma eller et foto af en person. Det vises som et lille billede ved siden af teksten, adskilt fra kamerabilledet, i Android-notifikationer, banneret og notifikationslisten.</item>
+        <item>Home Assistant indstillinger, udviklerværktøjer og HACS åbner i appen igen. De viste kun en Prøv igen-knap.</item>
+        <item>På knapper, der viser strømforbrug, sidder watt-tallet nu mod højre kant, og staten ved siden af får al den resterende plads.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

@@ -89,6 +89,8 @@
         <item>Az értesítések tartalmazhatnak videót, például UniFi Protect klipet. Közvetlenül az értesítés után érkezik, és lejátssza az értesítési listáról, vagy amikor megérint egy értesítést, amely mást nem nyit meg.</item>
         <item>Egy értesítésre vagy annak egy entitásra mutató gombjára koppintva (entityId) megnyílik az entitás előugró ablaka, beleértve a kamerákat is, az alkalmazás értesítési listájában is. Ha most megérinti az értesítést, akkor az alkalmazást is eléri, ha az már nyitva van.</item>
         <item>Az értesítéseknek lehet saját ikonjuk (icon_url), például egy kézbesítő cég logója vagy egy személy fényképe. Kis képként jelenik meg a szöveg mellett, a kamera képétől elkülönítve az Android értesítésekben, a szalaghirdetésben és az értesítési listában.</item>
+        <item>A Home Assistant beállítások, fejlesztői eszközök és a HACS újra megnyílik az alkalmazásban. Csak egy Retry gombot mutattak.</item>
+        <item>Az energiafelhasználást mutató gombokon a watt immár a jobb szélen helyezkedik el, és a mellette lévő állapot kapja meg az összes maradék helyet.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

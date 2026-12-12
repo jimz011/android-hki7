@@ -366,6 +366,46 @@ private class HaExternalAuthBridge(
     private val authJsonProvider: () -> String?,
     private val onAuthenticationFailed: () -> Unit,
 ) {
+    // getExternalAuth and revokeExternalAuth are only ever called from the frontend's JavaScript,
+    // so the IDE reports them as unused. They are not: without getExternalAuth the frontend gets
+    // no token, cannot open its websocket and shows only "Unable to connect" with a Retry button.
+    // A cleanup once deleted both; HaExternalAuthBridgeTest fails if that happens again.
+    @JavascriptInterface
+    fun getExternalAuth(payload: String) {
+        if (authCallback(payload) != GET_AUTH_CALLBACK) {
+            Log.w(TAG, "Rejected external auth request with an unexpected callback")
+            return
+        }
+        webView.post {
+            if (!sameWebOrigin(baseUrl, webView.url)) {
+                Log.w(TAG, "Rejected external auth request outside the Home Assistant origin")
+                return@post
+            }
+            val authJson = authJsonProvider()
+            if (authJson == null) {
+                onAuthenticationFailed()
+                webView.evaluateJavascript("window.$GET_AUTH_CALLBACK(false);", null)
+            } else {
+                Log.d(TAG, "Supplying external auth to ${baseUrl.toUri().host}")
+                webView.evaluateJavascript("window.$GET_AUTH_CALLBACK(true, $authJson);", null)
+            }
+        }
+    }
+
+    @JavascriptInterface
+    fun revokeExternalAuth(payload: String) {
+        if (authCallback(payload) != REVOKE_AUTH_CALLBACK) {
+            Log.w(TAG, "Rejected external auth revoke request with an unexpected callback")
+            return
+        }
+        webView.post {
+            if (sameWebOrigin(baseUrl, webView.url)) {
+                // Closing an embedded page must not silently sign the entire HKI app out.
+                webView.evaluateJavascript("window.$REVOKE_AUTH_CALLBACK(false);", null)
+            }
+        }
+    }
+
     @JavascriptInterface
     fun externalBus(message: String) {
         val request = runCatching { JSONObject(message) }.getOrNull() ?: return

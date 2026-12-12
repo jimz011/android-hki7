@@ -16,6 +16,8 @@ Items marked with \* require the HKI 7 Cloud Component integration.
 - **Subject icon.** `data.icon_url` (absolute, or relative to the sending Home Assistant and then authenticated like `data.image`) is what the notification is about, such as a carrier logo, a resident's photo or a washing machine: it is the large icon in the shade and a small picture to the right of the text in the banner and the panel. It is stored apart from the picture (PNG, at most 256 px, so a logo keeps its transparency) and removed with its history entry. `data.image` no longer doubles as the large icon; without `icon_url` that is the app icon. The status-bar icon is unchanged.
 - Tapping a notification in the shade reaches an app that is already running (an explicit, single-top `MainActivity` intent) instead of only bringing it forward, so switching to the home that sent it works then too.
 - Notification pictures and videos renew the Home Assistant access token first when it is due. The background push connection can stay open for hours on the token it started with, while Home Assistant accepts one for only 30 minutes.
+- Home Assistant's own pages (Settings, Developer tools, HACS) open in the app again. A cleanup had removed the bridge's `getExternalAuth` and `revokeExternalAuth`, which only the frontend's JavaScript calls, so the frontend never got a token and stopped at "Unable to connect to Home Assistant" with a Retry button. A unit test now fails if they go missing.
+- Buttons and tiles with a power sensor show the power at the right end of the state line. The state shared the leftover width with a spacer (`weight(1f, fill = false)`), so the power ended wherever the state's half ended, and a longer state was cut off at half the row.
 
 ## 1.4.0
 

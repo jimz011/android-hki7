@@ -89,6 +89,8 @@
         <item>Oznámení mohou zahrnovat video, jako je klip UniFi Protect. Dorazí hned po oznámení a přehraje se ze seznamu oznámení, nebo když klepnete na oznámení, které neotevře nic jiného.</item>
         <item>Klepnutím na oznámení nebo jedno z jeho tlačítek, které ukazuje na entitu (entityId), se otevře vyskakovací okno této entity, včetně kamer, také v seznamu oznámení v aplikaci. Klepnutím na oznámení se nyní dostane i do aplikace, když je již otevřená.</item>
         <item>Oznámení mohou mít vlastní ikonu (icon_url), například logo doručovací společnosti nebo fotografii osoby. Zobrazuje se jako malý obrázek vedle textu, oddělený od obrázku z fotoaparátu, v oznámeních systému Android, banneru a seznamu oznámení.</item>
+        <item>V aplikaci se znovu otevřou nastavení Home Assistant, vývojářské nástroje a HACS. Ukázali pouze tlačítko Opakovat.</item>
+        <item>Na tlačítkách, která ukazují spotřebu energie, je nyní výkon ve wattech u pravého okraje a stav vedle něj získává veškerý zbývající prostor.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">
