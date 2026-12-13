@@ -11,6 +11,10 @@ the version they actually have installed. This builds one copy of the site per r
       dev/                 the current checkout, when it is ahead of the newest release
       faq/index.html, …    redirects from the old unversioned URLs to the newest release
 
+The newest release is built from the checkout instead of its tag while the checkout still carries
+that release's version and contains the tag: docs corrected after a release is published then go
+live without moving the tag. Older releases always build from their tags.
+
 Material reads versions.json in the same format the `mike` tool writes (provider: mike), so no
 gh-pages branch is needed: the whole tree is uploaded as one GitHub Pages artifact.
 
@@ -94,6 +98,13 @@ def mkdocs_build(source: Path, version: str, strict: bool) -> None:
         config.unlink(missing_ok=True)
 
 
+def checkout_contains(tag: str) -> bool:
+    """True when the checkout has everything [tag] has: it is that commit or a later one."""
+    return subprocess.run(
+        ["git", "merge-base", "--is-ancestor", tag, "HEAD"], cwd=ROOT, capture_output=True
+    ).returncode == 0
+
+
 def build_tag(tag: str) -> None:
     with tempfile.TemporaryDirectory(prefix=f"hki7-docs-{tag}-") as temp:
         worktree = Path(temp) / "src"
@@ -168,8 +179,13 @@ def main() -> None:
         mkdocs_build(ROOT, DEV, strict=True)
         versions.append({"version": DEV, "title": f"{current} (in development)", "aliases": []})
     for index, tag in enumerate(tags):
-        build_tag(tag)
         version = tag.lstrip("v")
+        if index == 0 and version == current and checkout_contains(tag):
+            # Still the newest release's version: what is on main now are corrections to that
+            # release's docs (made after it was tagged), so they are what its readers should see.
+            mkdocs_build(ROOT, version, strict=True)
+        else:
+            build_tag(tag)
         versions.append({
             "version": version,
             "title": f"{version} (latest)" if index == 0 else version,

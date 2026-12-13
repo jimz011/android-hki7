@@ -4,7 +4,9 @@ name: Documentation
 #
 # The site is versioned: every release tag gets its own copy, plus the current main while it is
 # ahead of the newest release, with a version selector in the header (see
-# tools/docs/build_versioned_docs.py). Pushing a release tag publishes that version's docs.
+# tools/docs/build_versioned_docs.py). Pushing a release tag publishes that version's docs. While
+# main still carries the newest release's version, that release is built from main, so docs fixed
+# after the release go live on the next push.
 #
 # One-time setup in the repository: Settings → Pages → Build and deployment →
 # Source: "GitHub Actions". No gh-pages branch is involved.
