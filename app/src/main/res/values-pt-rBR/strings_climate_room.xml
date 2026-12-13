@@ -11,6 +11,7 @@
         <item>Home Assistant configurações, ferramentas de desenvolvedor e HACS abrem no aplicativo novamente. Eles mostraram apenas um botão Repetir.</item>
         <item>Nos botões que mostram o uso de energia, a potência agora fica na borda direita e o estado próximo a ele ocupa todo o espaço restante.</item>
         <item>A parte inferior das Configurações e a página Sobre mostram quando um Home Assistant ou HKI 7 mais recente está disponível. Para Home Assistant são usados os sensores de integração de versão que correspondem ao seu canal de atualização (estável, beta ou dev), ou o site Home Assistant quando não há nenhum.</item>
+        <item>Os botões mostram o uso de energia do sensor de potência que foi encontrado para eles automaticamente e imediatamente, sem salvar o botão primeiro. Para ocultá-lo, limpe o sensor de potência nas configurações do botão.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

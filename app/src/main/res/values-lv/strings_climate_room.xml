@@ -92,6 +92,7 @@
         <item>Lietotnē atkal tiek atvērti Home Assistant iestatījumi, izstrādātāja rīki un HACS. Viņi parādīja tikai pogu Atkārtot.</item>
         <item>Uz pogām, kas parāda enerģijas patēriņu, jauda tagad atrodas pret labo malu, un tai blakus esošais stāvoklis iegūst visu atlikušo vietu.</item>
         <item>Iestatījumu apakšdaļā un lapā Par tiek rādīts, kad ir pieejams jaunāks Home Assistant vai HKI 7. Home Assistant tiek izmantoti versijas integrācijas sensori, kas atbilst jūsu atjaunināšanas kanālam (stabils, beta vai izstrādātājs), vai vietne Home Assistant, ja tādu nav.</item>
+        <item>Pogas parāda jaudas sensora enerģijas patēriņu, kas tām tika atrasts automātiski uzreiz, vispirms nesaglabājot pogu. Lai to paslēptu, pogas iestatījumos notīriet jaudas sensoru.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

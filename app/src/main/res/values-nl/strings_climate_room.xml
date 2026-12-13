@@ -643,6 +643,7 @@
         <item>Home Assistant-instellingen, ontwikkelaarstools en HACS openen weer in de app. Ze toonden alleen nog een knop Opnieuw proberen.</item>
         <item>Op knoppen die stroomverbruik tonen, staat het wattage nu tegen de rechterrand en krijgt de status ernaast alle overige ruimte.</item>
         <item>Onderaan Instellingen en op de pagina Over staat wanneer er een nieuwere Home Assistant of HKI 7 beschikbaar is. Voor Home Assistant gebruikt de app de sensoren van de Version-integratie die bij je updatekanaal passen (stable, beta of dev), of anders de website van Home Assistant.</item>
+        <item>Knoppen tonen meteen het stroomverbruik van de vermogenssensor die automatisch voor ze is gevonden, zonder dat je de knop eerst hoeft op te slaan. Wis de vermogenssensor in de instellingen van de knop om het te verbergen.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

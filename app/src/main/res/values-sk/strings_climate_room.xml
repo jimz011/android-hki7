@@ -92,6 +92,7 @@
         <item>Home Assistant nastavenia, vývojárske nástroje a HACS sa znova otvoria v aplikácii. Zobrazili iba tlačidlo Opakovať.</item>
         <item>Na tlačidlách, ktoré zobrazujú spotrebu energie, je príkon teraz umiestnený na pravom okraji a stav vedľa neho získa všetok zostávajúci priestor.</item>
         <item>V spodnej časti Nastavenia a na stránke Informácie sa zobrazí, kedy je k dispozícii novší Home Assistant alebo HKI 7. Pre Home Assistant sa používajú senzory integrácie verzií, ktoré zodpovedajú vášmu aktualizačnému kanálu (stabilná, beta alebo vývojárska), alebo web Home Assistant, ak žiadne neexistujú.</item>
+        <item>Tlačidlá zobrazujú spotrebu energie snímača výkonu, ktorý bol pre ne automaticky nájdený, bez toho, aby bolo potrebné tlačidlo najprv uložiť. Ak ho chcete skryť, vymažte snímač napájania v nastaveniach tlačidla.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

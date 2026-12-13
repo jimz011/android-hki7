@@ -19,5 +19,6 @@
         <item>Home Assistant settings, developer tools and HACS open in the app again. They showed only a Retry button.</item>
         <item>On buttons that show power use, the wattage now sits against the right edge, and the state next to it gets all the remaining space.</item>
         <item>The bottom of Settings and the About page show when a newer Home Assistant or HKI 7 is available. For Home Assistant this uses the sensors of the Version integration that match your update channel (stable, beta or dev), or the Home Assistant website when there are none.</item>
+        <item>Buttons show the power use of the power sensor that was found for them automatically straight away, without saving the button first. To hide it, clear the power sensor in the button\'s settings.</item>
     </string-array>
 </resources>

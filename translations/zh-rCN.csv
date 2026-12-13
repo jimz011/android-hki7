@@ -3742,6 +3742,7 @@ cr_whats_new_1_4_1,7,"Notifications can have an icon of their own (icon_url), su
 cr_whats_new_1_4_1,8,"Home Assistant settings, developer tools and HACS open in the app again. They showed only a Retry button.",Home Assistant 设置、开发人员工具和 HACS 再次在应用程序中打开。他们只显示了一个重试按钮。,don't translate Home Assistant
 cr_whats_new_1_4_1,9,"On buttons that show power use, the wattage now sits against the right edge, and the state next to it gets all the remaining space.",在显示电量使用情况的按钮上，瓦数现在位于右边缘，旁边的状态获得所有剩余空间。,
 cr_whats_new_1_4_1,10,"The bottom of Settings and the About page show when a newer Home Assistant or HKI 7 is available. For Home Assistant this uses the sensors of the Version integration that match your update channel (stable, beta or dev), or the Home Assistant website when there are none.",当较新的 Home Assistant 或 HKI 7 可用时，“设置”和“关于”页面的底部会显示。对于 Home Assistant ，这使用与您的更新通道（稳定版、测试版或开发版）相匹配的版本集成传感器，或者在没有时使用 Home Assistant 网站。,"don't translate Home Assistant, HKI 7"
+cr_whats_new_1_4_1,11,"Buttons show the power use of the power sensor that was found for them automatically straight away, without saving the button first. To hide it, clear the power sensor in the button's settings.",按钮显示立即自动为其找到的功率传感器的电量使用情况，无需先保存按钮。要隐藏它，请清除按钮设置中的功率传感器。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

@@ -1441,6 +1441,19 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     private val _deviceRegistry = MutableStateFlow<List<HADeviceRegistryEntry>>(emptyList())
     val deviceRegistry: StateFlow<List<HADeviceRegistryEntry>> = _deviceRegistry
 
+    /**
+     * Power sensors indexed for buttons whose power sensor was never chosen (they show the guess
+     * their settings offer). Rebuilt only when the set of power sensors, their source entities or
+     * the registry change, not on every state change; one shared instance, so no per-button scan.
+     */
+    internal val powerSensorIndex: StateFlow<com.jimz011apps.hki7.ui.PowerSensorIndex> =
+        combine(
+            _entities.map(com.jimz011apps.hki7.ui.PowerSensorIndex::signature).distinctUntilChanged(),
+            _entityRegistry
+        ) { signature, registry -> com.jimz011apps.hki7.ui.PowerSensorIndex.fromSignature(signature, registry) }
+            .flowOn(Dispatchers.Default)
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), com.jimz011apps.hki7.ui.PowerSensorIndex.EMPTY)
+
     /** Versions home-assistant.io publishes per channel, read only for a home without Version sensors. */
     private val _haPublishedVersions = MutableStateFlow<Map<HaReleaseChannel, String>>(emptyMap())
     private val haPublishedCheckedAt = mutableMapOf<HaReleaseChannel, Long>()

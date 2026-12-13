@@ -92,6 +92,7 @@
         <item>Home Assistant seaded, arendaja tööriistad ja HACS avanevad uuesti rakenduses. Nad näitasid ainult nuppu Proovi uuesti.</item>
         <item>Nuppudel, mis näitavad energiakasutust, on võimsus nüüd vastu paremat serva ja selle kõrval olev olek saab kogu ülejäänud ruumi.</item>
         <item>Seadete allosas ja lehe Teave kohta kuvatakse, kui saadaval on uuem Home Assistant või HKI 7. Home Assistant puhul kasutab see versiooniintegratsiooni andureid, mis vastavad teie värskenduskanalile (stabiilne, beeta või arendaja), või veebisaiti Home Assistant, kui neid pole.</item>
+        <item>Nupud näitavad nende jaoks automaatselt leitud võimsusanduri energiakasutust, ilma nuppu eelnevalt salvestamata. Selle peitmiseks tühjendage nupu seadetes võimsusandur.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

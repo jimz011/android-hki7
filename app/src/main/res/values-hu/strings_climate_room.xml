@@ -92,6 +92,7 @@
         <item>A Home Assistant beállítások, fejlesztői eszközök és a HACS újra megnyílik az alkalmazásban. Csak egy Retry gombot mutattak.</item>
         <item>Az energiafelhasználást mutató gombokon a watt immár a jobb szélen helyezkedik el, és a mellette lévő állapot kapja meg az összes maradék helyet.</item>
         <item>A Beállítások alján és a Névjegy oldalon látható, ha elérhető újabb Home Assistant vagy HKI 7. A Home Assistant esetében ez a verzióintegráció érzékelőit használja, amelyek megfelelnek a frissítési csatornának (stabil, béta vagy fejlesztői), vagy a Home Assistant webhelyet, ha ilyen nincs.</item>
+        <item>A gombok azonnal, a gomb mentése nélkül mutatják a rájuk talált teljesítményérzékelő energiafelhasználását. Elrejtéséhez törölje a teljesítményérzékelőt a gomb beállításainál.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

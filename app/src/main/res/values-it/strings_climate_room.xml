@@ -651,6 +651,7 @@
         <item>Le impostazioni Home Assistant, gli strumenti per sviluppatori e HACS si aprono nuovamente nell\'app. Mostravano solo un pulsante Riprova.</item>
         <item>Sui pulsanti che mostrano il consumo energetico, il wattaggio ora si trova contro il bordo destro e lo stato accanto occupa tutto lo spazio rimanente.</item>
         <item>La parte inferiore delle Impostazioni e la pagina Informazioni mostrano quando è disponibile un Home Assistant o HKI 7 più recente. Per Home Assistant vengono utilizzati i sensori dell\'integrazione della versione che corrispondono al tuo canale di aggiornamento (stabile, beta o dev) o il sito Web Home Assistant quando non ce ne sono.</item>
+        <item>I pulsanti mostrano automaticamente e immediatamente il consumo energetico del sensore di potenza rilevato per loro, senza prima salvare il pulsante. Per nasconderlo, deseleziona il sensore di potenza nelle impostazioni del pulsante.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

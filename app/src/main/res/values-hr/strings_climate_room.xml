@@ -92,6 +92,7 @@
         <item>Postavke Home Assistant, alati za razvojne programere i HACS ponovo se otvaraju u aplikaciji. Prikazivali su samo gumb Pokušaj ponovo.</item>
         <item>Na gumbima koji pokazuju potrošnju energije, snaga u vatima sada se nalazi uz desni rub, a stanje pokraj njega dobiva sav preostali prostor.</item>
         <item>Dno postavki i stranica O programu pokazuju kada je dostupan noviji Home Assistant ili HKI 7. Za Home Assistant ovo koristi senzore integracije verzije koji odgovaraju vašem kanalu ažuriranja (stabilni, beta ili dev) ili web stranici Home Assistant kada ih nema.</item>
+        <item>Gumbi prikazuju potrošnju energije senzora snage koji je za njih odmah automatski pronađen, bez prethodnog spremanja gumba. Da biste ga sakrili, poništite senzor snage u postavkama gumba.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

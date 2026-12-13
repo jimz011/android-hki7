@@ -5590,9 +5590,19 @@ fun ButtonStackItem(
     }
     // An unconfigured (empty) stack is only useful in edit mode; hide it entirely otherwise.
     if (stack.entityIds.isEmpty() && !isEditMode) return
-    val dependencyIds = remember(stack.entityIds, stack.buttonConfigs) {
+    // The power sensor each button shows: the chosen one, or, never chosen, the one its settings
+    // would offer. Without this the guess only reached a button once its settings were saved.
+    val powerIndex by viewModel.powerSensorIndex.collectAsState()
+    val powerIds = remember(stack.entityIds, stack.buttonConfigs, powerIndex) {
+        stack.entityIds.mapNotNull { id ->
+            com.jimz011apps.hki7.ui.effectivePowerEntityId(id, stack.buttonConfigs[id]?.powerEntityId, powerIndex)
+                ?.let { id to it }
+        }.toMap()
+    }
+    val dependencyIds = remember(stack.entityIds, stack.buttonConfigs, powerIds) {
         buildSet {
             addAll(stack.entityIds)
+            addAll(powerIds.values)
             stack.buttonConfigs.values.forEach { config ->
                 listOfNotNull(
                     config.doorEntityId,
@@ -5840,7 +5850,7 @@ fun ButtonStackItem(
                                 entity = entity,
                                 displayName = cfg?.name,
                                 stateAttribute = cfg?.stateAttribute,
-                                powerText = com.jimz011apps.hki7.ui.powerLabel(cfg?.powerEntityId, allEntities),
+                                powerText = com.jimz011apps.hki7.ui.powerLabel(powerIds[entity.entity_id], allEntities),
                                 stateAsTimer = cfg?.stateAsTimer ?: false,
                                 timerMachineRunning = cfg?.timerStateEntityId?.let { id -> com.jimz011apps.hki7.ui.components.isMachineRunning(allEntities.find { it.entity_id == id }?.state) } ?: true,
                                 iconName = cfg?.icon,
@@ -5946,7 +5956,7 @@ fun ButtonStackItem(
                                         entity = entity,
                                         displayName = cfg?.name,
                                         stateAttribute = cfg?.stateAttribute,
-                                        powerText = com.jimz011apps.hki7.ui.powerLabel(cfg?.powerEntityId, allEntities),
+                                        powerText = com.jimz011apps.hki7.ui.powerLabel(powerIds[entity.entity_id], allEntities),
                                         stateAsTimer = cfg?.stateAsTimer ?: false,
                                         timerMachineRunning = cfg?.timerStateEntityId?.let { id -> com.jimz011apps.hki7.ui.components.isMachineRunning(allEntities.find { it.entity_id == id }?.state) } ?: true,
                                         iconName = cfg?.icon,
@@ -6013,7 +6023,7 @@ fun ButtonStackItem(
                                         entity = entity,
                                         displayName = buttonConfigs[entity.entity_id]?.name,
                                         stateAttribute = buttonConfigs[entity.entity_id]?.stateAttribute,
-                                        powerText = com.jimz011apps.hki7.ui.powerLabel(buttonConfigs[entity.entity_id]?.powerEntityId, allEntities),
+                                        powerText = com.jimz011apps.hki7.ui.powerLabel(powerIds[entity.entity_id], allEntities),
                                         stateAsTimer = buttonConfigs[entity.entity_id]?.stateAsTimer ?: false,
                                         timerMachineRunning = buttonConfigs[entity.entity_id]?.timerStateEntityId?.let { id -> com.jimz011apps.hki7.ui.components.isMachineRunning(allEntities.find { it.entity_id == id }?.state) } ?: true,
                                         iconName = buttonConfigs[entity.entity_id]?.icon,
@@ -6080,7 +6090,13 @@ fun SingleEntityWidgetItem(
     // per-button visibility editor inside its ButtonConfigDialog (config.hidden/schedule) — either
     // one hiding it is enough.
     if ((!isWidgetVisibleNow(widget) || !isButtonVisibleNow(widget.config)) && !isEditMode) return
-    val dependencyIds = remember(widget.entityId, widget.config) {
+    // As in ButtonStackItem: a power sensor never chosen is the one the settings would offer.
+    val powerIndex by viewModel.powerSensorIndex.collectAsState()
+    val powerEntityId = remember(widget.entityId, widget.kind, widget.config.powerEntityId, powerIndex) {
+        if (widget.kind == "camera" || widget.kind == "vacuum") widget.config.powerEntityId?.takeIf(String::isNotBlank)
+        else com.jimz011apps.hki7.ui.effectivePowerEntityId(widget.entityId, widget.config.powerEntityId, powerIndex)
+    }
+    val dependencyIds = remember(widget.entityId, widget.config, powerEntityId) {
         listOfNotNull(
             widget.entityId,
             widget.config.doorEntityId,
@@ -6089,7 +6105,7 @@ fun SingleEntityWidgetItem(
             widget.config.climateTempSensorEntityId,
             widget.config.climateHumiditySensorEntityId,
             widget.config.weatherEntityId,
-            widget.config.powerEntityId,
+            powerEntityId,
             widget.config.timerStateEntityId
         ).filter(String::isNotBlank).distinct()
     }
@@ -6221,7 +6237,7 @@ fun SingleEntityWidgetItem(
                         entity = entity,
                         displayName = widget.config.name,
                         stateAttribute = widget.config.stateAttribute,
-                        powerText = com.jimz011apps.hki7.ui.powerLabel(widget.config.powerEntityId, allEntities),
+                        powerText = com.jimz011apps.hki7.ui.powerLabel(powerEntityId, allEntities),
                         stateAsTimer = widget.config.stateAsTimer,
                         timerMachineRunning = widget.config.timerStateEntityId?.let { id -> com.jimz011apps.hki7.ui.components.isMachineRunning(allEntities.find { it.entity_id == id }?.state) } ?: true,
                         iconName = widget.config.icon,

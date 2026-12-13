@@ -92,6 +92,7 @@
         <item>V aplikaci se znovu otevřou nastavení Home Assistant, vývojářské nástroje a HACS. Ukázali pouze tlačítko Opakovat.</item>
         <item>Na tlačítkách, která ukazují spotřebu energie, je nyní výkon ve wattech u pravého okraje a stav vedle něj získává veškerý zbývající prostor.</item>
         <item>Ve spodní části Nastavení a na stránce O aplikaci se zobrazí, kdy je k dispozici novější Home Assistant nebo HKI 7. Pro Home Assistant to používá senzory integrace verzí, které odpovídají vašemu aktualizačnímu kanálu (stabilní, beta nebo dev), nebo webu Home Assistant, pokud žádné neexistují.</item>
+        <item>Tlačítka ukazují spotřebu energie snímače výkonu, který byl pro ně automaticky nalezen, aniž by bylo nutné tlačítko nejprve uložit. Chcete-li jej skrýt, vymažte snímač napájení v nastavení tlačítka.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

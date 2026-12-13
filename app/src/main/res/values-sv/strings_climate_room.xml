@@ -109,6 +109,7 @@
         <item>Home Assistant inställningar, utvecklarverktyg och HACS öppnas i appen igen. De visade bara en Försök igen-knapp.</item>
         <item>På knappar som visar strömanvändning sitter watten nu mot högerkanten, och tillståndet bredvid får allt återstående utrymme.</item>
         <item>Längst ned på Inställningar och sidan Om visar när en nyare Home Assistant eller HKI 7 är tillgänglig. För Home Assistant använder detta sensorerna för versionsintegrationen som matchar din uppdateringskanal (stabil, beta eller dev), eller webbplatsen Home Assistant när det inte finns några.</item>
+        <item>Knappar visar strömanvändningen för effektsensorn som hittades för dem automatiskt direkt, utan att först spara knappen. För att dölja det, rensa effektsensorn i knappens inställningar.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

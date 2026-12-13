@@ -58,17 +58,82 @@ internal fun guessPowerEntityId(
     entityId: String?,
     allEntities: List<HAEntity>,
     registry: List<com.jimz011apps.hki7.data.HAEntityRegistryEntry>
-): String? {
-    if (entityId.isNullOrBlank() || entityId.startsWith("sensor.")) return null
-    val byId = registry.associateBy { it.entity_id }
-    val deviceId = byId[entityId]?.device_id?.takeIf(String::isNotBlank)
-    val powerSensors = allEntities.filter { it.isPowerSensor() }
-    fun HAEntity.sourceEntity() = attributes?.get("source_entity")?.jsonPrimitive?.contentOrNull
-    fun HAEntity.isPowerCalc() = byId[entity_id]?.platform == "powercalc"
-    val sameDevice = { e: HAEntity -> deviceId != null && byId[e.entity_id]?.device_id == deviceId }
-    return (powerSensors.firstOrNull { it.isPowerCalc() && it.sourceEntity() == entityId }
-        ?: powerSensors.firstOrNull { it.sourceEntity() == entityId }
-        ?: powerSensors.firstOrNull { it.isPowerCalc() && sameDevice(it) }
-        ?: powerSensors.firstOrNull(sameDevice))
-        ?.entity_id
+): String? = PowerSensorIndex.build(allEntities, registry).guessFor(entityId)
+
+/**
+ * The power sensors of a home, indexed so [guessPowerEntityId]'s answer is a map lookup. Buttons
+ * whose power sensor was never chosen show this guess, the same one their settings offer, so they
+ * must not scan every entity per button.
+ *
+ * Built from the entities' structure only (which sensors report power, their `source_entity`, and
+ * the registry), so it can be kept and reused until one of those changes.
+ */
+internal class PowerSensorIndex private constructor(
+    private val powerCalcBySource: Map<String, String>,
+    private val otherBySource: Map<String, String>,
+    private val powerCalcByDevice: Map<String, String>,
+    private val otherByDevice: Map<String, String>,
+    private val deviceByEntity: Map<String, String>,
+) {
+    /** A PowerCalc sensor made for [entityId], any sensor naming it as source, then the same for its device. */
+    fun guessFor(entityId: String?): String? {
+        if (entityId.isNullOrBlank() || entityId.startsWith("sensor.")) return null
+        val deviceId = deviceByEntity[entityId]
+        return powerCalcBySource[entityId]
+            ?: otherBySource[entityId]
+            ?: deviceId?.let(powerCalcByDevice::get)
+            ?: deviceId?.let(otherByDevice::get)
+    }
+
+    companion object {
+        val EMPTY = PowerSensorIndex(emptyMap(), emptyMap(), emptyMap(), emptyMap(), emptyMap())
+
+        /** What the index depends on per power sensor; equal signatures build equal indexes. */
+        fun signature(allEntities: List<HAEntity>): List<Pair<String, String?>> =
+            allEntities.filter { it.isPowerSensor() }.map { it.entity_id to it.sourceEntity() }
+
+        fun build(
+            allEntities: List<HAEntity>,
+            registry: List<com.jimz011apps.hki7.data.HAEntityRegistryEntry>,
+        ): PowerSensorIndex = fromSignature(signature(allEntities), registry)
+
+        fun fromSignature(
+            powerSensors: List<Pair<String, String?>>,
+            registry: List<com.jimz011apps.hki7.data.HAEntityRegistryEntry>,
+        ): PowerSensorIndex {
+            val byId = registry.associateBy { it.entity_id }
+            val powerCalcBySource = mutableMapOf<String, String>()
+            val otherBySource = mutableMapOf<String, String>()
+            val powerCalcByDevice = mutableMapOf<String, String>()
+            val otherByDevice = mutableMapOf<String, String>()
+            // putIfAbsent keeps the first sensor in entity order, as the scan it replaces did.
+            for ((sensorId, source) in powerSensors) {
+                val entry = byId[sensorId]
+                val powerCalc = entry?.platform == "powercalc"
+                if (!source.isNullOrBlank()) {
+                    (if (powerCalc) powerCalcBySource else otherBySource).putIfAbsent(source, sensorId)
+                }
+                val deviceId = entry?.device_id?.takeIf(String::isNotBlank) ?: continue
+                (if (powerCalc) powerCalcByDevice else otherByDevice).putIfAbsent(deviceId, sensorId)
+            }
+            val deviceByEntity = registry.mapNotNull { e ->
+                e.device_id?.takeIf(String::isNotBlank)?.let { e.entity_id to it }
+            }.toMap()
+            return PowerSensorIndex(powerCalcBySource, otherBySource, powerCalcByDevice, otherByDevice, deviceByEntity)
+        }
+    }
+}
+
+private fun HAEntity.sourceEntity(): String? =
+    attributes?.get("source_entity")?.let { runCatching { it.jsonPrimitive.contentOrNull }.getOrNull() }
+
+/**
+ * The power sensor a button shows: the one chosen in its settings, none when that was cleared
+ * (blank), and otherwise the guess its settings would offer. Cameras and vacuums have no power
+ * line, so they never get a guess, as in their settings.
+ */
+internal fun effectivePowerEntityId(entityId: String, chosen: String?, index: PowerSensorIndex): String? = when {
+    chosen != null -> chosen.takeIf(String::isNotBlank)
+    entityId.startsWith("camera.") || entityId.startsWith("vacuum.") -> null
+    else -> index.guessFor(entityId)
 }

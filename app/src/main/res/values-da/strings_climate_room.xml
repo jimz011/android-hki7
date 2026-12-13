@@ -92,6 +92,7 @@
         <item>Home Assistant indstillinger, udviklerværktøjer og HACS åbner i appen igen. De viste kun en Prøv igen-knap.</item>
         <item>På knapper, der viser strømforbrug, sidder watt-tallet nu mod højre kant, og staten ved siden af får al den resterende plads.</item>
         <item>Bunden af Indstillinger og siden Om viser, hvornår en nyere Home Assistant eller HKI 7 er tilgængelig. For Home Assistant bruger dette sensorerne fra versionsintegrationen, der matcher din opdateringskanal (stabil, beta eller dev), eller Home Assistant-webstedet, når der ikke er nogen.</item>
+        <item>Knapper viser strømforbruget af den strømsensor, der blev fundet til dem automatisk med det samme, uden først at gemme knappen. For at skjule det skal du rydde strømsensoren i knappens indstillinger.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

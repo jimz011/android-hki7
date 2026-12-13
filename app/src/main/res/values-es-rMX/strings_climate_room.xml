@@ -11,6 +11,7 @@
         <item>Home Assistant configuración, herramientas de desarrollador y HACS se abren nuevamente en la aplicación. Mostraron solo un botón Reintentar.</item>
         <item>En los botones que muestran el uso de energía, la potencia ahora se ubica en el borde derecho y el estado al lado obtiene todo el espacio restante.</item>
         <item>La parte inferior de Configuración y la página Acerca de muestran cuándo está disponible un Home Assistant o HKI 7 más nuevo. Para Home Assistant, esto utiliza los sensores de la integración de versiones que coinciden con su canal de actualización (estable, beta o dev), o el sitio web Home Assistant cuando no hay ninguno.</item>
+        <item>Los botones muestran el uso de energía del sensor de potencia que se encontró automáticamente para ellos de inmediato, sin guardar el botón primero. Para ocultarlo, borre el sensor de potencia en la configuración del botón.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">
