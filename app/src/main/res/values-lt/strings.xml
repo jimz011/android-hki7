@@ -3340,6 +3340,9 @@
     <string name="parcel_status_returning">Grąžinama siuntėjui</string>
     <string name="parcel_status_problem">Pristatymo problema</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s yra</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s yra</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s yra (%2$s)</string>
     <string name="family_permission_switch_dashboards">Leisti perjungti prietaisų skydelius</string>
     <string name="family_permission_switch_dashboards_subtitle">Leiskite šiam asmeniui įkelti kitą esamą informacijos suvestinę</string>
     <string name="family_permission_create_dashboards">Leisti kurti prietaisų skydelius</string>

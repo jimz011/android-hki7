@@ -91,6 +91,7 @@
         <item>Pranešimai gali turėti savo piktogramą (icon_url), pavyzdžiui, pristatymo įmonės logotipą arba asmens nuotrauką. Jis rodomas kaip mažas paveikslėlis šalia teksto, atskirai nuo fotoaparato nuotraukos, „Android“ pranešimuose, reklamjuostėje ir pranešimų sąraše.</item>
         <item>Home Assistant nustatymai, kūrėjo įrankiai ir HACS vėl atidaromi programoje. Jie rodė tik mygtuką Bandyti iš naujo.</item>
         <item>Mygtukų, rodančių energijos suvartojimą, galia dabar yra dešiniajame krašte, o šalia jo esanti būsena gauna visą likusią erdvę.</item>
+        <item>Nustatymų apačioje ir puslapyje „Apie“ rodoma, kai pasiekiama naujesnė Home Assistant arba HKI 7. Home Assistant tai naudoja versijos integravimo jutiklius, atitinkančius jūsų naujinimo kanalą (stabilų, beta arba devintoją), arba Home Assistant svetainę, kai tokių nėra.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

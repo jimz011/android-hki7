@@ -3340,6 +3340,9 @@
     <string name="parcel_status_returning">Visszatérés a feladóhoz</string>
     <string name="parcel_status_problem">Szállítási probléma</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s elérhető</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s elérhető</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s elérhető (%2$s)</string>
     <string name="family_permission_switch_dashboards">Műszerfalváltás engedélyezése</string>
     <string name="family_permission_switch_dashboards_subtitle">Engedje meg, hogy ez a személy töltsön be egy másik meglévő irányítópultot</string>
     <string name="family_permission_create_dashboards">Irányítópultok létrehozásának engedélyezése</string>

@@ -650,6 +650,7 @@
         <item>Le notifiche possono avere una propria icona (icon_url), ad esempio il logo di una società di consegna o la foto di una persona. Viene visualizzata come una piccola immagine accanto al testo, separata dall\'immagine della fotocamera, nelle notifiche Android, nel banner e nell\'elenco delle notifiche.</item>
         <item>Le impostazioni Home Assistant, gli strumenti per sviluppatori e HACS si aprono nuovamente nell\'app. Mostravano solo un pulsante Riprova.</item>
         <item>Sui pulsanti che mostrano il consumo energetico, il wattaggio ora si trova contro il bordo destro e lo stato accanto occupa tutto lo spazio rimanente.</item>
+        <item>La parte inferiore delle Impostazioni e la pagina Informazioni mostrano quando è disponibile un Home Assistant o HKI 7 più recente. Per Home Assistant vengono utilizzati i sensori dell\'integrazione della versione che corrispondono al tuo canale di aggiornamento (stabile, beta o dev) o il sito Web Home Assistant quando non ce ne sono.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

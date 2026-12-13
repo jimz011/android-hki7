@@ -3340,6 +3340,9 @@
     <string name="parcel_status_returning">العودة إلى المرسل</string>
     <string name="parcel_status_problem">مشكلة التسليم</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s متاح</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s متاح</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s متاح (%2$s)</string>
     <string name="family_permission_switch_dashboards">السماح بتبديل لوحات المعلومات</string>
     <string name="family_permission_switch_dashboards_subtitle">اسمح لهذا الشخص بتحميل لوحة معلومات أخرى موجودة</string>
     <string name="family_permission_create_dashboards">السماح بإنشاء لوحات المعلومات</string>

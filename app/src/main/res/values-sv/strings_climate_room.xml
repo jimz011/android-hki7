@@ -108,6 +108,7 @@
         <item>Aviseringar kan ha en egen ikon (icon_url), till exempel logotypen för ett leveransföretag eller ett foto av en person. Den visas som en liten bild bredvid texten, separat från kamerabilden, i Android-aviseringar, bannern och aviseringslistan.</item>
         <item>Home Assistant inställningar, utvecklarverktyg och HACS öppnas i appen igen. De visade bara en Försök igen-knapp.</item>
         <item>På knappar som visar strömanvändning sitter watten nu mot högerkanten, och tillståndet bredvid får allt återstående utrymme.</item>
+        <item>Längst ned på Inställningar och sidan Om visar när en nyare Home Assistant eller HKI 7 är tillgänglig. För Home Assistant använder detta sensorerna för versionsintegrationen som matchar din uppdateringskanal (stabil, beta eller dev), eller webbplatsen Home Assistant när det inte finns några.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

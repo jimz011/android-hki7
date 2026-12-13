@@ -517,6 +517,10 @@ fun SettingsDialog(
     val tidyShopState by TidyShopSync.state.collectAsState()
     val currentUrl by viewModel.currentUrl.collectAsState()
     val haVersion by viewModel.haVersion.collectAsState()
+    val haUpdate by viewModel.haUpdate.collectAsState()
+    val hkiUpdate by viewModel.hkiUpdate.collectAsState()
+    // Again once the Home Assistant version is known: Settings can open before get_config answers.
+    LaunchedEffect(haVersion) { viewModel.refreshUpdateChecks() }
     val displayName by viewModel.displayName.collectAsState()
     val themeColor by prefs.themeColor.collectAsState(initial = "system")
     val themeMode by prefs.themeMode.collectAsState(initial = "system")
@@ -4229,6 +4233,7 @@ fun SettingsDialog(
                                     style = MaterialTheme.typography.labelLarge,
                                     textAlign = TextAlign.Center
                                 )
+                                UpdatesAvailableLine(hkiUpdate, haUpdate, MaterialTheme.typography.labelLarge)
                             }
                             // Update checking lives here rather than in its own category: it is
                             // about this app, and About is where people already come to see which
@@ -4515,6 +4520,7 @@ fun SettingsDialog(
                     textAlign = TextAlign.Center,
                     modifier = Modifier.fillMaxWidth()
                 )
+                UpdatesAvailableLine(hkiUpdate, haUpdate, MaterialTheme.typography.labelSmall, Modifier.fillMaxWidth())
             }
         }
     }
@@ -6195,3 +6201,32 @@ private fun localizedIconEffectGroup(group: String): String = stringResource(
         else -> R.string.settings_extra_effect_group_other
     }
 )
+
+/**
+ * "HKI 7 1.4.2 available • Home Assistant 2026.12.3 available", under the installed versions at
+ * the bottom of Settings and on the About page. Shows nothing while both are current or unknown.
+ */
+@Composable
+private fun UpdatesAvailableLine(
+    hkiUpdate: GithubReleaseChecker.Latest?,
+    haUpdate: String?,
+    style: androidx.compose.ui.text.TextStyle,
+    modifier: Modifier = Modifier,
+) {
+    val text = listOfNotNull(
+        hkiUpdate?.let {
+            // The branch name goes in as an argument so translation cannot turn it into a verb.
+            if (it.fromDevelop) stringResource(R.string.settings_hki_update_branch, it.versionName, "develop")
+            else stringResource(R.string.settings_hki_update_available, it.versionName)
+        },
+        haUpdate?.let { stringResource(R.string.settings_ha_update_available, it) },
+    ).joinToString(" • ")
+    if (text.isEmpty()) return
+    Text(
+        text,
+        color = MaterialTheme.colorScheme.primary,
+        style = style,
+        textAlign = TextAlign.Center,
+        modifier = modifier
+    )
+}

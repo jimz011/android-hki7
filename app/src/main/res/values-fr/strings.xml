@@ -2245,6 +2245,9 @@
     <string name="parcel_status_returning">Retour à l\'expéditeur</string>
     <string name="parcel_status_problem">Problème de livraison</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s disponible</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s disponible</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s disponible (%2$s)</string>
     <string name="family_access_manage">Gérer l\'accès</string>
     <string name="family_access_title">Qui peut voir %1$s</string>
     <string name="family_access_description">Ajoutez ou supprimez des personnes. Toutes les personnes que vous supprimez perdront ce tableau de bord lors de la prochaine synchronisation de leur application.</string>

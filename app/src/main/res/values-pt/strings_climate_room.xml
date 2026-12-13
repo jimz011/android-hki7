@@ -10,6 +10,7 @@
         <item>As notificações podem ter um ícone próprio (icon_url), como o logótipo de uma empresa de entregas ou a fotografia de uma pessoa. Aparece como uma pequena imagem ao lado do texto, separada da imagem da câmara, nas notificações do Android, no banner e na lista de notificações.</item>
         <item>Home Assistant configurações, ferramentas de programador e HACS abrem novamente na aplicação. Mostraram apenas um botão Repetir.</item>
         <item>Nos botões que mostram o uso de energia, a potência está agora na margem direita e o estado próximo ocupa todo o espaço restante.</item>
+        <item>A parte inferior das Definições e a página Acerca de mostram quando está disponível um Home Assistant ou HKI 7 mais recente. Para Home Assistant são utilizados os sensores de integração de versões que correspondem ao seu canal de atualização (estável, beta ou dev), ou o site Home Assistant quando não existe nenhum.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

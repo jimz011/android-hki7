@@ -91,6 +91,7 @@
         <item>Powiadomienia mogą mieć własną ikonę (icon_url), na przykład logo firmy kurierskiej lub zdjęcie osoby. Pokazuje się jako mały obrazek obok tekstu, oddzielony od obrazu z aparatu, w powiadomieniach Androida, banerze i liście powiadomień.</item>
         <item>Home Assistant ustawienia, narzędzia programistyczne i HACS otwierają się ponownie w aplikacji. Pokazali tylko przycisk Ponów próbę.</item>
         <item>Na przyciskach pokazujących zużycie energii moc znajduje się teraz przy prawej krawędzi, a stan obok zajmuje całe pozostałe miejsce.</item>
+        <item>Dolna część Ustawień i strona Informacje pokazują, kiedy dostępna jest nowsza wersja Home Assistant lub HKI 7. W przypadku Home Assistant wykorzystuje to czujniki integracji wersji, które odpowiadają Twojemu kanałowi aktualizacji (stabilny, beta lub deweloperski) lub stronie internetowej Home Assistant, jeśli jej nie ma.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

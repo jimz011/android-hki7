@@ -3340,6 +3340,9 @@
     <string name="parcel_status_returning">กำลังกลับมาถึงผู้ส่ง</string>
     <string name="parcel_status_problem">ปัญหาในการจัดส่ง</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s ว่าง</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s ว่าง</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s ว่าง (%2$s)</string>
     <string name="family_permission_switch_dashboards">อนุญาตให้สลับแดชบอร์ด</string>
     <string name="family_permission_switch_dashboards_subtitle">อนุญาตให้บุคคลนี้โหลดแดชบอร์ดอื่นที่มีอยู่</string>
     <string name="family_permission_create_dashboards">อนุญาตให้สร้างแดชบอร์ด</string>

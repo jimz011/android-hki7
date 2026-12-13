@@ -91,6 +91,7 @@
         <item>Oznámení mohou mít vlastní ikonu (icon_url), například logo doručovací společnosti nebo fotografii osoby. Zobrazuje se jako malý obrázek vedle textu, oddělený od obrázku z fotoaparátu, v oznámeních systému Android, banneru a seznamu oznámení.</item>
         <item>V aplikaci se znovu otevřou nastavení Home Assistant, vývojářské nástroje a HACS. Ukázali pouze tlačítko Opakovat.</item>
         <item>Na tlačítkách, která ukazují spotřebu energie, je nyní výkon ve wattech u pravého okraje a stav vedle něj získává veškerý zbývající prostor.</item>
+        <item>Ve spodní části Nastavení a na stránce O aplikaci se zobrazí, kdy je k dispozici novější Home Assistant nebo HKI 7. Pro Home Assistant to používá senzory integrace verzí, které odpovídají vašemu aktualizačnímu kanálu (stabilní, beta nebo dev), nebo webu Home Assistant, pokud žádné neexistují.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

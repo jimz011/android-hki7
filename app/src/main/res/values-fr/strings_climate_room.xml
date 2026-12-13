@@ -657,6 +657,7 @@
         <item>Les notifications peuvent avoir leur propre icône (icon_url), comme le logo d\'une entreprise de livraison ou la photo d\'une personne. Il s\'affiche sous la forme d\'une petite image à côté du texte, distincte de l\'image de la caméra, dans les notifications Android, la bannière et la liste de notifications.</item>
         <item>Les paramètres Home Assistant, les outils de développement et HACS s\'ouvrent à nouveau dans l\'application. Ils n\'ont montré qu\'un bouton Réessayer.</item>
         <item>Sur les boutons qui indiquent la consommation d\'énergie, la puissance se trouve désormais contre le bord droit et l\'état à côté obtient tout l\'espace restant.</item>
+        <item>Le bas des paramètres et la page À propos indiquent lorsqu\'un Home Assistant ou HKI 7 plus récent est disponible. Pour Home Assistant, cela utilise les capteurs de l\'intégration de version qui correspondent à votre canal de mise à jour (stable, bêta ou dev), ou le site Web Home Assistant lorsqu\'il n\'y en a pas.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

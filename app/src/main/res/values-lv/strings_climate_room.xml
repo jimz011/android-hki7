@@ -91,6 +91,7 @@
         <item>Paziņojumiem var būt sava ikona (icon_url), piemēram, piegādes uzņēmuma logotips vai personas fotoattēls. Android paziņojumos, reklāmkarogā un paziņojumu sarakstā tas tiek rādīts kā neliels attēls blakus tekstam, atsevišķi no kameras attēla.</item>
         <item>Lietotnē atkal tiek atvērti Home Assistant iestatījumi, izstrādātāja rīki un HACS. Viņi parādīja tikai pogu Atkārtot.</item>
         <item>Uz pogām, kas parāda enerģijas patēriņu, jauda tagad atrodas pret labo malu, un tai blakus esošais stāvoklis iegūst visu atlikušo vietu.</item>
+        <item>Iestatījumu apakšdaļā un lapā Par tiek rādīts, kad ir pieejams jaunāks Home Assistant vai HKI 7. Home Assistant tiek izmantoti versijas integrācijas sensori, kas atbilst jūsu atjaunināšanas kanālam (stabils, beta vai izstrādātājs), vai vietne Home Assistant, ja tādu nav.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

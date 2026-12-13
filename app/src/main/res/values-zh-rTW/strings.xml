@@ -4731,4 +4731,7 @@
     <string name="connected_apps_authentik_subtitle">使用應用程式密碼保持登入 Authentik 背後的應用程式</string>
     <string name="settings_title_authentik">Authentik</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s 可用</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s 可用</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s 可用 (%2$s)</string>
 </resources>

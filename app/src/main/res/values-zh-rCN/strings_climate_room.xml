@@ -10,6 +10,7 @@
         <item>通知可以有自己的图标 (icon_url)，例如送货公司的徽标或人员照片。它在 Android 通知、横幅和通知列表中显示为文本旁边的小图片，与相机图片分开。</item>
         <item>Home Assistant 设置、开发人员工具和 HACS 再次在应用程序中打开。他们只显示了一个重试按钮。</item>
         <item>在显示电量使用情况的按钮上，瓦数现在位于右边缘，旁边的状态获得所有剩余空间。</item>
+        <item>当较新的 Home Assistant 或 HKI 7 可用时，“设置”和“关于”页面的底部会显示。对于 Home Assistant ，这使用与您的更新通道（稳定版、测试版或开发版）相匹配的版本集成传感器，或者在没有时使用 Home Assistant 网站。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

@@ -91,6 +91,7 @@
         <item>Notificările pot avea o pictogramă proprie (icon_url), cum ar fi sigla unei companii de livrare sau fotografia unei persoane. Se afișează ca o imagine mică lângă text, separat de imaginea camerei, în notificările Android, bannerul și lista de notificări.</item>
         <item>Setările Home Assistant, instrumentele pentru dezvoltatori și HACS se deschid din nou în aplicație. Au afișat doar un buton Reîncercați.</item>
         <item>La butoanele care arată consumul de energie, puterea se află acum pe marginea dreaptă, iar starea de lângă aceasta primește tot spațiul rămas.</item>
+        <item>Partea de jos a Setări și pagina Despre arată când este disponibil un Home Assistant sau HKI 7 mai nou. Pentru Home Assistant, aceasta utilizează senzorii integrării versiunii care se potrivesc cu canalul dvs. de actualizare (stabil, beta sau dev) sau site-ul web Home Assistant atunci când nu există.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

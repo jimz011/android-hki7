@@ -2245,6 +2245,9 @@
     <string name="parcel_status_returning">Zurück zum Absender</string>
     <string name="parcel_status_problem">Lieferproblem</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s verfügbar</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s verfügbar</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s verfügbar (%2$s)</string>
     <string name="family_access_manage">Zugriff verwalten</string>
     <string name="family_access_title">Wer kann %1$s sehen?</string>
     <string name="family_access_description">Personen hinzufügen oder entfernen. Jeder, den Sie entfernen, verliert dieses Dashboard, wenn seine App das nächste Mal synchronisiert wird.</string>

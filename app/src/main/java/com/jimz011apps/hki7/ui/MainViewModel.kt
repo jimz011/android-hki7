@@ -894,6 +894,9 @@ internal fun importMqttP1EnergyEntities(
 }
 
 
+/** How long a "newer HKI 7 / Home Assistant" answer is kept before Settings asks again. */
+private const val UPDATE_INFO_INTERVAL_MS = 6 * 60 * 60 * 1000L
+
 /** Outcome of the most recent NFC tag read, shown as a one-shot snackbar. */
 data class NfcScanResult(val tagId: String, val success: Boolean)
 
@@ -1437,6 +1440,62 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     @Volatile private var registryIconById: Map<String, String> = emptyMap()
     private val _deviceRegistry = MutableStateFlow<List<HADeviceRegistryEntry>>(emptyList())
     val deviceRegistry: StateFlow<List<HADeviceRegistryEntry>> = _deviceRegistry
+
+    /** Versions home-assistant.io publishes per channel, read only for a home without Version sensors. */
+    private val _haPublishedVersions = MutableStateFlow<Map<HaReleaseChannel, String>>(emptyMap())
+    private val haPublishedCheckedAt = mutableMapOf<HaReleaseChannel, Long>()
+
+    /**
+     * A newer Home Assistant than the current home runs, for Settings and About; null when it is
+     * current or nothing is known. Declared after the registry it reads. Only computed while
+     * something shows it, since it scans every entity on each state change.
+     */
+    val haUpdate: StateFlow<String?> =
+        combine(haVersion, _entities, _entityRegistry, _haPublishedVersions) { installed, entities, registry, published ->
+            installed?.let {
+                haUpdateVersion(it, haVersionSensorReadings(entities, registry), haCoreUpdateLatest(entities), published)
+            }
+        }
+            .distinctUntilChanged()
+            .flowOn(Dispatchers.Default)
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    private val _hkiUpdate = MutableStateFlow<GithubReleaseChecker.Latest?>(null)
+
+    /** A newer HKI 7 (a release, or develop's version for a build past the release), or null. */
+    val hkiUpdate: StateFlow<GithubReleaseChecker.Latest?> = _hkiUpdate
+    private var hkiUpdateCheckedAt = 0L
+
+    /**
+     * Refreshes what [hkiUpdate] and [haUpdate] need from the internet, at most every few hours.
+     * Settings calls it when it opens and when the Home Assistant version becomes known. HKI 7's
+     * check honours "Watch releases"; Home Assistant's own version files are read only when no
+     * Version sensor answers the question already.
+     */
+    fun refreshUpdateChecks() {
+        fetchRegistries()
+        viewModelScope.launch {
+            val now = System.currentTimeMillis()
+            val context = appContext
+            if (!prefs.updateChecksEnabled.first()) {
+                _hkiUpdate.value = null
+            } else if (context != null && now - hkiUpdateCheckedAt >= UPDATE_INFO_INTERVAL_MS) {
+                hkiUpdateCheckedAt = now
+                val latest = GithubReleaseChecker.latest()
+                if (latest == null) hkiUpdateCheckedAt = 0L // unreachable: try again next time
+                else _hkiUpdate.value = GithubReleaseChecker.announceable(context, latest)
+            }
+
+            val installed = haVersion.value ?: return@launch
+            if (haVersionSensorReadings(_entities.value, _entityRegistry.value).isNotEmpty()) return@launch
+            val channel = haOwnChannel(installed, haCoreUpdateLatest(_entities.value))
+            if (now - (haPublishedCheckedAt[channel] ?: 0L) < UPDATE_INFO_INTERVAL_MS) return@launch
+            haPublishedCheckedAt[channel] = now
+            val latest = HaPublishedVersions.latest(channel)
+            if (latest == null) haPublishedCheckedAt.remove(channel)
+            else _haPublishedVersions.update { it + (channel to latest) }
+        }
+    }
     private val _adaptiveLightingOptionsForms = MutableStateFlow<Map<String, JsonObject>>(emptyMap())
     val adaptiveLightingOptionsForms: StateFlow<Map<String, JsonObject>> = _adaptiveLightingOptionsForms
 

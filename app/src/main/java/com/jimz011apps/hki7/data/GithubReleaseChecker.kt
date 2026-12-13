@@ -16,6 +16,7 @@ import io.ktor.client.engine.okhttp.OkHttp
 import io.ktor.client.request.get
 import io.ktor.client.request.header
 import io.ktor.client.statement.bodyAsText
+import io.ktor.http.isSuccess
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
@@ -94,19 +95,13 @@ object GithubReleaseChecker {
      * response cannot be parsed, or this build is already current — a failed check is never worth
      * surfacing, since the app works perfectly well without it.
      */
-    suspend fun check(): Available? = withContext(Dispatchers.IO) {
-        val body = withTimeoutOrNull(15_000.milliseconds) {
-            runCatching {
-                HttpClient(OkHttp).use { client ->
-                    client.get(LATEST_RELEASE_API) {
-                        header("Accept", "application/vnd.github+json")
-                        // Unauthenticated requests are rate-limited by IP; one call per day per
-                        // device sits far inside the 60/hour that allows.
-                        header("User-Agent", "HKI7/${BuildConfig.VERSION_NAME}")
-                    }.bodyAsText()
-                }
-            }.getOrNull()
-        } ?: return@withContext null
+    suspend fun check(): Available? =
+        latestRelease()?.takeIf { compareVersions(it.versionName, BuildConfig.VERSION_NAME) > 0 }
+
+    /** The latest published release, newer or not; null when GitHub could not be read. */
+    private suspend fun latestRelease(): Available? = withContext(Dispatchers.IO) {
+        val body = fetchText(LATEST_RELEASE_API, accept = "application/vnd.github+json")
+            ?: return@withContext null
 
         val release = runCatching { json.parseToJsonElement(body).jsonObject }.getOrNull()
             ?: return@withContext null
@@ -115,13 +110,77 @@ object GithubReleaseChecker {
 
         val tag = release["tag_name"]?.jsonPrimitive?.contentOrNull?.trim().orEmpty()
         val latest = tag.removePrefix("v").takeIf { it.isNotBlank() } ?: return@withContext null
-        if (compareVersions(latest, BuildConfig.VERSION_NAME) <= 0) return@withContext null
 
         Available(
             versionName = latest,
             url = release["html_url"]?.jsonPrimitive?.contentOrNull ?: RELEASES_PAGE,
             notes = release["body"]?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
         )
+    }
+
+    private suspend fun fetchText(url: String, accept: String? = null): String? =
+        withTimeoutOrNull(15_000.milliseconds) {
+            runCatching {
+                HttpClient(OkHttp).use { client ->
+                    val response = client.get(url) {
+                        accept?.let { header("Accept", it) }
+                        // Unauthenticated requests are rate-limited by IP; one call per day per
+                        // device sits far inside the 60/hour that allows.
+                        header("User-Agent", "HKI7/${BuildConfig.VERSION_NAME}")
+                    }
+                    if (response.status.isSuccess()) response.bodyAsText() else null
+                }
+            }.getOrNull()
+        }
+
+    private const val DEVELOP_README =
+        "https://raw.githubusercontent.com/jimz011/android-hki7/develop/README.md"
+    const val DEVELOP_PAGE = "https://github.com/jimz011/android-hki7/tree/develop"
+
+    /** The newest HKI 7 for this install, and whether it is a release or the version on develop. */
+    data class Latest(val versionName: String, val url: String, val fromDevelop: Boolean)
+
+    /** This build's version without the debug build's "-debug", which would sort it below itself. */
+    internal val installedVersionName: String get() = BuildConfig.VERSION_NAME.removeSuffix("-debug")
+
+    /** The version on README's `**Status:** \`1.4.1\`` line, which every version bump updates. */
+    internal fun readmeStatusVersion(readme: String): String? =
+        Regex("""\*\*Status:\*\*\s*`([^`]+)`""").find(readme)?.groupValues?.get(1)?.trim()
+            ?.takeIf { Regex("""\d+(\.\d+)+""").matches(it) }
+
+    /**
+     * The latest release, unless this build is already past it (a build from develop, or one
+     * that reached Play before its GitHub release): then the version develop is on, which is the
+     * only thing that can still be newer. Null when that is needed but develop could not be read.
+     */
+    internal fun pickLatest(installed: String, release: Available, developVersion: String?): Latest? =
+        if (compareVersions(installed, release.versionName) > 0) {
+            developVersion?.let { Latest(it, DEVELOP_PAGE, fromDevelop = true) }
+        } else {
+            Latest(release.versionName, release.url, fromDevelop = false)
+        }
+
+    /** Reads GitHub (and develop's README when needed). Null when it could not be read. */
+    suspend fun latest(): Latest? {
+        val release = latestRelease() ?: return null
+        val installed = installedVersionName
+        val develop = if (compareVersions(installed, release.versionName) > 0) {
+            fetchText(DEVELOP_README)?.let(::readmeStatusVersion) ?: return null
+        } else null
+        return pickLatest(installed, release, develop)
+    }
+
+    /**
+     * [latest] when it is newer than this build and worth showing to it. A release follows the
+     * same Play rule as the notification ([shouldAnnounceGithubRelease]); a version on develop is
+     * shown as one, since nobody installs it from Play anyway.
+     */
+    suspend fun announceable(context: Context, latest: Latest): Latest? {
+        if (compareVersions(latest.versionName, installedVersionName) <= 0) return null
+        if (latest.fromDevelop) return latest
+        val source = installSource(context)
+        val playHasUpdate = source == InstallSource.PLAY && AppUpdateGate.hasUpdateAvailable(context)
+        return latest.takeIf { shouldAnnounceGithubRelease(source, playHasUpdate) }
     }
 
     /**

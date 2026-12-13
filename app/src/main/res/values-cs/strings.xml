@@ -3340,6 +3340,9 @@
     <string name="parcel_status_returning">Návrat k odesílateli</string>
     <string name="parcel_status_problem">Problém s doručením</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s k dispozici</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s k dispozici</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s k dispozici (%2$s)</string>
     <string name="family_permission_switch_dashboards">Povolit přepínání řídicích panelů</string>
     <string name="family_permission_switch_dashboards_subtitle">Umožněte této osobě načíst jiný existující řídicí panel</string>
     <string name="family_permission_create_dashboards">Povolit vytváření řídicích panelů</string>

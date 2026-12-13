@@ -4836,4 +4836,7 @@
     <string name="connected_apps_authentik_subtitle">Mantenha-se ligado às aplicações protegidas pelo Authentik com uma senha de aplicação</string>
     <string name="settings_title_authentik">Authentik</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s disponível</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s disponível</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s disponível (%2$s)</string>
 </resources>

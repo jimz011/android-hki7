@@ -108,6 +108,7 @@
         <item>Varsler kan ha et eget ikon (icon_url), for eksempel logoen til et leveringsselskap eller et bilde av en person. Det vises som et lite bilde ved siden av teksten, atskilt fra kamerabildet, i Android-varsler, banneret og varslingslisten.</item>
         <item>Home Assistant innstillinger, utviklerverktøy og HACS åpnes i appen igjen. De viste bare en Prøv på nytt-knapp.</item>
         <item>På knapper som viser strømbruk sitter wattstyrken nå mot høyre kant, og staten ved siden av får all gjenværende plass.</item>
+        <item>Nederst på Innstillinger og Om-siden viser når en nyere Home Assistant eller HKI 7 er tilgjengelig. For Home Assistant bruker dette sensorene til versjonsintegrasjonen som samsvarer med oppdateringskanalen din (stabil, beta eller dev), eller Home Assistant-nettstedet når det ikke er noen.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

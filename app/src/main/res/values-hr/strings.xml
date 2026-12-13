@@ -3340,6 +3340,9 @@
     <string name="parcel_status_returning">Vraćanje pošiljatelju</string>
     <string name="parcel_status_problem">Problem s dostavom</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s dostupno</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s dostupno</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s dostupno (%2$s)</string>
     <string name="family_permission_switch_dashboards">Dopusti promjenu nadzornih ploča</string>
     <string name="family_permission_switch_dashboards_subtitle">Neka ova osoba učita drugu postojeću nadzornu ploču</string>
     <string name="family_permission_create_dashboards">Dopusti stvaranje nadzornih ploča</string>

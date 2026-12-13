@@ -3340,6 +3340,9 @@
     <string name="parcel_status_returning">Возврат отправителю</string>
     <string name="parcel_status_problem">Проблема с доставкой</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s доступен</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s доступен</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s доступен (%2$s)</string>
     <string name="family_permission_switch_dashboards">Разрешить переключение панелей мониторинга</string>
     <string name="family_permission_switch_dashboards_subtitle">Разрешить этому человеку загрузить другую существующую панель мониторинга</string>
     <string name="family_permission_create_dashboards">Разрешить создание дашбордов</string>

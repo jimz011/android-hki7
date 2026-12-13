@@ -91,6 +91,7 @@
         <item>Az értesítéseknek lehet saját ikonjuk (icon_url), például egy kézbesítő cég logója vagy egy személy fényképe. Kis képként jelenik meg a szöveg mellett, a kamera képétől elkülönítve az Android értesítésekben, a szalaghirdetésben és az értesítési listában.</item>
         <item>A Home Assistant beállítások, fejlesztői eszközök és a HACS újra megnyílik az alkalmazásban. Csak egy Retry gombot mutattak.</item>
         <item>Az energiafelhasználást mutató gombokon a watt immár a jobb szélen helyezkedik el, és a mellette lévő állapot kapja meg az összes maradék helyet.</item>
+        <item>A Beállítások alján és a Névjegy oldalon látható, ha elérhető újabb Home Assistant vagy HKI 7. A Home Assistant esetében ez a verzióintegráció érzékelőit használja, amelyek megfelelnek a frissítési csatornának (stabil, béta vagy fejlesztői), vagy a Home Assistant webhelyet, ha ilyen nincs.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

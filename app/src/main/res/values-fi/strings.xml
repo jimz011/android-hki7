@@ -3340,6 +3340,9 @@
     <string name="parcel_status_returning">Palataan lähettäjälle</string>
     <string name="parcel_status_problem">Toimitusongelma</string>
     <string name="settings_ha_version">Home Assistant %1$s</string>
+    <string name="settings_ha_update_available">Home Assistant %1$s saatavilla</string>
+    <string name="settings_hki_update_available">HKI 7 %1$s saatavilla</string>
+    <string name="settings_hki_update_branch">HKI 7 %1$s saatavilla (%2$s)</string>
     <string name="family_permission_switch_dashboards">Salli kojelaudan vaihtaminen</string>
     <string name="family_permission_switch_dashboards_subtitle">Anna tämän henkilön ladata toinen olemassa oleva hallintapaneeli</string>
     <string name="family_permission_create_dashboards">Salli hallintapaneelien luominen</string>

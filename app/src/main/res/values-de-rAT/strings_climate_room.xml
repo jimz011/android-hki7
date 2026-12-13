@@ -642,6 +642,7 @@
         <item>Benachrichtigungen können ein eigenes Symbol (icon_url) haben, beispielsweise das Logo eines Lieferunternehmens oder ein Foto einer Person. Es wird als kleines Bild neben dem Text, getrennt vom Kamerabild, in Android-Benachrichtigungen, im Banner und in der Benachrichtigungsliste angezeigt.</item>
         <item>Home Assistant Einstellungen, Entwicklertools und HACS werden wieder in der App geöffnet. Sie zeigten nur eine Schaltfläche „Wiederholen“.</item>
         <item>Bei Schaltflächen, die den Stromverbrauch anzeigen, befindet sich die Wattzahl jetzt am rechten Rand und der Status daneben erhält den gesamten verbleibenden Platz.</item>
+        <item>Unten in den Einstellungen und auf der Seite „Info“ wird angezeigt, wann ein neueres Home Assistant oder HKI 7 verfügbar ist. Für Home Assistant werden die Sensoren der Versionsintegration verwendet, die Ihrem Update-Kanal (stabil, Beta oder Entwickler) entsprechen, oder die Website Home Assistant, wenn keine vorhanden sind.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">

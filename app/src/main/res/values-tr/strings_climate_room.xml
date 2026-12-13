@@ -641,6 +641,7 @@
         <item>Bildirimlerin, bir teslimat şirketinin logosu veya bir kişinin fotoğrafı gibi kendilerine ait bir simgesi (icon_url) bulunabilir. Android bildirimlerinde, banner\'da ve bildirim listesinde kamera resminden ayrı olarak metnin yanında küçük bir resim olarak gösterilir.</item>
         <item>Home Assistant ayarları, geliştirici araçları ve HACS uygulamada tekrar açılır. Yalnızca Yeniden Dene düğmesini gösterdiler.</item>
         <item>Güç kullanımını gösteren düğmelerde, watt değeri artık sağ kenarda yer alıyor ve yanındaki durum kalan alanın tamamını alıyor.</item>
+        <item>Ayarlar\'ın alt kısmı ve Hakkında sayfası, daha yeni bir Home Assistant veya HKI 7 mevcut olduğunda gösterilir. Home Assistant için bu, güncelleme kanalınızla (kararlı, beta veya dev) eşleşen Sürüm entegrasyonunun sensörlerini veya hiçbiri olmadığında Home Assistant web sitesini kullanır.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_0">
