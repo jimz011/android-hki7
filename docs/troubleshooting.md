@@ -275,13 +275,23 @@ to sign in again. Tap **Sign in** on the widget. Until you do, HKI 7 leaves the 
 ten minutes at a time rather than hammering the identity provider.
 [:octicons-arrow-right-24: Single sign-on](guide/connected-apps.md#single-sign-on)
 
-### Connected apps keep signing out after a few hours
+### Connected apps keep signing out
 
-How long a sign-in lasts is up to the proxy in front of the service. In Authentik it is the proxy
-provider's **Token validity** (under its advanced protocol settings); raise it, for example to
-`days=30`. With Authentik you can also give HKI 7 an
-[app password](guide/connected-apps.md#authentik-app-password), so it renews the sign-in by itself
-and nobody has to open the sign-in page.
+HKI 7 renews an expired proxy cookie by itself, so a sign-out means the identity provider's own
+sign-in has ended. With Authentik, check in this order:
+
+1. **The User Login stage of the flow your phone signs in with.** A **Network binding** or
+   **GeoIP binding** ends the sign-in every time the phone switches between Wi-Fi and mobile data
+   (logged as *Session binding broken* under **Events › Logs**). A **Session duration** of
+   `seconds=0` ends it with the browser session.
+2. **Token validity of the proxy provider.** A short value such as `hours=1` makes HKI 7 renew every
+   hour, so anything that ended the login shows up within the hour. `days=30` is a sensible value.
+3. **An [app password](guide/connected-apps.md#authentik-app-password)**, so HKI 7 can renew the
+   sign-in without Authentik's own session.
+
+With Authelia, the default `inactivity` of five minutes ends a sign-in that is not used for that
+long; tick **Remember me** when you sign in inside HKI 7.
+[:octicons-arrow-right-24: How long a sign-in lasts](guide/connected-apps.md#how-long-a-sign-in-lasts)
 
 Before 1.4.1, playing a video (the Stash player, or a video inside a web page) could also leave
 HKI 7 holding an expired sign-in until the app was restarted. Update if you are on an older version.

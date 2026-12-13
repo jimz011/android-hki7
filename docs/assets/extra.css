@@ -24,3 +24,48 @@
 .md-typeset table:not([class]) {
   font-size: 0.72rem;
 }
+
+/* Landing page: the Play Store screenshots in one row that scrolls sideways. */
+.md-typeset .hki-screenshots {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1.6em 0;
+  padding: 0.2rem 0.2rem 0.8rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+}
+
+.md-typeset .hki-screenshots:focus-visible {
+  outline: 0.1rem solid var(--md-accent-fg-color);
+  outline-offset: 0.2rem;
+}
+
+.md-typeset .hki-screenshots img {
+  flex: none;
+  width: auto;
+  max-width: none;
+  height: 18rem;
+  border-radius: 0.6rem;
+  box-shadow: var(--md-shadow-z1);
+  scroll-snap-align: start;
+}
+
+/* The watch faces are round PNGs with transparent corners: no box, and watch-sized. */
+.md-typeset .hki-screenshots img.hki-watch {
+  height: 12rem;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .hki-screenshots img {
+    height: 15rem;
+  }
+
+  .md-typeset .hki-screenshots img.hki-watch {
+    height: 10rem;
+  }
+}

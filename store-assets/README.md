@@ -23,13 +23,14 @@ launcher icon in `app/src/main/res` does not change what the store shows.
   headline changes only, in the reader's terms. Rewrite it for each release
   rather than appending; Play shows only the latest.
 
-- `screenshots/` — copies of the Play listing's screenshots for the GitHub README (in the
-  listing's order: eight phone, two tablet, two Wear OS). Phone and tablet shots are resized to
+- **Screenshots** — copies of the Play listing's screenshots live in `docs/assets/screenshots/`,
+  so the docs site can publish them too; the GitHub README and the docs homepage both use them (in
+  the listing's order: eight phone, two tablet, two Wear OS). Phone and tablet shots are resized to
   720 px high JPEGs and shown at 360 px; the watch shots keep 480 px with the round face cut out on
-  a transparent background. When the listing's screenshots change, replace these and the images
-  under **Screenshots** in the README, keeping each image's `width` and `height` attributes. They
-  sit in a `<pre>` rather than a table: a `<pre>` scrolls sideways on GitHub, while a table
-  shrinks its images to fit the page.
+  a transparent background. When the listing's screenshots change, replace these and update both
+  rows, keeping each image's `width` and `height` attributes. In the README they sit in a `<pre>`
+  rather than a table: a `<pre>` scrolls sideways on GitHub, while a table shrinks its images to
+  fit the page.
 
 ## Updating the store icon
 

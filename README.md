@@ -38,19 +38,20 @@ account. Running more than one Home Assistant? Connect to all of them.
 
 <!-- A <pre> never wraps and GitHub lets it scroll sideways, so the images stay one row at full
      size (in a table GitHub shrinks them instead). The comments keep line breaks out of the
-     <pre>. Copies of the Play Store screenshots, see store-assets/README.md. -->
-<pre><img src="store-assets/screenshots/phone-01-home.jpg" alt="Home view with the greeting, calendar, vacuum and parcels" width="203" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/phone-02-climate.jpg" alt="Climate overview with the indoor average and sensor groups" width="203" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/phone-03-room.jpg" alt="A room with adaptive lighting and light buttons" width="203" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/phone-04-energy.jpg" alt="Energy overview with live home power" width="203" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/phone-05-weather.jpg" alt="Weather popup with the forecast" width="203" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/phone-06-notifications.jpg" alt="Notification panel" width="203" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/phone-07-light.jpg" alt="Light popup with the brightness slider" width="203" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/phone-08-batteries.jpg" alt="Battery overview" width="203" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/tablet-01-home.jpg" alt="Home view on a tablet" width="325" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/tablet-02-room.jpg" alt="A room on a tablet" width="325" height="360" align="middle"> <!--
---><img src="store-assets/screenshots/wear-01-quick-actions.png" alt="Wear OS quick actions" width="240" height="240" align="middle"> <!--
---><img src="store-assets/screenshots/wear-02-thermostat.png" alt="Wear OS thermostat tile" width="240" height="240" align="middle"></pre>
+     <pre>. Copies of the Play Store screenshots, see store-assets/README.md; the docs homepage
+     shows the same files. -->
+<pre><img src="docs/assets/screenshots/phone-01-home.jpg" alt="Home view with the greeting, calendar, vacuum and parcels" width="203" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/phone-02-climate.jpg" alt="Climate overview with the indoor average and sensor groups" width="203" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/phone-03-room.jpg" alt="A room with adaptive lighting and light buttons" width="203" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/phone-04-energy.jpg" alt="Energy overview with live home power" width="203" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/phone-05-weather.jpg" alt="Weather popup with the forecast" width="203" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/phone-06-notifications.jpg" alt="Notification panel" width="203" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/phone-07-light.jpg" alt="Light popup with the brightness slider" width="203" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/phone-08-batteries.jpg" alt="Battery overview" width="203" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/tablet-01-home.jpg" alt="Home view on a tablet" width="325" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/tablet-02-room.jpg" alt="A room on a tablet" width="325" height="360" align="middle"> <!--
+--><img src="docs/assets/screenshots/wear-01-quick-actions.png" alt="Wear OS quick actions" width="240" height="240" align="middle"> <!--
+--><img src="docs/assets/screenshots/wear-02-thermostat.png" alt="Wear OS thermostat tile" width="240" height="240" align="middle"></pre>
 
 ## Features
 

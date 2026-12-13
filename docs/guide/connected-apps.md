@@ -59,6 +59,61 @@ When that happens, the service is left alone for ten minutes instead of being re
 seconds, and its widgets show **Signed out** with a **Sign in** button that opens the sign-in page
 directly. **Sign out** clears the session.
 
+### How long a sign-in lasts
+
+Behind an OIDC proxy, being signed in is two cookies, and each runs out on its own schedule:
+
+| Cookie | Set by | When it runs out |
+| --- | --- | --- |
+| **The proxy's cookie** for one app: `authentik_proxy_…` with Authentik's proxy provider, `_oauth2_proxy` with oauth2-proxy | The proxy in front of that app | The proxy sends HKI 7 to the identity provider, which signs it in again without asking, as long as the second cookie is still valid. HKI 7 follows those OIDC redirects in the background; you notice nothing |
+| **The identity provider's own sign-in**: `authentik_session` with Authentik | The login page, when you sign in | The background renewal ends on the login page. Widgets show **Signed out** until you sign in again |
+
+So a sign-out always means the **second** cookie has gone. The proxy's cookie only decides how
+often HKI 7 has to renew: with a lifetime of one hour, every hour is another chance for an ended
+login to show up. (Authelia keeps one `authelia_session` cookie for both.)
+
+These settings decide it. Change them only for the apps and login flows the phone uses, since a
+longer sign-in is also a longer window for anyone holding the phone.
+
+=== "Authentik"
+
+    - **Token validity** of each proxy provider (**Applications › Providers › *provider* › Edit ›
+      Advanced protocol settings**) is how long its `authentik_proxy_…` cookie lasts. A short
+      value such as `hours=1` is not a sign-out by itself, but it makes HKI 7 renew every hour.
+      `days=30` is a sensible value for apps HKI 7 talks to. Sign-ins that already exist keep their
+      old expiry; the next one gets the new value.
+    - **Session duration** of the **User Login** stage in your authentication flow is how long
+      Authentik's own sign-in lasts. `seconds=0` keeps it only until the browser session ends; give
+      it a real duration such as `days=30`, or set a **Remember me offset** and tick **Remember me
+      on this device** when you sign in inside HKI 7. Every flow has its own User Login stage: a
+      passkey flow and a password or social-login flow can behave differently, so check the one
+      you use on the phone.
+    - **Network binding** and **GeoIP binding** of that same User Login stage end the sign-in when
+      the network it came from changes. A phone changes networks every time it switches between
+      Wi-Fi and mobile data, which counts: with a binding on, every switch is a sign-out. Authentik
+      logs those as a logout with the reason *Session binding broken* (**Events › Logs**). Leave
+      the bindings off on the flow your phone signs in with.
+    - An [app password](#authentik-app-password) sidesteps all of this: HKI 7 renews the proxy's
+      cookie with it directly, even after Authentik's own sign-in has ended.
+
+=== "Authelia"
+
+    The session settings in Authelia's configuration decide it: `expiration` (default one hour),
+    `inactivity` (default five minutes: a sign-in that is not used for that long ends) and
+    `remember_me` (default one month, used when you tick **Remember me** on the login page).
+    Tick **Remember me** when you sign in inside HKI 7, or raise `expiration` and `inactivity`.
+
+=== "oauth2-proxy"
+
+    `--cookie-expire` (default `168h`, one week) is how long the `_oauth2_proxy` cookie lasts; `0`
+    makes it end with the browser session. After it expires, oauth2-proxy sends HKI 7 through your
+    identity provider, so it is the identity provider's own session length that decides whether
+    you are asked to sign in again.
+
+Before 1.4.1, a bug in HKI 7 itself also signed you out: after a video had played anywhere in the
+app, a failed renewal left the identity provider's *signed-out* cookie behind, and every later
+renewal sent it next to the real one until the app restarted. 1.4.1 fixes that.
+
 ### Authentik app password
 
 A browser sign-in lasts only as long as Authentik's own session; after that, someone has to open
@@ -82,9 +137,10 @@ if the phone is lost.
 
 !!! note "Authentik's proxy has to read it"
 
-    Authentik's proxy provider takes an app password from the `Authorization` header when
-    **Intercept header authentication** is on, which is the default. How long a sign-in lasts
-    before it is renewed is the proxy provider's **Token validity**.
+    Authentik's proxy provider only takes an app password from the `Authorization` header when
+    its **Intercept header authentication** setting is on. How long a sign-in lasts before it is
+    renewed is the proxy provider's **Token validity**; see
+    [How long a sign-in lasts](#how-long-a-sign-in-lasts).
 
 ## TidyShop
 
