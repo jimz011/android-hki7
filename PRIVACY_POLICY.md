@@ -1,6 +1,6 @@
 # HKI 7 Privacy Policy
 
-**Last updated: December 11, 2026**
+**Last updated: December 13, 2026**
 
 HKI 7 ("the app") is an Android client for [Home Assistant](https://www.home-assistant.io/), a home automation platform that you host yourself. This policy explains what data the app handles and where it goes.
 
@@ -59,6 +59,7 @@ Under **Settings › Connected Apps** you can connect the app directly to servic
 - The address and, where a service needs one, the API key or username and password you enter are stored on your device, separately for each Home Assistant home. They are sent **only to that service**, are never included in the app's backups, and are never passed on through Family Sharing.
 - What the app shows (photos, download queues, play history, books, and so on) is fetched **from that service** for display and is not sent anywhere else.
 - If a service sits behind a single sign-on proxy (such as Authentik, Authelia or oauth2-proxy), you sign in on its own page inside the app. The resulting session cookies are kept on your device and are only sent back to that service and its sign-on provider.
+- An Authentik app password you enter under **Settings › Connected Apps › Authentik** is encrypted with the Android Keystore and stored on your device, separately for each Home Assistant home, and is never included in backups. It is sent only over https, only to the connected apps you allow it for, and only when a sign-in has to be renewed.
 - Books you download are saved on your device: Calibre-Web downloads go through Android's download manager to your Downloads folder, and OpenBooks saves to a folder you pick yourself.
 - If you share a link with **Send to MeTube** from Android's share menu, the app receives only that link and sends it to your own MeTube.
 
@@ -106,7 +107,8 @@ A few optional features load public content from other services. None of them is
 - **Addresses for a person's location.** When you open a person's details, the coordinates shown are looked up on OpenStreetMap's [Nominatim](https://nominatim.openstreetmap.org/) service to show a street address. This falls under the same [OpenStreetMap Foundation Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy).
 - **Screensaver photos.** If you choose the **Photo** screensaver, a random landscape photo is loaded from [Lorem Picsum](https://picsum.photos/), with a few fixed photos from [Unsplash](https://unsplash.com/) as a fallback.
 - **UniFi product pictures.** The UniFi page and widgets look up product names and pictures in Ubiquiti's public device catalogue (`static.ui.com` and `images.svc.ui.com`), the same one Ubiquiti's own apps use. Only the public catalogue and pictures are downloaded; nothing about your network is sent. Ubiquiti's own privacy policy applies to these downloads.
-- **Update checks.** With **Tell me about new releases** on (Settings › About, on by default), a copy of the app that was not installed from Google Play asks GitHub's public API for the newest release. A copy installed from Google Play asks Google Play first and only contacts GitHub once Google Play has an update for it. See the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- **Update checks.** With **Tell me about new releases** on (Settings › About, on by default), the daily update notification works like this: a copy of the app that was not installed from Google Play asks GitHub's public API for the newest release, and a copy installed from Google Play asks Google Play first and only contacts GitHub once Google Play has an update for it. To show a newer version at the bottom of Settings and on the About page, any copy also asks GitHub's public API for the newest release while Settings is open (at most every six hours), and a copy newer than that release (a development build) reads the version number on the project's develop branch from `raw.githubusercontent.com`. With the setting off, none of these checks run. See the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- **Home Assistant versions.** To show when a newer Home Assistant is available, the app first uses the Version integration's sensors on your own server. Without them, while Settings is open (at most every six hours), it reads Home Assistant's public version files at `www.home-assistant.io` or `version.home-assistant.io`. Nothing about your server is sent; see the [Home Assistant privacy policy](https://www.home-assistant.io/privacy/).
 
 Services you connect yourself (see *Connected apps* above) and your self-hosted Home Assistant server are operated by you (or your server's administrator) and are outside the scope of this policy.
 

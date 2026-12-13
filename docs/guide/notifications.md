@@ -54,10 +54,55 @@ HKI 7 mirrors the official app's behaviour for the common fields:
 | `message` | Notification text. The literal value `clear_notification` cancels the notification with the matching `tag` instead of showing anything |
 | `data.tag` | Groups a notification so a later one with the same tag replaces it, and so `clear_notification` can cancel it |
 | `data.channel` | Which Android notification channel to post on |
-| `data.clickAction` | Where tapping the notification body goes |
+| `data.clickAction` | Where tapping the notification body goes: a web address, a Home Assistant path, or `entityId:<entity>` to open that entity's popup in HKI 7 (a camera opens its live view). Without it, a notification with a video plays the video |
 | `data.sticky` | Keeps the notification from being dismissed by a tap |
 | `data.actions` | Buttons on the notification — see below |
-| `data.image` | A picture shown with the notification. A full URL, or a Home Assistant path such as `/media/local/…` or `/api/image_proxy/…`, which is fetched from the server that sent the notification |
+| `data.image` | The picture of the notification, such as a camera snapshot or event preview. A full URL, or a Home Assistant path such as `/media/local/…` or `/api/image_proxy/…`, which is fetched from the server that sent the notification |
+| `data.video` | A video clip, such as UniFi Protect's `/api/unifiprotect/video/…`. Same address rules as `data.image`. See [Videos](#videos) |
+| `data.icon_url` | A small picture of what the notification is about: a delivery company's logo, a person's photo, a washing machine. Same address rules as `data.image`. See [Subject icons](#subject-icons) |
+
+Pictures, videos and icons from a Home Assistant path are fetched signed in, from the home that sent
+the notification, also when another home is active in the app. A sign-in is only ever sent to that
+server itself, never to another address in the payload.
+
+### Videos
+
+```yaml
+service: notify.mobile_app_kitchen_tablet
+data:
+  title: Front door
+  message: Person detected
+  data:
+    # The Protect integration's own addresses for one detection event
+    image: "/api/unifiprotect/thumbnail/{{ nvr_id }}/{{ event_id }}"
+    video: "/api/unifiprotect/video/{{ nvr_id }}/{{ event_id }}"
+```
+
+The notification appears straight away; the video is downloaded after it, because Home Assistant
+may need up to a minute to cut a Protect clip. HKI 7 waits for that, tries twice more if it fails,
+and gives up after three minutes or 50 MB. Streaming playlists (`.m3u8`) are not supported.
+
+While the clip downloads, its picture in the notification panel and the banner shows a spinner;
+then a play button, which plays the clip inside HKI 7. Tapping a notification that has no
+`clickAction` plays its video too. A notification without `data.image` gets a frame of the video as
+its picture.
+
+### Subject icons
+
+```yaml
+data:
+  title: Parcel delivered
+  message: Your parcel is at the front door
+  data:
+    image: /api/camera_proxy/camera.front_door
+    icon_url: /media/local/notification-icons/dhl.png
+```
+
+`data.icon_url` is shown as the large icon in Android's notification, and as a small picture to the
+right of the text in the notification panel and the banner. It is kept apart from `data.image`, so
+a camera picture and a logo can be sent together. Use a PNG with transparency for a logo: the icon
+is stored as a PNG, at most 256 pixels, and deleted with its notification. Without `icon_url`, the
+large icon is HKI 7's own. The small icon in the status bar is always HKI 7's.
 
 ## Action buttons
 
@@ -85,7 +130,10 @@ Two action names are reserved and behave differently:
 
 `URI`
 
-: Opens the `uri` directly instead of firing an event.
+: Opens the `uri` directly instead of firing an event. `uri: entityId:<entity>` opens that
+  entity's popup in HKI 7, like `clickAction` does. If the notification came from another home, HKI 7
+  switches to that home first, and with the [app lock](app-lock.md) on, the popup opens once the
+  app is unlocked.
 
 `REPLY`
 
@@ -124,7 +172,8 @@ notification from Android's notification shade, if it is there.
 
 **Settings › Notifications › Keep notifications for** decides when non-archived entries are
 removed: **12 hours**, **24 hours**, **48 hours** (the default), **7 days**, **30 days**, or **Until I delete them**. The panel never holds more than 200 entries, whatever the setting. Archived entries are
-kept indefinitely. The unread badge counts unread, non-archived entries only — and deliberately ignores
+kept indefinitely. Videos take more room: archived entries keep theirs, and of the other entries
+only the 20 newest keep their video on the device. The unread badge counts unread, non-archived entries only — and deliberately ignores
 the Events tab entirely, because a feed of doors opening would leave the badge permanently lit and
 drain it of any meaning.
 

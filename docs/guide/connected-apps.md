@@ -59,6 +59,33 @@ When that happens, the service is left alone for ten minutes instead of being re
 seconds, and its widgets show **Signed out** with a **Sign in** button that opens the sign-in page
 directly. **Sign out** clears the session.
 
+### Authentik app password
+
+A browser sign-in lasts only as long as Authentik's own session; after that, someone has to open
+the sign-in page again. With an **app password**, HKI 7 renews the sign-in by itself. Under
+**Settings › Connected Apps › Authentik**:
+
+1. In Authentik, create the app password under **Directory › Tokens and App passwords**, with
+   **App password** as its intent. Use a separate Authentik account that may only open the apps
+   HKI 7 needs: an app password skips two-factor sign-in.
+2. Enter that account's username and the app password.
+3. Under **Use it for**, turn on the connected apps it may be sent to. Only apps with an `https`
+   address can be chosen, so the password never travels unencrypted.
+4. Tap **Save and test**. The test says whether Authentik accepted it, refused it, or whether the
+   address is not behind Authentik at all (then the password is not sent).
+
+The app password is only sent when a session has to be renewed, as an ordinary HTTP Basic sign-in
+to Authentik's proxy; from then on HKI 7 uses the session Authentik answers with, exactly like a
+browser sign-in. It is encrypted with the Android Keystore, kept per home on this device and never
+part of a backup. **Remove app password** makes HKI 7 forget it; revoke it in Authentik as well
+if the phone is lost.
+
+!!! note "Authentik's proxy has to read it"
+
+    Authentik's proxy provider takes an app password from the `Authorization` header when
+    **Intercept header authentication** is on, which is the default. How long a sign-in lasts
+    before it is renewed is the proxy provider's **Token validity**.
+
 ## TidyShop
 
 [TidyShop](https://jimz011.github.io/tidyshop-connector/) is a family shopping-list app. It syncs

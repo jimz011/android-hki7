@@ -73,7 +73,9 @@ maps for [Valetudo](https://valetudo.cloud/) robots, and per-room
 Push notifications arrive from your own server over the app's own connection, including the
 `actions` buttons the official companion app supports — tapping one fires the same
 `mobile_app_notification_action` event, so automations written for the official app work
-unchanged. The Events tab reads Home Assistant's logbook live and shows what the house has been
+unchanged. A notification can carry a camera picture, a video clip that plays in the app, a
+subject icon such as a delivery company's logo, and a link that opens an entity's popup. The
+Events tab reads Home Assistant's logbook live and shows what the house has been
 doing: the front door opening, a light going off, someone arriving home.
 
 [:octicons-arrow-right-24: Notifications](guide/notifications.md) ·

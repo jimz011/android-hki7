@@ -79,6 +79,9 @@ iFrame, shared to-do lists, Find my devices, energy flow, Formula 1 (via
 - **Push notifications** from your own server, including the `actions` buttons the official app
   supports — tapping one fires the same `mobile_app_notification_action` event, so automations
   written for the official app work unchanged
+- **Rich notifications** — a camera picture, a video clip that plays in the app (UniFi Protect
+  clips included), a subject icon such as a delivery company's logo, and `entityId:` links that
+  open an entity's popup
 - **Event timeline** — a feed of what the house has been doing, read live from Home Assistant's
   logbook: the front door opening, a light going off, someone arriving home, each with the time
   and who caused it

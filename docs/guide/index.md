@@ -35,7 +35,8 @@ your question is.
 
 -   :material-bell-outline: **[Notifications](notifications.md)**
 
-    How push works, the payload fields supported, action buttons, and the history.
+    How push works, the payload fields supported (pictures, videos, icons, entity links), action
+    buttons, and the history.
 
 -   :material-timeline-text-outline: **[Event timeline](events.md)**
 

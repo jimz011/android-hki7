@@ -20,7 +20,8 @@ Your profile as this app knows it.
 
 - **Home Assistant instances** — the list of homes, the active one, rename and remove, and
   **Add Home Assistant instance**. Each home keeps its own login, dashboard, notification and
-  location settings. Swipe left from the upper-right edge of the dashboard to switch.
+  location settings. Swipe left from the upper-right edge of the dashboard to switch. The active
+  home shows its Home Assistant version under its address.
 - **Active connection** — current status and which route is in use, with **Refresh connection**.
 - **Remote access (optional)** — external URL or Nabu Casa URL.
 - **Local network (optional)** — internal URL plus home Wi-Fi names, with **Add current network**.
@@ -187,6 +188,10 @@ and, where it has one, an API key or login, with **Test**, **Save** and **Discon
 **Single sign-on** section for a service behind a sign-in page. NZBHydra also chooses the downloader
 results are sent to. Everything is stored per home on this device and left out of backups.
 
+**Authentik** stores an app password and the connected apps it may be sent to, so apps behind
+Authentik stay signed in without visiting the sign-in page.
+[:octicons-arrow-right-24: Authentik app password](../guide/connected-apps.md#authentik-app-password)
+
 [:octicons-arrow-right-24: Connected apps](../guide/connected-apps.md)
 
 ### NFC Tags
@@ -241,10 +246,15 @@ before the page closes.
 
 *Project information, licensing and community support.*
 
+The bottom of the Settings menu shows the installed HKI 7 version and the connected home's Home
+Assistant version, and under them a line such as *HKI 7 1.4.2 available • Home Assistant
+2026.12.3 available* when either has a newer version. The same line is on the About page. See
+[Newer versions](#newer-versions).
+
 ### About
 
-What HKI 7 is and how it is built. Also where **app updates** live: HKI 7 checks once a day and
-tells you when a newer version is out.
+What HKI 7 is and how it is built, with the HKI 7 and Home Assistant versions. Also where **app
+updates** live: HKI 7 checks once a day and tells you when a newer version is out.
 
 What it checks depends on where this copy came from. A copy you installed yourself watches the
 GitHub releases and hears about a release as soon as it is published. A copy from Google Play is
@@ -254,6 +264,31 @@ you to a listing still showing the version you already have.
 
 **Update now** goes to Play or to the release page accordingly. An app distributed through Play may
 not update itself by any other route.
+
+#### Newer versions
+
+The *available* line at the bottom of Settings and on the About page is worked out like this. Both
+are checked at most every six hours, while Settings is open.
+
+**Home Assistant.** If Home Assistant's [Version](https://www.home-assistant.io/integrations/version/)
+integration is installed, its sensors decide. You can have several, on different channels
+(stable, beta, dev); HKI 7 takes the one on your own channel. Your channel is the one of the
+version you run, or beta or dev when Supervisor's own Home Assistant Core update offers a beta or
+dev build, so a home on the beta channel still counts as beta while it runs a stable release
+between two betas. With no sensor on your channel, the nearest channel is used, and of several
+sensors on one channel the newest version wins. The integration names the channel only in the
+sensor's name (*Home Assistant Versions Beta*, `sensor.home_assistant_versions_beta`), which is
+where HKI 7 reads it; for an administrator it also recognises renamed sensors. The *Current
+version* sensor, which repeats what you run, is not used.
+
+Without Version sensors, HKI 7 reads Home Assistant's public version files: home-assistant.io's
+for stable, and version.home-assistant.io (the file Supervisor itself installs from) for beta and
+dev.
+
+**HKI 7.** The newest GitHub release, under the same Play rule as above. If the copy you run is
+newer than that release (a development build, or a Play version whose GitHub release has not been
+published yet), HKI 7 compares with the version on the develop branch instead and shows it as
+*(develop)*. With **Tell me about new releases** off, HKI 7 does not check at all.
 
 ### License
 

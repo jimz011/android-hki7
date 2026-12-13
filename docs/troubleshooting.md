@@ -275,6 +275,17 @@ to sign in again. Tap **Sign in** on the widget. Until you do, HKI 7 leaves the 
 ten minutes at a time rather than hammering the identity provider.
 [:octicons-arrow-right-24: Single sign-on](guide/connected-apps.md#single-sign-on)
 
+### Connected apps keep signing out after a few hours
+
+How long a sign-in lasts is up to the proxy in front of the service. In Authentik it is the proxy
+provider's **Token validity** (under its advanced protocol settings); raise it, for example to
+`days=30`. With Authentik you can also give HKI 7 an
+[app password](guide/connected-apps.md#authentik-app-password), so it renews the sign-in by itself
+and nobody has to open the sign-in page.
+
+Before 1.4.1, playing a video (the Stash player, or a video inside a web page) could also leave
+HKI 7 holding an expired sign-in until the app was restarted. Update if you are on an older version.
+
 ### The UniFi or Unraid tab is missing
 
 The tab only appears once its Home Assistant integration is installed. Under
