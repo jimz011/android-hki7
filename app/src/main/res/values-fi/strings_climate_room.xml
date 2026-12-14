@@ -102,6 +102,7 @@
         <item>Kaksi heti peräkkäin lähetettyä ilmoitusta ei enää menetä toista. Kun taustailmoitukset olivat päällä, ensimmäisen tallentaminen aloitti yhteyden uudelleen Home Assistant ennen kuin toinen oli vastaanotettu.</item>
         <item>Ilmoitukset tulevat näkyviin heti, ja niiden kuva ja kuvake lisätään heti, kun ne on ladattu. Hidas tai tavoittamaton kuva ei enää viivytä ilmoitusta tai estä seuraavaa saapumasta.</item>
         <item>Kun useita ilmoituksia saapuu sovelluksen ollessa auki, bannerissa näkyy uusin ja kuinka monta muuta odottaa ilmoituslistalla.</item>
+        <item>Kanavalla: alarm_stream (tai alarm_stream_max täydellä äänenvoimakkuudella) lähetetyt ilmoitukset soivat myös puhelimen ollessa äänettömällä, kuten virallisessa Home Assistant-sovelluksessa. Kätevä ovikelloksi.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

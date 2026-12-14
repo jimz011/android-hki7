@@ -4837,4 +4837,6 @@
     <string name="settings_hki_update_available">HKI 7 %1$s disponível</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s disponível (%2$s)</string>
     <string name="notification_banner_more">+%1$d mais na lista de notificações</string>
+    <string name="background_notification_channel_alarm_stream">Alarmes (toca quando silencioso)</string>
+    <string name="background_notification_channel_alarm_stream_description">Toca no volume do alarme, para que essas notificações sejam ouvidas quando o telefone estiver no modo silencioso ou vibrar. Para ouvi-los também durante o Não perturbe, ative os alarmes em Não perturbe ou ative Substituir Não perturbe aqui.</string>
 </resources>

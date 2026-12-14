@@ -80,6 +80,8 @@
     <string name="reorder_categories_subtitle">Arrastre para establecer el orden en que aparecen los mosaicos de categorías.</string>
     <string name="select_all">Seleccionar todo</string>
     <string name="deselect_all">Deseleccionar todo</string>
+    <string name="background_notification_channel_alarm_stream">Alarmas (suena cuando está en silencio)</string>
+    <string name="background_notification_channel_alarm_stream_description">Reproduce el volumen de la alarma, por lo que estas notificaciones se escuchan cuando el teléfono está en silencio o vibra. Para escucharlas también durante No molestar, permita las alarmas en No molestar o active Anular No molestar aquí.</string>
     <string name="button_style_centered">Centrado</string>
     <string name="button_elements">Elementos</string>
     <string name="button_elements_description">Lo que aparece en este botón. Oculta el nombre y el estado de un icono por sí solo.</string>

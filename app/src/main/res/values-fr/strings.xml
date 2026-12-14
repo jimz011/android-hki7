@@ -80,6 +80,8 @@
     <string name="reorder_categories_subtitle">Faites glisser pour définir l’ordre dans lequel les vignettes de catégorie apparaissent.</string>
     <string name="select_all">Tout sélectionner</string>
     <string name="deselect_all">Tout désélectionner</string>
+    <string name="background_notification_channel_alarm_stream">Alarmes (sonne lorsqu\'il est silencieux)</string>
+    <string name="background_notification_channel_alarm_stream_description">Joue sur le volume de l\'alarme, de sorte que ces notifications soient entendues lorsque le téléphone est en mode silencieux ou vibre. Pour les entendre également pendant Ne pas déranger, autorisez les alarmes dans Ne pas déranger ou activez Ignorer Ne pas déranger ici.</string>
     <string name="button_style_centered">Centré</string>
     <string name="button_elements">Éléments</string>
     <string name="button_elements_description">Ce qui apparaît sur ce bouton. Masquez le nom et l’état d’une icône seule.</string>

@@ -304,6 +304,8 @@
     <string name="select_all">すべて選択</string>
     <string name="deselect_all">すべての選択を解除します</string>
     <string name="background_notification_channel_general">一般</string>
+    <string name="background_notification_channel_alarm_stream">アラーム（静かなときに鳴る）</string>
+    <string name="background_notification_channel_alarm_stream_description">アラームの音量で再生されるため、電話機がサイレントまたは振動しているときにこれらの通知が聞こえます。おやすみモード中にアラームを聞くには、おやすみモードでアラームを許可するか、ここで [おやすみモードの上書き] をオンにします。</string>
     <string name="background_location_channel_name">位置情報の共有</string>
     <string name="background_location_channel_description">Home Assistant内で端末の位置情報を最新の状態に保ちます</string>
     <string name="background_location_notification_title">Home Assistant位置情報共有</string>

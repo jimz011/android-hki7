@@ -636,6 +636,7 @@
         <item>Twee meldingen die direct na elkaar worden verzonden, verliezen de tweede niet meer. Terwijl achtergrondmeldingen waren ingeschakeld, werd door het opslaan van de eerste de verbinding met Home Assistant opnieuw gestart voordat de tweede was ontvangen.</item>
         <item>Meldingen verschijnen meteen en hun afbeelding en pictogram worden toegevoegd zodra ze zijn gedownload. Een langzame of onbereikbare foto vertraagt niet langer een melding of zorgt ervoor dat de volgende niet arriveert.</item>
         <item>Wanneer er meerdere meldingen binnenkomen terwijl de app geopend is, toont de banner de nieuwste en hoeveel er nog meer in de meldingenlijst staan.</item>
+        <item>Meldingen verzonden met kanaal: alarm_stream (of alarm_stream_max voor volledig volume) gaan over, zelfs als de telefoon op stil staat, zoals in de officiële Home Assistant app. Handig voor een deurbel.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

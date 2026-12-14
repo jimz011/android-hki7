@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,Vybrať všetko,
 deselect_all,,Deselect all,Zrušte výber všetkých,
 background_notification_channel_general,,General,generál,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),Budíky (v tichosti zvoní),
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.","Prehráva sa pri hlasitosti budíka, takže tieto upozornenia zaznie, keď je telefón v tichom režime alebo vibruje. Ak ich chcete počuť aj počas režimu Nerušiť, povoľte budíky v režime Nerušiť alebo tu zapnite možnosť Prepísať režim bez vyrušení.",
 background_location_channel_name,,Location sharing,Zdieľanie polohy,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Udržuje aktuálnu polohu vášho zariadenia v Home Assistant,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant zdieľanie polohy,don't translate Home Assistant
@@ -3879,6 +3881,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d ďalšie v z
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.","Dve notifikácie odoslané hneď po sebe už nestrácajú druhú. Keď sú upozornenia na pozadí zapnuté, uložením prvého sa reštartovalo pripojenie k Home Assistant pred prijatím druhého.",don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",Oznámenia sa zobrazia okamžite a ich obrázok a ikona sa pridajú hneď po stiahnutí. Pomalý alebo nedostupný obrázok už nezdržuje upozornenie ani nezabráni doručeniu ďalšieho.,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Keď počas otvorenej aplikácie príde niekoľko upozornení, na banneri sa zobrazí najnovšia a koľko ďalších čaká v zozname upozornení.",
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Upozornenia odosielané kanálom: alarm_stream (alebo alarm_stream_max pre plnú hlasitosť) zvonia, aj keď je telefón v tichom režime, ako v oficiálnej aplikácii Home Assistant. Praktické pre zvonček.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

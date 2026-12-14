@@ -304,6 +304,8 @@
     <string name="select_all">Válassza ki az összeset</string>
     <string name="deselect_all">Törölje az összes kijelölését</string>
     <string name="background_notification_channel_general">Általános</string>
+    <string name="background_notification_channel_alarm_stream">Riasztások (cseng, ha néma)</string>
+    <string name="background_notification_channel_alarm_stream_description">Az ébresztés hangerején játszik le, így ezek az értesítések akkor hallhatók, amikor a telefon néma vagy rezeg. Ha a Ne zavarjanak módban is hallani szeretné őket, engedélyezze a riasztásokat a Ne zavarjanak módban, vagy kapcsolja be itt a Ne zavarjanak felülírást.</string>
     <string name="background_location_channel_name">Helymegosztás</string>
     <string name="background_location_channel_description">Naprakészen tartja az eszköz helyét itt: Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant helymegosztás</string>

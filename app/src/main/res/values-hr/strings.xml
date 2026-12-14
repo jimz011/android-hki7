@@ -304,6 +304,8 @@
     <string name="select_all">Odaberite sve</string>
     <string name="deselect_all">Poništi odabir svih</string>
     <string name="background_notification_channel_general">General</string>
+    <string name="background_notification_channel_alarm_stream">Alarmi (zvoni kada su tihi)</string>
+    <string name="background_notification_channel_alarm_stream_description">Reproducira na glasnoći alarma, tako da se ove obavijesti čuju kada je telefon utišan ili vibrira. Da biste ih čuli i tijekom Ne uznemiravaj, dopustite alarme u Ne uznemiravaj ili ovdje uključite Nadjačaj Ne uznemiravaj.</string>
     <string name="background_location_channel_name">Dijeljenje lokacije</string>
     <string name="background_location_channel_description">Održava lokaciju vašeg uređaja ažurnom u Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant dijeljenje lokacije</string>

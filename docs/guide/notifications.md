@@ -53,7 +53,9 @@ HKI 7 mirrors the official app's behaviour for the common fields:
 | `title` | Notification title |
 | `message` | Notification text. The literal value `clear_notification` cancels the notification with the matching `tag` instead of showing anything |
 | `data.tag` | Groups a notification so a later one with the same tag replaces it, and so `clear_notification` can cancel it |
-| `data.channel` | Which Android notification channel to post on |
+| `data.channel` | Which Android notification channel to post on. `alarm_stream` and `alarm_stream_max` ring even with the phone on silent. See [Ring through silent mode](#ring-through-silent-mode) |
+| `data.importance` | `max`, `high`, `default`, `low` or `min`: the channel's importance, applied when the channel is first created. Default `high` |
+| `data.priority` | `max`, `high`, `default`, `low` or `min`. Default `high` |
 | `data.clickAction` | Where tapping the notification body goes: a web address, a Home Assistant path, or `entityId:<entity>` to open that entity's popup in HKI 7 (a camera opens its live view). Without it, a notification with a video plays the video |
 | `data.sticky` | Keeps the notification from being dismissed by a tap |
 | `data.actions` | Buttons on the notification — see below |
@@ -64,6 +66,27 @@ HKI 7 mirrors the official app's behaviour for the common fields:
 Pictures, videos and icons from a Home Assistant path are fetched signed in, from the home that sent
 the notification, also when another home is active in the app. A sign-in is only ever sent to that
 server itself, never to another address in the payload.
+
+### Ring through silent mode
+
+```yaml
+service: notify.mobile_app_pixel
+data:
+  title: Doorbell
+  message: Someone is at the front door
+  data:
+    channel: alarm_stream
+```
+
+With `channel: alarm_stream`, the notification sound plays on the **alarm** volume, like in the
+official Home Assistant app. Silent and vibrate mode don't mute it, and Do Not Disturb lets it
+through when it allows alarms (most Do Not Disturb setups do). `alarm_stream_max` also turns the
+alarm volume all the way up for the sound and puts it back afterwards.
+
+These notifications get their own channel per home, **Alarms (rings when silent)**. To have them
+show and ring during Do Not Disturb even when it blocks alarms, open that channel in Android's
+notification settings and turn on **Override Do Not Disturb**. The sound stops when you tap or
+swipe the notification away.
 
 ### Videos
 

@@ -304,6 +304,8 @@
     <string name="select_all">حدد الكل</string>
     <string name="deselect_all">قم بإلغاء تحديد الكل</string>
     <string name="background_notification_channel_general">عام</string>
+    <string name="background_notification_channel_alarm_stream">الإنذارات (رنين عندما تكون صامتة)</string>
+    <string name="background_notification_channel_alarm_stream_description">يتم تشغيلها على مستوى صوت المنبه، بحيث يتم سماع هذه الإشعارات عندما يكون الهاتف في وضع صامت أو يهتز. لسماعها أيضًا أثناء عدم الإزعاج، اسمح للمنبهات في عدم الإزعاج أو قم بتشغيل تجاوز عدم الإزعاج هنا.</string>
     <string name="background_location_channel_name">مشاركة الموقع</string>
     <string name="background_location_channel_description">يحافظ على تحديث موقع جهازك في Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant مشاركة الموقع</string>

@@ -4,6 +4,7 @@
         <item>Duas notificações enviadas uma após a outra não perdem mais a segunda. Com as notificações em segundo plano ativadas, o armazenamento da primeira reiniciou a conexão com Home Assistant antes que a segunda fosse recebida.</item>
         <item>As notificações aparecem imediatamente e sua imagem e ícone são adicionados assim que são baixados. Uma imagem lenta ou inacessível não atrasa mais uma notificação nem impede a chegada da próxima.</item>
         <item>Quando chegam diversas notificações enquanto o aplicativo está aberto, o banner mostra a mais nova e quantas mais estão aguardando na lista de notificações.</item>
+        <item>Notificações enviadas com canal: alarm_stream (ou alarm_stream_max para volume máximo) tocam mesmo quando o telefone está no modo silencioso, como no aplicativo oficial Home Assistant. Útil para uma campainha.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

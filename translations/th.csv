@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,เลือกทั้งหมด,
 deselect_all,,Deselect all,ยกเลิกการเลือกทั้งหมด,
 background_notification_channel_general,,General,ทั่วไป,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),นาฬิกาปลุก (ส่งเสียงเมื่อเงียบ),
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.",เล่นโดยใช้ระดับเสียงปลุก เพื่อให้ได้ยินการแจ้งเตือนเหล่านี้เมื่อโทรศัพท์ปิดเสียงหรือสั่น หากต้องการฟังในระหว่างโหมดห้ามรบกวนด้วย ให้ตั้งปลุกในโหมดห้ามรบกวนหรือเปิดแทนที่โหมดห้ามรบกวนที่นี่,
 background_location_channel_name,,Location sharing,การแชร์ตำแหน่ง,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,ทำให้ตำแหน่งอุปกรณ์ของคุณเป็นปัจจุบันอยู่เสมอใน Home Assistant,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant การแชร์ตำแหน่ง,don't translate Home Assistant
@@ -3747,6 +3749,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d เพิ่
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.",การแจ้งเตือนสองครั้งที่ส่งติดต่อกันจะไม่สูญเสียการแจ้งเตือนที่สองอีกต่อไป เมื่อเปิดการแจ้งเตือนในเบื้องหลัง การจัดเก็บอันแรกจะรีสตาร์ทการเชื่อมต่อกับ Home Assistant ก่อนที่จะได้รับอันที่สอง,don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",การแจ้งเตือนจะปรากฏขึ้นทันที และรูปภาพและไอคอนจะถูกเพิ่มทันทีที่ดาวน์โหลด รูปภาพที่ช้าหรือไม่สามารถเข้าถึงได้จะไม่ทำให้การแจ้งเตือนล่าช้าอีกต่อไปหรือป้องกันไม่ให้รูปภาพถัดไปมาถึงอีกต่อไป,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",เมื่อมีการแจ้งเตือนหลายครั้งมาถึงในขณะที่แอปเปิดอยู่ แบนเนอร์จะแสดงการแจ้งเตือนใหม่ล่าสุดและมีอีกกี่รายการที่รออยู่ในรายการการแจ้งเตือน,
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.",การแจ้งเตือนที่ส่งพร้อมช่อง: alarm_stream (หรือ alarm_stream_max สำหรับระดับเสียงสูงสุด) จะดังแม้ในขณะที่โทรศัพท์ปิดเสียงอยู่ เช่นเดียวกับในแอป Home Assistant อย่างเป็นทางการ มีประโยชน์สำหรับกริ่งประตู,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

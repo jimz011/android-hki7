@@ -304,6 +304,8 @@
     <string name="select_all">Atlasiet visu</string>
     <string name="deselect_all">Noņemiet visu atlasi</string>
     <string name="background_notification_channel_general">Ģenerālis</string>
+    <string name="background_notification_channel_alarm_stream">Modinātāji (zvana, kad klusē)</string>
+    <string name="background_notification_channel_alarm_stream_description">Atskaņo modinātāja skaļumā, tāpēc šie paziņojumi tiek dzirdami, kad tālrunis ir kluss vai vibrē. Lai tos dzirdētu arī režīma Netraucēt laikā, atļaujiet trauksmes signālus režīmā Netraucēt vai šeit ieslēdziet Ignorēt režīmu Netraucēt.</string>
     <string name="background_location_channel_name">Atrašanās vietas kopīgošana</string>
     <string name="background_location_channel_description">Jūsu ierīces atrašanās vieta tiek atjaunināta Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant atrašanās vietas kopīgošana</string>

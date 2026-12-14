@@ -304,6 +304,8 @@
     <string name="select_all">Välj alla</string>
     <string name="deselect_all">Avmarkera alla</string>
     <string name="background_notification_channel_general">Allmän</string>
+    <string name="background_notification_channel_alarm_stream">Larm (ringar när det är tyst)</string>
+    <string name="background_notification_channel_alarm_stream_description">Spelar på larmvolymen, så dessa aviseringar hörs när telefonen är på tyst eller vibrerar. För att även höra dem under Stör ej, tillåt larm i Stör ej eller aktivera Åsidosätt Stör ej här.</string>
     <string name="background_location_channel_name">Platsdelning</string>
     <string name="background_location_channel_description">Håller din enhets plats uppdaterad i Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant platsdelning</string>

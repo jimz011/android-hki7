@@ -304,6 +304,8 @@
     <string name="select_all">Velg alle</string>
     <string name="deselect_all">Fjern markeringen av alle</string>
     <string name="background_notification_channel_general">General</string>
+    <string name="background_notification_channel_alarm_stream">Alarmer (ringer når det er stille)</string>
+    <string name="background_notification_channel_alarm_stream_description">Spiller på alarmvolumet, slik at disse varslene høres når telefonen er på lydløs eller vibrerer. For også å høre dem under Ikke forstyrr, tillat alarmer i Ikke forstyrr eller slå på Overstyr Ikke forstyrr her.</string>
     <string name="background_location_channel_name">Posisjonsdeling</string>
     <string name="background_location_channel_description">Holder enhetens posisjon oppdatert i Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant posisjonsdeling</string>

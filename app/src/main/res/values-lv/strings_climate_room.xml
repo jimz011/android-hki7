@@ -85,6 +85,7 @@
         <item>Divi paziņojumi, kas nosūtīti uzreiz viens pēc otra, vairs nezaudē otro. Kad fona paziņojumi ir ieslēgti, saglabājot pirmo, savienojums ar Home Assistant tika restartēts, pirms tika saņemts otrais.</item>
         <item>Paziņojumi tiek parādīti uzreiz, un to attēls un ikona tiek pievienoti, tiklīdz tie ir lejupielādēti. Lēns vai nesasniedzams attēls vairs neaizkavē paziņojuma sniegšanu un neaizkavē nākamā attēla saņemšanu.</item>
         <item>Kad tiek saņemti vairāki paziņojumi, kamēr lietotne ir atvērta, reklāmkarogs parāda jaunāko un to, cik vēl gaida paziņojumu sarakstā.</item>
+        <item>Paziņojumi, kas nosūtīti ar kanālu: alarm_stream (vai alarm_stream_max pilnam skaļumam) zvana pat tad, kad tālrunis ir kluss, piemēram, oficiālajā lietotnē Home Assistant. Ērts durvju zvanam.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

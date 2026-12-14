@@ -85,6 +85,7 @@
         <item>Két, közvetlenül egymás után küldött értesítés már nem veszíti el a másodikat. A háttérértesítések bekapcsolása mellett az első tárolása újraindította a kapcsolatot a Home Assistant-val, mielőtt a második megérkezett volna.</item>
         <item>Az értesítések azonnal megjelennek, és a kép és az ikon a letöltés után azonnal hozzáadásra kerül. A lassú vagy elérhetetlen kép már nem késlelteti az értesítést, és nem akadályozza meg a következő megérkezését.</item>
         <item>Ha több értesítés érkezik, miközben az alkalmazás nyitva van, a szalaghirdetés mutatja a legújabbat, és azt, hogy hány további várakozik az értesítési listában.</item>
+        <item>Az alarm_stream (vagy teljes hangerő esetén alarm_stream_max) csatornával küldött értesítések akkor is csengenek, ha a telefon néma, mint a hivatalos Home Assistant alkalmazásban. Jól használható ajtócsengőnek.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

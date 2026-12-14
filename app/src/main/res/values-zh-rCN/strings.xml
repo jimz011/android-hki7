@@ -4735,4 +4735,6 @@
     <string name="settings_hki_update_available">HKI 7 %1$s 可用</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s 可用 (%2$s)</string>
     <string name="notification_banner_more">通知列表中还有 %1$d 条</string>
+    <string name="background_notification_channel_alarm_stream">警报（静音时响铃）</string>
+    <string name="background_notification_channel_alarm_stream_description">以闹钟音量播放，以便在手机处于静音或振动状态时听到这些通知。要在“请勿打扰”期间也听到它们，请在“请勿打扰”中允许闹钟或在此处打开“覆盖请勿打扰”。</string>
 </resources>

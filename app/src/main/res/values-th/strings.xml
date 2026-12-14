@@ -304,6 +304,8 @@
     <string name="select_all">เลือกทั้งหมด</string>
     <string name="deselect_all">ยกเลิกการเลือกทั้งหมด</string>
     <string name="background_notification_channel_general">ทั่วไป</string>
+    <string name="background_notification_channel_alarm_stream">นาฬิกาปลุก (ส่งเสียงเมื่อเงียบ)</string>
+    <string name="background_notification_channel_alarm_stream_description">เล่นโดยใช้ระดับเสียงปลุก เพื่อให้ได้ยินการแจ้งเตือนเหล่านี้เมื่อโทรศัพท์ปิดเสียงหรือสั่น หากต้องการฟังในระหว่างโหมดห้ามรบกวนด้วย ให้ตั้งปลุกในโหมดห้ามรบกวนหรือเปิดแทนที่โหมดห้ามรบกวนที่นี่</string>
     <string name="background_location_channel_name">การแชร์ตำแหน่ง</string>
     <string name="background_location_channel_description">ทำให้ตำแหน่งอุปกรณ์ของคุณเป็นปัจจุบันอยู่เสมอใน Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant การแชร์ตำแหน่ง</string>

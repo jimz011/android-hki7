@@ -304,6 +304,8 @@
     <string name="select_all">בחר הכל</string>
     <string name="deselect_all">בטל את הבחירה בכולם</string>
     <string name="background_notification_channel_general">כְּלָלִי</string>
+    <string name="background_notification_channel_alarm_stream">אזעקות (צלצול כששותקים)</string>
+    <string name="background_notification_channel_alarm_stream_description">מנגן על עוצמת הקול של האזעקה, כך שההתראות הללו נשמעות כשהטלפון במצב שקט או רוטט. כדי לשמוע אותם גם במהלך \'נא לא להפריע\', אפשר התרעות ב\'נא לא להפריע\' או הפעל את \'עקוף נא לא להפריע\' כאן.</string>
     <string name="background_location_channel_name">שיתוף מיקום</string>
     <string name="background_location_channel_description">שומר על מיקום המכשיר שלך מעודכן ב-Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant שיתוף מיקום</string>

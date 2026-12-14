@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,Atlasiet visu,
 deselect_all,,Deselect all,Noņemiet visu atlasi,
 background_notification_channel_general,,General,Ģenerālis,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),"Modinātāji (zvana, kad klusē)",
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.","Atskaņo modinātāja skaļumā, tāpēc šie paziņojumi tiek dzirdami, kad tālrunis ir kluss vai vibrē. Lai tos dzirdētu arī režīma Netraucēt laikā, atļaujiet trauksmes signālus režīmā Netraucēt vai šeit ieslēdziet Ignorēt režīmu Netraucēt.",
 background_location_channel_name,,Location sharing,Atrašanās vietas kopīgošana,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Jūsu ierīces atrašanās vieta tiek atjaunināta Home Assistant,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant atrašanās vietas kopīgošana,don't translate Home Assistant
@@ -3813,6 +3815,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d vēl paziņo
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.","Divi paziņojumi, kas nosūtīti uzreiz viens pēc otra, vairs nezaudē otro. Kad fona paziņojumi ir ieslēgti, saglabājot pirmo, savienojums ar Home Assistant tika restartēts, pirms tika saņemts otrais.",don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.","Paziņojumi tiek parādīti uzreiz, un to attēls un ikona tiek pievienoti, tiklīdz tie ir lejupielādēti. Lēns vai nesasniedzams attēls vairs neaizkavē paziņojuma sniegšanu un neaizkavē nākamā attēla saņemšanu.",
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Kad tiek saņemti vairāki paziņojumi, kamēr lietotne ir atvērta, reklāmkarogs parāda jaunāko un to, cik vēl gaida paziņojumu sarakstā.",
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Paziņojumi, kas nosūtīti ar kanālu: alarm_stream (vai alarm_stream_max pilnam skaļumam) zvana pat tad, kad tālrunis ir kluss, piemēram, oficiālajā lietotnē Home Assistant. Ērts durvju zvanam.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,

@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,בחר הכל,
 deselect_all,,Deselect all,בטל את הבחירה בכולם,
 background_notification_channel_general,,General,כְּלָלִי,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),אזעקות (צלצול כששותקים),
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.","מנגן על עוצמת הקול של האזעקה, כך שההתראות הללו נשמעות כשהטלפון במצב שקט או רוטט. כדי לשמוע אותם גם במהלך 'נא לא להפריע', אפשר התרעות ב'נא לא להפריע' או הפעל את 'עקוף נא לא להפריע' כאן.",
 background_location_channel_name,,Location sharing,שיתוף מיקום,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,שומר על מיקום המכשיר שלך מעודכן ב-Home Assistant,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant שיתוף מיקום,don't translate Home Assistant
@@ -3879,6 +3881,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d נוספים
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.","שתי התראות שנשלחות מיד אחרי זו כבר לא מאבדות את השנייה. עם התראות רקע מופעלות, אחסון הראשון הפעיל מחדש את החיבור ל-Home Assistant לפני שהשני התקבל.",don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.","התראות מופיעות מיד, והתמונה והסמל שלהן מתווספים ברגע שהורדתם. תמונה איטית או בלתי ניתנת להשגה כבר לא מעכבת הודעה או מונעת מהבאה להגיע.",
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","כאשר מספר התראות מגיעות בזמן שהאפליקציה פתוחה, הבאנר מציג את העדכנית ביותר וכמה עוד ממתינים ברשימת ההתראות.",
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","הודעות שנשלחו עם הערוץ: alarm_stream (או alarm_stream_max עבור עוצמת הקול המלאה) מצלצלות גם כשהטלפון במצב שקט, כמו באפליקציה הרשמית Home Assistant. שימושי עבור פעמון דלת.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

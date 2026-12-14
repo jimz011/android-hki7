@@ -304,6 +304,8 @@
     <string name="select_all">Zaznacz wszystko</string>
     <string name="deselect_all">Odznacz wszystko</string>
     <string name="background_notification_channel_general">Ogólny</string>
+    <string name="background_notification_channel_alarm_stream">Alarmy (dzwoni, gdy jest cicho)</string>
+    <string name="background_notification_channel_alarm_stream_description">Odtwarza głośność alarmu, dzięki czemu powiadomienia będą słyszalne, gdy telefon będzie wyciszony lub wibruje. Aby słyszeć je także w trybie Nie przeszkadzać, zezwól na alarmy w trybie Nie przeszkadzać lub włącz tutaj opcję Zastąp tryb Nie przeszkadzać.</string>
     <string name="background_location_channel_name">Udostępnianie lokalizacji</string>
     <string name="background_location_channel_description">Aktualizuje lokalizację Twojego urządzenia w Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant udostępnianie lokalizacji</string>

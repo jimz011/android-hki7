@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,選擇全部,
 deselect_all,,Deselect all,取消全選,
 background_notification_channel_general,,General,一般,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),警報（靜音時響鈴）,
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.",以鬧鐘音量播放，以便在手機處於靜音或振動狀態時聽到這些通知。要在“請勿打擾”期間也聽到它們，請在“請勿打擾”中允許鬧鐘或在此處打開“覆蓋請勿打擾”。,
 background_location_channel_name,,Location sharing,位置分享,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,讓您裝置的位置在 Home Assistant 中保持最新,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant 位置分享,don't translate Home Assistant
@@ -3747,6 +3749,7 @@ notification_banner_more,,+%1$d more in the notification list,通知清單中還
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.",連續發送的兩個通知不再遺失第二個通知。開啟後台通知後，儲存第一個通知會在收到第二個通知之前重新啟動與 Home Assistant 的連線。,don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",通知會立即出現，下載後會立即新增其圖片和圖示。緩慢或無法存取的圖片不再延遲通知或阻止下一個通知到達。,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",當應用程式開啟時收到多個通知時，橫幅會顯示最新的通知以及通知清單中還有多少通知正在等待。,
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.",使用通道發送的通知：alarm_stream（或最大音量的alarm_stream_max）即使在手機處於靜音狀態時也會響起，就像在官方 Home Assistant 應用程式中一樣。方便用作門鈴。,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

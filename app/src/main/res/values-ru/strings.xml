@@ -304,6 +304,8 @@
     <string name="select_all">Выбрать все</string>
     <string name="deselect_all">Отменить выбор всех</string>
     <string name="background_notification_channel_general">Общий</string>
+    <string name="background_notification_channel_alarm_stream">Сигналы тревоги (звонят, когда тихо)</string>
+    <string name="background_notification_channel_alarm_stream_description">Воспроизводится на громкости будильника, поэтому эти уведомления слышны, когда телефон находится в беззвучном режиме или вибрирует. Чтобы также слышать их во время режима «Не беспокоить», разрешите сигналы будильника в режиме «Не беспокоить» или включите здесь параметр «Переопределить режим «Не беспокоить».</string>
     <string name="background_location_channel_name">Передача местоположения</string>
     <string name="background_location_channel_description">Сохраняет актуальность местоположения вашего устройства в Home Assistant.</string>
     <string name="background_location_notification_title">Home Assistant обмен данными о местоположении</string>

@@ -644,6 +644,7 @@
         <item>Due notifiche inviate una dopo l\'altra non perdono più la seconda. Con le notifiche in background attive, la memorizzazione della prima ha riavviato la connessione a Home Assistant prima che la seconda fosse ricevuta.</item>
         <item>Le notifiche vengono visualizzate immediatamente e la loro immagine e icona vengono aggiunte non appena vengono scaricate. Un\'immagine lenta o irraggiungibile non ritarda più una notifica né impedisce l\'arrivo di quella successiva.</item>
         <item>Quando arrivano più notifiche mentre l\'app è aperta, il banner mostra quella più recente e quante altre sono in attesa nell\'elenco delle notifiche.</item>
+        <item>Le notifiche inviate con il canale: alarm_stream (o alarm_stream_max per il volume massimo) squillano anche quando il telefono è in modalità silenziosa, come nell\'app ufficiale Home Assistant. Utile per un campanello.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

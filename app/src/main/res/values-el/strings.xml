@@ -304,6 +304,8 @@
     <string name="select_all">Επιλέξτε όλα</string>
     <string name="deselect_all">Αποεπιλογή όλων</string>
     <string name="background_notification_channel_general">Γενικός</string>
+    <string name="background_notification_channel_alarm_stream">Συναγερμοί (κουδουνίζει όταν είναι σιωπηλός)</string>
+    <string name="background_notification_channel_alarm_stream_description">Παίζει στην ένταση του ξυπνητηριού, έτσι ώστε αυτές οι ειδοποιήσεις να ακούγονται όταν το τηλέφωνο είναι αθόρυβο ή δονείται. Για να τα ακούσετε επίσης κατά τη διάρκεια της λειτουργίας Μην ενοχλείτε, επιτρέψτε τα ξυπνητήρια στο Μην ενοχλείτε ή ενεργοποιήστε την Παράκαμψη της λειτουργίας Μην ενοχλείτε εδώ.</string>
     <string name="background_location_channel_name">Κοινή χρήση τοποθεσίας</string>
     <string name="background_location_channel_description">Διατηρεί την τοποθεσία της συσκευής σας ενημερωμένη στο Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant κοινή χρήση τοποθεσίας</string>

@@ -80,6 +80,8 @@
     <string name="reorder_categories_subtitle">Trascina per impostare l\'ordine in cui appaiono i riquadri delle categorie.</string>
     <string name="select_all">Seleziona tutto</string>
     <string name="deselect_all">Deseleziona tutto</string>
+    <string name="background_notification_channel_alarm_stream">Allarmi (suona quando è silenzioso)</string>
+    <string name="background_notification_channel_alarm_stream_description">Viene riprodotto sul volume della sveglia, quindi queste notifiche vengono ascoltate quando il telefono è in modalità silenziosa o vibra. Per ascoltarli anche durante Non disturbare, consenti gli allarmi in Non disturbare o attiva Ignora Non disturbare qui.</string>
     <string name="button_style_centered">Centrato</string>
     <string name="button_elements">Elementi</string>
     <string name="button_elements_description">Cosa appare su questo pulsante. Nascondi solo il nome e lo stato di un\'icona.</string>

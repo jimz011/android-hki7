@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,Seleccionar todo,
 deselect_all,,Deselect all,Deseleccionar todo,
 background_notification_channel_general,,General,General,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),Alarmas (suena cuando está en silencio),
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.","Reproduce el volumen de la alarma, por lo que estas notificaciones se escuchan cuando el teléfono está en silencio o vibra. Para escucharlas también durante No molestar, permita las alarmas en No molestar o active Anular No molestar aquí.",
 background_location_channel_name,,Location sharing,Compartir ubicación,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Mantiene actualizada la ubicación de tu dispositivo en Home Assistant,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Compartir ubicación con Home Assistant,don't translate Home Assistant
@@ -3813,6 +3815,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d más en la l
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.","Dos notificaciones enviadas una tras otra ya no pierden la segunda. Con las notificaciones en segundo plano activadas, el almacenamiento de la primera reinició la conexión a Home Assistant antes de recibir la segunda.",don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",Las notificaciones aparecen de inmediato y su imagen e ícono se agregan tan pronto como se descargan. Una imagen lenta o inalcanzable ya no retrasa una notificación ni impide que llegue la siguiente.,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Cuando llegan varias notificaciones mientras la aplicación está abierta, el banner muestra la más reciente y cuántas más están esperando en la lista de notificaciones.",
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Las notificaciones enviadas con el canal: alarm_stream (o alarm_stream_max para volumen completo) suenan incluso cuando el teléfono está en silencio, como en la aplicación oficial Home Assistant. Útil para un timbre.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entidad,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entidades,app fills in %1$d — keep them
 security_entity_count,many,,%1$d entidades,

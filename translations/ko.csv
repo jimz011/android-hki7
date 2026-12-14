@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,모두 선택,
 deselect_all,,Deselect all,모두 선택 취소,
 background_notification_channel_general,,General,일반,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),알람(무음일 때 울림),
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.",알람 볼륨으로 재생되므로 전화기가 무음이거나 진동일 때 이러한 알림이 들립니다. 방해 금지 모드 중에도 알림을 들으려면 방해 금지 모드에서 알람을 허용하거나 여기에서 방해 금지 무시를 켜세요.,
 background_location_channel_name,,Location sharing,위치 공유,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Home Assistant에서 기기 위치를 최신 상태로 유지합니다,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant 위치 공유,don't translate Home Assistant
@@ -3747,6 +3749,7 @@ notification_banner_more,,+%1$d more in the notification list,알림 목록에 +
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.",연달아 전송된 두 개의 알림은 더 이상 두 번째 알림을 잃지 않습니다. 백그라운드 알림이 켜진 상태에서 첫 번째 알림을 저장하면 두 번째 알림이 수신되기 전에 Home Assistant에 대한 연결이 다시 시작되었습니다.,don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.","알림은 즉시 표시되며, 다운로드되는 즉시 사진과 아이콘이 추가됩니다. 느리거나 도달할 수 없는 사진으로 인해 더 이상 알림이 지연되거나 다음 알림이 도착하지 못하게 되는 일이 없습니다.",
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",앱이 열려 있는 동안 여러 개의 알림이 도착하면 배너에는 최신 알림과 알림 목록에 대기 중인 알림 수가 더 많이 표시됩니다.,
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.",공식 Home Assistant 앱에서와 같이 전화기가 무음 모드일 때도 alarm_stream(또는 최대 볼륨의 경우 alarm_stream_max) 채널로 전송된 알림이 울립니다. 초인종에 편리합니다.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,

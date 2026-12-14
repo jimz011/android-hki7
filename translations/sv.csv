@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,Välj alla,
 deselect_all,,Deselect all,Avmarkera alla,
 background_notification_channel_general,,General,Allmän,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),Larm (ringar när det är tyst),
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.","Spelar på larmvolymen, så dessa aviseringar hörs när telefonen är på tyst eller vibrerar. För att även höra dem under Stör ej, tillåt larm i Stör ej eller aktivera Åsidosätt Stör ej här.",
 background_location_channel_name,,Location sharing,Platsdelning,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Håller din enhets plats uppdaterad i Home Assistant,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant platsdelning,don't translate Home Assistant
@@ -3747,6 +3749,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d till i notif
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.","Två aviseringar som skickas direkt efter varandra förlorar inte längre den andra. Med bakgrundsmeddelanden på, startade lagring av den första anslutningen till Home Assistant innan den andra hade tagits emot.",don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",Aviseringar visas direkt och deras bild och ikon läggs till så snart de har laddats ner. En långsam eller oåtkomlig bild försenar inte längre ett meddelande eller hindrar nästa från att komma fram.,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",När flera aviseringar kommer in medan appen är öppen visar bannern den senaste och hur många fler som väntar i aviseringslistan.,
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Aviseringar skickade med kanal: alarm_stream (eller alarm_stream_max för full volym) ringer även när telefonen är på tyst, som i den officiella appen Home Assistant. Praktiskt för en dörrklocka.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillåt byte av instrumentpaneler,

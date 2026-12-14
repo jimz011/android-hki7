@@ -304,6 +304,8 @@
     <string name="select_all">Valige kõik</string>
     <string name="deselect_all">Tühista kõik valikud</string>
     <string name="background_notification_channel_general">Kindral</string>
+    <string name="background_notification_channel_alarm_stream">Äratused (heliseb, kui vaikne)</string>
+    <string name="background_notification_channel_alarm_stream_description">Mängib äratuse helitugevusel, nii et neid märguandeid kuuleb, kui telefon on vaikne või vibreerib. Kui soovite neid ka režiimi Mitte segada ajal kuulda, lubage režiimis Mitte segada alarmid või lülitage siin sisse režiimi Mitte segada alistamine.</string>
     <string name="background_location_channel_name">Asukoha jagamine</string>
     <string name="background_location_channel_description">Hoiab teie seadme asukoha ajakohasena Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant asukoha jagamine</string>

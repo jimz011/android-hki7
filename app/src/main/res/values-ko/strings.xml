@@ -304,6 +304,8 @@
     <string name="select_all">모두 선택</string>
     <string name="deselect_all">모두 선택 취소</string>
     <string name="background_notification_channel_general">일반</string>
+    <string name="background_notification_channel_alarm_stream">알람(무음일 때 울림)</string>
+    <string name="background_notification_channel_alarm_stream_description">알람 볼륨으로 재생되므로 전화기가 무음이거나 진동일 때 이러한 알림이 들립니다. 방해 금지 모드 중에도 알림을 들으려면 방해 금지 모드에서 알람을 허용하거나 여기에서 방해 금지 무시를 켜세요.</string>
     <string name="background_location_channel_name">위치 공유</string>
     <string name="background_location_channel_description">Home Assistant에서 기기 위치를 최신 상태로 유지합니다</string>
     <string name="background_location_notification_title">Home Assistant 위치 공유</string>

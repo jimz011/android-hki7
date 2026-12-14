@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,Selectați toate,
 deselect_all,,Deselect all,Deselectați toate,
 background_notification_channel_general,,General,General,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),Alarme (sune când sunt tăcute),
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.","Redă pe volumul alarmei, astfel încât aceste notificări sunt auzite atunci când telefonul este silențios sau vibrează. Pentru a le auzi și în timpul Nu deranjați, permiteți alarmele în Nu deranjați sau activați Ignorați Nu deranjați aici.",
 background_location_channel_name,,Location sharing,Partajarea locației,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Ține actualizată locația dispozitivului în Home Assistant,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant partajarea locației,don't translate Home Assistant
@@ -3813,6 +3815,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d mai multe î
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.","Două notificări trimise una după alta nu o mai pierd pe a doua. Cu notificările de fundal activate, stocarea primei a repornit conexiunea la Home Assistant înainte ca a doua să fi fost primită.",don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.","Notificările apar imediat, iar imaginea și pictograma lor sunt adăugate de îndată ce au descărcat. O imagine lentă sau inaccesibilă nu mai întârzie o notificare și nu o împiedică să sosească următoarea.",
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Când sosesc mai multe notificări în timp ce aplicația este deschisă, bannerul arată pe cea mai nouă și câte mai așteaptă în lista de notificări.",
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Notificările trimise cu canalul: alarm_stream (sau alarm_stream_max pentru volum maxim) sună chiar și atunci când telefonul este în silențios, ca în aplicația oficială Home Assistant. La îndemână pentru o sonerie.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entitate,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entități,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entități,

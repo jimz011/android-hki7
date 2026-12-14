@@ -303,6 +303,8 @@
     <string name="reorder_categories_subtitle">Sleep om de volgorde in te stellen waarin de categorietegels verschijnen.</string>
     <string name="select_all">Alles selecteren</string>
     <string name="deselect_all">Alles deselecteren</string>
+    <string name="background_notification_channel_alarm_stream">Alarmen (gaat af als er geen geluid is)</string>
+    <string name="background_notification_channel_alarm_stream_description">Speelt af op het alarmvolume, zodat deze meldingen hoorbaar zijn als de telefoon op stil staat of trilt. Als u ze ook wilt horen tijdens Niet storen, kunt u alarmen toestaan in Niet storen of hier \'Niet storen negeren\' inschakelen.</string>
     <string name="button_style_centered">Gecentreerd</string>
     <string name="button_elements">Elementen</string>
     <string name="button_elements_description">Wat op deze knop verschijnt. Verberg de naam en status van een afzonderlijk pictogram.</string>

@@ -304,6 +304,8 @@
     <string name="select_all">Vælg alle</string>
     <string name="deselect_all">Fravælg alle</string>
     <string name="background_notification_channel_general">Generel</string>
+    <string name="background_notification_channel_alarm_stream">Alarmer (ringer ved lydløs)</string>
+    <string name="background_notification_channel_alarm_stream_description">Spiller på alarmlydstyrken, så disse meddelelser høres, når telefonen er på lydløs eller vibrerer. For også at høre dem under Forstyr ikke, tillad alarmer i Forstyr ikke eller slå Tilsidesæt Forstyr ikke til her.</string>
     <string name="background_location_channel_name">Placeringsdeling</string>
     <string name="background_location_channel_description">Holder din enheds placering opdateret i Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant placeringsdeling</string>

@@ -304,6 +304,8 @@
     <string name="select_all">Изберете всички</string>
     <string name="deselect_all">Демаркирайте всички</string>
     <string name="background_notification_channel_general">генерал</string>
+    <string name="background_notification_channel_alarm_stream">Аларми (звъни, когато е без звук)</string>
+    <string name="background_notification_channel_alarm_stream_description">Възпроизвежда при сила на звука на алармата, така че тези известия се чуват, когато телефонът е безшумен или вибрира. За да ги чуете и по време на „Не безпокойте“, разрешете аларми в „Не безпокойте“ или включете „Замяна на „Не безпокойте“ тук.</string>
     <string name="background_location_channel_name">Споделяне на местоположение</string>
     <string name="background_location_channel_description">Поддържа местоположението на вашето устройство актуално в Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant споделяне на местоположение</string>

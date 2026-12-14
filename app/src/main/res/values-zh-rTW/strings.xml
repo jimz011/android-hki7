@@ -4735,4 +4735,6 @@
     <string name="settings_hki_update_available">HKI 7 %1$s 可用</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s 可用 (%2$s)</string>
     <string name="notification_banner_more">通知清單中還有 %1$d 則</string>
+    <string name="background_notification_channel_alarm_stream">警報（靜音時響鈴）</string>
+    <string name="background_notification_channel_alarm_stream_description">以鬧鐘音量播放，以便在手機處於靜音或振動狀態時聽到這些通知。要在“請勿打擾”期間也聽到它們，請在“請勿打擾”中允許鬧鐘或在此處打開“覆蓋請勿打擾”。</string>
 </resources>

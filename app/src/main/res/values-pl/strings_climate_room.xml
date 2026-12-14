@@ -85,6 +85,7 @@
         <item>Dwa powiadomienia wysłane zaraz po sobie nie tracą już drugiego. Przy włączonych powiadomieniach w tle zapisanie pierwszego z nich ponownie uruchomiło połączenie z Home Assistant przed odebraniem drugiego.</item>
         <item>Powiadomienia pojawiają się od razu, a ich zdjęcie i ikona są dodawane zaraz po pobraniu. Powolne lub nieosiągalne zdjęcie nie opóźnia już powiadomienia ani nie uniemożliwia dotarcia kolejnego.</item>
         <item>Gdy w otwartej aplikacji nadejdzie kilka powiadomień, na banerze pojawi się najnowsze oraz liczba kolejnych powiadomień oczekujących na liście powiadomień.</item>
+        <item>Powiadomienia wysyłane kanałem: alarm_stream (lub alarm_stream_max dla pełnej głośności) dzwonią nawet wtedy, gdy telefon jest wyciszony, jak w oficjalnej aplikacji Home Assistant. Przydatny do dzwonka do drzwi.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

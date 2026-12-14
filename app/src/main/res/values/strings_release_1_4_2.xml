@@ -6,5 +6,6 @@
         <item>Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.</item>
         <item>Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.</item>
         <item>When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.</item>
+        <item>Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.</item>
     </string-array>
 </resources>

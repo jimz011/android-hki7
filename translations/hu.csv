@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,Válassza ki az összeset,
 deselect_all,,Deselect all,Törölje az összes kijelölését,
 background_notification_channel_general,,General,Általános,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),"Riasztások (cseng, ha néma)",
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.","Az ébresztés hangerején játszik le, így ezek az értesítések akkor hallhatók, amikor a telefon néma vagy rezeg. Ha a Ne zavarjanak módban is hallani szeretné őket, engedélyezze a riasztásokat a Ne zavarjanak módban, vagy kapcsolja be itt a Ne zavarjanak felülírást.",
 background_location_channel_name,,Location sharing,Helymegosztás,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Naprakészen tartja az eszköz helyét itt: Home Assistant,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant helymegosztás,don't translate Home Assistant
@@ -3747,6 +3749,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d további az 
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.","Két, közvetlenül egymás után küldött értesítés már nem veszíti el a másodikat. A háttérértesítések bekapcsolása mellett az első tárolása újraindította a kapcsolatot a Home Assistant-val, mielőtt a második megérkezett volna.",don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.","Az értesítések azonnal megjelennek, és a kép és az ikon a letöltés után azonnal hozzáadásra kerül. A lassú vagy elérhetetlen kép már nem késlelteti az értesítést, és nem akadályozza meg a következő megérkezését.",
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Ha több értesítés érkezik, miközben az alkalmazás nyitva van, a szalaghirdetés mutatja a legújabbat, és azt, hogy hány további várakozik az értesítési listában.",
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Az alarm_stream (vagy teljes hangerő esetén alarm_stream_max) csatornával küldött értesítések akkor is csengenek, ha a telefon néma, mint a hivatalos Home Assistant alkalmazásban. Jól használható ajtócsengőnek.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

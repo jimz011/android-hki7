@@ -304,6 +304,8 @@
     <string name="select_all">Selectați toate</string>
     <string name="deselect_all">Deselectați toate</string>
     <string name="background_notification_channel_general">General</string>
+    <string name="background_notification_channel_alarm_stream">Alarme (sune când sunt tăcute)</string>
+    <string name="background_notification_channel_alarm_stream_description">Redă pe volumul alarmei, astfel încât aceste notificări sunt auzite atunci când telefonul este silențios sau vibrează. Pentru a le auzi și în timpul Nu deranjați, permiteți alarmele în Nu deranjați sau activați Ignorați Nu deranjați aici.</string>
     <string name="background_location_channel_name">Partajarea locației</string>
     <string name="background_location_channel_description">Ține actualizată locația dispozitivului în Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant partajarea locației</string>

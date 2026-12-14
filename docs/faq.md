@@ -172,7 +172,8 @@
 
 ??? question "Do my existing notification automations work?"
 
-    The common fields do: `title`, `message`, `data.tag`, `data.channel`, `data.clickAction`,
+    The common fields do: `title`, `message`, `data.tag`, `data.channel` (including `alarm_stream`
+    and `alarm_stream_max`, which ring through silent mode), `data.importance`, `data.priority`, `data.clickAction`,
     `data.sticky`, `data.actions`, and the `clear_notification` message. Action taps fire the same
     `mobile_app_notification_action` event the official app fires, so automations written for it
     work unchanged.

@@ -304,6 +304,8 @@
     <string name="select_all">Pasirinkite viską</string>
     <string name="deselect_all">Panaikinkite visų pasirinkimą</string>
     <string name="background_notification_channel_general">Generolas</string>
+    <string name="background_notification_channel_alarm_stream">Žadintuvai (skamba, kai tyli)</string>
+    <string name="background_notification_channel_alarm_stream_description">Groja pagal žadintuvo garsumą, todėl šie pranešimai girdimi, kai telefonas yra tylus arba vibruoja. Jei norite juos išgirsti ir netrukdymo režimu, netrukdymo režime leiskite signalus arba čia įjunkite režimą Netrukdyti nepaisyti.</string>
     <string name="background_location_channel_name">Vietos bendrinimas</string>
     <string name="background_location_channel_description">Atnaujina įrenginio vietą Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant vietos bendrinimas</string>

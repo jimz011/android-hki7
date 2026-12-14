@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="background_notification_channel_general">General</string>
+    <!-- Android notification channel for Home Assistant pushes with data.channel: alarm_stream, whose sound plays on the alarm stream so silent mode does not mute it. -->
+    <string name="background_notification_channel_alarm_stream">Alarms (rings when silent)</string>
+    <string name="background_notification_channel_alarm_stream_description">Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.</string>
     <string name="background_location_channel_name">Location sharing</string>
     <string name="background_location_channel_description">Keeps your device location up to date in Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant location sharing</string>

@@ -651,6 +651,7 @@
         <item>Deux notifications envoyées l\'une après l\'autre ne font plus perdre la seconde. Avec les notifications en arrière-plan activées, le stockage de la première a redémarré la connexion à Home Assistant avant la réception de la seconde.</item>
         <item>Les notifications apparaissent immédiatement, et leur image et leur icône sont ajoutées dès leur téléchargement. Une image lente ou inaccessible ne retarde plus une notification ou n’empêche plus l’arrivée de la suivante.</item>
         <item>Lorsque plusieurs notifications arrivent alors que l\'application est ouverte, la bannière affiche la plus récente et combien d\'autres attendent dans la liste des notifications.</item>
+        <item>Les notifications envoyées avec le canal : alarm_stream (ou alarm_stream_max pour le volume maximum) sonnent même lorsque le téléphone est en mode silencieux, comme dans l\'application officielle Home Assistant. Pratique pour une sonnette.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

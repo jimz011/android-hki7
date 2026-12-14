@@ -80,6 +80,8 @@
     <string name="reorder_categories_subtitle">Kategori kutucuklarının görüneceği sırayı ayarlamak için sürükleyin.</string>
     <string name="select_all">Tümünü seç</string>
     <string name="deselect_all">Tümünün seçimini kaldır</string>
+    <string name="background_notification_channel_alarm_stream">Alarmlar (sessizken çalar)</string>
+    <string name="background_notification_channel_alarm_stream_description">Alarm ses seviyesinde oynatılır, böylece bu bildirimler telefon sessizdeyken veya titreştiğinde duyulur. Bunları Rahatsız Etmeyin sırasında da duymak için Rahatsız Etmeyin modunda alarmlara izin verin veya Rahatsız Etmeyin seçeneğini Geçersiz Kıl özelliğini buradan açın.</string>
     <string name="button_style_centered">ortalanmış</string>
     <string name="button_elements">Elemanlar</string>
     <string name="button_elements_description">Bu düğmede görünenler. Bir simgenin adını ve durumunu kendi başına gizleyin.</string>

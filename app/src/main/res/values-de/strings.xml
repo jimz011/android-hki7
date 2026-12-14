@@ -80,6 +80,8 @@
     <string name="reorder_categories_subtitle">Ziehen Sie, um die Reihenfolge festzulegen, in der die Kategoriekacheln angezeigt werden.</string>
     <string name="select_all">Alles auswählen</string>
     <string name="deselect_all">Alle abwählen</string>
+    <string name="background_notification_channel_alarm_stream">Alarme (klingelt, wenn es still ist)</string>
+    <string name="background_notification_channel_alarm_stream_description">Die Alarmlautstärke wird angepasst, sodass diese Benachrichtigungen zu hören sind, wenn das Telefon stumm geschaltet ist oder vibriert. Um sie auch während „Bitte nicht stören“ zu hören, lassen Sie Alarme in „Bitte nicht stören“ zu oder aktivieren Sie hier „Bitte nicht stören überschreiben“.</string>
     <string name="button_style_centered">Zentriert</string>
     <string name="button_elements">Elemente</string>
     <string name="button_elements_description">Was auf dieser Schaltfläche angezeigt wird. Blenden Sie den Namen und den Status eines einzelnen Symbols aus.</string>

@@ -239,6 +239,7 @@ class PushNotificationHandler(
         PushDiagnostics.record("history.committed", instanceId, historyId, if (tag != null) "tagged" else "untagged")
         NotificationPostGate.claim(systemId, historyId)
 
+        val alarmStream = alarmStreamOf((data?.get("channel") as? JsonPrimitive)?.contentOrNull)
         return PushFollowUp { mediaAllowed ->
             var icon: android.graphics.Bitmap? = null
             suspend fun post(picture: android.graphics.Bitmap?, update: Boolean) = postSystemNotification(
@@ -260,14 +261,23 @@ class PushNotificationHandler(
                 icon = early?.icon?.bitmap
 
                 when {
-                    visibleOnArrival ->
+                    visibleOnArrival -> {
                         PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=app visible")
+                        // The banner shows it, but an alarm stream push still has to be heard.
+                        if (notificationsAllowed(context)) NotificationAlarmSound.play(context, alarmStream, stillShowing = null)
+                    }
                     !notificationsAllowed(context) ->
                         PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=permission")
                     !NotificationPostGate.mayPost(systemId, historyId) ->
                         PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=superseded or cleared")
                     else -> {
                         post(early?.picture?.bitmap, update = false)
+                        // Only for the first post: the picture and video updates are silent.
+                        NotificationAlarmSound.play(context, alarmStream) {
+                            notificationManager().activeNotifications.any {
+                                it.id == systemId && it.notification.extras.getString(EXTRA_NOTIFICATION_HISTORY_ID) == historyId
+                            }
+                        }
                         PushDiagnostics.record("android.posted", instanceId, historyId,
                             if (early == NotificationMedia.NONE || early == null) "text" else "with media")
                     }
@@ -373,19 +383,30 @@ class PushNotificationHandler(
         ) return
 
         val requestedChannel = data?.get("channel")?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
-        val channelName = requestedChannel ?: context.getString(R.string.background_notification_channel_general)
-        val sourcePrefix = instanceId?.take(12)?.replace(Regex("[^A-Za-z0-9]+"), "_") ?: "default"
-        val channelIdPart = requestedChannel ?: "general"
-        val channelId = "ha_${sourcePrefix}_" + channelIdPart.lowercase(Locale.ROOT).replace(Regex("[^a-z0-9]+"), "_")
+        val alarmStream = alarmStreamOf(requestedChannel)
+        val channelName = when {
+            alarmStream != AlarmStream.NONE -> context.getString(R.string.background_notification_channel_alarm_stream)
+            else -> requestedChannel ?: context.getString(R.string.background_notification_channel_general)
+        }
+        val channelId = notificationChannelId(instanceId, requestedChannel)
         // Recreate to refresh the localized fallback name after an app-language change. Android
         // retains the user's importance and other channel preferences for an existing ID.
         manager.createNotificationChannel(
             NotificationChannel(
                 channelId,
                 listOfNotNull(instanceName, channelName).joinToString(" · "),
-                NotificationManager.IMPORTANCE_HIGH
+                notificationChannelImportance(data?.get("importance")?.jsonPrimitive?.contentOrNull)
             ).apply {
-                description = listOfNotNull("Home Assistant", instanceName, channelName).joinToString(" · ")
+                if (alarmStream != AlarmStream.NONE) {
+                    // Silent: NotificationAlarmSound plays the sound on the alarm stream itself.
+                    // The description is what the channel's settings page shows, next to
+                    // "Override Do Not Disturb", which only the user can turn on.
+                    setSound(null, null)
+                    enableVibration(true)
+                    description = context.getString(R.string.background_notification_channel_alarm_stream_description)
+                } else {
+                    description = listOfNotNull("Home Assistant", instanceName, channelName).joinToString(" · ")
+                }
             }
         )
 
@@ -400,10 +421,11 @@ class PushNotificationHandler(
             .setSubText(instanceName)
             .setContentIntent(bodyIntent(clickAction, instanceId, historyId, playsVideo))
             .setAutoCancel(!sticky)
-            .setPriority(NotificationCompat.PRIORITY_HIGH)
+            .setPriority(notificationPriority(data?.get("priority")?.jsonPrimitive?.contentOrNull))
             .setWhen(receivedAt)
             .setOnlyAlertOnce(update)
             .addExtras(android.os.Bundle().apply { putString(EXTRA_NOTIFICATION_HISTORY_ID, historyId) })
+        if (alarmStream != AlarmStream.NONE) builder.setCategory(NotificationCompat.CATEGORY_ALARM)
 
         builder.setStyle(
             picture?.let { NotificationCompat.BigPictureStyle().bigPicture(it).setSummaryText(message) }

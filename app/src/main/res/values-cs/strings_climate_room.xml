@@ -85,6 +85,7 @@
         <item>Dvě upozornění odeslaná hned po sobě už neztrácejí to druhé. Když byla oznámení na pozadí zapnutá, uložení prvního restartovalo připojení k Home Assistant před přijetím druhého.</item>
         <item>Oznámení se zobrazí okamžitě a jejich obrázek a ikona se přidají ihned po stažení. Pomalý nebo nedosažitelný obrázek již nezdržuje oznámení ani nezdržuje další.</item>
         <item>Když v době, kdy je aplikace otevřená, přijde několik oznámení, banner zobrazí nejnovější a kolik dalších čeká v seznamu oznámení.</item>
+        <item>Oznámení odesílaná kanálem: alarm_stream (nebo alarm_stream_max pro plnou hlasitost) zvoní, i když je telefon v tichém režimu, jako v oficiální aplikaci Home Assistant. Vhodné na zvonek.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

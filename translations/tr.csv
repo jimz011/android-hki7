@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,Tümünü seç,
 deselect_all,,Deselect all,Tümünün seçimini kaldır,
 background_notification_channel_general,,General,Genel,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),Alarmlar (sessizken çalar),
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.","Alarm ses seviyesinde oynatılır, böylece bu bildirimler telefon sessizdeyken veya titreştiğinde duyulur. Bunları Rahatsız Etmeyin sırasında da duymak için Rahatsız Etmeyin modunda alarmlara izin verin veya Rahatsız Etmeyin seçeneğini Geçersiz Kıl özelliğini buradan açın.",
 background_location_channel_name,,Location sharing,Konum paylaşımı,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,Cihazınızın konumunu Home Assistant’ta güncel tutar,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant ile konum paylaşımı,don't translate Home Assistant
@@ -3747,6 +3749,7 @@ notification_banner_more,,+%1$d more in the notification list,Bildirim listesind
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.","Birbiri ardına gönderilen iki bildirim artık ikincisini kaybetmez. Arka plan bildirimleri açıkken, ilk bildirimin kaydedilmesi, ikincisi alınmadan önce Home Assistant ile bağlantıyı yeniden başlattı.",don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",Bildirimler hemen görünür ve indirilir indirilmez resimleri ve simgeleri eklenir. Yavaş veya ulaşılamayan bir resim artık bildirimi geciktirmiyor veya bir sonraki bildirimin gelmesini engellemiyor.,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Uygulama açıkken birden fazla bildirim geldiğinde banner, en yeni bildirimi ve bildirim listesinde kaç bildirimin daha beklediğini gösterir.",
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","alarm_stream (veya tam ses seviyesi için alarm_stream_max) kanalıyla gönderilen bildirimler, resmi Home Assistant uygulamasında olduğu gibi telefon sessizde olsa bile çalar. Bir kapı zili için kullanışlı.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,

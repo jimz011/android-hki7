@@ -304,6 +304,8 @@
     <string name="select_all">Valitse kaikki</string>
     <string name="deselect_all">Poista kaikki valinnat</string>
     <string name="background_notification_channel_general">Kenraali</string>
+    <string name="background_notification_channel_alarm_stream">Hälytykset (soi kun on äänetön)</string>
+    <string name="background_notification_channel_alarm_stream_description">Toistaa herätyksen äänenvoimakkuudella, joten nämä ilmoitukset kuullaan, kun puhelin on äänettömällä tai värisee. Jos haluat kuulla ne myös Älä häiritse -tilan aikana, salli hälytykset Älä häiritse -tilassa tai ota käyttöön Ohita Älä häiritse -tila.</string>
     <string name="background_location_channel_name">Sijainnin jakaminen</string>
     <string name="background_location_channel_description">Pitää laitteesi sijainnin ajan tasalla Home Assistantissa</string>
     <string name="background_location_notification_title">Home Assistantin sijainnin jakaminen</string>

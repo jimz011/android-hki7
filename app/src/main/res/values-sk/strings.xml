@@ -304,6 +304,8 @@
     <string name="select_all">Vybrať všetko</string>
     <string name="deselect_all">Zrušte výber všetkých</string>
     <string name="background_notification_channel_general">generál</string>
+    <string name="background_notification_channel_alarm_stream">Budíky (v tichosti zvoní)</string>
+    <string name="background_notification_channel_alarm_stream_description">Prehráva sa pri hlasitosti budíka, takže tieto upozornenia zaznie, keď je telefón v tichom režime alebo vibruje. Ak ich chcete počuť aj počas režimu Nerušiť, povoľte budíky v režime Nerušiť alebo tu zapnite možnosť Prepísať režim bez vyrušení.</string>
     <string name="background_location_channel_name">Zdieľanie polohy</string>
     <string name="background_location_channel_description">Udržuje aktuálnu polohu vášho zariadenia v Home Assistant</string>
     <string name="background_location_notification_title">Home Assistant zdieľanie polohy</string>

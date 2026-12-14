@@ -301,6 +301,8 @@ reorder_categories_subtitle,,Drag to set the order the category tiles appear in.
 select_all,,Select all,حدد الكل,
 deselect_all,,Deselect all,قم بإلغاء تحديد الكل,
 background_notification_channel_general,,General,عام,
+background_notification_channel_alarm_stream,,Alarms (rings when silent),الإنذارات (رنين عندما تكون صامتة),
+background_notification_channel_alarm_stream_description,,"Plays on the alarm volume, so these notifications are heard when the phone is on silent or vibrate. To also hear them during Do Not Disturb, allow alarms in Do Not Disturb or turn on Override Do Not Disturb here.",يتم تشغيلها على مستوى صوت المنبه، بحيث يتم سماع هذه الإشعارات عندما يكون الهاتف في وضع صامت أو يهتز. لسماعها أيضًا أثناء عدم الإزعاج، اسمح للمنبهات في عدم الإزعاج أو قم بتشغيل تجاوز عدم الإزعاج هنا.,
 background_location_channel_name,,Location sharing,مشاركة الموقع,
 background_location_channel_description,,Keeps your device location up to date in Home Assistant,يحافظ على تحديث موقع جهازك في Home Assistant,don't translate Home Assistant
 background_location_notification_title,,Home Assistant location sharing,Home Assistant مشاركة الموقع,don't translate Home Assistant
@@ -4011,6 +4013,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d المزيد
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.",لم يعد الإخطاران اللذان يتم إرسالهما بعد بعضهما البعض يفقدان الإشعار الثاني. مع تشغيل إشعارات الخلفية، أدى تخزين الأول إلى إعادة تشغيل الاتصال بـ Home Assistant قبل استلام الثاني.,don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",تظهر الإشعارات على الفور، وتتم إضافة صورها وأيقوناتها بمجرد تنزيلها. لم تعد الصورة البطيئة أو التي لا يمكن الوصول إليها تؤخر الإشعار أو تمنع وصول الإشعار التالي.,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",عند وصول عدة إشعارات أثناء فتح التطبيق، يعرض الشعار الأحدث وعدد الإشعارات الأخرى المنتظرة في قائمة الإشعارات.,
+cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.",الإشعارات المرسلة مع القناة: alarm_stream (أو alarm_stream_max للحجم الكامل) ترن حتى عندما يكون الهاتف في وضع صامت، كما هو الحال في تطبيق Home Assistant الرسمي. مفيد لجرس الباب.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d الكيان,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d الكيانات,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d الكيانات,

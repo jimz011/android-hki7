@@ -102,6 +102,7 @@
         <item>Två aviseringar som skickas direkt efter varandra förlorar inte längre den andra. Med bakgrundsmeddelanden på, startade lagring av den första anslutningen till Home Assistant innan den andra hade tagits emot.</item>
         <item>Aviseringar visas direkt och deras bild och ikon läggs till så snart de har laddats ner. En långsam eller oåtkomlig bild försenar inte längre ett meddelande eller hindrar nästa från att komma fram.</item>
         <item>När flera aviseringar kommer in medan appen är öppen visar bannern den senaste och hur många fler som väntar i aviseringslistan.</item>
+        <item>Aviseringar skickade med kanal: alarm_stream (eller alarm_stream_max för full volym) ringer även när telefonen är på tyst, som i den officiella appen Home Assistant. Praktiskt för en dörrklocka.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">
