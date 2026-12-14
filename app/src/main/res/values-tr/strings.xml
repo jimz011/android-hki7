@@ -2411,6 +2411,8 @@
     <string name="settings_active_buttons_theme">Tema rengi</string>
     <string name="settings_notification_retention">Şunun için bildirimleri sakla:</string>
     <string name="settings_notification_retention_subtitle">Daha eski bildirimler bildirim panelinden otomatik olarak kaldırılır ve en fazla 200 bildirim tutar. Arşivlenen bildirimler yaşa göre kaldırılmaz.</string>
+    <string name="settings_android_auto_notifications">Android Auto\'da bildirimleri göster</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant bildirimleri araba ekranında da görünür. Yalnızca Home Assistant olay gönderen düğmelere burada en fazla iki kez basılabilir; yanıtlar ve bağlantılar telefonda kalır. Bu telefona gönderdiklerinizi sürüş sırasında önemli olan konulara saklayın.</string>
     <string name="settings_notification_retention_forever">Ben onları silene kadar</string>
     <string name="ha_page_category">Ev Asistanı</string>
     <string name="ha_page_category_subtitle">HKI 7\'den ayrılmadan sunucunuzun kendi sayfalarını açın</string>

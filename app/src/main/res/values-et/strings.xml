@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">Teema värv</string>
     <string name="settings_notification_retention">Säilitage märguanded</string>
     <string name="settings_notification_retention_subtitle">Vanemad teatised eemaldatakse teavituspaneelilt automaatselt ja see mahutab kuni 200. Arhiveeritud teatisi ei eemaldata vanuse alusel.</string>
+    <string name="settings_android_auto_notifications">Kuva märguanded rakenduses Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant märguanded ilmuvad ka auto ekraanile. Seal saab vajutada nuppe, mis saadavad ainult Home Assistant sündmuse, maksimaalselt kahte; vastused ja lingid jäävad telefoni. Hoidke sellesse telefoni saadetud sõnumid sõidu ajal oluliste jaoks.</string>
     <string name="settings_notification_retention_forever">Kuni ma need kustutan</string>
     <string name="settings_extra_theme_dark">Tume</string>
     <string name="settings_extra_theme_green">Roheline</string>

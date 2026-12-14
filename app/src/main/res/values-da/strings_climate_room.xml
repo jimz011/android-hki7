@@ -86,6 +86,7 @@
         <item>Meddelelser vises med det samme, og deres billede og ikon tilføjes, så snart de er downloadet. Et langsomt eller uopnåeligt billede forsinker ikke længere en meddelelse eller forhindrer det næste i at ankomme.</item>
         <item>Når der kommer flere notifikationer, mens appen er åben, viser banneret den nyeste, og hvor mange flere der venter på notifikationslisten.</item>
         <item>Notifikationer sendt med kanal: alarm_stream (eller alarm_stream_max for fuld lydstyrke) ringer, selv når telefonen er på lydløs, som i den officielle Home Assistant app. Praktisk til en dørklokke.</item>
+        <item>Notifikationer kan også vises i Android Auto: Slå Vis notifikationer til i Android Auto i Indstillinger › Notifikationer. Tryk på en på bilens skærm for at læse den i sin helhed; knapper, der kun sender Home Assistant en begivenhed, kan trykkes der.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

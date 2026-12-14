@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">Barva motivu</string>
     <string name="settings_notification_retention">Uchovávejte oznámení pro</string>
     <string name="settings_notification_retention_subtitle">Starší oznámení se z panelu oznámení automaticky odstraní a pojme maximálně 200. Archivovaná oznámení se neodstraňují podle věku.</string>
+    <string name="settings_android_auto_notifications">Zobrazovat oznámení v Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Oznámení Home Assistant se také zobrazují na obrazovce auta. Tam lze stisknout tlačítka, která pouze odesílají Home Assistant událost, maximálně dvě; odpovědi a odkazy zůstávají v telefonu. Ponechte si ty, které posíláte do tohoto telefonu, na to, na čem při řízení záleží.</string>
     <string name="settings_notification_retention_forever">Dokud je nesmažu</string>
     <string name="settings_extra_theme_dark">Tmavý</string>
     <string name="settings_extra_theme_green">Zelený</string>

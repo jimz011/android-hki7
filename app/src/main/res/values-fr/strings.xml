@@ -2411,6 +2411,8 @@
     <string name="settings_active_buttons_theme">Couleur du thème</string>
     <string name="settings_notification_retention">Conservez les notifications pour</string>
     <string name="settings_notification_retention_subtitle">Les notifications les plus anciennes sont automatiquement supprimées du panneau de notification et il en contient au maximum 200. Les notifications archivées ne sont pas supprimées par âge.</string>
+    <string name="settings_android_auto_notifications">Afficher les notifications dans Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Les notifications Home Assistant apparaissent également sur l\'écran de la voiture. Les boutons qui envoient uniquement Home Assistant un événement peuvent y être enfoncés, au maximum deux ; les réponses et les liens restent au téléphone. Conservez ceux que vous envoyez à ce téléphone à ce qui compte pendant la conduite.</string>
     <string name="settings_notification_retention_forever">Jusqu\'à ce que je les supprime</string>
     <string name="ha_page_category">Assistante à domicile</string>
     <string name="ha_page_category_subtitle">Ouvrez les propres pages de votre serveur sans quitter HKI 7</string>

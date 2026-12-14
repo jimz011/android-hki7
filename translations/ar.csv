@@ -4014,6 +4014,7 @@ cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lo
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",تظهر الإشعارات على الفور، وتتم إضافة صورها وأيقوناتها بمجرد تنزيلها. لم تعد الصورة البطيئة أو التي لا يمكن الوصول إليها تؤخر الإشعار أو تمنع وصول الإشعار التالي.,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",عند وصول عدة إشعارات أثناء فتح التطبيق، يعرض الشعار الأحدث وعدد الإشعارات الأخرى المنتظرة في قائمة الإشعارات.,
 cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.",الإشعارات المرسلة مع القناة: alarm_stream (أو alarm_stream_max للحجم الكامل) ترن حتى عندما يكون الهاتف في وضع صامت، كما هو الحال في تطبيق Home Assistant الرسمي. مفيد لجرس الباب.,don't translate Home Assistant
+cr_whats_new_1_4_2,5,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,يمكن أن تظهر الإشعارات أيضًا في Android Auto: قم بتشغيل إظهار الإشعارات في Android Auto في الإعدادات > الإشعارات. اضغط على واحدة على شاشة السيارة لقراءتها بالكامل؛ يمكن الضغط على الأزرار التي ترسل Home Assistant فقط لحدث ما.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d الكيان,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d الكيانات,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d الكيانات,
@@ -4314,6 +4315,8 @@ settings_active_buttons_intensity,,Intensity,شدة,
 settings_active_buttons_theme,,Theme colour,لون الموضوع,
 settings_notification_retention,,Keep notifications for,الاحتفاظ بالإخطارات ل,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",تتم إزالة الإشعارات الأقدم من لوحة الإشعارات تلقائيًا، وهي تحتوي على 200 إشعار على الأكثر. ولا تتم إزالة الإشعارات المؤرشفة حسب العمر.,
+settings_android_auto_notifications,,Show notifications in Android Auto,إظهار الإشعارات في Android Auto,
+settings_android_auto_notifications_subtitle,,"Home Assistant notifications also appear on the car screen. Buttons that only send Home Assistant an event can be pressed there, at most two; replies and links stay on the phone. Keep the ones you send to this phone to what matters while driving.",تظهر أيضًا إشعارات Home Assistant على شاشة السيارة. يمكن الضغط على الأزرار التي ترسل Home Assistant حدثًا فقط هناك، مرتين على الأكثر؛ تبقى الردود والروابط على الهاتف. احتفظ بالرسائل التي ترسلها إلى هذا الهاتف لما يهمك أثناء القيادة.,don't translate Home Assistant
 settings_notification_retention_forever,,Until I delete them,حتى أحذفهم,
 settings_extra_theme_dark,,Dark,مظلم,
 settings_extra_theme_green,,Green,أخضر,

@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">لون الموضوع</string>
     <string name="settings_notification_retention">الاحتفاظ بالإخطارات ل</string>
     <string name="settings_notification_retention_subtitle">تتم إزالة الإشعارات الأقدم من لوحة الإشعارات تلقائيًا، وهي تحتوي على 200 إشعار على الأكثر. ولا تتم إزالة الإشعارات المؤرشفة حسب العمر.</string>
+    <string name="settings_android_auto_notifications">إظهار الإشعارات في Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">تظهر أيضًا إشعارات Home Assistant على شاشة السيارة. يمكن الضغط على الأزرار التي ترسل Home Assistant حدثًا فقط هناك، مرتين على الأكثر؛ تبقى الردود والروابط على الهاتف. احتفظ بالرسائل التي ترسلها إلى هذا الهاتف لما يهمك أثناء القيادة.</string>
     <string name="settings_notification_retention_forever">حتى أحذفهم</string>
     <string name="settings_extra_theme_dark">مظلم</string>
     <string name="settings_extra_theme_green">أخضر</string>

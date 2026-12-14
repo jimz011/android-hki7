@@ -4839,4 +4839,6 @@
     <string name="notification_banner_more">+%1$d mais na lista de notificações</string>
     <string name="background_notification_channel_alarm_stream">Alarmes (toca quando silencioso)</string>
     <string name="background_notification_channel_alarm_stream_description">Toca no volume do alarme, para que essas notificações sejam ouvidas quando o telefone estiver no modo silencioso ou vibrar. Para ouvi-los também durante o Não perturbe, ative os alarmes em Não perturbe ou ative Substituir Não perturbe aqui.</string>
+    <string name="settings_android_auto_notifications">Mostrar notificações no Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Notificações Home Assistant também aparecem na tela do carro. Botões que só enviam Home Assistant um evento podem ser pressionados ali, no máximo dois; as respostas e os links permanecem no telefone. Guarde os que você envia para este telefone para o que importa enquanto dirige.</string>
 </resources>

@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">Farba motívu</string>
     <string name="settings_notification_retention">Uchovávajte upozornenia pre</string>
     <string name="settings_notification_retention_subtitle">Staršie upozornenia sa z panela upozornení odstraňujú automaticky, pričom ich môže byť najviac 200. Archivované upozornenia sa neodstraňujú podľa veku.</string>
+    <string name="settings_android_auto_notifications">Zobrazovať upozornenia v systéme Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Upozornenia Home Assistant sa zobrazujú aj na obrazovke auta. Tam je možné stlačiť tlačidlá, ktoré iba odosielajú Home Assistant udalosť, najviac dve; odpovede a odkazy zostávajú v telefóne. Tie, ktoré posielate do tohto telefónu, si ponechajte na tom, na čom záleží počas šoférovania.</string>
     <string name="settings_notification_retention_forever">Kým ich nevymažem</string>
     <string name="settings_extra_theme_dark">Tmavý</string>
     <string name="settings_extra_theme_green">Zelená</string>

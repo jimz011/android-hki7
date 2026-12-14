@@ -652,6 +652,7 @@
         <item>Les notifications apparaissent immédiatement, et leur image et leur icône sont ajoutées dès leur téléchargement. Une image lente ou inaccessible ne retarde plus une notification ou n’empêche plus l’arrivée de la suivante.</item>
         <item>Lorsque plusieurs notifications arrivent alors que l\'application est ouverte, la bannière affiche la plus récente et combien d\'autres attendent dans la liste des notifications.</item>
         <item>Les notifications envoyées avec le canal : alarm_stream (ou alarm_stream_max pour le volume maximum) sonnent même lorsque le téléphone est en mode silencieux, comme dans l\'application officielle Home Assistant. Pratique pour une sonnette.</item>
+        <item>Les notifications peuvent également apparaître dans Android Auto : activez Afficher les notifications dans Android Auto dans Paramètres &gt; Notifications. Appuyez-en un sur l\'écran de la voiture pour le lire en entier ; les boutons qui envoient uniquement Home Assistant un événement peuvent être enfoncés ici.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

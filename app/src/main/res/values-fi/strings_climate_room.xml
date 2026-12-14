@@ -103,6 +103,7 @@
         <item>Ilmoitukset tulevat näkyviin heti, ja niiden kuva ja kuvake lisätään heti, kun ne on ladattu. Hidas tai tavoittamaton kuva ei enää viivytä ilmoitusta tai estä seuraavaa saapumasta.</item>
         <item>Kun useita ilmoituksia saapuu sovelluksen ollessa auki, bannerissa näkyy uusin ja kuinka monta muuta odottaa ilmoituslistalla.</item>
         <item>Kanavalla: alarm_stream (tai alarm_stream_max täydellä äänenvoimakkuudella) lähetetyt ilmoitukset soivat myös puhelimen ollessa äänettömällä, kuten virallisessa Home Assistant-sovelluksessa. Kätevä ovikelloksi.</item>
+        <item>Ilmoitukset voivat näkyä myös Android Autossa: ota käyttöön Näytä ilmoitukset Android Autossa kohdassa Asetukset › Ilmoitukset. Napauta yhtä auton näytöllä lukeaksesi sen kokonaan. Painikkeita, jotka lähettävät vain tapahtuman Home Assistant, voidaan painaa siellä.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">Tema farve</string>
     <string name="settings_notification_retention">Gem notifikationer for</string>
     <string name="settings_notification_retention_subtitle">Ældre notifikationer fjernes automatisk fra notifikationspanelet, og det rummer højst 200. Arkiverede notifikationer fjernes ikke efter alder.</string>
+    <string name="settings_android_auto_notifications">Vis meddelelser i Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant-meddelelser vises også på bilens skærm. Knapper, der kun sender Home Assistant en begivenhed, kan trykkes der, højst to; svar og links bliver på telefonen. Hold dem, du sender til denne telefon, til det, der betyder noget, mens du kører.</string>
     <string name="settings_notification_retention_forever">Indtil jeg sletter dem</string>
     <string name="settings_extra_theme_dark">Mørk</string>
     <string name="settings_extra_theme_green">Grøn</string>

@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">Culoarea temei</string>
     <string name="settings_notification_retention">Păstrați notificările pentru</string>
     <string name="settings_notification_retention_subtitle">Notificările mai vechi sunt eliminate automat din panoul de notificări și dețin cel mult 200. Notificările arhivate nu sunt șterse în funcție de vârstă.</string>
+    <string name="settings_android_auto_notifications">Afișează notificări în Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Notificările Home Assistant apar și pe ecranul mașinii. Acolo pot fi apăsate butoane care trimit doar Home Assistant un eveniment, cel mult două; răspunsurile și linkurile rămân pe telefon. Păstrați-le pe cele pe care le trimiteți către acest telefon la ceea ce contează în timp ce conduceți.</string>
     <string name="settings_notification_retention_forever">Până le șterg</string>
     <string name="settings_extra_theme_dark">Întuneric</string>
     <string name="settings_extra_theme_green">Verde</string>

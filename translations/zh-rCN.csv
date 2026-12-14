@@ -3750,6 +3750,7 @@ cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lo
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",通知会立即出现，并且下载后会立即添加其图片和图标。缓慢或无法访问的图片不再延迟通知或阻止下一个通知到达。,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",当应用程序打开时收到多个通知时，横幅会显示最新的通知以及通知列表中还有多少通知正在等待。,
 cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.",使用通道发送的通知：alarm_stream（或最大音量的alarm_stream_max）即使在手机处于静音状态时也会响起，就像在官方 Home Assistant 应用程序中一样。方便用作门铃。,don't translate Home Assistant
+cr_whats_new_1_4_2,5,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,通知也可以显示在 Android Auto 中：在“设置”>“通知”中打开“在 Android Auto 中显示通知”。点击汽车屏幕上的一个即可阅读全文；可以在此处按下仅发送 Home Assistant 事件的按钮。,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,
@@ -4046,6 +4047,8 @@ settings_active_buttons_intensity,,Intensity,强度,
 settings_active_buttons_theme,,Theme colour,主题色,
 settings_notification_retention,,Keep notifications for,保留通知,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",较旧的通知会自动从通知面板中删除，最多保留 200 条。存档的通知不会按时间删除。,
+settings_android_auto_notifications,,Show notifications in Android Auto,在 Android Auto 中显示通知,
+settings_android_auto_notifications_subtitle,,"Home Assistant notifications also appear on the car screen. Buttons that only send Home Assistant an event can be pressed there, at most two; replies and links stay on the phone. Keep the ones you send to this phone to what matters while driving.",Home Assistant 通知也会出现在汽车屏幕上。只发送 Home Assistant 事件的按钮可以被按下，最多两个；回复和链接保留在手机上。将您发送到此手机的信息保留在驾驶时重要的内容上。,don't translate Home Assistant
 settings_notification_retention_forever,,Until I delete them,直到我删除它们,
 settings_extra_theme_dark,,Dark,深色,
 settings_extra_theme_green,,Green,绿色,

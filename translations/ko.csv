@@ -3750,6 +3750,7 @@ cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lo
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.","알림은 즉시 표시되며, 다운로드되는 즉시 사진과 아이콘이 추가됩니다. 느리거나 도달할 수 없는 사진으로 인해 더 이상 알림이 지연되거나 다음 알림이 도착하지 못하게 되는 일이 없습니다.",
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",앱이 열려 있는 동안 여러 개의 알림이 도착하면 배너에는 최신 알림과 알림 목록에 대기 중인 알림 수가 더 많이 표시됩니다.,
 cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.",공식 Home Assistant 앱에서와 같이 전화기가 무음 모드일 때도 alarm_stream(또는 최대 볼륨의 경우 alarm_stream_max) 채널로 전송된 알림이 울립니다. 초인종에 편리합니다.,don't translate Home Assistant
+cr_whats_new_1_4_2,5,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,알림은 Android Auto에도 표시될 수 있습니다. 설정 › 알림에서 Android Auto에 알림 표시를 켜세요. 전체 내용을 읽으려면 자동차 화면에서 하나를 탭하세요. Home Assistant 이벤트만 보내는 버튼을 그곳에서 누를 수 있습니다.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,
@@ -4046,6 +4047,8 @@ settings_active_buttons_intensity,,Intensity,강함,
 settings_active_buttons_theme,,Theme colour,테마 색상,
 settings_notification_retention,,Keep notifications for,다음에 대한 알림 유지,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",오래된 알림은 알림 패널에서 자동으로 제거되며 최대 200개까지 보관됩니다. 보관된 알림은 연령에 따라 제거되지 않습니다.,
+settings_android_auto_notifications,,Show notifications in Android Auto,Android Auto에 알림 표시,
+settings_android_auto_notifications_subtitle,,"Home Assistant notifications also appear on the car screen. Buttons that only send Home Assistant an event can be pressed there, at most two; replies and links stay on the phone. Keep the ones you send to this phone to what matters while driving.",Home Assistant 알림은 자동차 화면에도 표시됩니다. Home Assistant 이벤트만 보내는 버튼은 최대 2개까지 누를 수 있습니다. 답글과 링크는 휴대전화에 남아 있습니다. 이 휴대전화로 보내는 정보는 운전 중에 중요한 곳에 보관하세요.,don't translate Home Assistant
 settings_notification_retention_forever,,Until I delete them,내가 삭제할 때까지,
 settings_extra_theme_dark,,Dark,어두운,
 settings_extra_theme_green,,Green,녹색,

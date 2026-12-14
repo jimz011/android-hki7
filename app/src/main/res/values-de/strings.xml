@@ -2411,6 +2411,8 @@
     <string name="settings_active_buttons_theme">Themenfarbe</string>
     <string name="settings_notification_retention">Behalten Sie Benachrichtigungen für</string>
     <string name="settings_notification_retention_subtitle">Ältere Benachrichtigungen werden automatisch aus dem Benachrichtigungsfeld entfernt und es enthält maximal 200. Archivierte Benachrichtigungen werden nicht nach Alter entfernt.</string>
+    <string name="settings_android_auto_notifications">Benachrichtigungen in Android Auto anzeigen</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant-Benachrichtigungen erscheinen auch auf dem Autobildschirm. Dort können Schaltflächen gedrückt werden, die nur Home Assistant ein Ereignis senden, höchstens zwei; Antworten und Links bleiben auf dem Telefon. Behalten Sie die Daten, die Sie an dieses Telefon senden, für das Wesentliche während der Fahrt.</string>
     <string name="settings_notification_retention_forever">Bis ich sie lösche</string>
     <string name="ha_page_category">Heimassistent</string>
     <string name="ha_page_category_subtitle">Öffnen Sie die eigenen Seiten Ihres Servers, ohne HKI 7 zu verlassen</string>

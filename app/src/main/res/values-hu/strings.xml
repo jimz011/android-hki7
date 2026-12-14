@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">Téma színe</string>
     <string name="settings_notification_retention">Tartsa meg az értesítéseket</string>
     <string name="settings_notification_retention_subtitle">A régebbi értesítések automatikusan eltávolításra kerülnek az értesítési panelről, és legfeljebb 200 fér el benne. Az archivált értesítéseket a rendszer nem távolítja el életkor szerint.</string>
+    <string name="settings_android_auto_notifications">Értesítések megjelenítése az Android Auto alkalmazásban</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant értesítések is megjelennek az autó képernyőjén. Olyan gombokat lehet ott megnyomni, amelyek csak Home Assistant küldenek eseményt, legfeljebb kettőt; a válaszok és a linkek a telefonban maradnak. A telefonra küldött üzeneteket tartsa meg vezetés közben.</string>
     <string name="settings_notification_retention_forever">Amíg nem törlöm őket</string>
     <string name="settings_extra_theme_dark">Sötét</string>
     <string name="settings_extra_theme_green">Zöld</string>

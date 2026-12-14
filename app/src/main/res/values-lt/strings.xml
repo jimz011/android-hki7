@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">Temos spalva</string>
     <string name="settings_notification_retention">Išsaugoti pranešimus</string>
     <string name="settings_notification_retention_subtitle">Senesni pranešimai automatiškai pašalinami iš pranešimų skydelio ir jame gali būti daugiausia 200. Archyvuoti pranešimai nepašalinami pagal amžių.</string>
+    <string name="settings_android_auto_notifications">Rodyti pranešimus „Android Auto“.</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant pranešimai taip pat rodomi automobilio ekrane. Ten galima paspausti mygtukus, kurie siunčia tik Home Assistant įvykį, daugiausia du; atsakymai ir nuorodos lieka telefone. Laikykite tuos, kuriuos siunčiate į šį telefoną, tai, kas svarbu vairuojant.</string>
     <string name="settings_notification_retention_forever">Kol aš jų neištrinsiu</string>
     <string name="settings_extra_theme_dark">Tamsus</string>
     <string name="settings_extra_theme_green">Žalia</string>

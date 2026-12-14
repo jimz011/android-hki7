@@ -5,6 +5,7 @@
         <item>通知會立即出現，下載後會立即新增其圖片和圖示。緩慢或無法存取的圖片不再延遲通知或阻止下一個通知到達。</item>
         <item>當應用程式開啟時收到多個通知時，橫幅會顯示最新的通知以及通知清單中還有多少通知正在等待。</item>
         <item>使用通道發送的通知：alarm_stream（或最大音量的alarm_stream_max）即使在手機處於靜音狀態時也會響起，就像在官方 Home Assistant 應用程式中一樣。方便用作門鈴。</item>
+        <item>通知也可以顯示在 Android Auto 中：在「設定」&gt;「通知」中開啟「在 Android Auto 中顯示通知」。點擊汽車螢幕上的一個即可閱讀全文；可以在此處按下僅發送 Home Assistant 事件的按鈕。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

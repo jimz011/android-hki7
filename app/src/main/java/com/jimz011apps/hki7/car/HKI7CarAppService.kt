@@ -4,6 +4,7 @@ import android.content.Intent
 import android.content.pm.ApplicationInfo
 import androidx.car.app.CarAppService
 import androidx.car.app.Screen
+import androidx.car.app.ScreenManager
 import androidx.car.app.Session
 import androidx.car.app.validation.HostValidator
 
@@ -39,5 +40,21 @@ class HKI7CarAppService : CarAppService() {
 /** One connection to a car head unit. Nothing is cached across sessions: the quick-action list and
  *  the credentials behind it can both have changed while the phone was out of the car. */
 class HKI7CarSession : Session() {
-    override fun onCreateScreen(intent: Intent): Screen = QuickActionsCarScreen(carContext)
+    /** Opened from a notification, the notification sits on top of the quick actions, so Back
+     *  leads to them. */
+    override fun onCreateScreen(intent: Intent): Screen {
+        val quickActions = QuickActionsCarScreen(carContext)
+        val notification = CarNotificationContent.from(intent) ?: return quickActions
+        carContext.getCarService(ScreenManager::class.java).push(quickActions)
+        return NotificationCarScreen(carContext, notification)
+    }
+
+    /** A notification tapped while the app is already on the car screen. */
+    override fun onNewIntent(intent: Intent) {
+        val notification = CarNotificationContent.from(intent) ?: return
+        val screens = carContext.getCarService(ScreenManager::class.java)
+        // One notification at a time: a second tap replaces the first rather than stacking up.
+        if (screens.top is NotificationCarScreen) screens.pop()
+        screens.push(NotificationCarScreen(carContext, notification))
+    }
 }

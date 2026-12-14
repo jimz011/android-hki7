@@ -361,6 +361,8 @@
     <string name="settings_active_buttons_theme">Theme colour</string>
     <string name="settings_notification_retention">Keep notifications for</string>
     <string name="settings_notification_retention_subtitle">Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.</string>
+    <string name="settings_android_auto_notifications">Show notifications in Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant notifications also appear on the car screen. Buttons that only send Home Assistant an event can be pressed there, at most two; replies and links stay on the phone. Keep the ones you send to this phone to what matters while driving.</string>
     <string name="settings_notification_retention_forever">Until I delete them</string>
     <string name="settings_extra_theme_dark">Dark</string>
     <string name="settings_extra_theme_green">Green</string>

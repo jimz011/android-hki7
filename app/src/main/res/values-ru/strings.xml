@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">Цвет темы</string>
     <string name="settings_notification_retention">Сохраняйте уведомления для</string>
     <string name="settings_notification_retention_subtitle">Более старые уведомления удаляются с панели уведомлений автоматически, и их может быть не более 200. Архивированные уведомления не удаляются по возрасту.</string>
+    <string name="settings_android_auto_notifications">Показывать уведомления в Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Уведомления Home Assistant также появляются на экране автомобиля. Кнопок, которые только отправляют Home Assistant событие, там можно нажать, максимум две; ответы и ссылки остаются на телефоне. Сохраняйте те, которые вы отправляете на этот телефон, для того, что важно во время вождения.</string>
     <string name="settings_notification_retention_forever">Пока я их не удалю</string>
     <string name="settings_extra_theme_dark">Темный</string>
     <string name="settings_extra_theme_green">Зеленый</string>

@@ -3582,6 +3582,8 @@
     <string name="settings_active_buttons_theme">Tema farge</string>
     <string name="settings_notification_retention">Hold varsler for</string>
     <string name="settings_notification_retention_subtitle">Eldre varsler fjernes automatisk fra varslingspanelet, og det rommer maksimalt 200. Arkiverte varsler fjernes ikke etter alder.</string>
+    <string name="settings_android_auto_notifications">Vis varsler i Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant-varsler vises også på bilskjermen. Knapper som bare sender Home Assistant en hendelse kan trykkes der, maksimalt to; svar og lenker forblir på telefonen. Hold de du sender til denne telefonen til det som betyr noe mens du kjører.</string>
     <string name="settings_notification_retention_forever">Helt til jeg sletter dem</string>
     <string name="settings_extra_theme_dark">Mørk</string>
     <string name="settings_extra_theme_green">Grønn</string>

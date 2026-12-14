@@ -4737,4 +4737,6 @@
     <string name="notification_banner_more">通知列表中还有 %1$d 条</string>
     <string name="background_notification_channel_alarm_stream">警报（静音时响铃）</string>
     <string name="background_notification_channel_alarm_stream_description">以闹钟音量播放，以便在手机处于静音或振动状态时听到这些通知。要在“请勿打扰”期间也听到它们，请在“请勿打扰”中允许闹钟或在此处打开“覆盖请勿打扰”。</string>
+    <string name="settings_android_auto_notifications">在 Android Auto 中显示通知</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant 通知也会出现在汽车屏幕上。只发送 Home Assistant 事件的按钮可以被按下，最多两个；回复和链接保留在手机上。将您发送到此手机的信息保留在驾驶时重要的内容上。</string>
 </resources>

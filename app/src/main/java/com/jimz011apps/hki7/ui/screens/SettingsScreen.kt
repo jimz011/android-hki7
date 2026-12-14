@@ -1400,6 +1400,13 @@ fun SettingsDialog(
                                     selected = retentionHours.toString(),
                                     onSelect = { scope.launch { prefs.saveNotificationRetentionHours(it.toInt()) } }
                                 )
+                                val androidAutoNotifications by prefs.androidAutoNotifications.collectAsState(initial = false)
+                                SettingsToggle(
+                                    title = stringResource(R.string.settings_android_auto_notifications),
+                                    subtitle = stringResource(R.string.settings_android_auto_notifications_subtitle),
+                                    checked = androidAutoNotifications,
+                                    onCheckedChange = { scope.launch { prefs.saveAndroidAutoNotifications(it) } }
+                                )
                                 SettingsToggle(
                                     title = stringResource(R.string.ui_background_notifications_563a463),
                                     subtitle = if (multiInstancePush) {

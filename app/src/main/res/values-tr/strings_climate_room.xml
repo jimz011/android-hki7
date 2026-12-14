@@ -636,6 +636,7 @@
         <item>Bildirimler hemen görünür ve indirilir indirilmez resimleri ve simgeleri eklenir. Yavaş veya ulaşılamayan bir resim artık bildirimi geciktirmiyor veya bir sonraki bildirimin gelmesini engellemiyor.</item>
         <item>Uygulama açıkken birden fazla bildirim geldiğinde banner, en yeni bildirimi ve bildirim listesinde kaç bildirimin daha beklediğini gösterir.</item>
         <item>alarm_stream (veya tam ses seviyesi için alarm_stream_max) kanalıyla gönderilen bildirimler, resmi Home Assistant uygulamasında olduğu gibi telefon sessizde olsa bile çalar. Bir kapı zili için kullanışlı.</item>
+        <item>Bildirimler Android Auto\'da da görünebilir: Ayarlar › Bildirimler bölümünde Android Auto\'da bildirimleri göster seçeneğini açın. Tamamını okumak için araç ekranından birine dokunun; burada yalnızca Home Assistant olay gönderen düğmelere basılabilir.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

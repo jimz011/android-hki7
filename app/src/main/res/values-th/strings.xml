@@ -3642,6 +3642,8 @@
     <string name="settings_active_buttons_theme">สีของธีม</string>
     <string name="settings_notification_retention">เก็บการแจ้งเตือนสำหรับ</string>
     <string name="settings_notification_retention_subtitle">การแจ้งเตือนเก่าจะถูกลบออกจากแผงการแจ้งเตือนโดยอัตโนมัติ และเก็บไว้ได้สูงสุด 200 รายการ การแจ้งเตือนที่เก็บไว้จะไม่ถูกลบตามอายุ</string>
+    <string name="settings_android_auto_notifications">แสดงการแจ้งเตือนใน Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">การแจ้งเตือน Home Assistant จะปรากฏบนหน้าจอรถยนต์ด้วย สามารถกดปุ่มที่ส่งเฉพาะเหตุการณ์ Home Assistant ได้สูงสุดสองปุ่ม การตอบกลับและลิงก์จะยังคงอยู่ในโทรศัพท์ เก็บสิ่งที่คุณส่งมาที่โทรศัพท์นี้ไว้กับสิ่งสำคัญขณะขับรถ</string>
     <string name="settings_notification_retention_forever">จนกว่าฉันจะลบพวกเขา</string>
     <string name="settings_extra_theme_dark">มืด</string>
     <string name="settings_extra_theme_green">สีเขียว</string>
