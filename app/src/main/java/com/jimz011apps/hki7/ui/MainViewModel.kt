@@ -1743,11 +1743,11 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
             .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
 
     private fun updateNotifications(transform: (List<HKINotification>) -> List<HKINotification>) {
+        val context = appContext ?: return
         viewModelScope.launch {
-            val updated = transform(prefs.notificationHistory.first())
-            prefs.saveNotificationHistory(updated)
-            // Drop the stored pictures of entries that were just deleted or cleared.
-            appContext?.let { pruneNotificationImages(it, updated) }
+            // Under the history lock, so a push appended meanwhile isn't written over with the
+            // list read before it. Also drops the stored pictures of entries deleted or cleared.
+            val _ = editNotificationHistory(context, prefs, transform)
         }
     }
 
@@ -2139,7 +2139,6 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     private var eventTimelineJob: Job? = null
     private var sharedDashboardEventsJob: Job? = null
     private var pushJob: Job? = null
-    private val pushHandler by lazy { appContext?.let { PushNotificationHandler(it, prefs) } }
     private val realtimeBuffer = ConcurrentHashMap<String, HAStateChange>()
     @Volatile private var uiUpdatesPaused = false
     @Volatile private var uiUpdatesPausedAt = 0L
@@ -2649,7 +2648,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
      *  [PushForegroundService] owns the subscription instead (it also covers the foreground). */
     private fun startPushChannel() {
         pushJob?.cancel()
-        val handler = pushHandler ?: return
+        val pipeline = appContext?.let { PushPipeline.get(it) } ?: return
         pushJob = viewModelScope.launch(Dispatchers.IO) {
             while (currentCoroutineContext().isActive) {
                 // Stand aside only while the service is genuinely holding the channel. Deferring
@@ -2676,9 +2675,17 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                     // doesn't throw on the watcher's own cancel() below, so that intentional
                     // hand-off isn't mistaken for a failure either.
                     val subscription = async {
-                        currentClient.subscribePushNotifications(webhookId).collect { event ->
-                            val _ = runCatching { handler.handle(event) }
-                        }
+                        PushDiagnostics.record("app.subscribing", prefs.activeHomeAssistantInstance.first()?.id)
+                        currentClient.runPushChannel(
+                            webhookId,
+                            onEvent = { event ->
+                                // Durable intake only; the pipeline shows it. Attributed to the home
+                                // this connection belongs to, read now rather than when processed.
+                                val source = prefs.activeHomeAssistantInstance.first()
+                                pipeline.intake(PushDelivery.from(event, source?.id, source?.name))
+                            },
+                            log = { stage, eventId, detail -> PushDiagnostics.record(stage, null, eventId, detail) }
+                        )
                     }
                     // Hand the channel back the moment the service actually comes up, so the same
                     // webhook is never subscribed twice and delivering duplicates.
@@ -2687,6 +2694,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                             delay(5.seconds)
                             if (PushForegroundService.isRunning) {
                                 addLog("Push channel handed to the background service")
+                                PushDiagnostics.record("app.handover", detail = "to background service")
                                 subscription.cancel()
                                 break
                             }
@@ -2713,6 +2721,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                         pauseSyncAfterForbidden("Push channel")
                         return@launch
                     }
+                    PushDiagnostics.record("app.disconnected", detail = PushDiagnostics.describe(e))
                     if (e.message != "AUTH_EXPIRED") addLog("Push channel interrupted: ${e.message}")
                 }
                 delay(5.seconds) // backoff before resubscribing
@@ -2720,7 +2729,11 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         }
     }
 
-    private fun stopPushChannel() { pushJob?.cancel(); pushJob = null }
+    private fun stopPushChannel() {
+        if (pushJob?.isActive == true) PushDiagnostics.record("app.cancelled", detail = "sync stopped")
+        pushJob?.cancel()
+        pushJob = null
+    }
 
     /** Live updates come from the websocket subscription; this REST loop is now only a slow safety
      *  re-seed (in case events are missed) plus the periodic dashboard/registry rebuild. */

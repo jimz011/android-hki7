@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>連續發送的兩個通知不再遺失第二個通知。開啟後台通知後，儲存第一個通知會在收到第二個通知之前重新啟動與 Home Assistant 的連線。</item>
+        <item>通知會立即出現，下載後會立即新增其圖片和圖示。緩慢或無法存取的圖片不再延遲通知或阻止下一個通知到達。</item>
+        <item>當應用程式開啟時收到多個通知時，橫幅會顯示最新的通知以及通知清單中還有多少通知正在等待。</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>設定在 HKI 7 版本旁邊顯示 Home Assistant 版本：位於選單底部的「連接」和「關於」下。</item>
         <item>單一登入（Authentik 和類似）背後的連接應用程式不再每隔幾個小時註銷一次。影片播放後，該應用程式會保留過期的登入訊息，阻止每次續訂，直到應用程式重新啟動。</item>

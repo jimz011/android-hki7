@@ -4836,4 +4836,5 @@
     <string name="settings_ha_update_available">Home Assistant %1$s disponible</string>
     <string name="settings_hki_update_available">HKI 7 %1$s disponible</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s disponible (%2$s)</string>
+    <string name="notification_banner_more">+%1$d más en la lista de notificaciones</string>
 </resources>

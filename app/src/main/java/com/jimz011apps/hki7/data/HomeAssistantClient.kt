@@ -35,6 +35,9 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeout
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
@@ -1437,40 +1440,106 @@ open class HomeAssistantClient(
         }
     }
 
-    /** Streams push notifications from HA's mobile_app websocket push channel — the official app's
-     *  "local push" transport. HA delivers anything sent to `notify.mobile_app_<device>` here while
-     *  the subscription is up, and we confirm each delivery so HA knows it arrived. The flow
-     *  completes when the socket drops; re-collect to reconnect. */
-    open fun subscribePushNotifications(webhookId: String): Flow<JsonObject> = flow {
+    /**
+     * Holds HA's mobile_app websocket push channel, the official app's "local push" transport:
+     * anything sent to `notify.mobile_app_<device>` arrives here while it runs. Returns when the
+     * socket drops (call again to resubscribe) and throws if HA refuses the subscription.
+     *
+     * Each event is handed to [onEvent] and confirmed to HA once [onEvent] returns, so
+     * [onEvent] must only store the event durably (see [PushPipeline.intake]) and never show it,
+     * download anything or otherwise take time: HA gives each push 10 seconds to be confirmed,
+     * then tears the channel down and falls back to cloud push, which HKI 7 doesn't register, and
+     * the event after a slow one waits here unconfirmed. The confirmation's own reply is awaited
+     * aside, so it doesn't hold up the next event either.
+     *
+     * HA keeps one channel per webhook: a second subscription silently replaces the first, which
+     * then receives nothing more. [log] gets (stage, transport id, detail), all redacted.
+     */
+    open suspend fun runPushChannel(
+        webhookId: String,
+        onEvent: suspend (JsonObject) -> Unit,
+        log: (stage: String, eventId: String?, detail: String) -> Unit = { _, _, _ -> }
+    ) {
         val conn = ensureConnected()
         val id = messageId.getAndIncrement()
         val channel = Channel<JsonObject>(Channel.UNLIMITED)
         conn.channels[id] = channel
         try {
-            conn.session.send(buildJsonObject {
-                put("id", id)
-                put("type", "mobile_app/push_notification_channel")
-                put("webhook_id", webhookId)
-                put("support_confirm", true)
-            }.toString())
+            coroutineScope {
+                conn.session.send(buildJsonObject {
+                    put("id", id)
+                    put("type", "mobile_app/push_notification_channel")
+                    put("webhook_id", webhookId)
+                    put("support_confirm", true)
+                }.toString())
 
-            for (message in channel) {
-                if (message["type"]?.jsonPrimitive?.contentOrNull != "event") continue
-                val event = message["event"]?.jsonObject ?: continue
-                event["hass_confirm_id"]?.jsonPrimitive?.contentOrNull?.let { confirmId ->
-                    val _ = runCatching {
-                        conn.session.send(buildJsonObject {
-                            put("id", messageId.getAndIncrement())
-                            put("type", "mobile_app/push_notification_confirm")
-                            put("webhook_id", webhookId)
-                            put("confirm_id", confirmId)
-                        }.toString())
+                for (message in channel) {
+                    when (message["type"]?.jsonPrimitive?.contentOrNull) {
+                        "result" -> {
+                            if (message["success"]?.jsonPrimitive?.booleanOrNull == false) {
+                                val code = (message["error"] as? JsonObject)?.get("code")?.jsonPrimitive?.contentOrNull
+                                log("channel.refused", null, "code=$code")
+                                throw Exception("Push channel refused: $code")
+                            }
+                            log("channel.subscribed", null, "")
+                        }
+                        "event" -> {
+                            val event = message["event"] as? JsonObject ?: continue
+                            val confirmId = event["hass_confirm_id"]?.jsonPrimitive?.contentOrNull
+                            log("channel.event", confirmId, "")
+                            onEvent(event)
+                            if (confirmId != null) confirmPush(conn, webhookId, confirmId, log)
+                        }
                     }
                 }
-                emit(event)
+                log("channel.disconnected", null, "socket closed")
             }
         } finally {
             conn.channels.remove(id)
+        }
+    }
+
+    /** Sends the confirmation for one push; its reply from HA is awaited without blocking the caller. */
+    private suspend fun CoroutineScope.confirmPush(
+        conn: WsConnection,
+        webhookId: String,
+        confirmId: String,
+        log: (String, String?, String) -> Unit
+    ) {
+        val requestId = messageId.getAndIncrement()
+        val reply = Channel<JsonObject>(1)
+        conn.channels[requestId] = reply
+        log("confirm.sent", confirmId, "")
+        try {
+            conn.session.send(buildJsonObject {
+                put("id", requestId)
+                put("type", "mobile_app/push_notification_confirm")
+                put("webhook_id", webhookId)
+                put("confirm_id", confirmId)
+            }.toString())
+        } catch (e: CancellationException) {
+            conn.channels.remove(requestId)
+            throw e
+        } catch (e: Exception) {
+            conn.channels.remove(requestId)
+            // The socket is going; the event is stored already and the channel loop ends next.
+            log("confirm.failed", confirmId, "send ${e::class.java.simpleName}")
+            return
+        }
+        launch {
+            try {
+                val response = withTimeoutOrNull(10.seconds) { reply.receiveCatching().getOrNull() }
+                when {
+                    response == null -> log("confirm.failed", confirmId, "no reply")
+                    response["success"]?.jsonPrimitive?.booleanOrNull == false -> log(
+                        "confirm.failed", confirmId,
+                        "code=${(response["error"] as? JsonObject)?.get("code")?.jsonPrimitive?.contentOrNull}"
+                    )
+                    else -> log("confirm.done", confirmId, "")
+                }
+            } finally {
+                conn.channels.remove(requestId)
+            }
         }
     }
 

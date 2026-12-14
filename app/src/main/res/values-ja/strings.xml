@@ -3315,6 +3315,7 @@
     <string name="settings_ha_update_available">Home Assistant %1$s が利用可能</string>
     <string name="settings_hki_update_available">HKI 7 %1$s が利用可能</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s が利用可能 (%2$s)</string>
+    <string name="notification_banner_more">通知リストにあと %1$d 件</string>
     <string name="family_permission_switch_dashboards">ダッシュボードの切り替えを許可</string>
     <string name="family_permission_switch_dashboards_subtitle">別の既存ダッシュボードを読み込めるようにします</string>
     <string name="family_permission_create_dashboards">ダッシュボードの作成を許可</string>

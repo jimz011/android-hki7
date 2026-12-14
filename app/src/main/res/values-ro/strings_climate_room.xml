@@ -81,6 +81,12 @@
         <item>Notificările de actualizare apar acum și în panoul de notificări al lui HKI 7, cu un link „Vezi ce s-a schimbat” către notele de lansare. Notificarea de sistem dispare odată ce o glisați; acesta rămâne, iar verificarea actualizărilor în Setări › Despre îl aduce înapoi.</item>
         <item>Dale de permisiuni din Setări se actualizează acum imediat ce revii de la acordarea uneia. Locația, optimizarea bateriei și utilizarea în fundal au continuat să arate starea veche până când Setările au fost închise și redeschise.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>Două notificări trimise una după alta nu o mai pierd pe a doua. Cu notificările de fundal activate, stocarea primei a repornit conexiunea la Home Assistant înainte ca a doua să fi fost primită.</item>
+        <item>Notificările apar imediat, iar imaginea și pictograma lor sunt adăugate de îndată ce au descărcat. O imagine lentă sau inaccesibilă nu mai întârzie o notificare și nu o împiedică să sosească următoarea.</item>
+        <item>Când sosesc mai multe notificări în timp ce aplicația este deschisă, bannerul arată pe cea mai nouă și câte mai așteaptă în lista de notificări.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>Setări arată versiunea Home Assistant lângă versiunea HKI 7: în partea de jos a meniului, sub Conexiune și sub Despre.</item>
         <item>Aplicațiile conectate în spatele conectării unice (Authentik și similare) nu se mai deconectează la fiecare câteva ore. După ce a fost redat un videoclip, aplicația a păstrat o conectare expirată care a blocat fiecare reînnoire până când aplicația a fost repornită.</item>

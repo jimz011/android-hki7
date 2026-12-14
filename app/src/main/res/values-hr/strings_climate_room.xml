@@ -81,6 +81,12 @@
         <item>Obavijesti o ažuriranju sada se pojavljuju i na vlastitoj ploči s obavijestima HKI 7, s vezom “Pogledajte što se promijenilo” na napomene o izdanju. Obavijest sustava nestaje nakon što je prijeđete; ovaj ostaje, a provjera ažuriranja pod Postavke › O vraća ga.</item>
         <item>Pločice dopuštenja u Postavkama sada se ažuriraju čim se vratite nakon davanja dopuštenja. Lokacija, optimizacija baterije i upotreba u pozadini prikazivali su staro stanje sve dok Postavke nisu zatvorene i ponovno otvorene.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>Dvije obavijesti poslane odmah jedna za drugom više ne gube drugu. Uz uključene pozadinske obavijesti, pohranjivanje prve ponovno je pokrenulo vezu s Home Assistant prije nego što je primljena druga.</item>
+        <item>Obavijesti se pojavljuju odmah, a njihova slika i ikona dodaju se čim se preuzmu. Spora ili nedostupna slika više ne odgađa obavijest niti sprječava sljedeću da stigne.</item>
+        <item>Kada stigne nekoliko obavijesti dok je aplikacija otvorena, banner prikazuje najnoviju i koliko ih još čeka na popisu obavijesti.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>Postavke prikazuju verziju Home Assistant pored verzije HKI 7: na dnu izbornika, pod Povezivanje i Pod O.</item>
         <item>Povezane aplikacije iza jedinstvene prijave (Authentik i slične) više se ne odjavljuju svakih nekoliko sati. Nakon reprodukcije videozapisa, aplikacija je zadržala isteklu prijavu koja je blokirala svaku obnovu do ponovnog pokretanja aplikacije.</item>

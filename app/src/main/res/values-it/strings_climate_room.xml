@@ -640,6 +640,12 @@
         <item>Le notifiche di aggiornamento ora appaiono anche nel pannello delle notifiche di HKI 7, con un collegamento "Vedi cosa è cambiato" alle note di rilascio. La notifica di sistema scompare una volta che la fai scorrere via; questo rimane e il controllo degli aggiornamenti in Impostazioni › Informazioni lo ripristina.</item>
         <item>I riquadri di autorizzazione nelle Impostazioni ora si aggiornano non appena torni dopo averne concesso uno. La posizione, l\'ottimizzazione della batteria e l\'utilizzo in background hanno continuato a mostrare lo stato precedente fino alla chiusura e riapertura delle Impostazioni.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>Due notifiche inviate una dopo l\'altra non perdono più la seconda. Con le notifiche in background attive, la memorizzazione della prima ha riavviato la connessione a Home Assistant prima che la seconda fosse ricevuta.</item>
+        <item>Le notifiche vengono visualizzate immediatamente e la loro immagine e icona vengono aggiunte non appena vengono scaricate. Un\'immagine lenta o irraggiungibile non ritarda più una notifica né impedisce l\'arrivo di quella successiva.</item>
+        <item>Quando arrivano più notifiche mentre l\'app è aperta, il banner mostra quella più recente e quante altre sono in attesa nell\'elenco delle notifiche.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>Impostazioni mostra la versione Home Assistant accanto alla versione HKI 7: nella parte inferiore del menu, sotto Connessione e sotto Informazioni.</item>
         <item>Le app connesse dietro Single Sign-On (Authentik e simili) non si disconnettono più ogni poche ore. Dopo la riproduzione di un video, l\'app manteneva un accesso scaduto che bloccava ogni rinnovo fino al riavvio dell\'app.</item>

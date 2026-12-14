@@ -42,6 +42,8 @@ class HKI7Application : Application(), SingletonImageLoader.Factory {
         installBackgroundThreadSafetyNet()
         com.jimz011apps.hki7.data.refuseImplicitCookies()
         com.jimz011apps.hki7.data.AppPasswordAuth.start(this)
+        // Commits any push a previous process stored but was killed before showing.
+        com.jimz011apps.hki7.data.PushPipeline.get(this)
     }
 
     /** Last-resort net for an exception that slips past every try/catch in the reconnect/sync code

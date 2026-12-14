@@ -2464,6 +2464,7 @@
     <string name="settings_ha_update_available">Home Assistant %1$s beschikbaar</string>
     <string name="settings_hki_update_available">HKI 7 %1$s beschikbaar</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s beschikbaar (%2$s)</string>
+    <string name="notification_banner_more">+%1$d meer in de notificatielijst</string>
     <string name="family_access_manage">Toegang beheren</string>
     <string name="family_access_title">Wie kan %1$s zien</string>
     <string name="family_access_description">Mensen toevoegen of verwijderen. Iedereen die u verwijdert, verliest dit dashboard de volgende keer dat hun app wordt gesynchroniseerd.</string>

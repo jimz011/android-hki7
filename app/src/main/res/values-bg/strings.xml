@@ -3343,6 +3343,7 @@
     <string name="settings_ha_update_available">Home Assistant %1$s налични</string>
     <string name="settings_hki_update_available">HKI 7 %1$s налични</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s налични (%2$s)</string>
+    <string name="notification_banner_more">+%1$d още в списъка с известия</string>
     <string name="family_permission_switch_dashboards">Разрешаване на превключване на таблата за управление</string>
     <string name="family_permission_switch_dashboards_subtitle">Нека този човек зареди друго съществуващо табло</string>
     <string name="family_permission_create_dashboards">Разрешете създаването на табла за управление</string>

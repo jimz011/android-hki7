@@ -2248,6 +2248,7 @@
     <string name="settings_ha_update_available">Home Assistant %1$s disponible</string>
     <string name="settings_hki_update_available">HKI 7 %1$s disponible</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s disponible (%2$s)</string>
+    <string name="notification_banner_more">+%1$d más en la lista de notificaciones</string>
     <string name="family_access_manage">Administrar acceso</string>
     <string name="family_access_title">¿Quién puede ver %1$s?</string>
     <string name="family_access_description">Agregar o eliminar personas. Todas las personas que elimines perderán este panel la próxima vez que se sincronice su aplicación.</string>

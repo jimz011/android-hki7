@@ -183,7 +183,11 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
 
     override fun subscribeStateChanges(): Flow<HAStateChange> = changes
 
-    override fun subscribePushNotifications(webhookId: String): Flow<JsonObject> = flow { awaitCancellation() }
+    override suspend fun runPushChannel(
+        webhookId: String,
+        onEvent: suspend (JsonObject) -> Unit,
+        log: (stage: String, eventId: String?, detail: String) -> Unit
+    ) = awaitCancellation()
 
     override fun subscribeLogbook(entityIds: List<String>, sinceMillis: Long): Flow<HALogbookEvent> =
         flow { awaitCancellation() }

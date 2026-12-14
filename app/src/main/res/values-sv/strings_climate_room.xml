@@ -98,6 +98,12 @@
         <item>Uppdateringsmeddelanden visas nu även i HKI 7s egen aviseringspanel, med länken "Se vad som har ändrats" till releasenoteserna. Systemaviseringen är borta när du sveper bort den; den här stannar, och om du letar efter uppdateringar under Inställningar › Om kommer den tillbaka.</item>
         <item>Behörighetsrutor i Inställningar uppdateras nu så snart du kommer tillbaka från att bevilja en. Plats, batterioptimering och bakgrundsanvändning fortsatte att visa det gamla tillståndet tills Inställningar stängdes och öppnades igen.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>Två aviseringar som skickas direkt efter varandra förlorar inte längre den andra. Med bakgrundsmeddelanden på, startade lagring av den första anslutningen till Home Assistant innan den andra hade tagits emot.</item>
+        <item>Aviseringar visas direkt och deras bild och ikon läggs till så snart de har laddats ner. En långsam eller oåtkomlig bild försenar inte längre ett meddelande eller hindrar nästa från att komma fram.</item>
+        <item>När flera aviseringar kommer in medan appen är öppen visar bannern den senaste och hur många fler som väntar i aviseringslistan.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>Inställningar visar versionen Home Assistant bredvid versionen HKI 7: längst ner i menyn, under Anslutning och under Om.</item>
         <item>Anslutna appar bakom enkel inloggning (Authentik och liknande) loggar inte längre ut med några timmars mellanrum. Efter att en video hade spelat upp behöll appen en utgången inloggning som blockerade varje förnyelse tills appen startades om.</item>

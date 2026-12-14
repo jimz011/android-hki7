@@ -3343,6 +3343,7 @@
     <string name="settings_ha_update_available">Home Assistant %1$s saadaval</string>
     <string name="settings_hki_update_available">HKI 7 %1$s saadaval</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s saadaval (%2$s)</string>
+    <string name="notification_banner_more">+%1$d veel teavituste loendis</string>
     <string name="family_permission_switch_dashboards">Lubage armatuurlaudu vahetada</string>
     <string name="family_permission_switch_dashboards_subtitle">Laske sellel inimesel laadida mõni muu olemasolev armatuurlaud</string>
     <string name="family_permission_create_dashboards">Lubage luua armatuurlaudu</string>

@@ -3343,6 +3343,7 @@
     <string name="settings_ha_update_available">Home Assistant %1$s tilgængelig</string>
     <string name="settings_hki_update_available">HKI 7 %1$s tilgængelig</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s tilgængelig (%2$s)</string>
+    <string name="notification_banner_more">+%1$d mere i notifikationslisten</string>
     <string name="family_permission_switch_dashboards">Tillad skift af dashboards</string>
     <string name="family_permission_switch_dashboards_subtitle">Lad denne person indlæse et andet eksisterende dashboard</string>
     <string name="family_permission_create_dashboards">Tillad oprettelse af dashboards</string>

@@ -98,6 +98,12 @@
         <item>Päivitysilmoitukset näkyvät nyt myös HKI 7:n omassa ilmoituspaneelissa, jossa on "Katso, mikä muuttui" -linkki julkaisutietoihin. Järjestelmän ilmoitus katoaa, kun pyyhkäiset sen pois. tämä pysyy, ja päivitysten tarkistaminen kohdassa Asetukset › Tietoja tuo sen takaisin.</item>
         <item>Asetusten käyttöoikeusruudut päivittyvät nyt heti, kun palaat myöntämättä lupaa. Sijainti, akun optimointi ja taustakäyttö näyttivät edelleen vanhaa tilaa, kunnes Asetukset suljettiin ja avattiin uudelleen.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>Kaksi heti peräkkäin lähetettyä ilmoitusta ei enää menetä toista. Kun taustailmoitukset olivat päällä, ensimmäisen tallentaminen aloitti yhteyden uudelleen Home Assistant ennen kuin toinen oli vastaanotettu.</item>
+        <item>Ilmoitukset tulevat näkyviin heti, ja niiden kuva ja kuvake lisätään heti, kun ne on ladattu. Hidas tai tavoittamaton kuva ei enää viivytä ilmoitusta tai estä seuraavaa saapumasta.</item>
+        <item>Kun useita ilmoituksia saapuu sovelluksen ollessa auki, bannerissa näkyy uusin ja kuinka monta muuta odottaa ilmoituslistalla.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>Asetukset näyttää version Home Assistant version HKI 7 vieressä: valikon alareunassa, kohdassa Yhteys ja kohdassa Tietoja.</item>
         <item>Kertakirjautumisen takana yhdistetyt sovellukset (Authentik ja vastaavat) eivät enää kirjaudu ulos muutaman tunnin välein. Kun video oli toistettu, sovellus säilytti vanhentuneen kirjautumisen, joka esti jokaisen uusimisen, kunnes sovellus käynnistettiin uudelleen.</item>

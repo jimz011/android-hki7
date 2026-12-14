@@ -81,6 +81,12 @@
         <item>Powiadomienia o aktualizacjach pojawiają się teraz także w panelu powiadomień HKI 7, z łączem „Zobacz, co się zmieniło” do informacji o wersji. Powiadomienie systemowe zniknie, gdy je przesuniesz; ten pozostaje, a sprawdzenie dostępności aktualizacji w Ustawieniach › Informacje przywraca go.</item>
         <item>Kafelki uprawnień w Ustawieniach są teraz aktualizowane zaraz po powrocie z ich przyznania. Lokalizacja, optymalizacja baterii i użycie tła pokazywały stary stan, dopóki Ustawienia nie zostały zamknięte i ponownie otwarte.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>Dwa powiadomienia wysłane zaraz po sobie nie tracą już drugiego. Przy włączonych powiadomieniach w tle zapisanie pierwszego z nich ponownie uruchomiło połączenie z Home Assistant przed odebraniem drugiego.</item>
+        <item>Powiadomienia pojawiają się od razu, a ich zdjęcie i ikona są dodawane zaraz po pobraniu. Powolne lub nieosiągalne zdjęcie nie opóźnia już powiadomienia ani nie uniemożliwia dotarcia kolejnego.</item>
+        <item>Gdy w otwartej aplikacji nadejdzie kilka powiadomień, na banerze pojawi się najnowsze oraz liczba kolejnych powiadomień oczekujących na liście powiadomień.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>Ustawienia pokazują wersję Home Assistant obok wersji HKI 7: na dole menu, w obszarze Połączenie i w obszarze Informacje.</item>
         <item>Połączone aplikacje korzystające z pojedynczego logowania (Authentik i podobne) nie wylogowują się już co kilka godzin. Po odtworzeniu filmu aplikacja zachowała ważność logowania, która blokowała każde odnowienie do czasu ponownego uruchomienia aplikacji.</item>

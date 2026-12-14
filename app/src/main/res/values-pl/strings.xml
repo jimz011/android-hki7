@@ -3343,6 +3343,7 @@
     <string name="settings_ha_update_available">Home Assistant %1$s dostępne</string>
     <string name="settings_hki_update_available">HKI 7 %1$s dostępne</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s dostępny (%2$s)</string>
+    <string name="notification_banner_more">+%1$d więcej na liście powiadomień</string>
     <string name="family_permission_switch_dashboards">Zezwalaj na przełączanie pulpitów nawigacyjnych</string>
     <string name="family_permission_switch_dashboards_subtitle">Pozwól tej osobie załadować inny istniejący pulpit nawigacyjny</string>
     <string name="family_permission_create_dashboards">Zezwalaj na tworzenie dashboardów</string>

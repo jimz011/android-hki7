@@ -81,6 +81,12 @@
         <item>Opdateringsmeddelelser vises nu også i HKI 7s eget meddelelsespanel med et "Se hvad der er ændret"-link til udgivelsesbemærkningerne. Systemmeddelelsen er væk, når du stryger den væk; denne bliver, og søgning efter opdateringer under Indstillinger › Om bringer den tilbage.</item>
         <item>Tilladelsesfelter i Indstillinger opdateres nu, så snart du kommer tilbage fra at give en. Placering, batterioptimering og baggrundsbrug blev ved med at vise den gamle tilstand, indtil Indstillinger blev lukket og genåbnet.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>To meddelelser, der sendes lige efter hinanden, mister ikke længere den anden. Med baggrundsmeddelelser aktiveret genstartede lagring af den første forbindelsen til Home Assistant, før den anden var blevet modtaget.</item>
+        <item>Meddelelser vises med det samme, og deres billede og ikon tilføjes, så snart de er downloadet. Et langsomt eller uopnåeligt billede forsinker ikke længere en meddelelse eller forhindrer det næste i at ankomme.</item>
+        <item>Når der kommer flere notifikationer, mens appen er åben, viser banneret den nyeste, og hvor mange flere der venter på notifikationslisten.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>Indstillinger viser Home Assistant-versionen ved siden af HKI 7-versionen: nederst i menuen, under Forbindelse og under Om.</item>
         <item>Forbundne apps bag single sign-on (Authentik og lignende) logger ikke længere ud med få timers mellemrum. Efter at en video var blevet afspillet, beholdt appen et udløbet login, der blokerede hver fornyelse, indtil appen blev genstartet.</item>

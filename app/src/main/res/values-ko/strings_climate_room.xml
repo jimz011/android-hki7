@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>연달아 전송된 두 개의 알림은 더 이상 두 번째 알림을 잃지 않습니다. 백그라운드 알림이 켜진 상태에서 첫 번째 알림을 저장하면 두 번째 알림이 수신되기 전에 Home Assistant에 대한 연결이 다시 시작되었습니다.</item>
+        <item>알림은 즉시 표시되며, 다운로드되는 즉시 사진과 아이콘이 추가됩니다. 느리거나 도달할 수 없는 사진으로 인해 더 이상 알림이 지연되거나 다음 알림이 도착하지 못하게 되는 일이 없습니다.</item>
+        <item>앱이 열려 있는 동안 여러 개의 알림이 도착하면 배너에는 최신 알림과 알림 목록에 대기 중인 알림 수가 더 많이 표시됩니다.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>설정에는 메뉴 하단의 연결 및 정보 아래에 HKI 7 버전 옆에 Home Assistant 버전이 표시됩니다.</item>
         <item>Single Sign-On(Authentik 및 유사) 뒤에 연결된 앱은 더 이상 몇 시간마다 로그아웃되지 않습니다. 동영상이 재생된 후 앱은 다시 시작될 때까지 모든 갱신을 차단하는 만료된 로그인을 유지했습니다.</item>

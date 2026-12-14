@@ -2248,6 +2248,7 @@
     <string name="settings_ha_update_available">Home Assistant %1$s mevcut</string>
     <string name="settings_hki_update_available">HKI 7 %1$s mevcut</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s mevcut (%2$s)</string>
+    <string name="notification_banner_more">Bildirim listesinde +%1$d daha var</string>
     <string name="family_access_manage">Erişimi yönet</string>
     <string name="family_access_title">%1$s kimler görebilir?</string>
     <string name="family_access_description">Kişileri ekleyin veya kaldırın. Kaldırdığınız herkes, uygulamalarının bir sonraki senkronizasyonunda bu kontrol panelini kaybeder.</string>

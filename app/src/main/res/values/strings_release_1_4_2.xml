@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notification banner: other notifications that arrived while it was showing. %1$d is how many; all of them are in the notification list. -->
+    <string name="notification_banner_more">+%1$d more in the notification list</string>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.</item>
+        <item>Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.</item>
+        <item>When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.</item>
+    </string-array>
+</resources>

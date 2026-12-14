@@ -41,6 +41,10 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.json.JsonArray
@@ -49,11 +53,11 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import java.util.Locale
-import java.util.UUID
 import java.net.HttpURLConnection
 import java.net.URL
 import kotlin.time.Duration.Companion.seconds
 import kotlin.time.Duration.Companion.minutes
+import kotlin.time.Duration.Companion.nanoseconds
 
 const val EXTRA_HA_INSTANCE_ID = "com.jimz011apps.hki7.extra.HA_INSTANCE_ID"
 
@@ -174,8 +178,18 @@ class PushNotificationHandler(
     private val sourceInstanceId: String? = null,
     private val sourceInstanceName: String? = null
 ) {
-    suspend fun handle(event: JsonObject) {
-        val message = event["message"]?.jsonPrimitive?.contentOrNull ?: return
+    /**
+     * Stage 2 of the [PushPipeline]: puts [delivery] in the history as text, at once, and returns
+     * the rest (the Android notification and the attachments) for the pipeline to run beside the
+     * next push. Null for `clear_notification`, an event without a message, or an entry a replay
+     * finds already committed.
+     */
+    suspend fun commit(delivery: PushDelivery): PushFollowUp? {
+        val event = delivery.event
+        val message = event["message"]?.jsonPrimitive?.contentOrNull ?: run {
+            PushDiagnostics.record("process.ignored", delivery.instanceId, delivery.id, "no message")
+            return null
+        }
         val title = event["title"]?.jsonPrimitive?.contentOrNull
         val data = event["data"] as? JsonObject
         val tag = data?.get("tag")?.jsonPrimitive?.contentOrNull
@@ -184,36 +198,27 @@ class PushNotificationHandler(
         val instanceName = sourceInstanceName ?: activeSource?.name
 
         if (message.trim().equals("clear_notification", ignoreCase = true)) {
-            if (tag != null) notificationManager().cancel(systemNotificationId(instanceId, tag, ""))
-            return
+            if (tag != null) {
+                val systemId = systemNotificationId(instanceId, tag, "")
+                NotificationPostGate.clear(systemId)
+                notificationManager().cancel(systemId)
+            }
+            PushDiagnostics.record("process.cleared", instanceId, delivery.id, if (tag != null) "tagged" else "no tag")
+            return null
         }
 
         val actions = parseNotificationActions(data)
         val clickAction = data?.get("clickAction")?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
-        val historyId = UUID.randomUUID().toString()
-        val receivedAt = System.currentTimeMillis()
-        // Downloaded once for both destinations: the system notification and the in-app history.
-        // The event's picture and the subject icon are separate attachments, fetched side by side.
-        val (picture, icon) = coroutineScope {
-            val iconDownload = async {
-                downloadNotificationIcon((data?.get("icon_url") as? JsonPrimitive)?.contentOrNull, instanceId)
-            }
-            downloadNotificationImage((data?.get("image") as? JsonPrimitive)?.contentOrNull, instanceId) to iconDownload.await()
-        }
-        val imagePath = picture?.let { saveNotificationImage(context, historyId, it) }
-        val iconPath = icon?.let { saveNotificationIcon(context, historyId, it) }
+        val historyId = delivery.id
+        val receivedAt = delivery.receivedAt
         val video = (data?.get("video") as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
+        val systemId = systemNotificationId(instanceId, tag, historyId)
+        // Decided on arrival, like before: while HKI is visible the banner and panel carry it.
+        val visibleOnArrival = AppVisibilityTracker.isVisible
         // Marked before anything can be tapped, so a tap that comes before the video waits for it.
         if (video != null) NotificationVideoDownloads.started(historyId)
 
-        suspend fun post(picture: android.graphics.Bitmap?, update: Boolean) = postSystemNotification(
-            title, message, data, tag, instanceId, instanceName, actions, clickAction, historyId, receivedAt,
-            picture, icon, playsVideo = video != null, update = update
-        )
-        // The in-app banner and panel carry the actions while HKI is visible. Keep Android
-        // notifications for the background, where neither can be seen.
-        if (!AppVisibilityTracker.isVisible) post(picture, update = false)
-        appendHistory(
+        val committed = appendHistoryIfAbsent(
             HKINotification(
                 id = historyId,
                 title = title,
@@ -223,23 +228,89 @@ class PushNotificationHandler(
                 instanceId = instanceId,
                 instanceName = instanceName,
                 actions = actions,
-                clickAction = clickAction,
-                imagePath = imagePath,
-                iconPath = iconPath
+                clickAction = clickAction
             )
         )
+        if (!committed) {
+            if (video != null) NotificationVideoDownloads.finished(historyId)
+            PushDiagnostics.record("history.alreadyCommitted", instanceId, historyId, "replay skipped")
+            return null
+        }
+        PushDiagnostics.record("history.committed", instanceId, historyId, if (tag != null) "tagged" else "untagged")
+        NotificationPostGate.claim(systemId, historyId)
 
-        // `data.video` arrives after the alert rather than holding it back: Home Assistant may have
-        // to cut the clip first (UniFi Protect's /api/unifiprotect/video does), which takes longer
-        // than anyone should wait to hear about the doorbell.
-        if (video != null) {
-            notificationVideoScope.launch {
-                try {
-                    attachNotificationVideo(video, instanceId, historyId, hasPicture = picture != null) { poster ->
-                        post(poster, update = true)
+        return PushFollowUp { mediaAllowed ->
+            var icon: android.graphics.Bitmap? = null
+            suspend fun post(picture: android.graphics.Bitmap?, update: Boolean) = postSystemNotification(
+                title, message, data, tag, instanceId, instanceName, actions, clickAction, historyId, receivedAt,
+                picture, icon, playsVideo = video != null, update = update
+            )
+
+            val iconUrl = (data?.get("icon_url") as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
+            val imageUrl = (data?.get("image") as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
+            val media = coroutineScope {
+                // The picture and the subject icon are separate attachments, fetched side by side.
+                val download = if (mediaAllowed && (iconUrl != null || imageUrl != null)) async {
+                    val iconFetch = async { downloadNotificationIcon(iconUrl, instanceId) }
+                    val picture = downloadNotificationImage(imageUrl, instanceId)
+                    NotificationMedia(picture, iconFetch.await())
+                } else null
+                // A quick picture goes out with the notification; a slow one follows it.
+                val early = if (download == null) NotificationMedia.NONE else withTimeoutOrNull(FIRST_POST_GRACE) { download.await() }
+                icon = early?.icon?.bitmap
+
+                when {
+                    visibleOnArrival ->
+                        PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=app visible")
+                    !notificationsAllowed(context) ->
+                        PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=permission")
+                    !NotificationPostGate.mayPost(systemId, historyId) ->
+                        PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=superseded or cleared")
+                    else -> {
+                        post(early?.picture?.bitmap, update = false)
+                        PushDiagnostics.record("android.posted", instanceId, historyId,
+                            if (early == NotificationMedia.NONE || early == null) "text" else "with media")
                     }
-                } finally {
+                }
+                early ?: download?.await() ?: NotificationMedia.NONE
+            }
+            if (iconUrl != null || imageUrl != null) {
+                PushDiagnostics.record("media.done", instanceId, historyId,
+                    "icon=${media.icon?.outcome ?: if (iconUrl == null) "none" else "skipped"} " +
+                        "image=${media.picture?.outcome ?: if (imageUrl == null) "none" else "skipped"}")
+            }
+            val picture = media.picture?.bitmap
+            icon = media.icon?.bitmap
+            if (picture != null || icon != null) {
+                val imagePath = picture?.let { saveNotificationImage(context, historyId, it) }
+                val iconPath = icon?.let { saveNotificationIcon(context, historyId, it) }
+                val listed = editNotificationHistory(context, prefs) { it.withAttachments(historyId, imagePath, iconPath) } != null
+                if (listed) {
+                    // Only fills in a notification still showing as this entry: never one swiped
+                    // away since, nor a newer one with the same tag (see postSystemNotification).
+                    post(picture, update = true)
+                } else {
+                    PushDiagnostics.record("media.discarded", instanceId, historyId, "entry gone")
+                    listOfNotNull(imagePath, iconPath).forEach { val _ = runCatching { java.io.File(it).delete() } }
+                }
+            }
+
+            // `data.video` arrives after the alert rather than holding it back: Home Assistant may
+            // have to cut the clip first (UniFi Protect's /api/unifiprotect/video does), which
+            // takes longer than anyone should wait to hear about the doorbell.
+            if (video != null) {
+                if (!mediaAllowed) {
                     NotificationVideoDownloads.finished(historyId)
+                } else {
+                    notificationVideoScope.launch {
+                        try {
+                            attachNotificationVideo(video, instanceId, historyId, hasPicture = picture != null) { poster ->
+                                post(poster, update = true)
+                            }
+                        } finally {
+                            NotificationVideoDownloads.finished(historyId)
+                        }
+                    }
                 }
             }
         }
@@ -349,35 +420,55 @@ class PushNotificationHandler(
 
     /** Downloads HA's `data.image` attachment. Relative `/media` and `/api/image_proxy` URLs are
      * resolved against the sending server and authenticated, matching the official companion app. */
-    private suspend fun downloadNotificationImage(image: String?, instanceId: String?): android.graphics.Bitmap? =
+    private suspend fun downloadNotificationImage(image: String?, instanceId: String?): MediaFetch? =
         downloadNotificationBitmap(image, instanceId) { BitmapFactory.decodeStream(it) }
 
     /** Downloads HA's `data.icon_url` like [downloadNotificationImage], scaled down to icon size. */
-    private suspend fun downloadNotificationIcon(icon: String?, instanceId: String?): android.graphics.Bitmap? =
+    private suspend fun downloadNotificationIcon(icon: String?, instanceId: String?): MediaFetch? =
         downloadNotificationBitmap(icon, instanceId) { input ->
             input.readAtMost(MAX_NOTIFICATION_IMAGE_BYTES)?.let(::decodeNotificationIcon)
         }
 
+    /**
+     * Null without a URL. Otherwise the bitmap (null if it failed) and what happened, for the
+     * diagnostics. [NOTIFICATION_MEDIA_TIMEOUT] bounds the whole download, token renewal included.
+     */
     private suspend fun downloadNotificationBitmap(
         url: String?,
         instanceId: String?,
         decode: (java.io.InputStream) -> android.graphics.Bitmap?
-    ): android.graphics.Bitmap? {
+    ): MediaFetch? {
         val path = url?.trim()?.takeIf(String::isNotEmpty) ?: return null
-        val (serverUrl, token) = attachmentSource(instanceId)
-        val resolved = notificationImageUrl(path, serverUrl) ?: return null
-        return withContext(Dispatchers.IO) {
-            runCatching {
-                val connection = openAttachment(resolved, serverUrl, token)
-                try {
-                    connection.connect()
-                    if (connection.responseCode !in 200..299) return@runCatching null
-                    if (connection.contentLengthLong > MAX_NOTIFICATION_IMAGE_BYTES) return@runCatching null
-                    connection.inputStream.use(decode)
-                } finally {
-                    connection.disconnect()
+        val started = System.nanoTime()
+        val (serverUrl, token) = withTimeoutOrNull(NOTIFICATION_MEDIA_TIMEOUT) { attachmentSource(instanceId) }
+            ?: return MediaFetch(null, "timeout (token)")
+        val resolved = notificationImageUrl(path, serverUrl) ?: return MediaFetch(null, "no server")
+        val connection = runCatching { openAttachment(resolved, serverUrl, token) }.getOrElse {
+            return MediaFetch(null, "failed ${PushDiagnostics.describe(it)}")
+        }
+        val outcome = withAttachmentDeadline(
+            NOTIFICATION_MEDIA_TIMEOUT - (System.nanoTime() - started).nanoseconds,
+            abort = connection::disconnect
+        ) {
+            try {
+                connection.connect()
+                val code = connection.responseCode
+                when {
+                    code !in 200..299 -> AttachmentOutcome.Failed("http $code")
+                    connection.contentLengthLong > MAX_NOTIFICATION_IMAGE_BYTES -> AttachmentOutcome.Failed("too large")
+                    else -> connection.inputStream.use(decode)
+                        ?.let { AttachmentOutcome.Done(it) }
+                        ?: AttachmentOutcome.Failed("undecodable")
                 }
-            }.getOrNull()
+            } finally {
+                connection.disconnect()
+            }
+        }
+        val ms = (System.nanoTime() - started) / 1_000_000
+        return when (outcome) {
+            is AttachmentOutcome.Done -> MediaFetch(outcome.value, "ok ${ms}ms")
+            is AttachmentOutcome.Failed -> MediaFetch(null, "${outcome.reason} ${ms}ms")
+            AttachmentOutcome.TimedOut -> MediaFetch(null, "timeout ${ms}ms")
         }
     }
 
@@ -579,13 +670,15 @@ class PushNotificationHandler(
         Intent(Intent.ACTION_VIEW, url.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
 
 
-    private suspend fun appendHistory(entry: HKINotification) = notificationHistoryMutex.withLock {
+    /** False when an entry with this id is already there: a replay of a committed delivery. */
+    private suspend fun appendHistoryIfAbsent(entry: HKINotification): Boolean = notificationHistoryMutex.withLock {
         val cutoff = notificationRetentionCutoff(prefs.notificationRetentionHours.first())
-        val current = prefs.notificationHistory.first()
-            .filter { it.survivesHistoryPurge(cutoff) }
-        val kept = (listOf(entry) + current).take(HISTORY_CAP)
+        val stored = prefs.notificationHistory.first()
+        if (stored.any { it.id == entry.id }) return@withLock false
+        val kept = (listOf(entry) + stored.filter { it.survivesHistoryPurge(cutoff) }).take(HISTORY_CAP)
         prefs.saveNotificationHistory(kept)
         pruneNotificationImages(context, kept)
+        true
     }
 
     private fun notificationManager(): NotificationManager =
@@ -784,9 +877,35 @@ private fun sameOrigin(url: String, serverUrl: String?): Boolean {
 
 private fun URL.effectivePort(): Int = if (port >= 0) port else defaultPort
 
-// One writer at a time: the ViewModel channel, the foreground service and notification-action
-// taps all share the history store.
+// One writer at a time: the push pipeline, the in-app panel (read, archive, delete, clear) and
+// notification-action taps all share the history store. A read/modify/write outside this lock
+// could write back a list read before a push was appended, and lose that push.
 private val notificationHistoryMutex = Mutex()
+
+/**
+ * Changes the stored history under the shared lock. [transform] returns the new list, or null to
+ * leave it as it is. Returns what was saved, or null when nothing was.
+ */
+internal suspend fun editNotificationHistory(
+    context: Context,
+    prefs: PreferencesManager,
+    transform: (List<HKINotification>) -> List<HKINotification>?
+): List<HKINotification>? = notificationHistoryMutex.withLock {
+    val updated = transform(prefs.notificationHistory.first()) ?: return@withLock null
+    prefs.saveNotificationHistory(updated)
+    pruneNotificationImages(context, updated)
+    updated
+}
+
+/** A downloaded attachment, or why there is none. */
+internal class MediaFetch(val bitmap: android.graphics.Bitmap?, val outcome: String)
+
+/** The picture and subject icon of a notification, each null when it had none. */
+internal data class NotificationMedia(val picture: MediaFetch?, val icon: MediaFetch?) {
+    companion object {
+        val NONE = NotificationMedia(null, null)
+    }
+}
 
 /** Reads HA's `data.actions` into the model. Entries without an `action` key are unusable. */
 internal fun parseNotificationActions(data: JsonObject?): List<HKINotificationAction> {
@@ -939,14 +1058,23 @@ class PushForegroundService : Service() {
         return START_STICKY
     }
 
+    /**
+     * One push loop per home that wants notifications. Restarted only when that set of homes
+     * changes: `homeAssistantInstances` re-emits on every DataStore write, including the history
+     * write of each notification, and restarting on that closed the socket between the first
+     * notification of a burst and the confirmation of the second, which Home Assistant then
+     * dropped (1.4.1 and earlier).
+     */
     private suspend fun runPushSupervisor() {
-        prefs.homeAssistantInstances.collectLatest { instances ->
-            supervisorScope {
-                instances.filter { it.notificationsEnabled && it.isAuthenticated }.forEach { instance ->
-                    launch { runInstancePushLoop(instance.id) }
+        prefs.homeAssistantInstances
+            .map { instances -> instances.filter { it.notificationsEnabled && it.isAuthenticated }.map { it.id } }
+            .distinctUntilChanged()
+            .collectLatest { instanceIds ->
+                PushDiagnostics.record("service.homes", detail = "count=${instanceIds.size}")
+                supervisorScope {
+                    instanceIds.forEach { instanceId -> launch { runInstancePushLoop(instanceId) } }
                 }
             }
-        }
     }
 
     private suspend fun runInstancePushLoop(instanceId: String) {
@@ -1003,12 +1131,23 @@ class PushForegroundService : Service() {
             }
 
             val client = HomeAssistantClient(url, token)
-            val handler = PushNotificationHandler(applicationContext, prefs, profile.id, profile.name)
+            val pipeline = PushPipeline.get(applicationContext)
             try {
-                client.subscribePushNotifications(webhookId).collect { event ->
-                    val _ = runCatching { handler.handle(event) }
-                }
+                PushDiagnostics.record("service.subscribing", instanceId)
+                client.runPushChannel(
+                    webhookId,
+                    onEvent = { event ->
+                        // The name as it is now: the loop isn't restarted for a rename.
+                        val name = prefs.homeAssistantInstances.first().firstOrNull { it.id == instanceId }?.name
+                        pipeline.intake(PushDelivery.from(event, instanceId, name ?: profile.name))
+                    },
+                    log = { stage, eventId, detail -> PushDiagnostics.record(stage, instanceId, eventId, detail) }
+                )
+            } catch (e: CancellationException) {
+                PushDiagnostics.record("service.cancelled", instanceId, detail = "subscription cancelled")
+                throw e
             } catch (e: Exception) {
+                PushDiagnostics.record("service.disconnected", instanceId, detail = PushDiagnostics.describe(e))
                 if (isHomeAssistantForbidden(e)) {
                     return
                 } else if (e.message == "AUTH_EXPIRED") {

@@ -640,6 +640,12 @@
         <item>Las notificaciones de actualización ahora también aparecen en el panel de notificaciones de HKI 7, con un enlace "Ver qué cambió" a las notas de la versión. La notificación del sistema desaparece una vez que la deslizas; éste permanece y la búsqueda de actualizaciones en Configuración › Acerca de lo recupera.</item>
         <item>Los mosaicos de permisos en Configuración ahora se actualizan tan pronto como vuelves de otorgar uno. La ubicación, la optimización de la batería y el uso en segundo plano siguieron mostrando el estado anterior hasta que se cerró y se volvió a abrir la Configuración.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_2">
+        <item>Dos notificaciones enviadas una tras otra ya no pierden la segunda. Con las notificaciones en segundo plano activadas, el almacenamiento de la primera reinició la conexión a Home Assistant antes de recibir la segunda.</item>
+        <item>Las notificaciones aparecen de inmediato y su imagen e ícono se agregan tan pronto como se descargan. Una imagen lenta o inalcanzable ya no retrasa una notificación ni impide que llegue la siguiente.</item>
+        <item>Cuando llegan varias notificaciones mientras la aplicación está abierta, el banner muestra la más reciente y cuántas más están esperando en la lista de notificaciones.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_1">
         <item>Configuración muestra la versión Home Assistant junto a la versión HKI 7: en la parte inferior del menú, en Conexión y en Acerca de.</item>
         <item>Las aplicaciones conectadas detrás del inicio de sesión único (Authentik y similares) ya no cierran sesión cada pocas horas. Después de reproducir un vídeo, la aplicación mantenía un inicio de sesión caducado que bloqueaba cada renovación hasta que se reiniciaba la aplicación.</item>

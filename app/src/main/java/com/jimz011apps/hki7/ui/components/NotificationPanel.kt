@@ -112,7 +112,13 @@ const val SETTINGS_ROUTE_IMMICH = "connected_apps_immich"
 /** Route for Settings › NFC tags. */
 const val SETTINGS_ROUTE_NFC_TAGS = "nfc_tags"
 
-/** Brief, inverted-theme banner for notifications received while the app is visible. */
+/**
+ * Brief, inverted-theme banner for notifications received while the app is visible.
+ *
+ * Deliberately one at a time: a burst shows its newest notification with "+N more" for the others
+ * that arrived while the banner was up, rather than queueing a banner each. Every one of them is
+ * in the notification panel; the banner coalescing them is not a notification going missing.
+ */
 @Composable
 fun NotificationBannerHost(
     viewModel: MainViewModel,
@@ -124,6 +130,8 @@ fun NotificationBannerHost(
     var current by remember { mutableStateOf<HKINotification?>(null) }
     var visible by remember { mutableStateOf(false) }
     var exitMode by remember { mutableStateOf("auto") }
+    // How many notifications arrived while this banner was up, the shown one included.
+    var burstCount by remember { mutableStateOf(0) }
 
     LaunchedEffect(notifications) {
         val previous = knownIds
@@ -131,11 +139,11 @@ fun NotificationBannerHost(
             knownIds = notifications.mapTo(mutableSetOf()) { it.id }
             return@LaunchedEffect
         }
-        val incoming = notifications
-            .filter { it.id !in previous && it.timestamp >= hostStartedAt }
-            .maxByOrNull { it.timestamp }
+        val arrived = notifications.filter { it.id !in previous && it.timestamp >= hostStartedAt }
+        val incoming = arrived.maxByOrNull { it.timestamp }
         knownIds = notifications.mapTo(mutableSetOf()) { it.id }
         if (incoming != null) {
+            burstCount = if (visible) burstCount + arrived.size else arrived.size
             current = incoming
             exitMode = "auto"
             visible = true
@@ -197,6 +205,10 @@ fun NotificationBannerHost(
                             }
                             Text(notification.message, color = if (notification.title.isNullOrBlank()) bannerForeground else bannerMuted,
                                 style = MaterialTheme.typography.bodyMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                            if (burstCount > 1) {
+                                Text(stringResource(R.string.notification_banner_more, burstCount - 1),
+                                    color = bannerMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1)
+                            }
                         }
                         NotificationSubjectIcon(notification, size = 36.dp)
                         TextButton(onClick = {
