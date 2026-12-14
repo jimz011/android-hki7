@@ -251,6 +251,30 @@ class PushNotificationHandler(
                 picture, icon, playsVideo = video != null, update = update
             )
 
+            // An alarm stream push is heard at once, before any attachment is waited for, and only
+            // here, never for the silent updates that follow. While the app is visible the banner
+            // shows it and there is no notification to watch; otherwise the shade is watched from
+            // the moment the notification is posted, so the sound stops when it is opened or
+            // swiped away but can't be stopped before it is there.
+            val postedToShade = java.util.concurrent.atomic.AtomicBoolean(false)
+            if (alarmStream != AlarmStream.NONE) {
+                when {
+                    !notificationsAllowed(context) ->
+                        PushDiagnostics.record("alarm.skipped", instanceId, historyId, "reason=notifications not allowed")
+                    !NotificationPostGate.mayPost(systemId, historyId) ->
+                        PushDiagnostics.record("alarm.skipped", instanceId, historyId, "reason=superseded or cleared")
+                    else -> NotificationAlarmSound.play(
+                        context, alarmStream, instanceId, historyId,
+                        posted = { postedToShade.get() },
+                        stillShowing = if (visibleOnArrival) null else ({
+                            notificationManager().activeNotifications.any {
+                                it.id == systemId && it.notification.extras.getString(EXTRA_NOTIFICATION_HISTORY_ID) == historyId
+                            }
+                        })
+                    )
+                }
+            }
+
             val iconUrl = (data?.get("icon_url") as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
             val imageUrl = (data?.get("image") as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
             val media = coroutineScope {
@@ -265,23 +289,17 @@ class PushNotificationHandler(
                 icon = early?.icon?.bitmap
 
                 when {
-                    visibleOnArrival -> {
+                    visibleOnArrival ->
                         PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=app visible")
-                        // The banner shows it, but an alarm stream push still has to be heard.
-                        if (notificationsAllowed(context)) NotificationAlarmSound.play(context, alarmStream, stillShowing = null)
-                    }
                     !notificationsAllowed(context) ->
                         PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=permission")
-                    !NotificationPostGate.mayPost(systemId, historyId) ->
+                    !NotificationPostGate.mayPost(systemId, historyId) -> {
                         PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=superseded or cleared")
+                        NotificationAlarmSound.stop(historyId)
+                    }
                     else -> {
                         post(early?.picture?.bitmap, update = false)
-                        // Only for the first post: the picture and video updates are silent.
-                        NotificationAlarmSound.play(context, alarmStream) {
-                            notificationManager().activeNotifications.any {
-                                it.id == systemId && it.notification.extras.getString(EXTRA_NOTIFICATION_HISTORY_ID) == historyId
-                            }
-                        }
+                        postedToShade.set(true)
                         PushDiagnostics.record("android.posted", instanceId, historyId,
                             if (early == NotificationMedia.NONE || early == null) "text" else "with media")
                     }
@@ -403,8 +421,10 @@ class PushNotificationHandler(
             ).apply {
                 if (alarmStream != AlarmStream.NONE) {
                     // Silent: NotificationAlarmSound plays the sound on the alarm stream itself.
-                    // The description is what the channel's settings page shows, next to
-                    // "Override Do Not Disturb", which only the user can turn on.
+                    // Android's own notification sound would not do: it stays quiet in vibrate
+                    // mode even with alarm audio attributes (checked on a Galaxy Z Fold7). The
+                    // description is what the channel's settings page shows, next to "Override
+                    // Do Not Disturb", which only the user can turn on.
                     setSound(null, null)
                     enableVibration(true)
                     description = context.getString(R.string.background_notification_channel_alarm_stream_description)

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug builds only: replays a push payload through the real pipeline, for testing the
+             notification and alarm stream sound without Home Assistant. Only holders of DUMP
+             (adb shell) may send to it; no app can be granted that. -->
+        <receiver
+            android:name=".data.DebugPushReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="com.jimz011apps.hki7.debug.TEST_PUSH" />
+            </intent-filter>
+        </receiver>
+        <!-- Debug builds only: holds a dataSync foreground service, the state the real push
+             service gives the app, so a replayed push is played like a live background one. -->
+        <service
+            android:name=".data.DebugHoldService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+    </application>
+</manifest>

@@ -60,6 +60,7 @@ import androidx.compose.ui.unit.sp
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HALogbookEvent
 import com.jimz011apps.hki7.data.HKINotification
+import com.jimz011apps.hki7.data.NotificationAlarmSound
 import com.jimz011apps.hki7.data.HKINotificationAction
 import com.jimz011apps.hki7.data.NotificationLink
 import com.jimz011apps.hki7.data.NotificationTarget
@@ -212,6 +213,8 @@ fun NotificationBannerHost(
                         }
                         NotificationSubjectIcon(notification, size = 36.dp)
                         TextButton(onClick = {
+                            // Dismissing a ringing alarm stream push silences it.
+                            NotificationAlarmSound.stop(notification.id)
                             exitMode = "dismiss"
                             visible = false
                         }) {
@@ -239,6 +242,7 @@ fun NotificationBannerHost(
                         inlineReply = false,
                         modifier = Modifier.padding(start = 34.dp, top = 2.dp),
                         onActionFired = {
+                            NotificationAlarmSound.stop(notification.id)
                             exitMode = "dismiss"
                             visible = false
                         }

@@ -44,6 +44,8 @@ class HKI7Application : Application(), SingletonImageLoader.Factory {
         com.jimz011apps.hki7.data.AppPasswordAuth.start(this)
         // Commits any push a previous process stored but was killed before showing.
         com.jimz011apps.hki7.data.PushPipeline.get(this)
+        // Puts back an alarm volume left at its maximum by a process killed mid-alarm.
+        com.jimz011apps.hki7.data.NotificationAlarmSound.recoverVolume(this)
     }
 
     /** Last-resort net for an exception that slips past every try/catch in the reconnect/sync code

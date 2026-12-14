@@ -437,6 +437,16 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    override fun onStart() {
+        super.onStart()
+        // Android 16 mutes audio from an app that isn't on screen unless its foreground service
+        // was started while the app was (the "foreground audio control" capability). A push
+        // service that Android restarted in the background has no such start, so an alarm stream
+        // notification would play muted. Starting it again from here, while visible, upgrades it;
+        // for a running service that's all it does.
+        if (PushForegroundService.isRunning) PushForegroundService.start(applicationContext)
+    }
+
     override fun onResume() {
         super.onResume()
         // Re-assert the preference in case the system reset it while backgrounded.

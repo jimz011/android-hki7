@@ -1751,13 +1751,19 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         }
     }
 
-    fun deleteNotification(id: String) = updateNotifications { list -> list.filterNot { it.id == id } }
+    // Deleting, reading or archiving an alarm stream push that is still ringing silences it.
+    fun deleteNotification(id: String) {
+        NotificationAlarmSound.stop(id)
+        updateNotifications { list -> list.filterNot { it.id == id } }
+    }
 
     /** Clears all non-archived notifications; the archive is untouched. */
     fun clearNotifications() = updateNotifications { list -> list.filter { it.archived } }
 
-    fun setNotificationRead(id: String, read: Boolean) =
+    fun setNotificationRead(id: String, read: Boolean) {
+        if (read) NotificationAlarmSound.stop(id)
         updateNotifications { list -> list.map { if (it.id == id) it.copy(read = read) else it } }
+    }
 
     fun markAllNotificationsRead() =
         updateNotifications { list -> list.map { if (it.archived) it else it.copy(read = true) } }
@@ -1767,8 +1773,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
 
     fun clearArchivedNotifications() = updateNotifications { list -> list.filterNot { it.archived } }
 
-    fun archiveNotification(id: String) =
+    fun archiveNotification(id: String) {
+        NotificationAlarmSound.stop(id)
         updateNotifications { list -> list.map { if (it.id == id) it.copy(archived = true, read = true) else it } }
+    }
 
     fun unarchiveNotification(id: String) =
         updateNotifications { list -> list.map { if (it.id == id) it.copy(archived = false) else it } }
@@ -2337,9 +2345,22 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         if (sorted != currentAreas) _areas.value = sorted
     }
 
-    private fun addLog(message: String) {
-        val timestamp = LocalTime.now().format(DateTimeFormatter.ofPattern("HH:mm:ss"))
-        _logs.value = (listOf("[$timestamp] $message") + _logs.value).take(MAX_LOG_LINES)
+    private fun addLog(message: String, atMillis: Long? = null) {
+        val time = atMillis?.let { java.time.Instant.ofEpochMilli(it).atZone(java.time.ZoneId.systemDefault()).toLocalTime() }
+            ?: LocalTime.now()
+        val timestamp = time.format(DateTimeFormatter.ofPattern("HH:mm:ss"))
+        _logs.update { (listOf("[$timestamp] $message") + it).take(MAX_LOG_LINES) }
+    }
+
+    /**
+     * Push and alarm sound diagnostics (already redacted) in the connection log, so they can be
+     * read and copied from Settings › Connection without adb. Includes what the background
+     * service recorded before the app was opened, as long as the process kept running.
+     */
+    private val pushDiagnosticsListener: (Long, String) -> Unit = { at, line -> addLog("Push · $line", at) }
+
+    init {
+        PushDiagnostics.addListener(pushDiagnosticsListener).forEach { (at, line) -> addLog("Push · $line", at) }
     }
 
     /** Empties the connection log shown in Settings › Connection. */
@@ -4831,6 +4852,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     }
 
     override fun onCleared() {
+        PushDiagnostics.removeListener(pushDiagnosticsListener)
         internalUrlRetryJob?.cancel()
         homeAssistantRestartMonitorJob?.cancel()
         stopSync()

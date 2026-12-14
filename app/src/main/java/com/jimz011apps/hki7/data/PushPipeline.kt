@@ -94,26 +94,43 @@ data class PushDelivery(
  */
 object PushDiagnostics {
     private const val CAPACITY = 300
-    private val ring = ArrayDeque<String>()
+    private val ring = ArrayDeque<Pair<Long, String>>()
+    private val listeners = java.util.concurrent.CopyOnWriteArrayList<(Long, String) -> Unit>()
 
     @Volatile
     internal var sink: (String) -> Unit = { line -> val _ = runCatching { android.util.Log.i("HKI7Push", line) } }
 
     fun record(stage: String, instanceId: String? = null, eventId: String? = null, detail: String = "") {
-        val line = buildString {
-            append(Instant.now()).append(' ').append(stage)
+        val now = System.currentTimeMillis()
+        val body = buildString {
+            append(stage)
             instanceId?.let { append(" inst=").append(it.take(8)) }
             eventId?.let { append(" ev=").append(it.take(8)) }
             if (detail.isNotEmpty()) append(' ').append(detail)
         }
         synchronized(ring) {
             if (ring.size >= CAPACITY) ring.removeFirst()
-            ring.addLast(line)
+            ring.addLast(now to body)
         }
-        sink(line)
+        sink("${Instant.ofEpochMilli(now)} $body")
+        listeners.forEach { val _ = runCatching { it(now, body) } }
     }
 
-    fun recent(): List<String> = synchronized(ring) { ring.toList() }
+    /** Oldest first, each with the time it was recorded. */
+    fun recent(): List<Pair<Long, String>> = synchronized(ring) { ring.toList() }
+
+    /**
+     * Also sends every new line to [listener] (the connection log in Settings, while the app is
+     * open). Returns the lines recorded before, so the listener can show those too.
+     */
+    fun addListener(listener: (Long, String) -> Unit): List<Pair<Long, String>> = synchronized(ring) {
+        listeners += listener
+        ring.toList()
+    }
+
+    fun removeListener(listener: (Long, String) -> Unit) {
+        listeners -= listener
+    }
 
     /** Exception class only: messages can carry URLs. */
     fun describe(error: Throwable): String = error::class.java.simpleName
