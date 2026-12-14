@@ -3612,6 +3612,8 @@
     <string name="settings_active_buttons_theme">テーマカラー</string>
     <string name="settings_notification_retention">通知を保持する</string>
     <string name="settings_notification_retention_subtitle">古い通知は通知パネルから自動的に削除され、最大 200 件が保持されます。アーカイブされた通知は経過時間によって削除されません。</string>
+    <string name="settings_android_auto_notifications">Android Auto で通知を表示する</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant 通知は車の画面にも表示されます。 Home Assistant のみにイベントを送信するボタンは、最大 2 つまで押すことができます。返信とリンクは電話に残ります。運転中に重要な情報をこの携帯電話に送信してください。</string>
     <string name="settings_notification_retention_forever">削除するまで</string>
     <string name="settings_extra_theme_dark">ダーク</string>
     <string name="settings_extra_theme_green">グリーン</string>

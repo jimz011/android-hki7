@@ -4735,4 +4735,6 @@
     <string name="settings_hki_update_available">HKI 7 %1$s 可用</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s 可用 (%2$s)</string>
     <string name="notification_banner_more">通知清單中還有 %1$d 則</string>
+    <string name="settings_android_auto_notifications">在 Android Auto 中顯示通知</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant 通知也會出現在汽車螢幕上。只發送 Home Assistant 事件的按鈕可以被按下，最多兩個；回覆和連結保留在手機上。將您發送到此手機的訊息保留在駕駛時重要的內容上。</string>
 </resources>

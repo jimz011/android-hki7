@@ -3612,6 +3612,8 @@
     <string name="settings_active_buttons_theme">테마 색상</string>
     <string name="settings_notification_retention">다음에 대한 알림 유지</string>
     <string name="settings_notification_retention_subtitle">오래된 알림은 알림 패널에서 자동으로 제거되며 최대 200개까지 보관됩니다. 보관된 알림은 연령에 따라 제거되지 않습니다.</string>
+    <string name="settings_android_auto_notifications">Android Auto에 알림 표시</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant 알림은 자동차 화면에도 표시됩니다. Home Assistant 이벤트만 보내는 버튼은 최대 2개까지 누를 수 있습니다. 답글과 링크는 휴대전화에 남아 있습니다. 이 휴대전화로 보내는 정보는 운전 중에 중요한 곳에 보관하세요.</string>
     <string name="settings_notification_retention_forever">내가 삭제할 때까지</string>
     <string name="settings_extra_theme_dark">어두운</string>
     <string name="settings_extra_theme_green">녹색</string>

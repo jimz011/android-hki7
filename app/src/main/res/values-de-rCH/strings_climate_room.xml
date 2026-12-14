@@ -636,6 +636,7 @@
         <item>Zwei direkt hintereinander gesendete Benachrichtigungen verlieren nicht mehr die zweite. Bei aktivierten Hintergrundbenachrichtigungen wurde durch das Speichern der ersten die Verbindung zu Home Assistant neu gestartet, bevor die zweite empfangen wurde.</item>
         <item>Benachrichtigungen werden sofort angezeigt und ihr Bild und Symbol werden hinzugefügt, sobald sie heruntergeladen wurden. Ein langsames oder nicht erreichbares Bild verzögert nicht mehr eine Benachrichtigung oder verhindert das Eintreffen der nächsten.</item>
         <item>Wenn mehrere Benachrichtigungen eingehen, während die App geöffnet ist, zeigt das Banner die neueste an und wie viele weitere in der Benachrichtigungsliste warten.</item>
+        <item>Benachrichtigungen können auch in Android Auto angezeigt werden: Aktivieren Sie „Benachrichtigungen in Android Auto anzeigen“ unter „Einstellungen“ &gt; „Benachrichtigungen“. Tippen Sie auf eine davon auf dem Autobildschirm, um sie vollständig zu lesen. Dort können Schaltflächen gedrückt werden, die nur Home Assistant ein Ereignis senden.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

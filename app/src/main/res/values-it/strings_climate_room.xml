@@ -644,6 +644,7 @@
         <item>Due notifiche inviate una dopo l\'altra non perdono più la seconda. Con le notifiche in background attive, la memorizzazione della prima ha riavviato la connessione a Home Assistant prima che la seconda fosse ricevuta.</item>
         <item>Le notifiche vengono visualizzate immediatamente e la loro immagine e icona vengono aggiunte non appena vengono scaricate. Un\'immagine lenta o irraggiungibile non ritarda più una notifica né impedisce l\'arrivo di quella successiva.</item>
         <item>Quando arrivano più notifiche mentre l\'app è aperta, il banner mostra quella più recente e quante altre sono in attesa nell\'elenco delle notifiche.</item>
+        <item>Le notifiche possono essere visualizzate anche in Android Auto: attiva Mostra notifiche in Android Auto in Impostazioni › Notifiche. Toccane uno sullo schermo dell\'auto per leggerlo per intero; lì è possibile premere i pulsanti che inviano solo Home Assistant un evento.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

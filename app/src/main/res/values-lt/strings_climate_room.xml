@@ -85,6 +85,7 @@
         <item>Du pranešimai, siunčiami iškart vienas po kito, nebepraranda antrojo. Įjungus foninius pranešimus, išsaugant pirmąjį, ryšys su Home Assistant buvo paleistas iš naujo, kol nebuvo gautas antrasis.</item>
         <item>Pranešimai rodomi iš karto, o jų paveikslėlis ir piktograma pridedami, kai tik jie atsisiunčiami. Lėtas arba nepasiekiamas vaizdas nebeatideda pranešimo ir netrukdo atvykti kitam.</item>
         <item>Kai programai veikiant ateina keli pranešimai, reklamjuostėje rodomas naujausias ir kiek dar laukiama pranešimų sąraše.</item>
+        <item>Pranešimai taip pat gali būti rodomi „Android Auto“: įjunkite Rodyti pranešimus „Android Auto“ nustatymuose › Pranešimai. Bakstelėkite vieną automobilio ekrane, kad jį perskaitytumėte visą; Ten galima paspausti mygtukus, kurie siunčia tik Home Assistant įvykį.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

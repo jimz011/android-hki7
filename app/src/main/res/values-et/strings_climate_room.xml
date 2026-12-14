@@ -85,6 +85,7 @@
         <item>Kaks kohe üksteise järel saadetud teadet ei kaota enam teist. Kui taustamärguanded on sisse lülitatud, taaskäivitas esimese salvestamine ühenduse Home Assistant-ga enne, kui teine oli vastu võetud.</item>
         <item>Märguanded ilmuvad kohe ning nende pilt ja ikoon lisatakse kohe pärast allalaadimist. Aeglane või kättesaamatu pilt ei viivita enam teatise saatmisega ega takista järgmise saabumast.</item>
         <item>Kui rakenduse avatud ajal saabub mitu teadet, kuvatakse bänneril uusim ja mitu teadete loendis on veel ootel.</item>
+        <item>Märguanded võivad ilmuda ka Android Autos: lülitage jaotises Seaded › Teavitused sisse suvand Kuva teated rakenduses Android Auto. Puudutage ühte auto ekraanil, et seda täielikult lugeda; seal saab vajutada nuppe, mis saadavad ainult Home Assistant sündmust.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

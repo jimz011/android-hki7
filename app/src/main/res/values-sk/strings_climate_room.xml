@@ -85,6 +85,7 @@
         <item>Dve notifikácie odoslané hneď po sebe už nestrácajú druhú. Keď sú upozornenia na pozadí zapnuté, uložením prvého sa reštartovalo pripojenie k Home Assistant pred prijatím druhého.</item>
         <item>Oznámenia sa zobrazia okamžite a ich obrázok a ikona sa pridajú hneď po stiahnutí. Pomalý alebo nedostupný obrázok už nezdržuje upozornenie ani nezabráni doručeniu ďalšieho.</item>
         <item>Keď počas otvorenej aplikácie príde niekoľko upozornení, na banneri sa zobrazí najnovšia a koľko ďalších čaká v zozname upozornení.</item>
+        <item>Upozornenia sa môžu zobraziť aj v systéme Android Auto: zapnite možnosť Zobraziť upozornenia v systéme Android Auto v časti Nastavenia › Upozornenia. Klepnutím na jeden na obrazovke auta si ho prečítate celý; tam možno stlačiť tlačidlá, ktoré iba odosielajú Home Assistant udalosť.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

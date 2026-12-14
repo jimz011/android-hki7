@@ -3640,6 +3640,8 @@
     <string name="settings_active_buttons_theme">צבע נושא</string>
     <string name="settings_notification_retention">שמור התראות עבור</string>
     <string name="settings_notification_retention_subtitle">התראות ישנות יותר מוסרות מלוח ההתראות באופן אוטומטי, והיא מכילה לכל היותר 200. התראות בארכיון אינן מוסרות לפי גיל.</string>
+    <string name="settings_android_auto_notifications">הצג הודעות ב-Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">התראות Home Assistant מופיעות גם על מסך הרכב. ניתן ללחוץ שם על כפתורים ששולחים רק Home Assistant אירוע, לכל היותר שניים; תשובות וקישורים נשארים בטלפון. שמור את אלה שאתה שולח לטלפון הזה למה שחשוב בזמן נהיגה.</string>
     <string name="settings_notification_retention_forever">עד שאמחק אותם</string>
     <string name="settings_extra_theme_dark">כֵּהֶה</string>
     <string name="settings_extra_theme_green">יָרוֹק</string>

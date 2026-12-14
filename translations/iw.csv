@@ -3879,6 +3879,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d נוספים
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.","שתי התראות שנשלחות מיד אחרי זו כבר לא מאבדות את השנייה. עם התראות רקע מופעלות, אחסון הראשון הפעיל מחדש את החיבור ל-Home Assistant לפני שהשני התקבל.",don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.","התראות מופיעות מיד, והתמונה והסמל שלהן מתווספים ברגע שהורדתם. תמונה איטית או בלתי ניתנת להשגה כבר לא מעכבת הודעה או מונעת מהבאה להגיע.",
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","כאשר מספר התראות מגיעות בזמן שהאפליקציה פתוחה, הבאנר מציג את העדכנית ביותר וכמה עוד ממתינים ברשימת ההתראות.",
+cr_whats_new_1_4_2,4,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,הודעות יכולות להופיע גם ב-Android Auto: הפעל את הצג הודעות ב-Android Auto בהגדרות › הודעות. הקש על אחד במסך המכונית כדי לקרוא אותו במלואו; ניתן ללחוץ שם על כפתורים ששולחים רק Home Assistant אירוע.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,
@@ -4177,6 +4178,8 @@ settings_active_buttons_intensity,,Intensity,עָצמָה,
 settings_active_buttons_theme,,Theme colour,צבע נושא,
 settings_notification_retention,,Keep notifications for,שמור התראות עבור,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.","התראות ישנות יותר מוסרות מלוח ההתראות באופן אוטומטי, והיא מכילה לכל היותר 200. התראות בארכיון אינן מוסרות לפי גיל.",
+settings_android_auto_notifications,,Show notifications in Android Auto,הצג הודעות ב-Android Auto,
+settings_android_auto_notifications_subtitle,,"Home Assistant notifications also appear on the car screen. Buttons that only send Home Assistant an event can be pressed there, at most two; replies and links stay on the phone. Keep the ones you send to this phone to what matters while driving.","התראות Home Assistant מופיעות גם על מסך הרכב. ניתן ללחוץ שם על כפתורים ששולחים רק Home Assistant אירוע, לכל היותר שניים; תשובות וקישורים נשארים בטלפון. שמור את אלה שאתה שולח לטלפון הזה למה שחשוב בזמן נהיגה.",don't translate Home Assistant
 settings_notification_retention_forever,,Until I delete them,עד שאמחק אותם,
 settings_extra_theme_dark,,Dark,כֵּהֶה,
 settings_extra_theme_green,,Green,יָרוֹק,

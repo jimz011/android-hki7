@@ -85,6 +85,7 @@
         <item>To meddelelser, der sendes lige efter hinanden, mister ikke længere den anden. Med baggrundsmeddelelser aktiveret genstartede lagring af den første forbindelsen til Home Assistant, før den anden var blevet modtaget.</item>
         <item>Meddelelser vises med det samme, og deres billede og ikon tilføjes, så snart de er downloadet. Et langsomt eller uopnåeligt billede forsinker ikke længere en meddelelse eller forhindrer det næste i at ankomme.</item>
         <item>Når der kommer flere notifikationer, mens appen er åben, viser banneret den nyeste, og hvor mange flere der venter på notifikationslisten.</item>
+        <item>Notifikationer kan også vises i Android Auto: Slå Vis notifikationer til i Android Auto i Indstillinger › Notifikationer. Tryk på en på bilens skærm for at læse den i sin helhed; knapper, der kun sender Home Assistant en begivenhed, kan trykkes der.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

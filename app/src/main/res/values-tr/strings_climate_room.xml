@@ -635,6 +635,7 @@
         <item>Birbiri ardına gönderilen iki bildirim artık ikincisini kaybetmez. Arka plan bildirimleri açıkken, ilk bildirimin kaydedilmesi, ikincisi alınmadan önce Home Assistant ile bağlantıyı yeniden başlattı.</item>
         <item>Bildirimler hemen görünür ve indirilir indirilmez resimleri ve simgeleri eklenir. Yavaş veya ulaşılamayan bir resim artık bildirimi geciktirmiyor veya bir sonraki bildirimin gelmesini engellemiyor.</item>
         <item>Uygulama açıkken birden fazla bildirim geldiğinde banner, en yeni bildirimi ve bildirim listesinde kaç bildirimin daha beklediğini gösterir.</item>
+        <item>Bildirimler Android Auto\'da da görünebilir: Ayarlar › Bildirimler bölümünde Android Auto\'da bildirimleri göster seçeneğini açın. Tamamını okumak için araç ekranından birine dokunun; burada yalnızca Home Assistant olay gönderen düğmelere basılabilir.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

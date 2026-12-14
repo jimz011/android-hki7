@@ -3640,6 +3640,8 @@
     <string name="settings_active_buttons_theme">Χρώμα θέματος</string>
     <string name="settings_notification_retention">Κρατήστε ειδοποιήσεις για</string>
     <string name="settings_notification_retention_subtitle">Οι παλαιότερες ειδοποιήσεις καταργούνται αυτόματα από τον πίνακα ειδοποιήσεων και χωράει το πολύ 200. Οι αρχειοθετημένες ειδοποιήσεις δεν καταργούνται ανάλογα με την ηλικία.</string>
+    <string name="settings_android_auto_notifications">Εμφάνιση ειδοποιήσεων στο Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Οι ειδοποιήσεις Home Assistant εμφανίζονται επίσης στην οθόνη του αυτοκινήτου. Τα κουμπιά που στέλνουν μόνο Home Assistant ένα συμβάν μπορούν να πατηθούν εκεί, το πολύ δύο. οι απαντήσεις και οι σύνδεσμοι παραμένουν στο τηλέφωνο. Κρατήστε αυτά που στέλνετε σε αυτό το τηλέφωνο σε ό,τι έχει σημασία κατά την οδήγηση.</string>
     <string name="settings_notification_retention_forever">Μέχρι να τα διαγράψω</string>
     <string name="settings_extra_theme_dark">Σκοτάδι</string>
     <string name="settings_extra_theme_green">Πράσινος</string>

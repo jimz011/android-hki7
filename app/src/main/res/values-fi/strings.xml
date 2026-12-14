@@ -3640,6 +3640,8 @@
     <string name="settings_active_buttons_theme">Teeman väri</string>
     <string name="settings_notification_retention">Säilytä ilmoitukset</string>
     <string name="settings_notification_retention_subtitle">Vanhemmat ilmoitukset poistetaan automaattisesti ilmoituspaneelista, ja se sisältää enintään 200. Arkistoituja ilmoituksia ei poisteta iän mukaan.</string>
+    <string name="settings_android_auto_notifications">Näytä ilmoitukset Android Autossa</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant ilmoitukset näkyvät myös auton näytöllä. Painikkeita, jotka lähettävät vain Home Assistant tapahtuman, voidaan painaa siellä, enintään kaksi; vastaukset ja linkit pysyvät puhelimessa. Pidä tähän puhelimeen lähettämäsi tiedot tärkeissä asioissa ajon aikana.</string>
     <string name="settings_notification_retention_forever">Kunnes poistan ne</string>
     <string name="settings_extra_theme_dark">Tumma</string>
     <string name="settings_extra_theme_green">Vihreä</string>

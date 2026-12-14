@@ -17,6 +17,10 @@ import android.os.Build
 import android.os.IBinder
 import android.provider.Settings
 import com.jimz011apps.hki7.R
+import com.jimz011apps.hki7.car.CarNotificationContent
+import com.jimz011apps.hki7.car.carNotificationIntent
+import androidx.car.app.notification.CarAppExtender
+import androidx.car.app.notification.CarNotificationManager
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.app.RemoteInput
@@ -94,7 +98,7 @@ internal fun notificationLink(uri: String?): NotificationLink {
     }
 }
 
-private fun isWebLink(uri: String?): Boolean =
+internal fun isWebLink(uri: String?): Boolean =
     uri != null && (uri.startsWith("http://", ignoreCase = true) || uri.startsWith("https://", ignoreCase = true))
 
 /** Something a notification asked HKI to show: an entity's dialog or the video it came with. */
@@ -410,12 +414,40 @@ class PushNotificationHandler(
                 ?: NotificationCompat.BigTextStyle().bigText(message)
         )
 
-        actions.forEachIndexed { index, action ->
-            builder.addAction(buildAction(action, index, systemId, instanceId, historyId))
-        }
+        val phoneActions = actions.mapIndexed { index, action -> buildAction(action, index, systemId, instanceId, historyId) }
+        phoneActions.forEach(builder::addAction)
 
         // Like the official app: the same tag replaces the previous notification.
-        manager.notify(systemId, builder.build())
+        if (prefs.androidAutoNotifications.first()) {
+            // Android Auto shows only notifications extended for the car, and posted through
+            // CarNotificationManager. Never otherwise: that manager extends every notification.
+            builder.extend(carExtender(title, message, instanceName, historyId, actions, phoneActions))
+            CarNotificationManager.from(context).notify(systemId, builder)
+        } else {
+            manager.notify(systemId, builder.build())
+        }
+    }
+
+    /**
+     * How the notification looks on the Android Auto screen: the same text, opening it in full on
+     * the car screen when tapped, and only the buttons that just send Home Assistant an event.
+     */
+    private fun carExtender(
+        title: String?,
+        message: String,
+        instanceName: String?,
+        historyId: String,
+        actions: List<HKINotificationAction>,
+        phoneActions: List<NotificationCompat.Action>
+    ): CarAppExtender {
+        val extender = CarAppExtender.Builder()
+            .setContentIntent(
+                carNotificationIntent(context, historyId, CarNotificationContent(carNotificationTitle(title, instanceName), message))
+            )
+        carNotificationActions(actions).forEach { (index, action) ->
+            phoneActions[index].actionIntent?.let { extender.addAction(R.drawable.ic_stat_hki, action.title, it) }
+        }
+        return extender.build()
     }
 
     /** Downloads HA's `data.image` attachment. Relative `/media` and `/api/image_proxy` URLs are

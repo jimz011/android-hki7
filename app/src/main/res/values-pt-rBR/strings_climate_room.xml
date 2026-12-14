@@ -4,6 +4,7 @@
         <item>Duas notificações enviadas uma após a outra não perdem mais a segunda. Com as notificações em segundo plano ativadas, o armazenamento da primeira reiniciou a conexão com Home Assistant antes que a segunda fosse recebida.</item>
         <item>As notificações aparecem imediatamente e sua imagem e ícone são adicionados assim que são baixados. Uma imagem lenta ou inacessível não atrasa mais uma notificação nem impede a chegada da próxima.</item>
         <item>Quando chegam diversas notificações enquanto o aplicativo está aberto, o banner mostra a mais nova e quantas mais estão aguardando na lista de notificações.</item>
+        <item>As notificações também podem aparecer no Android Auto: ative Mostrar notificações no Android Auto em Configurações › Notificações. Toque em um na tela do carro para lê-lo na íntegra; botões que enviam apenas Home Assistant um evento podem ser pressionados lá.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

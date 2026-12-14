@@ -4837,4 +4837,6 @@
     <string name="settings_hki_update_available">HKI 7 %1$s disponible</string>
     <string name="settings_hki_update_branch">HKI 7 %1$s disponible (%2$s)</string>
     <string name="notification_banner_more">+%1$d más en la lista de notificaciones</string>
+    <string name="settings_android_auto_notifications">Mostrar notificaciones en Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Las notificaciones Home Assistant también aparecen en la pantalla del auto. Allí se pueden presionar botones que solo envían a Home Assistant un evento, como máximo dos; las respuestas y los enlaces permanecen en el teléfono. Guarde los que envíe a este teléfono para lo que importa mientras conduce.</string>
 </resources>

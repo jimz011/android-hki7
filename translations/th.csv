@@ -3747,6 +3747,7 @@ notification_banner_more,,+%1$d more in the notification list,+%1$d เพิ่
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.",การแจ้งเตือนสองครั้งที่ส่งติดต่อกันจะไม่สูญเสียการแจ้งเตือนที่สองอีกต่อไป เมื่อเปิดการแจ้งเตือนในเบื้องหลัง การจัดเก็บอันแรกจะรีสตาร์ทการเชื่อมต่อกับ Home Assistant ก่อนที่จะได้รับอันที่สอง,don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",การแจ้งเตือนจะปรากฏขึ้นทันที และรูปภาพและไอคอนจะถูกเพิ่มทันทีที่ดาวน์โหลด รูปภาพที่ช้าหรือไม่สามารถเข้าถึงได้จะไม่ทำให้การแจ้งเตือนล่าช้าอีกต่อไปหรือป้องกันไม่ให้รูปภาพถัดไปมาถึงอีกต่อไป,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",เมื่อมีการแจ้งเตือนหลายครั้งมาถึงในขณะที่แอปเปิดอยู่ แบนเนอร์จะแสดงการแจ้งเตือนใหม่ล่าสุดและมีอีกกี่รายการที่รออยู่ในรายการการแจ้งเตือน,
+cr_whats_new_1_4_2,4,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,การแจ้งเตือนยังสามารถปรากฏใน Android Auto ได้ด้วย: เปิดแสดงการแจ้งเตือนใน Android Auto ในการตั้งค่า > การแจ้งเตือน แตะอันหนึ่งบนหน้าจอรถยนต์เพื่ออ่านแบบเต็ม สามารถกดปุ่มที่ส่งเฉพาะ Home Assistant กิจกรรมได้ที่นั่น,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,
@@ -4043,6 +4044,8 @@ settings_active_buttons_intensity,,Intensity,ความเข้ม,
 settings_active_buttons_theme,,Theme colour,สีของธีม,
 settings_notification_retention,,Keep notifications for,เก็บการแจ้งเตือนสำหรับ,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",การแจ้งเตือนเก่าจะถูกลบออกจากแผงการแจ้งเตือนโดยอัตโนมัติ และเก็บไว้ได้สูงสุด 200 รายการ การแจ้งเตือนที่เก็บไว้จะไม่ถูกลบตามอายุ,
+settings_android_auto_notifications,,Show notifications in Android Auto,แสดงการแจ้งเตือนใน Android Auto,
+settings_android_auto_notifications_subtitle,,"Home Assistant notifications also appear on the car screen. Buttons that only send Home Assistant an event can be pressed there, at most two; replies and links stay on the phone. Keep the ones you send to this phone to what matters while driving.",การแจ้งเตือน Home Assistant จะปรากฏบนหน้าจอรถยนต์ด้วย สามารถกดปุ่มที่ส่งเฉพาะเหตุการณ์ Home Assistant ได้สูงสุดสองปุ่ม การตอบกลับและลิงก์จะยังคงอยู่ในโทรศัพท์ เก็บสิ่งที่คุณส่งมาที่โทรศัพท์นี้ไว้กับสิ่งสำคัญขณะขับรถ,don't translate Home Assistant
 settings_notification_retention_forever,,Until I delete them,จนกว่าฉันจะลบพวกเขา,
 settings_extra_theme_dark,,Dark,มืด,
 settings_extra_theme_green,,Green,สีเขียว,

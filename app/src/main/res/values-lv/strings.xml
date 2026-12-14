@@ -3640,6 +3640,8 @@
     <string name="settings_active_buttons_theme">Tēmas krāsa</string>
     <string name="settings_notification_retention">Saglabāt paziņojumus par</string>
     <string name="settings_notification_retention_subtitle">Vecāki paziņojumi tiek automātiski noņemti no paziņojumu paneļa, un tajā ir ne vairāk kā 200. Arhivētie paziņojumi netiek noņemti pēc vecuma.</string>
+    <string name="settings_android_auto_notifications">Rādīt paziņojumus lietotnē Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant paziņojumi tiek parādīti arī automašīnas ekrānā. Tur var nospiest pogas, kas nosūta tikai Home Assistant notikumu, ne vairāk kā divas; atbildes un saites paliek tālrunī. Saglabājiet tos, ko sūtāt uz šo tālruni, svarīgākajiem braukšanas laikā.</string>
     <string name="settings_notification_retention_forever">Kamēr es tos neizdzēsīšu</string>
     <string name="settings_extra_theme_dark">Tumšs</string>
     <string name="settings_extra_theme_green">Zaļš</string>

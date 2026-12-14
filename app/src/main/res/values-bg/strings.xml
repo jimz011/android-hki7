@@ -3640,6 +3640,8 @@
     <string name="settings_active_buttons_theme">Цвят на темата</string>
     <string name="settings_notification_retention">Съхранявайте известия за</string>
     <string name="settings_notification_retention_subtitle">По-старите известия се премахват автоматично от панела за известия и той съдържа най-много 200. Архивираните известия не се премахват по възраст.</string>
+    <string name="settings_android_auto_notifications">Показване на известия в Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant известия също се появяват на екрана на автомобила. Там могат да бъдат натиснати бутони, които изпращат само Home Assistant събитие, най-много два; отговорите и връзките остават на телефона. Запазете тези, които изпращате на този телефон, за важните неща, докато шофирате.</string>
     <string name="settings_notification_retention_forever">Докато ги изтрия</string>
     <string name="settings_extra_theme_dark">Тъмно</string>
     <string name="settings_extra_theme_green">Зелено</string>

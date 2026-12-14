@@ -3747,6 +3747,7 @@ notification_banner_more,,+%1$d more in the notification list,通知リストに
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.",直後に送信された 2 つの通知が 2 番目の通知を失うことがなくなりました。バックグラウンド通知がオンになっている場合、最初の通知を保存すると、2 番目の通知が受信される前に Home Assistant への接続が再開されました。,don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",通知はすぐに表示され、ダウンロードするとすぐに写真とアイコンが追加されます。画像が遅い、または到達できない場合でも、通知が遅れたり、次の通知が届かなくなることはなくなりました。,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",アプリが開いているときに複数の通知が到着すると、バナーには最新の通知と、通知リストで待機中の通知の数が表示されます。,
+cr_whats_new_1_4_2,4,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,通知は Android Auto でも表示できます。[設定] › [通知] で [Android Auto で通知を表示] をオンにします。全文を読むには、車の画面上の 1 つをタップします。 Home Assistant イベントを送信するだけのボタンをそこで押すことができます。,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,
@@ -4043,6 +4044,8 @@ settings_active_buttons_intensity,,Intensity,強度,
 settings_active_buttons_theme,,Theme colour,テーマカラー,
 settings_notification_retention,,Keep notifications for,通知を保持する,
 settings_notification_retention_subtitle,,"Older notifications are removed from the notification panel automatically, and it holds at most 200. Archived notifications are not removed by age.",古い通知は通知パネルから自動的に削除され、最大 200 件が保持されます。アーカイブされた通知は経過時間によって削除されません。,
+settings_android_auto_notifications,,Show notifications in Android Auto,Android Auto で通知を表示する,
+settings_android_auto_notifications_subtitle,,"Home Assistant notifications also appear on the car screen. Buttons that only send Home Assistant an event can be pressed there, at most two; replies and links stay on the phone. Keep the ones you send to this phone to what matters while driving.",Home Assistant 通知は車の画面にも表示されます。 Home Assistant のみにイベントを送信するボタンは、最大 2 つまで押すことができます。返信とリンクは電話に残ります。運転中に重要な情報をこの携帯電話に送信してください。,don't translate Home Assistant
 settings_notification_retention_forever,,Until I delete them,削除するまで,
 settings_extra_theme_dark,,Dark,ダーク,
 settings_extra_theme_green,,Green,グリーン,

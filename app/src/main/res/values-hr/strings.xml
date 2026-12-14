@@ -3640,6 +3640,8 @@
     <string name="settings_active_buttons_theme">Boja teme</string>
     <string name="settings_notification_retention">Čuvajte obavijesti za</string>
     <string name="settings_notification_retention_subtitle">Starije obavijesti automatski se uklanjaju s ploče s obavijestima, a može ih imati najviše 200. Arhivirane obavijesti ne uklanjaju se prema dobi.</string>
+    <string name="settings_android_auto_notifications">Prikaži obavijesti u Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant obavijesti se također pojavljuju na zaslonu automobila. Tamo se mogu pritisnuti gumbi koji samo šalju Home Assistant događaj, najviše dva; odgovori i veze ostaju na telefonu. One koje pošaljete na ovaj telefon zadržite za ono što vam je važno tijekom vožnje.</string>
     <string name="settings_notification_retention_forever">Dok ih ne izbrišem</string>
     <string name="settings_extra_theme_dark">tamno</string>
     <string name="settings_extra_theme_green">zelena</string>

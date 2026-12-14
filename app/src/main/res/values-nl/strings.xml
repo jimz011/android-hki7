@@ -2625,6 +2625,8 @@
     <string name="settings_active_buttons_theme">Thema kleur</string>
     <string name="settings_notification_retention">Houd meldingen bij</string>
     <string name="settings_notification_retention_subtitle">Oudere meldingen worden automatisch uit het meldingenpaneel verwijderd en kunnen maximaal 200 meldingen bevatten. Gearchiveerde meldingen worden niet op leeftijd verwijderd.</string>
+    <string name="settings_android_auto_notifications">Toon meldingen in Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Home Assistant meldingen verschijnen ook op het autoscherm. Knoppen die alleen Home Assistant een gebeurtenis verzenden, kunnen daar worden ingedrukt, maximaal twee; antwoorden en links blijven aan de telefoon. Bewaar de berichten die u naar deze telefoon verzendt voor wat belangrijk is tijdens het rijden.</string>
     <string name="settings_notification_retention_forever">Totdat ik ze verwijder</string>
     <string name="ha_page_category">Thuisassistent</string>
     <string name="ha_page_category_subtitle">Open de eigen pagina\'s van uw server zonder HKI 7 te verlaten</string>

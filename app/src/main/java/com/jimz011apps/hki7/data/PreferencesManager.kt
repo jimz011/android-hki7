@@ -293,6 +293,7 @@ class PreferencesManager(
     private val iconEffectDefaultsKey = stringPreferencesKey("icon_effect_defaults")
     private val itemCornerRadiusKey = intPreferencesKey("item_corner_radius")
     private val notificationRetentionHoursKey = intPreferencesKey("notification_retention_hours")
+    private val androidAutoNotificationsKey = booleanPreferencesKey("android_auto_notifications")
     private val eventsSortKey = stringPreferencesKey("events_sort")
     private val eventsHiddenStatesKey = stringPreferencesKey("events_hidden_states")
     private val mobileAppWebhookIdKey = stringPreferencesKey("mobile_app_webhook_id")
@@ -708,6 +709,9 @@ class PreferencesManager(
     val notificationRetentionHours: Flow<Int> = context.dataStore.data.map {
         it[notificationRetentionHoursKey] ?: DEFAULT_NOTIFICATION_RETENTION_HOURS
     }
+    /** Whether Home Assistant notifications also show on the Android Auto screen. Off unless the
+     *  user turns it on: the car shows them as heads-up alerts while driving. */
+    val androidAutoNotifications: Flow<Boolean> = context.dataStore.data.map { it[androidAutoNotificationsKey] ?: false }
 
     // mobile_app integration registration (persistent device_tracker + sensors via webhook).
     val mobileAppWebhookId: Flow<String?> = scopedFlow(mobileAppWebhookIdKey) { it.mobileAppWebhookId }
@@ -2001,6 +2005,9 @@ class PreferencesManager(
     }
     suspend fun saveNotificationRetentionHours(hours: Int) {
         context.dataStore.edit { it[notificationRetentionHoursKey] = hours.coerceAtLeast(0) }
+    }
+    suspend fun saveAndroidAutoNotifications(enabled: Boolean) {
+        context.dataStore.edit { it[androidAutoNotificationsKey] = enabled }
     }
     suspend fun saveItemCornerRadius(radius: Int) { context.dataStore.edit { it[itemCornerRadiusKey] = radius.coerceIn(0, 48) } }
 

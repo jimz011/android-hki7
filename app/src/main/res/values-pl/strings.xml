@@ -3640,6 +3640,8 @@
     <string name="settings_active_buttons_theme">Kolor motywu</string>
     <string name="settings_notification_retention">Zachowaj powiadomienia dla</string>
     <string name="settings_notification_retention_subtitle">Starsze powiadomienia są automatycznie usuwane z panelu powiadomień i mieści ich maksymalnie 200. Zarchiwizowane powiadomienia nie są usuwane ze względu na wiek.</string>
+    <string name="settings_android_auto_notifications">Pokazuj powiadomienia w Android Auto</string>
+    <string name="settings_android_auto_notifications_subtitle">Powiadomienia Home Assistant pojawiają się także na ekranie samochodu. Można tam nacisnąć przyciski wysyłające tylko Home Assistant zdarzenie, maksymalnie dwa; odpowiedzi i linki pozostają w telefonie. Zachowaj te, które wysyłasz na ten telefon, do tego, co ważne podczas jazdy.</string>
     <string name="settings_notification_retention_forever">Dopóki ich nie usunę</string>
     <string name="settings_extra_theme_dark">Ciemny</string>
     <string name="settings_extra_theme_green">Zielony</string>
