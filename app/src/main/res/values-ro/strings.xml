@@ -967,7 +967,6 @@
     <string name="dlg_state">Stat</string>
     <string name="dlg_state_text">Textul de stat</string>
     <string name="dlg_switch">COMUTATOR</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Atingeți, mențineți apăsat și dialogați cu acțiuni rapide</string>
     <string name="dlg_target_range_percent">ȚINTĂ (%1$s–%2$s%%)</string>
     <string name="dlg_target">Ţintă</string>
     <string name="dlg_target_entity_optional">Entitatea țintă (opțional)</string>

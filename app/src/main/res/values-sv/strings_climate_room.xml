@@ -104,6 +104,8 @@
         <item>När flera aviseringar kommer in medan appen är öppen visar bannern den senaste och hur många fler som väntar i aviseringslistan.</item>
         <item>Aviseringar skickade med kanal: alarm_stream (eller alarm_stream_max för full volym) ringer även när telefonen är på tyst, som i den officiella appen Home Assistant. Praktiskt för en dörrklocka.</item>
         <item>Aviseringar kan också visas i Android Auto: aktivera Visa aviseringar i Android Auto i Inställningar › Aviseringar. Tryck på en på bilskärmen för att läsa den i sin helhet; knappar som bara skickar Home Assistant en händelse kan tryckas in där.</item>
+        <item>Märken kan köra en åtgärd när du dubbeltrycker på dem.</item>
+        <item>På surfplattor och utvikta telefoner hamnar widgets på samma rad i linje: en widget med full bredd i standardformen blir lika hög som de fyrkantiga widgetarna bredvid den.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

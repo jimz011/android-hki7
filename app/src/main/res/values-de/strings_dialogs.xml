@@ -253,7 +253,6 @@
     <string name="dlg_state">Zustand</string>
     <string name="dlg_state_text">Staatstext</string>
     <string name="dlg_switch">SCHALTEN</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Tippen, halten und führen Sie Schnellaktionen durch</string>
     <string name="dlg_target_range_percent">ZIEL (%1$s–%2$s%%)</string>
     <string name="dlg_target">Ziel</string>
     <string name="dlg_target_entity_optional">Zielentität (optional)</string>

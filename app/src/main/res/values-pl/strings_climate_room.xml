@@ -87,6 +87,8 @@
         <item>Gdy w otwartej aplikacji nadejdzie kilka powiadomień, na banerze pojawi się najnowsze oraz liczba kolejnych powiadomień oczekujących na liście powiadomień.</item>
         <item>Powiadomienia wysyłane kanałem: alarm_stream (lub alarm_stream_max dla pełnej głośności) dzwonią nawet wtedy, gdy telefon jest wyciszony, jak w oficjalnej aplikacji Home Assistant. Przydatny do dzwonka do drzwi.</item>
         <item>Powiadomienia mogą pojawiać się także w Android Auto: włącz opcję Pokazuj powiadomienia w Android Auto w Ustawieniach › Powiadomienia. Stuknij jeden na ekranie samochodu, aby przeczytać go w całości; można tam nacisnąć przyciski, które wysyłają tylko Home Assistant zdarzenie.</item>
+        <item>Odznaki mogą uruchamiać akcję po dwukrotnym dotknięciu.</item>
+        <item>Na tabletach i rozłożonych telefonach widżety w tym samym rzędzie ustawiają się w jednej linii: widżet o pełnej szerokości w standardowym kształcie staje się tak wysoki, jak znajdujące się obok niego kwadratowe widżety.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

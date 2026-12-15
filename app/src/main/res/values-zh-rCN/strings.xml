@@ -2320,7 +2320,6 @@
     <string name="dlg_state_text">状态文字</string>
     <string name="dlg_switch">开关</string>
     <string name="dlg_tap">点击</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">点击、长按和对话框快捷操作</string>
     <string name="dlg_target">目标</string>
     <string name="dlg_target_and_action_data">目标和操作数据</string>
     <string name="dlg_target_entity_default_this_one">目标实体（默认：此实体）</string>

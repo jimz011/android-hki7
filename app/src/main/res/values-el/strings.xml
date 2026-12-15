@@ -967,7 +967,6 @@
     <string name="dlg_state">Κατάσταση</string>
     <string name="dlg_state_text">Κείμενο κατάστασης</string>
     <string name="dlg_switch">ΔΙΑΚΟΠΤΗΣ</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Πατήστε, κρατήστε πατημένο και διαλόγου γρήγορες ενέργειες</string>
     <string name="dlg_target_range_percent">ΣΤΟΧΟΣ (%1$s–%2$s%%)</string>
     <string name="dlg_target">Στόχος</string>
     <string name="dlg_target_entity_optional">Οντότητα-στόχος (προαιρετικό)</string>

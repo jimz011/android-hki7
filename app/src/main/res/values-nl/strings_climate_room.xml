@@ -638,6 +638,8 @@
         <item>Wanneer er meerdere meldingen binnenkomen terwijl de app geopend is, toont de banner de nieuwste en hoeveel er nog meer in de meldingenlijst staan.</item>
         <item>Meldingen verzonden met kanaal: alarm_stream (of alarm_stream_max voor volledig volume) gaan over, zelfs als de telefoon op stil staat, zoals in de officiële Home Assistant app. Handig voor een deurbel.</item>
         <item>Meldingen kunnen ook in Android Auto verschijnen: schakel Meldingen weergeven in Android Auto in Instellingen › Meldingen. Tik er een aan op het autoscherm om hem volledig te lezen; knoppen die alleen Home Assistant een gebeurtenis verzenden, kunnen daar worden ingedrukt.</item>
+        <item>Badges kunnen een actie uitvoeren wanneer u erop dubbeltikt.</item>
+        <item>Op tablets en uitgevouwen telefoons staan widgets in dezelfde rij op één lijn: een widget over de volledige breedte in de standaardvorm wordt net zo hoog als de vierkante widgets ernaast.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

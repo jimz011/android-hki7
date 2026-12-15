@@ -967,7 +967,6 @@
     <string name="dlg_state">Állami</string>
     <string name="dlg_state_text">Állami szöveg</string>
     <string name="dlg_switch">KAPCSOLÓ</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Érintse meg, tartsa lenyomva, és párbeszédpanel gyorsműveletek</string>
     <string name="dlg_target_range_percent">CÉL (%1$s–%2$s%%)</string>
     <string name="dlg_target">Cél</string>
     <string name="dlg_target_entity_optional">Cél entitás (nem kötelező)</string>

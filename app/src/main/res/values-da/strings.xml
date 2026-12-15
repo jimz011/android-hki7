@@ -967,7 +967,6 @@
     <string name="dlg_state">Tilstand</string>
     <string name="dlg_state_text">Angiv tekst</string>
     <string name="dlg_switch">SKIFTE</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Tryk, hold og dialog hurtige handlinger</string>
     <string name="dlg_target_range_percent">MÅL (%1$s–%2$s%%)</string>
     <string name="dlg_target">Mål</string>
     <string name="dlg_target_entity_optional">Målenhed (valgfrit)</string>

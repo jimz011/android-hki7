@@ -967,7 +967,6 @@
     <string name="dlg_state">състояние</string>
     <string name="dlg_state_text">Държавен текст</string>
     <string name="dlg_switch">ПРЕВКЛЮЧВАНЕ</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Бързи действия с докосване, задържане и диалог</string>
     <string name="dlg_target_range_percent">TARGET (%1$s–%2$s%%)</string>
     <string name="dlg_target">Цел</string>
     <string name="dlg_target_entity_optional">Целеви обект (по избор)</string>

@@ -104,6 +104,8 @@
         <item>Når flere varsler kommer mens appen er åpen, viser banneret den nyeste og hvor mange flere som venter i varslingslisten.</item>
         <item>Varsler sendt med kanal: alarm_stream (eller alarm_stream_max for fullt volum) ringer selv når telefonen er på lydløs, som i den offisielle Home Assistant-appen. Praktisk for en ringeklokke.</item>
         <item>Varsler kan også vises i Android Auto: Slå på Vis varsler i Android Auto i Innstillinger › Varsler. Trykk på en på bilskjermen for å lese den i sin helhet; knapper som bare sender Home Assistant en hendelse kan trykkes der.</item>
+        <item>Merker kan kjøre en handling når du dobbelttrykker på dem.</item>
+        <item>På nettbrett og utfoldede telefoner står widgets i samme rad på linje: en widget i full bredde i standardformen blir like høy som de firkantede widgetene ved siden av.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

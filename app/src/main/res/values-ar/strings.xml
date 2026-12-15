@@ -967,7 +967,6 @@
     <string name="dlg_state">ولاية</string>
     <string name="dlg_state_text">نص الدولة</string>
     <string name="dlg_switch">يُحوّل</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">انقر مع الاستمرار ومحاورة الإجراءات السريعة</string>
     <string name="dlg_target_range_percent">الهدف (%1$s–%2$s%%)</string>
     <string name="dlg_target">هدف</string>
     <string name="dlg_target_entity_optional">الكيان المستهدف (اختياري)</string>

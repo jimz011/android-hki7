@@ -191,7 +191,11 @@ fun HKIBadgeBar(
     // Badges default to opening the entity dialog ("more_info") rather than the domain-based
     // default; toggling and richer actions are opt-in via badge settings.
     fun resolveBadgeAction(badge: HKIBadge, trigger: String): HKIAction {
-        val ex = if (trigger == "hold") badge.holdActionEx else badge.tapActionEx
+        val ex = when (trigger) {
+            "hold" -> badge.holdActionEx
+            "double" -> badge.doubleTapActionEx ?: HKIAction(type = "none")
+            else -> badge.tapActionEx
+        }
         if (ex != null) return ex
         // An action badge has no entity to open, so it only does what it was explicitly given.
         if (isActionItemId(badge.entityId)) return HKIAction(type = "none")
@@ -210,6 +214,8 @@ fun HKIBadgeBar(
     fun handleTap(badge: HKIBadge) = dispatchBadge(badge, "tap")
 
     fun handleHold(badge: HKIBadge) = dispatchBadge(badge, "hold")
+
+    fun handleDoubleTap(badge: HKIBadge) = dispatchBadge(badge, "double")
 
     // ── nothing to show ───────────────────────────────────────────────────────
     if (!config.visible || (!badgeEditMode && renderBadges.isEmpty())) return
@@ -325,6 +331,7 @@ fun HKIBadgeBar(
                             modifier = Modifier.horizontalScroll(rememberScrollState()),
                             onTap    = { b -> handleTap(b) },
                             onHold   = { b -> if (badgeEditMode) editingBadge = b else handleHold(b) },
+                            onDoubleTap = { b -> handleDoubleTap(b) },
                             onRemove = { b -> saveBadges(badges.filter { it.id != b.id }) },
                             onNewOrder = { ordered -> saveBadges(ordered + rightBadges) }
                         )
@@ -342,6 +349,7 @@ fun HKIBadgeBar(
                             modifier = Modifier.horizontalScroll(rememberScrollState()),
                             onTap    = { b -> handleTap(b) },
                             onHold   = { b -> if (badgeEditMode) editingBadge = b else handleHold(b) },
+                            onDoubleTap = { b -> handleDoubleTap(b) },
                             onRemove = { b -> saveBadges(badges.filter { it.id != b.id }) },
                             onNewOrder = { ordered -> saveBadges(leftBadges + ordered) }
                         )
@@ -372,6 +380,7 @@ fun HKIBadgeBar(
                         arrangement = if (config.spanIcons) Arrangement.SpaceEvenly else Arrangement.spacedBy(8.dp),
                         onTap    = { b -> handleTap(b) },
                         onHold   = { b -> if (badgeEditMode) editingBadge = b else handleHold(b) },
+                        onDoubleTap = { b -> handleDoubleTap(b) },
                         onRemove = { b -> saveBadges(badges.filter { it.id != b.id }) },
                         onNewOrder = { ordered -> saveBadges(ordered) }
                     )
@@ -584,6 +593,7 @@ private fun BadgeDraggableRow(
     viewportWidthPx: Int = 0,
     onTap: (HKIBadge) -> Unit,
     onHold: (HKIBadge) -> Unit,
+    onDoubleTap: (HKIBadge) -> Unit = {},
     onRemove: (HKIBadge) -> Unit,
     onNewOrder: (List<HKIBadge>) -> Unit
 ) {
@@ -679,6 +689,10 @@ private fun BadgeDraggableRow(
                     currentUrl = currentUrl,
                     onTap    = { onTap(badge) },
                     onHold   = { onHold(badge) },
+                    // Only when set: listening for a second tap delays every single tap.
+                    onDoubleTap = if ((badge.doubleTapActionEx?.type ?: "none") != "none") {
+                        { onDoubleTap(badge) }
+                    } else null,
                     onRemove = { onRemove(badge) }
                 )
             }
@@ -699,6 +713,7 @@ private fun BadgeItem(
     currentUrl: String,
     onTap: () -> Unit,
     onHold: () -> Unit,
+    onDoubleTap: (() -> Unit)?,
     onRemove: () -> Unit
 ) {
     val isCircle = badge.shape == "circle"
@@ -776,7 +791,8 @@ private fun BadgeItem(
                     if (isEditMode) Modifier
                     else Modifier.combinedClickable(
                         onClick = onTap,
-                        onLongClick = onHold
+                        onLongClick = onHold,
+                        onDoubleClick = onDoubleTap
                     )
                 )
         ) {
@@ -1132,6 +1148,8 @@ fun BadgeSettingsDialog(
     var iconAnimation by remember { mutableStateOf(badge.iconAnimation) }
     // Badge "auto" preserves its dialog-first default, mapped to more_info for the structured editor.
     var tapAction   by remember { mutableStateOf(badge.tapActionEx ?: HKIAction(type = if (badge.tapAction == "auto") "more_info" else badge.tapAction)) }
+    // Unset means no double tap, which also keeps single taps immediate.
+    var doubleTapAction by remember { mutableStateOf(badge.doubleTapActionEx ?: HKIAction(type = "none")) }
     var holdAction  by remember { mutableStateOf(badge.holdActionEx ?: HKIAction(type = if (badge.holdAction == "auto") "more_info" else badge.holdAction)) }
     var customButtons by remember { mutableStateOf(badge.customButtons) }
     var climateDialogControl by remember { mutableStateOf(badge.climateDialogControl) }
@@ -1507,8 +1525,9 @@ fun BadgeSettingsDialog(
 
                 // Tap / Hold actions + custom nav-bar buttons for the badge's dialog.
                 if (settingsPage == "actions") {
-                SettingsSubcategory(stringResource(R.string.dlg_interactions), stringResource(R.string.dlg_tap_hold_and_dialog_quick_actions))
+                SettingsSubcategory(stringResource(R.string.dlg_interactions), stringResource(R.string.ui_choose_what_tap_double_tap_and_hold_should_do_0bbe9c8))
                 ActionEditor(stringResource(R.string.uif_tap), tapAction, allEntities, areas, viewModel) { tapAction = it }
+                ActionEditor(stringResource(R.string.dlg_double_tap), doubleTapAction, allEntities, areas, viewModel) { doubleTapAction = it }
                 ActionEditor(stringResource(R.string.uif_hold), holdAction, allEntities, areas, viewModel) { holdAction = it }
                 HorizontalDivider(color = appColors.onMuted.copy(alpha = 0.15f))
                 CustomButtonsEditor(customButtons, allEntities, areas, viewModel) { customButtons = it }
@@ -1554,6 +1573,7 @@ fun BadgeSettingsDialog(
                     iconAnimation = iconAnimation,
                     tapActionEx = tapAction,
                     holdActionEx = holdAction,
+                    doubleTapActionEx = doubleTapAction.takeIf { it.type != "none" },
                     customButtons = customButtons,
                     climateDialogControl = climateDialogControl,
                     climateStepSize = climateStepSize,

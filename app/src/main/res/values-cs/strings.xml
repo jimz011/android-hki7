@@ -967,7 +967,6 @@
     <string name="dlg_state">Stát</string>
     <string name="dlg_state_text">Státní text</string>
     <string name="dlg_switch">PŘEPÍNAČ</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Rychlé akce klepnutím, podržením a dialogem</string>
     <string name="dlg_target_range_percent">CÍL (%1$s–%2$s%%)</string>
     <string name="dlg_target">Cíl</string>
     <string name="dlg_target_entity_optional">Cílová entita (volitelné)</string>

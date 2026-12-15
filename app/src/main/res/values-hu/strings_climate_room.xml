@@ -87,6 +87,8 @@
         <item>Ha több értesítés érkezik, miközben az alkalmazás nyitva van, a szalaghirdetés mutatja a legújabbat, és azt, hogy hány további várakozik az értesítési listában.</item>
         <item>Az alarm_stream (vagy teljes hangerő esetén alarm_stream_max) csatornával küldött értesítések akkor is csengenek, ha a telefon néma, mint a hivatalos Home Assistant alkalmazásban. Jól használható ajtócsengőnek.</item>
         <item>Az értesítések az Android Autoban is megjelenhetnek: kapcsolja be az Értesítések megjelenítése az Android Auto alkalmazásban lehetőséget a Beállítások › Értesítések részben. Érintse meg az egyiket az autó képernyőjén a teljes elolvasásához; ott megnyomhatók azok a gombok, amelyek csak Home Assistant eseményt küldenek.</item>
+        <item>A jelvények műveletet hajthatnak végre, ha duplán koppint rájuk.</item>
+        <item>A táblagépeken és a kibontott telefonokon az ugyanabban a sorban lévő widgetek egy vonalba kerülnek: a normál alakú teljes szélességű widget olyan magas lesz, mint a mellette lévő négyzet alakú widgetek.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

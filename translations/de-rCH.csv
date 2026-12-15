@@ -1230,7 +1230,6 @@ dlg_start_with_a_useful_recipe_then_adjust_each_step,,"Start with a useful recip
 dlg_state,,State,Zustand,
 dlg_state_text,,State text,Staatstext,
 dlg_switch,,SWITCH,SCHALTEN,
-dlg_tap_hold_and_dialog_quick_actions,,"Tap, hold, and dialog quick actions","Tippen, halten und führen Sie Schnellaktionen durch",
 dlg_target_range_percent,,TARGET (%1$s–%2$s%%),ZIEL (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 dlg_target,,Target,Ziel,
 dlg_target_entity_optional,,Target entity (optional),Zielentität (optional),
@@ -3751,6 +3750,8 @@ cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and 
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Wenn mehrere Benachrichtigungen eingehen, während die App geöffnet ist, zeigt das Banner die neueste an und wie viele weitere in der Benachrichtigungsliste warten.",
 cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Mit Kanal gesendete Benachrichtigungen: alarm_stream (oder alarm_stream_max für volle Lautstärke) klingeln auch dann, wenn das Telefon stumm geschaltet ist, wie in der offiziellen Home Assistant-App. Praktisch für eine Türklingel.",don't translate Home Assistant
 cr_whats_new_1_4_2,5,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,"Benachrichtigungen können auch in Android Auto angezeigt werden: Aktivieren Sie „Benachrichtigungen in Android Auto anzeigen“ unter „Einstellungen“ > „Benachrichtigungen“. Tippen Sie auf eine davon auf dem Autobildschirm, um sie vollständig zu lesen. Dort können Schaltflächen gedrückt werden, die nur Home Assistant ein Ereignis senden.",don't translate Home Assistant
+cr_whats_new_1_4_2,6,Badges can run an action when you double tap them.,"Badges können eine Aktion ausführen, wenn Sie zweimal darauf tippen.",
+cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row line up: a full width widget in the standard shape becomes as high as the square widgets beside it.",Auf Tablets und aufgeklappten Telefonen werden Widgets in derselben Reihe ausgerichtet: Ein Widget voller Breite in der Standardform wird so hoch wie die quadratischen Widgets daneben.,
 security_entity_count,one,%1$d entity,%1$d Entität,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d Entitäten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Dashboard-Wechsel erlauben,

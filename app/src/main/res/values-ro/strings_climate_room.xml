@@ -87,6 +87,8 @@
         <item>Când sosesc mai multe notificări în timp ce aplicația este deschisă, bannerul arată pe cea mai nouă și câte mai așteaptă în lista de notificări.</item>
         <item>Notificările trimise cu canalul: alarm_stream (sau alarm_stream_max pentru volum maxim) sună chiar și atunci când telefonul este în silențios, ca în aplicația oficială Home Assistant. La îndemână pentru o sonerie.</item>
         <item>Notificările pot apărea și în Android Auto: activați Afișați notificări în Android Auto în Setări › Notificări. Atingeți unul pe ecranul mașinii pentru a-l citi în întregime; butoanele care trimit doar Home Assistant un eveniment pot fi apăsate acolo.</item>
+        <item>Insignele pot executa o acțiune atunci când le atingeți de două ori.</item>
+        <item>Pe tablete și telefoane deschise, widget-urile din același rând sunt aliniate: un widget cu lățime completă în forma standard devine la fel de înalt ca și widget-urile pătrate de lângă el.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

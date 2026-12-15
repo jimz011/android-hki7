@@ -967,7 +967,6 @@
     <string name="dlg_state">osariik</string>
     <string name="dlg_state_text">Riigitekst</string>
     <string name="dlg_switch">LÜLITI</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Puudutage, hoidke ja dialoogiboksi kiirtoimingud</string>
     <string name="dlg_target_range_percent">SIHT (%1$s–%2$s%%)</string>
     <string name="dlg_target">Sihtmärk</string>
     <string name="dlg_target_entity_optional">Sihtüksus (valikuline)</string>

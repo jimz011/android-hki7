@@ -967,7 +967,6 @@
     <string name="dlg_state">štátu</string>
     <string name="dlg_state_text">Štátny text</string>
     <string name="dlg_switch">SPÍNAŤ</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Rýchle akcie ťuknite, podržte a dialógujte</string>
     <string name="dlg_target_range_percent">TARGET (%1$s–%2$s%%)</string>
     <string name="dlg_target">Cieľ</string>
     <string name="dlg_target_entity_optional">Cieľová entita (voliteľné)</string>

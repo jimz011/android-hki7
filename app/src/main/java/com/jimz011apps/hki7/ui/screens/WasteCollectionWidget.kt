@@ -26,6 +26,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import com.jimz011apps.hki7.ui.components.standardWidgetShape
 import com.jimz011apps.hki7.ui.components.toVisibilitySpec
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 import androidx.compose.material.icons.Icons
@@ -310,7 +311,7 @@ private fun WasteCollectionCard(
     // with the name + state overlay in the bottom-left corner.
     Surface(
         modifier = modifier.fillMaxWidth()
-            .aspectRatio(if (widget.isSquare) 1f else 16f / 9f)
+            .then(if (widget.isSquare) Modifier.aspectRatio(1f) else Modifier.standardWidgetShape())
             .clip(RoundedCornerShape(widget.cornerRadius.dp))
             .background(surfaceGradient(appColors.elevated)),
         shape = RoundedCornerShape(widget.cornerRadius.dp),

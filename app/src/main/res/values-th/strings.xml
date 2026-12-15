@@ -967,7 +967,6 @@
     <string name="dlg_state">สถานะ</string>
     <string name="dlg_state_text">ข้อความสถานะ</string>
     <string name="dlg_switch">สวิตช์</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">แตะค้างไว้และโต้ตอบการดำเนินการด่วน</string>
     <string name="dlg_target_range_percent">เป้าหมาย (%1$s–%2$s%%)</string>
     <string name="dlg_target">เป้า</string>
     <string name="dlg_target_entity_optional">เอนทิตีเป้าหมาย (ไม่บังคับ)</string>

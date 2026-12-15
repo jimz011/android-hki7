@@ -54,6 +54,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.jimz011apps.hki7.ui.components.LocalWidgetRowHeight
 import com.jimz011apps.hki7.R
 import com.jimz011apps.hki7.data.HAEntityRegistryEntry
 import com.jimz011apps.hki7.data.HKIHomelabWidget
@@ -78,6 +79,7 @@ import com.jimz011apps.hki7.ui.components.WidgetBackgroundSelector
 import com.jimz011apps.hki7.ui.components.WidgetWidthSelector
 import com.jimz011apps.hki7.ui.components.fadingEdges
 import com.jimz011apps.hki7.ui.components.itemCornerShape
+import com.jimz011apps.hki7.ui.components.standardWidgetShape
 import com.jimz011apps.hki7.ui.components.surfaceGradient
 import com.jimz011apps.hki7.ui.components.toVisibilitySpec
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
@@ -258,7 +260,7 @@ internal fun HomelabCardFrame(
     Surface(
         modifier = Modifier
             .fillMaxWidth()
-            .aspectRatio(if (widget.isSquare) 1f else 16f / 9f)
+            .then(if (widget.isSquare) Modifier.aspectRatio(1f) else Modifier.standardWidgetShape())
             .clip(RoundedCornerShape(widget.cornerRadius.dp))
             .background(surfaceGradient(appColors.elevated))
             .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
@@ -274,7 +276,9 @@ internal fun HomelabCardFrame(
                     )
                 )
             }
-            Column(Modifier.fillMaxSize().padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            // A card lowered to match its dashboard row spends less on gaps, so its lists keep their rows.
+            val gap = if (!widget.isSquare && LocalWidgetRowHeight.current != null) 4.dp else 8.dp
+            Column(Modifier.fillMaxSize().padding(14.dp), verticalArrangement = Arrangement.spacedBy(gap)) {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     HomelabIconBadge(icon, MaterialTheme.colorScheme.primary, 30.dp)
                     Text(
@@ -315,7 +319,7 @@ private fun HomelabHeroCard(
     Surface(
         modifier = Modifier
             .fillMaxWidth()
-            .aspectRatio(if (widget.isSquare) 1f else 16f / 9f)
+            .then(if (widget.isSquare) Modifier.aspectRatio(1f) else Modifier.standardWidgetShape())
             .clip(RoundedCornerShape(widget.cornerRadius.dp))
             .background(surfaceGradient(appColors.elevated))
             .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),

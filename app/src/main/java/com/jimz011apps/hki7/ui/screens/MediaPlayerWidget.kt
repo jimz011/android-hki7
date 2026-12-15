@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import com.jimz011apps.hki7.ui.components.standardWidgetShape
 import com.jimz011apps.hki7.ui.components.toVisibilitySpec
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 import androidx.compose.material3.Button
@@ -88,7 +89,7 @@ fun MediaPlayerWidgetItem(
     Box {
         Surface(
             modifier = Modifier.fillMaxWidth()
-                .aspectRatio(if (widget.isSquare) 1f else 16f / 9f)
+                .then(if (widget.isSquare) Modifier.aspectRatio(1f) else Modifier.standardWidgetShape())
                 .clip(RoundedCornerShape(widget.cornerRadius.dp))
                 .background(surfaceGradient(appColors.elevated))
                 .clickable(enabled = !isEditMode) { onOpen(widget.entityId) },

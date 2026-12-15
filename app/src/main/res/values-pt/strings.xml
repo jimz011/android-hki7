@@ -2032,7 +2032,6 @@
     <string name="dlg_state_text">Texto de estado</string>
     <string name="dlg_switch">INTERRUPTOR</string>
     <string name="dlg_tap">Toque</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Ações rápidas de toque, manter premido e diálogo</string>
     <string name="dlg_target">Destino</string>
     <string name="dlg_target_and_action_data">Destino e dados da ação</string>
     <string name="dlg_target_entity_default_this_one">Entidade de destino (predefinição: esta)</string>

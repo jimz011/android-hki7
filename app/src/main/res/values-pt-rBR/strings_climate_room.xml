@@ -6,6 +6,8 @@
         <item>Quando chegam diversas notificações enquanto o aplicativo está aberto, o banner mostra a mais nova e quantas mais estão aguardando na lista de notificações.</item>
         <item>Notificações enviadas com canal: alarm_stream (ou alarm_stream_max para volume máximo) tocam mesmo quando o telefone está no modo silencioso, como no aplicativo oficial Home Assistant. Útil para uma campainha.</item>
         <item>As notificações também podem aparecer no Android Auto: ative Mostrar notificações no Android Auto em Configurações › Notificações. Toque em um na tela do carro para lê-lo na íntegra; botões que enviam apenas Home Assistant um evento podem ser pressionados lá.</item>
+        <item>Os emblemas podem executar uma ação quando você toca duas vezes neles.</item>
+        <item>Em tablets e telefones abertos, os widgets na mesma linha se alinham: um widget de largura total no formato padrão fica tão alto quanto os widgets quadrados ao lado dele.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

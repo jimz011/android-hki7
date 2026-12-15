@@ -253,7 +253,6 @@
     <string name="dlg_state">Durum</string>
     <string name="dlg_state_text">Durum metni</string>
     <string name="dlg_switch">ANAHTAR</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Hızlı eylemlere dokunun, basılı tutun ve diyalog kurun</string>
     <string name="dlg_target_range_percent">HEDEF (%1$s–%2$s%%)</string>
     <string name="dlg_target">Hedef</string>
     <string name="dlg_target_entity_optional">Hedef varlık (isteğe bağlı)</string>

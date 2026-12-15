@@ -129,7 +129,10 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import com.jimz011apps.hki7.ui.components.LocalWidgetRowHeight
 import com.jimz011apps.hki7.ui.components.coverSupportsPosition
+import com.jimz011apps.hki7.ui.components.dashboardRowHeights
+import com.jimz011apps.hki7.ui.components.standardWidgetShape
 import com.jimz011apps.hki7.ui.components.toVisibilitySpec
 import com.jimz011apps.hki7.ui.components.rememberCameraRefreshTick
 import com.jimz011apps.hki7.ui.isPowerSensor
@@ -1025,6 +1028,17 @@ fun RoomDetailScreen(
             "half" -> 3
             else -> 6
         }
+        // Lines up the cards that share a row; see [dashboardRowHeights].
+        val rowHeights = remember(areaWidgets, renderedAreaWidgets, isEditMode, widgetColumnCount, maxWidth) {
+            dashboardRowHeights(
+                widgets = if (isEditMode) areaWidgets else renderedAreaWidgets,
+                span = ::widgetSpan,
+                columnCount = widgetColumnCount,
+                gridColumns = widgetGridColumns,
+                gridWidth = maxWidth - 32.dp,
+                spacing = 14.dp
+            )
+        }
         Column(modifier = Modifier.fillMaxSize()) {
             key(uiRevision) {
                 if (!isEditMode) {
@@ -1048,7 +1062,9 @@ fun RoomDetailScreen(
                             contentType = { index -> renderedAreaWidgets[index]::class.simpleName ?: "widget" },
                             span = { index -> GridItemSpan(widgetSpan(renderedAreaWidgets[index])) }
                         ) { index ->
-                            when (val widget = renderedAreaWidgets[index]) {
+                            val widget = renderedAreaWidgets[index]
+                            CompositionLocalProvider(LocalWidgetRowHeight provides rowHeights[widget.id]) {
+                            when (widget) {
                                 is HKIButtonStack -> {
                                     ButtonStackItem(
                                         stack = widget,
@@ -1240,6 +1256,7 @@ fun RoomDetailScreen(
                                 // rather than crashing; it reappears once the app updates.
                                 is HKIUnknownWidget -> {}
                             }
+                            }
                         }
                     }
                     }
@@ -1258,6 +1275,7 @@ fun RoomDetailScreen(
                     state = widgetGridState,
                     modifier = Modifier.weight(1f)
                 ) { widget, _ ->
+                    CompositionLocalProvider(LocalWidgetRowHeight provides rowHeights[widget.id]) {
                     when (widget) {
                         is HKIButtonStack -> {
                             ButtonStackItem(
@@ -1509,6 +1527,7 @@ fun RoomDetailScreen(
                         // dashboard shared by someone on a newer version. Skipped rather than
                         // crashing; it reappears once the app updates.
                         is HKIUnknownWidget -> {}
+                    }
                     }
                 }
                 }
@@ -7109,10 +7128,10 @@ private fun CameraStackCard(
     val displayedModel = remember(model, isEditMode) {
         if (isEditMode) model?.replace("/camera_proxy_stream/", "/camera_proxy/") else model
     }
-    val aspectRatio = if (stack.isSquare) 1f else stack.cameraAspectRatio
-
     Box(
-        modifier = modifier.aspectRatio(aspectRatio)
+        modifier = modifier.then(
+            if (stack.isSquare) Modifier.aspectRatio(1f) else Modifier.standardWidgetShape(stack.cameraAspectRatio)
+        )
     ) {
         Surface(
             modifier = Modifier

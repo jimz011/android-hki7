@@ -1230,7 +1230,6 @@ dlg_start_with_a_useful_recipe_then_adjust_each_step,,"Start with a useful recip
 dlg_state,,State,osariik,
 dlg_state_text,,State text,Riigitekst,
 dlg_switch,,SWITCH,LÜLITI,
-dlg_tap_hold_and_dialog_quick_actions,,"Tap, hold, and dialog quick actions","Puudutage, hoidke ja dialoogiboksi kiirtoimingud",
 dlg_target_range_percent,,TARGET (%1$s–%2$s%%),SIHT (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 dlg_target,,Target,Sihtmärk,
 dlg_target_entity_optional,,Target entity (optional),Sihtüksus (valikuline),
@@ -3751,6 +3750,8 @@ cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and 
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Kui rakenduse avatud ajal saabub mitu teadet, kuvatakse bänneril uusim ja mitu teadete loendis on veel ootel.",
 cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Teatised, mis saadetakse kanaliga: alarm_stream (või alarm_stream_max täis helitugevuse korral) helisevad isegi siis, kui telefon on hääletu, nagu ametlikus Home Assistant rakenduses. Mugav uksekella jaoks.",don't translate Home Assistant
 cr_whats_new_1_4_2,5,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,"Märguanded võivad ilmuda ka Android Autos: lülitage jaotises Seaded › Teavitused sisse suvand Kuva teated rakenduses Android Auto. Puudutage ühte auto ekraanil, et seda täielikult lugeda; seal saab vajutada nuppe, mis saadavad ainult Home Assistant sündmust.",don't translate Home Assistant
+cr_whats_new_1_4_2,6,Badges can run an action when you double tap them.,"Märgid võivad käivitada toimingu, kui neid topeltpuudutada.",
+cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row line up: a full width widget in the standard shape becomes as high as the square widgets beside it.",Tahvelarvutites ja lahtivolditud telefonides on samas reas olevad vidinad rivis: standardkujuline täislaiusega vidin muutub sama kõrgeks kui selle kõrval olevad ruudukujulised vidinad.,
 security_entity_count,one,%1$d entity,%1$d üksus,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d üksused,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Lubage armatuurlaudu vahetada,

@@ -6,6 +6,7 @@ import com.jimz011apps.hki7.R
 
 import androidx.compose.ui.res.stringResource
 
+import com.jimz011apps.hki7.ui.components.LocalWidgetRowHeight
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 
 import androidx.compose.foundation.layout.*
@@ -59,6 +60,7 @@ import com.jimz011apps.hki7.data.HKIWeatherWidget
 import com.jimz011apps.hki7.data.isWidgetVisibleNow
 import com.jimz011apps.hki7.data.visibilityConditionEntityIds
 import com.jimz011apps.hki7.ui.MainViewModel
+import com.jimz011apps.hki7.ui.components.dashboardRowHeights
 import com.jimz011apps.hki7.ui.utils.handleActionOutcome
 import com.jimz011apps.hki7.ui.components.LocalDialogCustomButtons
 import com.jimz011apps.hki7.ui.components.LocalDialogNavController
@@ -640,6 +642,17 @@ fun HAHomeScreen(
                 "half" -> 3
                 else -> 6
             }
+            // Lines up the cards that share a row; see [dashboardRowHeights].
+            val rowHeights = remember(homeWidgets, renderedHomeWidgets, isEditMode, widgetColumnCount, maxWidth) {
+                dashboardRowHeights(
+                    widgets = if (isEditMode) homeWidgets else renderedHomeWidgets,
+                    span = ::widgetSpan,
+                    columnCount = widgetColumnCount,
+                    gridColumns = widgetGridColumns,
+                    gridWidth = maxWidth - 32.dp,
+                    spacing = 14.dp
+                )
+            }
             Column(modifier = Modifier.fillMaxSize()) {
                 if (renderedHomeWidgets.isEmpty() && !isEditMode) {
                     EmptyEditHint(
@@ -665,7 +678,9 @@ fun HAHomeScreen(
                             contentType = { index -> renderedHomeWidgets[index]::class.simpleName ?: "widget" },
                             span = { index -> GridItemSpan(widgetSpan(renderedHomeWidgets[index])) }
                         ) { index ->
-                            when (val widget = renderedHomeWidgets[index]) {
+                            val widget = renderedHomeWidgets[index]
+                            CompositionLocalProvider(LocalWidgetRowHeight provides rowHeights[widget.id]) {
+                            when (widget) {
                                 is HKIButtonStack -> ButtonStackItem(
                                 stack = widget,
                                 viewModel = viewModel,
@@ -844,6 +859,7 @@ fun HAHomeScreen(
                                 // rather than crashing; it reappears once the app updates.
                                 is HKIUnknownWidget -> {}
                             }
+                            }
                         }
                     }
                 } else {
@@ -861,6 +877,7 @@ fun HAHomeScreen(
                         state = widgetGridState,
                         modifier = Modifier.weight(1f)
                     ) { widget, _ ->
+                        CompositionLocalProvider(LocalWidgetRowHeight provides rowHeights[widget.id]) {
                         when (widget) {
                             is HKIButtonStack -> ButtonStackItem(
                             stack = widget,
@@ -1081,6 +1098,7 @@ fun HAHomeScreen(
                             // family dashboard shared by someone on a newer version. Skipped rather
                             // than crashing; it reappears once the app updates.
                             is HKIUnknownWidget -> {}
+                        }
                         }
                     }
                 }

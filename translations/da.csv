@@ -1230,7 +1230,6 @@ dlg_start_with_a_useful_recipe_then_adjust_each_step,,"Start with a useful recip
 dlg_state,,State,Tilstand,
 dlg_state_text,,State text,Angiv tekst,
 dlg_switch,,SWITCH,SKIFTE,
-dlg_tap_hold_and_dialog_quick_actions,,"Tap, hold, and dialog quick actions","Tryk, hold og dialog hurtige handlinger",
 dlg_target_range_percent,,TARGET (%1$s–%2$s%%),MÅL (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 dlg_target,,Target,Mål,
 dlg_target_entity_optional,,Target entity (optional),Målenhed (valgfrit),
@@ -3751,6 +3750,8 @@ cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and 
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Når der kommer flere notifikationer, mens appen er åben, viser banneret den nyeste, og hvor mange flere der venter på notifikationslisten.",
 cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Notifikationer sendt med kanal: alarm_stream (eller alarm_stream_max for fuld lydstyrke) ringer, selv når telefonen er på lydløs, som i den officielle Home Assistant app. Praktisk til en dørklokke.",don't translate Home Assistant
 cr_whats_new_1_4_2,5,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,"Notifikationer kan også vises i Android Auto: Slå Vis notifikationer til i Android Auto i Indstillinger › Notifikationer. Tryk på en på bilens skærm for at læse den i sin helhed; knapper, der kun sender Home Assistant en begivenhed, kan trykkes der.",don't translate Home Assistant
+cr_whats_new_1_4_2,6,Badges can run an action when you double tap them.,"Badges kan køre en handling, når du dobbelttrykker på dem.",
+cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row line up: a full width widget in the standard shape becomes as high as the square widgets beside it.",På tablets og udfoldede telefoner står widgets i samme række på linje: en widget i fuld bredde i standardformen bliver lige så høj som de firkantede widgets ved siden af.,
 security_entity_count,one,%1$d entity,%1$d enhed,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheder,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillad skift af dashboards,

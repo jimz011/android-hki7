@@ -967,7 +967,6 @@
     <string name="dlg_state">Państwo</string>
     <string name="dlg_state_text">Tekst stanu</string>
     <string name="dlg_switch">PRZEŁĄCZNIK</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Kliknij, przytrzymaj i wybierz szybkie akcje</string>
     <string name="dlg_target_range_percent">CEL (%1$s–%2$s%%)</string>
     <string name="dlg_target">Cel</string>
     <string name="dlg_target_entity_optional">Jednostka docelowa (opcjonalnie)</string>

@@ -646,6 +646,8 @@
         <item>Quando arrivano più notifiche mentre l\'app è aperta, il banner mostra quella più recente e quante altre sono in attesa nell\'elenco delle notifiche.</item>
         <item>Le notifiche inviate con il canale: alarm_stream (o alarm_stream_max per il volume massimo) squillano anche quando il telefono è in modalità silenziosa, come nell\'app ufficiale Home Assistant. Utile per un campanello.</item>
         <item>Le notifiche possono essere visualizzate anche in Android Auto: attiva Mostra notifiche in Android Auto in Impostazioni › Notifiche. Toccane uno sullo schermo dell\'auto per leggerlo per intero; lì è possibile premere i pulsanti che inviano solo Home Assistant un evento.</item>
+        <item>I badge possono eseguire un\'azione quando li tocchi due volte.</item>
+        <item>Su tablet e telefoni aperti, i widget nella stessa riga si allineano: un widget a larghezza intera nella forma standard diventa alto quanto i widget quadrati accanto ad esso.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

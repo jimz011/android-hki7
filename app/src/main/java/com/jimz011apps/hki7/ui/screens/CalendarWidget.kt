@@ -38,6 +38,7 @@ import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.Visibility
 import androidx.compose.material.icons.filled.VisibilityOff
+import com.jimz011apps.hki7.ui.components.standardWidgetShape
 import com.jimz011apps.hki7.ui.components.toVisibilitySpec
 import com.jimz011apps.hki7.ui.components.ModernAlertDialog as AlertDialog
 import androidx.compose.material3.Button
@@ -286,7 +287,7 @@ private fun CalendarWidgetCard(
                 fillHeight -> Modifier.fillMaxSize()
                 // "Standard" has one shared 16:9 footprint across every widget type.
                 widget.isSquare -> Modifier.aspectRatio(1f)
-                else -> Modifier.aspectRatio(16f / 9f)
+                else -> Modifier.standardWidgetShape()
             }
         ).then(
             if (widget.backgroundUrl.isNullOrBlank())
@@ -397,7 +398,7 @@ private fun CompactCalendarWidgetCard(
     Card(
         modifier = Modifier
             .fillMaxWidth()
-            .then(if (widget.isSquare) Modifier.aspectRatio(1f) else Modifier.aspectRatio(16f / 9f))
+            .then(if (widget.isSquare) Modifier.aspectRatio(1f) else Modifier.standardWidgetShape())
             .then(
                 if (widget.backgroundUrl.isNullOrBlank())
                     Modifier.background(surfaceGradient(appColors.elevated), RoundedCornerShape(widget.cornerRadius.dp))

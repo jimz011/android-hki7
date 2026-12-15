@@ -253,7 +253,6 @@
     <string name="dlg_state">Status</string>
     <string name="dlg_state_text">Statustekst</string>
     <string name="dlg_switch">SCHAKELAAR</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Snelle acties voor tikken, lang indrukken en dialoogvensters</string>
     <string name="dlg_target_range_percent">DOEL (%1$s–%2$s%%)</string>
     <string name="dlg_target">Doel</string>
     <string name="dlg_target_entity_optional">Doelentiteit (optioneel)</string>

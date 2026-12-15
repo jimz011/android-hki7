@@ -967,7 +967,6 @@
     <string name="dlg_state">상태</string>
     <string name="dlg_state_text">상태 텍스트</string>
     <string name="dlg_switch">전환</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">탭, 길게 누르기, 대화상자 빠른 작업</string>
     <string name="dlg_target_range_percent">목표(%1$s~%2$s%%)</string>
     <string name="dlg_target">대상</string>
     <string name="dlg_target_entity_optional">대상 엔티티(선택 사항)</string>

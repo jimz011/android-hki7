@@ -1262,7 +1262,6 @@ dlg_start_with_a_useful_recipe_then_adjust_each_step,,"Start with a useful recip
 dlg_state,,State,Состояние,
 dlg_state_text,,State text,Государственный текст,
 dlg_switch,,SWITCH,ВЫКЛЮЧАТЕЛЬ,
-dlg_tap_hold_and_dialog_quick_actions,,"Tap, hold, and dialog quick actions","Нажмите, удерживайте и вызовите диалог быстрых действий",
 dlg_target_range_percent,,TARGET (%1$s–%2$s%%),ЦЕЛЬ (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 dlg_target,,Target,Цель,
 dlg_target_entity_optional,,Target entity (optional),Целевой объект (необязательно),
@@ -3883,6 +3882,8 @@ cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and 
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Когда приходит несколько уведомлений, когда приложение открыто, на баннере отображается самое новое и количество еще ожидающих в списке уведомлений.",
 cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Уведомления, отправленные с помощью канала: alarm_stream (или alarm_stream_max для полной громкости), звонят, даже когда телефон находится в беззвучном режиме, как в официальном приложении Home Assistant. Удобно для дверного звонка.",don't translate Home Assistant
 cr_whats_new_1_4_2,5,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,"Уведомления также могут появляться в Android Auto: включите параметр «Показывать уведомления в Android Auto» в меню «Настройки» > «Уведомления». Коснитесь одного из них на экране автомобиля, чтобы прочитать его полностью; Здесь можно нажать кнопки, которые только отправляют Home Assistant событие.",don't translate Home Assistant
+cr_whats_new_1_4_2,6,Badges can run an action when you double tap them.,"Значки могут запускать действие, если вы дважды коснетесь их.",
+cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row line up: a full width widget in the standard shape becomes as high as the square widgets beside it.","На планшетах и телефонах в развернутом виде виджеты в одном ряду выстраиваются в ряд: полноразмерный виджет стандартной формы становится таким же высоким, как и квадратные виджеты рядом с ним.",
 security_entity_count,one,%1$d entity,%1$d объект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d объектов,app fills in %1$d — keep them
 security_entity_count,few,,%1$d объектов,

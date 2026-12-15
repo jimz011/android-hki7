@@ -2410,7 +2410,6 @@
     <string name="dlg_state_text">狀態文字</string>
     <string name="dlg_switch">開關</string>
     <string name="dlg_tap">點按</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">點按、按住與對話方塊快速動作</string>
     <string name="dlg_target">目標</string>
     <string name="dlg_target_and_action_data">目標與動作資料</string>
     <string name="dlg_target_entity_default_this_one">目標實體（預設：此實體）</string>

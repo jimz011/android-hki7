@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.ui.components.LocalWidgetRowHeight
 import com.jimz011apps.hki7.ui.components.HKISecretTextField
 import kotlin.time.Duration.Companion.milliseconds
 import androidx.compose.ui.platform.LocalConfiguration
@@ -192,7 +193,7 @@ internal fun DownloadsHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
                 HomelabStat(formatBytes(left), stringResource(R.string.homelab_remaining), "mdi:tray-full", appColors.onMuted, big = true)
             }
         }
-        Spacer(Modifier.height(6.dp))
+        if (LocalWidgetRowHeight.current == null) Spacer(Modifier.height(6.dp))
         HomelabFitColumn(Modifier.fillMaxWidth().weight(1f)) {
             readings.take(if (widget.isSquare) 4 else 2).forEach { reading ->
                 DownloadClientMiniRow(reading, actions, compact = true)

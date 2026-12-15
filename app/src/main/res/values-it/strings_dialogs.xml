@@ -253,7 +253,6 @@
     <string name="dlg_state">Stato</string>
     <string name="dlg_state_text">Testo dello Stato</string>
     <string name="dlg_switch">INTERRUTTORE</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Tocca, tieni premuto e dialoga con azioni rapide</string>
     <string name="dlg_target_range_percent">OBIETTIVO (%1$s–%2$s%%)</string>
     <string name="dlg_target">Bersaglio</string>
     <string name="dlg_target_entity_optional">Entità target (facoltativo)</string>

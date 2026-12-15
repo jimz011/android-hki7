@@ -148,6 +148,9 @@ Badges are the small pills along the top of a page. A badge targets an entity, o
 entities that aggregate into one badge. They have their own icon, colour and tap behaviour, and
 they live in the badge bar, configured per page.
 
+A badge has separate **Tap**, **Double tap** and **Hold** actions. Double tap does nothing until you
+choose an action for it; once you do, a single tap waits briefly to see whether a second one follows.
+
 ## Custom popups
 
 A popup is a dialog you design once and open from anywhere. Because popups are shared, several
@@ -211,7 +214,9 @@ connector, so time, entity and person rules can be mixed.
 
 Every item shares the same appearance controls:
 
-- **Width** — full, half or third of the row.
+- **Width** — full, half or third of the row. On tablets and unfolded phones a row holds more than
+  one full-width item, and standard-shape widgets there take the height of the square widgets beside
+  them so the row lines up.
 - **Corner radius** — per item, on top of the global roundness setting.
 - **Icon** — any icon from the bundled Material Design Icons or Simple Icons sets, with an
   optional per-icon animation override (`auto`, off, or a forced glow / spin / pulse).

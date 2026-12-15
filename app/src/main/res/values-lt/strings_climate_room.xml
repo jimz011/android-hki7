@@ -87,6 +87,8 @@
         <item>Kai programai veikiant ateina keli pranešimai, reklamjuostėje rodomas naujausias ir kiek dar laukiama pranešimų sąraše.</item>
         <item>Pranešimai siunčiami naudojant kanalą: alarm_stream (arba alarm_stream_max, jei norite visu garsumu) skamba net tada, kai telefonas yra tylus, kaip oficialioje Home Assistant programėlėje. Patogus durų skambučiui.</item>
         <item>Pranešimai taip pat gali būti rodomi „Android Auto“: įjunkite Rodyti pranešimus „Android Auto“ nustatymuose › Pranešimai. Bakstelėkite vieną automobilio ekrane, kad jį perskaitytumėte visą; Ten galima paspausti mygtukus, kurie siunčia tik Home Assistant įvykį.</item>
+        <item>Ženkliukai gali atlikti veiksmą, kai dukart juos paliečiate.</item>
+        <item>Planšetiniuose kompiuteriuose ir išlankstytuose telefonuose valdikliai yra vienoje eilėje: standartinės formos viso pločio valdiklis tampa toks pat aukštas, kaip šalia jo esantys kvadratiniai valdikliai.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

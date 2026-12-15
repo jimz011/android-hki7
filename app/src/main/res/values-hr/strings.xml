@@ -967,7 +967,6 @@
     <string name="dlg_state">Stanje</string>
     <string name="dlg_state_text">Državni tekst</string>
     <string name="dlg_switch">PREKIDAČ</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Dodirnite, držite i brze radnje u dijaloškom okviru</string>
     <string name="dlg_target_range_percent">CILJ (%1$s–%2$s%%)</string>
     <string name="dlg_target">Cilj</string>
     <string name="dlg_target_entity_optional">Ciljni entitet (neobavezno)</string>

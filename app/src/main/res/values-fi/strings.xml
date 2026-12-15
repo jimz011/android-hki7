@@ -967,7 +967,6 @@
     <string name="dlg_state">Osavaltio</string>
     <string name="dlg_state_text">Valtion teksti</string>
     <string name="dlg_switch">KYTKIN</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Napauta, pidä painettuna ja valitse pikatoiminnot</string>
     <string name="dlg_target_range_percent">TARGET (%1$s–%2$s%%)</string>
     <string name="dlg_target">Kohde</string>
     <string name="dlg_target_entity_optional">Kohdekokonaisuus (valinnainen)</string>

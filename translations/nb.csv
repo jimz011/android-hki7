@@ -1230,7 +1230,6 @@ dlg_start_with_a_useful_recipe_then_adjust_each_step,,"Start with a useful recip
 dlg_state,,State,Tilstand,
 dlg_state_text,,State text,Oppgi tekst,
 dlg_switch,,SWITCH,BRYTER,
-dlg_tap_hold_and_dialog_quick_actions,,"Tap, hold, and dialog quick actions","Trykk, hold og dialogboks hurtighandlinger",
 dlg_target_range_percent,,TARGET (%1$s–%2$s%%),MÅL (%1$s–%2$s%%),app fills in %1$s %2$s — keep them
 dlg_target,,Target,Mål,
 dlg_target_entity_optional,,Target entity (optional),Målenhet (valgfritt),
@@ -3751,6 +3750,8 @@ cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and 
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.","Når flere varsler kommer mens appen er åpen, viser banneret den nyeste og hvor mange flere som venter i varslingslisten.",
 cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_stream_max for full volume) ring even when the phone is on silent, like in the official Home Assistant app. Handy for a doorbell.","Varsler sendt med kanal: alarm_stream (eller alarm_stream_max for fullt volum) ringer selv når telefonen er på lydløs, som i den offisielle Home Assistant-appen. Praktisk for en ringeklokke.",don't translate Home Assistant
 cr_whats_new_1_4_2,5,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,Varsler kan også vises i Android Auto: Slå på Vis varsler i Android Auto i Innstillinger › Varsler. Trykk på en på bilskjermen for å lese den i sin helhet; knapper som bare sender Home Assistant en hendelse kan trykkes der.,don't translate Home Assistant
+cr_whats_new_1_4_2,6,Badges can run an action when you double tap them.,Merker kan kjøre en handling når du dobbelttrykker på dem.,
+cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row line up: a full width widget in the standard shape becomes as high as the square widgets beside it.",På nettbrett og utfoldede telefoner står widgets i samme rad på linje: en widget i full bredde i standardformen blir like høy som de firkantede widgetene ved siden av.,
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillat å bytte dashbord,

@@ -967,7 +967,6 @@
     <string name="dlg_state">valstybė</string>
     <string name="dlg_state_text">Valstybės tekstas</string>
     <string name="dlg_switch">IŠJUNGTI</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Bakstelėkite, palaikykite ir dialogo lango greiti veiksmai</string>
     <string name="dlg_target_range_percent">TARGET (%1$s–%2$s%%)</string>
     <string name="dlg_target">Tikslas</string>
     <string name="dlg_target_entity_optional">Tikslinis subjektas (neprivaloma)</string>

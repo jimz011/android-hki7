@@ -967,7 +967,6 @@
     <string name="dlg_state">Ange</string>
     <string name="dlg_state_text">Ange text</string>
     <string name="dlg_switch">VÄXLA</string>
-    <string name="dlg_tap_hold_and_dialog_quick_actions">Snabbåtgärder genom att trycka, hålla ned och öppna dialogrutan</string>
     <string name="dlg_target_range_percent">MÅL (%1$s–%2$s%%)</string>
     <string name="dlg_target">Mål</string>
     <string name="dlg_target_entity_optional">Målenhet (valfritt)</string>

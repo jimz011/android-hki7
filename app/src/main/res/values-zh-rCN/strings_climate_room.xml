@@ -6,6 +6,8 @@
         <item>当应用程序打开时收到多个通知时，横幅会显示最新的通知以及通知列表中还有多少通知正在等待。</item>
         <item>使用通道发送的通知：alarm_stream（或最大音量的alarm_stream_max）即使在手机处于静音状态时也会响起，就像在官方 Home Assistant 应用程序中一样。方便用作门铃。</item>
         <item>通知也可以显示在 Android Auto 中：在“设置”&gt;“通知”中打开“在 Android Auto 中显示通知”。点击汽车屏幕上的一个即可阅读全文；可以在此处按下仅发送 Home Assistant 事件的按钮。</item>
+        <item>双击徽章时可以执行操作。</item>
+        <item>在平板电脑和展开的手机上，同一行中的小部件会对齐：标准形状的全宽小部件变得与它旁边的方形小部件一样高。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">
