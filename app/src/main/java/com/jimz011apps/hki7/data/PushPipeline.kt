@@ -29,6 +29,7 @@ import java.util.concurrent.ConcurrentLinkedQueue
 import java.util.concurrent.atomic.AtomicInteger
 import java.util.concurrent.atomic.AtomicLong
 import kotlin.time.Duration
+import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.Duration.Companion.seconds
 
 /*
@@ -47,10 +48,11 @@ import kotlin.time.Duration.Companion.seconds
  *
  * Remaining loss windows, which Home Assistant's protocol does not let the app close:
  *  - The process dies after a frame arrived but before its inbox file is written. Nothing was
- *    confirmed, so Home Assistant times out (10 s) and tries its fallback, cloud push, which HKI 7
- *    does not register (no `push_url`); Home Assistant logs the failure and the notification is
- *    gone. The same applies to a subscription Home Assistant tears down itself (a second
- *    subscription for the same webhook replaces the first without telling it).
+ *    confirmed, so Home Assistant times out (10 s) and sends it to the registration's `push_url`.
+ *    That is the optional UnifiedPush backup ([UnifiedPushFallback]); without one, Home Assistant
+ *    logs the failure and the notification is gone. The same applies to a subscription Home
+ *    Assistant tears down itself (a second subscription for the same webhook replaces the first
+ *    without telling it).
  *  - The process dies after the history commit but before the Android notification is posted
  *    (at most [FIRST_POST_GRACE]): the entry is in the history, the shade never shows it.
  *  - The process dies while a picture downloads: the entry stays text-only.
@@ -139,7 +141,8 @@ object PushDiagnostics {
 /**
  * The durable intake queue: one JSON file per accepted push, written to a temp file, fsynced and
  * renamed, so a file is either whole or absent. Duplicate transmissions (the same
- * `hass_confirm_id`) are refused while the original is pending or recently seen.
+ * `hass_confirm_id`) are refused while the original is pending or recently seen, also after a
+ * restart: the UnifiedPush backup can bring a copy of a push the app stored just before it died.
  */
 class PushInbox(
     private val dir: File,
@@ -156,6 +159,7 @@ class PushInbox(
     private val mutex = Mutex()
     private val sequence = AtomicLong()
     private val failedDir get() = File(dir, "failed")
+    private val seenFile get() = File(dir, "seen")
     /** Transport ids seen lately, oldest first; seeded from the pending files on first use. */
     private var seen: LinkedHashSet<String>? = null
 
@@ -178,6 +182,8 @@ class PushInbox(
             if (transport != null) {
                 seen += transport
                 while (seen.size > SEEN_CAPACITY) seen.remove(seen.first())
+                // Best effort: losing it can only show a notification twice.
+                val _ = runCatching { seenFile.writeText(seen.toList().takeLast(SEEN_PERSISTED).joinToString("\n")) }
             }
             Accept.Stored(pendingFilesLocked().size)
         }
@@ -222,6 +228,7 @@ class PushInbox(
         dir.listFiles { file -> file.isFile && file.name.endsWith(".json") }?.sortedBy { it.name } ?: emptyList()
 
     private fun seenLocked(): LinkedHashSet<String> = seen ?: LinkedHashSet<String>().also { set ->
+        val _ = runCatching { if (seenFile.isFile) set += seenFile.readLines().filter { it.isNotBlank() } }
         pendingFilesLocked().forEach { file ->
             runCatching { json.decodeFromString(PushDelivery.serializer(), file.readText()) }
                 .getOrNull()?.transportId?.let(set::add)
@@ -233,6 +240,7 @@ class PushInbox(
 
     companion object {
         private const val SEEN_CAPACITY = 512
+        private const val SEEN_PERSISTED = 64
         private const val FAILED_CAPACITY = 20
     }
 }
@@ -306,6 +314,16 @@ class PushPipeline(
                 "inbox write failed (${PushDiagnostics.describe(e)}), queued in memory, depth=${memoryQueue.size}")
         }
         start()
+    }
+
+    /** Returns once nothing is waiting or being shown. Needs [start] to have been called. */
+    suspend fun awaitIdle() {
+        var quiet = 0
+        // Twice in a row: between an entry leaving the inbox and its follow-up there is a gap.
+        while (quiet < 2) {
+            quiet = if (followUps.get() == 0 && memoryQueue.isEmpty() && inbox.depth() == 0) quiet + 1 else 0
+            delay(250.milliseconds)
+        }
     }
 
     private suspend fun runWorker() {

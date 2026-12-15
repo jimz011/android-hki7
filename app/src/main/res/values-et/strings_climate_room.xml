@@ -89,6 +89,9 @@
         <item>Märguanded võivad ilmuda ka Android Autos: lülitage jaotises Seaded › Teavitused sisse suvand Kuva teated rakenduses Android Auto. Puudutage ühte auto ekraanil, et seda täielikult lugeda; seal saab vajutada nuppe, mis saadavad ainult Home Assistant sündmust.</item>
         <item>Märgid võivad käivitada toimingu, kui neid topeltpuudutada.</item>
         <item>Tahvelarvutites ja lahtivolditud telefonides on samas reas olevad vidinad rivis: standardkujuline täislaiusega vidin muutub sama kõrgeks kui selle kõrval olevad ruudukujulised vidinad.</item>
+        <item>Taustamärguanded töötavad kogu päeva. Android katkestas ühenduse pärast kuut tundi ega käivitanud seda pärast taaskäivitamist uuesti; nüüd jääb see põlema ja naaseb pärast taaskäivitamist või rakenduse värskendamist.</item>
+        <item>Valikuline varuedastus: kui Home Assistant ei saa otse HKI 7-ga ühendust, võivad märguanded saabuda tõukerakenduse kaudu, mille installite ise, näiteks ntfy. Lülitage see sisse jaotises Seaded › Märguanded.</item>
+        <item>Täislaiusega AdGuardi vidin ruudukujulisel kujul näitab selle numbreid ja lüliteid täielikult.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

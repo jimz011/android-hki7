@@ -34,7 +34,15 @@ class TelemetryWorker(appContext: Context, params: WorkerParameters) :
             BackgroundLocationReceiver.unregister(applicationContext)
             return Result.success()
         }
+        // Android may have ended the push connection (memory, for one); this is a regular chance to
+        // bring it back. Where a start from the background isn't allowed (battery optimisation is
+        // on), it waits for the app to be opened, as before.
+        if (!PushForegroundService.isRunning && prefs.shouldUsePushService.first()) {
+            PushDiagnostics.record("service.restart", detail = "from periodic work")
+            PushForegroundService.start(applicationContext)
+        }
         val _ = runCatching { reportTelemetryNow(applicationContext, prefs) }
+        val _ = runCatching { UnifiedPushFallback.reconcile(applicationContext) }
         val _ = runCatching { GeofenceManager(applicationContext).sync(prefs) }
         // Re-arm the passive background location request (lost on force-stop/app update); it keeps
         // the fused provider sampling so geofence transitions are detected promptly.

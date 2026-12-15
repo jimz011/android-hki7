@@ -93,6 +93,7 @@ import com.jimz011apps.hki7.data.NfcTagManager
 import com.jimz011apps.hki7.data.extractTag
 import com.jimz011apps.hki7.data.extractTagId
 import com.jimz011apps.hki7.data.PushForegroundService
+import com.jimz011apps.hki7.data.UnifiedPushFallback
 import com.jimz011apps.hki7.data.EXTRA_HA_INSTANCE_ID
 import com.jimz011apps.hki7.data.NotificationTargets
 import com.jimz011apps.hki7.data.isDemoServerUrl
@@ -198,6 +199,10 @@ class MainActivity : ComponentActivity() {
             prefs.ensureHomeAssistantInstanceStore()
             intent?.getStringExtra(EXTRA_HA_INSTANCE_ID)?.let { prefs.switchHomeAssistantInstance(it) }
             if (prefs.shouldUsePushService.first()) PushForegroundService.start(applicationContext)
+            // Once per launch, as UnifiedPush asks: the push app may have lost the registration.
+            if (prefs.unifiedPushEnabled.first()) {
+                val _ = runCatching { UnifiedPushFallback.reconcile(applicationContext, registerAgain = true) }
+            }
         }
         // A recreated activity keeps its launch intent; the notification was handled the first time.
         if (savedInstanceState == null) NotificationTargets.openFrom(intent)

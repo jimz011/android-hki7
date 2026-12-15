@@ -181,7 +181,8 @@
 ??? question "Do I need Firebase or Google's push service?"
 
     No. Notifications ride the app's own connection to your server. There is no third-party push
-    service in the path.
+    service in the path, unless you add one yourself as a
+    [backup](guide/notifications.md#backup-delivery-with-a-push-app), such as your own ntfy server.
 
 ??? question "Why does a notification say the app is connected?"
 

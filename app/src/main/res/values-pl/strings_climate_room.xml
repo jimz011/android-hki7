@@ -89,6 +89,9 @@
         <item>Powiadomienia mogą pojawiać się także w Android Auto: włącz opcję Pokazuj powiadomienia w Android Auto w Ustawieniach › Powiadomienia. Stuknij jeden na ekranie samochodu, aby przeczytać go w całości; można tam nacisnąć przyciski, które wysyłają tylko Home Assistant zdarzenie.</item>
         <item>Odznaki mogą uruchamiać akcję po dwukrotnym dotknięciu.</item>
         <item>Na tabletach i rozłożonych telefonach widżety w tym samym rzędzie ustawiają się w jednej linii: widżet o pełnej szerokości w standardowym kształcie staje się tak wysoki, jak znajdujące się obok niego kwadratowe widżety.</item>
+        <item>Powiadomienia w tle działają przez cały dzień. Android zwykł przerywać połączenie po sześciu godzinach i nie uruchamiać go ponownie po ponownym uruchomieniu; teraz pozostaje włączony i powraca po ponownym uruchomieniu lub aktualizacji aplikacji.</item>
+        <item>Opcjonalne dostarczanie zapasowe: gdy Home Assistant nie może bezpośrednio połączyć się z HKI 7, powiadomienia mogą dotrzeć za pośrednictwem samodzielnie zainstalowanej aplikacji push, takiej jak ntfy. Włącz tę opcję w Ustawieniach &gt; Powiadomienia.</item>
+        <item>Widżet AdGuard o pełnej szerokości w kształcie kwadratu pokazuje w całości swoje numery i przełączniki.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

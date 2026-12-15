@@ -102,6 +102,7 @@ dependencies {
     implementation(libs.kotlinx.coroutines.play.services)
     implementation(libs.play.app.update.ktx)
     implementation(libs.androidx.work.runtime.ktx)
+    implementation(libs.unifiedpush.connector)
     // Android Auto. The templates in androidx.car.app:app are the only UI a projected car head
     // unit will draw, so none of the Compose dashboard applies there. app-projected carries the
     // projected-specific host bits, and has to be paired with app explicitly: its POM declares

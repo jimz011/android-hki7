@@ -66,6 +66,57 @@ class DeviceTelemetryReporter(
     private val reportingScopeKey: String get() = prefs.scopeId ?: "active"
 
     /**
+     * Sends only the push part of the registration, for when the UnifiedPush endpoint changed.
+     * False when Home Assistant could not be told. A device that isn't registered yet has nothing
+     * to update: [report] registers it.
+     */
+    suspend fun syncPushRegistration(
+        client: HomeAssistantClient,
+        webhookBaseUrl: String,
+        configuredDeviceName: String?
+    ): Boolean {
+        val webhookId = prefs.mobileAppWebhookId.first()?.takeIf { it.isNotBlank() } ?: return true
+        val webhookUrl = prefs.mobileAppCloudhookUrl.first()?.takeIf { it.isNotBlank() }
+            ?: "${webhookBaseUrl.removeSuffix("/")}/api/webhook/$webhookId"
+        return updatePushRegistration(client, webhookUrl, webhookId, resolveDeviceName(configuredDeviceName)) {}
+    }
+
+    /**
+     * Tells Home Assistant how this device takes notifications: the websocket push channel (which
+     * also makes it create notify.mobile_app_<device> for registrations from before push support)
+     * and the UnifiedPush backup, if any. `app_data` is replaced as a whole, so leaving the backup
+     * out removes it. Once per process and change; harmless when already set.
+     */
+    private suspend fun updatePushRegistration(
+        client: HomeAssistantClient,
+        webhookUrl: String,
+        webhookId: String,
+        deviceName: String,
+        log: (String) -> Unit
+    ): Boolean {
+        val home = prefs.scopeId ?: prefs.activeHomeAssistantInstance.first()?.id
+        val appData = UnifiedPushFallback.appData(context, home)
+        val key = "${home ?: "active"}:$webhookId"
+        if (pushChannelEnsured[key] != appData) {
+            val ok = post(client, webhookUrl, buildJsonObject {
+                put("type", "update_registration")
+                put("data", buildJsonObject {
+                    put("app_version", BuildConfig.VERSION_NAME)
+                    put("device_name", deviceName)
+                    put("manufacturer", Build.MANUFACTURER)
+                    put("model", Build.MODEL)
+                    put("os_version", Build.VERSION.RELEASE)
+                    put("app_data", appData)
+                })
+            }, "update_registration (push channel)", log)
+            if (!ok) return false
+            pushChannelEnsured[key] = appData
+        }
+        UnifiedPushFallback.onAccepted(context, home, appData)
+        return true
+    }
+
+    /**
      * @param registrationUrl stable primary URL used as the registration identity (so switching
      *   between internal/external URLs does not re-register and create duplicate trackers).
      * @param webhookBaseUrl the URL to actually post telemetry to right now (internal on home Wi-Fi).
@@ -114,22 +165,7 @@ class DeviceTelemetryReporter(
         val address = location?.let { geocodeThrottled(it) }
         val nextAlarmNow = nextAlarm()
 
-        // Upgrade pre-existing registrations (made before push support) so HA creates the
-        // notify.mobile_app_<device> service. Once per process; harmless when already set.
-        if (reportingScopeKey !in pushChannelEnsured) {
-            val ok = post(client, webhookUrl, buildJsonObject {
-                put("type", "update_registration")
-                put("data", buildJsonObject {
-                    put("app_version", BuildConfig.VERSION_NAME)
-                    put("device_name", deviceName)
-                    put("manufacturer", Build.MANUFACTURER)
-                    put("model", Build.MODEL)
-                    put("os_version", Build.VERSION.RELEASE)
-                    put("app_data", buildJsonObject { put("push_websocket_channel", true) })
-                })
-            }, "update_registration (push channel)", log)
-            if (ok) pushChannelEnsured += reportingScopeKey
-        }
+        val _ = updatePushRegistration(client, webhookUrl, webhookId, deviceName, log)
 
         // Register sensors once per webhook (they persist in HA); plain state updates suffice after.
         // The marker carries SENSOR_SET_REVISION so a release that adds a sensor registers it on
@@ -712,7 +748,8 @@ class DeviceTelemetryReporter(
 
         private val registrationMutex = Mutex()
         private val json = Json { ignoreUnknownKeys = true }
-        private val pushChannelEnsured = ConcurrentHashMap.newKeySet<String>()
+        /** The push `app_data` Home Assistant took in this process, by home and webhook. */
+        private val pushChannelEnsured = ConcurrentHashMap<String, JsonObject>()
         private const val TELEMETRY_FORBIDDEN_PAUSE_MS = 5 * 60_000L
         private val forbiddenTelemetryUntil = ConcurrentHashMap<String, Long>()
         /** Bumped whenever the set of sensors registered below changes, so a device that already

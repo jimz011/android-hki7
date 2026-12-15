@@ -639,6 +639,9 @@
         <item>Bildirimler Android Auto\'da da görünebilir: Ayarlar › Bildirimler bölümünde Android Auto\'da bildirimleri göster seçeneğini açın. Tamamını okumak için araç ekranından birine dokunun; burada yalnızca Home Assistant olay gönderen düğmelere basılabilir.</item>
         <item>Rozetlere iki kez dokunduğunuzda bir eylem gerçekleştirilebilir.</item>
         <item>Tabletlerde ve açılmış telefonlarda, aynı sıradaki widget\'lar hizalanır: standart şekildeki tam genişlikteki bir widget, yanındaki kare widget\'lar kadar yüksek olur.</item>
+        <item>Arka plan bildirimleri gün boyu çalışmaya devam eder. Android, altı saat sonra bağlantıyı kesiyordu ve yeniden başlatmanın ardından bağlantıyı yeniden başlatmıyordu; şimdi açık kalıyor ve yeniden başlatma veya uygulama güncellemesinden sonra geri dönüyor.</item>
+        <item>İsteğe bağlı yedek teslimat: Home Assistant doğrudan HKI 7\'ye ulaşamadığında, bildirimler ntfy gibi kendi yüklediğiniz bir push uygulaması aracılığıyla gelebilir. Ayarlar › Bildirimler bölümünden açın.</item>
+        <item>Kare şeklindeki tam genişlikteki AdGuard widget\'ı, sayılarını ve anahtarlarını tam olarak gösterir.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

@@ -89,6 +89,9 @@
         <item>Oznámení se mohou zobrazovat také v Android Auto: zapněte Zobrazit oznámení v Android Auto v Nastavení › Oznámení. Klepnutím na jeden na obrazovce auta si jej přečtete celý; tam lze stisknout tlačítka, která pouze odesílají Home Assistant událost.</item>
         <item>Odznaky mohou spustit akci, když na ně dvakrát klepnete.</item>
         <item>Na tabletech a rozložených telefonech jsou widgety ve stejné řadě seřazené: widget plné šířky ve standardním tvaru bude stejně vysoký jako čtvercové widgety vedle něj.</item>
+        <item>Oznámení na pozadí fungují celý den. Android dříve ukončil připojení po šesti hodinách a po restartu jej znovu nespustil; nyní zůstane zapnutý a vrátí se po restartu nebo aktualizaci aplikace.</item>
+        <item>Volitelné záložní doručování: když Home Assistant nemůže dosáhnout HKI 7 přímo, oznámení mohou dorazit prostřednictvím aplikace push, kterou si sami nainstalujete, jako je ntfy. Zapněte jej v Nastavení › Oznámení.</item>
+        <item>Widget AdGuard v plné šířce ve čtvercovém tvaru zobrazuje všechna čísla a přepínače.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

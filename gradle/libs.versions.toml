@@ -34,8 +34,10 @@ lifecycleViewmodelCompose = "2.11.1"
 # connector mapping could not otherwise be tested off-device.
 json = "20250517"
 camera = "1.7.0"
+unifiedpush = "3.3.6"
 
 [libraries]
+unifiedpush-connector = { group = "org.unifiedpush.android", name = "connector", version.ref = "unifiedpush" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 json = { group = "org.json", name = "json", version.ref = "json" }

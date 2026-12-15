@@ -1448,6 +1448,7 @@ fun SettingsDialog(
                                     )
                                 }
                             }
+                            SettingsPanel { PushFallbackSettings(prefs, homeAssistantInstances) }
                             // The Events tab lives in the same drawer as notifications, so this is
                             // where people look for it — but it is an admin-set family setting, so
                             // it is configured in Family Sharing rather than duplicated here.

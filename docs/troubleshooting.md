@@ -80,12 +80,18 @@ Work down this list:
 3. **Test with the app open.** If it arrives with the app open but not when closed, you need
    **Background notifications** — that is the switch that keeps a connection alive while HKI 7 is
    closed.
-4. **Did the phone just restart?** Android does not let HKI 7 start its notification connection
-   while the phone boots, so it comes back the first time you open the app. On Android 15 and newer,
-   Android also stops it after six hours a day in the background; opening HKI 7 starts it again.
+4. **Was the app force stopped?** After **Force stop**, or on Samsung's **Deep sleeping apps** list,
+   nothing arrives until you open HKI 7 again. Swiping it away from Recents is fine. Versions up to
+   1.4.1 also lost the connection after a restart and, on Android 15 and newer, after six hours a
+   day in the background.
 5. **Check the channel.** If your payload sets `data.channel`, that channel may be muted in
    Android settings.
-6. **Check battery restrictions.** A restricted app has its background connection killed. See
+6. **Does Home Assistant say "not connected to local push notifications"?** Then HKI 7 had no
+   connection at that moment. [Backup delivery](guide/notifications.md#backup-delivery-with-a-push-app)
+   covers that. To see where a notification got to, look at the connection log in Settings:
+   `push.received` means the phone has it, `android.posted` means it was shown, and
+   `android.suppressed` gives the reason when it was not.
+7. **Check battery restrictions.** A restricted app has its background connection killed. See
    [below](#background-work-gets-killed).
 
 ### Notifications arrive from one home but not another

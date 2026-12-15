@@ -179,17 +179,33 @@ internal fun AdGuardHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMod
             HomelabEmptyState("mdi:shield-off", stringResource(R.string.homelab_adguard_none), Modifier.weight(1f))
             return@HomelabCardFrame
         }
-        Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-            BlockedRing(ratio, Modifier.fillMaxHeight().aspectRatio(1f))
-            Column(Modifier.weight(1f).fillMaxHeight(), verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)) {
-                Row {
-                    HomelabStat(formatCount(instances.sumOf("dns_queries")), stringResource(R.string.homelab_adguard_queries), "mdi:dns", MaterialTheme.colorScheme.primary)
-                    HomelabStat(formatCount(instances.sumOf("dns_queries_blocked")), stringResource(R.string.homelab_adguard_blocked), "mdi:shield-remove", BlockRed)
+        val stats = @Composable {
+            Row {
+                HomelabStat(formatCount(instances.sumOf("dns_queries")), stringResource(R.string.homelab_adguard_queries), "mdi:dns", MaterialTheme.colorScheme.primary)
+                HomelabStat(formatCount(instances.sumOf("dns_queries_blocked")), stringResource(R.string.homelab_adguard_blocked), "mdi:shield-remove", BlockRed)
+            }
+        }
+        // A protection switch per server: with two (a primary and a fallback) both have to be
+        // paused for ads to come through, so each needs its own.
+        val switches = @Composable {
+            instances.forEach { instance -> AdGuardInstanceRow(instance, actions, isEditMode, showName = instances.size > 1) }
+        }
+        if (widget.isSquare) {
+            // A square card is as high as it is wide: beside a ring of that height nothing is left
+            // for the numbers and switches, so they go underneath and the ring takes the rest.
+            Column(Modifier.fillMaxWidth().weight(1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Box(Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) {
+                    BlockedRing(ratio, Modifier.fillMaxHeight().aspectRatio(1f, matchHeightConstraintsFirst = true))
                 }
-                // A protection switch per server: with two (a primary and a fallback) both have
-                // to be paused for ads to come through, so each needs its own.
-                HomelabFitColumn(Modifier.fillMaxWidth().weight(1f), spacing = 2.dp) {
-                    instances.forEach { instance -> AdGuardInstanceRow(instance, actions, isEditMode, showName = instances.size > 1) }
+                stats()
+                Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(2.dp)) { switches() }
+            }
+        } else {
+            Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                BlockedRing(ratio, Modifier.fillMaxHeight().aspectRatio(1f))
+                Column(Modifier.weight(1f).fillMaxHeight(), verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)) {
+                    stats()
+                    HomelabFitColumn(Modifier.fillMaxWidth().weight(1f), spacing = 2.dp) { switches() }
                 }
             }
         }

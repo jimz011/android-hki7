@@ -106,6 +106,9 @@
         <item>Varsler kan også vises i Android Auto: Slå på Vis varsler i Android Auto i Innstillinger › Varsler. Trykk på en på bilskjermen for å lese den i sin helhet; knapper som bare sender Home Assistant en hendelse kan trykkes der.</item>
         <item>Merker kan kjøre en handling når du dobbelttrykker på dem.</item>
         <item>På nettbrett og utfoldede telefoner står widgets i samme rad på linje: en widget i full bredde i standardformen blir like høy som de firkantede widgetene ved siden av.</item>
+        <item>Bakgrunnsvarsler fortsetter å fungere hele dagen. Android pleide å stoppe tilkoblingen etter seks timer og startet den ikke igjen etter en omstart; nå forblir den på, og den kommer tilbake etter en omstart eller en appoppdatering.</item>
+        <item>Valgfri reservelevering: når Home Assistant ikke kan nå HKI 7 direkte, kan varslinger komme gjennom en push-app du installerer selv, for eksempel ntfy. Slå den på i Innstillinger › Varsler.</item>
+        <item>AdGuard-widgeten i full bredde i kvadratisk form viser tallene og bryterne i sin helhet.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

@@ -140,6 +140,8 @@ are shared by every home.
   the left edge to see the history
 - **Background notifications** — keeps a persistent connection while the app is closed; required
   while multiple homes receive notifications
+- **Backup delivery with a push app** — optional; notifications that cannot be delivered directly
+  arrive through a UnifiedPush app you install yourself, such as ntfy. Off by default.
 - **Hide Connection Notification** — turns off the "Notification connection" channel; the
   connection keeps working, only its notification disappears
 - **Keep notifications for** — 12 hours, 24 hours, 48 hours (default), 7 days, 30 days, or until

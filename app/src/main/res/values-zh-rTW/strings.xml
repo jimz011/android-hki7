@@ -4738,4 +4738,16 @@
     <string name="background_notification_channel_alarm_stream_description">以鬧鐘音量播放，以便在手機處於靜音或振動狀態時聽到這些通知。要在“請勿打擾”期間也聽到它們，請在“請勿打擾”中允許鬧鐘或在此處打開“覆蓋請勿打擾”。</string>
     <string name="settings_android_auto_notifications">在 Android Auto 中顯示通知</string>
     <string name="settings_android_auto_notifications_subtitle">Home Assistant 通知也會出現在汽車螢幕上。只發送 Home Assistant 事件的按鈕可以被按下，最多兩個；回覆和連結保留在手機上。將您發送到此手機的訊息保留在駕駛時重要的內容上。</string>
+    <string name="push_fallback_failed">推送應用程式拒絕了。檢查其設置，然後將其關閉並再次打開。</string>
+    <string name="push_fallback_get_app">尋找推送應用程式</string>
+    <string name="push_fallback_no_app">未找到推送應用程式。安裝一個並在其中設定您的伺服器，然後將其開啟。</string>
+    <string name="push_fallback_privacy">推播伺服器可以讀取這些通知。如果您不希望其他人運行您自己的伺服器。</string>
+    <string name="push_fallback_ready">就緒: %1$s</string>
+    <string name="push_fallback_registering">正在通知 Home Assistant</string>
+    <string name="push_fallback_subtitle">選修的。當 Home Assistant 無法直接到達 HKI 7 時，通知會透過您自己安裝的推播應用程式到達，例如 ntfy。</string>
+    <string name="push_fallback_test">發送測試通知</string>
+    <string name="push_fallback_test_failed">推播伺服器未接受測試：%1$s</string>
+    <string name="push_fallback_test_message">測試：這是透過您的推送應用程式實現的。</string>
+    <string name="push_fallback_title">透過推播應用程式備用送達</string>
+    <string name="push_fallback_waiting">等待推送應用程式</string>
 </resources>

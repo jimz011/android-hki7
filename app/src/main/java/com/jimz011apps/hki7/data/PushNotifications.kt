@@ -2,6 +2,7 @@ package com.jimz011apps.hki7.data
 
 import androidx.core.net.toUri
 import android.Manifest
+import android.app.ActivityManager
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -24,6 +25,7 @@ import androidx.car.app.notification.CarNotificationManager
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.app.RemoteInput
+import androidx.core.app.ServiceCompat
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.toBitmap
 import kotlinx.coroutines.CoroutineScope
@@ -201,7 +203,16 @@ class PushNotificationHandler(
         val instanceId = sourceInstanceId ?: activeSource?.id
         val instanceName = sourceInstanceName ?: activeSource?.name
 
+        val sentAt = notificationSentAt(data)
+        // A push can be held up (the phone was offline, a push server or an automation kept it).
+        // If a newer one with the same tag is already here, this one must not replace it.
+        val superseded = isSupersededByNewer(prefs.notificationHistory.first(), instanceId, tag, sentAt)
+
         if (message.trim().equals("clear_notification", ignoreCase = true)) {
+            if (superseded) {
+                PushDiagnostics.record("process.ignored", instanceId, delivery.id, "clear is older than what is shown")
+                return null
+            }
             if (tag != null) {
                 val systemId = systemNotificationId(instanceId, tag, "")
                 NotificationPostGate.clear(systemId)
@@ -214,13 +225,14 @@ class PushNotificationHandler(
         val actions = parseNotificationActions(data)
         val clickAction = data?.get("clickAction")?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
         val historyId = delivery.id
-        val receivedAt = delivery.receivedAt
+        // When it happened, if the sender says so and it isn't in the future.
+        val receivedAt = sentAt?.coerceAtMost(delivery.receivedAt) ?: delivery.receivedAt
         val video = (data?.get("video") as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
         val systemId = systemNotificationId(instanceId, tag, historyId)
         // Decided on arrival, like before: while HKI is visible the banner and panel carry it.
         val visibleOnArrival = AppVisibilityTracker.isVisible
         // Marked before anything can be tapped, so a tap that comes before the video waits for it.
-        if (video != null) NotificationVideoDownloads.started(historyId)
+        if (video != null && !superseded) NotificationVideoDownloads.started(historyId)
 
         val committed = appendHistoryIfAbsent(
             HKINotification(
@@ -232,15 +244,20 @@ class PushNotificationHandler(
                 instanceId = instanceId,
                 instanceName = instanceName,
                 actions = actions,
-                clickAction = clickAction
+                clickAction = clickAction,
+                sentAt = sentAt
             )
         )
         if (!committed) {
-            if (video != null) NotificationVideoDownloads.finished(historyId)
+            if (video != null && !superseded) NotificationVideoDownloads.finished(historyId)
             PushDiagnostics.record("history.alreadyCommitted", instanceId, historyId, "replay skipped")
             return null
         }
         PushDiagnostics.record("history.committed", instanceId, historyId, if (tag != null) "tagged" else "untagged")
+        if (superseded) {
+            PushDiagnostics.record("android.suppressed", instanceId, historyId, "reason=a newer one with this tag is already here")
+            return null
+        }
         NotificationPostGate.claim(systemId, historyId)
 
         val alarmStream = alarmStreamOf((data?.get("channel") as? JsonPrimitive)?.contentOrNull)
@@ -749,7 +766,7 @@ class PushNotificationHandler(
         val cutoff = notificationRetentionCutoff(prefs.notificationRetentionHours.first())
         val stored = prefs.notificationHistory.first()
         if (stored.any { it.id == entry.id }) return@withLock false
-        val kept = (listOf(entry) + stored.filter { it.survivesHistoryPurge(cutoff) }).take(HISTORY_CAP)
+        val kept = stored.filter { it.survivesHistoryPurge(cutoff) }.withEntry(entry).take(HISTORY_CAP)
         prefs.saveNotificationHistory(kept)
         pruneNotificationImages(context, kept)
         true
@@ -998,6 +1015,32 @@ internal fun parseNotificationActions(data: JsonObject?): List<HKINotificationAc
     }.take(NotificationActions.MAX_ACTIONS)
 }
 
+/**
+ * `data.when` as epoch milliseconds, or null. Seconds, like the official app; a value too large to
+ * be seconds is taken as milliseconds, which is what Node-RED and JavaScript produce.
+ */
+internal fun notificationSentAt(data: JsonObject?): Long? {
+    val value = (data?.get("when") as? JsonPrimitive)?.contentOrNull?.trim()?.toDoubleOrNull() ?: return null
+    if (!value.isFinite() || value <= 0) return null
+    return if (value >= 100_000_000_000.0) value.toLong() else (value * 1000).toLong()
+}
+
+/** Whether [history] has a notification from the same home with the same [tag] sent after [sentAt]. */
+internal fun isSupersededByNewer(
+    history: List<HKINotification>,
+    instanceId: String?,
+    tag: String?,
+    sentAt: Long?
+): Boolean = tag != null && sentAt != null && history.any {
+    it.tag == tag && it.instanceId == instanceId && (it.sentAt ?: Long.MIN_VALUE) > sentAt
+}
+
+/** Adds [entry] at the top, or below newer ones when the sender dated it ([HKINotification.sentAt]). */
+internal fun List<HKINotification>.withEntry(entry: HKINotification): List<HKINotification> {
+    val index = if (entry.sentAt == null) 0 else takeWhile { it.timestamp > entry.timestamp }.size
+    return take(index) + entry + drop(index)
+}
+
 /** Marks the panel entry announcing an available app update. At most one is ever stored. */
 const val UPDATE_NOTIFICATION_TAG = "hki7_update"
 
@@ -1097,23 +1140,33 @@ class PushForegroundService : Service() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private var loopJob: Job? = null
     private lateinit var prefs: PreferencesManager
+    private lateinit var network: NetworkMonitor
 
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onCreate() {
         super.onCreate()
         prefs = PreferencesManager(applicationContext)
+        network = NetworkMonitor(applicationContext)
         createChannel()
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         try {
-            startForeground(NOTIFICATION_ID, buildNotification(), ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC)
+            // remoteMessaging, like the official app's websocket. It was dataSync up to 1.4.1, which
+            // Android 15+ ends after six hours a day in the background and won't start at boot:
+            // from then on nobody was subscribed until the app was opened.
+            ServiceCompat.startForeground(
+                this, NOTIFICATION_ID, buildNotification(),
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE)
+                    ServiceInfo.FOREGROUND_SERVICE_TYPE_REMOTE_MESSAGING else 0
+            )
+            if (!isRunning) PushDiagnostics.record("service.started", detail = lastExit())
             isRunning = true
         } catch (e: Exception) {
-            // Android 15+ forbids starting a dataSync foreground service from contexts like a
-            // BOOT_COMPLETED receiver (ForegroundServiceStartNotAllowedException). Rather than
-            // crash, bow out quietly and leave [isRunning] false: the in-app subscription checks
+            PushDiagnostics.record("service.refused", detail = PushDiagnostics.describe(e))
+            // Android can refuse a start from the background
+            // (ForegroundServiceStartNotAllowedException). Rather than crash, bow out quietly and leave [isRunning] false: the in-app subscription checks
             // that flag and takes the channel over, so a refused start no longer means nobody is
             // subscribed at all.
             isRunning = false
@@ -1131,6 +1184,13 @@ class PushForegroundService : Service() {
         }
         return START_STICKY
     }
+
+    /** Why the app's previous process ended, for the log: it tells a system kill from a force stop. */
+    private fun lastExit(): String = runCatching {
+        val exit = getSystemService(ActivityManager::class.java)
+            .getHistoricalProcessExitReasons(packageName, 0, 1).firstOrNull()
+        if (exit == null) "" else "previous exit: reason=${exit.reason} at ${java.time.Instant.ofEpochMilli(exit.timestamp)}"
+    }.getOrDefault("")
 
     /**
      * One push loop per home that wants notifications. Restarted only when that set of homes
@@ -1194,7 +1254,10 @@ class PushForegroundService : Service() {
                         refreshRetryDelay = 30.seconds
                     }
                     is CoordinatedTokenRefreshResult.LoginRequired -> return
-                    is CoordinatedTokenRefreshResult.AccessForbidden -> return
+                    is CoordinatedTokenRefreshResult.AccessForbidden -> {
+                        delay(FORBIDDEN_RETRY)
+                        continue
+                    }
                     is CoordinatedTokenRefreshResult.RetryableFailure -> {
                         // Do not reconnect with the access token Home Assistant just rejected.
                         delay(refreshRetryDelay)
@@ -1206,24 +1269,40 @@ class PushForegroundService : Service() {
 
             val client = HomeAssistantClient(url, token)
             val pipeline = PushPipeline.get(applicationContext)
+            val generation = network.networkGeneration.value
             try {
                 PushDiagnostics.record("service.subscribing", instanceId)
-                client.runPushChannel(
-                    webhookId,
-                    onEvent = { event ->
-                        // The name as it is now: the loop isn't restarted for a rename.
-                        val name = prefs.homeAssistantInstances.first().firstOrNull { it.id == instanceId }?.name
-                        pipeline.intake(PushDelivery.from(event, instanceId, name ?: profile.name))
-                    },
-                    log = { stage, eventId, detail -> PushDiagnostics.record(stage, instanceId, eventId, detail) }
-                )
+                coroutineScope {
+                    // A socket stays bound to the network it was opened on. Without this it took
+                    // missed pings (up to a minute) to notice the phone had left the Wi-Fi.
+                    val watcher = launch {
+                        val _ = network.networkGeneration.first { it != generation }
+                        PushDiagnostics.record("service.networkChanged", instanceId)
+                        client.closeSession()
+                    }
+                    try {
+                        client.runPushChannel(
+                            webhookId,
+                            onEvent = { event ->
+                                // The name as it is now: the loop isn't restarted for a rename.
+                                val name = prefs.homeAssistantInstances.first().firstOrNull { it.id == instanceId }?.name
+                                pipeline.intake(PushDelivery.from(event, instanceId, name ?: profile.name))
+                            },
+                            log = { stage, eventId, detail -> PushDiagnostics.record(stage, instanceId, eventId, detail) }
+                        )
+                    } finally {
+                        watcher.cancel()
+                    }
+                }
             } catch (e: CancellationException) {
                 PushDiagnostics.record("service.cancelled", instanceId, detail = "subscription cancelled")
                 throw e
             } catch (e: Exception) {
                 PushDiagnostics.record("service.disconnected", instanceId, detail = PushDiagnostics.describe(e))
                 if (isHomeAssistantForbidden(e)) {
-                    return
+                    // An IP ban or a proxy rule. Giving up for good would leave this home without
+                    // notifications while the app believes the service has the channel.
+                    delay(FORBIDDEN_RETRY)
                 } else if (e.message == "AUTH_EXPIRED") {
                     // The next iteration refreshes first and never reuses this rejected token.
                     authenticationMustRefresh = true
@@ -1231,21 +1310,18 @@ class PushForegroundService : Service() {
             } finally {
                 client.closeSession()
             }
-            if (!authenticationMustRefresh) delay(10.seconds) // backoff before reconnecting
+            if (!authenticationMustRefresh) {
+                // Backoff before reconnecting, cut short when the phone gets another network.
+                delay(1.seconds)
+                val _ = withTimeoutOrNull(9.seconds) { network.networkGeneration.first { it != generation } }
+            }
         }
-    }
-
-    /**
-     * Android 15+ gives dataSync services six hours a day in the background, then crashes any that
-     * doesn't stop here. Opening the app resets the allowance and brings the connection back.
-     */
-    override fun onTimeout(startId: Int, fgsType: Int) {
-        isRunning = false
-        stopSelf()
     }
 
     override fun onDestroy() {
         isRunning = false
+        PushDiagnostics.record("service.stopped")
+        network.close()
         scope.cancel()
         super.onDestroy()
     }
@@ -1304,6 +1380,7 @@ class PushForegroundService : Service() {
     companion object {
         const val CHANNEL_ID = "hki7_push_connection"
         private const val NOTIFICATION_ID = 4712
+        private val FORBIDDEN_RETRY = 15.minutes
 
         /**
          * Whether the service currently holds the push subscription.

@@ -657,7 +657,10 @@ data class HKINotification(
     val iconPath: String? = null,
     /** Client-side only: the action already fired from this entry, so the panel can retire the
      *  buttons. HA has no concept of a spent action — it would happily fire the event again. */
-    val firedAction: String? = null
+    val firedAction: String? = null,
+    /** `data.when`: when the event happened according to the sender, in epoch milliseconds. Null
+     *  without it. Orders notifications with the same tag that arrive late or out of order. */
+    val sentAt: Long? = null
 )
 
 /** Response from HA's `/api/mobile_app/registrations`. */

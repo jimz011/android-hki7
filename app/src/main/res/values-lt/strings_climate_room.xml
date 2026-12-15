@@ -89,6 +89,9 @@
         <item>Pranešimai taip pat gali būti rodomi „Android Auto“: įjunkite Rodyti pranešimus „Android Auto“ nustatymuose › Pranešimai. Bakstelėkite vieną automobilio ekrane, kad jį perskaitytumėte visą; Ten galima paspausti mygtukus, kurie siunčia tik Home Assistant įvykį.</item>
         <item>Ženkliukai gali atlikti veiksmą, kai dukart juos paliečiate.</item>
         <item>Planšetiniuose kompiuteriuose ir išlankstytuose telefonuose valdikliai yra vienoje eilėje: standartinės formos viso pločio valdiklis tampa toks pat aukštas, kaip šalia jo esantys kvadratiniai valdikliai.</item>
+        <item>Fono pranešimai veikia visą dieną. „Android“ nutraukdavo ryšį po šešių valandų ir nebepaleisdavo po pakartotinio paleidimo; dabar jis lieka įjungtas ir grįžta paleidus iš naujo arba atnaujinus programą.</item>
+        <item>Pasirenkamas atsarginis pristatymas: kai Home Assistant negali tiesiogiai pasiekti HKI 7, pranešimai gali būti gaunami per jūsų pačių įdiegtą „push“ programą, pvz., ntfy. Įjunkite jį skiltyje Nustatymai › Pranešimai.</item>
+        <item>Viso pločio AdGuard valdiklis kvadrato pavidalu rodo jo numerius ir visus jungiklius.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

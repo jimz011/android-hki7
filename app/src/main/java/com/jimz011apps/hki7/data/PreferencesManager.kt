@@ -314,6 +314,7 @@ class PreferencesManager(
     private val roomFollowKey = stringPreferencesKey("room_follow")
     private val roomFollowRosterKey = stringPreferencesKey("room_follow_roster")
     private val backgroundPushKey = booleanPreferencesKey("background_push_enabled")
+    private val unifiedPushKey = booleanPreferencesKey("unified_push_enabled")
     private val navBarOrderKey = stringPreferencesKey("nav_bar_order")
     private val navBarHiddenKey = stringPreferencesKey("nav_bar_hidden")
     private val customPagesKey = stringPreferencesKey("custom_pages")
@@ -748,6 +749,8 @@ class PreferencesManager(
     // When true, a foreground service keeps the push websocket alive while the app is closed
     // (the official app's "persistent connection"; uses more battery).
     val backgroundPushEnabled: Flow<Boolean> = context.dataStore.data.map { it[backgroundPushKey] ?: false }
+    /** Backup delivery through a UnifiedPush app, see [UnifiedPushFallback]. */
+    val unifiedPushEnabled: Flow<Boolean> = context.dataStore.data.map { it[unifiedPushKey] ?: false }
 
     /** Camera popup rules for the active (or scoped) Home Assistant instance. */
     val cameraPopupSettings: Flow<CameraPopupSettings> = context.dataStore.data.map { preferences ->
@@ -2102,6 +2105,7 @@ class PreferencesManager(
         }
     }
     suspend fun saveBackgroundPushEnabled(enabled: Boolean) { context.dataStore.edit { it[backgroundPushKey] = enabled } }
+    suspend fun saveUnifiedPushEnabled(enabled: Boolean) { context.dataStore.edit { it[unifiedPushKey] = enabled } }
 
     suspend fun saveCameraPopupSettings(settings: CameraPopupSettings) {
         context.dataStore.edit { preferences ->

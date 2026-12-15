@@ -648,6 +648,9 @@
         <item>Le notifiche possono essere visualizzate anche in Android Auto: attiva Mostra notifiche in Android Auto in Impostazioni › Notifiche. Toccane uno sullo schermo dell\'auto per leggerlo per intero; lì è possibile premere i pulsanti che inviano solo Home Assistant un evento.</item>
         <item>I badge possono eseguire un\'azione quando li tocchi due volte.</item>
         <item>Su tablet e telefoni aperti, i widget nella stessa riga si allineano: un widget a larghezza intera nella forma standard diventa alto quanto i widget quadrati accanto ad esso.</item>
+        <item>Le notifiche in background continuano a funzionare tutto il giorno. Android interrompeva la connessione dopo sei ore e non la riavviava dopo un riavvio; ora rimane acceso e ritorna dopo un riavvio o un aggiornamento dell\'app.</item>
+        <item>Consegna di riserva facoltativa: quando Home Assistant non riesce a raggiungere direttamente HKI 7, le notifiche possono arrivare tramite un\'app push installata dall\'utente, come ntfy. Attivalo in Impostazioni › Notifiche.</item>
+        <item>Il widget AdGuard a larghezza intera nella forma quadrata mostra per intero i suoi numeri e interruttori.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

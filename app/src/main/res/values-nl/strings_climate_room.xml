@@ -640,6 +640,9 @@
         <item>Meldingen kunnen ook in Android Auto verschijnen: schakel Meldingen weergeven in Android Auto in Instellingen › Meldingen. Tik er een aan op het autoscherm om hem volledig te lezen; knoppen die alleen Home Assistant een gebeurtenis verzenden, kunnen daar worden ingedrukt.</item>
         <item>Badges kunnen een actie uitvoeren wanneer u erop dubbeltikt.</item>
         <item>Op tablets en uitgevouwen telefoons staan widgets in dezelfde rij op één lijn: een widget over de volledige breedte in de standaardvorm wordt net zo hoog als de vierkante widgets ernaast.</item>
+        <item>Achtergrondmeldingen blijven de hele dag werken. Android stopte de verbinding na zes uur en startte deze na een herstart niet meer; nu blijft het aan en keert het terug na een herstart of een app-update.</item>
+        <item>Optionele reservebezorging: wanneer Home Assistant HKI 7 niet rechtstreeks kan bereiken, kunnen meldingen binnenkomen via een push-app die u zelf installeert, zoals ntfy. Schakel het in via Instellingen ›Meldingen.</item>
+        <item>De AdGuard-widget over de volledige breedte in vierkante vorm toont de cijfers en schakelaars volledig.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

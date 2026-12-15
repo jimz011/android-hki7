@@ -89,6 +89,9 @@
         <item>Az értesítések az Android Autoban is megjelenhetnek: kapcsolja be az Értesítések megjelenítése az Android Auto alkalmazásban lehetőséget a Beállítások › Értesítések részben. Érintse meg az egyiket az autó képernyőjén a teljes elolvasásához; ott megnyomhatók azok a gombok, amelyek csak Home Assistant eseményt küldenek.</item>
         <item>A jelvények műveletet hajthatnak végre, ha duplán koppint rájuk.</item>
         <item>A táblagépeken és a kibontott telefonokon az ugyanabban a sorban lévő widgetek egy vonalba kerülnek: a normál alakú teljes szélességű widget olyan magas lesz, mint a mellette lévő négyzet alakú widgetek.</item>
+        <item>A háttérértesítések egész nap működnek. Az Android hat óra elteltével leállította a kapcsolatot, és újraindítás után nem indította újra; most bekapcsolva marad, és újraindítás vagy alkalmazásfrissítés után visszatér.</item>
+        <item>Választható tartalék kézbesítés: ha a Home Assistant nem tudja közvetlenül elérni a HKI 7-t, az értesítések egy Ön által telepített push alkalmazáson keresztül érkezhetnek, például az ntfy. Kapcsolja be a Beállítások › Értesítések menüpontban.</item>
+        <item>A négyzet alakú, teljes szélességű AdGuard widget a számokat és a kapcsolókat teljes egészében mutatja.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

@@ -3745,6 +3745,18 @@ cr_whats_new_1_4_1,9,"On buttons that show power use, the wattage now sits again
 cr_whats_new_1_4_1,10,"The bottom of Settings and the About page show when a newer Home Assistant or HKI 7 is available. For Home Assistant this uses the sensors of the Version integration that match your update channel (stable, beta or dev), or the Home Assistant website when there are none.",當較新的 Home Assistant 或 HKI 7 可用時，「設定」和「關於」頁面的底部會顯示。對於 Home Assistant ，這使用與您的更新通道（穩定版、測試版或開發版）相符的版本整合感測器，或在沒有時使用 Home Assistant 網站。,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_1,11,"Buttons show the power use of the power sensor that was found for them automatically straight away, without saving the button first. To hide it, clear the power sensor in the button's settings.",按鈕顯示立即自動為其找到的功率感測器的電量使用情況，無需先儲存按鈕。若要隱藏它，請清除按鈕設定中的功率感測器。,
 notification_banner_more,,+%1$d more in the notification list,通知清單中還有 %1$d 則,app fills in %1$d — keep them
+push_fallback_title,,Backup delivery with a push app,透過推播應用程式備用送達,
+push_fallback_subtitle,,"Optional. When Home Assistant can't reach HKI 7 directly, notifications arrive through a push app you install yourself, such as ntfy.",選修的。當 Home Assistant 無法直接到達 HKI 7 時，通知會透過您自己安裝的推播應用程式到達，例如 ntfy。,"don't translate Home Assistant, HKI 7"
+push_fallback_no_app,,"No push app found. Install one and set your server in it, then turn this on.",未找到推送應用程式。安裝一個並在其中設定您的伺服器，然後將其開啟。,
+push_fallback_get_app,,Find a push app,尋找推送應用程式,
+push_fallback_waiting,,Waiting for the push app,等待推送應用程式,
+push_fallback_registering,,Telling Home Assistant about it,正在通知 Home Assistant,don't translate Home Assistant
+push_fallback_ready,,Ready: %1$s,就緒: %1$s,app fills in %1$s — keep them
+push_fallback_failed,,"The push app refused. Check its settings, then turn this off and on again.",推送應用程式拒絕了。檢查其設置，然後將其關閉並再次打開。,
+push_fallback_privacy,,The push server can read these notifications. Run your own server if you don't want someone else to.,推播伺服器可以讀取這些通知。如果您不希望其他人運行您自己的伺服器。,
+push_fallback_test,,Send a test notification,發送測試通知,
+push_fallback_test_message,,Test: this came through your push app.,測試：這是透過您的推送應用程式實現的。,
+push_fallback_test_failed,,The push server didn't accept the test: %1$s,推播伺服器未接受測試：%1$s,app fills in %1$s — keep them
 cr_whats_new_1_4_2,1,"Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.",連續發送的兩個通知不再遺失第二個通知。開啟後台通知後，儲存第一個通知會在收到第二個通知之前重新啟動與 Home Assistant 的連線。,don't translate Home Assistant
 cr_whats_new_1_4_2,2,"Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.",通知會立即出現，下載後會立即新增其圖片和圖示。緩慢或無法存取的圖片不再延遲通知或阻止下一個通知到達。,
 cr_whats_new_1_4_2,3,"When several notifications arrive while the app is open, the banner shows the newest one and how many more are waiting in the notification list.",當應用程式開啟時收到多個通知時，橫幅會顯示最新的通知以及通知清單中還有多少通知正在等待。,
@@ -3752,6 +3764,9 @@ cr_whats_new_1_4_2,4,"Notifications sent with channel: alarm_stream (or alarm_st
 cr_whats_new_1_4_2,5,Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.,通知也可以顯示在 Android Auto 中：在「設定」>「通知」中開啟「在 Android Auto 中顯示通知」。點擊汽車螢幕上的一個即可閱讀全文；可以在此處按下僅發送 Home Assistant 事件的按鈕。,don't translate Home Assistant
 cr_whats_new_1_4_2,6,Badges can run an action when you double tap them.,雙擊徽章時可以執行操作。,
 cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row line up: a full width widget in the standard shape becomes as high as the square widgets beside it.",在平板電腦和展開的手機上，同一行中的小部件會對齊：標準形狀的全寬小部件變得與它旁邊的方形小部件一樣高。,
+cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",後台通知全天保持工作狀態。 Android曾經在六小時後停止連接，重新啟動後不再重新啟動；現在它保持開啟狀態，並在重新啟動或應用程式更新後返回。,
+cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.",可選的備用送達：當Home Assistant無法直接到達HKI 7時，通知可以透過您自己安裝的推播應用程式到達，例如ntfy。在“設定”>“通知”中將其開啟。,"don't translate Home Assistant, HKI 7"
+cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,方形的全寬 AdGuard 小部件完整顯示其數字和開關。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

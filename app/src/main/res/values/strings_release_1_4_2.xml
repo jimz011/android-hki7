@@ -2,6 +2,21 @@
 <resources>
     <!-- Notification banner: other notifications that arrived while it was showing. %1$d is how many; all of them are in the notification list. -->
     <string name="notification_banner_more">+%1$d more in the notification list</string>
+    <!-- Settings > Notifications: optional backup delivery through a separately installed push app. ntfy is an app name. -->
+    <string name="push_fallback_title">Backup delivery with a push app</string>
+    <string name="push_fallback_subtitle">Optional. When Home Assistant can\'t reach HKI 7 directly, notifications arrive through a push app you install yourself, such as ntfy.</string>
+    <string name="push_fallback_no_app">No push app found. Install one and set your server in it, then turn this on.</string>
+    <string name="push_fallback_get_app">Find a push app</string>
+    <string name="push_fallback_waiting">Waiting for the push app</string>
+    <string name="push_fallback_registering">Telling Home Assistant about it</string>
+    <!-- %1$s is the address of the push server. -->
+    <string name="push_fallback_ready">Ready: %1$s</string>
+    <string name="push_fallback_failed">The push app refused. Check its settings, then turn this off and on again.</string>
+    <string name="push_fallback_privacy">The push server can read these notifications. Run your own server if you don\'t want someone else to.</string>
+    <string name="push_fallback_test">Send a test notification</string>
+    <string name="push_fallback_test_message">Test: this came through your push app.</string>
+    <!-- %1$s is a short technical reason, such as HTTP 429. -->
+    <string name="push_fallback_test_failed">The push server didn\'t accept the test: %1$s</string>
     <string-array name="cr_whats_new_1_4_2">
         <item>Two notifications sent right after each other no longer lose the second one. With background notifications on, storing the first one restarted the connection to Home Assistant before the second had been received.</item>
         <item>Notifications appear straight away, and their picture and icon are added as soon as they have downloaded. A slow or unreachable picture no longer delays a notification or keeps the next one from arriving.</item>
@@ -10,5 +25,8 @@
         <item>Notifications can also appear in Android Auto: turn on Show notifications in Android Auto in Settings › Notifications. Tap one on the car screen to read it in full; buttons that only send Home Assistant an event can be pressed there.</item>
         <item>Badges can run an action when you double tap them.</item>
         <item>On tablets and unfolded phones, widgets in the same row line up: a full width widget in the standard shape becomes as high as the square widgets beside it.</item>
+        <item>Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.</item>
+        <item>Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.</item>
+        <item>The full width AdGuard widget in the square shape shows its numbers and switches in full.</item>
     </string-array>
 </resources>

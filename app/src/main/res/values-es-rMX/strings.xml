@@ -4840,4 +4840,16 @@
     <string name="background_notification_channel_alarm_stream_description">Reproduce el volumen de la alarma, por lo que estas notificaciones se escuchan cuando el teléfono está en silencio o vibra. Para escucharlas también durante No molestar, permita las alarmas en No molestar o active Anular No molestar aquí.</string>
     <string name="settings_android_auto_notifications">Mostrar notificaciones en Android Auto</string>
     <string name="settings_android_auto_notifications_subtitle">Las notificaciones Home Assistant también aparecen en la pantalla del auto. Allí se pueden presionar botones que solo envían a Home Assistant un evento, como máximo dos; las respuestas y los enlaces permanecen en el teléfono. Guarde los que envíe a este teléfono para lo que importa mientras conduce.</string>
+    <string name="push_fallback_failed">La aplicación push se negó. Verifique su configuración, luego apáguelo y vuelva a encenderlo.</string>
+    <string name="push_fallback_get_app">Encuentra una aplicación push</string>
+    <string name="push_fallback_no_app">No se encontró ninguna aplicación push. Instale uno y configure su servidor en él, luego actívelo.</string>
+    <string name="push_fallback_privacy">El servidor push puede leer estas notificaciones. Ejecute su propio servidor si no quiere que nadie más lo haga.</string>
+    <string name="push_fallback_ready">Listo: %1$s</string>
+    <string name="push_fallback_registering">Informando a Home Assistant</string>
+    <string name="push_fallback_subtitle">Opcional. Cuando Home Assistant no puede comunicarse con HKI 7 directamente, las notificaciones llegan a través de una aplicación push que usted mismo instala, como ntfy.</string>
+    <string name="push_fallback_test">Enviar una notificación de prueba</string>
+    <string name="push_fallback_test_failed">El servidor push no aceptó la prueba: %1$s</string>
+    <string name="push_fallback_test_message">Prueba: esto llegó a través de tu aplicación push.</string>
+    <string name="push_fallback_title">Entrega alternativa con una aplicación push</string>
+    <string name="push_fallback_waiting">Esperando la aplicación push</string>
 </resources>

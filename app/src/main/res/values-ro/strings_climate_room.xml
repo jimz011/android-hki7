@@ -89,6 +89,9 @@
         <item>Notificările pot apărea și în Android Auto: activați Afișați notificări în Android Auto în Setări › Notificări. Atingeți unul pe ecranul mașinii pentru a-l citi în întregime; butoanele care trimit doar Home Assistant un eveniment pot fi apăsate acolo.</item>
         <item>Insignele pot executa o acțiune atunci când le atingeți de două ori.</item>
         <item>Pe tablete și telefoane deschise, widget-urile din același rând sunt aliniate: un widget cu lățime completă în forma standard devine la fel de înalt ca și widget-urile pătrate de lângă el.</item>
+        <item>Notificările de fundal continuă să funcționeze toată ziua. Android obișnuia să oprească conexiunea după șase ore și nu o repornea după o repornire; acum rămâne pornit și revine după o repornire sau o actualizare a aplicației.</item>
+        <item>Livrare de rezervă opțională: când Home Assistant nu poate ajunge direct la HKI 7, notificările pot ajunge printr-o aplicație push pe care o instalați singur, cum ar fi ntfy. Activați-l în Setări › Notificări.</item>
+        <item>Widgetul AdGuard cu lățime completă în formă pătrată își arată numerele și comutatoarele în întregime.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

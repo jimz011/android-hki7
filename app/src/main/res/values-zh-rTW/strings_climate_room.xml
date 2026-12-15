@@ -8,6 +8,9 @@
         <item>通知也可以顯示在 Android Auto 中：在「設定」&gt;「通知」中開啟「在 Android Auto 中顯示通知」。點擊汽車螢幕上的一個即可閱讀全文；可以在此處按下僅發送 Home Assistant 事件的按鈕。</item>
         <item>雙擊徽章時可以執行操作。</item>
         <item>在平板電腦和展開的手機上，同一行中的小部件會對齊：標準形狀的全寬小部件變得與它旁邊的方形小部件一樣高。</item>
+        <item>後台通知全天保持工作狀態。 Android曾經在六小時後停止連接，重新啟動後不再重新啟動；現在它保持開啟狀態，並在重新啟動或應用程式更新後返回。</item>
+        <item>可選的備用送達：當Home Assistant無法直接到達HKI 7時，通知可以透過您自己安裝的推播應用程式到達，例如ntfy。在“設定”&gt;“通知”中將其開啟。</item>
+        <item>方形的全寬 AdGuard 小部件完整顯示其數字和開關。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- For DebugHoldService only. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+
     <application>
         <!-- Debug builds only: replays a push payload through the real pipeline, for testing the
              notification and alarm stream sound without Home Assistant. Only holders of DUMP

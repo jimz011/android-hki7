@@ -89,6 +89,9 @@
         <item>Notifikationer kan også vises i Android Auto: Slå Vis notifikationer til i Android Auto i Indstillinger › Notifikationer. Tryk på en på bilens skærm for at læse den i sin helhed; knapper, der kun sender Home Assistant en begivenhed, kan trykkes der.</item>
         <item>Badges kan køre en handling, når du dobbelttrykker på dem.</item>
         <item>På tablets og udfoldede telefoner står widgets i samme række på linje: en widget i fuld bredde i standardformen bliver lige så høj som de firkantede widgets ved siden af.</item>
+        <item>Baggrundsmeddelelser fortsætter med at arbejde hele dagen. Android plejede at stoppe forbindelsen efter seks timer og startede den ikke igen efter en genstart; nu forbliver den tændt, og den vender tilbage efter en genstart eller en appopdatering.</item>
+        <item>Valgfri reservelevering: når Home Assistant ikke kan nå HKI 7 direkte, kan notifikationer ankomme via en push-app, du selv installerer, såsom ntfy. Slå det til i Indstillinger › Meddelelser.</item>
+        <item>AdGuard-widgetten i fuld bredde i kvadratisk form viser dens tal og kontakter fuldt ud.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

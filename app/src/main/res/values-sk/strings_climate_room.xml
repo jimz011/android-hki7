@@ -89,6 +89,9 @@
         <item>Upozornenia sa môžu zobraziť aj v systéme Android Auto: zapnite možnosť Zobraziť upozornenia v systéme Android Auto v časti Nastavenia › Upozornenia. Klepnutím na jeden na obrazovke auta si ho prečítate celý; tam možno stlačiť tlačidlá, ktoré iba odosielajú Home Assistant udalosť.</item>
         <item>Odznaky môžu spustiť akciu, keď na ne dvakrát klepnete.</item>
         <item>Na tabletoch a rozložených telefónoch sú miniaplikácie v rovnakom riadku zoradené: miniaplikácia s plnou šírkou v štandardnom tvare bude rovnako vysoká ako štvorcové miniaplikácie vedľa nej.</item>
+        <item>Upozornenia na pozadí fungujú celý deň. Android zvykol zastaviť pripojenie po šiestich hodinách a po reštarte ho už nespustil; teraz zostane zapnutý a vráti sa po reštarte alebo aktualizácii aplikácie.</item>
+        <item>Voliteľné záložné doručovanie: keď Home Assistant nemôže dosiahnuť HKI 7 priamo, upozornenia môžu prísť prostredníctvom aplikácie push, ktorú si sami nainštalujete, ako je napríklad ntfy. Zapnite ho v časti Nastavenia › Upozornenia.</item>
+        <item>Miniaplikácia AdGuard v plnej šírke v štvorcovom tvare zobrazuje svoje čísla a prepínače v plnom rozsahu.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

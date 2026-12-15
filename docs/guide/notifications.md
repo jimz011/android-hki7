@@ -23,18 +23,62 @@ HKI 7 listens for those calls on its live connection and turns them into Android
 which keeps a persistent connection to Home Assistant. This uses more battery, which is why it is
 a switch rather than a default.
 
-!!! note "After a restart, and on Android 15 and newer"
+The connection survives swiping HKI 7 away from Recents, follows the phone from Wi-Fi to mobile
+data, and comes back after a restart or an app update (a restarted phone has to be unlocked once).
 
-    Android does not let an app start this kind of connection while the phone boots, so after a
-    restart it comes back the first time you open HKI 7. On Android 15 and newer, Android also
-    limits such a connection to six hours a day in the background and then stops it; opening the
-    app starts it again with a fresh allowance.
+!!! note "Up to version 1.4.1"
+
+    Android 15 and newer stopped the connection after six hours a day in the background, and it did
+    not come back after a restart until you opened HKI 7.
+
+!!! warning "What Android does not allow"
+
+    - After **Force stop** in Android's app settings, nothing reaches HKI 7 until you open it
+      again. That goes for every app and for the backup below. Samsung's **Deep sleeping apps** has
+      much the same effect: keep HKI 7 (and your push app) out of that list.
+    - A phone without a connection gets nothing until it is online again. Home Assistant does not
+      keep notifications for it.
+    - Set HKI 7's battery use to **Unrestricted**, or Android may hold its connection back while
+      the phone lies still.
 
 !!! info "Multiple homes"
 
     Background notifications are **required** as soon as more than one home is set to receive
     notifications — a single foreground connection is what makes several servers deliverable at
     once. Each home's notification setting is managed under **Settings › Connection**.
+
+### Backup delivery with a push app
+
+Optional, and off by default. When Home Assistant can't reach HKI 7 directly, it can send the
+notification through a push app that you install yourself, over
+[UnifiedPush](https://unifiedpush.org/). [ntfy](https://ntfy.sh/) is one, and you can run its server
+at home. No Firebase is involved on HKI 7's side.
+
+1. Install the push app and set your own server in it (in ntfy: **Settings › Default server**).
+   Open the app once.
+2. Turn on **Settings › Notifications › Backup delivery with a push app**. It says **Ready** with
+   your server once Home Assistant has accepted it.
+3. Press **Send a test notification**. It goes to the push server and back, without Home Assistant.
+
+Home Assistant still delivers directly first. It uses the backup when HKI 7 isn't connected, or
+doesn't confirm a notification within ten seconds. One that arrives both ways is shown once.
+
+!!! warning "Good to know"
+
+    - **The push server can read these notifications.** Home Assistant sends them to it as plain
+      text, so prefer a server of your own.
+    - **Home Assistant must be able to reach the push server**, and the server must accept messages
+      without a login on UnifiedPush topics. On an ntfy server with access control:
+      `ntfy access everyone 'up*' write-only`.
+    - The public ntfy.sh server has a daily limit that everyone on your internet connection shares.
+    - ntfy accepts at most 4 KB per notification by default. A longer one doesn't arrive this way.
+    - With the backup on, Home Assistant no longer reports an error when HKI 7 isn't connected: it
+      hands the notification over and considers it sent, even if the push server refuses it (then
+      only Home Assistant's log says so). An automation that retries on that error has nothing left
+      to retry.
+    - `channel: alarm_stream` may stay silent when a notification comes in through the backup while
+      **Background notifications** is off: Android mutes sound from an app in the background. Keep
+      both on if you rely on it.
 
 ### The connection notification
 
@@ -53,6 +97,7 @@ HKI 7 mirrors the official app's behaviour for the common fields:
 | `title` | Notification title |
 | `message` | Notification text. The literal value `clear_notification` cancels the notification with the matching `tag` instead of showing anything |
 | `data.tag` | Groups a notification so a later one with the same tag replaces it, and so `clear_notification` can cancel it |
+| `data.when` | When it happened, as a Unix timestamp: `"{{ now().timestamp() | int }}"`. Shown as the notification's time. See [Late notifications](#late-notifications) |
 | `data.channel` | Which Android notification channel to post on. `alarm_stream` and `alarm_stream_max` ring even with the phone on silent. See [Ring through silent mode](#ring-through-silent-mode) |
 | `data.importance` | `max`, `high`, `default`, `low` or `min`: the channel's importance, applied when the channel is first created. Default `high` |
 | `data.priority` | `max`, `high`, `default`, `low` or `min`. Default `high` |
@@ -66,6 +111,24 @@ HKI 7 mirrors the official app's behaviour for the common fields:
 Pictures, videos and icons from a Home Assistant path are fetched signed in, from the home that sent
 the notification, also when another home is active in the app. A sign-in is only ever sent to that
 server itself, never to another address in the payload.
+
+### Late notifications
+
+A notification can arrive late: the phone was offline, or an automation kept it for later. Give
+notifications about the same thing the same `tag`, and a `when` with the time of the event:
+
+```yaml
+data:
+  title: Alarm
+  message: Disarmed
+  data:
+    tag: alarm-status
+    when: "{{ now().timestamp() | int }}"
+```
+
+An older "armed" that arrives after a newer "disarmed" is then added to the notification panel,
+below the newer one, and does not replace it or make a sound. Set `when` at the moment of the event,
+not when the notification is sent again. Seconds and milliseconds both work.
 
 ### Ring through silent mode
 
@@ -87,6 +150,11 @@ These notifications get their own channel per home, **Alarms (rings when silent)
 show and ring during Do Not Disturb even when it blocks alarms, open that channel in Android's
 notification settings and turn on **Override Do Not Disturb**. The sound stops when you tap or
 swipe the notification away.
+
+!!! warning "After a restart or an app update, open HKI 7 once"
+
+    The notification itself arrives without that, but Android may mute sound from an app that has
+    not been on screen since it was started. Until you open HKI 7, `alarm_stream` may stay silent.
 
 ### Videos
 

@@ -640,6 +640,9 @@
         <item>Benachrichtigungen können auch in Android Auto angezeigt werden: Aktivieren Sie „Benachrichtigungen in Android Auto anzeigen“ unter „Einstellungen“ &gt; „Benachrichtigungen“. Tippen Sie auf eine davon auf dem Autobildschirm, um sie vollständig zu lesen. Dort können Schaltflächen gedrückt werden, die nur Home Assistant ein Ereignis senden.</item>
         <item>Badges können eine Aktion ausführen, wenn Sie zweimal darauf tippen.</item>
         <item>Auf Tablets und aufgeklappten Telefonen werden Widgets in derselben Reihe ausgerichtet: Ein Widget voller Breite in der Standardform wird so hoch wie die quadratischen Widgets daneben.</item>
+        <item>Hintergrundbenachrichtigungen funktionieren den ganzen Tag. Früher brach Android die Verbindung nach sechs Stunden ab und startete sie nach einem Neustart nicht wieder; Jetzt bleibt es eingeschaltet und kehrt nach einem Neustart oder einem App-Update zurück.</item>
+        <item>Optionale Ersatzzustellung: Wenn Home Assistant HKI 7 nicht direkt erreichen kann, können Benachrichtigungen über eine Push-App eintreffen, die Sie selbst installieren, z. B. ntfy. Aktivieren Sie es unter „Einstellungen“ &gt; „Benachrichtigungen“.</item>
+        <item>Das AdGuard-Widget in voller Breite in quadratischer Form zeigt seine Zahlen und Schalter vollständig an.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

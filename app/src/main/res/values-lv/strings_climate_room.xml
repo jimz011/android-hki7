@@ -89,6 +89,9 @@
         <item>Paziņojumi var tikt parādīti arī lietotnē Android Auto: sadaļā Iestatījumi › Paziņojumi ieslēdziet opciju Rādīt paziņojumus pakalpojumā Android Auto. Pieskarieties vienam automašīnas ekrānā, lai to izlasītu pilnībā; tur var nospiest pogas, kas nosūta tikai Home Assistant notikumu.</item>
         <item>Emblēmas var veikt darbību, kad tām veiciet dubultskārienu.</item>
         <item>Planšetdatoros un nesalocītajos tālruņos logrīki atrodas vienā rindā: pilna platuma logrīks standarta formā kļūst tikpat augsts kā blakus esošie kvadrātveida logrīki.</item>
+        <item>Fona paziņojumi darbojas visu dienu. Android pārtrauca savienojumu pēc sešām stundām un pēc restartēšanas to neatsāka; tagad tas paliek ieslēgts un atgriežas pēc restartēšanas vai lietotnes atjaunināšanas.</item>
+        <item>Izvēles rezerves piegāde: ja Home Assistant nevar tieši sasniegt HKI 7, paziņojumi var tikt saņemti, izmantojot jūsu pašu instalētu push lietotni, piemēram, ntfy. Ieslēdziet to sadaļā Iestatījumi › Paziņojumi.</item>
+        <item>Pilna platuma AdGuard logrīks kvadrātveida formā parāda tā numurus un slēdžus pilnībā.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

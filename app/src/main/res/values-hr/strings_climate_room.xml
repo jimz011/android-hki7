@@ -89,6 +89,9 @@
         <item>Obavijesti se također mogu pojaviti u Android Autu: uključite Prikaži obavijesti u Android Autu u Postavkama › Obavijesti. Dodirnite jedan na zaslonu automobila kako biste ga pročitali u cijelosti; tamo se mogu pritisnuti gumbi koji šalju samo Home Assistant događaj.</item>
         <item>Značke mogu pokrenuti radnju kada ih dvaput dodirnete.</item>
         <item>Na tabletima i rasklopljenim telefonima widgeti u istom redu nižu se: widget pune širine u standardnom obliku postaje visok kao kvadratni widgeti pokraj njega.</item>
+        <item>Obavijesti u pozadini rade cijeli dan. Android je zaustavljao vezu nakon šest sati i nije je ponovno pokretao nakon ponovnog pokretanja; sada ostaje uključen i vraća se nakon ponovnog pokretanja ili ažuriranja aplikacije.</item>
+        <item>Neobavezna rezervna isporuka: kada Home Assistant ne može izravno doći do HKI 7, obavijesti mogu stići putem push aplikacije koju sami instalirate, kao što je ntfy. Uključite ga u Postavkama › Obavijesti.</item>
+        <item>AdGuard widget pune širine u kvadratnom obliku prikazuje svoje brojeve i prekidače u cijelosti.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

@@ -22,7 +22,7 @@ Every permission HKI 7 declares, why it is there, and what stops working without
 | Permission | Why |
 |---|---|
 | `POST_NOTIFICATIONS` | Showing notifications at all. Denying it means Home Assistant's notifications never appear; the rest of the app is unaffected. |
-| `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_DATA_SYNC` | The persistent connection behind **Background notifications** — delivery while the app is closed. On Android 15 and newer, Android stops it after six hours a day in the background; opening the app starts it again. |
+| `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_REMOTE_MESSAGING` | The persistent connection behind **Background notifications** — delivery while the app is closed. |
 
 ## Tablet camera — optional
 
@@ -64,7 +64,7 @@ Decline all of these and HKI 7 works normally — you simply get no device track
 | Permission | Why |
 |---|---|
 | `WAKE_LOCK` | Finishing a short background job — a location push, a backup — without the device sleeping mid-way. |
-| `RECEIVE_BOOT_COMPLETED` | Re-registering geofences and the periodic location job after a reboot, since Android does not preserve them. Nothing else starts at boot: Android does not allow a foreground service to be started from there, so the notification connection and the tablet camera stream come back the next time HKI 7 is opened. |
+| `RECEIVE_BOOT_COMPLETED` | Re-registering geofences and the periodic location job after a reboot, since Android does not preserve them. With **Background notifications** on, the notification connection starts again too. The tablet camera stream comes back the next time HKI 7 is opened: Android does not allow it to start at boot. |
 
 ## Not permissions, but asked for anyway
 

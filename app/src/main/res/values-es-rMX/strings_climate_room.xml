@@ -8,6 +8,9 @@
         <item>Las notificaciones también pueden aparecer en Android Auto: active Mostrar notificaciones en Android Auto en Configuración › Notificaciones. Toca uno en la pantalla del auto para leerlo completo; allí se pueden presionar los botones que solo envían Home Assistant un evento.</item>
         <item>Las insignias pueden ejecutar una acción cuando las tocas dos veces.</item>
         <item>En tabletas y teléfonos desplegados, los widgets en la misma fila se alinean: un widget de ancho completo en la forma estándar llega a ser tan alto como los widgets cuadrados al lado.</item>
+        <item>Las notificaciones en segundo plano siguen funcionando todo el día. Android solía detener la conexión después de seis horas y no la reiniciaba después de reiniciar; ahora permanece encendido y regresa después de reiniciar o actualizar la aplicación.</item>
+        <item>Entrega alternativa opcional: cuando Home Assistant no puede comunicarse con HKI 7 directamente, las notificaciones pueden llegar a través de una aplicación push que usted mismo instala, como ntfy. Actívelo en Configuración &gt; Notificaciones.</item>
+        <item>El widget AdGuard de ancho completo en forma cuadrada muestra completos sus números e interruptores.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_1">

@@ -444,8 +444,9 @@ internal object NotificationAlarmSound {
             else -> "unknown"
         }
         // Android 15+ (and Samsung's "audio hardening") mutes playback from an app in the
-        // background without a foreground service. Pushes only arrive while HKI 7 is visible or
-        // its push service runs, so this should never say "background".
+        // background without a foreground service. A push through the UnifiedPush backup can arrive
+        // that way. It may also mute a service that was started at boot or after an update, until
+        // MainActivity.onStart starts it again; that case still says "foreground service" here.
         val info = android.app.ActivityManager.RunningAppProcessInfo()
         android.app.ActivityManager.getMyMemoryState(info)
         val process = when {
