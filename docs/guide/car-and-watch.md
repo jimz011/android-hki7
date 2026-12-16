@@ -76,6 +76,14 @@ The car never switches homes itself.
     screen will never appear. Settings says so on such a copy rather than leaving you to find out
     in the car.
 
+### Notifications in the car
+
+Home Assistant notifications can appear on the car screen too. Turn on **Settings › Notifications ›
+Show notifications in Android Auto**; it is off by default. Tap one to read it in full, and press up
+to two of its buttons, as long as they only send Home Assistant an event.
+
+[:octicons-arrow-right-24: Notifications in the car](notifications.md#in-the-car)
+
 ### What the car will not do
 
 Choosing *what* is on the grid happens on the phone. Android Auto limits how deep a task may go

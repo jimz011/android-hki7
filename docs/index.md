@@ -89,7 +89,8 @@ Push notifications arrive from your own server over the app's own connection, in
 `actions` buttons the official companion app supports — tapping one fires the same
 `mobile_app_notification_action` event, so automations written for the official app work
 unchanged. A notification can carry a camera picture, a video clip that plays in the app, a
-subject icon such as a delivery company's logo, and a link that opens an entity's popup. The
+subject icon such as a delivery company's logo, and a link that opens an entity's popup. It can ring
+through silent mode, and appear on the car screen in Android Auto. The
 Events tab reads Home Assistant's logbook live and shows what the house has been
 doing: the front door opening, a light going off, someone arriving home.
 

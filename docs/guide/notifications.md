@@ -148,8 +148,15 @@ alarm volume all the way up for the sound and puts it back afterwards.
 
 These notifications get their own channel per home, **Alarms (rings when silent)**. To have them
 show and ring during Do Not Disturb even when it blocks alarms, open that channel in Android's
-notification settings and turn on **Override Do Not Disturb**. The sound stops when you tap or
-swipe the notification away.
+notification settings and turn on **Override Do Not Disturb**.
+
+The sound **repeats** until you tap or swipe the notification away, or open, archive or delete it in
+HKI 7, and stops by itself after 30 seconds. A newer `alarm_stream` notification takes over from one
+that is still sounding. It also plays while HKI 7 is open and only the banner shows the notification.
+
+It is your phone's own notification sound, or its alarm sound when that is set to none.
+`alarm_stream` leaves the alarm volume as you set it, so on a phone where that is very low you may
+not hear it; use `alarm_stream_max` for alerts you must hear.
 
 !!! warning "After a restart or an app update, open HKI 7 once"
 
@@ -239,6 +246,25 @@ Any `action_data` you attach is echoed back inside the fired event, so an automa
     Tapping an action on an entry in the in-app notification history fires exactly the same
     `mobile_app_notification_action` event the notification shade would.
 
+## In the car
+
+!!! info "Added in 1.4.2"
+
+Turn on **Settings › Notifications › Show notifications in Android Auto** to have Home Assistant
+notifications appear on the car screen as well as on the phone. It is off by default.
+
+- Tapping one opens HKI 7 on the car screen with the full message. Back leads to your quick actions.
+- Buttons that only send Home Assistant an event can be pressed in the car, at most two per
+  notification: the first two you put in `data.actions`. Replies, `URI` buttons and web links stay on
+  the phone.
+- Pictures, icons and videos stay on the phone too.
+- While HKI 7 is open on the phone's own screen, its banner shows the notification instead and
+  nothing appears in the car.
+
+Every notification sent to this phone then shows up while you drive, so keep those to what matters
+there. Like everything else in the car, this needs HKI 7 to be
+[installed from Google Play](car-and-watch.md#android-auto).
+
 ## The notification panel
 
 **Swipe right from the upper-left edge** to open the notification panel. It has:
@@ -256,7 +282,8 @@ A notification sent with `data.image` shows its picture in the panel and in the 
 not only in Android's notification shade. The picture is downloaded once when the notification
 arrives and kept with the entry, so it still shows offline, and is deleted together with the entry.
 Action buttons appear in the panel and banner as well, centred under the message, because while
-HKI 7 is open no Android notification is posted. Using a button in the panel also removes that
+HKI 7 is open no Android notification is posted. When several arrive at once, the banner shows the
+newest and how many more are in the notification list. Using a button in the panel also removes that
 notification from Android's notification shade, if it is there.
 
 ### Retention

@@ -173,8 +173,8 @@
 ??? question "Do my existing notification automations work?"
 
     The common fields do: `title`, `message`, `data.tag`, `data.channel` (including `alarm_stream`
-    and `alarm_stream_max`, which ring through silent mode), `data.importance`, `data.priority`, `data.clickAction`,
-    `data.sticky`, `data.actions`, and the `clear_notification` message. Action taps fire the same
+    and `alarm_stream_max`, which ring through silent mode), `data.importance`, `data.priority`,
+    `data.when`, `data.clickAction`, `data.sticky`, `data.actions`, and the `clear_notification` message. Action taps fire the same
     `mobile_app_notification_action` event the official app fires, so automations written for it
     work unchanged.
 
@@ -215,6 +215,13 @@
 
     So a copy installed from GitHub works normally everywhere else, but the car screen will never
     appear. There is no setting that changes this. Settings says so on such a copy.
+
+??? question "Can I see Home Assistant notifications in the car?"
+
+    Yes, from version 1.4.2. Turn on **Settings › Notifications › Show notifications in Android
+    Auto**.
+
+    [:octicons-arrow-right-24: Notifications in the car](guide/notifications.md#in-the-car)
 
 ??? question "Why can I not see my whole dashboard in the car or on my watch?"
 

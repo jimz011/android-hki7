@@ -99,6 +99,17 @@ Work down this list:
 Background notifications are **required** once more than one home is set to receive them. Each
 home's notification setting is under **Settings › Connection**.
 
+### `alarm_stream` makes no sound
+
+1. **Check the alarm volume.** `alarm_stream` uses it as you set it; `alarm_stream_max` turns it all
+   the way up for the sound.
+2. **Open HKI 7 once** after a restart or an app update. Android may mute an app that has not been on
+   screen since it was started.
+3. **Keep Background notifications on.** Without it, a notification that comes in through
+   [backup delivery](guide/notifications.md#backup-delivery-with-a-push-app) may stay silent.
+4. **Is Do Not Disturb on?** It has to allow alarms. See
+   [Ring through silent mode](guide/notifications.md#ring-through-silent-mode).
+
 ### Action buttons do nothing
 
 The event fires as `mobile_app_notification_action`. Check your automation is listening for that
@@ -348,6 +359,16 @@ No quick actions are set, or all of them are hidden from the car. Add some under
 
 An entry marked as not doing anything — a lock or alarm panel left on the default action — is left
 out of the car deliberately, because there is no safe guess for what a single tap should mean.
+
+### Notifications do not show up in the car
+
+Turn on **Settings › Notifications › Show notifications in Android Auto**; it is off by default and
+needs version 1.4.2 or newer, installed from Google Play. While HKI 7 is open on the phone's own
+screen, notifications appear there instead of in the car. If they do not reach the phone either, see
+[Notifications never arrive](#notifications-never-arrive).
+
+A button is missing in the car when it asks for a reply or opens a link, or when it comes after the
+first two.
 
 ### The watch says "Set up HKI 7"
 

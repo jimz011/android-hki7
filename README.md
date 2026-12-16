@@ -102,6 +102,11 @@ iFrame, shared to-do lists, Find my devices, energy flow, Formula 1 (via
 - **Rich notifications** — a camera picture, a video clip that plays in the app (UniFi Protect
   clips included), a subject icon such as a delivery company's logo, and `entityId:` links that
   open an entity's popup
+- **Alerts you can't miss** — `alarm_stream` notifications ring through silent mode, like in the
+  official app
+- **Notifications in Android Auto** — optionally shown on the car screen too
+- **Optional backup delivery** — through a [UnifiedPush](https://unifiedpush.org/) app such as ntfy,
+  for when Home Assistant can't reach the phone directly; no Firebase
 - **Event timeline** — a feed of what the house has been doing, read live from Home Assistant's
   logbook: the front door opening, a light going off, someone arriving home, each with the time
   and who caused it

@@ -138,6 +138,8 @@ are shared by every home.
 - An explanation that notifications are delivered over the app's live connection whenever it is
   open — send them from Home Assistant with the notify service for this device, and swipe in from
   the left edge to see the history
+- **Show notifications in Android Auto** — Home Assistant notifications also appear on the car
+  screen, with at most two buttons. Off by default.
 - **Background notifications** — keeps a persistent connection while the app is closed; required
   while multiple homes receive notifications
 - **Backup delivery with a push app** — optional; notifications that cannot be delivered directly
