@@ -2083,6 +2083,14 @@ const val HOMELAB_KIND_SPOTIFY = "your_spotify"
 const val HOMELAB_KIND_STASH = "stash"
 const val HOMELAB_KIND_OPENBOOKS = "openbooks"
 const val HOMELAB_KIND_CALIBRE_WEB = "calibre_web"
+const val HOMELAB_KIND_GITHUB = "github"
+/** Uptime Kuma and UptimeRobot monitors. */
+const val HOMELAB_KIND_UPTIME = "uptime"
+const val HOMELAB_KIND_XBOX = "xbox"
+const val HOMELAB_KIND_SPEEDTEST = "speedtest"
+/** APC UPS Daemon and Network UPS Tools. */
+const val HOMELAB_KIND_UPS = "ups"
+const val HOMELAB_KIND_RADIO_BROWSER = "radio_browser"
 
 @Serializable
 @SerialName("battery_card")

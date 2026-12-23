@@ -62,6 +62,14 @@ fun homelabPlatformName(platform: String): String = when (platform) {
     HomelabPlatform.LIDARR -> "Lidarr"
     HomelabPlatform.ADGUARD -> "AdGuard Home"
     HomelabPlatform.OMBI -> "Ombi"
+    IntegrationPlatform.GITHUB -> "GitHub"
+    IntegrationPlatform.UPTIME_KUMA -> "Uptime Kuma"
+    IntegrationPlatform.UPTIMEROBOT -> "UptimeRobot"
+    IntegrationPlatform.XBOX -> "Xbox"
+    IntegrationPlatform.SPEEDTEST -> "Speedtest.net"
+    IntegrationPlatform.APCUPSD -> "APC UPS Daemon"
+    IntegrationPlatform.NUT -> "Network UPS Tools"
+    IntegrationPlatform.RADIO_BROWSER -> "Radio Browser"
     else -> platform.replace('_', ' ').replaceFirstChar { it.titlecase(Locale.getDefault()) }
 }
 
@@ -79,6 +87,13 @@ fun homelabPlatformIcon(platform: String): String = when (platform) {
     HomelabPlatform.ADGUARD -> "si:adguard"
     HomelabPlatform.OMBI -> "mdi:ticket"
     in HomelabPlatform.UNRAID -> "si:unraid"
+    IntegrationPlatform.GITHUB -> "si:github"
+    IntegrationPlatform.UPTIME_KUMA -> "si:uptimekuma"
+    IntegrationPlatform.UPTIMEROBOT -> "mdi:robot-outline"
+    IntegrationPlatform.XBOX -> "mdi:microsoft-xbox"
+    IntegrationPlatform.SPEEDTEST -> "si:speedtest"
+    IntegrationPlatform.APCUPSD, IntegrationPlatform.NUT -> "mdi:power-plug-battery"
+    IntegrationPlatform.RADIO_BROWSER -> "mdi:radio"
     else -> "mdi:server"
 }
 

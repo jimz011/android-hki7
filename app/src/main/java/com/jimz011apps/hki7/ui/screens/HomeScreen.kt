@@ -1314,7 +1314,7 @@ fun HAHomeScreen(
                 viewModel.addWidgetToArea(HOME_WIDGET_AREA, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
                 showAddWidget = false
             },
-            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { if (viewModel.isDemoMode()) add("nzbhydra") },
+            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { addAll(viewModel.configEntryDomains.value.ifEmpty { setOf(com.jimz011apps.hki7.data.IntegrationPlatform.RADIO_BROWSER) }); if (viewModel.isDemoMode()) add("nzbhydra") },
             onAddHomelabWidget = { kind ->
                 viewModel.addWidgetToArea(HOME_WIDGET_AREA, newHomelabWidget(kind))
                 showAddWidget = false
@@ -1401,7 +1401,7 @@ fun HAHomeScreen(
                 addChildToSwipingStack(stackId, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
                 addingToSwipingStackId = null
             },
-            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { if (viewModel.isDemoMode()) add("nzbhydra") },
+            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { addAll(viewModel.configEntryDomains.value.ifEmpty { setOf(com.jimz011apps.hki7.data.IntegrationPlatform.RADIO_BROWSER) }); if (viewModel.isDemoMode()) add("nzbhydra") },
             onAddHomelabWidget = { kind ->
                 addChildToSwipingStack(stackId, newHomelabWidget(kind))
                 addingToSwipingStackId = null

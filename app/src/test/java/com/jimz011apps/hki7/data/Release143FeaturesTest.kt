@@ -115,4 +115,59 @@ class Release143FeaturesTest {
         assertEquals("ERROR", logLevelBucket("CRITICAL"))
         assertEquals(2, parseRawHaLog(text, maxRecords = 2).size)
     }
+
+    @Test
+    fun uptimeStatusFromEitherIntegration() {
+        assertEquals(UptimeStatus.UP, uptimeStatusOf("up", null))
+        assertEquals(UptimeStatus.DOWN, uptimeStatusOf("seems_down", "on"))
+        assertEquals(UptimeStatus.PAUSED, uptimeStatusOf("pause", null))
+        assertEquals(UptimeStatus.PENDING, uptimeStatusOf("not_checked_yet", null))
+        assertEquals(UptimeStatus.MAINTENANCE, uptimeStatusOf("maintenance", null))
+        // UptimeRobot's binary sensor alone.
+        assertEquals(UptimeStatus.DOWN, uptimeStatusOf(null, "off"))
+        assertEquals(UptimeStatus.UNKNOWN, uptimeStatusOf("unavailable", "unavailable"))
+        assertTrue(UptimeStatus.DOWN.severity() < UptimeStatus.UP.severity())
+    }
+
+    @Test
+    fun upsStateRuntimeAndFormatting() {
+        assertEquals(UpsPowerState.ONLINE, upsPowerState("ONLINE"))
+        assertEquals(UpsPowerState.CHARGING, upsPowerState("OL CHRG"))
+        assertEquals(UpsPowerState.ON_BATTERY, upsPowerState("OB DISCHRG"))
+        assertEquals(UpsPowerState.LOW_BATTERY, upsPowerState("OB LB"))
+        assertEquals(UpsPowerState.ON_BATTERY, upsPowerState("On Battery"))
+        assertEquals(UpsPowerState.OFFLINE, upsPowerState("COMMLOST"))
+        assertEquals(UpsPowerState.UNKNOWN, upsPowerState("unavailable"))
+        assertEquals(30.0, runtimeMinutes(1800.0, "s")!!, 0.001)
+        assertEquals(42.0, runtimeMinutes(42.0, "min")!!, 0.001)
+        assertNull(runtimeMinutes(null, "s"))
+        assertEquals("42 min", formatRuntime(42.4))
+        assertEquals("1 h 05 min", formatRuntime(65.0))
+    }
+
+    @Test
+    fun integrationDevicesGroupByDeviceAndFindByKey() {
+        val registry = listOf(
+            HAEntityRegistryEntry("sensor.repo_stars", device_id = "d1", platform = "github", translation_key = "stargazers_count"),
+            HAEntityRegistryEntry("sensor.repo_issues", device_id = "d1", platform = "github", translation_key = "issues_count"),
+            HAEntityRegistryEntry("sensor.other", device_id = "d2", platform = "github", unique_id = "abc_forks_count"),
+            HAEntityRegistryEntry("sensor.elsewhere", device_id = "d3", platform = "hue"),
+        )
+        val devices = listOf(HADeviceRegistryEntry("d1", name = "zeta/app"), HADeviceRegistryEntry("d2", name = "Alpha", name_by_user = "alpha/lib"))
+        val found = integrationDevices(registry, devices, listOf("github"))
+        assertEquals(listOf("alpha/lib", "zeta/app"), found.map { it.name })
+        val zeta = found.last()
+        assertEquals("sensor.repo_stars", zeta.find("sensor", "stargazers_count"))
+        assertEquals("sensor.other", found.first().find("sensor", "forks_count"))
+        assertNull(zeta.find("sensor", "forks_count"))
+        assertFalse(zeta.isXboxConsole())
+    }
+
+    @Test
+    fun radioStationsRoundTrip() {
+        val list = listOf(RadioStationRef("uuid-1", "Radio 1", "https://x/logo.png"), RadioStationRef("uuid-2", "Jazz"))
+        assertEquals(list, decodeRadioStations(encodeRadioStations(list)))
+        assertTrue(decodeRadioStations(null).isEmpty())
+        assertTrue(decodeRadioStations("not json").isEmpty())
+    }
 }

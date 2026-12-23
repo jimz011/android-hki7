@@ -1650,6 +1650,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         }
     }
 
+    private val _configEntryDomains = MutableStateFlow<Set<String>>(emptySet())
+    /** Domains of the integrations set up (and enabled) in Home Assistant, from `config_entries/get`. */
+    val configEntryDomains: StateFlow<Set<String>> = _configEntryDomains
+
     fun fetchRegistries(force: Boolean = false) {
         val currentClient = client ?: return
         // Registries barely change at runtime; dialogs call this on open, so serve the cache.
@@ -1662,6 +1666,12 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         registriesLoaded = true
         viewModelScope.launch {
             runCatching {
+                // Integrations without entities of their own (Radio Browser is only a media
+                // source) are only visible as config entries. Before the registry, so whatever
+                // recomposes on the registry already sees them.
+                runCatching { currentClient.getConfigEntries() }.getOrNull()?.let { entries ->
+                    _configEntryDomains.value = entries.filter { it.disabled_by == null }.mapTo(HashSet()) { it.domain }
+                }
                 _entityRegistry.value = currentClient.getEntityRegistry()
                 prefetchAdaptiveLightingOptions(_entityRegistry.value)
                 prefetchWeatherRoleEntities(currentClient, _entityRegistry.value)

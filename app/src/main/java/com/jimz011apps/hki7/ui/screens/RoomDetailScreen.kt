@@ -69,6 +69,12 @@ import androidx.compose.material.icons.automirrored.filled.ShortText
 import androidx.compose.material.icons.automirrored.filled.ShowChart
 import androidx.compose.material.icons.automirrored.filled.ViewQuilt
 import androidx.compose.material.icons.filled.PhotoLibrary
+import androidx.compose.material.icons.filled.Radio
+import androidx.compose.material.icons.filled.SportsEsports
+import androidx.compose.material.icons.filled.BatteryChargingFull
+import androidx.compose.material.icons.filled.Speed
+import androidx.compose.material.icons.filled.MonitorHeart
+import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.LibraryMusic
 import androidx.compose.material.icons.filled.Backup
 import androidx.compose.material.icons.filled.Insights
@@ -1712,7 +1718,7 @@ fun RoomDetailScreen(
                 viewModel.addWidgetToArea(areaId, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
                 showAddWidgetDialog = false
             },
-            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { if (viewModel.isDemoMode()) add("nzbhydra") },
+            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { addAll(viewModel.configEntryDomains.value.ifEmpty { setOf(com.jimz011apps.hki7.data.IntegrationPlatform.RADIO_BROWSER) }); if (viewModel.isDemoMode()) add("nzbhydra") },
             onAddHomelabWidget = { kind ->
                 viewModel.addWidgetToArea(areaId, newHomelabWidget(kind))
                 showAddWidgetDialog = false
@@ -2183,7 +2189,7 @@ fun RoomDetailScreen(
                 addChildToSwipingStack(stackId, HKIBatteryCardWidget(id = UUID.randomUUID().toString(), useBatteryNotes = useNotes))
                 addingToSwipingStackId = null
             },
-            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { if (viewModel.isDemoMode()) add("nzbhydra") },
+            homelabPlatforms = entityRegistry.mapNotNullTo(HashSet()) { e -> e.platform?.takeIf { e.disabled_by == null } }.apply { addAll(viewModel.configEntryDomains.value.ifEmpty { setOf(com.jimz011apps.hki7.data.IntegrationPlatform.RADIO_BROWSER) }); if (viewModel.isDemoMode()) add("nzbhydra") },
             onAddHomelabWidget = { kind ->
                 addChildToSwipingStack(stackId, newHomelabWidget(kind))
                 addingToSwipingStackId = null
@@ -3332,6 +3338,29 @@ fun AddRoomWidgetDialog(
     val openBooksReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.OPENBOOKS)) null else R.string.homelab_requires_openbooks
     val calibreWebReason = if (serviceReady(com.jimz011apps.hki7.data.ConnectedService.CALIBRE_WEB)) null else R.string.homelab_requires_calibre_web
     val nzbhydraUnavailableReason = if (hydraConfigured || "nzbhydra" in homelabPlatforms) null else R.string.homelab_requires_nzbhydra
+    // 1.4.3 integration cards: the config entries' domains (added to homelabPlatforms by the call
+    // sites) count even before an integration has made an entity, e.g. Radio Browser, which has none.
+    // config_entries/get is admin-only: for other users the call sites assume Radio Browser is there.
+    fun integrationReason(platforms: Collection<String>, reason: Int): Int? = if (platforms.any { it in homelabPlatforms }) null else reason
+    val githubReason = remember(homelabPlatforms) { integrationReason(listOf(com.jimz011apps.hki7.data.IntegrationPlatform.GITHUB), R.string.iw_requires_github) }
+    val uptimeReason = remember(homelabPlatforms) { integrationReason(com.jimz011apps.hki7.data.IntegrationPlatform.UPTIME, R.string.iw_requires_uptime) }
+    val xboxReason = remember(homelabPlatforms) { integrationReason(listOf(com.jimz011apps.hki7.data.IntegrationPlatform.XBOX), R.string.iw_requires_xbox) }
+    val speedtestReason = remember(homelabPlatforms) { integrationReason(listOf(com.jimz011apps.hki7.data.IntegrationPlatform.SPEEDTEST), R.string.iw_requires_speedtest) }
+    val upsReason = remember(homelabPlatforms) { integrationReason(com.jimz011apps.hki7.data.IntegrationPlatform.UPS, R.string.iw_requires_ups) }
+    val radioReason = remember(homelabPlatforms) { integrationReason(listOf(com.jimz011apps.hki7.data.IntegrationPlatform.RADIO_BROWSER), R.string.iw_requires_radio) }
+    // Built-in widgets that need a kind of entity. Only judged once entities have loaded: an
+    // empty list means "not known yet", and greying out every widget then would be wrong.
+    val entityDomains = remember(allEntities.size) { allEntities.mapTo(HashSet()) { it.entity_id.substringBefore('.') } }
+    fun domainReason(domain: String, reason: Int): Int? = if (allEntities.isEmpty() || domain in entityDomains) null else reason
+    val adaptiveLightingReason = remember(homelabPlatforms, entityDomains) {
+        if (allEntities.isEmpty() || "adaptive_lighting" in homelabPlatforms || allEntities.any { it.entity_id.startsWith("switch.adaptive_lighting_") }) null
+        else R.string.iw_requires_adaptive_lighting
+    }
+    val calendarReason = domainReason("calendar", R.string.iw_requires_calendar)
+    val cameraReason = domainReason("camera", R.string.iw_requires_camera)
+    val vacuumReason = domainReason("vacuum", R.string.iw_requires_vacuum)
+    val weatherReason = domainReason("weather", R.string.iw_requires_weather)
+    val mediaPlayerReason = domainReason("media_player", R.string.iw_requires_media_player)
     val topWidgets = buildList {
         if (onAddHomelabWidget != null) {
             add(PickerWidget(Icons.Default.Download, R.string.homelab_downloads_title, R.string.homelab_downloads_description, "download sabnzbd nzbget qbittorrent transmission torrent usenet queue speed", WidgetPickerCategory.HOMELAB, unavailableReason = downloadsUnavailableReason) { onAddHomelabWidget.invoke(HOMELAB_KIND_DOWNLOADS); onDismiss() })
@@ -3350,6 +3379,12 @@ fun AddRoomWidgetDialog(
             add(PickerWidget(Icons.Default.Movie, R.string.homelab_stash_title, R.string.homelab_stash_description, "stash video library scenes performers studios media", WidgetPickerCategory.HOMELAB, unavailableReason = stashReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_STASH); onDismiss() })
             add(PickerWidget(Icons.AutoMirrored.Filled.MenuBook, R.string.homelab_openbooks_title, R.string.homelab_openbooks_description, "openbooks ebook epub irc books download reader", WidgetPickerCategory.HOMELAB, unavailableReason = openBooksReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS); onDismiss() })
             add(PickerWidget(Icons.AutoMirrored.Filled.MenuBook, R.string.homelab_calibre_web_title, R.string.homelab_calibre_web_description, "calibre calibre-web books library ebook opds epub download reader", WidgetPickerCategory.HOMELAB, unavailableReason = calibreWebReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_CALIBRE_WEB); onDismiss() })
+            add(PickerWidget(Icons.Default.Code, R.string.iw_github_title, R.string.iw_github_description, "github git repository repo stars forks issues pull requests releases commits code", WidgetPickerCategory.HOMELAB, unavailableReason = githubReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_GITHUB); onDismiss() })
+            add(PickerWidget(Icons.Default.MonitorHeart, R.string.iw_uptime_title, R.string.iw_uptime_description, "uptime kuma uptimerobot monitor status ping http down outage availability certificate", WidgetPickerCategory.HOMELAB, unavailableReason = uptimeReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_UPTIME); onDismiss() })
+            add(PickerWidget(Icons.Default.Speed, R.string.iw_speedtest_title, R.string.iw_speedtest_description, "speedtest speed test internet bandwidth download upload ping latency ookla", WidgetPickerCategory.HOMELAB, unavailableReason = speedtestReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_SPEEDTEST); onDismiss() })
+            add(PickerWidget(Icons.Default.BatteryChargingFull, R.string.iw_ups_title, R.string.iw_ups_description, "ups apc apcupsd nut network ups tools battery backup power outage runtime load", WidgetPickerCategory.HOMELAB, unavailableReason = upsReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_UPS); onDismiss() })
+            add(PickerWidget(Icons.Default.SportsEsports, R.string.iw_xbox_title, R.string.iw_xbox_description, "xbox microsoft console game gaming gamerscore friends achievements controller remote", WidgetPickerCategory.INFORMATION, unavailableReason = xboxReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_XBOX); onDismiss() })
+            add(PickerWidget(Icons.Default.Radio, R.string.iw_radio_title, R.string.iw_radio_description, "radio browser internet radio stations stream music fm favourites favorites", WidgetPickerCategory.INFORMATION, unavailableReason = radioReason) { onAddHomelabWidget.invoke(com.jimz011apps.hki7.data.HOMELAB_KIND_RADIO_BROWSER); onDismiss() })
         }
         if (onAddAdaptiveLightingWidget != null) add(
             PickerWidget(
@@ -3357,17 +3392,18 @@ fun AddRoomWidgetDialog(
                 R.string.cr_widget_adaptive_lighting,
                 R.string.cr_widget_adaptive_lighting_description,
                 "circadian profile brightness color temperature sleep adapt",
-                WidgetPickerCategory.CONTROLS
+                WidgetPickerCategory.CONTROLS,
+                unavailableReason = adaptiveLightingReason
             ) { onAddAdaptiveLightingWidget.invoke(); onDismiss() }
         )
         add(PickerWidget(Icons.Default.Lightbulb, R.string.cr_widget_button, R.string.cr_widget_button_description, "toggle switch control single entity light", WidgetPickerCategory.CONTROLS) { onAddButtonWidget?.invoke() ?: run { stackTitle = ""; stackIcon = "None"; configureWidget = "button" } })
-        if (onAddCalendarWidget != null) add(PickerWidget(Icons.Default.CalendarMonth, R.string.cr_widget_calendar, R.string.cr_widget_calendar_description, "events schedule date agenda month week appointments", WidgetPickerCategory.INFORMATION) { onAddCalendarWidget.invoke(); onDismiss() })
+        if (onAddCalendarWidget != null) add(PickerWidget(Icons.Default.CalendarMonth, R.string.cr_widget_calendar, R.string.cr_widget_calendar_description, "events schedule date agenda month week appointments", WidgetPickerCategory.INFORMATION, unavailableReason = calendarReason) { onAddCalendarWidget.invoke(); onDismiss() })
         if (onAddWasteWidget != null) add(PickerWidget(Icons.Default.DeleteSweep, R.string.cr_widget_waste_collection, R.string.cr_widget_waste_collection_description, "waste afval trash garbage gft pmd papier rest collection pickup afvalbeheer", WidgetPickerCategory.INFORMATION, unavailableReason = wasteUnavailableReason) { onAddWasteWidget.invoke(); onDismiss() })
         if (onAddFindDevicesWidget != null) add(PickerWidget(Icons.Default.MyLocation, R.string.cr_widget_find_devices, R.string.cr_widget_find_devices_description, "find my devices tracker location map gps phone watch tag lost zoeken locatie", WidgetPickerCategory.INFORMATION) { onAddFindDevicesWidget.invoke(); onDismiss() })
         if (onAddF1Widget != null) add(PickerWidget(Icons.Default.SportsScore, R.string.cr_widget_f1, R.string.cr_widget_f1_description, "f1 formula 1 one racing grand prix race standings drivers constructors circuit kwalificatie autosport", WidgetPickerCategory.INFORMATION, unavailableReason = f1UnavailableReason) { onAddF1Widget.invoke(); onDismiss() })
         if (onAddTodoWidget != null) add(PickerWidget(Icons.AutoMirrored.Filled.FormatListBulleted, R.string.cr_widget_todo, R.string.cr_widget_todo_description, "todo to-do checklist shopping list groceries tasks chores family shared reminders", WidgetPickerCategory.INFORMATION) { onAddTodoWidget.invoke(); onDismiss() })
         if (onAddParcelsWidget != null) add(PickerWidget(Icons.Default.LocalShipping, R.string.cr_widget_parcels, R.string.cr_widget_parcels_description, "packages delivery mail carrier tracking shipment", WidgetPickerCategory.INFORMATION, unavailableReason = parcelsUnavailableReason) { onAddParcelsWidget.invoke(); onDismiss() })
-        add(PickerWidget(Icons.Default.CameraAlt, R.string.cr_widget_camera, R.string.cr_widget_camera_description, "video stream live cctv feed", WidgetPickerCategory.CAMERAS) { onAddCameraWidget?.invoke() ?: run { cameraTitle = ""; cameraIcon = "None"; configureWidget = "camera" } })
+        add(PickerWidget(Icons.Default.CameraAlt, R.string.cr_widget_camera, R.string.cr_widget_camera_description, "video stream live cctv feed", WidgetPickerCategory.CAMERAS, unavailableReason = cameraReason) { onAddCameraWidget?.invoke() ?: run { cameraTitle = ""; cameraIcon = "None"; configureWidget = "camera" } })
         if (onAddClimateCard != null) add(PickerWidget(Icons.Default.Thermostat, R.string.cr_widget_climate_card, R.string.cr_widget_climate_card_description, "climate temperature humidity thermostat heating cooling sensors air", WidgetPickerCategory.CLIMATE) { climatePickerSelection = emptyList(); widgetGroup = "climate_card" })
         if (onAddEnergyCard != null) add(PickerWidget(Icons.Default.ElectricBolt, R.string.cr_widget_energy_card, R.string.cr_widget_energy_card_description, "power usage solar gas water consumption electricity", WidgetPickerCategory.ENERGY) { energyPickerSelection = emptyList(); widgetGroup = "energy_card" })
         if (onAddBatteryCard != null) add(PickerWidget(Icons.Default.BatteryAlert, R.string.cr_widget_battery_levels, R.string.cr_widget_battery_levels_description, "battery notes charge level power", WidgetPickerCategory.ENERGY) { widgetGroup = "battery_card" })
@@ -3377,21 +3413,21 @@ fun AddRoomWidgetDialog(
         if (onAddMarkdownWidget != null) add(PickerWidget(Icons.AutoMirrored.Filled.Notes, R.string.cr_widget_markdown, R.string.cr_widget_markdown_description, "text note markdown card content notes writing", WidgetPickerCategory.INFORMATION) { onAddMarkdownWidget.invoke(); onDismiss() })
         if (onAddIframeWidget != null) add(PickerWidget(Icons.Default.Public, R.string.cr_widget_iframe, R.string.cr_widget_iframe_description, "web page website url embed browser iframe html", WidgetPickerCategory.INFORMATION) { onAddIframeWidget.invoke(); onDismiss() })
         if (onAddClockWidget != null) add(PickerWidget(Icons.Default.Schedule, R.string.cr_widget_clock, R.string.cr_widget_clock_description, "clock time analog digital watch face alarm date day hour minute klok uhr horloge reloj", WidgetPickerCategory.INFORMATION) { onAddClockWidget.invoke(); onDismiss() })
-        if (onAddMediaPlayerWidget != null) add(PickerWidget(Icons.Default.MusicNote, R.string.cr_widget_media_player, R.string.cr_widget_media_player_description, "music speaker sonos spotify tv cast album art player", WidgetPickerCategory.INFORMATION) { onAddMediaPlayerWidget.invoke(); onDismiss() })
+        if (onAddMediaPlayerWidget != null) add(PickerWidget(Icons.Default.MusicNote, R.string.cr_widget_media_player, R.string.cr_widget_media_player_description, "music speaker sonos spotify tv cast album art player", WidgetPickerCategory.INFORMATION, unavailableReason = mediaPlayerReason) { onAddMediaPlayerWidget.invoke(); onDismiss() })
         if (onAddSensorGraphWidget != null) add(PickerWidget(Icons.AutoMirrored.Filled.ShowChart, R.string.cr_widget_sensor_graph, R.string.cr_widget_sensor_graph_description, "graph chart history sensor temperature humidity line bar plot statistics", WidgetPickerCategory.INFORMATION) { onAddSensorGraphWidget.invoke(); onDismiss() })
-        add(PickerWidget(Icons.Default.CleaningServices, R.string.cr_widget_vacuum, R.string.cr_widget_vacuum_description, "robot cleaner mop hoover", WidgetPickerCategory.CONTROLS) { onAddVacuumWidget?.invoke() ?: run { vacuumTitle = ""; vacuumIcon = "None"; configureWidget = "vacuum" } })
-        add(PickerWidget(Icons.Default.WbSunny, R.string.cr_widget_weather, R.string.cr_widget_weather_description, "forecast temperature conditions rain sun", WidgetPickerCategory.CLIMATE) { onAddWeatherWidget?.invoke() ?: run { weatherTitle = ""; weatherIcon = "None"; configureWidget = "weather" } })
+        add(PickerWidget(Icons.Default.CleaningServices, R.string.cr_widget_vacuum, R.string.cr_widget_vacuum_description, "robot cleaner mop hoover", WidgetPickerCategory.CONTROLS, unavailableReason = vacuumReason) { onAddVacuumWidget?.invoke() ?: run { vacuumTitle = ""; vacuumIcon = "None"; configureWidget = "vacuum" } })
+        add(PickerWidget(Icons.Default.WbSunny, R.string.cr_widget_weather, R.string.cr_widget_weather_description, "forecast temperature conditions rain sun", WidgetPickerCategory.CLIMATE, unavailableReason = weatherReason) { onAddWeatherWidget?.invoke() ?: run { weatherTitle = ""; weatherIcon = "None"; configureWidget = "weather" } })
     }.sortedBy { resources.getString(it.titleRes).lowercase(locale) }
     val stackWidgets = buildList {
         if (onAddEmptyStack != null) add(PickerWidget(Icons.AutoMirrored.Filled.ViewQuilt, R.string.cr_widget_empty_stack, R.string.cr_widget_empty_stack_description, "container group blank custom", WidgetPickerCategory.LAYOUT, isStack = true) { onAddEmptyStack.invoke(); onDismiss() })
         add(PickerWidget(Icons.AutoMirrored.Filled.ViewQuilt, R.string.cr_widget_button_stack, R.string.cr_widget_button_stack_description, "buttons group entities controls", WidgetPickerCategory.CONTROLS, isStack = true) { stackTitle = buttonsDefault; stackIcon = "Lightbulb"; configureWidget = "button_stack" })
-        add(PickerWidget(Icons.Default.CameraAlt, R.string.cr_widget_camera_stack, R.string.cr_widget_camera_stack_description, "cameras group video stream", WidgetPickerCategory.CAMERAS, isStack = true) { cameraTitle = camerasDefault; cameraIcon = "CameraAlt"; configureWidget = "camera_stack" })
+        add(PickerWidget(Icons.Default.CameraAlt, R.string.cr_widget_camera_stack, R.string.cr_widget_camera_stack_description, "cameras group video stream", WidgetPickerCategory.CAMERAS, isStack = true, unavailableReason = cameraReason) { cameraTitle = camerasDefault; cameraIcon = "CameraAlt"; configureWidget = "camera_stack" })
         if (onAddClimateStack != null) add(PickerWidget(Icons.Default.Thermostat, R.string.cr_widget_climate_stack, R.string.cr_widget_climate_stack_description, "climate group temperature humidity thermostat sensors", WidgetPickerCategory.CLIMATE, isStack = true) { climatePickerSelection = emptyList(); widgetGroup = "climate_stack" })
         if (onAddEnergyStack != null) add(PickerWidget(Icons.AutoMirrored.Filled.ViewQuilt, R.string.cr_widget_energy_stack, R.string.cr_widget_energy_stack_description, "power group solar gas water usage", WidgetPickerCategory.ENERGY, isStack = true) { energyPickerSelection = emptyList(); widgetGroup = "energy_stack" })
         if (onAddSensorGraphStack != null) add(PickerWidget(Icons.AutoMirrored.Filled.ShowChart, R.string.cr_widget_sensor_graph_stack, R.string.cr_widget_sensor_graph_stack_description, "graph chart group history sensor statistics", WidgetPickerCategory.INFORMATION, isStack = true) { onAddSensorGraphStack.invoke(); onDismiss() })
         if (onAddSwipingStack != null) add(PickerWidget(Icons.AutoMirrored.Filled.ViewQuilt, R.string.cr_widget_swiping_stack, R.string.cr_widget_swiping_stack_description, "carousel swipe pager horizontal nested", WidgetPickerCategory.LAYOUT, isStack = true) { onAddSwipingStack.invoke(); onDismiss() })
-        add(PickerWidget(Icons.Default.CleaningServices, R.string.cr_widget_vacuum_stack, R.string.cr_widget_vacuum_stack_description, "robot cleaner group map", WidgetPickerCategory.CONTROLS, isStack = true) { vacuumTitle = vacuumDefault; vacuumIcon = "CleaningServices"; configureWidget = "vacuum_stack" })
-        add(PickerWidget(Icons.Default.WbSunny, R.string.cr_widget_weather_stack, R.string.cr_widget_weather_stack_description, "forecast group wind rain conditions", WidgetPickerCategory.CLIMATE, isStack = true) { weatherTitle = weatherDefault; weatherIcon = "weather-partly-cloudy"; configureWidget = "weather_stack" })
+        add(PickerWidget(Icons.Default.CleaningServices, R.string.cr_widget_vacuum_stack, R.string.cr_widget_vacuum_stack_description, "robot cleaner group map", WidgetPickerCategory.CONTROLS, isStack = true, unavailableReason = vacuumReason) { vacuumTitle = vacuumDefault; vacuumIcon = "CleaningServices"; configureWidget = "vacuum_stack" })
+        add(PickerWidget(Icons.Default.WbSunny, R.string.cr_widget_weather_stack, R.string.cr_widget_weather_stack_description, "forecast group wind rain conditions", WidgetPickerCategory.CLIMATE, isStack = true, unavailableReason = weatherReason) { weatherTitle = weatherDefault; weatherIcon = "weather-partly-cloudy"; configureWidget = "weather_stack" })
     }.sortedBy { resources.getString(it.titleRes).lowercase(locale) }
 
     if (showIconPicker) {

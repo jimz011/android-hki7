@@ -111,6 +111,11 @@ fun homelabKindPlatforms(kind: String): List<String> = when (kind) {
     HOMELAB_KIND_PLEX_RECENT -> listOf(HomelabPlatform.PLEX_RECENTLY_ADDED, HomelabPlatform.PLEX)
     HOMELAB_KIND_UNIFI -> listOf(HomelabPlatform.UNIFI)
     HOMELAB_KIND_UNRAID -> HomelabPlatform.UNRAID.toList()
+    com.jimz011apps.hki7.data.HOMELAB_KIND_GITHUB -> listOf(com.jimz011apps.hki7.data.IntegrationPlatform.GITHUB)
+    com.jimz011apps.hki7.data.HOMELAB_KIND_UPTIME -> com.jimz011apps.hki7.data.IntegrationPlatform.UPTIME
+    com.jimz011apps.hki7.data.HOMELAB_KIND_XBOX -> listOf(com.jimz011apps.hki7.data.IntegrationPlatform.XBOX)
+    com.jimz011apps.hki7.data.HOMELAB_KIND_SPEEDTEST -> listOf(com.jimz011apps.hki7.data.IntegrationPlatform.SPEEDTEST)
+    com.jimz011apps.hki7.data.HOMELAB_KIND_UPS -> com.jimz011apps.hki7.data.IntegrationPlatform.UPS
     else -> emptyList()
 }
 
@@ -132,6 +137,12 @@ fun homelabKindTitle(kind: String): String = stringResource(
         com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> R.string.homelab_stash_title
         com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS -> R.string.homelab_openbooks_title
         com.jimz011apps.hki7.data.HOMELAB_KIND_CALIBRE_WEB -> R.string.homelab_calibre_web_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_GITHUB -> R.string.iw_github_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_UPTIME -> R.string.iw_uptime_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_XBOX -> R.string.iw_xbox_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_SPEEDTEST -> R.string.iw_speedtest_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_UPS -> R.string.iw_ups_title
+        com.jimz011apps.hki7.data.HOMELAB_KIND_RADIO_BROWSER -> R.string.iw_radio_title
         else -> R.string.homelab_downloads_title
     }
 )
@@ -169,6 +180,12 @@ fun HomelabWidgetItem(
             com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> StashHomelabCard(widget, viewModel, isEditMode)
             com.jimz011apps.hki7.data.HOMELAB_KIND_OPENBOOKS -> OpenBooksHomelabCard(widget, viewModel, isEditMode)
             com.jimz011apps.hki7.data.HOMELAB_KIND_CALIBRE_WEB -> CalibreWebHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_GITHUB -> GithubHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_UPTIME -> UptimeHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_XBOX -> XboxHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_SPEEDTEST -> SpeedtestHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_UPS -> UpsHomelabCard(widget, viewModel, isEditMode)
+            com.jimz011apps.hki7.data.HOMELAB_KIND_RADIO_BROWSER -> RadioBrowserHomelabCard(widget, viewModel, isEditMode)
             else -> DownloadsHomelabCard(widget, viewModel, isEditMode)
         }
         if (isEditMode) {
@@ -829,6 +846,12 @@ fun HomelabWidgetSettingsDialog(
                             com.jimz011apps.hki7.data.HOMELAB_KIND_DUPLICACY -> DuplicacyWidgetOptions(displayMode, onDisplay = { displayMode = it })
                             com.jimz011apps.hki7.data.HOMELAB_KIND_SPOTIFY -> SpotifyWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
                             com.jimz011apps.hki7.data.HOMELAB_KIND_STASH -> StashWidgetOptions(displayMode, options, onDisplay = { displayMode = it }, onOptions = { options = it })
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_GITHUB -> GithubWidgetOptions(viewModel, options) { options = it }
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_UPTIME -> UptimeWidgetOptions(viewModel, options) { options = it }
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_XBOX -> XboxWidgetOptions(viewModel, options) { options = it }
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_SPEEDTEST -> SpeedtestWidgetOptions(options) { options = it }
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_UPS -> UpsWidgetOptions(viewModel, options) { options = it }
+                            com.jimz011apps.hki7.data.HOMELAB_KIND_RADIO_BROWSER -> RadioBrowserWidgetOptions(viewModel, options) { options = it }
                         }
                         if (widget.kind == HOMELAB_KIND_UNIFI) {
                             UnifiDisplayPicker(viewModel, registry, displayMode, displayTarget) { mode, target ->
