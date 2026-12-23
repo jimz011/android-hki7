@@ -11,6 +11,21 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
   colour-temperature or hue bar, updates arriving from Home Assistant do not move it under your
   finger.
 
+  The **Color** tab names the colour above the wheel ("Vivid Orange Red", "Pale Sky Blue"), and
+  the eyedropper beside the wheel opens an exact picker: a saturation and brightness square, a hue
+  bar and typed values, switchable between R/G/B, HEX and H/S/V. Every colour wheel in the app has
+  that eyedropper, including the page, room and theme colour settings.
+
+  **Favourites.** The star-plus button at the bottom right of the Color and Temp tabs saves the
+  current colour or colour temperature as a round swatch under the wheel or slider. Tap a swatch to
+  set it. Hold one to rearrange: drag swatches into a new order, remove one with **×**, then tap
+  **Done**. Favourites belong to the light, so every button, stack and page that opens it shows the
+  same ones, and they are part of a UI backup. A light without favourites shows only the button.
+
+  !!! info "Added in 1.4.3"
+
+      Colour names, the exact colour picker and favourites.
+
 **Climate**
 
 : Target temperature as a **slider** or a **dial**, HVAC and preset modes, fan and swing, and an

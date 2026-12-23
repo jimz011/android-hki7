@@ -286,6 +286,20 @@ HKI 7 is open no Android notification is posted. When several arrive at once, th
 newest and how many more are in the notification list. Using a button in the panel also removes that
 notification from Android's notification shade, if it is there.
 
+### Home Assistant notifications
+
+Home Assistant's own notifications (the ones in its sidebar bell: a new device discovered, a
+repair, a failed login, anything made with `persistent_notification.create`) appear in a **Home
+Assistant** section at the top of the panel, with their Markdown and the time they were created.
+They count towards the bell's badge. **Dismiss** removes one in Home Assistant as well, and
+**Dismiss all** clears them all. The list follows Home Assistant live while the app is open
+(`persistent_notification/subscribe`); these are not push notifications and do not appear in
+Android's notification shade.
+
+!!! info "Added in 1.4.3"
+
+    Older versions show only HKI 7's own notifications here.
+
 ### Retention
 
 **Settings › Notifications › Keep notifications for** decides when non-archived entries are

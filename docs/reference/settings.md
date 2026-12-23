@@ -28,6 +28,10 @@ Your profile as this app knows it.
   On those networks the app connects via the internal URL.
 - **Connection log** — a live diagnostic of connection attempts, reconnects, sync and
   subscriptions. Last 300 lines, cleared on every app launch, with copy and clear buttons.
+- **Home Assistant logs** — Home Assistant's own log. **Condensed** shows the grouped entries from
+  `system_log/list` (tap one for its source, how often it occurred and the traceback); **Full** shows
+  the raw log from `/api/error_log`. Level filters for errors, warnings, info and debug, refresh,
+  and copy of what is shown. Both need an administrator account.
 - **Maintenance** — **Restart Home Assistant**. Administrative, disruptive, and deliberately the
   last thing on the screen.
 

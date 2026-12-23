@@ -16,5 +16,14 @@
         <item>Thermostat dialogs can show radiator fans: add on/off switches in the thermostat\'s dialog settings and toggle them right under the temperature control.</item>
         <item>The humidifier dialog has a Turn Off button.</item>
         <item>Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.</item>
+        <item>A dialog\'s Activity view scrolls as a whole, so the list of changes is never squeezed under the graphs.</item>
+        <item>Light favourites: save the current colour or colour temperature with the star button and set it again with one tap.</item>
+        <item>The light dialog names the colour you picked, and every colour wheel has an exact picker with R/G/B, HEX and H/S/V values.</item>
+        <item>Home Assistant\'s own notifications appear in the notification panel; dismissing one there dismisses it in Home Assistant.</item>
+        <item>Settings › Connection › Home Assistant logs shows Home Assistant\'s log, with level filters and copy.</item>
+        <item>Unraid: an empty disk slot no longer counts as a disk needing attention.</item>
+        <item>Immich: pinch, drag and double tap to zoom in on a photo.</item>
+        <item>New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.</item>
+        <item>The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.</item>
     </string-array>
 </resources>

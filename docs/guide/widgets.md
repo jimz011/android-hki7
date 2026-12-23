@@ -6,6 +6,12 @@ from the **add** menu.
 The widget picker lists widgets **By category** or **By name**. By name is one alphabetical grid of
 square tiles, three to a row; the choice is remembered while the app runs.
 
+A widget that needs something your Home Assistant does not have is greyed out, and tapping it says
+what to set up first: the integration behind a home lab card, Adaptive Lighting, or for the
+calendar, camera, vacuum, weather and media player widgets at least one entity of that kind. The
+picker checks the integrations set up in Home Assistant (its config entries) as well as their
+entities, so an integration without entities, such as Radio Browser, counts too.
+
 Every widget shares the same appearance and visibility controls described in
 [Dashboards](dashboards.md#appearance-of-an-item): width (full, half or third), corner radius,
 optional title and icon, an optional background image, and the full set of

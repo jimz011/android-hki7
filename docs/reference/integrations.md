@@ -174,6 +174,47 @@ Home Assistant's `ombi` integration
 The Ombi Requests widget; requests go through `ombi.submit_movie_request`,
 `ombi.submit_tv_request` and `ombi.submit_music_request`.
 
+### GitHub
+
+Home Assistant's `github` integration
+
+The GitHub widget. One device per repository; the counts and latest items are read by their
+translation keys, so renamed entities still work.
+
+### Uptime Kuma and UptimeRobot
+
+Home Assistant's `uptime_kuma` and `uptimerobot` integrations
+
+The Uptime monitors widget. One device per monitor. UptimeRobot monitors can be paused and resumed
+through the integration's switch.
+
+### Xbox
+
+Home Assistant's `xbox` integration
+
+The Xbox widget: consoles through their `media_player` and `remote` entities, people (you and the
+friends the integration follows) through their sensors, binary sensors and `image` entities.
+
+### Speedtest.net
+
+Home Assistant's `speedtestdotnet` integration
+
+The Speedtest widget. **Run test** calls `homeassistant.update_entity` on its sensors.
+
+### APC UPS Daemon and Network UPS Tools
+
+Home Assistant's `apcupsd` and `nut` integrations
+
+The UPS widget. Both report runtime in different units (minutes and seconds); HKI 7 converts.
+
+### Radio Browser
+
+Home Assistant's `radio_browser` integration
+
+The Radio widget. It has no entities: stations are browsed through `media_source/browse_media`,
+resolved with `media_source/resolve_media` and played with `media_player.play_media`. The widget
+picker finds it through `config_entries/get`.
+
 ## Core Home Assistant features HKI 7 uses
 
 These are not integrations you install; they are parts of Home Assistant the app leans on.

@@ -6,8 +6,9 @@ network, the storage server, downloaders, media servers and photo libraries.
 They come from two kinds of source:
 
 - **Home Assistant integrations.** UniFi Network, UniFi Protect, UniFi Access, Unraid, SABnzbd,
-  NZBGet, qBittorrent, Transmission, Sonarr, Radarr, Lidarr, Plex, AdGuard Home and Ombi are read
-  from your Home Assistant. Nothing has to be set up in HKI 7: once the integration is installed,
+  NZBGet, qBittorrent, Transmission, Sonarr, Radarr, Lidarr, Plex, AdGuard Home, Ombi, GitHub,
+  Uptime Kuma, UptimeRobot, Xbox, Speedtest.net, APC UPS Daemon, Network UPS Tools and Radio
+  Browser are read from your Home Assistant. Nothing has to be set up in HKI 7: once the integration is installed,
   its page or widget is offered.
 - **Services HKI 7 talks to directly.** NZBHydra, Immich, MeTube, Tautulli, Duplicacy,
   your_spotify, Stash, OpenBooks and Calibre-Web have no Home Assistant integration that covers
@@ -124,6 +125,10 @@ Containers and virtual machines show whether they are running, paused or stopped
 or services where it has them and the container's switch otherwise; a restart with only a switch
 turns it off, waits for it to stop, and turns it back on. Stop and Restart ask first.
 
+A slot Unraid reports as empty (`DISK_NP` with no device assigned, such as an unused second
+parity) is drawn as an empty bay and does not count as a disk needing attention. A disk that is
+assigned but missing (`DISK_NP_MISSING`) still does.
+
 Four Unraid integrations are recognised: domalab's
 [ha-unraid](https://github.com/domalab/ha-unraid), its successor **Unraid Management Agent**,
 **Unraid API** and **Unraid Connect**. The page settings choose which ones to read. With more than
@@ -135,6 +140,9 @@ These pages belong to the [connected apps](connected-apps.md) of the same name: 
 for NZBHydra, a photo library for Immich, a scene library for Stash, and a book library for
 Calibre-Web. Back first leaves an open album, person, performer, studio or search, then the page.
 
+In the Immich photo viewer, pinch to zoom (up to 5×), drag to look around a zoomed photo, and double
+tap to zoom in on that spot or back out. Swiping to the next photo works at normal size only.
+
 ## Widgets
 
 The widget picker has a **Homelab** category for these cards. Each one has a dialog with the
@@ -142,8 +150,8 @@ details, plus the usual appearance and visibility settings, and a **Sources** se
 integrations the card reads, any of which can be switched off for that card.
 
 At half width or square, a home lab card shows one large picture with a label, like the other
-picture cards. In the picker's alphabetical view, a card whose integration is missing opens a note
-saying what to install.
+picture cards. A card whose integration is missing is greyed out in the picker, with a note saying
+what to install.
 
 ### From Home Assistant integrations
 
@@ -156,6 +164,17 @@ saying what to install.
 | **Ombi Requests** | Ombi | Pending and approved requests, and new requests |
 | **UniFi Network** | UniFi Network | Devices, clients and internet traffic at a glance |
 | **Unraid** | An Unraid integration | Array usage, CPU, memory, disks and containers |
+| **GitHub** | GitHub | Stars, forks, issues, pull requests and the latest release, commit, issue and pull request |
+| **Uptime monitors** | Uptime Kuma or UptimeRobot | Which monitors are up or down, response times, uptime and certificates |
+| **Speedtest** | Speedtest.net | Download, upload and ping, with history and a Run test button |
+| **UPS** | APC UPS Daemon or Network UPS Tools | Charge, runtime, load, power and voltages |
+| **Xbox** | Xbox | Console control and remote, your profile and gamerscore, friends online |
+| **Radio** | Radio Browser and a media player | Internet radio stations on any speaker, with favourites |
+
+!!! info "Added in 1.4.3"
+
+    GitHub, Uptime monitors, Speedtest, UPS, Xbox and Radio. Xbox and Radio are in the picker's
+    **Information** category, the others under **Homelab**.
 
 **Downloads**
 
@@ -206,6 +225,67 @@ saying what to install.
 
 : Array usage, CPU, memory, the hottest disk and the running containers. Tapping opens a summary
   with a button to the Unraid page.
+
+**GitHub**
+
+: Reads the repositories added to Home Assistant's GitHub integration. **Layout** shows one
+  repository with its numbers (stars, forks, issues, pull requests, optionally watchers) and its
+  latest release and commit, or a list with stars, issues and pull requests per repository. The
+  settings choose which numbers and repositories appear. The dialog has an **Overview** of every
+  count (merged pull requests, discussions and release downloads too) and an **Activity** tab with
+  the latest release, tag, commit, issue, pull request and discussion; tap one to open it on GitHub.
+  Some of these sensors are disabled in Home Assistant by default.
+
+**Uptime monitors**
+
+: Every Uptime Kuma and UptimeRobot monitor, worst first. The settings choose a **List** (status,
+  response time, uptime and, for Uptime Kuma HTTPS monitors, days until the certificate expires),
+  a **Grid** of coloured tiles or a **Summary** of how many are up, down and paused; **Show** all
+  monitors or only the ones with a problem; sort by status, name or response time; the uptime
+  period (24 hours, 30 days, 365 days or off); and which monitors to include. The dialog lists all
+  monitors or only problems; tap one for its address, type, average response, uptime over each
+  period and certificate, and for UptimeRobot a switch to pause or resume it.
+
+**Speedtest**
+
+: A gauge of the last download speed, with upload, ping and the test server. **Run test** asks Home
+  Assistant to run a new test (`homeassistant.update_entity`, which takes about half a minute and
+  uses data); the button can be hidden. The dialog adds a **History** tab with download, upload and
+  ping over the last day, 3, 7 or 30 days (set in the card's settings, with the gauge's maximum).
+
+**UPS**
+
+: Charge, runtime, load and power of a UPS, its state (on mains, charging, on battery, low battery)
+  and the input and output voltage. The dialog's **Details** tab adds battery voltage, rated power,
+  temperature, the last transfer and how many there were, the last self-test, the battery date and
+  the model, as far as the integration reports them. With several UPSes the settings pick one.
+  APC units are read through the **APC UPS Daemon** integration, which needs `apcupsd` running on
+  the computer the UPS is plugged into; any make works through **Network UPS Tools**, which needs a
+  NUT server. Some sensors (temperature, transfers, voltages) are disabled in Home Assistant by
+  default: enable the ones you want to see.
+
+**Xbox**
+
+: Needs Home Assistant's Xbox integration, signed in with your Microsoft account. The card shows the
+  console (on or off, what is playing, with the game art) and your profile's gamerscore and friends
+  online, with power and media buttons. The dialog has **Console** (power, previous, play or pause,
+  next, volume and mute, and the console's storage), **Remote** (the d-pad, A, B, X and Y, View,
+  Xbox and Menu, and Back, Home and Guide, sent with `remote.send_command`), **Profile** (gamerpic,
+  status, Game Pass, gamerscore, followers, and the game being played with its achievements and
+  progress) and **Friends** (everyone the integration follows, who is online and what they play).
+  The settings pick the console and which person is you, what the card shows, and whether the
+  Friends tab starts with only friends who are online. Remote control needs the console's remote
+  features switched on in its settings.
+
+**Radio**
+
+: Internet radio from Home Assistant's Radio Browser integration, played on a media player you
+  choose in the card's settings. **Find stations** there browses Radio Browser (popular stations,
+  categories, countries, languages and local stations); tap the star to make a station a favourite,
+  and reorder or remove favourites in the list above. The card shows what is playing with pause and
+  stop, and the favourites as tiles: tap one to play it. The dialog has the favourites and the full
+  browser. A station is resolved to its stream address before it is sent to the player, so any
+  player that plays internet streams works (Cast, Sonos, Music Assistant and most smart speakers).
 
 ### From connected apps
 

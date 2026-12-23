@@ -9,6 +9,10 @@ empty every launch.
 If something is wrong and you do not know why, reproduce it and then read the log. It is also the
 right thing to attach to a bug report; there is a copy button.
 
+When the problem is on Home Assistant's side (an integration failing, an automation erroring),
+**Settings › Connection › Home Assistant logs** shows Home Assistant's own log without opening its
+web interface, filtered by level and with a copy button. It needs an administrator account.
+
 !!! note
 
     The log can name entities and Home Assistant addresses. Have a look before pasting it into a
