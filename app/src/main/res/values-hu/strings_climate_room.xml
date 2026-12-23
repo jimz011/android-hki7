@@ -87,6 +87,15 @@
         <item>A termosztát párbeszédpanelek megjeleníthetik a radiátorventilátorokat: adjon hozzá be-/kikapcsolókat a termosztát párbeszédpanel-beállításaihoz, és kapcsolja át őket közvetlenül a hőmérséklet-szabályozás alatt.</item>
         <item>A párásító párbeszédpanelen van egy Kikapcsolás gomb.</item>
         <item>Az eszközök vegyes csoportjában lévő termosztátok ugyanazt a párbeszédpanelt nyitják meg, mint mindenhol, a választott tárcsával, lépésmérettel és ventilátorokkal.</item>
+        <item>A párbeszédablak Tevékenység nézete egészben görgethető, így a változások listája sosem szorul össze a grafikonok alatt.</item>
+        <item>Fénykedvencek: mentsd el az aktuális színt vagy színhőmérsékletet a csillag gombbal, és egy koppintással állítsd vissza.</item>
+        <item>A fény párbeszédablaka megnevezi a választott színt, és minden színkörön van pontos színválasztó R/G/B, HEX és H/S/V értékekkel.</item>
+        <item>A Home Assistant saját értesítései megjelennek az értesítési panelen; ha ott elvetsz egyet, a Home Assistantben is elvetődik.</item>
+        <item>A Beállítások › Kapcsolat › Home Assistant naplók a Home Assistant naplóját mutatja szintszűrőkkel és másolással.</item>
+        <item>Unraid: egy üres lemezhely már nem számít figyelmet igénylő lemeznek.</item>
+        <item>Immich: csippents, húzz és koppints duplán egy fotó nagyításához.</item>
+        <item>Új widgetek: GitHub, Uptime Kuma és UptimeRobot monitorok, Xbox, Speedtest, UPS és Radio Browser.</item>
+        <item>A widgetválasztó kiszürkíti azokat a widgeteket, amelyek integrációja nincs beállítva a Home Assistantben, és megmondja, mit kell telepíteni.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

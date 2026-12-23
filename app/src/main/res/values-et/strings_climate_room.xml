@@ -87,6 +87,15 @@
         <item>Termostaadi dialoogiakendes saab kuvada radiaatoriventilaatorid: lisada termostaadi dialoogiseadetesse sisse/välja lülitid ja lülitada need otse temperatuuriregulaatori alla.</item>
         <item>Niisutaja dialoogiaknas on nupp Lülita välja.</item>
         <item>Erinevate seadmete rühma termostaadid avavad sama dialoogi, mis kõikjal mujal, teie valitud ketta, astme suuruse ja ventilaatoritega.</item>
+        <item>Dialoogi tegevusvaade keritakse tervikuna, nii et muudatuste loend ei jää kunagi graafikute alla kokku surutuks.</item>
+        <item>Valguste lemmikud: salvesta praegune värv või värvitemperatuur tähenupuga ja rakenda see ühe puudutusega uuesti.</item>
+        <item>Valguse dialoog nimetab valitud värvi ja igal värviratal on täpne valija R/G/B, HEX ja H/S/V väärtustega.</item>
+        <item>Home Assistanti enda teavitused ilmuvad teavituspaneelile; kui loobud ühest seal, loobutakse sellest ka Home Assistantis.</item>
+        <item>Seaded › Ühendus › Home Assistanti logid näitab Home Assistanti logi tasemefiltrite ja kopeerimisega.</item>
+        <item>Unraid: tühja kettapesa ei loeta enam tähelepanu vajavaks kettaks.</item>
+        <item>Immich: näpista, lohista ja topeltpuuduta foto suurendamiseks.</item>
+        <item>Uued vidinad: GitHub, Uptime Kuma ja UptimeRobot monitorid, Xbox, Speedtest, UPS ja Radio Browser.</item>
+        <item>Vidinavalija muudab halliks vidinad, mille integratsiooni pole Home Assistantis seadistatud, ja ütleb, mida installida.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

@@ -104,6 +104,15 @@
         <item>Termostatdialoger kan vise radiatorvifter: legg til av/på-brytere i termostatens dialoginnstillinger og bytt dem rett under temperaturkontrollen.</item>
         <item>Luftfukterdialogen har en Slå av-knapp.</item>
         <item>Termostater i en blandet gruppe enheter åpner den samme dialogen som alle andre steder, med skiven, trinnstørrelsen og viftene du valgte.</item>
+        <item>Aktivitet-visningen i en dialog ruller som en helhet, så listen over endringer blir aldri klemt sammen under grafene.</item>
+        <item>Lysfavoritter: lagre gjeldende farge eller fargetemperatur med stjerneknappen og bruk den igjen med ett trykk.</item>
+        <item>Lysdialogen navngir fargen du valgte, og hvert fargehjul har en nøyaktig velger med R/G/B-, HEX- og H/S/V-verdier.</item>
+        <item>Home Assistants egne varsler vises i varselpanelet; avviser du ett der, avvises det også i Home Assistant.</item>
+        <item>Innstillinger › Tilkobling › Home Assistant-logger viser loggen til Home Assistant, med nivåfiltre og kopiering.</item>
+        <item>Unraid: en tom diskplass teller ikke lenger som en disk som trenger oppmerksomhet.</item>
+        <item>Immich: knip, dra og dobbelttrykk for å zoome inn på et bilde.</item>
+        <item>Nye widgeter: GitHub, Uptime Kuma- og UptimeRobot-overvåkere, Xbox, Speedtest, UPS og Radio Browser.</item>
+        <item>Widgetvelgeren gråer ut widgeter der integrasjonen ikke er satt opp i Home Assistant, og sier hva du må installere.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

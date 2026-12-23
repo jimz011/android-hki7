@@ -653,6 +653,15 @@
         <item>Les boîtes de dialogue du thermostat peuvent afficher les ventilateurs des radiateurs : ajoutez des interrupteurs marche/arrêt dans les paramètres de la boîte de dialogue du thermostat et activez-les directement sous le contrôle de la température.</item>
         <item>La boîte de dialogue de l\'humidificateur comporte un bouton Désactiver.</item>
         <item>Les thermostats d\'un groupe mixte d\'appareils ouvrent la même boîte de dialogue que partout ailleurs, avec le cadran, la taille de pas et les ventilateurs que vous avez choisis.</item>
+        <item>La vue Activité d\'une boîte de dialogue défile en entier, la liste des changements n\'est donc plus écrasée sous les graphiques.</item>
+        <item>Favoris pour les lumières : enregistrez la couleur ou la température de couleur actuelle avec le bouton étoile et réappliquez-la d\'un seul geste.</item>
+        <item>La boîte de dialogue des lumières nomme la couleur choisie, et chaque roue chromatique dispose d\'un sélecteur précis avec valeurs R/V/B, HEX et T/S/V.</item>
+        <item>Les notifications de Home Assistant apparaissent dans le panneau des notifications ; en ignorer une ici l\'ignore aussi dans Home Assistant.</item>
+        <item>Réglages › Connexion › Journaux Home Assistant affiche le journal de Home Assistant, avec filtres par niveau et copie.</item>
+        <item>Unraid : un emplacement de disque vide ne compte plus comme un disque nécessitant votre attention.</item>
+        <item>Immich : pincez, faites glisser et touchez deux fois pour zoomer sur une photo.</item>
+        <item>Nouveaux widgets : GitHub, moniteurs Uptime Kuma et UptimeRobot, Xbox, Speedtest, onduleur et Radio Browser.</item>
+        <item>Le sélecteur de widgets grise ceux dont l\'intégration n\'est pas configurée dans Home Assistant et indique quoi installer.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

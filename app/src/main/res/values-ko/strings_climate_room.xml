@@ -6,6 +6,15 @@
         <item>온도 조절기 대화상자에 라디에이터 팬이 표시될 수 있습니다. 온도 조절기 대화상자 설정에 켜기/끄기 스위치를 추가하고 온도 제어 바로 아래에서 스위치를 전환하세요.</item>
         <item>가습기 대화 상자에는 끄기 버튼이 있습니다.</item>
         <item>혼합된 장치 그룹의 온도 조절 장치는 사용자가 선택한 다이얼, 단계 크기 및 팬을 사용하여 다른 모든 장치와 동일한 대화 상자를 엽니다.</item>
+        <item>대화 상자의 활동 보기가 전체로 스크롤되어 변경 목록이 그래프 아래에서 눌리지 않습니다.</item>
+        <item>조명 즐겨찾기: 현재 색상이나 색온도를 별 버튼으로 저장하고 한 번 탭으로 다시 적용하세요.</item>
+        <item>조명 대화 상자가 선택한 색상의 이름을 보여 주고, 모든 색상환에 R/G/B, HEX, H/S/V 값을 쓰는 정밀 선택기가 생겼습니다.</item>
+        <item>Home Assistant 자체 알림이 알림 패널에 표시되며, 거기서 닫으면 Home Assistant에서도 닫힙니다.</item>
+        <item>설정 › 연결 › Home Assistant 로그에서 수준 필터와 복사 기능으로 Home Assistant 로그를 볼 수 있습니다.</item>
+        <item>Unraid: 빈 디스크 슬롯이 더 이상 주의가 필요한 디스크로 집계되지 않습니다.</item>
+        <item>Immich: 핀치, 드래그, 두 번 탭으로 사진을 확대할 수 있습니다.</item>
+        <item>새 위젯: GitHub, Uptime Kuma 및 UptimeRobot 모니터, Xbox, Speedtest, UPS, Radio Browser.</item>
+        <item>위젯 선택기에서 Home Assistant에 통합이 설정되지 않은 위젯은 회색으로 표시되고 무엇을 설치해야 하는지 알려 줍니다.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

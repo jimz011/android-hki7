@@ -87,6 +87,15 @@
         <item>Dialógové okná termostatu môžu zobrazovať ventilátory radiátorov: pridajte prepínače zapnutia/vypnutia v dialógových nastaveniach termostatu a prepnite ich priamo pod ovládaním teploty.</item>
         <item>Dialógové okno zvlhčovača obsahuje tlačidlo Vypnúť.</item>
         <item>Termostaty v zmiešanej skupine zariadení otvárajú rovnaké dialógové okno ako všade inde, s číselníkom, veľkosťou kroku a ventilátormi, ktoré ste si vybrali.</item>
+        <item>Zobrazenie Aktivita v dialógu sa posúva ako celok, takže zoznam zmien už nikdy nie je stlačený pod grafmi.</item>
+        <item>Obľúbené pre svetlá: uložte aktuálnu farbu alebo teplotu farby tlačidlom s hviezdičkou a jedným ťuknutím ju znova nastavte.</item>
+        <item>Dialóg svetla pomenuje zvolenú farbu a každé farebné koleso má presný výber s hodnotami R/G/B, HEX a H/S/V.</item>
+        <item>Vlastné upozornenia Home Assistant sa zobrazujú na paneli upozornení; keď jedno zatvoríte tam, zatvorí sa aj v Home Assistant.</item>
+        <item>Nastavenia › Pripojenie › Denníky Home Assistant zobrazia denník Home Assistant s filtrami úrovní a kopírovaním.</item>
+        <item>Unraid: prázdny slot disku sa už nepočíta ako disk vyžadujúci pozornosť.</item>
+        <item>Immich: stiahnutím prstov, ťahaním a dvojitým ťuknutím priblížite fotku.</item>
+        <item>Nové widgety: GitHub, monitory Uptime Kuma a UptimeRobot, Xbox, Speedtest, UPS a Radio Browser.</item>
+        <item>Výber widgetov zašedí widgety, ktorých integrácia nie je v Home Assistant nastavená, a povie, čo nainštalovať.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

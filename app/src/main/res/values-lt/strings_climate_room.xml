@@ -87,6 +87,15 @@
         <item>Termostato dialogo lange gali būti rodomi radiatorių ventiliatoriai: pridėkite įjungimo / išjungimo jungiklius termostato dialogo nustatymuose ir perjunkite juos tiesiai po temperatūros valdikliu.</item>
         <item>Drėkintuvo dialogo lange yra mygtukas Išjungti.</item>
         <item>Termostatai mišrioje įrenginių grupėje atidaro tą patį dialogo langą, kaip ir visur kitur, su pasirinktu ratuku, žingsnio dydžiu ir ventiliatoriais.</item>
+        <item>Dialogo veiklos rodinys slenka kaip visuma, todėl pakeitimų sąrašas niekada nebesuspaudžiamas po grafikais.</item>
+        <item>Šviesų mėgstamiausi: išsaugokite dabartinę spalvą ar spalvos temperatūrą žvaigždutės mygtuku ir vienu bakstelėjimu vėl ją nustatykite.</item>
+        <item>Šviesos dialogas įvardija pasirinktą spalvą, o kiekvienas spalvų ratas turi tikslų parinkiklį su R/G/B, HEX ir H/S/V reikšmėmis.</item>
+        <item>Paties Home Assistant pranešimai rodomi pranešimų skydelyje; ten atmetus pranešimą, jis atmetamas ir Home Assistant.</item>
+        <item>Nustatymai › Ryšys › Home Assistant žurnalai rodo Home Assistant žurnalą su lygių filtrais ir kopijavimu.</item>
+        <item>Unraid: tuščias disko lizdas nebeskaičiuojamas kaip diskas, kuriam reikia dėmesio.</item>
+        <item>Immich: suimkite, vilkite ir dukart bakstelėkite, kad priartintumėte nuotrauką.</item>
+        <item>Nauji valdikliai: GitHub, Uptime Kuma ir UptimeRobot stebėsenos, Xbox, Speedtest, UPS ir Radio Browser.</item>
+        <item>Valdiklių parinkiklis papilkina valdiklius, kurių integracija nenustatyta Home Assistant, ir nurodo, ką įdiegti.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

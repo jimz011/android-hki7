@@ -87,6 +87,15 @@
         <item>Termostata dialoglodziņos var parādīt radiatoru ventilatorus: pievienojiet ieslēgšanas/izslēgšanas slēdžus termostata dialoglodziņu iestatījumos un pārslēdziet tos tieši zem temperatūras kontroles.</item>
         <item>Mitrinātāja dialoglodziņā ir poga Izslēgt.</item>
         <item>Termostati jauktā ierīču grupā atver to pašu dialoglodziņu kā visur citur, izmantojot jūsu izvēlēto ciparnīcu, pakāpiena izmēru un ventilatorus.</item>
+        <item>Dialoga skats Aktivitāte tiek ritināts kā viens veselums, tāpēc izmaiņu saraksts vairs netiek saspiests zem grafikiem.</item>
+        <item>Gaismu izlase: saglabājiet pašreizējo krāsu vai krāsu temperatūru ar zvaigznītes pogu un iestatiet to vēlreiz ar vienu pieskārienu.</item>
+        <item>Gaismas dialogs nosauc izvēlēto krāsu, un katram krāsu ritenim ir precīzs atlasītājs ar R/G/B, HEX un H/S/V vērtībām.</item>
+        <item>Paša Home Assistant paziņojumi parādās paziņojumu panelī; noraidot vienu tur, tas tiek noraidīts arī Home Assistant.</item>
+        <item>Iestatījumi › Savienojums › Home Assistant žurnāli rāda Home Assistant žurnālu ar līmeņu filtriem un kopēšanu.</item>
+        <item>Unraid: tukša diska vieta vairs netiek uzskatīta par disku, kam nepieciešama uzmanība.</item>
+        <item>Immich: savelciet pirkstus, velciet un divreiz pieskarieties, lai tuvinātu fotoattēlu.</item>
+        <item>Jauni logrīki: GitHub, Uptime Kuma un UptimeRobot monitori, Xbox, Speedtest, UPS un Radio Browser.</item>
+        <item>Logrīku atlasītājs padara pelēkus logrīkus, kuru integrācija nav iestatīta Home Assistant, un norāda, kas jāinstalē.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

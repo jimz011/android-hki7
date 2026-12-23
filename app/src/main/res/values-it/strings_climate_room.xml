@@ -646,6 +646,15 @@
         <item>Le finestre di dialogo del termostato possono mostrare le ventole del radiatore: aggiungi interruttori di accensione/spegnimento nelle impostazioni di dialogo del termostato e attivali direttamente sotto il controllo della temperatura.</item>
         <item>La finestra di dialogo dell\'umidificatore dispone di un pulsante di spegnimento.</item>
         <item>I termostati in un gruppo misto di dispositivi aprono la stessa finestra di dialogo di qualsiasi altro dispositivo, con il quadrante, la dimensione del gradino e le ventole che hai scelto.</item>
+        <item>La vista Attività di una finestra scorre per intero, così l\'elenco delle modifiche non resta mai schiacciato sotto i grafici.</item>
+        <item>Preferiti per le luci: salva il colore o la temperatura colore attuale con il pulsante a stella e riapplicalo con un tocco.</item>
+        <item>La finestra delle luci dà un nome al colore scelto, e ogni ruota dei colori ha un selettore preciso con valori R/G/B, HEX e H/S/V.</item>
+        <item>Le notifiche di Home Assistant compaiono nel pannello notifiche; ignorarne una lì la ignora anche in Home Assistant.</item>
+        <item>Impostazioni › Connessione › Log di Home Assistant mostra il log di Home Assistant, con filtri per livello e copia.</item>
+        <item>Unraid: uno slot disco vuoto non conta più come disco che richiede attenzione.</item>
+        <item>Immich: pizzica, trascina e tocca due volte per ingrandire una foto.</item>
+        <item>Nuovi widget: GitHub, monitor Uptime Kuma e UptimeRobot, Xbox, Speedtest, UPS e Radio Browser.</item>
+        <item>Il selettore dei widget rende grigi quelli la cui integrazione non è configurata in Home Assistant e indica cosa installare.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

@@ -6,6 +6,15 @@
         <item>恒温器对话框可以显示散热器风扇：在恒温器的对话框设置中添加开/关开关，并在温度控制下直接切换它们。</item>
         <item>加湿器对话框有一个“关闭”按钮。</item>
         <item>混合设备组中的恒温器会像其他地方一样打开相同的对话框，其中包含您选择的刻度盘、步长和风扇。</item>
+        <item>对话框的“活动”视图现在整体滚动，变更列表不会再被挤压在图表下方。</item>
+        <item>灯光收藏：用星形按钮保存当前颜色或色温，一点即可重新应用。</item>
+        <item>灯光对话框会显示所选颜色的名称，每个色轮都有可输入 R/G/B、HEX 和 H/S/V 值的精确取色器。</item>
+        <item>Home Assistant 自身的通知会显示在通知面板中；在此关闭一条通知，也会在 Home Assistant 中关闭它。</item>
+        <item>“设置 › 连接 › Home Assistant 日志”可查看 Home Assistant 的日志，支持按级别筛选和复制。</item>
+        <item>Unraid：空的磁盘插槽不再被算作需要注意的磁盘。</item>
+        <item>Immich：双指缩放、拖动和双击即可放大照片。</item>
+        <item>新小组件：GitHub、Uptime Kuma 和 UptimeRobot 监控、Xbox、Speedtest、UPS 和 Radio Browser。</item>
+        <item>小组件选择器会将未在 Home Assistant 中设置对应集成的小组件显示为灰色，并说明需要安装什么。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

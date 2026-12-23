@@ -2735,6 +2735,22 @@ ui_your_automations_and_devices_will_be_unavailable_briefly_h_8a8572e,,Your auto
 ui_your_dashboard_is_ready_0719f75,,Your dashboard is ready,,needs translation
 ui_your_home_72412fa,,Your home,,needs translation
 ui_your_location_is_shared_only_with_your_own_home_c75bd6d,,Your location is shared only with your own Home Assistant server. It is ,,needs translation; don't translate Home Assistant; keep the space at the start/end
+notification_ha_section,,Home Assistant,,needs translation; don't translate Home Assistant
+notification_ha_dismiss,,Dismiss,,needs translation
+notification_ha_dismiss_all,,Dismiss all,,needs translation
+ha_logs_title,,Home Assistant logs,,needs translation; don't translate Home Assistant
+ha_logs_subtitle,,"Home Assistant's own core log, as in Settings › System › Logs. Administrators only.",,needs translation; don't translate Home Assistant
+ha_logs_condensed,,Condensed,,needs translation
+ha_logs_full,,Full log,,needs translation
+ha_logs_refresh,,Refresh,,needs translation
+ha_logs_copy,,Copy the shown entries,,needs translation
+ha_logs_level_error,,Errors,,needs translation
+ha_logs_level_warning,,Warnings,,needs translation
+ha_logs_level_info,,Info,,needs translation
+ha_logs_level_debug,,Debug,,needs translation
+ha_logs_empty,,Nothing logged at these levels.,,needs translation
+ha_logs_admin_only,,Only Home Assistant administrators can read its logs. Sign in with an administrator account to see them here.,,needs translation; don't translate Home Assistant
+ha_logs_raw_unavailable,,This Home Assistant doesn't serve a log file. Use Condensed instead.,,needs translation; don't translate Home Assistant
 nav_unifi,,UniFi,,needs translation
 nav_unraid,,Unraid,,needs translation
 nav_nzbhydra,,NZBHydra,,needs translation
@@ -3007,6 +3023,7 @@ unraid_role_other,,Other disks,,needs translation
 unraid_disk_active,,Active,,needs translation
 unraid_disk_spun_down,,Spun down,,needs translation
 unraid_disk_problem,,Needs attention,,needs translation
+unraid_disk_empty_slot,,Empty slot,,needs translation
 unraid_disk_healthy,,Healthy,,needs translation
 unraid_disk_details,,Details,,needs translation
 unraid_temperature,,Temperature,,needs translation
@@ -3471,6 +3488,237 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,,needs translation
 authentik_remove,,Remove app password,,needs translation
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,,needs translation; don't translate HKI 7
+iw_ago,,%1$s ago,,needs translation; app fills in %1$s — keep them
+iw_since,,since %1$s,,needs translation; app fills in %1$s — keep them
+iw_layout,,Layout,,needs translation
+iw_sort,,Sort by,,needs translation
+iw_sort_name,,Name,,needs translation
+iw_off,,Off,,needs translation
+iw_shown_title,,Shown on the card,,needs translation
+iw_selection_hint,,"Switch off what this card should leave out. With everything on, new ones appear by themselves.",,needs translation
+iw_tab_overview,,Overview,,needs translation
+iw_tab_activity,,Activity,,needs translation
+iw_tab_details,,Details,,needs translation
+iw_tab_history,,History,,needs translation
+iw_history_range,,History range,,needs translation
+iw_no_history,,No history recorded for this period.,,needs translation
+iw_requires_github,,Set up the GitHub integration in Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_uptime,,Set up the Uptime Kuma or UptimeRobot integration in Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_xbox,,Set up the Xbox integration in Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_speedtest,,Set up the Speedtest.net integration in Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_ups,,Set up the APC UPS Daemon or Network UPS Tools (NUT) integration in Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_radio,,Set up the Radio Browser integration in Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_adaptive_lighting,,Install the Adaptive Lighting integration (HACS) in Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_calendar,,Add a calendar integration to Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_camera,,Add a camera to Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_vacuum,,Add a robot vacuum to Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_weather,,Add a weather integration to Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_requires_media_player,,Add a media player to Home Assistant first.,,needs translation; don't translate Home Assistant
+iw_github_title,,GitHub,,needs translation
+iw_github_description,,"Stars, issues, pull requests and the latest releases of your repositories",,needs translation
+iw_github_none,,No repositories found. Add one to the GitHub integration in Home Assistant.,,needs translation; don't translate Home Assistant
+iw_github_open_issues,,%1$s open issues,,needs translation; app fills in %1$s — keep them
+iw_github_stars,,Stars,,needs translation
+iw_github_forks,,Forks,,needs translation
+iw_github_issues,,Issues,,needs translation
+iw_github_pulls,,Pull requests,,needs translation
+iw_github_merged,,Merged,,needs translation
+iw_github_watchers,,Watchers,,needs translation
+iw_github_discussions,,Discussions,,needs translation
+iw_github_downloads,,Release downloads,,needs translation
+iw_github_latest_release,,Latest release,,needs translation
+iw_github_latest_tag,,Latest tag,,needs translation
+iw_github_latest_commit,,Latest commit,,needs translation
+iw_github_latest_issue,,Latest issue,,needs translation
+iw_github_latest_pull,,Latest pull request,,needs translation
+iw_github_latest_discussion,,Latest discussion,,needs translation
+iw_github_open,,Open on GitHub,,needs translation
+iw_github_repos,,Repositories,,needs translation
+iw_github_layout_single,,One repository,,needs translation
+iw_github_layout_list,,List,,needs translation
+iw_uptime_title,,Uptime monitors,,needs translation
+iw_uptime_description,,"Your Uptime Kuma and UptimeRobot monitors: what is up, what is down, response times and uptime",,needs translation
+iw_uptime_none,,No monitors found. Check the Uptime Kuma or UptimeRobot integration in Home Assistant.,,needs translation; don't translate Home Assistant
+iw_uptime_up,,Up,,needs translation
+iw_uptime_down,,Down,,needs translation
+iw_uptime_pending,,Pending,,needs translation
+iw_uptime_maintenance,,Maintenance,,needs translation
+iw_uptime_paused,,Paused,,needs translation
+iw_uptime_unknown,,Unknown,,needs translation
+iw_uptime_all_up,,All up,,needs translation
+iw_uptime_n_down,,%1$d down,,needs translation; app fills in %1$d — keep them
+iw_uptime_no_problems,,Every monitor is up.,,needs translation
+iw_uptime_average,,Uptime %1$s,,needs translation; app fills in %1$s — keep them
+iw_uptime_cert_days,,Cert %1$d d,,needs translation; app fills in %1$d — keep them
+iw_uptime_tab_all,,All,,needs translation
+iw_uptime_tab_problems,,Problems,,needs translation
+iw_uptime_url,,Address,,needs translation
+iw_uptime_type,,Type,,needs translation
+iw_uptime_avg_response,,Average response (24 h),,needs translation
+iw_uptime_ratio,,Uptime %1$s,,needs translation; app fills in %1$s — keep them
+iw_uptime_cert,,Certificate expires in,,needs translation
+iw_uptime_monitoring,,Monitoring,,needs translation
+iw_uptime_layout_list,,List,,needs translation
+iw_uptime_layout_grid,,Grid,,needs translation
+iw_uptime_layout_summary,,Summary,,needs translation
+iw_uptime_show,,Show,,needs translation
+iw_uptime_only_problems,,Only problems,,needs translation
+iw_uptime_sort_status,,Status,,needs translation
+iw_uptime_sort_response,,Response time,,needs translation
+iw_uptime_period,,Uptime period,,needs translation
+iw_uptime_show_response,,Show response times,,needs translation
+iw_uptime_show_cert,,Show certificate expiry,,needs translation
+iw_uptime_show_cert_hint,,Uptime Kuma HTTPS monitors only,,needs translation
+iw_uptime_monitors,,Monitors,,needs translation
+iw_xbox_title,,Xbox,,needs translation
+iw_xbox_description,,"Control your Xbox, see what you and your friends are playing, your gamerscore and achievements",,needs translation
+iw_xbox_none,,No Xbox found. Set up the Xbox integration in Home Assistant.,,needs translation; don't translate Home Assistant
+iw_xbox_on,,On,,needs translation
+iw_xbox_off,,Off,,needs translation
+iw_xbox_online,,Online,,needs translation
+iw_xbox_offline,,Offline,,needs translation
+iw_xbox_home,,Home,,needs translation
+iw_xbox_back,,Back,,needs translation
+iw_xbox_guide,,Guide,,needs translation
+iw_xbox_nothing_playing,,Nothing playing,,needs translation
+iw_xbox_now_playing,,Now playing,,needs translation
+iw_xbox_gamerscore,,Gamerscore,,needs translation
+iw_xbox_achievements,,Achievements,,needs translation
+iw_xbox_friends,,Friends,,needs translation
+iw_xbox_friends_online,,Friends online,,needs translation
+iw_xbox_followers,,Followers,,needs translation
+iw_xbox_following,,Following,,needs translation
+iw_xbox_game_pass,,Game Pass,,needs translation
+iw_xbox_last_online,,Last online,,needs translation
+iw_xbox_party,,Party,,needs translation
+iw_xbox_storage,,Storage,,needs translation
+iw_xbox_free,,Free,,needs translation
+iw_xbox_total,,Total,,needs translation
+iw_xbox_no_remote,,This console has no remote in Home Assistant.,,needs translation; don't translate Home Assistant
+iw_xbox_no_friends_online,,No friends online right now.,,needs translation
+iw_xbox_tab_console,,Console,,needs translation
+iw_xbox_tab_remote,,Remote,,needs translation
+iw_xbox_tab_profile,,Profile,,needs translation
+iw_xbox_tab_friends,,Friends,,needs translation
+iw_xbox_which_console,,Console,,needs translation
+iw_xbox_which_profile,,Your profile,,needs translation
+iw_xbox_show_art,,Game art as background,,needs translation
+iw_xbox_show_art_hint,,On half-width cards,,needs translation
+iw_xbox_show_controls,,Media controls,,needs translation
+iw_xbox_online_only,,Only friends who are online,,needs translation
+iw_xbox_online_only_hint,,In the Friends tab,,needs translation
+iw_xbox_requirements,,"Needs the Xbox integration in Home Assistant, signed in with your Microsoft account. Consoles need remote features switched on in their settings; friends appear once you add them to the integration.",,needs translation; don't translate Home Assistant
+iw_speedtest_title,,Speedtest,,needs translation
+iw_speedtest_description,,"Download, upload and ping from Speedtest.net, with history and a button to run a test",,needs translation
+iw_speedtest_none,,No Speedtest.net sensors found. Set up the Speedtest.net integration in Home Assistant.,,needs translation; don't translate Home Assistant
+iw_speedtest_download,,Download,,needs translation
+iw_speedtest_upload,,Upload,,needs translation
+iw_speedtest_ping,,Ping,,needs translation
+iw_speedtest_run,,Run test,,needs translation
+iw_speedtest_server,,Server,,needs translation
+iw_speedtest_last_run,,Last test,,needs translation
+iw_speedtest_min_avg_max,,min %1$s · avg %2$s · max %3$s,,needs translation; app fills in %1$s %2$s %3$s — keep them
+iw_speedtest_scale,,Gauge maximum (Mbit/s),,needs translation
+iw_speedtest_run_button,,Run test button,,needs translation
+iw_speedtest_run_hint,,A test takes about half a minute and uses data,,needs translation
+iw_ups_title,,UPS,,needs translation
+iw_ups_description,,"Battery, runtime, load and power of a UPS through APC UPS Daemon or Network UPS Tools",,needs translation
+iw_ups_none,,No UPS found. Set up APC UPS Daemon or Network UPS Tools (NUT) in Home Assistant.,,needs translation; don't translate Home Assistant
+iw_ups_online,,On mains,,needs translation
+iw_ups_charging,,Charging,,needs translation
+iw_ups_on_battery,,On battery,,needs translation
+iw_ups_low_battery,,Low battery,,needs translation
+iw_ups_offline,,Offline,,needs translation
+iw_ups_battery,,Battery,,needs translation
+iw_ups_runtime,,Runtime,,needs translation
+iw_ups_load,,Load,,needs translation
+iw_ups_power,,Power,,needs translation
+iw_ups_input,,In,,needs translation
+iw_ups_output,,Out,,needs translation
+iw_ups_input_voltage,,Input voltage,,needs translation
+iw_ups_output_voltage,,Output voltage,,needs translation
+iw_ups_battery_voltage,,Battery voltage,,needs translation
+iw_ups_nominal_power,,Rated power,,needs translation
+iw_ups_temperature,,Temperature,,needs translation
+iw_ups_last_transfer,,Last transfer,,needs translation
+iw_ups_transfers,,Transfers to battery,,needs translation
+iw_ups_self_test,,Self-test,,needs translation
+iw_ups_battery_date,,Battery replaced,,needs translation
+iw_ups_model,,Model,,needs translation
+iw_ups_source,,Integration,,needs translation
+iw_ups_which,,UPS,,needs translation
+iw_ups_show_power,,Show power,,needs translation
+iw_ups_show_voltage,,Show voltages,,needs translation
+iw_ups_requirements,,"Needs a UPS that Home Assistant can read: APC units through the APC UPS Daemon integration (apcupsd running on a computer the UPS is plugged into), or any make through Network UPS Tools (a NUT server). Turn on the sensors you want to see; some are off by default.",,needs translation; don't translate Home Assistant
+iw_radio_title,,Radio,,needs translation
+iw_radio_description,,"Internet radio from Radio Browser on any of your speakers, with your favourite stations one tap away",,needs translation
+iw_radio_pick_player,,Pick a speaker,,needs translation
+iw_radio_setup_hint,,Choose a speaker and your favourite stations in this card's settings.,,needs translation
+iw_radio_idle,,Not playing,,needs translation
+iw_radio_favourites,,Favourites,,needs translation
+iw_radio_browse,,Browse,,needs translation
+iw_radio_no_favourites,,No favourite stations yet. Add them in this card's settings.,,needs translation
+iw_radio_browse_failed,,Could not load Radio Browser. Check the integration in Home Assistant.,,needs translation; don't translate Home Assistant
+iw_radio_empty,,Nothing here.,,needs translation
+iw_radio_filter,,Filter,,needs translation
+iw_radio_player,,Speaker,,needs translation
+iw_radio_player_hint,,The media player the stations play on,,needs translation
+iw_radio_no_players,,No media players found in Home Assistant.,,needs translation; don't translate Home Assistant
+iw_radio_favourites_hint,,Find stations below and tap the star to add them,,needs translation
+iw_radio_find_stations,,Find stations,,needs translation
+iw_radio_hide_browser,,Hide stations,,needs translation
+iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).",,needs translation; don't translate Home Assistant
+light_preset_add,,Save as favourite,,needs translation
+light_preset_added,,Saved as a favourite,,needs translation
+light_preset_exists,,Already a favourite,,needs translation
+light_preset_delete,,Remove favourite,,needs translation
+light_preset_edit_hint,,"Drag to move, × to remove",,needs translation
+light_preset_done,,Done,,needs translation
+color_name_white,,White,,needs translation
+color_name_light_gray,,Light Grey,,needs translation
+color_name_pale,,Pale %1$s,,needs translation; app fills in %1$s — keep them
+color_name_light,,Light %1$s,,needs translation; app fills in %1$s — keep them
+color_name_bright,,Bright %1$s,,needs translation; app fills in %1$s — keep them
+color_name_vivid,,Vivid %1$s,,needs translation; app fills in %1$s — keep them
+color_hue_red,,Red,,needs translation
+color_hue_scarlet,,Scarlet,,needs translation
+color_hue_orange_red,,Orange Red,,needs translation
+color_hue_orange,,Orange,,needs translation
+color_hue_gold,,Gold,,needs translation
+color_hue_yellow,,Yellow,,needs translation
+color_hue_yellow_green,,Yellow Green,,needs translation
+color_hue_chartreuse,,Chartreuse,,needs translation
+color_hue_green,,Green,,needs translation
+color_hue_spring_green,,Spring Green,,needs translation
+color_hue_cyan,,Cyan,,needs translation
+color_hue_turquoise,,Turquoise,,needs translation
+color_hue_sky_blue,,Sky Blue,,needs translation
+color_hue_azure,,Azure,,needs translation
+color_hue_blue,,Blue,,needs translation
+color_hue_indigo,,Indigo,,needs translation
+color_hue_purple,,Purple,,needs translation
+color_hue_violet,,Violet,,needs translation
+color_hue_magenta,,Magenta,,needs translation
+color_hue_pink,,Pink,,needs translation
+color_hue_rose,,Rose,,needs translation
+color_temp_candle,,Candle,,needs translation
+color_temp_very_warm,,Very Warm,,needs translation
+color_temp_warm_white,,Warm White,,needs translation
+color_temp_soft_white,,Soft White,,needs translation
+color_temp_neutral,,Neutral,,needs translation
+color_temp_cool_white,,Cool White,,needs translation
+color_temp_daylight,,Daylight,,needs translation
+color_temp_cool_daylight,,Cool Daylight,,needs translation
+color_picker_open,,Pick an exact colour,,needs translation
+color_picker_close,,Close,,needs translation
+color_picker_mode,,"Switch between RGB, HEX and HSV",,needs translation
+color_picker_hex,,HEX,,needs translation
+color_picker_r,,R,,needs translation
+color_picker_g,,G,,needs translation
+color_picker_b,,B,,needs translation
+color_picker_h,,H,,needs translation
+color_picker_s,,S,,needs translation
+color_picker_v,,V,,needs translation
 logs_title,,Connection log,,needs translation
 logs_subtitle,,What the app's connection to Home Assistant has been doing,,needs translation; don't translate Home Assistant
 logs_empty,,Connection log,,needs translation
@@ -3780,6 +4028,15 @@ cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wher
 cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,,needs translation
 cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,,needs translation
 cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.",,needs translation
+cr_whats_new_1_4_3,6,"A dialog's Activity view scrolls as a whole, so the list of changes is never squeezed under the graphs.",,needs translation
+cr_whats_new_1_4_3,7,Light favourites: save the current colour or colour temperature with the star button and set it again with one tap.,,needs translation
+cr_whats_new_1_4_3,8,"The light dialog names the colour you picked, and every colour wheel has an exact picker with R/G/B, HEX and H/S/V values.",,needs translation
+cr_whats_new_1_4_3,9,Home Assistant's own notifications appear in the notification panel; dismissing one there dismisses it in Home Assistant.,,needs translation; don't translate Home Assistant
+cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Home Assistant's log, with level filters and copy.",,needs translation; don't translate Home Assistant
+cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,,needs translation
+cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.",,needs translation
+cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.",,needs translation
+cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,,needs translation; don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,,needs translation; app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,,needs translation

@@ -87,6 +87,15 @@
         <item>Termostatdialoger kan vise radiatorventilatorer: Tilføj tænd/sluk-kontakter i termostatens dialogindstillinger, og skift dem lige under temperaturkontrollen.</item>
         <item>Befugterens dialogboks har en Sluk-knap.</item>
         <item>Termostater i en blandet gruppe af enheder åbner den samme dialog som alle andre steder med den urskive, trinstørrelse og blæsere, du har valgt.</item>
+        <item>Aktivitet-visningen i en dialog ruller samlet, så listen over ændringer aldrig klemmes sammen under graferne.</item>
+        <item>Lysfavoritter: gem den aktuelle farve eller farvetemperatur med stjerneknappen, og brug den igen med ét tryk.</item>
+        <item>Lysdialogen navngiver den farve, du har valgt, og hvert farvehjul har en præcis vælger med R/G/B-, HEX- og H/S/V-værdier.</item>
+        <item>Home Assistants egne notifikationer vises i notifikationspanelet; afviser du en der, afvises den også i Home Assistant.</item>
+        <item>Indstillinger › Forbindelse › Home Assistant-logfiler viser Home Assistants log med niveaufiltre og kopiering.</item>
+        <item>Unraid: en tom diskplads tæller ikke længere som en disk, der kræver opmærksomhed.</item>
+        <item>Immich: knib, træk og dobbelttryk for at zoome ind på et foto.</item>
+        <item>Nye widgets: GitHub, Uptime Kuma- og UptimeRobot-overvågninger, Xbox, Speedtest, UPS og Radio Browser.</item>
+        <item>Widgetvælgeren gråner widgets ud, hvis integration ikke er sat op i Home Assistant, og fortæller, hvad der skal installeres.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

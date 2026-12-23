@@ -87,6 +87,15 @@
         <item>Dialogurile termostatului pot afișa ventilatoare ale radiatorului: adăugați comutatoare de pornire/oprire în setările de dialog ale termostatului și comutați-le chiar sub controlul temperaturii.</item>
         <item>Dialogul umidificatorului are un buton Oprire.</item>
         <item>Termostatele dintr-un grup mixt de dispozitive deschid același dialog ca peste tot, cu cadranul, dimensiunea treptei și ventilatoarele pe care le-ați ales.</item>
+        <item>Vizualizarea Activitate dintr-un dialog derulează în întregime, așa că lista de modificări nu mai este strivită sub grafice.</item>
+        <item>Favorite pentru lumini: salvează culoarea sau temperatura de culoare curentă cu butonul stea și aplic-o din nou cu o atingere.</item>
+        <item>Dialogul luminii numește culoarea aleasă, iar fiecare roată de culori are un selector exact cu valori R/G/B, HEX și H/S/V.</item>
+        <item>Notificările proprii ale Home Assistant apar în panoul de notificări; închiderea uneia acolo o închide și în Home Assistant.</item>
+        <item>Setări › Conexiune › Jurnale Home Assistant afișează jurnalul Home Assistant, cu filtre de nivel și copiere.</item>
+        <item>Unraid: un slot de disc gol nu mai este numărat ca disc care necesită atenție.</item>
+        <item>Immich: ciupește, trage și atinge de două ori pentru a mări o fotografie.</item>
+        <item>Widgeturi noi: GitHub, monitoare Uptime Kuma și UptimeRobot, Xbox, Speedtest, UPS și Radio Browser.</item>
+        <item>Selectorul de widgeturi le estompează pe cele a căror integrare nu este configurată în Home Assistant și spune ce trebuie instalat.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

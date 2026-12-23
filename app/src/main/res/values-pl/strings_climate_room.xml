@@ -87,6 +87,15 @@
         <item>Okna dialogowe termostatu mogą pokazywać wentylatory grzejników: dodaj przełączniki włączania/wyłączania w ustawieniach okna dialogowego termostatu i przełączaj je bezpośrednio pod kontrolą temperatury.</item>
         <item>Okno dialogowe nawilżacza zawiera przycisk Wyłącz.</item>
         <item>Termostaty w mieszanej grupie urządzeń otwierają to samo okno dialogowe, co wszędzie indziej, z wybranym pokrętłem, wielkością kroku i wentylatorami.</item>
+        <item>Widok Aktywność w oknie dialogowym przewija się w całości, więc lista zmian nigdy nie jest ściśnięta pod wykresami.</item>
+        <item>Ulubione oświetlenia: zapisz bieżący kolor lub temperaturę barwową przyciskiem gwiazdki i ustaw go ponownie jednym dotknięciem.</item>
+        <item>Okno oświetlenia podaje nazwę wybranego koloru, a każde koło kolorów ma dokładny selektor z wartościami R/G/B, HEX i H/S/V.</item>
+        <item>Własne powiadomienia Home Assistant pojawiają się w panelu powiadomień; odrzucenie jednego tam odrzuca je również w Home Assistant.</item>
+        <item>Ustawienia › Połączenie › Logi Home Assistant pokazuje dziennik Home Assistant z filtrami poziomów i kopiowaniem.</item>
+        <item>Unraid: pusta zatoka dysku nie jest już liczona jako dysk wymagający uwagi.</item>
+        <item>Immich: uszczypnij, przeciągnij i dotknij dwukrotnie, aby powiększyć zdjęcie.</item>
+        <item>Nowe widżety: GitHub, monitory Uptime Kuma i UptimeRobot, Xbox, Speedtest, UPS i Radio Browser.</item>
+        <item>Selektor widżetów wyszarza widżety, których integracja nie jest skonfigurowana w Home Assistant, i mówi, co zainstalować.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

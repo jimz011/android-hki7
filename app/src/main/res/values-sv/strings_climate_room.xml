@@ -104,6 +104,15 @@
         <item>Termostatdialoger kan visa radiatorfläktar: lägg till på/av-brytare i termostatens dialoginställningar och växla dem direkt under temperaturkontrollen.</item>
         <item>Luftfuktarens dialogruta har en stäng av-knapp.</item>
         <item>Termostater i en blandad grupp av enheter öppnar samma dialogruta som överallt, med ratten, stegstorleken och fläktarna du valt.</item>
+        <item>Aktivitetsvyn i en dialog rullar som en helhet, så listan över ändringar trycks aldrig ihop under graferna.</item>
+        <item>Ljusfavoriter: spara aktuell färg eller färgtemperatur med stjärnknappen och använd den igen med ett tryck.</item>
+        <item>Ljusdialogen namnger färgen du valt, och varje färghjul har en exakt väljare med R/G/B-, HEX- och H/S/V-värden.</item>
+        <item>Home Assistants egna aviseringar visas i aviseringspanelen; avfärdar du en där avfärdas den även i Home Assistant.</item>
+        <item>Inställningar › Anslutning › Home Assistant-loggar visar Home Assistants logg, med nivåfilter och kopiering.</item>
+        <item>Unraid: en tom diskplats räknas inte längre som en disk som behöver uppmärksamhet.</item>
+        <item>Immich: nyp, dra och dubbeltryck för att zooma in på ett foto.</item>
+        <item>Nya widgetar: GitHub, Uptime Kuma- och UptimeRobot-övervakare, Xbox, Speedtest, UPS och Radio Browser.</item>
+        <item>Widgetväljaren gråar ut widgetar vars integration inte är konfigurerad i Home Assistant och talar om vad som ska installeras.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

@@ -6,6 +6,15 @@
         <item>As caixas de diálogo do termóstato podem mostrar os ventiladores do radiador: adicione interruptores de ligar/desligar nas definições da caixa de diálogo do termóstato e alterne-os diretamente no controlo da temperatura.</item>
         <item>A caixa de diálogo do humidificador possui um botão Desligar.</item>
         <item>Os termóstatos num grupo misto de dispositivos abrem a mesma caixa de diálogo que em qualquer outro lugar, com o mostrador, o tamanho do passo e os ventiladores que escolher.</item>
+        <item>A vista Atividade de uma caixa de diálogo desloca-se por inteiro, por isso a lista de alterações nunca fica espremida por baixo dos gráficos.</item>
+        <item>Favoritos das luzes: guarde a cor ou a temperatura de cor atual com o botão de estrela e volte a aplicá-la com um toque.</item>
+        <item>A caixa de diálogo das luzes indica o nome da cor escolhida, e cada roda de cores tem um seletor exato com valores R/G/B, HEX e H/S/V.</item>
+        <item>As notificações do próprio Home Assistant aparecem no painel de notificações; dispensar uma aí também a dispensa no Home Assistant.</item>
+        <item>Definições › Ligação › Registos do Home Assistant mostra o registo do Home Assistant, com filtros por nível e cópia.</item>
+        <item>Unraid: um compartimento de disco vazio já não conta como um disco que precisa de atenção.</item>
+        <item>Immich: aperte, arraste e toque duas vezes para ampliar uma fotografia.</item>
+        <item>Novos widgets: GitHub, monitores Uptime Kuma e UptimeRobot, Xbox, Speedtest, UPS e Radio Browser.</item>
+        <item>O seletor de widgets mostra a cinzento os widgets cuja integração não está configurada no Home Assistant e indica o que instalar.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

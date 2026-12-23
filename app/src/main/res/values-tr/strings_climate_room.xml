@@ -637,6 +637,15 @@
         <item>Termostat diyalogları radyatör fanlarını gösterebilir: termostatın diyalog ayarlarında açma/kapama anahtarları ekleyin ve bunları doğrudan sıcaklık kontrolü altında değiştirin.</item>
         <item>Nemlendirici iletişim kutusunda bir Kapatma düğmesi bulunur.</item>
         <item>Karışık bir cihaz grubundaki termostatlar, seçtiğiniz kadran, adım boyutu ve fanlarla diğer her yerde olduğu gibi aynı iletişim kutusunu açar.</item>
+        <item>Bir iletişim kutusunun Etkinlik görünümü bütün olarak kayar, böylece değişiklik listesi grafiklerin altında hiç sıkışmaz.</item>
+        <item>Işık favorileri: geçerli rengi veya renk sıcaklığını yıldız düğmesiyle kaydedin ve tek dokunuşla yeniden uygulayın.</item>
+        <item>Işık iletişim kutusu seçtiğiniz rengi adlandırır ve her renk çarkında R/G/B, HEX ve H/S/V değerleriyle tam bir seçici bulunur.</item>
+        <item>Home Assistant\'ın kendi bildirimleri bildirim panelinde görünür; orada birini kapatmak onu Home Assistant\'ta da kapatır.</item>
+        <item>Ayarlar › Bağlantı › Home Assistant günlükleri, Home Assistant\'ın günlüğünü düzey filtreleri ve kopyalama ile gösterir.</item>
+        <item>Unraid: boş bir disk yuvası artık ilgi gerektiren bir disk olarak sayılmıyor.</item>
+        <item>Immich: bir fotoğrafa yakınlaştırmak için sıkıştırın, sürükleyin ve iki kez dokunun.</item>
+        <item>Yeni widget\'lar: GitHub, Uptime Kuma ve UptimeRobot monitörleri, Xbox, Speedtest, UPS ve Radio Browser.</item>
+        <item>Widget seçici, entegrasyonu Home Assistant\'ta kurulu olmayan widget\'ları griye çevirir ve neyin yükleneceğini söyler.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

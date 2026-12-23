@@ -104,6 +104,15 @@
         <item>Termostaatin valintaikkunat voivat näyttää jäähdyttimen tuulettimet: lisää päälle/pois kytkimet termostaatin valintaikkunan asetuksiin ja vaihda niitä suoraan lämpötilansäätimen alle.</item>
         <item>Kostuttimen valintaikkunassa on Sammuta-painike.</item>
         <item>Sekalaisten laitteiden termostaatit avaavat saman valintaikkunan kuin kaikkialla muualla valitsemillasi valitsimella, askelkoolla ja tuulettimilla.</item>
+        <item>Valintaikkunan Toiminta-näkymä vierittyy kokonaisena, joten muutosluettelo ei koskaan jää puristuksiin kaavioiden alle.</item>
+        <item>Valojen suosikit: tallenna nykyinen väri tai värilämpötila tähtipainikkeella ja ota se uudelleen käyttöön yhdellä napautuksella.</item>
+        <item>Valon valintaikkuna nimeää valitsemasi värin, ja jokaisessa väripyörässä on tarkka valitsin R/G/B-, HEX- ja H/S/V-arvoilla.</item>
+        <item>Home Assistantin omat ilmoitukset näkyvät ilmoituspaneelissa; kun hylkäät ilmoituksen siellä, se hylätään myös Home Assistantissa.</item>
+        <item>Asetukset › Yhteys › Home Assistantin lokit näyttää Home Assistantin lokin tasosuodattimilla ja kopioinnilla.</item>
+        <item>Unraid: tyhjää levypaikkaa ei enää lasketa huomiota vaativaksi levyksi.</item>
+        <item>Immich: nipistä, vedä ja kaksoisnapauta zoomataksesi kuvaan.</item>
+        <item>Uudet widgetit: GitHub, Uptime Kuma- ja UptimeRobot-valvonnat, Xbox, Speedtest, UPS ja Radio Browser.</item>
+        <item>Widgetin valitsin harmaannuttaa widgetit, joiden integraatiota ei ole määritetty Home Assistantissa, ja kertoo, mitä pitää asentaa.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

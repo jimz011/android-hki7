@@ -6,6 +6,15 @@
         <item>恆溫器對話方塊可以顯示散熱器風扇：在恆溫器的對話方塊設定中新增開/關開關，並在溫度控制下直接切換它們。</item>
         <item>加濕器對話框有一個“關閉”按鈕。</item>
         <item>混合設備組中的恆溫器會像其他地方一樣打開相同的對話框，其中包含您選擇的刻度盤、步長和風扇。</item>
+        <item>對話框的「活動」檢視現在整體捲動，變更清單不會再被擠在圖表下方。</item>
+        <item>燈光最愛：用星號按鈕儲存目前的顏色或色溫，一點即可重新套用。</item>
+        <item>燈光對話框會顯示所選顏色的名稱，每個色輪都有可輸入 R/G/B、HEX 和 H/S/V 值的精確選色器。</item>
+        <item>Home Assistant 本身的通知會顯示在通知面板中；在此關閉一則通知，也會在 Home Assistant 中關閉它。</item>
+        <item>「設定 › 連線 › Home Assistant 記錄」可查看 Home Assistant 的記錄，支援依等級篩選和複製。</item>
+        <item>Unraid：空的磁碟插槽不再被算作需要注意的磁碟。</item>
+        <item>Immich：雙指縮放、拖曳和點兩下即可放大相片。</item>
+        <item>新小工具：GitHub、Uptime Kuma 和 UptimeRobot 監控、Xbox、Speedtest、UPS 和 Radio Browser。</item>
+        <item>小工具選擇器會將未在 Home Assistant 中設定對應整合的小工具顯示為灰色，並說明需要安裝什麼。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

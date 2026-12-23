@@ -638,6 +638,15 @@
         <item>Thermostaatdialogen kunnen radiatorventilatoren tonen: voeg aan/uit-schakelaars toe in de dialooginstellingen van de thermostaat en schakel ze direct onder de temperatuurregeling.</item>
         <item>Het luchtbevochtigerdialoogvenster heeft een knop Uitschakelen.</item>
         <item>Thermostaten in een gemengde groep apparaten openen hetzelfde dialoogvenster als overal elders, met de draaiknop, stapgrootte en ventilatoren die u kiest.</item>
+        <item>De Activiteit-weergave van een dialoog scrolt als geheel, zodat de lijst met wijzigingen nooit onder de grafieken wordt samengedrukt.</item>
+        <item>Favorieten voor lampen: bewaar de huidige kleur of kleurtemperatuur met de sterknop en zet hem met één tik terug.</item>
+        <item>Het lampdialoog noemt de gekozen kleur bij naam, en elk kleurenwiel heeft een exacte kiezer met R/G/B-, HEX- en H/S/V-waarden.</item>
+        <item>De eigen meldingen van Home Assistant verschijnen in het meldingenpaneel; een melding daar sluiten sluit hem ook in Home Assistant.</item>
+        <item>Instellingen › Verbinding › Home Assistant-logboeken toont het logboek van Home Assistant, met niveaufilters en kopiëren.</item>
+        <item>Unraid: een lege schijfsleuf telt niet meer als een schijf die aandacht nodig heeft.</item>
+        <item>Immich: knijp, sleep en tik twee keer om in te zoomen op een foto.</item>
+        <item>Nieuwe widgets: GitHub, Uptime Kuma- en UptimeRobot-monitors, Xbox, Speedtest, UPS en Radio Browser.</item>
+        <item>De widgetkiezer maakt widgets grijs waarvan de integratie niet in Home Assistant is ingesteld en zegt wat je moet installeren.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

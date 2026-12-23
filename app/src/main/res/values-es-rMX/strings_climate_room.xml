@@ -6,6 +6,15 @@
         <item>Los cuadros de diálogo del termostato pueden mostrar los ventiladores del radiador: agregue interruptores de encendido/apagado en la configuración del cuadro de diálogo del termostato y actívelos directamente debajo del control de temperatura.</item>
         <item>El cuadro de diálogo del humidificador tiene un botón Apagar.</item>
         <item>Los termostatos en un grupo mixto de dispositivos abren el mismo diálogo que en cualquier otro lugar, con el dial, el tamaño del paso y los ventiladores que usted elija.</item>
+        <item>La vista Actividad de un diálogo se desplaza entera, así que la lista de cambios nunca queda aplastada bajo los gráficos.</item>
+        <item>Favoritos de luces: guarda el color o la temperatura de color actual con el botón de estrella y vuelve a aplicarlo con un toque.</item>
+        <item>El diálogo de luces nombra el color elegido, y cada rueda de color tiene un selector exacto con valores R/G/B, HEX y H/S/V.</item>
+        <item>Las notificaciones propias de Home Assistant aparecen en el panel de notificaciones; descartar una ahí también la descarta en Home Assistant.</item>
+        <item>Ajustes › Conexión › Registros de Home Assistant muestra el registro de Home Assistant, con filtros por nivel y copia.</item>
+        <item>Unraid: una ranura de disco vacía ya no cuenta como un disco que requiere atención.</item>
+        <item>Immich: pellizca, arrastra y toca dos veces para hacer zoom en una foto.</item>
+        <item>Nuevos widgets: GitHub, monitores de Uptime Kuma y UptimeRobot, Xbox, Speedtest, SAI y Radio Browser.</item>
+        <item>El selector de widgets atenúa los widgets cuya integración no está configurada en Home Assistant e indica qué instalar.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

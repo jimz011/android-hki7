@@ -87,6 +87,15 @@
         <item>Dijaloški okviri termostata mogu prikazivati ventilatore radijatora: dodajte prekidače za uključivanje/isključivanje u dijaloškim postavkama termostata i uključite ih odmah ispod kontrole temperature.</item>
         <item>Dijaloški okvir ovlaživača ima gumb Isključi.</item>
         <item>Termostati u mješovitoj skupini uređaja otvaraju isti dijaloški okvir kao i svugdje drugdje, s brojčanikom, veličinom koraka i ventilatorima koje odaberete.</item>
+        <item>Prikaz Aktivnost u dijalogu pomiče se kao cjelina, pa popis promjena više nikad nije stisnut ispod grafikona.</item>
+        <item>Omiljeno za svjetla: spremite trenutačnu boju ili temperaturu boje gumbom sa zvjezdicom i ponovno je postavite jednim dodirom.</item>
+        <item>Dijalog svjetla imenuje odabranu boju, a svaki kotačić boja ima precizan odabir s vrijednostima R/G/B, HEX i H/S/V.</item>
+        <item>Vlastite obavijesti Home Assistanta pojavljuju se na ploči obavijesti; odbacivanje jedne ondje odbacuje je i u Home Assistantu.</item>
+        <item>Postavke › Veza › Zapisnici Home Assistanta prikazuje zapisnik Home Assistanta s filtrima razina i kopiranjem.</item>
+        <item>Unraid: prazno mjesto za disk više se ne broji kao disk kojem je potrebna pozornost.</item>
+        <item>Immich: stisnite prste, povucite i dvaput dodirnite za uvećanje fotografije.</item>
+        <item>Novi widgeti: GitHub, nadzori Uptime Kuma i UptimeRobot, Xbox, Speedtest, UPS i Radio Browser.</item>
+        <item>Birač widgeta zasivljuje widgete čija integracija nije postavljena u Home Assistantu i govori što treba instalirati.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

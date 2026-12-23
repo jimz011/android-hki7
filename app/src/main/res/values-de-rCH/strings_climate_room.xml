@@ -638,6 +638,15 @@
         <item>Thermostatdialoge können Kühlerlüfter anzeigen: Fügen Sie Ein-/Ausschalter in den Dialogeinstellungen des Thermostats hinzu und schalten Sie sie direkt unter der Temperaturregelung um.</item>
         <item>Der Luftbefeuchter-Dialog verfügt über eine Schaltfläche zum Ausschalten.</item>
         <item>Thermostate in einer gemischten Gerätegruppe öffnen denselben Dialog wie überall sonst, mit dem von Ihnen gewählten Einstellrad, der Schrittgrösse und den Lüftern.</item>
+        <item>Die Aktivitätsansicht eines Dialogs scrollt als Ganzes, sodass die Liste der Änderungen nie unter den Diagrammen zusammengedrückt wird.</item>
+        <item>Lieblingsfarben für Lampen: Speichere die aktuelle Farbe oder Farbtemperatur mit der Sterntaste und stelle sie mit einem Tippen wieder ein.</item>
+        <item>Der Lampendialog nennt die gewählte Farbe beim Namen, und jedes Farbrad hat eine exakte Auswahl mit R/G/B-, HEX- und H/S/V-Werten.</item>
+        <item>Die eigenen Benachrichtigungen von Home Assistant erscheinen im Benachrichtigungsbereich; wer eine dort verwirft, verwirft sie auch in Home Assistant.</item>
+        <item>Einstellungen › Verbindung › Home Assistant-Protokolle zeigt das Protokoll von Home Assistant, mit Stufenfiltern und Kopieren.</item>
+        <item>Unraid: Ein leerer Laufwerksschacht zählt nicht mehr als Laufwerk, das Aufmerksamkeit braucht.</item>
+        <item>Immich: Zum Zoomen in ein Foto zusammenziehen, ziehen und doppelt tippen.</item>
+        <item>Neue Widgets: GitHub, Uptime Kuma- und UptimeRobot-Monitore, Xbox, Speedtest, USV und Radio Browser.</item>
+        <item>Die Widget-Auswahl graut Widgets aus, deren Integration in Home Assistant nicht eingerichtet ist, und sagt, was zu installieren ist.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
