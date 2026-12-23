@@ -673,7 +673,7 @@ fun NotificationPanel(viewModel: MainViewModel, isVisible: Boolean = true) {
             FilterChip(
                 selected = tab == "inbox",
                 onClick = { tab = "inbox" },
-                label = { Text(stringResource(R.string.ui_notifications_753a22b)) },
+                label = { TabLabelWithCount(stringResource(R.string.ui_notifications_753a22b), unread.size + haShown.size, highlight = true) },
                 shape = RoundedCornerShape(12.dp)
             )
             FilterChip(
@@ -685,7 +685,7 @@ fun NotificationPanel(viewModel: MainViewModel, isVisible: Boolean = true) {
             FilterChip(
                 selected = tab == "archive",
                 onClick = { tab = "archive" },
-                label = { Text(stringResource(R.string.ui_archived_eddc813)) },
+                label = { TabLabelWithCount(stringResource(R.string.ui_archived_eddc813), archived.size, highlight = false) },
                 shape = RoundedCornerShape(12.dp)
             )
         }
@@ -765,6 +765,38 @@ fun NotificationPanel(viewModel: MainViewModel, isVisible: Boolean = true) {
                 } else {
                     items(archived, key = { it.id }) { n -> NotificationRow(n, viewModel, archivedTab = true) }
                 }
+            }
+        }
+    }
+}
+
+/**
+ * A tab chip's label with how many items wait behind it. The inbox count (unread plus Home
+ * Assistant's own notifications) is drawn in the accent colour, so a tab with something new
+ * stands out; the archive count is muted, as nothing there needs attention. Zero shows nothing.
+ */
+@Composable
+private fun TabLabelWithCount(label: String, count: Int, highlight: Boolean) {
+    val appColors = LocalHKIAppColors.current
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        Text(label)
+        if (count > 0) {
+            val background = if (highlight) MaterialTheme.colorScheme.primary else appColors.onMuted.copy(alpha = 0.25f)
+            val foreground = if (highlight) MaterialTheme.colorScheme.onPrimary else appColors.onSurface
+            Box(
+                modifier = Modifier
+                    .heightIn(min = 18.dp)
+                    .widthIn(min = 18.dp)
+                    .background(background, CircleShape)
+                    .padding(horizontal = 5.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    if (count > 99) "99+" else count.toString(),
+                    color = foreground,
+                    style = MaterialTheme.typography.labelSmall,
+                    fontWeight = FontWeight.Bold
+                )
             }
         }
     }

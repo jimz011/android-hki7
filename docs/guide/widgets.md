@@ -12,6 +12,10 @@ calendar, camera, vacuum, weather and media player widgets at least one entity o
 picker checks the integrations set up in Home Assistant (its config entries) as well as their
 entities, so an integration without entities, such as Radio Browser, counts too.
 
+The [Widget reference](../reference/widgets.md) lists every widget in the picker, including
+buttons, stacks and layout widgets, with its main settings and what it needs. This page goes into
+the ones with the most to them.
+
 Every widget shares the same appearance and visibility controls described in
 [Dashboards](dashboards.md#appearance-of-an-item): width (full, half or third), corner radius,
 optional title and icon, an optional background image, and the full set of
@@ -245,9 +249,17 @@ Among the energy cards is **Energy flow**: a live Sankey chart from solar, the h
 grid to the house, the battery and grid export, with the house split over its biggest consumers and
 "Other". As a widget it can be given its own power sensors.
 
-## Subtitle
+## Header text
 
 A plain text heading with an optional icon — the way to break a long page into labelled sections.
+
+## Buttons, stacks and layout
+
+**Button**, **Action button** (a button with no entity, only an action) and the **Button stack**
+are described under [Buttons](dashboards.md#buttons) and [Stacks](dashboards.md#stacks). The
+**Camera**, **Vacuum** and **Weather** stacks are button stacks of that kind of card. The
+**Empty button** is a transparent placeholder that only takes up space, for lining up a grid, and
+the **Empty stack** and **Swiping stack** hold other widgets.
 
 ## Adaptive Lighting
 
@@ -262,9 +274,13 @@ they cannot operate a profile from somewhere else in the house. The profile list
 
 A **Homelab** category holds cards for the servers next to Home Assistant: Downloads (SABnzbd,
 NZBGet, qBittorrent, Transmission), Upcoming Media (Sonarr, Radarr, Lidarr), Plex Recently Added,
-AdGuard Home, Ombi Requests, UniFi Network and Unraid, plus the widgets of the
+AdGuard Home, Ombi Requests, UniFi Network, Unraid, GitHub, Uptime monitors (Uptime Kuma and
+UptimeRobot), Speedtest and UPS, plus the widgets of the
 [connected apps](connected-apps.md): NZBHydra, Immich, MeTube, Tautulli, Duplicacy, your_spotify,
 Stash, OpenBooks and Calibre-Web.
+
+The **Xbox** and **Radio** (Radio Browser) widgets are in the Information category but are
+documented with them.
 
 [:octicons-arrow-right-24: Home lab widgets](home-lab.md#widgets)
 

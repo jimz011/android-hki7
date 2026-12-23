@@ -170,7 +170,9 @@ fun HKIPage(
     val aestheticsOnly by viewModel.aestheticsOnlyEditing.collectAsState()
     val status by viewModel.status.collectAsState()
     val notifications by viewModel.notifications.collectAsState()
-    val unreadNotificationCount = notifications.count { !it.read && !it.archived }
+    val haNotifications by viewModel.haPersistentNotifications.collectAsState()
+    // Home Assistant's own notifications have no read state: they count until dismissed.
+    val unreadNotificationCount = notifications.count { !it.read && !it.archived } + haNotifications.size
     val appColors = LocalHKIAppColors.current
     val pageConfigs by viewModel.pageConfigsMapping.collectAsState()
     val pageConfig = pageKey?.let { pageConfigs[it] } ?: HKIPageConfig()

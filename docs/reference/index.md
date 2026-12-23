@@ -8,6 +8,10 @@ Lookup material rather than reading material.
 
     Every settings screen and what is on it, in the order the app shows them.
 
+-   :material-widgets-outline: **[Widget reference](widgets.md)**
+
+    Every widget in the picker: what it shows, its main settings and what it needs.
+
 -   :material-puzzle-outline: **[Integrations](integrations.md)**
 
     Third-party Home Assistant integrations HKI 7 knows how to read, and what each unlocks.

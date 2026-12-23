@@ -291,7 +291,9 @@ notification from Android's notification shade, if it is there.
 Home Assistant's own notifications (the ones in its sidebar bell: a new device discovered, a
 repair, a failed login, anything made with `persistent_notification.create`) appear in a **Home
 Assistant** section at the top of the panel, with their Markdown and the time they were created.
-They count towards the bell's badge. **Dismiss** removes one in Home Assistant as well, and
+They count towards the bell's badge and the unread count in the page header. The
+**Notifications** tab shows how many unread and Home Assistant notifications it holds, in the
+accent colour, and **Archived** shows its own count, muted. **Dismiss** removes one in Home Assistant as well, and
 **Dismiss all** clears them all. The list follows Home Assistant live while the app is open
 (`persistent_notification/subscribe`); these are not push notifications and do not appear in
 Android's notification shade.
