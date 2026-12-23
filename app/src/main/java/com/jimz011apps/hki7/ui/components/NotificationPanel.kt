@@ -41,6 +41,7 @@ import androidx.compose.material.icons.filled.NotificationsNone
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.Unarchive
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -60,6 +61,7 @@ import androidx.compose.ui.unit.sp
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HALogbookEvent
 import com.jimz011apps.hki7.data.HKINotification
+import com.jimz011apps.hki7.data.HaPersistentNotification
 import com.jimz011apps.hki7.data.NotificationAlarmSound
 import com.jimz011apps.hki7.data.HKINotificationAction
 import com.jimz011apps.hki7.data.NotificationLink
@@ -502,7 +504,8 @@ fun NotificationBellButton(
 ) {
     val open = LocalOpenNotifications.current
     val notifications by viewModel.notifications.collectAsState()
-    val unread = notifications.count { !it.read && !it.archived }
+    val haNotifications by viewModel.haPersistentNotifications.collectAsState()
+    val unread = notifications.count { !it.read && !it.archived } + haNotifications.size
     Box(modifier) {
         // Plain Box, not IconButton: Material3's IconButton enforces a 48dp touch target that
         // would render larger than the 36dp header pills next to it.
@@ -582,6 +585,10 @@ fun NotificationPanel(viewModel: MainViewModel, isVisible: Boolean = true) {
             n.title?.contains(query, ignoreCase = true) == true ||
             n.instanceName?.contains(query, ignoreCase = true) == true
 
+    val haNotifications by viewModel.haPersistentNotifications.collectAsState()
+    val haShown = haNotifications.filter { n ->
+        query.isBlank() || n.message.contains(query, ignoreCase = true) || n.title?.contains(query, ignoreCase = true) == true
+    }
     val unread   = notifications.filter { !it.archived && !it.read && matches(it) }
     val history  = notifications.filter { !it.archived && it.read && matches(it) }
     val archived = notifications.filter { it.archived && matches(it) }
@@ -696,7 +703,7 @@ fun NotificationPanel(viewModel: MainViewModel, isVisible: Boolean = true) {
             return@Column
         }
 
-        val showEmpty = if (tab == "inbox") unread.isEmpty() && history.isEmpty() else archived.isEmpty()
+        val showEmpty = if (tab == "inbox") unread.isEmpty() && history.isEmpty() && haShown.isEmpty() else archived.isEmpty()
         if (showEmpty) {
             Column(
                 modifier = Modifier.fillMaxSize(),
@@ -734,6 +741,19 @@ fun NotificationPanel(viewModel: MainViewModel, isVisible: Boolean = true) {
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 if (tab == "inbox") {
+                    if (haShown.isNotEmpty()) {
+                        item(key = "hdr_ha") {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Box(Modifier.weight(1f)) { SectionLabel(stringResource(R.string.notification_ha_section)) }
+                                if (haShown.size > 1) {
+                                    TextButton(onClick = { viewModel.dismissAllHaPersistentNotifications() }) {
+                                        Text(stringResource(R.string.notification_ha_dismiss_all), style = MaterialTheme.typography.labelMedium)
+                                    }
+                                }
+                            }
+                        }
+                        items(haShown, key = { "ha_" + it.id }) { n -> HaPersistentNotificationRow(n, viewModel) }
+                    }
                     if (unread.isNotEmpty()) {
                         item(key = "hdr_unread") { SectionLabel(stringResource(R.string.notification_unread)) }
                         items(unread, key = { it.id }) { n -> NotificationRow(n, viewModel, archivedTab = false) }
@@ -1253,6 +1273,53 @@ private fun NotificationRow(
                             .size(9.dp)
                             .background(MaterialTheme.colorScheme.primary, CircleShape)
                     )
+                }
+            }
+        }
+    }
+}
+
+/** A Home Assistant persistent notification. It lives in Home Assistant, so the only action is
+ *  dismissing it, which removes it there for everyone (as the HA sidebar's notification drawer does). */
+@Composable
+private fun HaPersistentNotificationRow(notification: HaPersistentNotification, viewModel: MainViewModel) {
+    val appColors = LocalHKIAppColors.current
+    Surface(
+        shape = RoundedCornerShape(16.dp),
+        color = appColors.elevated,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.35f)),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(Modifier.padding(start = 14.dp, end = 6.dp, top = 12.dp, bottom = 4.dp)) {
+            Row(verticalAlignment = Alignment.Top) {
+                MdiIcon("mdi:home-assistant", tint = MaterialTheme.colorScheme.primary, size = 18.dp, modifier = Modifier.padding(top = 1.dp, end = 8.dp))
+                Column(Modifier.weight(1f).padding(end = 8.dp)) {
+                    if (!notification.title.isNullOrBlank()) {
+                        Text(
+                            notification.title,
+                            style = MaterialTheme.typography.labelLarge,
+                            color = appColors.onSurface,
+                            fontWeight = FontWeight.SemiBold
+                        )
+                        Spacer(Modifier.height(2.dp))
+                    }
+                    CompositionLocalProvider(LocalTextStyle provides MaterialTheme.typography.bodySmall) {
+                        Column { com.jimz011apps.hki7.ui.screens.MarkdownContent(notification.message) }
+                    }
+                }
+            }
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    listOfNotNull(
+                        stringResource(R.string.notification_ha_section),
+                        notification.createdAt?.let { formatHistoryClock(it, withDate = true) }
+                    ).joinToString(" · "),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = appColors.onMuted,
+                    modifier = Modifier.weight(1f).padding(start = 26.dp)
+                )
+                TextButton(onClick = { viewModel.dismissHaPersistentNotification(notification.id) }) {
+                    Text(stringResource(R.string.notification_ha_dismiss), style = MaterialTheme.typography.labelMedium)
                 }
             }
         }

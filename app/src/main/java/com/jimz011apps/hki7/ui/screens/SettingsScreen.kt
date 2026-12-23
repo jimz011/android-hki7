@@ -1193,6 +1193,11 @@ fun SettingsDialog(
                                 stringResource(R.string.logs_subtitle)
                             )
                             ConnectionLogPanel(viewModel)
+                            SettingsSubcategory(
+                                stringResource(R.string.ha_logs_title),
+                                stringResource(R.string.ha_logs_subtitle)
+                            )
+                            SettingsPanel { HaLogsPanelContent(viewModel) }
                             // Last on the screen: restarting Home Assistant is the most disruptive
                             // thing here and the least often wanted, so it should not sit above
                             // the things people came to read.

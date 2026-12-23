@@ -1371,6 +1371,65 @@ open class HomeAssistantClient(
         }
     }
 
+    /**
+     * Streams Home Assistant's persistent notifications (`persistent_notification/subscribe`): a
+     * `current` event with the full set first, then `added`, `updated` and `removed`. Completes
+     * when the socket drops, like [subscribeStateChanges], so the caller re-collects to reconnect.
+     */
+    open fun subscribePersistentNotifications(): Flow<HaPersistentNotificationEvent> = flow {
+        val conn = ensureConnected()
+        val id = messageId.getAndIncrement()
+        val channel = Channel<JsonObject>(Channel.UNLIMITED)
+        conn.channels[id] = channel
+        try {
+            conn.session.send(buildJsonObject {
+                put("id", id)
+                put("type", "persistent_notification/subscribe")
+            }.toString())
+            for (message in channel) {
+                when (message["type"]?.jsonPrimitive?.contentOrNull) {
+                    "result" -> if (message["success"]?.jsonPrimitive?.booleanOrNull == false) {
+                        throw Exception(message["error"]?.jsonObject?.get("message")?.jsonPrimitive?.contentOrNull ?: "persistent_notification/subscribe failed")
+                    }
+                    "event" -> message["event"]?.jsonObject?.let(::parsePersistentNotificationEvent)?.let { emit(it) }
+                }
+            }
+        } finally {
+            conn.channels.remove(id)
+            val _ = runCatching {
+                conn.session.send(buildJsonObject {
+                    put("id", messageId.getAndIncrement())
+                    put("type", "unsubscribe_events")
+                    put("subscription", id)
+                }.toString())
+            }
+        }
+    }
+
+    /** Dismisses a persistent notification in Home Assistant, for every user and device. */
+    open suspend fun dismissPersistentNotification(notificationId: String) {
+        callServiceRaw("persistent_notification", "dismiss", buildJsonObject { put("notification_id", notificationId) })
+    }
+
+    /** Home Assistant's grouped core log (`system_log/list`). Administrators only. */
+    open suspend fun getSystemLog(): List<HaSystemLogEntry> = withWebSocket {
+        val response = requireCommandSuccess(sendCommand("system_log/list"), "system_log/list")
+        parseSystemLog(response["result"]?.jsonArray ?: JsonArray(emptyList()))
+    }
+
+    /** The raw `home-assistant.log` text (`/api/error_log`). Administrators only; null when this
+     *  installation doesn't serve it (logging to a file disabled). */
+    open suspend fun getRawErrorLog(): String? = withAuthHandling {
+        val response = client.get("$baseUrl/api/error_log") {
+            header(HttpHeaders.Authorization, "Bearer $accessToken")
+        }
+        when {
+            response.status == HttpStatusCode.NotFound -> null
+            !response.status.isSuccess() -> throw Exception("HTTP ${response.status.value} ${response.bodyAsText().take(200)}")
+            else -> response.bodyAsText()
+        }
+    }
+
     /** Emits the shared dashboard id whenever HKI 7 Cloud publishes or unpublishes a dashboard.
      * Access control remains enforced by the subsequent list/get calls; this event is only an
      * invalidation signal. Older components simply never emit it, while startup/foreground sync

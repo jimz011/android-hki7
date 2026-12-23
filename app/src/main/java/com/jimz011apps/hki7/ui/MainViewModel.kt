@@ -2364,6 +2364,16 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     }
 
     /** Empties the connection log shown in Settings › Connection. */
+    /** Home Assistant's grouped core log (`system_log/list`); fails for non-admin users. */
+    suspend fun loadHaSystemLog(): List<com.jimz011apps.hki7.data.HaSystemLogEntry> = withContext(Dispatchers.IO) {
+        (client ?: throw IllegalStateException("Not connected")).getSystemLog()
+    }
+
+    /** The raw `home-assistant.log` (null when HA doesn't serve one); fails for non-admin users. */
+    suspend fun loadHaRawLog(): String? = withContext(Dispatchers.IO) {
+        (client ?: throw IllegalStateException("Not connected")).getRawErrorLog()
+    }
+
     fun clearLogs() {
         _logs.value = emptyList()
     }
@@ -2571,6 +2581,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         startPolling()
         startRealtimeSync()
         startSharedDashboardEvents()
+        startPersistentNotifications()
         startPushChannel()
         // Covers cold start and components too old to broadcast dashboard invalidations.
         syncSharedDashboards()
@@ -2638,6 +2649,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         stopPolling()
         stopRealtimeSync()
         stopSharedDashboardEvents()
+        stopPersistentNotifications()
         stopPushChannel()
         refreshJob?.cancel()
         refreshJob = null
@@ -2654,6 +2666,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         stopPolling()
         stopRealtimeSync()
         stopSharedDashboardEvents()
+        stopPersistentNotifications()
         stopPushChannel()
         client?.closeSession()
         if (!alreadyPaused) {
@@ -2886,6 +2899,55 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     private fun stopSharedDashboardEvents() {
         sharedDashboardEventsJob?.cancel()
         sharedDashboardEventsJob = null
+    }
+
+    private var persistentNotificationsJob: Job? = null
+    private val _haPersistentNotifications = MutableStateFlow<List<com.jimz011apps.hki7.data.HaPersistentNotification>>(emptyList())
+    /** Home Assistant's persistent notifications (failed logins, integrations needing attention),
+     *  live from `persistent_notification/subscribe` while the app is in the foreground. */
+    val haPersistentNotifications: StateFlow<List<com.jimz011apps.hki7.data.HaPersistentNotification>> = _haPersistentNotifications
+
+    private fun startPersistentNotifications() {
+        persistentNotificationsJob?.cancel()
+        persistentNotificationsJob = viewModelScope.launch(Dispatchers.IO) {
+            while (currentCoroutineContext().isActive) {
+                val currentClient = client
+                if (currentClient == null) {
+                    delay(2.seconds)
+                    continue
+                }
+                try {
+                    currentClient.subscribePersistentNotifications().collect { event ->
+                        _haPersistentNotifications.value = _haPersistentNotifications.value.applying(event)
+                    }
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (e: Exception) {
+                    if (isHomeAssistantForbidden(e)) return@launch
+                    if (e.message != "AUTH_EXPIRED") addLog("Persistent notifications interrupted: ${e.message}")
+                }
+                delay(3.seconds)
+            }
+        }
+    }
+
+    private fun stopPersistentNotifications() {
+        persistentNotificationsJob?.cancel()
+        persistentNotificationsJob = null
+    }
+
+    /** Dismisses a Home Assistant persistent notification there too (for every user and device). */
+    fun dismissHaPersistentNotification(notificationId: String) {
+        // Gone at once here; the subscription's `removed` event confirms it.
+        _haPersistentNotifications.value = _haPersistentNotifications.value.filterNot { it.id == notificationId }
+        viewModelScope.launch(Dispatchers.IO) {
+            runCatching { client?.dismissPersistentNotification(notificationId) }
+                .onFailure { addLog("Dismissing persistent notification failed: ${it.message}") }
+        }
+    }
+
+    fun dismissAllHaPersistentNotifications() {
+        _haPersistentNotifications.value.map { it.id }.forEach(::dismissHaPersistentNotification)
     }
 
     /** Holds buffered state updates back while a pager is mid-swipe. A pager keeps several pages

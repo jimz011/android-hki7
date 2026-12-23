@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Home Assistant's persistent notifications in the notification panel, and Home Assistant's own
+  core log under Settings › Connection.
+-->
+<resources>
+    <string name="notification_ha_section">Home Assistant</string>
+    <string name="notification_ha_dismiss">Dismiss</string>
+    <string name="notification_ha_dismiss_all">Dismiss all</string>
+
+    <string name="ha_logs_title">Home Assistant logs</string>
+    <string name="ha_logs_subtitle">Home Assistant\'s own core log, as in Settings › System › Logs. Administrators only.</string>
+    <string name="ha_logs_condensed">Condensed</string>
+    <string name="ha_logs_full">Full log</string>
+    <string name="ha_logs_refresh">Refresh</string>
+    <string name="ha_logs_copy">Copy the shown entries</string>
+    <string name="ha_logs_level_error">Errors</string>
+    <string name="ha_logs_level_warning">Warnings</string>
+    <string name="ha_logs_level_info">Info</string>
+    <string name="ha_logs_level_debug">Debug</string>
+    <string name="ha_logs_empty">Nothing logged at these levels.</string>
+    <string name="ha_logs_occurrences">×%1$d</string>
+    <string name="ha_logs_admin_only">Only Home Assistant administrators can read its logs. Sign in with an administrator account to see them here.</string>
+    <string name="ha_logs_raw_unavailable">This Home Assistant doesn\'t serve a log file. Use Condensed instead.</string>
+</resources>
