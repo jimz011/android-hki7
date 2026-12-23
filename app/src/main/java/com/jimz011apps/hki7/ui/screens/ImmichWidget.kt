@@ -61,6 +61,7 @@ import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.components.LocalOpenSettingsRoute
 import com.jimz011apps.hki7.ui.components.SETTINGS_ROUTE_IMMICH
 import com.jimz011apps.hki7.ui.components.itemCornerShape
+import com.jimz011apps.hki7.ui.components.ZoomableBox
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
 import kotlinx.coroutines.launch
@@ -551,14 +552,29 @@ private fun ImmichViewerDialog(client: ImmichClient, assets: List<ImmichAsset>, 
         },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                HorizontalPager(pager, Modifier.fillMaxWidth().aspectRatio(3f / 4f).clip(RoundedCornerShape(12.dp)).background(Color.Black)) { page ->
+                // While a photo is zoomed in, drags pan it instead of swiping to the next one; zoom
+                // back out (pinch or double tap) to swipe again.
+                var zoomed by remember { mutableStateOf(false) }
+                HorizontalPager(
+                    pager,
+                    Modifier.fillMaxWidth().aspectRatio(3f / 4f).clip(RoundedCornerShape(12.dp)).background(Color.Black),
+                    userScrollEnabled = !zoomed
+                ) { page ->
                     val item = assets[page]
                     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                         if (item.isVideo && page == pager.currentPage) {
                             ImmichVideo(client, item)
-                        } else {
+                        } else if (item.isVideo) {
                             AsyncImage(client.previewUrl(item.id), null, Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
-                            if (item.isVideo) MdiIcon("mdi:play-circle", tint = Color.White, size = 48.dp)
+                            MdiIcon("mdi:play-circle", tint = Color.White, size = 48.dp)
+                        } else {
+                            ZoomableBox(
+                                Modifier.fillMaxSize(),
+                                resetKey = pager.currentPage,
+                                onZoomedChange = { if (page == pager.currentPage) zoomed = it }
+                            ) {
+                                AsyncImage(client.previewUrl(item.id), null, Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
+                            }
                         }
                     }
                 }
