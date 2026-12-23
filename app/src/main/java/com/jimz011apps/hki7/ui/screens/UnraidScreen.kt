@@ -143,10 +143,15 @@ private fun uptime(entity: HAEntity?): String? {
 }
 
 /** A disk is healthy unless its health reading says otherwise (binary problem sensor on, or a non-"passed" text). */
+/** An empty slot (see [unraidSlotIsEmpty]), e.g. a second parity slot with no disk in it. */
+private fun diskEmptySlot(health: HAEntity?): Boolean = health != null && !health.isUnavailable &&
+    com.jimz011apps.hki7.data.unraidSlotIsEmpty(health.state, health.attrString("device"), health.attrString("serial"))
+
 private fun diskProblem(health: HAEntity?): Boolean = when {
     health == null || health.isUnavailable -> false
+    diskEmptySlot(health) -> false
     health.entity_id.startsWith("binary_sensor.") -> health.state == "on" && health.attrString("device_class").let { it == null || it == "problem" }
-    else -> health.state.lowercase() !in setOf("passed", "ok", "healthy", "good", "pass", "active", "dsk_ok", "normal")
+    else -> health.state.lowercase() !in setOf("passed", "ok", "healthy", "good", "pass", "active", "dsk_ok", "disk_ok", "normal")
 }
 
 private fun diskSpunDown(spin: HAEntity?): Boolean = spin != null && when {
@@ -405,6 +410,7 @@ private fun UnraidHero(server: UnraidServer, states: UnraidStates, arrayUsage: D
                 UnraidChassis(
                     bays = server.disks.filter { it.role != UnraidDiskRole.FLASH }.map { disk ->
                         when {
+                            diskEmptySlot(states[disk.metrics["health"]]) -> appColors.onMuted.copy(alpha = 0.15f)
                             diskProblem(states[disk.metrics["health"]]) -> HotRed
                             diskSpunDown(states[disk.metrics["spin"]]) -> appColors.onMuted.copy(alpha = 0.5f)
                             else -> HealthyGreen
@@ -564,6 +570,7 @@ private fun UnraidDiskTile(disk: UnraidDisk, states: UnraidStates, modifier: Mod
     val usage = unraidUsagePercent(states[disk.metrics["usage"]], states[disk.metrics["used"]], states[disk.metrics["size"]], states[disk.metrics["free"]])
     val t = states[disk.metrics["temperature"]]
     val problem = diskProblem(states[disk.metrics["health"]])
+    val empty = diskEmptySlot(states[disk.metrics["health"]])
     val asleep = diskSpunDown(states[disk.metrics["spin"]])
     HomelabRow(modifier, onClick = onClick) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -574,7 +581,7 @@ private fun UnraidDiskTile(disk: UnraidDisk, states: UnraidStates, modifier: Mod
                     UnraidDiskRole.FLASH -> "mdi:usb-flash-drive"
                     else -> "mdi:harddisk"
                 },
-                if (problem) HotRed else if (asleep) appColors.onMuted else UnraidOrange,
+                if (problem) HotRed else if (asleep || empty) appColors.onMuted else UnraidOrange,
                 30.dp
             )
             Column(Modifier.weight(1f)) {
@@ -582,6 +589,7 @@ private fun UnraidDiskTile(disk: UnraidDisk, states: UnraidStates, modifier: Mod
                 Text(
                     when {
                         problem -> stringResource(R.string.unraid_disk_problem)
+                        empty -> stringResource(R.string.unraid_disk_empty_slot)
                         asleep -> stringResource(R.string.unraid_disk_spun_down)
                         else -> temp(t) ?: stringResource(R.string.unraid_disk_active)
                     },
@@ -590,7 +598,7 @@ private fun UnraidDiskTile(disk: UnraidDisk, states: UnraidStates, modifier: Mod
                 )
             }
         }
-        if (disk.role != UnraidDiskRole.PARITY || usage != null) {
+        if (!empty && (disk.role != UnraidDiskRole.PARITY || usage != null)) {
             HomelabProgressBar(usage?.let { (it / 100).toFloat().coerceIn(0f, 1f) }, usageColor(usage), Modifier.padding(top = 8.dp))
             Text(
                 listOfNotNull(pct(usage), unraidSpace(disk.metrics, states).summary()).joinToString(" · ").ifEmpty { "—" },
@@ -627,8 +635,16 @@ private fun UnraidDiskDialog(disk: UnraidDisk, states: UnraidStates, onDismiss: 
                 "temperature" -> ReadingLine("mdi:thermometer", stringResource(R.string.unraid_temperature), temp(e) ?: "—", tempColor(e?.numberValue))
                 "health" -> ReadingLine(
                     "mdi:heart-pulse", stringResource(R.string.unraid_health),
-                    if (diskProblem(e)) stringResource(R.string.unraid_disk_problem) else stringResource(R.string.unraid_disk_healthy),
-                    if (diskProblem(e)) HotRed else HealthyGreen
+                    when {
+                        diskProblem(e) -> stringResource(R.string.unraid_disk_problem)
+                        diskEmptySlot(e) -> stringResource(R.string.unraid_disk_empty_slot)
+                        else -> stringResource(R.string.unraid_disk_healthy)
+                    },
+                    when {
+                        diskProblem(e) -> HotRed
+                        diskEmptySlot(e) -> null
+                        else -> HealthyGreen
+                    }
                 )
                 "spin" -> ReadingLine("mdi:sleep", stringResource(R.string.unraid_spin), if (diskSpunDown(e)) stringResource(R.string.unraid_disk_spun_down) else stringResource(R.string.unraid_disk_active), null)
                 else -> GenericLine(e, id, "mdi:information-outline")

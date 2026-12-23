@@ -290,6 +290,7 @@
     <string name="unraid_disk_active">Active</string>
     <string name="unraid_disk_spun_down">Spun down</string>
     <string name="unraid_disk_problem">Needs attention</string>
+    <string name="unraid_disk_empty_slot">Empty slot</string>
     <string name="unraid_disk_healthy">Healthy</string>
     <string name="unraid_disk_details">Details</string>
     <string name="unraid_temperature">Temperature</string>

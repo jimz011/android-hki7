@@ -364,6 +364,20 @@ private val DISK_METRIC_SUFFIXES = listOf(
     "status", "state", "spin", "standby", "reads", "writes", "errors", "read", "write"
 )
 
+/**
+ * Whether a disk's health reading describes an empty array slot rather than a disk. The Unraid
+ * Management Agent creates a health sensor for every slot Unraid lists, and with no disk in it
+ * (typically a second parity slot) Unraid's own status comes through: `DISK_NP` ("not present") or
+ * `DISK_NP_DSBL` ("not present, disabled"). Neither is a fault. `DISK_NP_MISSING` is: an assigned
+ * disk that has gone, so it still counts. A slot that names a device or serial holds a disk, so
+ * its status is taken at face value.
+ */
+fun unraidSlotIsEmpty(healthState: String?, device: String?, serial: String?): Boolean {
+    val state = healthState?.trim()?.uppercase() ?: return false
+    if (!state.startsWith("DISK_NP") || state == "DISK_NP_MISSING") return false
+    return device.isNullOrBlank() && serial.isNullOrBlank()
+}
+
 /** "data_ssd_usage" → ("data_ssd", "usage"); "parity_spin_status" → ("parity", "spin"). */
 internal fun splitDiskMetric(rest: String, domain: String): Pair<String, String> {
     val suffix = DISK_METRIC_SUFFIXES.firstOrNull { rest.endsWith("_$it") }
