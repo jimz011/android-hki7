@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Light favourites (preset swatches), human colour names over the light colour wheel and the exact
+  colour picker next to every colour wheel. Colour names follow HKI Elements' button card.
+-->
+<resources>
+    <string name="light_preset_add">Save as favourite</string>
+    <string name="light_preset_added">Saved as a favourite</string>
+    <string name="light_preset_exists">Already a favourite</string>
+    <string name="light_preset_delete">Remove favourite</string>
+    <string name="light_preset_edit_hint">Drag to move, × to remove</string>
+    <string name="light_preset_done">Done</string>
+
+    <string name="color_name_white">White</string>
+    <string name="color_name_light_gray">Light Grey</string>
+    <string name="color_name_pale">Pale %1$s</string>
+    <string name="color_name_light">Light %1$s</string>
+    <string name="color_name_bright">Bright %1$s</string>
+    <string name="color_name_vivid">Vivid %1$s</string>
+    <string name="color_hue_red">Red</string>
+    <string name="color_hue_scarlet">Scarlet</string>
+    <string name="color_hue_orange_red">Orange Red</string>
+    <string name="color_hue_orange">Orange</string>
+    <string name="color_hue_gold">Gold</string>
+    <string name="color_hue_yellow">Yellow</string>
+    <string name="color_hue_yellow_green">Yellow Green</string>
+    <string name="color_hue_chartreuse">Chartreuse</string>
+    <string name="color_hue_green">Green</string>
+    <string name="color_hue_spring_green">Spring Green</string>
+    <string name="color_hue_cyan">Cyan</string>
+    <string name="color_hue_turquoise">Turquoise</string>
+    <string name="color_hue_sky_blue">Sky Blue</string>
+    <string name="color_hue_azure">Azure</string>
+    <string name="color_hue_blue">Blue</string>
+    <string name="color_hue_indigo">Indigo</string>
+    <string name="color_hue_purple">Purple</string>
+    <string name="color_hue_violet">Violet</string>
+    <string name="color_hue_magenta">Magenta</string>
+    <string name="color_hue_pink">Pink</string>
+    <string name="color_hue_rose">Rose</string>
+    <string name="color_temp_candle">Candle</string>
+    <string name="color_temp_very_warm">Very Warm</string>
+    <string name="color_temp_warm_white">Warm White</string>
+    <string name="color_temp_soft_white">Soft White</string>
+    <string name="color_temp_neutral">Neutral</string>
+    <string name="color_temp_cool_white">Cool White</string>
+    <string name="color_temp_daylight">Daylight</string>
+    <string name="color_temp_cool_daylight">Cool Daylight</string>
+
+    <string name="color_picker_open">Pick an exact colour</string>
+    <string name="color_picker_close">Close</string>
+    <string name="color_picker_mode">Switch between RGB, HEX and HSV</string>
+    <string name="color_picker_hex">HEX</string>
+    <string name="color_picker_r">R</string>
+    <string name="color_picker_g">G</string>
+    <string name="color_picker_b">B</string>
+    <string name="color_picker_h">H</string>
+    <string name="color_picker_s">S</string>
+    <string name="color_picker_v">V</string>
+</resources>

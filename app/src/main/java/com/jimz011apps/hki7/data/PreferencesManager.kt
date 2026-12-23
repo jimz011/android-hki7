@@ -225,6 +225,8 @@ private data class HKIUiBackup(
     val cameraPopupSettings: CameraPopupStore? = null,
     val screensaverSettings: ScreensaverStore? = null,
     val devicePanelSettings: DevicePanelStore? = null,
+    /** Light favourites per light entity; absent from backups written before 1.4.3. */
+    val lightPresets: Map<String, List<HKILightPreset>>? = null,
 )
 
 /** The notification panel's retention before 1.4.0 made it a setting. */
@@ -329,6 +331,7 @@ class PreferencesManager(
     private val wearThermostatKey = stringPreferencesKey("wear_thermostat_entity_id")
     private val wearThermostatsKey = stringPreferencesKey("wear_thermostat_entity_ids")
     private val mediaPlayerNamesKey = stringPreferencesKey("media_player_custom_names")
+    private val lightPresetsKey = stringPreferencesKey("light_presets_v1")
     private val mediaPlayerBarHiddenKey = stringPreferencesKey("media_player_bar_hidden")
     private val adaptiveLightingProfilesKey = stringPreferencesKey("adaptive_lighting_profiles")
     private val adaptiveLightingOptionsFormsKey = stringPreferencesKey("adaptive_lighting_options_forms_cache")
@@ -874,6 +877,18 @@ class PreferencesManager(
         }
     }
 
+    /** Light favourites (colours and colour temperatures) per light entity, in the user's order. */
+    val lightPresets: Flow<Map<String, List<HKILightPreset>>> = context.dataStore.data.map { preferences ->
+        decodeBackup(preferences[lightPresetsKey], emptyMap())
+    }
+    suspend fun saveLightPresets(entityId: String, presets: List<HKILightPreset>) {
+        context.dataStore.edit { p ->
+            val current: Map<String, List<HKILightPreset>> = decodeBackup(p[lightPresetsKey], emptyMap())
+            val updated = if (presets.isEmpty()) current - entityId else current + (entityId to presets)
+            if (updated.isEmpty()) p.remove(lightPresetsKey) else p[lightPresetsKey] = appJson.encodeToString(updated)
+        }
+    }
+
     // Media players: local display names and which players may show the mini player bar.
     val mediaPlayerCustomNames: Flow<Map<String, String>> = context.dataStore.data.map { preferences ->
         val jsonStr = preferences[mediaPlayerNamesKey] ?: return@map emptyMap()
@@ -1340,6 +1355,7 @@ class PreferencesManager(
             cameraPopupSettings = decodeBackup(p[cameraPopupSettingsKey], CameraPopupStore()),
             screensaverSettings = decodeBackup(p[screensaverSettingsKey], ScreensaverStore()),
             devicePanelSettings = decodeBackup(migrateLegacyDevicePanelJson(p[devicePanelSettingsKey]), DevicePanelStore()),
+            lightPresets = decodeBackup(p[lightPresetsKey], emptyMap()),
         ))
     }
 
@@ -1399,6 +1415,7 @@ class PreferencesManager(
             backup.cameraPopupSettings?.let { p[cameraPopupSettingsKey] = appJson.encodeToString(it) }
             backup.screensaverSettings?.let { p[screensaverSettingsKey] = appJson.encodeToString(it) }
             backup.devicePanelSettings?.let { p[devicePanelSettingsKey] = appJson.encodeToString(it) }
+            backup.lightPresets?.let { if (it.isEmpty()) p.remove(lightPresetsKey) else p[lightPresetsKey] = appJson.encodeToString(it) }
             adoptRestoredWallTabletSettings(p)
         }
     }

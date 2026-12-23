@@ -305,20 +305,29 @@ private fun UniversalLightContent(entity: HAEntity, viewModel: MainViewModel, cu
             val minK = (entity.minKelvin ?: 2000).toFloat(); val maxK = (entity.maxKelvin ?: 6500).toFloat()
             var k by remember(entity.entity_id) { mutableFloatStateOf(entity.colorTempKelvin?.toFloat() ?: 3000f) }
             LaunchedEffect(entity.colorTempKelvin) { k = entity.colorTempKelvin?.toFloat() ?: 3000f }
-            Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(stringResource(R.string.ui_k_df46805, k.toInt()), color = appColors.onSurface, style = MaterialTheme.typography.displayMedium)
-                Spacer(Modifier.height(24.dp))
-                Box(Modifier.height(VerticalControlHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
-                    VerticalSlider(((k - minK) / (maxK - minK)).coerceIn(0f, 1f), { k = minK + it * (maxK - minK) }, { viewModel.setColorTemp(entity.entity_id, k.toInt()) }, gradient = Brush.verticalGradient(listOf(Color(0xFFCCE6FF), Color(0xFFFFCC33))))
+            val hasPresets = viewModel.lightPresets.collectAsState().value[entity.entity_id].orEmpty().isNotEmpty()
+            Box(Modifier.fillMaxSize()) {
+                Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text(stringResource(R.string.ui_k_df46805, k.toInt()), color = appColors.onSurface, style = MaterialTheme.typography.displayMedium)
+                    Spacer(Modifier.height(24.dp))
+                    val sliderHeight = if (hasPresets) VerticalControlHeight - 80.dp else VerticalControlHeight
+                    Box(Modifier.height(sliderHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
+                        VerticalSlider(((k - minK) / (maxK - minK)).coerceIn(0f, 1f), { k = minK + it * (maxK - minK) }, { viewModel.setColorTemp(entity.entity_id, k.toInt()) }, gradient = Brush.verticalGradient(listOf(Color(0xFFCCE6FF), Color(0xFFFFCC33))), height = sliderHeight)
+                    }
+                    Spacer(Modifier.height(16.dp))
+                    Text(stringResource(R.string.ui_temperature_cc6906a), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                    LightPresetSwatches(entity, viewModel, Modifier.padding(top = 20.dp, start = 24.dp, end = 24.dp))
                 }
-                Spacer(Modifier.height(16.dp))
-                Text(stringResource(R.string.ui_temperature_cc6906a), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                LightPresetAddButton(entity, viewModel, rgb = null, kelvin = k.toInt(), modifier = Modifier.align(Alignment.BottomEnd))
             }
         }
         "Color" -> {
             var rgb by remember(entity.entity_id) { mutableStateOf(entity.rgbColor) }
             LaunchedEffect(entity.rgbColor) { rgb = entity.rgbColor }
-            ColorWheel(selectedRgb = rgb, onColorSelected = { rgb = it; viewModel.setRgbColor(entity.entity_id, it) }, onValueChangeFinished = {})
+            Box(Modifier.fillMaxSize()) {
+                LightColorTabContent(entity, viewModel, rgb = rgb, onRgbChange = { rgb = it; viewModel.setRgbColor(entity.entity_id, it) })
+                LightPresetAddButton(entity, viewModel, rgb = rgb, kelvin = null, modifier = Modifier.align(Alignment.BottomEnd))
+            }
         }
         "Effects" -> {
             val appColors2 = LocalHKIAppColors.current

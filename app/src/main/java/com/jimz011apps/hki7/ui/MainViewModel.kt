@@ -3573,6 +3573,35 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         callLightService(entityId, HAServiceCall(entity_id = entityId, rgb_color = rgb))
     }
 
+    /** Light favourites per light entity (see [com.jimz011apps.hki7.data.HKILightPreset]). */
+    val lightPresets: StateFlow<Map<String, List<com.jimz011apps.hki7.data.HKILightPreset>>> =
+        prefs.lightPresets.stateIn(viewModelScope, SharingStarted.Eagerly, emptyMap())
+
+    /** Adds the colour or colour temperature as a favourite of [entityId] unless it is already one. */
+    fun addLightPreset(entityId: String, rgb: List<Int>?, kelvin: Int?): Boolean {
+        val current = lightPresets.value[entityId].orEmpty()
+        val preset = when {
+            rgb != null && rgb.size >= 3 -> com.jimz011apps.hki7.data.HKILightPreset(
+                id = java.util.UUID.randomUUID().toString(), rgb = rgb.take(3).map { it.coerceIn(0, 255) })
+            kelvin != null -> com.jimz011apps.hki7.data.HKILightPreset(id = java.util.UUID.randomUUID().toString(), kelvin = kelvin)
+            else -> return false
+        }
+        if (current.any { it.rgb == preset.rgb && it.kelvin == preset.kelvin }) return false
+        viewModelScope.launch { prefs.saveLightPresets(entityId, current + preset) }
+        return true
+    }
+
+    fun saveLightPresets(entityId: String, presets: List<com.jimz011apps.hki7.data.HKILightPreset>) {
+        viewModelScope.launch { prefs.saveLightPresets(entityId, presets) }
+    }
+
+    fun applyLightPreset(entityId: String, preset: com.jimz011apps.hki7.data.HKILightPreset) {
+        when {
+            preset.isColor -> setRgbColor(entityId, preset.rgb!!.take(3))
+            preset.kelvin != null -> setColorTemp(entityId, preset.kelvin)
+        }
+    }
+
     fun setLightEffect(entityId: String, effect: String) {
         callLightService(entityId, HAServiceCall(entity_id = entityId, effect = effect))
     }

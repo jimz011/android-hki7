@@ -102,7 +102,9 @@ fun ColorWheel(
     selectedRgb: List<Int>?,
     onColorSelected: (List<Int>) -> Unit,
     onValueChangeFinished: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    /** The eyedropper in the top-right corner (outside the circle) that opens [ExactColorPickerButton]. */
+    showExactPicker: Boolean = true
 ) {
     val currentOnColorSelected by rememberUpdatedState(onColorSelected)
     val currentOnFinished by rememberUpdatedState(onValueChangeFinished)
@@ -127,9 +129,10 @@ fun ColorWheel(
         )
     }
 
+    Box(modifier.size(280.dp)) {
     Canvas(
-        modifier = modifier
-            .size(280.dp)
+        modifier = Modifier
+            .fillMaxSize()
             .pointerInput(Unit) {
                 detectDragGestures(
                     onDragStart = { offset ->
@@ -204,6 +207,16 @@ fun ColorWheel(
             center = Offset(selectorX, selectorY),
             style = Stroke(width = 3.dp.toPx())
         )
+    }
+    if (showExactPicker) {
+        // The wheel's square leaves ~40dp of empty corner, so the button never covers the colours.
+        ExactColorPickerButton(
+            rgb = selectedRgb,
+            onColorChange = { currentOnColorSelected(it) },
+            onFinished = { currentOnFinished() },
+            modifier = Modifier.align(Alignment.TopEnd).offset(x = 8.dp, y = (-8).dp)
+        )
+    }
     }
 }
 

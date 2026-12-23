@@ -137,7 +137,12 @@ fun HKILightDialog(
             // adaptive-lighting chip can't overflow the centered column and overlap the tab bar.
             // ~200dp is reserved for those surrounding elements; the control never exceeds its
             // natural 300dp and never collapses below a usable 120dp.
-            val controlHeight = (maxHeight - 200.dp).coerceIn(120.dp, VerticalControlHeight)
+            val allPresets by viewModel.lightPresets.collectAsState()
+            val hasPresets = allPresets[entity.entity_id].orEmpty().isNotEmpty()
+            // Favourite swatches take a row or two under the Temp slider.
+            val controlHeight = (maxHeight - if (hasPresets) 290.dp else 200.dp).coerceIn(120.dp, VerticalControlHeight)
+            var addRgb by remember(entity.entity_id) { mutableStateOf(entity.rgbColor) }
+            var addKelvin by remember(entity.entity_id) { mutableStateOf(entity.colorTempKelvin) }
             if (showAdaptiveLighting) {
                 Column(
                     modifier = Modifier.fillMaxSize(),
@@ -248,6 +253,7 @@ fun HKILightDialog(
                         val maxK = entity.maxKelvin ?: 6500
                         var kelvinValue by remember(entity.entity_id) { mutableFloatStateOf(entity.colorTempKelvin?.toFloat() ?: 3000f) }
                         LaunchedEffect(entity.colorTempKelvin) { kelvinValue = entity.colorTempKelvin?.toFloat() ?: 3000f }
+                        LaunchedEffect(kelvinValue) { addKelvin = kelvinValue.toInt() }
                         Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
                             Text(stringResource(R.string.ui_k_df46805, kelvinValue.toInt()), color = appColors.onSurface, style = MaterialTheme.typography.displayMedium)
                             Spacer(Modifier.height(24.dp))
@@ -262,6 +268,7 @@ fun HKILightDialog(
                             }
                             Spacer(Modifier.height(16.dp))
                             Text(stringResource(R.string.ui_temperature_cc6906a), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                            LightPresetSwatches(entity, viewModel, Modifier.padding(top = 20.dp, start = 24.dp, end = 24.dp))
                             AdaptiveLightingButton(
                                 visible = adaptiveLightingProfiles.isNotEmpty(),
                                 onClick = { showAdaptiveLighting = true }
@@ -271,12 +278,13 @@ fun HKILightDialog(
                     "Color" -> {
                         var localRgb by remember(entity.entity_id) { mutableStateOf(entity.rgbColor) }
                         LaunchedEffect(entity.rgbColor) { localRgb = entity.rgbColor }
-                        Column(
-                            modifier = Modifier.fillMaxSize(),
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = Arrangement.Center
+                        LaunchedEffect(localRgb) { addRgb = localRgb }
+                        LightColorTabContent(
+                            entity = entity,
+                            viewModel = viewModel,
+                            rgb = localRgb,
+                            onRgbChange = { localRgb = it; viewModel.setRgbColor(entity.entity_id, it) }
                         ) {
-                            ColorWheel(selectedRgb = localRgb, onColorSelected = { localRgb = it; viewModel.setRgbColor(entity.entity_id, it) }, onValueChangeFinished = {})
                             AdaptiveLightingButton(
                                 visible = adaptiveLightingProfiles.isNotEmpty(),
                                 onClick = { showAdaptiveLighting = true }
@@ -293,6 +301,15 @@ fun HKILightDialog(
                             }
                         )
                     }
+                }
+                if (currentTab == "Temp" || currentTab == "Color") {
+                    LightPresetAddButton(
+                        entity = entity,
+                        viewModel = viewModel,
+                        rgb = if (currentTab == "Color") addRgb else null,
+                        kelvin = if (currentTab == "Temp") addKelvin else null,
+                        modifier = Modifier.align(Alignment.BottomEnd)
+                    )
                 }
             }
         }
