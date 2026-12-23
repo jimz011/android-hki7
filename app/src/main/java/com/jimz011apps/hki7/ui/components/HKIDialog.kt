@@ -13,6 +13,7 @@ import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.slideInVertically
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Arrangement
@@ -655,65 +656,77 @@ fun HistoryView(entity: HAEntity, viewModel: MainViewModel, extraGraphEntityIds:
     val windowEnd = remember(entries, selectedHours) { System.currentTimeMillis() }
     val windowStart = windowEnd - selectedHours.toLong() * 3_600_000L
 
-    Column(modifier = Modifier.fillMaxSize().padding(horizontal = 24.dp)) {
-        HistoryRangeChips(
-            selectedHours = selectedHours,
-            onSelect = { selectedHours = it },
-            modifier = Modifier.fillMaxWidth()
-        )
-        Spacer(Modifier.height(20.dp))
-
-        Text(stringResource(R.string.ui_history_90ccd64), style = MaterialTheme.typography.titleMedium, color = appColors.onSurface)
-        Spacer(Modifier.height(10.dp))
-        StateTimelineBar(
-            entries = entries,
-            windowStartMillis = windowStart,
-            windowEndMillis = windowEnd,
-            modifier = Modifier.fillMaxWidth()
-        )
-
-        extraGraphEntities.forEachIndexed { index, sensorEntity ->
+    // One scrolling list for the whole view: the range chips, timeline, any extra graphs and the
+    // activity entries. The graphs used to sit in a fixed Column above a LazyColumn of entries, so
+    // with a couple of temperature/humidity graphs only the activity list scrolled and it was left
+    // a single row of height. The graphs' own scrub gesture only claims mostly-horizontal drags
+    // (awaitHistoryScrub), so vertical drags over them still scroll this list.
+    androidx.compose.foundation.lazy.LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(start = 24.dp, end = 24.dp, bottom = 24.dp)
+    ) {
+        item(key = "range") {
+            HistoryRangeChips(
+                selectedHours = selectedHours,
+                onSelect = { selectedHours = it },
+                modifier = Modifier.fillMaxWidth()
+            )
             Spacer(Modifier.height(20.dp))
-            EntitySensorGraphCard(
-                sensorEntity = sensorEntity,
-                viewModel = viewModel,
-                lineColor = graphColors[index % graphColors.size]
+        }
+        item(key = "timeline") {
+            Text(stringResource(R.string.ui_history_90ccd64), style = MaterialTheme.typography.titleMedium, color = appColors.onSurface)
+            Spacer(Modifier.height(10.dp))
+            StateTimelineBar(
+                entries = entries,
+                windowStartMillis = windowStart,
+                windowEndMillis = windowEnd,
+                modifier = Modifier.fillMaxWidth()
             )
         }
-
-        Spacer(Modifier.height(20.dp))
-        Text(stringResource(R.string.ui_activity_81c0d91), style = MaterialTheme.typography.titleMedium, color = appColors.onSurface)
-        Spacer(Modifier.height(12.dp))
-
+        extraGraphEntities.forEachIndexed { index, sensorEntity ->
+            item(key = "graph:${sensorEntity.entity_id}") {
+                Spacer(Modifier.height(20.dp))
+                EntitySensorGraphCard(
+                    sensorEntity = sensorEntity,
+                    viewModel = viewModel,
+                    lineColor = graphColors[index % graphColors.size]
+                )
+            }
+        }
+        item(key = "activity") {
+            Spacer(Modifier.height(20.dp))
+            Text(stringResource(R.string.ui_activity_81c0d91), style = MaterialTheme.typography.titleMedium, color = appColors.onSurface)
+            Spacer(Modifier.height(12.dp))
+        }
         if (entries.isEmpty()) {
-            Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                if (loadedHours == selectedHours) {
-                    Text(stringResource(R.string.ui_no_activity_in_this_period_5cb3978), color = appColors.onMuted, style = MaterialTheme.typography.bodyMedium)
-                } else {
-                    CircularProgressIndicator(color = MaterialTheme.colorScheme.primary)
+            item(key = "empty") {
+                Box(Modifier.fillMaxWidth().padding(vertical = 32.dp), contentAlignment = Alignment.Center) {
+                    if (loadedHours == selectedHours) {
+                        Text(stringResource(R.string.ui_no_activity_in_this_period_5cb3978), color = appColors.onMuted, style = MaterialTheme.typography.bodyMedium)
+                    } else {
+                        CircularProgressIndicator(color = MaterialTheme.colorScheme.primary)
+                    }
                 }
             }
         } else {
-            androidx.compose.foundation.lazy.LazyColumn {
-                items(entries.size) { index ->
-                    val entry = entries[index]
-                    Row(
-                        modifier = Modifier.padding(vertical = 8.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        ActorAvatar(actorName = entry.actorName, pictureUrl = avatarUrlFor(entry.actorId))
-                        Spacer(Modifier.width(14.dp))
-                        Column(Modifier.weight(1f)) {
-                            val stateName = localizedCommonStateLabel(entry.state)
-                            val who = entry.actorName?.takeIf { it.isNotBlank() }
-                                ?: stringResource(R.string.core_system)
-                            Text(stateName, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium)
-                            Text(text = who, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
-                        }
-                        val timeLabel = parseHistoryMillis(entry.last_changed)?.let { formatHistoryClock(it) }
-                            ?: entry.last_changed.substringAfter("T").take(8)
-                        Text(timeLabel, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
+            items(entries.size) { index ->
+                val entry = entries[index]
+                Row(
+                    modifier = Modifier.padding(vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    ActorAvatar(actorName = entry.actorName, pictureUrl = avatarUrlFor(entry.actorId))
+                    Spacer(Modifier.width(14.dp))
+                    Column(Modifier.weight(1f)) {
+                        val stateName = localizedCommonStateLabel(entry.state)
+                        val who = entry.actorName?.takeIf { it.isNotBlank() }
+                            ?: stringResource(R.string.core_system)
+                        Text(stateName, color = appColors.onSurface, style = MaterialTheme.typography.bodyMedium)
+                        Text(text = who, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
                     }
+                    val timeLabel = parseHistoryMillis(entry.last_changed)?.let { formatHistoryClock(it) }
+                        ?: entry.last_changed.substringAfter("T").take(8)
+                    Text(timeLabel, color = appColors.onMuted, style = MaterialTheme.typography.bodySmall)
                 }
             }
         }

@@ -184,20 +184,22 @@ private fun HumidifierContent(
         if (isOn) {
             Spacer(Modifier.height(16.dp))
             Text(stringResource(R.string.dlg_target_range_percent, minH, maxH), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+            // Off is the only way back from the slider: the modes are the nav-bar tabs and a
+            // humidifier has no "off" mode of its own. With linked speed chips it sits in that row,
+            // in front of the lowest speed; otherwise it gets a button of its own.
+            val turnOff = { viewModel.toggleEntity(entity.entity_id) }
             // A linked fan / select / input_select supplies the speed options.
             if (fanEntity != null) {
                 Spacer(Modifier.height(14.dp))
-                HumidifierSpeedControl(fanEntity, viewModel)
+                HumidifierSpeedControl(fanEntity, viewModel, onTurnOff = turnOff)
             }
-            // Off is the only way back from the slider: the modes are the nav-bar tabs and a
-            // humidifier has no "off" mode of its own.
-            Spacer(Modifier.height(14.dp))
-            androidx.compose.material3.OutlinedButton(
-                onClick = { viewModel.toggleEntity(entity.entity_id) }
-            ) {
-                Icon(Icons.Default.PowerSettingsNew, contentDescription = null, modifier = Modifier.size(18.dp))
-                Spacer(Modifier.width(8.dp))
-                Text(stringResource(R.string.dlg_turn_off))
+            if (fanEntity == null || !hasSpeedChips(fanEntity)) {
+                Spacer(Modifier.height(14.dp))
+                androidx.compose.material3.OutlinedButton(onClick = turnOff) {
+                    Icon(Icons.Default.PowerSettingsNew, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Spacer(Modifier.width(8.dp))
+                    Text(stringResource(R.string.dlg_turn_off))
+                }
             }
         }
         HumidifierAuxSection(auxEntities, viewModel)
@@ -267,7 +269,7 @@ private fun HumidifierAuxSection(auxEntities: Map<String, HAEntity>, viewModel: 
 /** Speed control for the humidifier's linked entity: a fan (percentage slider + preset chips) or a
  *  select / input_select (option chips set via select_option). */
 @Composable
-private fun HumidifierSpeedControl(fanEntity: HAEntity, viewModel: MainViewModel) {
+private fun HumidifierSpeedControl(fanEntity: HAEntity, viewModel: MainViewModel, onTurnOff: (() -> Unit)? = null) {
     val appColors = LocalHKIAppColors.current
     val domain = fanEntity.entity_id.substringBefore('.')
     Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -280,20 +282,36 @@ private fun HumidifierSpeedControl(fanEntity: HAEntity, viewModel: MainViewModel
                     Text(stringResource(R.string.dlg_percentage, v.toInt()), style = MaterialTheme.typography.labelMedium, color = appColors.onSurface)
                 }
             }
-            SpeedChips(stringResource(R.string.uif_fan_speed), fanEntity.fanPresetModes, fanEntity.fanPresetMode) { viewModel.setFanPresetMode(fanEntity.entity_id, it) }
+            SpeedChips(stringResource(R.string.uif_fan_speed), fanEntity.fanPresetModes, fanEntity.fanPresetMode, onTurnOff) { viewModel.setFanPresetMode(fanEntity.entity_id, it) }
         } else {
-            val options = (fanEntity.attributes?.get("options") as? JsonArray)?.mapNotNull { it.jsonPrimitive.contentOrNull }.orEmpty()
-            SpeedChips(stringResource(R.string.uif_speed), options, fanEntity.state) { viewModel.callService(domain, "select_option", HAServiceCall(entity_id = fanEntity.entity_id, option = it)) }
+            SpeedChips(stringResource(R.string.uif_speed), selectOptions(fanEntity), fanEntity.state, onTurnOff) { viewModel.callService(domain, "select_option", HAServiceCall(entity_id = fanEntity.entity_id, option = it)) }
         }
     }
 }
 
+private fun selectOptions(entity: HAEntity): List<String> =
+    (entity.attributes?.get("options") as? JsonArray)?.mapNotNull { it.jsonPrimitive.contentOrNull }.orEmpty()
+
+/** Whether [HumidifierSpeedControl] shows a row of speed chips (and so carries the Off chip). */
+private fun hasSpeedChips(fanEntity: HAEntity): Boolean =
+    if (fanEntity.entity_id.substringBefore('.') == "fan") fanEntity.fanPresetModes.isNotEmpty()
+    else selectOptions(fanEntity).isNotEmpty()
+
 @Composable
-private fun SpeedChips(label: String, options: List<String>, current: String?, onSelect: (String) -> Unit) {
+private fun SpeedChips(label: String, options: List<String>, current: String?, onTurnOff: (() -> Unit)? = null, onSelect: (String) -> Unit) {
     if (options.isEmpty()) return
     val appColors = LocalHKIAppColors.current
     Text(label, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
     androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        // Turns the humidifier itself off (not the linked fan); shown only while it is on.
+        if (onTurnOff != null) {
+            FilterChip(
+                selected = false,
+                onClick = onTurnOff,
+                leadingIcon = { Icon(Icons.Default.PowerSettingsNew, contentDescription = null, modifier = Modifier.size(18.dp)) },
+                label = { Text(stringResource(R.string.dlg_off)) }
+            )
+        }
         options.forEach { option ->
             FilterChip(
                 selected = option == current,

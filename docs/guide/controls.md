@@ -53,7 +53,7 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 **Humidifiers**
 
 : Target humidity and modes, plus auxiliary readings the integration exposes (current humidity,
-  tank level, PM2.5, filter, defrost, ioniser, pump and so on). **Turn Off** sits under the slider.
+  tank level, PM2.5, filter, defrost, ioniser, pump and so on). To switch it off, use the **Off** chip in front of the speed chips when a fan or speed select is linked, or the **Turn Off** button under the slider when none is.
 
 **Alarms**
 
