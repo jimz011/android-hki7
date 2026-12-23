@@ -192,6 +192,64 @@ class DemoHomeAssistantClient : HomeAssistantClient(DEMO_SERVER_URL, DEMO_ACCESS
     override fun subscribeLogbook(entityIds: List<String>, sinceMillis: Long): Flow<HALogbookEvent> =
         flow { awaitCancellation() }
 
+    // ── Home Assistant diagnostics (1.4.3) ────────────────────────────────────
+    // Canned, so the notification panel's Home Assistant section and Settings › Connection ›
+    // Home Assistant logs can be tried, and nothing opens a socket to the demo address.
+    override fun subscribePersistentNotifications(): Flow<HaPersistentNotificationEvent> = flow {
+        val now = System.currentTimeMillis()
+        emit(
+            HaPersistentNotificationEvent(
+                "current",
+                listOf(
+                    HaPersistentNotification(
+                        "demo_discovered", "New devices discovered",
+                        "We discovered new devices on your network. [Check it out](/config/integrations/dashboard).",
+                        now - 3_600_000L
+                    ),
+                    HaPersistentNotification(
+                        "demo_login", "Login attempt failed",
+                        "Login attempt or request with invalid authentication from **192.168.1.50**.",
+                        now - 86_400_000L
+                    )
+                )
+            )
+        )
+        awaitCancellation()
+    }
+
+    override suspend fun dismissPersistentNotification(notificationId: String) = Unit
+
+    override suspend fun getSystemLog(): List<HaSystemLogEntry> {
+        val now = System.currentTimeMillis()
+        return listOf(
+            HaSystemLogEntry(
+                "homeassistant.components.sonos", "WARNING",
+                listOf("Subscription renewal for Living Room failed, will retry"),
+                "components/sonos/speaker.py:412", now - 600_000L, now - 7_200_000L, 4, null
+            ),
+            HaSystemLogEntry(
+                "homeassistant.helpers.template", "ERROR",
+                listOf("Template variable error: 'None' has no attribute 'state'"),
+                "helpers/template.py:2604", now - 1_800_000L, now - 1_800_000L, 1,
+                "Traceback (most recent call last):\n  File \"helpers/template.py\", line 2604, in _render\nAttributeError: 'NoneType' object has no attribute 'state'"
+            ),
+            HaSystemLogEntry(
+                "homeassistant.setup", "INFO",
+                listOf("Setup of domain radio_browser took 1.2 seconds"),
+                "setup.py:429", now - 86_400_000L, now - 86_400_000L, 1, null
+            )
+        )
+    }
+
+    override suspend fun getRawErrorLog(): String =
+        """2026-12-24 08:00:01.123 INFO (MainThread) [homeassistant.setup] Setup of domain radio_browser took 1.2 seconds
+2026-12-24 09:12:44.501 WARNING (MainThread) [homeassistant.components.sonos] Subscription renewal for Living Room failed, will retry
+2026-12-24 09:40:10.007 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'None' has no attribute 'state'
+Traceback (most recent call last):
+  File "helpers/template.py", line 2604, in _render
+AttributeError: 'NoneType' object has no attribute 'state'
+"""
+
     override suspend fun getCameraImageBytes(entityId: String): ByteArray = ByteArray(0)
 
     override suspend fun getVacuumAreaMapping(entityId: String): Map<String, List<String>> = emptyMap()
