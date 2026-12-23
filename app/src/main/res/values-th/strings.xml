@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">ส่งการแจ้งเตือนการทดสอบ</string>
     <string name="push_fallback_test_message">ทดสอบ: สิ่งนี้มาจากแอปพุชของคุณ</string>
     <string name="push_fallback_test_failed">เซิร์ฟเวอร์พุชไม่ยอมรับการทดสอบ: %1$s</string>
+    <string name="cr_climate_radiator_fans">พัดลมหม้อน้ำ</string>
+    <string name="cr_climate_radiator_fans_hint">สวิตช์เปิด/ปิดแสดงเป็นปุ่มสลับใต้ตัวควบคุมอุณหภูมิ</string>
+    <string name="cr_climate_add_radiator_fan">เพิ่มพัดลม</string>
+    <string name="cr_climate_select_radiator_fans">เลือกพัดลมหม้อน้ำ</string>
+    <string name="cr_climate_dialog_settings_shared">การตั้งค่าเหล่านี้เป็นของเทอร์โมสตัท ดังนั้นกล่องโต้ตอบจึงดูเหมือนกันในทุกปุ่ม เม็ด ไทล์ และมุมมอง</string>
+    <string name="cr_climate_dialog">กล่องโต้ตอบ</string>
+    <string name="dlg_turn_off">ปิด</string>
+    <string name="cr_climate_remove_radiator_fan">ลบ %1$s</string>
     <string name="family_permission_switch_dashboards">อนุญาตให้สลับแดชบอร์ด</string>
     <string name="family_permission_switch_dashboards_subtitle">อนุญาตให้บุคคลนี้โหลดแดชบอร์ดอื่นที่มีอยู่</string>
     <string name="family_permission_create_dashboards">อนุญาตให้สร้างแดชบอร์ด</string>

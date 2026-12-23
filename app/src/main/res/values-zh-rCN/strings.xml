@@ -4750,4 +4750,12 @@
     <string name="push_fallback_test_message">测试：这是通过您的推送应用程序实现的。</string>
     <string name="push_fallback_title">通过推送应用备用送达</string>
     <string name="push_fallback_waiting">等待推送应用程序</string>
+    <string name="cr_climate_add_radiator_fan">添加粉丝</string>
+    <string name="cr_climate_dialog">对话</string>
+    <string name="cr_climate_dialog_settings_shared">这些设置属于恒温器，因此它的对话框从每个按钮、药丸、图块和视图看起来都是相同的。</string>
+    <string name="cr_climate_radiator_fans">散热器风扇</string>
+    <string name="cr_climate_radiator_fans_hint">开/关开关显示为恒温器控制下的切换开关。</string>
+    <string name="cr_climate_remove_radiator_fan">删除 %1$s</string>
+    <string name="cr_climate_select_radiator_fans">选择散热器风扇</string>
+    <string name="dlg_turn_off">关</string>
 </resources>

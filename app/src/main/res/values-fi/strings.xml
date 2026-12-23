@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Lähetä testiilmoitus</string>
     <string name="push_fallback_test_message">Testi: tämä tuli push-sovelluksesi kautta.</string>
     <string name="push_fallback_test_failed">Push-palvelin ei hyväksynyt testiä: %1$s</string>
+    <string name="cr_climate_radiator_fans">Jäähdyttimen tuulettimet</string>
+    <string name="cr_climate_radiator_fans_hint">Päälle/pois-kytkimet näkyvät termostaatin säätimen alapuolella.</string>
+    <string name="cr_climate_add_radiator_fan">Lisää tuuletin</string>
+    <string name="cr_climate_select_radiator_fans">Valitse jäähdyttimen tuulettimet</string>
+    <string name="cr_climate_dialog_settings_shared">Nämä asetukset kuuluvat termostaatille, joten sen valintaikkuna näyttää samalta jokaisesta painikkeesta, pilleristä, ruudusta ja näkymästä.</string>
+    <string name="cr_climate_dialog">Dialogi</string>
+    <string name="dlg_turn_off">Sammuta</string>
+    <string name="cr_climate_remove_radiator_fan">Poista %1$s</string>
     <string name="family_permission_switch_dashboards">Salli kojelaudan vaihtaminen</string>
     <string name="family_permission_switch_dashboards_subtitle">Anna tämän henkilön ladata toinen olemassa oleva hallintapaneeli</string>
     <string name="family_permission_create_dashboards">Salli hallintapaneelien luominen</string>

@@ -183,6 +183,7 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import com.jimz011apps.hki7.data.HAEntity
+import com.jimz011apps.hki7.data.HKIClimateDialogSettings
 import com.jimz011apps.hki7.data.jsonPrimitiveOrNull
 import com.jimz011apps.hki7.data.isActionItemId
 import com.jimz011apps.hki7.data.isSpacerEntityId
@@ -321,6 +322,8 @@ import com.jimz011apps.hki7.ui.components.HorizontalColorTempBar
 import com.jimz011apps.hki7.ui.components.HorizontalHueBar
 import com.jimz011apps.hki7.ui.components.responsiveDashboardColumnCount
 import com.jimz011apps.hki7.ui.components.swipeToAdjacentTab
+import com.jimz011apps.hki7.ui.components.ClimateRadiatorFanToggles
+import com.jimz011apps.hki7.ui.components.ClimateDialogSettingsEditor
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.doubleOrNull
@@ -3927,12 +3930,10 @@ fun ButtonConfigDialog(
     var showIconPickerBtn by remember { mutableStateOf(false) }
     // Climate temp/humidity sensors
     val isClimateEntity = entity?.entity_id?.startsWith("climate.") == true
-    var climateTempSensorEntityId by remember(config) { mutableStateOf(config.climateTempSensorEntityId) }
-    var climateHumiditySensorEntityId by remember(config) { mutableStateOf(config.climateHumiditySensorEntityId) }
-    var climateDialogControl by remember(config) { mutableStateOf(config.climateDialogControl) }
-    var climateStepSize by remember(config) { mutableStateOf(config.climateStepSize) }
-    var showTempSensorPicker by remember { mutableStateOf(false) }
-    var showHumiditySensorPicker by remember { mutableStateOf(false) }
+    // Saved per thermostat rather than per button, so every surface shows the same dialog.
+    var climateSettings by remember(config, entity?.entity_id) {
+        mutableStateOf(entity?.takeIf { isClimateEntity }?.let { viewModel.climateDialogSettingsFor(it.entity_id) } ?: HKIClimateDialogSettings())
+    }
 
     if (showIconPickerBtn) {
         MdiIconPickerDialog(
@@ -4124,41 +4125,11 @@ fun ButtonConfigDialog(
                     if (isClimateEntity) {
                         androidx.compose.material3.HorizontalDivider(color = LocalHKIAppColors.current.onMuted.copy(alpha = 0.15f))
                         SettingsSubcategory(stringResource(R.string.ui_entity_integrations_852a3e0), stringResource(R.string.ui_controls_and_history_sensors_used_by_the_dialog_f71675d))
-                        Text(stringResource(R.string.ui_dialog_control_63e18cf), style = MaterialTheme.typography.labelLarge)
-                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            FilterChip(
-                                selected = climateDialogControl != "dial",
-                                onClick = { climateDialogControl = "slider" },
-                                label = { Text(stringResource(R.string.ui_vertical_slider_e09cef1)) }
-                            )
-                            FilterChip(
-                                selected = climateDialogControl == "dial",
-                                onClick = { climateDialogControl = "dial" },
-                                label = { Text(stringResource(R.string.ui_thermostat_dial_e6af91b)) }
-                            )
-                        }
-                        Text(stringResource(R.string.cr_climate_step_size), style = MaterialTheme.typography.labelLarge)
-                        ClimateStepSizeChips(climateStepSize) { climateStepSize = it }
-                        Text(stringResource(R.string.ui_temperature_sensor_graphed_in_activity_1088c3d), style = MaterialTheme.typography.labelLarge)
-                        val tempName = climateTempSensorEntityId?.takeIf { it.isNotBlank() }
-                            ?.let { id -> allEntities.find { it.entity_id == id }?.friendlyName ?: id }
-                        Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            Column(Modifier.weight(1f)) {
-                                Text(tempName ?: stringResource(R.string.ui_none_6eef664), style = MaterialTheme.typography.bodySmall, color = if (tempName != null) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
-                            }
-                            TextButton(onClick = { showTempSensorPicker = true }) { Text(stringResource(R.string.ui_change_64fbd99)) }
-                            if (!climateTempSensorEntityId.isNullOrBlank()) { TextButton(onClick = { climateTempSensorEntityId = null }) { Text(stringResource(R.string.ui_clear_719ea39)) } }
-                        }
-                        Text(stringResource(R.string.ui_humidity_sensor_graphed_in_activity_5b792e1), style = MaterialTheme.typography.labelLarge)
-                        val humidityName = climateHumiditySensorEntityId?.takeIf { it.isNotBlank() }
-                            ?.let { id -> allEntities.find { it.entity_id == id }?.friendlyName ?: id }
-                        Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            Column(Modifier.weight(1f)) {
-                                Text(humidityName ?: stringResource(R.string.ui_none_6eef664), style = MaterialTheme.typography.bodySmall, color = if (humidityName != null) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
-                            }
-                            TextButton(onClick = { showHumiditySensorPicker = true }) { Text(stringResource(R.string.ui_change_64fbd99)) }
-                            if (!climateHumiditySensorEntityId.isNullOrBlank()) { TextButton(onClick = { climateHumiditySensorEntityId = null }) { Text(stringResource(R.string.ui_clear_719ea39)) } }
-                        }
+                        ClimateDialogSettingsEditor(
+                            settings = climateSettings,
+                            allEntities = allEntities,
+                            onChange = { climateSettings = it }
+                        )
                     }
                     if (isHumidifierEntity) {
                         androidx.compose.material3.HorizontalDivider(color = LocalHKIAppColors.current.onMuted.copy(alpha = 0.15f))
@@ -4454,6 +4425,7 @@ fun ButtonConfigDialog(
                             )
                         } else onSave(newConfig)
                     }
+                    if (isClimateEntity) entity?.let { viewModel.saveClimateDialogSettings(it.entity_id, climateSettings) }
                     save(
                         config.copy(
                             name = name.ifBlank { null },
@@ -4496,10 +4468,10 @@ fun ButtonConfigDialog(
                             vacuumWaterEntityId = if (isVacuumItem) vacuumWaterEntityId else config.vacuumWaterEntityId,
                             vacuumEmptyBinEntityId = if (isVacuumItem) vacuumEmptyBinEntityId else config.vacuumEmptyBinEntityId,
                             vacuumImageUrl = if (isVacuumItem && vacuumDisplayMode == "external") vacuumImageUrl.ifBlank { null } else if (isVacuumItem) null else config.vacuumImageUrl,
-                            climateTempSensorEntityId = if (isClimateEntity) climateTempSensorEntityId else config.climateTempSensorEntityId,
-                            climateHumiditySensorEntityId = if (isClimateEntity) climateHumiditySensorEntityId else config.climateHumiditySensorEntityId,
-                            climateDialogControl = if (isClimateEntity) climateDialogControl else config.climateDialogControl,
-                            climateStepSize = if (isClimateEntity) climateStepSize else config.climateStepSize,
+                            climateTempSensorEntityId = if (isClimateEntity) climateSettings.temperatureSensorEntityId else config.climateTempSensorEntityId,
+                            climateHumiditySensorEntityId = if (isClimateEntity) climateSettings.humiditySensorEntityId else config.climateHumiditySensorEntityId,
+                            climateDialogControl = if (isClimateEntity) climateSettings.dialogControl ?: "slider" else config.climateDialogControl,
+                            climateStepSize = if (isClimateEntity) climateSettings.stepSize else config.climateStepSize,
                             hidden = if (isCameraItem || isVacuumItem) config.hidden else visSpec.hidden,
                             visibilityStart = if (isCameraItem || isVacuumItem) config.visibilityStart else visSpec.start,
                             visibilityEnd = if (isCameraItem || isVacuumItem) config.visibilityEnd else visSpec.end,
@@ -4597,28 +4569,6 @@ fun ButtonConfigDialog(
             onEntitiesSelected = { ids -> powerEntityId = ids.firstOrNull() ?: ""; showPowerPicker = false }
         )
     }
-    if (showTempSensorPicker) {
-        val sensors = allEntities.filter { it.entity_id.startsWith("sensor.") }
-        AdvancedEntitySearchDialog(
-            allEntities = sensors.filter { it.deviceClass == "temperature" }.ifEmpty { sensors },
-            title = stringResource(R.string.ui_select_temperature_sensor_821f54c),
-            singleSelect = true,
-            preselectedIds = setOfNotNull(climateTempSensorEntityId?.takeIf { it.isNotBlank() }),
-            onDismiss = { showTempSensorPicker = false },
-            onEntitiesSelected = { ids -> climateTempSensorEntityId = ids.firstOrNull(); showTempSensorPicker = false }
-        )
-    }
-    if (showHumiditySensorPicker) {
-        val sensors = allEntities.filter { it.entity_id.startsWith("sensor.") }
-        AdvancedEntitySearchDialog(
-            allEntities = sensors.filter { it.deviceClass == "humidity" }.ifEmpty { sensors },
-            title = stringResource(R.string.ui_select_humidity_sensor_8192d0e),
-            singleSelect = true,
-            preselectedIds = setOfNotNull(climateHumiditySensorEntityId?.takeIf { it.isNotBlank() }),
-            onDismiss = { showHumiditySensorPicker = false },
-            onEntitiesSelected = { ids -> climateHumiditySensorEntityId = ids.firstOrNull(); showHumiditySensorPicker = false }
-        )
-    }
 }
 
 @Composable
@@ -4697,10 +4647,16 @@ fun PagedRoleDialog(
     )
 
     val headerConfig = buttonConfigs[entity.entity_id]
-    val climateConfig = buttonConfigs[entity.entity_id]
-    val extraGraphEntityIds = if (role == "climate") {
-        listOfNotNull(climateConfig?.climateTempSensorEntityId, climateConfig?.climateHumiditySensorEntityId)
-    } else emptyList()
+    // A thermostat's dialog settings belong to the entity, not to the surface that opened it, so
+    // a button, header pill, tile, the Climate view and a room's climate control all show the same
+    // graphs, fans and control (see MainViewModel.climateDialogSettingsFor).
+    val climatePageConfigs by viewModel.pageConfigsMapping.collectAsState()
+    val climateAreaWidgets by viewModel.areaWidgetsMapping.collectAsState()
+    val climateAreaConfigs by viewModel.areaConfigsMapping.collectAsState()
+    val climateSettings = remember(role, entity.entity_id, climatePageConfigs, climateAreaWidgets, climateAreaConfigs) {
+        if (role == "climate") viewModel.climateDialogSettingsFor(entity.entity_id) else HKIClimateDialogSettings()
+    }
+    val extraGraphEntityIds = if (role == "climate") climateSettings.graphEntityIds else emptyList()
 
     HKIDialog(
         entity = entity,
@@ -4766,8 +4722,9 @@ fun PagedRoleDialog(
                         viewModel,
                         showModes = showClimateModes,
                         onToggleModes = { showClimateModes = it },
-                        useDial = useClimateDial || climateConfig?.climateDialogControl == "dial",
-                        stepOverride = climateConfig?.climateStepSize
+                        useDial = climateSettings.dialogControl?.let { it == "dial" } ?: useClimateDial,
+                        stepOverride = climateSettings.stepSize,
+                        radiatorFanEntityIds = climateSettings.radiatorFanEntityIds
                     )
                     "lock" -> LockControlContent(entity, viewModel, entityStateTone)
                     "cover" -> BlindControlContent(entity, viewModel)
@@ -7282,7 +7239,15 @@ private fun CameraStackCard(
  * The middle region absorbs size differences via Modifier.weight.
  */
 @Composable
-private fun ClimateControlContent(entity: HAEntity, viewModel: MainViewModel, showModes: Boolean, onToggleModes: (Boolean) -> Unit, useDial: Boolean = false, stepOverride: Double? = null) {
+internal fun ClimateControlContent(
+    entity: HAEntity,
+    viewModel: MainViewModel,
+    showModes: Boolean,
+    onToggleModes: (Boolean) -> Unit,
+    useDial: Boolean = false,
+    stepOverride: Double? = null,
+    radiatorFanEntityIds: List<String> = emptyList()
+) {
     val appColors = LocalHKIAppColors.current
     val locale = LocalConfiguration.current.locales[0]
     val minTemp = entity.attributes?.get("min_temp")?.jsonPrimitive?.doubleOrNull ?: 15.0
@@ -7338,7 +7303,7 @@ private fun ClimateControlContent(entity: HAEntity, viewModel: MainViewModel, sh
                     value = localTarget,
                     minValue = minTemp.toFloat(),
                     maxValue = maxTemp.toFloat(),
-                    step = (entity.attributes?.get("target_temp_step")?.jsonPrimitive?.doubleOrNull ?: 0.5).toFloat(),
+                    step = step,
                     activeColor = hvacColor(activeHvacMode),
                     activeGradient = hvacGradient(activeHvacMode),
                     onValueChange = { localTarget = it },
@@ -7365,6 +7330,10 @@ private fun ClimateControlContent(entity: HAEntity, viewModel: MainViewModel, sh
         Spacer(Modifier.height(16.dp))
         Text(if (showModes) stringResource(R.string.ui_modes_6fc3ca8) else stringResource(R.string.ui_target_f762108), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
         ClimateModesButton(entity, onClick = { onToggleModes(!showModes) }, selected = showModes)
+        if (!showModes && radiatorFanEntityIds.isNotEmpty()) {
+            Spacer(Modifier.height(12.dp))
+            ClimateRadiatorFanToggles(radiatorFanEntityIds, viewModel)
+        }
     }
 }
 

@@ -3833,6 +3833,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",Notificările de fundal continuă să funcționeze toată ziua. Android obișnuia să oprească conexiunea după șase ore și nu o repornea după o repornire; acum rămâne pornit și revine după o repornire sau o actualizare a aplicației.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Livrare de rezervă opțională: când Home Assistant nu poate ajunge direct la HKI 7, notificările pot ajunge printr-o aplicație push pe care o instalați singur, cum ar fi ntfy. Activați-l în Setări › Notificări.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,Widgetul AdGuard cu lățime completă în formă pătrată își arată numerele și comutatoarele în întregime.,
+cr_climate_radiator_fans,,Radiator fans,Ventilatoare radiatoare,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,Comutatoare pornit/oprit afișate ca comutatoare sub controlul termostatului.,
+cr_climate_add_radiator_fan,,Add fan,Adăugați un ventilator,
+cr_climate_select_radiator_fans,,Select radiator fans,Selectați ventilatoare pentru radiatoare,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","Aceste setări aparțin termostatului, astfel încât dialogul său arată la fel de la fiecare buton, pilulă, țiglă și vizualizare.",
+cr_climate_dialog,,Dialog,Dialog,
+dlg_turn_off,,Turn Off,Opriți,
+cr_climate_remove_radiator_fan,,Remove %1$s,Eliminați %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,Glisând pe un grafic istoric se deplasează de-a lungul graficului în loc să comutați la următoarea pagină sau cameră.,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","Un termostat are acum un set de setări de dialog, folosite oriunde îl deschideți: de la un buton, o pastilă de antet, o țiglă, vizualizarea Climate sau o cameră. Pastilele și vizualizarea Climă pot seta acum și graficele de temperatură și umiditate.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,Dialogurile termostatului pot afișa ventilatoare ale radiatorului: adăugați comutatoare de pornire/oprire în setările de dialog ale termostatului și comutați-le chiar sub controlul temperaturii.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,Dialogul umidificatorului are un buton Oprire.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","Termostatele dintr-un grup mixt de dispozitive deschid același dialog ca peste tot, cu cadranul, dimensiunea treptei și ventilatoarele pe care le-ați ales.",
 security_entity_count,one,%1$d entity,%1$d entitate,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entități,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entități,

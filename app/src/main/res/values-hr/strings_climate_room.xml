@@ -81,6 +81,14 @@
         <item>Obavijesti o ažuriranju sada se pojavljuju i na vlastitoj ploči s obavijestima HKI 7, s vezom “Pogledajte što se promijenilo” na napomene o izdanju. Obavijest sustava nestaje nakon što je prijeđete; ovaj ostaje, a provjera ažuriranja pod Postavke › O vraća ga.</item>
         <item>Pločice dopuštenja u Postavkama sada se ažuriraju čim se vratite nakon davanja dopuštenja. Lokacija, optimizacija baterije i upotreba u pozadini prikazivali su staro stanje sve dok Postavke nisu zatvorene i ponovno otvorene.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Klizanjem preko grafikona povijesti pomiče se duž grafikona umjesto da se prebacuje na sljedeću stranicu ili prostoriju.</item>
+        <item>Termostat sada ima jedan skup dijaloških postavki, koje se koriste gdje god ga otvorite: od gumba, zaglavlja, pločice, prikaza klime ili sobe. Pilule i prikaz Klima sada mogu postaviti i grafikone temperature i vlažnosti.</item>
+        <item>Dijaloški okviri termostata mogu prikazivati ventilatore radijatora: dodajte prekidače za uključivanje/isključivanje u dijaloškim postavkama termostata i uključite ih odmah ispod kontrole temperature.</item>
+        <item>Dijaloški okvir ovlaživača ima gumb Isključi.</item>
+        <item>Termostati u mješovitoj skupini uređaja otvaraju isti dijaloški okvir kao i svugdje drugdje, s brojčanikom, veličinom koraka i ventilatorima koje odaberete.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Dvije obavijesti poslane odmah jedna za drugom više ne gube drugu. Uz uključene pozadinske obavijesti, pohranjivanje prve ponovno je pokrenulo vezu s Home Assistant prije nego što je primljena druga.</item>
         <item>Obavijesti se pojavljuju odmah, a njihova slika i ikona dodaju se čim se preuzmu. Spora ili nedostupna slika više ne odgađa obavijest niti sprječava sljedeću da stigne.</item>

@@ -4750,4 +4750,12 @@
     <string name="push_fallback_test_message">測試：這是透過您的推送應用程式實現的。</string>
     <string name="push_fallback_title">透過推播應用程式備用送達</string>
     <string name="push_fallback_waiting">等待推送應用程式</string>
+    <string name="cr_climate_add_radiator_fan">新增粉絲</string>
+    <string name="cr_climate_dialog">對話</string>
+    <string name="cr_climate_dialog_settings_shared">這些設定屬於恆溫器，因此它的對話方塊從每個按鈕、藥丸、圖塊和視圖看起來都是相同的。</string>
+    <string name="cr_climate_radiator_fans">散熱器風扇</string>
+    <string name="cr_climate_radiator_fans_hint">開/關開關顯示為恆溫器控制下的切換開關。</string>
+    <string name="cr_climate_remove_radiator_fan">刪除 %1$s</string>
+    <string name="cr_climate_select_radiator_fans">選擇散熱器風扇</string>
+    <string name="dlg_turn_off">關</string>
 </resources>

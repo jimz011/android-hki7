@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Odeslat testovací oznámení</string>
     <string name="push_fallback_test_message">Test: toto přišlo přes vaši push aplikaci.</string>
     <string name="push_fallback_test_failed">Push server nepřijal test: %1$s</string>
+    <string name="cr_climate_radiator_fans">Ventilátory radiátorů</string>
+    <string name="cr_climate_radiator_fans_hint">Vypínače zobrazené jako přepínače pod ovládáním termostatu.</string>
+    <string name="cr_climate_add_radiator_fan">Přidat ventilátor</string>
+    <string name="cr_climate_select_radiator_fans">Vyberte ventilátory chladiče</string>
+    <string name="cr_climate_dialog_settings_shared">Tato nastavení patří termostatu, takže jeho dialog vypadá stejně z každého tlačítka, pilulky, dlaždice a pohledu.</string>
+    <string name="cr_climate_dialog">Dialog</string>
+    <string name="dlg_turn_off">Vypnout</string>
+    <string name="cr_climate_remove_radiator_fan">Odebrat %1$s</string>
     <string name="family_permission_switch_dashboards">Povolit přepínání řídicích panelů</string>
     <string name="family_permission_switch_dashboards_subtitle">Umožněte této osobě načíst jiný existující řídicí panel</string>
     <string name="family_permission_create_dashboards">Povolit vytváření řídicích panelů</string>

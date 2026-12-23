@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Send et testvarsel</string>
     <string name="push_fallback_test_message">Test: dette kom gjennom push-appen din.</string>
     <string name="push_fallback_test_failed">Push-serveren godtok ikke testen: %1$s</string>
+    <string name="cr_climate_radiator_fans">Radiatorvifter</string>
+    <string name="cr_climate_radiator_fans_hint">På/av-brytere vist som brytere under termostatkontrollen.</string>
+    <string name="cr_climate_add_radiator_fan">Legg til vifte</string>
+    <string name="cr_climate_select_radiator_fans">Velg radiatorvifter</string>
+    <string name="cr_climate_dialog_settings_shared">Disse innstillingene tilhører termostaten, så dialogboksen ser lik ut fra hver knapp, pille, flis og visning.</string>
+    <string name="cr_climate_dialog">Dialog</string>
+    <string name="dlg_turn_off">Slå av</string>
+    <string name="cr_climate_remove_radiator_fan">Fjern %1$s</string>
     <string name="family_permission_switch_dashboards">Tillat å bytte dashbord</string>
     <string name="family_permission_switch_dashboards_subtitle">La denne personen laste inn et annet eksisterende dashbord</string>
     <string name="family_permission_create_dashboards">Tillat å lage dashbord</string>

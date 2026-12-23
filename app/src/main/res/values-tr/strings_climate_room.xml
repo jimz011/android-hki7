@@ -631,6 +631,14 @@
         <item>Güncelleme bildirimleri artık HKI 7\'nin kendi bildirim panelinde de, sürüm notlarına giden "Nelerin değiştiğini görün" bağlantısıyla birlikte görünüyor. Sistem bildirimi, kaydırdığınızda kaybolur; bu kalır ve Ayarlar › Hakkında bölümündeki güncellemelerin kontrol edilmesi onu geri getirir.</item>
         <item>Ayarlar\'daki izin kutucukları artık izin verdikten sonra geri döndüğünüzde güncelleniyor. Konum, pil optimizasyonu ve arka plan kullanımı, Ayarlar kapatılıp yeniden açılana kadar eski durumu göstermeye devam etti.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Geçmiş grafiğini hızlıca kaydırmak, sonraki sayfaya veya odaya geçmek yerine grafik boyunca ilerlemenizi sağlar.</item>
+        <item>Artık bir termostatta, onu açtığınız her yerde kullanılan tek bir diyalog ayarları seti bulunuyor: bir düğmeden, başlık hapından, döşemeden, İklim görünümünden veya odadan. Haplar ve İklim görünümü artık sıcaklık ve nem grafiklerini de ayarlayabilir.</item>
+        <item>Termostat diyalogları radyatör fanlarını gösterebilir: termostatın diyalog ayarlarında açma/kapama anahtarları ekleyin ve bunları doğrudan sıcaklık kontrolü altında değiştirin.</item>
+        <item>Nemlendirici iletişim kutusunda bir Kapatma düğmesi bulunur.</item>
+        <item>Karışık bir cihaz grubundaki termostatlar, seçtiğiniz kadran, adım boyutu ve fanlarla diğer her yerde olduğu gibi aynı iletişim kutusunu açar.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Birbiri ardına gönderilen iki bildirim artık ikincisini kaybetmez. Arka plan bildirimleri açıkken, ilk bildirimin kaydedilmesi, ikincisi alınmadan önce Home Assistant ile bağlantıyı yeniden başlattı.</item>
         <item>Bildirimler hemen görünür ve indirilir indirilmez resimleri ve simgeleri eklenir. Yavaş veya ulaşılamayan bir resim artık bildirimi geciktirmiyor veya bir sonraki bildirimin gelmesini engellemiyor.</item>

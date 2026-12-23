@@ -640,6 +640,14 @@
         <item>Las notificaciones de actualización ahora también aparecen en el panel de notificaciones de HKI 7, con un enlace "Ver qué cambió" a las notas de la versión. La notificación del sistema desaparece una vez que la deslizas; éste permanece y la búsqueda de actualizaciones en Configuración › Acerca de lo recupera.</item>
         <item>Los mosaicos de permisos en Configuración ahora se actualizan tan pronto como vuelves de otorgar uno. La ubicación, la optimización de la batería y el uso en segundo plano siguieron mostrando el estado anterior hasta que se cerró y se volvió a abrir la Configuración.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Al deslizar el dedo por un gráfico histórico, se avanza a lo largo del gráfico en lugar de cambiar a la página o sala siguiente.</item>
+        <item>Un termostato ahora tiene un conjunto de configuraciones de diálogo, que se usan dondequiera que lo abra: desde un botón, una pastilla de encabezado, un mosaico, la vista climática o una habitación. Las píldoras y la vista climática ahora también pueden configurar los gráficos de temperatura y humedad.</item>
+        <item>Los cuadros de diálogo del termostato pueden mostrar los ventiladores del radiador: agregue interruptores de encendido/apagado en la configuración del cuadro de diálogo del termostato y actívelos directamente debajo del control de temperatura.</item>
+        <item>El cuadro de diálogo del humidificador tiene un botón Apagar.</item>
+        <item>Los termostatos en un grupo mixto de dispositivos abren el mismo diálogo que en cualquier otro lugar, con el dial, el tamaño del paso y los ventiladores que usted elija.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Dos notificaciones enviadas una tras otra ya no pierden la segunda. Con las notificaciones en segundo plano activadas, el almacenamiento de la primera reinició la conexión a Home Assistant antes de recibir la segunda.</item>
         <item>Las notificaciones aparecen de inmediato y su imagen e ícono se agregan tan pronto como se descargan. Una imagen lenta o inalcanzable ya no retrasa una notificación ni impide que llegue la siguiente.</item>

@@ -51,7 +51,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.input.pointer.PointerInputScope
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.positionChange
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -453,16 +455,7 @@ fun StateTimelineBar(
                 .background(appColors.subtleSurface)
                 .pointerInput(segments) {
                     if (segments.isEmpty()) return@pointerInput
-                    awaitEachGesture {
-                        val down = awaitFirstDown()
-                        scrubFraction = (down.position.x / size.width).coerceIn(0f, 1f)
-                        do {
-                            val event = awaitPointerEvent()
-                            event.changes.firstOrNull()?.position?.let { p ->
-                                scrubFraction = (p.x / size.width).coerceIn(0f, 1f)
-                            }
-                        } while (event.changes.any { it.pressed })
-                    }
+                    awaitHistoryScrub { p -> scrubFraction = (p.x / size.width).coerceIn(0f, 1f) }
                 }
         ) {
             segments.forEach { seg ->
@@ -545,16 +538,7 @@ fun InteractiveLineGraph(
                 .fillMaxSize()
                 .pointerInput(points) {
                     if (points.isEmpty()) return@pointerInput
-                    awaitEachGesture {
-                        val down = awaitFirstDown()
-                        selected = nearestIndex(down.position.x, padPx, plotW, points.size)
-                        do {
-                            val event = awaitPointerEvent()
-                            event.changes.firstOrNull()?.position?.let { p ->
-                                selected = nearestIndex(p.x, padPx, plotW, points.size)
-                            }
-                        } while (event.changes.any { it.pressed })
-                    }
+                    awaitHistoryScrub { p -> selected = nearestIndex(p.x, padPx, plotW, points.size) }
                 }
         ) {
             if (points.isEmpty()) return@Canvas
@@ -664,6 +648,40 @@ fun InteractiveLineGraph(
                     color = appColors.onMuted,
                     style = MaterialTheme.typography.labelSmall
                 )
+            }
+        }
+    }
+}
+
+/**
+ * Scrubbing on a history graph. A touch pins the reading under the finger at once. A drag that sets
+ * off sideways then belongs to the graph: its movement is consumed, so the page pager, the room
+ * pager and dialog tab swipes (which all back off from consumed horizontal movement) leave it
+ * alone and the finger keeps scrubbing. A drag that sets off vertically is let go untouched, so
+ * the page around the graph still scrolls.
+ */
+internal suspend fun PointerInputScope.awaitHistoryScrub(onPosition: (Offset) -> Unit) {
+    val slop = viewConfiguration.touchSlop
+    awaitEachGesture {
+        val down = awaitFirstDown(requireUnconsumed = false)
+        onPosition(down.position)
+        var travelled = Offset.Zero
+        var scrubbing = false
+        while (true) {
+            val change = awaitPointerEvent().changes.firstOrNull { it.id == down.id } ?: break
+            if (!change.pressed) break
+            if (!scrubbing) {
+                travelled += change.positionChange()
+                when {
+                    // Decided on the same event the pager's own slop check would see, and before
+                    // it: children handle the main pass first, so the pager finds it consumed.
+                    abs(travelled.x) > slop && abs(travelled.x) >= abs(travelled.y) -> scrubbing = true
+                    abs(travelled.y) > slop -> break
+                }
+            }
+            if (scrubbing) {
+                change.consume()
+                onPosition(change.position)
             }
         }
     }

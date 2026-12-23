@@ -105,7 +105,8 @@ Some domains get extra settings on the button itself:
 - **Locks** — an optional door/contact sensor whose open state turns the card red, so a locked
   lock on an open door is visibly wrong.
 - **Climate** — separate temperature and humidity sensor entities, graphed in the dialog's
-  Activity tab, and a choice of slider or dial control.
+  Activity tab, a choice of slider or dial control, the step for + and −, and radiator fans. These
+  are shared by every button, header pill and view that opens the same thermostat.
 - **Vacuums** — how the button renders (static image, live camera, or external image URL) and
   which map, battery, water and bin entities to read.
 - **Humidifiers** — an optional fan/select entity supplying speed options, plus auxiliary entities

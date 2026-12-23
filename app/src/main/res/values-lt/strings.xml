@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Siųsti pranešimą apie bandymą</string>
     <string name="push_fallback_test_message">Testas: tai atėjo per jūsų „push“ programą.</string>
     <string name="push_fallback_test_failed">Puslapio serveris nepriėmė testo: %1$s</string>
+    <string name="cr_climate_radiator_fans">Radiatorių ventiliatoriai</string>
+    <string name="cr_climate_radiator_fans_hint">Įjungimo / išjungimo jungikliai rodomi kaip jungikliai po termostato valdikliu.</string>
+    <string name="cr_climate_add_radiator_fan">Pridėti ventiliatorių</string>
+    <string name="cr_climate_select_radiator_fans">Pasirinkite radiatorių ventiliatorius</string>
+    <string name="cr_climate_dialog_settings_shared">Šie nustatymai priklauso termostatui, todėl jo dialogo langas atrodo vienodai iš kiekvieno mygtuko, tabletės, plytelės ir rodinio.</string>
+    <string name="cr_climate_dialog">Dialogas</string>
+    <string name="dlg_turn_off">Išjungti</string>
+    <string name="cr_climate_remove_radiator_fan">Pašalinti %1$s</string>
     <string name="family_permission_switch_dashboards">Leisti perjungti prietaisų skydelius</string>
     <string name="family_permission_switch_dashboards_subtitle">Leiskite šiam asmeniui įkelti kitą esamą informacijos suvestinę</string>
     <string name="family_permission_create_dashboards">Leisti kurti prietaisų skydelius</string>

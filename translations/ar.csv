@@ -4031,6 +4031,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",تستمر إشعارات الخلفية في العمل طوال اليوم. اعتاد نظام Android على إيقاف الاتصال بعد ست ساعات ولم يبدأه مرة أخرى بعد إعادة التشغيل؛ والآن يظل قيد التشغيل، ويعود بعد إعادة التشغيل أو تحديث التطبيق.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.",تسليم احتياطي اختياري: عندما لا يتمكن Home Assistant من الوصول إلى HKI 7 مباشرة، يمكن أن تصل الإشعارات من خلال تطبيق إشعارات فورية قمت بتثبيته بنفسك، مثل ntfy. قم بتشغيله في الإعدادات › الإشعارات.,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,تعرض أداة AdGuard ذات العرض الكامل في الشكل المربع أرقامها ومفاتيحها بالكامل.,
+cr_climate_radiator_fans,,Radiator fans,مراوح الرادياتير,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,تظهر مفاتيح التشغيل/الإيقاف كمفاتيح تبديل تحت التحكم في منظم الحرارة.,
+cr_climate_add_radiator_fan,,Add fan,أضف مروحة,
+cr_climate_select_radiator_fans,,Select radiator fans,حدد مراوح الرادياتير,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.",تنتمي هذه الإعدادات إلى منظم الحرارة، لذا يبدو مربع الحوار الخاص به كما هو من كل زر وجهاز لوحي وبلاط وعرض.,
+cr_climate_dialog,,Dialog,الحوار,
+dlg_turn_off,,Turn Off,إيقاف,
+cr_climate_remove_radiator_fan,,Remove %1$s,إزالة %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,يؤدي التمرير السريع عبر الرسم البياني للسجل إلى التحرك على طول الرسم البياني بدلاً من التبديل إلى الصفحة أو الغرفة التالية.,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.",يحتوي منظم الحرارة الآن على مجموعة واحدة من إعدادات الحوار، والتي يتم استخدامها في أي مكان تفتحه فيه: من زر، أو قرص رأسي، أو بلاط، أو عرض المناخ، أو غرفة. يمكن الآن للحبوب وعرض المناخ أيضًا ضبط الرسوم البيانية لدرجة الحرارة والرطوبة.,
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,يمكن أن تظهر مربعات حوار منظم الحرارة مراوح الرادياتير: قم بإضافة مفاتيح التشغيل/الإيقاف في إعدادات حوار منظم الحرارة وقم بتبديلها مباشرة ضمن التحكم في درجة الحرارة.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,يحتوي مربع حوار جهاز الترطيب على زر إيقاف التشغيل.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.",تفتح منظمات الحرارة الموجودة في مجموعة مختلطة من الأجهزة نفس مربع الحوار كما هو الحال في أي مكان آخر، مع القرص وحجم الخطوة والمراوح التي تختارها.,
 security_entity_count,one,%1$d entity,%1$d الكيان,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d الكيانات,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d الكيانات,

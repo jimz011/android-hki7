@@ -3833,6 +3833,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",As notificações em segundo plano continuam a funcionar durante todo o dia. O Android costumava interromper a ligação após seis horas e não a reiniciava após reiniciar; agora permanece ligado e regressa após uma reinicialização ou atualização da aplicação.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Entrega alternativa opcional: quando o Home Assistant não consegue aceder diretamente ao HKI 7, as notificações podem chegar através de uma aplicação push que instala por si, como o ntfy. Ative-o em Definições › Notificações.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,O widget AdGuard de largura total em formato quadrado mostra os seus números e interruptores por completo.,
+cr_climate_radiator_fans,,Radiator fans,Ventiladores do radiador,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,Interruptores de ligar/desligar mostrados como alternadores sob o controlo do termostato.,
+cr_climate_add_radiator_fan,,Add fan,Adicionar ventilador,
+cr_climate_select_radiator_fans,,Select radiator fans,Selecione os ventiladores do radiador,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","Estas definições pertencem ao termóstato, pelo que a sua caixa de diálogo parece a mesma em todos os botões, tablets, blocos e vistas.",
+cr_climate_dialog,,Dialog,Diálogo,
+dlg_turn_off,,Turn Off,Desligar,
+cr_climate_remove_radiator_fan,,Remove %1$s,Remover %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,Deslizar por um gráfico de histórico move-se ao longo do gráfico em vez de mudar para a página ou sala seguinte.,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","Um termóstato tem agora um conjunto de definições de diálogo, utilizado onde quer que o abra: num botão, num painel de cabeçalho, num bloco, na vista Meteorologia ou numa sala. Os comprimidos e a vista Clima podem agora também definir os gráficos de temperatura e humidade.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,As caixas de diálogo do termóstato podem mostrar os ventiladores do radiador: adicione interruptores de ligar/desligar nas definições da caixa de diálogo do termóstato e alterne-os diretamente no controlo da temperatura.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,A caixa de diálogo do humidificador possui um botão Desligar.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","Os termóstatos num grupo misto de dispositivos abrem a mesma caixa de diálogo que em qualquer outro lugar, com o mostrador, o tamanho do passo e os ventiladores que escolher.",
 security_entity_count,one,%1$d entity,%1$d entidade,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entidades,app fills in %1$d — keep them
 security_entity_count,many,,%1$d entidades,

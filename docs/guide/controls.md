@@ -16,8 +16,13 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 : Target temperature as a **slider** or a **dial**, HVAC and preset modes, fan and swing, and an
   Activity tab graphing the room's temperature and humidity sensors. **+** and **−** buttons beside
   the slider or under the dial nudge the target; a burst of taps is sent as one call. Their step follows the
-  thermostat's own `target_temp_step`, or can be set to 0.1, 0.5 or 1 degree in the popup settings
-  of the button or badge.
+  thermostat's own `target_temp_step`, or can be set to 0.1, 0.5 or 1 degree. Optional **radiator
+  fans** (any on/off `switch`, `fan` or `input_boolean`) appear as toggles under the control.
+
+  These settings belong to the thermostat, not to the button you opened it from: set them in the
+  settings of a button, a header pill or the device on the Climate view (**Dialog** tab), and the
+  dialog looks the same everywhere. Without a choice the Climate view opens a dial and everything
+  else a slider.
 
 **Covers**
 
@@ -48,7 +53,7 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 **Humidifiers**
 
 : Target humidity and modes, plus auxiliary readings the integration exposes (current humidity,
-  tank level, PM2.5, filter, defrost, ioniser, pump and so on).
+  tank level, PM2.5, filter, defrost, ioniser, pump and so on). **Turn Off** sits under the slider.
 
 **Alarms**
 

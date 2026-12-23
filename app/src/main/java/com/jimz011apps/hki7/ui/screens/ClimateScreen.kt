@@ -25,6 +25,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -454,6 +455,7 @@ fun ClimateScreen(viewModel: MainViewModel) {
         ClimateDeviceSettingsDialog(
             entity = entity,
             config = climateConfig,
+            viewModel = viewModel,
             onDismiss = { renameEntity = null },
             onSave = { updated ->
                 viewModel.updateClimateConfig(CLIMATE_PAGE_KEY, updated)
@@ -1066,9 +1068,13 @@ private fun ClimateEntitySearchBar(
 private fun ClimateDeviceSettingsDialog(
     entity: HAEntity,
     config: HKIClimateConfig,
+    viewModel: MainViewModel,
     onDismiss: () -> Unit,
     onSave: (HKIClimateConfig) -> Unit
 ) {
+    val isThermostat = entity.entity_id.startsWith("climate.")
+    var dialogSettings by remember(entity) { mutableStateOf(viewModel.climateDialogSettingsFor(entity.entity_id)) }
+    val allEntities by viewModel.entities.collectAsState()
     var name by remember(entity) { mutableStateOf(config.customNames[entity.entity_id].orEmpty()) }
     var icon by remember(entity) { mutableStateOf(config.customIcons[entity.entity_id].orEmpty()) }
     var width by remember(entity) { mutableStateOf(config.deviceCardWidths[entity.entity_id] ?: config.defaultDeviceCardWidth) }
@@ -1096,10 +1102,11 @@ private fun ClimateDeviceSettingsDialog(
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 com.jimz011apps.hki7.ui.components.SettingsTabRow(
-                tabs = listOf(
-                    "identity" to stringResource(R.string.cr_identity),
-                    "appearance" to stringResource(R.string.cr_appearance)
-                ),
+                tabs = buildList {
+                    add("identity" to stringResource(R.string.cr_identity))
+                    add("appearance" to stringResource(R.string.cr_appearance))
+                    if (isThermostat) add("dialog" to stringResource(R.string.cr_climate_dialog))
+                },
                     selected = settingsPage,
                     onSelect = { settingsPage = it }
                 )
@@ -1127,12 +1134,24 @@ private fun ClimateDeviceSettingsDialog(
                     if (icon.isNotBlank()) TextButton(onClick = { icon = "" }) { Text(stringResource(R.string.ui_default_808d7dc)) }
                 }
                 }
+                if (settingsPage == "dialog" && isThermostat) {
+                    Column(Modifier.heightIn(max = 460.dp).verticalScroll(rememberScrollState())) {
+                        com.jimz011apps.hki7.ui.components.ClimateDialogSettingsEditor(
+                            settings = dialogSettings,
+                            allEntities = allEntities,
+                            onChange = { dialogSettings = it },
+                            // The Climate view opens its thermostats with a dial unless told otherwise.
+                            defaultDial = true
+                        )
+                    }
+                }
             }
         },
         confirmButton = {
             Button(onClick = {
                 val id = entity.entity_id
                 onSave(config.copy(
+                    dialogSettings = if (isThermostat) config.dialogSettings + (id to dialogSettings) else config.dialogSettings,
                     customNames = if (name.isBlank()) config.customNames - id else config.customNames + (id to name.trim()),
                     customIcons = if (icon.isBlank()) config.customIcons - id else config.customIcons + (id to icon),
                     deviceCardStyles = config.deviceCardStyles - id,

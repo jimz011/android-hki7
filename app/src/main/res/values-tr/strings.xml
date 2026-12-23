@@ -2263,6 +2263,14 @@
     <string name="push_fallback_test">Test bildirimi gönder</string>
     <string name="push_fallback_test_message">Test: Bu, push uygulamanız aracılığıyla geldi.</string>
     <string name="push_fallback_test_failed">Push sunucusu testi kabul etmedi: %1$s</string>
+    <string name="cr_climate_radiator_fans">Radyatör fanları</string>
+    <string name="cr_climate_radiator_fans_hint">Termostat kontrolünün altında geçiş düğmesi olarak gösterilen açma/kapama anahtarları.</string>
+    <string name="cr_climate_add_radiator_fan">Hayran ekle</string>
+    <string name="cr_climate_select_radiator_fans">Radyatör fanlarını seçin</string>
+    <string name="cr_climate_dialog_settings_shared">Bu ayarlar termostata aittir, dolayısıyla iletişim kutusu her düğmeden, haptan, döşemeden ve görünümden aynı görünür.</string>
+    <string name="cr_climate_dialog">Diyalog</string>
+    <string name="dlg_turn_off">Kapamak</string>
+    <string name="cr_climate_remove_radiator_fan">%1$s öğesini kaldır</string>
     <string name="family_access_manage">Erişimi yönet</string>
     <string name="family_access_title">%1$s kimler görebilir?</string>
     <string name="family_access_description">Kişileri ekleyin veya kaldırın. Kaldırdığınız herkes, uygulamalarının bir sonraki senkronizasyonunda bu kontrol panelini kaybeder.</string>

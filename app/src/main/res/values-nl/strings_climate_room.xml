@@ -632,6 +632,14 @@
         <item>Updatemeldingen verschijnen nu ook in het eigen meldingenpaneel van HKI 7, met een link \'Zie wat er is veranderd\' naar de release-opmerkingen. De systeemmelding is verdwenen zodra u deze wegveegt; deze blijft staan, en als je controleert op updates onder Instellingen ›Over, komt deze terug.</item>
         <item>Toestemmingstegels in Instellingen worden nu bijgewerkt zodra u terugkomt van het verlenen ervan. Locatie, batterijoptimalisatie en achtergrondgebruik bleven de oude status tonen totdat Instellingen werd gesloten en opnieuw geopend.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Als u over een geschiedenisgrafiek veegt, beweegt u zich langs de grafiek in plaats van naar de volgende pagina of kamer te gaan.</item>
+        <item>Een thermostaat heeft nu één set dialooginstellingen, die u gebruikt waar u hem ook opent: via een knop, een headerpil, een tegel, de klimaatweergave of een kamer. Pillen en de Klimaatweergave kunnen nu ook de temperatuur- en vochtigheidsgrafieken instellen.</item>
+        <item>Thermostaatdialogen kunnen radiatorventilatoren tonen: voeg aan/uit-schakelaars toe in de dialooginstellingen van de thermostaat en schakel ze direct onder de temperatuurregeling.</item>
+        <item>Het luchtbevochtigerdialoogvenster heeft een knop Uitschakelen.</item>
+        <item>Thermostaten in een gemengde groep apparaten openen hetzelfde dialoogvenster als overal elders, met de draaiknop, stapgrootte en ventilatoren die u kiest.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Twee meldingen die direct na elkaar worden verzonden, verliezen de tweede niet meer. Terwijl achtergrondmeldingen waren ingeschakeld, werd door het opslaan van de eerste de verbinding met Home Assistant opnieuw gestart voordat de tweede was ontvangen.</item>
         <item>Meldingen verschijnen meteen en hun afbeelding en pictogram worden toegevoegd zodra ze zijn gedownload. Een langzame of onbereikbare foto vertraagt niet langer een melding of zorgt ervoor dat de volgende niet arriveert.</item>

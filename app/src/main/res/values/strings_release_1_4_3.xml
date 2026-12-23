@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thermostat dialog settings: on/off fans on or behind a radiator, toggled from the thermostat's dialog. -->
+    <string name="cr_climate_radiator_fans">Radiator fans</string>
+    <string name="cr_climate_radiator_fans_hint">On/off switches shown as toggles under the thermostat control.</string>
+    <string name="cr_climate_add_radiator_fan">Add fan</string>
+    <string name="cr_climate_select_radiator_fans">Select radiator fans</string>
+    <string name="cr_climate_dialog_settings_shared">These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.</string>
+    <string name="cr_climate_dialog">Dialog</string>
+    <string name="dlg_turn_off">Turn Off</string>
+    <!-- %1$s is the fan's name. -->
+    <string name="cr_climate_remove_radiator_fan">Remove %1$s</string>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Swiping across a history graph moves along the graph instead of switching to the next page or room.</item>
+        <item>A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.</item>
+        <item>Thermostat dialogs can show radiator fans: add on/off switches in the thermostat\'s dialog settings and toggle them right under the temperature control.</item>
+        <item>The humidifier dialog has a Turn Off button.</item>
+        <item>Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.</item>
+    </string-array>
+</resources>

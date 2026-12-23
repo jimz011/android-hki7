@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Saatke testiteade</string>
     <string name="push_fallback_test_message">Test: see tuli teie push-rakenduse kaudu.</string>
     <string name="push_fallback_test_failed">Tõukeserver ei võtnud testi vastu: %1$s</string>
+    <string name="cr_climate_radiator_fans">Radiaatori ventilaatorid</string>
+    <string name="cr_climate_radiator_fans_hint">Sisse/välja lülitid on näidatud lülititena termostaadi juhtimise all.</string>
+    <string name="cr_climate_add_radiator_fan">Lisa ventilaator</string>
+    <string name="cr_climate_select_radiator_fans">Valige radiaatoriventilaatorid</string>
+    <string name="cr_climate_dialog_settings_shared">Need sätted kuuluvad termostaadile, nii et selle dialoog näeb iga nupu, pilli, paani ja vaate puhul ühesugune.</string>
+    <string name="cr_climate_dialog">Dialoog</string>
+    <string name="dlg_turn_off">Lülita välja</string>
+    <string name="cr_climate_remove_radiator_fan">Eemalda %1$s</string>
     <string name="family_permission_switch_dashboards">Lubage armatuurlaudu vahetada</string>
     <string name="family_permission_switch_dashboards_subtitle">Laske sellel inimesel laadida mõni muu olemasolev armatuurlaud</string>
     <string name="family_permission_create_dashboards">Lubage luua armatuurlaudu</string>

@@ -482,13 +482,8 @@ fun HKIBadgeBar(
                 live,
                 viewModel,
                 dismiss,
-                live.associate { e ->
-                    e.entity_id to HKIButtonConfig(
-                        icon = badge?.customIcon,
-                        climateDialogControl = badge?.climateDialogControl ?: "slider",
-                        climateStepSize = badge?.climateStepSize
-                    )
-                }
+                // Control, step, graphs and fans come from the thermostat's own dialog settings.
+                live.associate { e -> e.entity_id to HKIButtonConfig(icon = badge?.customIcon) }
             )
             "lock" -> {
                 val doorEntities = live.associate { e ->
@@ -1152,8 +1147,10 @@ fun BadgeSettingsDialog(
     var doubleTapAction by remember { mutableStateOf(badge.doubleTapActionEx ?: HKIAction(type = "none")) }
     var holdAction  by remember { mutableStateOf(badge.holdActionEx ?: HKIAction(type = if (badge.holdAction == "auto") "more_info" else badge.holdAction)) }
     var customButtons by remember { mutableStateOf(badge.customButtons) }
-    var climateDialogControl by remember { mutableStateOf(badge.climateDialogControl) }
-    var climateStepSize by remember { mutableStateOf(badge.climateStepSize) }
+    // Thermostat dialog settings are saved per climate entity (shared with buttons and the Climate
+    // view); edited here per entity of the pill and written back on Save.
+    var climateSettingsById by remember { mutableStateOf<Map<String, com.jimz011apps.hki7.data.HKIClimateDialogSettings>>(emptyMap()) }
+    fun climateSettingsFor(id: String) = climateSettingsById[id] ?: viewModel.climateDialogSettingsFor(id)
     var humidifierFanEntityId by remember { mutableStateOf(badge.humidifierFanEntityId) }
     var humidifierDeviceId by remember { mutableStateOf(badge.humidifierDeviceId) }
     var humidifierAuxEntityIds by remember { mutableStateOf(badge.humidifierAuxEntityIds) }
@@ -1331,22 +1328,18 @@ fun BadgeSettingsDialog(
                 }
 
                 if (climateIds.isNotEmpty()) {
-                    HorizontalDivider(color = appColors.onMuted.copy(alpha = 0.15f))
-                    Text(stringResource(R.string.dlg_climate_dialog_control), style = MaterialTheme.typography.labelLarge)
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        FilterChip(
-                            selected = climateDialogControl != "dial",
-                            onClick = { climateDialogControl = "slider" },
-                            label = { Text(stringResource(R.string.dlg_vertical_slider)) }
+                    climateIds.forEach { cId ->
+                        HorizontalDivider(color = appColors.onMuted.copy(alpha = 0.15f))
+                        Text(
+                            if (climateIds.size > 1) nameOf(cId) else stringResource(R.string.dlg_climate_dialog_control),
+                            style = MaterialTheme.typography.titleSmall
                         )
-                        FilterChip(
-                            selected = climateDialogControl == "dial",
-                            onClick = { climateDialogControl = "dial" },
-                            label = { Text(stringResource(R.string.dlg_thermostat_dial)) }
+                        ClimateDialogSettingsEditor(
+                            settings = climateSettingsFor(cId),
+                            allEntities = allEntities,
+                            onChange = { climateSettingsById = climateSettingsById + (cId to it) }
                         )
                     }
-                    Text(stringResource(R.string.cr_climate_step_size), style = MaterialTheme.typography.labelLarge)
-                    com.jimz011apps.hki7.ui.screens.ClimateStepSizeChips(climateStepSize) { climateStepSize = it }
                 }
 
                 if (humidifierIds.isNotEmpty()) {
@@ -1545,6 +1538,7 @@ fun BadgeSettingsDialog(
             TextButton(onClick = onDismiss) { Text(stringResource(R.string.dlg_cancel)) }
             Button(onClick = {
                 val primary = editingEntityIds.firstOrNull() ?: badge.entityId
+                climateIds.forEach { cId -> climateSettingsById[cId]?.let { viewModel.saveClimateDialogSettings(cId, it) } }
                 onSave(badge.copy(
                     entityId   = primary,
                     entityIds  = if (editingEntityIds.size > 1) editingEntityIds else emptyList(),
@@ -1575,8 +1569,8 @@ fun BadgeSettingsDialog(
                     holdActionEx = holdAction,
                     doubleTapActionEx = doubleTapAction.takeIf { it.type != "none" },
                     customButtons = customButtons,
-                    climateDialogControl = climateDialogControl,
-                    climateStepSize = climateStepSize,
+                    climateDialogControl = climateIds.firstOrNull()?.let { climateSettingsFor(it).dialogControl } ?: "slider",
+                    climateStepSize = climateIds.firstOrNull()?.let { climateSettingsFor(it).stepSize },
                     doorEntityId = null,
                     doorEntityIds = doorEntityIds.filterKeys { it in lockIds },
                     vacuumMapEntityIds = vacuumMapIds.filterKeys { it in vacuumIds },

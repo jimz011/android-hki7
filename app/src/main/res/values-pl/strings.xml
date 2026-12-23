@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Wyślij powiadomienie testowe</string>
     <string name="push_fallback_test_message">Test: to przeszło przez Twoją aplikację push.</string>
     <string name="push_fallback_test_failed">Serwer push nie zaakceptował testu: %1$s</string>
+    <string name="cr_climate_radiator_fans">Wentylatory chłodnicy</string>
+    <string name="cr_climate_radiator_fans_hint">Przełączniki włączania/wyłączania pokazane jako przełączniki pod sterowaniem termostatem.</string>
+    <string name="cr_climate_add_radiator_fan">Dodaj wentylator</string>
+    <string name="cr_climate_select_radiator_fans">Wybierz wentylatory chłodnicy</string>
+    <string name="cr_climate_dialog_settings_shared">Te ustawienia należą do termostatu, więc jego okno dialogowe wygląda tak samo dla każdego przycisku, pigułki, kafelka i widoku.</string>
+    <string name="cr_climate_dialog">Dialog</string>
+    <string name="dlg_turn_off">Wyłączyć coś</string>
+    <string name="cr_climate_remove_radiator_fan">Usuń %1$s</string>
     <string name="family_permission_switch_dashboards">Zezwalaj na przełączanie pulpitów nawigacyjnych</string>
     <string name="family_permission_switch_dashboards_subtitle">Pozwól tej osobie załadować inny istniejący pulpit nawigacyjny</string>
     <string name="family_permission_create_dashboards">Zezwalaj na tworzenie dashboardów</string>

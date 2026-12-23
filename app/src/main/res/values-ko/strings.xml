@@ -3329,6 +3329,14 @@
     <string name="push_fallback_test">테스트 알림 보내기</string>
     <string name="push_fallback_test_message">테스트: 이는 푸시 앱을 통해 이루어졌습니다.</string>
     <string name="push_fallback_test_failed">푸시 서버가 테스트를 수락하지 않았습니다: %1$s</string>
+    <string name="cr_climate_radiator_fans">라디에이터 팬</string>
+    <string name="cr_climate_radiator_fans_hint">온도 조절기 제어 장치 아래에 토글로 표시된 켜기/끄기 스위치.</string>
+    <string name="cr_climate_add_radiator_fan">팬 추가</string>
+    <string name="cr_climate_select_radiator_fans">라디에이터 팬 선택</string>
+    <string name="cr_climate_dialog_settings_shared">이러한 설정은 온도 조절기에 속하므로 해당 대화상자는 모든 버튼, 알약, 타일 및 보기에서 동일하게 보입니다.</string>
+    <string name="cr_climate_dialog">대화</string>
+    <string name="dlg_turn_off">끄기</string>
+    <string name="cr_climate_remove_radiator_fan">%1$s 제거</string>
     <string name="family_permission_switch_dashboards">대시보드 전환 허용</string>
     <string name="family_permission_switch_dashboards_subtitle">이 사용자가 다른 기존 대시보드를 불러올 수 있도록 허용합니다</string>
     <string name="family_permission_create_dashboards">대시보드 생성 허용</string>

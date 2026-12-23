@@ -3899,6 +3899,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",Fono pranešimai veikia visą dieną. „Android“ nutraukdavo ryšį po šešių valandų ir nebepaleisdavo po pakartotinio paleidimo; dabar jis lieka įjungtas ir grįžta paleidus iš naujo arba atnaujinus programą.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Pasirenkamas atsarginis pristatymas: kai Home Assistant negali tiesiogiai pasiekti HKI 7, pranešimai gali būti gaunami per jūsų pačių įdiegtą „push“ programą, pvz., ntfy. Įjunkite jį skiltyje Nustatymai › Pranešimai.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,Viso pločio AdGuard valdiklis kvadrato pavidalu rodo jo numerius ir visus jungiklius.,
+cr_climate_radiator_fans,,Radiator fans,Radiatorių ventiliatoriai,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,Įjungimo / išjungimo jungikliai rodomi kaip jungikliai po termostato valdikliu.,
+cr_climate_add_radiator_fan,,Add fan,Pridėti ventiliatorių,
+cr_climate_select_radiator_fans,,Select radiator fans,Pasirinkite radiatorių ventiliatorius,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","Šie nustatymai priklauso termostatui, todėl jo dialogo langas atrodo vienodai iš kiekvieno mygtuko, tabletės, plytelės ir rodinio.",
+cr_climate_dialog,,Dialog,Dialogas,
+dlg_turn_off,,Turn Off,Išjungti,
+cr_climate_remove_radiator_fan,,Remove %1$s,Pašalinti %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,"Perbraukus per istorijos diagramą, perkeliama išilgai diagramos, o ne perjungiama į kitą puslapį ar kambarį.",
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","Dabar termostatas turi vieną dialogo nustatymų rinkinį, kuris naudojamas visur, kur jį atidarote: iš mygtuko, antraštės, plytelės, klimato rodinio ar kambario. Tabletės ir klimato rodinys dabar taip pat gali nustatyti temperatūros ir drėgmės grafikus.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,Termostato dialogo lange gali būti rodomi radiatorių ventiliatoriai: pridėkite įjungimo / išjungimo jungiklius termostato dialogo nustatymuose ir perjunkite juos tiesiai po temperatūros valdikliu.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,Drėkintuvo dialogo lange yra mygtukas Išjungti.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","Termostatai mišrioje įrenginių grupėje atidaro tą patį dialogo langą, kaip ir visur kitur, su pasirinktu ratuku, žingsnio dydžiu ir ventiliatoriais.",
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

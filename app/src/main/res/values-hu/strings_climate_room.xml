@@ -81,6 +81,14 @@
         <item>A frissítésekről szóló értesítések mostantól a HKI 7 saját értesítési paneljén is megjelennek, a kiadási megjegyzésekhez mutató „Nézd meg, mi változott” hivatkozással. A rendszerértesítés eltűnik, ha elcsúsztatja; ez megmarad, és a Beállítások › Névjegy menüpont alatti frissítések keresése visszahozza.</item>
         <item>A Beállításokban található engedélycsempék mostantól frissülnek, amint visszatér az engedély megadása után. A hely, az akkumulátor optimalizálás és a háttérhasználat a régi állapotot mutatta, amíg a Beállításokat be nem zárták és újra meg nem nyitották.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Az előzménydiagramon végighúzva a grafikonon mozog, ahelyett, hogy a következő oldalra vagy helyiségre váltana.</item>
+        <item>A termosztát mostantól egy párbeszédpanel-beállításkészlettel rendelkezik, amelyeket bárhol használhat, ahol kinyitja: egy gombról, egy fejlécről, egy csempéről, a Klíma nézetből vagy egy helyiségből. A Pills és a Climate view mostantól a hőmérsékleti és páratartalom grafikonokat is beállíthatja.</item>
+        <item>A termosztát párbeszédpanelek megjeleníthetik a radiátorventilátorokat: adjon hozzá be-/kikapcsolókat a termosztát párbeszédpanel-beállításaihoz, és kapcsolja át őket közvetlenül a hőmérséklet-szabályozás alatt.</item>
+        <item>A párásító párbeszédpanelen van egy Kikapcsolás gomb.</item>
+        <item>Az eszközök vegyes csoportjában lévő termosztátok ugyanazt a párbeszédpanelt nyitják meg, mint mindenhol, a választott tárcsával, lépésmérettel és ventilátorokkal.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Két, közvetlenül egymás után küldött értesítés már nem veszíti el a másodikat. A háttérértesítések bekapcsolása mellett az első tárolása újraindította a kapcsolatot a Home Assistant-val, mielőtt a második megérkezett volna.</item>
         <item>Az értesítések azonnal megjelennek, és a kép és az ikon a letöltés után azonnal hozzáadásra kerül. A lassú vagy elérhetetlen kép már nem késlelteti az értesítést, és nem akadályozza meg a következő megérkezését.</item>

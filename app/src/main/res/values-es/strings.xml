@@ -2263,6 +2263,14 @@
     <string name="push_fallback_test">Enviar una notificación de prueba</string>
     <string name="push_fallback_test_message">Prueba: esto llegó a través de tu aplicación push.</string>
     <string name="push_fallback_test_failed">El servidor push no aceptó la prueba: %1$s</string>
+    <string name="cr_climate_radiator_fans">ventiladores del radiador</string>
+    <string name="cr_climate_radiator_fans_hint">Los interruptores de encendido/apagado se muestran como palancas debajo del control del termostato.</string>
+    <string name="cr_climate_add_radiator_fan">Agregar ventilador</string>
+    <string name="cr_climate_select_radiator_fans">Seleccionar ventiladores de radiador</string>
+    <string name="cr_climate_dialog_settings_shared">Estas configuraciones pertenecen al termostato, por lo que su cuadro de diálogo tiene el mismo aspecto en cada botón, pastilla, mosaico y vista.</string>
+    <string name="cr_climate_dialog">Diálogo</string>
+    <string name="dlg_turn_off">Apagar</string>
+    <string name="cr_climate_remove_radiator_fan">Eliminar %1$s</string>
     <string name="family_access_manage">Administrar acceso</string>
     <string name="family_access_title">¿Quién puede ver %1$s?</string>
     <string name="family_access_description">Agregar o eliminar personas. Todas las personas que elimines perderán este panel la próxima vez que se sincronice su aplicación.</string>

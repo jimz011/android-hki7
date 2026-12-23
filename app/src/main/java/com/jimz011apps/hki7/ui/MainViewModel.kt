@@ -3935,6 +3935,63 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         }
     }
 
+    /**
+     * The dialog settings of one thermostat, the same whichever surface opens it. Settings saved
+     * since 1.4.3 live once per entity in the Climate config; before that each button and header
+     * pill kept its own copy, so the first of those that set anything is used until the thermostat
+     * is saved once from any editor.
+     */
+    fun climateDialogSettingsFor(entityId: String): HKIClimateDialogSettings {
+        _pageConfigsMapping.value["climate"]?.climateConfig?.dialogSettings?.get(entityId)?.let { return it }
+        val fromButtons = _areaWidgetsMapping.value.values.asSequence().flatten()
+            .filterIsInstance<HKIButtonStack>()
+            .mapNotNull { it.buttonConfigs[entityId] }
+            .map { cfg ->
+                HKIClimateDialogSettings(
+                    dialogControl = cfg.climateDialogControl.takeIf { it == "dial" },
+                    stepSize = cfg.climateStepSize,
+                    temperatureSensorEntityId = cfg.climateTempSensorEntityId?.takeIf { it.isNotBlank() },
+                    humiditySensorEntityId = cfg.climateHumiditySensorEntityId?.takeIf { it.isNotBlank() }
+                )
+            }
+            .firstOrNull { !it.isEmpty }
+        if (fromButtons != null) return fromButtons
+        val badges = (_pageConfigsMapping.value.values.mapNotNull { it.badgeBar } +
+            _areaConfigsMapping.value.values.mapNotNull { it.badgeBar }).flatMap { it.badges }
+        return badges.asSequence()
+            .filter { entityId in it.effectiveEntityIds }
+            .map { HKIClimateDialogSettings(dialogControl = it.climateDialogControl.takeIf { c -> c == "dial" }, stepSize = it.climateStepSize) }
+            .firstOrNull { !it.isEmpty } ?: HKIClimateDialogSettings()
+    }
+
+    /** A humidifier's linked speed entity and helper entities, from whichever button, header pill
+     *  or Climate view set them up, so a surface without its own setup shows the same dialog. */
+    fun humidifierLinksFor(entityId: String): Pair<String?, Map<String, String>> {
+        val buttons = _areaWidgetsMapping.value.values.asSequence().flatten()
+            .filterIsInstance<HKIButtonStack>()
+            .mapNotNull { it.buttonConfigs[entityId] }
+            .map { it.humidifierFanEntityId to it.humidifierAuxEntityIds }
+        val badges = (_pageConfigsMapping.value.values.mapNotNull { it.badgeBar } +
+            _areaConfigsMapping.value.values.mapNotNull { it.badgeBar }).asSequence()
+            .flatMap { it.badges }
+            .filter { entityId in it.effectiveEntityIds }
+            .map { it.humidifierFanEntityId to it.humidifierAuxEntityIds }
+        val all = (buttons + badges).toList()
+        val fan = all.firstNotNullOfOrNull { it.first?.takeIf(String::isNotBlank) }
+            ?: _pageConfigsMapping.value["climate"]?.climateConfig?.humidifierFanEntityIds?.get(entityId)
+        val aux = all.firstOrNull { it.second.isNotEmpty() }?.second.orEmpty()
+        return fan to aux
+    }
+
+    /** Saves [settings] for [entityId] for every surface (see [climateDialogSettingsFor]). An empty
+     *  entry is kept rather than removed, so clearing a setting doesn't bring back an older copy. */
+    fun saveClimateDialogSettings(entityId: String, settings: HKIClimateDialogSettings) {
+        val page = _pageConfigsMapping.value["climate"] ?: HKIPageConfig()
+        val climate = page.climateConfig ?: HKIClimateConfig()
+        if (climate.dialogSettings[entityId] == settings) return
+        updatePageConfig("climate", page.copy(climateConfig = climate.copy(dialogSettings = climate.dialogSettings + (entityId to settings))))
+    }
+
     fun updateClimateConfig(pageKey: String, config: HKIClimateConfig) {
         val current = _pageConfigsMapping.value[pageKey] ?: HKIPageConfig()
         updatePageConfig(pageKey, current.copy(climateConfig = config.normalizedRemovals()))
@@ -5327,7 +5384,9 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     fun reimportClimate(fromScratch: Boolean) {
         if (_aestheticsOnlyEditing.value || !allowReimport.value) return
         val current = _pageConfigsMapping.value["climate"] ?: HKIPageConfig()
-        val old = if (fromScratch) HKIClimateConfig() else current.climateConfig ?: HKIClimateConfig()
+        // Starting from scratch rebuilds what the view shows, not how each thermostat's dialog is set up.
+        val old = if (fromScratch) HKIClimateConfig(dialogSettings = current.climateConfig?.dialogSettings.orEmpty())
+            else current.climateConfig ?: HKIClimateConfig()
         updatePageConfig("climate", current.copy(climateConfig = importedClimateConfig(old)))
     }
 
@@ -5388,7 +5447,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     fun clearClimateImports() {
         if (_aestheticsOnlyEditing.value || !allowReimport.value) return
         val current = _pageConfigsMapping.value["climate"] ?: HKIPageConfig()
-        updatePageConfig("climate", current.copy(climateConfig = HKIClimateConfig(manualOnly = true)))
+        updatePageConfig("climate", current.copy(climateConfig = HKIClimateConfig(
+            manualOnly = true,
+            dialogSettings = current.climateConfig?.dialogSettings.orEmpty()
+        )))
     }
 
     fun reimportSecurity(fromScratch: Boolean) {

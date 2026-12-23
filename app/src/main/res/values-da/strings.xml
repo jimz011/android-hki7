@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Send en testmeddelelse</string>
     <string name="push_fallback_test_message">Test: dette kom gennem din push-app.</string>
     <string name="push_fallback_test_failed">Push-serveren accepterede ikke testen: %1$s</string>
+    <string name="cr_climate_radiator_fans">Kølerventilatorer</string>
+    <string name="cr_climate_radiator_fans_hint">Tænd/sluk-kontakter vist som omskiftere under termostatstyringen.</string>
+    <string name="cr_climate_add_radiator_fan">Tilføj ventilator</string>
+    <string name="cr_climate_select_radiator_fans">Vælg radiatorventilatorer</string>
+    <string name="cr_climate_dialog_settings_shared">Disse indstillinger hører til termostaten, så dens dialog ser ens ud fra hver knap, pille, flise og visning.</string>
+    <string name="cr_climate_dialog">Dialog</string>
+    <string name="dlg_turn_off">Sluk</string>
+    <string name="cr_climate_remove_radiator_fan">Fjern %1$s</string>
     <string name="family_permission_switch_dashboards">Tillad skift af dashboards</string>
     <string name="family_permission_switch_dashboards_subtitle">Lad denne person indlæse et andet eksisterende dashboard</string>
     <string name="family_permission_create_dashboards">Tillad oprettelse af dashboards</string>

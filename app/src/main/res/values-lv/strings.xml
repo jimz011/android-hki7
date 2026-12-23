@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Nosūtiet testa paziņojumu</string>
     <string name="push_fallback_test_message">Tests: tas tika iegūts, izmantojot jūsu push lietotni.</string>
     <string name="push_fallback_test_failed">Push serveris nepieņēma testu: %1$s</string>
+    <string name="cr_climate_radiator_fans">Radiatoru ventilatori</string>
+    <string name="cr_climate_radiator_fans_hint">Ieslēgšanas/izslēgšanas slēdži tiek parādīti kā slēdži zem termostata vadības pults.</string>
+    <string name="cr_climate_add_radiator_fan">Pievienojiet ventilatoru</string>
+    <string name="cr_climate_select_radiator_fans">Izvēlieties radiatora ventilatorus</string>
+    <string name="cr_climate_dialog_settings_shared">Šie iestatījumi pieder termostatam, tāpēc tā dialoglodziņš izskatās vienādi no katras pogas, tabletes, flīzes un skata.</string>
+    <string name="cr_climate_dialog">Dialogs</string>
+    <string name="dlg_turn_off">Izslēgt</string>
+    <string name="cr_climate_remove_radiator_fan">Noņemt %1$s</string>
     <string name="family_permission_switch_dashboards">Atļaut pārslēgt informācijas paneļus</string>
     <string name="family_permission_switch_dashboards_subtitle">Ļaujiet šai personai ielādēt citu esošu informācijas paneli</string>
     <string name="family_permission_create_dashboards">Atļaut izveidot informācijas paneļus</string>

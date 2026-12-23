@@ -3767,6 +3767,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",การแจ้งเตือนเบื้องหลังยังคงทำงานตลอดทั้งวัน Android เคยหยุดการเชื่อมต่อหลังจากผ่านไปหกชั่วโมง และไม่ได้เริ่มต้นใหม่อีกครั้งหลังจากรีสตาร์ท ตอนนี้ยังคงเปิดอยู่และจะกลับมาหลังจากรีสตาร์ทหรืออัปเดตแอป,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.",การส่งสำรองแบบเลือกได้: เมื่อ Home Assistant ไม่สามารถเข้าถึง HKI 7 ได้โดยตรง การแจ้งเตือนจะถูกส่งผ่านแอปพุชที่คุณติดตั้งเอง เช่น ntfy เปิดได้ในการตั้งค่า > การแจ้งเตือน,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,วิดเจ็ต AdGuard ความกว้างเต็มในรูปทรงสี่เหลี่ยมแสดงตัวเลขและสวิตช์แบบเต็ม,
+cr_climate_radiator_fans,,Radiator fans,พัดลมหม้อน้ำ,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,สวิตช์เปิด/ปิดแสดงเป็นปุ่มสลับใต้ตัวควบคุมอุณหภูมิ,
+cr_climate_add_radiator_fan,,Add fan,เพิ่มพัดลม,
+cr_climate_select_radiator_fans,,Select radiator fans,เลือกพัดลมหม้อน้ำ,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.",การตั้งค่าเหล่านี้เป็นของเทอร์โมสตัท ดังนั้นกล่องโต้ตอบจึงดูเหมือนกันในทุกปุ่ม เม็ด ไทล์ และมุมมอง,
+cr_climate_dialog,,Dialog,กล่องโต้ตอบ,
+dlg_turn_off,,Turn Off,ปิด,
+cr_climate_remove_radiator_fan,,Remove %1$s,ลบ %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,การปัดผ่านกราฟประวัติจะเลื่อนไปตามกราฟแทนที่จะสลับไปยังหน้าหรือห้องถัดไป,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.",ตอนนี้ตัวควบคุมอุณหภูมิมีการตั้งค่ากล่องโต้ตอบชุดเดียว ซึ่งใช้ได้ทุกที่ที่คุณเปิด: จากปุ่ม เม็ดส่วนหัว ไทล์ มุมมองสภาพอากาศ หรือห้อง ขณะนี้มุมมองยาและสภาพอากาศสามารถตั้งค่ากราฟอุณหภูมิและความชื้นได้แล้ว,
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,กล่องโต้ตอบตัวควบคุมอุณหภูมิสามารถแสดงพัดลมหม้อน้ำ: เพิ่มสวิตช์เปิด/ปิดในการตั้งค่ากล่องโต้ตอบของตัวควบคุมอุณหภูมิ และสลับสวิตช์เหล่านั้นภายใต้การควบคุมอุณหภูมิ,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,กล่องโต้ตอบเครื่องทำความชื้นมีปุ่มปิด,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.",ตัวควบคุมอุณหภูมิในกลุ่มอุปกรณ์ต่างๆ จะเปิดกล่องโต้ตอบเดียวกันกับที่อื่นๆ โดยมีวงแหวน ขนาดขั้น และพัดลมที่คุณเลือก,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

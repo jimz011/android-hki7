@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Tesztértesítés küldése</string>
     <string name="push_fallback_test_message">Teszt: ez a push alkalmazáson keresztül jött.</string>
     <string name="push_fallback_test_failed">A push szerver nem fogadta el a tesztet: %1$s</string>
+    <string name="cr_climate_radiator_fans">Radiátor ventilátorok</string>
+    <string name="cr_climate_radiator_fans_hint">A termosztát vezérlése alatti kapcsolóként látható be/ki kapcsolók.</string>
+    <string name="cr_climate_add_radiator_fan">Ventilátor hozzáadása</string>
+    <string name="cr_climate_select_radiator_fans">Válasszon radiátorventilátorokat</string>
+    <string name="cr_climate_dialog_settings_shared">Ezek a beállítások a termosztáthoz tartoznak, így a párbeszédpanelje minden gombról, tablettáról, csempéről és nézetről ugyanúgy néz ki.</string>
+    <string name="cr_climate_dialog">Párbeszéd</string>
+    <string name="dlg_turn_off">Kapcsolja ki</string>
+    <string name="cr_climate_remove_radiator_fan">%1$s eltávolítása</string>
     <string name="family_permission_switch_dashboards">Műszerfalváltás engedélyezése</string>
     <string name="family_permission_switch_dashboards_subtitle">Engedje meg, hogy ez a személy töltsön be egy másik meglévő irányítópultot</string>
     <string name="family_permission_create_dashboards">Irányítópultok létrehozásának engedélyezése</string>

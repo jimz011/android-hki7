@@ -996,8 +996,34 @@ data class HKIClimateConfig(
     /** Per-device width on the main page: "full", "half", or "third". */
     val deviceCardWidths: Map<String, String> = emptyMap(),
     /** Per-device shape on the main page: "standard" (default) or "square". */
-    val deviceCardShapes: Map<String, String> = emptyMap()
+    val deviceCardShapes: Map<String, String> = emptyMap(),
+    /** Thermostat dialog settings keyed by climate entity id. Kept here, once per thermostat, so the
+     *  dialog is the same whichever surface opens it: a button, a header pill, a tile, the Climate
+     *  view or a room's climate control. */
+    val dialogSettings: Map<String, HKIClimateDialogSettings> = emptyMap()
 )
+
+/** How one thermostat's dialog looks and what it offers (see [HKIClimateConfig.dialogSettings]). */
+@Serializable
+data class HKIClimateDialogSettings(
+    /** "slider" or "dial"; null leaves it to the surface (a dial on the Climate view, else a slider). */
+    val dialogControl: String? = null,
+    /** Step used by the + / - buttons; null follows the entity's target_temp_step. */
+    val stepSize: Double? = null,
+    /** Separate sensors graphed in the dialog's Activity view. */
+    val temperatureSensorEntityId: String? = null,
+    val humiditySensorEntityId: String? = null,
+    /** On/off radiator fans (switch, fan or input_boolean entities) shown as toggles in the dialog. */
+    val radiatorFanEntityIds: List<String> = emptyList()
+) {
+    val isEmpty: Boolean
+        get() = dialogControl == null && stepSize == null && temperatureSensorEntityId.isNullOrBlank() &&
+            humiditySensorEntityId.isNullOrBlank() && radiatorFanEntityIds.isEmpty()
+
+    /** Sensors to graph in the Activity view, in display order. */
+    val graphEntityIds: List<String>
+        get() = listOfNotNull(temperatureSensorEntityId, humiditySensorEntityId).filter { it.isNotBlank() }
+}
 
 /** Entity bindings for the Energy dashboard's power-flow visualization. All optional. */
 @Serializable

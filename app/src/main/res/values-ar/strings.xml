@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">إرسال إشعار الاختبار</string>
     <string name="push_fallback_test_message">الاختبار: جاء هذا من خلال تطبيق الإشعارات الفورية الخاص بك.</string>
     <string name="push_fallback_test_failed">لم يقبل خادم الدفع الاختبار: %1$s</string>
+    <string name="cr_climate_radiator_fans">مراوح الرادياتير</string>
+    <string name="cr_climate_radiator_fans_hint">تظهر مفاتيح التشغيل/الإيقاف كمفاتيح تبديل تحت التحكم في منظم الحرارة.</string>
+    <string name="cr_climate_add_radiator_fan">أضف مروحة</string>
+    <string name="cr_climate_select_radiator_fans">حدد مراوح الرادياتير</string>
+    <string name="cr_climate_dialog_settings_shared">تنتمي هذه الإعدادات إلى منظم الحرارة، لذا يبدو مربع الحوار الخاص به كما هو من كل زر وجهاز لوحي وبلاط وعرض.</string>
+    <string name="cr_climate_dialog">الحوار</string>
+    <string name="dlg_turn_off">إيقاف</string>
+    <string name="cr_climate_remove_radiator_fan">إزالة %1$s</string>
     <string name="family_permission_switch_dashboards">السماح بتبديل لوحات المعلومات</string>
     <string name="family_permission_switch_dashboards_subtitle">اسمح لهذا الشخص بتحميل لوحة معلومات أخرى موجودة</string>
     <string name="family_permission_create_dashboards">السماح بإنشاء لوحات المعلومات</string>

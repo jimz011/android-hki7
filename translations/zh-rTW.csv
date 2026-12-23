@@ -3767,6 +3767,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",後台通知全天保持工作狀態。 Android曾經在六小時後停止連接，重新啟動後不再重新啟動；現在它保持開啟狀態，並在重新啟動或應用程式更新後返回。,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.",可選的備用送達：當Home Assistant無法直接到達HKI 7時，通知可以透過您自己安裝的推播應用程式到達，例如ntfy。在“設定”>“通知”中將其開啟。,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,方形的全寬 AdGuard 小部件完整顯示其數字和開關。,
+cr_climate_radiator_fans,,Radiator fans,散熱器風扇,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,開/關開關顯示為恆溫器控制下的切換開關。,
+cr_climate_add_radiator_fan,,Add fan,新增粉絲,
+cr_climate_select_radiator_fans,,Select radiator fans,選擇散熱器風扇,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.",這些設定屬於恆溫器，因此它的對話方塊從每個按鈕、藥丸、圖塊和視圖看起來都是相同的。,
+cr_climate_dialog,,Dialog,對話,
+dlg_turn_off,,Turn Off,關,
+cr_climate_remove_radiator_fan,,Remove %1$s,刪除 %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,滑動歷史圖表會沿著圖表移動，而不是切換到下一頁或房間。,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.",恆溫器現在有一組對話框設置，無論您在哪裡打開它都可以使用：從按鈕、標題藥丸、圖塊、氣候視圖或房間。藥丸和氣候視圖現在還可以設定溫度和濕度圖表。,
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,恆溫器對話方塊可以顯示散熱器風扇：在恆溫器的對話方塊設定中新增開/關開關，並在溫度控制下直接切換它們。,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,加濕器對話框有一個“關閉”按鈕。,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.",混合設備組中的恆溫器會像其他地方一樣打開相同的對話框，其中包含您選擇的刻度盤、步長和風扇。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

@@ -3899,6 +3899,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.","הודעות רקע ממשיכות לעבוד כל היום. אנדרואיד נהגה להפסיק את החיבור לאחר שש שעות ולא הפעילה אותו שוב לאחר הפעלה מחדש; כעת הוא נשאר דולק, והוא חוזר לאחר הפעלה מחדש או עדכון אפליקציה.",
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","מסירה חלופית אופציונלית: כאשר Home Assistant לא יכול להגיע ישירות ל-HKI 7, הודעות יכולות להגיע דרך אפליקציית דחיפה שתתקינו בעצמכם, כמו ntfy. הפעל אותו בהגדרות › התראות.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,הווידג'ט של AdGuard ברוחב המלא בצורת הריבוע מציג את המספרים והמתגים שלו במלואם.,
+cr_climate_radiator_fans,,Radiator fans,מאווררי רדיאטור,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,מתגי הפעלה/כיבוי מוצגים כמתגים תחת בקרת התרמוסטט.,
+cr_climate_add_radiator_fan,,Add fan,הוסף מאוורר,
+cr_climate_select_radiator_fans,,Select radiator fans,בחר מאווררי רדיאטור,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","הגדרות אלו שייכות לתרמוסטט, כך שהדיאלוג שלו נראה זהה מכל כפתור, גלולה, אריח ותצוגה.",
+cr_climate_dialog,,Dialog,דיאלוג,
+dlg_turn_off,,Turn Off,לְכַבּוֹת,
+cr_climate_remove_radiator_fan,,Remove %1$s,הסר את %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,החלקה על פני גרף היסטוריה נעה לאורך הגרף במקום לעבור לעמוד הבא או לחדר הבא.,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","לתרמוסטט יש כעת סט אחד של הגדרות דו-שיח, המשמשות בכל מקום שבו אתה פותח אותו: מכפתור, גלולת כותרת, אריח, נוף האקלים או חדר. גלולות ותצוגת האקלים יכולים כעת גם לקבוע את גרפי הטמפרטורה והלחות.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,תיבות דו-שיח של תרמוסטט יכולות להראות מאווררי רדיאטור: הוסף מתגי הפעלה/כיבוי בהגדרות הדו-שיח של התרמוסטט והחלף אותם ממש מתחת לבקרת הטמפרטורה.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,תיבת הדו-שיח של מכשיר האדים כוללת לחצן כיבוי.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","תרמוסטטים בקבוצה מעורבת של מכשירים פותחים את אותו דיאלוג כמו בכל מקום אחר, עם החוגה, גודל הצעד והמאווררים שבחרת.",
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

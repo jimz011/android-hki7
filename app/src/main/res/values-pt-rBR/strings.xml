@@ -4852,4 +4852,12 @@
     <string name="push_fallback_test_message">Teste: isso veio por meio do seu aplicativo push.</string>
     <string name="push_fallback_title">Entrega alternativa por um aplicativo push</string>
     <string name="push_fallback_waiting">Esperando pelo aplicativo push</string>
+    <string name="cr_climate_add_radiator_fan">Adicionar ventilador</string>
+    <string name="cr_climate_dialog">Diálogo</string>
+    <string name="cr_climate_dialog_settings_shared">Essas configurações pertencem ao termostato, portanto, sua caixa de diálogo parece a mesma em todos os botões, tablets, blocos e visualizações.</string>
+    <string name="cr_climate_radiator_fans">Ventiladores do radiador</string>
+    <string name="cr_climate_radiator_fans_hint">Chaves liga/desliga mostradas como alternadores sob o controle do termostato.</string>
+    <string name="cr_climate_remove_radiator_fan">Remover %1$s</string>
+    <string name="cr_climate_select_radiator_fans">Selecione ventiladores do radiador</string>
+    <string name="dlg_turn_off">Desligar</string>
 </resources>

@@ -81,6 +81,14 @@
         <item>Oznámení o aktualizaci se nyní zobrazují také na vlastním panelu oznámení HKI 7 s odkazem „Podívejte se, co se změnilo“ na poznámky k vydání. Jakmile ji odtáhnete, systémová notifikace zmizí; tato zůstane a kontrola aktualizací v části Nastavení › O aplikaci ji vrátí.</item>
         <item>Dlaždice oprávnění v Nastavení se nyní aktualizují, jakmile se vrátíte z udělení oprávnění. Poloha, optimalizace baterie a využití na pozadí stále ukazovaly starý stav, dokud nebyla Nastavení uzavřena a znovu otevřena.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Přejetím přes graf historie se posouváte po grafu namísto přepínání na další stránku nebo místnost.</item>
+        <item>Termostat má nyní jednu sadu nastavení dialogu, která se používá, ať jej otevřete kdekoli: od tlačítka, hlavičky, dlaždice, zobrazení klimatu nebo místnosti. Pills a zobrazení Climate nyní umí také nastavit grafy teploty a vlhkosti.</item>
+        <item>Dialogová okna termostatu mohou zobrazovat ventilátory radiátorů: přidejte přepínače zapnutí/vypnutí v nastavení dialogu termostatu a přepněte je přímo pod ovládáním teploty.</item>
+        <item>Dialogové okno zvlhčovače má tlačítko Turn Off.</item>
+        <item>Termostaty ve smíšené skupině zařízení otevírají stejný dialog jako všude jinde, s otočným voličem, velikostí kroku a ventilátory, které jste si vybrali.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Dvě upozornění odeslaná hned po sobě už neztrácejí to druhé. Když byla oznámení na pozadí zapnutá, uložení prvního restartovalo připojení k Home Assistant před přijetím druhého.</item>
         <item>Oznámení se zobrazí okamžitě a jejich obrázek a ikona se přidají ihned po stažení. Pomalý nebo nedosažitelný obrázek již nezdržuje oznámení ani nezdržuje další.</item>

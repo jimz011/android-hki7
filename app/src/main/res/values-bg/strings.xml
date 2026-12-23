@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Изпратете тестово известие</string>
     <string name="push_fallback_test_message">Тест: това дойде чрез вашето push приложение.</string>
     <string name="push_fallback_test_failed">Push сървърът не прие теста: %1$s</string>
+    <string name="cr_climate_radiator_fans">Вентилатори за радиатори</string>
+    <string name="cr_climate_radiator_fans_hint">Превключватели за включване/изключване, показани като превключватели под управлението на термостата.</string>
+    <string name="cr_climate_add_radiator_fan">Добавете вентилатор</string>
+    <string name="cr_climate_select_radiator_fans">Изберете вентилатори на радиатора</string>
+    <string name="cr_climate_dialog_settings_shared">Тези настройки принадлежат на термостата, така че неговият диалогов прозорец изглежда еднакво от всеки бутон, хапче, плочка и изглед.</string>
+    <string name="cr_climate_dialog">Диалог</string>
+    <string name="dlg_turn_off">Изключете</string>
+    <string name="cr_climate_remove_radiator_fan">Премахване на %1$s</string>
     <string name="family_permission_switch_dashboards">Разрешаване на превключване на таблата за управление</string>
     <string name="family_permission_switch_dashboards_subtitle">Нека този човек зареди друго съществуващо табло</string>
     <string name="family_permission_create_dashboards">Разрешете създаването на табла за управление</string>

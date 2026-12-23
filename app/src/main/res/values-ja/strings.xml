@@ -3329,6 +3329,14 @@
     <string name="push_fallback_test">テスト通知を送信する</string>
     <string name="push_fallback_test_message">テスト: これはプッシュ アプリを通じて送信されました。</string>
     <string name="push_fallback_test_failed">プッシュサーバーはテストを受け入れませんでした: %1$s</string>
+    <string name="cr_climate_radiator_fans">ラジエーターファン</string>
+    <string name="cr_climate_radiator_fans_hint">オン/オフ スイッチは、サーモスタット制御の下にトグルとして表示されます。</string>
+    <string name="cr_climate_add_radiator_fan">ファンを追加する</string>
+    <string name="cr_climate_select_radiator_fans">ラジエーターファンを選択してください</string>
+    <string name="cr_climate_dialog_settings_shared">これらの設定はサーモスタットに属しているため、そのダイアログはどのボタン、錠剤、タイル、ビューから見ても同じように見えます。</string>
+    <string name="cr_climate_dialog">ダイアログ</string>
+    <string name="dlg_turn_off">消す</string>
+    <string name="cr_climate_remove_radiator_fan">%1$s を削除します</string>
     <string name="family_permission_switch_dashboards">ダッシュボードの切り替えを許可</string>
     <string name="family_permission_switch_dashboards_subtitle">別の既存ダッシュボードを読み込めるようにします</string>
     <string name="family_permission_create_dashboards">ダッシュボードの作成を許可</string>

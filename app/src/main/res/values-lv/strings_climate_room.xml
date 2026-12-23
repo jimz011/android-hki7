@@ -81,6 +81,14 @@
         <item>Paziņojumi par atjauninājumiem tagad tiek rādīti arī paša HKI 7 paziņojumu panelī ar saiti “Skatīt, kas mainījies” uz piezīmēm par laidienu. Sistēmas paziņojums ir pazudis, kad to pavelk prom; šis paliek, un, pārbaudot atjauninājumus sadaļā Iestatījumi › Par, tas tiek atjaunots.</item>
         <item>Atļauju elementi sadaļā Iestatījumi tagad tiek atjaunināti, tiklīdz atgriežaties pēc atļaujas piešķiršanas. Atrašanās vieta, akumulatora optimizācija un fona lietojums turpināja rādīt iepriekšējo stāvokli, līdz iestatījumi tika aizvērti un atkārtoti atvērti.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Velkot pāri vēstures diagrammai, tiek pārvietots pa diagrammu, nevis pāriet uz nākamo lapu vai telpu.</item>
+        <item>Termostatam tagad ir viena dialoga iestatījumu kopa, kas tiek izmantota visur, kur to atverat: no pogas, galvenes tabletes, flīzes, klimata skata vai telpas. Tabletes un klimata skats tagad var iestatīt arī temperatūras un mitruma grafikus.</item>
+        <item>Termostata dialoglodziņos var parādīt radiatoru ventilatorus: pievienojiet ieslēgšanas/izslēgšanas slēdžus termostata dialoglodziņu iestatījumos un pārslēdziet tos tieši zem temperatūras kontroles.</item>
+        <item>Mitrinātāja dialoglodziņā ir poga Izslēgt.</item>
+        <item>Termostati jauktā ierīču grupā atver to pašu dialoglodziņu kā visur citur, izmantojot jūsu izvēlēto ciparnīcu, pakāpiena izmēru un ventilatorus.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Divi paziņojumi, kas nosūtīti uzreiz viens pēc otra, vairs nezaudē otro. Kad fona paziņojumi ir ieslēgti, saglabājot pirmo, savienojums ar Home Assistant tika restartēts, pirms tika saņemts otrais.</item>
         <item>Paziņojumi tiek parādīti uzreiz, un to attēls un ikona tiek pievienoti, tiklīdz tie ir lejupielādēti. Lēns vai nesasniedzams attēls vairs neaizkavē paziņojuma sniegšanu un neaizkavē nākamā attēla saņemšanu.</item>

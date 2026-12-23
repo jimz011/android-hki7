@@ -3767,6 +3767,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",Фоновите известия продължават да работят през целия ден. Android спираше връзката след шест часа и не я стартираше отново след рестартиране; сега остава включен и се връща след рестартиране или актуализация на приложението.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Резервна доставка по избор: когато Home Assistant не може да достигне директно HKI 7, известията могат да пристигнат чрез push приложение, което инсталирате сами, като например ntfy. Включете го в Настройки › Известия.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,Приспособлението AdGuard с пълна ширина в квадратна форма показва своите номера и превключватели изцяло.,
+cr_climate_radiator_fans,,Radiator fans,Вентилатори за радиатори,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,"Превключватели за включване/изключване, показани като превключватели под управлението на термостата.",
+cr_climate_add_radiator_fan,,Add fan,Добавете вентилатор,
+cr_climate_select_radiator_fans,,Select radiator fans,Изберете вентилатори на радиатора,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","Тези настройки принадлежат на термостата, така че неговият диалогов прозорец изглежда еднакво от всеки бутон, хапче, плочка и изглед.",
+cr_climate_dialog,,Dialog,Диалог,
+dlg_turn_off,,Turn Off,Изключете,
+cr_climate_remove_radiator_fan,,Remove %1$s,Премахване на %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,"Плъзгането през графика на историята се движи по графиката, вместо да превключва към следващата страница или стая.",
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","Термостатът вече има един набор от диалогови настройки, използвани където и да го отворите: от бутон, заглавна лента, плочка, изглед на климата или стая. Pills и изгледът Climate вече могат също да задават графиките за температура и влажност.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,Диалоговите прозорци на термостата могат да показват вентилатори на радиатора: добавете превключватели за включване/изключване в диалоговите настройки на термостата и ги превключвайте точно под контрола на температурата.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,Диалоговият прозорец на овлажнителя има бутон Изключване.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","Термостатите в смесена група устройства отварят същия диалогов прозорец, както навсякъде другаде, с циферблата, размера на стъпката и вентилаторите, които сте избрали.",
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,

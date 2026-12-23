@@ -98,6 +98,14 @@
         <item>Oppdateringsvarsler vises nå også i HKI 7s eget varslingspanel, med en "Se hva som er endret"-lenke til versjonsnotatene. Systemvarslingen er borte når du sveiper den bort; denne blir værende, og å se etter oppdateringer under Innstillinger › Om bringer den tilbake.</item>
         <item>Tillatelsesfelt i Innstillinger oppdateres nå så snart du kommer tilbake fra å gi en. Plassering, batterioptimalisering og bakgrunnsbruk fortsatte å vise den gamle tilstanden til Innstillinger ble lukket og gjenåpnet.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Sveiping over en historiegraf flytter langs grafen i stedet for å bytte til neste side eller rom.</item>
+        <item>En termostat har nå ett sett med dialoginnstillinger, som brukes uansett hvor du åpner den: fra en knapp, en header-pille, en flis, klimavisningen eller et rom. Piller og klimavisningen kan nå også stille inn temperatur- og fuktighetsgrafene.</item>
+        <item>Termostatdialoger kan vise radiatorvifter: legg til av/på-brytere i termostatens dialoginnstillinger og bytt dem rett under temperaturkontrollen.</item>
+        <item>Luftfukterdialogen har en Slå av-knapp.</item>
+        <item>Termostater i en blandet gruppe enheter åpner den samme dialogen som alle andre steder, med skiven, trinnstørrelsen og viftene du valgte.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>To varsler som sendes rett etter hverandre, mister ikke lenger den andre. Med bakgrunnsvarsler på, startet lagring av den første tilkoblingen til Home Assistant før den andre var mottatt.</item>
         <item>Varsler vises umiddelbart, og bildet og ikonet deres legges til så snart de er lastet ned. Et tregt eller uoppnåelig bilde forsinker ikke lenger et varsel eller hindrer det neste i å ankomme.</item>

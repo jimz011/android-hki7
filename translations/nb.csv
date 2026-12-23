@@ -3767,6 +3767,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.","Bakgrunnsvarsler fortsetter å fungere hele dagen. Android pleide å stoppe tilkoblingen etter seks timer og startet den ikke igjen etter en omstart; nå forblir den på, og den kommer tilbake etter en omstart eller en appoppdatering.",
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Valgfri reservelevering: når Home Assistant ikke kan nå HKI 7 direkte, kan varslinger komme gjennom en push-app du installerer selv, for eksempel ntfy. Slå den på i Innstillinger › Varsler.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,AdGuard-widgeten i full bredde i kvadratisk form viser tallene og bryterne i sin helhet.,
+cr_climate_radiator_fans,,Radiator fans,Radiatorvifter,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,På/av-brytere vist som brytere under termostatkontrollen.,
+cr_climate_add_radiator_fan,,Add fan,Legg til vifte,
+cr_climate_select_radiator_fans,,Select radiator fans,Velg radiatorvifter,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","Disse innstillingene tilhører termostaten, så dialogboksen ser lik ut fra hver knapp, pille, flis og visning.",
+cr_climate_dialog,,Dialog,Dialog,
+dlg_turn_off,,Turn Off,Slå av,
+cr_climate_remove_radiator_fan,,Remove %1$s,Fjern %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,Sveiping over en historiegraf flytter langs grafen i stedet for å bytte til neste side eller rom.,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","En termostat har nå ett sett med dialoginnstillinger, som brukes uansett hvor du åpner den: fra en knapp, en header-pille, en flis, klimavisningen eller et rom. Piller og klimavisningen kan nå også stille inn temperatur- og fuktighetsgrafene.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,Termostatdialoger kan vise radiatorvifter: legg til av/på-brytere i termostatens dialoginnstillinger og bytt dem rett under temperaturkontrollen.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,Luftfukterdialogen har en Slå av-knapp.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","Termostater i en blandet gruppe enheter åpner den samme dialogen som alle andre steder, med skiven, trinnstørrelsen og viftene du valgte.",
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillat å bytte dashbord,

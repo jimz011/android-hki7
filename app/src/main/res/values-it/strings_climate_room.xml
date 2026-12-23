@@ -640,6 +640,14 @@
         <item>Le notifiche di aggiornamento ora appaiono anche nel pannello delle notifiche di HKI 7, con un collegamento "Vedi cosa è cambiato" alle note di rilascio. La notifica di sistema scompare una volta che la fai scorrere via; questo rimane e il controllo degli aggiornamenti in Impostazioni › Informazioni lo ripristina.</item>
         <item>I riquadri di autorizzazione nelle Impostazioni ora si aggiornano non appena torni dopo averne concesso uno. La posizione, l\'ottimizzazione della batteria e l\'utilizzo in background hanno continuato a mostrare lo stato precedente fino alla chiusura e riapertura delle Impostazioni.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Scorrendo su un grafico cronologico ci si sposta lungo il grafico invece di passare alla pagina o stanza successiva.</item>
+        <item>Un termostato ora dispone di una serie di impostazioni di dialogo, utilizzate ovunque lo apri: da un pulsante, una pillola di intestazione, un riquadro, la vista Clima o una stanza. Le pillole e la vista Clima ora possono anche impostare i grafici della temperatura e dell\'umidità.</item>
+        <item>Le finestre di dialogo del termostato possono mostrare le ventole del radiatore: aggiungi interruttori di accensione/spegnimento nelle impostazioni di dialogo del termostato e attivali direttamente sotto il controllo della temperatura.</item>
+        <item>La finestra di dialogo dell\'umidificatore dispone di un pulsante di spegnimento.</item>
+        <item>I termostati in un gruppo misto di dispositivi aprono la stessa finestra di dialogo di qualsiasi altro dispositivo, con il quadrante, la dimensione del gradino e le ventole che hai scelto.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Due notifiche inviate una dopo l\'altra non perdono più la seconda. Con le notifiche in background attive, la memorizzazione della prima ha riavviato la connessione a Home Assistant prima che la seconda fosse ricevuta.</item>
         <item>Le notifiche vengono visualizzate immediatamente e la loro immagine e icona vengono aggiunte non appena vengono scaricate. Un\'immagine lenta o irraggiungibile non ritarda più una notifica né impedisce l\'arrivo di quella successiva.</item>

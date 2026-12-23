@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Στείλτε μια ειδοποίηση δοκιμής</string>
     <string name="push_fallback_test_message">Δοκιμή: αυτό ήρθε μέσω της εφαρμογής push σας.</string>
     <string name="push_fallback_test_failed">Ο διακομιστής push δεν αποδέχτηκε τη δοκιμή: %1$s</string>
+    <string name="cr_climate_radiator_fans">Ανεμιστήρες καλοριφέρ</string>
+    <string name="cr_climate_radiator_fans_hint">Οι διακόπτες ενεργοποίησης/απενεργοποίησης εμφανίζονται ως διακόπτες κάτω από τον έλεγχο του θερμοστάτη.</string>
+    <string name="cr_climate_add_radiator_fan">Προσθήκη ανεμιστήρα</string>
+    <string name="cr_climate_select_radiator_fans">Επιλέξτε ανεμιστήρες καλοριφέρ</string>
+    <string name="cr_climate_dialog_settings_shared">Αυτές οι ρυθμίσεις ανήκουν στον θερμοστάτη, επομένως ο διάλογος του φαίνεται ίδιος από κάθε κουμπί, χάπι, πλακίδιο και προβολή.</string>
+    <string name="cr_climate_dialog">Διάλογος</string>
+    <string name="dlg_turn_off">Κλείνω</string>
+    <string name="cr_climate_remove_radiator_fan">Κατάργηση %1$s</string>
     <string name="family_permission_switch_dashboards">Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων</string>
     <string name="family_permission_switch_dashboards_subtitle">Αφήστε αυτό το άτομο να φορτώσει έναν άλλο υπάρχοντα πίνακα ελέγχου</string>
     <string name="family_permission_create_dashboards">Να επιτρέπεται η δημιουργία πινάκων εργαλείων</string>

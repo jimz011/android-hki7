@@ -3767,6 +3767,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",Achtergrondmeldingen blijven de hele dag werken. Android stopte de verbinding na zes uur en startte deze na een herstart niet meer; nu blijft het aan en keert het terug na een herstart of een app-update.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Optionele reservebezorging: wanneer Home Assistant HKI 7 niet rechtstreeks kan bereiken, kunnen meldingen binnenkomen via een push-app die u zelf installeert, zoals ntfy. Schakel het in via Instellingen ›Meldingen.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,De AdGuard-widget over de volledige breedte in vierkante vorm toont de cijfers en schakelaars volledig.,
+cr_climate_radiator_fans,,Radiator fans,Radiator ventilatoren,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,Aan/uit-schakelaars weergegeven als schakelaars onder de thermostaatbediening.,
+cr_climate_add_radiator_fan,,Add fan,Voeg ventilator toe,
+cr_climate_select_radiator_fans,,Select radiator fans,Selecteer radiatorventilatoren,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","Deze instellingen horen bij de thermostaat, dus het dialoogvenster ziet er voor elke knop, pil, tegel en weergave hetzelfde uit.",
+cr_climate_dialog,,Dialog,Dialoog,
+dlg_turn_off,,Turn Off,Schakel uit,
+cr_climate_remove_radiator_fan,,Remove %1$s,Verwijder %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,"Als u over een geschiedenisgrafiek veegt, beweegt u zich langs de grafiek in plaats van naar de volgende pagina of kamer te gaan.",
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","Een thermostaat heeft nu één set dialooginstellingen, die u gebruikt waar u hem ook opent: via een knop, een headerpil, een tegel, de klimaatweergave of een kamer. Pillen en de Klimaatweergave kunnen nu ook de temperatuur- en vochtigheidsgrafieken instellen.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,Thermostaatdialogen kunnen radiatorventilatoren tonen: voeg aan/uit-schakelaars toe in de dialooginstellingen van de thermostaat en schakel ze direct onder de temperatuurregeling.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,Het luchtbevochtigerdialoogvenster heeft een knop Uitschakelen.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","Thermostaten in een gemengde groep apparaten openen hetzelfde dialoogvenster als overal elders, met de draaiknop, stapgrootte en ventilatoren die u kiest.",
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,

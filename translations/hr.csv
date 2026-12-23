@@ -3833,6 +3833,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",Obavijesti u pozadini rade cijeli dan. Android je zaustavljao vezu nakon šest sati i nije je ponovno pokretao nakon ponovnog pokretanja; sada ostaje uključen i vraća se nakon ponovnog pokretanja ili ažuriranja aplikacije.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Neobavezna rezervna isporuka: kada Home Assistant ne može izravno doći do HKI 7, obavijesti mogu stići putem push aplikacije koju sami instalirate, kao što je ntfy. Uključite ga u Postavkama › Obavijesti.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,AdGuard widget pune širine u kvadratnom obliku prikazuje svoje brojeve i prekidače u cijelosti.,
+cr_climate_radiator_fans,,Radiator fans,Ventilatori hladnjaka,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,Prekidači za uključivanje/isključivanje prikazani kao prekidači ispod kontrole termostata.,
+cr_climate_add_radiator_fan,,Add fan,Dodaj ventilator,
+cr_climate_select_radiator_fans,,Select radiator fans,Odaberite ventilatore hladnjaka,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","Ove postavke pripadaju termostatu, tako da njegov dijaloški okvir izgleda isto sa svakog gumba, tablete, pločice i prikaza.",
+cr_climate_dialog,,Dialog,Dijalog,
+dlg_turn_off,,Turn Off,Isključiti,
+cr_climate_remove_radiator_fan,,Remove %1$s,Ukloni %1$s,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,Klizanjem preko grafikona povijesti pomiče se duž grafikona umjesto da se prebacuje na sljedeću stranicu ili prostoriju.,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","Termostat sada ima jedan skup dijaloških postavki, koje se koriste gdje god ga otvorite: od gumba, zaglavlja, pločice, prikaza klime ili sobe. Pilule i prikaz Klima sada mogu postaviti i grafikone temperature i vlažnosti.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,Dijaloški okviri termostata mogu prikazivati ventilatore radijatora: dodajte prekidače za uključivanje/isključivanje u dijaloškim postavkama termostata i uključite ih odmah ispod kontrole temperature.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,Dijaloški okvir ovlaživača ima gumb Isključi.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","Termostati u mješovitoj skupini uređaja otvaraju isti dijaloški okvir kao i svugdje drugdje, s brojčanikom, veličinom koraka i ventilatorima koje odaberete.",
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,

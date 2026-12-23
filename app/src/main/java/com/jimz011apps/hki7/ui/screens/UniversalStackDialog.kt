@@ -186,10 +186,11 @@ fun UniversalStackDialog(
         else -> null
     }
 
-    val climateConfig = buttonConfigs[entity.entity_id]
-    val extraGraphEntityIds = if (domain == "climate") {
-        listOfNotNull(climateConfig?.climateTempSensorEntityId, climateConfig?.climateHumiditySensorEntityId)
-    } else emptyList()
+    val graphPageConfigs by viewModel.pageConfigsMapping.collectAsState()
+    val graphAreaWidgets by viewModel.areaWidgetsMapping.collectAsState()
+    val extraGraphEntityIds = remember(domain, entity.entity_id, graphPageConfigs, graphAreaWidgets) {
+        if (domain == "climate") viewModel.climateDialogSettingsFor(entity.entity_id).graphEntityIds else emptyList()
+    }
 
     HKIDialog(
         entity = entity,
@@ -424,43 +425,19 @@ private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
  */
 @Composable
 private fun UniversalClimateContent(entity: HAEntity, viewModel: MainViewModel, showModes: Boolean, onToggleModes: (Boolean) -> Unit) {
-    val appColors = LocalHKIAppColors.current
-    val minT = entity.attributes?.get("min_temp")?.jsonPrimitive?.doubleOrNull ?: 15.0
-    val maxT = entity.attributes?.get("max_temp")?.jsonPrimitive?.doubleOrNull ?: 30.0
-    val target = entity.attributes?.get("temperature")?.jsonPrimitive?.doubleOrNull ?: 21.0
-    val hvacAction = entity.attributes?.get("hvac_action")?.jsonPrimitive?.contentOrNull
-    val mode = entity.attributes?.get("hvac_mode")?.jsonPrimitive?.contentOrNull ?: entity.state
-    var local by remember(entity.entity_id) { mutableFloatStateOf(target.toFloat()) }
-    val climateColor = hvacColor(hvacAction ?: mode)
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(horizontal = if (showModes) 32.dp else 0.dp),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        Text(
-            text = if (showModes) stringResource(R.string.ui_modes_79f5b22) else stringResource(R.string.ui_text_7f1f581, "%.1f".format(local)),
-            color = appColors.onSurface,
-            style = if (showModes) MaterialTheme.typography.displayMedium else MaterialTheme.typography.headlineLarge
-        )
-        Spacer(Modifier.height(24.dp))
-        Box(Modifier.height(VerticalControlHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
-            if (showModes) {
-                ClimateModesList(entity, viewModel)
-            } else {
-                VerticalSlider(
-                    value = ((local - minT.toFloat()) / (maxT.toFloat() - minT.toFloat())).coerceIn(0f, 1f),
-                    onValueChange = { local = minT.toFloat() + it * (maxT - minT).toFloat() },
-                    onValueChangeFinished = { viewModel.setClimateTemp(entity.entity_id, local) },
-                    gradient = Brush.verticalGradient(listOf(climateColor.copy(alpha = 0.35f), climateColor))
-                )
-            }
-        }
-        Spacer(Modifier.height(16.dp))
-        Text(if (showModes) stringResource(R.string.ui_modes_6fc3ca8) else stringResource(R.string.ui_target_f762108), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
-        ClimateModesButton(entity, onClick = { onToggleModes(!showModes) }, selected = showModes)
-    }
+    // The same control as every other thermostat dialog, with the thermostat's own settings.
+    val pageConfigs by viewModel.pageConfigsMapping.collectAsState()
+    val areaWidgets by viewModel.areaWidgetsMapping.collectAsState()
+    val settings = remember(entity.entity_id, pageConfigs, areaWidgets) { viewModel.climateDialogSettingsFor(entity.entity_id) }
+    ClimateControlContent(
+        entity,
+        viewModel,
+        showModes = showModes,
+        onToggleModes = onToggleModes,
+        useDial = settings.dialogControl == "dial",
+        stepOverride = settings.stepSize,
+        radiatorFanEntityIds = settings.radiatorFanEntityIds
+    )
 }
 
 @Composable

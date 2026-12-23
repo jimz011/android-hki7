@@ -2479,6 +2479,14 @@
     <string name="push_fallback_test">Stuur een testmelding</string>
     <string name="push_fallback_test_message">Test: dit kwam via je push-app.</string>
     <string name="push_fallback_test_failed">De pushserver heeft de test niet geaccepteerd: %1$s</string>
+    <string name="cr_climate_radiator_fans">Radiator ventilatoren</string>
+    <string name="cr_climate_radiator_fans_hint">Aan/uit-schakelaars weergegeven als schakelaars onder de thermostaatbediening.</string>
+    <string name="cr_climate_add_radiator_fan">Voeg ventilator toe</string>
+    <string name="cr_climate_select_radiator_fans">Selecteer radiatorventilatoren</string>
+    <string name="cr_climate_dialog_settings_shared">Deze instellingen horen bij de thermostaat, dus het dialoogvenster ziet er voor elke knop, pil, tegel en weergave hetzelfde uit.</string>
+    <string name="cr_climate_dialog">Dialoog</string>
+    <string name="dlg_turn_off">Schakel uit</string>
+    <string name="cr_climate_remove_radiator_fan">Verwijder %1$s</string>
     <string name="family_access_manage">Toegang beheren</string>
     <string name="family_access_title">Wie kan %1$s zien</string>
     <string name="family_access_description">Mensen toevoegen of verwijderen. Iedereen die u verwijdert, verliest dit dashboard de volgende keer dat hun app wordt gesynchroniseerd.</string>

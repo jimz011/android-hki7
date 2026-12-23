@@ -2263,6 +2263,14 @@
     <string name="push_fallback_test">Envoyer une notification de test</string>
     <string name="push_fallback_test_message">Test : cela est venu via votre application push.</string>
     <string name="push_fallback_test_failed">Le serveur push n\'a pas accepté le test : %1$s</string>
+    <string name="cr_climate_radiator_fans">Ventilateurs de radiateur</string>
+    <string name="cr_climate_radiator_fans_hint">Interrupteurs marche/arrêt affichés sous la commande du thermostat.</string>
+    <string name="cr_climate_add_radiator_fan">Ajouter un ventilateur</string>
+    <string name="cr_climate_select_radiator_fans">Sélectionnez les ventilateurs de radiateur</string>
+    <string name="cr_climate_dialog_settings_shared">Ces paramètres appartiennent au thermostat, donc sa boîte de dialogue est la même quel que soit le bouton, la pilule, la vignette et la vue.</string>
+    <string name="cr_climate_dialog">Dialogue</string>
+    <string name="dlg_turn_off">Éteindre</string>
+    <string name="cr_climate_remove_radiator_fan">Supprimer %1$s</string>
     <string name="family_access_manage">Gérer l\'accès</string>
     <string name="family_access_title">Qui peut voir %1$s</string>
     <string name="family_access_description">Ajoutez ou supprimez des personnes. Toutes les personnes que vous supprimez perdront ce tableau de bord lors de la prochaine synchronisation de leur application.</string>

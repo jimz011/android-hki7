@@ -3767,6 +3767,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",백그라운드 알림은 하루 종일 계속 작동합니다. Android는 6시간 후에 연결을 중지하고 다시 시작한 후 다시 시작하지 않았습니다. 이제는 켜져 있으며 다시 시작하거나 앱을 업데이트한 후에 다시 돌아옵니다.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.",선택적 예비 전달: Home Assistant이 HKI 7에 직접 연결할 수 없는 경우 ntfy와 같이 사용자가 직접 설치한 푸시 앱을 통해 알림이 도착할 수 있습니다. 설정 › 알림에서 켜세요.,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,정사각형 모양의 전체 너비 AdGuard 위젯은 숫자와 스위치를 전체적으로 표시합니다.,
+cr_climate_radiator_fans,,Radiator fans,라디에이터 팬,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,온도 조절기 제어 장치 아래에 토글로 표시된 켜기/끄기 스위치.,
+cr_climate_add_radiator_fan,,Add fan,팬 추가,
+cr_climate_select_radiator_fans,,Select radiator fans,라디에이터 팬 선택,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","이러한 설정은 온도 조절기에 속하므로 해당 대화상자는 모든 버튼, 알약, 타일 및 보기에서 동일하게 보입니다.",
+cr_climate_dialog,,Dialog,대화,
+dlg_turn_off,,Turn Off,끄기,
+cr_climate_remove_radiator_fan,,Remove %1$s,%1$s 제거,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,기록 그래프를 스와이프하면 다음 페이지나 방으로 전환하는 대신 그래프를 따라 이동합니다.,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","이제 온도 조절기에는 버튼, 헤더 알약, 타일, 기후 보기 또는 방 등 어디에서 열든 사용할 수 있는 하나의 대화상자 설정 세트가 있습니다. 이제 Pills 및 Climate 보기에서 온도 및 습도 그래프도 설정할 수 있습니다.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,온도 조절기 대화상자에 라디에이터 팬이 표시될 수 있습니다. 온도 조절기 대화상자 설정에 켜기/끄기 스위치를 추가하고 온도 제어 바로 아래에서 스위치를 전환하세요.,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,가습기 대화 상자에는 끄기 버튼이 있습니다.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","혼합된 장치 그룹의 온도 조절 장치는 사용자가 선택한 다이얼, 단계 크기 및 팬을 사용하여 다른 모든 장치와 동일한 대화 상자를 엽니다.",
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,

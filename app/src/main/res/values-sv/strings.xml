@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Skicka ett testmeddelande</string>
     <string name="push_fallback_test_message">Test: detta kom via din push-app.</string>
     <string name="push_fallback_test_failed">Push-servern accepterade inte testet: %1$s</string>
+    <string name="cr_climate_radiator_fans">Kylarfläktar</string>
+    <string name="cr_climate_radiator_fans_hint">På/av-brytare visas som växlar under termostatkontrollen.</string>
+    <string name="cr_climate_add_radiator_fan">Lägg till fläkt</string>
+    <string name="cr_climate_select_radiator_fans">Välj kylarfläktar</string>
+    <string name="cr_climate_dialog_settings_shared">Dessa inställningar tillhör termostaten, så dess dialog ser likadan ut från alla knappar, piller, brickor och vyer.</string>
+    <string name="cr_climate_dialog">Dialog</string>
+    <string name="dlg_turn_off">Stänga av</string>
+    <string name="cr_climate_remove_radiator_fan">Ta bort %1$s</string>
     <string name="family_permission_switch_dashboards">Tillåt byte av instrumentpaneler</string>
     <string name="family_permission_switch_dashboards_subtitle">Låt den här personen ladda en annan befintlig instrumentpanel</string>
     <string name="family_permission_create_dashboards">Tillåt att skapa instrumentpaneler</string>

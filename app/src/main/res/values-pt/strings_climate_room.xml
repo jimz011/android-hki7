@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Deslizar por um gráfico de histórico move-se ao longo do gráfico em vez de mudar para a página ou sala seguinte.</item>
+        <item>Um termóstato tem agora um conjunto de definições de diálogo, utilizado onde quer que o abra: num botão, num painel de cabeçalho, num bloco, na vista Meteorologia ou numa sala. Os comprimidos e a vista Clima podem agora também definir os gráficos de temperatura e humidade.</item>
+        <item>As caixas de diálogo do termóstato podem mostrar os ventiladores do radiador: adicione interruptores de ligar/desligar nas definições da caixa de diálogo do termóstato e alterne-os diretamente no controlo da temperatura.</item>
+        <item>A caixa de diálogo do humidificador possui um botão Desligar.</item>
+        <item>Os termóstatos num grupo misto de dispositivos abrem a mesma caixa de diálogo que em qualquer outro lugar, com o mostrador, o tamanho do passo e os ventiladores que escolher.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Duas notificações enviadas uma após a outra já não perdem a segunda. Com as notificações em segundo plano ativadas, o armazenamento da primeira reiniciou a ligação com Home Assistant antes de a segunda ser recebida.</item>
         <item>As notificações aparecem imediatamente e a sua imagem e ícone são adicionados assim que são descarregados. Uma imagem lenta ou inacessível já não atrasa uma notificação nem impede a chegada da seguinte.</item>

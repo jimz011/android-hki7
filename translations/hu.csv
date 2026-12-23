@@ -3767,6 +3767,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.","A háttérértesítések egész nap működnek. Az Android hat óra elteltével leállította a kapcsolatot, és újraindítás után nem indította újra; most bekapcsolva marad, és újraindítás vagy alkalmazásfrissítés után visszatér.",
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Választható tartalék kézbesítés: ha a Home Assistant nem tudja közvetlenül elérni a HKI 7-t, az értesítések egy Ön által telepített push alkalmazáson keresztül érkezhetnek, például az ntfy. Kapcsolja be a Beállítások › Értesítések menüpontban.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,"A négyzet alakú, teljes szélességű AdGuard widget a számokat és a kapcsolókat teljes egészében mutatja.",
+cr_climate_radiator_fans,,Radiator fans,Radiátor ventilátorok,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,A termosztát vezérlése alatti kapcsolóként látható be/ki kapcsolók.,
+cr_climate_add_radiator_fan,,Add fan,Ventilátor hozzáadása,
+cr_climate_select_radiator_fans,,Select radiator fans,Válasszon radiátorventilátorokat,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.","Ezek a beállítások a termosztáthoz tartoznak, így a párbeszédpanelje minden gombról, tablettáról, csempéről és nézetről ugyanúgy néz ki.",
+cr_climate_dialog,,Dialog,Párbeszéd,
+dlg_turn_off,,Turn Off,Kapcsolja ki,
+cr_climate_remove_radiator_fan,,Remove %1$s,%1$s eltávolítása,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,"Az előzménydiagramon végighúzva a grafikonon mozog, ahelyett, hogy a következő oldalra vagy helyiségre váltana.",
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.","A termosztát mostantól egy párbeszédpanel-beállításkészlettel rendelkezik, amelyeket bárhol használhat, ahol kinyitja: egy gombról, egy fejlécről, egy csempéről, a Klíma nézetből vagy egy helyiségből. A Pills és a Climate view mostantól a hőmérsékleti és páratartalom grafikonokat is beállíthatja.",
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,"A termosztát párbeszédpanelek megjeleníthetik a radiátorventilátorokat: adjon hozzá be-/kikapcsolókat a termosztát párbeszédpanel-beállításaihoz, és kapcsolja át őket közvetlenül a hőmérséklet-szabályozás alatt.",
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,A párásító párbeszédpanelen van egy Kikapcsolás gomb.,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.","Az eszközök vegyes csoportjában lévő termosztátok ugyanazt a párbeszédpanelt nyitják meg, mint mindenhol, a választott tárcsával, lépésmérettel és ventilátorokkal.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

@@ -2263,6 +2263,14 @@
     <string name="push_fallback_test">Senden Sie eine Testbenachrichtigung</string>
     <string name="push_fallback_test_message">Test: Dies kam über Ihre Push-App.</string>
     <string name="push_fallback_test_failed">Der Push-Server hat den Test nicht akzeptiert: %1$s</string>
+    <string name="cr_climate_radiator_fans">Kühlerlüfter</string>
+    <string name="cr_climate_radiator_fans_hint">Ein-/Ausschalter werden als Umschalter unter der Thermostatsteuerung angezeigt.</string>
+    <string name="cr_climate_add_radiator_fan">Lüfter hinzufügen</string>
+    <string name="cr_climate_select_radiator_fans">Wählen Sie Kühlerlüfter</string>
+    <string name="cr_climate_dialog_settings_shared">Diese Einstellungen gehören zum Thermostat, daher sieht sein Dialog bei jeder Schaltfläche, jedem Tablet, jeder Kachel und jeder Ansicht gleich aus.</string>
+    <string name="cr_climate_dialog">Dialog</string>
+    <string name="dlg_turn_off">Ausschalten</string>
+    <string name="cr_climate_remove_radiator_fan">%1$s entfernen</string>
     <string name="family_access_manage">Zugriff verwalten</string>
     <string name="family_access_title">Wer kann %1$s sehen?</string>
     <string name="family_access_description">Personen hinzufügen oder entfernen. Jeder, den Sie entfernen, verliert dieses Dashboard, wenn seine App das nächste Mal synchronisiert wird.</string>

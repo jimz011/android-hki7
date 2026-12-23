@@ -81,6 +81,14 @@
         <item>Notificările de actualizare apar acum și în panoul de notificări al lui HKI 7, cu un link „Vezi ce s-a schimbat” către notele de lansare. Notificarea de sistem dispare odată ce o glisați; acesta rămâne, iar verificarea actualizărilor în Setări › Despre îl aduce înapoi.</item>
         <item>Dale de permisiuni din Setări se actualizează acum imediat ce revii de la acordarea uneia. Locația, optimizarea bateriei și utilizarea în fundal au continuat să arate starea veche până când Setările au fost închise și redeschise.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Glisând pe un grafic istoric se deplasează de-a lungul graficului în loc să comutați la următoarea pagină sau cameră.</item>
+        <item>Un termostat are acum un set de setări de dialog, folosite oriunde îl deschideți: de la un buton, o pastilă de antet, o țiglă, vizualizarea Climate sau o cameră. Pastilele și vizualizarea Climă pot seta acum și graficele de temperatură și umiditate.</item>
+        <item>Dialogurile termostatului pot afișa ventilatoare ale radiatorului: adăugați comutatoare de pornire/oprire în setările de dialog ale termostatului și comutați-le chiar sub controlul temperaturii.</item>
+        <item>Dialogul umidificatorului are un buton Oprire.</item>
+        <item>Termostatele dintr-un grup mixt de dispozitive deschid același dialog ca peste tot, cu cadranul, dimensiunea treptei și ventilatoarele pe care le-ați ales.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Două notificări trimise una după alta nu o mai pierd pe a doua. Cu notificările de fundal activate, stocarea primei a repornit conexiunea la Home Assistant înainte ca a doua să fi fost primită.</item>
         <item>Notificările apar imediat, iar imaginea și pictograma lor sunt adăugate de îndată ce au descărcat. O imagine lentă sau inaccesibilă nu mai întârzie o notificare și nu o împiedică să sosească următoarea.</item>

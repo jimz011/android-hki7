@@ -81,6 +81,23 @@ fun HKIHumidifierDialog(
 ) {
     val appColors = LocalHKIAppColors.current
     val isOn = entity.state == "on"
+    // A surface without its own humidifier setup (an entity tile, a more-info link) uses the one
+    // made on another surface, so the dialog offers the same controls wherever it is opened.
+    val linkPageConfigs by viewModel.pageConfigsMapping.collectAsState()
+    val linkAreaWidgets by viewModel.areaWidgetsMapping.collectAsState()
+    val links = remember(entity.entity_id, linkPageConfigs, linkAreaWidgets, fanEntity, auxEntities) {
+        if (fanEntity != null && auxEntities.isNotEmpty()) null to emptyMap()
+        else viewModel.humidifierLinksFor(entity.entity_id)
+    }
+    val fallbackIds = remember(links, fanEntity, auxEntities) {
+        listOfNotNull(links.first.takeIf { fanEntity == null }) + (if (auxEntities.isEmpty()) links.second.values else emptyList())
+    }
+    val fallbackFlow = remember(viewModel, fallbackIds) { viewModel.entitiesFor(fallbackIds) }
+    val fallbackEntities by fallbackFlow.collectAsState()
+    val effectiveFan = fanEntity ?: links.first?.let { id -> fallbackEntities.find { it.entity_id == id } }
+    val effectiveAux = auxEntities.ifEmpty {
+        links.second.mapNotNull { (slot, id) -> fallbackEntities.find { it.entity_id == id }?.let { slot to it } }.toMap()
+    }
     // Humidifier modes are the dialog's nav-bar tabs (like the climate dialog's hvac modes), rather
     // than a modes button + list.
     val modes = entity.humidifierAvailableModes
@@ -108,7 +125,7 @@ fun HKIHumidifierDialog(
         currentTab = entity.humidifierMode?.let { localizedDeviceModeLabel(it) }
     ) {
         Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
-            HumidifierContent(entity = entity, viewModel = viewModel, isOn = isOn, fanEntity = fanEntity, auxEntities = auxEntities)
+            HumidifierContent(entity = entity, viewModel = viewModel, isOn = isOn, fanEntity = effectiveFan, auxEntities = effectiveAux)
         }
     }
 }
@@ -171,6 +188,16 @@ private fun HumidifierContent(
             if (fanEntity != null) {
                 Spacer(Modifier.height(14.dp))
                 HumidifierSpeedControl(fanEntity, viewModel)
+            }
+            // Off is the only way back from the slider: the modes are the nav-bar tabs and a
+            // humidifier has no "off" mode of its own.
+            Spacer(Modifier.height(14.dp))
+            androidx.compose.material3.OutlinedButton(
+                onClick = { viewModel.toggleEntity(entity.entity_id) }
+            ) {
+                Icon(Icons.Default.PowerSettingsNew, contentDescription = null, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(8.dp))
+                Text(stringResource(R.string.dlg_turn_off))
             }
         }
         HumidifierAuxSection(auxEntities, viewModel)

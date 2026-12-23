@@ -2263,6 +2263,14 @@
     <string name="push_fallback_test">Invia una notifica di prova</string>
     <string name="push_fallback_test_message">Test: questo è avvenuto tramite la tua app push.</string>
     <string name="push_fallback_test_failed">Il server push non ha accettato il test: %1$s</string>
+    <string name="cr_climate_radiator_fans">Ventole del radiatore</string>
+    <string name="cr_climate_radiator_fans_hint">Interruttori di accensione/spegnimento mostrati come interruttori sotto il controllo del termostato.</string>
+    <string name="cr_climate_add_radiator_fan">Aggiungi ventola</string>
+    <string name="cr_climate_select_radiator_fans">Seleziona le ventole del radiatore</string>
+    <string name="cr_climate_dialog_settings_shared">Queste impostazioni appartengono al termostato, quindi la sua finestra di dialogo appare la stessa da ogni pulsante, riquadro, riquadro e vista.</string>
+    <string name="cr_climate_dialog">Dialogo</string>
+    <string name="dlg_turn_off">Spegnere</string>
+    <string name="cr_climate_remove_radiator_fan">Rimuovi %1$s</string>
     <string name="family_access_manage">Gestisci l\'accesso</string>
     <string name="family_access_title">Chi può vedere %1$s</string>
     <string name="family_access_description">Aggiungi o rimuovi persone. Tutti gli utenti che rimuovi perderanno questa dashboard la prossima volta che la loro app verrà sincronizzata.</string>

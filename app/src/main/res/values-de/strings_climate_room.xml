@@ -632,6 +632,14 @@
         <item>Update-Benachrichtigungen werden jetzt auch im eigenen Benachrichtigungsfeld von HKI 7 angezeigt, mit einem Link „Sehen Sie, was sich geändert hat“ zu den Versionshinweisen. Die Systembenachrichtigung verschwindet, sobald Sie sie wegwischen. Dieses bleibt bestehen und die Suche nach Updates unter „Einstellungen“ &gt; „Info“ bringt es zurück.</item>
         <item>Berechtigungskacheln in den Einstellungen werden jetzt aktualisiert, sobald Sie von der Gewährung einer Berechtigung zurückkommen. Standort, Akkuoptimierung und Hintergrundnutzung zeigten weiterhin den alten Status an, bis die Einstellungen geschlossen und erneut geöffnet wurden.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Wenn Sie über ein Verlaufsdiagramm wischen, bewegen Sie sich entlang des Diagramms, anstatt zur nächsten Seite oder zum nächsten Raum zu wechseln.</item>
+        <item>Ein Thermostat verfügt jetzt über einen Satz von Dialogeinstellungen, die überall dort verwendet werden, wo Sie ihn öffnen: über eine Schaltfläche, eine Kopfzeile, eine Kachel, die Klimaansicht oder einen Raum. Pillen und die Klimaansicht können jetzt auch die Temperatur- und Luftfeuchtigkeitsdiagramme festlegen.</item>
+        <item>Thermostatdialoge können Kühlerlüfter anzeigen: Fügen Sie Ein-/Ausschalter in den Dialogeinstellungen des Thermostats hinzu und schalten Sie sie direkt unter der Temperaturregelung um.</item>
+        <item>Der Luftbefeuchter-Dialog verfügt über eine Schaltfläche zum Ausschalten.</item>
+        <item>Thermostate in einer gemischten Gerätegruppe öffnen denselben Dialog wie überall sonst, mit dem von Ihnen gewählten Einstellrad, der Schrittgröße und den Lüftern.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>Zwei direkt hintereinander gesendete Benachrichtigungen verlieren nicht mehr die zweite. Bei aktivierten Hintergrundbenachrichtigungen wurde durch das Speichern der ersten die Verbindung zu Home Assistant neu gestartet, bevor die zweite empfangen wurde.</item>
         <item>Benachrichtigungen werden sofort angezeigt und ihr Bild und Symbol werden hinzugefügt, sobald sie heruntergeladen wurden. Ein langsames oder nicht erreichbares Bild verzögert nicht mehr eine Benachrichtigung oder verhindert das Eintreffen der nächsten.</item>

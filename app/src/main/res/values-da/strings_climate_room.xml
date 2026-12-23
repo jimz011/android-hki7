@@ -81,6 +81,14 @@
         <item>Opdateringsmeddelelser vises nu også i HKI 7s eget meddelelsespanel med et "Se hvad der er ændret"-link til udgivelsesbemærkningerne. Systemmeddelelsen er væk, når du stryger den væk; denne bliver, og søgning efter opdateringer under Indstillinger › Om bringer den tilbage.</item>
         <item>Tilladelsesfelter i Indstillinger opdateres nu, så snart du kommer tilbage fra at give en. Placering, batterioptimering og baggrundsbrug blev ved med at vise den gamle tilstand, indtil Indstillinger blev lukket og genåbnet.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_4_3">
+        <item>Hvis du stryger hen over en historiegraf, flyttes langs grafen i stedet for at skifte til næste side eller rum.</item>
+        <item>En termostat har nu ét sæt dialogindstillinger, der bruges uanset hvor du åbner den: fra en knap, en hovedpille, en flise, klimavisningen eller et rum. Piller og klimavisningen kan nu også indstille temperatur- og fugtighedsgraferne.</item>
+        <item>Termostatdialoger kan vise radiatorventilatorer: Tilføj tænd/sluk-kontakter i termostatens dialogindstillinger, og skift dem lige under temperaturkontrollen.</item>
+        <item>Befugterens dialogboks har en Sluk-knap.</item>
+        <item>Termostater i en blandet gruppe af enheder åbner den samme dialog som alle andre steder med den urskive, trinstørrelse og blæsere, du har valgt.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_2">
         <item>To meddelelser, der sendes lige efter hinanden, mister ikke længere den anden. Med baggrundsmeddelelser aktiveret genstartede lagring af den første forbindelsen til Home Assistant, før den anden var blevet modtaget.</item>
         <item>Meddelelser vises med det samme, og deres billede og ikon tilføjes, så snart de er downloadet. Et langsomt eller uopnåeligt billede forsinker ikke længere en meddelelse eller forhindrer det næste i at ankomme.</item>

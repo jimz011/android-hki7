@@ -3767,6 +3767,19 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",バックグラウンド通知は一日中機能し続けます。 Android は 6 時間後に接続を停止し、再起動しても再び接続を開始しませんでした。現在はオンのままですが、再起動またはアプリの更新後に戻ります。,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.",予備の配信（任意）: Home Assistant が HKI 7 に直接到達できない場合、ntfy など、自分でインストールしたプッシュ アプリを通じて通知を受信できます。 [設定] › [通知] でオンにします。,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,正方形の全幅 AdGuard ウィジェットには、その番号とスイッチが完全に表示されます。,
+cr_climate_radiator_fans,,Radiator fans,ラジエーターファン,
+cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,オン/オフ スイッチは、サーモスタット制御の下にトグルとして表示されます。,
+cr_climate_add_radiator_fan,,Add fan,ファンを追加する,
+cr_climate_select_radiator_fans,,Select radiator fans,ラジエーターファンを選択してください,
+cr_climate_dialog_settings_shared,,"These settings belong to the thermostat, so its dialog looks the same from every button, pill, tile and view.",これらの設定はサーモスタットに属しているため、そのダイアログはどのボタン、錠剤、タイル、ビューから見ても同じように見えます。,
+cr_climate_dialog,,Dialog,ダイアログ,
+dlg_turn_off,,Turn Off,消す,
+cr_climate_remove_radiator_fan,,Remove %1$s,%1$s を削除します,app fills in %1$s — keep them
+cr_whats_new_1_4_3,1,Swiping across a history graph moves along the graph instead of switching to the next page or room.,履歴グラフをスワイプすると、次のページまたは部屋に切り替わるのではなく、グラフに沿って移動します。,
+cr_whats_new_1_4_3,2,"A thermostat now has one set of dialog settings, used wherever you open it: from a button, a header pill, a tile, the Climate view or a room. Pills and the Climate view can now also set the temperature and humidity graphs.",サーモスタットには 1 つのダイアログ設定があり、ボタン、ヘッダー ピル、タイル、気候ビュー、部屋など、どこを開いても使用されます。ピルと気候ビューでは、温度と湿度のグラフも設定できるようになりました。,
+cr_whats_new_1_4_3,3,Thermostat dialogs can show radiator fans: add on/off switches in the thermostat's dialog settings and toggle them right under the temperature control.,サーモスタット ダイアログにラジエーター ファンを表示できます。サーモスタットのダイアログ設定にオン/オフ スイッチを追加し、温度コントロールのすぐ下で切り替えます。,
+cr_whats_new_1_4_3,4,The humidifier dialog has a Turn Off button.,加湿器ダイアログには「オフ」ボタンがあります。,
+cr_whats_new_1_4_3,5,"Thermostats in a mixed group of devices open the same dialog as everywhere else, with the dial, step size and fans you chose.",デバイスの混合グループ内のサーモスタットでは、選択したダイヤル、ステップ サイズ、ファンを使用して、他の場所と同じダイアログが開きます。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

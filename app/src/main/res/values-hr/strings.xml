@@ -3357,6 +3357,14 @@
     <string name="push_fallback_test">Pošaljite testnu obavijest</string>
     <string name="push_fallback_test_message">Test: ovo je stiglo putem vaše push aplikacije.</string>
     <string name="push_fallback_test_failed">Push poslužitelj nije prihvatio test: %1$s</string>
+    <string name="cr_climate_radiator_fans">Ventilatori hladnjaka</string>
+    <string name="cr_climate_radiator_fans_hint">Prekidači za uključivanje/isključivanje prikazani kao prekidači ispod kontrole termostata.</string>
+    <string name="cr_climate_add_radiator_fan">Dodaj ventilator</string>
+    <string name="cr_climate_select_radiator_fans">Odaberite ventilatore hladnjaka</string>
+    <string name="cr_climate_dialog_settings_shared">Ove postavke pripadaju termostatu, tako da njegov dijaloški okvir izgleda isto sa svakog gumba, tablete, pločice i prikaza.</string>
+    <string name="cr_climate_dialog">Dijalog</string>
+    <string name="dlg_turn_off">Isključiti</string>
+    <string name="cr_climate_remove_radiator_fan">Ukloni %1$s</string>
     <string name="family_permission_switch_dashboards">Dopusti promjenu nadzornih ploča</string>
     <string name="family_permission_switch_dashboards_subtitle">Neka ova osoba učita drugu postojeću nadzornu ploču</string>
     <string name="family_permission_create_dashboards">Dopusti stvaranje nadzornih ploča</string>
