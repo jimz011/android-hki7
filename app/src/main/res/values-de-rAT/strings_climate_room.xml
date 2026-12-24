@@ -646,6 +646,7 @@
         <item>Unraid: Ein leerer Laufwerksschacht zählt nicht mehr als Laufwerk, das Aufmerksamkeit braucht.</item>
         <item>Immich: Zum Zoomen in ein Foto zusammenziehen, ziehen und doppelt tippen.</item>
         <item>Neue Widgets: GitHub, Uptime Kuma- und UptimeRobot-Monitore, Xbox, Speedtest, USV und Radio Browser.</item>
+        <item>Homelab-Karten mit halber oder Drittelbreite zeigen ein Bild, Kennzahlen oder die ganze Karte, einstellbar unter Darstellung.</item>
         <item>Die Widget-Auswahl graut Widgets aus, deren Integration in Home Assistant nicht eingerichtet ist, und sagt, was zu installieren ist.</item>
     </string-array>
 

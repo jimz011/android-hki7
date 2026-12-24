@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Nepavyko pasiekti šiuo adresu</string>
     <string name="authentik_remove">Pašalinti programos slaptažodį</string>
     <string name="authentik_remove_body">HKI 7 pamiršta programos slaptažodį. Taip pat galite jį atšaukti naudodami Authentik.</string>
+    <string name="homelab_compact_title">Pusės arba trečdalio pločio kortelėje</string>
+    <string name="homelab_compact_picture">Paveikslėlis</string>
+    <string name="homelab_compact_stats">Pagrindiniai skaičiai</string>
+    <string name="homelab_compact_full">Visa kortelė</string>
+    <string name="homelab_compact_help">Paveikslėlis rodo vieną didelį paveikslėlį arba skaičių. Pagrindiniai skaičiai rodo iki keturių skaičių. Visa kortelė rodo platų išdėstymą sumažintą, todėl taikomi kortelės išdėstymo nustatymai.</string>
+    <string name="homelab_media_week_short">Šią savaitę</string>
+    <string name="homelab_updates_short">Naujinimai</string>
+    <string name="homelab_failed_short">Nepavyko</string>
     <string name="iw_ago">Prieš %1$s</string>
     <string name="iw_since">nuo %1$s</string>
     <string name="iw_layout">Išdėstymas</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Raskite stotis</string>
     <string name="iw_radio_hide_browser">Slėpti stotis</string>
     <string name="iw_radio_requirements">Reikia radijo naršyklės integracijos į Home Assistant ir medijos leistuvę, leidžiančią interneto srautus (Cast, Sonos, Music Assistant ir daugumą išmaniųjų garsiakalbių).</string>
+    <string name="iw_speedtest_testing">Tikrinama…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Tikrinama… %1$d s</string>
     <string name="light_preset_add">Išsaugoti kaip mėgstamiausią</string>
     <string name="light_preset_added">Išsaugota kaip mėgstamiausia</string>
     <string name="light_preset_exists">Jau mėgstamiausia</string>

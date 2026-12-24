@@ -645,6 +645,7 @@
         <item>Unraid: boş bir disk yuvası artık ilgi gerektiren bir disk olarak sayılmıyor.</item>
         <item>Immich: bir fotoğrafa yakınlaştırmak için sıkıştırın, sürükleyin ve iki kez dokunun.</item>
         <item>Yeni widget\'lar: GitHub, Uptime Kuma ve UptimeRobot monitörleri, Xbox, Speedtest, UPS ve Radio Browser.</item>
+        <item>Yarım ve üçte bir genişlikteki ev laboratuvarı kartları, Görünüm ayarlarından seçilerek bir resim, temel rakamlar veya tam kart gösterebilir.</item>
         <item>Widget seçici, entegrasyonu Home Assistant\'ta kurulu olmayan widget\'ları griye çevirir ve neyin yükleneceğini söyler.</item>
     </string-array>
 

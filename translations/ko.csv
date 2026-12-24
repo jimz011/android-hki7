@@ -3307,7 +3307,7 @@ metube_start,,Start,시작,
 metube_status_pending,,Waiting,대기 중,
 metube_status_preparing,,Preparing,준비 중,
 metube_status_finished,,Finished,완성된,
-metube_status_error,,Failed,실패한,
+metube_status_error,,Failed,실패,
 metube_display_subtitle,,Show on the widget,위젯에 표시,
 metube_display_queue,,Queue,대기줄,
 metube_display_recent,,Recent downloads,최근 다운로드,
@@ -3349,7 +3349,7 @@ spotify_tab_songs,,Songs,노래,
 spotify_tab_albums,,Albums,앨범,
 spotify_tab_recent,,Recent,최근의,
 spotify_period_today,,Today,오늘,
-spotify_period_week,,This week,이번주,
+spotify_period_week,,This week,이번 주,
 spotify_period_month,,This month,이번 달,
 spotify_period_year,,This year,올해,
 spotify_period_all,,All time,모든 시간,
@@ -3488,6 +3488,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,이 주소에 연결할 수 없습니다.,
 authentik_remove,,Remove app password,앱 비밀번호 삭제,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7이(가) 앱 비밀번호를 잊어버렸습니다. Authentik에서 이를 취소할 수도 있습니다.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,1/2 또는 1/3 너비 카드에서,
+homelab_compact_picture,,Picture,사진,
+homelab_compact_stats,,Key figures,주요 수치,
+homelab_compact_full,,Full card,전체 카드,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.",사진은 큰 사진이나 숫자 하나를 보여 줍니다. 주요 수치는 최대 네 개의 숫자를 보여 줍니다. 전체 카드는 넓은 레이아웃을 작게 보여 주므로 카드의 레이아웃 설정이 적용됩니다.,
+homelab_media_week_short,,This week,이번 주,
+homelab_updates_short,,Updates,업데이트,
+homelab_failed_short,,Failed,실패,
 iw_ago,,%1$s ago,%1$s 전,app fills in %1$s — keep them
 iw_since,,since %1$s,%1$s 이후,app fills in %1$s — keep them
 iw_layout,,Layout,레이아웃,
@@ -3668,6 +3676,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,아�
 iw_radio_find_stations,,Find stations,역 찾기,
 iw_radio_hide_browser,,Hide stations,방송국 숨기기,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Home Assistant의 라디오 브라우저 통합과 인터넷 스트림(Cast, Sonos, Music Assistant 및 대부분의 스마트 스피커)을 재생하는 미디어 플레이어가 필요합니다.",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,테스트 중…,
+iw_speedtest_seconds,,%1$d s,%1$d초,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,테스트 중… %1$d초,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,즐겨찾기로 저장,
 light_preset_added,,Saved as a favourite,즐겨찾기로 저장됨,
 light_preset_exists,,Already a favourite,이미 즐겨찾기,
@@ -4036,7 +4047,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid: 빈 디스크 슬롯이 더 이상 주의가 필요한 디스크로 집계되지 않습니다.,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: 핀치, 드래그, 두 번 탭으로 사진을 확대할 수 있습니다.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","새 위젯: GitHub, Uptime Kuma 및 UptimeRobot 모니터, Xbox, Speedtest, UPS, Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,위젯 선택기에서 Home Assistant에 통합이 설정되지 않은 위젯은 회색으로 표시되고 무엇을 설치해야 하는지 알려 줍니다.,don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","1/2 및 1/3 너비의 홈랩 카드는 모양 설정에서 사진, 주요 수치 또는 전체 카드를 표시하도록 정할 수 있습니다.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,위젯 선택기에서 Home Assistant에 통합이 설정되지 않은 위젯은 회색으로 표시되고 무엇을 설치해야 하는지 알려 줍니다.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,
@@ -4987,7 +4999,7 @@ widgets_energy_day,,Day,낮,
 widgets_energy_week,,Week,주,
 widgets_energy_month,,Month,월,
 widgets_energy_year,,Year,년도,
-widgets_energy_this_week,,This week,이번주,
+widgets_energy_this_week,,This week,이번 주,
 widgets_energy_this_month,,This month,이번 달,
 widgets_energy_this_year,,This year,올해,
 widgets_energy_today_lower,,today,오늘,

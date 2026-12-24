@@ -2010,7 +2010,7 @@
     <string name="metube_status_pending">En attendant</string>
     <string name="metube_status_preparing">Préparation</string>
     <string name="metube_status_finished">Fini</string>
-    <string name="metube_status_error">Échoué</string>
+    <string name="metube_status_error">Échec</string>
     <string name="metube_display_subtitle">Afficher sur le widget</string>
     <string name="metube_display_queue">File d\'attente</string>
     <string name="metube_display_recent">Téléchargements récents</string>
@@ -2187,6 +2187,14 @@
     <string name="authentik_test_unreachable">Impossible d\'atteindre cette adresse</string>
     <string name="authentik_remove">Supprimer le mot de passe de l\'application</string>
     <string name="authentik_remove_body">HKI 7 oublie le mot de passe de l\'application. Vous pouvez également le révoquer dans Authentik.</string>
+    <string name="homelab_compact_title">Dans une carte de demi ou tiers de largeur</string>
+    <string name="homelab_compact_picture">Image</string>
+    <string name="homelab_compact_stats">Chiffres clés</string>
+    <string name="homelab_compact_full">Carte complète</string>
+    <string name="homelab_compact_help">Image affiche une grande image ou un grand nombre. Chiffres clés affiche jusqu’à quatre nombres. Carte complète affiche la mise en page large en plus petit, pour que les réglages de mise en page de la carte s’appliquent.</string>
+    <string name="homelab_media_week_short">Cette semaine</string>
+    <string name="homelab_updates_short">Mises à jour</string>
+    <string name="homelab_failed_short">Échec</string>
     <string name="iw_ago">Il y a %1$s</string>
     <string name="iw_since">depuis %1$s</string>
     <string name="iw_layout">Disposition</string>
@@ -2367,6 +2375,9 @@
     <string name="iw_radio_find_stations">Trouver des stations</string>
     <string name="iw_radio_hide_browser">Masquer les stations</string>
     <string name="iw_radio_requirements">Nécessite l\'intégration du navigateur radio dans Home Assistant et un lecteur multimédia qui lit les flux Internet (Cast, Sonos, Music Assistant et la plupart des haut-parleurs intelligents).</string>
+    <string name="iw_speedtest_testing">Test en cours…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Test en cours… %1$d s</string>
     <string name="light_preset_add">Enregistrer comme favori</string>
     <string name="light_preset_added">Enregistré comme favori</string>
     <string name="light_preset_exists">Déjà un favori</string>

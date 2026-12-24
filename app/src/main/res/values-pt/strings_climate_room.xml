@@ -14,6 +14,7 @@
         <item>Unraid: um compartimento de disco vazio já não conta como um disco que precisa de atenção.</item>
         <item>Immich: aperte, arraste e toque duas vezes para ampliar uma fotografia.</item>
         <item>Novos widgets: GitHub, monitores Uptime Kuma e UptimeRobot, Xbox, Speedtest, UPS e Radio Browser.</item>
+        <item>Os cartões de home lab de meia ou um terço de largura podem mostrar uma imagem, números-chave ou o cartão completo, nas definições de Aspeto.</item>
         <item>O seletor de widgets mostra a cinzento os widgets cuja integração não está configurada no Home Assistant e indica o que instalar.</item>
     </string-array>
 

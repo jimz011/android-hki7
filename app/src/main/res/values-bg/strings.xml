@@ -3076,7 +3076,7 @@
     <string name="metube_status_pending">Чакане</string>
     <string name="metube_status_preparing">Подготовка</string>
     <string name="metube_status_finished">Готово</string>
-    <string name="metube_status_error">Неуспешно</string>
+    <string name="metube_status_error">Неуспешни</string>
     <string name="metube_display_subtitle">Показване на джаджата</string>
     <string name="metube_display_queue">Опашка</string>
     <string name="metube_display_recent">Последни изтегляния</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Не можах да достигна до този адрес</string>
     <string name="authentik_remove">Премахнете паролата за приложение</string>
     <string name="authentik_remove_body">HKI 7 забравя паролата за приложение. Можете също да го отмените в Authentik.</string>
+    <string name="homelab_compact_title">В карта с половин или една трета ширина</string>
+    <string name="homelab_compact_picture">Картина</string>
+    <string name="homelab_compact_stats">Ключови числа</string>
+    <string name="homelab_compact_full">Пълна карта</string>
+    <string name="homelab_compact_help">Картина показва една голяма картина или число. Ключови числа показва до четири числа. Пълна карта показва широкото оформление умалено, така че важат настройките за оформление на картата.</string>
+    <string name="homelab_media_week_short">Тази седмица</string>
+    <string name="homelab_updates_short">Актуализации</string>
+    <string name="homelab_failed_short">Неуспешни</string>
     <string name="iw_ago">преди %1$s</string>
     <string name="iw_since">от %1$s</string>
     <string name="iw_layout">Оформление</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Намерете станции</string>
     <string name="iw_radio_hide_browser">Скриване на станциите</string>
     <string name="iw_radio_requirements">Нуждае се от интегриране на радио браузър в Home Assistant и медиен плейър, който възпроизвежда интернет потоци (Cast, Sonos, Music Assistant и повечето интелигентни високоговорители).</string>
+    <string name="iw_speedtest_testing">Тестване…</string>
+    <string name="iw_speedtest_seconds">%1$d с</string>
+    <string name="iw_speedtest_testing_seconds">Тестване… %1$d с</string>
     <string name="light_preset_add">Запази като любим</string>
     <string name="light_preset_added">Запазено като любимо</string>
     <string name="light_preset_exists">Вече любим</string>
@@ -3866,7 +3877,7 @@
     <string name="settings_extra_room_follow_continue_after_launch_hint">Изключете, за да ги поставите в правилната стая само когато приложението стартира, без да превключвате стаите отново, докато го използват.</string>
     <string name="settings_extra_room_follow_prompt_on_move">Попитайте преди да смените стаята</string>
     <string name="settings_extra_room_follow_dwell">Изчакайте, преди ходът да се зачете</string>
-    <string name="settings_extra_room_follow_dwell_value">%1$d s</string>
+    <string name="settings_extra_room_follow_dwell_value">%1$d с</string>
     <string name="settings_extra_room_follow_dwell_hint">Сензорите за присъствие в стаята се движат между близките стаи. По-дългото чакане означава по-малко грешни ходове.</string>
     <string name="settings_extra_room_follow_rooms">Състояния на сензора</string>
     <string name="settings_extra_room_follow_rooms_matched">Съвпада автоматично</string>

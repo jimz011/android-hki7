@@ -113,7 +113,8 @@ Stacks can hold other stacks: a button stack can sit inside a swiping stack.
 ## Home lab
 
 Every home lab card has a dialog with details and a **Sources** section where each integration it
-reads can be switched off for that card.
+reads can be switched off for that card. At half or third width, **Picture**, **Key figures** or
+**Full card** sets what the small card shows (see [Home lab widgets](../guide/home-lab.md#widgets)).
 
 | Widget | What it does | Needs |
 | --- | --- | --- |

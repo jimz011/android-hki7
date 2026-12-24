@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">ไม่สามารถเข้าถึงที่อยู่นี้ได้</string>
     <string name="authentik_remove">ลบรหัสผ่านสำหรับแอป</string>
     <string name="authentik_remove_body">HKI 7 ลืมรหัสผ่านสำหรับแอป คุณสามารถเพิกถอนได้ใน Authentik</string>
+    <string name="homelab_compact_title">ในการ์ดความกว้างครึ่งหนึ่งหรือหนึ่งในสาม</string>
+    <string name="homelab_compact_picture">รูปภาพ</string>
+    <string name="homelab_compact_stats">ตัวเลขสำคัญ</string>
+    <string name="homelab_compact_full">การ์ดเต็ม</string>
+    <string name="homelab_compact_help">รูปภาพแสดงรูปหรือตัวเลขขนาดใหญ่หนึ่งรายการ ตัวเลขสำคัญแสดงตัวเลขได้สูงสุดสี่ค่า การ์ดเต็มแสดงเลย์เอาต์แบบกว้างในขนาดเล็กลง จึงใช้การตั้งค่าเลย์เอาต์ของการ์ด</string>
+    <string name="homelab_media_week_short">สัปดาห์นี้</string>
+    <string name="homelab_updates_short">อัปเดต</string>
+    <string name="homelab_failed_short">ล้มเหลว</string>
     <string name="iw_ago">%1$s ที่แล้ว</string>
     <string name="iw_since">ตั้งแต่ %1$s</string>
     <string name="iw_layout">เค้าโครง</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">ค้นหาสถานี</string>
     <string name="iw_radio_hide_browser">ซ่อนสถานี</string>
     <string name="iw_radio_requirements">ต้องการการรวม Radio Browser ใน Home Assistant และเครื่องเล่นสื่อที่เล่นสตรีมอินเทอร์เน็ต (Cast, Sonos, Music Assistant และลำโพงอัจฉริยะส่วนใหญ่)</string>
+    <string name="iw_speedtest_testing">กำลังทดสอบ…</string>
+    <string name="iw_speedtest_seconds">%1$d วิ</string>
+    <string name="iw_speedtest_testing_seconds">กำลังทดสอบ… %1$d วิ</string>
     <string name="light_preset_add">บันทึกเป็นรายการโปรด</string>
     <string name="light_preset_added">บันทึกไว้เป็นรายการโปรด</string>
     <string name="light_preset_exists">ของโปรดอยู่แล้ว</string>

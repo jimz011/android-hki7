@@ -173,7 +173,17 @@ internal fun AdGuardHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMod
         hero = { square ->
             if (instances.isEmpty()) MdiIcon("mdi:shield-off", tint = LocalHKIAppColors.current.onMuted, size = 40.dp)
             else BlockedRing(ratio, Modifier.fillMaxHeight().aspectRatio(1f), compact = !square)
-        }
+        },
+        compactStats = if (instances.isEmpty()) emptyList() else listOf(
+            HomelabCompactStat(formatCount(instances.sumOf("dns_queries")), stringResource(R.string.homelab_adguard_queries), "mdi:dns"),
+            HomelabCompactStat(formatCount(instances.sumOf("dns_queries_blocked")), stringResource(R.string.homelab_adguard_blocked), "mdi:shield-remove", BlockRed),
+            HomelabCompactStat(ratio?.let { String.format(Locale.getDefault(), "%.1f%%", it) } ?: "—", stringResource(R.string.homelab_adguard_blocked_short), "mdi:percent", BlockRed),
+            HomelabCompactStat(
+                instances.mapNotNull { it.ag["average_processing_speed"]?.numberValue }.takeIf { it.isNotEmpty() }?.average()
+                    ?.let { String.format(Locale.getDefault(), "%.1f ms", it) } ?: "—",
+                stringResource(R.string.homelab_adguard_speed), "mdi:timer-outline"
+            )
+        )
     ) {
         if (instances.isEmpty()) {
             HomelabEmptyState("mdi:shield-off", stringResource(R.string.homelab_adguard_none), Modifier.weight(1f))
@@ -392,7 +402,13 @@ internal fun OmbiHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel,
                 formatCount(ombi["pending"]?.numberValue), stringResource(R.string.homelab_ombi_pending),
                 "mdi:timer-sand", if ((pending ?: 0) > 0) Color(0xFFFF9F0A) else ShieldGreen, square
             )
-        }
+        },
+        compactStats = if (ombi.isEmpty) emptyList() else listOf(
+            HomelabCompactStat(formatCount(ombi["pending"]?.numberValue), stringResource(R.string.homelab_ombi_pending), "mdi:timer-sand", Color(0xFFFF9F0A)),
+            HomelabCompactStat(formatCount(ombi["approved"]?.numberValue), stringResource(R.string.homelab_ombi_approved), "mdi:check-circle", ShieldGreen),
+            HomelabCompactStat(formatCount(ombi["movies"]?.numberValue), stringResource(R.string.homelab_ombi_movies), "mdi:movie-open"),
+            HomelabCompactStat(formatCount(ombi["tv"]?.numberValue), stringResource(R.string.homelab_ombi_tv), "mdi:television-classic")
+        )
     ) {
         if (ombi.isEmpty) {
             HomelabEmptyState("mdi:ticket-outline", stringResource(R.string.homelab_ombi_none), Modifier.weight(1f))

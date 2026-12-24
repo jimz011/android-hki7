@@ -646,6 +646,7 @@
         <item>Unraid: een lege schijfsleuf telt niet meer als een schijf die aandacht nodig heeft.</item>
         <item>Immich: knijp, sleep en tik twee keer om in te zoomen op een foto.</item>
         <item>Nieuwe widgets: GitHub, Uptime Kuma- en UptimeRobot-monitors, Xbox, Speedtest, UPS en Radio Browser.</item>
+        <item>Homelab-kaarten van halve of derde breedte kunnen een afbeelding, kerncijfers of de volledige kaart tonen, in te stellen bij Weergave.</item>
         <item>De widgetkiezer maakt widgets grijs waarvan de integratie niet in Home Assistant is ingesteld en zegt wat je moet installeren.</item>
     </string-array>
 

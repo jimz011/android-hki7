@@ -3353,7 +3353,7 @@ metube_start,,Start,Начинать,
 metube_status_pending,,Waiting,Ожидающий,
 metube_status_preparing,,Preparing,Подготовка,
 metube_status_finished,,Finished,Законченный,
-metube_status_error,,Failed,Неуспешный,
+metube_status_error,,Failed,Ошибки,
 metube_display_subtitle,,Show on the widget,Показать на виджете,
 metube_display_queue,,Queue,Очередь,
 metube_display_recent,,Recent downloads,Последние загрузки,
@@ -3538,6 +3538,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Не удалось добраться до этого адреса,
 authentik_remove,,Remove app password,Удалить пароль приложения,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 забывает пароль приложения. Вы также можете отозвать его в Authentik.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,В карточке шириной в половину или треть,
+homelab_compact_picture,,Picture,Изображение,
+homelab_compact_stats,,Key figures,Ключевые цифры,
+homelab_compact_full,,Full card,Полная карточка,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Изображение показывает одно большое изображение или число. Ключевые цифры показывают до четырёх чисел. Полная карточка показывает широкий макет в уменьшенном виде, поэтому действуют настройки макета карточки.",
+homelab_media_week_short,,This week,На этой неделе,
+homelab_updates_short,,Updates,Обновления,
+homelab_failed_short,,Failed,Ошибки,
 iw_ago,,%1$s ago,%1$s назад,app fills in %1$s — keep them
 iw_since,,since %1$s,с %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Макет,
@@ -3718,6 +3726,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,"На
 iw_radio_find_stations,,Find stations,Найти станции,
 iw_radio_hide_browser,,Hide stations,Скрыть станции,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Требуется интеграция Radio Browser в Home Assistant и медиаплеер, воспроизводящий интернет-потоки (Cast, Sonos, Music Assistant и большинство интеллектуальных колонок).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Тестирование…,
+iw_speedtest_seconds,,%1$d s,%1$d с,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Тестирование… %1$d с,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Сохранить как избранное,
 light_preset_added,,Saved as a favourite,Сохранено в избранном,
 light_preset_exists,,Already a favourite,Уже любимый,
@@ -4168,7 +4179,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,"Unraid: пустой слот диска больше не считается диском, требующим внимания.",
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: сведите пальцы, перетащите или дважды коснитесь, чтобы увеличить фото.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Новые виджеты: GitHub, мониторы Uptime Kuma и UptimeRobot, Xbox, Speedtest, ИБП и Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Выбор виджетов затемняет виджеты, интеграция которых не настроена в Home Assistant, и подсказывает, что установить.",don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Карточки домашней лаборатории шириной в половину или треть могут показывать изображение, ключевые цифры или полную карточку — это задаётся в настройках оформления.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Выбор виджетов затемняет виджеты, интеграция которых не настроена в Home Assistant, и подсказывает, что установить.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d объект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d объектов,app fills in %1$d — keep them
 security_entity_count,few,,%1$d объектов,

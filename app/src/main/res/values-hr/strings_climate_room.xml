@@ -95,6 +95,7 @@
         <item>Unraid: prazno mjesto za disk više se ne broji kao disk kojem je potrebna pozornost.</item>
         <item>Immich: stisnite prste, povucite i dvaput dodirnite za uvećanje fotografije.</item>
         <item>Novi widgeti: GitHub, nadzori Uptime Kuma i UptimeRobot, Xbox, Speedtest, UPS i Radio Browser.</item>
+        <item>Kartice kućnog laboratorija polovične i trećinske širine mogu prikazati sliku, ključne brojke ili cijelu karticu, prema postavkama izgleda.</item>
         <item>Birač widgeta zasivljuje widgete čija integracija nije postavljena u Home Assistantu i govori što treba instalirati.</item>
     </string-array>
 

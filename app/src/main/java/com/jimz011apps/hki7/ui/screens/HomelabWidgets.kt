@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -239,6 +240,11 @@ internal fun HomelabCardFrame(
      */
     failure: String? = null,
     settingsRoute: String? = null,
+    /**
+     * The card's key figures, for the **Key figures** small-card layout: the first four fill a
+     * 2 × 2 grid. Empty means the card has none and falls back to its picture or full layout.
+     */
+    compactStats: List<HomelabCompactStat> = emptyList(),
     content: @Composable ColumnScope.() -> Unit
 ) {
     if (failure != null && settingsRoute != null) {
@@ -268,7 +274,13 @@ internal fun HomelabCardFrame(
         }
         return
     }
-    if (hero != null && (widget.width != "full" || fullBleed)) {
+    val small = widget.width != "full"
+    val compact = widget.options[HOMELAB_OPTION_COMPACT] ?: HOMELAB_COMPACT_PICTURE
+    if (small && !fullBleed && compact == HOMELAB_COMPACT_STATS && compactStats.isNotEmpty()) {
+        HomelabStatsCard(widget, icon, title, status, statusColor, onClick, compactStats)
+        return
+    }
+    if (hero != null && ((small && compact != HOMELAB_COMPACT_FULL) || fullBleed)) {
         HomelabHeroCard(widget, icon, title, status, statusColor, onClick, heroImage, slides, heroFills, hero)
         return
     }
@@ -344,6 +356,9 @@ private fun HomelabHeroCard(
         color = Color.Transparent
     ) {
         Box(Modifier.homelabSlideSwipe(slides)) {
+            // A picture that fails to load (a console's art link that has gone stale, a poster the
+            // server no longer has) must not leave an empty card: the hero shows instead.
+            var pictureFailed by remember(heroImage) { mutableStateOf(false) }
             when {
                 !widget.backgroundUrl.isNullOrBlank() -> WidgetBackground(widget.backgroundUrl, currentUrl)
                 // A card that cycles through pictures slides the next one in from the end, and the
@@ -360,11 +375,13 @@ private fun HomelabHeroCard(
                 ) { url ->
                     coil3.compose.AsyncImage(
                         url, null, Modifier.fillMaxSize(),
-                        contentScale = androidx.compose.ui.layout.ContentScale.Crop
+                        contentScale = androidx.compose.ui.layout.ContentScale.Crop,
+                        onError = { if (url == heroImage) pictureFailed = true },
+                        onSuccess = { if (url == heroImage) pictureFailed = false }
                     )
                 }
             }
-            if (heroImage == null || !widget.backgroundUrl.isNullOrBlank()) {
+            if (heroImage == null || pictureFailed || !widget.backgroundUrl.isNullOrBlank()) {
                 // Centred on the whole card, like the other picture cards; the label pill may overlap it.
                 Box(
                     Modifier.fillMaxSize().padding(if (heroFills) 0.dp else 10.dp),
@@ -383,6 +400,101 @@ private fun HomelabHeroCard(
                 }
             }
         }
+    }
+}
+
+/** Option key for what a half or third-width card shows: [HOMELAB_COMPACT_PICTURE] and friends. */
+internal const val HOMELAB_OPTION_COMPACT = "compact"
+/** One big picture or number with the label pill: the default small card. */
+internal const val HOMELAB_COMPACT_PICTURE = "picture"
+/** Up to four of the card's numbers in a grid. */
+internal const val HOMELAB_COMPACT_STATS = "stats"
+/** The wide card's own layout, squeezed into the small card, so its layout settings apply. */
+internal const val HOMELAB_COMPACT_FULL = "full"
+
+/** The kinds whose card supplies key figures, so the settings offer that small-card layout. */
+internal val HOMELAB_KINDS_WITH_STATS = setOf(
+    "downloads", "media", "adguard", "ombi", "plex_recent", "unifi", "unraid", "metube", "tautulli",
+    "duplicacy", "github", "uptime", "xbox", "speedtest", "ups"
+)
+
+/** One figure for the key-figures card: a value, what it is, and an icon in an optional colour. */
+internal data class HomelabCompactStat(val value: String, val label: String, val icon: String, val color: Color? = null)
+
+/**
+ * The key-figures small card: the title, up to four figures in a 2 × 2 grid (two stacked on a
+ * third-width card), and the status line at the bottom. Same footprint as the other cards.
+ */
+@Composable
+private fun HomelabStatsCard(
+    widget: HKIHomelabWidget,
+    icon: String,
+    title: String,
+    status: String?,
+    statusColor: Color,
+    onClick: (() -> Unit)?,
+    stats: List<HomelabCompactStat>
+) {
+    val appColors = LocalHKIAppColors.current
+    val currentUrl = LocalHomelabCurrentUrl.current
+    val narrow = widget.width == "third"
+    val shown = stats.take(if (narrow) 2 else 4)
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .then(if (widget.isSquare) Modifier.aspectRatio(1f) else Modifier.standardWidgetShape())
+            .clip(RoundedCornerShape(widget.cornerRadius.dp))
+            .background(surfaceGradient(appColors.elevated))
+            .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
+        shape = RoundedCornerShape(widget.cornerRadius.dp),
+        color = Color.Transparent
+    ) {
+        Box {
+            if (!widget.backgroundUrl.isNullOrBlank()) {
+                WidgetBackground(widget.backgroundUrl, currentUrl)
+                Box(Modifier.fillMaxSize().background(appColors.elevated.copy(alpha = 0.82f)))
+            }
+            Column(Modifier.fillMaxSize().padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    HomelabIconBadge(icon, MaterialTheme.colorScheme.primary, 24.dp)
+                    Text(
+                        widget.title ?: title, modifier = Modifier.weight(1f), color = appColors.onSurface,
+                        style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.SemiBold,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis
+                    )
+                }
+                val rows = if (narrow) shown.map { listOf(it) } else shown.chunked(2)
+                Column(Modifier.fillMaxWidth().weight(1f), verticalArrangement = Arrangement.SpaceEvenly) {
+                    rows.forEach { row ->
+                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            row.forEach { stat -> HomelabCompactStatCell(stat, Modifier.weight(1f)) }
+                            if (row.size == 1 && !narrow) Spacer(Modifier.weight(1f))
+                        }
+                    }
+                }
+                if (status != null) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+                        Box(Modifier.size(6.dp).background(statusColor, CircleShape))
+                        Text(status, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun HomelabCompactStatCell(stat: HomelabCompactStat, modifier: Modifier) {
+    val appColors = LocalHKIAppColors.current
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(1.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+            MdiIcon(stat.icon, tint = stat.color ?: MaterialTheme.colorScheme.primary, size = 14.dp)
+            Text(
+                stat.value, color = appColors.onSurface, style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false, overflow = TextOverflow.Ellipsis
+            )
+        }
+        Text(stat.label, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
 
@@ -865,6 +977,24 @@ fun HomelabWidgetSettingsDialog(
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             FilterChip(selected = !isSquare, onClick = { isSquare = false }, label = { Text(stringResource(R.string.ui_standard_2dfa660)) })
                             FilterChip(selected = isSquare, onClick = { isSquare = true }, label = { Text(stringResource(R.string.ui_square_82810cb)) })
+                        }
+                        if (width != "full") {
+                            Text(stringResource(R.string.homelab_compact_title), style = MaterialTheme.typography.labelLarge)
+                            val compact = options[HOMELAB_OPTION_COMPACT] ?: HOMELAB_COMPACT_PICTURE
+                            Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                listOf(
+                                    HOMELAB_COMPACT_PICTURE to R.string.homelab_compact_picture,
+                                    HOMELAB_COMPACT_STATS to R.string.homelab_compact_stats,
+                                    HOMELAB_COMPACT_FULL to R.string.homelab_compact_full
+                                ).filter { (key, _) -> key != HOMELAB_COMPACT_STATS || widget.kind in HOMELAB_KINDS_WITH_STATS }.forEach { (key, label) ->
+                                    FilterChip(
+                                        selected = compact == key,
+                                        onClick = { options = options + (HOMELAB_OPTION_COMPACT to key) },
+                                        label = { Text(stringResource(label)) }
+                                    )
+                                }
+                            }
+                            Text(stringResource(R.string.homelab_compact_help), style = MaterialTheme.typography.bodySmall, color = appColors.onMuted)
                         }
                         WidgetBackgroundSelector(backgroundUrl) { backgroundUrl = it }
                     }

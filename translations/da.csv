@@ -3488,6 +3488,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Kunne ikke nå denne adresse,
 authentik_remove,,Remove app password,Fjern app-adgangskode,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 glemmer app-adgangskoden. Du kan også tilbagekalde den i Authentik.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,I et kort med halv eller en tredjedels bredde,
+homelab_compact_picture,,Picture,Billede,
+homelab_compact_stats,,Key figures,Nøgletal,
+homelab_compact_full,,Full card,Hele kortet,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Billede viser ét stort billede eller tal. Nøgletal viser op til fire tal. Hele kortet viser det brede layout formindsket, så kortets layoutindstillinger gælder.",
+homelab_media_week_short,,This week,Denne uge,
+homelab_updates_short,,Updates,Opdateringer,
+homelab_failed_short,,Failed,Mislykkedes,
 iw_ago,,%1$s ago,%1$s siden,app fills in %1$s — keep them
 iw_since,,since %1$s,siden %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Layout,
@@ -3668,6 +3676,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,"Find
 iw_radio_find_stations,,Find stations,Find stationer,
 iw_radio_hide_browser,,Hide stations,Skjul stationer,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Har brug for radiobrowserintegration i Home Assistant og en medieafspiller, der afspiller internetstreams (Cast, Sonos, Music Assistant og de fleste smarthøjttalere).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Tester…,
+iw_speedtest_seconds,,%1$d s,%1$d s,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Tester… %1$d s,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Gem som favorit,
 light_preset_added,,Saved as a favourite,Gemt som en favorit,
 light_preset_exists,,Already a favourite,Allerede en favorit,
@@ -4036,7 +4047,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,"Unraid: en tom diskplads tæller ikke længere som en disk, der kræver opmærksomhed.",
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: knib, træk og dobbelttryk for at zoome ind på et foto.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Nye widgets: GitHub, Uptime Kuma- og UptimeRobot-overvågninger, Xbox, Speedtest, UPS og Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widgetvælgeren gråner widgets ud, hvis integration ikke er sat op i Home Assistant, og fortæller, hvad der skal installeres.",don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Hjemmelab-kort med halv eller en tredjedels bredde kan vise et billede, nøgletal eller hele kortet, valgt under Udseende.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widgetvælgeren gråner widgets ud, hvis integration ikke er sat op i Home Assistant, og fortæller, hvad der skal installeres.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d enhed,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheder,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillad skift af dashboards,

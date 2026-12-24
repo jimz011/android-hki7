@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Nevarēja sasniegt šo adresi</string>
     <string name="authentik_remove">Noņemiet lietotnes paroli</string>
     <string name="authentik_remove_body">HKI 7 aizmirst lietotnes paroli. Varat arī atsaukt to pakalpojumā Authentik.</string>
+    <string name="homelab_compact_title">Pusplatuma vai trešdaļas platuma kartītē</string>
+    <string name="homelab_compact_picture">Attēls</string>
+    <string name="homelab_compact_stats">Galvenie skaitļi</string>
+    <string name="homelab_compact_full">Pilna kartīte</string>
+    <string name="homelab_compact_help">Attēls rāda vienu lielu attēlu vai skaitli. Galvenie skaitļi rāda līdz četriem skaitļiem. Pilna kartīte rāda plato izkārtojumu samazinātu, tāpēc ir spēkā kartītes izkārtojuma iestatījumi.</string>
+    <string name="homelab_media_week_short">Šonedēļ</string>
+    <string name="homelab_updates_short">Atjauninājumi</string>
+    <string name="homelab_failed_short">Neizdevās</string>
     <string name="iw_ago">pirms %1$s</string>
     <string name="iw_since">kopš %1$s</string>
     <string name="iw_layout">Izkārtojums</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Atrast stacijas</string>
     <string name="iw_radio_hide_browser">Paslēpt stacijas</string>
     <string name="iw_radio_requirements">Nepieciešama Home Assistant Radio Browser integrācija un multivides atskaņotājs, kas atskaņo interneta straumes (Cast, Sonos, Music Assistant un lielākā daļa viedo skaļruņu).</string>
+    <string name="iw_speedtest_testing">Notiek tests…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Notiek tests… %1$d s</string>
     <string name="light_preset_add">Saglabāt kā izlasi</string>
     <string name="light_preset_added">Saglabāts izlasē</string>
     <string name="light_preset_exists">Jau izlasē</string>

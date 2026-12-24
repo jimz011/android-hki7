@@ -5007,4 +5007,15 @@
     <string name="notification_ha_dismiss_all">全部關閉</string>
     <string name="notification_ha_section">Home Assistant</string>
     <string name="unraid_disk_empty_slot">空插槽</string>
+    <string name="homelab_compact_full">完整卡片</string>
+    <string name="homelab_compact_help">「圖片」顯示一張大圖或一個大數字。「關鍵數據」最多顯示四個數字。「完整卡片」以縮小的寬版版面顯示，因此卡片的版面設定會生效。</string>
+    <string name="homelab_compact_picture">圖片</string>
+    <string name="homelab_compact_stats">關鍵數據</string>
+    <string name="homelab_compact_title">在半寬或三分之一寬的卡片中</string>
+    <string name="homelab_failed_short">失敗</string>
+    <string name="homelab_media_week_short">本週</string>
+    <string name="homelab_updates_short">更新</string>
+    <string name="iw_speedtest_seconds">%1$d 秒</string>
+    <string name="iw_speedtest_testing">測試中…</string>
+    <string name="iw_speedtest_testing_seconds">測試中… %1$d 秒</string>
 </resources>

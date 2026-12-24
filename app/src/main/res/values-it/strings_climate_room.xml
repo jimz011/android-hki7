@@ -654,6 +654,7 @@
         <item>Unraid: uno slot disco vuoto non conta più come disco che richiede attenzione.</item>
         <item>Immich: pizzica, trascina e tocca due volte per ingrandire una foto.</item>
         <item>Nuovi widget: GitHub, monitor Uptime Kuma e UptimeRobot, Xbox, Speedtest, UPS e Radio Browser.</item>
+        <item>Le schede home lab a metà o un terzo di larghezza possono mostrare un\'immagine, i dati principali o la scheda completa, da impostare in Aspetto.</item>
         <item>Il selettore dei widget rende grigi quelli la cui integrazione non è configurata in Home Assistant e indica cosa installare.</item>
     </string-array>
 

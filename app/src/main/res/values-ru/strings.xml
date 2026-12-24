@@ -3076,7 +3076,7 @@
     <string name="metube_status_pending">Ожидающий</string>
     <string name="metube_status_preparing">Подготовка</string>
     <string name="metube_status_finished">Законченный</string>
-    <string name="metube_status_error">Неуспешный</string>
+    <string name="metube_status_error">Ошибки</string>
     <string name="metube_display_subtitle">Показать на виджете</string>
     <string name="metube_display_queue">Очередь</string>
     <string name="metube_display_recent">Последние загрузки</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Не удалось добраться до этого адреса</string>
     <string name="authentik_remove">Удалить пароль приложения</string>
     <string name="authentik_remove_body">HKI 7 забывает пароль приложения. Вы также можете отозвать его в Authentik.</string>
+    <string name="homelab_compact_title">В карточке шириной в половину или треть</string>
+    <string name="homelab_compact_picture">Изображение</string>
+    <string name="homelab_compact_stats">Ключевые цифры</string>
+    <string name="homelab_compact_full">Полная карточка</string>
+    <string name="homelab_compact_help">Изображение показывает одно большое изображение или число. Ключевые цифры показывают до четырёх чисел. Полная карточка показывает широкий макет в уменьшенном виде, поэтому действуют настройки макета карточки.</string>
+    <string name="homelab_media_week_short">На этой неделе</string>
+    <string name="homelab_updates_short">Обновления</string>
+    <string name="homelab_failed_short">Ошибки</string>
     <string name="iw_ago">%1$s назад</string>
     <string name="iw_since">с %1$s</string>
     <string name="iw_layout">Макет</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Найти станции</string>
     <string name="iw_radio_hide_browser">Скрыть станции</string>
     <string name="iw_radio_requirements">Требуется интеграция Radio Browser в Home Assistant и медиаплеер, воспроизводящий интернет-потоки (Cast, Sonos, Music Assistant и большинство интеллектуальных колонок).</string>
+    <string name="iw_speedtest_testing">Тестирование…</string>
+    <string name="iw_speedtest_seconds">%1$d с</string>
+    <string name="iw_speedtest_testing_seconds">Тестирование… %1$d с</string>
     <string name="light_preset_add">Сохранить как избранное</string>
     <string name="light_preset_added">Сохранено в избранном</string>
     <string name="light_preset_exists">Уже любимый</string>

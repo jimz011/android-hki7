@@ -197,7 +197,13 @@ internal fun UnifiHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
             hero = { square ->
                 if (gateway != null) UnifiDeviceVisual(gateway, unifiDeviceOnline(states[gateway.stateId], states[gateway.trackerId]), if (square) 104.dp else 76.dp)
                 else MdiIcon("si:ubiquiti", tint = appColors.onMuted, size = 44.dp)
-            }
+            },
+            compactStats = if (model.isEmpty) emptyList() else listOf(
+                HomelabCompactStat("$online/${model.devices.size}", stringResource(R.string.unifi_section_devices), "mdi:router-network", if (allUp) GoodGreen else WarnAmber),
+                HomelabCompactStat("$clients", stringResource(R.string.unifi_section_clients), "mdi:devices"),
+                HomelabCompactStat(formatRate(states[gateway?.rxId]?.rateOrNull()), stringResource(R.string.unifi_download), "mdi:arrow-down-bold", GoodGreen),
+                HomelabCompactStat("$updates", stringResource(R.string.homelab_updates_short), "mdi:update", if (updates > 0) WarnAmber else null)
+            )
         ) {
             if (model.isEmpty) {
                 HomelabEmptyState("si:ubiquiti", stringResource(R.string.unifi_empty), Modifier.weight(1f))
@@ -502,7 +508,13 @@ internal fun UnraidHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         onClick = if (isEditMode || server.isEmpty) null else ({ showDialog = true }),
         hero = { square ->
             HomelabRing((usage ?: 0.0).toFloat() / 100f, usageColor(usage), pct(usage), stringResource(R.string.homelab_unraid_array), if (square) 112.dp else 84.dp)
-        }
+        },
+        compactStats = if (server.isEmpty) emptyList() else listOf(
+            HomelabCompactStat(pct(usage), stringResource(R.string.homelab_unraid_array), "mdi:harddisk", usageColor(usage)),
+            HomelabCompactStat(pct(cpu), "CPU", "mdi:chip", usageColor(cpu)),
+            HomelabCompactStat(pct(ram), "RAM", "mdi:memory", usageColor(ram)),
+            HomelabCompactStat("$running/${server.containers.size}", stringResource(R.string.homelab_unraid_containers), "mdi:docker")
+        )
     ) {
         if (server.isEmpty) {
             HomelabEmptyState("si:unraid", stringResource(R.string.unraid_empty), Modifier.weight(1f))
@@ -679,7 +691,13 @@ internal fun PlexRecentHomelabCard(widget: HKIHomelabWidget, viewModel: MainView
         // Square cards take the poster; wide ones the backdrop, which is shot for that shape.
         slides = slides,
         heroImage = if (widget.isSquare) latest?.posterUrl ?: latest?.fanartUrl else latest?.fanartUrl ?: latest?.posterUrl,
-        hero = { _ -> MdiIcon("si:plex", tint = PlexGold, size = 44.dp) }
+        hero = { _ -> MdiIcon("si:plex", tint = PlexGold, size = 44.dp) },
+        compactStats = if (!available) emptyList() else listOf(
+            HomelabCompactStat("$today", stringResource(R.string.homelab_today), "mdi:calendar-today", PlexGold),
+            HomelabCompactStat("${items.count { it.kind == com.jimz011apps.hki7.data.MediaKind.MOVIE }}", stringResource(R.string.homelab_plex_movies), "mdi:movie-open"),
+            HomelabCompactStat("${items.count { it.kind == com.jimz011apps.hki7.data.MediaKind.EPISODE }}", stringResource(R.string.homelab_plex_episodes), "mdi:television-classic"),
+            HomelabCompactStat("${items.size}", stringResource(R.string.homelab_plex_all), "mdi:plex")
+        )
     ) {
         when {
             !available -> HomelabEmptyState("si:plex", stringResource(R.string.homelab_requires_plex), Modifier.weight(1f))

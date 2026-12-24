@@ -661,6 +661,7 @@
         <item>Unraid : un emplacement de disque vide ne compte plus comme un disque nécessitant votre attention.</item>
         <item>Immich : pincez, faites glisser et touchez deux fois pour zoomer sur une photo.</item>
         <item>Nouveaux widgets : GitHub, moniteurs Uptime Kuma et UptimeRobot, Xbox, Speedtest, onduleur et Radio Browser.</item>
+        <item>Les cartes home lab de demi ou tiers de largeur peuvent afficher une image, des chiffres clés ou la carte complète, à régler dans Apparence.</item>
         <item>Le sélecteur de widgets grise ceux dont l\'intégration n\'est pas configurée dans Home Assistant et indique quoi installer.</item>
     </string-array>
 

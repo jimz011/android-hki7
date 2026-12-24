@@ -3116,7 +3116,7 @@
     <string name="spotify_tab_albums">الألبومات</string>
     <string name="spotify_tab_recent">مؤخرًا</string>
     <string name="spotify_period_today">اليوم</string>
-    <string name="spotify_period_week">هذا الاسبوع</string>
+    <string name="spotify_period_week">هذا الأسبوع</string>
     <string name="spotify_period_month">هذا الشهر</string>
     <string name="spotify_period_year">هذا العام</string>
     <string name="spotify_period_all">كل الوقت</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">لا يمكن الوصول إلى هذا العنوان</string>
     <string name="authentik_remove">إزالة كلمة مرور التطبيق</string>
     <string name="authentik_remove_body">HKI 7 نسي كلمة مرور التطبيق. يمكنك أيضًا إبطاله في Authentik.</string>
+    <string name="homelab_compact_title">في بطاقة بنصف العرض أو ثلثه</string>
+    <string name="homelab_compact_picture">صورة</string>
+    <string name="homelab_compact_stats">الأرقام الرئيسية</string>
+    <string name="homelab_compact_full">البطاقة الكاملة</string>
+    <string name="homelab_compact_help">تعرض الصورة صورة واحدة كبيرة أو رقمًا واحدًا. تعرض الأرقام الرئيسية ما يصل إلى أربعة أرقام. تعرض البطاقة الكاملة التخطيط العريض مصغرًا، فتنطبق إعدادات تخطيط البطاقة.</string>
+    <string name="homelab_media_week_short">هذا الأسبوع</string>
+    <string name="homelab_updates_short">التحديثات</string>
+    <string name="homelab_failed_short">فشل</string>
     <string name="iw_ago">%1$s منذ</string>
     <string name="iw_since">منذ %1$s</string>
     <string name="iw_layout">تَخطِيط</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">البحث عن محطات</string>
     <string name="iw_radio_hide_browser">إخفاء المحطات</string>
     <string name="iw_radio_requirements">يحتاج إلى تكامل متصفح الراديو في Home Assistant ومشغل وسائط يقوم بتشغيل تدفقات الإنترنت (Cast وSonos وMusic Assistant ومعظم مكبرات الصوت الذكية).</string>
+    <string name="iw_speedtest_testing">جارٍ الاختبار…</string>
+    <string name="iw_speedtest_seconds">%1$d ث</string>
+    <string name="iw_speedtest_testing_seconds">جارٍ الاختبار… %1$d ث</string>
     <string name="light_preset_add">حفظ كمفضل</string>
     <string name="light_preset_added">تم الحفظ كمفضلة</string>
     <string name="light_preset_exists">بالفعل المفضلة</string>
@@ -3866,7 +3877,7 @@
     <string name="settings_extra_room_follow_continue_after_launch_hint">قم بإيقاف تشغيله لوضعهم في الغرفة المناسبة فقط عند بدء تشغيل التطبيق، دون تبديل الغرف مرة أخرى أثناء استخدامه.</string>
     <string name="settings_extra_room_follow_prompt_on_move">اسأل قبل تبديل الغرف</string>
     <string name="settings_extra_room_follow_dwell">انتظر قبل أن يتم احتساب الحركة</string>
-    <string name="settings_extra_room_follow_dwell_value">%1$d س</string>
+    <string name="settings_extra_room_follow_dwell_value">%1$d ث</string>
     <string name="settings_extra_room_follow_dwell_hint">تتنقل أجهزة استشعار وجود الغرفة بين الغرف المجاورة. الانتظار لفترة أطول يعني عددًا أقل من التحركات الخاطئة.</string>
     <string name="settings_extra_room_follow_rooms">حالات الاستشعار</string>
     <string name="settings_extra_room_follow_rooms_matched">تمت المطابقة تلقائيًا</string>
@@ -4508,7 +4519,7 @@
     <string name="widgets_energy_week">أسبوع</string>
     <string name="widgets_energy_month">شهر</string>
     <string name="widgets_energy_year">سنة</string>
-    <string name="widgets_energy_this_week">هذا الاسبوع</string>
+    <string name="widgets_energy_this_week">هذا الأسبوع</string>
     <string name="widgets_energy_this_month">هذا الشهر</string>
     <string name="widgets_energy_this_year">هذا العام</string>
     <string name="widgets_energy_today_lower">اليوم</string>

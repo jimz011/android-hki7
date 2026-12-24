@@ -112,6 +112,7 @@
         <item>Unraid: en tom diskplass teller ikke lenger som en disk som trenger oppmerksomhet.</item>
         <item>Immich: knip, dra og dobbelttrykk for å zoome inn på et bilde.</item>
         <item>Nye widgeter: GitHub, Uptime Kuma- og UptimeRobot-overvåkere, Xbox, Speedtest, UPS og Radio Browser.</item>
+        <item>Hjemmelab-kort med halv eller en tredjedels bredde kan vise et bilde, nøkkeltall eller hele kortet, valgt under Utseende.</item>
         <item>Widgetvelgeren gråer ut widgeter der integrasjonen ikke er satt opp i Home Assistant, og sier hva du må installere.</item>
     </string-array>
 

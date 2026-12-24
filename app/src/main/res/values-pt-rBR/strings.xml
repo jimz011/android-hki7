@@ -5109,4 +5109,15 @@
     <string name="notification_ha_dismiss_all">Dispensar todas</string>
     <string name="notification_ha_section">Home Assistant</string>
     <string name="unraid_disk_empty_slot">Slot vazio</string>
+    <string name="homelab_compact_full">Cartão completo</string>
+    <string name="homelab_compact_help">Imagem mostra uma imagem ou um número grande. Números principais mostra até quatro números. Cartão completo mostra o layout largo em tamanho menor, para que as configurações de layout do cartão se apliquem.</string>
+    <string name="homelab_compact_picture">Imagem</string>
+    <string name="homelab_compact_stats">Números principais</string>
+    <string name="homelab_compact_title">Em um cartão de meia ou um terço de largura</string>
+    <string name="homelab_failed_short">Falharam</string>
+    <string name="homelab_media_week_short">Esta semana</string>
+    <string name="homelab_updates_short">Atualizações</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing">Testando…</string>
+    <string name="iw_speedtest_testing_seconds">Testando… %1$d s</string>
 </resources>

@@ -2187,6 +2187,14 @@
     <string name="authentik_test_unreachable">Diese Adresse konnte nicht erreicht werden</string>
     <string name="authentik_remove">App-Passwort entfernen</string>
     <string name="authentik_remove_body">HKI 7 vergisst das App-Passwort. Sie können es auch in Authentik widerrufen.</string>
+    <string name="homelab_compact_title">In einer Karte mit halber oder Drittelbreite</string>
+    <string name="homelab_compact_picture">Bild</string>
+    <string name="homelab_compact_stats">Kennzahlen</string>
+    <string name="homelab_compact_full">Ganze Karte</string>
+    <string name="homelab_compact_help">Bild zeigt ein großes Bild oder eine große Zahl. Kennzahlen zeigt bis zu vier Zahlen. Ganze Karte zeigt das breite Layout verkleinert, sodass die Layout-Einstellungen der Karte gelten.</string>
+    <string name="homelab_media_week_short">Diese Woche</string>
+    <string name="homelab_updates_short">Updates</string>
+    <string name="homelab_failed_short">Fehlgeschlagen</string>
     <string name="iw_ago">Vor %1$s</string>
     <string name="iw_since">seit %1$s</string>
     <string name="iw_layout">Layout</string>
@@ -2367,6 +2375,9 @@
     <string name="iw_radio_find_stations">Sender finden</string>
     <string name="iw_radio_hide_browser">Sender ausblenden</string>
     <string name="iw_radio_requirements">Benötigt die Radio-Browser-Integration in Home Assistant und einen Mediaplayer, der Internet-Streams abspielt (Cast, Sonos, Music Assistant und die meisten Smart Speaker).</string>
+    <string name="iw_speedtest_testing">Test läuft…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Test läuft… %1$d s</string>
     <string name="light_preset_add">Als Favorit speichern</string>
     <string name="light_preset_added">Als Favorit gespeichert</string>
     <string name="light_preset_exists">Schon jetzt ein Favorit</string>

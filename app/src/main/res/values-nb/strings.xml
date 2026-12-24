@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Kunne ikke nå denne adressen</string>
     <string name="authentik_remove">Fjern app-passord</string>
     <string name="authentik_remove_body">HKI 7 glemmer app-passordet. Du kan også tilbakekalle den i Authentik.</string>
+    <string name="homelab_compact_title">I et kort med halv eller en tredjedels bredde</string>
+    <string name="homelab_compact_picture">Bilde</string>
+    <string name="homelab_compact_stats">Nøkkeltall</string>
+    <string name="homelab_compact_full">Hele kortet</string>
+    <string name="homelab_compact_help">Bilde viser ett stort bilde eller tall. Nøkkeltall viser opptil fire tall. Hele kortet viser det brede oppsettet i mindre størrelse, slik at kortets oppsettinnstillinger gjelder.</string>
+    <string name="homelab_media_week_short">Denne uken</string>
+    <string name="homelab_updates_short">Oppdateringer</string>
+    <string name="homelab_failed_short">Mislyktes</string>
     <string name="iw_ago">%1$s siden</string>
     <string name="iw_since">siden %1$s</string>
     <string name="iw_layout">Oppsett</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Finn stasjoner</string>
     <string name="iw_radio_hide_browser">Skjul stasjoner</string>
     <string name="iw_radio_requirements">Trenger radionettleserintegrasjonen i Home Assistant og en mediespiller som spiller av Internett-strømmer (Cast, Sonos, Music Assistant og de fleste smarthøyttalere).</string>
+    <string name="iw_speedtest_testing">Tester…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Tester… %1$d s</string>
     <string name="light_preset_add">Lagre som favoritt</string>
     <string name="light_preset_added">Lagret som favoritt</string>
     <string name="light_preset_exists">Allerede en favoritt</string>

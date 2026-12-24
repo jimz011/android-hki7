@@ -14,6 +14,7 @@
         <item>Unraid：空的磁碟插槽不再被算作需要注意的磁碟。</item>
         <item>Immich：雙指縮放、拖曳和點兩下即可放大相片。</item>
         <item>新小工具：GitHub、Uptime Kuma 和 UptimeRobot 監控、Xbox、Speedtest、UPS 和 Radio Browser。</item>
+        <item>半寬和三分之一寬的家庭實驗室卡片可在「外觀」設定中選擇顯示圖片、關鍵數據或完整卡片。</item>
         <item>小工具選擇器會將未在 Home Assistant 中設定對應整合的小工具顯示為灰色，並說明需要安裝什麼。</item>
     </string-array>
 

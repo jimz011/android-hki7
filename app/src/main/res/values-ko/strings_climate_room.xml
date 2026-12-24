@@ -14,6 +14,7 @@
         <item>Unraid: 빈 디스크 슬롯이 더 이상 주의가 필요한 디스크로 집계되지 않습니다.</item>
         <item>Immich: 핀치, 드래그, 두 번 탭으로 사진을 확대할 수 있습니다.</item>
         <item>새 위젯: GitHub, Uptime Kuma 및 UptimeRobot 모니터, Xbox, Speedtest, UPS, Radio Browser.</item>
+        <item>1/2 및 1/3 너비의 홈랩 카드는 모양 설정에서 사진, 주요 수치 또는 전체 카드를 표시하도록 정할 수 있습니다.</item>
         <item>위젯 선택기에서 Home Assistant에 통합이 설정되지 않은 위젯은 회색으로 표시되고 무엇을 설치해야 하는지 알려 줍니다.</item>
     </string-array>
 

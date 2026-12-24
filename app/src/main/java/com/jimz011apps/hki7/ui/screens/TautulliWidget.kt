@@ -93,7 +93,15 @@ internal fun TautulliHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMo
         },
         statusColor = if (sessions.isNotEmpty()) primary else appColors.onMuted,
         onClick = if (isEditMode) null else ({ dialog = true }),
-        heroImage = client.imageUrl(heroPoster, 400, 600)
+        heroImage = client.imageUrl(heroPoster, 400, 600),
+        compactStats = activity.value?.let { a ->
+            listOf(
+                HomelabCompactStat("${a.sessions.size}", stringResource(R.string.tautulli_tab_now), "mdi:play-circle", primary),
+                HomelabCompactStat("${a.directPlay}", stringResource(R.string.tautulli_direct), "mdi:play"),
+                HomelabCompactStat("${a.transcode}", stringResource(R.string.tautulli_transcode), "mdi:swap-horizontal"),
+                HomelabCompactStat(a.bandwidth?.let { "%.1f".format(it / 1000.0) } ?: "—", stringResource(R.string.tautulli_mbps), "mdi:speedometer")
+            )
+        }.orEmpty()
     ) {
         when (display) {
             TAUTULLI_DISPLAY_POPULAR -> {

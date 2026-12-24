@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Tähän osoitteeseen ei saatu yhteyttä</string>
     <string name="authentik_remove">Poista sovelluksen salasana</string>
     <string name="authentik_remove_body">HKI 7 unohtaa sovelluksen salasanan. Voit myös peruuttaa sen Authentikissa.</string>
+    <string name="homelab_compact_title">Puolen tai kolmanneksen levyisessä kortissa</string>
+    <string name="homelab_compact_picture">Kuva</string>
+    <string name="homelab_compact_stats">Tunnusluvut</string>
+    <string name="homelab_compact_full">Koko kortti</string>
+    <string name="homelab_compact_help">Kuva näyttää yhden suuren kuvan tai luvun. Tunnusluvut näyttää enintään neljä lukua. Koko kortti näyttää leveän asettelun pienennettynä, joten kortin asetteluasetukset ovat voimassa.</string>
+    <string name="homelab_media_week_short">Tällä viikolla</string>
+    <string name="homelab_updates_short">Päivitykset</string>
+    <string name="homelab_failed_short">Epäonnistui</string>
     <string name="iw_ago">%1$s sitten</string>
     <string name="iw_since">alkaen %1$s</string>
     <string name="iw_layout">Layout</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Etsi asemat</string>
     <string name="iw_radio_hide_browser">Piilota asemat</string>
     <string name="iw_radio_requirements">Tarvitsee radioselainintegraation Home Assistant:ssa ja mediasoittimen, joka toistaa Internet-suorat (Cast, Sonos, Music Assistant ja useimmat älykkäät kaiuttimet).</string>
+    <string name="iw_speedtest_testing">Testataan…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Testataan… %1$d s</string>
     <string name="light_preset_add">Tallenna suosikiksi</string>
     <string name="light_preset_added">Tallennettu suosikiksi</string>
     <string name="light_preset_exists">Jo suosikki</string>

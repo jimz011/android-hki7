@@ -3076,7 +3076,7 @@
     <string name="metube_status_pending">Ootan</string>
     <string name="metube_status_preparing">Ettevalmistus</string>
     <string name="metube_status_finished">Valmis</string>
-    <string name="metube_status_error">Ebaõnnestunud</string>
+    <string name="metube_status_error">Ebaõnnestus</string>
     <string name="metube_display_subtitle">Kuva vidinal</string>
     <string name="metube_display_queue">Järjekord</string>
     <string name="metube_display_recent">Viimased allalaadimised</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Sellele aadressile ei saanud ühendust</string>
     <string name="authentik_remove">Eemalda rakenduse parool</string>
     <string name="authentik_remove_body">HKI 7 unustab rakenduse parooli. Saate selle tühistada ka rakenduses Authentik.</string>
+    <string name="homelab_compact_title">Poole või kolmandiku laiusega kaardil</string>
+    <string name="homelab_compact_picture">Pilt</string>
+    <string name="homelab_compact_stats">Põhinäitajad</string>
+    <string name="homelab_compact_full">Terve kaart</string>
+    <string name="homelab_compact_help">Pilt näitab ühte suurt pilti või arvu. Põhinäitajad näitab kuni nelja arvu. Terve kaart näitab laia paigutust vähendatult, nii et kehtivad kaardi paigutusseaded.</string>
+    <string name="homelab_media_week_short">Sel nädalal</string>
+    <string name="homelab_updates_short">Värskendused</string>
+    <string name="homelab_failed_short">Ebaõnnestus</string>
     <string name="iw_ago">%1$s tagasi</string>
     <string name="iw_since">alates %1$s</string>
     <string name="iw_layout">Paigutus</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Leia jaamu</string>
     <string name="iw_radio_hide_browser">Peida jaamad</string>
     <string name="iw_radio_requirements">Vajab Home Assistanti Radio Browseri integratsiooni ja meediumipleierit, mis esitab internetivooge (Cast, Sonos, Music Assistant ja enamik nutikõlareid).</string>
+    <string name="iw_speedtest_testing">Testimine…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Testimine… %1$d s</string>
     <string name="light_preset_add">Salvesta lemmikuks</string>
     <string name="light_preset_added">Salvestatud lemmikuks</string>
     <string name="light_preset_exists">Juba lemmik</string>

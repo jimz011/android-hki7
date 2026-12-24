@@ -149,9 +149,21 @@ The widget picker has a **Homelab** category for these cards. Each one has a dia
 details, plus the usual appearance and visibility settings, and a **Sources** section listing the
 integrations the card reads, any of which can be switched off for that card.
 
-At half width or square, a home lab card shows one large picture with a label, like the other
-picture cards. A card whose integration is missing is greyed out in the picker, with a note saying
-what to install.
+At half or third width, the card's **Appearance** settings choose what it shows:
+
+| Small card | Shows |
+| --- | --- |
+| **Picture** | One large picture or number with a label, like the other picture cards (the default) |
+| **Key figures** | Up to four of the card's numbers in a grid, two on a third-width card |
+| **Full card** | The wide card's own layout, made smaller, so its layout settings (a GitHub list, an Uptime grid, which values show) apply |
+
+Key figures are offered on Downloads, Upcoming Media, AdGuard Home, Ombi, Plex Recently Added,
+UniFi Network, Unraid, MeTube, Tautulli, Duplicacy, GitHub, Uptime monitors, Xbox, Speedtest and
+UPS. A picture that cannot be loaded, such as stale console art, falls back to the card's number
+instead of leaving the card empty.
+
+A card whose integration is missing is greyed out in the picker, with a note saying what to
+install.
 
 ### From Home Assistant integrations
 
@@ -250,7 +262,9 @@ what to install.
 
 : A gauge of the last download speed, with upload, ping and the test server. **Run test** asks Home
   Assistant to run a new test (`homeassistant.update_entity`, which takes about half a minute and
-  uses data); the button can be hidden. The dialog adds a **History** tab with download, upload and
+  uses data); the button can be hidden. While the test runs the gauge sweeps and the card counts
+  the seconds. Home Assistant's Speedtest.net integration publishes download, upload and ping
+  together when the test ends and reports nothing in between, so the new figures appear then. The dialog adds a **History** tab with download, upload and
   ping over the last day, 3, 7 or 30 days (set in the card's settings, with the gauge's maximum).
 
 **UPS**

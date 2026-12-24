@@ -3116,7 +3116,7 @@
     <string name="spotify_tab_albums">Album</string>
     <string name="spotify_tab_recent">Ny</string>
     <string name="spotify_period_today">I dag</string>
-    <string name="spotify_period_week">Denna vecka</string>
+    <string name="spotify_period_week">Den här veckan</string>
     <string name="spotify_period_month">Denna månad</string>
     <string name="spotify_period_year">I år</string>
     <string name="spotify_period_all">Hela tiden</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Det gick inte att nå den här adressen</string>
     <string name="authentik_remove">Ta bort applösenord</string>
     <string name="authentik_remove_body">HKI 7 glömmer applösenordet. Du kan också återkalla det i Authentik.</string>
+    <string name="homelab_compact_title">I ett kort med halv eller en tredjedels bredd</string>
+    <string name="homelab_compact_picture">Bild</string>
+    <string name="homelab_compact_stats">Nyckeltal</string>
+    <string name="homelab_compact_full">Hela kortet</string>
+    <string name="homelab_compact_help">Bild visar en stor bild eller ett stort tal. Nyckeltal visar upp till fyra tal. Hela kortet visar den breda layouten förminskad, så att kortets layoutinställningar gäller.</string>
+    <string name="homelab_media_week_short">Den här veckan</string>
+    <string name="homelab_updates_short">Uppdateringar</string>
+    <string name="homelab_failed_short">Misslyckades</string>
     <string name="iw_ago">%1$s sedan</string>
     <string name="iw_since">sedan %1$s</string>
     <string name="iw_layout">Layout</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Hitta stationer</string>
     <string name="iw_radio_hide_browser">Göm stationer</string>
     <string name="iw_radio_requirements">Behöver integreringen av Radio Browser i Home Assistant och en mediaspelare som spelar internetströmmar (Cast, Sonos, Music Assistant och de flesta smarta högtalare).</string>
+    <string name="iw_speedtest_testing">Testar…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Testar… %1$d s</string>
     <string name="light_preset_add">Spara som favorit</string>
     <string name="light_preset_added">Sparad som favorit</string>
     <string name="light_preset_exists">Redan en favorit</string>
@@ -4508,7 +4519,7 @@
     <string name="widgets_energy_week">Vecka</string>
     <string name="widgets_energy_month">Månad</string>
     <string name="widgets_energy_year">År</string>
-    <string name="widgets_energy_this_week">Denna vecka</string>
+    <string name="widgets_energy_this_week">Den här veckan</string>
     <string name="widgets_energy_this_month">Denna månad</string>
     <string name="widgets_energy_this_year">I år</string>
     <string name="widgets_energy_today_lower">i dag</string>

@@ -654,6 +654,7 @@
         <item>Unraid: una ranura de disco vacía ya no cuenta como un disco que requiere atención.</item>
         <item>Immich: pellizca, arrastra y toca dos veces para hacer zoom en una foto.</item>
         <item>Nuevos widgets: GitHub, monitores de Uptime Kuma y UptimeRobot, Xbox, Speedtest, SAI y Radio Browser.</item>
+        <item>Las tarjetas de home lab de media o un tercio de anchura pueden mostrar una imagen, cifras clave o la tarjeta completa, según sus ajustes de Apariencia.</item>
         <item>El selector de widgets atenúa los widgets cuya integración no está configurada en Home Assistant e indica qué instalar.</item>
     </string-array>
 

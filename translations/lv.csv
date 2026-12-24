@@ -3513,6 +3513,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Nevarēja sasniegt šo adresi,
 authentik_remove,,Remove app password,Noņemiet lietotnes paroli,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 aizmirst lietotnes paroli. Varat arī atsaukt to pakalpojumā Authentik.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,Pusplatuma vai trešdaļas platuma kartītē,
+homelab_compact_picture,,Picture,Attēls,
+homelab_compact_stats,,Key figures,Galvenie skaitļi,
+homelab_compact_full,,Full card,Pilna kartīte,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Attēls rāda vienu lielu attēlu vai skaitli. Galvenie skaitļi rāda līdz četriem skaitļiem. Pilna kartīte rāda plato izkārtojumu samazinātu, tāpēc ir spēkā kartītes izkārtojuma iestatījumi.",
+homelab_media_week_short,,This week,Šonedēļ,
+homelab_updates_short,,Updates,Atjauninājumi,
+homelab_failed_short,,Failed,Neizdevās,
 iw_ago,,%1$s ago,pirms %1$s,app fills in %1$s — keep them
 iw_since,,since %1$s,kopš %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Izkārtojums,
@@ -3693,6 +3701,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,"Atro
 iw_radio_find_stations,,Find stations,Atrast stacijas,
 iw_radio_hide_browser,,Hide stations,Paslēpt stacijas,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Nepieciešama Home Assistant Radio Browser integrācija un multivides atskaņotājs, kas atskaņo interneta straumes (Cast, Sonos, Music Assistant un lielākā daļa viedo skaļruņu).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Notiek tests…,
+iw_speedtest_seconds,,%1$d s,%1$d s,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Notiek tests… %1$d s,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Saglabāt kā izlasi,
 light_preset_added,,Saved as a favourite,Saglabāts izlasē,
 light_preset_exists,,Already a favourite,Jau izlasē,
@@ -4102,7 +4113,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,"Unraid: tukša diska vieta vairs netiek uzskatīta par disku, kam nepieciešama uzmanība.",
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: savelciet pirkstus, velciet un divreiz pieskarieties, lai tuvinātu fotoattēlu.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Jauni logrīki: GitHub, Uptime Kuma un UptimeRobot monitori, Xbox, Speedtest, UPS un Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Logrīku atlasītājs padara pelēkus logrīkus, kuru integrācija nav iestatīta Home Assistant, un norāda, kas jāinstalē.",don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Pusplatuma un trešdaļas platuma mājas laboratorijas kartītes var rādīt attēlu, galvenos skaitļus vai pilnu kartīti, ko iestata izskata iestatījumos.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Logrīku atlasītājs padara pelēkus logrīkus, kuru integrācija nav iestatīta Home Assistant, un norāda, kas jāinstalē.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,

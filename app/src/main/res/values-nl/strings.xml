@@ -2410,6 +2410,14 @@
     <string name="authentik_test_unreachable">Kan dit adres niet bereiken</string>
     <string name="authentik_remove">App-wachtwoord verwijderen</string>
     <string name="authentik_remove_body">HKI 7 vergeet het app-wachtwoord. Je kunt het ook intrekken in Authentik.</string>
+    <string name="homelab_compact_title">In een kaart van halve of derde breedte</string>
+    <string name="homelab_compact_picture">Afbeelding</string>
+    <string name="homelab_compact_stats">Kerncijfers</string>
+    <string name="homelab_compact_full">Volledige kaart</string>
+    <string name="homelab_compact_help">Afbeelding toont één grote afbeelding of één groot getal. Kerncijfers toont tot vier getallen. Volledige kaart toont de brede indeling verkleind, zodat de indelingsinstellingen van de kaart gelden.</string>
+    <string name="homelab_media_week_short">Deze week</string>
+    <string name="homelab_updates_short">Updates</string>
+    <string name="homelab_failed_short">Mislukt</string>
     <string name="iw_ago">%1$s geleden</string>
     <string name="iw_since">sinds %1$s</string>
     <string name="iw_layout">Indeling</string>
@@ -2590,6 +2598,9 @@
     <string name="iw_radio_find_stations">Zoek stations</string>
     <string name="iw_radio_hide_browser">Zenders verbergen</string>
     <string name="iw_radio_requirements">Vereist de Radio Browser-integratie in Home Assistant en een mediaspeler die internetstreams afspeelt (Cast, Sonos, Music Assistant en de meeste slimme luidsprekers).</string>
+    <string name="iw_speedtest_testing">Testen…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Testen… %1$d s</string>
     <string name="light_preset_add">Opslaan als favoriet</string>
     <string name="light_preset_added">Opgeslagen als favoriet</string>
     <string name="light_preset_exists">Nu al een favoriet</string>

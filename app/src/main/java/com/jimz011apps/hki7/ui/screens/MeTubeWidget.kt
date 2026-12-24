@@ -130,7 +130,13 @@ internal fun MeTubeHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
             } else {
                 HomelabHeroValue(active.size.toString(), stringResource(R.string.metube_downloading_caption), "mdi:download-circle", square = square)
             }
-        }
+        },
+        compactStats = if (queue == null) emptyList() else listOf(
+            HomelabCompactStat("${queue.queue.size}", stringResource(R.string.metube_tab_queue), "mdi:download-circle", primary),
+            HomelabCompactStat("${queue.pending.size}", stringResource(R.string.metube_status_pending), "mdi:timer-sand"),
+            HomelabCompactStat("${queue.done.count { it.status != com.jimz011apps.hki7.data.MeTubeStatus.ERROR }}", stringResource(R.string.metube_tab_done), "mdi:check-circle", ServiceGreen),
+            HomelabCompactStat("${queue.done.count { it.status == com.jimz011apps.hki7.data.MeTubeStatus.ERROR }}", stringResource(R.string.metube_status_error), "mdi:alert-circle")
+        )
     ) {
         val rows = when {
             showRecent -> queue?.done.orEmpty()

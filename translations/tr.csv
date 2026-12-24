@@ -3307,7 +3307,7 @@ metube_start,,Start,Başlat,
 metube_status_pending,,Waiting,Beklemek,
 metube_status_preparing,,Preparing,Hazırlanıyor,
 metube_status_finished,,Finished,Bitti,
-metube_status_error,,Failed,Arızalı,
+metube_status_error,,Failed,Başarısız,
 metube_display_subtitle,,Show on the widget,Widget'ta göster,
 metube_display_queue,,Queue,Sıra,
 metube_display_recent,,Recent downloads,Son indirilenler,
@@ -3488,6 +3488,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Bu adrese ulaşılamadı,
 authentik_remove,,Remove app password,Uygulama şifresini kaldır,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 uygulama şifresini unutur. Authentik'te de iptal edebilirsiniz.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,Yarım veya üçte bir genişlikte kartta,
+homelab_compact_picture,,Picture,Resim,
+homelab_compact_stats,,Key figures,Temel rakamlar,
+homelab_compact_full,,Full card,Tam kart,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Resim, tek bir büyük resim veya sayı gösterir. Temel rakamlar en fazla dört sayı gösterir. Tam kart, geniş düzeni küçültülmüş olarak gösterir; böylece kartın düzen ayarları geçerli olur.",
+homelab_media_week_short,,This week,Bu hafta,
+homelab_updates_short,,Updates,Güncellemeler,
+homelab_failed_short,,Failed,Başarısız,
 iw_ago,,%1$s ago,%1$s önce,app fills in %1$s — keep them
 iw_since,,since %1$s,%1$s tarihinden beri,app fills in %1$s — keep them
 iw_layout,,Layout,Düzen,
@@ -3668,6 +3676,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,Aşa�
 iw_radio_find_stations,,Find stations,İstasyon bul,
 iw_radio_hide_browser,,Hide stations,İstasyonları gizle,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Home Assistant'da Radyo Tarayıcı entegrasyonuna ve internet akışlarını çalan bir medya oynatıcıya (Cast, Sonos, Müzik Asistanı ve çoğu akıllı hoparlör) ihtiyaç duyar.",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Test ediliyor…,
+iw_speedtest_seconds,,%1$d s,%1$d sn,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Test ediliyor… %1$d sn,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Favori olarak kaydet,
 light_preset_added,,Saved as a favourite,Favori olarak kaydedildi,
 light_preset_exists,,Already a favourite,Zaten favorim,
@@ -4036,7 +4047,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid: boş bir disk yuvası artık ilgi gerektiren bir disk olarak sayılmıyor.,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: bir fotoğrafa yakınlaştırmak için sıkıştırın, sürükleyin ve iki kez dokunun.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Yeni widget'lar: GitHub, Uptime Kuma ve UptimeRobot monitörleri, Xbox, Speedtest, UPS ve Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widget seçici, entegrasyonu Home Assistant'ta kurulu olmayan widget'ları griye çevirir ve neyin yükleneceğini söyler.",don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Yarım ve üçte bir genişlikteki ev laboratuvarı kartları, Görünüm ayarlarından seçilerek bir resim, temel rakamlar veya tam kart gösterebilir.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widget seçici, entegrasyonu Home Assistant'ta kurulu olmayan widget'ları griye çevirir ve neyin yükleneceğini söyler.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,

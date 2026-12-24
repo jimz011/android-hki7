@@ -95,6 +95,7 @@
         <item>Unraid: tuščias disko lizdas nebeskaičiuojamas kaip diskas, kuriam reikia dėmesio.</item>
         <item>Immich: suimkite, vilkite ir dukart bakstelėkite, kad priartintumėte nuotrauką.</item>
         <item>Nauji valdikliai: GitHub, Uptime Kuma ir UptimeRobot stebėsenos, Xbox, Speedtest, UPS ir Radio Browser.</item>
+        <item>Pusės ir trečdalio pločio namų laboratorijos kortelės gali rodyti paveikslėlį, pagrindinius skaičius arba visą kortelę – tai nustatoma Išvaizdos nustatymuose.</item>
         <item>Valdiklių parinkiklis papilkina valdiklius, kurių integracija nenustatyta Home Assistant, ir nurodo, ką įdiegti.</item>
     </string-array>
 

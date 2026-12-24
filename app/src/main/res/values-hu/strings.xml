@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Nem sikerült elérni ezt a címet</string>
     <string name="authentik_remove">Távolítsa el az alkalmazás jelszavát</string>
     <string name="authentik_remove_body">HKI 7 elfelejti az alkalmazás jelszavát. Az Authentikben is visszavonhatja.</string>
+    <string name="homelab_compact_title">Fél vagy harmad szélességű kártyán</string>
+    <string name="homelab_compact_picture">Kép</string>
+    <string name="homelab_compact_stats">Kulcsszámok</string>
+    <string name="homelab_compact_full">Teljes kártya</string>
+    <string name="homelab_compact_help">A Kép egy nagy képet vagy számot mutat. A Kulcsszámok legfeljebb négy számot mutat. A Teljes kártya a széles elrendezést kicsinyítve mutatja, így a kártya elrendezési beállításai érvényesek.</string>
+    <string name="homelab_media_week_short">Ezen a héten</string>
+    <string name="homelab_updates_short">Frissítések</string>
+    <string name="homelab_failed_short">Sikertelen</string>
     <string name="iw_ago">%1$s ezelőtt</string>
     <string name="iw_since">%1$s óta</string>
     <string name="iw_layout">Elrendezés</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Állomások keresése</string>
     <string name="iw_radio_hide_browser">Állomások elrejtése</string>
     <string name="iw_radio_requirements">Rádióböngésző integrációra van szüksége a Home Assistant-ban és egy médialejátszóra, amely lejátssza az internetes adatfolyamokat (Cast, Sonos, Music Assistant és a legtöbb intelligens hangszóró).</string>
+    <string name="iw_speedtest_testing">Tesztelés…</string>
+    <string name="iw_speedtest_seconds">%1$d mp</string>
+    <string name="iw_speedtest_testing_seconds">Tesztelés… %1$d mp</string>
     <string name="light_preset_add">Mentés kedvencként</string>
     <string name="light_preset_added">Kedvencként mentve</string>
     <string name="light_preset_exists">Már kedvenc</string>
@@ -3866,7 +3877,7 @@
     <string name="settings_extra_room_follow_continue_after_launch_hint">Kapcsolja ki, hogy csak akkor helyezze el őket a megfelelő helyiségbe, amikor az alkalmazás elindul, anélkül, hogy használat közben újra szobát váltana.</string>
     <string name="settings_extra_room_follow_prompt_on_move">Kérdezd meg, mielőtt szobát váltasz</string>
     <string name="settings_extra_room_follow_dwell">Várjon, mielőtt egy lépés számít</string>
-    <string name="settings_extra_room_follow_dwell_value">%1$d s</string>
+    <string name="settings_extra_room_follow_dwell_value">%1$d mp</string>
     <string name="settings_extra_room_follow_dwell_hint">A szobajelenlét-érzékelők a közeli szobák között sodródnak. A hosszabb várakozás kevesebb hamis lépést jelent.</string>
     <string name="settings_extra_room_follow_rooms">Az érzékelő állapotai</string>
     <string name="settings_extra_room_follow_rooms_matched">Automatikusan illeszkedik</string>

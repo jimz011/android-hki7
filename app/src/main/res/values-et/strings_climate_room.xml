@@ -95,6 +95,7 @@
         <item>Unraid: tühja kettapesa ei loeta enam tähelepanu vajavaks kettaks.</item>
         <item>Immich: näpista, lohista ja topeltpuuduta foto suurendamiseks.</item>
         <item>Uued vidinad: GitHub, Uptime Kuma ja UptimeRobot monitorid, Xbox, Speedtest, UPS ja Radio Browser.</item>
+        <item>Poole ja kolmandiku laiusega kodulabori kaardid võivad näidata pilti, põhinäitajaid või tervet kaarti, valitav välimuse seadetes.</item>
         <item>Vidinavalija muudab halliks vidinad, mille integratsiooni pole Home Assistantis seadistatud, ja ütleb, mida installida.</item>
     </string-array>
 

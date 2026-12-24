@@ -3353,7 +3353,7 @@ metube_start,,Start,הַתחָלָה,
 metube_status_pending,,Waiting,הַמתָנָה,
 metube_status_preparing,,Preparing,עֲרִיכָה,
 metube_status_finished,,Finished,גָמוּר,
-metube_status_error,,Failed,נִכשָׁל,
+metube_status_error,,Failed,נכשלו,
 metube_display_subtitle,,Show on the widget,הצג בווידג'ט,
 metube_display_queue,,Queue,תוֹר,
 metube_display_recent,,Recent downloads,הורדות אחרונות,
@@ -3538,6 +3538,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,לא ניתן היה להגיע לכתובת זו,
 authentik_remove,,Remove app password,הסר את סיסמת האפליקציה,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 שוכח את סיסמת האפליקציה. אתה יכול גם לבטל אותו ב-Authentik.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,בכרטיס ברוחב חצי או שליש,
+homelab_compact_picture,,Picture,תמונה,
+homelab_compact_stats,,Key figures,נתוני מפתח,
+homelab_compact_full,,Full card,כרטיס מלא,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","תמונה מציגה תמונה או מספר גדולים אחד. נתוני מפתח מציג עד ארבעה מספרים. כרטיס מלא מציג את הפריסה הרחבה בגודל מוקטן, כך שהגדרות הפריסה של הכרטיס חלות.",
+homelab_media_week_short,,This week,השבוע,
+homelab_updates_short,,Updates,עדכונים,
+homelab_failed_short,,Failed,נכשלו,
 iw_ago,,%1$s ago,לפני %1$s,app fills in %1$s — keep them
 iw_since,,since %1$s,מאז %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,מַעֲרָך,
@@ -3718,6 +3726,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,מצ�
 iw_radio_find_stations,,Find stations,מצא תחנות,
 iw_radio_hide_browser,,Hide stations,הסתר תחנות,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","זקוק לאינטגרציה של Radio Browser ב-Home Assistant ונגן מדיה שמשמיע זרמים באינטרנט (Cast, Sonos, Music Assistant ורוב הרמקולים החכמים).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,בודק…,
+iw_speedtest_seconds,,%1$d s,%1$d שנ׳,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,בודק… %1$d שנ׳,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,שמור כמועדף,
 light_preset_added,,Saved as a favourite,נשמר כמועדף,
 light_preset_exists,,Already a favourite,כבר מועדף,
@@ -4168,7 +4179,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid: חריץ דיסק ריק כבר לא נספר כדיסק שדורש תשומת לב.,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: צבטו, גררו והקישו פעמיים כדי להגדיל תמונה.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","ווידג'טים חדשים: GitHub, ניטורי Uptime Kuma ו־UptimeRobot, ‏Xbox,‏ Speedtest,‏ UPS ו־Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,בורר הווידג'טים מאפיר ווידג'טים שהשילוב שלהם לא הוגדר ב־Home Assistant ומציין מה להתקין.,don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","כרטיסי מעבדה ביתית ברוחב חצי או שליש יכולים להציג תמונה, נתוני מפתח או את הכרטיס המלא, לפי הגדרות המראה.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,בורר הווידג'טים מאפיר ווידג'טים שהשילוב שלהם לא הוגדר ב־Home Assistant ומציין מה להתקין.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,
@@ -4423,7 +4435,7 @@ settings_extra_room_follow_continue_after_launch,,Keep following while the app i
 settings_extra_room_follow_continue_after_launch_hint,,"Turn off to only place them in the right room when the app starts, without switching rooms again while they're using it.","כבה כדי למקם אותם רק בחדר הנכון כשהאפליקציה מופעלת, מבלי להחליף שוב חדר בזמן שהם משתמשים בה.",
 settings_extra_room_follow_prompt_on_move,,Ask before switching rooms,שאל לפני החלפת חדר,
 settings_extra_room_follow_dwell,,Wait before a move counts,המתן לפני שמהלך נחשב,
-settings_extra_room_follow_dwell_value,,%1$d s,%1$d ש',app fills in %1$d — keep them
+settings_extra_room_follow_dwell_value,,%1$d s,%1$d שנ׳,app fills in %1$d — keep them
 settings_extra_room_follow_dwell_hint,,Room-presence sensors drift between nearby rooms. A longer wait means fewer false moves.,חיישני נוכחות בחדר נסחפים בין חדרים סמוכים. המתנה ארוכה יותר פירושה פחות מהלכי שווא.,
 settings_extra_room_follow_rooms,,Sensor states,מצבי חיישן,
 settings_extra_room_follow_rooms_matched,,Matched automatically,התאמה אוטומטית,

@@ -3513,6 +3513,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Não foi possível acessar este endereço,
 authentik_remove,,Remove app password,Remover senha do aplicativo,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 esquece a senha do aplicativo. Você também pode revogá-lo no Authentik.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,Em um cartão de meia ou um terço de largura,
+homelab_compact_picture,,Picture,Imagem,
+homelab_compact_stats,,Key figures,Números principais,
+homelab_compact_full,,Full card,Cartão completo,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Imagem mostra uma imagem ou um número grande. Números principais mostra até quatro números. Cartão completo mostra o layout largo em tamanho menor, para que as configurações de layout do cartão se apliquem.",
+homelab_media_week_short,,This week,Esta semana,
+homelab_updates_short,,Updates,Atualizações,
+homelab_failed_short,,Failed,Falharam,
 iw_ago,,%1$s ago,há %1$s,app fills in %1$s — keep them
 iw_since,,since %1$s,desde %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Layout,
@@ -3693,6 +3701,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,Encon
 iw_radio_find_stations,,Find stations,Encontrar estações,
 iw_radio_hide_browser,,Hide stations,Ocultar estações,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Requer a integração Radio Browser no Home Assistant e um player de mídia que reproduza streams da internet (Cast, Sonos, Music Assistant e a maioria dos alto-falantes inteligentes).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Testando…,
+iw_speedtest_seconds,,%1$d s,%1$d s,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Testando… %1$d s,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Salvar como favorito,
 light_preset_added,,Saved as a favourite,Salvo como favorito,
 light_preset_exists,,Already a favourite,Já é um favorito,
@@ -4102,7 +4113,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid: um slot de disco vazio não conta mais como um disco que precisa de atenção.,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: faça pinça, arraste e toque duas vezes para ampliar uma foto.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Novos widgets: GitHub, monitores Uptime Kuma e UptimeRobot, Xbox, Speedtest, nobreak e Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,O seletor de widgets deixa em cinza os widgets cuja integração não está configurada no Home Assistant e diz o que instalar.,don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Os cartões de home lab de meia ou um terço de largura podem mostrar uma imagem, números principais ou o cartão completo, nas configurações de Aparência.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,O seletor de widgets deixa em cinza os widgets cuja integração não está configurada no Home Assistant e diz o que instalar.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entidade,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entidades,app fills in %1$d — keep them
 security_entity_count,many,,%1$d entidades,

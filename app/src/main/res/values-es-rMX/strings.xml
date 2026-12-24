@@ -5109,4 +5109,15 @@
     <string name="notification_ha_dismiss_all">Descartar todo</string>
     <string name="notification_ha_section">Asistente de hogar</string>
     <string name="unraid_disk_empty_slot">Ranura vacía</string>
+    <string name="homelab_compact_full">Tarjeta completa</string>
+    <string name="homelab_compact_help">Imagen muestra una imagen o un número grandes. Cifras clave muestra hasta cuatro números. Tarjeta completa muestra el diseño ancho en pequeño, para que se apliquen los ajustes de diseño de la tarjeta.</string>
+    <string name="homelab_compact_picture">Imagen</string>
+    <string name="homelab_compact_stats">Cifras clave</string>
+    <string name="homelab_compact_title">En una tarjeta de media o un tercio de anchura</string>
+    <string name="homelab_failed_short">Fallidas</string>
+    <string name="homelab_media_week_short">Esta semana</string>
+    <string name="homelab_updates_short">Actualizaciones</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing">Probando…</string>
+    <string name="iw_speedtest_testing_seconds">Probando… %1$d s</string>
 </resources>

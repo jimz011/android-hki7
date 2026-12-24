@@ -3538,6 +3538,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Nepavyko pasiekti šiuo adresu,
 authentik_remove,,Remove app password,Pašalinti programos slaptažodį,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 pamiršta programos slaptažodį. Taip pat galite jį atšaukti naudodami Authentik.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,Pusės arba trečdalio pločio kortelėje,
+homelab_compact_picture,,Picture,Paveikslėlis,
+homelab_compact_stats,,Key figures,Pagrindiniai skaičiai,
+homelab_compact_full,,Full card,Visa kortelė,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Paveikslėlis rodo vieną didelį paveikslėlį arba skaičių. Pagrindiniai skaičiai rodo iki keturių skaičių. Visa kortelė rodo platų išdėstymą sumažintą, todėl taikomi kortelės išdėstymo nustatymai.",
+homelab_media_week_short,,This week,Šią savaitę,
+homelab_updates_short,,Updates,Naujinimai,
+homelab_failed_short,,Failed,Nepavyko,
 iw_ago,,%1$s ago,Prieš %1$s,app fills in %1$s — keep them
 iw_since,,since %1$s,nuo %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Išdėstymas,
@@ -3718,6 +3726,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,"Toli
 iw_radio_find_stations,,Find stations,Raskite stotis,
 iw_radio_hide_browser,,Hide stations,Slėpti stotis,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Reikia radijo naršyklės integracijos į Home Assistant ir medijos leistuvę, leidžiančią interneto srautus (Cast, Sonos, Music Assistant ir daugumą išmaniųjų garsiakalbių).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Tikrinama…,
+iw_speedtest_seconds,,%1$d s,%1$d s,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Tikrinama… %1$d s,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Išsaugoti kaip mėgstamiausią,
 light_preset_added,,Saved as a favourite,Išsaugota kaip mėgstamiausia,
 light_preset_exists,,Already a favourite,Jau mėgstamiausia,
@@ -4168,7 +4179,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,"Unraid: tuščias disko lizdas nebeskaičiuojamas kaip diskas, kuriam reikia dėmesio.",
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: suimkite, vilkite ir dukart bakstelėkite, kad priartintumėte nuotrauką.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Nauji valdikliai: GitHub, Uptime Kuma ir UptimeRobot stebėsenos, Xbox, Speedtest, UPS ir Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Valdiklių parinkiklis papilkina valdiklius, kurių integracija nenustatyta Home Assistant, ir nurodo, ką įdiegti.",don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Pusės ir trečdalio pločio namų laboratorijos kortelės gali rodyti paveikslėlį, pagrindinius skaičius arba visą kortelę – tai nustatoma Išvaizdos nustatymuose.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Valdiklių parinkiklis papilkina valdiklius, kurių integracija nenustatyta Home Assistant, ir nurodo, ką įdiegti.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

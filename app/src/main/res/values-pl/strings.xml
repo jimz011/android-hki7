@@ -3076,7 +3076,7 @@
     <string name="metube_status_pending">Czekanie</string>
     <string name="metube_status_preparing">Przygotowanie</string>
     <string name="metube_status_finished">Gotowy</string>
-    <string name="metube_status_error">Przegrany</string>
+    <string name="metube_status_error">Nieudane</string>
     <string name="metube_display_subtitle">Pokaż na widżecie</string>
     <string name="metube_display_queue">Kolejka</string>
     <string name="metube_display_recent">Najnowsze pliki do pobrania</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Nie udało się dotrzeć do tego adresu</string>
     <string name="authentik_remove">Usuń hasło aplikacji</string>
     <string name="authentik_remove_body">HKI 7 zapomniał hasła do aplikacji. Możesz go również odwołać w Authentik.</string>
+    <string name="homelab_compact_title">Na karcie o połowie lub jednej trzeciej szerokości</string>
+    <string name="homelab_compact_picture">Obraz</string>
+    <string name="homelab_compact_stats">Kluczowe liczby</string>
+    <string name="homelab_compact_full">Pełna karta</string>
+    <string name="homelab_compact_help">Obraz pokazuje jeden duży obraz lub liczbę. Kluczowe liczby pokazują do czterech liczb. Pełna karta pokazuje szeroki układ w pomniejszeniu, więc obowiązują ustawienia układu karty.</string>
+    <string name="homelab_media_week_short">W tym tygodniu</string>
+    <string name="homelab_updates_short">Aktualizacje</string>
+    <string name="homelab_failed_short">Nieudane</string>
     <string name="iw_ago">%1$s temu</string>
     <string name="iw_since">od %1$s</string>
     <string name="iw_layout">Układ</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Znajdź stacje</string>
     <string name="iw_radio_hide_browser">Ukryj stacje</string>
     <string name="iw_radio_requirements">Wymaga integracji przeglądarki radia w Home Assistant i odtwarzacza multimedialnego odtwarzającego strumienie internetowe (Cast, Sonos, Music Assistant i większość inteligentnych głośników).</string>
+    <string name="iw_speedtest_testing">Testowanie…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Testowanie… %1$d s</string>
     <string name="light_preset_add">Zapisz jako ulubione</string>
     <string name="light_preset_added">Zapisano jako ulubione</string>
     <string name="light_preset_exists">Już ulubiony</string>

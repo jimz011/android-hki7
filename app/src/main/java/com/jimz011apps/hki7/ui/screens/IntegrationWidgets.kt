@@ -9,11 +9,15 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.animation.core.animateFloat
 import androidx.compose.runtime.*
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -229,6 +233,7 @@ internal fun GithubHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
     val totalStars = repos.mapNotNull { data.value(it.find("sensor", Gh.STARS)) }.takeIf { it.isNotEmpty() }?.sum()
     val totalIssues = repos.mapNotNull { data.value(it.find("sensor", Gh.ISSUES)) }.takeIf { it.isNotEmpty() }?.sum()
     val totalPulls = repos.mapNotNull { data.value(it.find("sensor", Gh.PULLS)) }.takeIf { it.isNotEmpty() }?.sum()
+    val totalForks = repos.mapNotNull { data.value(it.find("sensor", Gh.FORKS)) }.takeIf { it.isNotEmpty() }?.sum()
     val opts = widget.options
     HomelabCardFrame(
         widget = widget,
@@ -237,7 +242,13 @@ internal fun GithubHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         status = if (repos.isEmpty()) stringResource(R.string.homelab_not_found) else totalIssues?.let { stringResource(R.string.iw_github_open_issues, formatNumber(it)) },
         statusColor = if ((totalIssues ?: 0.0) > 0) IwAmber else IwGreen,
         onClick = if (isEditMode || repos.isEmpty()) null else ({ dialog = repos.first().id }),
-        hero = { square -> HomelabHeroValue(formatNumber(totalStars), stringResource(R.string.iw_github_stars), "mdi:star", IwAmber, square) }
+        hero = { square -> HomelabHeroValue(formatNumber(totalStars), stringResource(R.string.iw_github_stars), "mdi:star", IwAmber, square) },
+        compactStats = if (repos.isEmpty()) emptyList() else listOfNotNull(
+            HomelabCompactStat(formatNumber(totalStars), stringResource(R.string.iw_github_stars), "mdi:star", IwAmber),
+            HomelabCompactStat(formatNumber(totalIssues), stringResource(R.string.iw_github_issues), "mdi:alert-circle-outline", IwGreen).takeIf { opts.flag("issues", true) },
+            HomelabCompactStat(formatNumber(totalPulls), stringResource(R.string.iw_github_pulls), "mdi:source-pull", IwBlue).takeIf { opts.flag("pulls", true) },
+            HomelabCompactStat(formatNumber(totalForks), stringResource(R.string.iw_github_forks), "mdi:source-fork").takeIf { opts.flag("forks", true) }
+        )
     ) {
         if (repos.isEmpty()) {
             HomelabEmptyState("si:github", stringResource(R.string.iw_github_none), Modifier.weight(1f))
@@ -476,7 +487,20 @@ internal fun UptimeHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewMode
         },
         statusColor = if (down > 0) IwRed else IwGreen,
         onClick = if (isEditMode || all.isEmpty()) null else ({ dialog = true }),
-        hero = { square -> HomelabHeroValue("$up/${all.size}", stringResource(R.string.iw_uptime_up), if (down > 0) "mdi:alert-circle" else "mdi:check-circle", if (down > 0) IwRed else IwGreen, square) }
+        hero = { square -> HomelabHeroValue("$up/${all.size}", stringResource(R.string.iw_uptime_up), if (down > 0) "mdi:alert-circle" else "mdi:check-circle", if (down > 0) IwRed else IwGreen, square) },
+        compactStats = if (all.isEmpty()) emptyList() else listOf(
+            HomelabCompactStat("$up", stringResource(R.string.iw_uptime_up), "mdi:check-circle", IwGreen),
+            HomelabCompactStat("$down", stringResource(R.string.iw_uptime_down), "mdi:alert-circle", if (down > 0) IwRed else IwGrey),
+            HomelabCompactStat(
+                all.mapNotNull { it.responseMs }.takeIf { it.isNotEmpty() }?.average()?.let { "${formatNumber(it, 0)} ms" } ?: "—",
+                stringResource(R.string.iw_uptime_avg_response), "mdi:timer-outline", IwBlue
+            ),
+            HomelabCompactStat(
+                all.mapNotNull { if (period == "1d") it.uptime1d else if (period == "365d") it.uptime365d else it.uptime30d }
+                    .takeIf { it.isNotEmpty() }?.average()?.let { "${formatNumber(it, 1)}%" } ?: "—",
+                stringResource(R.string.iw_uptime_ratio), "mdi:chart-line", IwAmber
+            )
+        )
     ) {
         if (all.isEmpty()) {
             HomelabEmptyState("mdi:heart-pulse", stringResource(R.string.iw_uptime_none), Modifier.weight(1f))
@@ -644,29 +668,40 @@ internal fun SpeedtestHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
     var dialog by remember(widget.id) { mutableStateOf(false) }
     val appColors = LocalHKIAppColors.current
     val maxScale = widget.options.opt("scale", "1000").toDoubleOrNull() ?: 1000.0
-    val runTest = {
-        val ids = listOfNotNull(downloadId, uploadId, pingId)
-        actions.call("homeassistant", "update_entity", buildJsonObject { put("entity_id", JsonArray(ids.map { JsonPrimitive(it) })) })
-    }
+    val run = rememberSpeedtestRun(widget.id, viewModel, listOfNotNull(downloadId, uploadId, pingId), download?.last_updated)
+    val runTest = { run.start() }
     HomelabCardFrame(
         widget = widget,
         icon = "si:speedtest",
         title = stringResource(R.string.iw_speedtest_title),
         status = when {
             device == null -> stringResource(R.string.homelab_not_found)
+            run.running -> stringResource(R.string.iw_speedtest_testing_seconds, run.elapsed)
             download == null || download.isUnavailable -> stringResource(R.string.homelab_status_offline)
             else -> ageOf(download.last_updated)?.let { stringResource(R.string.iw_ago, it) }
         },
-        statusColor = if (download == null || download.isUnavailable) IwGrey else IwGreen,
+        statusColor = if (run.running) IwBlue else if (download == null || download.isUnavailable) IwGrey else IwGreen,
         onClick = if (isEditMode || device == null) null else ({ dialog = true }),
-        hero = { square -> HomelabHeroValue(formatNumber(data.value(downloadId), 0), download?.unit ?: "Mbit/s", "mdi:download", IwBlue, square) }
+        hero = { square ->
+            if (run.running) SpeedtestRunningHero(run.elapsed, square)
+            else HomelabHeroValue(formatNumber(data.value(downloadId), 0), download?.unit ?: "Mbit/s", "mdi:download", IwBlue, square)
+        },
+        compactStats = if (device == null) emptyList() else listOf(
+            HomelabCompactStat(if (run.running) "…" else "${formatNumber(data.value(downloadId), 0)} ${download?.unit.orEmpty()}", stringResource(R.string.iw_speedtest_download), "mdi:download", IwBlue),
+            HomelabCompactStat(if (run.running) "…" else "${formatNumber(data.value(uploadId), 0)} ${data[uploadId]?.unit.orEmpty()}", stringResource(R.string.iw_speedtest_upload), "mdi:upload", Color(0xFFAF52DE)),
+            HomelabCompactStat(if (run.running) "…" else "${formatNumber(data.value(pingId), 0)} ${data[pingId]?.unit ?: "ms"}", stringResource(R.string.iw_speedtest_ping), "mdi:pulse", IwAmber),
+            HomelabCompactStat(
+                if (run.running) stringResource(R.string.iw_speedtest_testing_seconds, run.elapsed) else ageOf(download?.last_updated) ?: "—",
+                stringResource(R.string.iw_speedtest_last_run), "mdi:clock-outline"
+            )
+        )
     ) {
         if (device == null) {
             HomelabEmptyState("si:speedtest", stringResource(R.string.iw_speedtest_none), Modifier.weight(1f))
             return@HomelabCardFrame
         }
         Row(Modifier.fillMaxWidth().weight(1f), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            SpeedGauge(data.value(downloadId), maxScale, IwBlue, Modifier.fillMaxHeight().aspectRatio(1f), stringResource(R.string.iw_speedtest_download))
+            SpeedGauge(data.value(downloadId), maxScale, IwBlue, Modifier.fillMaxHeight().aspectRatio(1f), stringResource(R.string.iw_speedtest_download), running = run.running, elapsed = run.elapsed)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Row {
                     HomelabStat("${formatNumber(data.value(uploadId), 1)} ${data[uploadId]?.unit.orEmpty()}", stringResource(R.string.iw_speedtest_upload), "mdi:upload", Color(0xFFAF52DE))
@@ -678,33 +713,117 @@ internal fun SpeedtestHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
                         color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis
                     )
                 }
-                if (widget.options.flag("run_button", true)) FilledTonalButton(onClick = { if (!isEditMode) runTest() }, contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp)) {
-                    MdiIcon("mdi:play", size = 16.dp)
+                if (widget.options.flag("run_button", true)) FilledTonalButton(onClick = { if (!isEditMode) runTest() }, enabled = !run.running, contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp)) {
+                    if (run.running) CircularProgressIndicator(Modifier.size(14.dp), strokeWidth = 2.dp)
+                    else MdiIcon("mdi:play", size = 16.dp)
                     Spacer(Modifier.width(6.dp))
-                    Text(stringResource(R.string.iw_speedtest_run), style = MaterialTheme.typography.labelMedium)
+                    Text(
+                        if (run.running) stringResource(R.string.iw_speedtest_testing) else stringResource(R.string.iw_speedtest_run),
+                        style = MaterialTheme.typography.labelMedium
+                    )
                 }
             }
         }
     }
-    if (dialog && device != null) SpeedtestDialog(widget, viewModel, data, downloadId, uploadId, pingId, runTest) { dialog = false }
+    if (dialog && device != null) SpeedtestDialog(widget, viewModel, data, downloadId, uploadId, pingId, run) { dialog = false }
+}
+
+/**
+ * A Speedtest.net run started from the app. Home Assistant's integration runs the whole test inside
+ * one update and publishes download, upload and ping together at the end; it reports nothing while
+ * the test is under way. So the card shows that a test is running and for how long, and the new
+ * figures the moment Home Assistant has them, rather than numbers it does not have.
+ */
+internal class SpeedtestRun(private val begin: () -> Unit) {
+    var running by mutableStateOf(false)
+        internal set
+    var elapsed by mutableIntStateOf(0)
+        internal set
+    fun start() { if (!running) begin() }
+}
+
+@Composable
+private fun rememberSpeedtestRun(widgetId: String, viewModel: MainViewModel, ids: List<String>, lastUpdated: String?): SpeedtestRun {
+    val scope = rememberCoroutineScope()
+    val currentIds by rememberUpdatedState(ids)
+    var startedAt by remember(widgetId) { mutableStateOf<Long?>(null) }
+    var stampAtStart by remember(widgetId) { mutableStateOf<String?>(null) }
+    val run = remember(widgetId) {
+        SpeedtestRun {
+            stampAtStart = lastUpdated
+            startedAt = System.currentTimeMillis()
+            scope.launch {
+                // The call returns once Home Assistant has finished the test; a websocket timeout on
+                // a slow test only means waiting for the new reading instead.
+                val ok = runCatching {
+                    viewModel.callServiceRawAwait(
+                        "homeassistant", "update_entity",
+                        buildJsonObject { put("entity_id", JsonArray(currentIds.map { JsonPrimitive(it) })) }
+                    )
+                }.isSuccess
+                if (ok) startedAt = null
+            }
+        }
+    }
+    // The new figures arriving end the run too, whichever comes first.
+    LaunchedEffect(lastUpdated) { if (startedAt != null && lastUpdated != stampAtStart) startedAt = null }
+    LaunchedEffect(startedAt) {
+        val start = startedAt
+        run.running = start != null
+        run.elapsed = 0
+        if (start == null) return@LaunchedEffect
+        while (true) {
+            run.elapsed = ((System.currentTimeMillis() - start) / 1000).toInt()
+            if (run.elapsed >= SPEEDTEST_RUN_GIVE_UP_SECONDS) { startedAt = null; break }
+            delay(500)
+        }
+    }
+    return run
+}
+
+/** Long past any real test: a run that never reported back stops showing as running. */
+private const val SPEEDTEST_RUN_GIVE_UP_SECONDS = 150
+
+@Composable
+private fun SpeedtestRunningHero(elapsed: Int, square: Boolean) {
+    Box(Modifier.size(if (square) 110.dp else 84.dp), contentAlignment = Alignment.Center) {
+        SpeedGauge(null, 1.0, IwBlue, Modifier.fillMaxSize(), "", running = true, elapsed = elapsed)
+    }
 }
 
 /** A 270° gauge with [value] against [max], like Speedtest's own dial. */
 @Composable
-private fun SpeedGauge(value: Double?, max: Double, color: Color, modifier: Modifier, caption: String) {
+private fun SpeedGauge(value: Double?, max: Double, color: Color, modifier: Modifier, caption: String, running: Boolean = false, elapsed: Int = 0) {
     val appColors = LocalHKIAppColors.current
+    // While a test runs the needle sweeps back and forth: there is no live value to point at.
+    val sweepPhase = if (running) {
+        val transition = androidx.compose.animation.core.rememberInfiniteTransition(label = "speedtestRun")
+        transition.animateFloat(
+            0f, 1f,
+            androidx.compose.animation.core.infiniteRepeatable(
+                androidx.compose.animation.core.tween<Float>(1400, easing = androidx.compose.animation.core.FastOutSlowInEasing),
+                androidx.compose.animation.core.RepeatMode.Reverse
+            ),
+            label = "speedtestSweep"
+        ).value
+    } else 0f
     Box(modifier, contentAlignment = Alignment.Center) {
         Canvas(Modifier.fillMaxSize().padding(4.dp)) {
             val stroke = size.minDimension * 0.1f
             val arc = Size(size.minDimension - stroke, size.minDimension - stroke)
             val topLeft = Offset((size.width - arc.width) / 2, (size.height - arc.height) / 2)
             drawArc(color.copy(alpha = 0.18f), 135f, 270f, false, topLeft, arc, style = Stroke(stroke, cap = StrokeCap.Round))
-            val sweep = (((value ?: 0.0) / max).coerceIn(0.0, 1.0) * 270.0).toFloat()
+            val sweep = if (running) 30f + 240f * sweepPhase else (((value ?: 0.0) / max).coerceIn(0.0, 1.0) * 270.0).toFloat()
             if (sweep > 0f) drawArc(color, 135f, sweep, false, topLeft, arc, style = Stroke(stroke, cap = StrokeCap.Round))
         }
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(formatNumber(value, 0), color = appColors.onSurface, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, maxLines = 1)
-            Text(caption, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1)
+            if (running) {
+                Text(stringResource(R.string.iw_speedtest_testing), color = appColors.onSurface, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, maxLines = 1)
+                Text(stringResource(R.string.iw_speedtest_seconds, elapsed), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1)
+            } else {
+                Text(formatNumber(value, 0), color = appColors.onSurface, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, maxLines = 1)
+                Text(caption, color = appColors.onMuted, style = MaterialTheme.typography.labelSmall, maxLines = 1)
+            }
         }
     }
 }
@@ -717,7 +836,7 @@ private fun SpeedtestDialog(
     downloadId: String?,
     uploadId: String?,
     pingId: String?,
-    runTest: () -> Unit,
+    run: SpeedtestRun,
     onDismiss: () -> Unit
 ) {
     var tab by remember { mutableStateOf("now") }
@@ -728,11 +847,12 @@ private fun SpeedtestDialog(
         icon = "si:speedtest",
         tabs = listOf("now" to stringResource(R.string.iw_tab_overview), "history" to stringResource(R.string.iw_tab_history)),
         selected = tab, onSelect = { tab = it }, onDismiss = onDismiss,
-        openLabel = stringResource(R.string.iw_speedtest_run), onOpen = runTest
+        openLabel = if (run.running) stringResource(R.string.iw_speedtest_testing_seconds, run.elapsed) else stringResource(R.string.iw_speedtest_run),
+        onOpen = { run.start() }
     ) {
         if (tab == "now") {
             Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-                SpeedGauge(data.value(downloadId), widget.options.opt("scale", "1000").toDoubleOrNull() ?: 1000.0, IwBlue, Modifier.width(170.dp).aspectRatio(1f), data[downloadId]?.unit ?: "Mbit/s")
+                SpeedGauge(data.value(downloadId), widget.options.opt("scale", "1000").toDoubleOrNull() ?: 1000.0, IwBlue, Modifier.width(170.dp).aspectRatio(1f), data[downloadId]?.unit ?: "Mbit/s", running = run.running, elapsed = run.elapsed)
             }
             HomelabRow {
                 Row {
@@ -859,7 +979,13 @@ internal fun UpsHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel, 
         status = ups?.let { upsLabel(it.state) } ?: stringResource(R.string.homelab_not_found),
         statusColor = ups?.let { upsColor(it.state) } ?: IwGrey,
         onClick = if (isEditMode || ups == null) null else ({ dialog = true }),
-        hero = { square -> HomelabHeroValue(ups?.charge?.let { "${formatNumber(it)}%" } ?: "—", formatRuntime(ups?.runtimeMinutes) ?: stringResource(R.string.iw_ups_battery), "mdi:battery-high", ups?.let { upsColor(it.state) }, square) }
+        hero = { square -> HomelabHeroValue(ups?.charge?.let { "${formatNumber(it)}%" } ?: "—", formatRuntime(ups?.runtimeMinutes) ?: stringResource(R.string.iw_ups_battery), "mdi:battery-high", ups?.let { upsColor(it.state) }, square) },
+        compactStats = if (ups == null) emptyList() else listOf(
+            HomelabCompactStat(ups.charge?.let { "${formatNumber(it)}%" } ?: "—", stringResource(R.string.iw_ups_battery), "mdi:battery-high", upsColor(ups.state)),
+            HomelabCompactStat(formatRuntime(ups.runtimeMinutes) ?: "—", stringResource(R.string.iw_ups_runtime), "mdi:timer-sand", IwBlue),
+            HomelabCompactStat(ups.load?.let { "${formatNumber(it)}%" } ?: "—", stringResource(R.string.iw_ups_load), "mdi:gauge", IwAmber),
+            HomelabCompactStat(ups.realPower?.let { "${formatNumber(it, 0)} W" } ?: "—", stringResource(R.string.iw_ups_power), "mdi:flash")
+        )
     ) {
         if (ups == null) {
             HomelabEmptyState("mdi:power-plug-battery", stringResource(R.string.iw_ups_none), Modifier.weight(1f))

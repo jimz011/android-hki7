@@ -3076,7 +3076,7 @@
     <string name="metube_status_pending">Čekanje</string>
     <string name="metube_status_preparing">Priprema</string>
     <string name="metube_status_finished">Gotovo</string>
-    <string name="metube_status_error">neuspješno</string>
+    <string name="metube_status_error">Neuspjelo</string>
     <string name="metube_display_subtitle">Prikaži na widgetu</string>
     <string name="metube_display_queue">Red čekanja</string>
     <string name="metube_display_recent">Nedavna preuzimanja</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Nije moguće doći do ove adrese</string>
     <string name="authentik_remove">Ukloni zaporku aplikacije</string>
     <string name="authentik_remove_body">HKI 7 zaboravio lozinku aplikacije. Možete ga opozvati i u Authentiku.</string>
+    <string name="homelab_compact_title">Na kartici polovične ili trećinske širine</string>
+    <string name="homelab_compact_picture">Slika</string>
+    <string name="homelab_compact_stats">Ključne brojke</string>
+    <string name="homelab_compact_full">Cijela kartica</string>
+    <string name="homelab_compact_help">Slika prikazuje jednu veliku sliku ili broj. Ključne brojke prikazuju do četiri broja. Cijela kartica prikazuje široki raspored umanjen, pa vrijede postavke rasporeda kartice.</string>
+    <string name="homelab_media_week_short">Ovaj tjedan</string>
+    <string name="homelab_updates_short">Ažuriranja</string>
+    <string name="homelab_failed_short">Neuspjelo</string>
     <string name="iw_ago">prije %1$s</string>
     <string name="iw_since">od %1$s</string>
     <string name="iw_layout">Izgled</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Pronađi postaje</string>
     <string name="iw_radio_hide_browser">Sakrij postaje</string>
     <string name="iw_radio_requirements">Potrebna je integracija Radio Browser u Home Assistantu i medijski uređaj koji reproducira internetske streamove (Cast, Sonos, Music Assistant i većina pametnih zvučnika).</string>
+    <string name="iw_speedtest_testing">Testiranje…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Testiranje… %1$d s</string>
     <string name="light_preset_add">Spremi kao omiljeno</string>
     <string name="light_preset_added">Spremljeno kao omiljeno</string>
     <string name="light_preset_exists">Već je omiljeno</string>

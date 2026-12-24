@@ -2010,7 +2010,7 @@
     <string name="metube_status_pending">Beklemek</string>
     <string name="metube_status_preparing">Hazırlanıyor</string>
     <string name="metube_status_finished">Bitti</string>
-    <string name="metube_status_error">Arızalı</string>
+    <string name="metube_status_error">Başarısız</string>
     <string name="metube_display_subtitle">Widget\'ta göster</string>
     <string name="metube_display_queue">Sıra</string>
     <string name="metube_display_recent">Son indirilenler</string>
@@ -2187,6 +2187,14 @@
     <string name="authentik_test_unreachable">Bu adrese ulaşılamadı</string>
     <string name="authentik_remove">Uygulama şifresini kaldır</string>
     <string name="authentik_remove_body">HKI 7 uygulama şifresini unutur. Authentik\'te de iptal edebilirsiniz.</string>
+    <string name="homelab_compact_title">Yarım veya üçte bir genişlikte kartta</string>
+    <string name="homelab_compact_picture">Resim</string>
+    <string name="homelab_compact_stats">Temel rakamlar</string>
+    <string name="homelab_compact_full">Tam kart</string>
+    <string name="homelab_compact_help">Resim, tek bir büyük resim veya sayı gösterir. Temel rakamlar en fazla dört sayı gösterir. Tam kart, geniş düzeni küçültülmüş olarak gösterir; böylece kartın düzen ayarları geçerli olur.</string>
+    <string name="homelab_media_week_short">Bu hafta</string>
+    <string name="homelab_updates_short">Güncellemeler</string>
+    <string name="homelab_failed_short">Başarısız</string>
     <string name="iw_ago">%1$s önce</string>
     <string name="iw_since">%1$s tarihinden beri</string>
     <string name="iw_layout">Düzen</string>
@@ -2367,6 +2375,9 @@
     <string name="iw_radio_find_stations">İstasyon bul</string>
     <string name="iw_radio_hide_browser">İstasyonları gizle</string>
     <string name="iw_radio_requirements">Home Assistant\'da Radyo Tarayıcı entegrasyonuna ve internet akışlarını çalan bir medya oynatıcıya (Cast, Sonos, Müzik Asistanı ve çoğu akıllı hoparlör) ihtiyaç duyar.</string>
+    <string name="iw_speedtest_testing">Test ediliyor…</string>
+    <string name="iw_speedtest_seconds">%1$d sn</string>
+    <string name="iw_speedtest_testing_seconds">Test ediliyor… %1$d sn</string>
     <string name="light_preset_add">Favori olarak kaydet</string>
     <string name="light_preset_added">Favori olarak kaydedildi</string>
     <string name="light_preset_exists">Zaten favorim</string>

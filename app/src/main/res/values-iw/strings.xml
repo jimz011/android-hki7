@@ -3076,7 +3076,7 @@
     <string name="metube_status_pending">הַמתָנָה</string>
     <string name="metube_status_preparing">עֲרִיכָה</string>
     <string name="metube_status_finished">גָמוּר</string>
-    <string name="metube_status_error">נִכשָׁל</string>
+    <string name="metube_status_error">נכשלו</string>
     <string name="metube_display_subtitle">הצג בווידג\'ט</string>
     <string name="metube_display_queue">תוֹר</string>
     <string name="metube_display_recent">הורדות אחרונות</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">לא ניתן היה להגיע לכתובת זו</string>
     <string name="authentik_remove">הסר את סיסמת האפליקציה</string>
     <string name="authentik_remove_body">HKI 7 שוכח את סיסמת האפליקציה. אתה יכול גם לבטל אותו ב-Authentik.</string>
+    <string name="homelab_compact_title">בכרטיס ברוחב חצי או שליש</string>
+    <string name="homelab_compact_picture">תמונה</string>
+    <string name="homelab_compact_stats">נתוני מפתח</string>
+    <string name="homelab_compact_full">כרטיס מלא</string>
+    <string name="homelab_compact_help">תמונה מציגה תמונה או מספר גדולים אחד. נתוני מפתח מציג עד ארבעה מספרים. כרטיס מלא מציג את הפריסה הרחבה בגודל מוקטן, כך שהגדרות הפריסה של הכרטיס חלות.</string>
+    <string name="homelab_media_week_short">השבוע</string>
+    <string name="homelab_updates_short">עדכונים</string>
+    <string name="homelab_failed_short">נכשלו</string>
     <string name="iw_ago">לפני %1$s</string>
     <string name="iw_since">מאז %1$s</string>
     <string name="iw_layout">מַעֲרָך</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">מצא תחנות</string>
     <string name="iw_radio_hide_browser">הסתר תחנות</string>
     <string name="iw_radio_requirements">זקוק לאינטגרציה של Radio Browser ב-Home Assistant ונגן מדיה שמשמיע זרמים באינטרנט (Cast, Sonos, Music Assistant ורוב הרמקולים החכמים).</string>
+    <string name="iw_speedtest_testing">בודק…</string>
+    <string name="iw_speedtest_seconds">%1$d שנ׳</string>
+    <string name="iw_speedtest_testing_seconds">בודק… %1$d שנ׳</string>
     <string name="light_preset_add">שמור כמועדף</string>
     <string name="light_preset_added">נשמר כמועדף</string>
     <string name="light_preset_exists">כבר מועדף</string>
@@ -3866,7 +3877,7 @@
     <string name="settings_extra_room_follow_continue_after_launch_hint">כבה כדי למקם אותם רק בחדר הנכון כשהאפליקציה מופעלת, מבלי להחליף שוב חדר בזמן שהם משתמשים בה.</string>
     <string name="settings_extra_room_follow_prompt_on_move">שאל לפני החלפת חדר</string>
     <string name="settings_extra_room_follow_dwell">המתן לפני שמהלך נחשב</string>
-    <string name="settings_extra_room_follow_dwell_value">%1$d ש\'</string>
+    <string name="settings_extra_room_follow_dwell_value">%1$d שנ׳</string>
     <string name="settings_extra_room_follow_dwell_hint">חיישני נוכחות בחדר נסחפים בין חדרים סמוכים. המתנה ארוכה יותר פירושה פחות מהלכי שווא.</string>
     <string name="settings_extra_room_follow_rooms">מצבי חיישן</string>
     <string name="settings_extra_room_follow_rooms_matched">התאמה אוטומטית</string>

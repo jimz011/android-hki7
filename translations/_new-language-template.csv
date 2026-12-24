@@ -3488,6 +3488,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,,needs translation
 authentik_remove,,Remove app password,,needs translation
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,,needs translation; don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,,needs translation
+homelab_compact_picture,,Picture,,needs translation
+homelab_compact_stats,,Key figures,,needs translation
+homelab_compact_full,,Full card,,needs translation
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.",,needs translation
+homelab_media_week_short,,This week,,needs translation
+homelab_updates_short,,Updates,,needs translation
+homelab_failed_short,,Failed,,needs translation
 iw_ago,,%1$s ago,,needs translation; app fills in %1$s — keep them
 iw_since,,since %1$s,,needs translation; app fills in %1$s — keep them
 iw_layout,,Layout,,needs translation
@@ -3668,6 +3676,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,,need
 iw_radio_find_stations,,Find stations,,needs translation
 iw_radio_hide_browser,,Hide stations,,needs translation
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).",,needs translation; don't translate Home Assistant
+iw_speedtest_testing,,Testing…,,needs translation
+iw_speedtest_seconds,,%1$d s,,needs translation; app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,,needs translation; app fills in %1$d — keep them
 light_preset_add,,Save as favourite,,needs translation
 light_preset_added,,Saved as a favourite,,needs translation
 light_preset_exists,,Already a favourite,,needs translation
@@ -4036,7 +4047,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,,needs translation
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.",,needs translation
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.",,needs translation
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,,needs translation; don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.",,needs translation
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,,needs translation; don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,,needs translation; app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,,needs translation

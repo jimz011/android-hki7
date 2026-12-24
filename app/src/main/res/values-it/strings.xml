@@ -2010,7 +2010,7 @@
     <string name="metube_status_pending">In attesa</string>
     <string name="metube_status_preparing">Preparazione</string>
     <string name="metube_status_finished">Finito</string>
-    <string name="metube_status_error">Fallito</string>
+    <string name="metube_status_error">Non riusciti</string>
     <string name="metube_display_subtitle">Mostra sul widget</string>
     <string name="metube_display_queue">Coda</string>
     <string name="metube_display_recent">Download recenti</string>
@@ -2187,6 +2187,14 @@
     <string name="authentik_test_unreachable">Impossibile raggiungere questo indirizzo</string>
     <string name="authentik_remove">Rimuovi la password dell\'app</string>
     <string name="authentik_remove_body">HKI 7 dimentica la password dell\'app. Puoi anche revocarlo in Authentik.</string>
+    <string name="homelab_compact_title">In una scheda a metà o un terzo di larghezza</string>
+    <string name="homelab_compact_picture">Immagine</string>
+    <string name="homelab_compact_stats">Dati principali</string>
+    <string name="homelab_compact_full">Scheda completa</string>
+    <string name="homelab_compact_help">Immagine mostra una grande immagine o un grande numero. Dati principali mostra fino a quattro numeri. Scheda completa mostra il layout largo rimpicciolito, così si applicano le impostazioni di layout della scheda.</string>
+    <string name="homelab_media_week_short">Questa settimana</string>
+    <string name="homelab_updates_short">Aggiornamenti</string>
+    <string name="homelab_failed_short">Non riusciti</string>
     <string name="iw_ago">%1$s fa</string>
     <string name="iw_since">dal %1$s</string>
     <string name="iw_layout">Layout</string>
@@ -2367,6 +2375,9 @@
     <string name="iw_radio_find_stations">Trova stazioni</string>
     <string name="iw_radio_hide_browser">Nascondi stazioni</string>
     <string name="iw_radio_requirements">Richiede l\'integrazione del browser radio in Home Assistant e un lettore multimediale che riproduce streaming Internet (Cast, Sonos, Music Assistant e la maggior parte degli altoparlanti intelligenti).</string>
+    <string name="iw_speedtest_testing">Test in corso…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Test in corso… %1$d s</string>
     <string name="light_preset_add">Salva come preferito</string>
     <string name="light_preset_added">Salvato come preferito</string>
     <string name="light_preset_exists">Già uno dei preferiti</string>

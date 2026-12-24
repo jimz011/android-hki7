@@ -3488,6 +3488,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,无法到达该地址,
 authentik_remove,,Remove app password,删除应用程序密码,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 忘记了应用程序密码。您也可以在 Authentik 中撤销它。,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,在半宽或三分之一宽的卡片中,
+homelab_compact_picture,,Picture,图片,
+homelab_compact_stats,,Key figures,关键数据,
+homelab_compact_full,,Full card,完整卡片,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.",“图片”显示一张大图或一个大数字。“关键数据”最多显示四个数字。“完整卡片”以缩小的宽版布局显示，因此卡片的布局设置会生效。,
+homelab_media_week_short,,This week,本周,
+homelab_updates_short,,Updates,更新,
+homelab_failed_short,,Failed,失败,
 iw_ago,,%1$s ago,%1$s前,app fills in %1$s — keep them
 iw_since,,since %1$s,自 %1$s 起,app fills in %1$s — keep them
 iw_layout,,Layout,布局,
@@ -3668,6 +3676,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,在�
 iw_radio_find_stations,,Find stations,查找电台,
 iw_radio_hide_browser,,Hide stations,隐藏电台,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).",需要 Home Assistant 中的 Radio Browser 集成，以及能播放网络流的媒体播放器（Cast、Sonos、Music Assistant 和大多数智能音箱）。,don't translate Home Assistant
+iw_speedtest_testing,,Testing…,测试中…,
+iw_speedtest_seconds,,%1$d s,%1$d 秒,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,测试中… %1$d 秒,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,保存为收藏,
 light_preset_added,,Saved as a favourite,已保存为收藏,
 light_preset_exists,,Already a favourite,已在收藏中,
@@ -4036,7 +4047,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid：空的磁盘插槽不再被算作需要注意的磁盘。,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.",Immich：双指缩放、拖动和双击即可放大照片。,
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.",新小组件：GitHub、Uptime Kuma 和 UptimeRobot 监控、Xbox、Speedtest、UPS 和 Radio Browser。,
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,小组件选择器会将未在 Home Assistant 中设置对应集成的小组件显示为灰色，并说明需要安装什么。,don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.",半宽和三分之一宽的家庭实验室卡片可在“外观”设置中选择显示图片、关键数据或完整卡片。,
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,小组件选择器会将未在 Home Assistant 中设置对应集成的小组件显示为灰色，并说明需要安装什么。,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

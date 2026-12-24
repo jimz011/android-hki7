@@ -95,6 +95,7 @@
         <item>Unraid: un slot de disc gol nu mai este numărat ca disc care necesită atenție.</item>
         <item>Immich: ciupește, trage și atinge de două ori pentru a mări o fotografie.</item>
         <item>Widgeturi noi: GitHub, monitoare Uptime Kuma și UptimeRobot, Xbox, Speedtest, UPS și Radio Browser.</item>
+        <item>Cardurile home lab de jumătate sau o treime din lățime pot afișa o imagine, cifre cheie sau cardul complet, din setările Aspect.</item>
         <item>Selectorul de widgeturi le estompează pe cele a căror integrare nu este configurată în Home Assistant și spune ce trebuie instalat.</item>
     </string-array>
 

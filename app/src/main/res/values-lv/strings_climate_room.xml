@@ -95,6 +95,7 @@
         <item>Unraid: tukša diska vieta vairs netiek uzskatīta par disku, kam nepieciešama uzmanība.</item>
         <item>Immich: savelciet pirkstus, velciet un divreiz pieskarieties, lai tuvinātu fotoattēlu.</item>
         <item>Jauni logrīki: GitHub, Uptime Kuma un UptimeRobot monitori, Xbox, Speedtest, UPS un Radio Browser.</item>
+        <item>Pusplatuma un trešdaļas platuma mājas laboratorijas kartītes var rādīt attēlu, galvenos skaitļus vai pilnu kartīti, ko iestata izskata iestatījumos.</item>
         <item>Logrīku atlasītājs padara pelēkus logrīkus, kuru integrācija nav iestatīta Home Assistant, un norāda, kas jāinstalē.</item>
     </string-array>
 

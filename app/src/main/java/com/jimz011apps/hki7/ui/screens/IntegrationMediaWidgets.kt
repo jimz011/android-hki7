@@ -119,7 +119,23 @@ internal fun XboxHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel,
         statusColor = if (consoleOn || (console == null && profile?.online == true)) XboxGreen else IwGrey,
         onClick = if (isEditMode || (console == null && profile == null)) null else ({ dialog = true }),
         heroImage = art.takeIf { opts.flag("art", true) },
-        hero = { square -> HomelabHeroValue(profile?.gamerscore?.let { formatNumber(it) } ?: "—", stringResource(R.string.iw_xbox_gamerscore), "mdi:microsoft-xbox", XboxGreen, square) }
+        hero = { square ->
+            // Without art (switched off, or the picture would not load) a playing console says what is on.
+            val playingTitle = nowPlaying?.takeIf { consoleOn || profile?.inGame == true }
+            if (playingTitle != null) HomelabHeroValue(playingTitle, stringResource(R.string.iw_xbox_now_playing), "mdi:microsoft-xbox", XboxGreen, square)
+            else HomelabHeroValue(profile?.gamerscore?.let { formatNumber(it) } ?: "—", stringResource(R.string.iw_xbox_gamerscore), "mdi:microsoft-xbox", XboxGreen, square)
+        },
+        compactStats = if (console == null && profile == null) emptyList() else listOfNotNull(
+            profile?.let { HomelabCompactStat(it.gamerscore?.let { g -> formatNumber(g) } ?: "—", stringResource(R.string.iw_xbox_gamerscore), "mdi:trophy", XboxGreen) },
+            HomelabCompactStat("$onlineFriends/${friends.size}", stringResource(R.string.iw_xbox_friends_online), "mdi:account-multiple", IwBlue).takeIf { friends.isNotEmpty() },
+            profile?.followers?.let { HomelabCompactStat(formatNumber(it), stringResource(R.string.iw_xbox_followers), "mdi:account-heart", IwAmber) },
+            console?.let {
+                HomelabCompactStat(
+                    stringResource(if (consoleOn) R.string.iw_xbox_on else R.string.iw_xbox_off),
+                    it.name, "mdi:microsoft-xbox-controller", if (consoleOn) XboxGreen else IwGrey
+                )
+            } ?: profile?.let { HomelabCompactStat(stringResource(if (it.online) R.string.iw_xbox_online else R.string.iw_xbox_offline), it.gamertag, "mdi:account", if (it.online) XboxGreen else IwGrey) }
+        )
     ) {
         if (console == null && profile == null) {
             HomelabEmptyState("mdi:microsoft-xbox", stringResource(R.string.iw_xbox_none), Modifier.weight(1f))

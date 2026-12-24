@@ -195,4 +195,7 @@
     <string name="iw_radio_find_stations">Find stations</string>
     <string name="iw_radio_hide_browser">Hide stations</string>
     <string name="iw_radio_requirements">Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).</string>
+    <string name="iw_speedtest_testing">Testing…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Testing… %1$d s</string>
 </resources>

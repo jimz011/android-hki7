@@ -14,6 +14,7 @@
         <item>Unraid：空のディスクスロットが要注意ディスクとして数えられなくなりました。</item>
         <item>Immich：ピンチ、ドラッグ、ダブルタップで写真を拡大できます。</item>
         <item>新しいウィジェット：GitHub、Uptime Kuma と UptimeRobot のモニター、Xbox、Speedtest、UPS、Radio Browser。</item>
+        <item>幅 1/2・1/3 のホームラボカードは、外観設定で画像、主要な数値、フルカードのいずれかを表示できます。</item>
         <item>ウィジェット選択画面で、Home Assistant に連携が設定されていないウィジェットはグレー表示になり、何をインストールすべきかが表示されます。</item>
     </string-array>
 

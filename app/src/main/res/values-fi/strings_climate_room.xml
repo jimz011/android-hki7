@@ -112,6 +112,7 @@
         <item>Unraid: tyhjää levypaikkaa ei enää lasketa huomiota vaativaksi levyksi.</item>
         <item>Immich: nipistä, vedä ja kaksoisnapauta zoomataksesi kuvaan.</item>
         <item>Uudet widgetit: GitHub, Uptime Kuma- ja UptimeRobot-valvonnat, Xbox, Speedtest, UPS ja Radio Browser.</item>
+        <item>Puolen ja kolmanneksen levyiset kotilaboratoriokortit voivat näyttää kuvan, tunnusluvut tai koko kortin, valittuna Ulkoasu-asetuksista.</item>
         <item>Widgetin valitsin harmaannuttaa widgetit, joiden integraatiota ei ole määritetty Home Assistantissa, ja kertoo, mitä pitää asentaa.</item>
     </string-array>
 

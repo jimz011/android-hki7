@@ -3076,7 +3076,7 @@
     <string name="metube_status_pending">Aşteptare</string>
     <string name="metube_status_preparing">Pregătirea</string>
     <string name="metube_status_finished">Terminat</string>
-    <string name="metube_status_error">A eșuat</string>
+    <string name="metube_status_error">Eșuate</string>
     <string name="metube_display_subtitle">Afișați pe widget</string>
     <string name="metube_display_queue">Coadă</string>
     <string name="metube_display_recent">Descărcări recente</string>
@@ -3116,7 +3116,7 @@
     <string name="spotify_tab_albums">Albume</string>
     <string name="spotify_tab_recent">Recent</string>
     <string name="spotify_period_today">Astăzi</string>
-    <string name="spotify_period_week">În această săptămână</string>
+    <string name="spotify_period_week">Săptămâna aceasta</string>
     <string name="spotify_period_month">Luna aceasta</string>
     <string name="spotify_period_year">Anul acesta</string>
     <string name="spotify_period_all">Tot timpul</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Nu am putut ajunge la această adresă</string>
     <string name="authentik_remove">Eliminați parola aplicației</string>
     <string name="authentik_remove_body">HKI 7 uită parola aplicației. De asemenea, îl puteți revoca în Authentik.</string>
+    <string name="homelab_compact_title">Într-un card de jumătate sau o treime din lățime</string>
+    <string name="homelab_compact_picture">Imagine</string>
+    <string name="homelab_compact_stats">Cifre cheie</string>
+    <string name="homelab_compact_full">Card complet</string>
+    <string name="homelab_compact_help">Imagine afișează o singură imagine sau un număr mare. Cifre cheie afișează până la patru numere. Card complet afișează aspectul lat micșorat, astfel încât se aplică setările de aspect ale cardului.</string>
+    <string name="homelab_media_week_short">Săptămâna aceasta</string>
+    <string name="homelab_updates_short">Actualizări</string>
+    <string name="homelab_failed_short">Eșuate</string>
     <string name="iw_ago">%1$s în urmă</string>
     <string name="iw_since">din %1$s</string>
     <string name="iw_layout">Aspect</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Găsiți stații</string>
     <string name="iw_radio_hide_browser">Ascunde stațiile</string>
     <string name="iw_radio_requirements">Are nevoie de integrarea Radio Browser în Home Assistant și de un player media care redă fluxuri de internet (Cast, Sonos, Music Assistant și majoritatea difuzoarelor inteligente).</string>
+    <string name="iw_speedtest_testing">Se testează…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Se testează… %1$d s</string>
     <string name="light_preset_add">Salvați ca favorit</string>
     <string name="light_preset_added">Salvat ca favorit</string>
     <string name="light_preset_exists">Deja un favorit</string>
@@ -4508,7 +4519,7 @@
     <string name="widgets_energy_week">Săptămână</string>
     <string name="widgets_energy_month">Lună</string>
     <string name="widgets_energy_year">An</string>
-    <string name="widgets_energy_this_week">În această săptămână</string>
+    <string name="widgets_energy_this_week">Săptămâna aceasta</string>
     <string name="widgets_energy_this_month">Luna aceasta</string>
     <string name="widgets_energy_this_year">Anul acesta</string>
     <string name="widgets_energy_today_lower">astăzi</string>

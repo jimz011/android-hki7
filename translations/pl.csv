@@ -3353,7 +3353,7 @@ metube_start,,Start,Start,
 metube_status_pending,,Waiting,Czekanie,
 metube_status_preparing,,Preparing,Przygotowanie,
 metube_status_finished,,Finished,Gotowy,
-metube_status_error,,Failed,Przegrany,
+metube_status_error,,Failed,Nieudane,
 metube_display_subtitle,,Show on the widget,Pokaż na widżecie,
 metube_display_queue,,Queue,Kolejka,
 metube_display_recent,,Recent downloads,Najnowsze pliki do pobrania,
@@ -3538,6 +3538,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Nie udało się dotrzeć do tego adresu,
 authentik_remove,,Remove app password,Usuń hasło aplikacji,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 zapomniał hasła do aplikacji. Możesz go również odwołać w Authentik.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,Na karcie o połowie lub jednej trzeciej szerokości,
+homelab_compact_picture,,Picture,Obraz,
+homelab_compact_stats,,Key figures,Kluczowe liczby,
+homelab_compact_full,,Full card,Pełna karta,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Obraz pokazuje jeden duży obraz lub liczbę. Kluczowe liczby pokazują do czterech liczb. Pełna karta pokazuje szeroki układ w pomniejszeniu, więc obowiązują ustawienia układu karty.",
+homelab_media_week_short,,This week,W tym tygodniu,
+homelab_updates_short,,Updates,Aktualizacje,
+homelab_failed_short,,Failed,Nieudane,
 iw_ago,,%1$s ago,%1$s temu,app fills in %1$s — keep them
 iw_since,,since %1$s,od %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Układ,
@@ -3718,6 +3726,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,"Znaj
 iw_radio_find_stations,,Find stations,Znajdź stacje,
 iw_radio_hide_browser,,Hide stations,Ukryj stacje,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Wymaga integracji przeglądarki radia w Home Assistant i odtwarzacza multimedialnego odtwarzającego strumienie internetowe (Cast, Sonos, Music Assistant i większość inteligentnych głośników).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Testowanie…,
+iw_speedtest_seconds,,%1$d s,%1$d s,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Testowanie… %1$d s,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Zapisz jako ulubione,
 light_preset_added,,Saved as a favourite,Zapisano jako ulubione,
 light_preset_exists,,Already a favourite,Już ulubiony,
@@ -4168,7 +4179,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid: pusta zatoka dysku nie jest już liczona jako dysk wymagający uwagi.,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: uszczypnij, przeciągnij i dotknij dwukrotnie, aby powiększyć zdjęcie.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Nowe widżety: GitHub, monitory Uptime Kuma i UptimeRobot, Xbox, Speedtest, UPS i Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Selektor widżetów wyszarza widżety, których integracja nie jest skonfigurowana w Home Assistant, i mówi, co zainstalować.",don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Karty home lab o połowie lub jednej trzeciej szerokości mogą pokazywać obraz, kluczowe liczby lub pełną kartę, ustawiane w Wyglądzie.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Selektor widżetów wyszarza widżety, których integracja nie jest skonfigurowana w Home Assistant, i mówi, co zainstalować.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,Podmiot %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d podmioty,app fills in %1$d — keep them
 security_entity_count,few,,%1$d podmioty,

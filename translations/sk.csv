@@ -3353,7 +3353,7 @@ metube_start,,Start,Štart,
 metube_status_pending,,Waiting,Čakanie,
 metube_status_preparing,,Preparing,Príprava,
 metube_status_finished,,Finished,Dokončené,
-metube_status_error,,Failed,Nepodarilo sa,
+metube_status_error,,Failed,Neúspešné,
 metube_display_subtitle,,Show on the widget,Zobraziť na miniaplikácii,
 metube_display_queue,,Queue,Fronta,
 metube_display_recent,,Recent downloads,Nedávne stiahnuté súbory,
@@ -3538,6 +3538,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Nepodarilo sa dosiahnuť túto adresu,
 authentik_remove,,Remove app password,Odstráňte heslo aplikácie,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 zabudne heslo aplikácie. Môžete ho tiež odvolať v Authentiku.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,Na karte s polovičnou alebo tretinovou šírkou,
+homelab_compact_picture,,Picture,Obrázok,
+homelab_compact_stats,,Key figures,Kľúčové čísla,
+homelab_compact_full,,Full card,Celá karta,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Obrázok zobrazí jeden veľký obrázok alebo číslo. Kľúčové čísla zobrazia až štyri čísla. Celá karta zobrazí široké rozloženie zmenšené, takže platia nastavenia rozloženia karty.",
+homelab_media_week_short,,This week,Tento týždeň,
+homelab_updates_short,,Updates,Aktualizácie,
+homelab_failed_short,,Failed,Neúspešné,
 iw_ago,,%1$s ago,pred %1$s,app fills in %1$s — keep them
 iw_since,,since %1$s,od %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Rozloženie,
@@ -3718,6 +3726,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,Nájd
 iw_radio_find_stations,,Find stations,Nájdite stanice,
 iw_radio_hide_browser,,Hide stations,Skryť stanice,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Vyžaduje integráciu prehliadača rádia v Home Assistant a prehrávač médií, ktorý prehráva internetové streamy (Cast, Sonos, Music Assistant a väčšina inteligentných reproduktorov).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Testovanie…,
+iw_speedtest_seconds,,%1$d s,%1$d s,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Testovanie… %1$d s,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Uložiť ako obľúbené,
 light_preset_added,,Saved as a favourite,Uložené ako obľúbené,
 light_preset_exists,,Already a favourite,Už obľúbená,
@@ -4168,7 +4179,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid: prázdny slot disku sa už nepočíta ako disk vyžadujúci pozornosť.,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: stiahnutím prstov, ťahaním a dvojitým ťuknutím priblížite fotku.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Nové widgety: GitHub, monitory Uptime Kuma a UptimeRobot, Xbox, Speedtest, UPS a Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Výber widgetov zašedí widgety, ktorých integrácia nie je v Home Assistant nastavená, a povie, čo nainštalovať.",don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Karty home lab s polovičnou alebo tretinovou šírkou môžu zobraziť obrázok, kľúčové čísla alebo celú kartu, podľa nastavení Vzhľad.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Výber widgetov zašedí widgety, ktorých integrácia nie je v Home Assistant nastavená, a povie, čo nainštalovať.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

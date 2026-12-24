@@ -3076,7 +3076,7 @@
     <string name="metube_status_pending">Čekání</string>
     <string name="metube_status_preparing">Příprava</string>
     <string name="metube_status_finished">Hotovo</string>
-    <string name="metube_status_error">Nepodařilo se</string>
+    <string name="metube_status_error">Neúspěšné</string>
     <string name="metube_display_subtitle">Zobrazit na widgetu</string>
     <string name="metube_display_queue">Fronta</string>
     <string name="metube_display_recent">Nedávné stahování</string>
@@ -3253,6 +3253,14 @@
     <string name="authentik_test_unreachable">Tuto adresu nelze kontaktovat</string>
     <string name="authentik_remove">Odstraňte heslo aplikace</string>
     <string name="authentik_remove_body">HKI 7 zapomene heslo aplikace. Můžete jej také odvolat v Authentiku.</string>
+    <string name="homelab_compact_title">Na kartě s poloviční nebo třetinovou šířkou</string>
+    <string name="homelab_compact_picture">Obrázek</string>
+    <string name="homelab_compact_stats">Klíčová čísla</string>
+    <string name="homelab_compact_full">Celá karta</string>
+    <string name="homelab_compact_help">Obrázek zobrazí jeden velký obrázek nebo číslo. Klíčová čísla zobrazí až čtyři čísla. Celá karta zobrazí široké rozložení zmenšené, takže platí nastavení rozložení karty.</string>
+    <string name="homelab_media_week_short">Tento týden</string>
+    <string name="homelab_updates_short">Aktualizace</string>
+    <string name="homelab_failed_short">Neúspěšné</string>
     <string name="iw_ago">před %1$s</string>
     <string name="iw_since">od %1$s</string>
     <string name="iw_layout">Rozložení</string>
@@ -3433,6 +3441,9 @@
     <string name="iw_radio_find_stations">Najděte stanice</string>
     <string name="iw_radio_hide_browser">Skrýt stanice</string>
     <string name="iw_radio_requirements">Vyžaduje integraci prohlížeče rádia v Home Assistant a přehrávač médií, který přehrává internetové streamy (Cast, Sonos, Music Assistant a většina chytrých reproduktorů).</string>
+    <string name="iw_speedtest_testing">Testování…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Testování… %1$d s</string>
     <string name="light_preset_add">Uložit jako oblíbené</string>
     <string name="light_preset_added">Uloženo jako oblíbené</string>
     <string name="light_preset_exists">Již oblíbené</string>

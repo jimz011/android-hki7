@@ -184,7 +184,13 @@ internal fun MediaHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewModel
         slides = slides,
         hero = { _ ->
             MdiIcon(if (next != null) mediaKindIcon(next.kind) else "mdi:movie-off", tint = appColors.onMuted, size = 44.dp)
-        }
+        },
+        compactStats = if (!bundle.available) emptyList() else listOf(
+            HomelabCompactStat("$thisWeek", stringResource(R.string.homelab_media_week_short), "mdi:calendar-week", MaterialTheme.colorScheme.primary),
+            HomelabCompactStat("${shelf.count { it.kind == MediaKind.EPISODE }}", stringResource(R.string.homelab_media_tab_tv), mediaKindIcon(MediaKind.EPISODE)),
+            HomelabCompactStat("${shelf.count { it.kind == MediaKind.MOVIE }}", stringResource(R.string.homelab_media_tab_movies), mediaKindIcon(MediaKind.MOVIE)),
+            HomelabCompactStat("${shelf.count { it.kind == MediaKind.MUSIC }}", stringResource(R.string.homelab_media_tab_music), mediaKindIcon(MediaKind.MUSIC))
+        )
     ) {
         when {
             !bundle.available -> HomelabEmptyState("mdi:movie-off", stringResource(R.string.homelab_media_none), Modifier.weight(1f))

@@ -2010,7 +2010,7 @@
     <string name="metube_status_pending">Espera</string>
     <string name="metube_status_preparing">Preparante</string>
     <string name="metube_status_finished">Finalizado</string>
-    <string name="metube_status_error">Fallido</string>
+    <string name="metube_status_error">Fallidas</string>
     <string name="metube_display_subtitle">Mostrar en el widget</string>
     <string name="metube_display_queue">Cola</string>
     <string name="metube_display_recent">Descargas recientes</string>
@@ -2187,6 +2187,14 @@
     <string name="authentik_test_unreachable">No se pudo llegar a esta dirección</string>
     <string name="authentik_remove">Quitar contraseña de la aplicación</string>
     <string name="authentik_remove_body">HKI 7 olvida la contraseña de la aplicación. También puedes revocarlo en Authentik.</string>
+    <string name="homelab_compact_title">En una tarjeta de media o un tercio de anchura</string>
+    <string name="homelab_compact_picture">Imagen</string>
+    <string name="homelab_compact_stats">Cifras clave</string>
+    <string name="homelab_compact_full">Tarjeta completa</string>
+    <string name="homelab_compact_help">Imagen muestra una imagen o un número grandes. Cifras clave muestra hasta cuatro números. Tarjeta completa muestra el diseño ancho en pequeño, para que se apliquen los ajustes de diseño de la tarjeta.</string>
+    <string name="homelab_media_week_short">Esta semana</string>
+    <string name="homelab_updates_short">Actualizaciones</string>
+    <string name="homelab_failed_short">Fallidas</string>
     <string name="iw_ago">Hace %1$s</string>
     <string name="iw_since">desde %1$s</string>
     <string name="iw_layout">Diseño</string>
@@ -2367,6 +2375,9 @@
     <string name="iw_radio_find_stations">Buscar estaciones</string>
     <string name="iw_radio_hide_browser">Ocultar estaciones</string>
     <string name="iw_radio_requirements">Necesita la integración del navegador de radio en Home Assistant y un reproductor multimedia que reproduzca transmisiones de Internet (Cast, Sonos, Music Assistant y la mayoría de los parlantes inteligentes).</string>
+    <string name="iw_speedtest_testing">Probando…</string>
+    <string name="iw_speedtest_seconds">%1$d s</string>
+    <string name="iw_speedtest_testing_seconds">Probando… %1$d s</string>
     <string name="light_preset_add">Guardar como favorito</string>
     <string name="light_preset_added">Guardado como favorito</string>
     <string name="light_preset_exists">Ya es un favorito</string>

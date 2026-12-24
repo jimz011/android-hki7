@@ -95,6 +95,7 @@
         <item>Unraid: prázdny slot disku sa už nepočíta ako disk vyžadujúci pozornosť.</item>
         <item>Immich: stiahnutím prstov, ťahaním a dvojitým ťuknutím priblížite fotku.</item>
         <item>Nové widgety: GitHub, monitory Uptime Kuma a UptimeRobot, Xbox, Speedtest, UPS a Radio Browser.</item>
+        <item>Karty home lab s polovičnou alebo tretinovou šírkou môžu zobraziť obrázok, kľúčové čísla alebo celú kartu, podľa nastavení Vzhľad.</item>
         <item>Výber widgetov zašedí widgety, ktorých integrácia nie je v Home Assistant nastavená, a povie, čo nainštalovať.</item>
     </string-array>
 

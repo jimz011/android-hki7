@@ -778,4 +778,12 @@
     <string name="authentik_test_unreachable">Could not reach this address</string>
     <string name="authentik_remove">Remove app password</string>
     <string name="authentik_remove_body">HKI 7 forgets the app password. You can also revoke it in Authentik.</string>
+    <string name="homelab_compact_title">In a half or third-width card</string>
+    <string name="homelab_compact_picture">Picture</string>
+    <string name="homelab_compact_stats">Key figures</string>
+    <string name="homelab_compact_full">Full card</string>
+    <string name="homelab_compact_help">Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.</string>
+    <string name="homelab_media_week_short">This week</string>
+    <string name="homelab_updates_short">Updates</string>
+    <string name="homelab_failed_short">Failed</string>
 </resources>

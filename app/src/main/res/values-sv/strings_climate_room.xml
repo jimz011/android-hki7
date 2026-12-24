@@ -112,6 +112,7 @@
         <item>Unraid: en tom diskplats räknas inte längre som en disk som behöver uppmärksamhet.</item>
         <item>Immich: nyp, dra och dubbeltryck för att zooma in på ett foto.</item>
         <item>Nya widgetar: GitHub, Uptime Kuma- och UptimeRobot-övervakare, Xbox, Speedtest, UPS och Radio Browser.</item>
+        <item>Hemlabbkort med halv eller en tredjedels bredd kan visa en bild, nyckeltal eller hela kortet, inställt under Utseende.</item>
         <item>Widgetväljaren gråar ut widgetar vars integration inte är konfigurerad i Home Assistant och talar om vad som ska installeras.</item>
     </string-array>
 

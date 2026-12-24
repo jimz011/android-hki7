@@ -3330,7 +3330,7 @@ metube_start,,Start,Start,
 metube_status_pending,,Waiting,Čekanje,
 metube_status_preparing,,Preparing,Priprema,
 metube_status_finished,,Finished,Gotovo,
-metube_status_error,,Failed,neuspješno,
+metube_status_error,,Failed,Neuspjelo,
 metube_display_subtitle,,Show on the widget,Prikaži na widgetu,
 metube_display_queue,,Queue,Red čekanja,
 metube_display_recent,,Recent downloads,Nedavna preuzimanja,
@@ -3513,6 +3513,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Nije moguće doći do ove adrese,
 authentik_remove,,Remove app password,Ukloni zaporku aplikacije,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 zaboravio lozinku aplikacije. Možete ga opozvati i u Authentiku.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,Na kartici polovične ili trećinske širine,
+homelab_compact_picture,,Picture,Slika,
+homelab_compact_stats,,Key figures,Ključne brojke,
+homelab_compact_full,,Full card,Cijela kartica,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Slika prikazuje jednu veliku sliku ili broj. Ključne brojke prikazuju do četiri broja. Cijela kartica prikazuje široki raspored umanjen, pa vrijede postavke rasporeda kartice.",
+homelab_media_week_short,,This week,Ovaj tjedan,
+homelab_updates_short,,Updates,Ažuriranja,
+homelab_failed_short,,Failed,Neuspjelo,
 iw_ago,,%1$s ago,prije %1$s,app fills in %1$s — keep them
 iw_since,,since %1$s,od %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Izgled,
@@ -3693,6 +3701,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,Prona
 iw_radio_find_stations,,Find stations,Pronađi postaje,
 iw_radio_hide_browser,,Hide stations,Sakrij postaje,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Potrebna je integracija Radio Browser u Home Assistantu i medijski uređaj koji reproducira internetske streamove (Cast, Sonos, Music Assistant i većina pametnih zvučnika).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Testiranje…,
+iw_speedtest_seconds,,%1$d s,%1$d s,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Testiranje… %1$d s,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Spremi kao omiljeno,
 light_preset_added,,Saved as a favourite,Spremljeno kao omiljeno,
 light_preset_exists,,Already a favourite,Već je omiljeno,
@@ -4102,7 +4113,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid: prazno mjesto za disk više se ne broji kao disk kojem je potrebna pozornost.,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: stisnite prste, povucite i dvaput dodirnite za uvećanje fotografije.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Novi widgeti: GitHub, nadzori Uptime Kuma i UptimeRobot, Xbox, Speedtest, UPS i Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,Birač widgeta zasivljuje widgete čija integracija nije postavljena u Home Assistantu i govori što treba instalirati.,don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Kartice kućnog laboratorija polovične i trećinske širine mogu prikazati sliku, ključne brojke ili cijelu karticu, prema postavkama izgleda.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,Birač widgeta zasivljuje widgete čija integracija nije postavljena u Home Assistantu i govori što treba instalirati.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,

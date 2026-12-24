@@ -14,6 +14,7 @@
         <item>Unraid：空的磁盘插槽不再被算作需要注意的磁盘。</item>
         <item>Immich：双指缩放、拖动和双击即可放大照片。</item>
         <item>新小组件：GitHub、Uptime Kuma 和 UptimeRobot 监控、Xbox、Speedtest、UPS 和 Radio Browser。</item>
+        <item>半宽和三分之一宽的家庭实验室卡片可在“外观”设置中选择显示图片、关键数据或完整卡片。</item>
         <item>小组件选择器会将未在 Home Assistant 中设置对应集成的小组件显示为灰色，并说明需要安装什么。</item>
     </string-array>
 

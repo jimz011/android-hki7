@@ -108,7 +108,13 @@ internal fun DuplicacyHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
                     tint = statusColor, size = if (square) 44.dp else 32.dp
                 )
             }
-        }
+        },
+        compactStats = if (backups.value == null) emptyList() else listOf(
+            HomelabCompactStat("${list.size}", stringResource(R.string.duplicacy_backups), "mdi:backup-restore"),
+            HomelabCompactStat("${list.size - failed}", stringResource(R.string.duplicacy_all_ok), "mdi:cloud-check", ServiceGreen),
+            HomelabCompactStat("$failed", stringResource(R.string.homelab_failed_short), "mdi:cloud-alert", if (failed > 0) ServiceRed else null),
+            HomelabCompactStat("$running", stringResource(R.string.duplicacy_running), "mdi:progress-download", if (running > 0) primary else null)
+        )
     ) {
         if (display == DUPLICACY_DISPLAY_STORAGE) {
             val d = dash.value

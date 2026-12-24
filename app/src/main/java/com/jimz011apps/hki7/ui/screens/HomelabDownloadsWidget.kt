@@ -178,7 +178,19 @@ internal fun DownloadsHomelabCard(widget: HKIHomelabWidget, viewModel: MainViewM
         hero = { square ->
             if (readings.isEmpty()) MdiIcon("mdi:download-off", tint = appColors.onMuted, size = 40.dp)
             else HomelabHeroValue(formatRate(totalDown), stringResource(R.string.homelab_download_speed), "mdi:arrow-down-bold", DownloadGreen, square)
-        }
+        },
+        compactStats = if (readings.isEmpty()) emptyList() else listOf(
+            HomelabCompactStat(formatRate(totalDown), stringResource(R.string.homelab_download_speed), "mdi:arrow-down-bold", DownloadGreen),
+            HomelabCompactStat(formatRate(totalUp), stringResource(R.string.homelab_upload_speed), "mdi:arrow-up-bold", UploadBlue),
+            HomelabCompactStat(
+                formatBytes(readings.mapNotNull { it.remainingBytes }.takeIf { it.isNotEmpty() }?.sum()),
+                stringResource(R.string.homelab_remaining), "mdi:tray-full"
+            ),
+            HomelabCompactStat(
+                readings.mapNotNull { it.itemCount }.takeIf { it.isNotEmpty() }?.sum()?.toString() ?: "—",
+                stringResource(R.string.homelab_items), "mdi:format-list-bulleted"
+            )
+        )
     ) {
         if (readings.isEmpty()) {
             HomelabEmptyState("mdi:download-off", stringResource(R.string.homelab_downloads_none), Modifier.weight(1f))

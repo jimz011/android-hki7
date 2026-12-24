@@ -3488,6 +3488,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Kan dit adres niet bereiken,
 authentik_remove,,Remove app password,App-wachtwoord verwijderen,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 vergeet het app-wachtwoord. Je kunt het ook intrekken in Authentik.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,In een kaart van halve of derde breedte,
+homelab_compact_picture,,Picture,Afbeelding,
+homelab_compact_stats,,Key figures,Kerncijfers,
+homelab_compact_full,,Full card,Volledige kaart,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Afbeelding toont één grote afbeelding of één groot getal. Kerncijfers toont tot vier getallen. Volledige kaart toont de brede indeling verkleind, zodat de indelingsinstellingen van de kaart gelden.",
+homelab_media_week_short,,This week,Deze week,
+homelab_updates_short,,Updates,Updates,
+homelab_failed_short,,Failed,Mislukt,
 iw_ago,,%1$s ago,%1$s geleden,app fills in %1$s — keep them
 iw_since,,since %1$s,sinds %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Indeling,
@@ -3668,6 +3676,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,Zoek 
 iw_radio_find_stations,,Find stations,Zoek stations,
 iw_radio_hide_browser,,Hide stations,Zenders verbergen,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Vereist de Radio Browser-integratie in Home Assistant en een mediaspeler die internetstreams afspeelt (Cast, Sonos, Music Assistant en de meeste slimme luidsprekers).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Testen…,
+iw_speedtest_seconds,,%1$d s,%1$d s,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Testen… %1$d s,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Opslaan als favoriet,
 light_preset_added,,Saved as a favourite,Opgeslagen als favoriet,
 light_preset_exists,,Already a favourite,Nu al een favoriet,
@@ -4036,7 +4047,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid: een lege schijfsleuf telt niet meer als een schijf die aandacht nodig heeft.,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: knijp, sleep en tik twee keer om in te zoomen op een foto.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Nieuwe widgets: GitHub, Uptime Kuma- en UptimeRobot-monitors, Xbox, Speedtest, UPS en Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,De widgetkiezer maakt widgets grijs waarvan de integratie niet in Home Assistant is ingesteld en zegt wat je moet installeren.,don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Homelab-kaarten van halve of derde breedte kunnen een afbeelding, kerncijfers of de volledige kaart tonen, in te stellen bij Weergave.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,De widgetkiezer maakt widgets grijs waarvan de integratie niet in Home Assistant is ingesteld en zegt wat je moet installeren.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,

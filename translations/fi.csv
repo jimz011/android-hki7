@@ -3488,6 +3488,14 @@ authentik_test_not_authentik,,"This address is not behind Authentik, so the app 
 authentik_test_unreachable,,Could not reach this address,Tähän osoitteeseen ei saatu yhteyttä,
 authentik_remove,,Remove app password,Poista sovelluksen salasana,
 authentik_remove_body,,HKI 7 forgets the app password. You can also revoke it in Authentik.,HKI 7 unohtaa sovelluksen salasanan. Voit myös peruuttaa sen Authentikissa.,don't translate HKI 7
+homelab_compact_title,,In a half or third-width card,Puolen tai kolmanneksen levyisessä kortissa,
+homelab_compact_picture,,Picture,Kuva,
+homelab_compact_stats,,Key figures,Tunnusluvut,
+homelab_compact_full,,Full card,Koko kortti,
+homelab_compact_help,,"Picture shows one large picture or number. Key figures shows up to four numbers. Full card shows the wide layout made smaller, so the layout settings of the card apply.","Kuva näyttää yhden suuren kuvan tai luvun. Tunnusluvut näyttää enintään neljä lukua. Koko kortti näyttää leveän asettelun pienennettynä, joten kortin asetteluasetukset ovat voimassa.",
+homelab_media_week_short,,This week,Tällä viikolla,
+homelab_updates_short,,Updates,Päivitykset,
+homelab_failed_short,,Failed,Epäonnistui,
 iw_ago,,%1$s ago,%1$s sitten,app fills in %1$s — keep them
 iw_since,,since %1$s,alkaen %1$s,app fills in %1$s — keep them
 iw_layout,,Layout,Layout,
@@ -3668,6 +3676,9 @@ iw_radio_favourites_hint,,Find stations below and tap the star to add them,Etsi 
 iw_radio_find_stations,,Find stations,Etsi asemat,
 iw_radio_hide_browser,,Hide stations,Piilota asemat,
 iw_radio_requirements,,"Needs the Radio Browser integration in Home Assistant and a media player that plays internet streams (Cast, Sonos, Music Assistant and most smart speakers).","Tarvitsee radioselainintegraation Home Assistant:ssa ja mediasoittimen, joka toistaa Internet-suorat (Cast, Sonos, Music Assistant ja useimmat älykkäät kaiuttimet).",don't translate Home Assistant
+iw_speedtest_testing,,Testing…,Testataan…,
+iw_speedtest_seconds,,%1$d s,%1$d s,app fills in %1$d — keep them
+iw_speedtest_testing_seconds,,Testing… %1$d s,Testataan… %1$d s,app fills in %1$d — keep them
 light_preset_add,,Save as favourite,Tallenna suosikiksi,
 light_preset_added,,Saved as a favourite,Tallennettu suosikiksi,
 light_preset_exists,,Already a favourite,Jo suosikki,
@@ -4036,7 +4047,8 @@ cr_whats_new_1_4_3,10,"Settings › Connection › Home Assistant logs shows Hom
 cr_whats_new_1_4_3,11,Unraid: an empty disk slot no longer counts as a disk needing attention.,Unraid: tyhjää levypaikkaa ei enää lasketa huomiota vaativaksi levyksi.,
 cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.","Immich: nipistä, vedä ja kaksoisnapauta zoomataksesi kuvaan.",
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Uudet widgetit: GitHub, Uptime Kuma- ja UptimeRobot-valvonnat, Xbox, Speedtest, UPS ja Radio Browser.",
-cr_whats_new_1_4_3,14,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widgetin valitsin harmaannuttaa widgetit, joiden integraatiota ei ole määritetty Home Assistantissa, ja kertoo, mitä pitää asentaa.",don't translate Home Assistant
+cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Puolen ja kolmanneksen levyiset kotilaboratoriokortit voivat näyttää kuvan, tunnusluvut tai koko kortin, valittuna Ulkoasu-asetuksista.",
+cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widgetin valitsin harmaannuttaa widgetit, joiden integraatiota ei ole määritetty Home Assistantissa, ja kertoo, mitä pitää asentaa.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entiteetti,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteetit,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Salli kojelaudan vaihtaminen,
