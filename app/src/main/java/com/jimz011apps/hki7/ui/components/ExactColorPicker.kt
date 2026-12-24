@@ -11,7 +11,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
-import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.input.TextFieldLineLimits
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -344,17 +344,16 @@ private fun NumberField(
     Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
         Box(pickerFieldModifier().fillMaxWidth(), contentAlignment = Alignment.Center) {
             BasicTextField(
-                value = text,
-                onValueChange = { raw ->
+                state = rememberSyncedTextFieldState(text) { raw ->
                     val digits = raw.filter(Char::isDigit).take(3)
                     text = digits
                     digits.toIntOrNull()?.takeIf { it in range }?.let(onValue)
                 },
-                singleLine = true,
+                lineLimits = TextFieldLineLimits.SingleLine,
                 textStyle = TextStyle(color = appColors.onSurface, fontSize = 14.sp, textAlign = TextAlign.Center),
                 cursorBrush = SolidColor(MaterialTheme.colorScheme.primary),
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Done),
-                keyboardActions = KeyboardActions(onDone = { focus.clearFocus() }),
+                onKeyboardAction = { focus.clearFocus() },
                 modifier = Modifier.fillMaxWidth()
             )
         }
@@ -371,13 +370,12 @@ private fun HexField(rgb: List<Int>, onValue: (List<Int>) -> Unit) {
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
         Box(pickerFieldModifier().fillMaxWidth(), contentAlignment = Alignment.Center) {
             BasicTextField(
-                value = text,
-                onValueChange = { raw ->
+                state = rememberSyncedTextFieldState(text) { raw ->
                     val cleaned = raw.uppercase().filter { it == '#' || it in '0'..'9' || it in 'A'..'F' }.take(7)
                     text = cleaned
                     if (cleaned.removePrefix("#").length == 6) parseHexRgb(cleaned)?.let(onValue)
                 },
-                singleLine = true,
+                lineLimits = TextFieldLineLimits.SingleLine,
                 textStyle = TextStyle(color = appColors.onSurface, fontSize = 14.sp, textAlign = TextAlign.Center),
                 cursorBrush = SolidColor(MaterialTheme.colorScheme.primary),
                 keyboardOptions = KeyboardOptions(
@@ -386,10 +384,10 @@ private fun HexField(rgb: List<Int>, onValue: (List<Int>) -> Unit) {
                     imeAction = ImeAction.Done,
                     autoCorrectEnabled = false
                 ),
-                keyboardActions = KeyboardActions(onDone = {
+                onKeyboardAction = {
                     parseHexRgb(text)?.let(onValue)
                     focus.clearFocus()
-                }),
+                },
                 modifier = Modifier.fillMaxWidth()
             )
         }

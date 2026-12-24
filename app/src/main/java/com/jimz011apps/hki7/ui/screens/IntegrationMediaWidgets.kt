@@ -46,6 +46,7 @@ import com.jimz011apps.hki7.ui.components.resolveCameraUrl
 import com.jimz011apps.hki7.ui.components.resolveEntityPictureUrl
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
@@ -503,7 +504,7 @@ internal fun RadioBrowserHomelabCard(widget: HKIHomelabWidget, viewModel: MainVi
         } else {
             Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 stations.forEach { s ->
-                    RadioStationTile(s.title, s.thumbnail?.let { resolveCameraUrl(it, currentUrl) }, isPlaying = playing && player?.attrString("media_title") == s.title) {
+                    RadioStationTile(s.title, s.thumbnail?.let { resolveCameraUrl(it, currentUrl) }, isPlaying = playing && player.attrString("media_title") == s.title) {
                         if (!isEditMode) play("$RADIO_BROWSER_ROOT/${s.id}", null)
                     }
                 }
@@ -678,7 +679,7 @@ internal fun RadioBrowserWidgetOptions(viewModel: MainViewModel, options: Map<St
     if (preview) {
         RadioBrowserTree(
             viewModel,
-            onPlay = { item -> options["player"]?.let { p -> scope.launch { runCatching { playStation(viewModel, p, item.media_content_id.orEmpty(), item.media_content_type) } } } },
+            onPlay = { item -> options["player"]?.let { p -> scope.launch { try { playStation(viewModel, p, item.media_content_id.orEmpty(), item.media_content_type) } catch (e: CancellationException) { throw e } catch (_: Exception) { } } } },
             favourites = stations.map { it.id }.toSet(),
             onToggleFavourite = { item ->
                 val id = item.media_content_id.orEmpty().substringAfterLast('/')

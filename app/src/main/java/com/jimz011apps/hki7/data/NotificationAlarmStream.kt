@@ -155,7 +155,7 @@ internal class AlarmVolumeGuard(
                 current
             } catch (e: Exception) {
                 PushDiagnostics.record("alarm.volume", detail = "raise failed ${PushDiagnostics.describe(e)}")
-                runCatching { saved.set(null) }
+                try { saved.set(null) } catch (_: Exception) { }
                 null
             }
         }

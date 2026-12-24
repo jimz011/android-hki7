@@ -4461,7 +4461,7 @@ fun ButtonConfigDialog(
                             )
                         } else onSave(newConfig)
                     }
-                    if (isClimateEntity) entity?.let { viewModel.saveClimateDialogSettings(it.entity_id, climateSettings) }
+                    if (isClimateEntity) viewModel.saveClimateDialogSettings(entity.entity_id, climateSettings)
                     save(
                         config.copy(
                             name = name.ifBlank { null },
