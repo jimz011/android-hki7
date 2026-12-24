@@ -648,6 +648,8 @@
         <item>Neue Widgets: GitHub, Uptime Kuma- und UptimeRobot-Monitore, Xbox, Speedtest, USV und Radio Browser.</item>
         <item>Homelab-Karten mit halber oder Drittelbreite zeigen ein Bild, Kennzahlen oder die ganze Karte, einstellbar unter Darstellung.</item>
         <item>Die Widget-Auswahl graut Widgets aus, deren Integration in Home Assistant nicht eingerichtet ist, und sagt, was zu installieren ist.</item>
+        <item>Licht-Favoriten erscheinen jetzt auch im Tab Helligkeit.</item>
+        <item>Home-Assistant-Seiten in der App öffnen ihre Dialoge wieder, sodass Integration hinzufügen in den Home-Assistant-Einstellungen funktioniert.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

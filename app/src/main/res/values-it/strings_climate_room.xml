@@ -656,6 +656,8 @@
         <item>Nuovi widget: GitHub, monitor Uptime Kuma e UptimeRobot, Xbox, Speedtest, UPS e Radio Browser.</item>
         <item>Le schede home lab a metà o un terzo di larghezza possono mostrare un\'immagine, i dati principali o la scheda completa, da impostare in Aspetto.</item>
         <item>Il selettore dei widget rende grigi quelli la cui integrazione non è configurata in Home Assistant e indica cosa installare.</item>
+        <item>I preferiti delle luci compaiono anche nella scheda Luminosità.</item>
+        <item>Le pagine di Home Assistant nella app aprono di nuovo le loro finestre di dialogo, quindi Aggiungi integrazione funziona nelle impostazioni di Home Assistant.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

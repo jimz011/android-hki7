@@ -4049,6 +4049,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Új widgetek: GitHub, Uptime Kuma és UptimeRobot monitorok, Xbox, Speedtest, UPS és Radio Browser.",
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","A fél és harmad szélességű home lab kártyák képet, kulcsszámokat vagy a teljes kártyát mutathatják, a Megjelenés beállításokban.",
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"A widgetválasztó kiszürkíti azokat a widgeteket, amelyek integrációja nincs beállítva a Home Assistantben, és megmondja, mit kell telepíteni.",don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,A lámpakedvencek mostantól a Fényerő lapon is megjelennek.,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Az alkalmazás Home Assistant oldalai újra megnyitják a párbeszédablakokat, így az Integráció hozzáadása működik a Home Assistant beállításaiban.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

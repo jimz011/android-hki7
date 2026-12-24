@@ -4049,6 +4049,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Νέα widget: GitHub, παρακολουθήσεις Uptime Kuma και UptimeRobot, Xbox, Speedtest, UPS και Radio Browser.",
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Οι κάρτες home lab μισού ή ενός τρίτου πλάτους μπορούν να δείχνουν εικόνα, βασικά νούμερα ή την πλήρη κάρτα, από τις ρυθμίσεις Εμφάνισης.",
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,Ο επιλογέας widget εμφανίζει με γκρι τα widget των οποίων η ενσωμάτωση δεν έχει ρυθμιστεί στο Home Assistant και λέει τι να εγκαταστήσετε.,don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Τα αγαπημένα φωτισμού εμφανίζονται πλέον και στην καρτέλα Φωτεινότητα.,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Οι σελίδες του Home Assistant στην εφαρμογή ανοίγουν ξανά τα παράθυρα διαλόγου τους, οπότε η Προσθήκη ενσωμάτωσης λειτουργεί στις ρυθμίσεις του Home Assistant.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,

@@ -4049,6 +4049,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.",新小组件：GitHub、Uptime Kuma 和 UptimeRobot 监控、Xbox、Speedtest、UPS 和 Radio Browser。,
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.",半宽和三分之一宽的家庭实验室卡片可在“外观”设置中选择显示图片、关键数据或完整卡片。,
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,小组件选择器会将未在 Home Assistant 中设置对应集成的小组件显示为灰色，并说明需要安装什么。,don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,灯光收藏现在也显示在“亮度”标签页上。,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.",应用内的 Home Assistant 页面可以再次打开对话框，因此 Home Assistant 设置中的“添加集成”又能使用了。,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

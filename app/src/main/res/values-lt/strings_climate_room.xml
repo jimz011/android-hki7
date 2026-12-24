@@ -97,6 +97,8 @@
         <item>Nauji valdikliai: GitHub, Uptime Kuma ir UptimeRobot stebėsenos, Xbox, Speedtest, UPS ir Radio Browser.</item>
         <item>Pusės ir trečdalio pločio namų laboratorijos kortelės gali rodyti paveikslėlį, pagrindinius skaičius arba visą kortelę – tai nustatoma Išvaizdos nustatymuose.</item>
         <item>Valdiklių parinkiklis papilkina valdiklius, kurių integracija nenustatyta Home Assistant, ir nurodo, ką įdiegti.</item>
+        <item>Šviesos mėgstamiausi dabar rodomi ir skirtuke Ryškumas.</item>
+        <item>Programėlės Home Assistant puslapiai vėl atveria dialogo langus, todėl Home Assistant nustatymuose veikia Pridėti integraciją.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

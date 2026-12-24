@@ -4049,6 +4049,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.",新しいウィジェット：GitHub、Uptime Kuma と UptimeRobot のモニター、Xbox、Speedtest、UPS、Radio Browser。,
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.",幅 1/2・1/3 のホームラボカードは、外観設定で画像、主要な数値、フルカードのいずれかを表示できます。,
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,ウィジェット選択画面で、Home Assistant に連携が設定されていないウィジェットはグレー表示になり、何をインストールすべきかが表示されます。,don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,ライトのお気に入りが明るさタブにも表示されます。,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.",アプリ内の Home Assistant ページでダイアログが再び開くようになり、Home Assistant 設定の「統合を追加」が使えます。,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

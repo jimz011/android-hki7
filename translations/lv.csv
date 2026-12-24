@@ -4115,6 +4115,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Jauni logrīki: GitHub, Uptime Kuma un UptimeRobot monitori, Xbox, Speedtest, UPS un Radio Browser.",
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Pusplatuma un trešdaļas platuma mājas laboratorijas kartītes var rādīt attēlu, galvenos skaitļus vai pilnu kartīti, ko iestata izskata iestatījumos.",
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Logrīku atlasītājs padara pelēkus logrīkus, kuru integrācija nav iestatīta Home Assistant, un norāda, kas jāinstalē.",don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Gaismas izlase tagad redzama arī cilnē Spilgtums.,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Lietotnes Home Assistant lapas atkal atver savus dialogus, tāpēc Home Assistant iestatījumos darbojas Pievienot integrāciju.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,

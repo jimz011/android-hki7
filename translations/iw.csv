@@ -4181,6 +4181,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","ווידג'טים חדשים: GitHub, ניטורי Uptime Kuma ו־UptimeRobot, ‏Xbox,‏ Speedtest,‏ UPS ו־Radio Browser.",
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","כרטיסי מעבדה ביתית ברוחב חצי או שליש יכולים להציג תמונה, נתוני מפתח או את הכרטיס המלא, לפי הגדרות המראה.",
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,בורר הווידג'טים מאפיר ווידג'טים שהשילוב שלהם לא הוגדר ב־Home Assistant ומציין מה להתקין.,don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,מועדפי התאורה מוצגים עכשיו גם בכרטיסייה בהירות.,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","דפי Home Assistant באפליקציה פותחים שוב את תיבות הדו-שיח שלהם, כך ש״הוספת שילוב״ עובדת בהגדרות Home Assistant.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

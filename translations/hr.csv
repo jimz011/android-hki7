@@ -4115,6 +4115,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Novi widgeti: GitHub, nadzori Uptime Kuma i UptimeRobot, Xbox, Speedtest, UPS i Radio Browser.",
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Kartice kućnog laboratorija polovične i trećinske širine mogu prikazati sliku, ključne brojke ili cijelu karticu, prema postavkama izgleda.",
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,Birač widgeta zasivljuje widgete čija integracija nije postavljena u Home Assistantu i govori što treba instalirati.,don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Omiljene postavke svjetla sada se prikazuju i na kartici Svjetlina.,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Stranice Home Assistanta u aplikaciji ponovno otvaraju svoje dijaloge, pa Dodaj integraciju radi u postavkama Home Assistanta.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,

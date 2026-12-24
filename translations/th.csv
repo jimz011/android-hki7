@@ -4049,6 +4049,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","วิดเจ็ตใหม่: GitHub, ตัวตรวจสอบ Uptime Kuma และ UptimeRobot, Xbox, Speedtest, UPS และ Radio Browser",
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.",การ์ดโฮมแล็บความกว้างครึ่งหนึ่งและหนึ่งในสามแสดงรูปภาพ ตัวเลขสำคัญ หรือการ์ดเต็มได้ ตั้งค่าได้ในการตั้งค่าลักษณะ,
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,ตัวเลือกวิดเจ็ตจะแสดงวิดเจ็ตเป็นสีเทาเมื่อยังไม่ได้ตั้งค่าการผสานรวมใน Home Assistant และบอกว่าต้องติดตั้งอะไร,don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,รายการโปรดของไฟแสดงในแท็บความสว่างด้วยแล้ว,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.",หน้า Home Assistant ในแอปเปิดกล่องโต้ตอบได้อีกครั้ง จึงใช้เพิ่มการผสานรวมในการตั้งค่า Home Assistant ได้,don't translate Home Assistant
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

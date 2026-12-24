@@ -4049,6 +4049,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Нови уиджети: GitHub, монитори на Uptime Kuma и UptimeRobot, Xbox, Speedtest, UPS и Radio Browser.",
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Картите за домашна лаборатория с половин или една трета ширина могат да показват картина, ключови числа или пълната карта, според настройките за облика.",
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Изборът на уиджети оцветява в сиво уиджетите, чиято интеграция не е настроена в Home Assistant, и казва какво да инсталирате.",don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Любимите настройки на осветлението вече се показват и в раздела Яркост.,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Страниците на Home Assistant в приложението отново отварят диалозите си, така че Добавяне на интеграция работи в настройките на Home Assistant.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,

@@ -97,6 +97,8 @@
         <item>ווידג\'טים חדשים: GitHub, ניטורי Uptime Kuma ו־UptimeRobot, ‏Xbox,‏ Speedtest,‏ UPS ו־Radio Browser.</item>
         <item>כרטיסי מעבדה ביתית ברוחב חצי או שליש יכולים להציג תמונה, נתוני מפתח או את הכרטיס המלא, לפי הגדרות המראה.</item>
         <item>בורר הווידג\'טים מאפיר ווידג\'טים שהשילוב שלהם לא הוגדר ב־Home Assistant ומציין מה להתקין.</item>
+        <item>מועדפי התאורה מוצגים עכשיו גם בכרטיסייה בהירות.</item>
+        <item>דפי Home Assistant באפליקציה פותחים שוב את תיבות הדו-שיח שלהם, כך ש״הוספת שילוב״ עובדת בהגדרות Home Assistant.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

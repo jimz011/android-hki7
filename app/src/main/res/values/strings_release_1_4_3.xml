@@ -26,5 +26,7 @@
         <item>New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.</item>
         <item>Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.</item>
         <item>The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.</item>
+        <item>Light favourites also show on the Brightness tab.</item>
+        <item>Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.</item>
     </string-array>
 </resources>

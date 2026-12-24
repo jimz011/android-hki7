@@ -97,6 +97,8 @@
         <item>Uued vidinad: GitHub, Uptime Kuma ja UptimeRobot monitorid, Xbox, Speedtest, UPS ja Radio Browser.</item>
         <item>Poole ja kolmandiku laiusega kodulabori kaardid võivad näidata pilti, põhinäitajaid või tervet kaarti, valitav välimuse seadetes.</item>
         <item>Vidinavalija muudab halliks vidinad, mille integratsiooni pole Home Assistantis seadistatud, ja ütleb, mida installida.</item>
+        <item>Valguse lemmikud on nüüd ka vahekaardil Heledus.</item>
+        <item>Rakenduse Home Assistanti lehed avavad taas oma dialoogid, nii et Lisa sidumine töötab Home Assistanti seadetes.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

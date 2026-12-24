@@ -648,6 +648,8 @@
         <item>Nieuwe widgets: GitHub, Uptime Kuma- en UptimeRobot-monitors, Xbox, Speedtest, UPS en Radio Browser.</item>
         <item>Homelab-kaarten van halve of derde breedte kunnen een afbeelding, kerncijfers of de volledige kaart tonen, in te stellen bij Weergave.</item>
         <item>De widgetkiezer maakt widgets grijs waarvan de integratie niet in Home Assistant is ingesteld en zegt wat je moet installeren.</item>
+        <item>Lichtfavorieten staan nu ook op het tabblad Helderheid.</item>
+        <item>Home Assistant-pagina’s in de app openen hun dialogen weer, dus Integratie toevoegen werkt in de Home Assistant-instellingen.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

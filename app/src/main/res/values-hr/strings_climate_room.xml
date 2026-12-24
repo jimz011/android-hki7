@@ -97,6 +97,8 @@
         <item>Novi widgeti: GitHub, nadzori Uptime Kuma i UptimeRobot, Xbox, Speedtest, UPS i Radio Browser.</item>
         <item>Kartice kućnog laboratorija polovične i trećinske širine mogu prikazati sliku, ključne brojke ili cijelu karticu, prema postavkama izgleda.</item>
         <item>Birač widgeta zasivljuje widgete čija integracija nije postavljena u Home Assistantu i govori što treba instalirati.</item>
+        <item>Omiljene postavke svjetla sada se prikazuju i na kartici Svjetlina.</item>
+        <item>Stranice Home Assistanta u aplikaciji ponovno otvaraju svoje dijaloge, pa Dodaj integraciju radi u postavkama Home Assistanta.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

@@ -18,7 +18,8 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 
   **Favourites.** The star-plus button at the bottom right of the Color and Temp tabs saves the
   current colour or colour temperature as a round swatch under the wheel or slider. Tap a swatch to
-  set it. Hold one to rearrange: drag swatches into a new order, remove one with **×**, then tap
+  set it. The swatches also show under the Brightness slider, so a favourite is one tap away on any
+  tab. Hold one to rearrange: drag swatches into a new order, remove one with **×**, then tap
   **Done**. Favourites belong to the light, so every button, stack and page that opens it shows the
   same ones, and they are part of a UI backup. A light without favourites shows only the button.
 

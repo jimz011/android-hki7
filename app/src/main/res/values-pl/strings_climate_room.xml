@@ -97,6 +97,8 @@
         <item>Nowe widżety: GitHub, monitory Uptime Kuma i UptimeRobot, Xbox, Speedtest, UPS i Radio Browser.</item>
         <item>Karty home lab o połowie lub jednej trzeciej szerokości mogą pokazywać obraz, kluczowe liczby lub pełną kartę, ustawiane w Wyglądzie.</item>
         <item>Selektor widżetów wyszarza widżety, których integracja nie jest skonfigurowana w Home Assistant, i mówi, co zainstalować.</item>
+        <item>Ulubione ustawienia światła są teraz widoczne także na karcie Jasność.</item>
+        <item>Strony Home Assistant w aplikacji znów otwierają okna dialogowe, więc Dodaj integrację działa w ustawieniach Home Assistant.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

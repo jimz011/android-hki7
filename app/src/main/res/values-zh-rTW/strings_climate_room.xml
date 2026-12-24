@@ -16,6 +16,8 @@
         <item>新小工具：GitHub、Uptime Kuma 和 UptimeRobot 監控、Xbox、Speedtest、UPS 和 Radio Browser。</item>
         <item>半寬和三分之一寬的家庭實驗室卡片可在「外觀」設定中選擇顯示圖片、關鍵數據或完整卡片。</item>
         <item>小工具選擇器會將未在 Home Assistant 中設定對應整合的小工具顯示為灰色，並說明需要安裝什麼。</item>
+        <item>燈光收藏現在也會顯示在「亮度」分頁上。</item>
+        <item>應用程式內的 Home Assistant 頁面可以再次開啟對話框，因此 Home Assistant 設定中的「新增整合」又能使用了。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

@@ -524,6 +524,13 @@ private val FRONTEND_LAYOUT_FIX = """
                 1
             );
             var height = Math.round(viewportHeight) + 'px';
+            // Since frontend 20261223 (PR #57055) every dialog, bottom sheet, picker and the
+            // quick bar takes its height from these two tokens, which are 100dvh and 100svh. In
+            // this WebView those units resolve to 0, so the Add integration sheet (sized
+            // 100dvh - 48px) opened at no height at all and looked like it never appeared.
+            // Pinning the tokens to the measured viewport fixes all of them at the source.
+            document.documentElement.style.setProperty('--ha-dynamic-viewport-height', height, 'important');
+            document.documentElement.style.setProperty('--ha-small-viewport-height', height, 'important');
             document.documentElement.style.setProperty('height', height, 'important');
             document.documentElement.style.setProperty('min-height', height, 'important');
             document.body.style.setProperty('height', height, 'important');
@@ -851,7 +858,18 @@ private val FRONTEND_LAYOUT_FIX = """
                         visit(child, depth + 1);
                     });
                 }
-                visit(ha, 0);
+                // Dialogs (Add integration among them) are siblings of home-assistant-main.
+                // Visit them before the page: a large dashboard can use up the node budget
+                // before the walk reaches a dialog appended after it. Pickers that open a sheet
+                // inside the page are still found in the main pass that follows.
+                var sheetRoots = Array.from(ha.children);
+                if (ha.shadowRoot) {
+                    Array.from(ha.shadowRoot.children).forEach(function(child) {
+                        if (child !== main) sheetRoots.push(child);
+                    });
+                }
+                sheetRoots.forEach(function(root) { visit(root, 1); });
+                if (main) visit(main, 1);
             }
             fixHaBottomSheets();
 

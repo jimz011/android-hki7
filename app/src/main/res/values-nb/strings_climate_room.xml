@@ -114,6 +114,8 @@
         <item>Nye widgeter: GitHub, Uptime Kuma- og UptimeRobot-overvåkere, Xbox, Speedtest, UPS og Radio Browser.</item>
         <item>Hjemmelab-kort med halv eller en tredjedels bredde kan vise et bilde, nøkkeltall eller hele kortet, valgt under Utseende.</item>
         <item>Widgetvelgeren gråer ut widgeter der integrasjonen ikke er satt opp i Home Assistant, og sier hva du må installere.</item>
+        <item>Lysfavoritter vises nå også på fanen Lysstyrke.</item>
+        <item>Home Assistant-sider i appen åpner dialogene sine igjen, så Legg til integrasjon virker i Home Assistant-innstillingene.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

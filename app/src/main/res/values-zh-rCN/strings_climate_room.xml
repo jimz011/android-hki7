@@ -16,6 +16,8 @@
         <item>新小组件：GitHub、Uptime Kuma 和 UptimeRobot 监控、Xbox、Speedtest、UPS 和 Radio Browser。</item>
         <item>半宽和三分之一宽的家庭实验室卡片可在“外观”设置中选择显示图片、关键数据或完整卡片。</item>
         <item>小组件选择器会将未在 Home Assistant 中设置对应集成的小组件显示为灰色，并说明需要安装什么。</item>
+        <item>灯光收藏现在也显示在“亮度”标签页上。</item>
+        <item>应用内的 Home Assistant 页面可以再次打开对话框，因此 Home Assistant 设置中的“添加集成”又能使用了。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

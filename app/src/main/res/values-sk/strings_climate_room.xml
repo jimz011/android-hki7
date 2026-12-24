@@ -97,6 +97,8 @@
         <item>Nové widgety: GitHub, monitory Uptime Kuma a UptimeRobot, Xbox, Speedtest, UPS a Radio Browser.</item>
         <item>Karty home lab s polovičnou alebo tretinovou šírkou môžu zobraziť obrázok, kľúčové čísla alebo celú kartu, podľa nastavení Vzhľad.</item>
         <item>Výber widgetov zašedí widgety, ktorých integrácia nie je v Home Assistant nastavená, a povie, čo nainštalovať.</item>
+        <item>Obľúbené nastavenia svetla sa teraz zobrazujú aj na karte Jas.</item>
+        <item>Stránky Home Assistant v aplikácii opäť otvárajú svoje dialógy, takže Pridať integráciu funguje v nastaveniach Home Assistant.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

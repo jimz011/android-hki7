@@ -114,6 +114,8 @@
         <item>Uudet widgetit: GitHub, Uptime Kuma- ja UptimeRobot-valvonnat, Xbox, Speedtest, UPS ja Radio Browser.</item>
         <item>Puolen ja kolmanneksen levyiset kotilaboratoriokortit voivat näyttää kuvan, tunnusluvut tai koko kortin, valittuna Ulkoasu-asetuksista.</item>
         <item>Widgetin valitsin harmaannuttaa widgetit, joiden integraatiota ei ole määritetty Home Assistantissa, ja kertoo, mitä pitää asentaa.</item>
+        <item>Valojen suosikit näkyvät nyt myös Kirkkaus-välilehdellä.</item>
+        <item>Sovelluksen Home Assistant -sivut avaavat taas valintaikkunansa, joten Lisää integraatio toimii Home Assistant -asetuksissa.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

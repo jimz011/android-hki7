@@ -16,6 +16,8 @@
         <item>Novos widgets: GitHub, monitores Uptime Kuma e UptimeRobot, Xbox, Speedtest, nobreak e Radio Browser.</item>
         <item>Os cartões de home lab de meia ou um terço de largura podem mostrar uma imagem, números principais ou o cartão completo, nas configurações de Aparência.</item>
         <item>O seletor de widgets deixa em cinza os widgets cuja integração não está configurada no Home Assistant e diz o que instalar.</item>
+        <item>Os favoritos de luz também aparecem na aba Brilho.</item>
+        <item>As páginas do Home Assistant no app voltam a abrir suas caixas de diálogo, então Adicionar integração funciona nas configurações do Home Assistant.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

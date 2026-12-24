@@ -4049,6 +4049,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Yeni widget'lar: GitHub, Uptime Kuma ve UptimeRobot monitörleri, Xbox, Speedtest, UPS ve Radio Browser.",
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Yarım ve üçte bir genişlikteki ev laboratuvarı kartları, Görünüm ayarlarından seçilerek bir resim, temel rakamlar veya tam kart gösterebilir.",
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widget seçici, entegrasyonu Home Assistant'ta kurulu olmayan widget'ları griye çevirir ve neyin yükleneceğini söyler.",don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Işık favorileri artık Parlaklık sekmesinde de görünür.,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.",Uygulamadaki Home Assistant sayfaları iletişim kutularını yeniden açıyor; Home Assistant ayarlarında Entegrasyon ekle artık çalışıyor.,don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,

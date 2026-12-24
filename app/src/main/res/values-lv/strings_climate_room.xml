@@ -97,6 +97,8 @@
         <item>Jauni logrīki: GitHub, Uptime Kuma un UptimeRobot monitori, Xbox, Speedtest, UPS un Radio Browser.</item>
         <item>Pusplatuma un trešdaļas platuma mājas laboratorijas kartītes var rādīt attēlu, galvenos skaitļus vai pilnu kartīti, ko iestata izskata iestatījumos.</item>
         <item>Logrīku atlasītājs padara pelēkus logrīkus, kuru integrācija nav iestatīta Home Assistant, un norāda, kas jāinstalē.</item>
+        <item>Gaismas izlase tagad redzama arī cilnē Spilgtums.</item>
+        <item>Lietotnes Home Assistant lapas atkal atver savus dialogus, tāpēc Home Assistant iestatījumos darbojas Pievienot integrāciju.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

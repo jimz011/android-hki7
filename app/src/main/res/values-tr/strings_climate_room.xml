@@ -647,6 +647,8 @@
         <item>Yeni widget\'lar: GitHub, Uptime Kuma ve UptimeRobot monitörleri, Xbox, Speedtest, UPS ve Radio Browser.</item>
         <item>Yarım ve üçte bir genişlikteki ev laboratuvarı kartları, Görünüm ayarlarından seçilerek bir resim, temel rakamlar veya tam kart gösterebilir.</item>
         <item>Widget seçici, entegrasyonu Home Assistant\'ta kurulu olmayan widget\'ları griye çevirir ve neyin yükleneceğini söyler.</item>
+        <item>Işık favorileri artık Parlaklık sekmesinde de görünür.</item>
+        <item>Uygulamadaki Home Assistant sayfaları iletişim kutularını yeniden açıyor; Home Assistant ayarlarında Entegrasyon ekle artık çalışıyor.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

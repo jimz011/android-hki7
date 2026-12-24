@@ -4049,6 +4049,8 @@ cr_whats_new_1_4_3,12,"Immich: pinch, drag and double tap to zoom in on a photo.
 cr_whats_new_1_4_3,13,"New widgets: GitHub, Uptime Kuma and UptimeRobot monitors, Xbox, Speedtest, UPS and Radio Browser.","Nya widgetar: GitHub, Uptime Kuma- och UptimeRobot-övervakare, Xbox, Speedtest, UPS och Radio Browser.",
 cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, key figures or the full card, set in their Appearance settings.","Hemlabbkort med halv eller en tredjedels bredd kan visa en bild, nyckeltal eller hela kortet, inställt under Utseende.",
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,Widgetväljaren gråar ut widgetar vars integration inte är konfigurerad i Home Assistant och talar om vad som ska installeras.,don't translate Home Assistant
+cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Ljusfavoriter visas nu även på fliken Ljusstyrka.,
+cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Home Assistant-sidor i appen öppnar sina dialogrutor igen, så Lägg till integration fungerar i Home Assistant-inställningarna.",don't translate Home Assistant
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillåt byte av instrumentpaneler,

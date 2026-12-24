@@ -114,6 +114,8 @@
         <item>أدوات جديدة: GitHub ومراقبات Uptime Kuma وUptimeRobot وXbox وSpeedtest وUPS وRadio Browser.</item>
         <item>يمكن لبطاقات المختبر المنزلي بنصف العرض أو ثلثه عرض صورة أو الأرقام الرئيسية أو البطاقة الكاملة، حسب إعدادات المظهر.</item>
         <item>يجعل منتقي الأدوات الأدوات التي لم يتم إعداد تكاملها في Home Assistant باللون الرمادي ويوضح ما يجب تثبيته.</item>
+        <item>تظهر مفضلات الإضاءة الآن في علامة تبويب السطوع أيضًا.</item>
+        <item>تفتح صفحات Home Assistant في التطبيق مربعات الحوار مجددًا، لذا تعمل إضافة تكامل في إعدادات Home Assistant.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

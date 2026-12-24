@@ -97,6 +97,8 @@
         <item>Új widgetek: GitHub, Uptime Kuma és UptimeRobot monitorok, Xbox, Speedtest, UPS és Radio Browser.</item>
         <item>A fél és harmad szélességű home lab kártyák képet, kulcsszámokat vagy a teljes kártyát mutathatják, a Megjelenés beállításokban.</item>
         <item>A widgetválasztó kiszürkíti azokat a widgeteket, amelyek integrációja nincs beállítva a Home Assistantben, és megmondja, mit kell telepíteni.</item>
+        <item>A lámpakedvencek mostantól a Fényerő lapon is megjelennek.</item>
+        <item>Az alkalmazás Home Assistant oldalai újra megnyitják a párbeszédablakokat, így az Integráció hozzáadása működik a Home Assistant beállításaiban.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

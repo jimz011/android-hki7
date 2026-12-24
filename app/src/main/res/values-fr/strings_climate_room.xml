@@ -663,6 +663,8 @@
         <item>Nouveaux widgets : GitHub, moniteurs Uptime Kuma et UptimeRobot, Xbox, Speedtest, onduleur et Radio Browser.</item>
         <item>Les cartes home lab de demi ou tiers de largeur peuvent afficher une image, des chiffres clés ou la carte complète, à régler dans Apparence.</item>
         <item>Le sélecteur de widgets grise ceux dont l\'intégration n\'est pas configurée dans Home Assistant et indique quoi installer.</item>
+        <item>Les favoris de lumière s’affichent aussi dans l’onglet Luminosité.</item>
+        <item>Les pages Home Assistant de l’app ouvrent à nouveau leurs boîtes de dialogue : Ajouter une intégration fonctionne dans les réglages Home Assistant.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
