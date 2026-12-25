@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Нажмите на комнату, чтобы убрать ее</string>
     <string name="widgets_vacuum_valetudo_unmapped">Сопоставьте сегменты этого робота с областями в Home Assistant, чтобы убрать комнату, нажав на нее.</string>
     <string name="widgets_vacuum_valetudo_cleaning">Очистка %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Чтобы убрать отдельные комнаты, сопоставьте сегменты этого пылесоса с областями в Home Assistant: настройки объекта, Сопоставьте сегменты пылесоса с областями.</string>
     <string name="widgets_waste_collection_title">Сбор мусора</string>
     <string name="widgets_waste_collection_subtitle">Датчики, календарь и внешний вид</string>
     <string name="widgets_waste_sensor_picture_help">Показываетentity_picture датчика (возврат к значку типа, когда изображение недоступно).</string>

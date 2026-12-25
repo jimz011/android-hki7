@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Πατήστε ένα δωμάτιο για να το καθαρίσετε</string>
     <string name="widgets_vacuum_valetudo_unmapped">Αντιστοιχίστε τα τμήματα αυτού του ρομπότ σε περιοχές στο Home Assistant για να καθαρίσετε ένα δωμάτιο πατώντας το</string>
     <string name="widgets_vacuum_valetudo_cleaning">Καθαρισμός %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Για να καθαρίσετε μονόκλινα δωμάτια, αντιστοιχίστε τα τμήματα αυτού του κενού σε περιοχές στο Home Assistant: ρυθμίσεις οντοτήτων, Αντιστοίχιση τμημάτων κενού σε περιοχές</string>
     <string name="widgets_waste_collection_title">Συλλογή απορριμμάτων</string>
     <string name="widgets_waste_collection_subtitle">Αισθητήρες, ημερολόγιο και εμφάνιση</string>
     <string name="widgets_waste_sensor_picture_help">Εμφανίζει την entity_picture του αισθητήρα (επιστρέφει στο εικονίδιο τύπου όταν δεν υπάρχει διαθέσιμη εικόνα).</string>

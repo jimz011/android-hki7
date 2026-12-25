@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Докоснете стая, за да я почистите</string>
     <string name="widgets_vacuum_valetudo_unmapped">Картографирайте сегментите на този робот към области в Home Assistant, за да почистите стая, като го докоснете</string>
     <string name="widgets_vacuum_valetudo_cleaning">Почистване %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">За да почистите единични стаи, картографирайте сегментите на тази прахосмукачка към области в Home Assistant: настройки на обекта, Картирайте сегментите на вакуума към зони</string>
     <string name="widgets_waste_collection_title">Събиране на отпадъци</string>
     <string name="widgets_waste_collection_subtitle">Сензори, календар и външен вид</string>
     <string name="widgets_waste_sensor_picture_help">Показва entity_picture на сензора (връща се към иконата за тип, когато няма налична картина).</string>

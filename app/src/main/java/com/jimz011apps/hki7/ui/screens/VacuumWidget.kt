@@ -2,6 +2,8 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.stateIntOrNull
+import com.jimz011apps.hki7.data.intAttribute
 import com.jimz011apps.hki7.R
 
 import androidx.compose.ui.platform.LocalResources
@@ -40,6 +42,9 @@ import coil3.compose.AsyncImage
 import coil3.compose.SubcomposeAsyncImage
 import coil3.compose.SubcomposeAsyncImageContent
 import com.jimz011apps.hki7.data.HAEntity
+import com.jimz011apps.hki7.data.vacuumSupports
+import com.jimz011apps.hki7.data.VacuumFeature
+import com.jimz011apps.hki7.data.HAArea
 import com.jimz011apps.hki7.data.HKIButtonConfig
 import com.jimz011apps.hki7.data.HKIButtonStack
 import com.jimz011apps.hki7.ui.MainViewModel
@@ -177,10 +182,14 @@ fun VacuumEntityCard(
         mapCameraEntity?.let { resolveEntityCameraUrl(it, currentUrl, preferLive = false) }
     }
 
+    // Without a picked battery entity, look for the vacuum device's battery sensor: Home
+    // Assistant's vacuum entity no longer carries `battery_level` itself.
+    val cardRegistry = viewModel?.entityRegistry?.collectAsState()?.value.orEmpty()
     val batteryLevel = run {
         val battId = config?.vacuumBatteryEntityId
-        if (!battId.isNullOrBlank()) allEntities.find { it.entity_id == battId }?.state?.toIntOrNull() ?: 0
-        else entity.attributes?.get("battery_level")?.jsonPrimitive?.intOrNull ?: 0
+        if (!battId.isNullOrBlank()) allEntities.find { it.entity_id == battId }?.stateIntOrNull ?: 0
+        else resolveVacuumEntities(config, allEntities, cardRegistry, entity.entity_id).battery?.stateIntOrNull
+            ?: entity.intAttribute("battery_level") ?: 0
     }
     val displayName = config?.name ?: entity.friendlyName ?: entity.entity_id
     val stateTxt = vacuumStateLabel(entity.state)
@@ -372,7 +381,7 @@ fun VacuumStackDialog(
     val config = buttonConfigs[entity.entity_id]
     val entityRegistry by viewModel.entityRegistry.collectAsState()
     LaunchedEffect(Unit) { viewModel.fetchRegistries() }
-    val resolved = remember(config, allEntities, entityRegistry) { resolveVacuumEntities(config, allEntities, entityRegistry) }
+    val resolved = remember(config, allEntities, entityRegistry) { resolveVacuumEntities(config, allEntities, entityRegistry, entity.entity_id) }
     val mapCameraEntity = resolved.map
     val isCleaning = entity.state == "cleaning"
 
@@ -381,8 +390,8 @@ fun VacuumStackDialog(
     val rawMapUrl = mapCameraEntity?.let { resolveEntityCameraUrl(it, currentUrl, preferLive = false) }
     val mapUrl    = rawMapUrl?.let { buildCameraRefreshModel(it, 5, refreshTick) }
 
-    val batteryLevel = resolved.battery?.state?.toFloatOrNull()?.toInt()
-        ?: entity.attributes?.get("battery_level")?.jsonPrimitive?.intOrNull
+    val batteryLevel = resolved.battery?.stateIntOrNull
+        ?: entity.intAttribute("battery_level")
     val fanSpeed     = entity.attributes?.get("fan_speed")?.jsonPrimitive?.contentOrNull ?: ""
     val fanSpeedList = (entity.attributes?.get("fan_speed_list") as? JsonArray)
         ?.mapNotNull { it.jsonPrimitive.contentOrNull } ?: emptyList()
@@ -415,14 +424,17 @@ fun VacuumStackDialog(
         else        -> null
     }
 
-    // Control tabs shown in dialog bottom bar
-    val tabs = listOf(
-        Triple(dockLabel, Icons.Default.Home) { viewModel.vacuumCommand(entity.entity_id, "return_to_base") },
-        Triple(startLabel, Icons.Default.PlayArrow) { viewModel.vacuumCommand(entity.entity_id, "start") },
-        Triple(pauseLabel, Icons.Default.Pause) { viewModel.vacuumCommand(entity.entity_id, "pause") },
-        Triple(stopLabel, Icons.Default.Stop) { viewModel.vacuumCommand(entity.entity_id, "stop") },
-        Triple(locateLabel, Icons.Default.LocationSearching) { viewModel.vacuumSendCommand(entity.entity_id, "locate") }
-    )
+    // Control tabs shown in dialog bottom bar: only the actions this vacuum declares.
+    val tabs = vacuumControlServices(entity).map { service ->
+        val (label, icon) = when (service) {
+            "return_to_base" -> dockLabel to Icons.Default.Home
+            "start" -> startLabel to Icons.Default.PlayArrow
+            "pause" -> pauseLabel to Icons.Default.Pause
+            "stop" -> stopLabel to Icons.Default.Stop
+            else -> locateLabel to Icons.Default.LocationSearching
+        }
+        Triple(label, icon) { viewModel.vacuumCommand(entity.entity_id, service) }
+    }
 
     HKIDialog(
         entity = entity,
@@ -555,7 +567,9 @@ fun VacuumStackDialog(
                     }
                 }
 
-                if (rooms.isNotEmpty()) {
+                if (entity.vacuumSupports(VacuumFeature.CLEAN_AREA)) {
+                    VacuumAreaCleaningSection(entity, viewModel)
+                } else if (rooms.isNotEmpty()) {
                     VacuumRoomsInDialog(rooms, entity, viewModel)
                 }
             } else {
@@ -614,8 +628,11 @@ fun VacuumStackDialog(
                     }
                 }
 
-                // Rooms
-                if (rooms.isNotEmpty()) {
+                // Rooms: Home Assistant areas (2026.3 clean_area) when the vacuum declares it,
+                // otherwise the older integration-specific `rooms` attribute.
+                if (entity.vacuumSupports(VacuumFeature.CLEAN_AREA)) {
+                    VacuumAreaCleaningSection(entity, viewModel)
+                } else if (rooms.isNotEmpty()) {
                     VacuumRoomsInDialog(rooms, entity, viewModel)
                 }
 
@@ -824,6 +841,92 @@ private fun VacuumMapView(mapUrl: String?) {
                 Icon(Icons.Default.Map, null, tint = appColors.onMuted.copy(alpha = 0.3f), modifier = Modifier.size(48.dp))
                 Text(stringResource(R.string.ui_no_map_camera_set_configure_in_button_settings_b54466c), color = appColors.onMuted,
                     style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center)
+            }
+        }
+    }
+}
+
+/** The bottom-bar services a vacuum offers, in display order, following its `supported_features`
+ *  ([vacuumSupports] keeps all of them for an entity that reports none). */
+internal fun vacuumControlServices(entity: HAEntity): List<String> = listOfNotNull(
+    "return_to_base".takeIf { entity.vacuumSupports(VacuumFeature.RETURN_HOME) },
+    "start".takeIf { entity.vacuumSupports(VacuumFeature.START) },
+    "pause".takeIf { entity.vacuumSupports(VacuumFeature.PAUSE) },
+    "stop".takeIf { entity.vacuumSupports(VacuumFeature.STOP) },
+    "locate".takeIf { entity.vacuumSupports(VacuumFeature.LOCATE) }
+)
+
+/** `(area_id, name)` for every Home Assistant area that has vacuum segments mapped to it, sorted
+ *  by name. An area deleted in Home Assistant but still in the mapping shows its id. */
+internal fun vacuumAreaOptions(mapping: Map<String, List<String>>, areas: List<HAArea>): List<Pair<String, String>> {
+    val names = areas.associate { it.area_id to it.name }
+    return mapping.filterValues { it.isNotEmpty() }.keys
+        .map { it to (names[it] ?: it) }
+        .sortedBy { it.second.lowercase(Locale.ROOT) }
+}
+
+/**
+ * Room cleaning for any vacuum that declares `CLEAN_AREA` (Home Assistant 2026.3: Matter,
+ * Roborock, Ecovacs, Valetudo over MQTT, …), with or without a map. The chips are the Home
+ * Assistant areas the user mapped segments to; several can be picked and are sent together as
+ * one `vacuum.clean_area` call. Before any mapping exists the section explains where to set it
+ * up, since `clean_area` refuses to run without one.
+ */
+@Composable
+internal fun VacuumAreaCleaningSection(entity: HAEntity, viewModel: MainViewModel, modifier: Modifier = Modifier) {
+    val appColors = LocalHKIAppColors.current
+    var mapping by remember(entity.entity_id) { mutableStateOf<Map<String, List<String>>?>(null) }
+    LaunchedEffect(entity.entity_id) { mapping = viewModel.vacuumAreaMapping(entity.entity_id) }
+    val areas by viewModel.areas.collectAsState()
+    val selected = remember(entity.entity_id) { mutableStateListOf<String>() }
+    var lastCleaned by remember(entity.entity_id) { mutableStateOf<String?>(null) }
+    val loaded = mapping ?: return
+    val options = vacuumAreaOptions(loaded, areas)
+    if (options.isEmpty()) {
+        Text(
+            stringResource(R.string.widgets_vacuum_area_mapping_missing),
+            modifier = modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 4.dp),
+            style = MaterialTheme.typography.labelSmall,
+            color = appColors.onMuted,
+            textAlign = TextAlign.Center
+        )
+        return
+    }
+    Column(modifier = modifier.padding(horizontal = 16.dp, vertical = 2.dp)) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Text(
+                lastCleaned?.let { stringResource(R.string.widgets_vacuum_valetudo_cleaning, it) }
+                    ?: stringResource(R.string.ui_rooms_3a28d6f),
+                style = MaterialTheme.typography.labelSmall,
+                color = appColors.onMuted,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.weight(1f, fill = false)
+            )
+            if (selected.isNotEmpty()) {
+                TextButton(onClick = {
+                    val picked = options.filter { it.first in selected }
+                    lastCleaned = picked.joinToString(", ") { it.second }
+                    viewModel.vacuumCleanAreas(entity.entity_id, picked.map { it.first })
+                    selected.clear()
+                }, contentPadding = PaddingValues(horizontal = 8.dp, vertical = 0.dp)) {
+                    Icon(Icons.Default.PlayArrow, null, modifier = Modifier.size(12.dp))
+                    Spacer(Modifier.width(2.dp))
+                    Text(stringResource(R.string.ui_clean_selected_43d8dd5), fontSize = 11.sp)
+                }
+            }
+        }
+        LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            items(options) { (id, name) ->
+                FilterChip(
+                    selected = id in selected,
+                    onClick = { if (id in selected) selected.remove(id) else selected.add(id) },
+                    label = { Text(name, fontSize = 11.sp) }
+                )
             }
         }
     }

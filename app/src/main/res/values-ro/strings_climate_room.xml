@@ -99,6 +99,10 @@
         <item>Selectorul de widgeturi le estompează pe cele a căror integrare nu este configurată în Home Assistant și spune ce trebuie instalat.</item>
         <item>Favoritele de lumină apar acum și în fila Luminozitate.</item>
         <item>Paginile Home Assistant din aplicație își deschid din nou dialogurile, așa că Adaugă integrare funcționează în setările Home Assistant.</item>
+        <item>Aspiratoarele care acceptă curățarea zonei lui Home Assistant afișează camerele dvs. în dialogul lor: alegeți una sau mai multe și atingeți Curăță selectat.</item>
+        <item>Fereastra de dialog pentru aspirator afișează numai butoanele pe care robotul dvs. le acceptă, iar Localizați funcționează acum pe roboți precum Valetudo.</item>
+        <item>Cardurile și casetele de dialog ale aspiratorului găsesc singure senzorul bateriei robotului.</item>
+        <item>Jaluzelele, draperiile, luminile și ventilatoarele de la entitățile șablon care raportează numere precum 6.0 arată poziția și nivelul corect.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

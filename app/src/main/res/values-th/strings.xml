@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">แตะห้องเพื่อทำความสะอาด</string>
     <string name="widgets_vacuum_valetudo_unmapped">แมปส่วนของหุ่นยนต์นี้กับพื้นที่ใน Home Assistant เพื่อทำความสะอาดห้องโดยการแตะ</string>
     <string name="widgets_vacuum_valetudo_cleaning">กำลังทำความสะอาด %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">หากต้องการทำความสะอาดห้องเดี่ยว ให้แมปส่วนของเครื่องดูดฝุ่นนี้กับพื้นที่ใน Home Assistant: การตั้งค่าเอนทิตี แมปส่วนของสุญญากาศกับพื้นที่</string>
     <string name="widgets_waste_collection_title">การรวบรวมขยะ</string>
     <string name="widgets_waste_collection_subtitle">เซ็นเซอร์ ปฏิทิน และรูปลักษณ์ภายนอก</string>
     <string name="widgets_waste_sensor_picture_help">แสดงentity_pictureของเซ็นเซอร์ (ถอยกลับไปที่ไอคอนประเภทเมื่อไม่มีรูปภาพ)</string>

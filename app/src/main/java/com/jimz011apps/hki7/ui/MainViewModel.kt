@@ -37,7 +37,6 @@ import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
-import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.doubleOrNull
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.JsonArray
@@ -3583,10 +3582,10 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                 )
         }
         pendingCoverPosition.entries.removeAll { (entityId, pending) ->
-            pending.expiresAt <= now || (byId[entityId]?.attributes?.get("current_position")?.jsonPrimitive?.intOrNull == pending.position && now >= pending.requestedAt + confirmDelay)
+            pending.expiresAt <= now || (byId[entityId]?.coverPosition == pending.position && now >= pending.requestedAt + confirmDelay)
         }
         pendingCoverTilt.entries.removeAll { (entityId, pending) ->
-            pending.expiresAt <= now || (byId[entityId]?.attributes?.get("current_tilt_position")?.jsonPrimitive?.intOrNull == pending.position && now >= pending.requestedAt + confirmDelay)
+            pending.expiresAt <= now || (byId[entityId]?.tiltPosition == pending.position && now >= pending.requestedAt + confirmDelay)
         }
         if (pendingEntityStates.isEmpty() && pendingBrightness.isEmpty() && pendingCoverPosition.isEmpty() && pendingCoverTilt.isEmpty()) return entities
         return entities.map { entity ->
@@ -3804,6 +3803,23 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     }
 
     /**
+     * Home Assistant's segment-to-area mapping for a vacuum as stored (`area_id -> [segment_id]`),
+     * for the dialog's room picker on any `CLEAN_AREA` vacuum (Matter, Roborock, Ecovacs, …), map
+     * or no map. Empty when the user has not mapped segments yet; null when it could not be read.
+     */
+    suspend fun vacuumAreaMapping(entityId: String): Map<String, List<String>>? {
+        val currentClient = client ?: return null
+        return try {
+            currentClient.getVacuumAreaMapping(entityId)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            addLog("Vacuum area mapping fetch failed: ${e.message}")
+            null
+        }
+    }
+
+    /**
      * Starts a room clean. Note this is `vacuum.clean_area` with Home Assistant **area** ids, not
      * `vacuum.send_command`: Valetudo's MQTT autodiscovery never declares `send_command` in
      * `supported_features`, so that call is rejected outright. HA translates the areas to Valetudo
@@ -3826,10 +3842,6 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
                 addLog("Vacuum clean_area failed: ${e.message}")
             }
         }
-    }
-
-    fun vacuumSendCommand(entityId: String, command: String) {
-        callService("vacuum", "send_command", HAServiceCall(entity_id = entityId, command = command))
     }
 
     fun updateEnergyConfig(pageKey: String, config: HKIEnergyConfig) {

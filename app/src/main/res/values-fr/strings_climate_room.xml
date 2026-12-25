@@ -665,6 +665,10 @@
         <item>Le sélecteur de widgets grise ceux dont l\'intégration n\'est pas configurée dans Home Assistant et indique quoi installer.</item>
         <item>Les favoris de lumière s’affichent aussi dans l’onglet Luminosité.</item>
         <item>Les pages Home Assistant de l’app ouvrent à nouveau leurs boîtes de dialogue : Ajouter une intégration fonctionne dans les réglages Home Assistant.</item>
+        <item>Les aspirateurs prenant en charge le nettoyage de zone de Home Assistant répertorient vos pièces dans leur boîte de dialogue : choisissez-en une ou plusieurs et appuyez sur Nettoyer la sélection.</item>
+        <item>La boîte de dialogue de l\'aspirateur affiche uniquement les boutons pris en charge par votre robot, et Localiser fonctionne désormais sur des robots tels que Valetudo.</item>
+        <item>Les cartes et boîtes de dialogue de l\'aspirateur trouvent automatiquement le capteur de batterie du robot.</item>
+        <item>Les stores, rideaux, lumières et ventilateurs des entités modèles qui rapportent des numéros tels que 6.0 indiquent la bonne position et le bon niveau.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

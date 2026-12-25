@@ -18,6 +18,10 @@
         <item>小工具選擇器會將未在 Home Assistant 中設定對應整合的小工具顯示為灰色，並說明需要安裝什麼。</item>
         <item>燈光收藏現在也會顯示在「亮度」分頁上。</item>
         <item>應用程式內的 Home Assistant 頁面可以再次開啟對話框，因此 Home Assistant 設定中的「新增整合」又能使用了。</item>
+        <item>支援 Home Assistant 區域清潔的吸塵器會在對話方塊中列出您的房間：選擇一個或多個房間，然後點擊清潔所選房間。</item>
+        <item>吸塵器對話方塊僅顯示機器人支援的按鈕，「定位」現在適用於 Valetudo 等機器人。</item>
+        <item>吸塵器卡和對話框自行找到機器人的電池感測器。</item>
+        <item>來自報告數字（例如 6.0）的模板實體的百葉窗、窗簾、燈光和風扇顯示了正確的位置和等級。</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

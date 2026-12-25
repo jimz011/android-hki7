@@ -4051,6 +4051,10 @@ cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, k
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,위젯 선택기에서 Home Assistant에 통합이 설정되지 않은 위젯은 회색으로 표시되고 무엇을 설치해야 하는지 알려 줍니다.,don't translate Home Assistant
 cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,조명 즐겨찾기가 밝기 탭에도 표시됩니다.,
 cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.",앱의 Home Assistant 페이지에서 대화 상자가 다시 열리므로 Home Assistant 설정에서 통합 추가를 사용할 수 있습니다.,don't translate Home Assistant
+cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list your rooms in their dialog: pick one or more and tap Clean selected.,Home Assistant님의 공간 청소를 지원하는 진공 청소기는 대화상자에 방을 나열합니다. 하나 이상을 선택하고 선택한 항목 청소를 탭하세요.,don't translate Home Assistant
+cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",진공청소기 대화상자에는 로봇이 지원하는 버튼만 표시되며 이제 찾기는 Valetudo과 같은 로봇에서 작동합니다.,don't translate Valetudo
+cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,진공청소기 카드와 대화상자는 로봇의 배터리 센서를 스스로 찾습니다.,
+cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","6.0과 같은 숫자를 보고하는 템플릿 엔터티의 블라인드, 커튼, 조명 및 팬은 올바른 위치와 레벨을 표시합니다.",
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,
@@ -4789,6 +4793,7 @@ widgets_vacuum_valetudo_decode_failed,,No Valetudo map data in this camera entit
 widgets_vacuum_valetudo_tap_hint,,Tap a room to clean it,방을 탭하여 청소,
 widgets_vacuum_valetudo_unmapped,,Map this robot's segments to areas in Home Assistant to clean a room by tapping it,탭해서 방을 청소하려면 Home Assistant에서 이 로봇의 세그먼트를 영역에 매핑하세요,don't translate Home Assistant
 widgets_vacuum_valetudo_cleaning,,Cleaning %1$s,%1$s 청소 중,app fills in %1$s — keep them
+widgets_vacuum_area_mapping_missing,,"To clean single rooms, map this vacuum's segments to areas in Home Assistant: entity settings, Map vacuum segments to areas","1인실을 청소하려면 이 진공청소기의 세그먼트를 Home Assistant의 영역에 매핑하세요. 엔터티 설정, 진공청소기 세그먼트를 영역에 매핑하세요.",don't translate Home Assistant
 widgets_waste_collection_title,,Waste collection,폐기물 수거,
 widgets_waste_collection_subtitle,,"Sensors, calendar, and appearance","센서, 달력 및 외관",
 widgets_waste_sensor_picture_help,,Shows the sensor’s entity_picture (falls back to the type icon when no picture is available).,센서의 엔터티_그림을 표시합니다(사진을 사용할 수 없으면 유형 아이콘으로 대체).,

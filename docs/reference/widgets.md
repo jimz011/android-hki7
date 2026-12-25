@@ -20,7 +20,7 @@ Assistant and needs no extra integration.
 | **Button** | One entity as a card: icon, name and state, with tap, double-tap and hold actions | Layout (standard, square, tile, centered), elements shown, state line (state, attribute or countdown), power usage, actions, lock, domain extras | Any entity |
 | **Action button** | A button without an entity: a name, an icon and an action | Tap, double-tap and hold action (navigate, call a Home Assistant action, open a URL, open a custom popup), layout, icon | Nothing |
 | **Button stack** | A grid of buttons under an optional heading | Columns, heading text and icon and centring, show icon / name / state for every child, icon size, collapsible, start collapsed | Any entity |
-| **Vacuum** | One robot vacuum with its map or picture, battery, water tank and bin | How it renders (static image, live camera or image URL), map, battery, water and bin entities | A `vacuum.*` entity; a live map needs [Valetudo](../guide/widgets.md#vacuum) or a map camera |
+| **Vacuum** | One robot vacuum with its map or picture, battery, water tank and bin | How it renders (static image, live camera or image URL), map, battery, water and bin entities | A `vacuum.*` entity; a live map needs [Valetudo](../guide/widgets.md#vacuum) or a map camera; room cleaning in the dialog needs Home Assistant 2026.3 area cleaning with segments mapped to areas |
 | **Vacuum stack** | Several vacuums with their maps and battery status | Vacuums, columns, the same rendering options per vacuum | A `vacuum.*` entity |
 | **Adaptive Lighting** | Controls for the Adaptive Lighting profiles in a room | Profiles (select all / deselect all), layout (full or double row), centring | [Adaptive Lighting](https://github.com/basnijholt/adaptive-lighting) (HACS) |
 

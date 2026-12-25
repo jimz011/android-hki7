@@ -650,6 +650,10 @@
         <item>De widgetkiezer maakt widgets grijs waarvan de integratie niet in Home Assistant is ingesteld en zegt wat je moet installeren.</item>
         <item>Lichtfavorieten staan nu ook op het tabblad Helderheid.</item>
         <item>Home Assistant-pagina’s in de app openen hun dialogen weer, dus Integratie toevoegen werkt in de Home Assistant-instellingen.</item>
+        <item>Stofzuigers die de gebiedsreiniging van Home Assistant ondersteunen, vermelden uw kamers in hun dialoogvenster: kies er een of meer en tik op Selectie reinigen.</item>
+        <item>Het stofzuigerdialoogvenster toont alleen de knoppen die uw robot ondersteunt, en Lokaliseren werkt nu op robots zoals Valetudo.</item>
+        <item>Stofzuigerkaarten en dialoogvensters vinden zelf de batterijsensor van de robot.</item>
+        <item>Jaloezieën, gordijnen, verlichting en ventilatoren van sjabloonentiteiten die cijfers zoals 6.0 rapporteren, geven de juiste positie en niveau weer.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

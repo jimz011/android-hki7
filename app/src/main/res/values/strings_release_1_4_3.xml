@@ -28,5 +28,9 @@
         <item>The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.</item>
         <item>Light favourites also show on the Brightness tab.</item>
         <item>Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.</item>
+        <item>Vacuums that support Home Assistant\'s area cleaning list your rooms in their dialog: pick one or more and tap Clean selected.</item>
+        <item>The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.</item>
+        <item>Vacuum cleaner cards and dialogs find the robot\'s battery sensor on their own.</item>
+        <item>Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.</item>
     </string-array>
 </resources>

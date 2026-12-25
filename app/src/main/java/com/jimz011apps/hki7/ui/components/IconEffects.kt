@@ -20,7 +20,6 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import com.jimz011apps.hki7.data.HAEntity
-import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonPrimitive
 
 /**
@@ -137,7 +136,7 @@ fun IconEffect.forIconSlug(iconSlug: String?): IconEffect =
 private fun spinPeriodMillis(entity: HAEntity?): Int {
     return when (entity?.entity_id?.substringBefore('.')) {
         "fan" -> {
-            val pct = entity.attributes?.get("percentage")?.jsonPrimitive?.intOrNull?.coerceIn(0, 100)
+            val pct = entity.fanPercentage?.coerceIn(0, 100)
             if (pct != null) (2400 - (pct / 100f) * 1700).toInt() else 1400
         }
         "vacuum" -> 1600

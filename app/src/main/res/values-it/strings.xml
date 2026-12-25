@@ -2760,6 +2760,7 @@
     <string name="weather_animate_forecast_description">Le righe giornaliere e orarie, nella finestra di dialogo e nel dashboard.</string>
     <string name="weather_animate_widget">Widget meteo</string>
     <string name="weather_animate_widget_description">La scheda meteo sul cruscotto stesso.</string>
+    <string name="widgets_vacuum_area_mapping_missing">Per pulire singole stanze, mappa i segmenti di questo vuoto alle aree in Home Assistant: impostazioni entità, Mappa i segmenti di vuoto alle aree</string>
     <string name="ui_people_dialog_title">Persone</string>
     <string name="widgets_f1_title">Formula 1</string>
     <string name="widgets_f1_subtitle">Fine settimana di gara, classifiche e risultati</string>

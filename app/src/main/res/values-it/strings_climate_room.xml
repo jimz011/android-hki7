@@ -658,6 +658,10 @@
         <item>Il selettore dei widget rende grigi quelli la cui integrazione non è configurata in Home Assistant e indica cosa installare.</item>
         <item>I preferiti delle luci compaiono anche nella scheda Luminosità.</item>
         <item>Le pagine di Home Assistant nella app aprono di nuovo le loro finestre di dialogo, quindi Aggiungi integrazione funziona nelle impostazioni di Home Assistant.</item>
+        <item>Gli aspirapolvere che supportano la pulizia dell\'area di Home Assistant elencano le tue stanze nella loro finestra di dialogo: scegline una o più e tocca Pulisci selezionati.</item>
+        <item>La finestra di dialogo dell\'aspirapolvere mostra solo i pulsanti supportati dal tuo robot e Localizza ora funziona su robot come Valetudo.</item>
+        <item>Le schede e le finestre di dialogo dell\'aspirapolvere rilevano autonomamente il sensore della batteria del robot.</item>
+        <item>Persiane, tende, luci e ventilatori provenienti da entità modello che riportano numeri come 6.0 mostrano la posizione e il livello corretti.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

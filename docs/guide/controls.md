@@ -63,8 +63,14 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 
 **Vacuums**
 
-: Start, pause, return, fan speed, and — for [Valetudo](https://valetudo.cloud/) robots — a live
-  cleaning map with per-segment cleaning.
+: Start, pause, stop, return, locate and fan speed, each shown only when the vacuum supports
+  it, and — for [Valetudo](https://valetudo.cloud/) robots — a live cleaning map with per-segment
+  cleaning. **Rooms**: a vacuum that supports Home Assistant's area cleaning (2026.3 and later:
+  Matter, Roborock, Ecovacs, Valetudo and others) lists the Home Assistant areas its segments are
+  mapped to. Pick one or more and tap **Clean selected**; HKI 7 calls `vacuum.clean_area` with
+  their area ids. The mapping is made in Home Assistant, in the vacuum's entity settings under
+  **Map vacuum segments to areas**; until it exists the dialog says so. Robots without area
+  cleaning keep the integration's own room list, when it has one.
 
 **Humidifiers**
 
@@ -247,7 +253,8 @@ it there.
 ## Vacuum
 
 Every vacuum in the house: state, battery, water and bin, controls, and live maps for Valetudo
-robots.
+robots. A vacuum's dialog lists **Rooms** to clean when it supports Home Assistant's area cleaning
+(see [Vacuums](#vacuums) above).
 
 ## Battery
 

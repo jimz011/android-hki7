@@ -99,6 +99,10 @@
         <item>Selektor widżetów wyszarza widżety, których integracja nie jest skonfigurowana w Home Assistant, i mówi, co zainstalować.</item>
         <item>Ulubione ustawienia światła są teraz widoczne także na karcie Jasność.</item>
         <item>Strony Home Assistant w aplikacji znów otwierają okna dialogowe, więc Dodaj integrację działa w ustawieniach Home Assistant.</item>
+        <item>Odkurzacze obsługujące sprzątanie obszaru Home Assistant wyświetlają listę pokoi w oknie dialogowym: wybierz jeden lub więcej i kliknij Wyczyść wybrane.</item>
+        <item>Okno dialogowe odkurzacza pokazuje tylko przyciski obsługiwane przez robota, a funkcja Locate działa teraz na robotach takich jak Valetudo.</item>
+        <item>Karty i okna dialogowe odkurzacza samodzielnie wyszukują czujnik akumulatora robota.</item>
+        <item>Żaluzje, zasłony, światła i wentylatory z elementów szablonu, które zgłaszają liczby takie jak 6,0, pokazują właściwą pozycję i poziom.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

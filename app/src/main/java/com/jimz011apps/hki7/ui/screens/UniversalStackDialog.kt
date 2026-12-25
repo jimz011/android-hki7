@@ -34,6 +34,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.jimz011apps.hki7.data.HAEntity
+import com.jimz011apps.hki7.data.vacuumSupports
+import com.jimz011apps.hki7.data.VacuumFeature
 import com.jimz011apps.hki7.data.HAServiceCall
 import com.jimz011apps.hki7.data.HKIButtonConfig
 import com.jimz011apps.hki7.ui.MainViewModel
@@ -107,7 +109,7 @@ fun UniversalStackDialog(
             "cover" -> append(
                 stringResource(
                     R.string.universal_cover_status,
-                    entity.attributes?.get("current_position")?.jsonPrimitive?.intOrNull ?: 0,
+                    entity.coverPosition ?: 0,
                     entity.localizedStateLabel()
                 )
             )
@@ -152,13 +154,16 @@ fun UniversalStackDialog(
                 })
             }
         }
-        "vacuum" -> listOf(
-            Triple(dockLabel, Icons.Default.Home) { viewModel.vacuumCommand(entity.entity_id, "return_to_base") },
-            Triple(startLabel, Icons.Default.PlayArrow) { viewModel.vacuumCommand(entity.entity_id, "start") },
-            Triple(pauseLabel, Icons.Default.Pause) { viewModel.vacuumCommand(entity.entity_id, "pause") },
-            Triple(stopLabel, Icons.Default.Stop) { viewModel.vacuumCommand(entity.entity_id, "stop") },
-            Triple(locateLabel, Icons.Default.LocationSearching) { viewModel.vacuumSendCommand(entity.entity_id, "locate") }
-        )
+        "vacuum" -> vacuumControlServices(entity).map { service ->
+            val (label, icon) = when (service) {
+                "return_to_base" -> dockLabel to Icons.Default.Home
+                "start" -> startLabel to Icons.Default.PlayArrow
+                "pause" -> pauseLabel to Icons.Default.Pause
+                "stop" -> stopLabel to Icons.Default.Stop
+                else -> locateLabel to Icons.Default.LocationSearching
+            }
+            Triple(label, icon) { viewModel.vacuumCommand(entity.entity_id, service) }
+        }
         else -> emptyList()
     }
 
@@ -371,7 +376,7 @@ private fun UniversalLockContent(entity: HAEntity, viewModel: MainViewModel, doo
 @Composable
 private fun UniversalCoverContent(entity: HAEntity, viewModel: MainViewModel) {
     val appColors = LocalHKIAppColors.current
-    val pos = entity.attributes?.get("current_position")?.jsonPrimitive?.intOrNull ?: 0
+    val pos = entity.coverPosition ?: 0
     var local by remember(entity.entity_id) { mutableFloatStateOf(pos / 100f) }
     var draggingPosition by remember(entity.entity_id) { mutableStateOf(false) }
     var draggingTilt by remember(entity.entity_id) { mutableStateOf(false) }
@@ -454,7 +459,7 @@ private fun UniversalVacuumContent(entity: HAEntity, config: HKIButtonConfig?, a
     val appColors = LocalHKIAppColors.current
     val entityRegistry by viewModel.entityRegistry.collectAsState()
     LaunchedEffect(Unit) { viewModel.fetchRegistries() }
-    val resolved = remember(config, allEntities, entityRegistry) { resolveVacuumEntities(config, allEntities, entityRegistry) }
+    val resolved = remember(config, allEntities, entityRegistry) { resolveVacuumEntities(config, allEntities, entityRegistry, entity.entity_id) }
     val mapCameraEntity = resolved.map
     var tick by remember { mutableIntStateOf(0) }
     val isCleaning = entity.state == "cleaning"

@@ -69,6 +69,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Tap a room to clean it</string>
     <string name="widgets_vacuum_valetudo_unmapped">Map this robot\'s segments to areas in Home Assistant to clean a room by tapping it</string>
     <string name="widgets_vacuum_valetudo_cleaning">Cleaning %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">To clean single rooms, map this vacuum\'s segments to areas in Home Assistant: entity settings, Map vacuum segments to areas</string>
 
     <string name="widgets_waste_collection_title">Waste collection</string>
     <string name="widgets_waste_collection_subtitle">Sensors, calendar, and appearance</string>

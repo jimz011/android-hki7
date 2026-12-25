@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">اضغط على غرفة لتنظيفها</string>
     <string name="widgets_vacuum_valetudo_unmapped">قم بتعيين أجزاء هذا الروبوت إلى مناطق في Home Assistant لتنظيف الغرفة من خلال النقر عليها</string>
     <string name="widgets_vacuum_valetudo_cleaning">التنظيف %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">لتنظيف الغرف الفردية، قم بتعيين شرائح المكنسة الكهربائية إلى مناطق في Home Assistant: إعدادات الكيان، قم بتعيين شرائح المكنسة الكهربائية إلى المناطق</string>
     <string name="widgets_waste_collection_title">جمع النفايات</string>
     <string name="widgets_waste_collection_subtitle">أجهزة الاستشعار والتقويم والمظهر</string>
     <string name="widgets_waste_sensor_picture_help">يعرض صورة كيان المستشعر (تعود إلى أيقونة النوع في حالة عدم توفر صورة).</string>

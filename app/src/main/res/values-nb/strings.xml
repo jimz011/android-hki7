@@ -4240,6 +4240,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Trykk på et rom for å rengjøre det</string>
     <string name="widgets_vacuum_valetudo_unmapped">Kartlegg denne robotens segmenter til områder i Home Assistant for å rengjøre et rom ved å trykke på den</string>
     <string name="widgets_vacuum_valetudo_cleaning">Rengjøring %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">For å rengjøre enkeltrom, kartlegg denne støvsugerens segmenter til områder i Home Assistant: enhetsinnstillinger, Kartlegg vakuumsegmenter til områder</string>
     <string name="widgets_waste_collection_title">Innsamling av avfall</string>
     <string name="widgets_waste_collection_subtitle">Sensorer, kalender og utseende</string>
     <string name="widgets_waste_sensor_picture_help">Viser sensorens entity_picture (faller tilbake til typeikonet når ingen bilde er tilgjengelig).</string>

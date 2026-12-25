@@ -88,6 +88,47 @@ fun isSyntheticItemId(entityId: String): Boolean =
 val JsonElement.jsonPrimitiveOrNull: JsonPrimitive?
     get() = this as? JsonPrimitive
 
+/** Reads a whole number that Home Assistant may send as `6`, `6.0`, `"6"` or `"6.0"`.
+ *
+ *  Template entities and some integrations report integer attributes as floats (a template cover
+ *  sends `current_position: 6.0`), and kotlinx's `intOrNull` / `String.toIntOrNull()` return null
+ *  for those. Fractions round half away from zero (`6.5` → 7, `-6.5` → -7), values outside the
+ *  Int range clamp to it, and blanks, NaN, infinities and non-numeric text give null. */
+fun String.toHaIntOrNull(): Int? {
+    val text = trim()
+    if (text.isEmpty()) return null
+    text.toIntOrNull()?.let { return it }
+    val value = text.toDoubleOrNull() ?: return null
+    if (!value.isFinite()) return null
+    val rounded = if (value < 0) -Math.round(-value) else Math.round(value)
+    return rounded.coerceIn(Int.MIN_VALUE.toLong(), Int.MAX_VALUE.toLong()).toInt()
+}
+
+/** The scalar's text, with a whole float such as `2.0` written as `2` ("Season 2", not "Season 2.0").
+ *  Other text, fractions included, is returned unchanged; JSON null gives null. */
+val JsonPrimitive.wholeNumberText: String?
+    get() {
+        val text = contentOrNull ?: return null
+        val value = text.toDoubleOrNull()?.takeIf { it.isFinite() && it % 1.0 == 0.0 } ?: return text
+        return if (text.toLongOrNull() != null) text else value.toLong().toString()
+    }
+
+/** [toHaIntOrNull] for a JSON scalar: numbers and numeric strings both count, `null` does not. */
+val JsonPrimitive.haIntOrNull: Int?
+    get() = if (this is JsonNull) null else content.toHaIntOrNull()
+
+/** [toHaIntOrNull] for any JSON element; objects and arrays give null instead of throwing. */
+val JsonElement?.haIntOrNull: Int?
+    get() = (this as? JsonPrimitive)?.haIntOrNull
+
+/** The named attribute as a whole number, accepting the float forms described at [toHaIntOrNull]. */
+fun HAEntity.intAttribute(name: String): Int? = attributes?.get(name).haIntOrNull
+
+/** The entity state as a whole number (`"85"` and `"85.0"` both give 85), or null when it is not
+ *  numeric, e.g. `unavailable`. */
+val HAEntity.stateIntOrNull: Int?
+    get() = state.toHaIntOrNull()
+
 @Serializable
 @Immutable
 data class HAEntity(
@@ -143,21 +184,21 @@ data class HAEntity(
         get() = attributes?.get("media_artist")?.jsonPrimitiveOrNull?.contentOrNull
 
     val brightness: Int?
-        get() = attributes?.get("brightness")?.jsonPrimitiveOrNull?.intOrNull
+        get() = attributes?.get("brightness").haIntOrNull
 
     val colorTempKelvin: Int?
-        get() = attributes?.get("color_temp_kelvin")?.jsonPrimitiveOrNull?.intOrNull
+        get() = attributes?.get("color_temp_kelvin").haIntOrNull
 
     val minKelvin: Int?
-        get() = attributes?.get("min_color_temp_kelvin")?.jsonPrimitiveOrNull?.intOrNull
+        get() = attributes?.get("min_color_temp_kelvin").haIntOrNull
         
     val maxKelvin: Int?
-        get() = attributes?.get("max_color_temp_kelvin")?.jsonPrimitiveOrNull?.intOrNull
+        get() = attributes?.get("max_color_temp_kelvin").haIntOrNull
 
     val rgbColor: List<Int>?
         get() {
             val arr = attributes?.get("rgb_color") as? JsonArray
-            return arr?.mapNotNull { it.jsonPrimitiveOrNull?.intOrNull }
+            return arr?.mapNotNull { it.haIntOrNull }
         }
 
     val effect: String?
@@ -221,15 +262,18 @@ data class HAEntity(
     val swingHorizontalModes: List<String>
         get() = (attributes?.get("swing_horizontal_modes") as? JsonArray)?.mapNotNull { it.jsonPrimitiveOrNull?.contentOrNull }.orEmpty()
 
-    // ── cover: tilt ──────────────────────────────────────────────────────────
+    // ── cover: position and tilt ─────────────────────────────────────────────
+    /** `current_position` (0 closed … 100 open); template covers may send it as `6.0`. */
+    val coverPosition: Int?
+        get() = attributes?.get("current_position").haIntOrNull
     val tiltPosition: Int?
-        get() = attributes?.get("current_tilt_position")?.jsonPrimitiveOrNull?.intOrNull
+        get() = attributes?.get("current_tilt_position").haIntOrNull
     val supportsTilt: Boolean
         get() = attributes?.containsKey("current_tilt_position") == true
 
     // ── fan domain ───────────────────────────────────────────────────────────
     val fanPercentage: Int?
-        get() = attributes?.get("percentage")?.jsonPrimitiveOrNull?.intOrNull
+        get() = attributes?.get("percentage").haIntOrNull
     val fanPresetMode: String?
         get() = attributes?.get("preset_mode")?.jsonPrimitiveOrNull?.contentOrNull
     val fanPresetModes: List<String>
@@ -243,9 +287,9 @@ data class HAEntity(
     val currentHumidity: Double?
         get() = attributes?.get("current_humidity")?.jsonPrimitiveOrNull?.doubleOrNull
     val minHumidity: Int?
-        get() = attributes?.get("min_humidity")?.jsonPrimitiveOrNull?.intOrNull
+        get() = attributes?.get("min_humidity").haIntOrNull
     val maxHumidity: Int?
-        get() = attributes?.get("max_humidity")?.jsonPrimitiveOrNull?.intOrNull
+        get() = attributes?.get("max_humidity").haIntOrNull
     val humidifierMode: String?
         get() = attributes?.get("mode")?.jsonPrimitiveOrNull?.contentOrNull
     val humidifierAvailableModes: List<String>
@@ -281,24 +325,45 @@ data class HAEntity(
     val mediaSeriesTitle: String?
         get() = attributes?.get("media_series_title")?.jsonPrimitiveOrNull?.contentOrNull
     val mediaSeason: String?
-        get() = attributes?.get("media_season")?.jsonPrimitiveOrNull?.let {
-            it.contentOrNull ?: it.intOrNull?.toString()
-        }
+        get() = attributes?.get("media_season")?.jsonPrimitiveOrNull?.wholeNumberText
     val mediaEpisode: String?
-        get() = attributes?.get("media_episode")?.jsonPrimitiveOrNull?.let {
-            it.contentOrNull ?: it.intOrNull?.toString()
-        }
+        get() = attributes?.get("media_episode")?.jsonPrimitiveOrNull?.wholeNumberText
     val mediaChannel: String?
         get() = attributes?.get("media_channel")?.jsonPrimitiveOrNull?.contentOrNull
 
     // ── alarm_control_panel domain ──────────────────────────────────────────
     val supportedFeatures: Int
-        get() = attributes?.get("supported_features")?.jsonPrimitiveOrNull?.intOrNull ?: 0
+        get() = attributes?.get("supported_features").haIntOrNull ?: 0
     // null = no code needed, "number" = numeric keypad, "text" = free text
     val alarmCodeFormat: String?
         get() = attributes?.get("code_format")?.jsonPrimitiveOrNull?.contentOrNull
     val alarmCodeArmRequired: Boolean
         get() = attributes?.get("code_arm_required")?.jsonPrimitiveOrNull?.booleanOrNull ?: true
+}
+
+/** Home Assistant's `VacuumEntityFeature` bits (`homeassistant/components/vacuum/const.py`). */
+object VacuumFeature {
+    const val PAUSE = 4
+    const val STOP = 8
+    const val RETURN_HOME = 16
+    const val FAN_SPEED = 32
+    const val SEND_COMMAND = 256
+    const val LOCATE = 512
+    const val CLEAN_SPOT = 1024
+    const val MAP = 2048
+    const val STATE = 4096
+    const val START = 8192
+    /** Home Assistant 2026.3: `vacuum.clean_area` cleans HA areas through the segment-to-area
+     *  mapping stored in the entity registry options. */
+    const val CLEAN_AREA = 16384
+}
+
+/** Whether a vacuum declares [feature]. An entity that reports no `supported_features` at all
+ *  (older custom integrations, the demo) is treated as supporting everything, so its controls
+ *  do not disappear; one that reports a value is taken at its word, as Home Assistant does. */
+fun HAEntity.vacuumSupports(feature: Int): Boolean {
+    val raw = attributes?.get("supported_features").haIntOrNull ?: return feature != VacuumFeature.CLEAN_AREA
+    return raw and feature != 0
 }
 
 /** Returns a presentation-only copy with a locally configured friendly name. */

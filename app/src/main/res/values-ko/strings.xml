@@ -4286,6 +4286,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">방을 탭하여 청소</string>
     <string name="widgets_vacuum_valetudo_unmapped">탭해서 방을 청소하려면 Home Assistant에서 이 로봇의 세그먼트를 영역에 매핑하세요</string>
     <string name="widgets_vacuum_valetudo_cleaning">%1$s 청소 중</string>
+    <string name="widgets_vacuum_area_mapping_missing">1인실을 청소하려면 이 진공청소기의 세그먼트를 Home Assistant의 영역에 매핑하세요. 엔터티 설정, 진공청소기 세그먼트를 영역에 매핑하세요.</string>
     <string name="widgets_waste_collection_title">폐기물 수거</string>
     <string name="widgets_waste_collection_subtitle">센서, 달력 및 외관</string>
     <string name="widgets_waste_sensor_picture_help">센서의 엔터티_그림을 표시합니다(사진을 사용할 수 없으면 유형 아이콘으로 대체).</string>

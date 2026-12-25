@@ -99,6 +99,10 @@
         <item>Valdiklių parinkiklis papilkina valdiklius, kurių integracija nenustatyta Home Assistant, ir nurodo, ką įdiegti.</item>
         <item>Šviesos mėgstamiausi dabar rodomi ir skirtuke Ryškumas.</item>
         <item>Programėlės Home Assistant puslapiai vėl atveria dialogo langus, todėl Home Assistant nustatymuose veikia Pridėti integraciją.</item>
+        <item>Dulkių siurbliai, palaikantys Home Assistant srities valymą, išvardija kambarius savo dialogo lange: pasirinkite vieną ar daugiau ir bakstelėkite Išvalyti pasirinktą.</item>
+        <item>Dulkių siurblio dialogo lange rodomi tik mygtukai, kuriuos palaiko jūsų robotas, o Locate dabar veikia su tokiais robotais kaip Valetudo.</item>
+        <item>Dulkių siurblių kortelės ir dialogai patys suranda roboto akumuliatoriaus jutiklį.</item>
+        <item>Žaliuzės, užuolaidos, žibintai ir ventiliatoriai iš šabloninių objektų, kurie praneša numerius, pvz., 6.0, rodo teisingą padėtį ir lygį.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

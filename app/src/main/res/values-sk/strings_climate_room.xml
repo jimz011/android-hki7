@@ -99,6 +99,10 @@
         <item>Výber widgetov zašedí widgety, ktorých integrácia nie je v Home Assistant nastavená, a povie, čo nainštalovať.</item>
         <item>Obľúbené nastavenia svetla sa teraz zobrazujú aj na karte Jas.</item>
         <item>Stránky Home Assistant v aplikácii opäť otvárajú svoje dialógy, takže Pridať integráciu funguje v nastaveniach Home Assistant.</item>
+        <item>Vysávače, ktoré podporujú čistenie oblastí Home Assistant, uvádzajú vaše izby vo svojom dialógovom okne: vyberte jednu alebo viac a klepnite na Vyčistiť vybraté.</item>
+        <item>Dialógové okno vysávača zobrazuje iba tlačidlá, ktoré váš robot podporuje, a Locate teraz funguje na robotoch, ako je Valetudo.</item>
+        <item>Karty vysávača a dialógové okná samy nájdu snímač batérie robota.</item>
+        <item>Žalúzie, závesy, svetlá a ventilátory z entít šablón, ktoré hlásia čísla ako 6.0, ukazujú správnu polohu a úroveň.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

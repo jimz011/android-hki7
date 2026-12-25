@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Puudutage ruumi selle puhastamiseks</string>
     <string name="widgets_vacuum_valetudo_unmapped">Kaardistage selle roboti segmendid Home Assistant aladega, et ruumi puhastada, puudutades seda</string>
     <string name="widgets_vacuum_valetudo_cleaning">Puhastamine %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Ühekohaliste tubade puhastamiseks kaardistage selle vaakumi segmendid Home Assistant piirkondadega: olemi seaded, vastendage vaakumi segmendid piirkondadega</string>
     <string name="widgets_waste_collection_title">Jäätmete kogumine</string>
     <string name="widgets_waste_collection_subtitle">Andurid, kalender ja välimus</string>
     <string name="widgets_waste_sensor_picture_help">Näitab anduri entity_picture (kui pilt pole saadaval, langeb tagasi tüübiikoonile).</string>

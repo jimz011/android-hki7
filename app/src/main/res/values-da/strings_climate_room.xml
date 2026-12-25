@@ -99,6 +99,10 @@
         <item>Widgetvælgeren gråner widgets ud, hvis integration ikke er sat op i Home Assistant, og fortæller, hvad der skal installeres.</item>
         <item>Lysfavoritter vises nu også på fanen Lysstyrke.</item>
         <item>Home Assistant-sider i appen åbner deres dialoger igen, så Tilføj integration virker i Home Assistant-indstillingerne.</item>
+        <item>Støvsugere, der understøtter Home Assistants områderengøring, viser dine rum i deres dialogboks: vælg en eller flere, og tryk på Rens valgt.</item>
+        <item>Støvsugerdialogen viser kun de knapper, din robot understøtter, og Find fungerer nu på robotter som Valetudo.</item>
+        <item>Støvsugerkort og dialogbokse finder robottens batterisensor på egen hånd.</item>
+        <item>Persienner, gardiner, lys og blæsere fra skabelonenheder, der rapporterer tal som 6.0 viser den rigtige position og niveau.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

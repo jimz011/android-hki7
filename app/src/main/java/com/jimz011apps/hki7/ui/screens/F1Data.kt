@@ -2,6 +2,7 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.stateIntOrNull
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HAEntityRegistryEntry
 import kotlinx.serialization.json.JsonArray
@@ -505,7 +506,7 @@ data class F1LapCount(val currentLap: Int?, val totalLaps: Int?)
 
 fun parseLapCount(positions: HAEntity?): F1LapCount? {
     val e = positions ?: return null
-    val current = e.state.toIntOrNull()
+    val current = e.stateIntOrNull
     val total = e.num("total_laps")?.toInt()
     if (current == null && total == null) return null
     return F1LapCount(current, total)

@@ -2760,6 +2760,7 @@
     <string name="weather_animate_forecast_description">Las filas diarias y horarias, en el cuadro de diálogo y en el panel.</string>
     <string name="weather_animate_widget">Widget del tiempo</string>
     <string name="weather_animate_widget_description">La tarjeta meteorológica en el propio salpicadero.</string>
+    <string name="widgets_vacuum_area_mapping_missing">Para limpiar habitaciones individuales, asigne los segmentos de esta aspiradora a áreas en Home Assistant: configuración de entidad, Asigne segmentos de aspiradora a áreas</string>
     <string name="ui_people_dialog_title">Personas</string>
     <string name="widgets_f1_title">Fórmula 1</string>
     <string name="widgets_f1_subtitle">Fin de semana de carrera, clasificación y resultados</string>

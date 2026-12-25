@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Klepnutím na místnost ji vyčistíte</string>
     <string name="widgets_vacuum_valetudo_unmapped">Namapujte segmenty tohoto robota na oblasti v Home Assistant a vyčistěte místnost klepnutím na něj</string>
     <string name="widgets_vacuum_valetudo_cleaning">Čištění %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Chcete-li vyčistit jednotlivé místnosti, namapujte segmenty tohoto vysavače na oblasti v Home Assistant: nastavení entity, Mapujte segmenty vysavače na oblasti</string>
     <string name="widgets_waste_collection_title">Sběr odpadu</string>
     <string name="widgets_waste_collection_subtitle">Senzory, kalendář a vzhled</string>
     <string name="widgets_waste_sensor_picture_help">Zobrazuje entity_picture senzoru (pokud není k dispozici žádný obrázek, vrátí se zpět na ikonu typu).</string>

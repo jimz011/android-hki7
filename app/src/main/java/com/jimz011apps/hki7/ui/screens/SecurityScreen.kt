@@ -59,7 +59,6 @@ import com.jimz011apps.hki7.ui.components.*
 import com.jimz011apps.hki7.ui.components.surfaceGradient
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
-import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import java.util.Locale
 import kotlin.math.min
@@ -368,7 +367,7 @@ private fun HAEntity.isOpenSecurityEntity(): Boolean {
     if (!isSecurityAvailable()) return false
     val normalized = state.securityState()
     return normalized in setOf("on", "open", "opening", "closing") ||
-        attributes?.get("current_position")?.jsonPrimitive?.intOrNull?.let { it > 0 } == true
+        coverPosition?.let { it > 0 } == true
 }
 
 private fun HAEntity.isTriggeredSecurityEntity(): Boolean =

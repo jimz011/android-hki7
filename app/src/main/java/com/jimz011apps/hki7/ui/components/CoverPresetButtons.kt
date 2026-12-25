@@ -1,5 +1,6 @@
 package com.jimz011apps.hki7.ui.components
 
+import com.jimz011apps.hki7.data.haIntOrNull
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -22,7 +23,6 @@ import androidx.compose.ui.unit.dp
 import com.jimz011apps.hki7.R
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
-import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import kotlin.math.abs
 
@@ -31,7 +31,7 @@ private const val SUPPORT_SET_POSITION = 4
 /** Whether the cover takes a position, not just open/close. */
 val HAEntity.coverSupportsPosition: Boolean
     get() {
-        val features = attributes?.get("supported_features")?.jsonPrimitive?.intOrNull
+        val features = attributes?.get("supported_features").haIntOrNull
         return if (features != null) features and SUPPORT_SET_POSITION != 0
         else attributes?.containsKey("current_position") == true
     }

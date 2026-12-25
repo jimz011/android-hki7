@@ -4051,6 +4051,10 @@ cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, k
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widget seçici, entegrasyonu Home Assistant'ta kurulu olmayan widget'ları griye çevirir ve neyin yükleneceğini söyler.",don't translate Home Assistant
 cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Işık favorileri artık Parlaklık sekmesinde de görünür.,
 cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.",Uygulamadaki Home Assistant sayfaları iletişim kutularını yeniden açıyor; Home Assistant ayarlarında Entegrasyon ekle artık çalışıyor.,don't translate Home Assistant
+cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list your rooms in their dialog: pick one or more and tap Clean selected.,"Home Assistant'nin alan temizliğini destekleyen elektrikli süpürgeler, odalarınızı iletişim kutularında listeler: bir veya daha fazlasını seçin ve Seçileni temizle'ye dokunun.",don't translate Home Assistant
+cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",Elektrikli süpürge iletişim kutusu yalnızca robotunuzun desteklediği düğmeleri gösterir ve Bul artık Valetudo gibi robotlarda çalışıyor.,don't translate Valetudo
+cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Elektrikli süpürge kartları ve diyalogları robotun akü sensörünü kendi kendine bulur.,
+cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","6.0 gibi sayıları bildiren şablon varlıklardan panjurlar, perdeler, ışıklar ve fanlar doğru konumu ve seviyeyi gösterir.",
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,
@@ -4789,6 +4793,7 @@ widgets_vacuum_valetudo_decode_failed,,No Valetudo map data in this camera entit
 widgets_vacuum_valetudo_tap_hint,,Tap a room to clean it,Süpürmek için bir odaya dokunun,
 widgets_vacuum_valetudo_unmapped,,Map this robot's segments to areas in Home Assistant to clean a room by tapping it,Tek dokunuşla oda süpürmek için bu robotun segmentlerini Home Assistant'taki alanlarla eşleştirin,don't translate Home Assistant
 widgets_vacuum_valetudo_cleaning,,Cleaning %1$s,%1$s süpürülüyor,app fills in %1$s — keep them
+widgets_vacuum_area_mapping_missing,,"To clean single rooms, map this vacuum's segments to areas in Home Assistant: entity settings, Map vacuum segments to areas","Tek kişilik odaları temizlemek için, bu vakumun bölümlerini Home Assistant içindeki alanlarla eşleyin: varlık ayarları, Vakum bölümlerini alanlara eşleyin",don't translate Home Assistant
 widgets_waste_collection_title,,Waste collection,Atık toplama,
 widgets_waste_collection_subtitle,,"Sensors, calendar, and appearance","Sensörler, takvim ve görünüm",
 widgets_waste_sensor_picture_help,,Shows the sensor’s entity_picture (falls back to the type icon when no picture is available).,Sensörün entity_picture görselini gösterir; görsel yoksa atık türü simgesi kullanılır.,

@@ -4051,6 +4051,10 @@ cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, k
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widgetvælgeren gråner widgets ud, hvis integration ikke er sat op i Home Assistant, og fortæller, hvad der skal installeres.",don't translate Home Assistant
 cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Lysfavoritter vises nu også på fanen Lysstyrke.,
 cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Home Assistant-sider i appen åbner deres dialoger igen, så Tilføj integration virker i Home Assistant-indstillingerne.",don't translate Home Assistant
+cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list your rooms in their dialog: pick one or more and tap Clean selected.,"Støvsugere, der understøtter Home Assistants områderengøring, viser dine rum i deres dialogboks: vælg en eller flere, og tryk på Rens valgt.",don't translate Home Assistant
+cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Støvsugerdialogen viser kun de knapper, din robot understøtter, og Find fungerer nu på robotter som Valetudo.",don't translate Valetudo
+cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Støvsugerkort og dialogbokse finder robottens batterisensor på egen hånd.,
+cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Persienner, gardiner, lys og blæsere fra skabelonenheder, der rapporterer tal som 6.0 viser den rigtige position og niveau.",
 security_entity_count,one,%1$d entity,%1$d enhed,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheder,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillad skift af dashboards,
@@ -4789,6 +4793,7 @@ widgets_vacuum_valetudo_decode_failed,,No Valetudo map data in this camera entit
 widgets_vacuum_valetudo_tap_hint,,Tap a room to clean it,Tryk på et rum for at rense det,
 widgets_vacuum_valetudo_unmapped,,Map this robot's segments to areas in Home Assistant to clean a room by tapping it,Kortlæg denne robots segmenter til områder i Home Assistant for at rense et rum ved at trykke på det,don't translate Home Assistant
 widgets_vacuum_valetudo_cleaning,,Cleaning %1$s,Rengøring %1$s,app fills in %1$s — keep them
+widgets_vacuum_area_mapping_missing,,"To clean single rooms, map this vacuum's segments to areas in Home Assistant: entity settings, Map vacuum segments to areas","For at rengøre enkeltrum skal du kortlægge denne støvsugers segmenter til områder i Home Assistant: enhedsindstillinger, kortlægge vakuumsegmenter til områder",don't translate Home Assistant
 widgets_waste_collection_title,,Waste collection,Affaldsindsamling,
 widgets_waste_collection_subtitle,,"Sensors, calendar, and appearance","Sensorer, kalender og udseende",
 widgets_waste_sensor_picture_help,,Shows the sensor’s entity_picture (falls back to the type icon when no picture is available).,"Viser sensorens entity_picture (falder tilbage til typeikonet, når intet billede er tilgængeligt).",

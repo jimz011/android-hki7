@@ -4117,6 +4117,10 @@ cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, k
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,Il selettore dei widget rende grigi quelli la cui integrazione non è configurata in Home Assistant e indica cosa installare.,don't translate Home Assistant
 cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,I preferiti delle luci compaiono anche nella scheda Luminosità.,
 cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Le pagine di Home Assistant nella app aprono di nuovo le loro finestre di dialogo, quindi Aggiungi integrazione funziona nelle impostazioni di Home Assistant.",don't translate Home Assistant
+cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list your rooms in their dialog: pick one or more and tap Clean selected.,Gli aspirapolvere che supportano la pulizia dell'area di Home Assistant elencano le tue stanze nella loro finestra di dialogo: scegline una o più e tocca Pulisci selezionati.,don't translate Home Assistant
+cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",La finestra di dialogo dell'aspirapolvere mostra solo i pulsanti supportati dal tuo robot e Localizza ora funziona su robot come Valetudo.,don't translate Valetudo
+cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Le schede e le finestre di dialogo dell'aspirapolvere rilevano autonomamente il sensore della batteria del robot.,
+cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Persiane, tende, luci e ventilatori provenienti da entità modello che riportano numeri come 6.0 mostrano la posizione e il livello corretti.",
 security_entity_count,one,%1$d entity,%1$d entità,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entità,app fills in %1$d — keep them
 security_entity_count,many,,%1$d entità,
@@ -4877,6 +4881,7 @@ widgets_vacuum_valetudo_decode_failed,,No Valetudo map data in this camera entit
 widgets_vacuum_valetudo_tap_hint,,Tap a room to clean it,Tocca una stanza per pulirla,
 widgets_vacuum_valetudo_unmapped,,Map this robot's segments to areas in Home Assistant to clean a room by tapping it,Associa i segmenti di questo robot alle aree in Home Assistant per pulire una stanza con un tocco,don't translate Home Assistant
 widgets_vacuum_valetudo_cleaning,,Cleaning %1$s,Pulizia di %1$s,app fills in %1$s — keep them
+widgets_vacuum_area_mapping_missing,,"To clean single rooms, map this vacuum's segments to areas in Home Assistant: entity settings, Map vacuum segments to areas","Per pulire singole stanze, mappa i segmenti di questo vuoto alle aree in Home Assistant: impostazioni entità, Mappa i segmenti di vuoto alle aree",don't translate Home Assistant
 widgets_waste_collection_title,,Waste collection,Raccolta rifiuti,
 widgets_waste_collection_subtitle,,"Sensors, calendar, and appearance","Sensori, calendario e aspetto",
 widgets_waste_sensor_picture_help,,Shows the sensor’s entity_picture (falls back to the type icon when no picture is available).,"Mostra l’entity_picture del sensore; se non è disponibile, usa l’icona del tipo di rifiuto.",

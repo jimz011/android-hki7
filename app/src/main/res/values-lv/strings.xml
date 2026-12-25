@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Pieskarieties telpai, lai to iztīrītu</string>
     <string name="widgets_vacuum_valetudo_unmapped">Kartējiet šī robota segmentus ar apgabaliem Home Assistant, lai iztīrītu istabu, pieskaroties tai</string>
     <string name="widgets_vacuum_valetudo_cleaning">Tīrīšana %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Lai tīrītu vienvietīgas istabas, kartējiet šī vakuuma segmentus ar apgabaliem Home Assistant: entītiju iestatījumi, kartējiet vakuuma segmentus ar apgabaliem</string>
     <string name="widgets_waste_collection_title">Atkritumu savākšana</string>
     <string name="widgets_waste_collection_subtitle">Sensori, kalendārs un izskats</string>
     <string name="widgets_waste_sensor_picture_help">Parāda sensora entity_picture (atgriežas līdz tipa ikonai, ja attēls nav pieejams).</string>

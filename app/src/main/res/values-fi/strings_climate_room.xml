@@ -116,6 +116,10 @@
         <item>Widgetin valitsin harmaannuttaa widgetit, joiden integraatiota ei ole määritetty Home Assistantissa, ja kertoo, mitä pitää asentaa.</item>
         <item>Valojen suosikit näkyvät nyt myös Kirkkaus-välilehdellä.</item>
         <item>Sovelluksen Home Assistant -sivut avaavat taas valintaikkunansa, joten Lisää integraatio toimii Home Assistant -asetuksissa.</item>
+        <item>Pölynimurit, jotka tukevat Home Assistant:n alueen puhdistusta, luettelevat huoneesi valintaikkunassaan: valitse yksi tai useampi ja napauta Puhdista valittu.</item>
+        <item>Pölynimurin valintaikkuna näyttää vain painikkeet, joita robottisi tukee, ja Paikanna toimii nyt roboteissa, kuten Valetudo.</item>
+        <item>Pölynimurikortit ja valintaikkunat löytävät robotin akkuanturin itsestään.</item>
+        <item>Sälekaihtimet, verhot, valot ja tuulettimet mallikokonaisuuksista, jotka raportoivat numeroita, kuten 6.0, näyttävät oikean sijainnin ja tason.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

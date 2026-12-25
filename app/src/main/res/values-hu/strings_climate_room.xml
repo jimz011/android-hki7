@@ -99,6 +99,10 @@
         <item>A widgetválasztó kiszürkíti azokat a widgeteket, amelyek integrációja nincs beállítva a Home Assistantben, és megmondja, mit kell telepíteni.</item>
         <item>A lámpakedvencek mostantól a Fényerő lapon is megjelennek.</item>
         <item>Az alkalmazás Home Assistant oldalai újra megnyitják a párbeszédablakokat, így az Integráció hozzáadása működik a Home Assistant beállításaiban.</item>
+        <item>A Home Assistant területtisztítását támogató porszívók felsorolják a szobákat a párbeszédpanelen: válasszon egyet vagy többet, és koppintson a Kijelölt tisztítása elemre.</item>
+        <item>A porszívó párbeszédpanelen csak a robot által támogatott gombok jelennek meg, és a Locate mostantól olyan robotokon is működik, mint például a Valetudo.</item>
+        <item>A porszívókártyák és párbeszédpanelek maguktól megtalálják a robot akkumulátor-érzékelőjét.</item>
+        <item>A számokat, például a 6.0-t jelző sablon entitások redőnyök, függönyök, lámpák és ventilátorok a megfelelő pozíciót és szintet mutatják.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

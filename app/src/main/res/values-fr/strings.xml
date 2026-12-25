@@ -2760,6 +2760,7 @@
     <string name="weather_animate_forecast_description">Les lignes quotidiennes et horaires, dans la boîte de dialogue et sur le tableau de bord.</string>
     <string name="weather_animate_widget">Widget météo</string>
     <string name="weather_animate_widget_description">La carte météo sur le tableau de bord lui-même.</string>
+    <string name="widgets_vacuum_area_mapping_missing">Pour nettoyer des pièces individuelles, mappez les segments de cet aspirateur aux zones dans Home Assistant : paramètres d\'entité, mappez les segments d\'aspirateur aux zones.</string>
     <string name="ui_people_dialog_title">Personnes</string>
     <string name="widgets_f1_title">Formule 1</string>
     <string name="widgets_f1_subtitle">Week-end de course, classement et résultats</string>

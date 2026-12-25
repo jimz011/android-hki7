@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Atingeți o cameră pentru a o curăța</string>
     <string name="widgets_vacuum_valetudo_unmapped">Hartați segmentele acestui robot în zonele din Home Assistant pentru a curăța o cameră atingând-o</string>
     <string name="widgets_vacuum_valetudo_cleaning">Curățare %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Pentru a curăța camere individuale, mapați segmentele acestui aspirator la zonele din Home Assistant: setări entități, Hartați segmentele de vid pe zone</string>
     <string name="widgets_waste_collection_title">Colectarea deșeurilor</string>
     <string name="widgets_waste_collection_subtitle">Senzori, calendar și aspect</string>
     <string name="widgets_waste_sensor_picture_help">Afișează entity_picture a senzorului (revine la pictograma tip atunci când nu este disponibilă nicio imagine).</string>

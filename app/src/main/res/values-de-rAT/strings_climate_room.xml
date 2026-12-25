@@ -650,6 +650,10 @@
         <item>Die Widget-Auswahl graut Widgets aus, deren Integration in Home Assistant nicht eingerichtet ist, und sagt, was zu installieren ist.</item>
         <item>Licht-Favoriten erscheinen jetzt auch im Tab Helligkeit.</item>
         <item>Home-Assistant-Seiten in der App öffnen ihre Dialoge wieder, sodass Integration hinzufügen in den Home-Assistant-Einstellungen funktioniert.</item>
+        <item>Staubsauger, die die Flächenreinigung von Home Assistant unterstützen, listen Ihre Räume in ihrem Dialog auf: Wählen Sie einen oder mehrere aus und tippen Sie auf „Ausgewählte reinigen“.</item>
+        <item>Im Staubsaugerdialog werden nur die Tasten angezeigt, die Ihr Roboter unterstützt, und „Lokalisieren“ funktioniert jetzt auf Robotern wie Valetudo.</item>
+        <item>Staubsaugerkarten und -dialoge finden den Batteriesensor des Roboters selbstständig.</item>
+        <item>Jalousien, Vorhänge, Lichter und Ventilatoren aus Vorlageneinheiten, die Zahlen wie 6,0 melden, zeigen die richtige Position und Höhe an.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

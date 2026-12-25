@@ -1486,7 +1486,7 @@ open class HomeAssistantClient(
                 (points as? JsonArray)?.mapNotNull { el ->
                     val obj = el as? JsonObject ?: return@mapNotNull null
                     // "start" is epoch millis on current HA; older cores sent ISO strings.
-                    val start = obj["start"]?.jsonPrimitive?.longOrNull
+                    val start = obj["start"]?.jsonPrimitive?.let { it.longOrNull ?: it.doubleOrNull?.toLong() }
                         ?: obj["start"]?.jsonPrimitive?.contentOrNull?.let { parseHaInstant(it)?.toEpochMilli() }
                         ?: return@mapNotNull null
                     HAStatPoint(

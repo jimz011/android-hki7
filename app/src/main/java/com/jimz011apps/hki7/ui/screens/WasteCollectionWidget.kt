@@ -2,6 +2,7 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.haIntOrNull
 import com.jimz011apps.hki7.R
 
 import androidx.compose.ui.res.pluralStringResource
@@ -116,7 +117,7 @@ private fun wasteNextDate(entity: HAEntity, zone: ZoneId): LocalDate? {
             }
         }
         listOf("Days_until", "days_until").forEach { key ->
-            attrs[key]?.jsonPrimitive?.contentOrNull?.toIntOrNull()?.let { return today.plusDays(it.toLong()) }
+            attrs[key].haIntOrNull?.let { return today.plusDays(it.toLong()) }
         }
     }
     val state = entity.state.trim()

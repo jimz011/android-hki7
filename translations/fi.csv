@@ -4051,6 +4051,10 @@ cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, k
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Widgetin valitsin harmaannuttaa widgetit, joiden integraatiota ei ole määritetty Home Assistantissa, ja kertoo, mitä pitää asentaa.",don't translate Home Assistant
 cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Valojen suosikit näkyvät nyt myös Kirkkaus-välilehdellä.,
 cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Sovelluksen Home Assistant -sivut avaavat taas valintaikkunansa, joten Lisää integraatio toimii Home Assistant -asetuksissa.",don't translate Home Assistant
+cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list your rooms in their dialog: pick one or more and tap Clean selected.,"Pölynimurit, jotka tukevat Home Assistant:n alueen puhdistusta, luettelevat huoneesi valintaikkunassaan: valitse yksi tai useampi ja napauta Puhdista valittu.",don't translate Home Assistant
+cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Pölynimurin valintaikkuna näyttää vain painikkeet, joita robottisi tukee, ja Paikanna toimii nyt roboteissa, kuten Valetudo.",don't translate Valetudo
+cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Pölynimurikortit ja valintaikkunat löytävät robotin akkuanturin itsestään.,
+cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Sälekaihtimet, verhot, valot ja tuulettimet mallikokonaisuuksista, jotka raportoivat numeroita, kuten 6.0, näyttävät oikean sijainnin ja tason.",
 security_entity_count,one,%1$d entity,%1$d entiteetti,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteetit,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Salli kojelaudan vaihtaminen,
@@ -4789,6 +4793,7 @@ widgets_vacuum_valetudo_decode_failed,,No Valetudo map data in this camera entit
 widgets_vacuum_valetudo_tap_hint,,Tap a room to clean it,Puhdista huone napauttamalla sitä,
 widgets_vacuum_valetudo_unmapped,,Map this robot's segments to areas in Home Assistant to clean a room by tapping it,"Kartoita tämän robotin segmentit Home Assistantin alueille, jotta voit siivota huoneen napauttamalla sitä",don't translate Home Assistant
 widgets_vacuum_valetudo_cleaning,,Cleaning %1$s,Puhdistus %1$s,app fills in %1$s — keep them
+widgets_vacuum_area_mapping_missing,,"To clean single rooms, map this vacuum's segments to areas in Home Assistant: entity settings, Map vacuum segments to areas","Siivoaaksesi yhden hengen huoneet, yhdistä tämän imurin segmentit alueille Home Assistant: kokonaisuuden asetukset, yhdistä tyhjiösegmentit alueisiin",don't translate Home Assistant
 widgets_waste_collection_title,,Waste collection,Jätteiden kerääminen,
 widgets_waste_collection_subtitle,,"Sensors, calendar, and appearance","Anturit, kalenteri ja ulkonäkö",
 widgets_waste_sensor_picture_help,,Shows the sensor’s entity_picture (falls back to the type icon when no picture is available).,"Näyttää anturin entity_picture (palautuu tyyppikuvakkeeseen, kun kuvaa ei ole saatavilla).",

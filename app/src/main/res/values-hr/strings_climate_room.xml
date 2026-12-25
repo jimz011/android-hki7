@@ -99,6 +99,10 @@
         <item>Birač widgeta zasivljuje widgete čija integracija nije postavljena u Home Assistantu i govori što treba instalirati.</item>
         <item>Omiljene postavke svjetla sada se prikazuju i na kartici Svjetlina.</item>
         <item>Stranice Home Assistanta u aplikaciji ponovno otvaraju svoje dijaloge, pa Dodaj integraciju radi u postavkama Home Assistanta.</item>
+        <item>Usisavači koji podržavaju čišćenje područja Home Assistant navode vaše sobe u svom dijaloškom okviru: odaberite jednu ili više i dodirnite Očisti odabrano.</item>
+        <item>Dijalog usisavača prikazuje samo gumbe koje vaš robot podržava, a Locate sada radi na robotima kao što je Valetudo.</item>
+        <item>Kartice i dijalozi usisavača sami pronalaze senzor baterije robota.</item>
+        <item>Sjenila, zavjese, svjetla i ventilatori iz entiteta predložaka koji izvještavaju o brojevima kao što je 6,0 pokazuju ispravan položaj i razinu.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

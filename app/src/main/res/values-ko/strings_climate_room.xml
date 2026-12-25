@@ -18,6 +18,10 @@
         <item>위젯 선택기에서 Home Assistant에 통합이 설정되지 않은 위젯은 회색으로 표시되고 무엇을 설치해야 하는지 알려 줍니다.</item>
         <item>조명 즐겨찾기가 밝기 탭에도 표시됩니다.</item>
         <item>앱의 Home Assistant 페이지에서 대화 상자가 다시 열리므로 Home Assistant 설정에서 통합 추가를 사용할 수 있습니다.</item>
+        <item>Home Assistant님의 공간 청소를 지원하는 진공 청소기는 대화상자에 방을 나열합니다. 하나 이상을 선택하고 선택한 항목 청소를 탭하세요.</item>
+        <item>진공청소기 대화상자에는 로봇이 지원하는 버튼만 표시되며 이제 찾기는 Valetudo과 같은 로봇에서 작동합니다.</item>
+        <item>진공청소기 카드와 대화상자는 로봇의 배터리 센서를 스스로 찾습니다.</item>
+        <item>6.0과 같은 숫자를 보고하는 템플릿 엔터티의 블라인드, 커튼, 조명 및 팬은 올바른 위치와 레벨을 표시합니다.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

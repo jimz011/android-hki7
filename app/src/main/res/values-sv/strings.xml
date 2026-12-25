@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Tryck på ett rum för att rengöra det</string>
     <string name="widgets_vacuum_valetudo_unmapped">Kartlägg den här robotens segment till områden i Home Assistant för att städa ett rum genom att trycka på den</string>
     <string name="widgets_vacuum_valetudo_cleaning">Rengöring %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">För att städa enkelrum, mappa den här dammsugarens segment till områden i Home Assistant: enhetsinställningar, Mappa vakuumsegment till områden</string>
     <string name="widgets_waste_collection_title">Avfallsinsamling</string>
     <string name="widgets_waste_collection_subtitle">Sensorer, kalender och utseende</string>
     <string name="widgets_waste_sensor_picture_help">Visar sensorns entity_picture (faller tillbaka till typikonen när ingen bild är tillgänglig).</string>

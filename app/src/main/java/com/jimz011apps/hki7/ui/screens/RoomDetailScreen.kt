@@ -337,7 +337,6 @@ import kotlin.math.atan2
 import kotlin.math.cos
 import kotlin.math.roundToInt
 import kotlin.math.sin
-import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -7522,7 +7521,7 @@ private fun LockControlContent(
 @Composable
 internal fun BlindControlContent(entity: HAEntity, viewModel: MainViewModel, activeColor: Color = coverAccentColor(entity)) {
     val appColors = LocalHKIAppColors.current
-    val currentPosition = entity.attributes?.get("current_position")?.jsonPrimitive?.intOrNull ?: 0
+    val currentPosition = entity.coverPosition ?: 0
     var localPosition by remember(entity.entity_id) { mutableFloatStateOf(currentPosition / 100f) }
     var draggingPosition by remember(entity.entity_id) { mutableStateOf(false) }
     var draggingTilt by remember(entity.entity_id) { mutableStateOf(false) }
@@ -7599,7 +7598,7 @@ fun AggregatedCoverDialog(
     var page by remember(entities.map { it.entity_id }) { mutableIntStateOf(0) }
     var dragAmount by remember { mutableFloatStateOf(0f) }
     val entity = entities[page.coerceIn(0, entities.lastIndex)]
-    val pos = entity.attributes?.get("current_position")?.jsonPrimitive?.intOrNull ?: 0
+    val pos = entity.coverPosition ?: 0
     val accent = coverAccentColor(entity)
     val openLabel = stringResource(R.string.cr_open)
     val stopLabel = stringResource(R.string.cr_stop)

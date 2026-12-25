@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Palieskite kambarį, kad jį išvalytumėte</string>
     <string name="widgets_vacuum_valetudo_unmapped">Susiekite šio roboto segmentus su Home Assistant sritimis, kad išvalytumėte kambarį bakstelėdami</string>
     <string name="widgets_vacuum_valetudo_cleaning">Valymas %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Norėdami išvalyti vienviečius kambarius, susiekite šio vakuumo segmentus su sritimis Home Assistant: objekto nustatymai, susiekite vakuumo segmentus su sritimis</string>
     <string name="widgets_waste_collection_title">Atliekų surinkimas</string>
     <string name="widgets_waste_collection_subtitle">Jutikliai, kalendorius ir išvaizda</string>
     <string name="widgets_waste_sensor_picture_help">Rodo jutiklio entity_picture (grįžta į tipo piktogramą, kai nėra nuotraukos).</string>

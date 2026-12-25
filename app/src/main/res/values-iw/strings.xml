@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">הקש על חדר כדי לנקות אותו</string>
     <string name="widgets_vacuum_valetudo_unmapped">מפה את הקטעים של הרובוט הזה לאזורים בHome Assistant כדי לנקות חדר על ידי הקשה עליו</string>
     <string name="widgets_vacuum_valetudo_cleaning">ניקוי %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">כדי לנקות חדרים בודדים, מפה את מקטעי השואב הזה לאזורים ב-Home Assistant: הגדרות ישות, מיפוי מקטעי שואב אבק לאזורים</string>
     <string name="widgets_waste_collection_title">איסוף פסולת</string>
     <string name="widgets_waste_collection_subtitle">חיישנים, לוח שנה ומראה</string>
     <string name="widgets_waste_sensor_picture_help">מציג את ה-entity_picture של החיישן (נופל בחזרה לסמל הסוג כאשר אין תמונה זמינה).</string>

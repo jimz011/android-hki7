@@ -2976,6 +2976,7 @@
     <string name="weather_animate_forecast_description">De dag- en uurrijen, in het dialoogvenster en op het dashboard.</string>
     <string name="weather_animate_widget">Weerwidget</string>
     <string name="weather_animate_widget_description">De weerkaart op het dashboard zelf.</string>
+    <string name="widgets_vacuum_area_mapping_missing">Koppel in Home Assistant de segmenten van deze stofzuiger aan gebieden om losse kamers schoon te maken: entiteitsinstellingen, Stofzuigersegmenten aan gebieden koppelen</string>
     <string name="ui_people_dialog_title">Personen</string>
     <string name="widgets_f1_title">Formule 1</string>
     <string name="widgets_f1_subtitle">Raceweekend, klassement en resultaten</string>

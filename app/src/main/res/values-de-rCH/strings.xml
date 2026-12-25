@@ -2760,6 +2760,7 @@
     <string name="weather_animate_forecast_description">Die täglichen und stündlichen Zeilen im Dialog und auf dem Dashboard.</string>
     <string name="weather_animate_widget">Wetter-Widget</string>
     <string name="weather_animate_widget_description">Die Wetterkarte auf dem Armaturenbrett selbst.</string>
+    <string name="widgets_vacuum_area_mapping_missing">Um einzelne Räume zu reinigen, ordnen Sie die Segmente dieses Staubsaugers Bereichen in Home Assistant zu: Entitätseinstellungen, Staubsaugersegmente Bereichen zuordnen</string>
     <string name="ui_people_dialog_title">Personen</string>
     <string name="widgets_f1_title">Formel 1</string>
     <string name="widgets_f1_subtitle">Rennwochenende, Rangliste und Ergebnisse</string>

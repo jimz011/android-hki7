@@ -2,6 +2,7 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.stateIntOrNull
 import com.jimz011apps.hki7.data.orderedBy
 
 import com.jimz011apps.hki7.R
@@ -395,7 +396,7 @@ fun EnergyScreen(
     val solarKwh   = entityFloat(energyConfig.solarEnergyEntityId) ?: 0f
     val costVal    = entityFloat(energyConfig.energyCostEntityId) ?: 0f
     val carbonFootprintDisplay = entityCarbonDisplay(energyConfig.gridCarbonFootprintEntityId)
-    val batteryPct = energyConfig.batteryEntityId?.let { entityById[it] }?.state?.toIntOrNull()
+    val batteryPct = energyConfig.batteryEntityId?.let { entityById[it] }?.stateIntOrNull
     val hasBattery = !energyConfig.batteryEntityId.isNullOrBlank()
 
     val gasVal   = entityFloat(energyConfig.gasEntityId)
@@ -3846,7 +3847,7 @@ fun EnergyCardWidgetView(
     val gridW = gridFlow.netW
     val homeW = byId.wattsOf(cfg.homePowerEntityId) ?: (solarW + gridW)
     val batteryW = byId.wattsOf(cfg.batteryPowerEntityId) ?: 0f
-    val batteryPct = cfg.batteryEntityId?.let { byId[it] }?.state?.toIntOrNull()
+    val batteryPct = cfg.batteryEntityId?.let { byId[it] }?.stateIntOrNull
     val hasBattery = !cfg.batteryEntityId.isNullOrBlank()
     val hasSolar = !cfg.solarPowerEntityId.isNullOrBlank() ||
         !cfg.solarEnergyEntityId.isNullOrBlank() || !cfg.solarDeviceId.isNullOrBlank()

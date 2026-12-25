@@ -18,6 +18,10 @@
         <item>O seletor de widgets deixa em cinza os widgets cuja integração não está configurada no Home Assistant e diz o que instalar.</item>
         <item>Os favoritos de luz também aparecem na aba Brilho.</item>
         <item>As páginas do Home Assistant no app voltam a abrir suas caixas de diálogo, então Adicionar integração funciona nas configurações do Home Assistant.</item>
+        <item>Os aspiradores que suportam a limpeza de área de Home Assistant listam seus quartos em sua caixa de diálogo: escolha um ou mais e toque em Limpar selecionados.</item>
+        <item>A caixa de diálogo do aspirador mostra apenas os botões que seu robô suporta, e Locate agora funciona em robôs como Valetudo.</item>
+        <item>Os cartões e caixas de diálogo do aspirador encontram o sensor da bateria do robô por conta própria.</item>
+        <item>Persianas, cortinas, luzes e ventiladores de entidades de modelo que informam números como 6.0 mostram a posição e o nível corretos.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

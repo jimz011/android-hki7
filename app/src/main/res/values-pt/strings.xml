@@ -5123,4 +5123,5 @@
     <string name="iw_speedtest_seconds">%1$d s</string>
     <string name="iw_speedtest_testing">A testar…</string>
     <string name="iw_speedtest_testing_seconds">A testar… %1$d s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Para limpar salas individuais, mapeie os segmentos deste aspirador para as áreas em Home Assistant: definições da entidade, mapeie os segmentos do aspirador para as áreas</string>
 </resources>

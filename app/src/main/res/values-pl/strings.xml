@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Kliknij pokój, aby go posprzątać</string>
     <string name="widgets_vacuum_valetudo_unmapped">Przypisz segmenty tego robota do obszarów w Home Assistant, aby posprzątać pokój, dotykając go</string>
     <string name="widgets_vacuum_valetudo_cleaning">Czyszczenie %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Aby posprzątać pojedyncze pokoje, przypisz segmenty odkurzacza do obszarów w Home Assistant: ustawienia jednostki, Przypisz segmenty odkurzacza do obszarów</string>
     <string name="widgets_waste_collection_title">Zbiórka odpadów</string>
     <string name="widgets_waste_collection_subtitle">Czujniki, kalendarz i wygląd</string>
     <string name="widgets_waste_sensor_picture_help">Pokazuje obraz_encji czujnika (powraca do ikony typu, gdy nie jest dostępny żaden obraz).</string>

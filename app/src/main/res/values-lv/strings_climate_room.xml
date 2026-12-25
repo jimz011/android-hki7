@@ -99,6 +99,10 @@
         <item>Logrīku atlasītājs padara pelēkus logrīkus, kuru integrācija nav iestatīta Home Assistant, un norāda, kas jāinstalē.</item>
         <item>Gaismas izlase tagad redzama arī cilnē Spilgtums.</item>
         <item>Lietotnes Home Assistant lapas atkal atver savus dialogus, tāpēc Home Assistant iestatījumos darbojas Pievienot integrāciju.</item>
+        <item>Putekļsūcēji, kas atbalsta Home Assistant apgabalu tīrīšanu, savā dialoglodziņā uzskaita jūsu telpas: izvēlieties vienu vai vairākas un pieskarieties vienumam Notīrīt atlasīto.</item>
+        <item>Putekļu sūcēja dialoglodziņā tiek rādītas tikai tās pogas, kuras atbalsta jūsu robots, un funkcija Locate tagad darbojas ar tādiem robotiem kā Valetudo.</item>
+        <item>Putekļsūcēju kartes un dialoglodziņi paši atrod robota akumulatora sensoru.</item>
+        <item>Žalūzijas, aizkari, gaismas un ventilatori no veidņu entītijām, kas ziņo par skaitļiem, piemēram, 6.0, parāda pareizo pozīciju un līmeni.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Puhdista huone napauttamalla sitä</string>
     <string name="widgets_vacuum_valetudo_unmapped">Kartoita tämän robotin segmentit Home Assistantin alueille, jotta voit siivota huoneen napauttamalla sitä</string>
     <string name="widgets_vacuum_valetudo_cleaning">Puhdistus %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Siivoaaksesi yhden hengen huoneet, yhdistä tämän imurin segmentit alueille Home Assistant: kokonaisuuden asetukset, yhdistä tyhjiösegmentit alueisiin</string>
     <string name="widgets_waste_collection_title">Jätteiden kerääminen</string>
     <string name="widgets_waste_collection_subtitle">Anturit, kalenteri ja ulkonäkö</string>
     <string name="widgets_waste_sensor_picture_help">Näyttää anturin entity_picture (palautuu tyyppikuvakkeeseen, kun kuvaa ei ole saatavilla).</string>

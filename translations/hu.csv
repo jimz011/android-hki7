@@ -4051,6 +4051,10 @@ cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, k
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"A widgetválasztó kiszürkíti azokat a widgeteket, amelyek integrációja nincs beállítva a Home Assistantben, és megmondja, mit kell telepíteni.",don't translate Home Assistant
 cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,A lámpakedvencek mostantól a Fényerő lapon is megjelennek.,
 cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Az alkalmazás Home Assistant oldalai újra megnyitják a párbeszédablakokat, így az Integráció hozzáadása működik a Home Assistant beállításaiban.",don't translate Home Assistant
+cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list your rooms in their dialog: pick one or more and tap Clean selected.,"A Home Assistant területtisztítását támogató porszívók felsorolják a szobákat a párbeszédpanelen: válasszon egyet vagy többet, és koppintson a Kijelölt tisztítása elemre.",don't translate Home Assistant
+cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","A porszívó párbeszédpanelen csak a robot által támogatott gombok jelennek meg, és a Locate mostantól olyan robotokon is működik, mint például a Valetudo.",don't translate Valetudo
+cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,A porszívókártyák és párbeszédpanelek maguktól megtalálják a robot akkumulátor-érzékelőjét.,
+cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","A számokat, például a 6.0-t jelző sablon entitások redőnyök, függönyök, lámpák és ventilátorok a megfelelő pozíciót és szintet mutatják.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,
@@ -4789,6 +4793,7 @@ widgets_vacuum_valetudo_decode_failed,,No Valetudo map data in this camera entit
 widgets_vacuum_valetudo_tap_hint,,Tap a room to clean it,Koppintson egy szobára a tisztításhoz,
 widgets_vacuum_valetudo_unmapped,,Map this robot's segments to areas in Home Assistant to clean a room by tapping it,"Helyezze le ennek a robotnak a szegmenseit a Home Assistant területeire, és koppintással kitakarít egy szobát",don't translate Home Assistant
 widgets_vacuum_valetudo_cleaning,,Cleaning %1$s,Tisztítás %1$s,app fills in %1$s — keep them
+widgets_vacuum_area_mapping_missing,,"To clean single rooms, map this vacuum's segments to areas in Home Assistant: entity settings, Map vacuum segments to areas","Egyágyas szobák tisztításához rendelje hozzá ennek a porszívónak a szegmenseit a következő területekhez: Home Assistant: entitásbeállítások, Vákuumszegmensek hozzárendelése területekhez",don't translate Home Assistant
 widgets_waste_collection_title,,Waste collection,Hulladékgyűjtés,
 widgets_waste_collection_subtitle,,"Sensors, calendar, and appearance","Érzékelők, naptár és megjelenés",
 widgets_waste_sensor_picture_help,,Shows the sensor’s entity_picture (falls back to the type icon when no picture is available).,"Megjeleníti az érzékelő entity_picture-jét (visszaesik a típus ikonra, ha nincs kép).",

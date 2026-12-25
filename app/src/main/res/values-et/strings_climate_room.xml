@@ -99,6 +99,10 @@
         <item>Vidinavalija muudab halliks vidinad, mille integratsiooni pole Home Assistantis seadistatud, ja ütleb, mida installida.</item>
         <item>Valguse lemmikud on nüüd ka vahekaardil Heledus.</item>
         <item>Rakenduse Home Assistanti lehed avavad taas oma dialoogid, nii et Lisa sidumine töötab Home Assistanti seadetes.</item>
+        <item>Seadme Home Assistant ala puhastamist toetavad tolmuimejad loetlevad teie ruumid oma dialoogiaknas: valige üks või mitu ja puudutage valikut Puhasta valitud.</item>
+        <item>Tolmuimeja dialoogiaken näitab ainult neid nuppe, mida teie robot toetab, ja funktsioon Locate töötab nüüd selliste robotite puhul nagu Valetudo.</item>
+        <item>Tolmuimeja kaardid ja dialoogiaknad leiavad roboti akuanduri ise üles.</item>
+        <item>Rulood, kardinad, tuled ja ventilaatorid malliüksustelt, mis teatavad numbreid (nt 6.0), näitavad õiget asendit ja taset.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

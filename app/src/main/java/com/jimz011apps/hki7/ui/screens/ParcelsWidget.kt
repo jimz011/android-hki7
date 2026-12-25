@@ -866,7 +866,7 @@ private fun countEntity(
             !text.contains("delivered", true) &&
             !text.contains("bezorgd", true) &&
             entity.parcelAttribute("barcode") == null
-    }?.state?.toIntOrNull() ?: 0
+    }?.stateIntOrNull ?: 0
 
 private fun resolveParcelCarriers(
     deviceIds: List<String>,

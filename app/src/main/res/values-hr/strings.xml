@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Dodirnite sobu da je očistite</string>
     <string name="widgets_vacuum_valetudo_unmapped">Mapirajte segmente ovog robota na područja u Home Assistant da biste očistili sobu tako da ga dodirnete</string>
     <string name="widgets_vacuum_valetudo_cleaning">Čišćenje %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Za čišćenje jednokrevetnih soba, mapirajte segmente ovog usisavača na područja u Home Assistant: postavke entiteta, mapirajte segmente usisavača na područja</string>
     <string name="widgets_waste_collection_title">Skupljanje otpada</string>
     <string name="widgets_waste_collection_subtitle">Senzori, kalendar i izgled</string>
     <string name="widgets_waste_sensor_picture_help">Prikazuje sliku entiteta senzora (vraća se na ikonu tipa kada slika nije dostupna).</string>

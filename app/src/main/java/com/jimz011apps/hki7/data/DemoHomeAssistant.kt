@@ -22,7 +22,6 @@ import kotlinx.serialization.json.buildJsonArray
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.doubleOrNull
-import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.put
 import java.time.LocalDate
@@ -252,7 +251,12 @@ AttributeError: 'NoneType' object has no attribute 'state'
 
     override suspend fun getCameraImageBytes(entityId: String): ByteArray = ByteArray(0)
 
-    override suspend fun getVacuumAreaMapping(entityId: String): Map<String, List<String>> = emptyMap()
+    override suspend fun getVacuumAreaMapping(entityId: String): Map<String, List<String>> =
+        if (entityId == "vacuum.robot_vacuum") {
+            mapOf("living_room" to listOf("1"), "kitchen" to listOf("2"), "office" to listOf("3"), "bedroom" to listOf("4", "5"))
+        } else {
+            emptyMap()
+        }
 
     // ── HKI 7 Cloud companion component ──────────────────────────────────────
     // Every hki7/* call in the base class routes through withWebSocket, which opens a real socket to
@@ -448,9 +452,9 @@ AttributeError: 'NoneType' object has no attribute 'state'
                 service,
                 HAServiceCall(
                     entity_id = target,
-                    brightness = payload["brightness"]?.jsonPrimitive?.intOrNull,
+                    brightness = payload["brightness"].haIntOrNull,
                     temperature = payload["temperature"]?.jsonPrimitive?.doubleOrNull?.toFloat(),
-                    position = payload["position"]?.jsonPrimitive?.intOrNull,
+                    position = payload["position"].haIntOrNull,
                     option = payload["option"]?.jsonPrimitive?.contentOrNull,
                     value = payload["value"]?.jsonPrimitive?.contentOrNull
                 )
@@ -486,7 +490,7 @@ AttributeError: 'NoneType' object has no attribute 'state'
             "vacuum" -> update(entityId) {
                 it.copy(
                     state = when (service) {
-                        "start" -> "cleaning"
+                        "start", "clean_area" -> "cleaning"
                         "pause" -> "paused"
                         "stop" -> "idle"
                         "return_to_base" -> "docked"
@@ -939,7 +943,8 @@ private fun demoEntities(): List<HAEntity> {
                 put("battery_level", 100)
                 put("fan_speed", "standard")
                 put("fan_speed_list", buildJsonArray { listOf("quiet", "standard", "turbo").forEach { add(JsonPrimitive(it)) } })
-                put("supported_features", 16383)
+                // Every feature including CLEAN_AREA (16384), so the demo shows room cleaning.
+                put("supported_features", 32767)
             }
         ),
 

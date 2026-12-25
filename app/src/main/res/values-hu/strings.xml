@@ -4324,6 +4324,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">Koppintson egy szobára a tisztításhoz</string>
     <string name="widgets_vacuum_valetudo_unmapped">Helyezze le ennek a robotnak a szegmenseit a Home Assistant területeire, és koppintással kitakarít egy szobát</string>
     <string name="widgets_vacuum_valetudo_cleaning">Tisztítás %1$s</string>
+    <string name="widgets_vacuum_area_mapping_missing">Egyágyas szobák tisztításához rendelje hozzá ennek a porszívónak a szegmenseit a következő területekhez: Home Assistant: entitásbeállítások, Vákuumszegmensek hozzárendelése területekhez</string>
     <string name="widgets_waste_collection_title">Hulladékgyűjtés</string>
     <string name="widgets_waste_collection_subtitle">Érzékelők, naptár és megjelenés</string>
     <string name="widgets_waste_sensor_picture_help">Megjeleníti az érzékelő entity_picture-jét (visszaesik a típus ikonra, ha nincs kép).</string>

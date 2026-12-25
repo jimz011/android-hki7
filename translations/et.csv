@@ -4051,6 +4051,10 @@ cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, k
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,"Vidinavalija muudab halliks vidinad, mille integratsiooni pole Home Assistantis seadistatud, ja ütleb, mida installida.",don't translate Home Assistant
 cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,Valguse lemmikud on nüüd ka vahekaardil Heledus.,
 cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.","Rakenduse Home Assistanti lehed avavad taas oma dialoogid, nii et Lisa sidumine töötab Home Assistanti seadetes.",don't translate Home Assistant
+cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list your rooms in their dialog: pick one or more and tap Clean selected.,Seadme Home Assistant ala puhastamist toetavad tolmuimejad loetlevad teie ruumid oma dialoogiaknas: valige üks või mitu ja puudutage valikut Puhasta valitud.,don't translate Home Assistant
+cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Tolmuimeja dialoogiaken näitab ainult neid nuppe, mida teie robot toetab, ja funktsioon Locate töötab nüüd selliste robotite puhul nagu Valetudo.",don't translate Valetudo
+cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Tolmuimeja kaardid ja dialoogiaknad leiavad roboti akuanduri ise üles.,
+cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Rulood, kardinad, tuled ja ventilaatorid malliüksustelt, mis teatavad numbreid (nt 6.0), näitavad õiget asendit ja taset.",
 security_entity_count,one,%1$d entity,%1$d üksus,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d üksused,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Lubage armatuurlaudu vahetada,
@@ -4789,6 +4793,7 @@ widgets_vacuum_valetudo_decode_failed,,No Valetudo map data in this camera entit
 widgets_vacuum_valetudo_tap_hint,,Tap a room to clean it,Puudutage ruumi selle puhastamiseks,
 widgets_vacuum_valetudo_unmapped,,Map this robot's segments to areas in Home Assistant to clean a room by tapping it,"Kaardistage selle roboti segmendid Home Assistant aladega, et ruumi puhastada, puudutades seda",don't translate Home Assistant
 widgets_vacuum_valetudo_cleaning,,Cleaning %1$s,Puhastamine %1$s,app fills in %1$s — keep them
+widgets_vacuum_area_mapping_missing,,"To clean single rooms, map this vacuum's segments to areas in Home Assistant: entity settings, Map vacuum segments to areas","Ühekohaliste tubade puhastamiseks kaardistage selle vaakumi segmendid Home Assistant piirkondadega: olemi seaded, vastendage vaakumi segmendid piirkondadega",don't translate Home Assistant
 widgets_waste_collection_title,,Waste collection,Jäätmete kogumine,
 widgets_waste_collection_subtitle,,"Sensors, calendar, and appearance","Andurid, kalender ja välimus",
 widgets_waste_sensor_picture_help,,Shows the sensor’s entity_picture (falls back to the type icon when no picture is available).,"Näitab anduri entity_picture (kui pilt pole saadaval, langeb tagasi tüübiikoonile).",

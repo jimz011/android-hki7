@@ -212,6 +212,16 @@ the **live cleaning map**, including segment cleaning.
 
 When your rooms are imported, a Valetudo robot has its map camera bound automatically — the map lives on the same Home Assistant device as the vacuum, so nothing has to be chosen by hand.
 
+The battery comes from the battery entity chosen in the card's settings, or else from the battery
+sensor on the vacuum's own Home Assistant device (recent Home Assistant versions no longer put
+`battery_level` on the vacuum entity), or else from that attribute on older setups.
+
+Tapping the card opens the vacuum dialog. Its controls follow what the vacuum reports in
+`supported_features`, and a vacuum with Home Assistant's area cleaning (2026.3 and later) lists
+**Rooms**: the areas its segments are mapped to in Home Assistant, cleaned together with
+`vacuum.clean_area`. Map the segments to areas in Home Assistant first, in the vacuum's entity
+settings under **Map vacuum segments to areas**.
+
 ## Camera
 
 A live camera stream, from a `camera.*` entity or a custom URL, at a chosen aspect ratio.

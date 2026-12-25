@@ -4051,6 +4051,10 @@ cr_whats_new_1_4_3,14,"Half and third-width home lab cards can show a picture, k
 cr_whats_new_1_4_3,15,The widget picker greys out widgets whose integration is not set up in Home Assistant and says what to install.,ตัวเลือกวิดเจ็ตจะแสดงวิดเจ็ตเป็นสีเทาเมื่อยังไม่ได้ตั้งค่าการผสานรวมใน Home Assistant และบอกว่าต้องติดตั้งอะไร,don't translate Home Assistant
 cr_whats_new_1_4_3,16,Light favourites also show on the Brightness tab.,รายการโปรดของไฟแสดงในแท็บความสว่างด้วยแล้ว,
 cr_whats_new_1_4_3,17,"Home Assistant pages in the app open their dialogs again, so Add integration works in Home Assistant settings.",หน้า Home Assistant ในแอปเปิดกล่องโต้ตอบได้อีกครั้ง จึงใช้เพิ่มการผสานรวมในการตั้งค่า Home Assistant ได้,don't translate Home Assistant
+cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list your rooms in their dialog: pick one or more and tap Clean selected.,เครื่องดูดฝุ่นที่รองรับการทำความสะอาดพื้นที่ของ Home Assistant จะแสดงรายการห้องของคุณในกล่องโต้ตอบ: เลือกอย่างน้อยหนึ่งรายการแล้วแตะทำความสะอาดที่เลือก,don't translate Home Assistant
+cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",กล่องโต้ตอบเครื่องดูดฝุ่นจะแสดงเฉพาะปุ่มที่หุ่นยนต์ของคุณรองรับ และตอนนี้ Locate ใช้งานได้กับหุ่นยนต์เช่น Valetudo,don't translate Valetudo
+cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,การ์ดเครื่องดูดฝุ่นและกล่องโต้ตอบจะค้นหาเซ็นเซอร์แบตเตอรี่ของหุ่นยนต์ด้วยตัวเอง,
+cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.",มู่ลี่ ม่าน ไฟ และพัดลมจากเทมเพลตที่รายงานตัวเลข เช่น 6.0 แสดงตำแหน่งและระดับที่ถูกต้อง,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,
@@ -4789,6 +4793,7 @@ widgets_vacuum_valetudo_decode_failed,,No Valetudo map data in this camera entit
 widgets_vacuum_valetudo_tap_hint,,Tap a room to clean it,แตะห้องเพื่อทำความสะอาด,
 widgets_vacuum_valetudo_unmapped,,Map this robot's segments to areas in Home Assistant to clean a room by tapping it,แมปส่วนของหุ่นยนต์นี้กับพื้นที่ใน Home Assistant เพื่อทำความสะอาดห้องโดยการแตะ,don't translate Home Assistant
 widgets_vacuum_valetudo_cleaning,,Cleaning %1$s,กำลังทำความสะอาด %1$s,app fills in %1$s — keep them
+widgets_vacuum_area_mapping_missing,,"To clean single rooms, map this vacuum's segments to areas in Home Assistant: entity settings, Map vacuum segments to areas",หากต้องการทำความสะอาดห้องเดี่ยว ให้แมปส่วนของเครื่องดูดฝุ่นนี้กับพื้นที่ใน Home Assistant: การตั้งค่าเอนทิตี แมปส่วนของสุญญากาศกับพื้นที่,don't translate Home Assistant
 widgets_waste_collection_title,,Waste collection,การรวบรวมขยะ,
 widgets_waste_collection_subtitle,,"Sensors, calendar, and appearance",เซ็นเซอร์ ปฏิทิน และรูปลักษณ์ภายนอก,
 widgets_waste_sensor_picture_help,,Shows the sensor’s entity_picture (falls back to the type icon when no picture is available).,แสดงentity_pictureของเซ็นเซอร์ (ถอยกลับไปที่ไอคอนประเภทเมื่อไม่มีรูปภาพ),

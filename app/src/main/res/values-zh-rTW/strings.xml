@@ -5018,4 +5018,5 @@
     <string name="iw_speedtest_seconds">%1$d 秒</string>
     <string name="iw_speedtest_testing">測試中…</string>
     <string name="iw_speedtest_testing_seconds">測試中… %1$d 秒</string>
+    <string name="widgets_vacuum_area_mapping_missing">若要清潔單一房間，請將此吸塵器的段映射到 Home Assistant 中的區域：實體設置，將吸塵器段映射到區域</string>
 </resources>

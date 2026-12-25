@@ -4286,6 +4286,7 @@
     <string name="widgets_vacuum_valetudo_tap_hint">部屋をタップして掃除</string>
     <string name="widgets_vacuum_valetudo_unmapped">タップで部屋を掃除するには、Home Assistant でこのロボットのセグメントをエリアに割り当ててください</string>
     <string name="widgets_vacuum_valetudo_cleaning">%1$s を掃除中</string>
+    <string name="widgets_vacuum_area_mapping_missing">単一の部屋を掃除するには、この掃除機のセグメントを Home Assistant のエリアにマップします: エンティティ設定、掃除機セグメントをエリアにマップします</string>
     <string name="widgets_waste_collection_title">ゴミ収集</string>
     <string name="widgets_waste_collection_subtitle">センサー、カレンダー、外観</string>
     <string name="widgets_waste_sensor_picture_help">センサーのentity_pictureを表示します(画像が利用できない場合はタイプアイコンに戻ります)。</string>
