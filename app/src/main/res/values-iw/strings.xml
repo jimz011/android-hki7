@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">הסתגלו עכשיו</string>
     <string name="dlg_adaptive_lighting">תאורה אדפטיבית</string>
     <string name="dlg_adaptive_lighting_is_unavailable">תאורה אדפטיבית אינה זמינה</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">הוסף 1-10 לחצני ישויות לסרגל הניווט של דו-שיח זה.</string>
+    <string name="dlg_custom_buttons_rows_hint">עד 10 כפתורי ישויות בכל שורה, בצורה מעוגלת.</string>
+    <string name="dlg_custom_buttons_top">מתחת לכותרת</string>
+    <string name="dlg_custom_buttons_bottom">למטה</string>
+    <string name="dlg_custom_button_move_top">העברה אל מתחת לכותרת</string>
+    <string name="dlg_custom_button_move_bottom">העברה למטה</string>
     <string name="dlg_add">לְהוֹסִיף</string>
     <string name="dlg_add_at_least_one_step">הוסף לפחות שלב אחד</string>
     <string name="dlg_add_button">כפתור הוסף</string>

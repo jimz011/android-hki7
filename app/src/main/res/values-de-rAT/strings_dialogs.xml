@@ -10,7 +10,11 @@
     <string name="dlg_adapt_now">Passen Sie sich jetzt an</string>
     <string name="dlg_adaptive_lighting">Adaptive Beleuchtung</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptive Beleuchtung ist nicht verfügbar</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Fügen Sie der Navigationsleiste dieses Dialogfelds 1–10 Entitätsschaltflächen hinzu.</string>
+    <string name="dlg_custom_buttons_rows_hint">Bis zu 10 Entitätsschaltflächen pro Reihe, abgerundet dargestellt.</string>
+    <string name="dlg_custom_buttons_top">Unter dem Titel</string>
+    <string name="dlg_custom_buttons_bottom">Unten</string>
+    <string name="dlg_custom_button_move_top">Unter den Titel verschieben</string>
+    <string name="dlg_custom_button_move_bottom">Nach unten verschieben</string>
     <string name="dlg_add">Hinzufügen</string>
     <string name="dlg_add_at_least_one_step">Fügen Sie mindestens einen Schritt hinzu</string>
     <string name="dlg_add_button">Schaltfläche „Hinzufügen“.</string>

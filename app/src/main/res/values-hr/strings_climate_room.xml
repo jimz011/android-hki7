@@ -105,6 +105,7 @@
         <item>Sjenila, zavjese, svjetla i ventilatori iz entiteta predložaka koji izvještavaju o brojevima kao što je 6,0 pokazuju ispravan položaj i razinu.</item>
         <item>Vaši vlastiti gumbi u dijaloškim okvirima sada su kompaktni zaobljeni gumbi u jednom retku, u stilu znački.</item>
         <item>Svjetla sada počinju s gotovim favoritima: temperaturama boje i bojama koje svjetlo podržava. Zadržite jedan da biste ih presložili, uklonili ili vratili na zadano.</item>
+        <item>Odaberite gdje će biti vaši gumbi u dijaloškim okvirima: ispod naslova, na dnu ili na oba mjesta.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

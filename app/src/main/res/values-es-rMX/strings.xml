@@ -2016,7 +2016,11 @@
     <string name="dlg_adaptive_lighting">Iluminación adaptable</string>
     <string name="dlg_adaptive_lighting_is_unavailable">La iluminación adaptable no está disponible</string>
     <string name="dlg_add">Agregar</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Agrega de 1 a 10 botones de entidad a la barra de navegación de este diálogo.</string>
+    <string name="dlg_custom_buttons_rows_hint">Hasta 10 botones de entidad por fila, en forma de píldora.</string>
+    <string name="dlg_custom_buttons_top">Debajo del título</string>
+    <string name="dlg_custom_buttons_bottom">Abajo</string>
+    <string name="dlg_custom_button_move_top">Mover debajo del título</string>
+    <string name="dlg_custom_button_move_bottom">Mover abajo</string>
     <string name="dlg_add_at_least_one_step">Agrega al menos un paso</string>
     <string name="dlg_add_button">Agregar botón</string>
     <string name="dlg_add_custom_buttons">Agregar botones personalizados</string>

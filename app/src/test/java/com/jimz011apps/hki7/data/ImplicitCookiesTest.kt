@@ -18,7 +18,10 @@ class ImplicitCookiesTest {
 
     @After fun restore() = CookieHandler.setDefault(before)
 
-    /** Cookie headers the server saw, one entry per request; every answer sets an anonymous session. */
+    /**
+     * Cookie headers the server saw, in order; every answer sets an anonymous session. At least one
+     * entry per request: HttpURLConnection sends a request again by itself when a connection drops.
+     */
     private fun cookiesSent(requests: Int): List<String> {
         val seen = Collections.synchronizedList(mutableListOf<String>())
         ServerSocket(0, 50, InetAddress.getByName("127.0.0.1")).use { server ->
@@ -31,31 +34,44 @@ class ImplicitCookiesTest {
                         socket.getOutputStream().write(
                             "HTTP/1.1 200 OK\r\nSet-Cookie: authentik_session=anonymous; Path=/\r\nContent-Length: 0\r\nConnection: close\r\n\r\n".toByteArray()
                         )
+                        // Let the client close first: closing under it can reset the connection.
                         socket.shutdownOutput()
+                        socket.soTimeout = 2_000
+                        val _ = socket.getInputStream().readBytes()
                     }
                 } }
             }
             repeat(requests) {
-                val connection = URL("http://127.0.0.1:${server.localPort}/application/o/authorize/").openConnection() as HttpURLConnection
-                connection.setRequestProperty("Cookie", "authentik_session=signed-in")
-                connection.responseCode
-                connection.disconnect()
+                // A dropped loopback connection says nothing about cookies, so it gets another try.
+                val answered = (1..5).any { runCatching { request(server.localPort) }.isSuccess }
+                assertTrue("the test server never answered", answered)
             }
         }
-        return seen
+        return seen.toList()
+    }
+
+    private fun request(port: Int) {
+        val connection = URL("http://127.0.0.1:$port/application/o/authorize/").openConnection() as HttpURLConnection
+        connection.setRequestProperty("Cookie", "authentik_session=signed-in")
+        connection.connectTimeout = 2_000
+        connection.readTimeout = 2_000
+        try {
+            assertEquals(200, connection.responseCode)
+        } finally {
+            connection.disconnect()
+        }
     }
 
     @Test
     fun aDefaultCookieManagerAddsTheAnonymousSession() {
         // What MediaHTTPService installs the first time a VideoView streams.
         CookieHandler.setDefault(java.net.CookieManager())
-        val sent = cookiesSent(2)
-        assertTrue(sent[1].contains("anonymous"))
+        assertTrue(cookiesSent(2).last().contains("anonymous"))
     }
 
     @Test
     fun theRefusingJarLeavesOnlyTheAppsOwnCookies() {
         refuseImplicitCookies()
-        assertEquals(listOf("authentik_session=signed-in", "authentik_session=signed-in"), cookiesSent(2))
+        assertEquals(setOf("authentik_session=signed-in"), cookiesSent(2).toSet())
     }
 }

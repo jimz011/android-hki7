@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">今すぐ適応</string>
     <string name="dlg_adaptive_lighting">アダプティブ照明</string>
     <string name="dlg_adaptive_lighting_is_unavailable">アダプティブ照明は利用できません</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">このダイアログのナビゲーションバーに1〜10個のエンティティボタンを追加します。</string>
+    <string name="dlg_custom_buttons_rows_hint">1 行につき最大 10 個のエンティティボタンを丸型で表示します。</string>
+    <string name="dlg_custom_buttons_top">タイトルの下</string>
+    <string name="dlg_custom_buttons_bottom">一番下</string>
+    <string name="dlg_custom_button_move_top">タイトルの下に移動</string>
+    <string name="dlg_custom_button_move_bottom">一番下に移動</string>
     <string name="dlg_add">追加</string>
     <string name="dlg_add_at_least_one_step">少なくとも1つのステップを追加してください</string>
     <string name="dlg_add_button">ボタンを追加</string>

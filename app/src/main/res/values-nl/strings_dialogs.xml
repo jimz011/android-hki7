@@ -10,7 +10,11 @@
     <string name="dlg_adapt_now">Nu aanpassen</string>
     <string name="dlg_adaptive_lighting">Adaptieve verlichting</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptieve verlichting is niet beschikbaar</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Voeg 1 tot 10 entiteitsknoppen toe aan de navigatiebalk van dit dialoogvenster.</string>
+    <string name="dlg_custom_buttons_rows_hint">Maximaal 10 entiteitsknoppen per rij, weergegeven als pillen.</string>
+    <string name="dlg_custom_buttons_top">Onder de titel</string>
+    <string name="dlg_custom_buttons_bottom">Onderaan</string>
+    <string name="dlg_custom_button_move_top">Onder de titel plaatsen</string>
+    <string name="dlg_custom_button_move_bottom">Onderaan plaatsen</string>
     <string name="dlg_add">Toevoegen</string>
     <string name="dlg_add_at_least_one_step">Voeg minimaal één stap toe</string>
     <string name="dlg_add_button">Knop toevoegen</string>

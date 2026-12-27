@@ -974,7 +974,11 @@ dlg_action_details,,Action details,รายละเอียดการดำ
 dlg_adapt_now,,Adapt now,ปรับตัวตอนนี้,
 dlg_adaptive_lighting,,Adaptive Lighting,การจัดแสงแบบปรับได้,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,การปรับแสงอัตโนมัติไม่พร้อมใช้งาน,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,เพิ่มปุ่มเอนทิตี 1–10 ปุ่มลงในแถบนำทางของกล่องโต้ตอบนี้,
+dlg_custom_buttons_rows_hint,,"Up to 10 entity buttons per row, shown as pills.",ปุ่มเอนทิตีสูงสุด 10 ปุ่มต่อแถว แสดงเป็นทรงแคปซูล,
+dlg_custom_buttons_top,,Under the title,ใต้ชื่อ,
+dlg_custom_buttons_bottom,,At the bottom,ด้านล่าง,
+dlg_custom_button_move_top,,Move under the title,ย้ายไปใต้ชื่อ,
+dlg_custom_button_move_bottom,,Move to the bottom,ย้ายไปด้านล่าง,
 dlg_add,,Add,เพิ่ม,
 dlg_add_at_least_one_step,,Add at least one step,เพิ่มอย่างน้อยหนึ่งขั้นตอน,
 dlg_add_button,,Add button,ปุ่มเพิ่ม,
@@ -4057,6 +4061,7 @@ cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery 
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.",มู่ลี่ ม่าน ไฟ และพัดลมจากเทมเพลตที่รายงานตัวเลข เช่น 6.0 แสดงตำแหน่งและระดับที่ถูกต้อง,
 cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.",ปุ่มที่คุณเพิ่มเองในกล่องโต้ตอบเป็นปุ่มทรงแคปซูลขนาดกะทัดรัดในแถวเดียว ในสไตล์เดียวกับป้ายแล้ว,
 cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.",ตอนนี้ไฟมีรายการโปรดพร้อมใช้ตั้งแต่แรก ได้แก่ อุณหภูมิสีและสีที่ไฟรองรับ กดค้างที่รายการใดก็ได้เพื่อจัดเรียง ลบ หรือรีเซ็ต,
+cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both.",เลือกตำแหน่งปุ่มของคุณในกล่องโต้ตอบได้: ใต้ชื่อ ด้านล่าง หรือทั้งสองที่,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

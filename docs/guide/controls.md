@@ -95,8 +95,11 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 
 : Current conditions, daily and hourly forecasts, wind, and sun horizon.
 
-Every dialog can carry **quick-access buttons** you add yourself, shown as a row of pills
-at the bottom — a scene, a script, or a related entity, right next to the thing it belongs to.
+Every dialog can carry **quick-access buttons** you add yourself, shown as pills — a
+scene, a script, or a related entity, right next to the thing it belongs to. There are two
+rows, **Under the title** and **At the bottom**, with up to 10 buttons each: use either or both. A row
+that does not fit scrolls sideways. In the button editor, the arrow on a button moves it to the other
+row.
 
 ## History and Activity
 

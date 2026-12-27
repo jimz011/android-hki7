@@ -664,6 +664,7 @@
         <item>Persianas, cortinas, luces y ventiladores de entidades de plantilla que informan números como 6.0 muestran la posición y el nivel correctos.</item>
         <item>Tus propios botones en los diálogos ahora son píldoras compactas en una sola fila, con el estilo de las insignias.</item>
         <item>Las luces ahora empiezan con favoritos ya preparados: temperaturas de color y colores compatibles con tu luz. Mantén pulsado uno para reordenarlos, eliminarlos o restablecerlos.</item>
+        <item>Elige dónde van tus propios botones en los diálogos: debajo del título, abajo o en ambos sitios.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

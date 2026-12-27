@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Dostosuj się teraz</string>
     <string name="dlg_adaptive_lighting">Oświetlenie adaptacyjne</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Oświetlenie adaptacyjne jest niedostępne</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Dodaj 1–10 przycisków elementów do paska nawigacyjnego tego okna dialogowego.</string>
+    <string name="dlg_custom_buttons_rows_hint">Do 10 przycisków encji w rzędzie, w zaokrąglonym kształcie.</string>
+    <string name="dlg_custom_buttons_top">Pod tytułem</string>
+    <string name="dlg_custom_buttons_bottom">Na dole</string>
+    <string name="dlg_custom_button_move_top">Przenieś pod tytuł</string>
+    <string name="dlg_custom_button_move_bottom">Przenieś na dół</string>
     <string name="dlg_add">Dodać</string>
     <string name="dlg_add_at_least_one_step">Dodaj przynajmniej jeden krok</string>
     <string name="dlg_add_button">Dodaj przycisk</string>

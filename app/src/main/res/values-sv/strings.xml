@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Anpassa dig nu</string>
     <string name="dlg_adaptive_lighting">Adaptiv belysning</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptiv belysning är inte tillgänglig</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Lägg till 1–10 entitetsknappar i den här dialogrutans navigeringsfält.</string>
+    <string name="dlg_custom_buttons_rows_hint">Upp till 10 entitetsknappar per rad, visade som rundade knappar.</string>
+    <string name="dlg_custom_buttons_top">Under titeln</string>
+    <string name="dlg_custom_buttons_bottom">Längst ned</string>
+    <string name="dlg_custom_button_move_top">Flytta under titeln</string>
+    <string name="dlg_custom_button_move_bottom">Flytta längst ned</string>
     <string name="dlg_add">Tillägga</string>
     <string name="dlg_add_at_least_one_step">Lägg till minst ett steg</string>
     <string name="dlg_add_button">Lägg till-knapp</string>

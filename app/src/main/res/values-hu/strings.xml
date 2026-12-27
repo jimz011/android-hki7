@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Alkalmazkodj most</string>
     <string name="dlg_adaptive_lighting">Adaptív világítás</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Az adaptív világítás nem érhető el</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Adjon hozzá 1–10 entitásgombot a párbeszédpanel navigációs sávjához.</string>
+    <string name="dlg_custom_buttons_rows_hint">Soronként legfeljebb 10 entitásgomb, lekerekített formában.</string>
+    <string name="dlg_custom_buttons_top">A cím alatt</string>
+    <string name="dlg_custom_buttons_bottom">Alul</string>
+    <string name="dlg_custom_button_move_top">Áthelyezés a cím alá</string>
+    <string name="dlg_custom_button_move_bottom">Áthelyezés alulra</string>
     <string name="dlg_add">Hozzáadás</string>
     <string name="dlg_add_at_least_one_step">Adjon hozzá legalább egy lépést</string>
     <string name="dlg_add_button">Hozzáadás gomb</string>

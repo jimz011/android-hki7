@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Προσαρμόσου τώρα</string>
     <string name="dlg_adaptive_lighting">Προσαρμοζόμενος Φωτισμός</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Ο προσαρμοστικός φωτισμός δεν είναι διαθέσιμος</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Προσθέστε 1–10 κουμπιά οντοτήτων στη γραμμή πλοήγησης αυτού του διαλόγου.</string>
+    <string name="dlg_custom_buttons_rows_hint">Έως 10 κουμπιά οντοτήτων ανά σειρά, με στρογγυλεμένο σχήμα.</string>
+    <string name="dlg_custom_buttons_top">Κάτω από τον τίτλο</string>
+    <string name="dlg_custom_buttons_bottom">Στο κάτω μέρος</string>
+    <string name="dlg_custom_button_move_top">Μετακίνηση κάτω από τον τίτλο</string>
+    <string name="dlg_custom_button_move_bottom">Μετακίνηση στο κάτω μέρος</string>
     <string name="dlg_add">Προσθέτω</string>
     <string name="dlg_add_at_least_one_step">Προσθέστε τουλάχιστον ένα βήμα</string>
     <string name="dlg_add_button">Κουμπί προσθήκης</string>

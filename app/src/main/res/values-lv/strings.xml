@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Pielāgojiet tagad</string>
     <string name="dlg_adaptive_lighting">Adaptīvais apgaismojums</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptīvais apgaismojums nav pieejams</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Pievienojiet 1–10 entītiju pogas šī dialoga navigācijas joslai.</string>
+    <string name="dlg_custom_buttons_rows_hint">Līdz 10 entītiju pogām rindā, noapaļotā formā.</string>
+    <string name="dlg_custom_buttons_top">Zem virsraksta</string>
+    <string name="dlg_custom_buttons_bottom">Apakšā</string>
+    <string name="dlg_custom_button_move_top">Pārvietot zem virsraksta</string>
+    <string name="dlg_custom_button_move_bottom">Pārvietot uz apakšu</string>
     <string name="dlg_add">Pievienot</string>
     <string name="dlg_add_at_least_one_step">Pievienojiet vismaz vienu soli</string>
     <string name="dlg_add_button">Pievienošanas poga</string>

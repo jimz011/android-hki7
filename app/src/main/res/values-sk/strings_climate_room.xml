@@ -105,6 +105,7 @@
         <item>Žalúzie, závesy, svetlá a ventilátory z entít šablón, ktoré hlásia čísla ako 6.0, ukazujú správnu polohu a úroveň.</item>
         <item>Vaše vlastné tlačidlá v dialógoch sú teraz kompaktné oválne tlačidlá v jednom rade v štýle odznakov.</item>
         <item>Svetlá teraz začínajú s pripravenými obľúbenými: teplotami farieb a farbami, ktoré svetlo podporuje. Podržaním ich preusporiadate, odstránite alebo obnovíte.</item>
+        <item>Vyberte, kde budú vaše vlastné tlačidlá v dialógoch: pod názvom, dole alebo na oboch miestach.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

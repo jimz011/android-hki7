@@ -22,6 +22,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
@@ -206,7 +207,8 @@ fun PersonSettingsView(
     Column(
         modifier = Modifier
             .padding(if (showHeader) 24.dp else 0.dp)
-            .heightIn(max = 520.dp)
+            // Inside the settings dialog the frame already bounds the height.
+            .heightIn(max = if (showHeader) 520.dp else Dp.Unspecified)
             .verticalScroll(rememberScrollState())
     ) {
         if (showHeader) {

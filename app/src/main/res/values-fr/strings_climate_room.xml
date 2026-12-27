@@ -671,6 +671,7 @@
         <item>Les stores, rideaux, lumières et ventilateurs des entités modèles qui rapportent des numéros tels que 6.0 indiquent la bonne position et le bon niveau.</item>
         <item>Vos propres boutons dans les boîtes de dialogue sont maintenant des pastilles compactes sur une seule ligne, dans le style des badges.</item>
         <item>Les lumières proposent maintenant des favoris tout prêts : les températures de couleur et les couleurs prises en charge. Maintenez-en un appuyé pour les réorganiser, les supprimer ou les réinitialiser.</item>
+        <item>Choisissez où placer vos propres boutons dans les boîtes de dialogue : sous le titre, en bas ou aux deux endroits.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

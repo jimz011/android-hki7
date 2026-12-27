@@ -114,7 +114,8 @@ fun HKIDialog(
     /** Localized display labels keyed by the stable tab ids in [tabs]. */
     tabLabels: Map<String, String> = emptyMap(),
     currentTab: String? = null,
-    // User-added quick-access buttons rendered as a row of pills below the default nav bar. Defaults
+    // User-added quick-access buttons rendered as pills, in a row under the header and/or one below
+    // the default nav bar (see HKIActionButton.position). Defaults
     // to the value provided at the open site via LocalDialogCustomButtons.
     customButtons: List<HKIActionButton> = LocalDialogCustomButtons.current,
     navController: NavController? = LocalDialogNavController.current,
@@ -222,14 +223,33 @@ fun HKIDialog(
                             )
                     ) {
                         val dialogBottomControlsLift = 7.dp
-                        // Bottom controls: the default nav bar (tabs), then one row of custom button pills.
+                        val (topButtons, bottomButtons) = remember(customButtons) { customButtons.partition { it.isTop } }
+                        val customButtonRow: @Composable (List<HKIActionButton>) -> Unit = { rowButtons ->
+                            CustomButtonPillRow(
+                                buttons = rowButtons,
+                                entities = customEntities,
+                                currentUrl = currentUrl
+                            ) { button, trigger ->
+                                val action = when (trigger) {
+                                    "hold" -> button.holdAction
+                                    "double" -> button.doubleTapAction
+                                    else -> button.tapAction
+                                }
+                                handleActionOutcome(
+                                    viewModel.executeAction(action, button.entityId, trigger),
+                                    context, navController
+                                ) { moreInfoEntityId = it }
+                            }
+                        }
+                        // Bottom controls: the default nav bar (tabs), then the bottom row of custom button pills.
                         // Without tabs the pills need a gap of their own under the content.
                         val bottomControlsHeight = (if (tabs.isNotEmpty()) 78.dp else 0.dp) + when {
-                            customButtons.isEmpty() -> 0.dp
+                            bottomButtons.isEmpty() -> 0.dp
                             tabs.isNotEmpty() -> CustomPillHeight + CustomPillRowBottomPadding
                             else -> 8.dp + CustomPillHeight + CustomPillRowBottomPadding
                         }
-                        val showBottomControls = (tabs.isNotEmpty() || customButtons.isNotEmpty()) && !showHistory && !showGroup && !showDevice
+                        val showsMainContent = !showHistory && !showGroup && !showDevice
+                        val showBottomControls = (tabs.isNotEmpty() || bottomButtons.isNotEmpty()) && showsMainContent
                         Column(modifier = Modifier.fillMaxSize()) {
                             val secondaryButtonCount = (if (deviceId != null) 1 else 0) +
                                 (if (groupContent != null) 1 else 0) +
@@ -409,7 +429,12 @@ fun HKIDialog(
                                 }
                             }
 
-                            Spacer(Modifier.height(16.dp))
+                            if (topButtons.isNotEmpty() && showsMainContent) {
+                                customButtonRow(topButtons)
+                                Spacer(Modifier.height(4.dp))
+                            } else {
+                                Spacer(Modifier.height(16.dp))
+                            }
 
                             Box(
                                 modifier = Modifier
@@ -478,23 +503,7 @@ fun HKIDialog(
                                         }
                                     }
                                 }
-                                if (customButtons.isNotEmpty()) {
-                                    CustomButtonPillRow(
-                                        buttons = customButtons,
-                                        entities = customEntities,
-                                        currentUrl = currentUrl
-                                    ) { button, trigger ->
-                                        val action = when (trigger) {
-                                            "hold" -> button.holdAction
-                                            "double" -> button.doubleTapAction
-                                            else -> button.tapAction
-                                        }
-                                        handleActionOutcome(
-                                            viewModel.executeAction(action, button.entityId, trigger),
-                                            context, navController
-                                        ) { moreInfoEntityId = it }
-                                    }
-                                }
+                                if (bottomButtons.isNotEmpty()) customButtonRow(bottomButtons)
                             }
                         }
                     }
@@ -564,7 +573,7 @@ fun EntityMoreInfoDialog(
 private val CustomPillHeight = 40.dp
 private val CustomPillRowBottomPadding = 12.dp
 
-/** The dialog's custom buttons as one row of pills: centred while they fit, scrolling sideways with
+/** One row of the dialog's custom buttons as pills: centred while they fit, scrolling sideways with
  *  the usual edge chevrons once they don't. */
 @Composable
 private fun CustomButtonPillRow(

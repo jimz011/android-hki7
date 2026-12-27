@@ -34,5 +34,6 @@
         <item>Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.</item>
         <item>Your own buttons in dialogs are now compact pills in one row, styled like badges.</item>
         <item>Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.</item>
+        <item>Choose where your own dialog buttons go: under the title, at the bottom, or both.</item>
     </string-array>
 </resources>

@@ -656,6 +656,7 @@
         <item>Jalousien, Vorhänge, Lichter und Ventilatoren aus Vorlageneinheiten, die Zahlen wie 6,0 melden, zeigen die richtige Position und Höhe an.</item>
         <item>Eigene Tasten in Dialogen sind jetzt kompakte, abgerundete Schaltflächen in einer Reihe, gestaltet wie die Badges.</item>
         <item>Lichter haben jetzt von Anfang an Favoriten: Farbtemperaturen und Farben, die Ihr Licht unterstützt. Halten Sie einen gedrückt, um sie zu verschieben, zu entfernen oder zurückzusetzen.</item>
+        <item>Wählen Sie, wo Ihre eigenen Dialogtasten stehen: unter dem Titel, unten oder an beiden Stellen.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

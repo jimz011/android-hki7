@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">ปรับตัวตอนนี้</string>
     <string name="dlg_adaptive_lighting">การจัดแสงแบบปรับได้</string>
     <string name="dlg_adaptive_lighting_is_unavailable">การปรับแสงอัตโนมัติไม่พร้อมใช้งาน</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">เพิ่มปุ่มเอนทิตี 1–10 ปุ่มลงในแถบนำทางของกล่องโต้ตอบนี้</string>
+    <string name="dlg_custom_buttons_rows_hint">ปุ่มเอนทิตีสูงสุด 10 ปุ่มต่อแถว แสดงเป็นทรงแคปซูล</string>
+    <string name="dlg_custom_buttons_top">ใต้ชื่อ</string>
+    <string name="dlg_custom_buttons_bottom">ด้านล่าง</string>
+    <string name="dlg_custom_button_move_top">ย้ายไปใต้ชื่อ</string>
+    <string name="dlg_custom_button_move_bottom">ย้ายไปด้านล่าง</string>
     <string name="dlg_add">เพิ่ม</string>
     <string name="dlg_add_at_least_one_step">เพิ่มอย่างน้อยหนึ่งขั้นตอน</string>
     <string name="dlg_add_button">ปุ่มเพิ่ม</string>

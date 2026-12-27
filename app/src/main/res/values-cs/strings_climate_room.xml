@@ -105,6 +105,7 @@
         <item>Žaluzie, závěsy, světla a ventilátory z entit šablon, které hlásí čísla, jako je 6.0, ukazují správnou polohu a úroveň.</item>
         <item>Vaše vlastní tlačítka v dialozích jsou nyní kompaktní oválná tlačítka v jedné řadě ve stylu odznaků.</item>
         <item>Světla nyní začínají s připravenými oblíbenými: teplotami barev a barvami, které světlo podporuje. Podržením je přeuspořádáte, odeberete nebo obnovíte.</item>
+        <item>Zvolte, kde budou vaše vlastní tlačítka v dialozích: pod názvem, dole, nebo na obou místech.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

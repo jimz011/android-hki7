@@ -105,6 +105,7 @@
         <item>A számokat, például a 6.0-t jelző sablon entitások redőnyök, függönyök, lámpák és ventilátorok a megfelelő pozíciót és szintet mutatják.</item>
         <item>A párbeszédablakokban lévő saját gombok mostantól kompakt, lekerekített gombok egy sorban, a jelvények stílusában.</item>
         <item>A lámpák mostantól kész kedvencekkel indulnak: a lámpa által támogatott színhőmérsékletekkel és színekkel. Tartson lenyomva egyet az átrendezéshez, eltávolításhoz vagy visszaállításhoz.</item>
+        <item>Válassza ki, hová kerüljenek a saját gombjai a párbeszédablakokban: a cím alá, alulra vagy mindkét helyre.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

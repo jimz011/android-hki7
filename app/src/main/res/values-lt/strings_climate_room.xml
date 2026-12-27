@@ -105,6 +105,7 @@
         <item>Žaliuzės, užuolaidos, žibintai ir ventiliatoriai iš šabloninių objektų, kurie praneša numerius, pvz., 6.0, rodo teisingą padėtį ir lygį.</item>
         <item>Jūsų pačių mygtukai dialogo languose dabar yra kompaktiški suapvalinti mygtukai vienoje eilutėje, ženklelių stiliaus.</item>
         <item>Šviestuvai dabar iškart turi paruoštus mėgstamiausius: spalvų temperatūras ir spalvas, kurias šviestuvas palaiko. Palaikykite vieną, kad pertvarkytumėte, pašalintumėte arba atkurtumėte.</item>
+        <item>Pasirinkite, kur dialogo languose bus jūsų mygtukai: po pavadinimu, apačioje ar abiejose vietose.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

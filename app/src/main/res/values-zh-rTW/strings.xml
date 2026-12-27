@@ -2087,7 +2087,11 @@
     <string name="dlg_adaptive_lighting">自適應照明</string>
     <string name="dlg_adaptive_lighting_is_unavailable">自適應照明無法使用</string>
     <string name="dlg_add">新增</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">在此對話方塊的導覽列中新增 1–10 個實體按鈕。</string>
+    <string name="dlg_custom_buttons_rows_hint">每列最多 10 個實體按鈕，以膠囊樣式顯示。</string>
+    <string name="dlg_custom_buttons_top">標題下方</string>
+    <string name="dlg_custom_buttons_bottom">底部</string>
+    <string name="dlg_custom_button_move_top">移到標題下方</string>
+    <string name="dlg_custom_button_move_bottom">移到底部</string>
     <string name="dlg_add_at_least_one_step">請至少新增一個步驟</string>
     <string name="dlg_add_button">新增按鈕</string>
     <string name="dlg_add_custom_buttons">新增自訂按鈕</string>

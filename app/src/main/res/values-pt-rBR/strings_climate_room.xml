@@ -24,6 +24,7 @@
         <item>Persianas, cortinas, luzes e ventiladores de entidades de modelo que informam números como 6.0 mostram a posição e o nível corretos.</item>
         <item>Seus próprios botões nas caixas de diálogo agora são pílulas compactas em uma única linha, no estilo dos emblemas.</item>
         <item>As luzes agora começam com favoritos prontos: temperaturas de cor e cores compatíveis com a luz. Mantenha um pressionado para reordenar, remover ou restaurar.</item>
+        <item>Escolha onde ficam seus botões nas caixas de diálogo: abaixo do título, na parte inferior ou em ambos.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

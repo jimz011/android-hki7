@@ -664,6 +664,7 @@
         <item>Persiane, tende, luci e ventilatori provenienti da entità modello che riportano numeri come 6.0 mostrano la posizione e il livello corretti.</item>
         <item>I tuoi pulsanti personalizzati nelle finestre di dialogo ora sono pillole compatte su una sola riga, nello stile dei badge.</item>
         <item>Le luci ora partono con preferiti già pronti: temperature di colore e colori supportati dalla luce. Tieni premuto uno per riordinarli, rimuoverli o ripristinarli.</item>
+        <item>Scegli dove mettere i tuoi pulsanti nelle finestre di dialogo: sotto il titolo, in basso o in entrambi i punti.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

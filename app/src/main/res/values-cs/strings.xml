@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Přizpůsobte se nyní</string>
     <string name="dlg_adaptive_lighting">Adaptivní osvětlení</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptivní osvětlení není k dispozici</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Přidejte 1–10 tlačítek entit na navigační lištu tohoto dialogu.</string>
+    <string name="dlg_custom_buttons_rows_hint">Až 10 tlačítek entit v řadě, zobrazených jako oválná tlačítka.</string>
+    <string name="dlg_custom_buttons_top">Pod názvem</string>
+    <string name="dlg_custom_buttons_bottom">Dole</string>
+    <string name="dlg_custom_button_move_top">Přesunout pod název</string>
+    <string name="dlg_custom_button_move_bottom">Přesunout dolů</string>
     <string name="dlg_add">Přidat</string>
     <string name="dlg_add_at_least_one_step">Přidejte alespoň jeden krok</string>
     <string name="dlg_add_button">Přidat tlačítko</string>

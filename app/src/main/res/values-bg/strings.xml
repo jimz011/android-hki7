@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Адаптирайте се сега</string>
     <string name="dlg_adaptive_lighting">Адаптивно осветление</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Адаптивното осветление не е налично</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Добавете 1–10 бутона за обект към навигационната лента на този диалогов прозорец.</string>
+    <string name="dlg_custom_buttons_rows_hint">До 10 бутона за обекти на ред, показани като овални бутони.</string>
+    <string name="dlg_custom_buttons_top">Под заглавието</string>
+    <string name="dlg_custom_buttons_bottom">Най-долу</string>
+    <string name="dlg_custom_button_move_top">Преместване под заглавието</string>
+    <string name="dlg_custom_button_move_bottom">Преместване най-долу</string>
     <string name="dlg_add">Добавете</string>
     <string name="dlg_add_at_least_one_step">Добавете поне една стъпка</string>
     <string name="dlg_add_button">Бутон за добавяне</string>

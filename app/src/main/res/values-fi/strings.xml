@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Sopeudu nyt</string>
     <string name="dlg_adaptive_lighting">Mukautuva valaistus</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Mukautuva valaistus ei ole käytettävissä</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Lisää 1–10 entiteettipainiketta tämän valintaikkunan navigointipalkkiin.</string>
+    <string name="dlg_custom_buttons_rows_hint">Enintään 10 entiteettipainiketta riviä kohden, pyöristettyinä.</string>
+    <string name="dlg_custom_buttons_top">Otsikon alla</string>
+    <string name="dlg_custom_buttons_bottom">Alareunassa</string>
+    <string name="dlg_custom_button_move_top">Siirrä otsikon alle</string>
+    <string name="dlg_custom_button_move_bottom">Siirrä alareunaan</string>
     <string name="dlg_add">Lisätä</string>
     <string name="dlg_add_at_least_one_step">Lisää vähintään yksi askel</string>
     <string name="dlg_add_button">Lisää-painike</string>

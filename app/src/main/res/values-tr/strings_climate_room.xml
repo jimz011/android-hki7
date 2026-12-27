@@ -655,6 +655,7 @@
         <item>6.0 gibi sayıları bildiren şablon varlıklardan panjurlar, perdeler, ışıklar ve fanlar doğru konumu ve seviyeyi gösterir.</item>
         <item>İletişim kutularındaki kendi düğmeleriniz artık rozet stilinde, tek satırda duran kompakt hap biçimli düğmeler.</item>
         <item>Işıklar artık hazır favorilerle geliyor: ışığınızın desteklediği renk sıcaklıkları ve renkler. Yeniden sıralamak, kaldırmak veya sıfırlamak için birini basılı tutun.</item>
+        <item>İletişim kutularındaki kendi düğmelerinizin yerini seçin: başlığın altında, en altta veya her ikisinde.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

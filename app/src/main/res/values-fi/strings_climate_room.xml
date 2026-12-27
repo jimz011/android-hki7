@@ -122,6 +122,7 @@
         <item>Sälekaihtimet, verhot, valot ja tuulettimet mallikokonaisuuksista, jotka raportoivat numeroita, kuten 6.0, näyttävät oikean sijainnin ja tason.</item>
         <item>Omat painikkeesi valintaikkunoissa ovat nyt pieniä pyöristettyjä painikkeita yhdellä rivillä, merkkien tyyliin.</item>
         <item>Valoilla on nyt valmiit suosikit: värilämpötilat ja värit, joita valo tukee. Pidä yhtä painettuna, kun haluat järjestää, poistaa tai palauttaa ne.</item>
+        <item>Valitse omien painikkeidesi paikka valintaikkunoissa: otsikon alla, alareunassa tai molemmissa.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

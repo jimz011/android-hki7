@@ -1709,7 +1709,11 @@
     <string name="dlg_adaptive_lighting">Iluminação Adaptativa</string>
     <string name="dlg_adaptive_lighting_is_unavailable">A Iluminação Adaptativa não está disponível</string>
     <string name="dlg_add">Adicionar</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Adicione 1 a 10 botões de entidade à barra de navegação deste diálogo.</string>
+    <string name="dlg_custom_buttons_rows_hint">Até 10 botões de entidade por linha, com forma arredondada.</string>
+    <string name="dlg_custom_buttons_top">Por baixo do título</string>
+    <string name="dlg_custom_buttons_bottom">Na parte inferior</string>
+    <string name="dlg_custom_button_move_top">Mover para baixo do título</string>
+    <string name="dlg_custom_button_move_bottom">Mover para a parte inferior</string>
     <string name="dlg_add_at_least_one_step">Adicione pelo menos um passo</string>
     <string name="dlg_add_button">Adicionar botão</string>
     <string name="dlg_add_custom_buttons">Adicionar botões personalizados</string>

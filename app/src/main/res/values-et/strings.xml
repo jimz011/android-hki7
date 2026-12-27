@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Kohandage kohe</string>
     <string name="dlg_adaptive_lighting">Kohanduv valgustus</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Kohanduv valgustus pole saadaval</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Lisage selle dialoogi navigeerimisribale 1–10 olemi nuppu.</string>
+    <string name="dlg_custom_buttons_rows_hint">Kuni 10 olemi nuppu reas, kuvatakse ümarate nuppudena.</string>
+    <string name="dlg_custom_buttons_top">Pealkirja all</string>
+    <string name="dlg_custom_buttons_bottom">All servas</string>
+    <string name="dlg_custom_button_move_top">Teisalda pealkirja alla</string>
+    <string name="dlg_custom_button_move_bottom">Teisalda alla serva</string>
     <string name="dlg_add">Lisa</string>
     <string name="dlg_add_at_least_one_step">Lisage vähemalt üks samm</string>
     <string name="dlg_add_button">Lisa nupp</string>

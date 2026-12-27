@@ -122,6 +122,7 @@
         <item>Persienner, gardiner, lys og vifter fra malentiteter som rapporterer tall som 6.0 viser riktig posisjon og nivå.</item>
         <item>Dine egne knapper i dialoger er nå kompakte, avrundede knapper på én rad, i samme stil som merkene.</item>
         <item>Lys starter nå med ferdige favoritter: fargetemperaturer og farger som lyset støtter. Hold på en for å endre rekkefølgen, fjerne eller tilbakestille dem.</item>
+        <item>Velg hvor dine egne dialogknapper skal være: under tittelen, nederst eller begge steder.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

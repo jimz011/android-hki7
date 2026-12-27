@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Prilagodi se sada</string>
     <string name="dlg_adaptive_lighting">Prilagodljiva rasvjeta</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptivno osvjetljenje nije dostupno</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Dodajte 1–10 gumba entiteta na navigacijsku traku ovog dijaloškog okvira.</string>
+    <string name="dlg_custom_buttons_rows_hint">Do 10 gumba entiteta po retku, prikazanih kao zaobljeni gumbi.</string>
+    <string name="dlg_custom_buttons_top">Ispod naslova</string>
+    <string name="dlg_custom_buttons_bottom">Na dnu</string>
+    <string name="dlg_custom_button_move_top">Premjesti ispod naslova</string>
+    <string name="dlg_custom_button_move_bottom">Premjesti na dno</string>
     <string name="dlg_add">Dodati</string>
     <string name="dlg_add_at_least_one_step">Dodajte barem jedan korak</string>
     <string name="dlg_add_button">Dodaj gumb</string>

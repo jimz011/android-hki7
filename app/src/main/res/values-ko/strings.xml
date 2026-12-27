@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">지금 적용</string>
     <string name="dlg_adaptive_lighting">Adaptive Lighting</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptive Lighting를 사용할 수 없습니다</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">이 대화상자의 탐색 바에 엔티티 버튼 1~10개를 추가하세요.</string>
+    <string name="dlg_custom_buttons_rows_hint">한 줄에 엔티티 버튼을 최대 10개까지 알약 모양으로 표시합니다.</string>
+    <string name="dlg_custom_buttons_top">제목 아래</string>
+    <string name="dlg_custom_buttons_bottom">맨 아래</string>
+    <string name="dlg_custom_button_move_top">제목 아래로 이동</string>
+    <string name="dlg_custom_button_move_bottom">맨 아래로 이동</string>
     <string name="dlg_add">추가</string>
     <string name="dlg_add_at_least_one_step">최소 하나 이상의 단계를 추가하세요</string>
     <string name="dlg_add_button">버튼 추가</string>

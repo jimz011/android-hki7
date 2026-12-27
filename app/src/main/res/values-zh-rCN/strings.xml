@@ -1988,7 +1988,11 @@
     <string name="dlg_adaptive_lighting">自适应照明</string>
     <string name="dlg_adaptive_lighting_is_unavailable">自适应照明不可用</string>
     <string name="dlg_add">添加</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">在此对话框的导航栏中添加 1–10 个实体按钮。</string>
+    <string name="dlg_custom_buttons_rows_hint">每行最多 10 个实体按钮，以胶囊样式显示。</string>
+    <string name="dlg_custom_buttons_top">标题下方</string>
+    <string name="dlg_custom_buttons_bottom">底部</string>
+    <string name="dlg_custom_button_move_top">移到标题下方</string>
+    <string name="dlg_custom_button_move_bottom">移到底部</string>
     <string name="dlg_add_at_least_one_step">至少添加一个步骤</string>
     <string name="dlg_add_button">添加按钮</string>
     <string name="dlg_add_custom_buttons">添加自定义按钮</string>

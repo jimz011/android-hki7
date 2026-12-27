@@ -711,7 +711,11 @@
     <string name="dlg_adapt_now">Tilpas nu</string>
     <string name="dlg_adaptive_lighting">Adaptiv belysning</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptiv belysning er ikke tilgængelig</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Tilføj 1-10 entitetsknapper til denne dialogs navigeringslinje.</string>
+    <string name="dlg_custom_buttons_rows_hint">Op til 10 entitetsknapper pr. række, vist som afrundede knapper.</string>
+    <string name="dlg_custom_buttons_top">Under titlen</string>
+    <string name="dlg_custom_buttons_bottom">Nederst</string>
+    <string name="dlg_custom_button_move_top">Flyt under titlen</string>
+    <string name="dlg_custom_button_move_bottom">Flyt nederst</string>
     <string name="dlg_add">Tilføje</string>
     <string name="dlg_add_at_least_one_step">Tilføj mindst ét trin</string>
     <string name="dlg_add_button">Tilføj knap</string>

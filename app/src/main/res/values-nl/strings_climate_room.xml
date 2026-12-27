@@ -656,6 +656,7 @@
         <item>Jaloezieën, gordijnen, verlichting en ventilatoren van sjabloonentiteiten die cijfers zoals 6.0 rapporteren, geven de juiste positie en niveau weer.</item>
         <item>Je eigen knoppen in dialogen zijn nu compacte pillen op één rij, in de stijl van de badges.</item>
         <item>Lampen hebben nu meteen kant-en-klare favorieten: kleurtemperaturen en kleuren die je lamp ondersteunt. Houd er een ingedrukt om ze te verplaatsen, te verwijderen of te herstellen.</item>
+        <item>Kies waar je eigen knoppen in dialogen staan: onder de titel, onderaan of allebei.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

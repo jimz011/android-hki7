@@ -42,6 +42,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -711,8 +712,10 @@ private fun TargetRow(labelText: String, valueText: String?, onPick: () -> Unit,
     }
 }
 
-/** Editor for a dialog's custom nav-bar buttons. Each button targets an entity and carries its own
- *  tap/hold/double-tap actions. Up to 10 buttons. */
+private const val MAX_CUSTOM_BUTTONS_PER_ROW = 10
+
+/** Editor for a dialog's custom buttons: a row under the header and one at the bottom, up to 10
+ *  buttons each. Each button targets an entity and carries its own tap/hold/double-tap actions. */
 @Composable
 fun CustomButtonsEditor(
     buttons: List<HKIActionButton>,
@@ -722,69 +725,126 @@ fun CustomButtonsEditor(
     onChange: (List<HKIActionButton>) -> Unit
 ) {
     val appColors = LocalHKIAppColors.current
-    var showAddPicker by remember { mutableStateOf(false) }
+    var addPosition by remember { mutableStateOf<String?>(null) }
     var expandedId by remember { mutableStateOf<String?>(null) }
+    val (topButtons, bottomButtons) = buttons.partition { it.isTop }
 
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text(stringResource(R.string.dlg_custom_buttons), style = MaterialTheme.typography.labelLarge, color = appColors.onSurface)
         Text(
-            stringResource(R.string.dlg_add_4_10_entity_buttons_to_this_dialog_s),
+            stringResource(R.string.dlg_custom_buttons_rows_hint),
             style = MaterialTheme.typography.labelSmall, color = appColors.onMuted
         )
 
-        buttons.forEach { button ->
-            val expanded = expandedId == button.id
-            Card(colors = CardDefaults.cardColors(containerColor = appColors.subtleSurface), shape = RoundedCornerShape(12.dp)) {
-                Column(Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        if (button.icon == ENTITY_PICTURE_ICON) {
-                            Icon(Icons.Default.AccountCircle, contentDescription = null, tint = appColors.onSurface, modifier = Modifier.size(18.dp))
-                            Spacer(Modifier.width(8.dp))
-                        } else effectiveButtonIconSlug(button, allEntities)?.let { slug ->
-                            MdiIcon(slug, tint = appColors.onSurface, size = 18.dp)
-                            Spacer(Modifier.width(8.dp))
-                        }
-                        Text(
-                            button.name ?: entityLabel(button.entityId, allEntities) ?: button.entityId,
-                            modifier = Modifier.weight(1f),
-                            style = MaterialTheme.typography.bodyMedium, color = appColors.onSurface, fontWeight = FontWeight.SemiBold
-                        )
-                        IconButton(onClick = { expandedId = if (expanded) null else button.id }) {
-                            Icon(if (expanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore, contentDescription = stringResource(R.string.dlg_edit), tint = appColors.onSurface)
-                        }
-                        IconButton(onClick = { onChange(buttons.filterNot { it.id == button.id }) }) {
-                            Icon(Icons.Default.Delete, contentDescription = stringResource(R.string.dlg_remove), tint = appColors.onSurface)
-                        }
-                    }
-                    if (expanded) {
-                        fun update(newButton: HKIActionButton) = onChange(buttons.map { if (it.id == button.id) newButton else it })
-                        CustomButtonInlineEditor(button = button, allEntities = allEntities, areas = areas, viewModel = viewModel, onChange = ::update)
-                    }
+        listOf(
+            Triple(HKIActionButton.POSITION_TOP, R.string.dlg_custom_buttons_top, topButtons),
+            Triple(HKIActionButton.POSITION_BOTTOM, R.string.dlg_custom_buttons_bottom, bottomButtons)
+        ).forEach { (position, title, rowButtons) ->
+            val isTopRow = position == HKIActionButton.POSITION_TOP
+            Text(
+                stringResource(title),
+                style = MaterialTheme.typography.labelMedium, color = appColors.onSurface,
+                modifier = Modifier.padding(top = 4.dp)
+            )
+            rowButtons.forEach { button ->
+                key(button.id) {
+                    val otherRowFull = (if (isTopRow) bottomButtons else topButtons).size >= MAX_CUSTOM_BUTTONS_PER_ROW
+                    CustomButtonCard(
+                        button = button,
+                        expanded = expandedId == button.id,
+                        canMove = !otherRowFull,
+                        allEntities = allEntities,
+                        areas = areas,
+                        viewModel = viewModel,
+                        onToggleExpanded = { expandedId = if (expandedId == button.id) null else button.id },
+                        // Joins the other row at its end.
+                        onMove = {
+                            val target = if (isTopRow) HKIActionButton.POSITION_BOTTOM else HKIActionButton.POSITION_TOP
+                            onChange(buttons.filterNot { it.id == button.id } + button.copy(position = target))
+                        },
+                        onRemove = { onChange(buttons.filterNot { it.id == button.id }) },
+                        onChange = { updated -> onChange(buttons.map { if (it.id == button.id) updated else it }) }
+                    )
                 }
             }
-        }
-
-        if (buttons.size < 10) {
-            OutlinedButton(onClick = { showAddPicker = true }, modifier = Modifier.fillMaxWidth()) {
-                Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(18.dp))
-                Spacer(Modifier.width(6.dp))
-                Text(stringResource(R.string.dlg_add_button))
+            if (rowButtons.size < MAX_CUSTOM_BUTTONS_PER_ROW) {
+                OutlinedButton(onClick = { addPosition = position }, modifier = Modifier.fillMaxWidth()) {
+                    Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Spacer(Modifier.width(6.dp))
+                    Text(stringResource(R.string.dlg_add_button))
+                }
             }
         }
     }
 
-    if (showAddPicker) {
+    addPosition?.let { position ->
         AdvancedEntitySearchDialog(
             allEntities = allEntities,
-            onDismiss = { showAddPicker = false },
+            onDismiss = { addPosition = null },
             onEntitiesSelected = { ids ->
-                val toAdd = ids.take(10 - buttons.size).map { HKIActionButton(id = UUID.randomUUID().toString(), entityId = it) }
+                val rowSize = buttons.count { it.isTop == (position == HKIActionButton.POSITION_TOP) }
+                val toAdd = ids.take(MAX_CUSTOM_BUTTONS_PER_ROW - rowSize).map {
+                    HKIActionButton(id = UUID.randomUUID().toString(), entityId = it, position = position)
+                }
                 onChange(buttons + toAdd)
-                showAddPicker = false
+                addPosition = null
             },
             title = stringResource(R.string.dlg_add_custom_buttons),
             singleSelect = false
         )
+    }
+}
+
+@Composable
+private fun CustomButtonCard(
+    button: HKIActionButton,
+    expanded: Boolean,
+    canMove: Boolean,
+    allEntities: List<HAEntity>,
+    areas: List<HAArea>,
+    viewModel: MainViewModel,
+    onToggleExpanded: () -> Unit,
+    onMove: () -> Unit,
+    onRemove: () -> Unit,
+    onChange: (HKIActionButton) -> Unit
+) {
+    val appColors = LocalHKIAppColors.current
+    Card(colors = CardDefaults.cardColors(containerColor = appColors.subtleSurface), shape = RoundedCornerShape(12.dp)) {
+        Column(Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                if (button.icon == ENTITY_PICTURE_ICON) {
+                    Icon(Icons.Default.AccountCircle, contentDescription = null, tint = appColors.onSurface, modifier = Modifier.size(18.dp))
+                    Spacer(Modifier.width(8.dp))
+                } else effectiveButtonIconSlug(button, allEntities)?.let { slug ->
+                    MdiIcon(slug, tint = appColors.onSurface, size = 18.dp)
+                    Spacer(Modifier.width(8.dp))
+                }
+                Text(
+                    button.name ?: entityLabel(button.entityId, allEntities) ?: button.entityId,
+                    modifier = Modifier.weight(1f),
+                    style = MaterialTheme.typography.bodyMedium, color = appColors.onSurface, fontWeight = FontWeight.SemiBold
+                )
+                IconButton(onClick = onMove, enabled = canMove) {
+                    MdiIcon(
+                        if (button.isTop) "mdi:arrow-down" else "mdi:arrow-up",
+                        contentDescription = stringResource(
+                            if (button.isTop) R.string.dlg_custom_button_move_bottom else R.string.dlg_custom_button_move_top
+                        ),
+                        tint = if (canMove) appColors.onSurface else appColors.onMuted.copy(alpha = 0.4f),
+                        size = 22.dp
+                    )
+                }
+                IconButton(onClick = onToggleExpanded) {
+                    Icon(if (expanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore, contentDescription = stringResource(R.string.dlg_edit), tint = appColors.onSurface)
+                }
+                IconButton(onClick = onRemove) {
+                    Icon(Icons.Default.Delete, contentDescription = stringResource(R.string.dlg_remove), tint = appColors.onSurface)
+                }
+            }
+            if (expanded) {
+                CustomButtonInlineEditor(button = button, allEntities = allEntities, areas = areas, viewModel = viewModel, onChange = onChange)
+            }
+        }
     }
 }
 

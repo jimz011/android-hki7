@@ -10,7 +10,11 @@
     <string name="dlg_adapt_now">Şimdi uyum sağlayın</string>
     <string name="dlg_adaptive_lighting">Uyarlanabilir Aydınlatma</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Uyarlanabilir Aydınlatma kullanılamıyor</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Bu iletişim kutusunun gezinme çubuğuna 1–10 varlık düğmesi ekleyin.</string>
+    <string name="dlg_custom_buttons_rows_hint">Satır başına en fazla 10 varlık düğmesi, hap biçiminde gösterilir.</string>
+    <string name="dlg_custom_buttons_top">Başlığın altında</string>
+    <string name="dlg_custom_buttons_bottom">En altta</string>
+    <string name="dlg_custom_button_move_top">Başlığın altına taşı</string>
+    <string name="dlg_custom_button_move_bottom">En alta taşı</string>
     <string name="dlg_add">Eklemek</string>
     <string name="dlg_add_at_least_one_step">En az bir adım ekleyin</string>
     <string name="dlg_add_button">Ekle düğmesi</string>

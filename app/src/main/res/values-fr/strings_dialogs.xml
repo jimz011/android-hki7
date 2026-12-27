@@ -10,7 +10,11 @@
     <string name="dlg_adapt_now">Adaptez-vous maintenant</string>
     <string name="dlg_adaptive_lighting">Éclairage adaptatif</string>
     <string name="dlg_adaptive_lighting_is_unavailable">L\&apos;éclairage adaptatif n\&apos;est pas disponible</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Ajoutez 1 à 10 boutons d\&apos;entité à la barre de navigation de cette boîte de dialogue.</string>
+    <string name="dlg_custom_buttons_rows_hint">Jusqu’à 10 boutons d’entité par ligne, affichés en pastilles.</string>
+    <string name="dlg_custom_buttons_top">Sous le titre</string>
+    <string name="dlg_custom_buttons_bottom">En bas</string>
+    <string name="dlg_custom_button_move_top">Déplacer sous le titre</string>
+    <string name="dlg_custom_button_move_bottom">Déplacer en bas</string>
     <string name="dlg_add">Ajouter</string>
     <string name="dlg_add_at_least_one_step">Ajouter au moins une étape</string>
     <string name="dlg_add_button">Bouton Ajouter</string>

@@ -974,7 +974,11 @@ dlg_action_details,,Action details,Подробности за действие�
 dlg_adapt_now,,Adapt now,Адаптирайте се сега,
 dlg_adaptive_lighting,,Adaptive Lighting,Адаптивно осветление,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Адаптивното осветление не е налично,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Добавете 1–10 бутона за обект към навигационната лента на този диалогов прозорец.,
+dlg_custom_buttons_rows_hint,,"Up to 10 entity buttons per row, shown as pills.","До 10 бутона за обекти на ред, показани като овални бутони.",
+dlg_custom_buttons_top,,Under the title,Под заглавието,
+dlg_custom_buttons_bottom,,At the bottom,Най-долу,
+dlg_custom_button_move_top,,Move under the title,Преместване под заглавието,
+dlg_custom_button_move_bottom,,Move to the bottom,Преместване най-долу,
 dlg_add,,Add,Добавете,
 dlg_add_at_least_one_step,,Add at least one step,Добавете поне една стъпка,
 dlg_add_button,,Add button,Бутон за добавяне,
@@ -4057,6 +4061,7 @@ cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery 
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Щори, завеси, светлини и вентилатори от обекти на шаблони, които отчитат числа като 6.0, показват правилната позиция и ниво.",
 cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Вашите собствени бутони в диалоговите прозорци вече са компактни овални бутони на един ред, оформени като значките.",
 cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Лампите вече започват с готови любими: цветни температури и цветове, които лампата поддържа. Задръжте някой, за да ги пренаредите, премахнете или възстановите.",
+cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both.","Изберете къде да са вашите бутони в диалоговите прозорци: под заглавието, най-долу или и на двете места.",
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,

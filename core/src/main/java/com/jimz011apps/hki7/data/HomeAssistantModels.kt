@@ -867,7 +867,7 @@ fun buildHKIActionServicePayload(action: HKIAction, ownerEntityId: String): Json
         action.data?.forEach { (key, value) -> put(key, value) }
     }
 
-/** A user-added quick-access button shown in a dialog's nav bar. Each targets an entity and carries
+/** A user-added quick-access button shown in one of a dialog's two pill rows. Each targets an entity and carries
  *  its own tap/hold/double-tap actions. */
 @Serializable
 data class HKIActionButton(
@@ -877,8 +877,18 @@ data class HKIActionButton(
     val icon: String? = null,
     val tapAction: HKIAction = HKIAction(type = "more_info"),
     val holdAction: HKIAction = HKIAction(type = "default"),
-    val doubleTapAction: HKIAction = HKIAction(type = "default")
-)
+    val doubleTapAction: HKIAction = HKIAction(type = "default"),
+    /** Which row it sits in: "top" (under the dialog's header) or "bottom", where every button was
+     *  before 1.4.3. */
+    val position: String = POSITION_BOTTOM
+) {
+    val isTop: Boolean get() = position == POSITION_TOP
+
+    companion object {
+        const val POSITION_TOP = "top"
+        const val POSITION_BOTTOM = "bottom"
+    }
+}
 
 @Serializable
 data class HKIBadge(

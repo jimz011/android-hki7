@@ -122,6 +122,7 @@
         <item>Persienner, gardiner, lampor och fläktar från mallenheter som rapporterar siffror som 6.0 visar rätt position och nivå.</item>
         <item>Dina egna knappar i dialogrutor är nu kompakta, rundade knappar på en rad, i samma stil som märkena.</item>
         <item>Lampor har nu färdiga favoriter från början: färgtemperaturer och färger som lampan stöder. Håll på en för att ordna om, ta bort eller återställa dem.</item>
+        <item>Välj var dina egna knappar i dialogrutor ska vara: under titeln, längst ned eller båda.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
