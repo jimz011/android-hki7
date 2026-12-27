@@ -586,7 +586,7 @@ private fun CustomButtonPillRow(
     buttons: List<HKIActionButton>,
     entities: List<HAEntity>,
     currentUrl: String,
-    /** On a page rather than in a dialog: starts at the page's edge, on the page's background. */
+    /** On a page rather than in a dialog: drawn on the page's background. */
     onPage: Boolean = false,
     onTrigger: (HKIActionButton, String) -> Unit
 ) {
@@ -596,7 +596,7 @@ private fun CustomButtonPillRow(
     Box(Modifier.fillMaxWidth().padding(bottom = CustomPillRowBottomPadding)) {
         Row(
             modifier = Modifier
-                .align(if (onPage) Alignment.CenterStart else Alignment.Center)
+                .align(Alignment.Center)
                 .horizontalScroll(scrollState)
                 .padding(horizontal = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
