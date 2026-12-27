@@ -974,12 +974,11 @@ dlg_action_details,,Action details,Eylem ayrıntıları,
 dlg_adapt_now,,Adapt now,Şimdi uyum sağlayın,
 dlg_adaptive_lighting,,Adaptive Lighting,Uyarlanabilir Aydınlatma,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Uyarlanabilir Aydınlatma kullanılamıyor,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Bu iletişim kutusunun gezinme çubuğuna 4–10 varlık düğmesi ekleyin.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Bu iletişim kutusunun gezinme çubuğuna 1–10 varlık düğmesi ekleyin.,
 dlg_add,,Add,Eklemek,
 dlg_add_at_least_one_step,,Add at least one step,En az bir adım ekleyin,
 dlg_add_button,,Add button,Ekle düğmesi,
 dlg_add_custom_buttons,,Add Custom Buttons,Özel Düğmeler Ekle,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Tam satır için %1$s daha ekleyin.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,%1$s'ye ekle,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Gelişmiş eylem verileri (JSON),
 dlg_alarm_entities,,Alarm entities,Alarm varlıkları,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,Zaten favorim,
 light_preset_delete,,Remove favourite,Favoriyi kaldır,
 light_preset_edit_hint,,"Drag to move, × to remove","Taşımak için sürükleyin, kaldırmak için ×",
 light_preset_done,,Done,Tamamlamak,
+light_preset_reset,,Reset to defaults,Varsayılanlara sıfırla,
 color_name_white,,White,Beyaz,
 color_name_light_gray,,Light Grey,Açık Gri,
 color_name_pale,,Pale %1$s,Soluk %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",Elektrikli süpürge iletişim kutusu yalnızca robotunuzun desteklediği düğmeleri gösterir ve Bul artık Valetudo gibi robotlarda çalışıyor.,don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Elektrikli süpürge kartları ve diyalogları robotun akü sensörünü kendi kendine bulur.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","6.0 gibi sayıları bildiren şablon varlıklardan panjurlar, perdeler, ışıklar ve fanlar doğru konumu ve seviyeyi gösterir.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","İletişim kutularındaki kendi düğmeleriniz artık rozet stilinde, tek satırda duran kompakt hap biçimli düğmeler.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Işıklar artık hazır favorilerle geliyor: ışığınızın desteklediği renk sıcaklıkları ve renkler. Yeniden sıralamak, kaldırmak veya sıfırlamak için birini basılı tutun.",
 security_entity_count,one,%1$d entity,%1$d varlık,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d varlık,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Pano değiştirmeye izin ver,

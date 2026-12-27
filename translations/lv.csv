@@ -990,12 +990,11 @@ dlg_action_details,,Action details,Informācija par darbību,
 dlg_adapt_now,,Adapt now,Pielāgojiet tagad,
 dlg_adaptive_lighting,,Adaptive Lighting,Adaptīvais apgaismojums,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Adaptīvais apgaismojums nav pieejams,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Pievienojiet 4–10 entītiju pogas šī dialoga navigācijas joslai.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Pievienojiet 1–10 entītiju pogas šī dialoga navigācijas joslai.,
 dlg_add,,Add,Pievienot,
 dlg_add_at_least_one_step,,Add at least one step,Pievienojiet vismaz vienu soli,
 dlg_add_button,,Add button,Pievienošanas poga,
 dlg_add_custom_buttons,,Add Custom Buttons,Pievienojiet pielāgotas pogas,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,"Pievienojiet vēl %1$s, lai iegūtu pilnu rindu.",app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Pievienot %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Papildu darbību dati (JSON),
 dlg_alarm_entities,,Alarm entities,Trauksmes entītijas,
@@ -3710,6 +3709,7 @@ light_preset_exists,,Already a favourite,Jau izlasē,
 light_preset_delete,,Remove favourite,Noņemt no izlases,
 light_preset_edit_hint,,"Drag to move, × to remove","Velciet, lai pārvietotu, × lai noņemtu",
 light_preset_done,,Done,Gatavs,
+light_preset_reset,,Reset to defaults,Atjaunot noklusējumu,
 color_name_white,,White,Balta,
 color_name_light_gray,,Light Grey,Gaiši pelēka,
 color_name_pale,,Pale %1$s,Bāli %1$s,app fills in %1$s — keep them
@@ -4121,6 +4121,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Putekļu sūcēja dialoglodziņā tiek rādītas tikai tās pogas, kuras atbalsta jūsu robots, un funkcija Locate tagad darbojas ar tādiem robotiem kā Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Putekļsūcēju kartes un dialoglodziņi paši atrod robota akumulatora sensoru.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Žalūzijas, aizkari, gaismas un ventilatori no veidņu entītijām, kas ziņo par skaitļiem, piemēram, 6.0, parāda pareizo pozīciju un līmeni.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Jūsu pašu pogas dialoglodziņos tagad ir kompaktas, noapaļotas pogas vienā rindā, nozīmīšu stilā.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Gaismām tagad uzreiz ir gatava izlase: krāsu temperatūras un krāsas, ko gaisma atbalsta. Turiet vienu, lai pārkārtotu, noņemtu vai atjaunotu.",
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,

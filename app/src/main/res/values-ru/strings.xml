@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Адаптируйтесь сейчас</string>
     <string name="dlg_adaptive_lighting">Адаптивное освещение</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Адаптивное освещение недоступно.</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Добавьте 4–10 кнопок объектов на панель навигации этого диалогового окна.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Добавьте 1–10 кнопок объектов на панель навигации этого диалогового окна.</string>
     <string name="dlg_add">Добавлять</string>
     <string name="dlg_add_at_least_one_step">Добавьте хотя бы один шаг</string>
     <string name="dlg_add_button">Добавить кнопку</string>
     <string name="dlg_add_custom_buttons">Добавить пользовательские кнопки</string>
-    <string name="dlg_add_more_for_a_full_row">Добавьте еще %1$s для полной строки.</string>
     <string name="dlg_add_to">Добавить в %1$s</string>
     <string name="dlg_advanced_action_data_json">Данные расширенных действий (JSON)</string>
     <string name="dlg_alarm_entities">Объекты тревог</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Удалить избранное</string>
     <string name="light_preset_edit_hint">Перетащите, чтобы переместить, ×, чтобы удалить</string>
     <string name="light_preset_done">Сделанный</string>
+    <string name="light_preset_reset">Сбросить по умолчанию</string>
     <string name="color_name_white">Белый</string>
     <string name="color_name_light_gray">Светло-серый</string>
     <string name="color_name_pale">Бледный %1$s</string>

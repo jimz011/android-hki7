@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">今すぐ適応</string>
     <string name="dlg_adaptive_lighting">アダプティブ照明</string>
     <string name="dlg_adaptive_lighting_is_unavailable">アダプティブ照明は利用できません</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">このダイアログのナビゲーションバーに4〜10個のエンティティボタンを追加します。</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">このダイアログのナビゲーションバーに1〜10個のエンティティボタンを追加します。</string>
     <string name="dlg_add">追加</string>
     <string name="dlg_add_at_least_one_step">少なくとも1つのステップを追加してください</string>
     <string name="dlg_add_button">ボタンを追加</string>
     <string name="dlg_add_custom_buttons">カスタムボタンを追加</string>
-    <string name="dlg_add_more_for_a_full_row">行を埋めるにはあと%1$s個追加してください。</string>
     <string name="dlg_add_to">%1$sに追加</string>
     <string name="dlg_advanced_action_data_json">詳細アクションデータ（JSON）</string>
     <string name="dlg_alarm_entities">アラームエンティティ</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">お気に入りを削除</string>
     <string name="light_preset_edit_hint">ドラッグで移動、×で削除</string>
     <string name="light_preset_done">完了</string>
+    <string name="light_preset_reset">デフォルトに戻す</string>
     <string name="color_name_white">白</string>
     <string name="color_name_light_gray">ライトグレー</string>
     <string name="color_name_pale">淡い %1$s</string>

@@ -9,6 +9,8 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -30,6 +32,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -60,6 +63,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -110,7 +114,7 @@ fun HKIDialog(
     /** Localized display labels keyed by the stable tab ids in [tabs]. */
     tabLabels: Map<String, String> = emptyMap(),
     currentTab: String? = null,
-    // User-added quick-access buttons rendered on wrapped rows below the default nav bar. Defaults
+    // User-added quick-access buttons rendered as a row of pills below the default nav bar. Defaults
     // to the value provided at the open site via LocalDialogCustomButtons.
     customButtons: List<HKIActionButton> = LocalDialogCustomButtons.current,
     navController: NavController? = LocalDialogNavController.current,
@@ -218,11 +222,14 @@ fun HKIDialog(
                             )
                     ) {
                         val dialogBottomControlsLift = 7.dp
-                        // Bottom controls: the default nav bar (tabs) on the first row, then any custom
-                        // buttons wrapped onto additional rows (≤5 per row → up to 2 more rows).
-                        val customRows = remember(customButtons) { customButtons.chunked(5) }
-                        val bottomRowCount = (if (tabs.isNotEmpty()) 1 else 0) + customRows.size
-                        val showBottomControls = bottomRowCount > 0 && !showHistory && !showGroup && !showDevice
+                        // Bottom controls: the default nav bar (tabs), then one row of custom button pills.
+                        // Without tabs the pills need a gap of their own under the content.
+                        val bottomControlsHeight = (if (tabs.isNotEmpty()) 78.dp else 0.dp) + when {
+                            customButtons.isEmpty() -> 0.dp
+                            tabs.isNotEmpty() -> CustomPillHeight + CustomPillRowBottomPadding
+                            else -> 8.dp + CustomPillHeight + CustomPillRowBottomPadding
+                        }
+                        val showBottomControls = (tabs.isNotEmpty() || customButtons.isNotEmpty()) && !showHistory && !showGroup && !showDevice
                         Column(modifier = Modifier.fillMaxSize()) {
                             val secondaryButtonCount = (if (deviceId != null) 1 else 0) +
                                 (if (groupContent != null) 1 else 0) +
@@ -408,7 +415,7 @@ fun HKIDialog(
                                 modifier = Modifier
                                     .weight(1f)
                                     .fillMaxWidth()
-                                    .padding(bottom = if (showBottomControls) (bottomRowCount * 78).dp + dialogBottomControlsLift else 0.dp)
+                                    .padding(bottom = if (showBottomControls) bottomControlsHeight + dialogBottomControlsLift else 0.dp)
                             ) {
                                 if (showHistory) {
                                     HistoryView(entity = entity, viewModel = viewModel, extraGraphEntityIds = extraGraphEntityIds)
@@ -471,34 +478,21 @@ fun HKIDialog(
                                         }
                                     }
                                 }
-                                customRows.forEach { rowButtons ->
-                                    HKIBottomBar(
-                                        horizontalPadding = if (isPhone) 32.dp else 16.dp,
-                                        scrollable = false,
-                                        showContainer = false
-                                    ) {
-                                        val emptyWeight = (5 - rowButtons.size).coerceAtLeast(0) / 2f
-                                        if (emptyWeight > 0f) Spacer(Modifier.weight(emptyWeight))
-                                        rowButtons.forEach { button ->
-                                            CustomNavButton(
-                                                button = button,
-                                                entity = customEntities.find { it.entity_id == button.entityId },
-                                                currentUrl = currentUrl,
-                                                modifier = Modifier.weight(1f),
-                                                onTrigger = { trigger ->
-                                                    val action = when (trigger) {
-                                                        "hold" -> button.holdAction
-                                                        "double" -> button.doubleTapAction
-                                                        else -> button.tapAction
-                                                    }
-                                                    handleActionOutcome(
-                                                        viewModel.executeAction(action, button.entityId, trigger),
-                                                        context, navController
-                                                    ) { moreInfoEntityId = it }
-                                                }
-                                            )
+                                if (customButtons.isNotEmpty()) {
+                                    CustomButtonPillRow(
+                                        buttons = customButtons,
+                                        entities = customEntities,
+                                        currentUrl = currentUrl
+                                    ) { button, trigger ->
+                                        val action = when (trigger) {
+                                            "hold" -> button.holdAction
+                                            "double" -> button.doubleTapAction
+                                            else -> button.tapAction
                                         }
-                                        if (emptyWeight > 0f) Spacer(Modifier.weight(emptyWeight))
+                                        handleActionOutcome(
+                                            viewModel.executeAction(action, button.entityId, trigger),
+                                            context, navController
+                                        ) { moreInfoEntityId = it }
                                     }
                                 }
                             }
@@ -567,12 +561,61 @@ fun EntityMoreInfoDialog(
     }
 }
 
+private val CustomPillHeight = 40.dp
+private val CustomPillRowBottomPadding = 12.dp
+
+/** The dialog's custom buttons as one row of pills: centred while they fit, scrolling sideways with
+ *  the usual edge chevrons once they don't. */
 @Composable
-private fun CustomNavButton(
+private fun CustomButtonPillRow(
+    buttons: List<HKIActionButton>,
+    entities: List<HAEntity>,
+    currentUrl: String,
+    onTrigger: (HKIActionButton, String) -> Unit
+) {
+    val scrollState = rememberScrollState()
+    val fadeColor = LocalHKIAppColors.current.elevated
+    Box(Modifier.fillMaxWidth().padding(bottom = CustomPillRowBottomPadding)) {
+        Row(
+            modifier = Modifier
+                .align(Alignment.Center)
+                .horizontalScroll(scrollState)
+                .padding(horizontal = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            buttons.forEach { button ->
+                CustomButtonPill(
+                    button = button,
+                    entity = entities.find { it.entity_id == button.entityId },
+                    currentUrl = currentUrl,
+                    onTrigger = { trigger -> onTrigger(button, trigger) }
+                )
+            }
+        }
+        // Sized to the row: the chevrons fill their height, so they must not take part in measuring it.
+        Box(Modifier.matchParentSize()) {
+            ScrollEdgeChevron(
+                visible = scrollState.canScrollBackward,
+                fadeColor = fadeColor,
+                fromStart = true,
+                modifier = Modifier.align(Alignment.CenterStart)
+            )
+            ScrollEdgeChevron(
+                visible = scrollState.canScrollForward,
+                fadeColor = fadeColor,
+                fromStart = false,
+                modifier = Modifier.align(Alignment.CenterEnd)
+            )
+        }
+    }
+}
+
+@Composable
+private fun CustomButtonPill(
     button: HKIActionButton,
     entity: HAEntity?,
     currentUrl: String,
-    modifier: Modifier = Modifier,
     onTrigger: (String) -> Unit
 ) {
     val appColors = LocalHKIAppColors.current
@@ -584,33 +627,37 @@ private fun CustomNavButton(
     val iconName = button.icon?.takeUnless { it.isBlank() || it == ENTITY_PICTURE_ICON }
         ?: entity?.icon?.substringAfter(":")?.takeUnless { it.isBlank() }
         ?: entity?.let { defaultEntityIconSlug(it) }
-    // Dialog actions stay flat. Entity state is communicated by the icon, just like tiles and badges.
-    Column(
-        modifier = modifier
-            .fillMaxHeight()
-            .padding(horizontal = 4.dp)
-            .clip(itemCornerShape())
+    // Same fill, hairline and corner radius as the badges in the badge bar. Entity state is
+    // communicated by the icon, just like tiles and badges.
+    val shape = itemCornerShape()
+    Row(
+        modifier = Modifier
+            .height(CustomPillHeight)
+            .clip(shape)
             .background(surfaceGradient(appColors.surface.copy(alpha = 0.92f)))
-            .border(1.dp, appColors.onMuted.copy(alpha = 0.14f), itemCornerShape())
+            .border(1.dp, Color.Gray.copy(alpha = 0.25f), shape)
             .combinedClickable(
+                role = Role.Button,
                 onClick = { onTrigger("tap") },
                 onDoubleClick = { onTrigger("double") },
                 onLongClick = { onTrigger("hold") }
             )
-            .padding(vertical = 12.dp, horizontal = 2.dp),
-        horizontalAlignment = Alignment.CenterHorizontally
+            .padding(horizontal = 14.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically
     ) {
         when {
             pictureUrl != null -> AsyncImage(model = pictureUrl, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.size(24.dp).clip(CircleShape))
-            iconName != null -> MdiIcon(iconName, contentDescription = null, tint = tint, size = 24.dp)
-            else -> Icon(Icons.Default.Circle, contentDescription = null, tint = tint, modifier = Modifier.size(24.dp))
+            iconName != null -> MdiIcon(iconName, contentDescription = null, tint = tint, size = 18.dp)
+            else -> Icon(Icons.Default.Circle, contentDescription = null, tint = tint, modifier = Modifier.size(18.dp))
         }
         Text(
             label,
             color = appColors.onSurface,
-            style = MaterialTheme.typography.labelSmall,
+            style = MaterialTheme.typography.labelLarge,
             maxLines = 1,
-            overflow = TextOverflow.Ellipsis
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.widthIn(max = 160.dp)
         )
     }
 }

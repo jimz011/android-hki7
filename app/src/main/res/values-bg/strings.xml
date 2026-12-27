@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Адаптирайте се сега</string>
     <string name="dlg_adaptive_lighting">Адаптивно осветление</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Адаптивното осветление не е налично</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Добавете 4–10 бутона за обект към навигационната лента на този диалогов прозорец.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Добавете 1–10 бутона за обект към навигационната лента на този диалогов прозорец.</string>
     <string name="dlg_add">Добавете</string>
     <string name="dlg_add_at_least_one_step">Добавете поне една стъпка</string>
     <string name="dlg_add_button">Бутон за добавяне</string>
     <string name="dlg_add_custom_buttons">Добавете персонализирани бутони</string>
-    <string name="dlg_add_more_for_a_full_row">Добавете още %1$s за цял ред.</string>
     <string name="dlg_add_to">Добавяне към %1$s</string>
     <string name="dlg_advanced_action_data_json">Разширени данни за действие (JSON)</string>
     <string name="dlg_alarm_entities">Алармени обекти</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Премахване на любимите</string>
     <string name="light_preset_edit_hint">Плъзнете за преместване, × за премахване</string>
     <string name="light_preset_done">Готово</string>
+    <string name="light_preset_reset">Възстановяване по подразбиране</string>
     <string name="color_name_white">Бяло</string>
     <string name="color_name_light_gray">Светло сиво</string>
     <string name="color_name_pale">Бледо %1$s</string>

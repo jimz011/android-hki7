@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Tilpass nå</string>
     <string name="dlg_adaptive_lighting">Adaptiv belysning</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptiv belysning er ikke tilgjengelig</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Legg til 4–10 enhetsknapper i denne dialogboksens navigasjonslinje.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Legg til 1–10 enhetsknapper i denne dialogboksens navigasjonslinje.</string>
     <string name="dlg_add">Legge til</string>
     <string name="dlg_add_at_least_one_step">Legg til minst ett trinn</string>
     <string name="dlg_add_button">Legg til-knapp</string>
     <string name="dlg_add_custom_buttons">Legg til egendefinerte knapper</string>
-    <string name="dlg_add_more_for_a_full_row">Legg til %1$s mer for en hel rad.</string>
     <string name="dlg_add_to">Legg til i %1$s</string>
     <string name="dlg_advanced_action_data_json">Avanserte handlingsdata (JSON)</string>
     <string name="dlg_alarm_entities">Alarmenheter</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Fjern favoritt</string>
     <string name="light_preset_edit_hint">Dra for å flytte, × for å fjerne</string>
     <string name="light_preset_done">Ferdig</string>
+    <string name="light_preset_reset">Tilbakestill til standard</string>
     <string name="color_name_white">Hvit</string>
     <string name="color_name_light_gray">Lys grå</string>
     <string name="color_name_pale">Blek %1$s</string>

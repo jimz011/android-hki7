@@ -974,12 +974,11 @@ dlg_action_details,,Action details,Λεπτομέρειες δράσης,
 dlg_adapt_now,,Adapt now,Προσαρμόσου τώρα,
 dlg_adaptive_lighting,,Adaptive Lighting,Προσαρμοζόμενος Φωτισμός,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Ο προσαρμοστικός φωτισμός δεν είναι διαθέσιμος,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Προσθέστε 4–10 κουμπιά οντοτήτων στη γραμμή πλοήγησης αυτού του διαλόγου.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Προσθέστε 1–10 κουμπιά οντοτήτων στη γραμμή πλοήγησης αυτού του διαλόγου.,
 dlg_add,,Add,Προσθέτω,
 dlg_add_at_least_one_step,,Add at least one step,Προσθέστε τουλάχιστον ένα βήμα,
 dlg_add_button,,Add button,Κουμπί προσθήκης,
 dlg_add_custom_buttons,,Add Custom Buttons,Προσθήκη προσαρμοσμένων κουμπιών,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Προσθέστε %1$s περισσότερα για μια πλήρη σειρά.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Προσθήκη στο %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Δεδομένα προηγμένων ενεργειών (JSON),
 dlg_alarm_entities,,Alarm entities,Οντότητες συναγερμού,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,Ήδη αγαπημένο,
 light_preset_delete,,Remove favourite,Αφαιρέστε το αγαπημένο,
 light_preset_edit_hint,,"Drag to move, × to remove","Σύρετε για μετακίνηση, × για αφαίρεση",
 light_preset_done,,Done,Γινώμενος,
+light_preset_reset,,Reset to defaults,Επαναφορά προεπιλογών,
 color_name_white,,White,Λευκό,
 color_name_light_gray,,Light Grey,Ανοιχτό Γκρι,
 color_name_pale,,Pale %1$s,Χλωμό %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",Το παράθυρο διαλόγου ηλεκτρικής σκούπας εμφανίζει μόνο τα κουμπιά που υποστηρίζει το ρομπότ σας και το Locate λειτουργεί πλέον σε ρομπότ όπως το Valetudo.,don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Οι κάρτες και τα παράθυρα διαλόγου της ηλεκτρικής σκούπας βρίσκουν μόνοι τους τον αισθητήρα μπαταρίας του ρομπότ.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Οι περσίδες, οι κουρτίνες, τα φώτα και οι ανεμιστήρες από οντότητες προτύπων που αναφέρουν αριθμούς όπως το 6.0 δείχνουν τη σωστή θέση και επίπεδο.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Τα δικά σας κουμπιά στα παράθυρα διαλόγου είναι πλέον συμπαγή, στρογγυλεμένα κουμπιά σε μία σειρά, με το στυλ των σημάτων.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Τα φώτα ξεκινούν πλέον με έτοιμα αγαπημένα: θερμοκρασίες χρώματος και χρώματα που υποστηρίζει το φως σας. Κρατήστε πατημένο ένα για αναδιάταξη, αφαίρεση ή επαναφορά.",
 security_entity_count,one,%1$d entity,%1$d οντότητα,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d οντότητες,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Να επιτρέπεται η εναλλαγή των πινάκων εργαλείων,

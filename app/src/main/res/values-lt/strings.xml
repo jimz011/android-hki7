@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Prisitaikykite dabar</string>
     <string name="dlg_adaptive_lighting">Prisitaikantis apšvietimas</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Prisitaikantis apšvietimas nepasiekiamas</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Į šio dialogo naršymo juostą pridėkite 4–10 objektų mygtukų.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Į šio dialogo naršymo juostą pridėkite 1–10 objektų mygtukų.</string>
     <string name="dlg_add">Pridėti</string>
     <string name="dlg_add_at_least_one_step">Pridėkite bent vieną žingsnį</string>
     <string name="dlg_add_button">Pridėti mygtuką</string>
     <string name="dlg_add_custom_buttons">Pridėti pasirinktinius mygtukus</string>
-    <string name="dlg_add_more_for_a_full_row">Pridėkite dar %1$s, kad gautumėte visą eilutę.</string>
     <string name="dlg_add_to">Pridėti prie %1$s</string>
     <string name="dlg_advanced_action_data_json">Išplėstinių veiksmų duomenys (JSON)</string>
     <string name="dlg_alarm_entities">Signalizacijos subjektai</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Pašalinti mėgstamiausią</string>
     <string name="light_preset_edit_hint">Vilkite, kad perkeltumėte, ×, kad pašalintumėte</string>
     <string name="light_preset_done">Atlikta</string>
+    <string name="light_preset_reset">Atkurti numatytuosius</string>
     <string name="color_name_white">Baltas</string>
     <string name="color_name_light_gray">Šviesiai pilka</string>
     <string name="color_name_pale">Blyški %1$s</string>

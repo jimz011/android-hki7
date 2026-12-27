@@ -1006,12 +1006,11 @@ dlg_action_details,,Action details,Szczegóły akcji,
 dlg_adapt_now,,Adapt now,Dostosuj się teraz,
 dlg_adaptive_lighting,,Adaptive Lighting,Oświetlenie adaptacyjne,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Oświetlenie adaptacyjne jest niedostępne,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Dodaj 4–10 przycisków elementów do paska nawigacyjnego tego okna dialogowego.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Dodaj 1–10 przycisków elementów do paska nawigacyjnego tego okna dialogowego.,
 dlg_add,,Add,Dodać,
 dlg_add_at_least_one_step,,Add at least one step,Dodaj przynajmniej jeden krok,
 dlg_add_button,,Add button,Dodaj przycisk,
 dlg_add_custom_buttons,,Add Custom Buttons,Dodaj przyciski niestandardowe,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,"Dodaj %1$s więcej, aby uzyskać pełny wiersz.",app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Dodaj do %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Zaawansowane dane akcji (JSON),
 dlg_alarm_entities,,Alarm entities,Jednostki alarmowe,
@@ -3735,6 +3734,7 @@ light_preset_exists,,Already a favourite,Już ulubiony,
 light_preset_delete,,Remove favourite,Usuń ulubione,
 light_preset_edit_hint,,"Drag to move, × to remove","Przeciągnij, aby przenieść, ×, aby usunąć",
 light_preset_done,,Done,Zrobione,
+light_preset_reset,,Reset to defaults,Przywróć domyślne,
 color_name_white,,White,Biały,
 color_name_light_gray,,Light Grey,Jasnoszary,
 color_name_pale,,Pale %1$s,Blady %1$s,app fills in %1$s — keep them
@@ -4187,6 +4187,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Okno dialogowe odkurzacza pokazuje tylko przyciski obsługiwane przez robota, a funkcja Locate działa teraz na robotach takich jak Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Karty i okna dialogowe odkurzacza samodzielnie wyszukują czujnik akumulatora robota.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Żaluzje, zasłony, światła i wentylatory z elementów szablonu, które zgłaszają liczby takie jak 6,0, pokazują właściwą pozycję i poziom.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Twoje własne przyciski w oknach dialogowych to teraz kompaktowe, zaokrąglone przyciski w jednym rzędzie, w stylu plakietek.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Światła mają teraz od razu gotowe ulubione: temperatury barwowe i kolory obsługiwane przez światło. Przytrzymaj jeden, aby zmienić kolejność, usunąć lub przywrócić domyślne.",
 security_entity_count,one,%1$d entity,Podmiot %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d podmioty,app fills in %1$d — keep them
 security_entity_count,few,,%1$d podmioty,

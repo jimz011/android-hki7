@@ -990,12 +990,11 @@ dlg_action_details,,Action details,Detalii de acțiune,
 dlg_adapt_now,,Adapt now,Adaptați-vă acum,
 dlg_adaptive_lighting,,Adaptive Lighting,Iluminare adaptivă,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Iluminatul adaptiv nu este disponibil,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Adăugați 4–10 butoane de entitate la bara de navigare a acestui dialog.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Adăugați 1–10 butoane de entitate la bara de navigare a acestui dialog.,
 dlg_add,,Add,Adăuga,
 dlg_add_at_least_one_step,,Add at least one step,Adăugați cel puțin un pas,
 dlg_add_button,,Add button,butonul Adaugă,
 dlg_add_custom_buttons,,Add Custom Buttons,Adăugați butoane personalizate,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Adăugați încă %1$s pentru un rând complet.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Adăugați la %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Date de acțiune avansată (JSON),
 dlg_alarm_entities,,Alarm entities,Entități de alarmă,
@@ -3710,6 +3709,7 @@ light_preset_exists,,Already a favourite,Deja un favorit,
 light_preset_delete,,Remove favourite,Eliminați preferatul,
 light_preset_edit_hint,,"Drag to move, × to remove","Trageți pentru a muta, × pentru a elimina",
 light_preset_done,,Done,Făcut,
+light_preset_reset,,Reset to defaults,Revenire la valorile implicite,
 color_name_white,,White,Alb,
 color_name_light_gray,,Light Grey,Gri deschis,
 color_name_pale,,Pale %1$s,palid %1$s,app fills in %1$s — keep them
@@ -4121,6 +4121,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Fereastra de dialog pentru aspirator afișează numai butoanele pe care robotul dvs. le acceptă, iar Localizați funcționează acum pe roboți precum Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Cardurile și casetele de dialog ale aspiratorului găsesc singure senzorul bateriei robotului.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Jaluzelele, draperiile, luminile și ventilatoarele de la entitățile șablon care raportează numere precum 6.0 arată poziția și nivelul corect.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Butoanele tale din casetele de dialog sunt acum butoane compacte, rotunjite, pe un singur rând, în stilul insignelor.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Luminile pornesc acum cu favorite gata făcute: temperaturi de culoare și culori acceptate de lumină. Ține apăsat pe una pentru a le rearanja, elimina sau reseta.",
 security_entity_count,one,%1$d entity,%1$d entitate,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entități,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entități,

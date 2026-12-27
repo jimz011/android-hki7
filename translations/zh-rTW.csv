@@ -974,12 +974,11 @@ dlg_action_details,,Action details,動作詳情,
 dlg_adapt_now,,Adapt now,立即調整,
 dlg_adaptive_lighting,,Adaptive Lighting,自適應照明,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,自適應照明無法使用,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,在此對話方塊的導覽列中新增 4–10 個實體按鈕。,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,在此對話方塊的導覽列中新增 1–10 個實體按鈕。,
 dlg_add,,Add,新增,
 dlg_add_at_least_one_step,,Add at least one step,請至少新增一個步驟,
 dlg_add_button,,Add button,新增按鈕,
 dlg_add_custom_buttons,,Add Custom Buttons,新增自訂按鈕,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,再新增 %1$s 個以填滿整列。,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,新增至 %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),進階動作資料（JSON）,
 dlg_alarm_entities,,Alarm entities,警報實體,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,已在最愛中,
 light_preset_delete,,Remove favourite,移除最愛,
 light_preset_edit_hint,,"Drag to move, × to remove",拖曳以移動，點 × 移除,
 light_preset_done,,Done,已完成,
+light_preset_reset,,Reset to defaults,還原為預設值,
 color_name_white,,White,白色,
 color_name_light_gray,,Light Grey,淺灰色,
 color_name_pale,,Pale %1$s,淡%1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",吸塵器對話方塊僅顯示機器人支援的按鈕，「定位」現在適用於 Valetudo 等機器人。,don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,吸塵器卡和對話框自行找到機器人的電池感測器。,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.",來自報告數字（例如 6.0）的模板實體的百葉窗、窗簾、燈光和風扇顯示了正確的位置和等級。,
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.",您在對話框中加入的按鈕現在以精簡的膠囊樣式排成一列，外觀與徽章一致。,
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.",燈光現在內建預設收藏：您的燈支援的色溫與顏色。長按其中一個即可重新排列、移除或還原。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

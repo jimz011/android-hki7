@@ -1988,11 +1988,10 @@
     <string name="dlg_adaptive_lighting">自适应照明</string>
     <string name="dlg_adaptive_lighting_is_unavailable">自适应照明不可用</string>
     <string name="dlg_add">添加</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">在此对话框的导航栏中添加 4–10 个实体按钮。</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">在此对话框的导航栏中添加 1–10 个实体按钮。</string>
     <string name="dlg_add_at_least_one_step">至少添加一个步骤</string>
     <string name="dlg_add_button">添加按钮</string>
     <string name="dlg_add_custom_buttons">添加自定义按钮</string>
-    <string name="dlg_add_more_for_a_full_row">再添加 %1$s 个即可填满一行。</string>
     <string name="dlg_add_to">添加到 %1$s</string>
     <string name="dlg_advanced_action_data_json">高级操作数据（JSON）</string>
     <string name="dlg_alarm_arm_away">外出布防</string>
@@ -5001,6 +5000,7 @@
     <string name="light_preset_added">已保存为收藏</string>
     <string name="light_preset_delete">移除收藏</string>
     <string name="light_preset_done">已完成</string>
+    <string name="light_preset_reset">恢复默认</string>
     <string name="light_preset_edit_hint">拖动以移动，点 × 移除</string>
     <string name="light_preset_exists">已在收藏中</string>
     <string name="notification_ha_dismiss">关闭</string>

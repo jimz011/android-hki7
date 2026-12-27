@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Alkalmazkodj most</string>
     <string name="dlg_adaptive_lighting">Adaptív világítás</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Az adaptív világítás nem érhető el</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Adjon hozzá 4–10 entitásgombot a párbeszédpanel navigációs sávjához.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Adjon hozzá 1–10 entitásgombot a párbeszédpanel navigációs sávjához.</string>
     <string name="dlg_add">Hozzáadás</string>
     <string name="dlg_add_at_least_one_step">Adjon hozzá legalább egy lépést</string>
     <string name="dlg_add_button">Hozzáadás gomb</string>
     <string name="dlg_add_custom_buttons">Egyéni gombok hozzáadása</string>
-    <string name="dlg_add_more_for_a_full_row">Adjon hozzá még %1$s egy teljes sort.</string>
     <string name="dlg_add_to">Hozzáadás ehhez: %1$s</string>
     <string name="dlg_advanced_action_data_json">Speciális műveletadatok (JSON)</string>
     <string name="dlg_alarm_entities">Riasztási entitások</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Kedvenc eltávolítása</string>
     <string name="light_preset_edit_hint">Húzza az áthelyezéshez, × húzással az eltávolításhoz</string>
     <string name="light_preset_done">Kész</string>
+    <string name="light_preset_reset">Alapértelmezések visszaállítása</string>
     <string name="color_name_white">Fehér</string>
     <string name="color_name_light_gray">Világos szürke</string>
     <string name="color_name_pale">Sápadt %1$s</string>

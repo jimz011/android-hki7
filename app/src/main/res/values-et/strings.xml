@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Kohandage kohe</string>
     <string name="dlg_adaptive_lighting">Kohanduv valgustus</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Kohanduv valgustus pole saadaval</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Lisage selle dialoogi navigeerimisribale 4–10 olemi nuppu.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Lisage selle dialoogi navigeerimisribale 1–10 olemi nuppu.</string>
     <string name="dlg_add">Lisa</string>
     <string name="dlg_add_at_least_one_step">Lisage vähemalt üks samm</string>
     <string name="dlg_add_button">Lisa nupp</string>
     <string name="dlg_add_custom_buttons">Lisa kohandatud nupud</string>
-    <string name="dlg_add_more_for_a_full_row">Lisage terve rea jaoks veel %1$s.</string>
     <string name="dlg_add_to">Lisa %1$s</string>
     <string name="dlg_advanced_action_data_json">Täpsemad toiminguandmed (JSON)</string>
     <string name="dlg_alarm_entities">Häireüksused</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Eemalda lemmik</string>
     <string name="light_preset_edit_hint">Lohista liigutamiseks, × eemaldamiseks</string>
     <string name="light_preset_done">Valmis</string>
+    <string name="light_preset_reset">Taasta vaikeväärtused</string>
     <string name="color_name_white">Valge</string>
     <string name="color_name_light_gray">Helehall</string>
     <string name="color_name_pale">Kahvatu %1$s</string>

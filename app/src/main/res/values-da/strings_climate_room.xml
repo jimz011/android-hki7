@@ -103,6 +103,8 @@
         <item>Støvsugerdialogen viser kun de knapper, din robot understøtter, og Find fungerer nu på robotter som Valetudo.</item>
         <item>Støvsugerkort og dialogbokse finder robottens batterisensor på egen hånd.</item>
         <item>Persienner, gardiner, lys og blæsere fra skabelonenheder, der rapporterer tal som 6.0 viser den rigtige position og niveau.</item>
+        <item>Dine egne knapper i dialoger er nu kompakte, afrundede knapper på én række i samme stil som badges.</item>
+        <item>Lys starter nu med færdige favoritter: farvetemperaturer og farver, som dit lys understøtter. Hold på en for at omarrangere, fjerne eller nulstille dem.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

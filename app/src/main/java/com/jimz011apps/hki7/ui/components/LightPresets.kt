@@ -29,13 +29,17 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
 import com.jimz011apps.hki7.R
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HKILightPreset
+import com.jimz011apps.hki7.data.lightPresetColumns
 import com.jimz011apps.hki7.data.moved
+import com.jimz011apps.hki7.data.presetsFor
+import com.jimz011apps.hki7.data.supportedBy
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
 import com.jimz011apps.hki7.ui.utils.MdiIcon
@@ -80,28 +84,39 @@ private fun HAEntity.isShowing(preset: HKILightPreset): Boolean {
     }
 }
 
-/** The light's favourites this light can show (colour ones need colour, temperatures need CT). */
+private val SwatchSize = 40.dp
+private val SwatchGap = 14.dp
+private val SwatchesTopPadding = 20.dp
+
+/** Where every light tab puts its [LightPresetSwatches]. */
+private val SwatchesModifier = Modifier.padding(top = SwatchesTopPadding, start = 24.dp, end = 24.dp)
+
+/** The height [LightPresetSwatches] takes for this light (0 without any), for tabs that size their
+ *  slider or wheel to what is left. Counts on five swatches side by side, which a phone has. */
 @Composable
-private fun applicablePresets(entity: HAEntity, viewModel: MainViewModel): Pair<List<HKILightPreset>, List<HKILightPreset>> {
+fun lightPresetsHeight(entity: HAEntity, viewModel: MainViewModel): Dp {
     val all by viewModel.lightPresets.collectAsState()
-    val stored = all[entity.entity_id].orEmpty()
-    val shown = stored.filter { (it.isColor && entity.supportsColor) || (it.isTemperature && entity.supportsColorTemp) }
-    return stored to shown
+    val count = all.presetsFor(entity).supportedBy(entity).size
+    if (count == 0) return 0.dp
+    val rows = ceil(count / lightPresetColumns(count, 5).toFloat())
+    return SwatchesTopPadding + SwatchSize * rows + SwatchGap * (rows - 1)
 }
 
 /**
  * Home Assistant style favourite swatches for a light. Tap applies one; a long press switches to
- * edit mode, where a swatch is dragged to a new place and its × removes it. Draws nothing when the
- * light has no favourites, so the dialog looks the same as before favourites existed.
+ * edit mode, where a swatch is dragged to a new place and its × removes it. A light the user never
+ * changed shows the defaults; the first change saves the list as the light's own, and edit mode can
+ * go back. Draws nothing for a light without colour or colour temperature.
  */
 @Composable
-fun LightPresetSwatches(entity: HAEntity, viewModel: MainViewModel, modifier: Modifier = Modifier) {
-    val (stored, shown) = applicablePresets(entity, viewModel)
+fun LightPresetSwatches(entity: HAEntity, viewModel: MainViewModel, modifier: Modifier = SwatchesModifier) {
+    val all by viewModel.lightPresets.collectAsState()
+    val isCustom = entity.entity_id in all
+    val stored = all.presetsFor(entity)
+    val shown = stored.supportedBy(entity)
     var editMode by remember(entity.entity_id) { mutableStateOf(false) }
-    if (shown.isEmpty()) {
-        LaunchedEffect(Unit) { editMode = false }
-        return
-    }
+    // Edit mode stays open after the last swatch is removed, so the defaults can still be restored.
+    if (shown.isEmpty() && !editMode) return
     val currentShown by rememberUpdatedState(shown)
     val currentStored by rememberUpdatedState(stored)
     val appColors = LocalHKIAppColors.current
@@ -119,11 +134,11 @@ fun LightPresetSwatches(entity: HAEntity, viewModel: MainViewModel, modifier: Mo
     }
 
     Column(modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-        BoxWithConstraints(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-            val swatch = 40.dp
-            val gap = 14.dp
+        if (order.isNotEmpty()) BoxWithConstraints(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+            val swatch = SwatchSize
+            val gap = SwatchGap
             val perRow = ((maxWidth + gap) / (swatch + gap)).toInt().coerceIn(1, 6)
-            val cols = order.size.coerceAtMost(perRow).coerceAtLeast(1)
+            val cols = lightPresetColumns(order.size, perRow)
             val rows = ceil(order.size / cols.toFloat()).toInt().coerceAtLeast(1)
             val density = LocalDensity.current
             val stepPx = with(density) { (swatch + gap).toPx() }
@@ -220,15 +235,18 @@ fun LightPresetSwatches(entity: HAEntity, viewModel: MainViewModel, modifier: Mo
             }
         }
         if (editMode) {
-            Row(
-                Modifier.padding(top = 6.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Text(
-                    stringResource(R.string.light_preset_edit_hint),
-                    color = appColors.onMuted,
-                    style = MaterialTheme.typography.labelSmall
-                )
+            if (order.isNotEmpty()) Text(
+                stringResource(R.string.light_preset_edit_hint),
+                color = appColors.onMuted,
+                style = MaterialTheme.typography.labelSmall,
+                modifier = Modifier.padding(top = 10.dp)
+            )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                if (isCustom) {
+                    TextButton(onClick = { viewModel.saveLightPresets(entity.entity_id, null) }) {
+                        Text(stringResource(R.string.light_preset_reset))
+                    }
+                }
                 TextButton(onClick = { editMode = false }) {
                     Text(stringResource(R.string.light_preset_done), fontWeight = FontWeight.SemiBold)
                 }
@@ -253,7 +271,7 @@ fun LightPresetAddButton(
     val description = stringResource(R.string.light_preset_add)
     Surface(
         onClick = {
-            val ok = viewModel.addLightPreset(entity.entity_id, rgb, kelvin)
+            val ok = viewModel.addLightPreset(entity, rgb, kelvin)
             Toast.makeText(context, if (ok) added else exists, Toast.LENGTH_SHORT).show()
         },
         shape = CircleShape,
@@ -277,19 +295,29 @@ fun LightColorTabContent(
     footer: @Composable ColumnScope.() -> Unit = {}
 ) {
     val appColors = LocalHKIAppColors.current
-    Column(
-        modifier = Modifier.fillMaxSize(),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center
-    ) {
-        Text(
-            colorName(rgb),
-            color = appColors.onSurface.copy(alpha = 0.85f),
-            style = MaterialTheme.typography.titleMedium
-        )
-        Spacer(Modifier.height(16.dp))
-        ColorWheel(selectedRgb = rgb, onColorSelected = onRgbChange, onValueChangeFinished = {})
-        LightPresetSwatches(entity, viewModel, Modifier.padding(top = 20.dp, start = 24.dp, end = 24.dp))
-        footer()
+    val presetsHeight = lightPresetsHeight(entity, viewModel)
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        // The wheel gives way on a short screen: ~100dp is for the colour's name and the footer.
+        val wheelSize = (maxHeight - presetsHeight - 100.dp).coerceIn(160.dp, 280.dp)
+        Column(
+            modifier = Modifier.fillMaxSize(),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.Center
+        ) {
+            Text(
+                colorName(rgb),
+                color = appColors.onSurface.copy(alpha = 0.85f),
+                style = MaterialTheme.typography.titleMedium
+            )
+            Spacer(Modifier.height(16.dp))
+            ColorWheel(
+                selectedRgb = rgb,
+                onColorSelected = onRgbChange,
+                onValueChangeFinished = {},
+                modifier = Modifier.size(wheelSize)
+            )
+            LightPresetSwatches(entity, viewModel)
+            footer()
+        }
     }
 }

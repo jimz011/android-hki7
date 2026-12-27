@@ -103,6 +103,8 @@
         <item>Okno dialogowe odkurzacza pokazuje tylko przyciski obsługiwane przez robota, a funkcja Locate działa teraz na robotach takich jak Valetudo.</item>
         <item>Karty i okna dialogowe odkurzacza samodzielnie wyszukują czujnik akumulatora robota.</item>
         <item>Żaluzje, zasłony, światła i wentylatory z elementów szablonu, które zgłaszają liczby takie jak 6,0, pokazują właściwą pozycję i poziom.</item>
+        <item>Twoje własne przyciski w oknach dialogowych to teraz kompaktowe, zaokrąglone przyciski w jednym rzędzie, w stylu plakietek.</item>
+        <item>Światła mają teraz od razu gotowe ulubione: temperatury barwowe i kolory obsługiwane przez światło. Przytrzymaj jeden, aby zmienić kolejność, usunąć lub przywrócić domyślne.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

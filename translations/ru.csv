@@ -1006,12 +1006,11 @@ dlg_action_details,,Action details,Подробности действия,
 dlg_adapt_now,,Adapt now,Адаптируйтесь сейчас,
 dlg_adaptive_lighting,,Adaptive Lighting,Адаптивное освещение,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Адаптивное освещение недоступно.,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Добавьте 4–10 кнопок объектов на панель навигации этого диалогового окна.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Добавьте 1–10 кнопок объектов на панель навигации этого диалогового окна.,
 dlg_add,,Add,Добавлять,
 dlg_add_at_least_one_step,,Add at least one step,Добавьте хотя бы один шаг,
 dlg_add_button,,Add button,Добавить кнопку,
 dlg_add_custom_buttons,,Add Custom Buttons,Добавить пользовательские кнопки,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Добавьте еще %1$s для полной строки.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Добавить в %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Данные расширенных действий (JSON),
 dlg_alarm_entities,,Alarm entities,Объекты тревог,
@@ -3735,6 +3734,7 @@ light_preset_exists,,Already a favourite,Уже любимый,
 light_preset_delete,,Remove favourite,Удалить избранное,
 light_preset_edit_hint,,"Drag to move, × to remove","Перетащите, чтобы переместить, ×, чтобы удалить",
 light_preset_done,,Done,Сделанный,
+light_preset_reset,,Reset to defaults,Сбросить по умолчанию,
 color_name_white,,White,Белый,
 color_name_light_gray,,Light Grey,Светло-серый,
 color_name_pale,,Pale %1$s,Бледный %1$s,app fills in %1$s — keep them
@@ -4187,6 +4187,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","В диалоговом окне пылесоса отображаются только те кнопки, которые поддерживает ваш робот, а функция «Найти» теперь работает с такими роботами, как Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Карточки и диалоги пылесоса самостоятельно находят датчик аккумулятора робота.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Жалюзи, шторы, светильники и вентиляторы из объектов шаблона, которые сообщают такие номера, как 6.0, показывают правильное положение и уровень.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Ваши собственные кнопки в диалогах теперь выглядят как компактные закруглённые кнопки в один ряд, в стиле значков.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","У светильников теперь сразу есть готовое избранное: цветовые температуры и цвета, которые поддерживает светильник. Удерживайте элемент, чтобы изменить порядок, удалить или сбросить.",
 security_entity_count,one,%1$d entity,%1$d объект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d объектов,app fills in %1$d — keep them
 security_entity_count,few,,%1$d объектов,

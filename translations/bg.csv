@@ -974,12 +974,11 @@ dlg_action_details,,Action details,Подробности за действие�
 dlg_adapt_now,,Adapt now,Адаптирайте се сега,
 dlg_adaptive_lighting,,Adaptive Lighting,Адаптивно осветление,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Адаптивното осветление не е налично,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Добавете 4–10 бутона за обект към навигационната лента на този диалогов прозорец.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Добавете 1–10 бутона за обект към навигационната лента на този диалогов прозорец.,
 dlg_add,,Add,Добавете,
 dlg_add_at_least_one_step,,Add at least one step,Добавете поне една стъпка,
 dlg_add_button,,Add button,Бутон за добавяне,
 dlg_add_custom_buttons,,Add Custom Buttons,Добавете персонализирани бутони,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Добавете още %1$s за цял ред.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Добавяне към %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Разширени данни за действие (JSON),
 dlg_alarm_entities,,Alarm entities,Алармени обекти,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,Вече любим,
 light_preset_delete,,Remove favourite,Премахване на любимите,
 light_preset_edit_hint,,"Drag to move, × to remove","Плъзнете за преместване, × за премахване",
 light_preset_done,,Done,Готово,
+light_preset_reset,,Reset to defaults,Възстановяване по подразбиране,
 color_name_white,,White,Бяло,
 color_name_light_gray,,Light Grey,Светло сиво,
 color_name_pale,,Pale %1$s,Бледо %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Диалоговият прозорец на прахосмукачката показва само бутоните, които вашият робот поддържа, а Locate вече работи на роботи като Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Картите и диалоговите прозорци на прахосмукачката намират сами сензора за батерията на робота.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Щори, завеси, светлини и вентилатори от обекти на шаблони, които отчитат числа като 6.0, показват правилната позиция и ниво.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Вашите собствени бутони в диалоговите прозорци вече са компактни овални бутони на един ред, оформени като значките.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Лампите вече започват с готови любими: цветни температури и цветове, които лампата поддържа. Задръжте някой, за да ги пренаредите, премахнете или възстановите.",
 security_entity_count,one,%1$d entity,%1$d обект,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d обекти,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Разрешаване на превключване на таблата за управление,

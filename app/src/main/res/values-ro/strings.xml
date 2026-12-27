@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Adaptați-vă acum</string>
     <string name="dlg_adaptive_lighting">Iluminare adaptivă</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Iluminatul adaptiv nu este disponibil</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Adăugați 4–10 butoane de entitate la bara de navigare a acestui dialog.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Adăugați 1–10 butoane de entitate la bara de navigare a acestui dialog.</string>
     <string name="dlg_add">Adăuga</string>
     <string name="dlg_add_at_least_one_step">Adăugați cel puțin un pas</string>
     <string name="dlg_add_button">butonul Adaugă</string>
     <string name="dlg_add_custom_buttons">Adăugați butoane personalizate</string>
-    <string name="dlg_add_more_for_a_full_row">Adăugați încă %1$s pentru un rând complet.</string>
     <string name="dlg_add_to">Adăugați la %1$s</string>
     <string name="dlg_advanced_action_data_json">Date de acțiune avansată (JSON)</string>
     <string name="dlg_alarm_entities">Entități de alarmă</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Eliminați preferatul</string>
     <string name="light_preset_edit_hint">Trageți pentru a muta, × pentru a elimina</string>
     <string name="light_preset_done">Făcut</string>
+    <string name="light_preset_reset">Revenire la valorile implicite</string>
     <string name="color_name_white">Alb</string>
     <string name="color_name_light_gray">Gri deschis</string>
     <string name="color_name_pale">palid %1$s</string>

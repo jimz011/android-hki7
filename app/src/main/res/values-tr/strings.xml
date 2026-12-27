@@ -2384,6 +2384,7 @@
     <string name="light_preset_delete">Favoriyi kaldır</string>
     <string name="light_preset_edit_hint">Taşımak için sürükleyin, kaldırmak için ×</string>
     <string name="light_preset_done">Tamamlamak</string>
+    <string name="light_preset_reset">Varsayılanlara sıfırla</string>
     <string name="color_name_white">Beyaz</string>
     <string name="color_name_light_gray">Açık Gri</string>
     <string name="color_name_pale">Soluk %1$s</string>

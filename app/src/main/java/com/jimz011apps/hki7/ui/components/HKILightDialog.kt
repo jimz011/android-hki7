@@ -137,10 +137,8 @@ fun HKILightDialog(
             // adaptive-lighting chip can't overflow the centered column and overlap the tab bar.
             // ~200dp is reserved for those surrounding elements; the control never exceeds its
             // natural 300dp and never collapses below a usable 120dp.
-            val allPresets by viewModel.lightPresets.collectAsState()
-            val hasPresets = allPresets[entity.entity_id].orEmpty().isNotEmpty()
             // Favourite swatches take a row or two under the Brightness and Temp sliders.
-            val controlHeight = (maxHeight - if (hasPresets) 290.dp else 200.dp).coerceIn(120.dp, VerticalControlHeight)
+            val controlHeight = (maxHeight - 200.dp - lightPresetsHeight(entity, viewModel)).coerceIn(120.dp, VerticalControlHeight)
             var addRgb by remember(entity.entity_id) { mutableStateOf(entity.rgbColor) }
             var addKelvin by remember(entity.entity_id) { mutableStateOf(entity.colorTempKelvin) }
             if (showAdaptiveLighting) {
@@ -242,7 +240,7 @@ fun HKILightDialog(
                             }
                             Spacer(Modifier.height(16.dp))
                             Text(stringResource(R.string.ui_brightness_8e06ad0), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
-                            LightPresetSwatches(entity, viewModel, Modifier.padding(top = 20.dp, start = 24.dp, end = 24.dp))
+                            LightPresetSwatches(entity, viewModel)
                             AdaptiveLightingButton(
                                 visible = adaptiveLightingProfiles.isNotEmpty(),
                                 onClick = { showAdaptiveLighting = true }
@@ -269,7 +267,7 @@ fun HKILightDialog(
                             }
                             Spacer(Modifier.height(16.dp))
                             Text(stringResource(R.string.ui_temperature_cc6906a), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
-                            LightPresetSwatches(entity, viewModel, Modifier.padding(top = 20.dp, start = 24.dp, end = 24.dp))
+                            LightPresetSwatches(entity, viewModel)
                             AdaptiveLightingButton(
                                 visible = adaptiveLightingProfiles.isNotEmpty(),
                                 onClick = { showAdaptiveLighting = true }

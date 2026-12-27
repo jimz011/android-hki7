@@ -974,12 +974,11 @@ dlg_action_details,,Action details,アクション詳細,
 dlg_adapt_now,,Adapt now,今すぐ適応,
 dlg_adaptive_lighting,,Adaptive Lighting,アダプティブ照明,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,アダプティブ照明は利用できません,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,このダイアログのナビゲーションバーに4〜10個のエンティティボタンを追加します。,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,このダイアログのナビゲーションバーに1〜10個のエンティティボタンを追加します。,
 dlg_add,,Add,追加,
 dlg_add_at_least_one_step,,Add at least one step,少なくとも1つのステップを追加してください,
 dlg_add_button,,Add button,ボタンを追加,
 dlg_add_custom_buttons,,Add Custom Buttons,カスタムボタンを追加,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,行を埋めるにはあと%1$s個追加してください。,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,%1$sに追加,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),詳細アクションデータ（JSON）,
 dlg_alarm_entities,,Alarm entities,アラームエンティティ,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,すでにお気に入りです,
 light_preset_delete,,Remove favourite,お気に入りを削除,
 light_preset_edit_hint,,"Drag to move, × to remove",ドラッグで移動、×で削除,
 light_preset_done,,Done,完了,
+light_preset_reset,,Reset to defaults,デフォルトに戻す,
 color_name_white,,White,白,
 color_name_light_gray,,Light Grey,ライトグレー,
 color_name_pale,,Pale %1$s,淡い %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",掃除機のダイアログにはロボットがサポートするボタンのみが表示され、Valetudo などのロボットで位置検索が機能するようになりました。,don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,掃除機カードとダイアログは、ロボットのバッテリー センサーを独自に検出します。,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.",6.0 などの数値を報告するテンプレート エンティティのブラインド、カーテン、照明、ファンは、正しい位置とレベルを示します。,
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.",ダイアログに追加した独自のボタンが、バッジと同じスタイルのコンパクトな丸型ボタンとして 1 行に並ぶようになりました。,
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.",ライトに最初からお気に入りが用意されるようになりました。ライトが対応する色温度と色が表示されます。長押しすると、並べ替え、削除、リセットができます。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

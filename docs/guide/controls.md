@@ -16,12 +16,15 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
   bar and typed values, switchable between R/G/B, HEX and H/S/V. Every colour wheel in the app has
   that eyedropper, including the page, room and theme colour settings.
 
-  **Favourites.** The star-plus button at the bottom right of the Color and Temp tabs saves the
-  current colour or colour temperature as a round swatch under the wheel or slider. Tap a swatch to
-  set it. The swatches also show under the Brightness slider, so a favourite is one tap away on any
-  tab. Hold one to rearrange: drag swatches into a new order, remove one with **×**, then tap
-  **Done**. Favourites belong to the light, so every button, stack and page that opens it shows the
-  same ones, and they are part of a UI backup. A light without favourites shows only the button.
+  **Favourites.** Every light with colour or colour temperature shows round swatches under the wheel
+  or slider; tap one to set it. They start as a ready-made set, as in Home Assistant: four colour
+  temperatures across the light's own range and four colours, each only if the light supports it.
+  The star-plus button at the bottom right of the Color and Temp tabs adds the current colour or
+  colour temperature. The swatches also show under the Brightness slider, so a favourite is one
+  tap away on any tab. Hold one to rearrange: drag swatches into a new order, remove one with **×**, then tap
+  **Done**. **Reset to defaults**, shown there once you have changed something, brings the ready-made
+  set back. Favourites belong to the light, so every button, stack and page that opens it shows the
+  same ones, and they are part of a UI backup.
 
   !!! info "Added in 1.4.3"
 
@@ -92,8 +95,8 @@ Tapping an entity opens a dialog built for that kind of device, not a generic mo
 
 : Current conditions, daily and hourly forecasts, wind, and sun horizon.
 
-Every dialog can carry **quick-access buttons** you add yourself, shown in its nav bar — a scene,
-a script, or a related entity, right next to the thing it belongs to.
+Every dialog can carry **quick-access buttons** you add yourself, shown as a row of pills
+at the bottom — a scene, a script, or a related entity, right next to the thing it belongs to.
 
 ## History and Activity
 

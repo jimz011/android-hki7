@@ -974,12 +974,11 @@ dlg_action_details,,Action details,작업 세부 정보,
 dlg_adapt_now,,Adapt now,지금 적용,
 dlg_adaptive_lighting,,Adaptive Lighting,Adaptive Lighting,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Adaptive Lighting를 사용할 수 없습니다,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,이 대화상자의 탐색 바에 엔티티 버튼 4~10개를 추가하세요.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,이 대화상자의 탐색 바에 엔티티 버튼 1~10개를 추가하세요.,
 dlg_add,,Add,추가,
 dlg_add_at_least_one_step,,Add at least one step,최소 하나 이상의 단계를 추가하세요,
 dlg_add_button,,Add button,버튼 추가,
 dlg_add_custom_buttons,,Add Custom Buttons,사용자 지정 버튼 추가,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,한 줄을 채우려면 %1$s개를 더 추가하세요.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,%1$s에 추가,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),고급 작업 데이터(JSON),
 dlg_alarm_entities,,Alarm entities,경보 엔티티,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,이미 즐겨찾기,
 light_preset_delete,,Remove favourite,즐겨찾기 삭제,
 light_preset_edit_hint,,"Drag to move, × to remove","이동하려면 드래그하고, 제거하려면 ×를 사용하세요.",
 light_preset_done,,Done,완료,
+light_preset_reset,,Reset to defaults,기본값으로 재설정,
 color_name_white,,White,하얀색,
 color_name_light_gray,,Light Grey,라이트 그레이,
 color_name_pale,,Pale %1$s,창백한 %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",진공청소기 대화상자에는 로봇이 지원하는 버튼만 표시되며 이제 찾기는 Valetudo과 같은 로봇에서 작동합니다.,don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,진공청소기 카드와 대화상자는 로봇의 배터리 센서를 스스로 찾습니다.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","6.0과 같은 숫자를 보고하는 템플릿 엔터티의 블라인드, 커튼, 조명 및 팬은 올바른 위치와 레벨을 표시합니다.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.",대화상자에 추가한 사용자 버튼이 이제 배지와 같은 스타일의 작은 알약 모양 버튼으로 한 줄에 표시됩니다.,
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","이제 조명에 즐겨찾기가 기본으로 제공됩니다. 조명이 지원하는 색온도와 색상이 표시되며, 하나를 길게 누르면 순서 변경, 삭제 또는 재설정할 수 있습니다.",
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 엔터티,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,대시보드 전환 허용,

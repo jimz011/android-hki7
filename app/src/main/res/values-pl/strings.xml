@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Dostosuj się teraz</string>
     <string name="dlg_adaptive_lighting">Oświetlenie adaptacyjne</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Oświetlenie adaptacyjne jest niedostępne</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Dodaj 4–10 przycisków elementów do paska nawigacyjnego tego okna dialogowego.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Dodaj 1–10 przycisków elementów do paska nawigacyjnego tego okna dialogowego.</string>
     <string name="dlg_add">Dodać</string>
     <string name="dlg_add_at_least_one_step">Dodaj przynajmniej jeden krok</string>
     <string name="dlg_add_button">Dodaj przycisk</string>
     <string name="dlg_add_custom_buttons">Dodaj przyciski niestandardowe</string>
-    <string name="dlg_add_more_for_a_full_row">Dodaj %1$s więcej, aby uzyskać pełny wiersz.</string>
     <string name="dlg_add_to">Dodaj do %1$s</string>
     <string name="dlg_advanced_action_data_json">Zaawansowane dane akcji (JSON)</string>
     <string name="dlg_alarm_entities">Jednostki alarmowe</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Usuń ulubione</string>
     <string name="light_preset_edit_hint">Przeciągnij, aby przenieść, ×, aby usunąć</string>
     <string name="light_preset_done">Zrobione</string>
+    <string name="light_preset_reset">Przywróć domyślne</string>
     <string name="color_name_white">Biały</string>
     <string name="color_name_light_gray">Jasnoszary</string>
     <string name="color_name_pale">Blady %1$s</string>

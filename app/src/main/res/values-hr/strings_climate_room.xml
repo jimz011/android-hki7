@@ -103,6 +103,8 @@
         <item>Dijalog usisavača prikazuje samo gumbe koje vaš robot podržava, a Locate sada radi na robotima kao što je Valetudo.</item>
         <item>Kartice i dijalozi usisavača sami pronalaze senzor baterije robota.</item>
         <item>Sjenila, zavjese, svjetla i ventilatori iz entiteta predložaka koji izvještavaju o brojevima kao što je 6,0 pokazuju ispravan položaj i razinu.</item>
+        <item>Vaši vlastiti gumbi u dijaloškim okvirima sada su kompaktni zaobljeni gumbi u jednom retku, u stilu znački.</item>
+        <item>Svjetla sada počinju s gotovim favoritima: temperaturama boje i bojama koje svjetlo podržava. Zadržite jedan da biste ih presložili, uklonili ili vratili na zadano.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

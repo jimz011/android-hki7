@@ -974,12 +974,11 @@ dlg_action_details,,Action details,A művelet részletei,
 dlg_adapt_now,,Adapt now,Alkalmazkodj most,
 dlg_adaptive_lighting,,Adaptive Lighting,Adaptív világítás,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Az adaptív világítás nem érhető el,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Adjon hozzá 4–10 entitásgombot a párbeszédpanel navigációs sávjához.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Adjon hozzá 1–10 entitásgombot a párbeszédpanel navigációs sávjához.,
 dlg_add,,Add,Hozzáadás,
 dlg_add_at_least_one_step,,Add at least one step,Adjon hozzá legalább egy lépést,
 dlg_add_button,,Add button,Hozzáadás gomb,
 dlg_add_custom_buttons,,Add Custom Buttons,Egyéni gombok hozzáadása,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Adjon hozzá még %1$s egy teljes sort.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Hozzáadás ehhez: %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Speciális műveletadatok (JSON),
 dlg_alarm_entities,,Alarm entities,Riasztási entitások,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,Már kedvenc,
 light_preset_delete,,Remove favourite,Kedvenc eltávolítása,
 light_preset_edit_hint,,"Drag to move, × to remove","Húzza az áthelyezéshez, × húzással az eltávolításhoz",
 light_preset_done,,Done,Kész,
+light_preset_reset,,Reset to defaults,Alapértelmezések visszaállítása,
 color_name_white,,White,Fehér,
 color_name_light_gray,,Light Grey,Világos szürke,
 color_name_pale,,Pale %1$s,Sápadt %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","A porszívó párbeszédpanelen csak a robot által támogatott gombok jelennek meg, és a Locate mostantól olyan robotokon is működik, mint például a Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,A porszívókártyák és párbeszédpanelek maguktól megtalálják a robot akkumulátor-érzékelőjét.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","A számokat, például a 6.0-t jelző sablon entitások redőnyök, függönyök, lámpák és ventilátorok a megfelelő pozíciót és szintet mutatják.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","A párbeszédablakokban lévő saját gombok mostantól kompakt, lekerekített gombok egy sorban, a jelvények stílusában.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","A lámpák mostantól kész kedvencekkel indulnak: a lámpa által támogatott színhőmérsékletekkel és színekkel. Tartson lenyomva egyet az átrendezéshez, eltávolításhoz vagy visszaállításhoz.",
 security_entity_count,one,%1$d entity,%1$d entitás,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entitások,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Műszerfalváltás engedélyezése,

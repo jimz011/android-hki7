@@ -1709,11 +1709,10 @@
     <string name="dlg_adaptive_lighting">Iluminação Adaptativa</string>
     <string name="dlg_adaptive_lighting_is_unavailable">A Iluminação Adaptativa não está disponível</string>
     <string name="dlg_add">Adicionar</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Adicione 4 a 10 botões de entidade à barra de navegação deste diálogo.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Adicione 1 a 10 botões de entidade à barra de navegação deste diálogo.</string>
     <string name="dlg_add_at_least_one_step">Adicione pelo menos um passo</string>
     <string name="dlg_add_button">Adicionar botão</string>
     <string name="dlg_add_custom_buttons">Adicionar botões personalizados</string>
-    <string name="dlg_add_more_for_a_full_row">Adicione mais %1$s para completar uma linha.</string>
     <string name="dlg_add_to">Adicionar a %1$s</string>
     <string name="dlg_advanced_action_data_json">Dados de ação avançados (JSON)</string>
     <string name="dlg_alarm_arm_away">Armar ausente</string>
@@ -5106,6 +5105,7 @@
     <string name="light_preset_added">Guardado como favorito</string>
     <string name="light_preset_delete">Remover favorito</string>
     <string name="light_preset_done">Concluídas</string>
+    <string name="light_preset_reset">Repor predefinições</string>
     <string name="light_preset_edit_hint">Arraste para mover, × para remover</string>
     <string name="light_preset_exists">Já é um favorito</string>
     <string name="notification_ha_dismiss">Dispensar</string>

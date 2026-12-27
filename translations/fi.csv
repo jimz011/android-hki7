@@ -974,12 +974,11 @@ dlg_action_details,,Action details,Toiminnon tiedot,
 dlg_adapt_now,,Adapt now,Sopeudu nyt,
 dlg_adaptive_lighting,,Adaptive Lighting,Mukautuva valaistus,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Mukautuva valaistus ei ole käytettävissä,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Lisää 4–10 entiteettipainiketta tämän valintaikkunan navigointipalkkiin.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Lisää 1–10 entiteettipainiketta tämän valintaikkunan navigointipalkkiin.,
 dlg_add,,Add,Lisätä,
 dlg_add_at_least_one_step,,Add at least one step,Lisää vähintään yksi askel,
 dlg_add_button,,Add button,Lisää-painike,
 dlg_add_custom_buttons,,Add Custom Buttons,Lisää mukautettuja painikkeita,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Lisää %1$s lisää koko riville.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Lisää %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Advanced action data (JSON),
 dlg_alarm_entities,,Alarm entities,Hälytysyksiköt,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,Jo suosikki,
 light_preset_delete,,Remove favourite,Poista suosikki,
 light_preset_edit_hint,,"Drag to move, × to remove",Siirrä vetämällä ja poista × vetämällä,
 light_preset_done,,Done,Tehty,
+light_preset_reset,,Reset to defaults,Palauta oletukset,
 color_name_white,,White,Valkoinen,
 color_name_light_gray,,Light Grey,Vaalean harmaa,
 color_name_pale,,Pale %1$s,Vaalea %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Pölynimurin valintaikkuna näyttää vain painikkeet, joita robottisi tukee, ja Paikanna toimii nyt roboteissa, kuten Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Pölynimurikortit ja valintaikkunat löytävät robotin akkuanturin itsestään.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Sälekaihtimet, verhot, valot ja tuulettimet mallikokonaisuuksista, jotka raportoivat numeroita, kuten 6.0, näyttävät oikean sijainnin ja tason.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Omat painikkeesi valintaikkunoissa ovat nyt pieniä pyöristettyjä painikkeita yhdellä rivillä, merkkien tyyliin.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Valoilla on nyt valmiit suosikit: värilämpötilat ja värit, joita valo tukee. Pidä yhtä painettuna, kun haluat järjestää, poistaa tai palauttaa ne.",
 security_entity_count,one,%1$d entity,%1$d entiteetti,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteetit,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Salli kojelaudan vaihtaminen,

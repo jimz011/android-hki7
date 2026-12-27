@@ -1006,12 +1006,11 @@ dlg_action_details,,Action details,פרטי פעולה,
 dlg_adapt_now,,Adapt now,הסתגלו עכשיו,
 dlg_adaptive_lighting,,Adaptive Lighting,תאורה אדפטיבית,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,תאורה אדפטיבית אינה זמינה,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,הוסף 4-10 לחצני ישויות לסרגל הניווט של דו-שיח זה.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,הוסף 1-10 לחצני ישויות לסרגל הניווט של דו-שיח זה.,
 dlg_add,,Add,לְהוֹסִיף,
 dlg_add_at_least_one_step,,Add at least one step,הוסף לפחות שלב אחד,
 dlg_add_button,,Add button,כפתור הוסף,
 dlg_add_custom_buttons,,Add Custom Buttons,הוסף לחצנים מותאמים אישית,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,הוסף עוד %1$s לשורה מלאה.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,הוסף ל-%1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),נתוני פעולות מתקדמות (JSON),
 dlg_alarm_entities,,Alarm entities,גופי אזעקה,
@@ -3735,6 +3734,7 @@ light_preset_exists,,Already a favourite,כבר מועדף,
 light_preset_delete,,Remove favourite,הסר מועדף,
 light_preset_edit_hint,,"Drag to move, × to remove","גרור כדי להזיז, × כדי להסיר",
 light_preset_done,,Done,נַעֲשָׂה,
+light_preset_reset,,Reset to defaults,איפוס לברירת המחדל,
 color_name_white,,White,לָבָן,
 color_name_light_gray,,Light Grey,אפור בהיר,
 color_name_pale,,Pale %1$s,חיוור %1$s,app fills in %1$s — keep them
@@ -4187,6 +4187,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","תיבת הדו-שיח של שואב האבק מציגה רק את הכפתורים שהרובוט שלך תומך בו, ו-Loate עובד כעת על רובוטים כגון Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,כרטיסי שואב אבק ודיאלוגים מוצאים את חיישן הסוללה של הרובוט בעצמם.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","תריסים, וילונות, אורות ומאווררים מישויות תבניות המדווחות על מספרים כגון 6.0 מציגים את המיקום והרמה הנכונים.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","הכפתורים שהוספת לתיבות הדו-שיח הם עכשיו כפתורים קומפקטיים ומעוגלים בשורה אחת, בסגנון התגים.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","תאורה מתחילה עכשיו עם מועדפים מוכנים: טמפרטורות צבע וצבעים שהתאורה תומכת בהם. לחיצה ארוכה על אחד מהם מאפשרת לסדר מחדש, להסיר או לאפס.",
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

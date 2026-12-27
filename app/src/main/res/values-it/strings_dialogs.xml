@@ -10,12 +10,11 @@
     <string name="dlg_adapt_now">Adattati adesso</string>
     <string name="dlg_adaptive_lighting">Illuminazione adattiva</string>
     <string name="dlg_adaptive_lighting_is_unavailable">L\&apos;illuminazione adattiva non è disponibile</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Aggiungi 4–10 pulsanti di entità alla barra di navigazione di questa finestra di dialogo.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Aggiungi 1–10 pulsanti di entità alla barra di navigazione di questa finestra di dialogo.</string>
     <string name="dlg_add">Aggiungere</string>
     <string name="dlg_add_at_least_one_step">Aggiungi almeno un passaggio</string>
     <string name="dlg_add_button">Aggiungi pulsante</string>
     <string name="dlg_add_custom_buttons">Aggiungi pulsanti personalizzati</string>
-    <string name="dlg_add_more_for_a_full_row">Aggiungi %1$s altro per una riga completa.</string>
     <string name="dlg_add_to">Aggiungi a %1$s</string>
     <string name="dlg_advanced_action_data_json">Dati di azione avanzati (JSON)</string>
     <string name="dlg_alarm_entities">Entità di allarme</string>

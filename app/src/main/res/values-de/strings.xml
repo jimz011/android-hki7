@@ -2384,6 +2384,7 @@
     <string name="light_preset_delete">Favorit entfernen</string>
     <string name="light_preset_edit_hint">Zum Verschieben ziehen, zum Entfernen ×</string>
     <string name="light_preset_done">Erledigt</string>
+    <string name="light_preset_reset">Auf Standard zurücksetzen</string>
     <string name="color_name_white">Weiß</string>
     <string name="color_name_light_gray">Hellgrau</string>
     <string name="color_name_pale">Blass %1$s</string>

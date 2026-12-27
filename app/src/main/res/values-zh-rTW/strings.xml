@@ -2087,11 +2087,10 @@
     <string name="dlg_adaptive_lighting">自適應照明</string>
     <string name="dlg_adaptive_lighting_is_unavailable">自適應照明無法使用</string>
     <string name="dlg_add">新增</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">在此對話方塊的導覽列中新增 4–10 個實體按鈕。</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">在此對話方塊的導覽列中新增 1–10 個實體按鈕。</string>
     <string name="dlg_add_at_least_one_step">請至少新增一個步驟</string>
     <string name="dlg_add_button">新增按鈕</string>
     <string name="dlg_add_custom_buttons">新增自訂按鈕</string>
-    <string name="dlg_add_more_for_a_full_row">再新增 %1$s 個以填滿整列。</string>
     <string name="dlg_add_to">新增至 %1$s</string>
     <string name="dlg_advanced_action_data_json">進階動作資料（JSON）</string>
     <string name="dlg_alarm_arm_away">設防離家</string>
@@ -5001,6 +5000,7 @@
     <string name="light_preset_added">已儲存為最愛</string>
     <string name="light_preset_delete">移除最愛</string>
     <string name="light_preset_done">已完成</string>
+    <string name="light_preset_reset">還原為預設值</string>
     <string name="light_preset_edit_hint">拖曳以移動，點 × 移除</string>
     <string name="light_preset_exists">已在最愛中</string>
     <string name="notification_ha_dismiss">關閉</string>

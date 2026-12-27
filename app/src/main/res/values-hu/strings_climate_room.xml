@@ -103,6 +103,8 @@
         <item>A porszívó párbeszédpanelen csak a robot által támogatott gombok jelennek meg, és a Locate mostantól olyan robotokon is működik, mint például a Valetudo.</item>
         <item>A porszívókártyák és párbeszédpanelek maguktól megtalálják a robot akkumulátor-érzékelőjét.</item>
         <item>A számokat, például a 6.0-t jelző sablon entitások redőnyök, függönyök, lámpák és ventilátorok a megfelelő pozíciót és szintet mutatják.</item>
+        <item>A párbeszédablakokban lévő saját gombok mostantól kompakt, lekerekített gombok egy sorban, a jelvények stílusában.</item>
+        <item>A lámpák mostantól kész kedvencekkel indulnak: a lámpa által támogatott színhőmérsékletekkel és színekkel. Tartson lenyomva egyet az átrendezéshez, eltávolításhoz vagy visszaállításhoz.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

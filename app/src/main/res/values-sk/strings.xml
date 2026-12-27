@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Prispôsobte sa teraz</string>
     <string name="dlg_adaptive_lighting">Adaptívne osvetlenie</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptívne osvetlenie nie je k dispozícii</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Pridajte 4–10 tlačidiel entít na navigačnú lištu tohto dialógového okna.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Pridajte 1–10 tlačidiel entít na navigačnú lištu tohto dialógového okna.</string>
     <string name="dlg_add">Pridať</string>
     <string name="dlg_add_at_least_one_step">Pridajte aspoň jeden krok</string>
     <string name="dlg_add_button">tlačidlo Pridať</string>
     <string name="dlg_add_custom_buttons">Pridať vlastné tlačidlá</string>
-    <string name="dlg_add_more_for_a_full_row">Pridajte %1$s ďalších pre celý riadok.</string>
     <string name="dlg_add_to">Pridať do %1$s</string>
     <string name="dlg_advanced_action_data_json">Údaje rozšírených akcií (JSON)</string>
     <string name="dlg_alarm_entities">Alarmové entity</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Odstrániť obľúbené</string>
     <string name="light_preset_edit_hint">Potiahnutím presuniete, × odstránite</string>
     <string name="light_preset_done">Hotovo</string>
+    <string name="light_preset_reset">Obnoviť predvolené</string>
     <string name="color_name_white">Biela</string>
     <string name="color_name_light_gray">Svetlo šedá</string>
     <string name="color_name_pale">Bledá %1$s</string>

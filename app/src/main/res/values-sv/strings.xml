@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Anpassa dig nu</string>
     <string name="dlg_adaptive_lighting">Adaptiv belysning</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptiv belysning är inte tillgänglig</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Lägg till 4–10 entitetsknappar i den här dialogrutans navigeringsfält.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Lägg till 1–10 entitetsknappar i den här dialogrutans navigeringsfält.</string>
     <string name="dlg_add">Tillägga</string>
     <string name="dlg_add_at_least_one_step">Lägg till minst ett steg</string>
     <string name="dlg_add_button">Lägg till-knapp</string>
     <string name="dlg_add_custom_buttons">Lägg till anpassade knappar</string>
-    <string name="dlg_add_more_for_a_full_row">Lägg till %1$s till för en hel rad.</string>
     <string name="dlg_add_to">Lägg till i %1$s</string>
     <string name="dlg_advanced_action_data_json">Avancerad åtgärdsdata (JSON)</string>
     <string name="dlg_alarm_entities">Larmenheter</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Ta bort favorit</string>
     <string name="light_preset_edit_hint">Dra för att flytta, × för att ta bort</string>
     <string name="light_preset_done">Gjort</string>
+    <string name="light_preset_reset">Återställ till standard</string>
     <string name="color_name_white">Vit</string>
     <string name="color_name_light_gray">Ljusgrå</string>
     <string name="color_name_pale">Blek %1$s</string>

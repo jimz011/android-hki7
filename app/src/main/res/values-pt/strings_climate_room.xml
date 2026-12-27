@@ -22,6 +22,8 @@
         <item>A caixa de diálogo do aspirador mostra apenas os botões que o seu robot suporta, e o Locate funciona agora em robots como Valetudo.</item>
         <item>Os cartões e caixas de diálogo do aspirador encontram o sensor da bateria do robot por si só.</item>
         <item>Persianas, cortinas, luzes e ventiladores de entidades modelo que informam números como 6.0 mostram a posição e o nível corretos.</item>
+        <item>Os seus próprios botões nas caixas de diálogo são agora botões compactos e arredondados numa só linha, no estilo dos emblemas.</item>
+        <item>As luzes começam agora com favoritos já prontos: temperaturas de cor e cores suportadas pela luz. Mantenha um premido para os reordenar, remover ou repor.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

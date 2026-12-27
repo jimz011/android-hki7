@@ -296,32 +296,37 @@ private fun UniversalLightContent(entity: HAEntity, viewModel: MainViewModel, cu
         "Bright" -> {
             var v by remember(entity.entity_id) { mutableFloatStateOf((entity.brightness ?: 0) / 255f) }
             LaunchedEffect(entity.brightness) { v = (entity.brightness ?: 0) / 255f }
-            Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(stringResource(R.string.ui_text_fc9db15, (v * 100).toInt()), color = appColors.onSurface, style = MaterialTheme.typography.displayMedium)
-                Spacer(Modifier.height(24.dp))
-                Box(Modifier.height(VerticalControlHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
-                    VerticalSlider(v, { v = it; viewModel.setOptimisticBrightness(entity.entity_id, it) }, { viewModel.setBrightness(entity.entity_id, v) }, activeColor = Color(0xFFFFA500))
+            val presetsHeight = lightPresetsHeight(entity, viewModel)
+            BoxWithConstraints(Modifier.fillMaxSize()) {
+                val sliderHeight = (maxHeight - 140.dp - presetsHeight).coerceIn(120.dp, VerticalControlHeight)
+                Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text(stringResource(R.string.ui_text_fc9db15, (v * 100).toInt()), color = appColors.onSurface, style = MaterialTheme.typography.displayMedium)
+                    Spacer(Modifier.height(24.dp))
+                    Box(Modifier.height(sliderHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
+                        VerticalSlider(v, { v = it; viewModel.setOptimisticBrightness(entity.entity_id, it) }, { viewModel.setBrightness(entity.entity_id, v) }, activeColor = Color(0xFFFFA500), height = sliderHeight)
+                    }
+                    Spacer(Modifier.height(16.dp))
+                    Text(stringResource(R.string.ui_brightness_8e06ad0), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
+                    LightPresetSwatches(entity, viewModel)
                 }
-                Spacer(Modifier.height(16.dp))
-                Text(stringResource(R.string.ui_brightness_8e06ad0), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
             }
         }
         "Temp" -> {
             val minK = (entity.minKelvin ?: 2000).toFloat(); val maxK = (entity.maxKelvin ?: 6500).toFloat()
             var k by remember(entity.entity_id) { mutableFloatStateOf(entity.colorTempKelvin?.toFloat() ?: 3000f) }
             LaunchedEffect(entity.colorTempKelvin) { k = entity.colorTempKelvin?.toFloat() ?: 3000f }
-            val hasPresets = viewModel.lightPresets.collectAsState().value[entity.entity_id].orEmpty().isNotEmpty()
-            Box(Modifier.fillMaxSize()) {
+            val presetsHeight = lightPresetsHeight(entity, viewModel)
+            BoxWithConstraints(Modifier.fillMaxSize()) {
+                val sliderHeight = (maxHeight - 140.dp - presetsHeight).coerceIn(120.dp, VerticalControlHeight)
                 Column(modifier = Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(stringResource(R.string.ui_k_df46805, k.toInt()), color = appColors.onSurface, style = MaterialTheme.typography.displayMedium)
                     Spacer(Modifier.height(24.dp))
-                    val sliderHeight = if (hasPresets) VerticalControlHeight - 80.dp else VerticalControlHeight
                     Box(Modifier.height(sliderHeight).fillMaxWidth(), contentAlignment = Alignment.Center) {
                         VerticalSlider(((k - minK) / (maxK - minK)).coerceIn(0f, 1f), { k = minK + it * (maxK - minK) }, { viewModel.setColorTemp(entity.entity_id, k.toInt()) }, gradient = Brush.verticalGradient(listOf(Color(0xFFCCE6FF), Color(0xFFFFCC33))), height = sliderHeight)
                     }
                     Spacer(Modifier.height(16.dp))
                     Text(stringResource(R.string.ui_temperature_cc6906a), color = appColors.onMuted, style = MaterialTheme.typography.labelSmall)
-                    LightPresetSwatches(entity, viewModel, Modifier.padding(top = 20.dp, start = 24.dp, end = 24.dp))
+                    LightPresetSwatches(entity, viewModel)
                 }
                 LightPresetAddButton(entity, viewModel, rgb = null, kelvin = k.toInt(), modifier = Modifier.align(Alignment.BottomEnd))
             }

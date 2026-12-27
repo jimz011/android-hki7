@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">ปรับตัวตอนนี้</string>
     <string name="dlg_adaptive_lighting">การจัดแสงแบบปรับได้</string>
     <string name="dlg_adaptive_lighting_is_unavailable">การปรับแสงอัตโนมัติไม่พร้อมใช้งาน</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">เพิ่มปุ่มเอนทิตี 4–10 ปุ่มลงในแถบนำทางของกล่องโต้ตอบนี้</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">เพิ่มปุ่มเอนทิตี 1–10 ปุ่มลงในแถบนำทางของกล่องโต้ตอบนี้</string>
     <string name="dlg_add">เพิ่ม</string>
     <string name="dlg_add_at_least_one_step">เพิ่มอย่างน้อยหนึ่งขั้นตอน</string>
     <string name="dlg_add_button">ปุ่มเพิ่ม</string>
     <string name="dlg_add_custom_buttons">เพิ่มปุ่มแบบกำหนดเอง</string>
-    <string name="dlg_add_more_for_a_full_row">เพิ่มอีก %1$s สำหรับแถวเต็ม</string>
     <string name="dlg_add_to">เพิ่มใน %1$s</string>
     <string name="dlg_advanced_action_data_json">ข้อมูลการดำเนินการขั้นสูง (JSON)</string>
     <string name="dlg_alarm_entities">หน่วยงานปลุก</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">ลบรายการโปรด</string>
     <string name="light_preset_edit_hint">ลากเพื่อย้าย × เพื่อลบ</string>
     <string name="light_preset_done">เสร็จแล้ว</string>
+    <string name="light_preset_reset">รีเซ็ตเป็นค่าเริ่มต้น</string>
     <string name="color_name_white">สีขาว</string>
     <string name="color_name_light_gray">สีเทาอ่อน</string>
     <string name="color_name_pale">ซีด %1$s</string>

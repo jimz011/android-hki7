@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Prilagodi se sada</string>
     <string name="dlg_adaptive_lighting">Prilagodljiva rasvjeta</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptivno osvjetljenje nije dostupno</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Dodajte 4–10 gumba entiteta na navigacijsku traku ovog dijaloškog okvira.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Dodajte 1–10 gumba entiteta na navigacijsku traku ovog dijaloškog okvira.</string>
     <string name="dlg_add">Dodati</string>
     <string name="dlg_add_at_least_one_step">Dodajte barem jedan korak</string>
     <string name="dlg_add_button">Dodaj gumb</string>
     <string name="dlg_add_custom_buttons">Dodajte prilagođene gumbe</string>
-    <string name="dlg_add_more_for_a_full_row">Dodajte još %1$s za cijeli red.</string>
     <string name="dlg_add_to">Dodaj u %1$s</string>
     <string name="dlg_advanced_action_data_json">Podaci o naprednim radnjama (JSON)</string>
     <string name="dlg_alarm_entities">Entiteti alarma</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Ukloni iz omiljenih</string>
     <string name="light_preset_edit_hint">Povucite za pomicanje, × za uklanjanje</string>
     <string name="light_preset_done">Gotovo</string>
+    <string name="light_preset_reset">Vrati na zadano</string>
     <string name="color_name_white">Bijela</string>
     <string name="color_name_light_gray">Svijetlosiva</string>
     <string name="color_name_pale">Blijedo %1$s</string>

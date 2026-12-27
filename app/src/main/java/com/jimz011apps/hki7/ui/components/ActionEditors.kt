@@ -712,7 +712,7 @@ private fun TargetRow(labelText: String, valueText: String?, onPick: () -> Unit,
 }
 
 /** Editor for a dialog's custom nav-bar buttons. Each button targets an entity and carries its own
- *  tap/hold/double-tap actions. Up to 10 buttons; a hint nudges toward the recommended 4–10 range. */
+ *  tap/hold/double-tap actions. Up to 10 buttons. */
 @Composable
 fun CustomButtonsEditor(
     buttons: List<HKIActionButton>,
@@ -731,9 +731,6 @@ fun CustomButtonsEditor(
             stringResource(R.string.dlg_add_4_10_entity_buttons_to_this_dialog_s),
             style = MaterialTheme.typography.labelSmall, color = appColors.onMuted
         )
-        if (buttons.isNotEmpty() && buttons.size < 4) {
-            Text(stringResource(R.string.dlg_add_more_for_a_full_row, 4 - buttons.size), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.error)
-        }
 
         buttons.forEach { button ->
             val expanded = expandedId == button.id

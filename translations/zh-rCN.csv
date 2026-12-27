@@ -974,12 +974,11 @@ dlg_action_details,,Action details,操作详情,
 dlg_adapt_now,,Adapt now,立即调整,
 dlg_adaptive_lighting,,Adaptive Lighting,自适应照明,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,自适应照明不可用,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,在此对话框的导航栏中添加 4–10 个实体按钮。,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,在此对话框的导航栏中添加 1–10 个实体按钮。,
 dlg_add,,Add,添加,
 dlg_add_at_least_one_step,,Add at least one step,至少添加一个步骤,
 dlg_add_button,,Add button,添加按钮,
 dlg_add_custom_buttons,,Add Custom Buttons,添加自定义按钮,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,再添加 %1$s 个即可填满一行。,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,添加到 %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),高级操作数据（JSON）,
 dlg_alarm_entities,,Alarm entities,警报实体,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,已在收藏中,
 light_preset_delete,,Remove favourite,移除收藏,
 light_preset_edit_hint,,"Drag to move, × to remove",拖动以移动，点 × 移除,
 light_preset_done,,Done,已完成,
+light_preset_reset,,Reset to defaults,恢复默认,
 color_name_white,,White,白色,
 color_name_light_gray,,Light Grey,浅灰色,
 color_name_pale,,Pale %1$s,淡%1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",吸尘器对话框仅显示机器人支持的按钮，“定位”现在适用于 Valetudo 等机器人。,don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,吸尘器卡和对话框自行找到机器人的电池传感器。,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.",来自报告数字（例如 6.0）的模板实体的百叶窗、窗帘、灯光和风扇显示了正确的位置和级别。,
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.",您在对话框中添加的按钮现在以紧凑的胶囊样式排成一行，外观与徽章一致。,
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.",灯光现在自带预设收藏：您的灯支持的色温和颜色。长按其中一个即可重新排列、移除或恢复默认。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 个实体,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允许切换仪表板,

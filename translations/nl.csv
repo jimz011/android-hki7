@@ -974,12 +974,11 @@ dlg_action_details,,Action details,Actiedetails,
 dlg_adapt_now,,Adapt now,Nu aanpassen,
 dlg_adaptive_lighting,,Adaptive Lighting,Adaptieve verlichting,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Adaptieve verlichting is niet beschikbaar,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Voeg 4 tot 10 entiteitsknoppen toe aan de navigatiebalk van dit dialoogvenster.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Voeg 1 tot 10 entiteitsknoppen toe aan de navigatiebalk van dit dialoogvenster.,
 dlg_add,,Add,Toevoegen,
 dlg_add_at_least_one_step,,Add at least one step,Voeg minimaal één stap toe,
 dlg_add_button,,Add button,Knop toevoegen,
 dlg_add_custom_buttons,,Add Custom Buttons,Aangepaste knoppen toevoegen,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Voeg nog %1$s toe voor een volledige rij.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Toevoegen aan %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Geavanceerde actiegegevens (JSON),
 dlg_alarm_entities,,Alarm entities,Alarmentiteiten,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,Nu al een favoriet,
 light_preset_delete,,Remove favourite,Favoriet verwijderen,
 light_preset_edit_hint,,"Drag to move, × to remove","Sleep om te verplaatsen, × om te verwijderen",
 light_preset_done,,Done,Klaar,
+light_preset_reset,,Reset to defaults,Standaard herstellen,
 color_name_white,,White,Wit,
 color_name_light_gray,,Light Grey,Lichtgrijs,
 color_name_pale,,Pale %1$s,Bleek %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Het stofzuigerdialoogvenster toont alleen de knoppen die uw robot ondersteunt, en Lokaliseren werkt nu op robots zoals Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Stofzuigerkaarten en dialoogvensters vinden zelf de batterijsensor van de robot.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Jaloezieën, gordijnen, verlichting en ventilatoren van sjabloonentiteiten die cijfers zoals 6.0 rapporteren, geven de juiste positie en niveau weer.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Je eigen knoppen in dialogen zijn nu compacte pillen op één rij, in de stijl van de badges.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Lampen hebben nu meteen kant-en-klare favorieten: kleurtemperaturen en kleuren die je lamp ondersteunt. Houd er een ingedrukt om ze te verplaatsen, te verwijderen of te herstellen.",
 security_entity_count,one,%1$d entity,%1$d entiteit,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteiten,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Wisselen tussen dashboards toestaan,

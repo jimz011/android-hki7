@@ -10,6 +10,7 @@
     <string name="light_preset_delete">Remove favourite</string>
     <string name="light_preset_edit_hint">Drag to move, × to remove</string>
     <string name="light_preset_done">Done</string>
+    <string name="light_preset_reset">Reset to defaults</string>
 
     <string name="color_name_white">White</string>
     <string name="color_name_light_gray">Light Grey</string>

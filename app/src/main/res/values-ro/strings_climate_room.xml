@@ -103,6 +103,8 @@
         <item>Fereastra de dialog pentru aspirator afișează numai butoanele pe care robotul dvs. le acceptă, iar Localizați funcționează acum pe roboți precum Valetudo.</item>
         <item>Cardurile și casetele de dialog ale aspiratorului găsesc singure senzorul bateriei robotului.</item>
         <item>Jaluzelele, draperiile, luminile și ventilatoarele de la entitățile șablon care raportează numere precum 6.0 arată poziția și nivelul corect.</item>
+        <item>Butoanele tale din casetele de dialog sunt acum butoane compacte, rotunjite, pe un singur rând, în stilul insignelor.</item>
+        <item>Luminile pornesc acum cu favorite gata făcute: temperaturi de culoare și culori acceptate de lumină. Ține apăsat pe una pentru a le rearanja, elimina sau reseta.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

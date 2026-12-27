@@ -1006,12 +1006,11 @@ dlg_action_details,,Action details,Išsami informacija apie veiksmą,
 dlg_adapt_now,,Adapt now,Prisitaikykite dabar,
 dlg_adaptive_lighting,,Adaptive Lighting,Prisitaikantis apšvietimas,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Prisitaikantis apšvietimas nepasiekiamas,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Į šio dialogo naršymo juostą pridėkite 4–10 objektų mygtukų.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Į šio dialogo naršymo juostą pridėkite 1–10 objektų mygtukų.,
 dlg_add,,Add,Pridėti,
 dlg_add_at_least_one_step,,Add at least one step,Pridėkite bent vieną žingsnį,
 dlg_add_button,,Add button,Pridėti mygtuką,
 dlg_add_custom_buttons,,Add Custom Buttons,Pridėti pasirinktinius mygtukus,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,"Pridėkite dar %1$s, kad gautumėte visą eilutę.",app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Pridėti prie %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Išplėstinių veiksmų duomenys (JSON),
 dlg_alarm_entities,,Alarm entities,Signalizacijos subjektai,
@@ -3735,6 +3734,7 @@ light_preset_exists,,Already a favourite,Jau mėgstamiausia,
 light_preset_delete,,Remove favourite,Pašalinti mėgstamiausią,
 light_preset_edit_hint,,"Drag to move, × to remove","Vilkite, kad perkeltumėte, ×, kad pašalintumėte",
 light_preset_done,,Done,Atlikta,
+light_preset_reset,,Reset to defaults,Atkurti numatytuosius,
 color_name_white,,White,Baltas,
 color_name_light_gray,,Light Grey,Šviesiai pilka,
 color_name_pale,,Pale %1$s,Blyški %1$s,app fills in %1$s — keep them
@@ -4187,6 +4187,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Dulkių siurblio dialogo lange rodomi tik mygtukai, kuriuos palaiko jūsų robotas, o Locate dabar veikia su tokiais robotais kaip Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Dulkių siurblių kortelės ir dialogai patys suranda roboto akumuliatoriaus jutiklį.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Žaliuzės, užuolaidos, žibintai ir ventiliatoriai iš šabloninių objektų, kurie praneša numerius, pvz., 6.0, rodo teisingą padėtį ir lygį.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Jūsų pačių mygtukai dialogo languose dabar yra kompaktiški suapvalinti mygtukai vienoje eilutėje, ženklelių stiliaus.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Šviestuvai dabar iškart turi paruoštus mėgstamiausius: spalvų temperatūras ir spalvas, kurias šviestuvas palaiko. Palaikykite vieną, kad pertvarkytumėte, pašalintumėte arba atkurtumėte.",
 security_entity_count,one,%1$d entity,%1$d subjektas,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d subjektai,app fills in %1$d — keep them
 security_entity_count,few,,%1$d subjektai,

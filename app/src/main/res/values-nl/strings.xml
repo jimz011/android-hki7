@@ -2607,6 +2607,7 @@
     <string name="light_preset_delete">Favoriet verwijderen</string>
     <string name="light_preset_edit_hint">Sleep om te verplaatsen, × om te verwijderen</string>
     <string name="light_preset_done">Klaar</string>
+    <string name="light_preset_reset">Standaard herstellen</string>
     <string name="color_name_white">Wit</string>
     <string name="color_name_light_gray">Lichtgrijs</string>
     <string name="color_name_pale">Bleek %1$s</string>

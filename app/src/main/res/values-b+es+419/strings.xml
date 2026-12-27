@@ -2016,11 +2016,10 @@
     <string name="dlg_adaptive_lighting">Iluminación adaptable</string>
     <string name="dlg_adaptive_lighting_is_unavailable">La iluminación adaptable no está disponible</string>
     <string name="dlg_add">Agregar</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Agrega de 4 a 10 botones de entidad a la barra de navegación de este diálogo.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Agrega de 1 a 10 botones de entidad a la barra de navegación de este diálogo.</string>
     <string name="dlg_add_at_least_one_step">Agrega al menos un paso</string>
     <string name="dlg_add_button">Agregar botón</string>
     <string name="dlg_add_custom_buttons">Agregar botones personalizados</string>
-    <string name="dlg_add_more_for_a_full_row">Agrega %1$s más para completar una fila.</string>
     <string name="dlg_add_to">Agregar a %1$s</string>
     <string name="dlg_advanced_action_data_json">Datos avanzados de la acción (JSON)</string>
     <string name="dlg_alarm_arm_away">Armar fuera</string>
@@ -5103,6 +5102,7 @@
     <string name="light_preset_added">Guardado como favorito</string>
     <string name="light_preset_delete">Eliminar favorito</string>
     <string name="light_preset_done">Hecho</string>
+    <string name="light_preset_reset">Restablecer valores predeterminados</string>
     <string name="light_preset_edit_hint">Arrastra para mover, × para eliminar</string>
     <string name="light_preset_exists">Ya es un favorito</string>
     <string name="notification_ha_dismiss">Despedir</string>

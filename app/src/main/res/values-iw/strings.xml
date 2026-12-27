@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">הסתגלו עכשיו</string>
     <string name="dlg_adaptive_lighting">תאורה אדפטיבית</string>
     <string name="dlg_adaptive_lighting_is_unavailable">תאורה אדפטיבית אינה זמינה</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">הוסף 4-10 לחצני ישויות לסרגל הניווט של דו-שיח זה.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">הוסף 1-10 לחצני ישויות לסרגל הניווט של דו-שיח זה.</string>
     <string name="dlg_add">לְהוֹסִיף</string>
     <string name="dlg_add_at_least_one_step">הוסף לפחות שלב אחד</string>
     <string name="dlg_add_button">כפתור הוסף</string>
     <string name="dlg_add_custom_buttons">הוסף לחצנים מותאמים אישית</string>
-    <string name="dlg_add_more_for_a_full_row">הוסף עוד %1$s לשורה מלאה.</string>
     <string name="dlg_add_to">הוסף ל-%1$s</string>
     <string name="dlg_advanced_action_data_json">נתוני פעולות מתקדמות (JSON)</string>
     <string name="dlg_alarm_entities">גופי אזעקה</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">הסר מועדף</string>
     <string name="light_preset_edit_hint">גרור כדי להזיז, × כדי להסיר</string>
     <string name="light_preset_done">נַעֲשָׂה</string>
+    <string name="light_preset_reset">איפוס לברירת המחדל</string>
     <string name="color_name_white">לָבָן</string>
     <string name="color_name_light_gray">אפור בהיר</string>
     <string name="color_name_pale">חיוור %1$s</string>

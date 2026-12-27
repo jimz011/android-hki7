@@ -974,12 +974,11 @@ dlg_action_details,,Action details,Åtgärdsdetaljer,
 dlg_adapt_now,,Adapt now,Anpassa dig nu,
 dlg_adaptive_lighting,,Adaptive Lighting,Adaptiv belysning,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Adaptiv belysning är inte tillgänglig,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Lägg till 4–10 entitetsknappar i den här dialogrutans navigeringsfält.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Lägg till 1–10 entitetsknappar i den här dialogrutans navigeringsfält.,
 dlg_add,,Add,Tillägga,
 dlg_add_at_least_one_step,,Add at least one step,Lägg till minst ett steg,
 dlg_add_button,,Add button,Lägg till-knapp,
 dlg_add_custom_buttons,,Add Custom Buttons,Lägg till anpassade knappar,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Lägg till %1$s till för en hel rad.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Lägg till i %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Avancerad åtgärdsdata (JSON),
 dlg_alarm_entities,,Alarm entities,Larmenheter,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,Redan en favorit,
 light_preset_delete,,Remove favourite,Ta bort favorit,
 light_preset_edit_hint,,"Drag to move, × to remove","Dra för att flytta, × för att ta bort",
 light_preset_done,,Done,Gjort,
+light_preset_reset,,Reset to defaults,Återställ till standard,
 color_name_white,,White,Vit,
 color_name_light_gray,,Light Grey,Ljusgrå,
 color_name_pale,,Pale %1$s,Blek %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Dammsugardialogrutan visar bara de knappar som din robot stöder, och Locate fungerar nu på robotar som Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Dammsugarkort och dialogrutor hittar robotens batterisensor på egen hand.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Persienner, gardiner, lampor och fläktar från mallenheter som rapporterar siffror som 6.0 visar rätt position och nivå.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Dina egna knappar i dialogrutor är nu kompakta, rundade knappar på en rad, i samma stil som märkena.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Lampor har nu färdiga favoriter från början: färgtemperaturer och färger som lampan stöder. Håll på en för att ordna om, ta bort eller återställa dem.",
 security_entity_count,one,%1$d entity,%1$d enhet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d enheter,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Tillåt byte av instrumentpaneler,

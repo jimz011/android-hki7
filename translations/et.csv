@@ -974,12 +974,11 @@ dlg_action_details,,Action details,Toimingu üksikasjad,
 dlg_adapt_now,,Adapt now,Kohandage kohe,
 dlg_adaptive_lighting,,Adaptive Lighting,Kohanduv valgustus,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Kohanduv valgustus pole saadaval,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Lisage selle dialoogi navigeerimisribale 4–10 olemi nuppu.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Lisage selle dialoogi navigeerimisribale 1–10 olemi nuppu.,
 dlg_add,,Add,Lisa,
 dlg_add_at_least_one_step,,Add at least one step,Lisage vähemalt üks samm,
 dlg_add_button,,Add button,Lisa nupp,
 dlg_add_custom_buttons,,Add Custom Buttons,Lisa kohandatud nupud,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Lisage terve rea jaoks veel %1$s.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Lisa %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Täpsemad toiminguandmed (JSON),
 dlg_alarm_entities,,Alarm entities,Häireüksused,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,Juba lemmik,
 light_preset_delete,,Remove favourite,Eemalda lemmik,
 light_preset_edit_hint,,"Drag to move, × to remove","Lohista liigutamiseks, × eemaldamiseks",
 light_preset_done,,Done,Valmis,
+light_preset_reset,,Reset to defaults,Taasta vaikeväärtused,
 color_name_white,,White,Valge,
 color_name_light_gray,,Light Grey,Helehall,
 color_name_pale,,Pale %1$s,Kahvatu %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Tolmuimeja dialoogiaken näitab ainult neid nuppe, mida teie robot toetab, ja funktsioon Locate töötab nüüd selliste robotite puhul nagu Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Tolmuimeja kaardid ja dialoogiaknad leiavad roboti akuanduri ise üles.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Rulood, kardinad, tuled ja ventilaatorid malliüksustelt, mis teatavad numbreid (nt 6.0), näitavad õiget asendit ja taset.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Sinu enda nupud dialoogides on nüüd kompaktsed ümarad nupud ühes reas, märkide stiilis.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Valgustitel on nüüd kohe valmis lemmikud: värvustemperatuurid ja värvid, mida valgusti toetab. Hoia ühte all, et neid ümber järjestada, eemaldada või lähtestada.",
 security_entity_count,one,%1$d entity,%1$d üksus,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d üksused,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,Lubage armatuurlaudu vahetada,

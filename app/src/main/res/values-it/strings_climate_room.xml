@@ -662,6 +662,8 @@
         <item>La finestra di dialogo dell\'aspirapolvere mostra solo i pulsanti supportati dal tuo robot e Localizza ora funziona su robot come Valetudo.</item>
         <item>Le schede e le finestre di dialogo dell\'aspirapolvere rilevano autonomamente il sensore della batteria del robot.</item>
         <item>Persiane, tende, luci e ventilatori provenienti da entità modello che riportano numeri come 6.0 mostrano la posizione e il livello corretti.</item>
+        <item>I tuoi pulsanti personalizzati nelle finestre di dialogo ora sono pillole compatte su una sola riga, nello stile dei badge.</item>
+        <item>Le luci ora partono con preferiti già pronti: temperature di colore e colori supportati dalla luce. Tieni premuto uno per riordinarli, rimuoverli o ripristinarli.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">

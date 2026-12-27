@@ -877,14 +877,16 @@ class PreferencesManager(
         }
     }
 
-    /** Light favourites (colours and colour temperatures) per light entity, in the user's order. */
+    /** Light favourites (colours and colour temperatures) per light entity, in the user's order.
+     *  A light without an entry shows [defaultLightPresets]; an empty list means all were removed. */
     val lightPresets: Flow<Map<String, List<HKILightPreset>>> = context.dataStore.data.map { preferences ->
         decodeBackup(preferences[lightPresetsKey], emptyMap())
     }
-    suspend fun saveLightPresets(entityId: String, presets: List<HKILightPreset>) {
+    /** Saves the light's own list; null goes back to the defaults. */
+    suspend fun saveLightPresets(entityId: String, presets: List<HKILightPreset>?) {
         context.dataStore.edit { p ->
             val current: Map<String, List<HKILightPreset>> = decodeBackup(p[lightPresetsKey], emptyMap())
-            val updated = if (presets.isEmpty()) current - entityId else current + (entityId to presets)
+            val updated = if (presets == null) current - entityId else current + (entityId to presets)
             if (updated.isEmpty()) p.remove(lightPresetsKey) else p[lightPresetsKey] = appJson.encodeToString(updated)
         }
     }

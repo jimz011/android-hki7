@@ -990,12 +990,11 @@ dlg_action_details,,Action details,Detalji akcije,
 dlg_adapt_now,,Adapt now,Prilagodi se sada,
 dlg_adaptive_lighting,,Adaptive Lighting,Prilagodljiva rasvjeta,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Adaptivno osvjetljenje nije dostupno,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Dodajte 4–10 gumba entiteta na navigacijsku traku ovog dijaloškog okvira.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Dodajte 1–10 gumba entiteta na navigacijsku traku ovog dijaloškog okvira.,
 dlg_add,,Add,Dodati,
 dlg_add_at_least_one_step,,Add at least one step,Dodajte barem jedan korak,
 dlg_add_button,,Add button,Dodaj gumb,
 dlg_add_custom_buttons,,Add Custom Buttons,Dodajte prilagođene gumbe,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Dodajte još %1$s za cijeli red.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Dodaj u %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Podaci o naprednim radnjama (JSON),
 dlg_alarm_entities,,Alarm entities,Entiteti alarma,
@@ -3710,6 +3709,7 @@ light_preset_exists,,Already a favourite,Već je omiljeno,
 light_preset_delete,,Remove favourite,Ukloni iz omiljenih,
 light_preset_edit_hint,,"Drag to move, × to remove","Povucite za pomicanje, × za uklanjanje",
 light_preset_done,,Done,Gotovo,
+light_preset_reset,,Reset to defaults,Vrati na zadano,
 color_name_white,,White,Bijela,
 color_name_light_gray,,Light Grey,Svijetlosiva,
 color_name_pale,,Pale %1$s,Blijedo %1$s,app fills in %1$s — keep them
@@ -4121,6 +4121,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Dijalog usisavača prikazuje samo gumbe koje vaš robot podržava, a Locate sada radi na robotima kao što je Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Kartice i dijalozi usisavača sami pronalaze senzor baterije robota.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Sjenila, zavjese, svjetla i ventilatori iz entiteta predložaka koji izvještavaju o brojevima kao što je 6,0 pokazuju ispravan položaj i razinu.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Vaši vlastiti gumbi u dijaloškim okvirima sada su kompaktni zaobljeni gumbi u jednom retku, u stilu znački.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Svjetla sada počinju s gotovim favoritima: temperaturama boje i bojama koje svjetlo podržava. Zadržite jedan da biste ih presložili, uklonili ili vratili na zadano.",
 security_entity_count,one,%1$d entity,%1$d entitet,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entiteta,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entiteta,

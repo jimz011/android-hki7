@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">التكيف الآن</string>
     <string name="dlg_adaptive_lighting">الإضاءة التكيفية</string>
     <string name="dlg_adaptive_lighting_is_unavailable">الإضاءة التكيفية غير متوفرة</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">أضف 4 إلى 10 أزرار كيان إلى شريط التنقل في مربع الحوار هذا.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">أضف 1 إلى 10 أزرار كيان إلى شريط التنقل في مربع الحوار هذا.</string>
     <string name="dlg_add">يضيف</string>
     <string name="dlg_add_at_least_one_step">أضف خطوة واحدة على الأقل</string>
     <string name="dlg_add_button">إضافة زر</string>
     <string name="dlg_add_custom_buttons">إضافة أزرار مخصصة</string>
-    <string name="dlg_add_more_for_a_full_row">أضف %1$s المزيد لصف كامل.</string>
     <string name="dlg_add_to">إضافة إلى %1$s</string>
     <string name="dlg_advanced_action_data_json">بيانات الإجراء المتقدمة (JSON)</string>
     <string name="dlg_alarm_entities">كيانات الإنذار</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">إزالة المفضلة</string>
     <string name="light_preset_edit_hint">اسحب للتحرك، × للإزالة</string>
     <string name="light_preset_done">منتهي</string>
+    <string name="light_preset_reset">إعادة التعيين إلى الافتراضي</string>
     <string name="color_name_white">أبيض</string>
     <string name="color_name_light_gray">رمادي فاتح</string>
     <string name="color_name_pale">شاحب %1$s</string>

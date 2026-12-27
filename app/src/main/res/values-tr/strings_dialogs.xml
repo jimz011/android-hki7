@@ -10,12 +10,11 @@
     <string name="dlg_adapt_now">Şimdi uyum sağlayın</string>
     <string name="dlg_adaptive_lighting">Uyarlanabilir Aydınlatma</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Uyarlanabilir Aydınlatma kullanılamıyor</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Bu iletişim kutusunun gezinme çubuğuna 4–10 varlık düğmesi ekleyin.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Bu iletişim kutusunun gezinme çubuğuna 1–10 varlık düğmesi ekleyin.</string>
     <string name="dlg_add">Eklemek</string>
     <string name="dlg_add_at_least_one_step">En az bir adım ekleyin</string>
     <string name="dlg_add_button">Ekle düğmesi</string>
     <string name="dlg_add_custom_buttons">Özel Düğmeler Ekle</string>
-    <string name="dlg_add_more_for_a_full_row">Tam satır için %1$s daha ekleyin.</string>
     <string name="dlg_add_to">%1$s\&apos;ye ekle</string>
     <string name="dlg_advanced_action_data_json">Gelişmiş eylem verileri (JSON)</string>
     <string name="dlg_alarm_entities">Alarm varlıkları</string>

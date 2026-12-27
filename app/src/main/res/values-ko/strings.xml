@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">지금 적용</string>
     <string name="dlg_adaptive_lighting">Adaptive Lighting</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptive Lighting를 사용할 수 없습니다</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">이 대화상자의 탐색 바에 엔티티 버튼 4~10개를 추가하세요.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">이 대화상자의 탐색 바에 엔티티 버튼 1~10개를 추가하세요.</string>
     <string name="dlg_add">추가</string>
     <string name="dlg_add_at_least_one_step">최소 하나 이상의 단계를 추가하세요</string>
     <string name="dlg_add_button">버튼 추가</string>
     <string name="dlg_add_custom_buttons">사용자 지정 버튼 추가</string>
-    <string name="dlg_add_more_for_a_full_row">한 줄을 채우려면 %1$s개를 더 추가하세요.</string>
     <string name="dlg_add_to">%1$s에 추가</string>
     <string name="dlg_advanced_action_data_json">고급 작업 데이터(JSON)</string>
     <string name="dlg_alarm_entities">경보 엔티티</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">즐겨찾기 삭제</string>
     <string name="light_preset_edit_hint">이동하려면 드래그하고, 제거하려면 ×를 사용하세요.</string>
     <string name="light_preset_done">완료</string>
+    <string name="light_preset_reset">기본값으로 재설정</string>
     <string name="color_name_white">하얀색</string>
     <string name="color_name_light_gray">라이트 그레이</string>
     <string name="color_name_pale">창백한 %1$s</string>

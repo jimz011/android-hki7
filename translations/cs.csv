@@ -1006,12 +1006,11 @@ dlg_action_details,,Action details,Podrobnosti o akci,
 dlg_adapt_now,,Adapt now,Přizpůsobte se nyní,
 dlg_adaptive_lighting,,Adaptive Lighting,Adaptivní osvětlení,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,Adaptivní osvětlení není k dispozici,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Přidejte 4–10 tlačítek entit na navigační lištu tohoto dialogu.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Přidejte 1–10 tlačítek entit na navigační lištu tohoto dialogu.,
 dlg_add,,Add,Přidat,
 dlg_add_at_least_one_step,,Add at least one step,Přidejte alespoň jeden krok,
 dlg_add_button,,Add button,Přidat tlačítko,
 dlg_add_custom_buttons,,Add Custom Buttons,Přidat vlastní tlačítka,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Přidejte %1$s dalších pro celý řádek.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Přidat do %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Pokročilá data akcí (JSON),
 dlg_alarm_entities,,Alarm entities,Poplachové entity,
@@ -3735,6 +3734,7 @@ light_preset_exists,,Already a favourite,Již oblíbené,
 light_preset_delete,,Remove favourite,Odebrat oblíbené,
 light_preset_edit_hint,,"Drag to move, × to remove","Přetažením přesunete, × odstraníte",
 light_preset_done,,Done,Hotovo,
+light_preset_reset,,Reset to defaults,Obnovit výchozí,
 color_name_white,,White,Bílý,
 color_name_light_gray,,Light Grey,Světle šedá,
 color_name_pale,,Pale %1$s,Bledý %1$s,app fills in %1$s — keep them
@@ -4187,6 +4187,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","Dialogové okno vysavače zobrazuje pouze tlačítka, která váš robot podporuje, a Locate nyní funguje na robotech, jako je Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Karty vysavače a dialogy samy najdou senzor baterie robota.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Žaluzie, závěsy, světla a ventilátory z entit šablon, které hlásí čísla, jako je 6.0, ukazují správnou polohu a úroveň.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.",Vaše vlastní tlačítka v dialozích jsou nyní kompaktní oválná tlačítka v jedné řadě ve stylu odznaků.,
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Světla nyní začínají s připravenými oblíbenými: teplotami barev a barvami, které světlo podporuje. Podržením je přeuspořádáte, odeberete nebo obnovíte.",
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

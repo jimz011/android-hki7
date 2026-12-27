@@ -974,12 +974,11 @@ dlg_action_details,,Action details,รายละเอียดการดำ
 dlg_adapt_now,,Adapt now,ปรับตัวตอนนี้,
 dlg_adaptive_lighting,,Adaptive Lighting,การจัดแสงแบบปรับได้,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,การปรับแสงอัตโนมัติไม่พร้อมใช้งาน,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,เพิ่มปุ่มเอนทิตี 4–10 ปุ่มลงในแถบนำทางของกล่องโต้ตอบนี้,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,เพิ่มปุ่มเอนทิตี 1–10 ปุ่มลงในแถบนำทางของกล่องโต้ตอบนี้,
 dlg_add,,Add,เพิ่ม,
 dlg_add_at_least_one_step,,Add at least one step,เพิ่มอย่างน้อยหนึ่งขั้นตอน,
 dlg_add_button,,Add button,ปุ่มเพิ่ม,
 dlg_add_custom_buttons,,Add Custom Buttons,เพิ่มปุ่มแบบกำหนดเอง,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,เพิ่มอีก %1$s สำหรับแถวเต็ม,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,เพิ่มใน %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),ข้อมูลการดำเนินการขั้นสูง (JSON),
 dlg_alarm_entities,,Alarm entities,หน่วยงานปลุก,
@@ -3685,6 +3684,7 @@ light_preset_exists,,Already a favourite,ของโปรดอยู่แล
 light_preset_delete,,Remove favourite,ลบรายการโปรด,
 light_preset_edit_hint,,"Drag to move, × to remove",ลากเพื่อย้าย × เพื่อลบ,
 light_preset_done,,Done,เสร็จแล้ว,
+light_preset_reset,,Reset to defaults,รีเซ็ตเป็นค่าเริ่มต้น,
 color_name_white,,White,สีขาว,
 color_name_light_gray,,Light Grey,สีเทาอ่อน,
 color_name_pale,,Pale %1$s,ซีด %1$s,app fills in %1$s — keep them
@@ -4055,6 +4055,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",กล่องโต้ตอบเครื่องดูดฝุ่นจะแสดงเฉพาะปุ่มที่หุ่นยนต์ของคุณรองรับ และตอนนี้ Locate ใช้งานได้กับหุ่นยนต์เช่น Valetudo,don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,การ์ดเครื่องดูดฝุ่นและกล่องโต้ตอบจะค้นหาเซ็นเซอร์แบตเตอรี่ของหุ่นยนต์ด้วยตัวเอง,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.",มู่ลี่ ม่าน ไฟ และพัดลมจากเทมเพลตที่รายงานตัวเลข เช่น 6.0 แสดงตำแหน่งและระดับที่ถูกต้อง,
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.",ปุ่มที่คุณเพิ่มเองในกล่องโต้ตอบเป็นปุ่มทรงแคปซูลขนาดกะทัดรัดในแถวเดียว ในสไตล์เดียวกับป้ายแล้ว,
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.",ตอนนี้ไฟมีรายการโปรดพร้อมใช้ตั้งแต่แรก ได้แก่ อุณหภูมิสีและสีที่ไฟรองรับ กดค้างที่รายการใดก็ได้เพื่อจัดเรียง ลบ หรือรีเซ็ต,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

@@ -990,12 +990,11 @@ dlg_action_details,,Action details,Détails de l'action,
 dlg_adapt_now,,Adapt now,Adaptez-vous maintenant,
 dlg_adaptive_lighting,,Adaptive Lighting,Éclairage adaptatif,
 dlg_adaptive_lighting_is_unavailable,,Adaptive Lighting is unavailable,L'éclairage adaptatif n'est pas disponible,
-dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 4–10 entity buttons to this dialog's nav bar.,Ajoutez 4 à 10 boutons d'entité à la barre de navigation de cette boîte de dialogue.,
+dlg_add_4_10_entity_buttons_to_this_dialog_s,,Add 1–10 entity buttons to this dialog's nav bar.,Ajoutez 1 à 10 boutons d'entité à la barre de navigation de cette boîte de dialogue.,
 dlg_add,,Add,Ajouter,
 dlg_add_at_least_one_step,,Add at least one step,Ajouter au moins une étape,
 dlg_add_button,,Add button,Bouton Ajouter,
 dlg_add_custom_buttons,,Add Custom Buttons,Ajouter des boutons personnalisés,
-dlg_add_more_for_a_full_row,,Add %1$s more for a full row.,Ajoutez %1$s supplémentaires pour une ligne complète.,app fills in %1$s — keep them
 dlg_add_to,,Add to %1$s,Ajouter à %1$s,app fills in %1$s — keep them
 dlg_advanced_action_data_json,,Advanced action data (JSON),Données d'action avancées (JSON),
 dlg_alarm_entities,,Alarm entities,Entités d'alarme,
@@ -3710,6 +3709,7 @@ light_preset_exists,,Already a favourite,Déjà un favori,
 light_preset_delete,,Remove favourite,Supprimer le favori,
 light_preset_edit_hint,,"Drag to move, × to remove","Faites glisser pour déplacer, × pour supprimer",
 light_preset_done,,Done,Fait,
+light_preset_reset,,Reset to defaults,Rétablir les valeurs par défaut,
 color_name_white,,White,Blanc,
 color_name_light_gray,,Light Grey,Gris clair,
 color_name_pale,,Pale %1$s,Pâle %1$s,app fills in %1$s — keep them
@@ -4121,6 +4121,8 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.","La boîte de dialogue de l'aspirateur affiche uniquement les boutons pris en charge par votre robot, et Localiser fonctionne désormais sur des robots tels que Valetudo.",don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,Les cartes et boîtes de dialogue de l'aspirateur trouvent automatiquement le capteur de batterie du robot.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Les stores, rideaux, lumières et ventilateurs des entités modèles qui rapportent des numéros tels que 6.0 indiquent la bonne position et le bon niveau.",
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.","Vos propres boutons dans les boîtes de dialogue sont maintenant des pastilles compactes sur une seule ligne, dans le style des badges.",
+cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Les lumières proposent maintenant des favoris tout prêts : les températures de couleur et les couleurs prises en charge. Maintenez-en un appuyé pour les réorganiser, les supprimer ou les réinitialiser.",
 security_entity_count,one,%1$d entity,%1$d entité,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entités,app fills in %1$d — keep them
 security_entity_count,many,,%1$d entités,

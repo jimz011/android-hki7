@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Pielāgojiet tagad</string>
     <string name="dlg_adaptive_lighting">Adaptīvais apgaismojums</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Adaptīvais apgaismojums nav pieejams</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Pievienojiet 4–10 entītiju pogas šī dialoga navigācijas joslai.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Pievienojiet 1–10 entītiju pogas šī dialoga navigācijas joslai.</string>
     <string name="dlg_add">Pievienot</string>
     <string name="dlg_add_at_least_one_step">Pievienojiet vismaz vienu soli</string>
     <string name="dlg_add_button">Pievienošanas poga</string>
     <string name="dlg_add_custom_buttons">Pievienojiet pielāgotas pogas</string>
-    <string name="dlg_add_more_for_a_full_row">Pievienojiet vēl %1$s, lai iegūtu pilnu rindu.</string>
     <string name="dlg_add_to">Pievienot %1$s</string>
     <string name="dlg_advanced_action_data_json">Papildu darbību dati (JSON)</string>
     <string name="dlg_alarm_entities">Trauksmes entītijas</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Noņemt no izlases</string>
     <string name="light_preset_edit_hint">Velciet, lai pārvietotu, × lai noņemtu</string>
     <string name="light_preset_done">Gatavs</string>
+    <string name="light_preset_reset">Atjaunot noklusējumu</string>
     <string name="color_name_white">Balta</string>
     <string name="color_name_light_gray">Gaiši pelēka</string>
     <string name="color_name_pale">Bāli %1$s</string>

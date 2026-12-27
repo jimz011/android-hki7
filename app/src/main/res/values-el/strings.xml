@@ -711,12 +711,11 @@
     <string name="dlg_adapt_now">Προσαρμόσου τώρα</string>
     <string name="dlg_adaptive_lighting">Προσαρμοζόμενος Φωτισμός</string>
     <string name="dlg_adaptive_lighting_is_unavailable">Ο προσαρμοστικός φωτισμός δεν είναι διαθέσιμος</string>
-    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Προσθέστε 4–10 κουμπιά οντοτήτων στη γραμμή πλοήγησης αυτού του διαλόγου.</string>
+    <string name="dlg_add_4_10_entity_buttons_to_this_dialog_s">Προσθέστε 1–10 κουμπιά οντοτήτων στη γραμμή πλοήγησης αυτού του διαλόγου.</string>
     <string name="dlg_add">Προσθέτω</string>
     <string name="dlg_add_at_least_one_step">Προσθέστε τουλάχιστον ένα βήμα</string>
     <string name="dlg_add_button">Κουμπί προσθήκης</string>
     <string name="dlg_add_custom_buttons">Προσθήκη προσαρμοσμένων κουμπιών</string>
-    <string name="dlg_add_more_for_a_full_row">Προσθέστε %1$s περισσότερα για μια πλήρη σειρά.</string>
     <string name="dlg_add_to">Προσθήκη στο %1$s</string>
     <string name="dlg_advanced_action_data_json">Δεδομένα προηγμένων ενεργειών (JSON)</string>
     <string name="dlg_alarm_entities">Οντότητες συναγερμού</string>
@@ -3450,6 +3449,7 @@
     <string name="light_preset_delete">Αφαιρέστε το αγαπημένο</string>
     <string name="light_preset_edit_hint">Σύρετε για μετακίνηση, × για αφαίρεση</string>
     <string name="light_preset_done">Γινώμενος</string>
+    <string name="light_preset_reset">Επαναφορά προεπιλογών</string>
     <string name="color_name_white">Λευκό</string>
     <string name="color_name_light_gray">Ανοιχτό Γκρι</string>
     <string name="color_name_pale">Χλωμό %1$s</string>
