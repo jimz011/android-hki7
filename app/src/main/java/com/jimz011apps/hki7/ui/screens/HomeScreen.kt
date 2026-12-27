@@ -2,6 +2,10 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.ui.components.rememberItemClipboard
+import com.jimz011apps.hki7.ui.components.PasteWidgetButton
+import com.jimz011apps.hki7.ui.components.LocalItemClipboard
+import com.jimz011apps.hki7.ui.components.CopyableWidget
 import com.jimz011apps.hki7.R
 
 import androidx.compose.ui.res.stringResource
@@ -399,6 +403,7 @@ fun HAHomeScreen(
         ) { openEntityDialog(it, null) }
     }
 
+    val itemClipboard = rememberItemClipboard(viewModel, isEditMode && !aestheticsOnly)
     @Composable
     fun RenderSwipingChild(
         parent: HKISwipingStack,
@@ -407,6 +412,7 @@ fun HAHomeScreen(
         styleOverride: WidgetStyleOverride? = null
     ) {
         Box(modifier) {
+        CopyableWidget(child) {
         when (child) {
             is HKIButtonStack -> ButtonStackItem(
                 stack = styleOverride?.let { child.copy(isSquare = it.isSquare, cornerRadius = it.cornerRadius, width = "full") } ?: child,
@@ -619,6 +625,7 @@ fun HAHomeScreen(
             // shared by someone on a newer version. Skipped rather than crashing; it reappears once
             // the app updates.
             is HKIUnknownWidget -> {}
+        }
         }
         }
     }
@@ -877,7 +884,8 @@ fun HAHomeScreen(
                         state = widgetGridState,
                         modifier = Modifier.weight(1f)
                     ) { widget, _ ->
-                        CompositionLocalProvider(LocalWidgetRowHeight provides rowHeights[widget.id]) {
+                        CompositionLocalProvider(LocalWidgetRowHeight provides rowHeights[widget.id], LocalItemClipboard provides itemClipboard) {
+                        CopyableWidget(widget) {
                         when (widget) {
                             is HKIButtonStack -> ButtonStackItem(
                             stack = widget,
@@ -1100,6 +1108,7 @@ fun HAHomeScreen(
                             is HKIUnknownWidget -> {}
                         }
                         }
+                        }
                     }
                 }
             }
@@ -1133,6 +1142,13 @@ fun HAHomeScreen(
                             Spacer(Modifier.width(8.dp))
                             Text(stringResource(R.string.ui_add_widget_a9df350))
                         }
+                    }
+                    if (!aestheticsOnly) {
+                        PasteWidgetButton(
+                            viewModel = viewModel,
+                            onPaste = { viewModel.pasteItemIntoArea(HOME_WIDGET_AREA) },
+                            modifier = Modifier.weight(1f)
+                        )
                     }
                     if (showDone) {
                         GradientActionButton(

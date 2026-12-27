@@ -4030,6 +4030,9 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",後台通知全天保持工作狀態。 Android曾經在六小時後停止連接，重新啟動後不再重新啟動；現在它保持開啟狀態，並在重新啟動或應用程式更新後返回。,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.",可選的備用送達：當Home Assistant無法直接到達HKI 7時，通知可以透過您自己安裝的推播應用程式到達，例如ntfy。在“設定”>“通知”中將其開啟。,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,方形的全寬 AdGuard 小部件完整顯示其數字和開關。,
+item_paste,,Paste,貼上,
+item_copied,,Copied. Tap Paste on another view in edit mode.,已複製。在編輯模式下，點按其他檢視中的「貼上」。,
+item_paste_duplicate,,This entity is already in this stack.,此實體已在此堆疊中。,
 cr_climate_radiator_fans,,Radiator fans,散熱器風扇,
 cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,開/關開關顯示為恆溫器控制下的切換開關。,
 cr_climate_add_radiator_fan,,Add fan,新增粉絲,
@@ -4061,7 +4064,11 @@ cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery 
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.",來自報告數字（例如 6.0）的模板實體的百葉窗、窗簾、燈光和風扇顯示了正確的位置和等級。,
 cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills, styled like badges. They light up the same way when something is on, open or unlocked.",您在對話方塊中加入的按鈕現在是與徽章同款的精簡膠囊樣式，當裝置開啟、打開或解鎖時會像徽章一樣亮起。,
 cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.",燈光現在內建預設收藏：您的燈支援的色溫與顏色。長按其中一個即可重新排列、移除或還原。,
-cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both.",可選擇您在對話方塊中加入的按鈕的位置：標題下方、底部或兩處都有。,
+cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both. Drag them into the order you like.",可選擇您在對話方塊中加入的按鈕的位置：標題下方、底部或兩處都有。拖曳即可按您喜歡的順序排列。,
+cr_whats_new_1_4_3,25,"The Climate view can show your own buttons above the thermostats, and in the dialogs you open from their dials.",氣候檢視可在溫控器上方以及從其刻度盤開啟的對話方塊中顯示您自己的按鈕。,
+cr_whats_new_1_4_3,26,Button and scene entities now respond when you tap them. Entities that cannot be switched on or off open their dialog instead of doing nothing.,按鈕和場景實體現在點按即可回應。無法開關的實體會開啟其對話方塊，而不是毫無反應。,
+cr_whats_new_1_4_3,27,"Copy a button, widget, stack or header pill in edit mode and paste it in another room or on another page, with all its settings.",在編輯模式下複製按鈕、小工具、堆疊或標題徽章，並連同所有設定貼到其他房間或頁面。,
+cr_whats_new_1_4_3,28,"Your own buttons in a thermostat dialog now appear wherever you open that thermostat, so you add them once.",您在恆溫器對話方塊中新增的按鈕現在無論從何處開啟都會顯示，只需新增一次。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d 個實體,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,允許切換儀表板,

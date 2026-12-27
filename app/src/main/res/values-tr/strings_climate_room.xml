@@ -655,7 +655,11 @@
         <item>6.0 gibi sayıları bildiren şablon varlıklardan panjurlar, perdeler, ışıklar ve fanlar doğru konumu ve seviyeyi gösterir.</item>
         <item>İletişim kutularındaki kendi düğmeleriniz artık rozetlerin tarzında, küçük hap biçiminde. Bir şey açık veya kilidi açık olduğunda rozetler gibi yanarlar.</item>
         <item>Işıklar artık hazır favorilerle geliyor: ışığınızın desteklediği renk sıcaklıkları ve renkler. Yeniden sıralamak, kaldırmak veya sıfırlamak için birini basılı tutun.</item>
-        <item>İletişim kutularındaki kendi düğmelerinizin yerini seçin: başlığın altında, en altta veya her ikisinde.</item>
+        <item>İletişim kutularındaki kendi düğmelerinizin yerini seçin: başlığın altında, en altta veya her ikisinde. İstediğiniz sıraya sürükleyin.</item>
+        <item>İklim görünümü, kendi düğmelerinizi termostatların üstünde ve kadranlarından açtığınız iletişim kutularında gösterebilir.</item>
+        <item>Düğme ve sahne varlıkları artık dokunduğunuzda yanıt veriyor. Açılıp kapatılamayan varlıklar ise hiçbir şey yapmamak yerine iletişim kutularını açıyor.</item>
+        <item>Düzenleme modunda bir düğmeyi, widget’ı, yığını veya başlık rozetini kopyalayın ve tüm ayarlarıyla başka bir odaya ya da sayfaya yapıştırın.</item>
+        <item>Bir termostatın iletişim kutusundaki kendi düğmeleriniz artık onu nereden açarsanız açın görünür, yani bir kez eklemeniz yeterli.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -758,4 +762,7 @@
         <item>Uygulamayı veya tek tek sayfaları PIN ya da biyometriyle kilitleyin; yalnızca sizin tarafınızdan ayarlanır ve yalnızca telefonunuzda saklanır. Yeni: Stash sayfası ve widgetı, OpenBooks doğrudan telefonunuza indirir, tam bir Immich sayfası, bağlantısını kaybeden widgetlarda Ayarlar düğmesi, yuvarlak iklim kadranlarında artı ve eksi düğmeleri ve her Unraid kapsayıcısı için yeniden başlatma.</item>
         <item>Kilitli her sayfanın kendi PIN kodu olabilir ve sayfadan ayrılır ayrılmaz yeniden kilitlenebilir. Tek oturum açma (Authentik ve benzerleri) artık oturumu açık tutar, Stash zaman çizelgesi ve tam ekranlı bir oynatıcıda oynatır, OpenBooks seçtiğiniz klasöre kaydeder ve bağlantısı kopan widgetlar iletişim kutularında da Ayarlar düğmesi gösterir.</item>
     </string-array>
+    <string name="item_paste">Yapıştır</string>
+    <string name="item_copied">Kopyalandı. Düzenleme modunda başka bir görünümde Yapıştır’a dokunun.</string>
+    <string name="item_paste_duplicate">Bu varlık zaten bu yığında.</string>
 </resources>

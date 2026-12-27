@@ -75,6 +75,7 @@ import androidx.core.view.WindowCompat
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import com.jimz011apps.hki7.data.HAEntity
+import com.jimz011apps.hki7.data.HKIAction
 import com.jimz011apps.hki7.data.HKIActionButton
 import com.jimz011apps.hki7.data.HKIBadge
 import com.jimz011apps.hki7.ui.MainViewModel
@@ -118,10 +119,18 @@ fun HKIDialog(
     // User-added quick-access buttons rendered as pills, in a row under the header and/or one below
     // the default nav bar (see HKIActionButton.position). Defaults
     // to the value provided at the open site via LocalDialogCustomButtons.
+    // A thermostat ignores it: its buttons belong to the entity, like its other dialog settings.
     customButtons: List<HKIActionButton> = LocalDialogCustomButtons.current,
     navController: NavController? = LocalDialogNavController.current,
     content: @Composable ColumnScope.(Boolean) -> Unit
 ) {
+    @Suppress("NAME_SHADOWING")
+    val customButtons = if (entity.entity_id.startsWith("climate.")) {
+        val pageConfigs by viewModel.pageConfigsMapping.collectAsState()
+        val areaWidgets by viewModel.areaWidgetsMapping.collectAsState()
+        val areaConfigs by viewModel.areaConfigsMapping.collectAsState()
+        remember(entity.entity_id, pageConfigs, areaWidgets, areaConfigs) { viewModel.climateDialogButtonsFor(entity.entity_id) }
+    } else customButtons
     val editMode by viewModel.isEditMode.collectAsState()
     LaunchedEffect(editMode, allowInEditMode) { if (editMode && !allowInEditMode) onDismiss() }
     if (editMode && !allowInEditMode) return
@@ -231,13 +240,8 @@ fun HKIDialog(
                                 entities = customEntities,
                                 currentUrl = currentUrl
                             ) { button, trigger ->
-                                val action = when (trigger) {
-                                    "hold" -> button.holdAction
-                                    "double" -> button.doubleTapAction
-                                    else -> button.tapAction
-                                }
                                 handleActionOutcome(
-                                    viewModel.executeAction(action, button.entityId, trigger),
+                                    viewModel.executeAction(button.actionFor(trigger), button.entityId, trigger),
                                     context, navController
                                 ) { moreInfoEntityId = it }
                             }
@@ -317,8 +321,9 @@ fun HKIDialog(
                                     maxLines = 1,
                                     overflow = TextOverflow.Ellipsis
                                 )
-                                Text(
-                                    statusText ?: entity.state.uppercase(),
+                                val status = statusText ?: entity.state.uppercase()
+                                if (status.isNotBlank()) Text(
+                                    status,
                                     style = MaterialTheme.typography.bodySmall,
                                     color = appColors.onMuted,
                                     maxLines = 2,
@@ -581,14 +586,17 @@ private fun CustomButtonPillRow(
     buttons: List<HKIActionButton>,
     entities: List<HAEntity>,
     currentUrl: String,
+    /** On a page rather than in a dialog: starts at the page's edge, on the page's background. */
+    onPage: Boolean = false,
     onTrigger: (HKIActionButton, String) -> Unit
 ) {
     val scrollState = rememberScrollState()
-    val fadeColor = LocalHKIAppColors.current.elevated
+    val appColors = LocalHKIAppColors.current
+    val fadeColor = if (onPage) appColors.background else appColors.elevated
     Box(Modifier.fillMaxWidth().padding(bottom = CustomPillRowBottomPadding)) {
         Row(
             modifier = Modifier
-                .align(Alignment.Center)
+                .align(if (onPage) Alignment.CenterStart else Alignment.Center)
                 .horizontalScroll(scrollState)
                 .padding(horizontal = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -599,6 +607,9 @@ private fun CustomButtonPillRow(
                     button = button,
                     entity = entities.find { it.entity_id == button.entityId },
                     currentUrl = currentUrl,
+                    // An inactive pill in a dialog keeps the surface colour: the badges' own fill is
+                    // the dialog's background.
+                    inactiveFill = if (onPage) appColors.elevated else appColors.surface.copy(alpha = 0.92f),
                     onTrigger = { trigger -> onTrigger(button, trigger) }
                 )
             }
@@ -621,11 +632,49 @@ private fun CustomButtonPillRow(
     }
 }
 
+/** A page's own row of custom buttons, the same pills as in a dialog. While the page is being edited
+ *  ([onEdit] set) a tap opens their editor instead of running the button's action. */
+@Composable
+internal fun PageCustomButtonRow(
+    buttons: List<HKIActionButton>,
+    viewModel: MainViewModel,
+    onEdit: (() -> Unit)?
+) {
+    val context = LocalContext.current
+    val navController = LocalDialogNavController.current
+    val currentUrl by viewModel.currentUrl.collectAsState()
+    val ids = remember(buttons) { buttons.map { it.entityId } }
+    val entitiesFlow = remember(viewModel, ids) { viewModel.entitiesFor(ids) }
+    val entities by entitiesFlow.collectAsState()
+    var moreInfoEntityId by remember { mutableStateOf<String?>(null) }
+
+    CustomButtonPillRow(buttons = buttons, entities = entities, currentUrl = currentUrl, onPage = true) { button, trigger ->
+        if (onEdit != null) onEdit()
+        else handleActionOutcome(
+            viewModel.executeAction(button.actionFor(trigger), button.entityId, trigger),
+            context, navController
+        ) { moreInfoEntityId = it }
+    }
+
+    moreInfoEntityId?.let { id ->
+        val target = entities.find { it.entity_id == id } ?: viewModel.entities.collectAsState().value.find { it.entity_id == id }
+        if (target != null) EntityMoreInfoDialog(entity = target, viewModel = viewModel, onDismiss = { moreInfoEntityId = null })
+        else moreInfoEntityId = null
+    }
+}
+
+private fun HKIActionButton.actionFor(trigger: String): HKIAction = when (trigger) {
+    "hold" -> holdAction
+    "double" -> doubleTapAction
+    else -> tapAction
+}
+
 @Composable
 private fun CustomButtonPill(
     button: HKIActionButton,
     entity: HAEntity?,
     currentUrl: String,
+    inactiveFill: Color,
     onTrigger: (String) -> Unit
 ) {
     val appColors = LocalHKIAppColors.current
@@ -633,8 +682,7 @@ private fun CustomButtonPill(
     val entities = remember(entity) { listOfNotNull(entity) }
     val stateColors = badgeStateColors(HKIBadge(id = button.id, entityId = button.entityId), entities, entities)
     val isActive = stateColors.background == appColors.activeButton
-    // An inactive pill keeps the dialog's surface: the badges' own fill is the dialog's background.
-    val background = if (isActive) stateColors.background else appColors.surface.copy(alpha = 0.92f)
+    val background = if (isActive) stateColors.background else inactiveFill
     val textColor = if (isActive) stateColors.content else appColors.onSurface
     val tint = semanticColorForBackground(stateColors.icon, background)
     val label = button.name ?: entity?.friendlyName ?: button.entityId.substringAfter(".")

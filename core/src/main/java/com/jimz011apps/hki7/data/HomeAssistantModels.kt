@@ -890,6 +890,13 @@ data class HKIActionButton(
     }
 }
 
+/** These buttons with the ones in [ids] (one row of a dialog) in that order; the others keep theirs. */
+fun List<HKIActionButton>.withRowOrder(ids: List<String>): List<HKIActionButton> {
+    val byId = associateBy { it.id }
+    val ordered = ids.mapNotNull(byId::get)
+    return filterNot { it.id in ids } + ordered
+}
+
 @Serializable
 data class HKIBadge(
     val id: String,
@@ -1075,7 +1082,12 @@ data class HKIClimateConfig(
     /** Thermostat dialog settings keyed by climate entity id. Kept here, once per thermostat, so the
      *  dialog is the same whichever surface opens it: a button, a header pill, a tile, the Climate
      *  view or a room's climate control. */
-    val dialogSettings: Map<String, HKIClimateDialogSettings> = emptyMap()
+    val dialogSettings: Map<String, HKIClimateDialogSettings> = emptyMap(),
+    /** The user's own buttons, one row at the top of the Climate view's Thermostats section. */
+    val thermostatButtons: List<HKIActionButton> = emptyList(),
+    /** Custom buttons of thermostat dialogs, keyed by climate entity id and shared by every surface
+     *  just like [dialogSettings]. An empty list means the user removed them all. */
+    val dialogButtons: Map<String, List<HKIActionButton>> = emptyMap()
 )
 
 /** How one thermostat's dialog looks and what it offers (see [HKIClimateConfig.dialogSettings]). */

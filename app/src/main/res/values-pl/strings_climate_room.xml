@@ -105,7 +105,11 @@
         <item>Żaluzje, zasłony, światła i wentylatory z elementów szablonu, które zgłaszają liczby takie jak 6,0, pokazują właściwą pozycję i poziom.</item>
         <item>Twoje przyciski w oknach dialogowych są teraz małymi, zaokrąglonymi przyciskami w stylu odznak i podświetlają się tak samo, gdy coś jest włączone, otwarte lub odblokowane.</item>
         <item>Światła mają teraz od razu gotowe ulubione: temperatury barwowe i kolory obsługiwane przez światło. Przytrzymaj jeden, aby zmienić kolejność, usunąć lub przywrócić domyślne.</item>
-        <item>Wybierz, gdzie mają być Twoje przyciski w oknach dialogowych: pod tytułem, na dole lub w obu miejscach.</item>
+        <item>Wybierz, gdzie mają być Twoje przyciski w oknach dialogowych: pod tytułem, na dole lub w obu miejscach. Przeciągnij je w wybranej kolejności.</item>
+        <item>Widok Klimat może pokazywać Twoje przyciski nad termostatami oraz w oknach dialogowych otwieranych z ich tarcz.</item>
+        <item>Encje przycisków i scen reagują teraz na dotknięcie. Encje, których nie można włączyć ani wyłączyć, otwierają swoje okno dialogowe, zamiast nic nie robić.</item>
+        <item>Skopiuj przycisk, widżet, stos lub odznakę nagłówka w trybie edycji i wklej do innego pokoju lub na inną stronę ze wszystkimi ustawieniami.</item>
+        <item>Własne przyciski w oknie termostatu pojawiają się teraz wszędzie, gdzie go otwierasz, więc dodajesz je tylko raz.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -208,4 +212,7 @@
         <item>Zablokuj aplikację lub wybrane strony kodem PIN albo biometrią, ustawianymi tylko przez Ciebie i przechowywanymi tylko w Twoim telefonie. Nowości: strona i widżet Stash, OpenBooks pobiera prosto na telefon, pełna strona Immich, przycisk Ustawienia w widżetach, które straciły połączenie, przyciski plus i minus na okrągłych pokrętłach klimatu oraz restart każdego kontenera Unraid.</item>
         <item>Każda zablokowana strona może mieć własny PIN i blokować się ponownie zaraz po jej opuszczeniu. Logowanie jednokrotne (Authentik i podobne) pozostaje teraz zalogowane, Stash odtwarza w pełnym odtwarzaczu z osią czasu i pełnym ekranem, OpenBooks zapisuje w wybranym folderze, a widżety bez połączenia pokazują przycisk Ustawienia także w swoim oknie.</item>
     </string-array>
+    <string name="item_paste">Wklej</string>
+    <string name="item_copied">Skopiowano. Dotknij Wklej w innym widoku w trybie edycji.</string>
+    <string name="item_paste_duplicate">Ta encja jest już w tym stosie.</string>
 </resources>

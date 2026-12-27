@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="item_paste">Paste</string>
+    <string name="item_copied">Copied. Tap Paste on another view in edit mode.</string>
+    <string name="item_paste_duplicate">This entity is already in this stack.</string>
     <!-- Thermostat dialog settings: on/off fans on or behind a radiator, toggled from the thermostat's dialog. -->
     <string name="cr_climate_radiator_fans">Radiator fans</string>
     <string name="cr_climate_radiator_fans_hint">On/off switches shown as toggles under the thermostat control.</string>
@@ -34,6 +37,10 @@
         <item>Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.</item>
         <item>Your own buttons in dialogs are now compact pills, styled like badges. They light up the same way when something is on, open or unlocked.</item>
         <item>Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.</item>
-        <item>Choose where your own dialog buttons go: under the title, at the bottom, or both.</item>
+        <item>Choose where your own dialog buttons go: under the title, at the bottom, or both. Drag them into the order you like.</item>
+        <item>The Climate view can show your own buttons above the thermostats, and in the dialogs you open from their dials.</item>
+        <item>Button and scene entities now respond when you tap them. Entities that cannot be switched on or off open their dialog instead of doing nothing.</item>
+        <item>Copy a button, widget, stack or header pill in edit mode and paste it in another room or on another page, with all its settings.</item>
+        <item>Your own buttons in a thermostat dialog now appear wherever you open that thermostat, so you add them once.</item>
     </string-array>
 </resources>

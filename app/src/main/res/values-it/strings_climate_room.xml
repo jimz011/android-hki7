@@ -664,7 +664,11 @@
         <item>Persiane, tende, luci e ventilatori provenienti da entità modello che riportano numeri come 6.0 mostrano la posizione e il livello corretti.</item>
         <item>I tuoi pulsanti nelle finestre di dialogo ora sono pillole compatte nello stile dei badge e si illuminano allo stesso modo quando qualcosa è acceso, aperto o sbloccato.</item>
         <item>Le luci ora partono con preferiti già pronti: temperature di colore e colori supportati dalla luce. Tieni premuto uno per riordinarli, rimuoverli o ripristinarli.</item>
-        <item>Scegli dove mettere i tuoi pulsanti nelle finestre di dialogo: sotto il titolo, in basso o in entrambi i punti.</item>
+        <item>Scegli dove mettere i tuoi pulsanti nelle finestre di dialogo: sotto il titolo, in basso o in entrambi i punti. Trascinali nell’ordine che preferisci.</item>
+        <item>La vista Clima può mostrare i tuoi pulsanti sopra i termostati e nelle finestre di dialogo che apri dalle loro manopole.</item>
+        <item>Le entità pulsante e scena ora rispondono al tocco. Quelle che non si possono accendere o spegnere aprono la loro finestra di dialogo invece di non fare nulla.</item>
+        <item>Copia un pulsante, un widget, una pila o un badge dell’intestazione in modalità modifica e incollalo in un’altra stanza o pagina con tutte le sue impostazioni.</item>
+        <item>I tuoi pulsanti nella finestra di un termostato ora compaiono ovunque lo apri, quindi li aggiungi una volta sola.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -767,4 +771,7 @@
         <item>Blocca l app o singole pagine con un PIN o la biometria, impostati solo da te e conservati solo sul tuo telefono. Novità: una pagina e un widget Stash, OpenBooks scarica direttamente sul telefono, una pagina Immich completa, un pulsante Impostazioni sui widget che hanno perso la connessione, pulsanti più e meno sui quadranti clima rotondi e riavvio per ogni container Unraid.</item>
         <item>Ogni pagina bloccata può avere un proprio PIN e bloccarsi di nuovo appena la lasci. Il single sign-on (Authentik e simili) ora resta connesso, Stash riproduce in un player completo con timeline e schermo intero, OpenBooks salva nella cartella che scegli e i widget senza connessione mostrano un pulsante Impostazioni anche nella loro finestra.</item>
     </string-array>
+    <string name="item_paste">Incolla</string>
+    <string name="item_copied">Copiato. Tocca Incolla in un’altra vista in modalità modifica.</string>
+    <string name="item_paste_duplicate">Questa entità è già in questa pila.</string>
 </resources>

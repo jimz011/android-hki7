@@ -122,7 +122,11 @@
         <item>Persienner, gardiner, lys og vifter fra malentiteter som rapporterer tall som 6.0 viser riktig posisjon og nivå.</item>
         <item>Dine egne knapper i dialoger er nå kompakte, avrundede knapper i samme stil som merkene, og de lyser opp på samme måte når noe er på, åpent eller låst opp.</item>
         <item>Lys starter nå med ferdige favoritter: fargetemperaturer og farger som lyset støtter. Hold på en for å endre rekkefølgen, fjerne eller tilbakestille dem.</item>
-        <item>Velg hvor dine egne dialogknapper skal være: under tittelen, nederst eller begge steder.</item>
+        <item>Velg hvor dine egne dialogknapper skal være: under tittelen, nederst eller begge steder. Dra dem i rekkefølgen du vil ha.</item>
+        <item>Klimavisningen kan vise dine egne knapper over termostatene og i dialogene du åpner fra dreieskivene deres.</item>
+        <item>Knapp- og sceneenheter reagerer nå når du trykker på dem. Enheter som ikke kan slås av eller på, åpner dialogen sin i stedet for å ikke gjøre noe.</item>
+        <item>Kopier en knapp, widget, stabel eller et merke i toppen i redigeringsmodus, og lim det inn i et annet rom eller på en annen side med alle innstillinger.</item>
+        <item>Dine egne knapper i dialogen til en termostat vises nå overalt der du åpner den, så du legger dem bare til én gang.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -225,4 +229,7 @@
         <item>Lås appen eller enkeltsider med PIN-kode eller biometri, som bare du kan stille inn og som bare lagres på telefonen din. Nytt: en Stash-side og -widget, OpenBooks laster ned rett til telefonen, en fullverdig Immich-side, en Innstillinger-knapp på widgeter som har mistet forbindelsen, pluss- og minusknapper på runde klimahjul og omstart for alle Unraid-containere.</item>
         <item>Hver låste side kan ha sin egen PIN-kode og låses igjen så snart du forlater den. Enkel pålogging (Authentik og lignende) forblir nå pålogget, Stash spilles av i en full avspiller med tidslinje og fullskjerm, OpenBooks lagrer i en mappe du velger, og widgeter som har mistet forbindelsen viser også en Innstillinger-knapp i dialogen.</item>
     </string-array>
+    <string name="item_paste">Lim inn</string>
+    <string name="item_copied">Kopiert. Trykk på Lim inn i en annen visning i redigeringsmodus.</string>
+    <string name="item_paste_duplicate">Denne enheten er allerede i denne stabelen.</string>
 </resources>

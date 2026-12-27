@@ -656,7 +656,11 @@
         <item>Jalousien, Vorhänge, Lichter und Ventilatoren aus Vorlageneinheiten, die Zahlen wie 6,0 melden, zeigen die richtige Position und Höhe an.</item>
         <item>Eigene Tasten in Dialogen sind jetzt kompakte, abgerundete Schaltflächen im Stil der Badges und leuchten genauso auf, wenn etwas eingeschaltet, offen oder entriegelt ist.</item>
         <item>Lichter haben jetzt von Anfang an Favoriten: Farbtemperaturen und Farben, die Ihr Licht unterstützt. Halten Sie einen gedrückt, um sie zu verschieben, zu entfernen oder zurückzusetzen.</item>
-        <item>Wählen Sie, wo Ihre eigenen Dialogtasten stehen: unter dem Titel, unten oder an beiden Stellen.</item>
+        <item>Wählen Sie, wo Ihre eigenen Dialogtasten stehen: unter dem Titel, unten oder an beiden Stellen. Ziehen Sie sie in die gewünschte Reihenfolge.</item>
+        <item>Die Klimaansicht kann eigene Tasten über den Thermostaten zeigen, ebenso in den Dialogen, die Sie über deren Drehregler öffnen.</item>
+        <item>Tasten- und Szenen-Entitäten reagieren jetzt, wenn Sie darauf tippen. Entitäten, die sich nicht ein- oder ausschalten lassen, öffnen ihren Dialog, statt nichts zu tun.</item>
+        <item>Kopieren Sie im Bearbeitungsmodus eine Taste, ein Widget, einen Stapel oder ein Badge der Kopfzeile und fügen Sie es mit allen Einstellungen in einem anderen Raum oder auf einer anderen Seite ein.</item>
+        <item>Ihre eigenen Tasten im Dialog eines Thermostats erscheinen jetzt überall, wo Sie ihn öffnen. Sie fügen sie nur einmal hinzu.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -759,4 +763,7 @@
         <item>Sperre die App oder einzelne Seiten mit PIN oder Biometrie, nur von dir eingerichtet und nur auf deinem Handy gespeichert. Neu: eine Stash-Seite mit Widget, OpenBooks lädt direkt aufs Handy, eine vollständige Immich-Seite, eine Einstellungen-Schaltfläche bei Widgets ohne Verbindung, Plus- und Minus-Tasten an runden Klimareglern und Neustart für jeden Unraid-Container.</item>
         <item>Jede gesperrte Seite kann eine eigene PIN haben und sich sofort beim Verlassen wieder sperren. Single Sign-on (Authentik und ähnliche) bleibt jetzt angemeldet, Stash spielt in einem vollständigen Player mit Zeitleiste und Vollbild, OpenBooks speichert in einem Ordner deiner Wahl, und Widgets ohne Verbindung zeigen auch im Dialog eine Einstellungen-Schaltfläche.</item>
     </string-array>
+    <string name="item_paste">Einfügen</string>
+    <string name="item_copied">Kopiert. Tippen Sie im Bearbeitungsmodus in einer anderen Ansicht auf Einfügen.</string>
+    <string name="item_paste_duplicate">Diese Entität ist bereits in diesem Stapel.</string>
 </resources>

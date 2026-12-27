@@ -9,6 +9,13 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.HKICopiedItem
+import com.jimz011apps.hki7.ui.components.StackClipboardMenu
+import com.jimz011apps.hki7.ui.components.EditCopyBadge
+import com.jimz011apps.hki7.ui.components.rememberItemClipboard
+import com.jimz011apps.hki7.ui.components.PasteWidgetButton
+import com.jimz011apps.hki7.ui.components.LocalItemClipboard
+import com.jimz011apps.hki7.ui.components.CopyableWidget
 import com.jimz011apps.hki7.ui.components.DigitsOnly
 import com.jimz011apps.hki7.ui.components.HKISecretTextField
 import androidx.compose.ui.platform.LocalResources
@@ -189,6 +196,7 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import com.jimz011apps.hki7.data.HAEntity
+import com.jimz011apps.hki7.data.isRunnableEntity
 import com.jimz011apps.hki7.data.HKIClimateDialogSettings
 import com.jimz011apps.hki7.data.jsonPrimitiveOrNull
 import com.jimz011apps.hki7.data.isActionItemId
@@ -671,6 +679,7 @@ fun RoomDetailScreen(
     // Runs a single-entity widget's configured tap/hold/double action (falls back to opening the
     // entity dialog for more_info / cameras). Assigned once openEntityDialog is in scope below.
     var runSingleWidgetAction: (HKISingleEntityWidget, String) -> Unit = { _, _ -> }
+    val itemClipboard = rememberItemClipboard(viewModel, structuralEditing)
     @Composable
     fun RenderSwipingChild(
         parent: HKISwipingStack,
@@ -679,6 +688,7 @@ fun RoomDetailScreen(
         styleOverride: WidgetStyleOverride? = null
     ) {
         Box(modifier) {
+        CopyableWidget(child) {
         when (child) {
             is HKIButtonStack -> ButtonStackItem(
                 stack = styleOverride?.let { child.copy(isSquare = it.isSquare, cornerRadius = it.cornerRadius, width = "full") } ?: child,
@@ -901,6 +911,7 @@ fun RoomDetailScreen(
             // shared by someone on a newer version. Skipped rather than crashing; it reappears once
             // the app updates.
             is HKIUnknownWidget -> {}
+        }
         }
         }
     }
@@ -1283,7 +1294,8 @@ fun RoomDetailScreen(
                     state = widgetGridState,
                     modifier = Modifier.weight(1f)
                 ) { widget, _ ->
-                    CompositionLocalProvider(LocalWidgetRowHeight provides rowHeights[widget.id]) {
+                    CompositionLocalProvider(LocalWidgetRowHeight provides rowHeights[widget.id], LocalItemClipboard provides itemClipboard) {
+                    CopyableWidget(widget) {
                     when (widget) {
                         is HKIButtonStack -> {
                             ButtonStackItem(
@@ -1537,16 +1549,14 @@ fun RoomDetailScreen(
                         is HKIUnknownWidget -> {}
                     }
                     }
+                    }
                 }
                 }
             }
         }
 
             if (structuralEditing) {
-                GradientActionButton(
-                    onClick = {
-                        if (dashboardMode == "auto") showAutoWidgetInfo = true else showAddWidgetDialog = true
-                    },
+                Row(
                     modifier = Modifier
                         .fillMaxWidth()
                         .align(Alignment.BottomCenter)
@@ -1557,13 +1567,24 @@ fun RoomDetailScreen(
                             end = 16.dp,
                             top = 87.dp,
                             bottom = 87.dp + com.jimz011apps.hki7.ui.components.LocalMediaPlayerBarInset.current
-                        )
-                        .height(52.dp)
-                        .shadow(10.dp, itemCornerShape()),
+                        ),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                GradientActionButton(
+                    onClick = {
+                        if (dashboardMode == "auto") showAutoWidgetInfo = true else showAddWidgetDialog = true
+                    },
+                    modifier = Modifier.weight(1f).height(52.dp).shadow(10.dp, itemCornerShape())
                 ) {
                     Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(18.dp))
                     Spacer(Modifier.width(8.dp))
                     Text(stringResource(R.string.ui_add_widget_a9df350))
+                }
+                    PasteWidgetButton(
+                        viewModel = viewModel,
+                        onPaste = { if (dashboardMode == "auto") showAutoWidgetInfo = true else viewModel.pasteItemIntoArea(areaId) },
+                        modifier = Modifier.weight(1f)
+                    )
                 }
             }
         }
@@ -3945,7 +3966,12 @@ fun ButtonConfigDialog(
     var tapAction by remember(config) { mutableStateOf(config.tapActionEx ?: HKIAction(type = config.tapAction)) }
     var doubleAction by remember(config) { mutableStateOf(config.doubleTapActionEx ?: HKIAction(type = config.doubleTapAction)) }
     var holdAction by remember(config) { mutableStateOf(config.holdActionEx ?: HKIAction(type = config.holdAction)) }
-    var customButtons by remember(config) { mutableStateOf(config.customButtons) }
+    // Like the climate dialog settings, a thermostat's buttons are shared by every surface.
+    var customButtons by remember(config, entity?.entity_id) {
+        mutableStateOf(
+            entity?.entity_id?.takeIf { it.startsWith("climate.") }?.let(viewModel::climateDialogButtonsFor) ?: config.customButtons
+        )
+    }
     var lockEnabled by remember(config) { mutableStateOf(config.lockEnabled) }
     var lockUnlockMode by remember(config) {
         mutableStateOf(config.lockUnlockMode.takeIf { it == BUTTON_LOCK_PIN || it == BUTTON_LOCK_DOUBLE_TAP } ?: BUTTON_LOCK_DOUBLE_TAP)
@@ -4460,7 +4486,7 @@ fun ButtonConfigDialog(
                             )
                         } else onSave(newConfig)
                     }
-                    if (isClimateEntity) viewModel.saveClimateDialogSettings(entity.entity_id, climateSettings)
+                    if (isClimateEntity) viewModel.saveClimateDialog(entity.entity_id, climateSettings, customButtons)
                     save(
                         config.copy(
                             name = name.ifBlank { null },
@@ -5763,10 +5789,11 @@ fun ButtonStackItem(
                 }
 
                 if (isEditMode) {
+                    StackClipboardMenu(stack)
                     IconButton(onClick = onDeleteClick, modifier = Modifier.size(24.dp)) {
                         Icon(Icons.Default.Delete, contentDescription = stringResource(R.string.ui_delete_f6fdbe4), tint = Color.Gray, modifier = Modifier.size(16.dp))
                     }
-                    Spacer(Modifier.width(8.dp))
+                    Spacer(Modifier.width(4.dp))
                     IconButton(onClick = onHideClick, modifier = Modifier.size(24.dp)) {
                         Icon(
                             if (stack.isHidden) Icons.Default.Visibility else Icons.Default.VisibilityOff,
@@ -5779,11 +5806,11 @@ fun ButtonStackItem(
                             modifier = Modifier.size(16.dp)
                         )
                     }
-                    Spacer(Modifier.width(8.dp))
+                    Spacer(Modifier.width(4.dp))
                     IconButton(onClick = onSettingsClick, modifier = Modifier.size(24.dp)) {
                         Icon(Icons.Default.Settings, contentDescription = stringResource(R.string.ui_settings_c7f73bb), tint = Color.Gray, modifier = Modifier.size(16.dp))
                     }
-                    Spacer(Modifier.width(8.dp))
+                    Spacer(Modifier.width(4.dp))
                     IconButton(
                         onClick = onManageOrder,
                         enabled = stack.entityIds.size > 1,
@@ -5796,7 +5823,7 @@ fun ButtonStackItem(
                             modifier = Modifier.size(16.dp)
                         )
                     }
-                    Spacer(Modifier.width(8.dp))
+                    Spacer(Modifier.width(4.dp))
                     IconButton(onClick = onAddClick, modifier = Modifier.size(24.dp)) {
                         Icon(Icons.Default.Add, contentDescription = stringResource(R.string.ui_add_entity_f99dc1d), tint = Color.Gray, modifier = Modifier.size(16.dp))
                     }
@@ -6061,6 +6088,7 @@ fun ButtonStackItem(
                                         interactionsEnabled = false,
                                         currentUrl = currentUrl
                                     )
+                                    EditCopyBadge { HKICopiedItem.StackItem(stack.copy(buttonConfigs = buttonConfigs), entity.entity_id) }
                                     EditSettingsButton(
                                         onClick = { onButtonSettings(entity.entity_id) },
                                         modifier = Modifier.align(Alignment.Center)
@@ -6391,10 +6419,11 @@ fun SwipingStackItem(
                     }
                 }
                 if (isEditMode) {
+                    StackClipboardMenu(stack)
                     IconButton(onClick = onDeleteClick, modifier = Modifier.size(24.dp)) {
                         Icon(Icons.Default.Delete, contentDescription = stringResource(R.string.ui_delete_f6fdbe4), tint = Color.Gray, modifier = Modifier.size(16.dp))
                     }
-                    Spacer(Modifier.width(8.dp))
+                    Spacer(Modifier.width(4.dp))
                     IconButton(onClick = onHideClick, modifier = Modifier.size(24.dp)) {
                         Icon(
                             if (stack.isHidden) Icons.Default.Visibility else Icons.Default.VisibilityOff,
@@ -6407,11 +6436,11 @@ fun SwipingStackItem(
                             modifier = Modifier.size(16.dp)
                         )
                     }
-                    Spacer(Modifier.width(8.dp))
+                    Spacer(Modifier.width(4.dp))
                     IconButton(onClick = onSettingsClick, modifier = Modifier.size(24.dp)) {
                         Icon(Icons.Default.Settings, contentDescription = stringResource(R.string.ui_settings_c7f73bb), tint = Color.Gray, modifier = Modifier.size(16.dp))
                     }
-                    Spacer(Modifier.width(8.dp))
+                    Spacer(Modifier.width(4.dp))
                     IconButton(onClick = onAddClick, modifier = Modifier.size(24.dp)) {
                         Icon(Icons.Default.Add, contentDescription = stringResource(R.string.ui_add_widget_dd4416e), tint = Color.Gray, modifier = Modifier.size(16.dp))
                     }
@@ -6716,10 +6745,11 @@ fun EmptyStackItem(
                 }
             }
             if (isEditMode) {
+                StackClipboardMenu(stack)
                 IconButton(onClick = onDeleteClick, modifier = Modifier.size(24.dp)) {
                     Icon(Icons.Default.Delete, contentDescription = stringResource(R.string.ui_delete_f6fdbe4), tint = Color.Gray, modifier = Modifier.size(16.dp))
                 }
-                Spacer(Modifier.width(8.dp))
+                Spacer(Modifier.width(4.dp))
                 IconButton(onClick = onHideClick, modifier = Modifier.size(24.dp)) {
                     Icon(
                         if (stack.isHidden) Icons.Default.Visibility else Icons.Default.VisibilityOff,
@@ -6732,11 +6762,11 @@ fun EmptyStackItem(
                         modifier = Modifier.size(16.dp)
                     )
                 }
-                Spacer(Modifier.width(8.dp))
+                Spacer(Modifier.width(4.dp))
                 IconButton(onClick = onSettingsClick, modifier = Modifier.size(24.dp)) {
                     Icon(Icons.Default.Settings, contentDescription = stringResource(R.string.ui_settings_c7f73bb), tint = Color.Gray, modifier = Modifier.size(16.dp))
                 }
-                Spacer(Modifier.width(8.dp))
+                Spacer(Modifier.width(4.dp))
                 IconButton(onClick = onAddClick, modifier = Modifier.size(24.dp)) {
                     Icon(Icons.Default.Add, contentDescription = stringResource(R.string.ui_add_widget_dd4416e), tint = Color.Gray, modifier = Modifier.size(16.dp))
                 }
@@ -7256,6 +7286,7 @@ private fun CameraStackCard(
             }
         }
         if (isEditMode) {
+            EditCopyBadge { HKICopiedItem.StackItem(stack, source.id) }
             EditSettingsButton(
                 onClick = { onButtonSettings(source.id) },
                 modifier = Modifier.align(Alignment.Center)
@@ -8282,6 +8313,7 @@ fun GenericEntityDialog(
     }
     val isSwitchLike = domain in listOf("light", "switch", "input_boolean", "fan", "automation", "group", "remote", "siren", "humidifier")
     val isGraphLike = domain == "sensor"
+    val runnable = isRunnableEntity(entity.entity_id)
     val isBinary = domain == "binary_sensor"
     val isSelectLike = domain == "select" || domain == "input_select"
     // select/input_select expose their choices via the "options" attribute; the current state is
@@ -8306,9 +8338,10 @@ fun GenericEntityDialog(
         icon = icon,
         iconTint = if (isSwitchLike) Color(0xFFBE73CC) else Color(0xFF4A90E2),
         titleOverride = titleOverride,
-        iconName = iconName,
+        iconName = iconName ?: if (runnable) defaultEntityIconSlug(entity) else null,
         showHistoryButton = !isGraphLike && !isBinary && !isSelectLike,
-        statusText = valueText.uppercase()
+        // The state of a button or scene is the raw time it last ran; "Last seen" already says that.
+        statusText = if (runnable && domain != "script") "" else valueText.uppercase()
     ) {
         val appColors = LocalHKIAppColors.current
         Box(modifier = Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
@@ -8345,6 +8378,25 @@ fun GenericEntityDialog(
                 HistoryView(entity = entity, viewModel = viewModel)
             } else if (isGraphLike) {
                 SensorGraphContent(entity = entity, viewModel = viewModel, valueText = valueText)
+            } else if (runnable) {
+                Button(
+                    onClick = {
+                        viewModel.callService(
+                            domain, if (domain == "scene" || domain == "script") "turn_on" else "press",
+                            HAServiceCall(entity_id = entity.entity_id)
+                        )
+                    },
+                    modifier = Modifier.height(64.dp).width(200.dp)
+                ) {
+                    Text(
+                        stringResource(if (domain == "scene" || domain == "script") R.string.ui_run_b1b3926 else R.string.ui_press_ea683ad),
+                        style = MaterialTheme.typography.titleMedium
+                    )
+                }
+            } else if (domain == "number" || domain == "input_number") {
+                com.jimz011apps.hki7.ui.components.NumberControl(entity, domain, viewModel)
+            } else if (domain == "text" || domain == "input_text") {
+                com.jimz011apps.hki7.ui.components.TextControl(entity, domain, viewModel)
             } else {
                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(24.dp)) {
                     Text(

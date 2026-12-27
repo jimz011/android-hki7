@@ -2,6 +2,9 @@
 
 package com.jimz011apps.hki7.ui.components
 
+import com.jimz011apps.hki7.data.HKIActionButton
+import com.jimz011apps.hki7.data.asCopy
+import com.jimz011apps.hki7.data.HKICopiedItem
 import com.jimz011apps.hki7.R
 
 import androidx.compose.ui.res.stringResource
@@ -53,6 +56,7 @@ import com.jimz011apps.hki7.data.newActionItemId
 import com.jimz011apps.hki7.data.visibilityConditionEntityIds
 import com.jimz011apps.hki7.data.HKIAction
 import com.jimz011apps.hki7.data.HKIBadge
+import com.jimz011apps.hki7.data.isRunnableEntity
 import com.jimz011apps.hki7.data.HKIBadgeBarConfig
 import com.jimz011apps.hki7.data.HKIButtonConfig
 import com.jimz011apps.hki7.ui.MainViewModel
@@ -221,6 +225,19 @@ fun HKIBadgeBar(
     if (!config.visible || (!badgeEditMode && renderBadges.isEmpty())) return
 
     // ── layout ────────────────────────────────────────────────────────────────
+    val clipboard = rememberItemClipboard(viewModel, badgeEditMode)
+    @Composable
+    fun AddPills(side: String) {
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            AddBadgePill { addBadge(side) }
+            (clipboard?.item as? HKICopiedItem.Badge)?.let { copied ->
+                AddBadgePill(icon = Icons.Default.ContentPaste, contentDescription = stringResource(R.string.item_paste)) {
+                    saveBadges(badges + copied.badge.asCopy(side))
+                }
+            }
+        }
+    }
+    CompositionLocalProvider(LocalItemClipboard provides clipboard) {
     Row(
         modifier = modifier
             .fillMaxWidth()
@@ -230,7 +247,7 @@ fun HKIBadgeBar(
         when {
             badges.isEmpty() && badgeEditMode -> {
                 // Empty bar in edit mode: + Add pill + × Remove (if config exists)
-                if (!aestheticsOnly) AddBadgePill { addBadge(if (alignment == "split") "left" else "right") }
+                if (!aestheticsOnly) AddPills(if (alignment == "split") "left" else "right")
             }
 
             alignment == "split" -> {
@@ -257,6 +274,8 @@ fun HKIBadgeBar(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
+                                // Room for the first pill's copy button, which sits outside its corner.
+                                Spacer(Modifier.width(6.dp))
                                 BadgeDraggableRow(
                                     badges = leftBadges,
                                     allEntities = allEntities,
@@ -269,7 +288,7 @@ fun HKIBadgeBar(
                                     onRemove = { b -> saveBadges(badges.filter { it.id != b.id }) },
                                     onNewOrder = { ordered -> saveBadges(ordered + rightBadges) }
                                 )
-                                if (!aestheticsOnly) AddBadgePill { addBadge("left") }
+                                if (!aestheticsOnly) AddPills("left")
                                 Spacer(Modifier.width(6.dp))
                             }
                         }
@@ -285,7 +304,7 @@ fun HKIBadgeBar(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
-                                if (!aestheticsOnly) AddBadgePill { addBadge("right") }
+                                if (!aestheticsOnly) AddPills("right")
                                 BadgeDraggableRow(
                                     badges = rightBadges,
                                     allEntities = allEntities,
@@ -386,11 +405,12 @@ fun HKIBadgeBar(
                     )
                     if (badgeEditMode) {
                         Spacer(Modifier.width(8.dp))
-                        if (!aestheticsOnly) AddBadgePill { addBadge("right") }
+                        if (!aestheticsOnly) AddPills("right")
                     }
                 }
             }
         }
+    }
     }
 
     // ── entity picker ─────────────────────────────────────────────────────────
@@ -402,7 +422,10 @@ fun HKIBadgeBar(
             onEntitiesSelected = { selectedIds ->
                 val defaultSide = if (alignment == "split") pendingAddSide ?: "right" else "right"
                 val newBadges = selectedIds.map { id ->
-                    HKIBadge(id = UUID.randomUUID().toString(), entityId = id, side = defaultSide)
+                    HKIBadge(
+                        id = UUID.randomUUID().toString(), entityId = id, side = defaultSide,
+                        tapActionEx = if (isRunnableEntity(id)) HKIAction(type = "default") else null
+                    )
                 }
                 saveBadges(badges + newBadges)
                 showEntityPicker = false
@@ -874,6 +897,7 @@ private fun BadgeItem(
                 onClick = onHold,
                 modifier = Modifier.align(Alignment.Center)
             )
+            EditCopyBadge { HKICopiedItem.Badge(badge) }
             // X remove button at top-right corner
             EditRemoveBadge(
                 onClick = onRemove,
@@ -1068,6 +1092,8 @@ private fun formatBadgeState(entity: HAEntity): String {
 fun AddBadgePill(
     modifier: Modifier = Modifier,
     label: String? = null,
+    icon: androidx.compose.ui.graphics.vector.ImageVector = Icons.Default.Add,
+    contentDescription: String? = null,
     onClick: () -> Unit
 ) {
     val borderColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.6f)
@@ -1087,8 +1113,8 @@ fun AddBadgePill(
                 .clickable(onClick = onClick)
         ) {
             Icon(
-                Icons.Default.Add,
-                null,
+                icon,
+                contentDescription,
                 tint = borderColor,
                 modifier = Modifier.size(16.dp)
             )
@@ -1152,6 +1178,8 @@ fun BadgeSettingsDialog(
     // view); edited here per entity of the pill and written back on Save.
     var climateSettingsById by remember { mutableStateOf<Map<String, com.jimz011apps.hki7.data.HKIClimateDialogSettings>>(emptyMap()) }
     fun climateSettingsFor(id: String) = climateSettingsById[id] ?: viewModel.climateDialogSettingsFor(id)
+    var climateButtonsById by remember { mutableStateOf<Map<String, List<HKIActionButton>>>(emptyMap()) }
+    fun climateButtonsFor(id: String) = climateButtonsById[id] ?: viewModel.climateDialogButtonsFor(id)
     var humidifierFanEntityId by remember { mutableStateOf(badge.humidifierFanEntityId) }
     var humidifierDeviceId by remember { mutableStateOf(badge.humidifierDeviceId) }
     var humidifierAuxEntityIds by remember { mutableStateOf(badge.humidifierAuxEntityIds) }
@@ -1524,7 +1552,16 @@ fun BadgeSettingsDialog(
                 ActionEditor(stringResource(R.string.dlg_double_tap), doubleTapAction, allEntities, areas, viewModel) { doubleTapAction = it }
                 ActionEditor(stringResource(R.string.uif_hold), holdAction, allEntities, areas, viewModel) { holdAction = it }
                 HorizontalDivider(color = appColors.onMuted.copy(alpha = 0.15f))
-                CustomButtonsEditor(customButtons, allEntities, areas, viewModel) { customButtons = it }
+                // A thermostat's own buttons are shared by every surface, so edit those directly.
+                climateIds.forEach { cId ->
+                    if (editingEntityIds.size > 1) Text(nameOf(cId), style = MaterialTheme.typography.labelLarge)
+                    CustomButtonsEditor(climateButtonsFor(cId), allEntities, areas, viewModel) {
+                        climateButtonsById = climateButtonsById + (cId to it)
+                    }
+                }
+                if (climateIds.size < editingEntityIds.size) {
+                    CustomButtonsEditor(customButtons, allEntities, areas, viewModel) { customButtons = it }
+                }
                 }
 
                 if (settingsPage == "visibility") {
@@ -1539,7 +1576,11 @@ fun BadgeSettingsDialog(
             TextButton(onClick = onDismiss) { Text(stringResource(R.string.dlg_cancel)) }
             Button(onClick = {
                 val primary = editingEntityIds.firstOrNull() ?: badge.entityId
-                climateIds.forEach { cId -> climateSettingsById[cId]?.let { viewModel.saveClimateDialogSettings(cId, it) } }
+                climateIds.forEach { cId ->
+                    if (cId in climateSettingsById || cId in climateButtonsById) {
+                        viewModel.saveClimateDialog(cId, climateSettingsFor(cId), climateButtonsFor(cId))
+                    }
+                }
                 onSave(badge.copy(
                     entityId   = primary,
                     entityIds  = if (editingEntityIds.size > 1) editingEntityIds else emptyList(),
@@ -1569,7 +1610,7 @@ fun BadgeSettingsDialog(
                     tapActionEx = tapAction,
                     holdActionEx = holdAction,
                     doubleTapActionEx = doubleTapAction.takeIf { it.type != "none" },
-                    customButtons = customButtons,
+                    customButtons = if (climateIds.size == editingEntityIds.size) climateIds.firstOrNull()?.let(::climateButtonsFor).orEmpty() else customButtons,
                     climateDialogControl = climateIds.firstOrNull()?.let { climateSettingsFor(it).dialogControl } ?: "slider",
                     climateStepSize = climateIds.firstOrNull()?.let { climateSettingsFor(it).stepSize },
                     doorEntityId = null,

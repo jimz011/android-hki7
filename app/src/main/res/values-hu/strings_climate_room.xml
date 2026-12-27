@@ -105,7 +105,11 @@
         <item>A számokat, például a 6.0-t jelző sablon entitások redőnyök, függönyök, lámpák és ventilátorok a megfelelő pozíciót és szintet mutatják.</item>
         <item>A saját gombjai a párbeszédablakokban mostantól kompakt, lekerekített gombok a jelvények stílusában, és ugyanúgy kiemelődnek, ha valami be van kapcsolva, nyitva van vagy nincs bezárva.</item>
         <item>A lámpák mostantól kész kedvencekkel indulnak: a lámpa által támogatott színhőmérsékletekkel és színekkel. Tartson lenyomva egyet az átrendezéshez, eltávolításhoz vagy visszaállításhoz.</item>
-        <item>Válassza ki, hová kerüljenek a saját gombjai a párbeszédablakokban: a cím alá, alulra vagy mindkét helyre.</item>
+        <item>Válassza ki, hová kerüljenek a saját gombjai a párbeszédablakokban: a cím alá, alulra vagy mindkét helyre. Húzással a kívánt sorrendbe rendezheti őket.</item>
+        <item>A Klíma nézet megjelenítheti a saját gombjait a termosztátok felett és a tárcsáikról megnyitott párbeszédablakokban.</item>
+        <item>A gomb- és jelenetentitások mostantól reagálnak a koppintásra. A nem be- vagy kikapcsolható entitások a párbeszédablakukat nyitják meg ahelyett, hogy semmi sem történne.</item>
+        <item>Szerkesztési módban másoljon ki egy gombot, widgetet, csoportot vagy fejlécjelvényt, és illessze be egy másik szobába vagy oldalra az összes beállításával.</item>
+        <item>A termosztát párbeszédablakának saját gombjai mostantól mindenhol megjelennek, ahol megnyitja, így csak egyszer kell hozzáadnia őket.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -208,4 +212,7 @@
         <item>Zárold le az alkalmazást vagy egyes oldalakat PIN-kóddal vagy biometriával, amelyet csak te állíthatsz be, és csak a telefonodon tárolódik. Újdonságok: Stash oldal és widget, az OpenBooks közvetlenül a telefonra tölt le, teljes Immich oldal, Beállítások gomb a kapcsolatukat vesztett widgeteken, plusz és mínusz gombok a kerek klímatárcsákon, valamint újraindítás minden Unraid konténerhez.</item>
         <item>Minden zárolt oldalnak lehet saját PIN-kódja, és azonnal újra zárolódhat, amint elhagyod. Az egyszeri bejelentkezés (Authentik és hasonlók) mostantól bejelentkezve marad, a Stash teljes lejátszóban fut idővonallal és teljes képernyővel, az OpenBooks a választott mappába ment, a kapcsolatukat vesztett widgetek pedig a párbeszédablakukban is mutatnak Beállítások gombot.</item>
     </string-array>
+    <string name="item_paste">Beillesztés</string>
+    <string name="item_copied">Másolva. Szerkesztési módban koppintson a Beillesztés gombra egy másik nézetben.</string>
+    <string name="item_paste_duplicate">Ez az entitás már ebben a csoportban van.</string>
 </resources>

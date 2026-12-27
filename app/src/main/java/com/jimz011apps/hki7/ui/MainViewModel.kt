@@ -3538,7 +3538,8 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         val currentClient = client ?: return
         viewModelScope.launch {
             try {
-                optimisticallyToggleEntity(entityId)
+                // A press or a scene has no on/off state to show ahead of Home Assistant.
+                if (entityToggleService(entityId)?.endsWith(".toggle") == true) optimisticallyToggleEntity(entityId)
                 currentClient.toggleEntity(entityId)
                 refreshAfterServiceCall()
             } catch (e: Exception) {
@@ -4058,8 +4059,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     fun climateDialogSettingsFor(entityId: String): HKIClimateDialogSettings {
         _pageConfigsMapping.value["climate"]?.climateConfig?.dialogSettings?.get(entityId)?.let { return it }
         val fromButtons = _areaWidgetsMapping.value.values.asSequence().flatten()
-            .filterIsInstance<HKIButtonStack>()
-            .mapNotNull { it.buttonConfigs[entityId] }
+            .flatMap { it.buttonConfigsFor(entityId) }
             .map { cfg ->
                 HKIClimateDialogSettings(
                     dialogControl = cfg.climateDialogControl.takeIf { it == "dial" },
@@ -4097,13 +4097,33 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         return fan to aux
     }
 
-    /** Saves [settings] for [entityId] for every surface (see [climateDialogSettingsFor]). An empty
-     *  entry is kept rather than removed, so clearing a setting doesn't bring back an older copy. */
-    fun saveClimateDialogSettings(entityId: String, settings: HKIClimateDialogSettings) {
+    /**
+     * The user's own buttons in one thermostat's dialog, the same whichever surface opens it. Until
+     * they are saved once from any editor, this is every button set up for it on a dashboard button
+     * or header pill, which each kept their own before 1.4.3.
+     */
+    fun climateDialogButtonsFor(entityId: String): List<HKIActionButton> {
+        _pageConfigsMapping.value["climate"]?.climateConfig?.dialogButtons?.get(entityId)?.let { return it }
+        val fromButtons = _areaWidgetsMapping.value.values.flatten().flatMap { it.buttonConfigsFor(entityId) }.map { it.customButtons }
+        val fromBadges = (_pageConfigsMapping.value.values.mapNotNull { it.badgeBar } +
+            _areaConfigsMapping.value.values.mapNotNull { it.badgeBar })
+            .flatMap { it.badges }
+            .filter { entityId in it.effectiveEntityIds }
+            .map { it.customButtons }
+        return mergedDialogButtons(fromButtons + fromBadges)
+    }
+
+    /** Saves [settings] and [buttons] for [entityId] for every surface (see [climateDialogSettingsFor]
+     *  and [climateDialogButtonsFor]). An empty entry is kept rather than removed, so clearing a
+     *  setting doesn't bring back an older copy. */
+    fun saveClimateDialog(entityId: String, settings: HKIClimateDialogSettings, buttons: List<HKIActionButton>) {
         val page = _pageConfigsMapping.value["climate"] ?: HKIPageConfig()
         val climate = page.climateConfig ?: HKIClimateConfig()
-        if (climate.dialogSettings[entityId] == settings) return
-        updatePageConfig("climate", page.copy(climateConfig = climate.copy(dialogSettings = climate.dialogSettings + (entityId to settings))))
+        if (climate.dialogSettings[entityId] == settings && climate.dialogButtons[entityId] == buttons) return
+        updatePageConfig("climate", page.copy(climateConfig = climate.copy(
+            dialogSettings = climate.dialogSettings + (entityId to settings),
+            dialogButtons = climate.dialogButtons + (entityId to buttons)
+        )))
     }
 
     fun updateClimateConfig(pageKey: String, config: HKIClimateConfig) {
@@ -5195,13 +5215,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
 
     /** Domain-based default behavior for a plain tap (used when an action resolves to "default"). */
     private fun defaultActionType(entityId: String, trigger: String, cameraStack: Boolean = false): String {
-        val domain = entityId.substringBefore(".")
-        return when {
-            trigger != "tap" -> "more_info"
-            cameraStack -> "more_info"
-            domain in listOf("sensor", "binary_sensor", "camera", "climate", "cover", "lock", "fan", "humidifier", "alarm_control_panel", "person", "vacuum") -> "more_info"
-            else -> "toggle"
-        }
+        return if (trigger != "tap" || cameraStack) "more_info" else dashboardDefaultTap(entityId)
     }
 
     /** Runs a structured [HKIAction] against [ownerEntityId]. Side-effecting types (toggle,
@@ -5215,7 +5229,13 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
             // falls back to the owner has nothing to act on; only an explicit target counts.
             "toggle" -> {
                 val target = action.targetEntityId ?: ownerEntityId.takeUnless(::isSyntheticItemId)
-                if (target == null) ActionOutcome.None else { toggleEntity(target); ActionOutcome.Handled }
+                when {
+                    target == null -> ActionOutcome.None
+                    // Nothing to toggle (a lock, a number, a select…): open its dialog instead of
+                    // calling a service that does not exist.
+                    entityToggleService(target) == null -> ActionOutcome.OpenMoreInfo(target)
+                    else -> { toggleEntity(target); ActionOutcome.Handled }
+                }
             }
             "more_info" -> {
                 val target = action.moreInfoEntityId ?: action.targetEntityId
@@ -5498,8 +5518,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     fun reimportClimate(fromScratch: Boolean) {
         if (_aestheticsOnlyEditing.value || !allowReimport.value) return
         val current = _pageConfigsMapping.value["climate"] ?: HKIPageConfig()
-        // Starting from scratch rebuilds what the view shows, not how each thermostat's dialog is set up.
-        val old = if (fromScratch) HKIClimateConfig(dialogSettings = current.climateConfig?.dialogSettings.orEmpty())
+        val old = if (fromScratch) current.climateConfig.userSetup()
             else current.climateConfig ?: HKIClimateConfig()
         updatePageConfig("climate", current.copy(climateConfig = importedClimateConfig(old)))
     }
@@ -5561,10 +5580,7 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
     fun clearClimateImports() {
         if (_aestheticsOnlyEditing.value || !allowReimport.value) return
         val current = _pageConfigsMapping.value["climate"] ?: HKIPageConfig()
-        updatePageConfig("climate", current.copy(climateConfig = HKIClimateConfig(
-            manualOnly = true,
-            dialogSettings = current.climateConfig?.dialogSettings.orEmpty()
-        )))
+        updatePageConfig("climate", current.copy(climateConfig = current.climateConfig.userSetup().copy(manualOnly = true)))
     }
 
     fun reimportSecurity(fromScratch: Boolean) {
@@ -5693,6 +5709,34 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         currentMapping[areaId] = currentList
         _areaWidgetsMapping.value = currentMapping
         viewModelScope.launch { prefs.saveAreaWidgets(currentMapping) }
+    }
+
+    private val _copiedItem = MutableStateFlow<HKICopiedItem?>(null)
+    /** The dashboard item last taken with Copy. Kept while the app runs, so it can be pasted on any
+     *  view or dashboard, as often as wanted. */
+    val copiedItem: StateFlow<HKICopiedItem?> = _copiedItem
+
+    fun copyItem(item: HKICopiedItem) {
+        _copiedItem.value = item
+    }
+
+    fun pasteItemIntoArea(areaId: String) {
+        _copiedItem.value?.asWidget()?.let { addWidgetToArea(areaId, it) }
+    }
+
+    /** Pastes into the stack or container with [stackId], also when it sits inside another one. */
+    fun pasteItemIntoStack(stackId: String): HKIPasteResult {
+        val item = _copiedItem.value
+        if (item == null || _aestheticsOnlyEditing.value) return HKIPasteResult.NOT_SUPPORTED
+        for ((areaId, widgets) in _areaWidgetsMapping.value) {
+            for (topLevel in widgets) {
+                val stack = topLevel.findWidget(stackId) ?: continue
+                val (result, updated) = item.pastedInto(stack)
+                if (updated != null) updateWidget(areaId, topLevel.replacingWidget(updated))
+                return result
+            }
+        }
+        return HKIPasteResult.NOT_SUPPORTED
     }
 
     fun addSubtitleToArea(areaId: String, text: String, icon: String? = null) {

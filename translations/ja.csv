@@ -4030,6 +4030,9 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",バックグラウンド通知は一日中機能し続けます。 Android は 6 時間後に接続を停止し、再起動しても再び接続を開始しませんでした。現在はオンのままですが、再起動またはアプリの更新後に戻ります。,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.",予備の配信（任意）: Home Assistant が HKI 7 に直接到達できない場合、ntfy など、自分でインストールしたプッシュ アプリを通じて通知を受信できます。 [設定] › [通知] でオンにします。,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,正方形の全幅 AdGuard ウィジェットには、その番号とスイッチが完全に表示されます。,
+item_paste,,Paste,貼り付け,
+item_copied,,Copied. Tap Paste on another view in edit mode.,コピーしました。編集モードで別のビューの「貼り付け」をタップしてください。,
+item_paste_duplicate,,This entity is already in this stack.,このエンティティはすでにこのスタックにあります。,
 cr_climate_radiator_fans,,Radiator fans,ラジエーターファン,
 cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,オン/オフ スイッチは、サーモスタット制御の下にトグルとして表示されます。,
 cr_climate_add_radiator_fan,,Add fan,ファンを追加する,
@@ -4061,7 +4064,11 @@ cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery 
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.",6.0 などの数値を報告するテンプレート エンティティのブラインド、カーテン、照明、ファンは、正しい位置とレベルを示します。,
 cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills, styled like badges. They light up the same way when something is on, open or unlocked.",ダイアログの独自ボタンが、バッジと同じスタイルのコンパクトな丸型になりました。オン、開いている、ロック解除などの状態では、バッジと同じように点灯します。,
 cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.",ライトに最初からお気に入りが用意されるようになりました。ライトが対応する色温度と色が表示されます。長押しすると、並べ替え、削除、リセットができます。,
-cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both.",ダイアログの独自ボタンの位置を、タイトルの下、一番下、または両方から選べます。,
+cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both. Drag them into the order you like.",ダイアログの独自ボタンの位置を、タイトルの下、一番下、または両方から選べます。ドラッグして好きな順に並べ替えられます。,
+cr_whats_new_1_4_3,25,"The Climate view can show your own buttons above the thermostats, and in the dialogs you open from their dials.",空調ビューで、サーモスタットの上と、そのダイヤルから開くダイアログに独自のボタンを表示できます。,
+cr_whats_new_1_4_3,26,Button and scene entities now respond when you tap them. Entities that cannot be switched on or off open their dialog instead of doing nothing.,ボタンとシーンのエンティティが、タップに反応するようになりました。オン・オフできないエンティティは、何も起こらない代わりにダイアログを開きます。,
+cr_whats_new_1_4_3,27,"Copy a button, widget, stack or header pill in edit mode and paste it in another room or on another page, with all its settings.",編集モードでボタン、ウィジェット、スタック、ヘッダーのバッジをコピーし、すべての設定ごと別の部屋やページに貼り付けられます。,
+cr_whats_new_1_4_3,28,"Your own buttons in a thermostat dialog now appear wherever you open that thermostat, so you add them once.",サーモスタットのダイアログに追加した独自のボタンが、どこから開いても表示されるようになりました。追加は一度だけで済みます。,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d エンティティ,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,ダッシュボードの切り替えを許可,

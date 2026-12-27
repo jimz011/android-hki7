@@ -24,7 +24,11 @@
         <item>Persianas, cortinas, luzes e ventiladores de entidades de modelo que informam números como 6.0 mostram a posição e o nível corretos.</item>
         <item>Seus botões nas caixas de diálogo agora são pílulas compactas no estilo dos emblemas e acendem da mesma forma quando algo está ligado, aberto ou destrancado.</item>
         <item>As luzes agora começam com favoritos prontos: temperaturas de cor e cores compatíveis com a luz. Mantenha um pressionado para reordenar, remover ou restaurar.</item>
-        <item>Escolha onde ficam seus botões nas caixas de diálogo: abaixo do título, na parte inferior ou em ambos.</item>
+        <item>Escolha onde ficam seus botões nas caixas de diálogo: abaixo do título, na parte inferior ou em ambos. Arraste-os para a ordem que preferir.</item>
+        <item>A visualização Clima pode mostrar seus botões acima dos termostatos e nas caixas de diálogo que você abre pelos mostradores deles.</item>
+        <item>As entidades de botão e de cena agora respondem ao toque. As que não podem ser ligadas nem desligadas abrem sua caixa de diálogo em vez de não fazer nada.</item>
+        <item>Copie um botão, widget, pilha ou selo do cabeçalho no modo de edição e cole em outro cômodo ou página com todas as configurações.</item>
+        <item>Seus próprios botões na caixa de diálogo de um termostato agora aparecem onde quer que você o abra, então basta adicioná-los uma vez.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -127,4 +131,7 @@
         <item>Bloqueie o app ou páginas específicas com PIN ou biometria, definidos só por você e guardados só no seu celular. Novidades: página e widget do Stash, OpenBooks baixa direto para o celular, página completa do Immich, botão de Configurações nos widgets que perderam a conexão, botões de mais e menos nos mostradores redondos de clima e reinício para todo contêiner do Unraid.</item>
         <item>Cada página bloqueada pode ter seu próprio PIN e bloquear de novo assim que você sai dela. O login único (Authentik e similares) agora mantém a sessão, o Stash toca em um player completo com linha do tempo e tela cheia, o OpenBooks salva na pasta que você escolher e widgets sem conexão também mostram um botão de Configurações no diálogo.</item>
     </string-array>
+    <string name="item_paste">Colar</string>
+    <string name="item_copied">Copiado. Toque em Colar em outra visualização no modo de edição.</string>
+    <string name="item_paste_duplicate">Esta entidade já está nesta pilha.</string>
 </resources>

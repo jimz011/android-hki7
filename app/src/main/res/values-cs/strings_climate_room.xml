@@ -105,7 +105,11 @@
         <item>Žaluzie, závěsy, světla a ventilátory z entit šablon, které hlásí čísla, jako je 6.0, ukazují správnou polohu a úroveň.</item>
         <item>Vaše vlastní tlačítka v dialozích jsou teď kompaktní oválná tlačítka ve stylu odznaků a rozsvítí se stejně, když je něco zapnuté, otevřené nebo odemčené.</item>
         <item>Světla nyní začínají s připravenými oblíbenými: teplotami barev a barvami, které světlo podporuje. Podržením je přeuspořádáte, odeberete nebo obnovíte.</item>
-        <item>Zvolte, kde budou vaše vlastní tlačítka v dialozích: pod názvem, dole, nebo na obou místech.</item>
+        <item>Zvolte, kde budou vaše vlastní tlačítka v dialozích: pod názvem, dole, nebo na obou místech. Přetažením je seřadíte, jak chcete.</item>
+        <item>Zobrazení Klima může ukazovat vaše vlastní tlačítka nad termostaty i v dialozích, které otevřete z jejich ciferníků.</item>
+        <item>Entity tlačítek a scén teď reagují na klepnutí. Entity, které nelze zapnout ani vypnout, otevřou svůj dialog, místo aby neudělaly nic.</item>
+        <item>V režimu úprav zkopírujte tlačítko, widget, skupinu nebo odznak v záhlaví a vložte je do jiné místnosti nebo na jinou stránku se všemi nastaveními.</item>
+        <item>Vlastní tlačítka v dialogu termostatu se teď zobrazují všude, kde ho otevřete, takže je přidáte jen jednou.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -208,4 +212,7 @@
         <item>Zamkněte aplikaci nebo jednotlivé stránky kódem PIN nebo biometrikou, které nastavujete jen vy a které zůstávají jen ve vašem telefonu. Nově: stránka a widget Stash, OpenBooks stahuje přímo do telefonu, plnohodnotná stránka Immich, tlačítko Nastavení u widgetů, které ztratily připojení, tlačítka plus a minus na kulatých ovladačích klimatu a restart každého kontejneru Unraid.</item>
         <item>Každá zamčená stránka může mít vlastní PIN a znovu se zamknout, jakmile ji opustíte. Jednotné přihlášení (Authentik a podobné) nyní zůstává přihlášené, Stash přehrává v plnohodnotném přehrávači s časovou osou a celou obrazovkou, OpenBooks ukládá do zvolené složky a widgety bez připojení zobrazují tlačítko Nastavení i ve svém okně.</item>
     </string-array>
+    <string name="item_paste">Vložit</string>
+    <string name="item_copied">Zkopírováno. V režimu úprav klepněte v jiném zobrazení na Vložit.</string>
+    <string name="item_paste_duplicate">Tato entita už v této skupině je.</string>
 </resources>

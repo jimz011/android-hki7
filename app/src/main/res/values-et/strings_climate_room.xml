@@ -105,7 +105,11 @@
         <item>Rulood, kardinad, tuled ja ventilaatorid malliüksustelt, mis teatavad numbreid (nt 6.0), näitavad õiget asendit ja taset.</item>
         <item>Sinu enda nupud dialoogides on nüüd kompaktsed ümarad nupud märkide stiilis ja süttivad samamoodi, kui miski on sees, avatud või lukustamata.</item>
         <item>Valgustitel on nüüd kohe valmis lemmikud: värvustemperatuurid ja värvid, mida valgusti toetab. Hoia ühte all, et neid ümber järjestada, eemaldada või lähtestada.</item>
-        <item>Vali, kus sinu enda nupud dialoogides asuvad: pealkirja all, all servas või mõlemas.</item>
+        <item>Vali, kus sinu enda nupud dialoogides asuvad: pealkirja all, all servas või mõlemas. Lohista need endale sobivasse järjekorda.</item>
+        <item>Kliimavaade saab näidata sinu enda nuppe termostaatide kohal ja dialoogides, mille avad nende ketastelt.</item>
+        <item>Nupu- ja stseeniolemid reageerivad nüüd puudutusele. Olemid, mida ei saa sisse ega välja lülitada, avavad oma dialoogi, selle asemel et mitte midagi teha.</item>
+        <item>Kopeeri muutmisrežiimis nupp, vidin, virn või päise märk ja kleebi see koos kõigi seadetega teise tuppa või teisele lehele.</item>
+        <item>Sinu enda nupud termostaadi dialoogis ilmuvad nüüd kõikjal, kus termostaadi avad, seega lisad need vaid korra.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -208,4 +212,7 @@
         <item>Lukusta rakendus või üksikud lehed PIN-koodi või biomeetriaga, mida saad seadistada ainult sina ja mida hoitakse ainult sinu telefonis. Uus: Stashi leht ja vidin, OpenBooks laadib otse telefoni, täielik Immichi leht, seadete nupp ühenduse kaotanud vidinatel, pluss- ja miinusnupud ümmargustel kliimaketastel ning iga Unraidi konteineri taaskäivitus.</item>
         <item>Igal lukustatud lehel võib olla oma PIN-kood ja see võib lukustuda kohe, kui sealt lahkud. Ühekordne sisselogimine (Authentik jms) jääb nüüd sisselogituks, Stash mängib täispleieris ajatelje ja täisekraaniga, OpenBooks salvestab sinu valitud kausta ning ühenduse kaotanud vidinad näitavad ka oma aknas seadete nuppu.</item>
     </string-array>
+    <string name="item_paste">Kleebi</string>
+    <string name="item_copied">Kopeeritud. Puuduta muutmisrežiimis teises vaates nuppu Kleebi.</string>
+    <string name="item_paste_duplicate">See olem on juba selles virnas.</string>
 </resources>

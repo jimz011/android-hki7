@@ -105,7 +105,11 @@
         <item>Jaluzelele, draperiile, luminile și ventilatoarele de la entitățile șablon care raportează numere precum 6.0 arată poziția și nivelul corect.</item>
         <item>Butoanele tale din casetele de dialog sunt acum compacte și rotunjite, în stilul insignelor, și se aprind la fel când ceva este pornit, deschis sau descuiat.</item>
         <item>Luminile pornesc acum cu favorite gata făcute: temperaturi de culoare și culori acceptate de lumină. Ține apăsat pe una pentru a le rearanja, elimina sau reseta.</item>
-        <item>Alege unde apar butoanele tale în casetele de dialog: sub titlu, în partea de jos sau în ambele locuri.</item>
+        <item>Alege unde apar butoanele tale în casetele de dialog: sub titlu, în partea de jos sau în ambele locuri. Trage-le în ordinea dorită.</item>
+        <item>Vizualizarea Climă poate afișa butoanele tale deasupra termostatelor și în casetele de dialog deschise din cadranele lor.</item>
+        <item>Entitățile de tip buton și scenă răspund acum la atingere. Cele care nu pot fi pornite sau oprite își deschid caseta de dialog în loc să nu facă nimic.</item>
+        <item>Copiază un buton, un widget, o stivă sau o insignă din antet în modul de editare și lipește-l în altă cameră sau pagină, cu toate setările.</item>
+        <item>Butoanele tale din dialogul unui termostat apar acum oriunde îl deschizi, așa că le adaugi o singură dată.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -208,4 +212,7 @@
         <item>Blochează aplicația sau anumite pagini cu un PIN sau biometrie, setate doar de tine și păstrate doar pe telefonul tău. Nou: o pagină și un widget Stash, OpenBooks descarcă direct pe telefon, o pagină Immich completă, un buton Setări pe widgeturile care și-au pierdut conexiunea, butoane plus și minus pe cadranele rotunde de climatizare și repornire pentru fiecare container Unraid.</item>
         <item>Fiecare pagină blocată poate avea propriul PIN și se poate bloca din nou imediat ce o părăsești. Autentificarea unică (Authentik și similare) rămâne acum conectată, Stash rulează într-un player complet cu cronologie și ecran complet, OpenBooks salvează într-un dosar ales de tine, iar widgeturile fără conexiune afișează un buton Setări și în dialogul lor.</item>
     </string-array>
+    <string name="item_paste">Lipește</string>
+    <string name="item_copied">Copiat. Atinge Lipește în altă vizualizare, în modul de editare.</string>
+    <string name="item_paste_duplicate">Această entitate este deja în această stivă.</string>
 </resources>

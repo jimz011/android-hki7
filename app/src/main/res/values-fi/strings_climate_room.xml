@@ -122,7 +122,11 @@
         <item>Sälekaihtimet, verhot, valot ja tuulettimet mallikokonaisuuksista, jotka raportoivat numeroita, kuten 6.0, näyttävät oikean sijainnin ja tason.</item>
         <item>Omat painikkeesi valintaikkunoissa ovat nyt pieniä pyöristettyjä painikkeita merkkien tyyliin, ja ne korostuvat samalla tavalla, kun jokin on päällä, auki tai lukitsematta.</item>
         <item>Valoilla on nyt valmiit suosikit: värilämpötilat ja värit, joita valo tukee. Pidä yhtä painettuna, kun haluat järjestää, poistaa tai palauttaa ne.</item>
-        <item>Valitse omien painikkeidesi paikka valintaikkunoissa: otsikon alla, alareunassa tai molemmissa.</item>
+        <item>Valitse omien painikkeidesi paikka valintaikkunoissa: otsikon alla, alareunassa tai molemmissa. Vedä ne haluamaasi järjestykseen.</item>
+        <item>Ilmastonäkymä voi näyttää omat painikkeesi termostaattien yläpuolella ja valintaikkunoissa, jotka avaat niiden säätökiekoista.</item>
+        <item>Painike- ja tilanne-entiteetit reagoivat nyt napautukseen. Entiteetit, joita ei voi kytkeä päälle tai pois, avaavat valintaikkunansa sen sijaan, että mitään ei tapahtuisi.</item>
+        <item>Kopioi painike, widget, pino tai otsikon merkki muokkaustilassa ja liitä se toiseen huoneeseen tai toiselle sivulle kaikkine asetuksineen.</item>
+        <item>Omat painikkeesi termostaatin valintaikkunassa näkyvät nyt kaikkialla, missä avaat termostaatin, joten lisäät ne vain kerran.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -225,4 +229,7 @@
         <item>Lukitse sovellus tai yksittäiset sivut PIN-koodilla tai biometriikalla, jotka vain sinä asetat ja jotka tallennetaan vain puhelimeesi. Uutta: Stash-sivu ja -widget, OpenBooks lataa suoraan puhelimeen, täysi Immich-sivu, Asetukset-painike widgeteissä, joiden yhteys on katkennut, plus- ja miinuspainikkeet pyöreissä ilmastosäätimissä sekä uudelleenkäynnistys jokaiselle Unraid-kontille.</item>
         <item>Jokaisella lukitulla sivulla voi olla oma PIN-koodi, ja se voi lukittua heti, kun poistut siltä. Kertakirjautuminen (Authentik ja vastaavat) pysyy nyt kirjautuneena, Stash toistaa täydessä soittimessa aikajanalla ja koko näytöllä, OpenBooks tallentaa valitsemaasi kansioon ja yhteytensä menettäneet widgetit näyttävät Asetukset-painikkeen myös ikkunassaan.</item>
     </string-array>
+    <string name="item_paste">Liitä</string>
+    <string name="item_copied">Kopioitu. Napauta Liitä toisessa näkymässä muokkaustilassa.</string>
+    <string name="item_paste_duplicate">Tämä entiteetti on jo tässä pinossa.</string>
 </resources>

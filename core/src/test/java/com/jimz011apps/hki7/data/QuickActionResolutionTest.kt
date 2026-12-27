@@ -49,6 +49,14 @@ class QuickActionResolutionTest {
     }
 
     @Test
+    fun `an explicit toggle is supported only where Home Assistant has a service for it`() {
+        val toggle = HKIAction(type = "toggle")
+        assertEquals(QuickActionKind.TOGGLE, action("button.doorbell", toggle).resolvedKind())
+        assertEquals(QuickActionKind.TOGGLE, action("group.lights", toggle).resolvedKind())
+        assertEquals(QuickActionKind.UNSUPPORTED, action("lock.front_door", toggle).resolvedKind())
+    }
+
+    @Test
     fun `default on a sensor is unsupported`() {
         assertEquals(QuickActionKind.UNSUPPORTED, action("sensor.temperature").resolvedKind())
     }

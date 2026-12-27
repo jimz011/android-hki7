@@ -2,6 +2,8 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.HKICopiedItem
+import com.jimz011apps.hki7.ui.components.EditCopyBadge
 import com.jimz011apps.hki7.R
 
 import androidx.compose.ui.res.stringResource
@@ -707,6 +709,7 @@ fun WeatherStackContent(
                     row.forEach { itemId ->
                         Box(modifier = Modifier.weight(1f)) {
                             WeatherStackCard(stack.buttonConfigs[itemId], allEntities, viewModel, stack.cornerRadius)
+                            EditCopyBadge { HKICopiedItem.StackItem(stack, itemId) }
                             EditSettingsButton(
                                 onClick = { onItemSettings(itemId) },
                                 modifier = Modifier.align(Alignment.Center)

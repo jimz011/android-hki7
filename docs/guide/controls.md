@@ -99,7 +99,7 @@ Every dialog can carry **quick-access buttons** you add yourself, shown as pills
 scene, a script, or a related entity, right next to the thing it belongs to. There are two
 rows, **Under the title** and **At the bottom**, with up to 10 buttons each: use either or both. A row
 that does not fit scrolls sideways. In the button editor, the arrow on a button moves it to the other
-row. The pills light up like the badges in the badge area while their entity is on, open, unlocked and
+row and **Reorder** under a row lets you drag its buttons into order. The pills light up like the badges in the badge area while their entity is on, open, unlocked and
 so on.
 
 ## History and Activity
@@ -147,6 +147,10 @@ Every thermostat, humidifier, air purifier and environmental sensor in the house
 
 - **Thermostats** render as a **dial** or a card, at full, half or third width, in standard or
   square shape — set page-wide with per-device overrides.
+- **Your own buttons** can sit in a row at the top of the Thermostats section: in edit mode, tap
+  **Custom buttons** under the section title and add up to 10. To put buttons in a thermostat's
+  dialog, open its settings in edit mode and use the **Custom buttons** tab. They belong to the
+  thermostat, so its dialog shows them wherever you open it.
 - **Sensors** are grouped into temperature, humidity, pressure, CO₂ and air quality, discovered
   from their device class.
 - **Outside** is its own tile: outside sensors can never be auto-discovered (nothing marks a

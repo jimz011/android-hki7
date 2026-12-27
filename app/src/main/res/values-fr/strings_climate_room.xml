@@ -671,7 +671,11 @@
         <item>Les stores, rideaux, lumières et ventilateurs des entités modèles qui rapportent des numéros tels que 6.0 indiquent la bonne position et le bon niveau.</item>
         <item>Vos propres boutons dans les boîtes de dialogue sont maintenant des pastilles compactes dans le style des badges, et s’allument de la même façon quand quelque chose est activé, ouvert ou déverrouillé.</item>
         <item>Les lumières proposent maintenant des favoris tout prêts : les températures de couleur et les couleurs prises en charge. Maintenez-en un appuyé pour les réorganiser, les supprimer ou les réinitialiser.</item>
-        <item>Choisissez où placer vos propres boutons dans les boîtes de dialogue : sous le titre, en bas ou aux deux endroits.</item>
+        <item>Choisissez où placer vos propres boutons dans les boîtes de dialogue : sous le titre, en bas ou aux deux endroits. Faites-les glisser dans l’ordre de votre choix.</item>
+        <item>La vue Climat peut afficher vos propres boutons au-dessus des thermostats, et dans les boîtes de dialogue ouvertes depuis leurs cadrans.</item>
+        <item>Les entités bouton et scène réagissent maintenant quand vous appuyez dessus. Celles qui ne peuvent pas être allumées ou éteintes ouvrent leur boîte de dialogue au lieu de ne rien faire.</item>
+        <item>Copiez un bouton, un widget, une pile ou un badge d’en-tête en mode édition et collez-le dans une autre pièce ou sur une autre page avec tous ses réglages.</item>
+        <item>Vos propres boutons dans la boîte de dialogue d’un thermostat apparaissent maintenant partout où vous l’ouvrez : vous ne les ajoutez qu’une fois.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -774,4 +778,7 @@
         <item>Verrouillez l application ou certaines pages avec un code PIN ou la biométrie, définis par vous seul et conservés uniquement sur votre téléphone. Nouveau : une page et un widget Stash, OpenBooks télécharge directement sur votre téléphone, une page Immich complète, un bouton Paramètres sur les widgets qui ont perdu leur connexion, des boutons plus et moins sur les cadrans de climat ronds et le redémarrage de chaque conteneur Unraid.</item>
         <item>Chaque page verrouillée peut avoir son propre code PIN et se reverrouiller dès que vous la quittez. L’authentification unique (Authentik et similaires) reste désormais connectée, Stash lit les vidéos dans un lecteur complet avec frise et plein écran, OpenBooks enregistre dans le dossier de votre choix et les widgets déconnectés affichent aussi un bouton Paramètres dans leur fenêtre.</item>
     </string-array>
+    <string name="item_paste">Coller</string>
+    <string name="item_copied">Copié. Appuyez sur Coller dans une autre vue en mode édition.</string>
+    <string name="item_paste_duplicate">Cette entité est déjà dans cette pile.</string>
 </resources>

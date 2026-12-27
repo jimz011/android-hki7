@@ -1389,7 +1389,9 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                                 Screen.Rooms -> RoomsScreen(viewModel, navController)
                                 Screen.Security -> SecurityScreen(viewModel)
                                 Screen.Energy -> EnergyScreen(viewModel, isActive = isSettled)
-                                Screen.Climate -> ClimateScreen(viewModel)
+                                Screen.Climate -> CompositionLocalProvider(
+                                    com.jimz011apps.hki7.ui.components.LocalDialogNavController provides navController
+                                ) { ClimateScreen(viewModel) }
                                 Screen.Battery -> BatteryScreen(viewModel, navController, showBackButton = false)
                                 Screen.Unifi -> UnifiScreen(viewModel)
                                 Screen.Unraid -> UnraidScreen(viewModel)

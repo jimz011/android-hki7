@@ -4096,6 +4096,9 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",Fona paziņojumi darbojas visu dienu. Android pārtrauca savienojumu pēc sešām stundām un pēc restartēšanas to neatsāka; tagad tas paliek ieslēgts un atgriežas pēc restartēšanas vai lietotnes atjaunināšanas.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Izvēles rezerves piegāde: ja Home Assistant nevar tieši sasniegt HKI 7, paziņojumi var tikt saņemti, izmantojot jūsu pašu instalētu push lietotni, piemēram, ntfy. Ieslēdziet to sadaļā Iestatījumi › Paziņojumi.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,Pilna platuma AdGuard logrīks kvadrātveida formā parāda tā numurus un slēdžus pilnībā.,
+item_paste,,Paste,Ielīmēt,
+item_copied,,Copied. Tap Paste on another view in edit mode.,Nokopēts. Rediģēšanas režīmā citā skatā pieskarieties Ielīmēt.,
+item_paste_duplicate,,This entity is already in this stack.,Šī entītija jau ir šajā kopā.,
 cr_climate_radiator_fans,,Radiator fans,Radiatoru ventilatori,
 cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,Ieslēgšanas/izslēgšanas slēdži tiek parādīti kā slēdži zem termostata vadības pults.,
 cr_climate_add_radiator_fan,,Add fan,Pievienojiet ventilatoru,
@@ -4127,7 +4130,11 @@ cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery 
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Žalūzijas, aizkari, gaismas un ventilatori no veidņu entītijām, kas ziņo par skaitļiem, piemēram, 6.0, parāda pareizo pozīciju un līmeni.",
 cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills, styled like badges. They light up the same way when something is on, open or unlocked.","Jūsu pogas dialoglodziņos tagad ir kompaktas, noapaļotas pogas nozīmīšu stilā, un tās tāpat iedegas, kad kaut kas ir ieslēgts, atvērts vai atslēgts.",
 cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Gaismām tagad uzreiz ir gatava izlase: krāsu temperatūras un krāsas, ko gaisma atbalsta. Turiet vienu, lai pārkārtotu, noņemtu vai atjaunotu.",
-cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both.","Izvēlieties, kur dialoglodziņos atrodas jūsu pogas: zem virsraksta, apakšā vai abās vietās.",
+cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both. Drag them into the order you like.","Izvēlieties, kur dialoglodziņos atrodas jūsu pogas: zem virsraksta, apakšā vai abās vietās. Velciet tās vēlamajā secībā.",
+cr_whats_new_1_4_3,25,"The Climate view can show your own buttons above the thermostats, and in the dialogs you open from their dials.","Klimata skatā jūsu pogas var rādīt virs termostatiem un dialoglodziņos, ko atverat no to ciparnīcām.",
+cr_whats_new_1_4_3,26,Button and scene entities now respond when you tap them. Entities that cannot be switched on or off open their dialog instead of doing nothing.,"Pogu un ainu entītijas tagad reaģē uz pieskārienu. Entītijas, kuras nevar ieslēgt vai izslēgt, atver savu dialoglodziņu, nevis nedara neko.",
+cr_whats_new_1_4_3,27,"Copy a button, widget, stack or header pill in edit mode and paste it in another room or on another page, with all its settings.","Rediģēšanas režīmā nokopējiet pogu, logrīku, kopu vai galvenes nozīmīti un ielīmējiet citā telpā vai lapā ar visiem iestatījumiem.",
+cr_whats_new_1_4_3,28,"Your own buttons in a thermostat dialog now appear wherever you open that thermostat, so you add them once.","Jūsu pogas termostata dialoglodziņā tagad redzamas visur, kur to atverat, tāpēc tās jāpievieno tikai vienreiz.",
 security_entity_count,one,%1$d entity,%1$d entītija,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entītijām,app fills in %1$d — keep them
 security_entity_count,zero,,%1$d entītijām,

@@ -656,7 +656,11 @@
         <item>Jaloezieën, gordijnen, verlichting en ventilatoren van sjabloonentiteiten die cijfers zoals 6.0 rapporteren, geven de juiste positie en niveau weer.</item>
         <item>Je eigen knoppen in dialogen zijn nu compacte pillen in de stijl van de badges. Ze lichten op dezelfde manier op als iets aan, open of ontgrendeld is.</item>
         <item>Lampen hebben nu meteen kant-en-klare favorieten: kleurtemperaturen en kleuren die je lamp ondersteunt. Houd er een ingedrukt om ze te verplaatsen, te verwijderen of te herstellen.</item>
-        <item>Kies waar je eigen knoppen in dialogen staan: onder de titel, onderaan of allebei.</item>
+        <item>Kies waar je eigen knoppen in dialogen staan: onder de titel, onderaan of allebei. Sleep ze in de gewenste volgorde.</item>
+        <item>De klimaatweergave kan je eigen knoppen tonen boven de thermostaten, en in de dialogen die je via hun draaiknop opent.</item>
+        <item>Knop- en scène-entiteiten reageren nu als je erop tikt. Entiteiten die niet aan of uit kunnen, openen hun dialoog in plaats van niets te doen.</item>
+        <item>Kopieer in de bewerkmodus een knop, widget, stapel of badge in de kop en plak die met alle instellingen in een andere kamer of op een andere pagina.</item>
+        <item>Je eigen knoppen in de dialoog van een thermostaat verschijnen nu overal waar je die opent, dus je voegt ze maar één keer toe.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -759,4 +763,7 @@
         <item>Vergrendel de app of losse paginas met een pincode of biometrie, alleen door jou ingesteld en alleen op je telefoon bewaard. Nieuw: een Stash-pagina en -widget, OpenBooks downloadt rechtstreeks naar je telefoon, een volledige Immich-pagina, een knop naar Instellingen op widgets die hun verbinding kwijt zijn, plus- en minknoppen op ronde klimaatdraaiknoppen en herstarten voor elke Unraid-container.</item>
         <item>Elke vergrendelde pagina kan een eigen pincode hebben en opnieuw vergrendelen zodra je haar verlaat. Single sign-on (Authentik en vergelijkbaar) blijft nu ingelogd, Stash speelt af in een volledige speler met tijdlijn en volledig scherm, OpenBooks slaat op in een map naar keuze en widgets zonder verbinding tonen ook in hun dialoog een knop naar Instellingen.</item>
     </string-array>
+    <string name="item_paste">Plakken</string>
+    <string name="item_copied">Gekopieerd. Tik in de bewerkmodus in een andere weergave op Plakken.</string>
+    <string name="item_paste_duplicate">Deze entiteit staat al in deze stapel.</string>
 </resources>

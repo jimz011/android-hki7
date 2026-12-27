@@ -122,7 +122,11 @@
         <item>Persienner, gardiner, lampor och fläktar från mallenheter som rapporterar siffror som 6.0 visar rätt position och nivå.</item>
         <item>Dina egna knappar i dialogrutor är nu kompakta, rundade knappar i samma stil som märkena, och de lyser upp på samma sätt när något är på, öppet eller olåst.</item>
         <item>Lampor har nu färdiga favoriter från början: färgtemperaturer och färger som lampan stöder. Håll på en för att ordna om, ta bort eller återställa dem.</item>
-        <item>Välj var dina egna knappar i dialogrutor ska vara: under titeln, längst ned eller båda.</item>
+        <item>Välj var dina egna knappar i dialogrutor ska vara: under titeln, längst ned eller båda. Dra dem i den ordning du vill ha.</item>
+        <item>Klimatvyn kan visa dina egna knappar ovanför termostaterna och i dialogrutorna du öppnar från deras rattar.</item>
+        <item>Knapp- och scenentiteter reagerar nu när du trycker på dem. Entiteter som inte kan slås på eller av öppnar sin dialogruta i stället för att inte göra något.</item>
+        <item>Kopiera en knapp, widget, stapel eller ett märke i sidhuvudet i redigeringsläget och klistra in det i ett annat rum eller på en annan sida med alla inställningar.</item>
+        <item>Dina egna knappar i en termostats dialogruta visas nu överallt där du öppnar den, så du lägger bara till dem en gång.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -225,4 +229,7 @@
         <item>Lås appen eller enskilda sidor med PIN-kod eller biometri, som bara du ställer in och som bara sparas på din telefon. Nytt: en Stash-sida och widget, OpenBooks laddar ner direkt till telefonen, en fullständig Immich-sida, en Inställningar-knapp på widgetar som tappat anslutningen, plus- och minusknappar på runda klimatrattar och omstart för varje Unraid-container.</item>
         <item>Varje låst sida kan ha en egen PIN-kod och låsas igen så fort du lämnar den. Enkel inloggning (Authentik och liknande) förblir nu inloggad, Stash spelas upp i en fullständig spelare med tidslinje och helskärm, OpenBooks sparar i en mapp du väljer och widgetar som tappat anslutningen visar även en Inställningar-knapp i dialogen.</item>
     </string-array>
+    <string name="item_paste">Klistra in</string>
+    <string name="item_copied">Kopierat. Tryck på Klistra in i en annan vy i redigeringsläget.</string>
+    <string name="item_paste_duplicate">Den här entiteten finns redan i den här stapeln.</string>
 </resources>

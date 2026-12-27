@@ -233,7 +233,8 @@ fun <T> ReorderableGrid(
         contentPadding = contentPadding,
         verticalArrangement = verticalArrangement,
         horizontalArrangement = horizontalArrangement,
-        userScrollEnabled = !isNested
+        // Off while an item is held, or a quick drag is taken over by scrolling and drops the item.
+        userScrollEnabled = !isNested && draggedIndex == null
     ) {
         items(
             count = currentList.size,

@@ -105,7 +105,11 @@
         <item>Žalúzie, závesy, svetlá a ventilátory z entít šablón, ktoré hlásia čísla ako 6.0, ukazujú správnu polohu a úroveň.</item>
         <item>Vaše vlastné tlačidlá v dialógoch sú teraz kompaktné oválne tlačidlá v štýle odznakov a rozsvietia sa rovnako, keď je niečo zapnuté, otvorené alebo odomknuté.</item>
         <item>Svetlá teraz začínajú s pripravenými obľúbenými: teplotami farieb a farbami, ktoré svetlo podporuje. Podržaním ich preusporiadate, odstránite alebo obnovíte.</item>
-        <item>Vyberte, kde budú vaše vlastné tlačidlá v dialógoch: pod názvom, dole alebo na oboch miestach.</item>
+        <item>Vyberte, kde budú vaše vlastné tlačidlá v dialógoch: pod názvom, dole alebo na oboch miestach. Potiahnutím ich zoradíte, ako chcete.</item>
+        <item>Zobrazenie Klíma môže ukazovať vaše vlastné tlačidlá nad termostatmi aj v dialógoch, ktoré otvoríte z ich ciferníkov.</item>
+        <item>Entity tlačidiel a scén teraz reagujú na klepnutie. Entity, ktoré sa nedajú zapnúť ani vypnúť, otvoria svoj dialóg namiesto toho, aby neurobili nič.</item>
+        <item>V režime úprav skopírujte tlačidlo, widget, skupinu alebo odznak v hlavičke a prilepte ich do inej miestnosti alebo na inú stránku so všetkými nastaveniami.</item>
+        <item>Vlastné tlačidlá v dialógu termostatu sa teraz zobrazujú všade, kde ho otvoríte, takže ich pridáte len raz.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -208,4 +212,7 @@
         <item>Uzamknite aplikáciu alebo jednotlivé stránky kódom PIN alebo biometriou, ktoré nastavujete iba vy a ktoré zostávajú iba vo vašom telefóne. Novinky: stránka a widget Stash, OpenBooks sťahuje priamo do telefónu, plnohodnotná stránka Immich, tlačidlo Nastavenia pri widgetoch, ktoré stratili pripojenie, tlačidlá plus a mínus na okrúhlych ovládačoch klímy a reštart každého kontajnera Unraid.</item>
         <item>Každá zamknutá stránka môže mať vlastný PIN a znova sa zamknúť hneď, ako ju opustíte. Jednotné prihlásenie (Authentik a podobné) teraz zostáva prihlásené, Stash prehráva v plnohodnotnom prehrávači s časovou osou a celou obrazovkou, OpenBooks ukladá do zvoleného priečinka a widgety bez pripojenia zobrazujú tlačidlo Nastavenia aj vo svojom okne.</item>
     </string-array>
+    <string name="item_paste">Prilepiť</string>
+    <string name="item_copied">Skopírované. V režime úprav klepnite v inom zobrazení na Prilepiť.</string>
+    <string name="item_paste_duplicate">Táto entita už v tejto skupine je.</string>
 </resources>

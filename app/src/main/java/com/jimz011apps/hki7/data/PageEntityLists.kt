@@ -32,6 +32,14 @@ internal fun HKISecurityConfig.withoutEntity(entityId: String): HKISecurityConfi
     copy(extraEntityIds = extraEntityIds.mapValues { (_, ids) -> ids - entityId })
 
 /** Drops [entityId] from every Climate list. */
+/** What clearing or re-importing the Climate view from scratch keeps: that rebuilds which entities the
+ *  view shows, not the dialogs' setup or the buttons the user made. */
+internal fun HKIClimateConfig?.userSetup(): HKIClimateConfig = HKIClimateConfig(
+    dialogSettings = this?.dialogSettings.orEmpty(),
+    thermostatButtons = this?.thermostatButtons.orEmpty(),
+    dialogButtons = this?.dialogButtons.orEmpty()
+)
+
 internal fun HKIClimateConfig.withoutEntity(entityId: String): HKIClimateConfig = copy(
     extraSensorIds = extraSensorIds.mapValues { (_, ids) -> ids - entityId },
     extraClimateIds = extraClimateIds - entityId,

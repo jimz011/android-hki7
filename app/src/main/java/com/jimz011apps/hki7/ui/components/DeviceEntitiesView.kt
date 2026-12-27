@@ -278,7 +278,7 @@ private fun SelectControl(entity: HAEntity, domain: String, viewModel: MainViewM
 }
 
 @Composable
-private fun NumberControl(entity: HAEntity, domain: String, viewModel: MainViewModel) {
+internal fun NumberControl(entity: HAEntity, domain: String, viewModel: MainViewModel) {
     val appColors = LocalHKIAppColors.current
     fun attr(name: String) = entity.attributes?.get(name)?.jsonPrimitiveOrNull?.contentOrNull?.toFloatOrNull()
     val step = attr("step")?.takeIf { it > 0f } ?: 1f
@@ -308,7 +308,7 @@ private fun NumberControl(entity: HAEntity, domain: String, viewModel: MainViewM
 }
 
 @Composable
-private fun TextControl(entity: HAEntity, domain: String, viewModel: MainViewModel) {
+internal fun TextControl(entity: HAEntity, domain: String, viewModel: MainViewModel) {
     var editing by remember { mutableStateOf(false) }
     Text(
         entity.state.ifBlank { "—" },

@@ -55,6 +55,8 @@ import com.jimz011apps.hki7.data.HAActionDefinition
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HKIAction
 import com.jimz011apps.hki7.data.HKIActionButton
+import com.jimz011apps.hki7.data.isRunnableEntity
+import com.jimz011apps.hki7.data.withRowOrder
 import com.jimz011apps.hki7.data.HKICustomPopup
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.theme.LocalHKIAppColors
@@ -715,18 +717,21 @@ private fun TargetRow(labelText: String, valueText: String?, onPick: () -> Unit,
 private const val MAX_CUSTOM_BUTTONS_PER_ROW = 10
 
 /** Editor for a dialog's custom buttons: a row under the header and one at the bottom, up to 10
- *  buttons each. Each button targets an entity and carries its own tap/hold/double-tap actions. */
+ *  buttons each. Each button targets an entity and carries its own tap/hold/double-tap actions.
+ *  With [singleRow] there are no positions, only one list (a row of buttons on a page). */
 @Composable
 fun CustomButtonsEditor(
     buttons: List<HKIActionButton>,
     allEntities: List<HAEntity>,
     areas: List<HAArea>,
     viewModel: MainViewModel,
+    singleRow: Boolean = false,
     onChange: (List<HKIActionButton>) -> Unit
 ) {
     val appColors = LocalHKIAppColors.current
     var addPosition by remember { mutableStateOf<String?>(null) }
     var expandedId by remember { mutableStateOf<String?>(null) }
+    var reorderPosition by remember { mutableStateOf<String?>(null) }
     val (topButtons, bottomButtons) = buttons.partition { it.isTop }
 
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -736,12 +741,15 @@ fun CustomButtonsEditor(
             style = MaterialTheme.typography.labelSmall, color = appColors.onMuted
         )
 
-        listOf(
+        val rows: List<Triple<String, Int?, List<HKIActionButton>>> = if (singleRow) {
+            listOf(Triple(HKIActionButton.POSITION_BOTTOM, null, buttons))
+        } else listOf(
             Triple(HKIActionButton.POSITION_TOP, R.string.dlg_custom_buttons_top, topButtons),
             Triple(HKIActionButton.POSITION_BOTTOM, R.string.dlg_custom_buttons_bottom, bottomButtons)
-        ).forEach { (position, title, rowButtons) ->
+        )
+        rows.forEach { (position, title, rowButtons) ->
             val isTopRow = position == HKIActionButton.POSITION_TOP
-            Text(
+            if (title != null) Text(
                 stringResource(title),
                 style = MaterialTheme.typography.labelMedium, color = appColors.onSurface,
                 modifier = Modifier.padding(top = 4.dp)
@@ -758,13 +766,20 @@ fun CustomButtonsEditor(
                         viewModel = viewModel,
                         onToggleExpanded = { expandedId = if (expandedId == button.id) null else button.id },
                         // Joins the other row at its end.
-                        onMove = {
+                        onMove = if (singleRow) null else ({
                             val target = if (isTopRow) HKIActionButton.POSITION_BOTTOM else HKIActionButton.POSITION_TOP
                             onChange(buttons.filterNot { it.id == button.id } + button.copy(position = target))
-                        },
+                        }),
                         onRemove = { onChange(buttons.filterNot { it.id == button.id }) },
                         onChange = { updated -> onChange(buttons.map { if (it.id == button.id) updated else it }) }
                     )
+                }
+            }
+            if (rowButtons.size > 1) {
+                OutlinedButton(onClick = { reorderPosition = position }, modifier = Modifier.fillMaxWidth()) {
+                    MdiIcon("swap-vertical", contentDescription = null, size = 18.dp)
+                    Spacer(Modifier.width(6.dp))
+                    Text(stringResource(R.string.quick_actions_reorder))
                 }
             }
             if (rowButtons.size < MAX_CUSTOM_BUTTONS_PER_ROW) {
@@ -777,14 +792,46 @@ fun CustomButtonsEditor(
         }
     }
 
+    reorderPosition?.let { position ->
+        val rowButtons = when {
+            singleRow -> buttons
+            position == HKIActionButton.POSITION_TOP -> topButtons
+            else -> bottomButtons
+        }
+        // Remembered: the dialog starts over whenever its items change, and entity states always do.
+        val items = remember(position) {
+            rowButtons.map {
+                ReorderItem(
+                    it.id,
+                    it.name ?: entityLabel(it.entityId, allEntities) ?: it.entityId,
+                    if (it.icon == ENTITY_PICTURE_ICON) null else effectiveButtonIconSlug(it, allEntities)
+                )
+            }
+        }
+        ReorderItemsDialog(
+            title = stringResource(R.string.quick_actions_reorder),
+            subtitle = stringResource(R.string.quick_actions_reorder_subtitle),
+            items = items,
+            onDismiss = { reorderPosition = null },
+            onSave = { ids ->
+                onChange(buttons.withRowOrder(ids))
+                reorderPosition = null
+            }
+        )
+    }
+
     addPosition?.let { position ->
         AdvancedEntitySearchDialog(
             allEntities = allEntities,
             onDismiss = { addPosition = null },
             onEntitiesSelected = { ids ->
-                val rowSize = buttons.count { it.isTop == (position == HKIActionButton.POSITION_TOP) }
+                val rowSize = if (singleRow) buttons.size else buttons.count { it.isTop == (position == HKIActionButton.POSITION_TOP) }
                 val toAdd = ids.take(MAX_CUSTOM_BUTTONS_PER_ROW - rowSize).map {
-                    HKIActionButton(id = UUID.randomUUID().toString(), entityId = it, position = position)
+                    HKIActionButton(
+                        id = UUID.randomUUID().toString(), entityId = it, position = position,
+                        // A scene, script or button is there to be run; anything else opens its dialog.
+                        tapAction = HKIAction(type = if (isRunnableEntity(it)) "default" else "more_info")
+                    )
                 }
                 onChange(buttons + toAdd)
                 addPosition = null
@@ -804,7 +851,7 @@ private fun CustomButtonCard(
     areas: List<HAArea>,
     viewModel: MainViewModel,
     onToggleExpanded: () -> Unit,
-    onMove: () -> Unit,
+    onMove: (() -> Unit)?,
     onRemove: () -> Unit,
     onChange: (HKIActionButton) -> Unit
 ) {
@@ -824,7 +871,7 @@ private fun CustomButtonCard(
                     modifier = Modifier.weight(1f),
                     style = MaterialTheme.typography.bodyMedium, color = appColors.onSurface, fontWeight = FontWeight.SemiBold
                 )
-                IconButton(onClick = onMove, enabled = canMove) {
+                if (onMove != null) IconButton(onClick = onMove, enabled = canMove) {
                     MdiIcon(
                         if (button.isTop) "mdi:arrow-down" else "mdi:arrow-up",
                         contentDescription = stringResource(

@@ -4030,6 +4030,9 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",การแจ้งเตือนเบื้องหลังยังคงทำงานตลอดทั้งวัน Android เคยหยุดการเชื่อมต่อหลังจากผ่านไปหกชั่วโมง และไม่ได้เริ่มต้นใหม่อีกครั้งหลังจากรีสตาร์ท ตอนนี้ยังคงเปิดอยู่และจะกลับมาหลังจากรีสตาร์ทหรืออัปเดตแอป,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.",การส่งสำรองแบบเลือกได้: เมื่อ Home Assistant ไม่สามารถเข้าถึง HKI 7 ได้โดยตรง การแจ้งเตือนจะถูกส่งผ่านแอปพุชที่คุณติดตั้งเอง เช่น ntfy เปิดได้ในการตั้งค่า > การแจ้งเตือน,"don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,วิดเจ็ต AdGuard ความกว้างเต็มในรูปทรงสี่เหลี่ยมแสดงตัวเลขและสวิตช์แบบเต็ม,
+item_paste,,Paste,วาง,
+item_copied,,Copied. Tap Paste on another view in edit mode.,คัดลอกแล้ว แตะวางในมุมมองอื่นขณะอยู่ในโหมดแก้ไข,
+item_paste_duplicate,,This entity is already in this stack.,เอนทิตีนี้อยู่ในสแต็กนี้แล้ว,
 cr_climate_radiator_fans,,Radiator fans,พัดลมหม้อน้ำ,
 cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,สวิตช์เปิด/ปิดแสดงเป็นปุ่มสลับใต้ตัวควบคุมอุณหภูมิ,
 cr_climate_add_radiator_fan,,Add fan,เพิ่มพัดลม,
@@ -4061,7 +4064,11 @@ cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery 
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.",มู่ลี่ ม่าน ไฟ และพัดลมจากเทมเพลตที่รายงานตัวเลข เช่น 6.0 แสดงตำแหน่งและระดับที่ถูกต้อง,
 cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills, styled like badges. They light up the same way when something is on, open or unlocked.",ปุ่มของคุณในกล่องโต้ตอบเป็นทรงแคปซูลขนาดกะทัดรัดในสไตล์เดียวกับป้ายแล้ว และจะสว่างขึ้นแบบเดียวกันเมื่อมีสิ่งใดเปิดอยู่หรือปลดล็อกอยู่,
 cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.",ตอนนี้ไฟมีรายการโปรดพร้อมใช้ตั้งแต่แรก ได้แก่ อุณหภูมิสีและสีที่ไฟรองรับ กดค้างที่รายการใดก็ได้เพื่อจัดเรียง ลบ หรือรีเซ็ต,
-cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both.",เลือกตำแหน่งปุ่มของคุณในกล่องโต้ตอบได้: ใต้ชื่อ ด้านล่าง หรือทั้งสองที่,
+cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both. Drag them into the order you like.",เลือกตำแหน่งปุ่มของคุณในกล่องโต้ตอบได้: ใต้ชื่อ ด้านล่าง หรือทั้งสองที่ ลากเพื่อจัดลำดับตามที่คุณต้องการ,
+cr_whats_new_1_4_3,25,"The Climate view can show your own buttons above the thermostats, and in the dialogs you open from their dials.",มุมมองสภาพอากาศแสดงปุ่มของคุณเองเหนือเทอร์โมสตัท และในกล่องโต้ตอบที่เปิดจากหน้าปัดได้,
+cr_whats_new_1_4_3,26,Button and scene entities now respond when you tap them. Entities that cannot be switched on or off open their dialog instead of doing nothing.,เอนทิตีปุ่มและฉากตอบสนองเมื่อแตะแล้ว ส่วนเอนทิตีที่เปิดหรือปิดไม่ได้จะเปิดกล่องโต้ตอบแทนที่จะไม่ทำอะไรเลย,
+cr_whats_new_1_4_3,27,"Copy a button, widget, stack or header pill in edit mode and paste it in another room or on another page, with all its settings.",คัดลอกปุ่ม วิดเจ็ต สแต็ก หรือป้ายส่วนหัวในโหมดแก้ไข แล้ววางในห้องหรือหน้าอื่นพร้อมการตั้งค่าทั้งหมด,
+cr_whats_new_1_4_3,28,"Your own buttons in a thermostat dialog now appear wherever you open that thermostat, so you add them once.",ปุ่มของคุณในกล่องโต้ตอบของเทอร์โมสตัทจะแสดงทุกที่ที่คุณเปิด จึงเพิ่มเพียงครั้งเดียว,
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d เอนทิตี,app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,อนุญาตให้สลับแดชบอร์ด,

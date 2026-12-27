@@ -105,7 +105,11 @@
         <item>Žalūzijas, aizkari, gaismas un ventilatori no veidņu entītijām, kas ziņo par skaitļiem, piemēram, 6.0, parāda pareizo pozīciju un līmeni.</item>
         <item>Jūsu pogas dialoglodziņos tagad ir kompaktas, noapaļotas pogas nozīmīšu stilā, un tās tāpat iedegas, kad kaut kas ir ieslēgts, atvērts vai atslēgts.</item>
         <item>Gaismām tagad uzreiz ir gatava izlase: krāsu temperatūras un krāsas, ko gaisma atbalsta. Turiet vienu, lai pārkārtotu, noņemtu vai atjaunotu.</item>
-        <item>Izvēlieties, kur dialoglodziņos atrodas jūsu pogas: zem virsraksta, apakšā vai abās vietās.</item>
+        <item>Izvēlieties, kur dialoglodziņos atrodas jūsu pogas: zem virsraksta, apakšā vai abās vietās. Velciet tās vēlamajā secībā.</item>
+        <item>Klimata skatā jūsu pogas var rādīt virs termostatiem un dialoglodziņos, ko atverat no to ciparnīcām.</item>
+        <item>Pogu un ainu entītijas tagad reaģē uz pieskārienu. Entītijas, kuras nevar ieslēgt vai izslēgt, atver savu dialoglodziņu, nevis nedara neko.</item>
+        <item>Rediģēšanas režīmā nokopējiet pogu, logrīku, kopu vai galvenes nozīmīti un ielīmējiet citā telpā vai lapā ar visiem iestatījumiem.</item>
+        <item>Jūsu pogas termostata dialoglodziņā tagad redzamas visur, kur to atverat, tāpēc tās jāpievieno tikai vienreiz.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -208,4 +212,7 @@
         <item>Bloķējiet lietotni vai atsevišķas lapas ar PIN kodu vai biometriju, ko iestatāt tikai jūs un kas tiek glabāti tikai jūsu tālrunī. Jaunums: Stash lapa un logrīks, OpenBooks lejupielādē tieši tālrunī, pilna Immich lapa, iestatījumu poga logrīkos, kas zaudējuši savienojumu, plusa un mīnusa pogas apaļajos klimata regulatoros un katra Unraid konteinera restartēšana.</item>
         <item>Katrai bloķētajai lapai var būt savs PIN kods, un tā var bloķēties uzreiz pēc aiziešanas. Vienotā pieteikšanās (Authentik un līdzīgi) tagad paliek pieteikta, Stash atskaņo pilnā atskaņotājā ar laika joslu un pilnekrānu, OpenBooks saglabā jūsu izvēlētā mapē, un logrīki bez savienojuma savā logā arī rāda iestatījumu pogu.</item>
     </string-array>
+    <string name="item_paste">Ielīmēt</string>
+    <string name="item_copied">Nokopēts. Rediģēšanas režīmā citā skatā pieskarieties Ielīmēt.</string>
+    <string name="item_paste_duplicate">Šī entītija jau ir šajā kopā.</string>
 </resources>

@@ -83,7 +83,7 @@ enum class QuickActionKind {
  */
 private val QUICK_TOGGLE_DOMAINS = setOf(
     "light", "switch", "fan", "input_boolean", "media_player",
-    "humidifier", "siren", "climate", "remote", "cover", "valve", "automation",
+    "humidifier", "siren", "climate", "remote", "cover", "valve", "automation", "group",
 )
 
 /** Domains whose `default` means "run this", not "toggle this": service name by domain. */
@@ -110,7 +110,8 @@ fun HKIQuickAction.resolvedAction(): HKIAction {
 fun HKIQuickAction.resolvedKind(): QuickActionKind {
     val resolved = resolvedAction()
     return when (resolved.type) {
-        "toggle" -> if (targetEntityId() != null) QuickActionKind.TOGGLE else QuickActionKind.UNSUPPORTED
+        // A lock, a number and the like have no toggle service: say so rather than fail when tapped.
+        "toggle" -> if (targetEntityId()?.let(::entityToggleService) != null) QuickActionKind.TOGGLE else QuickActionKind.UNSUPPORTED
         "call_service" ->
             if (resolved.service?.contains('.') == true) QuickActionKind.CALL_SERVICE
             else QuickActionKind.UNSUPPORTED

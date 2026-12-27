@@ -2,6 +2,7 @@
 
 package com.jimz011apps.hki7.ui.screens
 
+import com.jimz011apps.hki7.data.HKICopiedItem
 import com.jimz011apps.hki7.data.stateIntOrNull
 import com.jimz011apps.hki7.data.intAttribute
 import com.jimz011apps.hki7.R
@@ -111,6 +112,7 @@ fun VacuumStackContent(
                                 viewModel = viewModel,
                                 onClick = {}
                             )
+                            EditCopyBadge { HKICopiedItem.StackItem(stack, entity.entity_id) }
                             EditSettingsButton(
                                 onClick = { onButtonSettings(entity.entity_id) },
                                 modifier = Modifier.align(Alignment.Center)

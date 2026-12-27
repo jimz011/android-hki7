@@ -4162,6 +4162,9 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.","הודעות רקע ממשיכות לעבוד כל היום. אנדרואיד נהגה להפסיק את החיבור לאחר שש שעות ולא הפעילה אותו שוב לאחר הפעלה מחדש; כעת הוא נשאר דולק, והוא חוזר לאחר הפעלה מחדש או עדכון אפליקציה.",
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","מסירה חלופית אופציונלית: כאשר Home Assistant לא יכול להגיע ישירות ל-HKI 7, הודעות יכולות להגיע דרך אפליקציית דחיפה שתתקינו בעצמכם, כמו ntfy. הפעל אותו בהגדרות › התראות.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,הווידג'ט של AdGuard ברוחב המלא בצורת הריבוע מציג את המספרים והמתגים שלו במלואם.,
+item_paste,,Paste,הדבקה,
+item_copied,,Copied. Tap Paste on another view in edit mode.,הועתק. מקישים על הדבקה בתצוגה אחרת במצב עריכה.,
+item_paste_duplicate,,This entity is already in this stack.,הישות הזאת כבר נמצאת בערימה הזאת.,
 cr_climate_radiator_fans,,Radiator fans,מאווררי רדיאטור,
 cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,מתגי הפעלה/כיבוי מוצגים כמתגים תחת בקרת התרמוסטט.,
 cr_climate_add_radiator_fan,,Add fan,הוסף מאוורר,
@@ -4193,7 +4196,11 @@ cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery 
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","תריסים, וילונות, אורות ומאווררים מישויות תבניות המדווחות על מספרים כגון 6.0 מציגים את המיקום והרמה הנכונים.",
 cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills, styled like badges. They light up the same way when something is on, open or unlocked.","הכפתורים שלך בתיבות הדו-שיח הם עכשיו כפתורים מעוגלים וקומפקטיים בסגנון התגים, והם מודגשים באותו אופן כשמשהו פועל, פתוח או לא נעול.",
 cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","תאורה מתחילה עכשיו עם מועדפים מוכנים: טמפרטורות צבע וצבעים שהתאורה תומכת בהם. לחיצה ארוכה על אחד מהם מאפשרת לסדר מחדש, להסיר או לאפס.",
-cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both.","אפשר לבחור היכן יופיעו הכפתורים שלך בתיבות הדו-שיח: מתחת לכותרת, למטה או בשני המקומות.",
+cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both. Drag them into the order you like.","אפשר לבחור היכן יופיעו הכפתורים שלך בתיבות הדו-שיח: מתחת לכותרת, למטה או בשני המקומות. אפשר לגרור אותם לסדר הרצוי.",
+cr_whats_new_1_4_3,25,"The Climate view can show your own buttons above the thermostats, and in the dialogs you open from their dials.",תצוגת האקלים יכולה להציג כפתורים משלך מעל התרמוסטטים ובתיבות הדו-שיח שנפתחות מהחוגות שלהם.,
+cr_whats_new_1_4_3,26,Button and scene entities now respond when you tap them. Entities that cannot be switched on or off open their dialog instead of doing nothing.,ישויות של כפתורים וסצנות מגיבות עכשיו להקשה. ישויות שאי אפשר להפעיל או לכבות פותחות את תיבת הדו-שיח שלהן במקום לא לעשות דבר.,
+cr_whats_new_1_4_3,27,"Copy a button, widget, stack or header pill in edit mode and paste it in another room or on another page, with all its settings.","אפשר להעתיק כפתור, ווידג׳ט, ערימה או תג כותרת במצב עריכה ולהדביק אותם בחדר או בעמוד אחר עם כל ההגדרות.",
+cr_whats_new_1_4_3,28,"Your own buttons in a thermostat dialog now appear wherever you open that thermostat, so you add them once.","הכפתורים שהוספתם לתיבת הדו-שיח של תרמוסטט מופיעים עכשיו בכל מקום שבו פותחים אותו, כך שמוסיפים אותם פעם אחת בלבד.",
 security_entity_count,one,%1$d entity,ישות %1$d,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d ישויות,app fills in %1$d — keep them
 security_entity_count,two,,%1$d ישויות,

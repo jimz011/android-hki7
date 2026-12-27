@@ -664,7 +664,11 @@
         <item>Persianas, cortinas, luces y ventiladores de entidades de plantilla que informan números como 6.0 muestran la posición y el nivel correctos.</item>
         <item>Tus propios botones en los diálogos ahora son píldoras compactas con el estilo de las insignias, y se iluminan igual cuando algo está encendido, abierto o desbloqueado.</item>
         <item>Las luces ahora empiezan con favoritos ya preparados: temperaturas de color y colores compatibles con tu luz. Mantén pulsado uno para reordenarlos, eliminarlos o restablecerlos.</item>
-        <item>Elige dónde van tus propios botones en los diálogos: debajo del título, abajo o en ambos sitios.</item>
+        <item>Elige dónde van tus propios botones en los diálogos: debajo del título, abajo o en ambos sitios. Arrástralos para ordenarlos como quieras.</item>
+        <item>La vista Clima puede mostrar tus propios botones encima de los termostatos y en los diálogos que abres desde sus diales.</item>
+        <item>Las entidades de botón y de escena ahora responden al tocarlas. Las que no se pueden encender ni apagar abren su diálogo en lugar de no hacer nada.</item>
+        <item>Copia un botón, un widget, una pila o una insignia de la cabecera en modo de edición y pégalo en otra habitación o página con todos sus ajustes.</item>
+        <item>Tus propios botones en el diálogo de un termostato ahora aparecen dondequiera que lo abras, así que solo los añades una vez.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -767,4 +771,7 @@
         <item>Bloquea la app o páginas concretas con un PIN o biometría, configurados solo por ti y guardados solo en tu teléfono. Novedades: una página y un widget de Stash, OpenBooks descarga directamente a tu teléfono, una página completa de Immich, un botón de Ajustes en los widgets que perdieron la conexión, botones de más y menos en los diales redondos de clima y reinicio para cada contenedor de Unraid.</item>
         <item>Cada página bloqueada puede tener su propio PIN y volver a bloquearse en cuanto sales de ella. El inicio de sesión único (Authentik y similares) ahora mantiene la sesión, Stash se reproduce en un reproductor completo con línea de tiempo y pantalla completa, OpenBooks guarda en la carpeta que elijas y los widgets sin conexión también muestran un botón de Ajustes en su diálogo.</item>
     </string-array>
+    <string name="item_paste">Pegar</string>
+    <string name="item_copied">Copiado. Toca Pegar en otra vista en modo de edición.</string>
+    <string name="item_paste_duplicate">Esta entidad ya está en esta pila.</string>
 </resources>

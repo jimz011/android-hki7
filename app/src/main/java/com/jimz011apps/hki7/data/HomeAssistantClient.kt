@@ -1639,9 +1639,9 @@ open class HomeAssistantClient(
     }
 
     open suspend fun toggleEntity(entityId: String) {
-        val domain = entityId.split(".").first()
+        val service = entityToggleService(entityId) ?: throw Exception("${entityId.substringBefore('.')} entities cannot be toggled")
         withAuthHandling {
-            val response: HttpResponse = client.post("$baseUrl/api/services/$domain/toggle") {
+            val response: HttpResponse = client.post("$baseUrl/api/services/${service.replace('.', '/')}") {
                 header(HttpHeaders.Authorization, "Bearer $accessToken")
                 header(HttpHeaders.ContentType, ContentType.Application.Json.toString())
                 setBody(HAServiceCall(entity_id = entityId))

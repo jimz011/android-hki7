@@ -4162,6 +4162,9 @@ cr_whats_new_1_4_2,7,"On tablets and unfolded phones, widgets in the same row li
 cr_whats_new_1_4_2,8,"Background notifications keep working all day. Android used to stop the connection after six hours and did not start it again after a restart; now it stays on, and it returns after a restart or an app update.",Oznámení na pozadí fungují celý den. Android dříve ukončil připojení po šesti hodinách a po restartu jej znovu nespustil; nyní zůstane zapnutý a vrátí se po restartu nebo aktualizaci aplikace.,
 cr_whats_new_1_4_2,9,"Optional backup delivery: when Home Assistant cannot reach HKI 7 directly, notifications can arrive through a push app you install yourself, such as ntfy. Turn it on in Settings › Notifications.","Volitelné záložní doručování: když Home Assistant nemůže dosáhnout HKI 7 přímo, oznámení mohou dorazit prostřednictvím aplikace push, kterou si sami nainstalujete, jako je ntfy. Zapněte jej v Nastavení › Oznámení.","don't translate Home Assistant, HKI 7"
 cr_whats_new_1_4_2,10,The full width AdGuard widget in the square shape shows its numbers and switches in full.,Widget AdGuard v plné šířce ve čtvercovém tvaru zobrazuje všechna čísla a přepínače.,
+item_paste,,Paste,Vložit,
+item_copied,,Copied. Tap Paste on another view in edit mode.,Zkopírováno. V režimu úprav klepněte v jiném zobrazení na Vložit.,
+item_paste_duplicate,,This entity is already in this stack.,Tato entita už v této skupině je.,
 cr_climate_radiator_fans,,Radiator fans,Ventilátory radiátorů,
 cr_climate_radiator_fans_hint,,On/off switches shown as toggles under the thermostat control.,Vypínače zobrazené jako přepínače pod ovládáním termostatu.,
 cr_climate_add_radiator_fan,,Add fan,Přidat ventilátor,
@@ -4193,7 +4196,11 @@ cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery 
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","Žaluzie, závěsy, světla a ventilátory z entit šablon, které hlásí čísla, jako je 6.0, ukazují správnou polohu a úroveň.",
 cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills, styled like badges. They light up the same way when something is on, open or unlocked.","Vaše vlastní tlačítka v dialozích jsou teď kompaktní oválná tlačítka ve stylu odznaků a rozsvítí se stejně, když je něco zapnuté, otevřené nebo odemčené.",
 cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","Světla nyní začínají s připravenými oblíbenými: teplotami barev a barvami, které světlo podporuje. Podržením je přeuspořádáte, odeberete nebo obnovíte.",
-cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both.","Zvolte, kde budou vaše vlastní tlačítka v dialozích: pod názvem, dole, nebo na obou místech.",
+cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both. Drag them into the order you like.","Zvolte, kde budou vaše vlastní tlačítka v dialozích: pod názvem, dole, nebo na obou místech. Přetažením je seřadíte, jak chcete.",
+cr_whats_new_1_4_3,25,"The Climate view can show your own buttons above the thermostats, and in the dialogs you open from their dials.","Zobrazení Klima může ukazovat vaše vlastní tlačítka nad termostaty i v dialozích, které otevřete z jejich ciferníků.",
+cr_whats_new_1_4_3,26,Button and scene entities now respond when you tap them. Entities that cannot be switched on or off open their dialog instead of doing nothing.,"Entity tlačítek a scén teď reagují na klepnutí. Entity, které nelze zapnout ani vypnout, otevřou svůj dialog, místo aby neudělaly nic.",
+cr_whats_new_1_4_3,27,"Copy a button, widget, stack or header pill in edit mode and paste it in another room or on another page, with all its settings.","V režimu úprav zkopírujte tlačítko, widget, skupinu nebo odznak v záhlaví a vložte je do jiné místnosti nebo na jinou stránku se všemi nastaveními.",
+cr_whats_new_1_4_3,28,"Your own buttons in a thermostat dialog now appear wherever you open that thermostat, so you add them once.","Vlastní tlačítka v dialogu termostatu se teď zobrazují všude, kde ho otevřete, takže je přidáte jen jednou.",
 security_entity_count,one,%1$d entity,%1$d entity,app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,%1$d entity,app fills in %1$d — keep them
 security_entity_count,few,,%1$d entity,

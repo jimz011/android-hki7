@@ -60,6 +60,7 @@ import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.isWidgetVisibleNow
 import com.jimz011apps.hki7.data.HAEntityRegistryEntry
 import com.jimz011apps.hki7.data.HAServiceCall
+import com.jimz011apps.hki7.data.HKIActionButton
 import com.jimz011apps.hki7.data.HKIClimateCardWidget
 import com.jimz011apps.hki7.data.HKIClimateConfig
 import com.jimz011apps.hki7.data.HKIClimateStack
@@ -68,7 +69,9 @@ import com.jimz011apps.hki7.data.HKISecurityConfig
 import com.jimz011apps.hki7.data.withDisplayName
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.components.AdvancedEntitySearchDialog
+import com.jimz011apps.hki7.ui.components.CustomButtonsEditor
 import com.jimz011apps.hki7.ui.components.EditRemoveBadge
+import com.jimz011apps.hki7.ui.components.PageCustomButtonRow
 import com.jimz011apps.hki7.ui.components.EditSettingsButton
 import com.jimz011apps.hki7.ui.components.MdiIconPickerDialog
 import com.jimz011apps.hki7.ui.components.EntitySensorGraphCard
@@ -460,6 +463,18 @@ fun ClimateScreen(viewModel: MainViewModel) {
             onSave = { updated ->
                 viewModel.updateClimateConfig(CLIMATE_PAGE_KEY, updated)
                 renameEntity = null
+            }
+        )
+    }
+    var editThermostatButtons by remember { mutableStateOf(false) }
+    if (editThermostatButtons) {
+        ThermostatButtonsDialog(
+            initial = climateConfig.thermostatButtons,
+            viewModel = viewModel,
+            onDismiss = { editThermostatButtons = false },
+            onSave = { updated ->
+                viewModel.updateClimateConfig(CLIMATE_PAGE_KEY, climateConfig.copy(thermostatButtons = updated))
+                editThermostatButtons = false
             }
         )
     }
@@ -891,6 +906,7 @@ fun ClimateScreen(viewModel: MainViewModel) {
                 } else if (climateEntities.isEmpty()) {
                     item {
                         ClimateSectionHeader(null)
+                        ThermostatSectionButtons(climateConfig, viewModel, isEditMode) { editThermostatButtons = true }
                         Surface(
                             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
                             shape = itemCornerShape(), color = appColors.elevated
@@ -903,7 +919,10 @@ fun ClimateScreen(viewModel: MainViewModel) {
                         }
                     }
                 } else {
-                    item { ClimateSectionHeader("${climateEntities.size}") }
+                    item {
+                        ClimateSectionHeader("${climateEntities.size}")
+                        ThermostatSectionButtons(climateConfig, viewModel, isEditMode) { editThermostatButtons = true }
+                    }
                     if (isEditMode && climateEntities.size > 1) {
                         item {
                             Box(Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
@@ -1074,7 +1093,9 @@ private fun ClimateDeviceSettingsDialog(
 ) {
     val isThermostat = entity.entity_id.startsWith("climate.")
     var dialogSettings by remember(entity) { mutableStateOf(viewModel.climateDialogSettingsFor(entity.entity_id)) }
+    var dialogButtons by remember(entity) { mutableStateOf(viewModel.climateDialogButtonsFor(entity.entity_id)) }
     val allEntities by viewModel.entities.collectAsState()
+    val areas by viewModel.areas.collectAsState()
     var name by remember(entity) { mutableStateOf(config.customNames[entity.entity_id].orEmpty()) }
     var icon by remember(entity) { mutableStateOf(config.customIcons[entity.entity_id].orEmpty()) }
     var width by remember(entity) { mutableStateOf(config.deviceCardWidths[entity.entity_id] ?: config.defaultDeviceCardWidth) }
@@ -1105,7 +1126,10 @@ private fun ClimateDeviceSettingsDialog(
                 tabs = buildList {
                     add("identity" to stringResource(R.string.cr_identity))
                     add("appearance" to stringResource(R.string.cr_appearance))
-                    if (isThermostat) add("dialog" to stringResource(R.string.cr_climate_dialog))
+                    if (isThermostat) {
+                        add("dialog" to stringResource(R.string.cr_climate_dialog))
+                        add("buttons" to stringResource(R.string.dlg_custom_buttons))
+                    }
                 },
                     selected = settingsPage,
                     onSelect = { settingsPage = it }
@@ -1135,7 +1159,7 @@ private fun ClimateDeviceSettingsDialog(
                 }
                 }
                 if (settingsPage == "dialog" && isThermostat) {
-                    Column(Modifier.heightIn(max = 460.dp).verticalScroll(rememberScrollState())) {
+                    Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {
                         com.jimz011apps.hki7.ui.components.ClimateDialogSettingsEditor(
                             settings = dialogSettings,
                             allEntities = allEntities,
@@ -1145,6 +1169,11 @@ private fun ClimateDeviceSettingsDialog(
                         )
                     }
                 }
+                if (settingsPage == "buttons" && isThermostat) {
+                    Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {
+                        CustomButtonsEditor(dialogButtons, allEntities, areas, viewModel) { dialogButtons = it }
+                    }
+                }
             }
         },
         confirmButton = {
@@ -1152,6 +1181,7 @@ private fun ClimateDeviceSettingsDialog(
                 val id = entity.entity_id
                 onSave(config.copy(
                     dialogSettings = if (isThermostat) config.dialogSettings + (id to dialogSettings) else config.dialogSettings,
+                    dialogButtons = if (isThermostat) config.dialogButtons + (id to dialogButtons) else config.dialogButtons,
                     customNames = if (name.isBlank()) config.customNames - id else config.customNames + (id to name.trim()),
                     customIcons = if (icon.isBlank()) config.customIcons - id else config.customIcons + (id to icon),
                     deviceCardStyles = config.deviceCardStyles - id,
@@ -1160,6 +1190,50 @@ private fun ClimateDeviceSettingsDialog(
                 ))
             }) { Text(stringResource(R.string.ui_save_efc007a)) }
         },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
+    )
+}
+
+/** The user's own buttons at the top of the Thermostats section, with their edit button in edit mode. */
+@Composable
+private fun ThermostatSectionButtons(config: HKIClimateConfig, viewModel: MainViewModel, isEditMode: Boolean, onEdit: () -> Unit) {
+    if (config.thermostatButtons.isNotEmpty()) {
+        PageCustomButtonRow(config.thermostatButtons, viewModel, onEdit = if (isEditMode) onEdit else null)
+    }
+    if (isEditMode) {
+        Box(Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
+            OutlinedButton(onClick = onEdit, modifier = Modifier.fillMaxWidth()) {
+                Icon(Icons.Default.Edit, null); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.dlg_custom_buttons))
+            }
+        }
+    }
+}
+
+@Composable
+private fun ThermostatButtonsDialog(
+    initial: List<HKIActionButton>,
+    viewModel: MainViewModel,
+    onDismiss: () -> Unit,
+    onSave: (List<HKIActionButton>) -> Unit
+) {
+    var buttons by remember { mutableStateOf(initial) }
+    val allEntities by viewModel.entities.collectAsState()
+    val areas by viewModel.areas.collectAsState()
+    AlertDialog(
+        stableHeight = true,
+        onDismissRequest = onDismiss,
+        title = {
+            com.jimz011apps.hki7.ui.components.ModernSettingsDialogTitle(
+                stringResource(R.string.dlg_custom_buttons),
+                stringResource(R.string.ui_thermostats_601da0c)
+            )
+        },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                CustomButtonsEditor(buttons, allEntities, areas, viewModel, singleRow = true) { buttons = it }
+            }
+        },
+        confirmButton = { Button(onClick = { onSave(buttons) }) { Text(stringResource(R.string.ui_save_efc007a)) } },
         dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.ui_cancel_77dfd21)) } }
     )
 }

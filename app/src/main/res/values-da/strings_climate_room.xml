@@ -105,7 +105,11 @@
         <item>Persienner, gardiner, lys og blæsere fra skabelonenheder, der rapporterer tal som 6.0 viser den rigtige position og niveau.</item>
         <item>Dine egne knapper i dialoger er nu kompakte, afrundede knapper i samme stil som badges, og de lyser op på samme måde, når noget er tændt, åbent eller låst op.</item>
         <item>Lys starter nu med færdige favoritter: farvetemperaturer og farver, som dit lys understøtter. Hold på en for at omarrangere, fjerne eller nulstille dem.</item>
-        <item>Vælg, hvor dine egne dialogknapper skal være: under titlen, nederst eller begge steder.</item>
+        <item>Vælg, hvor dine egne dialogknapper skal være: under titlen, nederst eller begge steder. Træk dem i den rækkefølge, du vil have.</item>
+        <item>Klimavisningen kan vise dine egne knapper over termostaterne og i de dialoger, du åbner fra deres drejeskiver.</item>
+        <item>Knap- og sceneentiteter reagerer nu, når du trykker på dem. Entiteter, der ikke kan tændes eller slukkes, åbner deres dialog i stedet for ikke at gøre noget.</item>
+        <item>Kopiér en knap, widget, stak eller et badge i overskriften i redigeringstilstand, og indsæt den i et andet rum eller på en anden side med alle indstillinger.</item>
+        <item>Dine egne knapper i en termostats dialog vises nu overalt, hvor du åbner termostaten, så du kun tilføjer dem én gang.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -208,4 +212,7 @@
         <item>Lås appen eller enkelte sider med en pinkode eller biometri, som kun du kan indstille, og som kun gemmes på din telefon. Nyt: en Stash-side og -widget, OpenBooks downloader direkte til telefonen, en fuld Immich-side, en Indstillinger-knap på widgets, der har mistet forbindelsen, plus- og minusknapper på runde klimahjul og genstart af alle Unraid-containere.</item>
         <item>Hver låst side kan have sin egen pinkode og låse igen, så snart du forlader den. Single sign-on (Authentik og lignende) forbliver nu logget ind, Stash afspilles i en fuld afspiller med tidslinje og fuld skærm, OpenBooks gemmer i en mappe efter eget valg, og widgets, der har mistet forbindelsen, viser også en Indstillinger-knap i deres dialog.</item>
     </string-array>
+    <string name="item_paste">Indsæt</string>
+    <string name="item_copied">Kopieret. Tryk på Indsæt i en anden visning i redigeringstilstand.</string>
+    <string name="item_paste_duplicate">Denne entitet er allerede i denne stak.</string>
 </resources>

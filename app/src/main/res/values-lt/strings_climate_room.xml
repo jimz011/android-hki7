@@ -105,7 +105,11 @@
         <item>Žaliuzės, užuolaidos, žibintai ir ventiliatoriai iš šabloninių objektų, kurie praneša numerius, pvz., 6.0, rodo teisingą padėtį ir lygį.</item>
         <item>Jūsų mygtukai dialogo languose dabar yra kompaktiški suapvalinti mygtukai ženklelių stiliumi ir taip pat paryškinami, kai kas nors įjungta, atidaryta ar atrakinta.</item>
         <item>Šviestuvai dabar iškart turi paruoštus mėgstamiausius: spalvų temperatūras ir spalvas, kurias šviestuvas palaiko. Palaikykite vieną, kad pertvarkytumėte, pašalintumėte arba atkurtumėte.</item>
-        <item>Pasirinkite, kur dialogo languose bus jūsų mygtukai: po pavadinimu, apačioje ar abiejose vietose.</item>
+        <item>Pasirinkite, kur dialogo languose bus jūsų mygtukai: po pavadinimu, apačioje ar abiejose vietose. Vilkdami išdėstykite juos norima tvarka.</item>
+        <item>Klimato rodinyje jūsų mygtukai gali būti rodomi virš termostatų ir dialogo languose, kuriuos atveriate iš jų ciferblatų.</item>
+        <item>Mygtukų ir scenų objektai dabar reaguoja į bakstelėjimą. Objektai, kurių negalima įjungti ar išjungti, atveria savo dialogo langą, užuot nieko nedarę.</item>
+        <item>Redagavimo režimu nukopijuokite mygtuką, valdiklį, grupę ar antraštės ženklelį ir įklijuokite į kitą kambarį ar puslapį su visais nustatymais.</item>
+        <item>Jūsų mygtukai termostato dialogo lange dabar rodomi visur, kur jį atveriate, todėl pridedate juos tik kartą.</item>
     </string-array>
 
     <string-array name="cr_whats_new_1_4_2">
@@ -208,4 +212,7 @@
         <item>Užrakinkite programą arba atskirus puslapius PIN kodu ar biometriniais duomenimis, kuriuos nustatote tik jūs ir kurie saugomi tik jūsų telefone. Nauja: Stash puslapis ir valdiklis, OpenBooks atsisiunčia tiesiai į telefoną, pilnas Immich puslapis, nustatymų mygtukas valdikliuose, praradusiuose ryšį, pliuso ir minuso mygtukai apvaliuose klimato rateliuose ir kiekvieno Unraid konteinerio paleidimas iš naujo.</item>
         <item>Kiekvienas užrakintas puslapis gali turėti savo PIN kodą ir vėl užsirakinti vos jį palikus. Bendras prisijungimas (Authentik ir panašūs) dabar išlieka prisijungęs, Stash groja pilname grotuve su laiko juosta ir visu ekranu, OpenBooks saugo jūsų pasirinktame aplanke, o ryšį praradę valdikliai savo languose taip pat rodo nustatymų mygtuką.</item>
     </string-array>
+    <string name="item_paste">Įklijuoti</string>
+    <string name="item_copied">Nukopijuota. Redagavimo režimu kitame rodinyje bakstelėkite Įklijuoti.</string>
+    <string name="item_paste_duplicate">Šis objektas jau yra šioje grupėje.</string>
 </resources>

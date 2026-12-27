@@ -1,6 +1,7 @@
 package com.jimz011apps.hki7.wear.data
 
 import com.jimz011apps.hki7.data.HAEntity
+import com.jimz011apps.hki7.data.entityToggleService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.builtins.ListSerializer
@@ -49,7 +50,8 @@ class HomeAssistantRest(
     }
 
     override suspend fun toggle(entityId: String) {
-        callService(entityId.substringBefore('.'), "toggle", buildEntityPayload(entityId))
+        val service = entityToggleService(entityId) ?: error("${entityId.substringBefore('.')} entities cannot be toggled")
+        callService(service.substringBefore('.'), service.substringAfter('.'), buildEntityPayload(entityId))
     }
 
     /**

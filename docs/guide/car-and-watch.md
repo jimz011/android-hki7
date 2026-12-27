@@ -39,8 +39,8 @@ dialog; a car screen and a watch cannot draw one.
 **Locks, vacuums and alarm panels** ask you to choose.
 
 : There is no safe guess for a lock — locking and unlocking are equally plausible, and the wrong
-  one at speed is worse than nothing. Settings marks these entries and asks you to pick Toggle or
-  a specific action instead of guessing for you.
+  one at speed is worse than nothing. Settings marks these entries and asks you to pick a specific
+  **Home Assistant action**, such as `lock.lock`, instead of guessing for you.
 
 Settings flags any entry that would do nothing, so a shortcut never fails silently somewhere you
 cannot see why.

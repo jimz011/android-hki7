@@ -433,7 +433,8 @@ AttributeError: 'NoneType' object has no attribute 'state'
     // ── Service calls (mutate the in-memory home) ────────────────────────────
 
     override suspend fun toggleEntity(entityId: String) {
-        applyService(entityId.substringBefore('.'), "toggle", HAServiceCall(entity_id = entityId))
+        val service = entityToggleService(entityId) ?: return
+        applyService(service.substringBefore('.'), service.substringAfter('.'), HAServiceCall(entity_id = entityId))
     }
 
     override suspend fun callService(domain: String, service: String, serviceCall: HAServiceCall) {

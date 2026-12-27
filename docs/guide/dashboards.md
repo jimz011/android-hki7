@@ -30,6 +30,21 @@ While in edit mode you can:
     An admin can turn editing off for a person entirely, or limit them to aesthetic changes only.
     See [Family sharing](family-sharing.md#permissions).
 
+### Copy and paste
+
+In edit mode you can copy any item, with all of its settings, and paste it somewhere else:
+
+- **Copy** a button, widget, tile or header pill with the copy button in its top left corner. For a
+  stack, use the copy menu in its header.
+- **Paste** on a room or page with **Paste** next to **Add widget**. To paste inside a stack, use
+  **Paste** in the copy menu of its header. A copied pill goes into a pill bar with the paste button
+  beside its **+**.
+
+A copy controls the same entity as the original, and changing one doesn't change the other. The
+exception is a thermostat's dialog, whose settings are shared everywhere. The copied item stays
+available until the app closes, so you can paste it several times and on another dashboard. A stack
+holds each entity only once, and cameras, vacuums and weather cards only fit stacks of their own kind.
+
 ## Buttons
 
 A button is the basic unit: an entity, an icon, a name, and a state line.
@@ -76,9 +91,9 @@ Each button has a **tap**, **double-tap** and **hold** action, and each can be s
 
 | Action | Does |
 |---|---|
-| `default` | Whatever is sensible for the domain |
+| `default` | Whatever is sensible for the domain: lights and switches toggle, buttons are pressed, scenes and scripts run, most others open their dialog |
 | `none` | Nothing |
-| `toggle` | Toggles the entity |
+| `toggle` | Toggles the entity, or presses a button and turns on a scene. Types with nothing to toggle, such as a number, a select or a lock, open their dialog; a tap never unlocks a lock by itself |
 | `more_info` | Opens the entity's dialog — optionally a *different* entity's dialog |
 | `call_service` | Calls a Home Assistant service, with arbitrary service data, targeting the button's own entity, another entity, or nothing |
 | `navigate` | Jumps to Home, Rooms, Energy, Climate, Security, Battery, or a specific room |
