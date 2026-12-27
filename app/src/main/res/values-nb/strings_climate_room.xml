@@ -120,7 +120,7 @@
         <item>Støvsugerdialogen viser bare knappene roboten din støtter, og Locate fungerer nå på roboter som Valetudo.</item>
         <item>Støvsugerkort og dialogbokser finner robotens batterisensor på egenhånd.</item>
         <item>Persienner, gardiner, lys og vifter fra malentiteter som rapporterer tall som 6.0 viser riktig posisjon og nivå.</item>
-        <item>Dine egne knapper i dialoger er nå kompakte, avrundede knapper på én rad, i samme stil som merkene.</item>
+        <item>Dine egne knapper i dialoger er nå kompakte, avrundede knapper i samme stil som merkene, og de lyser opp på samme måte når noe er på, åpent eller låst opp.</item>
         <item>Lys starter nå med ferdige favoritter: fargetemperaturer og farger som lyset støtter. Hold på en for å endre rekkefølgen, fjerne eller tilbakestille dem.</item>
         <item>Velg hvor dine egne dialogknapper skal være: under tittelen, nederst eller begge steder.</item>
     </string-array>

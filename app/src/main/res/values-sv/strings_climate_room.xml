@@ -120,7 +120,7 @@
         <item>Dammsugardialogrutan visar bara de knappar som din robot stöder, och Locate fungerar nu på robotar som Valetudo.</item>
         <item>Dammsugarkort och dialogrutor hittar robotens batterisensor på egen hand.</item>
         <item>Persienner, gardiner, lampor och fläktar från mallenheter som rapporterar siffror som 6.0 visar rätt position och nivå.</item>
-        <item>Dina egna knappar i dialogrutor är nu kompakta, rundade knappar på en rad, i samma stil som märkena.</item>
+        <item>Dina egna knappar i dialogrutor är nu kompakta, rundade knappar i samma stil som märkena, och de lyser upp på samma sätt när något är på, öppet eller olåst.</item>
         <item>Lampor har nu färdiga favoriter från början: färgtemperaturer och färger som lampan stöder. Håll på en för att ordna om, ta bort eller återställa dem.</item>
         <item>Välj var dina egna knappar i dialogrutor ska vara: under titeln, längst ned eller båda.</item>
     </string-array>

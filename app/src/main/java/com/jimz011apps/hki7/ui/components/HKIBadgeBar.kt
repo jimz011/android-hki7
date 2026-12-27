@@ -887,7 +887,7 @@ private fun BadgeItem(
 // Domain-aware badge state colors  (mirrors EntityCard / button-stack logic)
 // ─────────────────────────────────────────────────────────────────────────────
 
-private data class BadgeColors(
+internal data class BadgeColors(
     val background: Color,
     val content: Color,
     val icon: Color
@@ -897,8 +897,9 @@ private val CoverGreen  = Color(0xFF4CAF50)
 private val CoverOrange = Color(0xFFFF8C00)
 private val CoverRed    = Color(0xFFE53935)
 
+/** Fill, text and icon colour of a badge for its entity state; dialog custom buttons use it too. */
 @Composable
-private fun badgeStateColors(badge: HKIBadge, entities: List<HAEntity>, allEntities: List<HAEntity>): BadgeColors {
+internal fun badgeStateColors(badge: HKIBadge, entities: List<HAEntity>, allEntities: List<HAEntity>): BadgeColors {
     val appColors = LocalHKIAppColors.current
     val offBg = appColors.elevated
     val offFg = appColors.onMuted

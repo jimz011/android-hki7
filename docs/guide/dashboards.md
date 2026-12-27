@@ -85,8 +85,8 @@ Each button has a **tap**, **double-tap** and **hold** action, and each can be s
 | `url` | Opens a URL |
 | `custom_popup` | Opens one of your [custom popups](#custom-popups) |
 
-Buttons can also carry **quick-access buttons** of their own, shown in the nav bar of the dialog
-they open — handy for putting a scene or a script next to the thing it acts on.
+Buttons can also carry **quick-access buttons** of their own, shown as pills under the title or at the
+bottom of the dialog they open, and highlighted like badges while their entity is active — handy for putting a scene or a script next to the thing it acts on.
 
 ### Locking a button
 

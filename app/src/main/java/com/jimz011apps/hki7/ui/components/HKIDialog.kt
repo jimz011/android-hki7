@@ -76,6 +76,7 @@ import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import com.jimz011apps.hki7.data.HAEntity
 import com.jimz011apps.hki7.data.HKIActionButton
+import com.jimz011apps.hki7.data.HKIBadge
 import com.jimz011apps.hki7.ui.MainViewModel
 import com.jimz011apps.hki7.ui.localizedCommonStateLabel
 import com.jimz011apps.hki7.ui.screens.GenericEntityDialog
@@ -628,7 +629,14 @@ private fun CustomButtonPill(
     onTrigger: (String) -> Unit
 ) {
     val appColors = LocalHKIAppColors.current
-    val tint = entity?.let { entityStateIconColor(it, appColors.onMuted) } ?: appColors.onMuted
+    // The badge bar's own state colours, so on, open, unlocked, heating… light up the same way here.
+    val entities = remember(entity) { listOfNotNull(entity) }
+    val stateColors = badgeStateColors(HKIBadge(id = button.id, entityId = button.entityId), entities, entities)
+    val isActive = stateColors.background == appColors.activeButton
+    // An inactive pill keeps the dialog's surface: the badges' own fill is the dialog's background.
+    val background = if (isActive) stateColors.background else appColors.surface.copy(alpha = 0.92f)
+    val textColor = if (isActive) stateColors.content else appColors.onSurface
+    val tint = semanticColorForBackground(stateColors.icon, background)
     val label = button.name ?: entity?.friendlyName ?: button.entityId.substringAfter(".")
     val pictureUrl = if (button.icon == ENTITY_PICTURE_ICON && entity != null && currentUrl.isNotBlank())
         resolveEntityPictureUrl(entity, currentUrl) else null
@@ -636,14 +644,16 @@ private fun CustomButtonPill(
     val iconName = button.icon?.takeUnless { it.isBlank() || it == ENTITY_PICTURE_ICON }
         ?: entity?.icon?.substringAfter(":")?.takeUnless { it.isBlank() }
         ?: entity?.let { defaultEntityIconSlug(it) }
-    // Same fill, hairline and corner radius as the badges in the badge bar. Entity state is
-    // communicated by the icon, just like tiles and badges.
+    val iconEffect = entity?.let {
+        iconEffectFor(it, LocalIconAnimationsEnabled.current).forIconSlug(iconName)
+    } ?: IconEffect.NONE
+    // Same hairline and corner radius as the badges in the badge bar.
     val shape = itemCornerShape()
     Row(
         modifier = Modifier
             .height(CustomPillHeight)
             .clip(shape)
-            .background(surfaceGradient(appColors.surface.copy(alpha = 0.92f)))
+            .background(surfaceGradient(background))
             .border(1.dp, Color.Gray.copy(alpha = 0.25f), shape)
             .combinedClickable(
                 role = Role.Button,
@@ -655,14 +665,16 @@ private fun CustomButtonPill(
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        when {
-            pictureUrl != null -> AsyncImage(model = pictureUrl, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.size(24.dp).clip(CircleShape))
-            iconName != null -> MdiIcon(iconName, contentDescription = null, tint = tint, size = 18.dp)
-            else -> Icon(Icons.Default.Circle, contentDescription = null, tint = tint, modifier = Modifier.size(18.dp))
+        WithIconEffect(entity, iconEffect, glowColor = tint) { fx ->
+            when {
+                pictureUrl != null -> AsyncImage(model = pictureUrl, contentDescription = null, contentScale = ContentScale.Crop, modifier = fx.size(24.dp).clip(CircleShape))
+                iconName != null -> MdiIcon(iconName, contentDescription = null, tint = tint, size = 18.dp, modifier = fx)
+                else -> Icon(Icons.Default.Circle, contentDescription = null, tint = tint, modifier = fx.size(18.dp))
+            }
         }
         Text(
             label,
-            color = appColors.onSurface,
+            color = textColor,
             style = MaterialTheme.typography.labelLarge,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,

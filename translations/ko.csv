@@ -4059,7 +4059,7 @@ cr_whats_new_1_4_3,18,Vacuums that support Home Assistant's area cleaning list y
 cr_whats_new_1_4_3,19,"The vacuum cleaner dialog shows only the buttons your robot supports, and Locate now works on robots such as Valetudo.",진공청소기 대화상자에는 로봇이 지원하는 버튼만 표시되며 이제 찾기는 Valetudo과 같은 로봇에서 작동합니다.,don't translate Valetudo
 cr_whats_new_1_4_3,20,Vacuum cleaner cards and dialogs find the robot's battery sensor on their own.,진공청소기 카드와 대화상자는 로봇의 배터리 센서를 스스로 찾습니다.,
 cr_whats_new_1_4_3,21,"Blinds, curtains, lights and fans from template entities that report numbers such as 6.0 show the right position and level.","6.0과 같은 숫자를 보고하는 템플릿 엔터티의 블라인드, 커튼, 조명 및 팬은 올바른 위치와 레벨을 표시합니다.",
-cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills in one row, styled like badges.",대화상자에 추가한 사용자 버튼이 이제 배지와 같은 스타일의 작은 알약 모양 버튼으로 한 줄에 표시됩니다.,
+cr_whats_new_1_4_3,22,"Your own buttons in dialogs are now compact pills, styled like badges. They light up the same way when something is on, open or unlocked.","대화상자의 사용자 버튼이 배지와 같은 스타일의 작은 알약 모양으로 바뀌었습니다. 켜짐, 열림, 잠금 해제 상태에서는 배지처럼 강조 표시됩니다.",
 cr_whats_new_1_4_3,23,"Lights now start with ready-made favourites: colour temperatures and colours your light supports. Hold one to rearrange, remove or reset them.","이제 조명에 즐겨찾기가 기본으로 제공됩니다. 조명이 지원하는 색온도와 색상이 표시되며, 하나를 길게 누르면 순서 변경, 삭제 또는 재설정할 수 있습니다.",
 cr_whats_new_1_4_3,24,"Choose where your own dialog buttons go: under the title, at the bottom, or both.","대화상자의 사용자 버튼 위치를 제목 아래, 맨 아래 또는 둘 다로 선택할 수 있습니다.",
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them

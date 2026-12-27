@@ -99,7 +99,8 @@ Every dialog can carry **quick-access buttons** you add yourself, shown as pills
 scene, a script, or a related entity, right next to the thing it belongs to. There are two
 rows, **Under the title** and **At the bottom**, with up to 10 buttons each: use either or both. A row
 that does not fit scrolls sideways. In the button editor, the arrow on a button moves it to the other
-row.
+row. The pills light up like the badges in the badge area while their entity is on, open, unlocked and
+so on.
 
 ## History and Activity
 

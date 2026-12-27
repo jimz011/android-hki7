@@ -120,7 +120,7 @@
         <item>Pölynimurin valintaikkuna näyttää vain painikkeet, joita robottisi tukee, ja Paikanna toimii nyt roboteissa, kuten Valetudo.</item>
         <item>Pölynimurikortit ja valintaikkunat löytävät robotin akkuanturin itsestään.</item>
         <item>Sälekaihtimet, verhot, valot ja tuulettimet mallikokonaisuuksista, jotka raportoivat numeroita, kuten 6.0, näyttävät oikean sijainnin ja tason.</item>
-        <item>Omat painikkeesi valintaikkunoissa ovat nyt pieniä pyöristettyjä painikkeita yhdellä rivillä, merkkien tyyliin.</item>
+        <item>Omat painikkeesi valintaikkunoissa ovat nyt pieniä pyöristettyjä painikkeita merkkien tyyliin, ja ne korostuvat samalla tavalla, kun jokin on päällä, auki tai lukitsematta.</item>
         <item>Valoilla on nyt valmiit suosikit: värilämpötilat ja värit, joita valo tukee. Pidä yhtä painettuna, kun haluat järjestää, poistaa tai palauttaa ne.</item>
         <item>Valitse omien painikkeidesi paikka valintaikkunoissa: otsikon alla, alareunassa tai molemmissa.</item>
     </string-array>

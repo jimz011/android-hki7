@@ -103,7 +103,7 @@
         <item>Dialogové okno vysavače zobrazuje pouze tlačítka, která váš robot podporuje, a Locate nyní funguje na robotech, jako je Valetudo.</item>
         <item>Karty vysavače a dialogy samy najdou senzor baterie robota.</item>
         <item>Žaluzie, závěsy, světla a ventilátory z entit šablon, které hlásí čísla, jako je 6.0, ukazují správnou polohu a úroveň.</item>
-        <item>Vaše vlastní tlačítka v dialozích jsou nyní kompaktní oválná tlačítka v jedné řadě ve stylu odznaků.</item>
+        <item>Vaše vlastní tlačítka v dialozích jsou teď kompaktní oválná tlačítka ve stylu odznaků a rozsvítí se stejně, když je něco zapnuté, otevřené nebo odemčené.</item>
         <item>Světla nyní začínají s připravenými oblíbenými: teplotami barev a barvami, které světlo podporuje. Podržením je přeuspořádáte, odeberete nebo obnovíte.</item>
         <item>Zvolte, kde budou vaše vlastní tlačítka v dialozích: pod názvem, dole, nebo na obou místech.</item>
     </string-array>
