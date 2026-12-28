@@ -1,12 +1,15 @@
 NEW
-• Parcels show their contents as the title, and you can edit them
-• All 95 parcel carriers, plus manual DPD tracking
-• Security: own headings for appliance doors, open window detection and child locks
-• Separate colour for active buttons
-• Swipe the navigation bar to switch tabs
+• Widgets for GitHub, uptime monitors, Xbox, Speedtest, UPS and Radio
+• Copy and paste buttons, widgets and stacks
+• Favourite colours for lights and an exact colour picker
+• Home Assistant notifications and logs in the app
+• Your own buttons on the Climate view
+
+IMPROVED
+• Thermostat settings are shared everywhere
+• Vacuums clean by Home Assistant area
 
 FIXED
-• Adding a widget no longer freezes the app
-• Camera snapshots and vacuum maps keep loading
-• Cover and light sliders no longer jump
-• Climate skips CPU, phone and appliance temperatures
+• Swiping over a graph no longer changes the page
+• Buttons and scenes respond to a tap
+• Humidifiers can be turned off
