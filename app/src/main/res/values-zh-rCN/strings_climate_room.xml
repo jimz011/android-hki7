@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>新的 3D 主页视图：将您家的 3D 模型显示为自己的页面，并从中控制灯光、百叶窗和其他设备。</item>
+        <item>在设置 › 仪表板 › 导航栏下添加您自己的 3D 模型。网站上的指南逐步解释了如何操作。</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>滑动历史图表会沿着图表移动，而不是切换到下一页或房间。</item>
         <item>恒温器现在有一组对话框设置，无论您在哪里打开它都可以使用：从按钮、标题药丸、图块、气候视图或房间。药丸和气候视图现在还可以设置温度和湿度图表。</item>

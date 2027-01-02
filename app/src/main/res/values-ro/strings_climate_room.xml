@@ -81,6 +81,11 @@
         <item>Notificările de actualizare apar acum și în panoul de notificări al lui HKI 7, cu un link „Vezi ce s-a schimbat” către notele de lansare. Notificarea de sistem dispare odată ce o glisați; acesta rămâne, iar verificarea actualizărilor în Setări › Despre îl aduce înapoi.</item>
         <item>Dale de permisiuni din Setări se actualizează acum imediat ce revii de la acordarea uneia. Locația, optimizarea bateriei și utilizarea în fundal au continuat să arate starea veche până când Setările au fost închise și redeschise.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Noua vizualizare 3D a casei: afișați un model 3D al casei dvs. ca propria pagină și controlați-vă luminile, jaluzelele și alte dispozitive de pe acesta.</item>
+        <item>Adăugați propriul model 3D în Setări › Tablou de bord › Bara de navigare. Ghidul de pe site explică cum, pas cu pas.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Glisând pe un grafic istoric se deplasează de-a lungul graficului în loc să comutați la următoarea pagină sau cameră.</item>
         <item>Un termostat are acum un set de setări de dialog, folosite oriunde îl deschideți: de la un buton, o pastilă de antet, o țiglă, vizualizarea Climate sau o cameră. Pastilele și vizualizarea Climă pot seta acum și graficele de temperatură și umiditate.</item>

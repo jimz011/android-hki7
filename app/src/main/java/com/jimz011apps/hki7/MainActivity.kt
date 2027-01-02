@@ -29,6 +29,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.focusGroup
 import androidx.compose.foundation.gestures.detectVerticalDragGestures
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.snapshotFlow
@@ -62,6 +63,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.ui.Modifier
 import kotlinx.coroutines.delay
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.PointerEventPass
@@ -537,6 +539,7 @@ private val topLevelRedirectRoutes: List<String> = listOf(
     Screen.Immich.route,
     Screen.Stash.route,
     Screen.CalibreWeb.route,
+    Screen.House3d.route,
 )
 
 /** The single notification grabber drawn over the tab pager, at the spot the current page reported.
@@ -775,13 +778,16 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
         }
         integrationTabsHolder[0]
     }
-    val availableGatedTabs = remember(integrationTabs, nzbHydraConfigured, immichConfigured, stashConfigured, calibreWebConfigured, tabCurrentUrl) {
+    val tabPageConfigs by viewModel.pageConfigsMapping.collectAsState()
+    val house3dConfigured = com.jimz011apps.hki7.data.house3dConfigOf(tabPageConfigs).isConfigured
+    val availableGatedTabs = remember(integrationTabs, nzbHydraConfigured, immichConfigured, stashConfigured, calibreWebConfigured, house3dConfigured, tabCurrentUrl) {
         buildSet {
             addAll(integrationTabs)
             if (nzbHydraConfigured || isDemoServerUrl(tabCurrentUrl)) add(Screen.NzbHydra.route)
             if (immichConfigured) add(Screen.Immich.route)
             if (stashConfigured) add(Screen.Stash.route)
             if (calibreWebConfigured) add(Screen.CalibreWeb.route)
+            if (house3dConfigured) add(Screen.House3d.route)
         }
     }
     val screens = remember(navBarOrder, navBarHidden, customPages, parentalHiddenViews, availableGatedTabs) {
@@ -1272,6 +1278,8 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 navController.navigate(Screen.Stash.STANDALONE_ROUTE)
             } else if (route == Screen.CalibreWeb.route) {
                 navController.navigate(Screen.CalibreWeb.STANDALONE_ROUTE)
+            } else if (route == Screen.House3d.route) {
+                navController.navigate(Screen.House3d.STANDALONE_ROUTE)
             }
             true
         }
@@ -1383,7 +1391,17 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                             com.jimz011apps.hki7.ui.components.LocalNotificationGrabberReporter provides reportGrabber,
                             com.jimz011apps.hki7.ui.components.LocalPageOnScreen provides isSettled
                         ) {
-                        Box(Modifier.fillMaxSize().nestedScroll(pagerHandoffBlocker)) {
+                        // The 3D home holds an Android view, and with one on the page Android asks the
+                        // app to pick a focus when a dialog closes after a key press. The first
+                        // candidate is the composed neighbour, and the pager scrolled over to it.
+                        val besideHouse3d = !isSettled && screens.getOrNull(pagerState.settledPage) == Screen.House3d
+                        Box(
+                            Modifier
+                                .fillMaxSize()
+                                .nestedScroll(pagerHandoffBlocker)
+                                .focusProperties { onEnter = { if (besideHouse3d) cancelFocusChange() } }
+                                .focusGroup()
+                        ) {
                             when (val screen = screens.getOrNull(page)) {
                                 Screen.Home -> HAHomeScreen(viewModel, navController)
                                 Screen.Rooms -> RoomsScreen(viewModel, navController)
@@ -1399,6 +1417,9 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                                 Screen.Immich -> ImmichScreen(viewModel)
                                 Screen.Stash -> StashScreen(viewModel)
                                 Screen.CalibreWeb -> CalibreWebScreen(viewModel)
+                                Screen.House3d -> CompositionLocalProvider(
+                                    com.jimz011apps.hki7.ui.components.LocalDialogNavController provides navController
+                                ) { House3dScreen(viewModel) }
                                 is Screen.Custom -> HAHomeScreen(
                                     viewModel,
                                     navController,
@@ -1439,6 +1460,11 @@ fun MainApp(prefs: PreferencesManager, sharedViewModel: MainViewModel? = null) {
                 composable(Screen.Immich.STANDALONE_ROUTE) { ImmichScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(Screen.Stash.STANDALONE_ROUTE) { StashScreen(viewModel, onBack = { navController.popBackStack() }) }
                 composable(Screen.CalibreWeb.STANDALONE_ROUTE) { CalibreWebScreen(viewModel, onBack = { navController.popBackStack() }) }
+                composable(Screen.House3d.STANDALONE_ROUTE) {
+                    CompositionLocalProvider(
+                        com.jimz011apps.hki7.ui.components.LocalDialogNavController provides navController
+                    ) { House3dScreen(viewModel, onBack = { navController.popBackStack() }) }
+                }
                 composable(
                     route = Screen.CUSTOM_PAGE_ROUTE,
                     arguments = listOf(navArgument("pageId") { type = NavType.StringType })

@@ -13,6 +13,10 @@ your question is.
 
     Pages of your own in the navigation bar — creating them, filling them, and ordering the bar.
 
+-   :material-cube-scan: **[3D home](3d-home.md)**
+
+    A 3D model of your home as its own page, with your devices in it.
+
 -   :material-widgets-outline: **[Widgets](widgets.md)**
 
     Every widget the app ships with, what it needs, and what it does.

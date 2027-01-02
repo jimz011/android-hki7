@@ -3846,6 +3846,11 @@ class MainViewModel(val prefs: PreferencesManager, appCtx: Context? = null) : Vi
         }
     }
 
+    fun updateHouse3dConfig(config: HKIHouse3dConfig) {
+        val current = _pageConfigsMapping.value[HOUSE_3D_PAGE_KEY] ?: HKIPageConfig()
+        updatePageConfig(HOUSE_3D_PAGE_KEY, current.copy(house3dConfig = config))
+    }
+
     fun updateEnergyConfig(pageKey: String, config: HKIEnergyConfig) {
         val current = _pageConfigsMapping.value[pageKey] ?: HKIPageConfig()
         updatePageConfig(pageKey, current.copy(energyConfig = config.normalizedRemovals(current.energyConfig)))

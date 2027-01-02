@@ -647,6 +647,11 @@
         <item>Les notifications de mise à jour apparaissent désormais également dans le panneau de notification de HKI 7, avec un lien « Voir ce qui a changé » vers les notes de version. La notification système disparaît une fois que vous la faites glisser ; celui-ci reste et la vérification des mises à jour sous Paramètres &gt; À propos le ramène.</item>
         <item>Les vignettes d’autorisation dans les paramètres sont désormais mises à jour dès que vous revenez après en avoir accordé une. L\'emplacement, l\'optimisation de la batterie et l\'utilisation en arrière-plan ont continué à afficher l\'ancien état jusqu\'à ce que les paramètres soient fermés et rouverts.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Nouvelle vue 3D de la maison : affichez un modèle 3D de votre maison sur sa propre page et contrôlez vos lumières, stores et autres appareils à partir de celle-ci.</item>
+        <item>Ajoutez votre propre modèle 3D sous Paramètres › Tableau de bord › Barre de navigation. Le guide sur le site Web explique comment, étape par étape.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Faire glisser votre doigt sur un graphique d\'historique vous permet de parcourir le graphique au lieu de passer à la page ou à la pièce suivante.</item>
         <item>Un thermostat dispose désormais d\'un ensemble de paramètres de boîte de dialogue, utilisés partout où vous l\'ouvrez : à partir d\'un bouton, d\'une pilule d\'en-tête, d\'une vignette, de la vue Climat ou d\'une pièce. Les pilules et la vue Climat peuvent désormais également définir les graphiques de température et d’humidité.</item>

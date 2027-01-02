@@ -632,6 +632,11 @@
         <item>Update-Benachrichtigungen werden jetzt auch im eigenen Benachrichtigungsfeld von HKI 7 angezeigt, mit einem Link „Sehen Sie, was sich geändert hat“ zu den Versionshinweisen. Die Systembenachrichtigung verschwindet, sobald Sie sie wegwischen. Dieses bleibt bestehen und die Suche nach Updates unter „Einstellungen“ &gt; „Info“ bringt es zurück.</item>
         <item>Berechtigungskacheln in den Einstellungen werden jetzt aktualisiert, sobald Sie von der Gewährung einer Berechtigung zurückkommen. Standort, Akkuoptimierung und Hintergrundnutzung zeigten weiterhin den alten Status an, bis die Einstellungen geschlossen und erneut geöffnet wurden.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Neue 3D-Hausansicht: Zeigen Sie ein 3D-Modell Ihres Zuhauses als eigene Seite an und steuern Sie von dort aus Ihre Lichter, Jalousien und andere Geräte.</item>
+        <item>Fügen Sie Ihr eigenes 3D-Modell unter Einstellungen › Dashboard › Navigationsleiste hinzu. Die Anleitung auf der Website erklärt Schritt für Schritt, wie es geht.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Wenn Sie über ein Verlaufsdiagramm wischen, bewegen Sie sich entlang des Diagramms, anstatt zur nächsten Seite oder zum nächsten Raum zu wechseln.</item>
         <item>Ein Thermostat verfügt jetzt über einen Satz von Dialogeinstellungen, die überall dort verwendet werden, wo Sie ihn öffnen: über eine Schaltfläche, eine Kopfzeile, eine Kachel, die Klimaansicht oder einen Raum. Pillen und die Klimaansicht können jetzt auch die Temperatur- und Luftfeuchtigkeitsdiagramme festlegen.</item>

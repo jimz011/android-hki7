@@ -81,6 +81,11 @@
         <item>Powiadomienia o aktualizacjach pojawiają się teraz także w panelu powiadomień HKI 7, z łączem „Zobacz, co się zmieniło” do informacji o wersji. Powiadomienie systemowe zniknie, gdy je przesuniesz; ten pozostaje, a sprawdzenie dostępności aktualizacji w Ustawieniach › Informacje przywraca go.</item>
         <item>Kafelki uprawnień w Ustawieniach są teraz aktualizowane zaraz po powrocie z ich przyznania. Lokalizacja, optymalizacja baterii i użycie tła pokazywały stary stan, dopóki Ustawienia nie zostały zamknięte i ponownie otwarte.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Nowy widok domu 3D: pokaż model 3D swojego domu jako osobną stronę i steruj z niego oświetleniem, roletami i innymi urządzeniami.</item>
+        <item>Dodaj własny model 3D w obszarze Ustawienia &gt; Pulpit nawigacyjny &gt; Pasek nawigacji. Poradnik na stronie wyjaśnia, jak to zrobić krok po kroku.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Przesuwanie po wykresie historii przesuwa się wzdłuż wykresu, zamiast przełączać do następnej strony lub pokoju.</item>
         <item>Termostat ma teraz jeden zestaw ustawień okna dialogowego, z którego można korzystać, gdziekolwiek go otworzysz: za pomocą przycisku, nagłówka, kafelka, widoku klimatu lub pokoju. W pigułkach i widoku klimatu można teraz ustawić także wykresy temperatury i wilgotności.</item>

@@ -153,6 +153,8 @@ fun HKIPage(
     showNotificationStatus: Boolean = true,
     /** Pinned bar between the header and the scrolling content (e.g. the energy time filter). */
     headerBar: (@Composable () -> Unit)? = null,
+    /** Keeps the one-line header on this page, whatever the app-wide header setting says. */
+    compactHeader: Boolean = false,
     /** Optional compact content beside the title, rendered inside the header. */
     headerTrailingContent: (@Composable (Color) -> Unit)? = null,
     /** Optional secondary content below the subtitle, rendered inside the header. */
@@ -186,7 +188,8 @@ fun HKIPage(
     val savedBadgeBarConfig = areaConfig?.badgeBar ?: pageConfig.badgeBar
     val badgeBarConfig: HKIBadgeBarConfig = previewBadgeBarConfig ?: savedBadgeBarConfig ?: HKIBadgeBarConfig()
     val prefs = viewModel.prefs
-    val headerVisible by prefs.headerVisible.collectAsState(initial = true)
+    val fullHeaderSetting by prefs.headerVisible.collectAsState(initial = true)
+    val headerVisible = fullHeaderSetting && !compactHeader
     // Page lock: personal to whoever is signed in on this device (see AppLockStore).
     val lockKey = pageKey ?: areaId?.let { "area:$it" }
     val lockContext = androidx.compose.ui.platform.LocalContext.current

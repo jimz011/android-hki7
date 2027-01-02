@@ -98,6 +98,11 @@
         <item>Päivitysilmoitukset näkyvät nyt myös HKI 7:n omassa ilmoituspaneelissa, jossa on "Katso, mikä muuttui" -linkki julkaisutietoihin. Järjestelmän ilmoitus katoaa, kun pyyhkäiset sen pois. tämä pysyy, ja päivitysten tarkistaminen kohdassa Asetukset › Tietoja tuo sen takaisin.</item>
         <item>Asetusten käyttöoikeusruudut päivittyvät nyt heti, kun palaat myöntämättä lupaa. Sijainti, akun optimointi ja taustakäyttö näyttivät edelleen vanhaa tilaa, kunnes Asetukset suljettiin ja avattiin uudelleen.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Uusi 3D-kotinäkymä: näytä kotisi 3D-malli omana sivunaan ja ohjaa valojasi, kaihtimiasi ja muita laitteitasi siitä.</item>
+        <item>Lisää oma 3D-mallisi kohtaan Asetukset › Kojelauta › Navigointipalkki. Verkkosivustolla oleva opas selittää vaihe vaiheelta kuinka.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Pyyhkäiseminen historiakaavion yli siirtää kaaviota sen sijaan, että siirryt seuraavalle sivulle tai huoneeseen.</item>
         <item>Termostaatissa on nyt yksi valintaikkuna-asetus, jota käytetään missä tahansa avaat sen: painikkeesta, otsikkopilleristä, laattasta, ilmastonäkymästä tai huoneesta. Pillerit ja ilmastonäkymä voivat nyt asettaa myös lämpötila- ja kosteuskäyrät.</item>

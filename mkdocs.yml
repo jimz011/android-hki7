@@ -114,6 +114,7 @@ nav:
       - guide/index.md
       - Dashboards: guide/dashboards.md
       - Custom pages: guide/custom-pages.md
+      - 3D home: guide/3d-home.md
       - Widgets: guide/widgets.md
       - Rooms: guide/rooms.md
       - Controls and screens: guide/controls.md

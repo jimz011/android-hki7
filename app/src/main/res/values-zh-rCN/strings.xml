@@ -5023,4 +5023,26 @@
     <string name="iw_speedtest_testing">测试中…</string>
     <string name="iw_speedtest_testing_seconds">测试中… %1$d 秒</string>
     <string name="widgets_vacuum_area_mapping_missing">要清洁单个房间，请将此吸尘器的段映射到 Home Assistant 中的区域：实体设置，将吸尘器段映射到区域</string>
+    <string name="house3d_element">卡片名称（可选）</string>
+    <string name="house3d_element_hint">仅当脚本包含多张卡片时才需要。</string>
+    <string name="house3d_empty_body">添加您家的 3D 模型并从中控制您的设备。</string>
+    <string name="house3d_empty_title">还没有 3D 模型</string>
+    <string name="house3d_error_card">模型因错误而停止或内存不足。</string>
+    <string name="house3d_error_element">脚本已加载，但其中未找到卡片。</string>
+    <string name="house3d_error_script">无法加载脚本。检查地址以及文件是否位于 www 文件夹中。</string>
+    <string name="house3d_error_title">3D模型无法显示</string>
+    <string name="house3d_guide">打开指南</string>
+    <string name="house3d_large_header">大标头</string>
+    <string name="house3d_large_header_hint">关闭以为模型留出更多空间。</string>
+    <string name="house3d_model">3D模型</string>
+    <string name="house3d_model_hint">显示来自 Home Assistant 服务器的您家的 3D 模型。将脚本复制到 www 文件夹并在此处输入其地址。</string>
+    <string name="house3d_options">选项（可选）</string>
+    <string name="house3d_options_hint">模型的设置，以 JSON 形式编写。</string>
+    <string name="house3d_options_invalid">这不是有效的 JSON。</string>
+    <string name="house3d_reload">重新加载模型</string>
+    <string name="house3d_script">脚本地址</string>
+    <string name="house3d_settings">3D 家居设置</string>
+    <string name="house3d_setup">设置</string>
+    <string name="house3d_title">3D 家居</string>
+    <string name="nav_tab_needs_house3d">点击铅笔来设置您的 3D 模型</string>
 </resources>

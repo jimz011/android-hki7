@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The 3D home view: a model of the house from a script on the Home Assistant server. -->
+    <string name="house3d_title">3D home</string>
+    <string name="nav_tab_needs_house3d">Tap the pencil to set up your 3D model</string>
+    <string name="house3d_settings">3D home settings</string>
+    <string name="house3d_model">3D model</string>
+    <string name="house3d_model_hint">Shows a 3D model of your home from your Home Assistant server. Copy the script to the www folder and enter its address here.</string>
+    <string name="house3d_script">Script address</string>
+    <string name="house3d_options">Options (optional)</string>
+    <string name="house3d_options_hint">Settings for the model, written as JSON.</string>
+    <string name="house3d_options_invalid">This is not valid JSON.</string>
+    <string name="house3d_element">Card name (optional)</string>
+    <string name="house3d_element_hint">Only needed when the script contains more than one card.</string>
+    <string name="house3d_large_header">Large header</string>
+    <string name="house3d_large_header_hint">Turn off to leave more room for the model.</string>
+    <string name="house3d_reload">Reload the model</string>
+    <string name="house3d_guide">Open the guide</string>
+    <string name="house3d_empty_title">No 3D model yet</string>
+    <string name="house3d_empty_body">Add a 3D model of your home and control your devices from it.</string>
+    <string name="house3d_setup">Set up</string>
+    <string name="house3d_error_title">The 3D model could not be shown</string>
+    <string name="house3d_error_script">The script could not be loaded. Check the address and that the file is in the www folder.</string>
+    <string name="house3d_error_element">The script was loaded, but no card was found in it.</string>
+    <string name="house3d_error_card">The model stopped with an error or ran out of memory.</string>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>New 3D home view: show a 3D model of your home as its own page and control your lights, blinds and other devices from it.</item>
+        <item>Add your own 3D model under Settings › Dashboard › Navigation Bar. The guide on the website explains how, step by step.</item>
+    </string-array>
+</resources>

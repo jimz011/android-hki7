@@ -4069,6 +4069,30 @@ cr_whats_new_1_4_3,25,"The Climate view can show your own buttons above the ther
 cr_whats_new_1_4_3,26,Button and scene entities now respond when you tap them. Entities that cannot be switched on or off open their dialog instead of doing nothing.,,needs translation
 cr_whats_new_1_4_3,27,"Copy a button, widget, stack or header pill in edit mode and paste it in another room or on another page, with all its settings.",,needs translation
 cr_whats_new_1_4_3,28,"Your own buttons in a thermostat dialog now appear wherever you open that thermostat, so you add them once.",,needs translation
+house3d_title,,3D home,,needs translation
+nav_tab_needs_house3d,,Tap the pencil to set up your 3D model,,needs translation
+house3d_settings,,3D home settings,,needs translation
+house3d_model,,3D model,,needs translation
+house3d_model_hint,,Shows a 3D model of your home from your Home Assistant server. Copy the script to the www folder and enter its address here.,,needs translation; don't translate Home Assistant
+house3d_script,,Script address,,needs translation
+house3d_options,,Options (optional),,needs translation
+house3d_options_hint,,"Settings for the model, written as JSON.",,needs translation
+house3d_options_invalid,,This is not valid JSON.,,needs translation
+house3d_element,,Card name (optional),,needs translation
+house3d_element_hint,,Only needed when the script contains more than one card.,,needs translation
+house3d_large_header,,Large header,,needs translation
+house3d_large_header_hint,,Turn off to leave more room for the model.,,needs translation
+house3d_reload,,Reload the model,,needs translation
+house3d_guide,,Open the guide,,needs translation
+house3d_empty_title,,No 3D model yet,,needs translation
+house3d_empty_body,,Add a 3D model of your home and control your devices from it.,,needs translation
+house3d_setup,,Set up,,needs translation
+house3d_error_title,,The 3D model could not be shown,,needs translation
+house3d_error_script,,The script could not be loaded. Check the address and that the file is in the www folder.,,needs translation
+house3d_error_element,,"The script was loaded, but no card was found in it.",,needs translation
+house3d_error_card,,The model stopped with an error or ran out of memory.,,needs translation
+cr_whats_new_1_5_0,1,"New 3D home view: show a 3D model of your home as its own page and control your lights, blinds and other devices from it.",,needs translation
+cr_whats_new_1_5_0,2,"Add your own 3D model under Settings › Dashboard › Navigation Bar. The guide on the website explains how, step by step.",,needs translation
 security_entity_count,one,%1$d entity,,needs translation; app fills in %1$d — keep them
 security_entity_count,other,%1$d entities,,needs translation; app fills in %1$d — keep them
 family_permission_switch_dashboards,,Allow switching dashboards,,needs translation

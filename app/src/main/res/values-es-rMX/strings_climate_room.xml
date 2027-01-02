@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Nueva vista de casa en 3D: muestra un modelo 3D de tu casa como su propia página y controla tus luces, persianas y otros dispositivos desde ella.</item>
+        <item>Agregue su propio modelo 3D en Configuración &gt; Panel de control &gt; Barra de navegación. La guía en el sitio web explica cómo, paso a paso.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Al deslizar el dedo por un gráfico histórico, se avanza a lo largo del gráfico en lugar de cambiar a la página o sala siguiente.</item>
         <item>Un termostato ahora tiene un conjunto de configuraciones de diálogo, que se usan dondequiera que lo abra: desde un botón, una pastilla de encabezado, un mosaico, la vista climática o una habitación. Las píldoras y la vista climática ahora también pueden configurar los gráficos de temperatura y humedad.</item>

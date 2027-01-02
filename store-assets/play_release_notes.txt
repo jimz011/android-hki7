@@ -1,15 +1,6 @@
 NEW
-• Widgets for GitHub, uptime monitors, Xbox, Speedtest, UPS and Radio
-• Copy and paste buttons, widgets and stacks
-• Favourite colours for lights and an exact colour picker
-• Home Assistant notifications and logs in the app
-• Your own buttons on the Climate view
+• 3D home: show a 3D model of your home as its own page
+• Switch lights, open blinds and control other devices from the model
+• Use your own 3D model; the guide on our website explains how
 
-IMPROVED
-• Thermostat settings are shared everywhere
-• Vacuums clean by Home Assistant area
-
-FIXED
-• Swiping over a graph no longer changes the page
-• Buttons and scenes respond to a tap
-• Humidifiers can be turned off
+The page appears once you set it up under Settings › Dashboard › Navigation Bar.

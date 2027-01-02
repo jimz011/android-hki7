@@ -631,6 +631,11 @@
         <item>Güncelleme bildirimleri artık HKI 7\'nin kendi bildirim panelinde de, sürüm notlarına giden "Nelerin değiştiğini görün" bağlantısıyla birlikte görünüyor. Sistem bildirimi, kaydırdığınızda kaybolur; bu kalır ve Ayarlar › Hakkında bölümündeki güncellemelerin kontrol edilmesi onu geri getirir.</item>
         <item>Ayarlar\'daki izin kutucukları artık izin verdikten sonra geri döndüğünüzde güncelleniyor. Konum, pil optimizasyonu ve arka plan kullanımı, Ayarlar kapatılıp yeniden açılana kadar eski durumu göstermeye devam etti.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Yeni 3D ev görünümü: Evinizin 3D modelini kendi sayfası olarak gösterin ve ışıklarınızı, panjurlarınızı ve diğer cihazlarınızı buradan kontrol edin.</item>
+        <item>Ayarlar › Kontrol Paneli › Gezinme Çubuğu altında kendi 3D modelinizi ekleyin. Web sitesindeki rehberde bunun nasıl yapılacağı adım adım anlatılıyor.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Geçmiş grafiğini hızlıca kaydırmak, sonraki sayfaya veya odaya geçmek yerine grafik boyunca ilerlemenizi sağlar.</item>
         <item>Artık bir termostatta, onu açtığınız her yerde kullanılan tek bir diyalog ayarları seti bulunuyor: bir düğmeden, başlık hapından, döşemeden, İklim görünümünden veya odadan. Haplar ve İklim görünümü artık sıcaklık ve nem grafiklerini de ayarlayabilir.</item>

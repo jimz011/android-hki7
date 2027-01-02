@@ -995,6 +995,7 @@ data class HKIPageConfig(
     val climateConfig: HKIClimateConfig? = null,
     val securityConfig: HKISecurityConfig? = null,
     val batteryConfig: HKIBatteryConfig? = null,
+    val house3dConfig: HKIHouse3dConfig? = null,
     val vacuumEntityId: String? = null,
     val vacuumMapEntityId: String? = null,
     /** Per-person custom nav-bar buttons for the person dialog, keyed by person entity id. */
@@ -1006,6 +1007,21 @@ data class HKIPageConfig(
      *  tiles). Keys not listed keep their default order after the listed ones. */
     val sectionOrder: List<String> = emptyList()
 )
+
+/** The model on the 3D home view: a custom card script that Home Assistant serves. */
+@Serializable
+data class HKIHouse3dConfig(
+    /** Where the script is, for example `/local/hki-3d-home.js`. */
+    val script: String = "",
+    /** The custom element to show; blank finds the card the script registers. */
+    val element: String = "",
+    /** JSON object passed to the card's `setConfig`. */
+    val options: String = "",
+    /** The full page header instead of the compact one, at the cost of room for the model. */
+    val largeHeader: Boolean = false
+) {
+    val isConfigured: Boolean get() = script.isNotBlank()
+}
 
 @Serializable
 data class HKIBatteryConfig(

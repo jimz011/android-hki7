@@ -62,7 +62,8 @@ The subtitle shows whether the dashboard is in **Automatic** or **Manual** mode.
 - **Dashboards** — create, switch, duplicate, delete
 - **Navigation bar** — order and visibility, and **Create custom page**. Home and Rooms are always
   shown. The [home lab](../guide/home-lab.md#pages) tabs (UniFi, Unraid, NZBHydra, Immich, Stash,
-  Calibre-Web) are listed with what each one still needs until it can appear
+  Calibre-Web) are listed with what each one still needs until it can appear. The pencil next to **3D home** sets up
+  the [3D model](../guide/3d-home.md)
 - **Media players** — rename players and choose which may appear in the media bar
 - **Popups** — create and edit shared custom popups, and set up
   [camera popups](../guide/wall-tablets.md#camera-popups)

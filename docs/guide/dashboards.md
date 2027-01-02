@@ -186,6 +186,7 @@ The navigation bar order is set under **Settings › Dashboard › Navigation Ba
 always shown; the rest can be reordered and hidden.
 
 [:octicons-arrow-right-24: Custom pages](custom-pages.md)
+[:octicons-arrow-right-24: 3D home](3d-home.md)
 
 ### Global search
 

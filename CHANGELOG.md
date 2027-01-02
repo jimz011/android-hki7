@@ -5,6 +5,11 @@ file in sync with `app/src/main/java/com/jimz011apps/hki7/ui/components/WhatsNew
 
 Items marked with \* require the HKI 7 Cloud Component integration.
 
+## 1.5.0
+
+- **3D home.** A new view in the navigation bar that shows a 3D model of the home with its devices in it, as a page of its own like Home, Rooms or Energy. It hosts a custom card script that Home Assistant serves from `www`: the card gets the live entity states, can run actions, and opens HKI 7's own dialogs through `hass-more-info`. Set it up with the pencil next to **3D home** under Settings › Dashboard › Navigation Bar; the tab appears once a script is entered. The access token is never given to the card.
+- **Add your own model.** The documentation has a step-by-step guide, a ready-made script that shows a `.glb` model with lights, buttons and views from a few lines of JSON, and a description of what a card of your own can use.
+
 ## 1.4.3
 
 - **History graphs keep the swipe.** Dragging sideways across a sensor graph or the state timeline (in a dialog's Activity view, the Climate view's temperature and humidity graphs, graph widgets) moved the page or room pager instead of the crosshair, because the graphs read the finger without consuming it. A drag that sets off sideways now belongs to the graph; one that sets off vertically still scrolls the page, and a tap still pins the nearest reading.

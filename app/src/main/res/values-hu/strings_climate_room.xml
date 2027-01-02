@@ -81,6 +81,11 @@
         <item>A frissítésekről szóló értesítések mostantól a HKI 7 saját értesítési paneljén is megjelennek, a kiadási megjegyzésekhez mutató „Nézd meg, mi változott” hivatkozással. A rendszerértesítés eltűnik, ha elcsúsztatja; ez megmarad, és a Beállítások › Névjegy menüpont alatti frissítések keresése visszahozza.</item>
         <item>A Beállításokban található engedélycsempék mostantól frissülnek, amint visszatér az engedély megadása után. A hely, az akkumulátor optimalizálás és a háttérhasználat a régi állapotot mutatta, amíg a Beállításokat be nem zárták és újra meg nem nyitották.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Új 3D otthoni nézet: jelenítse meg otthona 3D-s modelljét saját oldalként, és vezérelje a lámpákat, a redőnyöket és az egyéb eszközöket róla.</item>
+        <item>Adja hozzá saját 3D modelljét a Beállítások › Irányítópult › Navigációs sáv alatt. A webhelyen található útmutató lépésről lépésre elmagyarázza, hogyan.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Az előzménydiagramon végighúzva a grafikonon mozog, ahelyett, hogy a következő oldalra vagy helyiségre váltana.</item>
         <item>A termosztát mostantól egy párbeszédpanel-beállításkészlettel rendelkezik, amelyeket bárhol használhat, ahol kinyitja: egy gombról, egy fejlécről, egy csempéről, a Klíma nézetből vagy egy helyiségből. A Pills és a Climate view mostantól a hőmérsékleti és páratartalom grafikonokat is beállíthatja.</item>

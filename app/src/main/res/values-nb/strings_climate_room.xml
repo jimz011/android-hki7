@@ -98,6 +98,11 @@
         <item>Oppdateringsvarsler vises nå også i HKI 7s eget varslingspanel, med en "Se hva som er endret"-lenke til versjonsnotatene. Systemvarslingen er borte når du sveiper den bort; denne blir værende, og å se etter oppdateringer under Innstillinger › Om bringer den tilbake.</item>
         <item>Tillatelsesfelt i Innstillinger oppdateres nå så snart du kommer tilbake fra å gi en. Plassering, batterioptimalisering og bakgrunnsbruk fortsatte å vise den gamle tilstanden til Innstillinger ble lukket og gjenåpnet.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Ny 3D-hjemmevisning: vis en 3D-modell av hjemmet ditt som sin egen side og kontroller lysene, persienner og andre enheter fra den.</item>
+        <item>Legg til din egen 3D-modell under Innstillinger › Dashboard › Navigasjonslinje. Veiledningen på nettsiden forklarer hvordan, steg for steg.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Sveiping over en historiegraf flytter langs grafen i stedet for å bytte til neste side eller rom.</item>
         <item>En termostat har nå ett sett med dialoginnstillinger, som brukes uansett hvor du åpner den: fra en knapp, en header-pille, en flis, klimavisningen eller et rom. Piller og klimavisningen kan nå også stille inn temperatur- og fuktighetsgrafene.</item>

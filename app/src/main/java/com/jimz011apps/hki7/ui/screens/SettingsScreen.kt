@@ -1781,7 +1781,13 @@ fun SettingsDialog(
                             val stashReady by remember(context) { com.jimz011apps.hki7.data.ConnectedServiceStore.configuredFlow(context, com.jimz011apps.hki7.data.ConnectedService.STASH) }.collectAsState(initial = false)
                             val immichNote = stringResource(R.string.nav_tab_needs_service, "Immich")
                             val stashNote = stringResource(R.string.nav_tab_needs_service, "Stash")
-                            val gatedNotes = remember(navRegistry, nzbHydraReady, immichReady, stashReady, navCurrentUrl, unifiNote, unraidNote, nzbNote, immichNote, stashNote) {
+                            val navPageConfigs by viewModel.pageConfigsMapping.collectAsState()
+                            val house3dReady = com.jimz011apps.hki7.data.house3dConfigOf(navPageConfigs).isConfigured
+                            val house3dNote = stringResource(R.string.nav_tab_needs_house3d)
+                            val navAestheticsOnly by viewModel.aestheticsOnlyEditing.collectAsState()
+                            var showHouse3dSetup by remember { mutableStateOf(false) }
+                            if (showHouse3dSetup) House3dSetupDialog(viewModel) { showHouse3dSetup = false }
+                            val gatedNotes = remember(navRegistry, nzbHydraReady, immichReady, stashReady, navCurrentUrl, unifiNote, unraidNote, nzbNote, immichNote, stashNote, house3dReady, house3dNote) {
                                 val platforms = navRegistry.mapTo(HashSet()) { it.platform }
                                 buildMap {
                                     if (navRegistry.isNotEmpty() && platforms.none { it in com.jimz011apps.hki7.data.HomelabPlatform.UNIFI_VIEW }) put(Screen.Unifi.route, unifiNote)
@@ -1789,6 +1795,7 @@ fun SettingsDialog(
                                     if (!nzbHydraReady && !com.jimz011apps.hki7.data.isDemoServerUrl(navCurrentUrl)) put(Screen.NzbHydra.route, nzbNote)
                                     if (!immichReady) put(Screen.Immich.route, immichNote)
                                     if (!stashReady) put(Screen.Stash.route, stashNote)
+                                    if (!house3dReady) put(Screen.House3d.route, house3dNote)
                                 }
                             }
                             var showPageEditor by remember { mutableStateOf(false) }
@@ -1848,6 +1855,8 @@ fun SettingsDialog(
                                         },
                                         onEdit = if (screen is Screen.Custom) {
                                             { editingPage = screen.page; showPageEditor = true }
+                                        } else if (screen == Screen.House3d && !navAestheticsOnly) {
+                                            { showHouse3dSetup = true }
                                         } else null
                                     )
                                 }
@@ -2687,7 +2696,8 @@ fun SettingsDialog(
                                 "nzbhydra" to stringResource(R.string.nzbhydra_title),
                                 "immich" to stringResource(R.string.homelab_immich_title),
                                 "stash" to stringResource(R.string.homelab_stash_title),
-                                "calibre_web" to stringResource(R.string.homelab_calibre_web_title)
+                                "calibre_web" to stringResource(R.string.homelab_calibre_web_title),
+                                "house3d" to stringResource(R.string.house3d_title)
                             ) + pcCustomPages.map { "custom_page/${it.id}" to it.name }
                             var familyTab by remember { mutableStateOf(initialFamilyTab ?: "parental") }
                             var searchAccessPicker by remember { mutableStateOf<Pair<String, Boolean>?>(null) }

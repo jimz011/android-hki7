@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Nova vista 3D da casa: mostre um modelo 3D da sua casa como a sua própria página e controle as suas luzes, persianas e outros dispositivos a partir dela.</item>
+        <item>Adicione o seu próprio modelo 3D em Definições › Painel › Barra de navegação. O guia no site explica como, passo a passo.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Deslizar por um gráfico de histórico move-se ao longo do gráfico em vez de mudar para a página ou sala seguinte.</item>
         <item>Um termóstato tem agora um conjunto de definições de diálogo, utilizado onde quer que o abra: num botão, num painel de cabeçalho, num bloco, na vista Meteorologia ou numa sala. Os comprimidos e a vista Clima podem agora também definir os gráficos de temperatura e humidade.</item>

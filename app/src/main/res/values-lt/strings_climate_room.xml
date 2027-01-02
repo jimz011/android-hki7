@@ -81,6 +81,11 @@
         <item>Naujinimo pranešimai dabar taip pat rodomi paties HKI 7 pranešimų skydelyje su nuoroda „Žiūrėkite, kas pasikeitė“ į laidos pastabas. Sistemos pranešimas dingsta, kai jį perbraukiate; šis išlieka, o patikrinus, ar nėra naujinimų skiltyje „Nustatymai“ › „Apie“, jis grąžinamas.</item>
         <item>Leidimų plytelės nustatymuose dabar atnaujinamos, kai tik grįšite jį suteikę. Vieta, akumuliatoriaus optimizavimas ir naudojimas fone buvo rodomi sena būsena, kol nebuvo uždaryta ir vėl atidaryta „Nustatymai“.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Naujas 3D namų vaizdas: parodykite savo namų 3D modelį kaip atskirą puslapį ir valdykite šviestuvus, žaliuzes ir kitus įrenginius iš jo.</item>
+        <item>Pridėkite savo 3D modelį skiltyje Nustatymai › Prietaisų skydelis › Naršymo juosta. Svetainėje pateiktame vadove žingsnis po žingsnio paaiškinama, kaip tai padaryti.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Perbraukus per istorijos diagramą, perkeliama išilgai diagramos, o ne perjungiama į kitą puslapį ar kambarį.</item>
         <item>Dabar termostatas turi vieną dialogo nustatymų rinkinį, kuris naudojamas visur, kur jį atidarote: iš mygtuko, antraštės, plytelės, klimato rodinio ar kambario. Tabletės ir klimato rodinys dabar taip pat gali nustatyti temperatūros ir drėgmės grafikus.</item>

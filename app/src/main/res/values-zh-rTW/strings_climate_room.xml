@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>新的 3D 主頁視圖：將您家的 3D 模型顯示為自己的頁面，並從中控制燈光、百葉窗和其他設備。</item>
+        <item>在設定 › 儀表板 › 導覽列下方新增您自己的 3D 模型。網站上的指南逐步解釋如何操作。</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>滑動歷史圖表會沿著圖表移動，而不是切換到下一頁或房間。</item>
         <item>恆溫器現在有一組對話框設置，無論您在哪裡打開它都可以使用：從按鈕、標題藥丸、圖塊、氣候視圖或房間。藥丸和氣候視圖現在還可以設定溫度和濕度圖表。</item>

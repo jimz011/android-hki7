@@ -98,6 +98,11 @@
         <item>Uppdateringsmeddelanden visas nu även i HKI 7s egen aviseringspanel, med länken "Se vad som har ändrats" till releasenoteserna. Systemaviseringen är borta när du sveper bort den; den här stannar, och om du letar efter uppdateringar under Inställningar › Om kommer den tillbaka.</item>
         <item>Behörighetsrutor i Inställningar uppdateras nu så snart du kommer tillbaka från att bevilja en. Plats, batterioptimering och bakgrundsanvändning fortsatte att visa det gamla tillståndet tills Inställningar stängdes och öppnades igen.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Ny 3D-hemvy: visa en 3D-modell av ditt hem som en egen sida och styr dina lampor, persienner och andra enheter från den.</item>
+        <item>Lägg till din egen 3D-modell under Inställningar › Dashboard › Navigationsfält. Guiden på hemsidan förklarar hur, steg för steg.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Genom att svepa över ett historikdiagram flyttas det längs grafen istället för att växla till nästa sida eller rum.</item>
         <item>En termostat har nu en uppsättning dialoginställningar, som används var du än öppnar den: från en knapp, ett huvudpiller, en bricka, klimatvyn eller ett rum. Piller och klimatvyn kan nu också ställa in temperatur- och luftfuktighetsdiagram.</item>

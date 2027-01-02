@@ -81,6 +81,11 @@
         <item>Oznámení o aktualizaci se nyní zobrazují také na vlastním panelu oznámení HKI 7 s odkazem „Podívejte se, co se změnilo“ na poznámky k vydání. Jakmile ji odtáhnete, systémová notifikace zmizí; tato zůstane a kontrola aktualizací v části Nastavení › O aplikaci ji vrátí.</item>
         <item>Dlaždice oprávnění v Nastavení se nyní aktualizují, jakmile se vrátíte z udělení oprávnění. Poloha, optimalizace baterie a využití na pozadí stále ukazovaly starý stav, dokud nebyla Nastavení uzavřena a znovu otevřena.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Nové 3D zobrazení domova: zobrazte 3D model svého domova jako vlastní stránku a ovládejte z něj světla, žaluzie a další zařízení.</item>
+        <item>Přidejte svůj vlastní 3D model v části Nastavení › Řídicí panel › Navigační lišta. Průvodce na webu krok za krokem vysvětluje, jak na to.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Přejetím přes graf historie se posouváte po grafu namísto přepínání na další stránku nebo místnost.</item>
         <item>Termostat má nyní jednu sadu nastavení dialogu, která se používá, ať jej otevřete kdekoli: od tlačítka, hlavičky, dlaždice, zobrazení klimatu nebo místnosti. Pills a zobrazení Climate nyní umí také nastavit grafy teploty a vlhkosti.</item>

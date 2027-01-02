@@ -640,6 +640,11 @@
         <item>Le notifiche di aggiornamento ora appaiono anche nel pannello delle notifiche di HKI 7, con un collegamento "Vedi cosa è cambiato" alle note di rilascio. La notifica di sistema scompare una volta che la fai scorrere via; questo rimane e il controllo degli aggiornamenti in Impostazioni › Informazioni lo ripristina.</item>
         <item>I riquadri di autorizzazione nelle Impostazioni ora si aggiornano non appena torni dopo averne concesso uno. La posizione, l\'ottimizzazione della batteria e l\'utilizzo in background hanno continuato a mostrare lo stato precedente fino alla chiusura e riapertura delle Impostazioni.</item>
     </string-array>
+    <string-array name="cr_whats_new_1_5_0">
+        <item>Nuova visualizzazione casa 3D: mostra un modello 3D della tua casa come una propria pagina e controlla luci, tapparelle e altri dispositivi da lì.</item>
+        <item>Aggiungi il tuo modello 3D in Impostazioni › Dashboard › Barra di navigazione. La guida sul sito spiega come, passo dopo passo.</item>
+    </string-array>
+
     <string-array name="cr_whats_new_1_4_3">
         <item>Scorrendo su un grafico cronologico ci si sposta lungo il grafico invece di passare alla pagina o stanza successiva.</item>
         <item>Un termostato ora dispone di una serie di impostazioni di dialogo, utilizzate ovunque lo apri: da un pulsante, una pillola di intestazione, un riquadro, la vista Clima o una stanza. Le pillole e la vista Clima ora possono anche impostare i grafici della temperatura e dell\'umidità.</item>

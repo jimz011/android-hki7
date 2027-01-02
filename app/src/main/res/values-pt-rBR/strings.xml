@@ -5125,4 +5125,26 @@
     <string name="iw_speedtest_testing">Testando…</string>
     <string name="iw_speedtest_testing_seconds">Testando… %1$d s</string>
     <string name="widgets_vacuum_area_mapping_missing">Para limpar salas individuais, mapeie os segmentos deste aspirador para áreas em Home Assistant: configurações da entidade, mapeie segmentos de aspirador para áreas</string>
+    <string name="house3d_element">Nome do cartão (opcional)</string>
+    <string name="house3d_element_hint">Necessário apenas quando o script contém mais de um cartão.</string>
+    <string name="house3d_empty_body">Adicione um modelo 3D da sua casa e controle seus dispositivos a partir dele.</string>
+    <string name="house3d_empty_title">Nenhum modelo 3D ainda</string>
+    <string name="house3d_error_card">O modelo parou com um erro ou ficou sem memória.</string>
+    <string name="house3d_error_element">O script foi carregado, mas nenhum cartão foi encontrado nele.</string>
+    <string name="house3d_error_script">O script não pôde ser carregado. Verifique o endereço e se o arquivo está na pasta www.</string>
+    <string name="house3d_error_title">O modelo 3D não pôde ser mostrado</string>
+    <string name="house3d_guide">Abra o guia</string>
+    <string name="house3d_large_header">Cabeçalho grande</string>
+    <string name="house3d_large_header_hint">Desligue para deixar mais espaço para o modelo.</string>
+    <string name="house3d_model">Modelo 3D</string>
+    <string name="house3d_model_hint">Mostra um modelo 3D da sua casa no servidor Home Assistant. Copie o script para a pasta www e insira seu endereço aqui.</string>
+    <string name="house3d_options">Opções (opcional)</string>
+    <string name="house3d_options_hint">Configurações do modelo, escritas como JSON.</string>
+    <string name="house3d_options_invalid">Este não é JSON válido.</string>
+    <string name="house3d_reload">Recarregue o modelo</string>
+    <string name="house3d_script">Endereço do script</string>
+    <string name="house3d_settings">Configurações de casa 3D</string>
+    <string name="house3d_setup">Configurar</string>
+    <string name="house3d_title">Casa 3D</string>
+    <string name="nav_tab_needs_house3d">Toque no lápis para configurar seu modelo 3D</string>
 </resources>

@@ -79,7 +79,7 @@ page beside it.
 !!! warning "Not a navigation target"
 
     Buttons, badges and popups with a **Navigate** action can target Home, Rooms, the Climate,
-    Security, Energy and Battery screens, Settings, or a specific room — but not a custom page. To
+    Security, Energy, Battery and [3D home](3d-home.md) screens, Settings, or a specific room — but not a custom page. To
     put a custom page one tap away, keep it visible in the navigation bar.
 
 ## Sharing, permissions and backups
